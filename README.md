@@ -7,7 +7,7 @@ Plataforma pública de estudos orientada por **métodos de aprendizagem com base
 
 ---
 
-## O que é o Aprender+
+## O que é o projeto-aprender
 
 Transformar o estudo em um processo organizado: o aluno segue um **roadmap por temas** como grafo de pré-requisitos, estuda a teoria, vê exemplos resolvidos, pratica com exercícios de um banco de questões, demonstra domínio e recebe revisões do que errou ou está esquecendo.
 
@@ -47,7 +47,7 @@ projeto-aprender/
 │           ├── lessons/*.md
 │           └── questions/*.yml
 ├── database/
-│   └── seeds/                # somente dados de desenvolvimento
+│   └── seeds/                # dados de dev vêm do content-importer
 ├── tools/
 │   └── content-importer/     # valida e importa content/ para o banco
 ├── docs/
@@ -56,11 +56,13 @@ projeto-aprender/
 │   ├── PEDAGOGY.md
 │   ├── ROADMAP.md
 │   ├── CONTRIBUTING.md
-│   └── adr/                  # decisões de arquitetura (ADR 0001 a 0010)
+│   └── adr/                  # decisões de arquitetura (ADR 0001 a 0011)
 ├── .github/
 │   ├── ISSUE_TEMPLATE/
 │   └── workflows/            # CI: backend, frontend, validação de content/
-├── docker-compose.yml        # Postgres + backend + frontend (local)
+├── start-dev.bat             # sobe backend (Postgres embutido) + frontend e abre o navegador
+├── stop-dev.bat              # encerra backend, frontend e o Postgres embutido
+├── docker-compose.yml        # alternativa com Docker (Postgres + backend + frontend)
 ├── README.md
 ├── LICENSE                   # MIT - código
 ├── LICENSE-CONTENT           # MIT - conteúdo
@@ -74,19 +76,35 @@ projeto-aprender/
 
 ## Começando
 
-```bash
-# clonar
-git clone https://github.com/AlessandroCoranFilho123/projeto-aprender.git
-cd projeto-aprender
+### Windows — sem instalar banco (recomendado)
 
-# ambiente local com Docker Compose
+Pré-requisitos: JDK 21, Node.js (npm) e Maven instalado (no PATH ou via Chocolatey).
+
+```bat
+start-dev.bat
+```
+
+O script:
+
+1. sobe o backend com o perfil `local` (PostgreSQL **embutido**, sem instalação, na porta `5434`, dados em `backend/.pgdata/dev`);
+2. sobe o frontend Next.js;
+3. importa o conteúdo de `content/` para o banco de forma idempotente;
+4. abre o navegador em `http://localhost:3000`.
+
+Para encerrar tudo, rode `stop-dev.bat`.
+
+- Backend: `http://localhost:8080`
+- Frontend: `http://localhost:3000`
+- Banco (Postgres embutido): `localhost:5434`
+
+### Alternativa com Docker Compose
+
+```bash
 cp .env.example .env
 docker compose up
 ```
 
-- Backend: `http://localhost:8080`
-- Frontend: `http://localhost:3000`
-- Banco (Postgres): `localhost:5432`
+- Banco (Postgres do Compose): `localhost:5432`
 
 ---
 
