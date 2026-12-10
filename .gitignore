@@ -1,0 +1,39 @@
+# --- Ambiente ---
+.env
+.env.local
+*.env*
+
+# --- Java / Gradle ---
+*.class
+*.gradle
+/build/
+/.gradle/
+out/
+*.jar
+*.war
+
+# --- Node / frontend ---
+node_modules/
+.next/
+/frontend/dist
+/.vite/
+*.log
+npm-debug.log*
+
+# --- IDE ---
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+
+# --- Docker ---
+.dockerignore
+
+# --- OS ---
+Thumbs.db
+
+# --- Test coverage ---
+coverage/
+*.lcov

@@ -1,0 +1,31 @@
+questions:
+  - id: nat-add-001
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-add-single-digit]
+    statement: "Quanto é $4 + 3$?"
+    options:
+      - { id: a, text: "$6$", common_error: "contou um número a menos" }
+      - { id: b, text: "$7$" }
+      - { id: c, text: "$8$", common_error: "contou um número a mais" }
+      - { id: d, text: "$5$", common_error: "somou 1 em vez de 3" }
+    answer: b
+    explanation: "Começando em 4 e somando 3 unidades, chegamos em 7: $4 + 3 = 7$."
+
+  - id: nat-add-002
+    type: true_false
+    difficulty: easy
+    skills: [nat-add-single-digit]
+    statement: "A soma $5 + 5$ é igual a $10$."
+    answer: true
+    explanation: "$5 + 5 = 10$. A afirmação é verdadeira."
+
+  - id: nat-add-003
+    type: numeric
+    difficulty: easy
+    skills: [nat-add-single-digit]
+    statement: "Qual é o resultado de $6 + 2$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Começando em 6 e somando 2 unidades, chegamos em 8: $6 + 2 = 8$."
