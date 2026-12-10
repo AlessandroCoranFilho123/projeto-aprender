@@ -186,14 +186,14 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [nat-mul-single-digit]
-    statement: "Quanto é $6 \times 7$?"
+    statement: "Quanto é $6 \\times 7$?"
     options:
       - { id: a, text: "$42$" }
       - { id: b, text: "$36$", common_error: "tabuada do 6 confusa" }
       - { id: c, text: "$48$", common_error: "tabuada do 8 confusa" }
       - { id: d, text: "$13$", common_error: "somou em vez de multiplicar" }
     answer: a
-    explanation: "Multiplicar 6 por 7 é somar 6 sete vezes: 6, 12, 18, 24, 30, 36, 42. Então $6 \times 7 = 42$."
+    explanation: "Multiplicar 6 por 7 é somar 6 sete vezes: 6, 12, 18, 24, 30, 36, 42. Então $6 \\times 7 = 42$."
 
   - id: nat-mul-002
     type: true_false
@@ -201,30 +201,30 @@ questions:
     skills: [nat-mul-single-digit]
     statement: "Qualquer número multiplicado por 0 é igual a 0."
     answer: true
-    explanation: "Verdadeiro: $n \times 0 = 0$ para qualquer número natural n."
+    explanation: "Verdadeiro: $n \\times 0 = 0$ para qualquer número natural n."
 
   - id: nat-mul-003
     type: numeric
     difficulty: medium
     skills: [nat-mul-single-digit]
-    statement: "Qual é o resultado de $8 \times 9$? (responda apenas com o número)"
+    statement: "Qual é o resultado de $8 \\times 9$? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 72
-    explanation: "Tabuada do 8: 8, 16, 24, 32, 40, 48, 56, 64, 72. Então $8 \times 9 = 72$."
+    explanation: "Tabuada do 8: 8, 16, 24, 32, 40, 48, 56, 64, 72. Então $8 \\times 9 = 72$."
 
   - id: nat-div-001
     type: multiple_choice
     difficulty: easy
     skills: [nat-div-single-digit]
-    statement: "Quanto é $20 \div 4$?"
+    statement: "Quanto é $20 \\div 4$?"
     options:
       - { id: a, text: "$4$", common_error: "confundiu com o divisor" }
       - { id: b, text: "$5$" }
       - { id: c, text: "$6$", common_error: "divisão errada" }
       - { id: d, text: "$24$", common_error: "somou em vez de dividir" }
     answer: b
-    explanation: "20 dividido em 4 partes iguais dá 5 em cada: $20 \div 4 = 5$."
+    explanation: "20 dividido em 4 partes iguais dá 5 em cada: $20 \\div 4 = 5$."
 
   - id: nat-div-002
     type: true_false
@@ -232,48 +232,48 @@ questions:
     skills: [nat-div-single-digit]
     statement: "A divisão é a operação inversa da multiplicação."
     answer: true
-    explanation: "Verdadeiro: se $6 \times 4 = 24$, então $24 \div 4 = 6$."
+    explanation: "Verdadeiro: se $6 \\times 4 = 24$, então $24 \\div 4 = 6$."
 
   - id: nat-div-003
     type: numeric
     difficulty: medium
     skills: [nat-div-single-digit]
-    statement: "Qual é o resultado de $36 \div 6$? (responda apenas com o número)"
+    statement: "Qual é o resultado de $36 \\div 6$? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 6
-    explanation: "6 vezes 6 dá 36, então 36 dividido por 6 é 6: $36 \div 6 = 6$."
+    explanation: "6 vezes 6 dá 36, então 36 dividido por 6 é 6: $36 \\div 6 = 6$."
 
   - id: nat-exp-001
     type: multiple_choice
     difficulty: medium
     skills: [nat-expressoes]
-    statement: "Quanto é $3 + 4 \times 2$?"
+    statement: "Quanto é $3 + 4 \\times 2$?"
     options:
       - { id: a, text: "$14$", common_error: "fez a adição primeiro" }
       - { id: b, text: "$11$" }
       - { id: c, text: "$10$", common_error: "multiplicação errada" }
       - { id: d, text: "$7$", common_error: "ignora a multiplicação" }
     answer: b
-    explanation: "Pela ordem das operações, a multiplicação vem antes da adição: $4 \times 2 = 8$, depois $3 + 8 = 11$."
+    explanation: "Pela ordem das operações, a multiplicação vem antes da adição: $4 \\times 2 = 8$, depois $3 + 8 = 11$."
 
   - id: nat-exp-002
     type: numeric
     difficulty: medium
     skills: [nat-expressoes]
-    statement: "Qual é o resultado de $10 - 2 \times 3$? (responda apenas com o número)"
+    statement: "Qual é o resultado de $10 - 2 \\times 3$? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 4
-    explanation: "Primeiro a multiplicação: $2 \times 3 = 6$. Depois a subtração: $10 - 6 = 4$."
+    explanation: "Primeiro a multiplicação: $2 \\times 3 = 6$. Depois a subtração: $10 - 6 = 4$."
 
   - id: nat-exp-003
     type: true_false
     difficulty: medium
     skills: [nat-expressoes]
-    statement: "Em $8 \div 2 \times 4$, deve-se fazer a divisão primeiro porque vem antes na expressão."
+    statement: "Em $8 \\div 2 \\times 4$, deve-se fazer a divisão primeiro porque vem antes na expressão."
     answer: true
-    explanation: "Divisão e multiplicação têm a mesma prioridade e se resolvem da esquerda para a direita: $8 \div 2 = 4$, depois $4 \times 4 = 16$."
+    explanation: "Divisão e multiplicação têm a mesma prioridade e se resolvem da esquerda para a direita: $8 \\div 2 = 4$, depois $4 \\times 4 = 16$."
 
   - id: nat-addm-004
     type: numeric
