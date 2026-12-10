@@ -29,3 +29,268 @@ questions:
       type: exact_integer
       value: 8
     explanation: "Começando em 6 e somando 2 unidades, chegamos em 8: $6 + 2 = 8$."
+
+  - id: nat-add-004
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-add-single-digit]
+    statement: "Quanto é $9 + 1$?"
+    options:
+      - { id: a, text: "$9$", common_error: "não adicionou nada" }
+      - { id: b, text: "$10$" }
+      - { id: c, text: "$8$", common_error: "subtraiu 1 em vez de somar" }
+      - { id: d, text: "$11$", common_error: "somou 2 em vez de 1" }
+    answer: b
+    explanation: "Começando em 9 e somando 1 unidade, chegamos em 10: $9 + 1 = 10$."
+
+  - id: nat-add-005
+    type: numeric
+    difficulty: medium
+    skills: [nat-add-single-digit]
+    statement: "Qual é o resultado de $7 + 8$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "Começando em 7 e somando 8 unidades, chegamos em 15: $7 + 8 = 15$."
+
+  - id: nat-num-001
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-numeros-naturais]
+    statement: "Qual número vem logo depois de 19?"
+    options:
+      - { id: a, text: "$18$", common_error: "voltou um número" }
+      - { id: b, text: "$20$" }
+      - { id: c, text: "$21$", common_error: "pulou um número" }
+      - { id: d, text: "$19$", common_error: "ficou no mesmo número" }
+    answer: b
+    explanation: "Depois de 19 vem 20 na contagem dos números naturais."
+
+  - id: nat-num-002
+    type: true_false
+    difficulty: easy
+    skills: [nat-numeros-naturais]
+    statement: "O número 5 é maior que o número 8."
+    answer: false
+    explanation: "5 é menor que 8. A afirmação é falsa."
+
+  - id: nat-num-003
+    type: numeric
+    difficulty: easy
+    skills: [nat-numeros-naturais]
+    statement: "Quantos números naturais há de 1 até 5, incluindo os extremos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "São 1, 2, 3, 4 e 5: ao todo 5 números."
+
+  - id: nat-num-004
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-numeros-naturais]
+    statement: "Qual número é menor: 7 ou 12?"
+    options:
+      - { id: a, text: "$7$" }
+      - { id: b, text: "$12$", common_error: "escolheu o maior" }
+      - { id: c, text: "$5$", common_error: "número não citado" }
+      - { id: d, text: "$10$", common_error: "número não citado" }
+    answer: a
+    explanation: "7 é menor que 12."
+
+  - id: nat-addm-001
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-add-multi-digit]
+    statement: "Quanto é $27 + 35$?"
+    options:
+      - { id: a, text: "$52$", common_error: "esqueceu a retenção de unidades" }
+      - { id: b, text: "$62$" }
+      - { id: c, text: "$58$", common_error: "soma errada das dezenas" }
+      - { id: d, text: "$61$", common_error: "contou um a mais" }
+    answer: b
+    explanation: "Unidades: 7 + 5 = 12, escreve 2 e retém 1. Dezenas: 2 + 3 + 1 (retenção) = 6. Resultado: 62."
+
+  - id: nat-addm-002
+    type: numeric
+    difficulty: medium
+    skills: [nat-add-multi-digit]
+    statement: "Qual é o resultado de $46 + 28$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 74
+    explanation: "Unidades: 6 + 8 = 14, escreve 4 e retém 1. Dezenas: 4 + 2 + 1 = 7. Resultado: 74."
+
+  - id: nat-addm-003
+    type: true_false
+    difficulty: medium
+    skills: [nat-add-multi-digit]
+    statement: "Na soma $18 + 5$, a retenção de unidades para as dezenas é 1."
+    answer: true
+    explanation: "18 + 5: unidades 8 + 5 = 13, escreve 3 e retém 1 dezena. A afirmação é verdadeira."
+
+  - id: nat-sub-001
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-sub-single-digit]
+    statement: "Quanto é $9 - 4$?"
+    options:
+      - { id: a, text: "$5$" }
+      - { id: b, text: "$6$", common_error: "contou um a mais" }
+      - { id: c, text: "$4$", common_error: "não subtraiu" }
+      - { id: d, text: "$13$", common_error: "somou em vez de subtrair" }
+    answer: a
+    explanation: "9 menos 4 é 5: $9 - 4 = 5$."
+
+  - id: nat-sub-002
+    type: true_false
+    difficulty: easy
+    skills: [nat-sub-single-digit]
+    statement: "Subtrair é a operação inversa da adição."
+    answer: true
+    explanation: "Verdadeiro: se $7 + 3 = 10$, então $10 - 3 = 7$ e $10 - 7 = 3$."
+
+  - id: nat-sub-003
+    type: numeric
+    difficulty: easy
+    skills: [nat-sub-single-digit]
+    statement: "Qual é o resultado de $8 - 3$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Começando em 8 e tirando 3 unidades, ficamos com 5: $8 - 3 = 5$."
+
+  - id: nat-subm-001
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-sub-multi-digit]
+    statement: "Quanto é $52 - 27$?"
+    options:
+      - { id: a, text: "$25$" }
+      - { id: b, text: "$35$", common_error: "esqueceu o empréstimo de dezena" }
+      - { id: c, text: "$28$", common_error: "subtração errada das unidades" }
+      - { id: d, text: "$31$", common_error: "contou um a mais" }
+    answer: a
+    explanation: "Unidades: 2 - 7 não dá, pega emprestado 1 dezena: 12 - 7 = 5. Dezenas: 4 - 2 = 2. Resultado: 25."
+
+  - id: nat-subm-002
+    type: numeric
+    difficulty: medium
+    skills: [nat-sub-multi-digit]
+    statement: "Qual é o resultado de $84 - 39$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 45
+    explanation: "Unidades: 4 - 9, pega emprestado: 14 - 9 = 5. Dezenas: 7 - 3 = 4. Resultado: 45."
+
+  - id: nat-mul-001
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-mul-single-digit]
+    statement: "Quanto é $6 \times 7$?"
+    options:
+      - { id: a, text: "$42$" }
+      - { id: b, text: "$36$", common_error: "tabuada do 6 confusa" }
+      - { id: c, text: "$48$", common_error: "tabuada do 8 confusa" }
+      - { id: d, text: "$13$", common_error: "somou em vez de multiplicar" }
+    answer: a
+    explanation: "Multiplicar 6 por 7 é somar 6 sete vezes: 6, 12, 18, 24, 30, 36, 42. Então $6 \times 7 = 42$."
+
+  - id: nat-mul-002
+    type: true_false
+    difficulty: easy
+    skills: [nat-mul-single-digit]
+    statement: "Qualquer número multiplicado por 0 é igual a 0."
+    answer: true
+    explanation: "Verdadeiro: $n \times 0 = 0$ para qualquer número natural n."
+
+  - id: nat-mul-003
+    type: numeric
+    difficulty: medium
+    skills: [nat-mul-single-digit]
+    statement: "Qual é o resultado de $8 \times 9$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 72
+    explanation: "Tabuada do 8: 8, 16, 24, 32, 40, 48, 56, 64, 72. Então $8 \times 9 = 72$."
+
+  - id: nat-div-001
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-div-single-digit]
+    statement: "Quanto é $20 \div 4$?"
+    options:
+      - { id: a, text: "$4$", common_error: "confundiu com o divisor" }
+      - { id: b, text: "$5$" }
+      - { id: c, text: "$6$", common_error: "divisão errada" }
+      - { id: d, text: "$24$", common_error: "somou em vez de dividir" }
+    answer: b
+    explanation: "20 dividido em 4 partes iguais dá 5 em cada: $20 \div 4 = 5$."
+
+  - id: nat-div-002
+    type: true_false
+    difficulty: easy
+    skills: [nat-div-single-digit]
+    statement: "A divisão é a operação inversa da multiplicação."
+    answer: true
+    explanation: "Verdadeiro: se $6 \times 4 = 24$, então $24 \div 4 = 6$."
+
+  - id: nat-div-003
+    type: numeric
+    difficulty: medium
+    skills: [nat-div-single-digit]
+    statement: "Qual é o resultado de $36 \div 6$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "6 vezes 6 dá 36, então 36 dividido por 6 é 6: $36 \div 6 = 6$."
+
+  - id: nat-exp-001
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-expressoes]
+    statement: "Quanto é $3 + 4 \times 2$?"
+    options:
+      - { id: a, text: "$14$", common_error: "fez a adição primeiro" }
+      - { id: b, text: "$11$" }
+      - { id: c, text: "$10$", common_error: "multiplicação errada" }
+      - { id: d, text: "$7$", common_error: "ignora a multiplicação" }
+    answer: b
+    explanation: "Pela ordem das operações, a multiplicação vem antes da adição: $4 \times 2 = 8$, depois $3 + 8 = 11$."
+
+  - id: nat-exp-002
+    type: numeric
+    difficulty: medium
+    skills: [nat-expressoes]
+    statement: "Qual é o resultado de $10 - 2 \times 3$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Primeiro a multiplicação: $2 \times 3 = 6$. Depois a subtração: $10 - 6 = 4$."
+
+  - id: nat-exp-003
+    type: true_false
+    difficulty: medium
+    skills: [nat-expressoes]
+    statement: "Em $8 \div 2 \times 4$, deve-se fazer a divisão primeiro porque vem antes na expressão."
+    answer: true
+    explanation: "Divisão e multiplicação têm a mesma prioridade e se resolvem da esquerda para a direita: $8 \div 2 = 4$, depois $4 \times 4 = 16$."
+
+  - id: nat-addm-004
+    type: numeric
+    difficulty: medium
+    skills: [nat-add-multi-digit]
+    statement: "Qual é o resultado de $128 + 75$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 203
+    explanation: "Unidades: 8 + 5 = 13, escreve 3 e retém 1. Dezenas: 2 + 7 + 1 = 10, escreve 0 e retém 1. Centenas: 1 + 1 = 2. Resultado: 203."
+
+  - id: nat-subm-003
+    type: numeric
+    difficulty: medium
+    skills: [nat-sub-multi-digit]
+    statement: "Qual é o resultado de $103 - 57$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 46
+    explanation: "Unidades: 3 - 7, pega emprestado da dezena. Como a dezena é 0, pega emprestado da centena: 13 - 7 = 6. Dezenas: 9 - 5 = 4. Centenas: 0. Resultado: 46."
