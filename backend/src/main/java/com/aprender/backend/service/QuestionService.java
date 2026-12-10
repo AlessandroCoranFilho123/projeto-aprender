@@ -39,9 +39,11 @@ public class QuestionService {
     private QuestionDTO toDto(Question question) {
         // Pega a versão atual
         QuestionVersion current = questionVersionRepository
-                .findByQuestionIdAndIsCurrentTrue(question.getId())
-                .orElseThrow(() -> new IllegalArgumentException(
-                        "Nenhuma versão corrente para a questão: " + question.getId()));
+                .findByQuestionIdAndIsCurrentTrue(question.getId());
+        if (current == null) {
+            throw new IllegalArgumentException(
+                    "Nenhuma versão corrente para a questão: " + question.getId());
+        }
 
         List<QuestionOptionDTO> options = questionOptionRepository
                 .findByQuestionVersionId(current.getId()).stream()
@@ -64,17 +66,19 @@ public class QuestionService {
                 .orElseThrow(() -> new IllegalArgumentException("Questão não encontrada: " + questionId));
 
         QuestionVersion current = questionVersionRepository
-                .findByQuestionIdAndIsCurrentTrue(question.getId())
-                .orElseThrow(() -> new IllegalArgumentException(
-                        "Nenhuma versão corrente para a questão: " + questionId));
+                .findByQuestionIdAndIsCurrentTrue(question.getId());
+        if (current == null) {
+            throw new IllegalArgumentException(
+                    "Nenhuma versão corrente para a questão: " + questionId);
+        }
 
         boolean correct;
         String correctAnswer;
         switch (question.getType()) {
             case "multiple_choice" -> {
-                var correctOpt = questionOptionRepository
+                QuestionOption correctOpt = questionOptionRepository
                         .findByQuestionVersionIdAndIsCorrectTrue(current.getId());
-                correctAnswer = correctOpt.map(QuestionOption::getOptionId).orElse(null);
+                correctAnswer = correctOpt != null ? correctOpt.getOptionId() : null;
                 correct = correctAnswer != null && correctAnswer.equals(answer);
             }
             case "true_false" -> {

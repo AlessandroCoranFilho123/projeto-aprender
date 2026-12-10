@@ -20,7 +20,7 @@ import java.util.UUID;
 
 @SpringBootTest
 @TestPropertySource(properties = {
-    "spring.datasource.url=jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1",
+    "spring.datasource.url=jdbc:h2:mem:content;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1",
     "spring.datasource.driver-class-name=org.h2.Driver",
     "spring.flyway.enabled=true"
 })
@@ -73,9 +73,14 @@ class ContentApiIntegrationTest {
 
     @Test
     void questionAndCorrectionData() {
+        UUID subjectId = UUID.randomUUID();
+        ContentNode subject = new ContentNode(
+                subjectId, null, "subject", "Fundamentos", "fundamentos-q", "mathematics", 1);
+        contentNodeRepository.save(subject);
+
         UUID skillId = UUID.randomUUID();
         Skill skill = new Skill(
-                skillId, UUID.randomUUID(), "nat-add-single-digit",
+                skillId, subjectId, "nat-add-single-digit-q",
                 "Adição de um dígito", "Somar números de um dígito", 2);
         skillRepository.save(skill);
 
@@ -106,8 +111,8 @@ class ContentApiIntegrationTest {
         // Verificações
         assert questionRepository.findBySkillId(skillId).size() == 1;
         var current = questionVersionRepository.findByQuestionIdAndIsCurrentTrue(questionId);
-        assert current.isPresent();
-        assert current.get().getStatementMd().equals("Quanto é 4 + 3?");
+        assert current != null;
+        assert current.getStatementMd().equals("Quanto é 4 + 3?");
         var correctOpt = questionOptionRepository.findByQuestionVersionIdAndIsCorrectTrue(versionId);
         assert correctOpt != null;
         assert correctOpt.getOptionId().equals("b");

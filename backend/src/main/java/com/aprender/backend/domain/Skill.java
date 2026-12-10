@@ -46,7 +46,7 @@ public class Skill {
     @OneToMany(mappedBy = "skill")
     private List<Lesson> lessons;
 
-    @OneToMany(mappedBy = "question")
+    @OneToMany(mappedBy = "skill")
     private List<QuestionSkill> questionSkills;
 
     public Skill() {}
