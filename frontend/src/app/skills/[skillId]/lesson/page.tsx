@@ -1,6 +1,6 @@
 import { api } from '@/services/api';
 import Link from 'next/link';
-import MarkdownRenderer from '@/components/MarkdownRenderer';
+import LessonContent from '@/components/lesson/LessonContent';
 import { Lesson } from '@/services/api';
 
 interface Props {
@@ -11,29 +11,22 @@ export default async function LessonPage({ params }: Props) {
   const lesson: Lesson = await api.getLesson(params.skillId);
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-900 p-6">
-      <nav className="mb-6">
+    <div className="space-y-6">
+      <div className="flex items-center justify-between">
         <Link
-          href="/"
-          className="text-sm text-slate-600 hover:text-aprender-600"
+          href="/subjects"
+          className="btn-ghost text-sm"
         >
-          ← Voltar ao início
+          ← Voltar aos temas
         </Link>
-      </nav>
-      <h1 className="text-3xl font-bold mb-6">{lesson.title}</h1>
-      <MarkdownRenderer markdown={lesson.contentMarkdown} />
-      <div className="mt-8 p-6 bg-blue-50 rounded-xl border border-blue-100">
-        <h3 className="font-semibold text-blue-900 mb-2">Próximo passo</h3>
-        <p className="text-blue-800 text-sm mb-4">
-          Quando se sentir pronto, vá para as questões e pratique o que aprendeu.
-        </p>
-        <Link
-          href={`/skills/${params.skillId}/questions`}
-          className="inline-flex items-center gap-2 px-4 py-2 bg-aprender-600 text-white rounded-lg text-sm font-semibold hover:bg-aprender-700 transition"
-        >
-          Responder questões
-        </Link>
+        <h1 className="text-2xl font-bold text-slate-900">{lesson.title}</h1>
       </div>
-    </main>
+
+      <LessonContent
+        title={lesson.title}
+        markdown={lesson.contentMarkdown}
+        skillId={params.skillId}
+      />
+    </div>
   );
 }

@@ -1,5 +1,6 @@
 import { api } from '@/services/api';
 import Link from 'next/link';
+import RoadmapGraph from '@/components/roadmap/RoadmapGraph';
 import { Skill } from '@/services/api';
 
 interface Props {
@@ -9,42 +10,39 @@ interface Props {
 export default async function SubjectRoadmapPage({ params }: Props) {
   const skills: Skill[] = await api.listSkills(params.subjectId);
 
+  // Ler progresso do localStorage (sem login, v1 mantém progresso local)
+  const completed = JSON.parse(
+    localStorage.getItem(`aprender-completed:${params.subjectId}`) || '[]'
+  ) as string[];
+
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-900 p-6">
-      <h1 className="text-3xl font-bold mb-6">Roadmap de habilidades</h1>
-      <p className="text-slate-600 mb-8">
-        Siga a ordem dos pré-requisitos. Cada habilidade desbloqueia a próxima.
-      </p>
-      <div className="space-y-4">
-        {skills.map((skill) => (
-          <SkillCard key={skill.id} skill={skill} />
-        ))}
+    <div className="space-y-6">
+      <div className="flex items-center justify-between">
+        <div>
+          <Link href="/subjects" className="btn-ghost text-sm">
+            ← Todos os temas
+          </Link>
+          <h1 className="text-2xl font-bold text-slate-900 mt-2">Roadmap de habilidades</h1>
+          <p className="text-slate-600">
+            Siga a ordem dos pré-requisitos. Habilidades cinzas estão bloqueadas.
+          </p>
+        </div>
+        <div className="flex items-center gap-2 text-sm">
+          <span className="w-2 h-2 rounded-full bg-green-500"></span>
+          <span className="text-slate-600">Concluída</span>
+          <span className="w-2 h-2 rounded-full bg-aprender-600 ml-3"></span>
+          <span className="text-slate-600">Disponível</span>
+        </div>
       </div>
-    </main>
+
+      <RoadmapGraph skills={skills} completedSkillIds={completed} />
+
+      <div className="bg-slate-50 rounded-xl border border-slate-200 p-5 mt-4">
+        <h3 className="font-semibold text-slate-900 mb-2">Progresso</h3>
+        <Progress value={Math.round((completed.length / skills.length) * 100)} label={`${completed.length} de ${skills.length} habilidades`} />
+      </div>
+    </div>
   );
 }
 
-function SkillCard({ skill }: { skill: Skill }) {
-  const hasPrereqs = skill.prerequisiteCodes && skill.prerequisiteCodes.length > 0;
-  return (
-    <Link
-      href={`/skills/${skill.id}/lesson`}
-      className="block p-6 bg-white rounded-xl border border-slate-200 hover:shadow-md transition"
-    >
-      <div className="flex items-start gap-4">
-        <span className="text-lg font-bold text-slate-700">
-          {skill.orderIndex}
-        </span>
-        <div className="flex-1">
-          <h2 className="text-lg font-semibold text-slate-900">{skill.name}</h2>
-          <p className="text-sm text-slate-500 mt-1">{skill.description}</p>
-          {hasPrereqs && (
-            <p className="text-xs text-orange-600 mt-2 font-medium">
-              Pré-requisitos: {skill.prerequisiteCodes?.join(', ')}
-            </p>
-          )}
-        </div>
-      </div>
-    </Link>
-  );
-}
+import Progress from '@/components/ui/Progress';
