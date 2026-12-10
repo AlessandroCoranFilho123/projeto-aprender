@@ -7,4 +7,5 @@ import java.util.UUID;
 
 @Repository
 public interface SkillRepository extends JpaRepository<Skill, UUID> {
+    List<Skill> findByContentNodeIdOrderByOrderIndexAsc(UUID contentNodeId);
 }

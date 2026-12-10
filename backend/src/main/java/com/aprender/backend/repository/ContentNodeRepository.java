@@ -7,4 +7,5 @@ import java.util.UUID;
 
 @Repository
 public interface ContentNodeRepository extends JpaRepository<ContentNode, UUID> {
+    List<ContentNode> findByType(String type);
 }

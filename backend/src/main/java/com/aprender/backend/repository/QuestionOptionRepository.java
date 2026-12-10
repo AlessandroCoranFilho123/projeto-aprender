@@ -7,4 +7,6 @@ import java.util.UUID;
 
 @Repository
 public interface QuestionOptionRepository extends JpaRepository<QuestionOption, UUID> {
+    List<QuestionOption> findByQuestionVersionId(UUID questionVersionId);
+    QuestionOption findByQuestionVersionIdAndIsCorrectTrue(UUID questionVersionId);
 }

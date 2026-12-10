@@ -7,4 +7,5 @@ import org.springframework.stereotype.Repository;
 
 @Repository
 public interface SkillPrerequisiteRepository extends JpaRepository<SkillPrerequisite, SkillPrerequisiteId> {
+    List<SkillPrerequisite> findBySkillId(UUID skillId);
 }

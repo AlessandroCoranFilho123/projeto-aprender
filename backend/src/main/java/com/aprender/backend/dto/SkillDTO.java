@@ -1,0 +1,44 @@
+package com.aprender.backend.dto;
+
+import java.util.UUID;
+import java.util.List;
+
+public class SkillDTO {
+
+    private UUID id;
+    private String code;
+    private String name;
+    private String description;
+    private Integer orderIndex;
+    private List<String> prerequisiteCodes;
+
+    public SkillDTO() {}
+
+    public SkillDTO(UUID id, String code, String name, String description,
+                    Integer orderIndex, List<String> prerequisiteCodes) {
+        this.id = id;
+        this.code = code;
+        this.name = name;
+        this.description = description;
+        this.orderIndex = orderIndex;
+        this.prerequisiteCodes = prerequisiteCodes;
+    }
+
+    public UUID getId() { return id; }
+    public void setId(UUID id) { this.id = id; }
+
+    public String getCode() { return code; }
+    public void setCode(String code) { this.code = code; }
+
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+
+    public String getDescription() { return description; }
+    public void setDescription(String description) { this.description = description; }
+
+    public Integer getOrderIndex() { return orderIndex; }
+    public void setOrderIndex(Integer orderIndex) { this.orderIndex = orderIndex; }
+
+    public List<String> getPrerequisiteCodes() { return prerequisiteCodes; }
+    public void setPrerequisiteCodes(List<String> prerequisiteCodes) { this.prerequisiteCodes = prerequisiteCodes; }
+}

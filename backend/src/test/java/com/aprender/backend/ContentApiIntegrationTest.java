@@ -1,0 +1,115 @@
+package com.aprender.backend;
+
+import com.aprender.backend.domain.ContentNode;
+import com.aprender.backend.domain.Lesson;
+import com.aprender.backend.domain.Question;
+import com.aprender.backend.domain.QuestionOption;
+import com.aprender.backend.domain.QuestionVersion;
+import com.aprender.backend.domain.Skill;
+import com.aprender.backend.repository.ContentNodeRepository;
+import com.aprender.backend.repository.LessonRepository;
+import com.aprender.backend.repository.QuestionOptionRepository;
+import com.aprender.backend.repository.QuestionRepository;
+import com.aprender.backend.repository.QuestionVersionRepository;
+import com.aprender.backend.repository.SkillRepository;
+import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.test.context.TestPropertySource;
+import java.util.UUID;
+
+@SpringBootTest
+@TestPropertySource(properties = {
+    "spring.datasource.url=jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1",
+    "spring.datasource.driver-class-name=org.h2.Driver",
+    "spring.flyway.enabled=true"
+})
+class ContentApiIntegrationTest {
+
+    @Autowired
+    private ContentNodeRepository contentNodeRepository;
+    @Autowired
+    private SkillRepository skillRepository;
+    @Autowired
+    private LessonRepository lessonRepository;
+    @Autowired
+    private QuestionRepository questionRepository;
+    @Autowired
+    private QuestionVersionRepository questionVersionRepository;
+    @Autowired
+    private QuestionOptionRepository questionOptionRepository;
+
+    @Test
+    void contextLoadsWithSchema() {
+        // apenas verifica que o contexto sobe com Flyway + entidades
+        assert contentNodeRepository != null;
+    }
+
+    @Test
+    void skillAndLessonCrud() {
+        UUID subjectId = UUID.randomUUID();
+        ContentNode subject = new ContentNode(
+                subjectId, null, "subject", "Fundamentos", "fundamentos", "mathematics", 1);
+        contentNodeRepository.save(subject);
+
+        UUID skillId = UUID.randomUUID();
+        Skill skill = new Skill(
+                skillId, subjectId, "nat-add-single-digit",
+                "Adição de um dígito", "Somar números de um dígito", 2);
+        skillRepository.save(skill);
+
+        UUID lessonId = UUID.randomUUID();
+        Lesson lesson = new Lesson(
+                lessonId, skillId, "Adição de um dígito",
+                "# Adição\n\nConteúdo de exemplo.", 1);
+        lessonRepository.save(lesson);
+
+        // Verificações
+        assert skillRepository.findByContentNodeIdOrderByOrderIndexAsc(subjectId).size() == 1;
+        assert lessonRepository.findBySkillIdOrderByOrderIndexAsc(skillId).size() == 1;
+        assert lessonRepository.findBySkillIdOrderByOrderIndexAsc(skillId).get(0).getTitle()
+                .equals("Adição de um dígito");
+    }
+
+    @Test
+    void questionAndCorrectionData() {
+        UUID skillId = UUID.randomUUID();
+        Skill skill = new Skill(
+                skillId, UUID.randomUUID(), "nat-add-single-digit",
+                "Adição de um dígito", "Somar números de um dígito", 2);
+        skillRepository.save(skill);
+
+        UUID questionId = UUID.randomUUID();
+        Question question = new Question(
+                questionId, skillId, "multiple_choice", "easy", "nat-add-001");
+        questionRepository.save(question);
+
+        UUID versionId = UUID.randomUUID();
+        QuestionVersion version = new QuestionVersion(
+                versionId, questionId, 1,
+                "Quanto é 4 + 3?",
+                "{\"type\":\"exact_integer\",\"value\":\"b\"}",
+                "4 + 3 = 7.",
+                java.time.LocalDateTime.now(), true);
+        questionVersionRepository.save(version);
+
+        UUID optCorrectId = UUID.randomUUID();
+        QuestionOption optCorrect = new QuestionOption(
+                optCorrectId, versionId, "b", "$7$", true, null);
+        questionOptionRepository.save(optCorrect);
+
+        UUID optWrongId = UUID.randomUUID();
+        QuestionOption optWrong = new QuestionOption(
+                optWrongId, versionId, "a", "$6$", false, "contou um número a menos");
+        questionOptionRepository.save(optWrong);
+
+        // Verificações
+        assert questionRepository.findBySkillId(skillId).size() == 1;
+        var current = questionVersionRepository.findByQuestionIdAndIsCurrentTrue(questionId);
+        assert current.isPresent();
+        assert current.get().getStatementMd().equals("Quanto é 4 + 3?");
+        var correctOpt = questionOptionRepository.findByQuestionVersionIdAndIsCorrectTrue(versionId);
+        assert correctOpt != null;
+        assert correctOpt.getOptionId().equals("b");
+    }
+}
