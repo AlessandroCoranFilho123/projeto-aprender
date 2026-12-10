@@ -22,7 +22,7 @@ export default async function SubjectsPage() {
 
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
         {subjects.map((subject) => (
-          <Card key={subject.id} className="card-hover" onClick={() => {}}>
+          <Card key={subject.id} className="card-hover">
             <Link
               href={`/subjects/${subject.id}`}
               className="block h-full"

@@ -15,9 +15,15 @@ export default function MarkdownRenderer({ markdown }: { markdown: string }) {
   );
 }
 
-function splitIntoBlocks(markdown: string): Array<{ type: string; content: string }> {
+type Block = {
+  type: string;
+  content: string;
+  level?: number;
+};
+
+function splitIntoBlocks(markdown: string): Block[] {
   const lines = markdown.split('\n');
-  const blocks: Array<{ type: string; content: string }> = [];
+  const blocks: Block[] = [];
   let current: string[] = [];
   let currentType = 'paragraph';
 
@@ -61,10 +67,7 @@ function splitIntoBlocks(markdown: string): Array<{ type: string; content: strin
   return blocks;
 }
 
-function renderBlock(
-  block: { type: string; content: string; level?: number },
-  idx: number,
-): JSX.Element {
+function renderBlock(block: Block, idx: number): React.ReactNode {
   switch (block.type) {
     case 'heading': {
       const level = block.level ?? 2;
@@ -98,7 +101,7 @@ function renderInline(text: string): React.ReactNode {
       const latex = part.slice(1, -1);
       return (
         <span key={i} className="katex-inline" style={{ fontFamily: 'var(--font-katex)' }}>
-          <katexBlock latex={latex} inline />
+          {KatexBlock({ latex, inline: true })}
         </span>
       );
     }
@@ -116,9 +119,9 @@ function renderInline(text: string): React.ReactNode {
   });
 }
 
-function katexBlock({ latex, inline }: { latex: string; inline: boolean }) {
-  // KaTeX é renderizado no cliente via CSS/JS global. Aqui apenas marcamos o conteúdo.
-  // Em produção, a biblioteca KaTeX faria a renderização real.
+function KatexBlock({ latex, inline }: { latex: string; inline: boolean }) {
+  // KaTeX é renderizado no cliente via CSS/JS global.
+  // Aqui apenas marcamos o conteúdo com a classe apropriada.
   return (
     <span
       className={inline ? 'katex-inline' : 'katex-block'}

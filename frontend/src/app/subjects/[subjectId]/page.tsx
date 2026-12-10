@@ -1,18 +1,20 @@
 import { api } from '@/services/api';
 import Link from 'next/link';
 import RoadmapGraph from '@/components/roadmap/RoadmapGraph';
+import Progress from '@/components/ui/Progress';
 import { Skill } from '@/services/api';
 
 interface Props {
-  params: { subjectId: string };
+  params: Promise<{ subjectId: string }>;
 }
 
 export default async function SubjectRoadmapPage({ params }: Props) {
-  const skills: Skill[] = await api.listSkills(params.subjectId);
+  const { subjectId } = await params;
+  const skills: Skill[] = await api.listSkills(subjectId);
 
   // Ler progresso do localStorage (sem login, v1 mantém progresso local)
   const completed = JSON.parse(
-    localStorage.getItem(`aprender-completed:${params.subjectId}`) || '[]'
+    localStorage.getItem(`aprender-completed:${subjectId}`) || '[]'
   ) as string[];
 
   return (
@@ -44,5 +46,3 @@ export default async function SubjectRoadmapPage({ params }: Props) {
     </div>
   );
 }
-
-import Progress from '@/components/ui/Progress';

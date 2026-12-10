@@ -4,17 +4,18 @@ import QuestionList from '@/components/question/QuestionList';
 import { Question } from '@/services/api';
 
 interface Props {
-  params: { skillId: string };
+  params: Promise<{ skillId: string }>;
 }
 
 export default async function QuestionsPage({ params }: Props) {
-  const questions: Question[] = await api.listQuestions(params.skillId);
+  const { skillId } = await params;
+  const questions: Question[] = await api.listQuestions(skillId);
 
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <Link
-          href={`/skills/${params.skillId}/lesson`}
+          href={`/skills/${skillId}/lesson`}
           className="btn-ghost text-sm"
         >
           ← Voltar à lição
@@ -25,7 +26,7 @@ export default async function QuestionsPage({ params }: Props) {
         Tente responder cada questão. A correção é feita no servidor.
       </p>
 
-      <QuestionList questions={questions} skillId={params.skillId} />
+      <QuestionList questions={questions} skillId={skillId} />
     </div>
   );
 }

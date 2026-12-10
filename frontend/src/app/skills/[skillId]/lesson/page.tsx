@@ -4,11 +4,12 @@ import LessonContent from '@/components/lesson/LessonContent';
 import { Lesson } from '@/services/api';
 
 interface Props {
-  params: { skillId: string };
+  params: Promise<{ skillId: string }>;
 }
 
 export default async function LessonPage({ params }: Props) {
-  const lesson: Lesson = await api.getLesson(params.skillId);
+  const { skillId } = await params;
+  const lesson: Lesson = await api.getLesson(skillId);
 
   return (
     <div className="space-y-6">
@@ -25,7 +26,7 @@ export default async function LessonPage({ params }: Props) {
       <LessonContent
         title={lesson.title}
         markdown={lesson.contentMarkdown}
-        skillId={params.skillId}
+        skillId={skillId}
       />
     </div>
   );

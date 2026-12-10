@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import React from 'react';
 import Badge from '@/components/ui/Badge';
+import Card, { CardBody, CardHeader } from '@/components/ui/Card';
 import { Skill } from '@/services/api';
 
 type SkillCardProps = {
@@ -43,8 +44,8 @@ export default function SkillCard({
             {skill.name}
           </Link>
         </div>
-        <Badge variant={skill.difficulty as any || 'neutral'}>
-          {skill.difficulty?.charAt(0).toUpperCase() + skill.difficulty?.slice(1) || '—'}
+        <Badge variant={(skill.difficulty || 'neutral') as any}>
+          {skill.difficulty ? skill.difficulty.charAt(0).toUpperCase() + skill.difficulty.slice(1) : '—'}
         </Badge>
       </CardHeader>
       <CardBody className="pb-3">
@@ -66,5 +67,3 @@ export default function SkillCard({
     </Card>
   );
 }
-
-import Card from '@/components/ui/Card';

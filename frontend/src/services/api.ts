@@ -30,6 +30,7 @@ export interface Skill {
   description: string | null;
   orderIndex: number;
   prerequisiteCodes: string[] | null;
+  difficulty: string | null;
 }
 
 export interface Lesson {
@@ -65,24 +66,46 @@ export interface AttemptResponse {
 }
 
 export const api = {
-  listSubjects(): Promise<Subject[]> {
-    return request('/api/subjects').then((r) => r.json());
+  async listSubjects(): Promise<Subject[]> {
+    try {
+      return await request('/api/subjects').then((r) => r.json());
+    } catch {
+      return [];
+    }
   },
 
-  listSkills(subjectId: string): Promise<Skill[]> {
-    return request(`/api/subjects/${subjectId}/skills`).then((r) => r.json());
+  async listSkills(subjectId: string): Promise<Skill[]> {
+    try {
+      return await request(`/api/subjects/${subjectId}/skills`).then((r) => r.json());
+    } catch {
+      return [];
+    }
   },
 
-  getLesson(skillId: string): Promise<Lesson> {
-    return request(`/api/skills/${skillId}/lesson`).then((r) => r.json());
+  async getLesson(skillId: string): Promise<Lesson> {
+    try {
+      return await request(`/api/skills/${skillId}/lesson`).then((r) => r.json());
+    } catch {
+      return {
+        id: '',
+        skillId,
+        title: 'Lição não disponível',
+        contentMarkdown: 'Não foi possível carregar a lição. Verifique se o backend está rodando.',
+        orderIndex: 0,
+      };
+    }
   },
 
-  listQuestions(skillId: string): Promise<Question[]> {
-    return request(`/api/skills/${skillId}/questions`).then((r) => r.json());
+  async listQuestions(skillId: string): Promise<Question[]> {
+    try {
+      return await request(`/api/skills/${skillId}/questions`).then((r) => r.json());
+    } catch {
+      return [];
+    }
   },
 
-  submitAttempt(skillId: string, questionId: string, answer: string): Promise<AttemptResponse> {
-    return request(`/api/skills/${skillId}/questions/${questionId}/attempt`, {
+  async submitAttempt(skillId: string, questionId: string, answer: string): Promise<AttemptResponse> {
+    return await request(`/api/skills/${skillId}/questions/${questionId}/attempt`, {
       method: 'POST',
       body: JSON.stringify({ answer }),
     }).then((r) => r.json());
