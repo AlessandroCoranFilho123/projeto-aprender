@@ -1,6 +1,7 @@
 package com.aprender.contentimporter;
 
 import com.aprender.contentimporter.model.ContentPack;
+import com.aprender.contentimporter.model.OptionDef;
 import com.aprender.contentimporter.model.QuestionDef;
 import com.aprender.contentimporter.model.SkillDef;
 import com.aprender.contentimporter.validator.Validator;
@@ -45,23 +46,24 @@ public class ContentImporter {
                     })
                     .collect(Collectors.toList());
 
-        if (subjectDirs.isEmpty()) {
-            System.out.println("Nenhum skills.yml encontrado em " + contentRoot.toAbsolutePath());
-            return;
-        }
-
-        try (Connection conn = DriverManager.getConnection(JDBC_URL, JDBC_USER, JDBC_PASS)) {
-            conn.setAutoCommit(false);
-
-            for (Path subjectDir : subjectDirs) {
-                importSubject(conn, subjectDir);
+            if (subjectDirs.isEmpty()) {
+                System.out.println("Nenhum skills.yml encontrado em " + contentRoot.toAbsolutePath());
+                return;
             }
 
-            conn.commit();
-            System.out.println("Importacao concluida com sucesso.");
-        } catch (SQLException e) {
-            System.err.println("Erro durante a importacao: " + e.getMessage());
-            throw e;
+            try (Connection conn = DriverManager.getConnection(JDBC_URL, JDBC_USER, JDBC_PASS)) {
+                conn.setAutoCommit(false);
+
+                for (Path subjectDir : subjectDirs) {
+                    importSubject(conn, subjectDir);
+                }
+
+                conn.commit();
+                System.out.println("Importacao concluida com sucesso.");
+            } catch (SQLException e) {
+                System.err.println("Erro durante a importacao: " + e.getMessage());
+                throw e;
+            }
         }
     }
 
@@ -298,7 +300,7 @@ public class ContentImporter {
 
     @SuppressWarnings("unchecked")
     private void upsertQuestion(Connection conn, QuestionDef q, Map<String, UUID> skillUuidMap)
-            throws SQLException {
+            throws Exception {
         UUID questionId = uuidFromString("question::" + q.getId());
         UUID primarySkillId = skillUuidMap.get(q.getSkills().get(0));
 
@@ -340,7 +342,7 @@ public class ContentImporter {
         UUID versionId = uuidFromString("question_version::" + q.getId() + "::1");
         String qvSql = """
             INSERT INTO question_version (id, question_id, version_number, statement_md, answer_json, explanation_md, created_at, is_current)
-            VALUES (?, ?, 1, ?, ?, ?, CURRENT_TIMESTAMP, TRUE)
+            VALUES (?, ?, 1, ?, ?::jsonb, ?, CURRENT_TIMESTAMP, TRUE)
             ON CONFLICT (question_id, version_number) DO UPDATE SET
                 statement_md = EXCLUDED.statement_md,
                 answer_json = EXCLUDED.answer_json,

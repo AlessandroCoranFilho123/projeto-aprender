@@ -20,7 +20,7 @@
     <dependencies>
         <!-- YAML parsing -->
         <dependency>
-            <groupId>org.yaml.snakeyaml</groupId>
+            <groupId>org.yaml</groupId>
             <artifactId>snakeyaml</artifactId>
             <version>${snakeyaml.version}</version>
         </dependency>
@@ -61,6 +61,14 @@
                 <configuration>
                     <source>${java.version}</source>
                     <target>${java.version}</target>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.2.0</version>
+                <configuration>
+                    <mainClass>com.aprender.contentimporter.ContentImporter</mainClass>
                 </configuration>
             </plugin>
         </plugins>
