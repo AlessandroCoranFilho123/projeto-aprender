@@ -18,12 +18,27 @@ echo [OK] Node: %NODE_HOME%
 REM ---- Procura Maven ----
 set MAVEN_CMD=mvn
 where mvn >nul 2>&1
-if %errorlevel% neq 0 (
-    if exist "C:\Program Files\Apache Maven\bin\mvn.cmd" set MAVEN_CMD="C:\Program Files\Apache Maven\bin\mvn.cmd"
-    if exist "C:\apache-maven\bin\mvn.cmd" set MAVEN_CMD="C:\apache-maven\bin\mvn.cmd"
-    if exist "C:\Users\Alessandro\apache-maven\bin\mvn.cmd" set MAVEN_CMD="C:\Users\Alessandro\apache-maven\bin\mvn.cmd"
+if %errorlevel% equ 0 (
+    echo [OK] Maven: mvn (no PATH)
+) else if exist "C:\Program Files\Apache Maven\bin\mvn.cmd" (
+    set MAVEN_CMD="C:\Program Files\Apache Maven\bin\mvn.cmd"
+    echo [OK] Maven: C:\Program Files\Apache Maven\bin\mvn.cmd
+) else if exist "C:\apache-maven\bin\mvn.cmd" (
+    set MAVEN_CMD="C:\apache-maven\bin\mvn.cmd"
+    echo [OK] Maven: C:\apache-maven\bin\mvn.cmd
+) else if exist "C:\Users\Alessandro\apache-maven\bin\mvn.cmd" (
+    set MAVEN_CMD="C:\Users\Alessandro\apache-maven\bin\mvn.cmd"
+    echo [OK] Maven: C:\Users\Alessandro\apache-maven\bin\mvn.cmd
+) else (
+    echo.
+    echo [ERRO] Maven nao encontrado.
+    echo   Instale o Apache Maven: https://maven.apache.org/install.html
+    echo   Ou adicione a pasta bin do Maven ao PATH do Windows.
+    echo.
+    echo Depois de instalar, rode novamente: start-dev.bat
+    pause
+    exit /b 1
 )
-echo [OK] Maven: %MAVEN_CMD%
 
 echo.
 echo [1/2] Iniciando o BACKEND em um novo terminal (porta 8080)...
