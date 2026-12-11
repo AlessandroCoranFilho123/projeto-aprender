@@ -38,14 +38,11 @@ Diferencial: não é um clone de vídeo-aula. O conteúdo é **fonte de verdade 
 
 ```
 projeto-aprender/
-├── frontend/                 # Next.js (cliente), TypeScript, Tailwind, Vitest, Playwright
-├── backend/                  # Java 21, Spring Boot, JPA, Flyway, Testcontainers
+├── frontend/                 # Next.js (cliente), TypeScript, Tailwind, Vitest
+├── backend/                  # Java 21, Spring Boot, JPA, Flyway, PostgreSQL embutido (dev)
 ├── content/                  # Fonte de verdade do conteúdo (versionado no Git)
-│   └── mathematics/
-│       └── fundamentos/
-│           ├── skills.yml
-│           ├── lessons/*.md
-│           └── questions/*.yml
+│   └── mathematics/          # 34 temas, do básico ao avançado
+│       └── fundamentos/      # exemplo de pacote: skills.yml, lessons/, questions/
 ├── database/
 │   └── seeds/                # dados de dev vêm do content-importer
 ├── tools/
@@ -56,10 +53,8 @@ projeto-aprender/
 │   ├── PEDAGOGY.md
 │   ├── ROADMAP.md
 │   ├── CONTRIBUTING.md
+│   ├── UI.md                 # telas, rotas, progresso local e CORS
 │   └── adr/                  # decisões de arquitetura (ADR 0001 a 0011)
-├── .github/
-│   ├── ISSUE_TEMPLATE/
-│   └── workflows/            # CI: backend, frontend, validação de content/
 ├── start-dev.bat             # sobe backend (Postgres embutido) + frontend e abre o navegador
 ├── stop-dev.bat              # encerra backend, frontend e o Postgres embutido
 ├── docker-compose.yml        # alternativa com Docker (Postgres + backend + frontend)
@@ -101,17 +96,35 @@ Para encerrar tudo, rode `stop-dev.bat`.
 
 ```bash
 cp .env.example .env
+# edite .env e defina POSTGRES_PASSWORD com uma senha forte
 docker compose up
 ```
 
 - Banco (Postgres do Compose): `localhost:5432`
+
+## Interface
+
+A UI usa o layout do design de referência (`docs/UI.md`): sidebar escura, fundo quadriculado, tipografia `Bricolage Grotesque` + `Instrument Sans`.
+
+Rotas principais: `/` (painel), `/subjects` (trilha: disciplinas), `/disciplinas/[discipline]` (temas da disciplina, do básico ao avançado), `/subjects/[subjectId]` (habilidades por nível), `/praticar` (sessão de prática), `/skills/[skillId]/lesson` (lição), `/skills/[skillId]/questions` (questões), `/historico` e `/revisao`.
+
+Sem login na v1, o progresso fica no `localStorage` do navegador (`projeto-aprender:attempts:v1` e `projeto-aprender:sessions:v1`). O servidor nunca recebe o histórico; ele apenas corrige a resposta enviada.
+
+## Segurança e repositório público
+
+- O `.gitignore` bloqueia `.env`, `.env.*`, chaves privadas, dumps e `backend/.pgdata/`. O `.env.example` contém apenas placeholders; preencha as senhas no `.env` local e nunca coloque tokens, senhas reais ou URLs privadas no repositório. `application-local.properties` não tem credenciais.
+- O `docker compose` publica as portas apenas em `127.0.0.1`, e os containers rodam sem privilégios de root. Para expor em outra máquina, altere isso conscientemente e defina um `POSTGRES_PASSWORD` forte no `.env`.
+- A v1 não tem login e a API é pública por design (ADR-0003). Não exponha backend ou banco diretamente à internet sem antes adicionar autenticação, rate limiting e HTTPS.
+- O Actuator expõe somente `/actuator/health`, sem detalhes internos.
+- `NEXT_PUBLIC_API_URL` é público porque vai no bundle do navegador; nunca coloque segredo em variável `NEXT_PUBLIC_*`. Em Docker, o servidor Next usa `INTERNAL_API_URL` para falar com o backend pelo nome do serviço.
+- O frontend deve permanecer com `npm audit` em 0 vulnerabilidades. O backend ainda não tem o plugin OWASP dependency-check configurado.
 
 ---
 
 ## Roadmap por fases
 
 1. **Fase 0 — Fundação de decisões:** documentos, ADRs, DER aprovado, formato de conteúdo, regras de correção numérica.
-2. **Fase 1 — Esqueleto:** repositório, Docker Compose, backend e frontend "hello world" com CI e testes.
+2. **Fase 1 - Esqueleto:** repositório, Docker Compose, backend e frontend "hello world" com testes.
 3. **Fase 2 — Conteúdo do tema inicial:** habilidades, grafo de pré-requisitos, lições, questões, importador com validação.
 4. **Fase 3 — Fatia vertical:** estudar, responder, corrigir, registrar tentativa, ver domínio por habilidade.
 5. **Fase 4 — Revisão:** fila de revisão (SM-2) e recomendações por habilidade fraca.

@@ -7,7 +7,7 @@ O projeto inicialmente era chamado "Aprender+" e a pasta local se chamava `Apren
 ## Decisão
 
 - Nome do projeto: **projeto-aprender**
-- Pasta local: `C:\Users\Alessandro\Documents\projeto-aprender`
+- Pasta local: `projeto-aprender/`
 - Repositório: https://github.com/AlessandroCoranFilho123/projeto-aprender.git
 - Nome "Aprender+" não é mais usado; verificação de disponibilidade de domínio/GitHub não é mais necessária sob esse nome.
 

@@ -45,7 +45,7 @@ O importador valida: IDs únicos, ausência de ciclos no grafo de habilidades, g
 1. Crie uma branch a partir de `main`.
 2. Faça alterações pequenas e commite (Conventional Commits).
 3. Abra um Pull Request descrevendo o que mudou e por quê.
-4. O CI rodará: testes do backend, lint/build/testes do frontend, validação de `content/`.
+4. Rode localmente antes do PR: `mvn -f backend/pom.xml test`, `mvn -f tools/content-importer/pom.xml test`, `npm ci && npm run typecheck && npm test && npm run build` em `frontend/`. O CI (GitHub Actions) ainda não está configurado.
 5. Após revisão e aprovação, faça merge em `main`.
 
 ---

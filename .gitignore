@@ -1,8 +1,22 @@
-# --- Ambiente ---
+# --- Ambiente / segredos ---
 .env
-.env.local
-*.env*
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+secrets/
 .pgdata/
+*.dump
+*.sql.gz
+*.bak
+*.orig
+*.rej
+*.swp
+*.tmp
 
 # --- Java / Gradle ---
 *.class
@@ -20,6 +34,7 @@ node_modules/
 /frontend/dist
 /.vite/
 *.log
+*.tsbuildinfo
 npm-debug.log*
 
 # --- IDE ---
@@ -29,9 +44,6 @@ npm-debug.log*
 *.ipr
 *.iws
 .DS_Store
-
-# --- Docker ---
-.dockerignore
 
 # --- OS ---
 Thumbs.db

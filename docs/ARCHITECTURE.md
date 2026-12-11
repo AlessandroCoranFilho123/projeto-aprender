@@ -6,7 +6,7 @@ Visão geral de alto nível da plataforma. Código e comentários técnicos em i
 
 ## 1. Visão geral
 
-O Aprender+ é uma plataforma pública de estudos orientada por métodos de aprendizagem com base em evidências. A v1 entrega **um único tema de Matemática do básico ao avançado** (adição, subtração, multiplicação, divisão e percurso natural), com arquitetura preparada para outras matérias futuramente.
+O Aprender+ é uma plataforma pública de estudos orientada por métodos de aprendizagem com base em evidências. A v1 entrega a **trilha completa de Matemática, do básico ao avançado** (34 temas, de fundamentos e aritmética a cálculo, álgebra linear e tópicos avançados), com arquitetura preparada para outras matérias futuramente.
 
 **Decisão estrutural importante da v1:** não há login nem cadastro de usuário. O banco de dados armazena **apenas o conteúdo do projeto** (questões, lições, habilidades, roadmap). Não há tabelas de `user_account`, `attempt`, `review_state` ou `skill_mastery` na v1. Isso mantém o banco leve, adequado ao plano gratuito da Neon (1 GB), e evita dados sensíveis.
 
@@ -42,7 +42,7 @@ C4Container
 
   Container_Boundary(c1, "projeto-aprender") {
     Container(frontend, "Frontend", "Next.js, React, TypeScript, Tailwind, Vitest, Playwright", "Vercel")
-    Container(backend, "Backend", "Java 21, Spring Boot, Spring Data JPA, Flyway, Testcontainers", "Render")
+    Container(backend, "Backend", "Java 21, Spring Boot 4, Spring Data JPA, Flyway, PostgreSQL embutido/H2 nos testes", "Render")
     ContainerDb(db, "PostgreSQL", "content_node, skill, skill_prerequisite, lesson, question, question_version, question_option, question_skill", "Neon")
   }
 
@@ -96,6 +96,6 @@ content/ (Git)  -->  content-importer (valida + importa)  -->  PostgreSQL (Neon)
 
 ## 7. Tecnologias
 
-- **Backend:** Java 21, Spring Boot 3, Spring Data JPA, Flyway, PostgreSQL, JUnit 5, Mockito, Testcontainers, Spotless/SpotBugs
+- **Backend:** Java 21, Spring Boot 4, Spring Data JPA, Flyway, PostgreSQL, JUnit 5, Mockito, Testcontainers, Spotless/SpotBugs
 - **Frontend:** Next.js (cliente), React, TypeScript, Tailwind CSS, KaTeX, Vitest, Playwright
-- **Infra:** Docker Compose (local), GitHub Actions (CI)
+- **Infra:** Docker Compose (local), GitHub Actions (CI, planejado)

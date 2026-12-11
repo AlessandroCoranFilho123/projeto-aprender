@@ -5,11 +5,15 @@ services:
     environment:
       POSTGRES_DB: aprender
       POSTGRES_USER: aprender
-      POSTGRES_PASSWORD: aprender
+      # Obrigatoria: copie .env.example para .env e defina um valor forte.
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?Defina POSTGRES_PASSWORD no .env}"
     ports:
-      - "5432:5432"
+      # Exposto apenas no loopback: nao fica acessivel pela rede local.
+      - "127.0.0.1:5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
+    security_opt:
+      - no-new-privileges:true
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U aprender -d aprender"]
       interval: 10s
@@ -27,10 +31,12 @@ services:
     environment:
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/aprender
       SPRING_DATASOURCE_USERNAME: aprender
-      SPRING_DATASOURCE_PASSWORD: aprender
+      SPRING_DATASOURCE_PASSWORD: "${POSTGRES_PASSWORD:?Defina POSTGRES_PASSWORD no .env}"
       SPRING_PROFILES_ACTIVE: docker
     ports:
-      - "8080:8080"
+      - "127.0.0.1:8080:8080"
+    security_opt:
+      - no-new-privileges:true
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:8080/actuator/health"]
       interval: 15s
@@ -41,14 +47,21 @@ services:
     build:
       context: ./frontend
       dockerfile: Dockerfile
+      args:
+        # Endereco usado pelo navegador, que roda na maquina host. Em deploy,
+        # defina NEXT_PUBLIC_API_URL no .env com a URL publica do backend.
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8080}
     container_name: aprend_frontend
     depends_on:
       backend:
         condition: service_healthy
     environment:
-      NEXT_PUBLIC_API_URL: http://backend:8080
+      # Endereco usado pelo servidor Next dentro da rede do Compose.
+      INTERNAL_API_URL: http://backend:8080
     ports:
-      - "3000:3000"
+      - "127.0.0.1:3000:3000"
+    security_opt:
+      - no-new-privileges:true
 
 volumes:
   pgdata:

@@ -23,7 +23,7 @@ Ordem sugerida **apenas como visão geral** (a ordem real vem do grafo de pré-r
 13. Probabilidade e estatística
 14. Matemática avançada (logaritmos, exponenciais, limites, derivadas, integrais)
 
-Somente o tema da v1 é detalhado agora. Os demais entram como entradas "planejado" no roadmap, sem conteúdo.
+**Atualização:** o currículo completo de Matemática já está implementado em `content/mathematics/` (34 temas, 434 habilidades e 434 lições). A lista acima permanece como visão histórica das grandes áreas; a ordem real vem do grafo de pré-requisitos de cada tema.
 
 ---
 
@@ -36,7 +36,7 @@ Somente o tema da v1 é detalhado agora. Os demais entram como entradas "planeja
 - Regras de correção numérica (fração não simplificada aceita, vírgula decimal brasileira)
 
 ### Fase 1 — Esqueleto
-- Repositório criado (GitHub) + CI (GitHub Actions)
+- Repositório criado (GitHub); CI (GitHub Actions) planejado
 - Docker Compose (Postgres + backend + frontend)
 - Backend e frontend "hello world" com testes rodando
 - Linters e formatadores (Spotless, ESLint, Prettier, tsc)
