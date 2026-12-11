@@ -136,6 +136,10 @@ Sem login na v1, o progresso fica no `localStorage` do navegador (`projeto-apren
 
 Veja `docs/CONTRIBUTING.md`. Toda nova disciplina no futuro deve ser **cadastrar conteúdo**, não reescrever a aplicação.
 
+### Ferramentas para agentes
+
+O repositório mantém instruções em `AGENTS.md` e uma seleção de 17 skills do ECC em `.opencode/skills/`, além dos comandos locais `/verify`, `/security`, `/review` e `/tdd`. A origem, a licença e a ativação opcional do hook de pré-commit estão documentadas em `.opencode/README.md`.
+
 ---
 
 ## Licença

@@ -1,0 +1,18 @@
+#!/bin/sh
+set -eu
+
+# Verificacoes leves e locais; nao substituem testes nem secret scanning dedicado.
+git diff --cached --check
+
+if git diff --cached --name-only --diff-filter=ACM \
+  | grep -E '(^|/)\.env($|\.)' \
+  | grep -vE '(^|/)\.env\.example$' >/dev/null; then
+  echo 'Commit bloqueado: arquivo .env staged. Use .env.example com placeholders.' >&2
+  exit 1
+fi
+
+if git diff --cached --no-ext-diff -U0 \
+  | grep -E 'BEGIN (RSA |EC |OPENSSH |DSA )?PRIVATE KEY|AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9]{20,}' >/dev/null; then
+  echo 'Commit bloqueado: possivel chave ou segredo no diff staged.' >&2
+  exit 1
+fi
