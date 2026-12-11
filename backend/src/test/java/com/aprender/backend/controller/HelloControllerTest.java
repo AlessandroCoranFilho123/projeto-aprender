@@ -3,32 +3,34 @@ package com.aprender.backend.controller;
 import java.util.Map;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.springframework.boot.test.context.SpringBootTest.WebEnvironment.RANDOM_PORT;
 
 import org.junit.jupiter.api.Test;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
-import org.springframework.boot.test.web.client.TestRestTemplate;
-import org.springframework.http.ResponseEntity;
+import org.springframework.boot.test.web.server.LocalServerPort;
+import org.springframework.web.client.RestClient;
 
-@SpringBootTest(webEnvironment = RANDOM_PORT)
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
 class HelloControllerTest {
 
-    @Autowired
-    private TestRestTemplate rest;
+    @LocalServerPort
+    private int port;
+
+    private RestClient client() {
+        return RestClient.create("http://localhost:" + port);
+    }
 
     @Test
     void helloReturnsMessage() {
-        ResponseEntity<Map> response = rest.getForEntity("/api/hello", Map.class);
-        assertThat(response.getStatusCode().is2xxSuccessful()).isTrue();
-        assertThat(response.getBody().get("message")).isEqualTo("Olá, Aprender+!");
+        Map<?, ?> body = client().get().uri("/api/hello").retrieve().body(Map.class);
+        assertThat(body).isNotNull();
+        assertThat(body.get("message")).isEqualTo("Olá, Aprender+!");
     }
 
     @Test
     void healthReturnsUp() {
-        ResponseEntity<Map> response = rest.getForEntity("/api/health", Map.class);
-        assertThat(response.getStatusCode().is2xxSuccessful()).isTrue();
-        assertThat(response.getBody().get("status")).isEqualTo("UP");
+        Map<?, ?> body = client().get().uri("/api/health").retrieve().body(Map.class);
+        assertThat(body).isNotNull();
+        assertThat(body.get("status")).isEqualTo("UP");
     }
 
 }

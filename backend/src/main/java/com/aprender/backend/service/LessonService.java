@@ -3,8 +3,10 @@ package com.aprender.backend.service;
 import com.aprender.backend.domain.Lesson;
 import com.aprender.backend.dto.LessonDTO;
 import com.aprender.backend.repository.LessonRepository;
+import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.web.server.ResponseStatusException;
 import java.util.List;
 import java.util.UUID;
 import java.util.stream.Collectors;
@@ -22,7 +24,7 @@ public class LessonService {
     public LessonDTO getLessonBySkill(UUID skillId) {
         List<Lesson> lessons = lessonRepository.findBySkillIdOrderByOrderIndexAsc(skillId);
         if (lessons.isEmpty()) {
-            throw new IllegalArgumentException("Nenhuma lição encontrada para a skill: " + skillId);
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Nenhuma lição encontrada para a skill");
         }
         Lesson lesson = lessons.get(0);
         return new LessonDTO(

@@ -11,17 +11,24 @@ public class SkillDTO {
     private String description;
     private Integer orderIndex;
     private List<String> prerequisiteCodes;
+    private long questionCount;
 
     public SkillDTO() {}
 
     public SkillDTO(UUID id, String code, String name, String description,
                     Integer orderIndex, List<String> prerequisiteCodes) {
+        this(id, code, name, description, orderIndex, prerequisiteCodes, 0);
+    }
+
+    public SkillDTO(UUID id, String code, String name, String description,
+                    Integer orderIndex, List<String> prerequisiteCodes, long questionCount) {
         this.id = id;
         this.code = code;
         this.name = name;
         this.description = description;
         this.orderIndex = orderIndex;
         this.prerequisiteCodes = prerequisiteCodes;
+        this.questionCount = questionCount;
     }
 
     public UUID getId() { return id; }
@@ -41,4 +48,7 @@ public class SkillDTO {
 
     public List<String> getPrerequisiteCodes() { return prerequisiteCodes; }
     public void setPrerequisiteCodes(List<String> prerequisiteCodes) { this.prerequisiteCodes = prerequisiteCodes; }
+
+    public long getQuestionCount() { return questionCount; }
+    public void setQuestionCount(long questionCount) { this.questionCount = questionCount; }
 }

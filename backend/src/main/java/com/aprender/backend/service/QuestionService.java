@@ -9,8 +9,12 @@ import com.aprender.backend.dto.QuestionOptionDTO;
 import com.aprender.backend.repository.QuestionOptionRepository;
 import com.aprender.backend.repository.QuestionRepository;
 import com.aprender.backend.repository.QuestionVersionRepository;
+import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.web.server.ResponseStatusException;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.ObjectMapper;
 import java.util.List;
 import java.util.UUID;
 import java.util.stream.Collectors;
@@ -61,9 +65,13 @@ public class QuestionService {
     }
 
     @Transactional
-    public QuestionAttemptResponse attempt(UUID questionId, String answer) {
+    public QuestionAttemptResponse attempt(UUID skillId, UUID questionId, String answer) {
         Question question = questionRepository.findById(questionId)
-                .orElseThrow(() -> new IllegalArgumentException("Questão não encontrada: " + questionId));
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Questão não encontrada"));
+
+        if (!skillId.equals(question.getSkillId())) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Questão não pertence a skill informada");
+        }
 
         QuestionVersion current = questionVersionRepository
                 .findByQuestionIdAndIsCurrentTrue(question.getId());
@@ -102,9 +110,9 @@ public class QuestionService {
         try {
             // answer_json como {"type": ..., "value": ...} ou simplesmente true/false
             if (answerJson.trim().startsWith("{")) {
-                com.fasterxml.jackson.databind.JsonNode node =
-                        new com.fasterxml.jackson.databind.ObjectMapper().readTree(answerJson);
-                return node.get("value").asBoolean() ? "true" : "false";
+                JsonNode node = new ObjectMapper().readTree(answerJson);
+                JsonNode value = node.get("value");
+                return value != null && value.asBoolean(false) ? "true" : "false";
             }
             return Boolean.parseBoolean(answerJson) ? "true" : "false";
         } catch (Exception e) {
@@ -114,9 +122,9 @@ public class QuestionService {
 
     private String extractNumeric(String answerJson) {
         try {
-            com.fasterxml.jackson.databind.JsonNode node =
-                    new com.fasterxml.jackson.databind.ObjectMapper().readTree(answerJson);
-            return node.get("value").asText();
+            JsonNode node = new ObjectMapper().readTree(answerJson);
+            JsonNode value = node.get("value");
+            return value != null ? value.asString() : null;
         } catch (Exception e) {
             return null;
         }

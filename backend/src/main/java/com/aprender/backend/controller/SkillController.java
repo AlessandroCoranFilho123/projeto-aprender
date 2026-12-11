@@ -23,6 +23,6 @@ public class SkillController {
 
     @GetMapping("/{skillId}")
     public SkillDTO getSkill(@PathVariable UUID subjectId, @PathVariable UUID skillId) {
-        return skillService.getSkill(skillId);
+        return skillService.getSkill(subjectId, skillId);
     }
 }
