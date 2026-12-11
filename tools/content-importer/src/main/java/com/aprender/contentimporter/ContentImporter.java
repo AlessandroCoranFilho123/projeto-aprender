@@ -13,14 +13,18 @@ import java.nio.file.*;
 import java.sql.*;
 import java.util.*;
 import java.util.UUID;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 
 public class ContentImporter {
 
+    private static final Pattern FRONT_MATTER = Pattern.compile("\\A---\\s*\\n(.*?)\\n---\\s*\\n", Pattern.DOTALL);
+
     private static final String CONTENT_ROOT = System.getProperty("content.root", "content");
     private static final String JDBC_URL = System.getProperty("db.url", "jdbc:postgresql://localhost:5432/aprender");
     private static final String JDBC_USER = System.getProperty("db.user", "aprender");
-    private static final String JDBC_PASS = System.getProperty("db.pass", "aprender");
+    private static final String JDBC_PASS = System.getProperty("db.pass", "");
 
     private final ObjectMapper objectMapper = new ObjectMapper();
     private final Validator validator = new Validator();
@@ -94,7 +98,7 @@ public class ContentImporter {
 
         // 4. Criar/atualizar content_node para o subject
         UUID contentNodeId = upsertContentNode(conn, null, "subject",
-                pack.getTitle(), subject, discipline, 0);
+                pack.getTitle(), subject, discipline, pack.getOrderIndex());
 
         // 5. Inserir/atualizar skills e prerequisites
         for (SkillDef s : pack.getSkills()) {
@@ -121,11 +125,13 @@ public class ContentImporter {
             int index = 0;
             for (Path lessonFile : lessonFiles) {
                 index++;
-                String title = deriveTitleFromFileName(lessonFile.getFileName().toString());
-                String markdown = Files.readString(lessonFile);
-                // Associar a primeira skill (ou poderia ser mais flexível)
-                UUID skillId = skillUuidMap.get(pack.getSkills().get(0).getId());
-                upsertLesson(conn, skillId, title, markdown, index);
+                LessonSource source = readLesson(lessonFile, pack);
+                UUID skillId = resolveLessonSkill(source.skillCode(), pack, skillUuidMap, index);
+                if (skillId == null) {
+                    System.err.println("  [AVISO] Licao sem skill associada, ignorada: " + lessonFile);
+                    continue;
+                }
+                upsertLesson(conn, skillId, source.title(), source.body(), index);
             }
         }
 
@@ -134,7 +140,12 @@ public class ContentImporter {
         if (Files.isRegularFile(questionsYml)) {
             List<QuestionDef> questions = loadQuestionsYml(questionsYml);
             for (QuestionDef q : questions) {
-                validator.validateQuestion(q, knownSkillIds, new ArrayList<>());
+                List<String> questionErrors = new ArrayList<>();
+                validator.validateQuestion(q, knownSkillIds, questionErrors);
+                if (!questionErrors.isEmpty()) {
+                    throw new IllegalStateException("Validacao de questao falhou para "
+                            + q.getId() + ": " + questionErrors);
+                }
                 upsertQuestion(conn, q, skillUuidMap);
             }
             System.out.println("  Questoes importadas: " + questions.size());
@@ -152,6 +163,10 @@ public class ContentImporter {
             pack.setSubject((String) raw.get("subject"));
             pack.setTitle((String) raw.get("title"));
             pack.setDescription((String) raw.get("description"));
+            Object orderRaw = raw.get("order_index");
+            if (orderRaw instanceof Number number) {
+                pack.setOrderIndex(number.intValue());
+            }
 
             List<Map<String, Object>> skillsRaw = (List<Map<String, Object>>) raw.get("skills");
             List<SkillDef> skills = new ArrayList<>();
@@ -277,13 +292,68 @@ public class ContentImporter {
         }
     }
 
+    private LessonSource readLesson(Path lessonFile, ContentPack pack) throws IOException {
+        String raw = Files.readString(lessonFile).replace("\uFEFF", "").replace("\r\n", "\n");
+        String title = deriveTitleFromFileName(lessonFile.getFileName().toString());
+        String skillCode = null;
+
+        Matcher matcher = FRONT_MATTER.matcher(raw);
+        if (matcher.find()) {
+            for (String line : matcher.group(1).split("\n")) {
+                int colon = line.indexOf(':');
+                if (colon < 0) continue;
+                String key = line.substring(0, colon).trim();
+                String value = line.substring(colon + 1).trim();
+                if (value.length() >= 2
+                        && ((value.startsWith("\"") && value.endsWith("\""))
+                        || (value.startsWith("'") && value.endsWith("'")))) {
+                    value = value.substring(1, value.length() - 1);
+                }
+                value = value.replace("\\\"", "\"").replace("\\\\", "\\");
+                if (key.equals("title") && !value.isBlank()) title = value;
+                if (key.equals("skill") && !value.isBlank()) skillCode = value;
+            }
+            raw = raw.substring(matcher.end());
+        }
+
+        if (skillCode == null) {
+            for (SkillDef skill : pack.getSkills()) {
+                if (lessonFile.getFileName().toString().contains(skill.getId())) {
+                    skillCode = skill.getId();
+                    break;
+                }
+            }
+        }
+
+        return new LessonSource(title, skillCode, raw.stripLeading());
+    }
+
+    private UUID resolveLessonSkill(String skillCode, ContentPack pack,
+                                    Map<String, UUID> skillUuidMap, int lessonIndex) {
+        if (skillCode != null) {
+            UUID id = skillUuidMap.get(skillCode);
+            if (id != null) return id;
+        }
+
+        List<SkillDef> sorted = pack.getSkills().stream()
+                .sorted(Comparator.comparingInt(SkillDef::getOrderIndex))
+                .collect(Collectors.toList());
+        if (lessonIndex - 1 < sorted.size()) {
+            return skillUuidMap.get(sorted.get(lessonIndex - 1).getId());
+        }
+        return null;
+    }
+
+    private record LessonSource(String title, String skillCode, String body) {}
+
     private void upsertLesson(Connection conn, UUID skillId, String title, String contentMarkdown, int orderIndex)
             throws SQLException {
-        UUID id = uuidFromString("lesson::" + skillId + "::" + title);
+        UUID id = uuidFromString("lesson::" + skillId);
         String sql = """
             INSERT INTO lesson (id, skill_id, title, content_markdown, order_index)
             VALUES (?, ?, ?, ?, ?)
             ON CONFLICT (id) DO UPDATE SET
+                skill_id = EXCLUDED.skill_id,
                 title = EXCLUDED.title,
                 content_markdown = EXCLUDED.content_markdown,
                 order_index = EXCLUDED.order_index
@@ -294,6 +364,13 @@ public class ContentImporter {
             ps.setString(3, title);
             ps.setString(4, contentMarkdown);
             ps.setInt(5, orderIndex);
+            ps.executeUpdate();
+        }
+        // O modelo atual expõe uma lição por skill; remove versões antigas com título no ID.
+        try (PreparedStatement ps = conn.prepareStatement(
+                "DELETE FROM lesson WHERE skill_id = ? AND id <> ?")) {
+            ps.setObject(1, skillId);
+            ps.setObject(2, id);
             ps.executeUpdate();
         }
     }
