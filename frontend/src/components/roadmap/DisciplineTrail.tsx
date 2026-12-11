@@ -49,11 +49,12 @@ export default function DisciplineTrail({ discipline, subjects }: DisciplineTrai
                   <h2 style={{ margin: '8px 0 4px' }}>{subject.title}</h2>
                 </div>
                 <span className={`chip ${accuracy === null ? 'n' : 'g'}`}>
-                  {accuracy === null ? 'novo' : `${accuracy}% médio`}
+                  {accuracy === null ? 'novo' : `${accuracy}% acerto`}
                 </span>
               </div>
               <p className="small muted" style={{ margin: '0 0 8px' }}>
-                {subject.skills.length} habilidades · {subject.questionCount} questões
+                {subject.skills.length}{' '}
+                {subject.skills.length === 1 ? 'habilidade' : 'habilidades'}
               </p>
               <span className={`track ${className}`}>
                 <i style={{ width: `${value}%` }} />

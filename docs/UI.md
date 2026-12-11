@@ -10,7 +10,7 @@ A interface segue o layout do design de referência `projeto-aprender-ui` v3: si
 | `/subjects` | Trilha: um card por disciplina |
 | `/disciplinas/[discipline]` | Temas da disciplina, em ordem do básico ao avançado |
 | `/subjects/[subjectId]` | Tema detalhado: habilidades em níveis (Básico, Intermediário, Avançado), status e pré-requisitos fracos |
-| `/praticar` | Sessão de prática: escolhe disciplina, tema, dificuldade e número de questões |
+| `/praticar` | Sessão de prática: escolhe disciplina, tema, habilidade, dificuldade e número de questões |
 | `/skills/[skillId]/lesson` | Lição em Markdown + LaTeX (KaTeX) |
 | `/skills/[skillId]/questions` | Prática do tema, uma questão por vez, corrigida no servidor |
 | `/historico` | Sessões concluídas, salvas neste navegador |
@@ -37,6 +37,8 @@ O painel e a trilha derivam tudo a partir das tentativas locais:
 ## Correção
 
 A API nunca devolve o gabarito antes da tentativa. `POST /api/skills/{skillId}/questions/{questionId}/attempt` devolve `correct`, `explanation` e `correctAnswer`. A UI só revela a resposta correta nesse momento.
+
+`GET /api/skills/{skillId}/questions?difficulty=easy|medium|hard` filtra a dificuldade no servidor. A tela de prática mostra quantas questões existem em cada nível e não inicia uma sessão vazia.
 
 ## CORS
 

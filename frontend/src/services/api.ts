@@ -41,6 +41,7 @@ export interface Skill {
   prerequisiteCodes: string[] | null;
   difficulty: string | null;
   questionCount: number;
+  difficultyCounts?: Record<string, number>;
 }
 
 export interface Lesson {
@@ -106,9 +107,17 @@ export const api = {
     }
   },
 
-  async listQuestions(skillId: string): Promise<Question[]> {
+  async listQuestions(
+    skillId: string,
+    difficulty?: string
+  ): Promise<Question[]> {
     try {
-      return await request(`/api/skills/${skillId}/questions`).then((r) => r.json());
+      const query = difficulty
+        ? `?difficulty=${encodeURIComponent(difficulty)}`
+        : '';
+      return await request(`/api/skills/${skillId}/questions${query}`).then((r) =>
+        r.json()
+      );
     } catch {
       return [];
     }

@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // O badge Next.js/React DevTools existe apenas em desenvolvimento. Desative-o
+  // tambem localmente para manter a interface limpa; erros continuam visiveis.
+  devIndicators: false,
   // Evita que o Turbopack use um lockfile fora deste repositorio como raiz.
   turbopack: {
     root: __dirname,

@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import React from 'react';
+import BrandMark from './BrandMark';
 
 type NavItem = {
   href: string;
@@ -49,9 +50,7 @@ export default function Sidebar() {
   return (
     <aside className="side">
       <Link href="/" className="brand" aria-label="Projeto Aprender — início">
-        <span className="brand-mark" aria-hidden="true">
-          pa
-        </span>
+        <BrandMark />
         <span className="brand-name">Projeto Aprender</span>
       </Link>
 

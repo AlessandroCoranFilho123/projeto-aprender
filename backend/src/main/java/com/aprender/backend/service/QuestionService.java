@@ -16,12 +16,17 @@ import org.springframework.web.server.ResponseStatusException;
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.ObjectMapper;
 import java.util.List;
+import java.util.Locale;
+import java.util.Set;
 import java.util.UUID;
 import java.util.stream.Collectors;
 
 @Service
 @Transactional(readOnly = true)
 public class QuestionService {
+
+    private static final Set<String> SUPPORTED_DIFFICULTIES =
+            Set.of("easy", "medium", "hard");
 
     private final QuestionRepository questionRepository;
     private final QuestionVersionRepository questionVersionRepository;
@@ -35,8 +40,18 @@ public class QuestionService {
         this.questionOptionRepository = questionOptionRepository;
     }
 
-    public List<QuestionDTO> listQuestionsBySkill(UUID skillId) {
-        List<Question> questions = questionRepository.findBySkillId(skillId);
+    public List<QuestionDTO> listQuestionsBySkill(UUID skillId, String difficulty) {
+        List<Question> questions;
+        if (difficulty == null || difficulty.isBlank()) {
+            questions = questionRepository.findBySkillId(skillId);
+        } else {
+            String normalized = difficulty.trim().toLowerCase(Locale.ROOT);
+            if (!SUPPORTED_DIFFICULTIES.contains(normalized)) {
+                throw new ResponseStatusException(
+                        HttpStatus.BAD_REQUEST, "Dificuldade invalida");
+            }
+            questions = questionRepository.findBySkillIdAndDifficulty(skillId, normalized);
+        }
         return questions.stream().map(this::toDto).collect(Collectors.toList());
     }
 

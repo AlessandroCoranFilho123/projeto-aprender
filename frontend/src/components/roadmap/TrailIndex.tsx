@@ -30,7 +30,6 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
         label: disciplineLabel(discipline),
         themeCount: items.length,
         skillCount: skillIds.length,
-        questionCount: items.reduce((total, item) => total + item.questionCount, 0),
         accuracy: accuracyOf(attemptsForSkills(attempts, skillIds)),
       };
     })
@@ -79,14 +78,14 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
                   <span className={`chip ${discipline.accuracy === null ? 'n' : 'g'}`}>
                     {discipline.accuracy === null
                       ? 'novo'
-                      : `${discipline.accuracy}% médio`}
+                      : `${discipline.accuracy}% acerto`}
                   </span>
                 </div>
                 <p className="small muted" style={{ margin: '0 0 8px' }}>
                   {discipline.themeCount}{' '}
                   {discipline.themeCount === 1 ? 'tema' : 'temas'} ·{' '}
-                  {discipline.skillCount} habilidades · {discipline.questionCount}{' '}
-                  questões
+                  {discipline.skillCount}{' '}
+                  {discipline.skillCount === 1 ? 'habilidade' : 'habilidades'}
                 </p>
                 <span className={`track ${className}`}>
                   <i style={{ width: `${value}%` }} />

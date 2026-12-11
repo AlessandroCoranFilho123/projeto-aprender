@@ -2,6 +2,7 @@ package com.aprender.backend.dto;
 
 import java.util.UUID;
 import java.util.List;
+import java.util.Map;
 
 public class SkillDTO {
 
@@ -12,6 +13,7 @@ public class SkillDTO {
     private Integer orderIndex;
     private List<String> prerequisiteCodes;
     private long questionCount;
+    private Map<String, Long> difficultyCounts;
 
     public SkillDTO() {}
 
@@ -22,6 +24,12 @@ public class SkillDTO {
 
     public SkillDTO(UUID id, String code, String name, String description,
                     Integer orderIndex, List<String> prerequisiteCodes, long questionCount) {
+        this(id, code, name, description, orderIndex, prerequisiteCodes, questionCount, Map.of());
+    }
+
+    public SkillDTO(UUID id, String code, String name, String description,
+                    Integer orderIndex, List<String> prerequisiteCodes, long questionCount,
+                    Map<String, Long> difficultyCounts) {
         this.id = id;
         this.code = code;
         this.name = name;
@@ -29,6 +37,7 @@ public class SkillDTO {
         this.orderIndex = orderIndex;
         this.prerequisiteCodes = prerequisiteCodes;
         this.questionCount = questionCount;
+        this.difficultyCounts = difficultyCounts;
     }
 
     public UUID getId() { return id; }
@@ -51,4 +60,9 @@ public class SkillDTO {
 
     public long getQuestionCount() { return questionCount; }
     public void setQuestionCount(long questionCount) { this.questionCount = questionCount; }
+
+    public Map<String, Long> getDifficultyCounts() { return difficultyCounts; }
+    public void setDifficultyCounts(Map<String, Long> difficultyCounts) {
+        this.difficultyCounts = difficultyCounts;
+    }
 }

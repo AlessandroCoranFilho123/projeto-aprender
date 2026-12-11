@@ -12,10 +12,13 @@ import com.aprender.backend.repository.QuestionOptionRepository;
 import com.aprender.backend.repository.QuestionRepository;
 import com.aprender.backend.repository.QuestionVersionRepository;
 import com.aprender.backend.repository.SkillRepository;
+import com.aprender.backend.service.QuestionService;
+import com.aprender.backend.service.SkillService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.context.TestPropertySource;
+import java.util.List;
 import java.util.UUID;
 
 @SpringBootTest
@@ -38,6 +41,10 @@ class ContentApiIntegrationTest {
     private QuestionVersionRepository questionVersionRepository;
     @Autowired
     private QuestionOptionRepository questionOptionRepository;
+    @Autowired
+    private QuestionService questionService;
+    @Autowired
+    private SkillService skillService;
 
     @Test
     void contextLoadsWithSchema() {
@@ -110,6 +117,22 @@ class ContentApiIntegrationTest {
 
         // Verificações
         assert questionRepository.findBySkillId(skillId).size() == 1;
+        assert questionRepository.findBySkillIdAndDifficulty(skillId, "easy").size() == 1;
+        assert questionRepository.findBySkillIdAndDifficulty(skillId, "medium").isEmpty();
+
+        var difficultyCounts = questionRepository
+                .countBySkillIdsGroupByDifficulty(List.of(skillId));
+        assert difficultyCounts.size() == 1;
+        assert difficultyCounts.get(0).getDifficulty().equals("easy");
+        assert difficultyCounts.get(0).getTotal() == 1;
+
+        assert questionService.listQuestionsBySkill(skillId, "easy").size() == 1;
+        assert questionService.listQuestionsBySkill(skillId, "hard").isEmpty();
+
+        var skillDto = skillService.getSkill(subjectId, skillId);
+        assert skillDto.getQuestionCount() == 1;
+        assert skillDto.getDifficultyCounts().get("easy") == 1;
+
         var current = questionVersionRepository.findByQuestionIdAndIsCurrentTrue(questionId);
         assert current != null;
         assert current.getStatementMd().equals("Quanto é 4 + 3?");

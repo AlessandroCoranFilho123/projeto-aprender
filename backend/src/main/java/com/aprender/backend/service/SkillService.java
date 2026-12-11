@@ -10,6 +10,7 @@ import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.server.ResponseStatusException;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
@@ -36,14 +37,19 @@ public class SkillService {
         if (skills.isEmpty()) {
             return List.of();
         }
+        List<UUID> skillIds = skills.stream().map(Skill::getId).collect(Collectors.toList());
         Map<UUID, Long> questionCounts = questionRepository
-                .countBySkillIds(skills.stream().map(Skill::getId).collect(Collectors.toList()))
+                .countBySkillIds(skillIds)
                 .stream()
                 .collect(Collectors.toMap(
                         QuestionRepository.SkillQuestionCount::getSkillId,
                         QuestionRepository.SkillQuestionCount::getTotal));
+        Map<UUID, Map<String, Long>> difficultyCounts = loadDifficultyCounts(skillIds);
         return skills.stream()
-                .map(skill -> toDto(skill, questionCounts.getOrDefault(skill.getId(), 0L)))
+                .map(skill -> toDto(
+                        skill,
+                        questionCounts.getOrDefault(skill.getId(), 0L),
+                        difficultyCounts.getOrDefault(skill.getId(), Map.of())))
                 .collect(Collectors.toList());
     }
 
@@ -53,10 +59,23 @@ public class SkillService {
         if (!subjectId.equals(skill.getContentNodeId())) {
             throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Skill não pertence ao subject informado");
         }
-        return toDto(skill, questionRepository.countBySkillId(skillId));
+        Map<String, Long> difficultyCounts = loadDifficultyCounts(List.of(skillId))
+                .getOrDefault(skillId, Map.of());
+        return toDto(skill, questionRepository.countBySkillId(skillId), difficultyCounts);
     }
 
-    private SkillDTO toDto(Skill skill, long questionCount) {
+    private Map<UUID, Map<String, Long>> loadDifficultyCounts(List<UUID> skillIds) {
+        Map<UUID, Map<String, Long>> result = new HashMap<>();
+        for (QuestionRepository.SkillDifficultyCount count :
+                questionRepository.countBySkillIdsGroupByDifficulty(skillIds)) {
+            result.computeIfAbsent(count.getSkillId(), key -> new HashMap<>())
+                    .put(count.getDifficulty(), count.getTotal());
+        }
+        return result;
+    }
+
+    private SkillDTO toDto(Skill skill, long questionCount,
+                           Map<String, Long> difficultyCounts) {
         List<String> prereqCodes = skillPrerequisiteRepository.findBySkillId(skill.getId()).stream()
                 .map(SkillPrerequisite::getPrerequisiteSkillId)
                 .map(skillRepository::findById)
@@ -72,7 +91,8 @@ public class SkillService {
                 skill.getDescription(),
                 skill.getOrderIndex(),
                 prereqCodes,
-                questionCount
+                questionCount,
+                difficultyCounts
         );
     }
 }

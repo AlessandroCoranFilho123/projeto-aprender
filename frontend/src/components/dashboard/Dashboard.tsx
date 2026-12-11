@@ -49,14 +49,24 @@ export default function Dashboard({ subjects }: DashboardProps) {
       ? disciplineLabel(subjects[0].discipline)
       : '—';
 
-  const subjectPerformance = subjects.map((subject) => {
-    const skillIds = subject.skills.map((skill) => skill.id);
-    return {
-      ...subject,
-      answerCount: attemptsForSkills(attempts, skillIds).length,
-      accuracy: accuracyOf(attemptsForSkills(attempts, skillIds)),
-    };
-  });
+  const skillIdsByDiscipline = new Map<string, string[]>();
+  for (const subject of subjects) {
+    const skillIds = skillIdsByDiscipline.get(subject.discipline) ?? [];
+    skillIds.push(...subject.skills.map((skill) => skill.id));
+    skillIdsByDiscipline.set(subject.discipline, skillIds);
+  }
+
+  const disciplinePerformance = [...skillIdsByDiscipline.entries()]
+    .map(([discipline, skillIds]) => {
+      const disciplineAttempts = attemptsForSkills(attempts, skillIds);
+      return {
+        discipline,
+        label: disciplineLabel(discipline),
+        answerCount: disciplineAttempts.length,
+        accuracy: accuracyOf(disciplineAttempts),
+      };
+    })
+    .sort((a, b) => a.label.localeCompare(b.label, 'pt-BR'));
 
   const weakSkills = subjects
     .flatMap((subject) =>
@@ -111,10 +121,10 @@ export default function Dashboard({ subjects }: DashboardProps) {
           <div className="grid g2">
             <div className="card">
               <h2>Desempenho por disciplina</h2>
-              {subjectPerformance.map((subject) => {
-                const value = subject.accuracy ?? 0;
+              {disciplinePerformance.map((discipline) => {
+                const value = discipline.accuracy ?? 0;
                 const className =
-                  subject.accuracy === null
+                  discipline.accuracy === null
                     ? ''
                     : value < 45
                       ? 'low'
@@ -123,13 +133,13 @@ export default function Dashboard({ subjects }: DashboardProps) {
                         : '';
 
                 return (
-                  <div className="bar" key={subject.id}>
+                  <div className="bar" key={discipline.discipline}>
                     <div>
-                      <span>{subject.title}</span>
+                      <span>{discipline.label}</span>
                       <span>
-                        {subject.accuracy === null
+                        {discipline.accuracy === null
                           ? 'sem dados'
-                          : `${subject.accuracy}%`}
+                          : `${discipline.accuracy}%`}
                       </span>
                     </div>
                     <span className={`track ${className}`}>

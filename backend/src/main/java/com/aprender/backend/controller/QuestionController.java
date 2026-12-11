@@ -21,8 +21,10 @@ public class QuestionController {
     }
 
     @GetMapping
-    public List<QuestionDTO> listQuestions(@PathVariable UUID skillId) {
-        return questionService.listQuestionsBySkill(skillId);
+    public List<QuestionDTO> listQuestions(
+            @PathVariable UUID skillId,
+            @RequestParam(required = false) String difficulty) {
+        return questionService.listQuestionsBySkill(skillId, difficulty);
     }
 
     @PostMapping("/{questionId}/attempt")
