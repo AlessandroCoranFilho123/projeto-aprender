@@ -1,0 +1,84 @@
+discipline: mathematics
+subject: analise-matematica
+order_index: 32
+title: "Análise matemática — fundamentos rigorosos do cálculo"
+description: "Trilha completa de Análise matemática, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat32-conjuntos-numericos-e-propriedades-dos-reais
+    name: "Conjuntos numéricos e propriedades dos reais"
+    description: "Estudar propriedades algébricas e de ordem dos números reais."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat32-supremo-e-infimo
+    name: "Supremo e ínfimo"
+    description: "Compreender os conceitos de menor limite superior e maior limite inferior."
+    order_index: 102
+    prerequisites: [mat32-conjuntos-numericos-e-propriedades-dos-reais]
+
+  - id: mat32-sequencias-reais
+    name: "Sequências reais"
+    description: "Estudar convergência, divergência e limites de sequências."
+    order_index: 103
+    prerequisites: [mat32-supremo-e-infimo]
+
+  - id: mat32-continuidade-rigorosa
+    name: "Continuidade rigorosa"
+    description: "Definir continuidade utilizando a linguagem formal de limites."
+    order_index: 201
+    prerequisites: [mat32-sequencias-reais]
+
+  - id: mat32-convergencia-de-sequencias-e-series
+    name: "Convergência de sequências e séries"
+    description: "Estudar critérios de convergência e divergência."
+    order_index: 202
+    prerequisites: [mat32-continuidade-rigorosa]
+
+  - id: mat32-series-de-potencias
+    name: "Séries de potências"
+    description: "Representar funções utilizando somas infinitas de potências."
+    order_index: 203
+    prerequisites: [mat32-convergencia-de-sequencias-e-series]
+
+  - id: mat32-convergencia-uniforme
+    name: "Convergência uniforme"
+    description: "Estudar convergência de sequências e séries de funções."
+    order_index: 204
+    prerequisites: [mat32-series-de-potencias]
+
+  - id: mat32-espacos-metricos
+    name: "Espaços métricos"
+    description: "Estudar conjuntos equipados com uma função de distância."
+    order_index: 301
+    prerequisites: [mat32-convergencia-uniforme]
+
+  - id: mat32-analise-funcional
+    name: "Análise funcional"
+    description: "Investigar espaços de funções e operadores lineares."
+    order_index: 302
+    prerequisites: [mat32-espacos-metricos]
+
+  - id: mat32-espacos-de-banach
+    name: "Espaços de Banach"
+    description: "Estudar espaços vetoriais normados completos."
+    order_index: 303
+    prerequisites: [mat32-analise-funcional]
+
+  - id: mat32-espacos-de-hilbert
+    name: "Espaços de Hilbert"
+    description: "Estudar espaços com produto interno e propriedades de ortogonalidade."
+    order_index: 304
+    prerequisites: [mat32-espacos-de-banach]
+
+  - id: mat32-analise-complexa
+    name: "Análise complexa"
+    description: "Estudar funções de variável complexa, diferenciabilidade complexa e integrais complexas."
+    order_index: 305
+    prerequisites: [mat32-espacos-de-hilbert]
+
+  - id: mat32-teoremas-de-cauchy-e-residuos
+    name: "Teoremas de Cauchy e resíduos"
+    description: "Aplicar propriedades de funções complexas para resolver integrais e investigar singularidades."
+    order_index: 306
+    prerequisites: [mat32-analise-complexa]

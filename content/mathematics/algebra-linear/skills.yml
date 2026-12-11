@@ -1,0 +1,84 @@
+discipline: mathematics
+subject: algebra-linear
+order_index: 28
+title: "Álgebra linear — espaços vetoriais e transformações"
+description: "Trilha completa de Álgebra linear, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat28-vetores
+    name: "Vetores"
+    description: "Compreender vetores, operações e combinações lineares."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat28-espacos-vetoriais
+    name: "Espaços vetoriais"
+    description: "Estudar conjuntos que possuem operações de adição e multiplicação por escalares."
+    order_index: 102
+    prerequisites: [mat28-vetores]
+
+  - id: mat28-subespacos-vetoriais
+    name: "Subespaços vetoriais"
+    description: "Identificar subconjuntos que também formam espaços vetoriais."
+    order_index: 201
+    prerequisites: [mat28-espacos-vetoriais]
+
+  - id: mat28-dependencia-e-independencia-linear
+    name: "Dependência e independência linear"
+    description: "Determinar se vetores podem ser escritos como combinações lineares de outros."
+    order_index: 202
+    prerequisites: [mat28-subespacos-vetoriais]
+
+  - id: mat28-base-e-dimensao
+    name: "Base e dimensão"
+    description: "Determinar conjuntos de vetores que geram espaços vetoriais."
+    order_index: 203
+    prerequisites: [mat28-dependencia-e-independencia-linear]
+
+  - id: mat28-transformacoes-lineares
+    name: "Transformações lineares"
+    description: "Estudar funções que preservam operações de adição e multiplicação por escalares."
+    order_index: 204
+    prerequisites: [mat28-base-e-dimensao]
+
+  - id: mat28-nucleo-e-imagem
+    name: "Núcleo e imagem"
+    description: "Identificar os conjuntos associados aos vetores que são enviados para zero e aos resultados possíveis de uma transformação."
+    order_index: 205
+    prerequisites: [mat28-transformacoes-lineares]
+
+  - id: mat28-autovalores-e-autovetores
+    name: "Autovalores e autovetores"
+    description: "Analisar propriedades fundamentais de transformações lineares."
+    order_index: 301
+    prerequisites: [mat28-nucleo-e-imagem]
+
+  - id: mat28-diagonalizacao
+    name: "Diagonalização"
+    description: "Representar transformações em bases nas quais suas matrizes assumem formas diagonais."
+    order_index: 302
+    prerequisites: [mat28-autovalores-e-autovetores]
+
+  - id: mat28-espacos-com-produto-interno
+    name: "Espaços com produto interno"
+    description: "Estudar comprimentos, ângulos e ortogonalidade."
+    order_index: 303
+    prerequisites: [mat28-diagonalizacao]
+
+  - id: mat28-ortogonalizacao-de-gram-schmidt
+    name: "Ortogonalização de Gram-Schmidt"
+    description: "Construir bases ortogonais e ortonormais."
+    order_index: 304
+    prerequisites: [mat28-espacos-com-produto-interno]
+
+  - id: mat28-formas-quadraticas
+    name: "Formas quadráticas"
+    description: "Estudar expressões quadráticas envolvendo múltiplas variáveis."
+    order_index: 305
+    prerequisites: [mat28-ortogonalizacao-de-gram-schmidt]
+
+  - id: mat28-decomposicao-em-valores-singulares-svd
+    name: "Decomposição em valores singulares (SVD)"
+    description: "Decompor matrizes em componentes que revelam suas propriedades estruturais."
+    order_index: 306
+    prerequisites: [mat28-formas-quadraticas]

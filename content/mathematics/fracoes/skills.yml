@@ -1,0 +1,72 @@
+discipline: mathematics
+subject: fracoes
+order_index: 3
+title: "Frações — representação e operações fracionárias"
+description: "Trilha completa de Frações, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat03-conceito-de-fracao
+    name: "Conceito de fração"
+    description: "Compreender numerador, denominador, partes de um inteiro e representação de quantidades fracionárias."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat03-leitura-e-comparacao-de-fracoes
+    name: "Leitura e comparação de frações"
+    description: "Ler frações, identificar equivalências e comparar frações utilizando seus valores."
+    order_index: 102
+    prerequisites: [mat03-conceito-de-fracao]
+
+  - id: mat03-fracoes-proprias-improprias-e-aparentes
+    name: "Frações próprias, impróprias e aparentes"
+    description: "Diferenciar classificações de frações e compreender suas representações."
+    order_index: 103
+    prerequisites: [mat03-leitura-e-comparacao-de-fracoes]
+
+  - id: mat03-simplificacao-de-fracoes
+    name: "Simplificação de frações"
+    description: "Reduzir frações à forma irredutível utilizando divisores comuns."
+    order_index: 201
+    prerequisites: [mat03-fracoes-proprias-improprias-e-aparentes]
+
+  - id: mat03-adicao-e-subtracao-de-fracoes
+    name: "Adição e subtração de frações"
+    description: "Realizar operações com denominadores iguais e diferentes, utilizando o MMC quando necessário."
+    order_index: 202
+    prerequisites: [mat03-simplificacao-de-fracoes]
+
+  - id: mat03-multiplicacao-de-fracoes
+    name: "Multiplicação de frações"
+    description: "Multiplicar numeradores e denominadores e simplificar os resultados."
+    order_index: 203
+    prerequisites: [mat03-adicao-e-subtracao-de-fracoes]
+
+  - id: mat03-divisao-de-fracoes
+    name: "Divisão de frações"
+    description: "Realizar divisões utilizando o inverso multiplicativo."
+    order_index: 204
+    prerequisites: [mat03-multiplicacao-de-fracoes]
+
+  - id: mat03-numeros-mistos
+    name: "Números mistos"
+    description: "Converter frações impróprias em números mistos e vice-versa."
+    order_index: 205
+    prerequisites: [mat03-divisao-de-fracoes]
+
+  - id: mat03-fracoes-complexas
+    name: "Frações complexas"
+    description: "Resolver expressões que possuem frações no numerador, denominador ou em ambos."
+    order_index: 301
+    prerequisites: [mat03-numeros-mistos]
+
+  - id: mat03-expressoes-fracionarias
+    name: "Expressões fracionárias"
+    description: "Resolver expressões com múltiplas operações envolvendo frações, potências e raízes."
+    order_index: 302
+    prerequisites: [mat03-fracoes-complexas]
+
+  - id: mat03-fracoes-algebricas
+    name: "Frações algébricas"
+    description: "Operar frações que possuem expressões algébricas no numerador e no denominador."
+    order_index: 303
+    prerequisites: [mat03-expressoes-fracionarias]

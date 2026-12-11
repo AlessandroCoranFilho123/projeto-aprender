@@ -1,0 +1,126 @@
+discipline: mathematics
+subject: estatistica
+order_index: 18
+title: "Estatística — análise e interpretação de dados"
+description: "Trilha completa de Estatística, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat18-introducao-a-estatistica
+    name: "Introdução à estatística"
+    description: "Compreender população, amostra, variáveis e coleta de dados."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat18-tabelas-estatisticas
+    name: "Tabelas estatísticas"
+    description: "Organizar dados em tabelas e distribuições de frequência."
+    order_index: 102
+    prerequisites: [mat18-introducao-a-estatistica]
+
+  - id: mat18-graficos-estatisticos
+    name: "Gráficos estatísticos"
+    description: "Interpretar gráficos de barras, linhas, setores e histogramas."
+    order_index: 103
+    prerequisites: [mat18-tabelas-estatisticas]
+
+  - id: mat18-media-aritmetica
+    name: "Média aritmética"
+    description: "Calcular a média de um conjunto de valores."
+    order_index: 104
+    prerequisites: [mat18-graficos-estatisticos]
+
+  - id: mat18-media-ponderada
+    name: "Média ponderada"
+    description: "Calcular médias considerando pesos diferentes para cada valor."
+    order_index: 201
+    prerequisites: [mat18-media-aritmetica]
+
+  - id: mat18-mediana
+    name: "Mediana"
+    description: "Determinar o valor central de um conjunto ordenado."
+    order_index: 202
+    prerequisites: [mat18-media-ponderada]
+
+  - id: mat18-moda
+    name: "Moda"
+    description: "Identificar o valor mais frequente de um conjunto."
+    order_index: 203
+    prerequisites: [mat18-mediana]
+
+  - id: mat18-amplitude
+    name: "Amplitude"
+    description: "Calcular a diferença entre o maior e o menor valor."
+    order_index: 204
+    prerequisites: [mat18-moda]
+
+  - id: mat18-variancia
+    name: "Variância"
+    description: "Medir a dispersão dos valores em relação à média."
+    order_index: 205
+    prerequisites: [mat18-amplitude]
+
+  - id: mat18-desvio-padrao
+    name: "Desvio padrão"
+    description: "Quantificar a dispersão dos dados."
+    order_index: 206
+    prerequisites: [mat18-variancia]
+
+  - id: mat18-quartis-e-percentis
+    name: "Quartis e percentis"
+    description: "Dividir conjuntos de dados em partes e analisar posições relativas."
+    order_index: 207
+    prerequisites: [mat18-desvio-padrao]
+
+  - id: mat18-distribuicoes-de-probabilidade
+    name: "Distribuições de probabilidade"
+    description: "Estudar distribuições discretas e contínuas."
+    order_index: 301
+    prerequisites: [mat18-quartis-e-percentis]
+
+  - id: mat18-distribuicao-normal
+    name: "Distribuição normal"
+    description: "Compreender a distribuição gaussiana, seus parâmetros e aplicações."
+    order_index: 302
+    prerequisites: [mat18-distribuicoes-de-probabilidade]
+
+  - id: mat18-assimetria-e-curtose
+    name: "Assimetria e curtose"
+    description: "Analisar formato, concentração e distribuição dos dados."
+    order_index: 303
+    prerequisites: [mat18-distribuicao-normal]
+
+  - id: mat18-correlacao
+    name: "Correlação"
+    description: "Medir a intensidade e a direção da relação entre variáveis."
+    order_index: 304
+    prerequisites: [mat18-assimetria-e-curtose]
+
+  - id: mat18-regressao-linear
+    name: "Regressão linear"
+    description: "Modelar relações entre variáveis utilizando equações lineares."
+    order_index: 305
+    prerequisites: [mat18-correlacao]
+
+  - id: mat18-inferencia-estatistica
+    name: "Inferência estatística"
+    description: "Realizar estimativas e conclusões sobre populações a partir de amostras."
+    order_index: 306
+    prerequisites: [mat18-regressao-linear]
+
+  - id: mat18-testes-de-hipoteses
+    name: "Testes de hipóteses"
+    description: "Avaliar hipóteses estatísticas utilizando evidências amostrais."
+    order_index: 307
+    prerequisites: [mat18-inferencia-estatistica]
+
+  - id: mat18-intervalos-de-confianca
+    name: "Intervalos de confiança"
+    description: "Determinar intervalos prováveis para parâmetros populacionais."
+    order_index: 308
+    prerequisites: [mat18-testes-de-hipoteses]
+
+  - id: mat18-regressao-multipla
+    name: "Regressão múltipla"
+    description: "Modelar relações entre uma variável dependente e múltiplas variáveis independentes."
+    order_index: 309
+    prerequisites: [mat18-intervalos-de-confianca]

@@ -1,0 +1,66 @@
+discipline: mathematics
+subject: topologia
+order_index: 33
+title: "Topologia — propriedades dos espaços matemáticos"
+description: "Trilha completa de Topologia, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat33-espacos-topologicos
+    name: "Espaços topológicos"
+    description: "Compreender conjuntos equipados com estruturas de abertos."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat33-conjuntos-abertos-e-fechados
+    name: "Conjuntos abertos e fechados"
+    description: "Estudar propriedades topológicas de subconjuntos."
+    order_index: 102
+    prerequisites: [mat33-espacos-topologicos]
+
+  - id: mat33-continuidade-topologica
+    name: "Continuidade topológica"
+    description: "Definir continuidade por meio de imagens inversas de conjuntos abertos."
+    order_index: 201
+    prerequisites: [mat33-conjuntos-abertos-e-fechados]
+
+  - id: mat33-compacidade
+    name: "Compacidade"
+    description: "Estudar propriedades de cobertura por conjuntos abertos e subcoberturas finitas."
+    order_index: 202
+    prerequisites: [mat33-continuidade-topologica]
+
+  - id: mat33-conexidade
+    name: "Conexidade"
+    description: "Investigar se espaços podem ser separados em partes abertas disjuntas."
+    order_index: 203
+    prerequisites: [mat33-compacidade]
+
+  - id: mat33-homeomorfismos
+    name: "Homeomorfismos"
+    description: "Compreender quando dois espaços possuem a mesma estrutura topológica."
+    order_index: 204
+    prerequisites: [mat33-conexidade]
+
+  - id: mat33-topologia-algebrica
+    name: "Topologia algébrica"
+    description: "Estudar invariantes algébricos associados a espaços topológicos."
+    order_index: 301
+    prerequisites: [mat33-homeomorfismos]
+
+  - id: mat33-grupo-fundamental
+    name: "Grupo fundamental"
+    description: "Investigar classes de equivalência de caminhos fechados."
+    order_index: 302
+    prerequisites: [mat33-topologia-algebrica]
+
+  - id: mat33-homologia
+    name: "Homologia"
+    description: "Analisar estruturas topológicas por meio de grupos algébricos."
+    order_index: 303
+    prerequisites: [mat33-grupo-fundamental]
+
+  - id: mat33-variedades-topologicas
+    name: "Variedades topológicas"
+    description: "Estudar espaços que localmente se comportam como espaços euclidianos."
+    order_index: 304
+    prerequisites: [mat33-homologia]

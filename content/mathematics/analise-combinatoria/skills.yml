@@ -1,0 +1,78 @@
+discipline: mathematics
+subject: analise-combinatoria
+order_index: 20
+title: "Análise combinatória — contagem e possibilidades"
+description: "Trilha completa de Análise combinatória, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat20-principio-aditivo
+    name: "Princípio aditivo"
+    description: "Contar possibilidades quando diferentes alternativas são mutuamente exclusivas."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat20-principio-multiplicativo
+    name: "Princípio multiplicativo"
+    description: "Contar possibilidades envolvendo etapas sucessivas."
+    order_index: 102
+    prerequisites: [mat20-principio-aditivo]
+
+  - id: mat20-fatorial
+    name: "Fatorial"
+    description: "Compreender e calcular produtos de números naturais consecutivos."
+    order_index: 201
+    prerequisites: [mat20-principio-multiplicativo]
+
+  - id: mat20-permutacao-simples
+    name: "Permutação simples"
+    description: "Calcular maneiras de organizar elementos distintos."
+    order_index: 202
+    prerequisites: [mat20-fatorial]
+
+  - id: mat20-permutacao-com-repeticao
+    name: "Permutação com repetição"
+    description: "Calcular organizações com elementos repetidos."
+    order_index: 203
+    prerequisites: [mat20-permutacao-simples]
+
+  - id: mat20-arranjo-simples
+    name: "Arranjo simples"
+    description: "Contar seleções ordenadas de elementos sem repetição."
+    order_index: 204
+    prerequisites: [mat20-permutacao-com-repeticao]
+
+  - id: mat20-combinacao-simples
+    name: "Combinação simples"
+    description: "Contar seleções em que a ordem dos elementos não importa."
+    order_index: 205
+    prerequisites: [mat20-arranjo-simples]
+
+  - id: mat20-combinacoes-com-repeticao
+    name: "Combinações com repetição"
+    description: "Contar seleções em que elementos podem ser escolhidos mais de uma vez."
+    order_index: 301
+    prerequisites: [mat20-combinacao-simples]
+
+  - id: mat20-principio-da-inclusao-e-exclusao
+    name: "Princípio da inclusão e exclusão"
+    description: "Calcular quantidades de elementos em uniões de conjuntos."
+    order_index: 302
+    prerequisites: [mat20-combinacoes-com-repeticao]
+
+  - id: mat20-principio-das-gavetas-de-dirichlet
+    name: "Princípio das gavetas de Dirichlet"
+    description: "Demonstrar a existência de repetições em determinadas distribuições de elementos."
+    order_index: 303
+    prerequisites: [mat20-principio-da-inclusao-e-exclusao]
+
+  - id: mat20-coeficientes-binomiais
+    name: "Coeficientes binomiais"
+    description: "Estudar combinações e coeficientes do desenvolvimento de potências de binômios."
+    order_index: 304
+    prerequisites: [mat20-principio-das-gavetas-de-dirichlet]
+
+  - id: mat20-teorema-binomial
+    name: "Teorema binomial"
+    description: "Desenvolver potências de somas utilizando coeficientes combinatórios."
+    order_index: 305
+    prerequisites: [mat20-coeficientes-binomiais]

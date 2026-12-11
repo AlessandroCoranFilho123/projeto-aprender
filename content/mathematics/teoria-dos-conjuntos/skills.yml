@@ -1,0 +1,84 @@
+discipline: mathematics
+subject: teoria-dos-conjuntos
+order_index: 22
+title: "Teoria dos conjuntos — agrupamentos e relações matemáticas"
+description: "Trilha completa de Teoria dos conjuntos, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat22-conceito-de-conjuntos
+    name: "Conceito de conjuntos"
+    description: "Compreender elementos, conjuntos e relações de pertencimento."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat22-representacao-de-conjuntos
+    name: "Representação de conjuntos"
+    description: "Representar conjuntos por extensão, compreensão e diagramas."
+    order_index: 102
+    prerequisites: [mat22-conceito-de-conjuntos]
+
+  - id: mat22-subconjuntos
+    name: "Subconjuntos"
+    description: "Identificar relações de inclusão entre conjuntos."
+    order_index: 103
+    prerequisites: [mat22-representacao-de-conjuntos]
+
+  - id: mat22-uniao-e-intersecao
+    name: "União e interseção"
+    description: "Realizar operações entre conjuntos."
+    order_index: 201
+    prerequisites: [mat22-subconjuntos]
+
+  - id: mat22-diferenca-de-conjuntos
+    name: "Diferença de conjuntos"
+    description: "Identificar elementos pertencentes a um conjunto e não a outro."
+    order_index: 202
+    prerequisites: [mat22-uniao-e-intersecao]
+
+  - id: mat22-complementar-de-conjuntos
+    name: "Complementar de conjuntos"
+    description: "Identificar elementos que não pertencem a determinado conjunto dentro de um universo definido."
+    order_index: 203
+    prerequisites: [mat22-diferenca-de-conjuntos]
+
+  - id: mat22-conjuntos-numericos
+    name: "Conjuntos numéricos"
+    description: "Estudar relações de inclusão entre naturais, inteiros, racionais, reais e complexos."
+    order_index: 204
+    prerequisites: [mat22-complementar-de-conjuntos]
+
+  - id: mat22-conjunto-das-partes
+    name: "Conjunto das partes"
+    description: "Determinar o conjunto formado por todos os subconjuntos de um conjunto."
+    order_index: 301
+    prerequisites: [mat22-conjuntos-numericos]
+
+  - id: mat22-produto-cartesiano
+    name: "Produto cartesiano"
+    description: "Construir conjuntos de pares ordenados."
+    order_index: 302
+    prerequisites: [mat22-conjunto-das-partes]
+
+  - id: mat22-relacoes-matematicas
+    name: "Relações matemáticas"
+    description: "Estudar relações binárias, reflexividade, simetria e transitividade."
+    order_index: 303
+    prerequisites: [mat22-produto-cartesiano]
+
+  - id: mat22-relacoes-de-equivalencia
+    name: "Relações de equivalência"
+    description: "Classificar elementos em classes de equivalência."
+    order_index: 304
+    prerequisites: [mat22-relacoes-matematicas]
+
+  - id: mat22-cardinalidade
+    name: "Cardinalidade"
+    description: "Estudar o tamanho de conjuntos finitos e infinitos."
+    order_index: 305
+    prerequisites: [mat22-relacoes-de-equivalencia]
+
+  - id: mat22-conjuntos-infinitos
+    name: "Conjuntos infinitos"
+    description: "Compreender conjuntos enumeráveis, não enumeráveis e diferentes cardinalidades infinitas."
+    order_index: 306
+    prerequisites: [mat22-cardinalidade]

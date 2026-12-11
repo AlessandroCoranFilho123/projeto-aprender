@@ -1,0 +1,90 @@
+discipline: mathematics
+subject: calculo-integral
+order_index: 25
+title: "Cálculo integral — integrais e acumulação"
+description: "Trilha completa de Cálculo integral, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat25-antiderivadas
+    name: "Antiderivadas"
+    description: "Compreender funções cuja derivada resulta em uma função conhecida."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat25-integrais-indefinidas
+    name: "Integrais indefinidas"
+    description: "Calcular integrais sem limites de integração."
+    order_index: 102
+    prerequisites: [mat25-antiderivadas]
+
+  - id: mat25-integrais-definidas
+    name: "Integrais definidas"
+    description: "Calcular integrais em intervalos determinados."
+    order_index: 201
+    prerequisites: [mat25-integrais-indefinidas]
+
+  - id: mat25-teorema-fundamental-do-calculo
+    name: "Teorema fundamental do cálculo"
+    description: "Compreender a relação entre derivação e integração."
+    order_index: 202
+    prerequisites: [mat25-integrais-definidas]
+
+  - id: mat25-tecnicas-de-integracao
+    name: "Técnicas de integração"
+    description: "Aplicar substituição, integração por partes e frações parciais."
+    order_index: 203
+    prerequisites: [mat25-teorema-fundamental-do-calculo]
+
+  - id: mat25-integrais-trigonometricas
+    name: "Integrais trigonométricas"
+    description: "Resolver integrais envolvendo funções trigonométricas."
+    order_index: 204
+    prerequisites: [mat25-tecnicas-de-integracao]
+
+  - id: mat25-integrais-improprias
+    name: "Integrais impróprias"
+    description: "Calcular integrais com limites infinitos ou descontinuidades."
+    order_index: 205
+    prerequisites: [mat25-integrais-trigonometricas]
+
+  - id: mat25-aplicacoes-geometricas
+    name: "Aplicações geométricas"
+    description: "Calcular áreas entre curvas e volumes de sólidos de revolução."
+    order_index: 301
+    prerequisites: [mat25-integrais-improprias]
+
+  - id: mat25-aplicacoes-fisicas
+    name: "Aplicações físicas"
+    description: "Calcular deslocamento, trabalho e grandezas acumuladas."
+    order_index: 302
+    prerequisites: [mat25-aplicacoes-geometricas]
+
+  - id: mat25-integrais-duplas
+    name: "Integrais duplas"
+    description: "Integrar funções de duas variáveis em regiões do plano."
+    order_index: 303
+    prerequisites: [mat25-aplicacoes-fisicas]
+
+  - id: mat25-integrais-triplas
+    name: "Integrais triplas"
+    description: "Integrar funções de três variáveis em regiões do espaço."
+    order_index: 304
+    prerequisites: [mat25-integrais-duplas]
+
+  - id: mat25-integrais-de-linha
+    name: "Integrais de linha"
+    description: "Integrar campos escalares ou vetoriais ao longo de curvas."
+    order_index: 305
+    prerequisites: [mat25-integrais-triplas]
+
+  - id: mat25-integrais-de-superficie
+    name: "Integrais de superfície"
+    description: "Calcular integrais sobre superfícies tridimensionais."
+    order_index: 306
+    prerequisites: [mat25-integrais-de-linha]
+
+  - id: mat25-teoremas-integrais
+    name: "Teoremas integrais"
+    description: "Estudar os teoremas de Green, Gauss e Stokes."
+    order_index: 307
+    prerequisites: [mat25-integrais-de-superficie]

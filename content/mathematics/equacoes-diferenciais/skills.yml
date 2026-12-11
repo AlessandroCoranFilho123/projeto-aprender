@@ -1,0 +1,84 @@
+discipline: mathematics
+subject: equacoes-diferenciais
+order_index: 27
+title: "Equações diferenciais — modelagem de fenômenos dinâmicos"
+description: "Trilha completa de Equações diferenciais, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat27-introducao-as-equacoes-diferenciais
+    name: "Introdução às equações diferenciais"
+    description: "Compreender equações que relacionam funções desconhecidas e suas derivadas."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat27-equacoes-diferenciais-ordinarias
+    name: "Equações diferenciais ordinárias"
+    description: "Estudar equações envolvendo derivadas de uma variável independente."
+    order_index: 102
+    prerequisites: [mat27-introducao-as-equacoes-diferenciais]
+
+  - id: mat27-equacoes-de-primeira-ordem
+    name: "Equações de primeira ordem"
+    description: "Resolver equações separáveis, lineares e exatas."
+    order_index: 201
+    prerequisites: [mat27-equacoes-diferenciais-ordinarias]
+
+  - id: mat27-equacoes-de-segunda-ordem
+    name: "Equações de segunda ordem"
+    description: "Resolver equações diferenciais lineares de segunda ordem."
+    order_index: 202
+    prerequisites: [mat27-equacoes-de-primeira-ordem]
+
+  - id: mat27-problemas-de-valor-inicial
+    name: "Problemas de valor inicial"
+    description: "Determinar soluções utilizando condições iniciais."
+    order_index: 203
+    prerequisites: [mat27-equacoes-de-segunda-ordem]
+
+  - id: mat27-equacoes-diferenciais-homogeneas
+    name: "Equações diferenciais homogêneas"
+    description: "Resolver equações que possuem estrutura homogênea."
+    order_index: 204
+    prerequisites: [mat27-problemas-de-valor-inicial]
+
+  - id: mat27-sistemas-de-equacoes-diferenciais
+    name: "Sistemas de equações diferenciais"
+    description: "Estudar sistemas de múltiplas equações diferenciais."
+    order_index: 301
+    prerequisites: [mat27-equacoes-diferenciais-homogeneas]
+
+  - id: mat27-transformada-de-laplace
+    name: "Transformada de Laplace"
+    description: "Resolver equações diferenciais utilizando transformações integrais."
+    order_index: 302
+    prerequisites: [mat27-sistemas-de-equacoes-diferenciais]
+
+  - id: mat27-equacoes-diferenciais-parciais
+    name: "Equações diferenciais parciais"
+    description: "Estudar equações que envolvem derivadas parciais."
+    order_index: 303
+    prerequisites: [mat27-transformada-de-laplace]
+
+  - id: mat27-equacao-do-calor
+    name: "Equação do calor"
+    description: "Modelar a distribuição de temperatura ao longo do tempo e do espaço."
+    order_index: 304
+    prerequisites: [mat27-equacoes-diferenciais-parciais]
+
+  - id: mat27-equacao-da-onda
+    name: "Equação da onda"
+    description: "Modelar fenômenos de propagação de ondas."
+    order_index: 305
+    prerequisites: [mat27-equacao-do-calor]
+
+  - id: mat27-equacao-de-laplace
+    name: "Equação de Laplace"
+    description: "Estudar funções harmônicas e fenômenos de equilíbrio."
+    order_index: 306
+    prerequisites: [mat27-equacao-da-onda]
+
+  - id: mat27-sistemas-dinamicos
+    name: "Sistemas dinâmicos"
+    description: "Analisar estabilidade, trajetórias e comportamento de sistemas ao longo do tempo."
+    order_index: 307
+    prerequisites: [mat27-equacao-de-laplace]

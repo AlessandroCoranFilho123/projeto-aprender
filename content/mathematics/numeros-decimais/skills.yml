@@ -1,0 +1,54 @@
+discipline: mathematics
+subject: numeros-decimais
+order_index: 4
+title: "Números decimais — representação e operações"
+description: "Trilha completa de Números decimais, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat04-introducao-aos-numeros-decimais
+    name: "Introdução aos números decimais"
+    description: "Compreender casas decimais, décimos, centésimos e milésimos."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat04-comparacao-de-numeros-decimais
+    name: "Comparação de números decimais"
+    description: "Comparar, ordenar e identificar valores decimais."
+    order_index: 102
+    prerequisites: [mat04-introducao-aos-numeros-decimais]
+
+  - id: mat04-adicao-e-subtracao-de-decimais
+    name: "Adição e subtração de decimais"
+    description: "Realizar operações alinhando corretamente as casas decimais."
+    order_index: 103
+    prerequisites: [mat04-comparacao-de-numeros-decimais]
+
+  - id: mat04-multiplicacao-de-decimais
+    name: "Multiplicação de decimais"
+    description: "Multiplicar números decimais e compreender a posição da vírgula no resultado."
+    order_index: 201
+    prerequisites: [mat04-adicao-e-subtracao-de-decimais]
+
+  - id: mat04-divisao-de-decimais
+    name: "Divisão de decimais"
+    description: "Realizar divisões envolvendo dividendos e divisores decimais."
+    order_index: 202
+    prerequisites: [mat04-multiplicacao-de-decimais]
+
+  - id: mat04-conversao-entre-fracoes-e-decimais
+    name: "Conversão entre frações e decimais"
+    description: "Transformar frações em números decimais e números decimais em frações."
+    order_index: 203
+    prerequisites: [mat04-divisao-de-decimais]
+
+  - id: mat04-dizimas-periodicas
+    name: "Dízimas periódicas"
+    description: "Identificar períodos, classificar dízimas simples e compostas e realizar conversões em frações geratrizes."
+    order_index: 301
+    prerequisites: [mat04-conversao-entre-fracoes-e-decimais]
+
+  - id: mat04-operacoes-combinadas-com-decimais
+    name: "Operações combinadas com decimais"
+    description: "Resolver expressões envolvendo números decimais, frações, potências e raízes."
+    order_index: 302
+    prerequisites: [mat04-dizimas-periodicas]

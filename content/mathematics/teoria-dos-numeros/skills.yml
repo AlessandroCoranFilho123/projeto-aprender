@@ -1,0 +1,78 @@
+discipline: mathematics
+subject: teoria-dos-numeros
+order_index: 30
+title: "Teoria dos números — propriedades profundas dos inteiros"
+description: "Trilha completa de Teoria dos números, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat30-divisibilidade
+    name: "Divisibilidade"
+    description: "Estudar relações de divisibilidade entre números inteiros."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat30-numeros-primos
+    name: "Números primos"
+    description: "Investigar propriedades e distribuição dos números primos."
+    order_index: 102
+    prerequisites: [mat30-divisibilidade]
+
+  - id: mat30-fatoracao-em-primos
+    name: "Fatoração em primos"
+    description: "Decompor inteiros em produtos de fatores primos."
+    order_index: 103
+    prerequisites: [mat30-numeros-primos]
+
+  - id: mat30-congruencias
+    name: "Congruências"
+    description: "Estudar equivalência de números em relação a um módulo."
+    order_index: 201
+    prerequisites: [mat30-fatoracao-em-primos]
+
+  - id: mat30-equacoes-diofantinas
+    name: "Equações diofantinas"
+    description: "Resolver equações cujas soluções precisam ser números inteiros."
+    order_index: 202
+    prerequisites: [mat30-congruencias]
+
+  - id: mat30-aritmetica-modular
+    name: "Aritmética modular"
+    description: "Investigar propriedades de operações envolvendo restos de divisões."
+    order_index: 203
+    prerequisites: [mat30-equacoes-diofantinas]
+
+  - id: mat30-teorema-de-fermat
+    name: "Teorema de Fermat"
+    description: "Estudar o pequeno teorema de Fermat e suas aplicações."
+    order_index: 204
+    prerequisites: [mat30-aritmetica-modular]
+
+  - id: mat30-teorema-chines-dos-restos
+    name: "Teorema chinês dos restos"
+    description: "Resolver sistemas de congruências com módulos apropriados."
+    order_index: 301
+    prerequisites: [mat30-teorema-de-fermat]
+
+  - id: mat30-teorema-de-euler
+    name: "Teorema de Euler"
+    description: "Estudar a função totiente e propriedades de congruências."
+    order_index: 302
+    prerequisites: [mat30-teorema-chines-dos-restos]
+
+  - id: mat30-criptografia-matematica
+    name: "Criptografia matemática"
+    description: "Aplicar propriedades dos números inteiros e da aritmética modular em sistemas criptográficos."
+    order_index: 303
+    prerequisites: [mat30-teorema-de-euler]
+
+  - id: mat30-distribuicao-dos-numeros-primos
+    name: "Distribuição dos números primos"
+    description: "Estudar padrões e resultados sobre a ocorrência de números primos."
+    order_index: 304
+    prerequisites: [mat30-criptografia-matematica]
+
+  - id: mat30-hipotese-de-riemann
+    name: "Hipótese de Riemann"
+    description: "Investigar uma das principais conjecturas da matemática, relacionada aos zeros da função zeta de Riemann."
+    order_index: 305
+    prerequisites: [mat30-distribuicao-dos-numeros-primos]

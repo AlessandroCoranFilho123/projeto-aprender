@@ -1,0 +1,84 @@
+discipline: mathematics
+subject: algebra
+order_index: 7
+title: "Álgebra — expressões e estruturas algébricas"
+description: "Trilha completa de Álgebra, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat07-introducao-a-algebra
+    name: "Introdução à álgebra"
+    description: "Compreender letras como variáveis e representar quantidades desconhecidas."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat07-expressoes-algebricas
+    name: "Expressões algébricas"
+    description: "Construir e interpretar expressões envolvendo números, variáveis e operações."
+    order_index: 102
+    prerequisites: [mat07-introducao-a-algebra]
+
+  - id: mat07-termos-algebricos
+    name: "Termos algébricos"
+    description: "Identificar coeficientes, variáveis, expoentes e termos semelhantes."
+    order_index: 103
+    prerequisites: [mat07-expressoes-algebricas]
+
+  - id: mat07-reducao-de-termos-semelhantes
+    name: "Redução de termos semelhantes"
+    description: "Simplificar expressões agrupando termos que possuem a mesma parte literal."
+    order_index: 104
+    prerequisites: [mat07-termos-algebricos]
+
+  - id: mat07-monomios
+    name: "Monômios"
+    description: "Compreender expressões com um único termo e realizar operações entre monômios."
+    order_index: 201
+    prerequisites: [mat07-reducao-de-termos-semelhantes]
+
+  - id: mat07-polinomios
+    name: "Polinômios"
+    description: "Compreender expressões com múltiplos termos e realizar operações com polinômios."
+    order_index: 202
+    prerequisites: [mat07-monomios]
+
+  - id: mat07-operacoes-algebricas
+    name: "Operações algébricas"
+    description: "Realizar adição, subtração, multiplicação e divisão de expressões algébricas."
+    order_index: 203
+    prerequisites: [mat07-polinomios]
+
+  - id: mat07-produtos-notaveis
+    name: "Produtos notáveis"
+    description: "Desenvolver expressões como quadrado da soma, quadrado da diferença e produto da soma pela diferença."
+    order_index: 204
+    prerequisites: [mat07-operacoes-algebricas]
+
+  - id: mat07-fatoracao-algebrica
+    name: "Fatoração algébrica"
+    description: "Decompor expressões utilizando fator comum, agrupamento, diferença de quadrados e trinômios quadrados perfeitos."
+    order_index: 205
+    prerequisites: [mat07-produtos-notaveis]
+
+  - id: mat07-fracoes-algebricas
+    name: "Frações algébricas"
+    description: "Simplificar e operar expressões fracionárias que possuem variáveis."
+    order_index: 301
+    prerequisites: [mat07-fatoracao-algebrica]
+
+  - id: mat07-radicais-algebricos
+    name: "Radicais algébricos"
+    description: "Operar expressões envolvendo raízes e variáveis."
+    order_index: 302
+    prerequisites: [mat07-fracoes-algebricas]
+
+  - id: mat07-identidades-algebricas
+    name: "Identidades algébricas"
+    description: "Compreender relações algébricas que permanecem válidas para diferentes valores das variáveis."
+    order_index: 303
+    prerequisites: [mat07-radicais-algebricos]
+
+  - id: mat07-manipulacao-algebrica-avancada
+    name: "Manipulação algébrica avançada"
+    description: "Transformar e simplificar expressões complexas utilizando propriedades algébricas."
+    order_index: 304
+    prerequisites: [mat07-identidades-algebricas]

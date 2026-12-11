@@ -1,0 +1,132 @@
+discipline: mathematics
+subject: geometria-plana
+order_index: 12
+title: "Geometria plana — figuras e propriedades bidimensionais"
+description: "Trilha completa de Geometria plana, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat12-ponto-reta-e-plano
+    name: "Ponto, reta e plano"
+    description: "Compreender os elementos fundamentais da geometria e suas relações."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat12-segmentos-de-reta
+    name: "Segmentos de reta"
+    description: "Identificar comprimento, extremos, ponto médio e operações com segmentos."
+    order_index: 102
+    prerequisites: [mat12-ponto-reta-e-plano]
+
+  - id: mat12-angulos
+    name: "Ângulos"
+    description: "Compreender ângulos, suas medidas e classificações."
+    order_index: 103
+    prerequisites: [mat12-segmentos-de-reta]
+
+  - id: mat12-retas-paralelas-e-perpendiculares
+    name: "Retas paralelas e perpendiculares"
+    description: "Identificar relações de paralelismo e perpendicularidade."
+    order_index: 104
+    prerequisites: [mat12-angulos]
+
+  - id: mat12-triangulos
+    name: "Triângulos"
+    description: "Classificar triângulos quanto aos lados e ângulos."
+    order_index: 105
+    prerequisites: [mat12-retas-paralelas-e-perpendiculares]
+
+  - id: mat12-quadrilateros
+    name: "Quadriláteros"
+    description: "Estudar quadrados, retângulos, losangos, paralelogramos e trapézios."
+    order_index: 106
+    prerequisites: [mat12-triangulos]
+
+  - id: mat12-poligonos
+    name: "Polígonos"
+    description: "Compreender polígonos, lados, vértices, diagonais e ângulos internos."
+    order_index: 107
+    prerequisites: [mat12-quadrilateros]
+
+  - id: mat12-perimetro
+    name: "Perímetro"
+    description: "Calcular o comprimento do contorno de figuras planas."
+    order_index: 201
+    prerequisites: [mat12-poligonos]
+
+  - id: mat12-area-de-figuras-planas
+    name: "Área de figuras planas"
+    description: "Calcular áreas de quadrados, retângulos, triângulos, paralelogramos e trapézios."
+    order_index: 202
+    prerequisites: [mat12-perimetro]
+
+  - id: mat12-circunferencia-e-circulo
+    name: "Circunferência e círculo"
+    description: "Compreender raio, diâmetro, corda, arco e comprimento da circunferência."
+    order_index: 203
+    prerequisites: [mat12-area-de-figuras-planas]
+
+  - id: mat12-area-do-circulo
+    name: "Área do círculo"
+    description: "Calcular áreas utilizando o número π."
+    order_index: 204
+    prerequisites: [mat12-circunferencia-e-circulo]
+
+  - id: mat12-angulos-em-poligonos
+    name: "Ângulos em polígonos"
+    description: "Calcular somas de ângulos internos e externos."
+    order_index: 205
+    prerequisites: [mat12-area-do-circulo]
+
+  - id: mat12-congruencia-de-figuras
+    name: "Congruência de figuras"
+    description: "Identificar figuras geometricamente iguais em forma e dimensão."
+    order_index: 206
+    prerequisites: [mat12-angulos-em-poligonos]
+
+  - id: mat12-semelhanca-de-figuras
+    name: "Semelhança de figuras"
+    description: "Identificar figuras com mesma forma e dimensões proporcionais."
+    order_index: 207
+    prerequisites: [mat12-congruencia-de-figuras]
+
+  - id: mat12-teorema-de-tales
+    name: "Teorema de Tales"
+    description: "Aplicar proporcionalidade em segmentos de retas paralelas e transversais."
+    order_index: 301
+    prerequisites: [mat12-semelhanca-de-figuras]
+
+  - id: mat12-teorema-de-pitagoras
+    name: "Teorema de Pitágoras"
+    description: "Relacionar os lados de triângulos retângulos por meio de quadrados."
+    order_index: 302
+    prerequisites: [mat12-teorema-de-tales]
+
+  - id: mat12-relacoes-metricas-no-triangulo-retangulo
+    name: "Relações métricas no triângulo retângulo"
+    description: "Estudar projeções, alturas e relações entre os elementos do triângulo retângulo."
+    order_index: 303
+    prerequisites: [mat12-teorema-de-pitagoras]
+
+  - id: mat12-trigonometria-no-triangulo-retangulo
+    name: "Trigonometria no triângulo retângulo"
+    description: "Calcular seno, cosseno e tangente de ângulos."
+    order_index: 304
+    prerequisites: [mat12-relacoes-metricas-no-triangulo-retangulo]
+
+  - id: mat12-geometria-de-triangulos-avancada
+    name: "Geometria de triângulos avançada"
+    description: "Estudar cevianas, medianas, bissetrizes, alturas, incentro, circuncentro e ortocentro."
+    order_index: 305
+    prerequisites: [mat12-trigonometria-no-triangulo-retangulo]
+
+  - id: mat12-potencia-de-ponto
+    name: "Potência de ponto"
+    description: "Estudar relações entre segmentos de secantes e tangentes a circunferências."
+    order_index: 306
+    prerequisites: [mat12-geometria-de-triangulos-avancada]
+
+  - id: mat12-geometria-de-poligonos-regulares
+    name: "Geometria de polígonos regulares"
+    description: "Calcular apótemas, raios, áreas e propriedades de polígonos regulares."
+    order_index: 307
+    prerequisites: [mat12-potencia-de-ponto]

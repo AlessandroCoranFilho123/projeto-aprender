@@ -1,0 +1,90 @@
+discipline: mathematics
+subject: matematica-financeira
+order_index: 17
+title: "Matemática financeira — dinheiro, juros e investimentos"
+description: "Trilha completa de Matemática financeira, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat17-sistema-monetario
+    name: "Sistema monetário"
+    description: "Compreender valores monetários, operações com dinheiro e conversões."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat17-descontos-e-acrescimos
+    name: "Descontos e acréscimos"
+    description: "Calcular alterações de preços utilizando porcentagens."
+    order_index: 102
+    prerequisites: [mat17-sistema-monetario]
+
+  - id: mat17-lucro-e-prejuizo
+    name: "Lucro e prejuízo"
+    description: "Determinar resultados financeiros a partir de receitas e custos."
+    order_index: 103
+    prerequisites: [mat17-descontos-e-acrescimos]
+
+  - id: mat17-juros-simples
+    name: "Juros simples"
+    description: "Calcular juros proporcionais ao capital inicial e ao tempo."
+    order_index: 201
+    prerequisites: [mat17-lucro-e-prejuizo]
+
+  - id: mat17-juros-compostos
+    name: "Juros compostos"
+    description: "Calcular juros sobre o montante acumulado, utilizando capitalização."
+    order_index: 202
+    prerequisites: [mat17-juros-simples]
+
+  - id: mat17-capital-taxa-tempo-e-montante
+    name: "Capital, taxa, tempo e montante"
+    description: "Compreender os elementos das operações financeiras."
+    order_index: 203
+    prerequisites: [mat17-juros-compostos]
+
+  - id: mat17-taxas-proporcionais-e-equivalentes
+    name: "Taxas proporcionais e equivalentes"
+    description: "Converter taxas financeiras entre diferentes períodos."
+    order_index: 204
+    prerequisites: [mat17-capital-taxa-tempo-e-montante]
+
+  - id: mat17-inflacao-e-poder-de-compra
+    name: "Inflação e poder de compra"
+    description: "Compreender a variação do nível de preços e seus efeitos sobre o dinheiro."
+    order_index: 205
+    prerequisites: [mat17-taxas-proporcionais-e-equivalentes]
+
+  - id: mat17-series-de-pagamentos
+    name: "Séries de pagamentos"
+    description: "Calcular valores presentes e futuros de pagamentos periódicos."
+    order_index: 301
+    prerequisites: [mat17-inflacao-e-poder-de-compra]
+
+  - id: mat17-amortizacao
+    name: "Amortização"
+    description: "Estudar sistemas de financiamento, incluindo SAC e Price."
+    order_index: 302
+    prerequisites: [mat17-series-de-pagamentos]
+
+  - id: mat17-valor-presente-e-valor-futuro
+    name: "Valor presente e valor futuro"
+    description: "Calcular equivalências financeiras entre valores em diferentes momentos."
+    order_index: 303
+    prerequisites: [mat17-amortizacao]
+
+  - id: mat17-fluxo-de-caixa
+    name: "Fluxo de caixa"
+    description: "Analisar entradas e saídas financeiras ao longo do tempo."
+    order_index: 304
+    prerequisites: [mat17-valor-presente-e-valor-futuro]
+
+  - id: mat17-valor-presente-liquido-vpl
+    name: "Valor presente líquido (VPL)"
+    description: "Avaliar investimentos considerando o valor temporal do dinheiro."
+    order_index: 305
+    prerequisites: [mat17-fluxo-de-caixa]
+
+  - id: mat17-taxa-interna-de-retorno-tir
+    name: "Taxa interna de retorno (TIR)"
+    description: "Determinar a taxa de rentabilidade de um investimento."
+    order_index: 306
+    prerequisites: [mat17-valor-presente-liquido-vpl]

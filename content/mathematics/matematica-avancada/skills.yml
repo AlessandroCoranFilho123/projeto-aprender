@@ -1,0 +1,90 @@
+discipline: mathematics
+subject: matematica-avancada
+order_index: 34
+title: "Matemática avançada e áreas especializadas"
+description: "Trilha completa de Matemática avançada e áreas especializadas, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat34-matematica-fractal
+    name: "Matemática fractal"
+    description: "Estudar estruturas geométricas que apresentam padrões de autossimilaridade."
+    order_index: 201
+    prerequisites: []
+
+  - id: mat34-geometria-nao-euclidiana
+    name: "Geometria não euclidiana"
+    description: "Estudar geometrias que não seguem todos os postulados da geometria euclidiana."
+    order_index: 202
+    prerequisites: [mat34-matematica-fractal]
+
+  - id: mat34-geometria-diferencial
+    name: "Geometria diferencial"
+    description: "Estudar curvas, superfícies, curvaturas e variedades diferenciáveis."
+    order_index: 301
+    prerequisites: [mat34-geometria-nao-euclidiana]
+
+  - id: mat34-geometria-riemanniana
+    name: "Geometria riemanniana"
+    description: "Investigar propriedades geométricas de espaços com métricas riemannianas."
+    order_index: 302
+    prerequisites: [mat34-geometria-diferencial]
+
+  - id: mat34-teoria-dos-grupos
+    name: "Teoria dos grupos"
+    description: "Estudar estruturas algébricas baseadas em operações que satisfazem propriedades específicas."
+    order_index: 303
+    prerequisites: [mat34-geometria-riemanniana]
+
+  - id: mat34-teoria-dos-aneis-e-corpos
+    name: "Teoria dos anéis e corpos"
+    description: "Estudar estruturas algébricas e suas propriedades."
+    order_index: 304
+    prerequisites: [mat34-teoria-dos-grupos]
+
+  - id: mat34-teoria-dos-modulos
+    name: "Teoria dos módulos"
+    description: "Generalizar conceitos de espaços vetoriais para estruturas algébricas mais gerais."
+    order_index: 305
+    prerequisites: [mat34-teoria-dos-aneis-e-corpos]
+
+  - id: mat34-teoria-das-categorias
+    name: "Teoria das categorias"
+    description: "Estudar estruturas matemáticas e relações entre elas por meio de objetos e morfismos."
+    order_index: 306
+    prerequisites: [mat34-teoria-dos-modulos]
+
+  - id: mat34-teoria-dos-numeros-algebricos
+    name: "Teoria dos números algébricos"
+    description: "Estudar extensões dos números racionais e propriedades dos números algébricos."
+    order_index: 307
+    prerequisites: [mat34-teoria-das-categorias]
+
+  - id: mat34-teoria-da-medida
+    name: "Teoria da medida"
+    description: "Desenvolver conceitos rigorosos de tamanho, comprimento, área, volume e integração."
+    order_index: 308
+    prerequisites: [mat34-teoria-dos-numeros-algebricos]
+
+  - id: mat34-teoria-ergodica
+    name: "Teoria ergódica"
+    description: "Estudar sistemas dinâmicos e propriedades estatísticas de suas trajetórias."
+    order_index: 309
+    prerequisites: [mat34-teoria-da-medida]
+
+  - id: mat34-teoria-dos-jogos
+    name: "Teoria dos jogos"
+    description: "Analisar situações estratégicas envolvendo decisões e interesses de múltiplos participantes."
+    order_index: 310
+    prerequisites: [mat34-teoria-ergodica]
+
+  - id: mat34-matematica-financeira-estocastica
+    name: "Matemática financeira estocástica"
+    description: "Modelar riscos e incertezas em mercados financeiros."
+    order_index: 311
+    prerequisites: [mat34-teoria-dos-jogos]
+
+  - id: mat34-matematica-da-informacao
+    name: "Matemática da informação"
+    description: "Estudar entropia, codificação, transmissão e processamento de informações."
+    order_index: 312
+    prerequisites: [mat34-matematica-financeira-estocastica]

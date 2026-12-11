@@ -1,0 +1,84 @@
+discipline: mathematics
+subject: matematica-aplicada
+order_index: 31
+title: "Matemática aplicada — utilização da matemática em problemas reais"
+description: "Trilha completa de Matemática aplicada, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat31-unidades-de-medida
+    name: "Unidades de medida"
+    description: "Converter unidades de comprimento, massa, tempo, área e volume."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat31-grandezas-fisicas
+    name: "Grandezas físicas"
+    description: "Relacionar medidas matemáticas a grandezas utilizadas na física."
+    order_index: 102
+    prerequisites: [mat31-unidades-de-medida]
+
+  - id: mat31-escalas-e-proporcoes
+    name: "Escalas e proporções"
+    description: "Aplicar relações matemáticas em mapas, plantas e modelos."
+    order_index: 103
+    prerequisites: [mat31-grandezas-fisicas]
+
+  - id: mat31-modelagem-matematica
+    name: "Modelagem matemática"
+    description: "Representar situações reais por meio de expressões, funções e equações."
+    order_index: 201
+    prerequisites: [mat31-escalas-e-proporcoes]
+
+  - id: mat31-otimizacao
+    name: "Otimização"
+    description: "Encontrar soluções que maximizem ou minimizem determinada grandeza."
+    order_index: 202
+    prerequisites: [mat31-modelagem-matematica]
+
+  - id: mat31-interpolacao
+    name: "Interpolação"
+    description: "Estimar valores entre pontos conhecidos."
+    order_index: 203
+    prerequisites: [mat31-otimizacao]
+
+  - id: mat31-metodos-numericos
+    name: "Métodos numéricos"
+    description: "Encontrar soluções aproximadas para problemas matemáticos."
+    order_index: 204
+    prerequisites: [mat31-interpolacao]
+
+  - id: mat31-simulacao-matematica
+    name: "Simulação matemática"
+    description: "Construir modelos computacionais de fenômenos reais."
+    order_index: 301
+    prerequisites: [mat31-metodos-numericos]
+
+  - id: mat31-otimizacao-linear
+    name: "Otimização linear"
+    description: "Maximizar ou minimizar funções lineares sujeitas a restrições."
+    order_index: 302
+    prerequisites: [mat31-simulacao-matematica]
+
+  - id: mat31-otimizacao-nao-linear
+    name: "Otimização não linear"
+    description: "Resolver problemas de otimização com funções e restrições não lineares."
+    order_index: 303
+    prerequisites: [mat31-otimizacao-linear]
+
+  - id: mat31-pesquisa-operacional
+    name: "Pesquisa operacional"
+    description: "Aplicar métodos matemáticos à tomada de decisões e alocação de recursos."
+    order_index: 304
+    prerequisites: [mat31-otimizacao-nao-linear]
+
+  - id: mat31-analise-numerica
+    name: "Análise numérica"
+    description: "Estudar precisão, estabilidade e convergência de métodos computacionais."
+    order_index: 305
+    prerequisites: [mat31-pesquisa-operacional]
+
+  - id: mat31-matematica-computacional
+    name: "Matemática computacional"
+    description: "Utilizar algoritmos e computadores para resolver problemas matemáticos complexos."
+    order_index: 306
+    prerequisites: [mat31-analise-numerica]

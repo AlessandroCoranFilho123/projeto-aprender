@@ -1,0 +1,54 @@
+discipline: mathematics
+subject: conjuntos-numericos
+order_index: 2
+title: "Conjuntos numéricos — classificação e propriedades dos números"
+description: "Trilha completa de Conjuntos numéricos, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat02-numeros-naturais
+    name: "Números naturais (ℕ)"
+    description: "Compreender o conjunto dos números naturais, sua representação e suas propriedades."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat02-numeros-inteiros
+    name: "Números inteiros (ℤ)"
+    description: "Compreender números positivos, negativos e o zero, incluindo representação na reta numérica."
+    order_index: 102
+    prerequisites: [mat02-numeros-naturais]
+
+  - id: mat02-numeros-racionais
+    name: "Números racionais (ℚ)"
+    description: "Compreender números que podem ser representados como frações, incluindo decimais exatos e dízimas periódicas."
+    order_index: 201
+    prerequisites: [mat02-numeros-inteiros]
+
+  - id: mat02-numeros-irracionais
+    name: "Números irracionais"
+    description: "Compreender números que não podem ser representados como frações de inteiros, como √2 e π."
+    order_index: 202
+    prerequisites: [mat02-numeros-racionais]
+
+  - id: mat02-numeros-reais
+    name: "Números reais (ℝ)"
+    description: "Compreender a união dos números racionais e irracionais e sua representação na reta real."
+    order_index: 203
+    prerequisites: [mat02-numeros-irracionais]
+
+  - id: mat02-numeros-complexos
+    name: "Números complexos (ℂ)"
+    description: "Compreender números que possuem parte real e imaginária, utilizando a unidade imaginária i."
+    order_index: 301
+    prerequisites: [mat02-numeros-reais]
+
+  - id: mat02-forma-algebrica-e-polar-dos-complexos
+    name: "Forma algébrica e polar dos complexos"
+    description: "Representar números complexos nas formas algébrica, trigonométrica e polar."
+    order_index: 302
+    prerequisites: [mat02-numeros-complexos]
+
+  - id: mat02-operacoes-com-numeros-complexos
+    name: "Operações com números complexos"
+    description: "Realizar adição, subtração, multiplicação, divisão e potenciação de números complexos."
+    order_index: 303
+    prerequisites: [mat02-forma-algebrica-e-polar-dos-complexos]

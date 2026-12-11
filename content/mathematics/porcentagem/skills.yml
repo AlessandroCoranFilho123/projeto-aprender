@@ -1,0 +1,66 @@
+discipline: mathematics
+subject: porcentagem
+order_index: 6
+title: "Porcentagem — cálculos percentuais e aplicações"
+description: "Trilha completa de Porcentagem, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat06-conceito-de-porcentagem
+    name: "Conceito de porcentagem"
+    description: "Compreender porcentagem como uma razão de denominador 100."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat06-conversao-de-porcentagens
+    name: "Conversão de porcentagens"
+    description: "Converter porcentagens em frações e números decimais."
+    order_index: 102
+    prerequisites: [mat06-conceito-de-porcentagem]
+
+  - id: mat06-calculo-de-porcentagens
+    name: "Cálculo de porcentagens"
+    description: "Calcular porcentagens de quantidades e identificar valores percentuais."
+    order_index: 103
+    prerequisites: [mat06-conversao-de-porcentagens]
+
+  - id: mat06-aumentos-percentuais
+    name: "Aumentos percentuais"
+    description: "Calcular aumentos de preços, valores e quantidades utilizando taxas percentuais."
+    order_index: 201
+    prerequisites: [mat06-calculo-de-porcentagens]
+
+  - id: mat06-descontos-percentuais
+    name: "Descontos percentuais"
+    description: "Calcular descontos simples e identificar preços finais."
+    order_index: 202
+    prerequisites: [mat06-aumentos-percentuais]
+
+  - id: mat06-variacao-percentual
+    name: "Variação percentual"
+    description: "Calcular diferenças percentuais entre valores iniciais e finais."
+    order_index: 203
+    prerequisites: [mat06-descontos-percentuais]
+
+  - id: mat06-porcentagens-sucessivas
+    name: "Porcentagens sucessivas"
+    description: "Resolver problemas com aumentos e descontos aplicados consecutivamente."
+    order_index: 204
+    prerequisites: [mat06-variacao-percentual]
+
+  - id: mat06-porcentagem-inversa
+    name: "Porcentagem inversa"
+    description: "Descobrir o valor original a partir de um valor final e de uma taxa percentual."
+    order_index: 301
+    prerequisites: [mat06-porcentagens-sucessivas]
+
+  - id: mat06-taxas-equivalentes
+    name: "Taxas equivalentes"
+    description: "Compreender equivalências entre taxas percentuais aplicadas em diferentes períodos."
+    order_index: 302
+    prerequisites: [mat06-porcentagem-inversa]
+
+  - id: mat06-aplicacoes-financeiras
+    name: "Aplicações financeiras"
+    description: "Utilizar porcentagens em juros, inflação, rentabilidade, impostos e investimentos."
+    order_index: 303
+    prerequisites: [mat06-taxas-equivalentes]

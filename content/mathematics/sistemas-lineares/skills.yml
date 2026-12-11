@@ -1,0 +1,72 @@
+discipline: mathematics
+subject: sistemas-lineares
+order_index: 10
+title: "Sistemas lineares — múltiplas equações e incógnitas"
+description: "Trilha completa de Sistemas lineares, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat10-sistemas-de-duas-equacoes
+    name: "Sistemas de duas equações"
+    description: "Resolver sistemas com duas incógnitas utilizando substituição e adição."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat10-metodo-da-substituicao
+    name: "Método da substituição"
+    description: "Isolar uma variável e substituir seu valor em outra equação."
+    order_index: 102
+    prerequisites: [mat10-sistemas-de-duas-equacoes]
+
+  - id: mat10-metodo-da-adicao
+    name: "Método da adição"
+    description: "Combinar equações para eliminar uma das incógnitas."
+    order_index: 103
+    prerequisites: [mat10-metodo-da-substituicao]
+
+  - id: mat10-metodo-da-comparacao
+    name: "Método da comparação"
+    description: "Igualar expressões isoladas para determinar incógnitas."
+    order_index: 201
+    prerequisites: [mat10-metodo-da-adicao]
+
+  - id: mat10-sistemas-de-tres-incognitas
+    name: "Sistemas de três incógnitas"
+    description: "Resolver sistemas com três variáveis e três equações."
+    order_index: 202
+    prerequisites: [mat10-metodo-da-comparacao]
+
+  - id: mat10-interpretacao-geometrica-de-sistemas
+    name: "Interpretação geométrica de sistemas"
+    description: "Compreender soluções como interseções entre retas e planos."
+    order_index: 203
+    prerequisites: [mat10-sistemas-de-tres-incognitas]
+
+  - id: mat10-classificacao-de-sistemas-lineares
+    name: "Classificação de sistemas lineares"
+    description: "Identificar sistemas possíveis e determinados, possíveis e indeterminados e impossíveis."
+    order_index: 204
+    prerequisites: [mat10-interpretacao-geometrica-de-sistemas]
+
+  - id: mat10-escalonamento-de-sistemas
+    name: "Escalonamento de sistemas"
+    description: "Resolver sistemas utilizando operações elementares entre linhas."
+    order_index: 301
+    prerequisites: [mat10-classificacao-de-sistemas-lineares]
+
+  - id: mat10-regra-de-cramer
+    name: "Regra de Cramer"
+    description: "Resolver sistemas lineares quadrados utilizando determinantes."
+    order_index: 302
+    prerequisites: [mat10-escalonamento-de-sistemas]
+
+  - id: mat10-sistemas-lineares-matriciais
+    name: "Sistemas lineares matriciais"
+    description: "Representar e resolver sistemas utilizando matrizes."
+    order_index: 303
+    prerequisites: [mat10-regra-de-cramer]
+
+  - id: mat10-sistemas-sobredeterminados-e-subdeterminados
+    name: "Sistemas sobredeterminados e subdeterminados"
+    description: "Compreender sistemas com quantidades diferentes de equações e incógnitas."
+    order_index: 304
+    prerequisites: [mat10-sistemas-lineares-matriciais]

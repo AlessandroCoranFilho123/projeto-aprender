@@ -1,0 +1,84 @@
+discipline: mathematics
+subject: logica-matematica
+order_index: 21
+title: "Lógica matemática — raciocínio e estruturas lógicas"
+description: "Trilha completa de Lógica matemática, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat21-proposicoes
+    name: "Proposições"
+    description: "Identificar sentenças que podem ser classificadas como verdadeiras ou falsas."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat21-conectivos-logicos
+    name: "Conectivos lógicos"
+    description: "Compreender negação, conjunção, disjunção, condicional e bicondicional."
+    order_index: 102
+    prerequisites: [mat21-proposicoes]
+
+  - id: mat21-tabelas-verdade
+    name: "Tabelas-verdade"
+    description: "Determinar valores lógicos de proposições compostas."
+    order_index: 103
+    prerequisites: [mat21-conectivos-logicos]
+
+  - id: mat21-equivalencias-logicas
+    name: "Equivalências lógicas"
+    description: "Identificar expressões logicamente equivalentes."
+    order_index: 201
+    prerequisites: [mat21-tabelas-verdade]
+
+  - id: mat21-implicacao-logica
+    name: "Implicação lógica"
+    description: "Compreender relações de consequência entre proposições."
+    order_index: 202
+    prerequisites: [mat21-equivalencias-logicas]
+
+  - id: mat21-leis-de-de-morgan
+    name: "Leis de De Morgan"
+    description: "Aplicar regras de negação de conjunções e disjunções."
+    order_index: 203
+    prerequisites: [mat21-implicacao-logica]
+
+  - id: mat21-quantificadores
+    name: "Quantificadores"
+    description: "Compreender quantificadores universal e existencial."
+    order_index: 204
+    prerequisites: [mat21-leis-de-de-morgan]
+
+  - id: mat21-predicados
+    name: "Predicados"
+    description: "Analisar proposições cujo valor lógico depende de variáveis."
+    order_index: 205
+    prerequisites: [mat21-quantificadores]
+
+  - id: mat21-logica-de-predicados
+    name: "Lógica de predicados"
+    description: "Estudar estruturas lógicas envolvendo variáveis, relações e quantificadores."
+    order_index: 301
+    prerequisites: [mat21-predicados]
+
+  - id: mat21-metodos-de-demonstracao
+    name: "Métodos de demonstração"
+    description: "Utilizar demonstrações diretas, por contraposição, contradição e indução matemática."
+    order_index: 302
+    prerequisites: [mat21-logica-de-predicados]
+
+  - id: mat21-inducao-matematica
+    name: "Indução matemática"
+    description: "Demonstrar propriedades válidas para conjuntos de números naturais."
+    order_index: 303
+    prerequisites: [mat21-metodos-de-demonstracao]
+
+  - id: mat21-logica-formal
+    name: "Lógica formal"
+    description: "Estudar sistemas formais, regras de inferência e validade de argumentos."
+    order_index: 304
+    prerequisites: [mat21-inducao-matematica]
+
+  - id: mat21-logica-matematica-avancada
+    name: "Lógica matemática avançada"
+    description: "Estudar completude, consistência, decidibilidade e sistemas axiomáticos."
+    order_index: 305
+    prerequisites: [mat21-logica-formal]

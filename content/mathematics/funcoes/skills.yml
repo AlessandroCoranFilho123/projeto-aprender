@@ -1,0 +1,114 @@
+discipline: mathematics
+subject: funcoes
+order_index: 11
+title: "Funções — relações entre variáveis"
+description: "Trilha completa de Funções, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat11-conceito-de-funcao
+    name: "Conceito de função"
+    description: "Compreender relações entre conjuntos, domínio, contradomínio e imagem."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat11-representacao-de-funcoes
+    name: "Representação de funções"
+    description: "Representar funções por tabelas, expressões algébricas e gráficos."
+    order_index: 102
+    prerequisites: [mat11-conceito-de-funcao]
+
+  - id: mat11-plano-cartesiano
+    name: "Plano cartesiano"
+    description: "Identificar pontos, coordenadas, eixos e quadrantes."
+    order_index: 103
+    prerequisites: [mat11-representacao-de-funcoes]
+
+  - id: mat11-funcao-afim
+    name: "Função afim"
+    description: "Estudar funções do primeiro grau, coeficiente angular, coeficiente linear e gráficos de retas."
+    order_index: 201
+    prerequisites: [mat11-plano-cartesiano]
+
+  - id: mat11-funcao-linear
+    name: "Função linear"
+    description: "Compreender funções da forma f(x) = ax e suas relações de proporcionalidade."
+    order_index: 202
+    prerequisites: [mat11-funcao-afim]
+
+  - id: mat11-funcao-quadratica
+    name: "Função quadrática"
+    description: "Estudar funções do segundo grau, parábolas, raízes, vértice e concavidade."
+    order_index: 203
+    prerequisites: [mat11-funcao-linear]
+
+  - id: mat11-funcao-modular
+    name: "Função modular"
+    description: "Estudar funções que envolvem valor absoluto e seus gráficos."
+    order_index: 204
+    prerequisites: [mat11-funcao-quadratica]
+
+  - id: mat11-funcao-definida-por-partes
+    name: "Função definida por partes"
+    description: "Compreender funções cuja expressão depende do intervalo ou condição da variável."
+    order_index: 205
+    prerequisites: [mat11-funcao-modular]
+
+  - id: mat11-composicao-de-funcoes
+    name: "Composição de funções"
+    description: "Combinar duas ou mais funções para produzir uma nova função."
+    order_index: 206
+    prerequisites: [mat11-funcao-definida-por-partes]
+
+  - id: mat11-funcao-inversa
+    name: "Função inversa"
+    description: "Determinar a função que desfaz a operação de outra, quando existe."
+    order_index: 207
+    prerequisites: [mat11-composicao-de-funcoes]
+
+  - id: mat11-funcao-exponencial
+    name: "Função exponencial"
+    description: "Estudar funções com variável no expoente, crescimento e decaimento exponencial."
+    order_index: 301
+    prerequisites: [mat11-funcao-inversa]
+
+  - id: mat11-funcao-logaritmica
+    name: "Função logarítmica"
+    description: "Estudar funções logarítmicas, domínio, imagem e propriedades."
+    order_index: 302
+    prerequisites: [mat11-funcao-exponencial]
+
+  - id: mat11-funcoes-trigonometricas
+    name: "Funções trigonométricas"
+    description: "Estudar funções seno, cosseno, tangente e seus gráficos."
+    order_index: 303
+    prerequisites: [mat11-funcao-logaritmica]
+
+  - id: mat11-funcoes-racionais
+    name: "Funções racionais"
+    description: "Estudar funções representadas por quocientes de polinômios."
+    order_index: 304
+    prerequisites: [mat11-funcoes-trigonometricas]
+
+  - id: mat11-funcoes-irracionais
+    name: "Funções irracionais"
+    description: "Estudar funções que apresentam variáveis dentro de radicais."
+    order_index: 305
+    prerequisites: [mat11-funcoes-racionais]
+
+  - id: mat11-funcoes-hiperbolicas
+    name: "Funções hiperbólicas"
+    description: "Estudar seno hiperbólico, cosseno hiperbólico e outras funções relacionadas."
+    order_index: 306
+    prerequisites: [mat11-funcoes-irracionais]
+
+  - id: mat11-transformacoes-de-funcoes
+    name: "Transformações de funções"
+    description: "Analisar deslocamentos, reflexões, alongamentos e compressões de gráficos."
+    order_index: 307
+    prerequisites: [mat11-funcoes-hiperbolicas]
+
+  - id: mat11-estudo-completo-de-funcoes
+    name: "Estudo completo de funções"
+    description: "Analisar domínio, imagem, crescimento, decrescimento, continuidade, simetria, extremos e comportamento assintótico."
+    order_index: 308
+    prerequisites: [mat11-transformacoes-de-funcoes]

@@ -1,0 +1,84 @@
+discipline: mathematics
+subject: geometria-analitica
+order_index: 14
+title: "Geometria analítica — geometria utilizando álgebra"
+description: "Trilha completa de Geometria analítica, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat14-sistema-de-coordenadas-cartesianas
+    name: "Sistema de coordenadas cartesianas"
+    description: "Localizar pontos por meio de pares ordenados."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat14-distancia-entre-dois-pontos
+    name: "Distância entre dois pontos"
+    description: "Calcular distâncias utilizando coordenadas cartesianas."
+    order_index: 102
+    prerequisites: [mat14-sistema-de-coordenadas-cartesianas]
+
+  - id: mat14-ponto-medio
+    name: "Ponto médio"
+    description: "Determinar as coordenadas do ponto médio de um segmento."
+    order_index: 103
+    prerequisites: [mat14-distancia-entre-dois-pontos]
+
+  - id: mat14-equacao-da-reta
+    name: "Equação da reta"
+    description: "Representar retas por equações e compreender coeficientes angulares e lineares."
+    order_index: 201
+    prerequisites: [mat14-ponto-medio]
+
+  - id: mat14-inclinacao-de-retas
+    name: "Inclinação de retas"
+    description: "Determinar inclinações e relações entre retas paralelas e perpendiculares."
+    order_index: 202
+    prerequisites: [mat14-equacao-da-reta]
+
+  - id: mat14-equacao-da-circunferencia
+    name: "Equação da circunferência"
+    description: "Representar circunferências por equações cartesianas."
+    order_index: 203
+    prerequisites: [mat14-inclinacao-de-retas]
+
+  - id: mat14-conicas
+    name: "Cônicas"
+    description: "Estudar parábolas, elipses e hipérboles por meio de suas equações."
+    order_index: 204
+    prerequisites: [mat14-equacao-da-circunferencia]
+
+  - id: mat14-geometria-analitica-espacial
+    name: "Geometria analítica espacial"
+    description: "Trabalhar com coordenadas tridimensionais e distâncias no espaço."
+    order_index: 301
+    prerequisites: [mat14-conicas]
+
+  - id: mat14-vetores-no-plano-e-no-espaco
+    name: "Vetores no plano e no espaço"
+    description: "Representar grandezas com direção, sentido e módulo."
+    order_index: 302
+    prerequisites: [mat14-geometria-analitica-espacial]
+
+  - id: mat14-produto-escalar
+    name: "Produto escalar"
+    description: "Calcular produtos escalares e determinar ângulos entre vetores."
+    order_index: 303
+    prerequisites: [mat14-vetores-no-plano-e-no-espaco]
+
+  - id: mat14-produto-vetorial
+    name: "Produto vetorial"
+    description: "Determinar vetores perpendiculares e áreas de paralelogramos."
+    order_index: 304
+    prerequisites: [mat14-produto-escalar]
+
+  - id: mat14-produto-misto
+    name: "Produto misto"
+    description: "Calcular volumes e analisar relações entre três vetores."
+    order_index: 305
+    prerequisites: [mat14-produto-vetorial]
+
+  - id: mat14-retas-e-planos-no-espaco
+    name: "Retas e planos no espaço"
+    description: "Estudar equações paramétricas, simétricas e cartesianas de retas e planos."
+    order_index: 306
+    prerequisites: [mat14-produto-misto]

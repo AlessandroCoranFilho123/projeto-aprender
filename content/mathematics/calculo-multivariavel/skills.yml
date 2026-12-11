@@ -1,0 +1,78 @@
+discipline: mathematics
+subject: calculo-multivariavel
+order_index: 26
+title: "Cálculo multivariável — funções de várias variáveis"
+description: "Trilha completa de Cálculo multivariável, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat26-funcoes-de-duas-variaveis
+    name: "Funções de duas variáveis"
+    description: "Compreender funções que dependem de duas variáveis independentes."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat26-dominio-e-imagem-multivariaveis
+    name: "Domínio e imagem multivariáveis"
+    description: "Identificar regiões de definição e valores possíveis de funções multivariáveis."
+    order_index: 102
+    prerequisites: [mat26-funcoes-de-duas-variaveis]
+
+  - id: mat26-limites-de-varias-variaveis
+    name: "Limites de várias variáveis"
+    description: "Analisar o comportamento de funções quando múltiplas variáveis se aproximam de determinados valores."
+    order_index: 201
+    prerequisites: [mat26-dominio-e-imagem-multivariaveis]
+
+  - id: mat26-derivadas-parciais
+    name: "Derivadas parciais"
+    description: "Calcular derivadas em relação a uma variável mantendo as demais constantes."
+    order_index: 202
+    prerequisites: [mat26-limites-de-varias-variaveis]
+
+  - id: mat26-derivadas-direcionais
+    name: "Derivadas direcionais"
+    description: "Calcular taxas de variação em direções específicas."
+    order_index: 203
+    prerequisites: [mat26-derivadas-parciais]
+
+  - id: mat26-gradiente
+    name: "Gradiente"
+    description: "Determinar vetores que indicam a direção de maior crescimento de uma função."
+    order_index: 204
+    prerequisites: [mat26-derivadas-direcionais]
+
+  - id: mat26-plano-tangente
+    name: "Plano tangente"
+    description: "Determinar planos que aproximam superfícies em determinados pontos."
+    order_index: 205
+    prerequisites: [mat26-gradiente]
+
+  - id: mat26-maximos-e-minimos-multivariaveis
+    name: "Máximos e mínimos multivariáveis"
+    description: "Determinar extremos de funções de várias variáveis."
+    order_index: 301
+    prerequisites: [mat26-plano-tangente]
+
+  - id: mat26-multiplicadores-de-lagrange
+    name: "Multiplicadores de Lagrange"
+    description: "Resolver problemas de otimização com restrições."
+    order_index: 302
+    prerequisites: [mat26-maximos-e-minimos-multivariaveis]
+
+  - id: mat26-matriz-hessiana
+    name: "Matriz Hessiana"
+    description: "Analisar derivadas de segunda ordem e classificar pontos críticos."
+    order_index: 303
+    prerequisites: [mat26-multiplicadores-de-lagrange]
+
+  - id: mat26-campos-vetoriais
+    name: "Campos vetoriais"
+    description: "Estudar funções que associam vetores a pontos do espaço."
+    order_index: 304
+    prerequisites: [mat26-matriz-hessiana]
+
+  - id: mat26-calculo-vetorial
+    name: "Cálculo vetorial"
+    description: "Analisar divergente, rotacional e outros operadores diferenciais."
+    order_index: 305
+    prerequisites: [mat26-campos-vetoriais]

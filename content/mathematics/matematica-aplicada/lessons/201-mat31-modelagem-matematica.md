@@ -1,0 +1,60 @@
+---
+skill: mat31-modelagem-matematica
+title: "Modelagem matemática"
+---
+
+## Objetivo
+
+Ao final desta lição, você será capaz de representar situações reais por meio de expressões, funções e equações.
+
+## Teoria
+
+A matemática aplicada transforma situações reais em modelos e métodos de solução. O foco é escolher hipóteses, medir, aproximar e validar resultados.
+
+No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+
+**Neste tópico:** representar situações reais por meio de expressões, funções e equações.
+
+### Conceitos essenciais
+
+- Unidades e dimensões devem ser coerentes em todo o cálculo.
+- Um modelo é uma simplificação: suas hipóteses precisam ser explícitas.
+- Métodos numéricos produzem aproximações com erros que devem ser controlados.
+- Otimização busca o melhor valor possível dentro de restrições.
+- Este tópico pertence ao tema **Matemática aplicada — utilização da matemática em problemas reais** e está no nível **intermediário**.
+
+### Fórmulas e propriedades
+
+- Defina variáveis, hipóteses, restrições e função-objetivo.
+- Conversão: multiplique por fatores que cancelam unidades.
+- Otimização linear: maximize $c^Tx$ sujeito a $Ax\le b$, $x\ge0$.
+- Erro relativo: $\frac{|\text{valor aproximado}-\text{valor exato}|}{|\text{valor exato}|}$.
+
+## Como estudar e resolver
+
+1. Defina o problema, as variáveis e as unidades.
+2. Estabeleça hipóteses e restrições.
+3. Escolha o modelo ou método de solução.
+4. Valide o resultado e discuta a margem de erro.
+
+## Exemplo
+
+**Exemplo.** A distância percorrida em velocidade constante é $d=vt$.
+
+## Erros comuns
+
+- Misturar unidades no mesmo cálculo.
+- Aceitar um modelo sem verificar suas hipóteses.
+- Ignorar o erro de arredondamento em métodos numéricos.
+
+## Conexões
+
+- **Pré-requisito:** Escalas e proporções
+- **Próximo passo:** Otimização
+
+## Resumo
+
+- Modelagem matemática faz parte de Matemática aplicada — utilização da matemática em problemas reais.
+- O objetivo principal é representar situações reais por meio de expressões, funções e equações.
+- Antes dele, revise **Escalas e proporções**.
+- Depois, siga para **Otimização**.

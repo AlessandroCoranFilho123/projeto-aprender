@@ -1,0 +1,78 @@
+discipline: mathematics
+subject: trigonometria
+order_index: 15
+title: "Trigonometria — relações entre ângulos e medidas"
+description: "Trilha completa de Trigonometria, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat15-angulos-e-unidades-de-medida
+    name: "Ângulos e unidades de medida"
+    description: "Compreender graus, minutos, segundos e radianos."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat15-razoes-trigonometricas
+    name: "Razões trigonométricas"
+    description: "Compreender seno, cosseno e tangente em triângulos retângulos."
+    order_index: 102
+    prerequisites: [mat15-angulos-e-unidades-de-medida]
+
+  - id: mat15-angulos-notaveis
+    name: "Ângulos notáveis"
+    description: "Identificar razões trigonométricas de 30°, 45° e 60°."
+    order_index: 103
+    prerequisites: [mat15-razoes-trigonometricas]
+
+  - id: mat15-circulo-trigonometrico
+    name: "Círculo trigonométrico"
+    description: "Representar ângulos e suas razões trigonométricas na circunferência unitária."
+    order_index: 201
+    prerequisites: [mat15-angulos-notaveis]
+
+  - id: mat15-identidades-trigonometricas-fundamentais
+    name: "Identidades trigonométricas fundamentais"
+    description: "Utilizar relações como seno ao quadrado mais cosseno ao quadrado igual a um."
+    order_index: 202
+    prerequisites: [mat15-circulo-trigonometrico]
+
+  - id: mat15-relacoes-trigonometricas
+    name: "Relações trigonométricas"
+    description: "Aplicar fórmulas de adição, subtração, duplicação e metade de ângulos."
+    order_index: 203
+    prerequisites: [mat15-identidades-trigonometricas-fundamentais]
+
+  - id: mat15-lei-dos-senos
+    name: "Lei dos senos"
+    description: "Resolver triângulos utilizando a relação entre lados e senos dos ângulos opostos."
+    order_index: 204
+    prerequisites: [mat15-relacoes-trigonometricas]
+
+  - id: mat15-lei-dos-cossenos
+    name: "Lei dos cossenos"
+    description: "Resolver triângulos não retângulos utilizando relações entre lados e ângulos."
+    order_index: 205
+    prerequisites: [mat15-lei-dos-senos]
+
+  - id: mat15-equacoes-trigonometricas
+    name: "Equações trigonométricas"
+    description: "Resolver equações envolvendo funções trigonométricas."
+    order_index: 301
+    prerequisites: [mat15-lei-dos-cossenos]
+
+  - id: mat15-inequacoes-trigonometricas
+    name: "Inequações trigonométricas"
+    description: "Determinar intervalos que satisfazem desigualdades trigonométricas."
+    order_index: 302
+    prerequisites: [mat15-equacoes-trigonometricas]
+
+  - id: mat15-funcoes-trigonometricas-inversas
+    name: "Funções trigonométricas inversas"
+    description: "Estudar arco-seno, arco-cosseno e arco-tangente."
+    order_index: 303
+    prerequisites: [mat15-inequacoes-trigonometricas]
+
+  - id: mat15-series-de-fourier
+    name: "Séries de Fourier"
+    description: "Representar funções periódicas por combinações de funções senoidais."
+    order_index: 304
+    prerequisites: [mat15-funcoes-trigonometricas-inversas]

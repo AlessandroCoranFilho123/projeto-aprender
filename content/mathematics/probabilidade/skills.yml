@@ -1,0 +1,102 @@
+discipline: mathematics
+subject: probabilidade
+order_index: 19
+title: "Probabilidade — análise de eventos aleatórios"
+description: "Trilha completa de Probabilidade, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat19-conceitos-fundamentais
+    name: "Conceitos fundamentais"
+    description: "Compreender experimentos aleatórios, espaço amostral e eventos."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat19-probabilidade-simples
+    name: "Probabilidade simples"
+    description: "Calcular probabilidades de eventos utilizando casos favoráveis e possíveis."
+    order_index: 102
+    prerequisites: [mat19-conceitos-fundamentais]
+
+  - id: mat19-eventos-complementares
+    name: "Eventos complementares"
+    description: "Calcular a probabilidade de um evento não acontecer."
+    order_index: 103
+    prerequisites: [mat19-probabilidade-simples]
+
+  - id: mat19-uniao-e-intersecao-de-eventos
+    name: "União e interseção de eventos"
+    description: "Calcular probabilidades envolvendo ocorrência de um ou mais eventos."
+    order_index: 201
+    prerequisites: [mat19-eventos-complementares]
+
+  - id: mat19-eventos-independentes
+    name: "Eventos independentes"
+    description: "Calcular probabilidades de eventos que não influenciam uns aos outros."
+    order_index: 202
+    prerequisites: [mat19-uniao-e-intersecao-de-eventos]
+
+  - id: mat19-probabilidade-condicional
+    name: "Probabilidade condicional"
+    description: "Calcular a probabilidade de um evento considerando que outro já aconteceu."
+    order_index: 203
+    prerequisites: [mat19-eventos-independentes]
+
+  - id: mat19-principio-fundamental-da-contagem
+    name: "Princípio fundamental da contagem"
+    description: "Determinar quantidades de possibilidades utilizando multiplicação de etapas."
+    order_index: 204
+    prerequisites: [mat19-probabilidade-condicional]
+
+  - id: mat19-analise-combinatoria
+    name: "Análise combinatória"
+    description: "Estudar permutações, arranjos e combinações."
+    order_index: 205
+    prerequisites: [mat19-principio-fundamental-da-contagem]
+
+  - id: mat19-teorema-de-bayes
+    name: "Teorema de Bayes"
+    description: "Atualizar probabilidades considerando novas evidências."
+    order_index: 301
+    prerequisites: [mat19-analise-combinatoria]
+
+  - id: mat19-variaveis-aleatorias
+    name: "Variáveis aleatórias"
+    description: "Representar resultados aleatórios por meio de valores numéricos."
+    order_index: 302
+    prerequisites: [mat19-teorema-de-bayes]
+
+  - id: mat19-esperanca-matematica
+    name: "Esperança matemática"
+    description: "Calcular o valor esperado de uma variável aleatória."
+    order_index: 303
+    prerequisites: [mat19-variaveis-aleatorias]
+
+  - id: mat19-variancia-e-desvio-padrao-probabilisticos
+    name: "Variância e desvio padrão probabilísticos"
+    description: "Medir a dispersão de variáveis aleatórias."
+    order_index: 304
+    prerequisites: [mat19-esperanca-matematica]
+
+  - id: mat19-distribuicao-binomial
+    name: "Distribuição binomial"
+    description: "Modelar experimentos com quantidade fixa de tentativas independentes e dois resultados possíveis."
+    order_index: 305
+    prerequisites: [mat19-variancia-e-desvio-padrao-probabilisticos]
+
+  - id: mat19-distribuicao-de-poisson
+    name: "Distribuição de Poisson"
+    description: "Modelar a ocorrência de eventos em intervalos determinados."
+    order_index: 306
+    prerequisites: [mat19-distribuicao-binomial]
+
+  - id: mat19-distribuicao-exponencial
+    name: "Distribuição exponencial"
+    description: "Modelar o tempo entre ocorrências de eventos."
+    order_index: 307
+    prerequisites: [mat19-distribuicao-de-poisson]
+
+  - id: mat19-processos-estocasticos
+    name: "Processos estocásticos"
+    description: "Estudar sistemas que evoluem de maneira probabilística ao longo do tempo."
+    order_index: 308
+    prerequisites: [mat19-distribuicao-exponencial]

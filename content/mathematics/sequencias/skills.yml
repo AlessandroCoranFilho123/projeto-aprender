@@ -1,0 +1,60 @@
+discipline: mathematics
+subject: sequencias
+order_index: 16
+title: "Sequências — padrões e progressões numéricas"
+description: "Trilha completa de Sequências, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat16-padroes-numericos
+    name: "Padrões numéricos"
+    description: "Identificar regularidades, sequências e regras de formação."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat16-sequencias-aritmeticas
+    name: "Sequências aritméticas"
+    description: "Compreender sequências em que a diferença entre termos consecutivos é constante."
+    order_index: 102
+    prerequisites: [mat16-padroes-numericos]
+
+  - id: mat16-progressao-aritmetica-pa
+    name: "Progressão aritmética (PA)"
+    description: "Calcular razão, termo geral, quantidade de termos e soma dos termos de uma PA."
+    order_index: 201
+    prerequisites: [mat16-sequencias-aritmeticas]
+
+  - id: mat16-progressao-geometrica-pg
+    name: "Progressão geométrica (PG)"
+    description: "Estudar sequências em que a divisão entre termos consecutivos é constante."
+    order_index: 202
+    prerequisites: [mat16-progressao-aritmetica-pa]
+
+  - id: mat16-soma-de-progressoes
+    name: "Soma de progressões"
+    description: "Calcular somas de termos de progressões aritméticas e geométricas."
+    order_index: 203
+    prerequisites: [mat16-progressao-geometrica-pg]
+
+  - id: mat16-recorrencia
+    name: "Recorrência"
+    description: "Definir sequências por meio de relações entre termos anteriores."
+    order_index: 301
+    prerequisites: [mat16-soma-de-progressoes]
+
+  - id: mat16-sequencias-especiais
+    name: "Sequências especiais"
+    description: "Estudar Fibonacci, números triangulares, quadrados perfeitos e outras sequências."
+    order_index: 302
+    prerequisites: [mat16-recorrencia]
+
+  - id: mat16-limites-de-sequencias
+    name: "Limites de sequências"
+    description: "Analisar o comportamento de sequências quando o número de termos cresce indefinidamente."
+    order_index: 303
+    prerequisites: [mat16-sequencias-especiais]
+
+  - id: mat16-series-numericas
+    name: "Séries numéricas"
+    description: "Estudar somas infinitas de termos e suas condições de convergência."
+    order_index: 304
+    prerequisites: [mat16-limites-de-sequencias]

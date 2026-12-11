@@ -1,53 +1,102 @@
 discipline: mathematics
 subject: fundamentos
-title: "Fundamentos — números naturais e operações básicas"
-description: "Adição, subtração, multiplicação e divisão com números naturais, seguindo a ordem natural da matemática, sem pular etapas."
+order_index: 1
+title: "Fundamentos — números e operações básicas"
+description: "Trilha completa de Fundamentos, do básico ao avançado, com teoria, exemplos e conexões."
 
 skills:
   - id: nat-numeros-naturais
     name: "Números naturais e contagem"
     description: "Ler, escrever e ordenar números naturais; entender o sistema de numeração decimal."
-    order_index: 1
+    order_index: 101
     prerequisites: []
 
   - id: nat-add-single-digit
     name: "Adição de um dígito"
     description: "Somar números naturais de um dígito (até 9 + 9), usando contagem e decomposição."
-    order_index: 2
+    order_index: 102
     prerequisites: [nat-numeros-naturais]
 
   - id: nat-add-multi-digit
     name: "Adição com retenção"
     description: "Somar números de vários dígitos com transporte (retenção) de unidades para dezenas."
-    order_index: 3
+    order_index: 103
     prerequisites: [nat-add-single-digit]
 
   - id: nat-sub-single-digit
     name: "Subtração simples"
     description: "Subtrair números naturais de um dígito, entendendo subtração como diferença inversa da adição."
-    order_index: 4
-    prerequisites: [nat-add-single-digit]
+    order_index: 104
+    prerequisites: [nat-add-multi-digit]
 
   - id: nat-sub-multi-digit
     name: "Subtração com empréstimo"
     description: "Subtrair números de vários dígitos com empréstimo (regrouping) de dezenas para unidades."
-    order_index: 5
-    prerequisites: [nat-sub-single-digit, nat-add-multi-digit]
+    order_index: 105
+    prerequisites: [nat-sub-single-digit]
 
   - id: nat-mul-single-digit
     name: "Multiplicação de um dígito"
     description: "Multiplicar números de um dígito (tabuada até 9 × 9), entendendo multiplicação como adição repetida."
-    order_index: 6
-    prerequisites: [nat-add-multi-digit]
+    order_index: 106
+    prerequisites: [nat-sub-multi-digit]
 
   - id: nat-div-single-digit
     name: "Divisão simples"
     description: "Dividir números naturais de um dígito, entendendo divisão como inversa da multiplicação e como partição."
-    order_index: 7
-    prerequisites: [nat-mul-single-digit, nat-sub-single-digit]
+    order_index: 107
+    prerequisites: [nat-mul-single-digit]
 
   - id: nat-expressoes
     name: "Expressões numéricas"
     description: "Resolver expressões com adição, subtração, multiplicação e divisão, respeitando a ordem das operações."
-    order_index: 8
-    prerequisites: [nat-add-multi-digit, nat-sub-multi-digit, nat-mul-single-digit, nat-div-single-digit]
+    order_index: 201
+    prerequisites: [nat-div-single-digit]
+
+  - id: nat-grandes
+    name: "Operações com números grandes"
+    description: "Realizar operações com números de múltiplos algarismos, incluindo cálculos com milhares, milhões e bilhões."
+    order_index: 202
+    prerequisites: [nat-expressoes]
+
+  - id: nat-multiplos-divisores
+    name: "Múltiplos e divisores"
+    description: "Identificar múltiplos e divisores de números naturais e compreender os critérios de divisibilidade."
+    order_index: 203
+    prerequisites: [nat-grandes]
+
+  - id: nat-primos
+    name: "Números primos e compostos"
+    description: "Identificar números primos e compostos, realizar decomposição em fatores primos e compreender a fatoração."
+    order_index: 204
+    prerequisites: [nat-multiplos-divisores]
+
+  - id: nat-mdc-mmc
+    name: "MDC e MMC"
+    description: "Calcular máximo divisor comum e mínimo múltiplo comum e aplicar esses conceitos em problemas matemáticos."
+    order_index: 205
+    prerequisites: [nat-primos]
+
+  - id: nat-potenciacao
+    name: "Potenciação"
+    description: "Compreender potências, bases, expoentes, propriedades da potenciação e operações envolvendo potências."
+    order_index: 301
+    prerequisites: [nat-mdc-mmc]
+
+  - id: nat-radiciacao
+    name: "Radiciação"
+    description: "Calcular raízes quadradas, cúbicas e de outros índices, compreender a relação entre potenciação e radiciação."
+    order_index: 302
+    prerequisites: [nat-potenciacao]
+
+  - id: nat-notacao-cientifica
+    name: "Notação científica"
+    description: "Representar números muito grandes ou muito pequenos utilizando potências de base 10."
+    order_index: 303
+    prerequisites: [nat-radiciacao]
+
+  - id: nat-estimativas
+    name: "Estimativas e aproximações"
+    description: "Realizar arredondamentos, estimar resultados e compreender margens de erro em cálculos."
+    order_index: 304
+    prerequisites: [nat-notacao-cientifica]

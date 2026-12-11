@@ -1,0 +1,54 @@
+discipline: mathematics
+subject: inequacoes
+order_index: 9
+title: "Inequações — desigualdades matemáticas"
+description: "Trilha completa de Inequações, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat09-inequacoes-de-primeiro-grau
+    name: "Inequações de primeiro grau"
+    description: "Resolver desigualdades envolvendo uma incógnita e representar suas soluções."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat09-representacao-na-reta-numerica
+    name: "Representação na reta numérica"
+    description: "Representar intervalos e conjuntos de soluções de inequações."
+    order_index: 102
+    prerequisites: [mat09-inequacoes-de-primeiro-grau]
+
+  - id: mat09-inequacoes-de-segundo-grau
+    name: "Inequações de segundo grau"
+    description: "Resolver desigualdades quadráticas utilizando raízes e análise de sinais."
+    order_index: 201
+    prerequisites: [mat09-representacao-na-reta-numerica]
+
+  - id: mat09-sistemas-de-inequacoes
+    name: "Sistemas de inequações"
+    description: "Resolver conjuntos de desigualdades que precisam ser satisfeitas simultaneamente."
+    order_index: 202
+    prerequisites: [mat09-inequacoes-de-segundo-grau]
+
+  - id: mat09-inequacoes-fracionarias
+    name: "Inequações fracionárias"
+    description: "Resolver desigualdades envolvendo expressões algébricas fracionárias."
+    order_index: 203
+    prerequisites: [mat09-sistemas-de-inequacoes]
+
+  - id: mat09-inequacoes-modulares
+    name: "Inequações modulares"
+    description: "Resolver desigualdades envolvendo módulos."
+    order_index: 301
+    prerequisites: [mat09-inequacoes-fracionarias]
+
+  - id: mat09-inequacoes-exponenciais-e-logaritmicas
+    name: "Inequações exponenciais e logarítmicas"
+    description: "Resolver desigualdades que envolvem funções exponenciais e logarítmicas."
+    order_index: 302
+    prerequisites: [mat09-inequacoes-modulares]
+
+  - id: mat09-inequacoes-com-multiplas-variaveis
+    name: "Inequações com múltiplas variáveis"
+    description: "Analisar regiões de soluções em sistemas com duas ou mais variáveis."
+    order_index: 303
+    prerequisites: [mat09-inequacoes-exponenciais-e-logaritmicas]

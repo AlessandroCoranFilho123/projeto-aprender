@@ -1,0 +1,66 @@
+discipline: mathematics
+subject: geometria-espacial
+order_index: 13
+title: "Geometria espacial — sólidos e figuras tridimensionais"
+description: "Trilha completa de Geometria espacial, do básico ao avançado, com teoria, exemplos e conexões."
+
+skills:
+  - id: mat13-solidos-geometricos
+    name: "Sólidos geométricos"
+    description: "Identificar cubos, paralelepípedos, prismas, pirâmides, cones, cilindros e esferas."
+    order_index: 101
+    prerequisites: []
+
+  - id: mat13-elementos-dos-solidos
+    name: "Elementos dos sólidos"
+    description: "Identificar faces, arestas, vértices, bases e alturas."
+    order_index: 102
+    prerequisites: [mat13-solidos-geometricos]
+
+  - id: mat13-volume-de-solidos
+    name: "Volume de sólidos"
+    description: "Calcular volumes de cubos, prismas, cilindros, cones, pirâmides e esferas."
+    order_index: 201
+    prerequisites: [mat13-elementos-dos-solidos]
+
+  - id: mat13-area-superficial
+    name: "Área superficial"
+    description: "Calcular áreas laterais e totais de sólidos geométricos."
+    order_index: 202
+    prerequisites: [mat13-volume-de-solidos]
+
+  - id: mat13-planificacao-de-solidos
+    name: "Planificação de sólidos"
+    description: "Representar sólidos tridimensionais por meio de suas superfícies planificadas."
+    order_index: 203
+    prerequisites: [mat13-area-superficial]
+
+  - id: mat13-relacao-de-euler
+    name: "Relação de Euler"
+    description: "Compreender a relação entre vértices, arestas e faces de poliedros convexos."
+    order_index: 204
+    prerequisites: [mat13-planificacao-de-solidos]
+
+  - id: mat13-geometria-espacial-analitica
+    name: "Geometria espacial analítica"
+    description: "Estudar posições, distâncias, retas e planos no espaço tridimensional."
+    order_index: 301
+    prerequisites: [mat13-relacao-de-euler]
+
+  - id: mat13-intersecoes-de-solidos
+    name: "Interseções de sólidos"
+    description: "Analisar cortes, secções e interseções entre sólidos geométricos."
+    order_index: 302
+    prerequisites: [mat13-geometria-espacial-analitica]
+
+  - id: mat13-geometria-dos-poliedros
+    name: "Geometria dos poliedros"
+    description: "Estudar propriedades, classificação e relações matemáticas dos poliedros."
+    order_index: 303
+    prerequisites: [mat13-intersecoes-de-solidos]
+
+  - id: mat13-solidos-de-revolucao
+    name: "Sólidos de revolução"
+    description: "Estudar sólidos gerados pela rotação de figuras planas em torno de um eixo."
+    order_index: 304
+    prerequisites: [mat13-geometria-dos-poliedros]
