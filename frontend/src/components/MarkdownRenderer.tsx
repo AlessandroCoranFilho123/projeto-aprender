@@ -1,133 +1,260 @@
 import React from 'react';
+import katex from 'katex';
+
+type Block =
+  | { type: 'heading'; level: number; content: string }
+  | { type: 'list'; ordered: boolean; items: string[] }
+  | { type: 'paragraph'; content: string }
+  | { type: 'quote'; content: string }
+  | { type: 'code'; content: string }
+  | { type: 'math'; content: string }
+  | { type: 'hr' };
 
 /**
- * Renderizador simplificado de Markdown + LaTeX para o Aprender+.
- * Suporta: títulos, negrito, parágrafos, listas não ordenadas,
- * equações inline ($...$) e em bloco ($$...$$).
- * O LaTeX é renderizado com KaTeX (o CSS do KaTeX deve estar carregado globalmente).
+ * Markdown simplificado do projeto: títulos, listas, citação, código,
+ * negrito, `code` inline e LaTeX ($...$ e $$...$$) via KaTeX.
  */
-export default function MarkdownRenderer({ markdown }: { markdown: string }) {
-  const blocks = splitIntoBlocks(markdown);
+export default function MarkdownRenderer({
+  markdown,
+  className,
+}: {
+  markdown: string;
+  className?: string;
+}) {
+  const blocks = parseBlocks(markdown);
+
   return (
-    <div className="prose max-w-none text-slate-800">
-      {blocks.map((block, i) => renderBlock(block, i))}
+    <div className={`md${className ? ` ${className}` : ''}`}>
+      {blocks.map((block, index) => renderBlock(block, index))}
     </div>
   );
 }
 
-type Block = {
-  type: string;
-  content: string;
-  level?: number;
-};
+/** Versão inline para opções de múltipla escolha e chips. */
+export function RichText({ text }: { text: string }) {
+  return <span>{renderInline(text)}</span>;
+}
 
-function splitIntoBlocks(markdown: string): Block[] {
-  const lines = markdown.split('\n');
+function parseBlocks(markdown: string): Block[] {
+  const lines = markdown.replace(/\r\n/g, '\n').split('\n');
   const blocks: Block[] = [];
-  let current: string[] = [];
-  let currentType = 'paragraph';
+  let index = 0;
 
-  const flush = () => {
-    if (current.length > 0) {
-      blocks.push({ type: currentType, content: current.join('\n') });
-      current = [];
-      currentType = 'paragraph';
+  while (index < lines.length) {
+    const line = lines[index];
+    const trimmed = line.trim();
+
+    if (!trimmed) {
+      index += 1;
+      continue;
     }
-  };
 
-  for (const line of lines) {
-    const headingMatch = line.match(/^(#{1,6})\s+(.*)/);
-    if (headingMatch) {
-      flush();
+    // Bloco de código
+    if (trimmed.startsWith('```')) {
+      const content: string[] = [];
+      index += 1;
+      while (index < lines.length && !lines[index].trim().startsWith('```')) {
+        content.push(lines[index]);
+        index += 1;
+      }
+      index += 1;
+      blocks.push({ type: 'code', content: content.join('\n') });
+      continue;
+    }
+
+    // LaTeX em bloco: $$ ... $$
+    if (trimmed.startsWith('$$')) {
+      const rest = trimmed.slice(2);
+      if (rest.endsWith('$$') && rest.length > 2) {
+        blocks.push({ type: 'math', content: rest.slice(0, -2).trim() });
+        index += 1;
+        continue;
+      }
+
+      const content: string[] = [];
+      if (rest) content.push(rest);
+      index += 1;
+      while (index < lines.length) {
+        const current = lines[index];
+        const end = current.indexOf('$$');
+        if (end >= 0) {
+          content.push(current.slice(0, end));
+          index += 1;
+          break;
+        }
+        content.push(current);
+        index += 1;
+      }
+      blocks.push({ type: 'math', content: content.join('\n').trim() });
+      continue;
+    }
+
+    // Título
+    const heading = trimmed.match(/^(#{1,6})\s+(.*)$/);
+    if (heading) {
       blocks.push({
         type: 'heading',
-        content: line,
-        level: headingMatch[1].length,
+        level: heading[1].length,
+        content: heading[2],
       });
+      index += 1;
       continue;
     }
 
-    const listMatch = line.match(/^(\s*)[-*]\s+(.*)/);
-    if (listMatch) {
-      if (currentType !== 'list') flush();
-      currentType = 'list';
-      current.push(line);
+    // Linha horizontal
+    if (/^(---|\*\*\*|___)$/.test(trimmed)) {
+      blocks.push({ type: 'hr' });
+      index += 1;
       continue;
     }
 
-    if (line.trim() === '') {
-      flush();
+    // Citação
+    if (trimmed.startsWith('>')) {
+      const content: string[] = [];
+      while (index < lines.length && lines[index].trim().startsWith('>')) {
+        content.push(lines[index].trim().replace(/^>\s?/, ''));
+        index += 1;
+      }
+      blocks.push({ type: 'quote', content: content.join('\n') });
       continue;
     }
 
-    current.push(line);
+    // Lista não ordenada
+    if (/^\s*[-*+]\s+/.test(line)) {
+      const items: string[] = [];
+      while (index < lines.length && /^\s*[-*+]\s+/.test(lines[index])) {
+        items.push(lines[index].replace(/^\s*[-*+]\s+/, ''));
+        index += 1;
+      }
+      blocks.push({ type: 'list', ordered: false, items });
+      continue;
+    }
+
+    // Lista ordenada
+    if (/^\s*\d+[.)]\s+/.test(line)) {
+      const items: string[] = [];
+      while (index < lines.length && /^\s*\d+[.)]\s+/.test(lines[index])) {
+        items.push(lines[index].replace(/^\s*\d+[.)]\s+/, ''));
+        index += 1;
+      }
+      blocks.push({ type: 'list', ordered: true, items });
+      continue;
+    }
+
+    // Parágrafo
+    const paragraph: string[] = [];
+    while (index < lines.length) {
+      const current = lines[index];
+      const currentTrimmed = current.trim();
+      if (
+        !currentTrimmed ||
+        currentTrimmed.startsWith('```') ||
+        currentTrimmed.startsWith('$$') ||
+        currentTrimmed.startsWith('>') ||
+        /^(#{1,6})\s+/.test(currentTrimmed) ||
+        /^\s*[-*+]\s+/.test(current) ||
+        /^\s*\d+[.)]\s+/.test(current) ||
+        /^(---|\*\*\*|___)$/.test(currentTrimmed)
+      ) {
+        break;
+      }
+      paragraph.push(current);
+      index += 1;
+    }
+    blocks.push({ type: 'paragraph', content: paragraph.join('\n') });
   }
-  flush();
 
   return blocks;
 }
 
-function renderBlock(block: Block, idx: number): React.ReactNode {
+function renderBlock(block: Block, key: number): React.ReactNode {
   switch (block.type) {
     case 'heading': {
-      const level = block.level ?? 2;
-      const text = block.content.replace(/^#{1,6}\s+/, '');
-      const Tag = level === 1 ? 'h1' : level === 2 ? 'h2' : 'h3';
+      const Tag = `h${Math.min(block.level, 4)}` as 'h1' | 'h2' | 'h3' | 'h4';
+      return <Tag key={key}>{renderInline(block.content)}</Tag>;
+    }
+    case 'list': {
+      const Tag = block.ordered ? 'ol' : 'ul';
       return (
-        <Tag key={idx} className="mt-4 mb-2 font-bold text-slate-900">
-          {renderInline(text)}
+        <Tag key={key}>
+          {block.items.map((item, index) => (
+            <li key={index}>{renderInline(item)}</li>
+          ))}
         </Tag>
       );
     }
-    case 'list': {
-      const items = block.content.split('\n').map((line) => {
-        const text = line.replace(/^(\s*)[-*]\s+/, '');
-        return <li key={text}>{renderInline(text)}</li>;
-      });
-      return <ul key={idx} className="list-disc pl-6 mb-4">{items}</ul>;
-    }
+    case 'quote':
+      return <blockquote key={key}>{renderInline(block.content)}</blockquote>;
+    case 'code':
+      return (
+        <pre key={key}>
+          <code>{block.content}</code>
+        </pre>
+      );
+    case 'math':
+      return (
+        <div
+          key={key}
+          className="katex-block"
+          dangerouslySetInnerHTML={{ __html: renderMath(block.content, true) }}
+        />
+      );
+    case 'hr':
+      return <hr key={key} />;
     case 'paragraph':
-    default: {
-      return <p key={idx} className="mb-4">{renderInline(block.content)}</p>;
-    }
+    default:
+      return <p key={key}>{renderInline(block.content)}</p>;
   }
 }
 
-function renderInline(text: string): React.ReactNode {
-  // Equações inline: $...$
-  const parts = text.split(/(\$[^$]+\$)/);
-  return parts.map((part, i) => {
-    if (part.startsWith('$') && part.endsWith('$') && part.length > 2) {
-      const latex = part.slice(1, -1);
-      return (
-        <span key={i} className="katex-inline" style={{ fontFamily: 'var(--font-katex)' }}>
-          {KatexBlock({ latex, inline: true })}
-        </span>
-      );
-    }
-    // Negrito **...**
-    if (part.includes('**')) {
-      return (
-        <React.Fragment key={i}>
-          {part.split('**').map((p, j) => (
-            j % 2 === 1 ? <strong key={j}>{p}</strong> : p
-          ))}
-        </React.Fragment>
-      );
-    }
-    return part;
-  });
+const INLINE_PATTERN = /(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$|`[^`]+`|\*\*[^*]+\*\*)/g;
+
+function renderInline(text: string): React.ReactNode[] {
+  return text
+    .split(INLINE_PATTERN)
+    .filter((part) => part !== '')
+    .map((part, index) => {
+      if (part.startsWith('$$') && part.endsWith('$$') && part.length > 4) {
+        return (
+          <span
+            key={index}
+            dangerouslySetInnerHTML={{ __html: renderMath(part.slice(2, -2), true) }}
+          />
+        );
+      }
+
+      if (part.startsWith('$') && part.endsWith('$') && part.length > 2) {
+        return (
+          <span
+            key={index}
+            dangerouslySetInnerHTML={{ __html: renderMath(part.slice(1, -1), false) }}
+          />
+        );
+      }
+
+      if (part.startsWith('`') && part.endsWith('`') && part.length > 2) {
+        return <code key={index}>{part.slice(1, -1)}</code>;
+      }
+
+      if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
+        return <strong key={index}>{renderInline(part.slice(2, -2))}</strong>;
+      }
+
+      return <React.Fragment key={index}>{part}</React.Fragment>;
+    });
 }
 
-function KatexBlock({ latex, inline }: { latex: string; inline: boolean }) {
-  // KaTeX é renderizado no cliente via CSS/JS global.
-  // Aqui apenas marcamos o conteúdo com a classe apropriada.
-  return (
-    <span
-      className={inline ? 'katex-inline' : 'katex-block'}
-      dangerouslySetInnerHTML={{ __html: escapeHtml(latex) }}
-    />
-  );
+function renderMath(latex: string, displayMode: boolean): string {
+  try {
+    return katex.renderToString(latex, {
+      displayMode,
+      throwOnError: false,
+      strict: false,
+      trust: false,
+    });
+  } catch {
+    return escapeHtml(latex);
+  }
 }
 
 function escapeHtml(text: string): string {

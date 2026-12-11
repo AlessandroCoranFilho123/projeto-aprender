@@ -1,7 +1,16 @@
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8080';
+// No navegador, NEXT_PUBLIC_API_URL precisa apontar para um endereco alcancavel
+// pelo usuario. Em Docker, o servidor Next usa INTERNAL_API_URL para falar com
+// o backend pelo nome do servico, sem expor esse nome ao bundle do cliente.
+const PUBLIC_API_URL =
+  process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8080';
+const API_URL =
+  typeof window === 'undefined'
+    ? process.env.INTERNAL_API_URL || PUBLIC_API_URL
+    : PUBLIC_API_URL;
 
 async function request(path: string, options: RequestInit = {}): Promise<Response> {
   const res = await fetch(`${API_URL}${path}`, {
+    cache: 'no-store',
     headers: {
       'Content-Type': 'application/json',
       ...options.headers,
@@ -31,6 +40,7 @@ export interface Skill {
   orderIndex: number;
   prerequisiteCodes: string[] | null;
   difficulty: string | null;
+  questionCount: number;
 }
 
 export interface Lesson {

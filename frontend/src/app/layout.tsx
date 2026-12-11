@@ -1,19 +1,23 @@
-export const metadata = {
-  title: 'Aprender+',
-  description: 'Plataforma de estudos orientada por métodos de aprendizagem com base em evidências',
-};
-
-import Navbar from '@/components/layout/Navbar';
+import type { Metadata } from 'next';
 import React from 'react';
+import Sidebar from '@/components/layout/Sidebar';
+import 'katex/dist/katex.min.css';
+import './globals.css';
+
+export const metadata: Metadata = {
+  title: 'Projeto Aprender',
+  description:
+    'Plataforma de estudos orientada por métodos de aprendizagem com base em evidências',
+};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="pt-BR">
-      <body className="bg-slate-50 text-slate-900">
-        <Navbar />
-        <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-          {children}
-        </main>
+      <body>
+        <div className="app">
+          <Sidebar />
+          <main className="main">{children}</main>
+        </div>
       </body>
     </html>
   );

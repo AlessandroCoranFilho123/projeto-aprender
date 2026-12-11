@@ -1,7 +1,9 @@
-import { api } from '@/services/api';
 import Link from 'next/link';
-import LessonContent from '@/components/lesson/LessonContent';
-import { Lesson } from '@/services/api';
+import { api } from '@/services/api';
+import MarkdownRenderer from '@/components/MarkdownRenderer';
+import { findSkillContext } from '@/lib/content';
+
+export const dynamic = 'force-dynamic';
 
 interface Props {
   params: Promise<{ skillId: string }>;
@@ -9,25 +11,51 @@ interface Props {
 
 export default async function LessonPage({ params }: Props) {
   const { skillId } = await params;
-  const lesson: Lesson = await api.getLesson(skillId);
+
+  const [context, lesson] = await Promise.all([
+    findSkillContext(skillId),
+    api.getLesson(skillId),
+  ]);
 
   return (
-    <div className="space-y-6">
-      <div className="flex items-center justify-between">
-        <Link
-          href="/subjects"
-          className="btn-ghost text-sm"
-        >
-          ← Voltar aos temas
-        </Link>
-        <h1 className="text-2xl font-bold text-slate-900">{lesson.title}</h1>
+    <div>
+      <Link
+        href={context ? `/subjects/${context.subject.id}` : '/subjects'}
+        className="back"
+      >
+        ← Voltar para a trilha
+      </Link>
+
+      <div className="meta" style={{ maxWidth: 880, marginBottom: 10 }}>
+        <span>
+          {context ? (
+            <>
+              <span className="chip n">{context.subject.title}</span>{' '}
+              <span className="chip">{context.skill.name}</span>
+            </>
+          ) : (
+            <span className="chip n">Lição</span>
+          )}
+        </span>
+        <span>Teoria e exemplos</span>
       </div>
 
-      <LessonContent
-        title={lesson.title}
-        markdown={lesson.contentMarkdown}
-        skillId={skillId}
-      />
+      <article className="sheet">
+        <h1 style={{ marginBottom: 18 }}>{lesson.title}</h1>
+        <MarkdownRenderer markdown={lesson.contentMarkdown} />
+
+        <div className="row" style={{ marginTop: 26 }}>
+          <Link href={`/skills/${skillId}/questions`} className="btn">
+            Praticar com questões
+          </Link>
+          <Link
+            href={context ? `/subjects/${context.subject.id}` : '/subjects'}
+            className="btn o"
+          >
+            Voltar à trilha
+          </Link>
+        </div>
+      </article>
     </div>
   );
 }
