@@ -44,7 +44,7 @@ Severidade usada na consolidação da Fase 0:
 |---:|---|---|---|---|
 | 0 | Consolidação e linha de base | Lista única de achados, deduplicação, tag e CI mínima | — | Concluída — CI verde no baseline (run #1) |
 | 1 | Emergência de segurança | Apenas P0 de segurança e CVEs críticos | 0 | Concluída — nenhum P0 confirmado |
-| 2 | Rede de proteção | Testes dos fluxos críticos e da persistência | 1 | Em andamento — suíte implementada e verde localmente; CI a confirmar no push |
+| 2 | Rede de proteção | Testes dos fluxos críticos e da persistência | 1 | Concluída — suíte crítica verde na CI (run #48998603502) |
 | 3 | Arquitetura | Limites, responsabilidades, acoplamento e contratos | 2 | Pendente |
 | 4 | Banco de dados | Modelo, constraints, migrations e índices estruturais | 3 | Pendente |
 | 5 | Segurança estrutural, dependências e infraestrutura | Autorização, validação, upgrades, ambientes e CI/CD completo | 2, 4 | Pendente |
@@ -112,7 +112,7 @@ Achados relacionados: `TST-01`, `TST-02`, `TST-03`, `TST-04`, `TST-06`, `DB-03`,
 - Frontend (20 testes): `progress.test.ts` cobre persistência, evento, ordenação, limite e armazenamento corrompido; `PracticeRunner.test.tsx` cobre responder → corrigir → registrar tentativa → finalizar sessão → refazer, resposta numérica, erro da API e ausência de questões; `SessionHistory.test.tsx` cobre estado vazio, totais/percentual e atualização reativa do histórico.
 - Autenticação: por ADR-0003 não há login na v1; o progresso continua local e os testes acima cobrem a persistência em `localStorage` e a ausência de dados de usuário no fluxo.
 
-Comandos executados e verdes: `mvn -f backend/pom.xml test` (34), `mvn -f tools/content-importer/pom.xml test` (14), `npm --prefix frontend run typecheck`, `npm --prefix frontend test` (20), `npm --prefix frontend run build` e `npm --prefix frontend audit` (0 vulnerabilidades). A CI já executa esses mesmos comandos; falta apenas o run remoto do push para encerrar a fase.
+Comandos executados e verdes: `mvn -f backend/pom.xml test` (34), `mvn -f tools/content-importer/pom.xml test` (14), `npm --prefix frontend run typecheck`, `npm --prefix frontend test` (20), `npm --prefix frontend run build` e `npm --prefix frontend audit` (0 vulnerabilidades). A CI executa esses mesmos comandos; o run #48998603502 (commit `928c513`) passou nos três jobs, encerrando a fase.
 
 ### Fase 3 — Arquitetura (com escalabilidade/manutenibilidade absorvida)
 
