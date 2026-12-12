@@ -1,0 +1,214 @@
+# Auditorias do projeto-aprender
+
+Auditoria executada em 12 etapas sobre o repositório e os anexos `ingest.txt` e `mermaid.txt`. O checkout local foi usado como fonte primária; anexos serviram de referência.
+
+## Sumário
+
+| # | Auditoria | Resultado executivo | Documento |
+|---:|---|---|---|
+| 1 | Arquitetura | Boa base para fatia vertical, mas riscos de integridade e evolução | `01-arquitetura.md` |
+| 2 | Qualidade de código | Código legível, mas gate de qualidade inoperante e defeitos locais | `02-codigo.md` |
+| 3 | Segurança | Superfície atual bem contida; risco condicional de abuso/DoS e falta observabilidade | `03-seguranca.md` |
+| 4 | Banco de dados | Modelo simples, porém invariantes/índices/constraints insuficientes | `04-banco-de-dados.md` |
+| 5 | Desempenho | Build rápido, mas fan-out HTTP, N+1 e cache ausente | `05-desempenho.md` |
+| 6 | Testes e cobertura | Suítes mínimas passam, mas cobertura e proteção de regra crítica são baixas | `06-testes-e-cobertura.md` |
+| 7 | Funcional | Fluxo central funciona, mas prática quase não cobre o currículo | `07-funcional.md` |
+| 8 | Dependências | Sem CVEs no frontend; backend/importador divergem e sem scan contínuo | `08-dependencias.md` |
+| 9 | Infraestrutura | Compose local seguro, mas build/backend/CI/importação não autossuficientes | `09-infraestrutura-e-configuracao.md` |
+| 10 | UI/UX | UI coerente e acessível, mas estados de erro e feedback local confusos | `10-interface-e-experiencia-do-usuario.md` |
+| 11 | Documentação | Bem organizada, mas mistura estado real e aspiracional; faltam guias técnicos | `11-documentacao.md` |
+| 12 | Escalabilidade e manutenibilidade | Boa base monolítica, mas não pronta para catálogo grande e equipe | `12-escalabilidade-e-manutenibilidade.md` |
+
+A lista consolidada da Fase 0, com deduplicação, severidade P0–P3, causa-raiz, dependências e esforço, está em [`00-consolidacao.md`](00-consolidacao.md). A CI mínima está em [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml).
+
+## Riscos mais urgentes
+
+1. **Importador não reconcilia catálogo global** — afeta integridade, deploy e evolução.
+2. **API sem contrato/paginação/cache** — dificulta crescimento e refatoração.
+3. **Falta de prática em 426 de 434 skills** — reduz valor pedagógico do produto.
+4. **Sem CI e cobertura adequada** — aumenta risco de regressões em equipe.
+5. **Estados de erro confundidos com conteúdo ausente** — degrada UX e suporte.
+
+## Ordem de execução
+
+A ordem abaixo é sequencial e foi desenhada para reduzir retrabalho: a Fase 3 invalida decisões de código e de banco, por isso vem antes delas; a Fase 4 corrige o esquema antes do código que o usa; a Fase 6 só limpa módulos cuja estrutura já está estável; a Fase 7 só otimiza com medição. Uma fase só termina quando o critério de saída for verificável.
+
+Severidade usada na consolidação da Fase 0:
+
+- **P0** — explorável agora ou perda de dados agora;
+- **P1** — grave;
+- **P2** — relevante;
+- **P3** — cosmético.
+
+| Fase | Nome | Foco | Depende de | Status |
+|---:|---|---|---|---|
+| 0 | Consolidação e linha de base | Lista única de achados, deduplicação, tag e CI mínima | — | Concluída localmente — CI remota pendente de push |
+| 1 | Emergência de segurança | Apenas P0 de segurança e CVEs críticos | 0 | Pendente |
+| 2 | Rede de proteção | Testes dos fluxos críticos e da persistência | 1 | Pendente |
+| 3 | Arquitetura | Limites, responsabilidades, acoplamento e contratos | 2 | Pendente |
+| 4 | Banco de dados | Modelo, constraints, migrations e índices estruturais | 3 | Pendente |
+| 5 | Segurança estrutural, dependências e infraestrutura | Autorização, validação, upgrades, ambientes e CI/CD completo | 2, 4 | Pendente |
+| 6 | Funcional e código | Bugs com teste primeiro, limpeza e cobertura | 3, 4, 5 | Pendente |
+| 7 | Desempenho e UI/UX | Medição de performance e estabilização da experiência | 4, 6 | Pendente |
+| 8 | Documentação e validação final | README, setup, ADRs, API e reexecução das auditorias | 7 | Pendente |
+
+### Fase 0 — Consolidação e linha de base
+
+**Objetivo:** transformar as 12 auditorias em uma lista acionável e congelar o estado atual.
+
+Entregáveis:
+
+- lista única de achados com ID, descrição curta, severidade P0–P3, causa-raiz, dependências e esforço estimado — em [`00-consolidacao.md`](00-consolidacao.md);
+- deduplicação e agrupamento por causa-raiz — 106 achados brutos, 17 absorvidos e 89 únicos;
+- tag git `baseline-auditorias` no commit da Fase 0 (código idêntico ao baseline auditado `49eec5a`);
+- CI mínima em [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml), executando build e os testes existentes dos três módulos.
+
+**Critério de saída:** lista revisada, tag criada e CI verde no baseline. Os comandos da CI foram verificados localmente; a primeira execução remota ocorre no próximo push.
+
+### Fase 1 — Emergência de segurança
+
+**Objetivo:** estancar apenas o que é explorável agora ou causa perda de dados, incluindo CVEs críticos em dependências.
+
+Regras:
+
+- somente P0; nada de refatoração;
+- correção mínima, com teste de regressão quando possível;
+- se a consolidação não identificar nenhum P0, registrar a decisão e encerrar a fase sem criar trabalho artificial.
+
+Achados candidatos: `SEC-01` (se houver exposição pública iminente) e CVEs críticos que a varredura da Fase 0 encontrar. As auditorias atuais não confirmaram P0; a varredura de dependências deve confirmar ou afastar essa hipótese.
+
+**Critério de saída:** P0 de segurança fechados ou mitigados, com evidência e CI verde.
+
+### Fase 2 — Rede de proteção
+
+**Objetivo:** criar testes que permitam refatorar as fases seguintes sem cegueira.
+
+Escopo:
+
+- correção de tentativa: `multiple_choice`, `true_false`, `numeric`, equivalência numérica e respostas inválidas;
+- versionamento: versão exibida = versão corrigida e versão corrente única;
+- importador: parser, validador, idempotência e reimportação;
+- persistência: schema e API em PostgreSQL real (Testcontainers), não apenas H2;
+- fluxo crítico de UI/E2E: estudar → praticar → responder → ver correção → histórico;
+- autenticação: não se aplica à v1 por ADR-0003; testar a ausência de login, o progresso local e a fronteira de dados.
+
+Achados relacionados: `TST-01`, `TST-02`, `TST-03`, `TST-04`, `TST-06`, `DB-03`, `CQ-07`.
+
+**Critério de saída:** a suíte crítica roda em CI e falha quando correção, versão, importação ou persistência quebram.
+
+### Fase 3 — Arquitetura (com escalabilidade/manutenibilidade absorvida)
+
+**Objetivo:** fechar invariantes e fronteiras antes de mexer no banco e no código.
+
+Decisões obrigatórias:
+
+- versionamento de questão de ponta a ponta (`ARQ-01`);
+- semântica de `question_skill` e cardinalidade de lições (`ARQ-03`, `ARQ-09`);
+- importação como snapshot reconciliado e validação global (`ARQ-02`, `ARQ-08`, `ESC-01`);
+- release com importação obrigatória e observável (`ARQ-04`);
+- contrato frontend/backend: OpenAPI ou testes de contrato, erros tipados e nullability (`ARQ-06`, `ARQ-07`, `ESC-02`);
+- limites do importador e do backend, acoplamento e modularização para novas disciplinas (`CQ-02`, `ESC-07`, `ESC-09`);
+- decisão explícita sobre paginação, cache e agregações (`ARQ-05`, `ESC-02`).
+
+**Entregáveis:** ADRs atualizados ou novos, contratos acordados e lista de mudanças de schema/código para as fases 4 e 6.
+
+**Critério de saída:** nenhuma decisão estrutural em aberto; as fases 4 e 6 podem executar sem reabrir o modelo.
+
+### Fase 4 — Banco de dados
+
+**Objetivo:** corrigir o esquema antes do código que o usa.
+
+Escopo:
+
+- PostgreSQL real nos testes (`DB-03`);
+- versão corrente única (`DB-01`) e ID de opção por versão (`DB-02`);
+- constraints de domínio e unicidades lógicas (`DB-05`);
+- índices estruturais derivados do modelo, não de palpite (`DB-04`);
+- lock de importação (`DB-06`), baseline controlado (`DB-07`), timestamps com timezone (`DB-08`), rollback/log (`DB-09`) e alinhamento JPA (`DB-10`).
+
+**Regra:** migrações aditivas; nunca editar a V1 já aplicada; validar dados existentes antes de trocar ou remover coluna.
+
+**Critério de saída:** o schema impõe os invariantes, migra do zero e de banco existente, e a suíte no PostgreSQL real passa.
+
+### Fase 5 — Segurança estrutural + dependências + infraestrutura/configuração
+
+**Objetivo:** completar a postura de segurança e a operação, agora com testes para validar upgrades.
+
+Subfases independentes, que podem ser feitas em qualquer ordem dentro da fase:
+
+- **segurança estrutural:** rate limiting, CSP/HSTS, validação, erros seguros, YAML seguro e SQL local (`SEC-01` a `SEC-07`);
+- **dependências:** scan contínuo, enforcer, alinhamento de versões, BOM/parent e política de upgrade (`DEP-01` a `DEP-07`);
+- **infraestrutura:** CI/CD completo, Docker multi-stage, serviço de importação no Compose, healthchecks, limits, digests, scripts e inventário de variáveis (`INF-01` a `INF-09`);
+- **gate de qualidade:** ESLint, Prettier, Spotless/SpotBugs, cobertura e E2E no CI (`CQ-01`, `TST-01`, `TST-04`, `ESC-06`, `ESC-08`, `ESC-10`).
+
+**Critério de saída:** CI completo e bloqueante; `docker compose up` entrega ambiente utilizável; scan e headers verificáveis; nenhuma CVE crítica sem tratamento registrado.
+
+### Fase 6 — Funcional + código
+
+**Objetivo:** corrigir comportamento e limpar código somente nos módulos com estrutura final.
+
+Regras:
+
+- bug funcional começa com teste que falha e depois corrige;
+- limpeza (duplicação, tratamento de erro, nomes) só em módulos estáveis;
+- ampliar a cobertura da auditoria 06.
+
+Escopo:
+
+- `FUN-01` a `FUN-08`: prática no currículo, ordenação, 404 de skill, encerramento de sessão, rótulos do painel, rota de questão, histórico e template de lições;
+- `CQ-02` a `CQ-10`: refatoração do importador, validador, erros do backend, regras de progresso, componentes grandes, `localStorage`, Markdown, imports e formatação;
+- `TST-05`, `TST-07`, `TST-08`: UI, asserções e acessibilidade.
+
+**Nota sobre `FUN-01`:** a cobertura de 28 questões para 434 skills é uma lacuna de produto/conteúdo. Nesta fase, implementar a comunicação/limite de “Praticar” e a métrica de cobertura; a produção de questões é trabalho contínuo e não bloqueia as demais fases.
+
+**Critério de saída:** bugs fechados com teste de regressão; módulos estáveis limpos; cobertura acordada atingida.
+
+### Fase 7 — Desempenho + UI/UX
+
+**Objetivo:** otimizar com evidência e estabilizar a experiência.
+
+Regras:
+
+- desempenho só com medição: profiling, `EXPLAIN ANALYZE`, logs SQL, Web Vitals e bundle por rota;
+- não adicionar índice por palpite; índices de modelagem já foram tratados na Fase 4;
+- UX só depois de o comportamento funcional estar estável.
+
+Escopo:
+
+- `PERF-01` a `PERF-09`: fan-out/N+1, sessão no backend, cache/ISR, agregações de progresso, KaTeX/fontes, pool/timeouts, contexto por skill, batch do importador e observabilidade de performance;
+- `UX-01` a `UX-06`: erro vs vazio, feedback de progresso, acessibilidade, escala visual, microcopy e design tokens;
+- `ESC-05`: frontend dinâmico + `no-store`.
+
+**Critério de saída:** antes/depois medido e registrado; orçamento de performance definido; estados de erro/vazio e acessibilidade testados.
+
+### Fase 8 — Documentação e validação final
+
+**Objetivo:** alinhar a documentação ao estado real e provar que as auditorias foram tratadas.
+
+Escopo:
+
+- `DOC-01` a `DOC-08`: stack real, API/OpenAPI, operação/deploy, importador/formato de conteúdo, testes/cobertura, segurança/observabilidade, índice e guia multiplataforma;
+- atualizar README, setup, ADRs e documentação de API;
+- reexecutar as 12 auditorias e comparar com a tag `baseline-auditorias`;
+- registrar achados fechados, aceitos ou transferidos, com justificativa.
+
+**Critério de saída:** documentação sem estado aspiracional; auditorias reexecutadas; nenhum P0/P1 aberto sem decisão registrada.
+
+## Regras de sequenciamento
+
+- Um P0 de segurança interrompe o plano e é tratado imediatamente, mesmo fora da fase corrente.
+- Uma fase não começa antes do critério de saída da anterior; as subfases independentes da Fase 5 podem rodar em paralelo.
+- Toda decisão estrutural vira ADR; toda mudança de schema é migração aditiva; todo bug funcional começa com teste que falha.
+- Não se otimiza sem medição; não se limpa código que ainda vai mudar de lugar.
+- A lista consolidada da Fase 0 é o artefato de controle; este README mantém o mapa de fases e o status.
+
+## Limitações gerais
+
+- Auditorias foram principalmente estáticas; algumas execuções dinâmicas parciais foram possíveis.
+- Não houve simulação de carga, Lighthouse, pentest ou teste de backup/restore.
+- Não houve execução de Docker nesta sessão.
+- Nenhum arquivo de produção foi alterado; somente documentação.
+
+## Conclusão geral
+
+O produto já tem um fluxo pedagógico e uma arquitetura simples funcional. O gargalo hoje não é adotar microserviços, mas consolidar qualidade, contrato, conteúdo, testes e automação para permitir crescimento controlado.

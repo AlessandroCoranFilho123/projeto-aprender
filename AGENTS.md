@@ -1,5 +1,10 @@
 # Projeto Aprender — instruções para agentes
 
+## Política de commit e push (permanente)
+
+- **Commite tudo, sempre, sem pedir autorização.** Ao concluir qualquer tarefa ou alteração, crie o commit de todo o trabalho no repositório, mesmo que o commit não tenha sido pedido explicitamente.
+- **Push exige autorização explícita.** Nunca execute `git push` sem confirmação do usuário. Force-push e reescrita de histórico também exigem instrução explícita.
+
 ## Contexto do repositório
 
 - `frontend/`: Next.js 16 (App Router), React 19, TypeScript e KaTeX.
