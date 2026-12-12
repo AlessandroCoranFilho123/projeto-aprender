@@ -28,7 +28,7 @@ public class QuestionOption {
     @Column(name = "is_correct", nullable = false)
     private Boolean isCorrect;
 
-    @Column(name = "common_error", length = 500)
+    @Column(name = "common_error", columnDefinition = "TEXT")
     private String commonError;
 
     @ManyToOne

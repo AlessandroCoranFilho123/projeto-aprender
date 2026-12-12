@@ -10,19 +10,19 @@ import java.util.UUID;
 
 @Repository
 public interface QuestionRepository extends JpaRepository<Question, UUID> {
-    List<Question> findBySkillId(UUID skillId);
+    List<Question> findByPrimarySkillId(UUID skillId);
 
-    List<Question> findBySkillIdAndDifficulty(UUID skillId, String difficulty);
+    List<Question> findByPrimarySkillIdAndDifficulty(UUID skillId, String difficulty);
 
-    long countBySkillId(UUID skillId);
+    long countByPrimarySkillId(UUID skillId);
 
-    @Query("select q.skillId as skillId, count(q) as total from Question q " +
-           "where q.skillId in :skillIds group by q.skillId")
+    @Query("select q.primarySkillId as skillId, count(q) as total from Question q " +
+           "where q.primarySkillId in :skillIds group by q.primarySkillId")
     List<SkillQuestionCount> countBySkillIds(@Param("skillIds") List<UUID> skillIds);
 
-    @Query("select q.skillId as skillId, q.difficulty as difficulty, count(q) as total " +
-           "from Question q where q.skillId in :skillIds " +
-           "group by q.skillId, q.difficulty")
+    @Query("select q.primarySkillId as skillId, q.difficulty as difficulty, count(q) as total " +
+           "from Question q where q.primarySkillId in :skillIds " +
+           "group by q.primarySkillId, q.difficulty")
     List<SkillDifficultyCount> countBySkillIdsGroupByDifficulty(
             @Param("skillIds") List<UUID> skillIds);
 

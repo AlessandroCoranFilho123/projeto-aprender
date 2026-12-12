@@ -18,8 +18,13 @@ public class Question {
     @Column(name = "id", columnDefinition = "UUID")
     private UUID id;
 
-    @Column(name = "skill_id", nullable = false, columnDefinition = "UUID")
-    private UUID skillId;
+    /**
+     * Skill dona da questão. A participação em outras skills fica em
+     * {@link QuestionSkill}; a FK composta no banco exige que a skill primária
+     * também exista nessa relação (ADR-0013).
+     */
+    @Column(name = "primary_skill_id", nullable = false, columnDefinition = "UUID")
+    private UUID primarySkillId;
 
     @Column(name = "type", nullable = false, length = 30)
     private String type;
@@ -31,8 +36,8 @@ public class Question {
     private String slug;
 
     @ManyToOne
-    @JoinColumn(name = "skill_id", insertable = false, updatable = false)
-    private Skill skill;
+    @JoinColumn(name = "primary_skill_id", insertable = false, updatable = false)
+    private Skill primarySkill;
 
     @OneToMany(mappedBy = "question")
     private List<QuestionVersion> versions;
@@ -42,9 +47,9 @@ public class Question {
 
     public Question() {}
 
-    public Question(UUID id, UUID skillId, String type, String difficulty, String slug) {
+    public Question(UUID id, UUID primarySkillId, String type, String difficulty, String slug) {
         this.id = id;
-        this.skillId = skillId;
+        this.primarySkillId = primarySkillId;
         this.type = type;
         this.difficulty = difficulty;
         this.slug = slug;
@@ -53,8 +58,8 @@ public class Question {
     public UUID getId() { return id; }
     public void setId(UUID id) { this.id = id; }
 
-    public UUID getSkillId() { return skillId; }
-    public void setSkillId(UUID skillId) { this.skillId = skillId; }
+    public UUID getPrimarySkillId() { return primarySkillId; }
+    public void setPrimarySkillId(UUID primarySkillId) { this.primarySkillId = primarySkillId; }
 
     public String getType() { return type; }
     public void setType(String type) { this.type = type; }
@@ -65,8 +70,8 @@ public class Question {
     public String getSlug() { return slug; }
     public void setSlug(String slug) { this.slug = slug; }
 
-    public Skill getSkill() { return skill; }
-    public void setSkill(Skill skill) { this.skill = skill; }
+    public Skill getPrimarySkill() { return primarySkill; }
+    public void setPrimarySkill(Skill primarySkill) { this.primarySkill = primarySkill; }
 
     public List<QuestionVersion> getVersions() { return versions; }
     public void setVersions(List<QuestionVersion> versions) { this.versions = versions; }

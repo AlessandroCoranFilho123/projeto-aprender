@@ -27,7 +27,7 @@ public class Skill {
     @Column(name = "name", nullable = false, length = 200)
     private String name;
 
-    @Column(name = "description", length = 1000)
+    @Column(name = "description", columnDefinition = "TEXT")
     private String description;
 
     @Column(name = "order_index", nullable = false)

@@ -13,7 +13,7 @@ import com.aprender.backend.dto.QuestionDTO;
 import com.aprender.backend.repository.QuestionOptionRepository;
 import com.aprender.backend.repository.QuestionRepository;
 import com.aprender.backend.repository.QuestionVersionRepository;
-import java.time.LocalDateTime;
+import java.time.OffsetDateTime;
 import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
@@ -146,7 +146,7 @@ class QuestionServiceTest {
         QuestionVersion newerButNotCurrent =
                 version(questionId, 2, false, "Enunciado V2", numericAnswer("8"), "Explicação V2");
         when(questionVersionRepository.findByQuestionIdAndIsCurrentTrue(questionId)).thenReturn(current);
-        when(questionRepository.findBySkillId(skillId)).thenReturn(List.of(question));
+        when(questionRepository.findByPrimarySkillId(skillId)).thenReturn(List.of(question));
         when(questionOptionRepository.findByQuestionVersionId(current.getId())).thenReturn(List.of());
 
         List<QuestionDTO> questions = service.listQuestionsBySkill(skillId, null);
@@ -171,7 +171,7 @@ class QuestionServiceTest {
 
     @Test
     void listQuestionsNormalizesDifficultyBeforeQuerying() {
-        when(questionRepository.findBySkillIdAndDifficulty(skillId, "easy")).thenReturn(List.of());
+        when(questionRepository.findByPrimarySkillIdAndDifficulty(skillId, "easy")).thenReturn(List.of());
 
         assertThat(service.listQuestionsBySkill(skillId, " EASY ")).isEmpty();
     }
@@ -227,7 +227,7 @@ class QuestionServiceTest {
                                     String statement, String answerJson, String explanation) {
         return new QuestionVersion(
                 UUID.randomUUID(), questionId, number, statement, answerJson, explanation,
-                LocalDateTime.now(), current);
+                OffsetDateTime.now(), current);
     }
 
     private String numericAnswer(String value) {

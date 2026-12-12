@@ -4,30 +4,36 @@ import com.aprender.backend.domain.ContentNode;
 import com.aprender.backend.domain.Lesson;
 import com.aprender.backend.domain.Question;
 import com.aprender.backend.domain.QuestionOption;
+import com.aprender.backend.domain.QuestionSkill;
 import com.aprender.backend.domain.QuestionVersion;
 import com.aprender.backend.domain.Skill;
 import com.aprender.backend.repository.ContentNodeRepository;
 import com.aprender.backend.repository.LessonRepository;
 import com.aprender.backend.repository.QuestionOptionRepository;
 import com.aprender.backend.repository.QuestionRepository;
+import com.aprender.backend.repository.QuestionSkillRepository;
 import com.aprender.backend.repository.QuestionVersionRepository;
 import com.aprender.backend.repository.SkillRepository;
 import com.aprender.backend.service.QuestionService;
 import com.aprender.backend.service.SkillService;
+import com.aprender.backend.support.EmbeddedPostgresSupport;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
-import org.springframework.test.context.TestPropertySource;
+import org.springframework.test.context.DynamicPropertyRegistry;
+import org.springframework.test.context.DynamicPropertySource;
+import org.springframework.transaction.PlatformTransactionManager;
+import org.springframework.transaction.support.TransactionTemplate;
 import java.util.List;
 import java.util.UUID;
 
 @SpringBootTest
-@TestPropertySource(properties = {
-    "spring.datasource.url=jdbc:h2:mem:content;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1",
-    "spring.datasource.driver-class-name=org.h2.Driver",
-    "spring.flyway.enabled=true"
-})
 class ContentApiIntegrationTest {
+
+    @DynamicPropertySource
+    static void postgresProperties(DynamicPropertyRegistry registry) {
+        EmbeddedPostgresSupport.register(registry);
+    }
 
     @Autowired
     private ContentNodeRepository contentNodeRepository;
@@ -40,11 +46,15 @@ class ContentApiIntegrationTest {
     @Autowired
     private QuestionVersionRepository questionVersionRepository;
     @Autowired
+    private QuestionSkillRepository questionSkillRepository;
+    @Autowired
     private QuestionOptionRepository questionOptionRepository;
     @Autowired
     private QuestionService questionService;
     @Autowired
     private SkillService skillService;
+    @Autowired
+    private PlatformTransactionManager transactionManager;
 
     @Test
     void contextLoadsWithSchema() {
@@ -92,33 +102,36 @@ class ContentApiIntegrationTest {
         skillRepository.save(skill);
 
         UUID questionId = UUID.randomUUID();
-        Question question = new Question(
-                questionId, skillId, "multiple_choice", "easy", "nat-add-001");
-        questionRepository.save(question);
-
         UUID versionId = UUID.randomUUID();
-        QuestionVersion version = new QuestionVersion(
-                versionId, questionId, 1,
-                "Quanto é 4 + 3?",
-                "{\"type\":\"exact_integer\",\"value\":\"b\"}",
-                "4 + 3 = 7.",
-                java.time.LocalDateTime.now(), true);
-        questionVersionRepository.save(version);
-
         UUID optCorrectId = UUID.randomUUID();
-        QuestionOption optCorrect = new QuestionOption(
-                optCorrectId, versionId, "b", "$7$", true, null);
-        questionOptionRepository.save(optCorrect);
-
         UUID optWrongId = UUID.randomUUID();
-        QuestionOption optWrong = new QuestionOption(
-                optWrongId, versionId, "a", "$6$", false, "contou um número a menos");
-        questionOptionRepository.save(optWrong);
+        new TransactionTemplate(transactionManager).executeWithoutResult(status -> {
+            Question question = new Question(
+                    questionId, skillId, "multiple_choice", "easy", "nat-add-001");
+            questionRepository.save(question);
+            questionSkillRepository.save(new QuestionSkill(questionId, skillId));
+
+            QuestionVersion version = new QuestionVersion(
+                    versionId, questionId, 1,
+                    "Quanto é 4 + 3?",
+                    "{\"type\":\"exact_integer\",\"value\":\"b\"}",
+                    "4 + 3 = 7.",
+                    java.time.OffsetDateTime.now(), true);
+            questionVersionRepository.save(version);
+
+            QuestionOption optCorrect = new QuestionOption(
+                    optCorrectId, versionId, "b", "$7$", true, null);
+            questionOptionRepository.save(optCorrect);
+
+            QuestionOption optWrong = new QuestionOption(
+                    optWrongId, versionId, "a", "$6$", false, "contou um número a menos");
+            questionOptionRepository.save(optWrong);
+        });
 
         // Verificações
-        assert questionRepository.findBySkillId(skillId).size() == 1;
-        assert questionRepository.findBySkillIdAndDifficulty(skillId, "easy").size() == 1;
-        assert questionRepository.findBySkillIdAndDifficulty(skillId, "medium").isEmpty();
+        assert questionRepository.findByPrimarySkillId(skillId).size() == 1;
+        assert questionRepository.findByPrimarySkillIdAndDifficulty(skillId, "easy").size() == 1;
+        assert questionRepository.findByPrimarySkillIdAndDifficulty(skillId, "medium").isEmpty();
 
         var difficultyCounts = questionRepository
                 .countBySkillIdsGroupByDifficulty(List.of(skillId));

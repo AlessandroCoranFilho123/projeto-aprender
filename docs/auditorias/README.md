@@ -46,7 +46,7 @@ Severidade usada na consolidação da Fase 0:
 | 1 | Emergência de segurança | Apenas P0 de segurança e CVEs críticos | 0 | Concluída — nenhum P0 confirmado |
 | 2 | Rede de proteção | Testes dos fluxos críticos e da persistência | 1 | Concluída — suíte crítica verde na CI (run #48998603502) |
 | 3 | Arquitetura | Limites, responsabilidades, acoplamento e contratos | 2 | Concluída — 10 ADRs (0012–0021) e handoff das Fases 4–6 |
-| 4 | Banco de dados | Modelo, constraints, migrations e índices estruturais | 3 | Pendente |
+| 4 | Banco de dados | Modelo, constraints, migrations e índices estruturais | 3 | Concluída — migração V2 e suíte PostgreSQL real (backend 42, importador 14) |
 | 5 | Segurança estrutural, dependências e infraestrutura | Autorização, validação, upgrades, ambientes e CI/CD completo | 2, 4 | Pendente |
 | 6 | Funcional e código | Bugs com teste primeiro, limpeza e cobertura | 3, 4, 5 | Pendente |
 | 7 | Desempenho e UI/UX | Medição de performance e estabilização da experiência | 4, 6 | Pendente |
@@ -154,6 +154,17 @@ Escopo:
 **Regra:** migrações aditivas; nunca editar a V1 já aplicada; validar dados existentes antes de trocar ou remover coluna.
 
 **Critério de saída:** o schema impõe os invariantes, migra do zero e de banco existente, e a suíte no PostgreSQL real passa.
+
+**Encerramento (12/12/2026):** fase concluída com migração aditiva V2, alinhamento JPA/importador e suíte no PostgreSQL real.
+
+- `backend/src/main/resources/db/migration/V2__phase4_invariants.sql` mantém a V1 intacta e repara os dados antes das constraints: duplicidades de versão corrente mantêm a maior `version_number` e questão sem corrente recebe a maior versão; lição duplicada por skill, skill primária fora de `question_skill`, slug de questão duplicado, subject duplicado e domínio/ordem inválidos abortam a migração com amostra dos registros — sem apagar conteúdo.
+- Invariantes impostos pelo banco: `UNIQUE INDEX uq_question_version_current` parcial em `is_current`, `CHECK (version_number > 0)`, `question.skill_id` renomeada para `primary_skill_id` com FK composta deferida para `question_skill`, `UNIQUE(skill_id)` em `lesson`, `UNIQUE(slug)` em `question`, índice único parcial de subject em `content_node`, checks de `type`/`difficulty` e `order_index >= 0`; `question_version.created_at` convertido para `TIMESTAMPTZ`.
+- `catalog_publication` criada com checks e índice de status para a publicação da Fase 6. Índices estruturais criados: `content_node(discipline, type, order_index)`, `skill(content_node_id, order_index)`, `question(primary_skill_id)`, `question_skill(skill_id, question_id)` e `catalog_publication(status, finished_at DESC)`.
+- JPA alinhado ao schema: `Question.primarySkillId` e repositórios/serviços renomeados, `QuestionVersion.createdAt` como `OffsetDateTime`, `answer_json` mapeado como JSON, `TEXT` em `skill.description`/`question_option.common_error`; `ContentNode` documenta que a escrita usa apenas a FK escalar (DB-10). O SQL mínimo do importador e o schema espelho dos testes usam `primary_skill_id` e o schema V2.
+- `spring.flyway.baseline-on-migrate=false` (DB-07): banco vazio aplica V1→V2 e schema não vazio sem histórico falha em vez de ser marcado como versionado.
+- Testes de schema/API migrados de H2 para PostgreSQL real e efêmero (Zonky) via `EmbeddedPostgresSupport`, com um banco por classe. `SchemaV2MigrationTest` (7 testes) cobre migração do zero, reparo de V1 com versões correntes duplicadas/ausentes e abortos com relatório; `PostgresIntegrationTest` (3 testes) cobre JSONB, `TIMESTAMPTZ`, `primary_skill_id`, `catalog_publication` e a rejeição de duas versões correntes, duas lições por skill, skill primária fora de `question_skill`, slug/subject duplicados e ordem negativa.
+- `DB-02` (ID de alternativa derivado da versão), `DB-06` (advisory lock) e `DB-09` (rollback/log do importador) pertencem à Fase 6 conforme o handoff e as ADRs 0012/0015, por dependerem da reescrita do importador; não são constraints de schema.
+- Comandos verdes: `mvn -f backend/pom.xml test` (42 testes), `mvn -f tools/content-importer/pom.xml test` (14 testes) e `git diff --check`. O frontend não foi alterado nesta fase.
 
 ### Fase 5 — Segurança estrutural + dependências + infraestrutura/configuração
 

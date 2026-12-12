@@ -18,6 +18,10 @@ public class ContentNode {
     @Column(name = "id", columnDefinition = "UUID")
     private UUID id;
 
+    /**
+     * Escrita usa a FK escalar; a relação {@link #parent} é somente leitura.
+     * Não altere as duas representações ao mesmo tempo (DB-10).
+     */
     @Column(name = "parent_id", columnDefinition = "UUID")
     private UUID parentId;
 

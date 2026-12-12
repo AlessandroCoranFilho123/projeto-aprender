@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import com.aprender.backend.domain.ContentNode;
 import com.aprender.backend.domain.Question;
 import com.aprender.backend.domain.QuestionOption;
+import com.aprender.backend.domain.QuestionSkill;
 import com.aprender.backend.domain.QuestionVersion;
 import com.aprender.backend.domain.Skill;
 import com.aprender.backend.dto.QuestionAttemptRequest;
@@ -15,28 +16,33 @@ import com.aprender.backend.dto.SkillDTO;
 import com.aprender.backend.repository.ContentNodeRepository;
 import com.aprender.backend.repository.QuestionOptionRepository;
 import com.aprender.backend.repository.QuestionRepository;
+import com.aprender.backend.repository.QuestionSkillRepository;
 import com.aprender.backend.repository.QuestionVersionRepository;
 import com.aprender.backend.repository.SkillRepository;
-import java.time.LocalDateTime;
+import com.aprender.backend.support.EmbeddedPostgresSupport;
+import java.time.OffsetDateTime;
 import java.util.UUID;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.function.Executable;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.test.web.server.LocalServerPort;
-import org.springframework.test.context.TestPropertySource;
+import org.springframework.test.context.DynamicPropertyRegistry;
+import org.springframework.test.context.DynamicPropertySource;
+import org.springframework.transaction.PlatformTransactionManager;
+import org.springframework.transaction.support.TransactionTemplate;
 import org.springframework.web.client.RestClient;
 import org.springframework.web.client.RestClientResponseException;
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.ObjectMapper;
 
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
-@TestPropertySource(properties = {
-    "spring.datasource.url=jdbc:h2:mem:question-api;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1",
-    "spring.datasource.driver-class-name=org.h2.Driver",
-    "spring.flyway.enabled=true"
-})
 class QuestionApiIntegrationTest {
+
+    @DynamicPropertySource
+    static void postgresProperties(DynamicPropertyRegistry registry) {
+        EmbeddedPostgresSupport.register(registry);
+    }
 
     @LocalServerPort
     private int port;
@@ -50,7 +56,11 @@ class QuestionApiIntegrationTest {
     @Autowired
     private QuestionVersionRepository questionVersionRepository;
     @Autowired
+    private QuestionSkillRepository questionSkillRepository;
+    @Autowired
     private QuestionOptionRepository questionOptionRepository;
+    @Autowired
+    private PlatformTransactionManager transactionManager;
 
     private RestClient client() {
         return RestClient.create("http://localhost:" + port);
@@ -151,14 +161,17 @@ class QuestionApiIntegrationTest {
     void listUsesTheVersionMarkedAsCurrent() {
         UUID skillId = saveSkill();
         UUID questionId = UUID.randomUUID();
-        questionRepository.save(new Question(
-                questionId, skillId, "numeric", "easy", "ver-" + questionId));
-        questionVersionRepository.save(new QuestionVersion(
-                UUID.randomUUID(), questionId, 1, "Enunciado V1", numericAnswer(7),
-                "Explicação V1", LocalDateTime.now(), true));
-        questionVersionRepository.save(new QuestionVersion(
-                UUID.randomUUID(), questionId, 2, "Enunciado V2", numericAnswer(8),
-                "Explicação V2", LocalDateTime.now(), false));
+        inTransaction(() -> {
+            questionRepository.save(new Question(
+                    questionId, skillId, "numeric", "easy", "ver-" + questionId));
+            questionSkillRepository.save(new QuestionSkill(questionId, skillId));
+            questionVersionRepository.save(new QuestionVersion(
+                    UUID.randomUUID(), questionId, 1, "Enunciado V1", numericAnswer(7),
+                    "Explicação V1", OffsetDateTime.now(), true));
+            questionVersionRepository.save(new QuestionVersion(
+                    UUID.randomUUID(), questionId, 2, "Enunciado V2", numericAnswer(8),
+                    "Explicação V2", OffsetDateTime.now(), false));
+        });
 
         QuestionDTO[] questions = client().get()
                 .uri("/api/skills/{skillId}/questions", skillId)
@@ -182,17 +195,20 @@ class QuestionApiIntegrationTest {
 
     private UUID saveMultipleChoiceQuestion(UUID skillId, String slug) {
         UUID questionId = UUID.randomUUID();
-        questionRepository.save(new Question(
-                questionId, skillId, "multiple_choice", "easy", slug));
         UUID versionId = UUID.randomUUID();
-        questionVersionRepository.save(new QuestionVersion(
-                versionId, questionId, 1, "Quanto é 2 + 3?",
-                "{\"type\":\"exact_text\",\"value\":\"b\"}",
-                "2 + 3 = 5.", LocalDateTime.now(), true));
-        questionOptionRepository.save(new QuestionOption(
-                UUID.randomUUID(), versionId, "a", "$4$", false, "contou um a menos"));
-        questionOptionRepository.save(new QuestionOption(
-                UUID.randomUUID(), versionId, "b", "$5$", true, null));
+        inTransaction(() -> {
+            questionRepository.save(new Question(
+                    questionId, skillId, "multiple_choice", "easy", slug));
+            questionSkillRepository.save(new QuestionSkill(questionId, skillId));
+            questionVersionRepository.save(new QuestionVersion(
+                    versionId, questionId, 1, "Quanto é 2 + 3?",
+                    "{\"type\":\"exact_text\",\"value\":\"b\"}",
+                    "2 + 3 = 5.", OffsetDateTime.now(), true));
+            questionOptionRepository.save(new QuestionOption(
+                    UUID.randomUUID(), versionId, "a", "$4$", false, "contou um a menos"));
+            questionOptionRepository.save(new QuestionOption(
+                    UUID.randomUUID(), versionId, "b", "$5$", true, null));
+        });
         return questionId;
     }
 
@@ -215,14 +231,21 @@ class QuestionApiIntegrationTest {
 
     private UUID saveNumericQuestion(UUID skillId, String difficulty, String slug, int answer) {
         UUID questionId = UUID.randomUUID();
-        questionRepository.save(new Question(
-                questionId, skillId, "numeric", difficulty, slug));
-        questionVersionRepository.save(new QuestionVersion(
-                UUID.randomUUID(), questionId, 1,
-                "Qual é o resultado?",
-                "{\"type\":\"exact_integer\",\"value\":" + answer + "}",
-                "Resposta: " + answer + ".",
-                LocalDateTime.now(), true));
+        inTransaction(() -> {
+            questionRepository.save(new Question(
+                    questionId, skillId, "numeric", difficulty, slug));
+            questionSkillRepository.save(new QuestionSkill(questionId, skillId));
+            questionVersionRepository.save(new QuestionVersion(
+                    UUID.randomUUID(), questionId, 1,
+                    "Qual é o resultado?",
+                    "{\"type\":\"exact_integer\",\"value\":" + answer + "}",
+                    "Resposta: " + answer + ".",
+                    OffsetDateTime.now(), true));
+        });
         return questionId;
+    }
+
+    private void inTransaction(Runnable action) {
+        new TransactionTemplate(transactionManager).executeWithoutResult(status -> action.run());
     }
 }

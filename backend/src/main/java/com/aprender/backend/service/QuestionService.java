@@ -43,14 +43,14 @@ public class QuestionService {
     public List<QuestionDTO> listQuestionsBySkill(UUID skillId, String difficulty) {
         List<Question> questions;
         if (difficulty == null || difficulty.isBlank()) {
-            questions = questionRepository.findBySkillId(skillId);
+            questions = questionRepository.findByPrimarySkillId(skillId);
         } else {
             String normalized = difficulty.trim().toLowerCase(Locale.ROOT);
             if (!SUPPORTED_DIFFICULTIES.contains(normalized)) {
                 throw new ResponseStatusException(
                         HttpStatus.BAD_REQUEST, "Dificuldade invalida");
             }
-            questions = questionRepository.findBySkillIdAndDifficulty(skillId, normalized);
+            questions = questionRepository.findByPrimarySkillIdAndDifficulty(skillId, normalized);
         }
         return questions.stream().map(this::toDto).collect(Collectors.toList());
     }
@@ -84,7 +84,7 @@ public class QuestionService {
         Question question = questionRepository.findById(questionId)
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Questão não encontrada"));
 
-        if (!skillId.equals(question.getSkillId())) {
+        if (!skillId.equals(question.getPrimarySkillId())) {
             throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Questão não pertence a skill informada");
         }
 

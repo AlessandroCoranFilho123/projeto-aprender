@@ -1,10 +1,12 @@
 package com.aprender.backend;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 import com.aprender.backend.domain.ContentNode;
 import com.aprender.backend.domain.Question;
 import com.aprender.backend.domain.QuestionOption;
+import com.aprender.backend.domain.QuestionSkill;
 import com.aprender.backend.domain.QuestionVersion;
 import com.aprender.backend.domain.Skill;
 import com.aprender.backend.dto.QuestionAttemptRequest;
@@ -13,18 +15,22 @@ import com.aprender.backend.dto.QuestionDTO;
 import com.aprender.backend.repository.ContentNodeRepository;
 import com.aprender.backend.repository.QuestionOptionRepository;
 import com.aprender.backend.repository.QuestionRepository;
+import com.aprender.backend.repository.QuestionSkillRepository;
+import com.aprender.backend.repository.QuestionVersionRepository;
 import com.aprender.backend.repository.SkillRepository;
-import io.zonky.test.db.postgres.embedded.EmbeddedPostgres;
-import java.io.IOException;
-import java.time.LocalDateTime;
+import com.aprender.backend.support.EmbeddedPostgresSupport;
+import java.time.OffsetDateTime;
 import java.util.UUID;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.test.web.server.LocalServerPort;
+import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.test.context.DynamicPropertyRegistry;
 import org.springframework.test.context.DynamicPropertySource;
+import org.springframework.transaction.PlatformTransactionManager;
+import org.springframework.transaction.support.TransactionTemplate;
 import org.springframework.web.client.RestClient;
 
 /**
@@ -38,8 +44,6 @@ import org.springframework.web.client.RestClient;
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
 class PostgresIntegrationTest {
 
-    private static EmbeddedPostgres postgres;
-
     @LocalServerPort
     private int port;
 
@@ -52,26 +56,17 @@ class PostgresIntegrationTest {
     @Autowired
     private QuestionRepository questionRepository;
     @Autowired
+    private QuestionVersionRepository questionVersionRepository;
+    @Autowired
+    private QuestionSkillRepository questionSkillRepository;
+    @Autowired
     private QuestionOptionRepository questionOptionRepository;
+    @Autowired
+    private PlatformTransactionManager transactionManager;
 
     @DynamicPropertySource
-    static void postgresProperties(DynamicPropertyRegistry registry) throws IOException {
-        EmbeddedPostgres pg = startPostgres();
-        registry.add("spring.datasource.url", () -> pg.getJdbcUrl("postgres", "postgres"));
-        registry.add("spring.datasource.username", () -> "postgres");
-        registry.add("spring.datasource.password", () -> "");
-        registry.add("spring.datasource.driver-class-name", () -> "org.postgresql.Driver");
-        registry.add("spring.flyway.enabled", () -> "true");
-        registry.add("spring.jpa.hibernate.ddl-auto", () -> "validate");
-    }
-
-    private static synchronized EmbeddedPostgres startPostgres() throws IOException {
-        if (postgres == null) {
-            postgres = EmbeddedPostgres.builder()
-                    .setRegisterShutdownHook(true)
-                    .start();
-        }
-        return postgres;
+    static void postgresProperties(DynamicPropertyRegistry registry) {
+        EmbeddedPostgresSupport.register(registry);
     }
 
     @Test
@@ -81,7 +76,7 @@ class PostgresIntegrationTest {
 
         Integer appliedMigrations = jdbcTemplate.queryForObject(
                 "select count(*) from flyway_schema_history where success = true", Integer.class);
-        assertThat(appliedMigrations).isGreaterThanOrEqualTo(1);
+        assertThat(appliedMigrations).isGreaterThanOrEqualTo(2);
 
         String answerJsonType = jdbcTemplate.queryForObject("""
                 select data_type from information_schema.columns
@@ -90,6 +85,29 @@ class PostgresIntegrationTest {
                   and column_name = 'answer_json'
                 """, String.class);
         assertThat(answerJsonType).isEqualTo("jsonb");
+
+        String createdAtType = jdbcTemplate.queryForObject("""
+                select data_type from information_schema.columns
+                where table_schema = 'public'
+                  and table_name = 'question_version'
+                  and column_name = 'created_at'
+                """, String.class);
+        assertThat(createdAtType).isEqualTo("timestamp with time zone");
+
+        Integer primarySkillColumn = jdbcTemplate.queryForObject("""
+                select count(*) from information_schema.columns
+                where table_schema = 'public'
+                  and table_name = 'question'
+                  and column_name = 'primary_skill_id'
+                """, Integer.class);
+        assertThat(primarySkillColumn).isEqualTo(1);
+
+        Integer publications = jdbcTemplate.queryForObject("""
+                select count(*) from information_schema.tables
+                where table_schema = 'public'
+                  and table_name = 'catalog_publication'
+                """, Integer.class);
+        assertThat(publications).isEqualTo(1);
     }
 
     @Test
@@ -105,26 +123,20 @@ class PostgresIntegrationTest {
                 "Adição", "Somar números", 101));
 
         UUID questionId = UUID.randomUUID();
-        questionRepository.save(new Question(
-                questionId, skillId, "multiple_choice", "easy", "pg-mc-" + questionId));
-
         UUID versionId = UUID.randomUUID();
-        // O caminho de escrita de conteúdo em produção é o importador, que usa
-        // JDBC com cast explícito para jsonb. O mapeamento JPA dessa coluna é
-        // tratado na Fase 4 (DB-10); aqui o objetivo é validar schema e API.
-        jdbcTemplate.update("""
-                insert into question_version
-                    (id, question_id, version_number, statement_md, answer_json,
-                     explanation_md, created_at, is_current)
-                values (?, ?, ?, ?, ?::jsonb, ?, ?, ?)
-                """,
-                versionId, questionId, 1, "Quanto é 2 + 3?",
-                "{\"type\":\"exact_text\",\"value\":\"b\"}",
-                "2 + 3 = 5.", LocalDateTime.now(), true);
-        questionOptionRepository.save(new QuestionOption(
-                UUID.randomUUID(), versionId, "a", "$4$", false, "contou um a menos"));
-        questionOptionRepository.save(new QuestionOption(
-                UUID.randomUUID(), versionId, "b", "$5$", true, null));
+        inTransaction(() -> {
+            questionRepository.save(new Question(
+                    questionId, skillId, "multiple_choice", "easy", "pg-mc-" + questionId));
+            questionSkillRepository.save(new QuestionSkill(questionId, skillId));
+            questionVersionRepository.save(new QuestionVersion(
+                    versionId, questionId, 1, "Quanto é 2 + 3?",
+                    "{\"type\":\"exact_text\",\"value\":\"b\"}",
+                    "2 + 3 = 5.", OffsetDateTime.now(), true));
+            questionOptionRepository.save(new QuestionOption(
+                    UUID.randomUUID(), versionId, "a", "$4$", false, "contou um a menos"));
+            questionOptionRepository.save(new QuestionOption(
+                    UUID.randomUUID(), versionId, "b", "$5$", true, null));
+        });
 
         RestClient client = RestClient.create("http://localhost:" + port);
         QuestionDTO[] questions = client.get()
@@ -154,5 +166,92 @@ class PostgresIntegrationTest {
                 "select count(*) from question_option where question_version_id = ?",
                 Integer.class, versionId);
         assertThat(options).isEqualTo(2);
+    }
+
+    @Test
+    void databaseEnforcesPhase4Invariants() {
+        UUID subjectId = UUID.randomUUID();
+        contentNodeRepository.save(new ContentNode(
+                subjectId, null, "subject", "Fundamentos",
+                "pg-inv-" + subjectId, "mathematics", 1));
+
+        UUID skillId = UUID.randomUUID();
+        skillRepository.save(new Skill(
+                skillId, subjectId, "pg-inv-" + skillId,
+                "Invariantes", "Skill de teste", 101));
+
+        UUID questionId = UUID.randomUUID();
+        UUID versionId = UUID.randomUUID();
+        inTransaction(() -> {
+            questionRepository.save(new Question(
+                    questionId, skillId, "numeric", "easy", "pg-inv-q-" + questionId));
+            questionSkillRepository.save(new QuestionSkill(questionId, skillId));
+            questionVersionRepository.save(new QuestionVersion(
+                    versionId, questionId, 1, "Enunciado",
+                    "{\"type\":\"exact_integer\",\"value\":7}",
+                    "Sete.", OffsetDateTime.now(), true));
+            jdbcTemplate.update(
+                    "insert into lesson (id, skill_id, title, content_markdown, order_index) "
+                            + "values (?, ?, ?, ?, ?)",
+                    UUID.randomUUID(), skillId, "Lição", "Conteúdo", 1);
+        });
+
+        assertThatThrownBy(() -> jdbcTemplate.update(
+                "insert into question_version "
+                        + "(id, question_id, version_number, statement_md, answer_json, "
+                        + " explanation_md, created_at, is_current) "
+                        + "values (?, ?, 2, 'Outra', ?::jsonb, 'Outra.', now(), true)",
+                UUID.randomUUID(), questionId, "{\"type\":\"exact_integer\",\"value\":8}"))
+                .isInstanceOf(DataIntegrityViolationException.class);
+
+        assertThatThrownBy(() -> jdbcTemplate.update(
+                "insert into lesson (id, skill_id, title, content_markdown, order_index) "
+                        + "values (?, ?, ?, ?, ?)",
+                UUID.randomUUID(), skillId, "Outra lição", "Conteúdo", 2))
+                .isInstanceOf(DataIntegrityViolationException.class);
+
+        UUID orphanQuestionId = UUID.randomUUID();
+        assertThatThrownBy(() -> jdbcTemplate.update(
+                "insert into question (id, primary_skill_id, type, difficulty, slug) "
+                        + "values (?, ?, 'numeric', 'easy', ?)",
+                orphanQuestionId, skillId, "pg-orphan-" + orphanQuestionId))
+                .isInstanceOf(DataIntegrityViolationException.class);
+
+        assertThatThrownBy(() -> jdbcTemplate.update(
+                "insert into question (id, primary_skill_id, type, difficulty, slug) "
+                        + "values (?, ?, 'essay', 'easy', ?)",
+                UUID.randomUUID(), skillId, "pg-type-" + UUID.randomUUID()))
+                .isInstanceOf(DataIntegrityViolationException.class);
+
+        assertThatThrownBy(() -> jdbcTemplate.update(
+                "insert into catalog_publication "
+                        + "(id, status, content_checksum, started_at, finished_at) "
+                        + "values (?, 'pending', repeat('a', 64), now(), now())",
+                UUID.randomUUID()))
+                .isInstanceOf(DataIntegrityViolationException.class);
+
+        assertThatThrownBy(() -> jdbcTemplate.update(
+                "insert into question (id, primary_skill_id, type, difficulty, slug) "
+                        + "values (?, ?, 'numeric', 'easy', ?)",
+                UUID.randomUUID(), skillId, "pg-inv-q-" + questionId))
+                .isInstanceOf(DataIntegrityViolationException.class);
+
+        assertThatThrownBy(() -> jdbcTemplate.update(
+                "insert into content_node "
+                        + "(id, parent_id, type, title, slug, discipline, order_index) "
+                        + "values (?, null, 'subject', 'Outro', ?, 'mathematics', 1)",
+                UUID.randomUUID(), "pg-inv-" + subjectId))
+                .isInstanceOf(DataIntegrityViolationException.class);
+
+        assertThatThrownBy(() -> jdbcTemplate.update(
+                "insert into content_node "
+                        + "(id, parent_id, type, title, slug, discipline, order_index) "
+                        + "values (?, null, 'subject', 'Negativo', ?, 'mathematics', -1)",
+                UUID.randomUUID(), "pg-order-" + UUID.randomUUID()))
+                .isInstanceOf(DataIntegrityViolationException.class);
+    }
+
+    private void inTransaction(Runnable action) {
+        new TransactionTemplate(transactionManager).executeWithoutResult(status -> action.run());
     }
 }

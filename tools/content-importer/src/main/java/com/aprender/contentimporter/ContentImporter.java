@@ -382,7 +382,7 @@ public class ContentImporter {
         UUID primarySkillId = skillUuidMap.get(q.getSkills().get(0));
 
         String sql = """
-            INSERT INTO question (id, skill_id, type, difficulty, slug)
+            INSERT INTO question (id, primary_skill_id, type, difficulty, slug)
             VALUES (?, ?, ?, ?, ?)
             ON CONFLICT (id) DO UPDATE SET
                 type = EXCLUDED.type,

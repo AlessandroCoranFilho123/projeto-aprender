@@ -61,7 +61,7 @@ public class SkillService {
         }
         Map<String, Long> difficultyCounts = loadDifficultyCounts(List.of(skillId))
                 .getOrDefault(skillId, Map.of());
-        return toDto(skill, questionRepository.countBySkillId(skillId), difficultyCounts);
+        return toDto(skill, questionRepository.countByPrimarySkillId(skillId), difficultyCounts);
     }
 
     private Map<UUID, Map<String, Long>> loadDifficultyCounts(List<UUID> skillIds) {

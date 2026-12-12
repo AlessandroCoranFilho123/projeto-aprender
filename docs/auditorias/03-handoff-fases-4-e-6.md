@@ -186,10 +186,10 @@ Estas decisões estão fechadas como “não agora”; não são pendências da 
 
 **Fase 4**
 
-- [ ] Migrações aditivas aplicadas do zero e sobre banco existente.
-- [ ] Unicidade de versão corrente, skill primária e lição impostas pelo banco.
-- [ ] `catalog_publication` e índices estruturais criados.
-- [ ] Suíte PostgreSQL real verde.
+- [x] Migrações aditivas aplicadas do zero e sobre banco existente.
+- [x] Unicidade de versão corrente, skill primária e lição impostas pelo banco.
+- [x] `catalog_publication` e índices estruturais criados.
+- [x] Suíte PostgreSQL real verde.
 
 **Fase 5**
 
