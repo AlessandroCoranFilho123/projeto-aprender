@@ -45,7 +45,7 @@ Severidade usada na consolidação da Fase 0:
 | 0 | Consolidação e linha de base | Lista única de achados, deduplicação, tag e CI mínima | — | Concluída — CI verde no baseline (run #1) |
 | 1 | Emergência de segurança | Apenas P0 de segurança e CVEs críticos | 0 | Concluída — nenhum P0 confirmado |
 | 2 | Rede de proteção | Testes dos fluxos críticos e da persistência | 1 | Concluída — suíte crítica verde na CI (run #48998603502) |
-| 3 | Arquitetura | Limites, responsabilidades, acoplamento e contratos | 2 | Pendente |
+| 3 | Arquitetura | Limites, responsabilidades, acoplamento e contratos | 2 | Concluída — 10 ADRs (0012–0021) e handoff das Fases 4–6 |
 | 4 | Banco de dados | Modelo, constraints, migrations e índices estruturais | 3 | Pendente |
 | 5 | Segurança estrutural, dependências e infraestrutura | Autorização, validação, upgrades, ambientes e CI/CD completo | 2, 4 | Pendente |
 | 6 | Funcional e código | Bugs com teste primeiro, limpeza e cobertura | 3, 4, 5 | Pendente |
@@ -131,6 +131,13 @@ Decisões obrigatórias:
 **Entregáveis:** ADRs atualizados ou novos, contratos acordados e lista de mudanças de schema/código para as fases 4 e 6.
 
 **Critério de saída:** nenhuma decisão estrutural em aberto; as fases 4 e 6 podem executar sem reabrir o modelo.
+
+**Encerramento (12/12/2026):** fase concluída com dez ADRs aceitas e um handoff executável.
+
+- ADRs novas: [0012](../adr/0012-versionamento-questao-ponta-a-ponta.md) (versionamento ponta a ponta), [0013](../adr/0013-semantica-question-skill.md) (`question_skill` e skill primária), [0014](../adr/0014-uma-licao-por-skill.md) (uma lição por skill), [0015](../adr/0015-importacao-snapshot-reconciliado.md) (snapshot reconciliado), [0016](../adr/0016-release-importacao-obrigatoria.md) (release com importação), [0017](../adr/0017-api-v1-contrato-openapi.md) (API v1/OpenAPI), [0018](../adr/0018-erros-tipados-nullability.md) (erros e nullability), [0019](../adr/0019-listas-amostragem-cache.md) (amostragem e cache), [0020](../adr/0020-frontend-hibrido-server-client.md) (Next híbrido) e [0021](../adr/0021-disciplinas-e-idiomas.md) (disciplinas/idiomas).
+- O índice das decisões está em [`docs/adr/README.md`](../adr/README.md); a ADR-0005 foi marcada como substituída pela ADR-0020.
+- O handoff [`03-handoff-fases-4-e-6.md`](03-handoff-fases-4-e-6.md) lista as mudanças de schema da Fase 4, as etapas de release da Fase 5, as alterações de backend/importador/frontend/conteúdo da Fase 6, a rastreabilidade por achado e as decisões deliberadamente adiadas.
+- O critério de saída foi atendido: não restam decisões estruturais em aberto. As Fases 4 e 6 podem executar a partir do handoff sem reabrir o modelo.
 
 ### Fase 4 — Banco de dados
 
