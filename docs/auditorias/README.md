@@ -43,8 +43,8 @@ Severidade usada na consolidação da Fase 0:
 | Fase | Nome | Foco | Depende de | Status |
 |---:|---|---|---|---|
 | 0 | Consolidação e linha de base | Lista única de achados, deduplicação, tag e CI mínima | — | Concluída — CI verde no baseline (run #1) |
-| 1 | Emergência de segurança | Apenas P0 de segurança e CVEs críticos | 0 | Pendente |
-| 2 | Rede de proteção | Testes dos fluxos críticos e da persistência | 1 | Pendente |
+| 1 | Emergência de segurança | Apenas P0 de segurança e CVEs críticos | 0 | Concluída — nenhum P0 confirmado |
+| 2 | Rede de proteção | Testes dos fluxos críticos e da persistência | 1 | Em andamento — suíte implementada e verde localmente; CI a confirmar no push |
 | 3 | Arquitetura | Limites, responsabilidades, acoplamento e contratos | 2 | Pendente |
 | 4 | Banco de dados | Modelo, constraints, migrations e índices estruturais | 3 | Pendente |
 | 5 | Segurança estrutural, dependências e infraestrutura | Autorização, validação, upgrades, ambientes e CI/CD completo | 2, 4 | Pendente |
@@ -79,6 +79,13 @@ Achados candidatos: `SEC-01` (se houver exposição pública iminente) e CVEs cr
 
 **Critério de saída:** P0 de segurança fechados ou mitigados, com evidência e CI verde.
 
+**Encerramento (12/12/2026):** fase fechada por decisão registrada, sem correção artificial. Evidências:
+
+- `SEC-01` permanece condicional: a API roda apenas em loopback no Compose e não há exposição pública configurada; rate limiting entra na Fase 5 como endurecimento, não como emergência.
+- varredura OSV (`querybatch`) das 104 dependências Maven de runtime resolvidas do backend e do importador: nenhuma vulnerabilidade conhecida;
+- `npm --prefix frontend audit --audit-level=high`: 0 vulnerabilidades;
+- nenhuma CVE crítica aberta; os achados `DEP-*` são de alinhamento/atualização e pertencem à Fase 5.
+
 ### Fase 2 — Rede de proteção
 
 **Objetivo:** criar testes que permitam refatorar as fases seguintes sem cegueira.
@@ -95,6 +102,17 @@ Escopo:
 Achados relacionados: `TST-01`, `TST-02`, `TST-03`, `TST-04`, `TST-06`, `DB-03`, `CQ-07`.
 
 **Critério de saída:** a suíte crítica roda em CI e falha quando correção, versão, importação ou persistência quebram.
+
+**Evidências (12/12/2026):** a suíte passou de 15 para 68 testes (backend 8 → 34; importador 0 → 14; frontend 7 → 20):
+
+- `QuestionServiceTest` (21 testes): correção de `multiple_choice`, `true_false` e `numeric`, equivalência numérica (`2/4`, `0,5`, `1/2`, tolerância), respostas nulas/vazias/inválidas, tipo não suportado, questão de outra skill e seleção da versão marcada como corrente. A imposição de unicidade de `is_current` no banco continua na Fase 4 (`DB-01`); aqui a proteção é sobre qual versão o serviço escolhe.
+- `QuestionApiIntegrationTest` (4 testes): tentativa via HTTP, 400 para resposta inválida e dificuldade desconhecida, 404 para relações inexistentes, ausência de gabarito/explicação na listagem antes da tentativa e versão exibida = versão corrigida quando há versão nova não corrente.
+- `PostgresIntegrationTest` (2 testes): migração Flyway, coluna `jsonb` e fluxo de listagem/correção no PostgreSQL real via Zonky `embedded-postgres`. `DB-03` aceita Testcontainers ou Zonky; Zonky foi escolhido porque o ambiente local não tem Docker e a suíte passa a validar o dialeto real sem depender dele. Testcontainers continua sendo alternativa para o CI.
+- Importador (14 testes): `ValidatorTest` cobre IDs, pré-requisitos, ciclos e coerência de gabarito; `ContentImporterTest` importa um pack real duas vezes no PostgreSQL embutido e verifica parser, lição, JSONB, opções, IDs determinísticos e idempotência dos upserts. O schema espelho em `src/test/resources/schema.sql` é mínimo e deve convergir com a fonte única do backend na Fase 3/4.
+- Frontend (20 testes): `progress.test.ts` cobre persistência, evento, ordenação, limite e armazenamento corrompido; `PracticeRunner.test.tsx` cobre responder → corrigir → registrar tentativa → finalizar sessão → refazer, resposta numérica, erro da API e ausência de questões; `SessionHistory.test.tsx` cobre estado vazio, totais/percentual e atualização reativa do histórico.
+- Autenticação: por ADR-0003 não há login na v1; o progresso continua local e os testes acima cobrem a persistência em `localStorage` e a ausência de dados de usuário no fluxo.
+
+Comandos executados e verdes: `mvn -f backend/pom.xml test` (34), `mvn -f tools/content-importer/pom.xml test` (14), `npm --prefix frontend run typecheck`, `npm --prefix frontend test` (20), `npm --prefix frontend run build` e `npm --prefix frontend audit` (0 vulnerabilidades). A CI já executa esses mesmos comandos; falta apenas o run remoto do push para encerrar a fase.
 
 ### Fase 3 — Arquitetura (com escalabilidade/manutenibilidade absorvida)
 
