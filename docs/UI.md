@@ -42,7 +42,7 @@ A API nunca devolve o gabarito antes da tentativa. `POST /api/skills/{skillId}/q
 
 ## CORS
 
-O backend expõe `APP_CORS_ALLOWED_ORIGINS` (padrão `http://localhost:3000,http://127.0.0.1:3000`), separado por vírgula. Em produção, preencha com o domínio do frontend.
+O backend expõe `APP_CORS_ORIGINS` (padrão `http://localhost:3000,http://127.0.0.1:3000`), separado por vírgula e sem barra final. Em produção, preencha com o domínio do frontend. `APP_CORS_ALLOWED_ORIGINS` continua aceito por compatibilidade.
 
 ## Acessibilidade
 

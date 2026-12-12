@@ -15,7 +15,9 @@ public class HelloController {
         return Map.of("message", "Olá, Aprender+!");
     }
 
-    @GetMapping("/health")
+    // /api/v1/health e o caminho configurado no healthcheck do Render e ja
+    // antecipa a versao /api/v1 da ADR-0017. /api/health segue por compatibilidade.
+    @GetMapping({"/health", "/v1/health"})
     public Map<String, String> health() {
         return Map.of("status", "UP");
     }

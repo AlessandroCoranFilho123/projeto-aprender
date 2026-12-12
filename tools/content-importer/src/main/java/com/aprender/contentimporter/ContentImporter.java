@@ -22,9 +22,9 @@ public class ContentImporter {
     private static final Pattern FRONT_MATTER = Pattern.compile("\\A---\\s*\\n(.*?)\\n---\\s*\\n", Pattern.DOTALL);
 
     private static final String CONTENT_ROOT = System.getProperty("content.root", "content");
-    private static final String JDBC_URL = System.getProperty("db.url", "jdbc:postgresql://localhost:5432/aprender");
-    private static final String JDBC_USER = System.getProperty("db.user", "aprender");
-    private static final String JDBC_PASS = System.getProperty("db.pass", "");
+    private static final String JDBC_URL = DatabaseSettings.url();
+    private static final String JDBC_USER = DatabaseSettings.user();
+    private static final String JDBC_PASS = DatabaseSettings.password();
 
     private final ObjectMapper objectMapper = new ObjectMapper();
     private final Validator validator = new Validator();

@@ -53,6 +53,7 @@ projeto-aprender/
 │   ├── PEDAGOGY.md
 │   ├── ROADMAP.md
 │   ├── CONTRIBUTING.md
+│   ├── DEPLOY.md              # Vercel + Render + Neon
 │   ├── UI.md                 # telas, rotas, progresso local e CORS
 │   └── adr/                  # decisões de arquitetura (ADR 0001 a 0011)
 ├── start-dev.bat             # sobe backend (Postgres embutido) + frontend e abre o navegador
@@ -101,6 +102,17 @@ docker compose up
 ```
 
 - Banco (Postgres do Compose): `localhost:5432`
+
+### Deploy em produção
+
+- Frontend (Vercel): https://projeto-aprender-phi.vercel.app/
+- Backend (Render): https://projeto-aprender-api.onrender.com (health: `/api/v1/health`)
+- Banco: Neon (PostgreSQL), acessado apenas pelo Render
+
+O passo a passo de variaveis de ambiente, importacao do conteudo no Neon e
+smoke test esta em [`docs/DEPLOY.md`](docs/DEPLOY.md). O backend aceita
+`APP_DB_URL`/`APP_DB_USER`/`APP_DB_PASSWORD` e `APP_CORS_ORIGINS` (padrao do
+Render), alem de `PORT` injetada pela plataforma.
 
 ## Interface
 
