@@ -64,7 +64,7 @@ class ContentImporterTest {
     }
 
     @Test
-    void importsThePackAndIsIdempotentOnASecondRun() throws Exception {
+    void importsThePackIsIdempotentAndReimportsUpdates() throws Exception {
         ContentImporter importer = new ContentImporter();
         importer.run();
 
@@ -73,18 +73,57 @@ class ContentImporterTest {
         importer.run();
 
         assertImportedContent();
+
+        Path subjectDir = tempDir.resolve("content")
+                .resolve("mathematics")
+                .resolve("fundamentos");
+        writeSkills(subjectDir, "Adição atualizada");
+        writeQuestions(subjectDir, "Quanto é 4 + 3?", "a");
+
+        importer.run();
+
+        try (Connection conn = DriverManager.getConnection(jdbcUrl, "postgres", "")) {
+            assertRowCounts(conn);
+
+            try (Statement statement = conn.createStatement();
+                 ResultSet rs = statement.executeQuery(
+                         "select name from skill where code = 'test-add'")) {
+                assertTrue(rs.next());
+                assertEquals("Adição atualizada", rs.getString("name"));
+            }
+
+            try (Statement statement = conn.createStatement();
+                 ResultSet rs = statement.executeQuery("""
+                         select qv.statement_md, qv.answer_json #>> '{}' as answer_value
+                         from question q
+                         join question_version qv on qv.question_id = q.id
+                         where q.slug = 'q-mc-1'
+                         """)) {
+                assertTrue(rs.next());
+                assertEquals("Quanto é 4 + 3?", rs.getString("statement_md"));
+                assertEquals("a", rs.getString("answer_value"));
+            }
+
+            try (Statement statement = conn.createStatement();
+                 ResultSet rs = statement.executeQuery("""
+                         select option_id, is_correct
+                         from question_option
+                         order by option_id
+                         """)) {
+                assertTrue(rs.next());
+                assertEquals("a", rs.getString("option_id"));
+                assertTrue(rs.getBoolean("is_correct"));
+
+                assertTrue(rs.next());
+                assertEquals("b", rs.getString("option_id"));
+                assertFalse(rs.getBoolean("is_correct"));
+            }
+        }
     }
 
     private static void assertImportedContent() throws SQLException {
         try (Connection conn = DriverManager.getConnection(jdbcUrl, "postgres", "")) {
-            assertEquals(1, count(conn, "content_node"));
-            assertEquals(2, count(conn, "skill"));
-            assertEquals(1, count(conn, "skill_prerequisite"));
-            assertEquals(1, count(conn, "lesson"));
-            assertEquals(3, count(conn, "question"));
-            assertEquals(3, count(conn, "question_version"));
-            assertEquals(4, count(conn, "question_skill"));
-            assertEquals(2, count(conn, "question_option"));
+            assertRowCounts(conn);
 
             UUID expectedNode = UUID.nameUUIDFromBytes(
                     "mathematics::fundamentos".getBytes(StandardCharsets.UTF_8));
@@ -138,6 +177,17 @@ class ContentImporterTest {
         }
     }
 
+    private static void assertRowCounts(Connection conn) throws SQLException {
+        assertEquals(1, count(conn, "content_node"));
+        assertEquals(2, count(conn, "skill"));
+        assertEquals(1, count(conn, "skill_prerequisite"));
+        assertEquals(1, count(conn, "lesson"));
+        assertEquals(3, count(conn, "question"));
+        assertEquals(3, count(conn, "question_version"));
+        assertEquals(4, count(conn, "question_skill"));
+        assertEquals(2, count(conn, "question_option"));
+    }
+
     private static int count(Connection conn, String table) throws SQLException {
         try (Statement statement = conn.createStatement();
              ResultSet rs = statement.executeQuery("select count(*) from " + table)) {
@@ -184,24 +234,8 @@ class ContentImporterTest {
         Files.createDirectories(subjectDir.resolve("lessons"));
         Files.createDirectories(subjectDir.resolve("questions"));
 
-        Files.writeString(subjectDir.resolve("skills.yml"), """
-                discipline: mathematics
-                subject: fundamentos
-                title: Fundamentos de Matemática
-                description: Pack de teste do importador
-                order_index: 1
-                skills:
-                  - id: test-add
-                    name: Adição
-                    description: Somar números
-                    order_index: 101
-                  - id: test-sub
-                    name: Subtração
-                    description: Subtrair números
-                    order_index: 102
-                    prerequisites:
-                      - test-add
-                """);
+        writeSkills(subjectDir, "Adição");
+        writeQuestions(subjectDir, "Quanto é 2 + 3?", "b");
 
         Files.writeString(subjectDir.resolve("lessons").resolve("01-adicao.md"), """
                 ---
@@ -213,7 +247,31 @@ class ContentImporterTest {
 
                 Some os números.
                 """);
+    }
 
+    private static void writeSkills(Path subjectDir, String addName) throws IOException {
+        Files.writeString(subjectDir.resolve("skills.yml"), """
+                discipline: mathematics
+                subject: fundamentos
+                title: Fundamentos de Matemática
+                description: Pack de teste do importador
+                order_index: 1
+                skills:
+                  - id: test-add
+                    name: %s
+                    description: Somar números
+                    order_index: 101
+                  - id: test-sub
+                    name: Subtração
+                    description: Subtrair números
+                    order_index: 102
+                    prerequisites:
+                      - test-add
+                """.formatted(addName));
+    }
+
+    private static void writeQuestions(Path subjectDir, String multipleChoiceStatement,
+                                       String multipleChoiceAnswer) throws IOException {
         Files.writeString(subjectDir.resolve("questions").resolve("questoes.yml"), """
                 questions:
                   - id: q-mc-1
@@ -221,14 +279,14 @@ class ContentImporterTest {
                     difficulty: easy
                     skills:
                       - test-add
-                    statement: Quanto é 2 + 3?
+                    statement: %s
                     options:
                       - id: a
                         text: "$4$"
                         common_error: contou um a menos
                       - id: b
                         text: "$5$"
-                    answer: b
+                    answer: %s
                     explanation: 2 + 3 = 5.
                   - id: q-tf-1
                     type: true_false
@@ -249,6 +307,6 @@ class ContentImporterTest {
                       type: exact_value
                       value: "1/2"
                     explanation: Metade.
-                """);
+                """.formatted(multipleChoiceStatement, multipleChoiceAnswer));
     }
 }
