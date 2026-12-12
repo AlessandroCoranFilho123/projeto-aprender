@@ -318,5 +318,6 @@ Tratamento: atualizar a documentação na Fase 8, depois que arquitetura, banco,
 | Frontend | `npm test` | 2 arquivos, 7 testes, 0 falhas |
 | Frontend | `npm run build` | build de produção ok (Next.js 16.5.1) |
 | Frontend | `npm audit --audit-level=high` | 0 vulnerabilidades |
+| CI remota | run #1 | backend, importador e frontend verdes |
 
-A execução remota da CI depende do próximo push, que exige autorização explícita; até lá, o status da Fase 0 é “concluída localmente”.
+A CI remota passou no run #1 (commit `4bfd489`), com os três jobs verdes. O workflow foi atualizado para `actions/setup-java@v5` em commit de acompanhamento para eliminar os avisos de depreciação.

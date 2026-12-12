@@ -42,7 +42,7 @@ Severidade usada na consolidação da Fase 0:
 
 | Fase | Nome | Foco | Depende de | Status |
 |---:|---|---|---|---|
-| 0 | Consolidação e linha de base | Lista única de achados, deduplicação, tag e CI mínima | — | Concluída localmente — CI remota pendente de push |
+| 0 | Consolidação e linha de base | Lista única de achados, deduplicação, tag e CI mínima | — | Concluída — CI verde no baseline (run #1) |
 | 1 | Emergência de segurança | Apenas P0 de segurança e CVEs críticos | 0 | Pendente |
 | 2 | Rede de proteção | Testes dos fluxos críticos e da persistência | 1 | Pendente |
 | 3 | Arquitetura | Limites, responsabilidades, acoplamento e contratos | 2 | Pendente |
@@ -63,7 +63,7 @@ Entregáveis:
 - tag git `baseline-auditorias` no commit da Fase 0 (código idêntico ao baseline auditado `49eec5a`);
 - CI mínima em [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml), executando build e os testes existentes dos três módulos.
 
-**Critério de saída:** lista revisada, tag criada e CI verde no baseline. Os comandos da CI foram verificados localmente; a primeira execução remota ocorre no próximo push.
+**Critério de saída:** lista revisada, tag criada e CI verde no baseline. A CI remota passou no run #1 (commit `4bfd489`), com backend, importador e frontend verdes.
 
 ### Fase 1 — Emergência de segurança
 
