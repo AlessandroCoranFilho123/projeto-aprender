@@ -11,5 +11,16 @@ export default defineConfig({
     environment: 'jsdom',
     globals: true,
     include: ['src/**/*.{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}'],
+    coverage: {
+      provider: 'v8',
+      reporter: ['text', 'lcov'],
+      exclude: ['src/**/*.d.ts', 'src/**/*.test.*'],
+      thresholds: {
+        statements: 65,
+        branches: 55,
+        functions: 75,
+        lines: 65,
+      },
+    },
   },
 });

@@ -1,12 +1,15 @@
 'use client';
 
 import Link from 'next/link';
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import MarkdownRenderer, { RichText } from '@/components/MarkdownRenderer';
 import { api, AttemptResponse, Question } from '@/services/api';
+import { friendlyApiMessage } from '@/services/api-error';
 import { difficultyLabel } from '@/lib/content';
 import { recordAttempt, recordSession } from '@/lib/progress';
 
+// O pai deve remontar este componente com `key` quando a lista de questoes
+// muda; o estado interno nao e sincronizado por efeito de proposito.
 type PracticeRunnerProps = {
   questions: Question[];
   skillId: string;
@@ -34,16 +37,6 @@ export default function PracticeRunner({
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [finished, setFinished] = useState(questions.length === 0);
-
-  useEffect(() => {
-    setIndex(0);
-    setSelected(null);
-    setAnswers({});
-    setResult(null);
-    setError(null);
-    setSubmitting(false);
-    setFinished(questions.length === 0);
-  }, [questions]);
 
   function restart() {
     setIndex(0);
@@ -162,11 +155,7 @@ export default function PracticeRunner({
       }));
       setResult(response);
     } catch (submitError) {
-      setError(
-        submitError instanceof Error
-          ? submitError.message
-          : 'Não foi possível corrigir a resposta.'
-      );
+      setError(friendlyApiMessage(submitError));
     } finally {
       setSubmitting(false);
     }

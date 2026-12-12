@@ -1,3 +1,5 @@
+import { ApiError, kindForStatus } from './api-error';
+
 // No navegador, NEXT_PUBLIC_API_URL precisa apontar para um endereco alcancavel
 // pelo usuario. Em Docker, o servidor Next usa INTERNAL_API_URL para falar com
 // o backend pelo nome do servico, sem expor esse nome ao bundle do cliente.
@@ -9,17 +11,28 @@ const API_URL =
     : PUBLIC_API_URL;
 
 async function request(path: string, options: RequestInit = {}): Promise<Response> {
-  const res = await fetch(`${API_URL}${path}`, {
-    cache: 'no-store',
-    headers: {
-      'Content-Type': 'application/json',
-      ...options.headers,
-    },
-    ...options,
-  });
+  let res: Response;
+  try {
+    res = await fetch(`${API_URL}${path}`, {
+      cache: 'no-store',
+      headers: {
+        'Content-Type': 'application/json',
+        ...options.headers,
+      },
+      ...options,
+    });
+  } catch (cause) {
+    console.error('[api] falha de rede', { path });
+    throw new ApiError('Falha de rede ao chamar a API', { kind: 'network', cause });
+  }
   if (!res.ok) {
-    const text = await res.text().catch(() => '');
-    throw new Error(`API ${res.status} ${res.statusText}: ${text}`);
+    // Drena o corpo sem renderiza-lo: detalhes internos ficam no console.
+    await res.text().catch(() => '');
+    console.error('[api] resposta de erro', { path, status: res.status });
+    throw new ApiError(`API ${res.status}`, {
+      kind: kindForStatus(res.status),
+      status: res.status,
+    });
   }
   return res;
 }

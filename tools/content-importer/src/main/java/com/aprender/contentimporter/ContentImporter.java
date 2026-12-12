@@ -5,8 +5,7 @@ import com.aprender.contentimporter.model.OptionDef;
 import com.aprender.contentimporter.model.QuestionDef;
 import com.aprender.contentimporter.model.SkillDef;
 import com.aprender.contentimporter.validator.Validator;
-import com.fasterxml.jackson.databind.ObjectMapper;
-import org.yaml.snakeyaml.Yaml;
+import tools.jackson.databind.ObjectMapper;
 
 import java.io.*;
 import java.nio.file.*;
@@ -21,7 +20,9 @@ public class ContentImporter {
 
     private static final Pattern FRONT_MATTER = Pattern.compile("\\A---\\s*\\n(.*?)\\n---\\s*\\n", Pattern.DOTALL);
 
-    private static final String CONTENT_ROOT = System.getProperty("content.root", "content");
+    // Precedencia: -Dcontent.root, depois CONTENT_ROOT (compose), depois ./content.
+    private static final String CONTENT_ROOT = System.getProperty(
+            "content.root", System.getenv().getOrDefault("CONTENT_ROOT", "content"));
     private static final String JDBC_URL = DatabaseSettings.url();
     private static final String JDBC_USER = DatabaseSettings.user();
     private static final String JDBC_PASS = DatabaseSettings.password();
@@ -31,44 +32,115 @@ public class ContentImporter {
 
     public static void main(String[] args) throws Exception {
         ContentImporter importer = new ContentImporter();
+        if (Arrays.asList(args).contains("--validate-only")) {
+            importer.validateContent();
+            return;
+        }
         importer.run();
     }
 
     public void run() throws Exception {
+        Path contentRoot = contentRoot();
+        List<Path> subjectDirs = discoverSubjectDirs(contentRoot);
+
+        if (subjectDirs.isEmpty()) {
+            System.out.println("Nenhum skills.yml encontrado em " + contentRoot.toAbsolutePath());
+            return;
+        }
+
+        try (Connection conn = DriverManager.getConnection(JDBC_URL, JDBC_USER, JDBC_PASS)) {
+            conn.setAutoCommit(false);
+
+            for (Path subjectDir : subjectDirs) {
+                importSubject(conn, subjectDir);
+            }
+
+            conn.commit();
+            System.out.println("Importacao concluida com sucesso.");
+        } catch (SQLException e) {
+            System.err.println("Erro durante a importacao: " + e.getMessage());
+            throw e;
+        }
+    }
+
+    /**
+     * Valida o pacote de conteudo em disco sem tocar no banco. Usado pela CI
+     * para impedir que conteudo invalido seja mesclado.
+     */
+    public void validateContent() throws Exception {
+        Path contentRoot = contentRoot();
+        List<Path> subjectDirs = discoverSubjectDirs(contentRoot);
+        if (subjectDirs.isEmpty()) {
+            throw new IllegalStateException(
+                    "Nenhum skills.yml encontrado em " + contentRoot.toAbsolutePath());
+        }
+        for (Path subjectDir : subjectDirs) {
+            validateSubject(subjectDir);
+        }
+        System.out.println("Validacao de conteudo OK: " + subjectDirs.size()
+                + " pacote(s) em " + contentRoot.toAbsolutePath());
+    }
+
+    private Path contentRoot() {
         Path contentRoot = Paths.get(CONTENT_ROOT);
         if (!Files.isDirectory(contentRoot)) {
             throw new IllegalStateException("Diretorio de conteudo nao encontrado: " + contentRoot.toAbsolutePath());
         }
+        return contentRoot;
+    }
 
-        // Descobre disciplinas/materias: content/<discipline>/<subject>/
+    private List<Path> discoverSubjectDirs(Path contentRoot) throws IOException {
         try (var stream = Files.walk(contentRoot)) {
-            List<Path> subjectDirs = stream
+            return stream
                     .filter(Files::isDirectory)
-                    .filter(p -> {
-                        Path skillsYml = p.resolve("skills.yml");
-                        return Files.isRegularFile(skillsYml);
-                    })
+                    .filter(p -> Files.isRegularFile(p.resolve("skills.yml")))
+                    .sorted()
                     .collect(Collectors.toList());
+        }
+    }
 
-            if (subjectDirs.isEmpty()) {
-                System.out.println("Nenhum skills.yml encontrado em " + contentRoot.toAbsolutePath());
-                return;
-            }
+    private void validateSubject(Path subjectDir) throws IOException {
+        ContentPack pack = loadSkillsYml(subjectDir.resolve("skills.yml"));
+        Validator.ValidationResult result = validator.validate(pack);
+        if (!result.valid()) {
+            throw new IllegalStateException(
+                    "Validacao falhou para " + subjectDir + ": " + result.errors());
+        }
 
-            try (Connection conn = DriverManager.getConnection(JDBC_URL, JDBC_USER, JDBC_PASS)) {
-                conn.setAutoCommit(false);
+        Set<String> knownSkillIds = pack.getSkills().stream()
+                .map(SkillDef::getId)
+                .collect(Collectors.toSet());
 
-                for (Path subjectDir : subjectDirs) {
-                    importSubject(conn, subjectDir);
+        Path lessonsDir = subjectDir.resolve("lessons");
+        if (Files.isDirectory(lessonsDir)) {
+            try (var lessonStream = Files.list(lessonsDir)) {
+                for (Path lessonFile : lessonStream
+                        .filter(p -> p.toString().endsWith(".md"))
+                        .sorted()
+                        .collect(Collectors.toList())) {
+                    LessonSource source = readLesson(lessonFile, pack);
+                    if (source.skillCode() != null && !knownSkillIds.contains(source.skillCode())) {
+                        throw new IllegalStateException(
+                                "Licao " + lessonFile + " referencia skill desconhecida: "
+                                        + source.skillCode());
+                    }
                 }
-
-                conn.commit();
-                System.out.println("Importacao concluida com sucesso.");
-            } catch (SQLException e) {
-                System.err.println("Erro durante a importacao: " + e.getMessage());
-                throw e;
             }
         }
+
+        Path questionsYml = subjectDir.resolve("questions").resolve("questoes.yml");
+        if (Files.isRegularFile(questionsYml)) {
+            for (QuestionDef q : loadQuestionsYml(questionsYml)) {
+                List<String> errors = new ArrayList<>();
+                validator.validateQuestion(q, knownSkillIds, errors);
+                if (!errors.isEmpty()) {
+                    throw new IllegalStateException(
+                            "Validacao de questao falhou para " + q.getId() + ": " + errors);
+                }
+            }
+        }
+
+        System.out.println("Validacao OK para " + subjectDir + " (" + pack.getSkills().size() + " skills)");
     }
 
     private void importSubject(Connection conn, Path subjectDir) throws Exception {
@@ -155,76 +227,119 @@ public class ContentImporter {
     /* ---------- YAML loaders ---------- */
 
     private ContentPack loadSkillsYml(Path path) throws IOException {
-        Yaml yaml = new Yaml();
-        try (InputStream is = Files.newInputStream(path)) {
-            Map<String, Object> raw = yaml.load(is);
-            ContentPack pack = new ContentPack();
-            pack.setDiscipline((String) raw.get("discipline"));
-            pack.setSubject((String) raw.get("subject"));
-            pack.setTitle((String) raw.get("title"));
-            pack.setDescription((String) raw.get("description"));
-            Object orderRaw = raw.get("order_index");
-            if (orderRaw instanceof Number number) {
-                pack.setOrderIndex(number.intValue());
-            }
-
-            List<Map<String, Object>> skillsRaw = (List<Map<String, Object>>) raw.get("skills");
-            List<SkillDef> skills = new ArrayList<>();
-            for (Map<String, Object> sr : skillsRaw) {
-                SkillDef s = new SkillDef();
-                s.setId((String) sr.get("id"));
-                s.setName((String) sr.get("name"));
-                s.setDescription((String) sr.get("description"));
-                s.setOrderIndex(((Number) sr.get("order_index")).intValue());
-                Object prereqRaw = sr.get("prerequisites");
-                if (prereqRaw != null) {
-                    s.setPrerequisites((List<String>) prereqRaw);
-                }
-                skills.add(s);
-            }
-            pack.setSkills(skills);
-            return pack;
+        Map<String, Object> raw = YamlLoader.loadMap(path);
+        ContentPack pack = new ContentPack();
+        pack.setDiscipline((String) raw.get("discipline"));
+        pack.setSubject((String) raw.get("subject"));
+        pack.setTitle((String) raw.get("title"));
+        pack.setDescription((String) raw.get("description"));
+        Object orderRaw = raw.get("order_index");
+        if (orderRaw instanceof Number number) {
+            pack.setOrderIndex(number.intValue());
         }
+
+        if (!(raw.get("skills") instanceof List<?> skillsList)) {
+            throw new IllegalArgumentException(
+                    "Campo 'skills' ausente ou invalido em " + path);
+        }
+        List<SkillDef> skills = new ArrayList<>();
+        for (Object item : skillsList) {
+            Map<String, Object> sr = asStringKeyedMap(item, path);
+            SkillDef s = new SkillDef();
+            s.setId((String) sr.get("id"));
+            s.setName((String) sr.get("name"));
+            s.setDescription((String) sr.get("description"));
+            Object skillOrder = sr.get("order_index");
+            if (!(skillOrder instanceof Number number)) {
+                throw new IllegalArgumentException(
+                        "Skill sem 'order_index' numerico em " + path + ": " + sr.get("id"));
+            }
+            s.setOrderIndex(number.intValue());
+            Object prereqRaw = sr.get("prerequisites");
+            if (prereqRaw != null) {
+                s.setPrerequisites(asStringList(prereqRaw, path));
+            }
+            skills.add(s);
+        }
+        pack.setSkills(skills);
+        return pack;
     }
 
     @SuppressWarnings("unchecked")
     private List<QuestionDef> loadQuestionsYml(Path path) throws IOException {
-        Yaml yaml = new Yaml();
-        try (InputStream is = Files.newInputStream(path)) {
-            Map<String, Object> raw = yaml.load(is);
-            List<Map<String, Object>> list = (List<Map<String, Object>>) raw.get("questions");
-            List<QuestionDef> questions = new ArrayList<>();
-            for (Map<String, Object> qr : list) {
-                QuestionDef q = new QuestionDef();
-                q.setId((String) qr.get("id"));
-                q.setType((String) qr.get("type"));
-                q.setDifficulty((String) qr.get("difficulty"));
-                Object skillsRaw = qr.get("skills");
-                if (skillsRaw != null) {
-                    q.setSkills((List<String>) skillsRaw);
-                }
-                q.setStatement((String) qr.get("statement"));
-
-                Object optsRaw = qr.get("options");
-                if (optsRaw != null) {
-                    List<Map<String, String>> opts = (List<Map<String, String>>) optsRaw;
-                    List<OptionDef> optionList = new ArrayList<>();
-                    for (Map<String, String> o : opts) {
-                        OptionDef od = new OptionDef();
-                        od.setId(o.get("id"));
-                        od.setText(o.get("text"));
-                        od.setCommonError(o.get("common_error"));
-                        optionList.add(od);
-                    }
-                    q.setOptions(optionList);
-                }
-
-                q.setAnswer(qr.get("answer"));
-                q.setExplanation((String) qr.get("explanation"));
-                questions.add(q);
-            }
-            return questions;
+        Map<String, Object> raw = YamlLoader.loadMap(path);
+        if (!(raw.get("questions") instanceof List<?> list)) {
+            throw new IllegalArgumentException(
+                    "Campo 'questions' ausente ou invalido em " + path);
         }
+        List<QuestionDef> questions = new ArrayList<>();
+        for (Object item : list) {
+            Map<String, Object> qr = asStringKeyedMap(item, path);
+            QuestionDef q = new QuestionDef();
+            q.setId((String) qr.get("id"));
+            q.setType((String) qr.get("type"));
+            q.setDifficulty((String) qr.get("difficulty"));
+            Object skillsRaw = qr.get("skills");
+            if (skillsRaw != null) {
+                q.setSkills(asStringList(skillsRaw, path));
+            }
+            q.setStatement((String) qr.get("statement"));
+
+            Object optsRaw = qr.get("options");
+            if (optsRaw != null) {
+                if (!(optsRaw instanceof List<?> optsList)) {
+                    throw new IllegalArgumentException(
+                            "Campo 'options' invalido na questao " + q.getId() + " em " + path);
+                }
+                List<OptionDef> optionList = new ArrayList<>();
+                for (Object optionItem : optsList) {
+                    Map<String, Object> o = asStringKeyedMap(optionItem, path);
+                    OptionDef od = new OptionDef();
+                    od.setId((String) o.get("id"));
+                    od.setText((String) o.get("text"));
+                    od.setCommonError((String) o.get("common_error"));
+                    optionList.add(od);
+                }
+                q.setOptions(optionList);
+            }
+
+            q.setAnswer(qr.get("answer"));
+            q.setExplanation((String) qr.get("explanation"));
+            questions.add(q);
+        }
+        return questions;
+    }
+
+    private static Map<String, Object> asStringKeyedMap(Object value, Path path) {
+        if (!(value instanceof Map<?, ?> map)) {
+            throw new IllegalArgumentException(
+                    "Esperado objeto YAML em " + path + ", encontrado: " + value);
+        }
+        Map<String, Object> result = new LinkedHashMap<>();
+        for (Map.Entry<?, ?> entry : map.entrySet()) {
+            if (!(entry.getKey() instanceof String key)) {
+                throw new IllegalArgumentException(
+                        "Chave YAML nao textual em " + path + ": " + entry.getKey());
+            }
+            result.put(key, entry.getValue());
+        }
+        return result;
+    }
+
+    private static List<String> asStringList(Object value, Path path) {
+        if (!(value instanceof List<?> list)) {
+            throw new IllegalArgumentException(
+                    "Esperada lista YAML em " + path + ", encontrado: " + value);
+        }
+        List<String> result = new ArrayList<>();
+        for (Object item : list) {
+            if (!(item instanceof String text)) {
+                throw new IllegalArgumentException(
+                        "Esperado texto na lista YAML em " + path + ", encontrado: " + item);
+            }
+            result.add(text);
+        }
+        return result;
     }
 
     /* ---------- JDBC upserts ---------- */

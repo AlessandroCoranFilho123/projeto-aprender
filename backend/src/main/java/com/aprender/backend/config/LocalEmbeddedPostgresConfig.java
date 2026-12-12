@@ -13,8 +13,10 @@ import org.springframework.context.annotation.Profile;
 import javax.sql.DataSource;
 import java.nio.file.Path;
 import java.sql.Connection;
+import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.Statement;
+import java.util.regex.Pattern;
 
 /**
  * Banco de desenvolvimento sem instalação: sobe um PostgreSQL real embutido
@@ -27,6 +29,7 @@ import java.sql.Statement;
 public class LocalEmbeddedPostgresConfig {
 
     private static final Logger log = LoggerFactory.getLogger(LocalEmbeddedPostgresConfig.class);
+    private static final Pattern DATABASE_NAME = Pattern.compile("^[a-z_][a-z0-9_]*$");
 
     @Bean(destroyMethod = "close")
     public EmbeddedPostgres embeddedPostgres(
@@ -50,15 +53,29 @@ public class LocalEmbeddedPostgresConfig {
     }
 
     private void ensureDatabase(EmbeddedPostgres pg, String dbName) throws Exception {
+        assertValidDatabaseName(dbName);
+        String quotedName = '"' + dbName + '"';
         try (Connection c = pg.getPostgresDatabase().getConnection();
+             PreparedStatement exists = c.prepareStatement(
+                     "select 1 from pg_database where datname = ?");
              Statement st = c.createStatement()) {
-            try (ResultSet rs = st.executeQuery(
-                    "select 1 from pg_database where datname = '" + dbName + "'")) {
+            exists.setString(1, dbName);
+            try (ResultSet rs = exists.executeQuery()) {
                 if (!rs.next()) {
-                    st.execute("create database " + dbName);
+                    st.execute("create database " + quotedName);
                     log.info("Banco '{}' criado", dbName);
                 }
             }
+        }
+    }
+
+    /**
+     * O nome do banco local e constante hoje, mas validar e citar o
+     * identificador evita SQL fragil se o valor virar configuracao (SEC-06).
+     */
+    static void assertValidDatabaseName(String dbName) {
+        if (dbName == null || !DATABASE_NAME.matcher(dbName).matches()) {
+            throw new IllegalArgumentException("Nome de banco invalido: " + dbName);
         }
     }
 }

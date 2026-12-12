@@ -34,6 +34,7 @@ export default async function QuestionPage({ params }: Props) {
       </p>
 
       <PracticeRunner
+        key={`${skillId}-${sessionQuestions[0]?.id ?? 'empty'}-${sessionQuestions.length}`}
         questions={sessionQuestions}
         skillId={skillId}
         skillName={skillName}

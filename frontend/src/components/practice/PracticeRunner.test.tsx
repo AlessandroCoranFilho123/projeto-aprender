@@ -3,6 +3,7 @@ import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import PracticeRunner from './PracticeRunner';
 import { api, Question } from '@/services/api';
+import { ApiError } from '@/services/api-error';
 import { readAttempts, readSessions } from '@/lib/progress';
 
 vi.mock('@/services/api', () => ({
@@ -130,7 +131,7 @@ describe('PracticeRunner', () => {
 
   it('mostra o erro da API e não registra tentativa quando a correção falha', async () => {
     vi.mocked(api.submitAttempt).mockRejectedValue(
-      new Error('API 500 Internal Server Error')
+      new ApiError('API 500', { kind: 'server', status: 500 })
     );
 
     renderRunner([multipleChoice]);
@@ -139,7 +140,8 @@ describe('PracticeRunner', () => {
     submit();
 
     const alert = await screen.findByRole('alert');
-    expect(alert.textContent).toContain('API 500');
+    expect(alert.textContent).not.toContain('API 500');
+    expect(alert.textContent).toContain('O servico de correcao esta indisponivel');
     expect(readAttempts()).toEqual([]);
     expect(screen.queryByText('Correto.')).toBeNull();
     expect(

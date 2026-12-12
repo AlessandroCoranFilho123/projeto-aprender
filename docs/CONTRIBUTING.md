@@ -42,11 +42,11 @@ O importador valida: IDs únicos, ausência de ciclos no grafo de habilidades, g
 
 ## 3. Fluxo de trabalho
 
-1. Crie uma branch a partir de `main`.
+1. Crie uma branch a partir de `master`.
 2. Faça alterações pequenas e commite (Conventional Commits).
 3. Abra um Pull Request descrevendo o que mudou e por quê.
-4. Rode localmente antes do PR: `mvn -f backend/pom.xml test`, `mvn -f tools/content-importer/pom.xml test`, `npm ci && npm run typecheck && npm test && npm run build` em `frontend/`. O CI (GitHub Actions) ainda não está configurado.
-5. Após revisão e aprovação, faça merge em `main`.
+4. Rode localmente antes do PR: `mvn -f backend/pom.xml verify`, `mvn -f tools/content-importer/pom.xml verify` e `mvn -f tools/content-importer/pom.xml exec:java -Dexec.args=--validate-only`, além de `npm ci && npm run lint && npm run typecheck && npm run test:coverage && npm run build` em `frontend/`. O CI (GitHub Actions) executa os mesmos passos, mais SpotBugs/JaCoCo, Gitleaks, OSV-Scanner, build das imagens Docker e `npm audit --audit-level=high`.
+5. Após revisão e aprovação, faça merge em `master`.
 
 ---
 

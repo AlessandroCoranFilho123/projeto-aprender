@@ -46,6 +46,16 @@ Variaveis de ambiente obrigatorias:
 | `APP_DB_PASSWORD` | senha do Neon |
 | `APP_CORS_ORIGINS` | `https://projeto-aprender-phi.vercel.app` (sem barra final) |
 
+Opcionais (o backend tem padroes seguros):
+
+| Variavel | Padrao | Descricao |
+|---|---|---|
+| `APP_RATE_LIMIT_ENABLED` | `true` | Liga/desliga o rate limit por IP |
+| `APP_RATE_LIMIT_REQUESTS_PER_WINDOW` | `300` | Leituras por IP por janela |
+| `APP_RATE_LIMIT_ATTEMPTS_PER_WINDOW` | `30` | POST de tentativa por IP por janela |
+| `APP_RATE_LIMIT_WINDOW_SECONDS` | `60` | Janela do rate limit |
+| `APP_DB_POOL_SIZE` | `5` | Conexoes do pool Hikari |
+
 O Render injeta `PORT` (padrao `10000`); o backend le `PORT` automaticamente.
 O Render nao tem runtime Java nativo: o servico precisa usar **Docker**. O
 `backend/Dockerfile` faz build multi-stage com Java 21 e nao exige `target/`
@@ -69,6 +79,17 @@ mvn -f tools/content-importer/pom.xml exec:java
 Alternativa: preencha `APP_DB_URL`, `APP_DB_USER` e `APP_DB_PASSWORD` em um
 `.env` local e carregue antes de rodar o Maven. O importador valida o pacote,
 usa uma transacao e pode ser executado novamente (upsert idempotente).
+
+Outra alternativa local, sem Java instalado, usa o Compose (banco e importador
+na mesma rede). O profile `import` nao sobe com o `docker compose up` normal:
+
+```powershell
+docker compose --profile import up importer
+```
+
+O container le `./content` como somente leitura e usa as variaveis
+`APP_DB_URL`, `APP_DB_USER` e `APP_DB_PASSWORD` (localmente, o Compose ja
+aponta `APP_DB_URL` para o Postgres do servico `postgres`).
 
 Verifique depois:
 
@@ -114,6 +135,25 @@ CORS, confira `APP_CORS_ORIGINS` no Render: a origem deve ser exatamente
 `https://projeto-aprender-phi.vercel.app`, sem barra no final (o backend tambem
 normaliza barras, mas o valor correto evita duvidas).
 
+## Inventario de variaveis
+
+| Variavel | Onde aparece | Sensivel | Uso |
+|---|---|---|---|
+| `APP_DB_URL` / `DB_URL` | backend, importador | nao (senha fica fora) | URL JDBC ou `postgresql://` do Neon |
+| `APP_DB_USER` / `DB_USERNAME` | backend, importador | sim | usuario do banco |
+| `APP_DB_PASSWORD` / `DB_PASSWORD` | backend, importador | sim | senha do banco |
+| `POSTGRES_PASSWORD` | compose local | sim | senha do Postgres local |
+| `APP_CORS_ORIGINS` | backend | nao | origens permitidas (virgula) |
+| `APP_RATE_LIMIT_*` | backend | nao | limites por IP |
+| `APP_DB_POOL_SIZE` | backend | nao | tamanho do pool Hikari |
+| `PORT` | Render, backend | nao | porta HTTP (o Render injeta `10000`) |
+| `SPRING_PROFILES_ACTIVE` | backend | nao | `local`, `docker` ou vazio |
+| `CONTENT_ROOT` | importador/compose | nao | diretorio do conteudo (padrao `content`) |
+| `NEXT_PUBLIC_API_URL` | Vercel, frontend | nao | URL publica da API no bundle |
+| `INTERNAL_API_URL` | Vercel, frontend (server) | nao | URL usada pelo servidor Next |
+
+Nenhum desses valores deve ser commitado; `.env` esta no `.gitignore`.
+
 ## Observacoes
 
 - O Render free tier hiberna; a primeira requisicao pode demorar dezenas de
@@ -122,3 +162,22 @@ normaliza barras, mas o valor correto evita duvidas).
 - Nao exponha o banco publicamente sem necessidade. O Neon ja exige TLS.
 - Nunca commit `.env`, dumps, senhas ou tokens. Se um segredo vazar, rotacione-o
   no Neon/Render e verifique o historico antes de novo push.
+- As imagens nos Dockerfiles e no Compose sao fixadas por digest (INF-05). Para
+  atualizar, resolva o digest novo da tag no Docker Hub e atualize Dockerfile e
+  `docker-compose.yml` juntos; depois rode `docker compose build` localmente.
+- O CI roda em todo push/PR: backend (testes + JaCoCo + SpotBugs), importador
+  (testes, validacao do conteudo), frontend (lint, tipos, testes com cobertura,
+  build, `npm audit --audit-level=high`), build das tres imagens Docker e
+  Gitleaks. O OSV-Scanner roda separado em `.github/workflows/osv-scan.yml` e
+  publica em Security > Code scanning.
+- HSTS e `upgrade-insecure-requests` sao enviados apenas em producao
+  (`next.config.mjs`); em desenvolvimento o CSP libera `unsafe-eval` para o HMR.
+
+## Limitacoes conhecidas
+
+- Nao ha E2E (Playwright) no CI ainda; o fluxo critico e coberto por testes de
+  componente e integracao.
+- O rate limit e em memoria por instancia; com mais de uma instancia, o limite
+  efetivo multiplica. Use o proxy (Render/Cloudflare) como limite primario.
+- `docker compose config` valida o Compose no CI, mas o build real roda apenas
+  na maquina que tiver Docker; este ambiente de desenvolvimento nao tem Docker.

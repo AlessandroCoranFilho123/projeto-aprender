@@ -25,6 +25,13 @@ type DisciplineOption = {
   subjects: SubjectOverview[];
 };
 
+let sessionSequence = 0;
+
+function nextSessionId(skillId: string) {
+  sessionSequence += 1;
+  return `${skillId}-${sessionSequence}`;
+}
+
 function shuffle<T>(items: T[]): T[] {
   const copy = [...items];
   for (let index = copy.length - 1; index > 0; index -= 1) {
@@ -116,7 +123,7 @@ export default function PracticeLauncher({
     setError(null);
   }
 
-  async function startSession() {
+  async function handleStartSession() {
     if (!subject || !skill) return;
 
     setLoading(true);
@@ -152,7 +159,7 @@ export default function PracticeLauncher({
       questions = shuffle(questions).slice(0, Math.min(count, questions.length));
 
       setActive({
-        id: `${skill.id}-${Date.now()}`,
+        id: nextSessionId(skill.id),
         questions,
         skillId: skill.id,
         skillName: skill.name,
@@ -331,7 +338,7 @@ export default function PracticeLauncher({
             type="button"
             className="btn"
             style={{ marginTop: 14 }}
-            onClick={startSession}
+            onClick={handleStartSession}
             disabled={loading || !skill || available === 0}
           >
             {loading ? 'Carregando…' : 'Iniciar sessão'}

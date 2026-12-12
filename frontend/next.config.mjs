@@ -1,3 +1,5 @@
+import { buildSecurityHeaders } from './src/lib/security-headers.mjs';
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
@@ -6,31 +8,26 @@ const nextConfig = {
   devIndicators: false,
   // Evita que o Turbopack use um lockfile fora deste repositorio como raiz.
   turbopack: {
-    root: __dirname,
+    root: import.meta.dirname,
   },
   // Modo cliente: sem API routes próprias (ADR-0005)
   // Todas as chamadas vão para o backend via NEXT_PUBLIC_API_URL
   async rewrites() {
     return [];
   },
-  // Cabecalhos de defesa em profundidade. O CSP fica de fora enquanto o
-  // Next.js ainda injeta scripts inline no HTML inicial.
+  // Cabecalhos de defesa em profundidade (SEC-02). O CSP e gerado em
+  // src/lib/security-headers.mjs; HSTS so em producao (HTTPS garantido).
   async headers() {
     return [
       {
         source: '/(.*)',
-        headers: [
-          { key: 'X-Content-Type-Options', value: 'nosniff' },
-          { key: 'X-Frame-Options', value: 'DENY' },
-          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
-          {
-            key: 'Permissions-Policy',
-            value: 'camera=(), microphone=(), geolocation=()',
-          },
-        ],
+        headers: buildSecurityHeaders({
+          apiUrl: process.env.NEXT_PUBLIC_API_URL,
+          isProduction: process.env.NODE_ENV === 'production',
+        }),
       },
     ];
   },
 };
 
-module.exports = nextConfig;
+export default nextConfig;
