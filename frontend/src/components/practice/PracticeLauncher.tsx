@@ -1,13 +1,15 @@
 'use client';
 
-import React, { useState } from 'react';
+import { useState } from 'react';
 import PracticeRunner from '@/components/practice/PracticeRunner';
 import {
+  DisciplineGroup,
   difficultyLabel,
-  disciplineLabel,
+  groupSubjectsByDiscipline,
   SubjectOverview,
 } from '@/lib/content';
 import { api, Question } from '@/services/api';
+import { friendlyApiMessage } from '@/services/api-error';
 
 type PracticeLauncherProps = {
   subjects: SubjectOverview[];
@@ -23,26 +25,11 @@ type ActiveSession = {
   difficulty: string;
 };
 
-type DisciplineOption = {
-  id: string;
-  label: string;
-  subjects: SubjectOverview[];
-};
-
 let sessionSequence = 0;
 
 function nextSessionId(skillId: string) {
   sessionSequence += 1;
   return `${skillId}-${sessionSequence}`;
-}
-
-function shuffle<T>(items: T[]): T[] {
-  const copy = [...items];
-  for (let index = copy.length - 1; index > 0; index -= 1) {
-    const randomIndex = Math.floor(Math.random() * (index + 1));
-    [copy[index], copy[randomIndex]] = [copy[randomIndex], copy[index]];
-  }
-  return copy;
 }
 
 export default function PracticeLauncher({
@@ -69,25 +56,7 @@ export default function PracticeLauncher({
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const disciplines: DisciplineOption[] = [];
-  for (const item of subjects) {
-    const existing = disciplines.find(
-      (discipline) => discipline.id === item.discipline
-    );
-    if (existing) {
-      existing.subjects.push(item);
-    } else {
-      disciplines.push({
-        id: item.discipline,
-        label: disciplineLabel(item.discipline),
-        subjects: [item],
-      });
-    }
-  }
-  for (const discipline of disciplines) {
-    discipline.subjects.sort((a, b) => a.orderIndex - b.orderIndex);
-  }
-  disciplines.sort((a, b) => a.label.localeCompare(b.label, 'pt-BR'));
+  const disciplines: DisciplineGroup[] = groupSubjectsByDiscipline(subjects);
 
   const disciplineSubjects =
     disciplines.find((discipline) => discipline.id === disciplineId)
@@ -132,40 +101,31 @@ export default function PracticeLauncher({
     setError(null);
 
     try {
-      let questions = await api.listQuestions(
-        skill.id,
-        difficulty === 'all' ? undefined : difficulty
-      );
+      const session = await api.practiceSession(skill.id, {
+        limit: count,
+        difficulty: difficulty === 'all' ? undefined : difficulty,
+      });
 
-      if (difficulty !== 'all') {
-        questions = questions.filter(
-          (question) => question.difficulty === difficulty
-        );
-      }
-
-      if (questions.length === 0) {
+      if (session.items.length === 0) {
         const level =
           difficulty === 'all'
             ? 'neste tópico'
             : `no nível ${difficultyLabel(difficulty).toLowerCase()}`;
         setError(
-          totalAvailable > 0
-            ? `Nenhuma questão ${level}. Este tópico tem ${totalAvailable} ${
-                totalAvailable === 1 ? 'questão' : 'questões'
-              } no total; selecione "Todas" para praticar.`
-            : 'Este tópico ainda não tem questões disponíveis.'
+          session.availableCount > 0
+            ? `A sessão não retornou questões ${level}. Tente novamente.`
+            : totalAvailable > 0
+              ? `Nenhuma questão ${level}. Este tópico tem ${totalAvailable} ${
+                  totalAvailable === 1 ? 'questão' : 'questões'
+                } no total; selecione "Todas" para praticar.`
+              : 'Este tópico ainda não tem questões disponíveis.'
         );
         return;
       }
 
-      questions = shuffle(questions).slice(
-        0,
-        Math.min(count, questions.length)
-      );
-
       setActive({
         id: nextSessionId(skill.id),
-        questions,
+        questions: session.items,
         skillId: skill.id,
         skillName: skill.name,
         subjectTitle: subject.title,
@@ -173,11 +133,7 @@ export default function PracticeLauncher({
       });
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } catch (startError) {
-      setError(
-        startError instanceof Error
-          ? startError.message
-          : 'Não foi possível carregar as questões.'
-      );
+      setError(friendlyApiMessage(startError));
     } finally {
       setLoading(false);
     }
@@ -202,6 +158,7 @@ export default function PracticeLauncher({
           skillId={active.skillId}
           skillName={active.skillName}
           subjectTitle={active.subjectTitle}
+          onExit={() => setActive(null)}
         />
       </div>
     );
@@ -223,10 +180,10 @@ export default function PracticeLauncher({
 
       {subjects.length === 0 ? (
         <div className="card empty">
-          <h2>Conteúdo indisponível</h2>
+          <h2>Catálogo vazio</h2>
           <p>
-            Não foi possível carregar os temas agora. Tente recarregar a página
-            em instantes.
+            Nenhum tema foi publicado ainda. Rode o importador de conteúdo ou
+            volte mais tarde.
           </p>
         </div>
       ) : (

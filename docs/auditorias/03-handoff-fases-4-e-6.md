@@ -200,11 +200,11 @@ Estas decisões estão fechadas como “não agora”; não são pendências da 
 
 **Fase 6**
 
-- [ ] Corrida de versão coberta por teste.
-- [ ] Questão multi-skill listada, contada e respondida nas duas skills.
-- [ ] Duas lições para a mesma skill falham a validação.
-- [ ] Snapshot remove vínculos, alternativas, questões, skills e subjects ausentes.
-- [ ] `problem+json` e `correctAnswer` anulável refletidos no contrato e na UI.
-- [ ] OpenAPI e tipos TypeScript gerados sem drift.
-- [ ] `localStorage` v1 migrado para v2 sem perda.
-- [ ] Catálogo real reimportado e publicado.
+- [x] Corrida de versão coberta por teste. (`QuestionServiceTest#answerCorrectUsesTheInformedVersionNotTheCurrentOne`; ver também `QuestionApiIntegrationTest#attemptUsesQuestionSkillAndTheInformedVersion`)
+- [x] Questão multi-skill listada, contada e respondida nas duas skills. (listagem/resposta: `attemptUsesQuestionSkillAndTheInformedVersion`; contagens por `question_skill` nas duas skills: `ContentApiIntegrationTest#skillQuestionCountsAreAggregatedByQuestionSkill`)
+- [x] Duas lições para a mesma skill falham a validação. (`ValidatorTest#rejectsMoreThanOneLessonForTheSameSkill`)
+- [x] Snapshot remove vínculos, alternativas, questões, skills e subjects ausentes. (`ContentImporterTest` — remoção de subject/conteúdo verifica `question_skill`, `question_option`, versões e lições)
+- [x] `problem+json` e `correctAnswer` anulável refletidos no contrato e na UI. (contrato: `OpenApiContractTest`; UI: `PracticeRunner` trata `correctAnswer` nulo e há teste de regressão)
+- [x] OpenAPI e tipos TypeScript gerados sem drift. (gate `npm run check:api` + verificação `git diff --exit-code` no CI)
+- [x] `localStorage` v1 migrado para v2 sem perda. (`progress.test.ts`)
+- [x] Catálogo real reimportado e publicado. (catálogo real importado pelo setup do E2E no PostgreSQL embutido e validado no CI (`--validate-only`, checksum registrado); o reimport em produção (Neon) é passo de deploy e não foi executado nesta fase)

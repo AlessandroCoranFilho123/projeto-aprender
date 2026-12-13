@@ -1,6 +1,8 @@
 import { notFound } from 'next/navigation';
 import DisciplineTrail from '@/components/roadmap/DisciplineTrail';
+import ContentError from '@/components/content/ContentError';
 import { loadSubjectOverviews, SubjectOverview } from '@/lib/content';
+import { friendlyApiMessage } from '@/services/api-error';
 
 export const dynamic = 'force-dynamic';
 
@@ -10,12 +12,12 @@ interface Props {
 
 export default async function DisciplineTrailPage({ params }: Props) {
   const { discipline } = await params;
+  let subjects: SubjectOverview[];
 
-  let subjects: SubjectOverview[] = [];
   try {
     subjects = await loadSubjectOverviews();
-  } catch {
-    subjects = [];
+  } catch (error) {
+    return <ContentError message={friendlyApiMessage(error)} />;
   }
 
   const themes = subjects

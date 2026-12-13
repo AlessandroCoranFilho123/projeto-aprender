@@ -50,6 +50,12 @@
             <artifactId>postgresql</artifactId>
             <scope>runtime</scope>
         </dependency>
+        <!-- OpenAPI 3.1 (ADR-0017): DTOs sao a fonte de verdade do contrato -->
+        <dependency>
+            <groupId>org.springdoc</groupId>
+            <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+            <version>3.2.1</version>
+        </dependency>
         <!-- Banco de desenvolvimento sem instalacao (perfil local) -->
         <dependency>
             <groupId>io.zonky.test</groupId>

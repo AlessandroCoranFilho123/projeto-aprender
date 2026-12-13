@@ -1,9 +1,12 @@
 'use client';
 
 import Link from 'next/link';
-import React from 'react';
 import { disciplineLabel, SubjectOverview } from '@/lib/content';
-import { accuracyOf, attemptsForSkills } from '@/lib/progress';
+import {
+  accuracyClassName,
+  accuracyOf,
+  attemptsForSkills,
+} from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
 
 type DisciplineTrailProps = {
@@ -37,14 +40,7 @@ export default function DisciplineTrail({
             )
           );
           const value = accuracy ?? 0;
-          const className =
-            accuracy === null
-              ? ''
-              : value < 45
-                ? 'low'
-                : value >= 75
-                  ? 'hi'
-                  : '';
+          const className = accuracyClassName(accuracy);
 
           return (
             <Link

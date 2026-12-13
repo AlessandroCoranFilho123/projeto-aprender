@@ -26,7 +26,7 @@ class HelloControllerTest {
 
     @Test
     void helloReturnsMessage() {
-        Map<?, ?> body = client().get().uri("/api/hello").retrieve().body(Map.class);
+        Map<?, ?> body = client().get().uri("/api/v1/hello").retrieve().body(Map.class);
         assertThat(body).isNotNull();
         assertThat(body.get("message")).isEqualTo("Olá, Aprender+!");
     }

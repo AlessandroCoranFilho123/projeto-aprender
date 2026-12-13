@@ -1,24 +1,49 @@
 package com.aprender.backend.dto;
 
-import java.util.UUID;
-import java.util.List;
+import io.swagger.v3.oas.annotations.media.Schema;
 
+import java.util.List;
+import java.util.UUID;
+
+@Schema(description = "Questão exibida na sessão de prática, sem gabarito")
 public class QuestionDTO {
 
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private UUID id;
-    private String type;
-    private String difficulty;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED,
+            description = "Versão exibida; deve ser enviada na tentativa")
+    private UUID questionVersionId;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
+    private Integer versionNumber;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
+    private QuestionType type;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
+    private Difficulty difficulty;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private String slug;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private String statement;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED,
+            description = "Vazio para questões que não são de múltipla escolha")
     private List<QuestionOptionDTO> options;
 
     // Sem answer/explanation: o gabarito nunca é enviado antes da tentativa
 
     public QuestionDTO() {}
 
-    public QuestionDTO(UUID id, String type, String difficulty, String slug,
+    public QuestionDTO(UUID id, UUID questionVersionId, Integer versionNumber,
+                       QuestionType type, Difficulty difficulty, String slug,
                        String statement, List<QuestionOptionDTO> options) {
         this.id = id;
+        this.questionVersionId = questionVersionId;
+        this.versionNumber = versionNumber;
         this.type = type;
         this.difficulty = difficulty;
         this.slug = slug;
@@ -29,11 +54,17 @@ public class QuestionDTO {
     public UUID getId() { return id; }
     public void setId(UUID id) { this.id = id; }
 
-    public String getType() { return type; }
-    public void setType(String type) { this.type = type; }
+    public UUID getQuestionVersionId() { return questionVersionId; }
+    public void setQuestionVersionId(UUID questionVersionId) { this.questionVersionId = questionVersionId; }
 
-    public String getDifficulty() { return difficulty; }
-    public void setDifficulty(String difficulty) { this.difficulty = difficulty; }
+    public Integer getVersionNumber() { return versionNumber; }
+    public void setVersionNumber(Integer versionNumber) { this.versionNumber = versionNumber; }
+
+    public QuestionType getType() { return type; }
+    public void setType(QuestionType type) { this.type = type; }
+
+    public Difficulty getDifficulty() { return difficulty; }
+    public void setDifficulty(Difficulty difficulty) { this.difficulty = difficulty; }
 
     public String getSlug() { return slug; }
     public void setSlug(String slug) { this.slug = slug; }

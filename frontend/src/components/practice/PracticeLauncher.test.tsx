@@ -1,4 +1,3 @@
-import React from 'react';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import PracticeLauncher from './PracticeLauncher';
@@ -7,7 +6,7 @@ import { SubjectOverview } from '@/lib/content';
 
 vi.mock('@/services/api', () => ({
   api: {
-    listQuestions: vi.fn(),
+    practiceSession: vi.fn(),
   },
 }));
 
@@ -34,10 +33,13 @@ function subject(
         name: `Habilidade ${id}`,
         description: null,
         orderIndex: 101,
-        prerequisiteCodes: null,
-        difficulty: null,
+        prerequisiteCodes: [],
         questionCount: 2,
         difficultyCounts: { easy: 1, medium: 1, hard: 0 },
+        subjectId: id,
+        subjectSlug: id,
+        subjectTitle: `Tema ${id}`,
+        discipline,
       },
     ],
   };
@@ -51,6 +53,8 @@ const subjects = [
 
 const mediumQuestion: Question = {
   id: 'question-medium',
+  questionVersionId: 'version-medium',
+  versionNumber: 1,
   type: 'numeric',
   difficulty: 'medium',
   slug: 'question-medium',
@@ -60,7 +64,7 @@ const mediumQuestion: Question = {
 
 describe('PracticeLauncher', () => {
   beforeEach(() => {
-    vi.mocked(api.listQuestions).mockReset();
+    vi.mocked(api.practiceSession).mockReset();
     window.scrollTo = vi.fn();
   });
 
@@ -95,8 +99,13 @@ describe('PracticeLauncher', () => {
     );
   });
 
-  it('solicita ao servidor somente questões da dificuldade escolhida', async () => {
-    vi.mocked(api.listQuestions).mockResolvedValue([mediumQuestion]);
+  it('solicita ao servidor a sessão amostrada da dificuldade escolhida', async () => {
+    vi.mocked(api.practiceSession).mockResolvedValue({
+      skillId: 'skill-fundamentos',
+      limit: 10,
+      availableCount: 1,
+      items: [mediumQuestion],
+    });
     render(<PracticeLauncher subjects={subjects} />);
 
     fireEvent.change(screen.getByLabelText('Dificuldade'), {
@@ -105,11 +114,27 @@ describe('PracticeLauncher', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Iniciar sessão' }));
 
     await waitFor(() => {
-      expect(api.listQuestions).toHaveBeenCalledWith(
-        'skill-fundamentos',
-        'medium'
-      );
+      expect(api.practiceSession).toHaveBeenCalledWith('skill-fundamentos', {
+        limit: 10,
+        difficulty: 'medium',
+      });
     });
     expect(await screen.findByTestId('practice-runner')).toBeTruthy();
+  });
+
+  it('explica quando a sessão vem vazia sem tratar como erro de rede', async () => {
+    vi.mocked(api.practiceSession).mockResolvedValue({
+      skillId: 'skill-fundamentos',
+      limit: 10,
+      availableCount: 0,
+      items: [],
+    });
+    render(<PracticeLauncher subjects={subjects} />);
+
+    fireEvent.click(screen.getByRole('button', { name: 'Iniciar sessão' }));
+
+    const alert = await screen.findByRole('alert');
+    expect(alert.textContent).toContain('Nenhuma questão neste tópico');
+    expect(screen.queryByTestId('practice-runner')).toBeNull();
   });
 });

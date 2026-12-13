@@ -1,9 +1,12 @@
 'use client';
 
 import Link from 'next/link';
-import React from 'react';
-import { disciplineLabel, SubjectOverview } from '@/lib/content';
-import { accuracyOf, attemptsForSkills } from '@/lib/progress';
+import { groupSubjectsByDiscipline, SubjectOverview } from '@/lib/content';
+import {
+  accuracyClassName,
+  accuracyOf,
+  attemptsForSkills,
+} from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
 
 type TrailIndexProps = {
@@ -13,27 +16,18 @@ type TrailIndexProps = {
 export default function TrailIndex({ subjects }: TrailIndexProps) {
   const { attempts } = useProgress();
 
-  const byDiscipline = new Map<string, SubjectOverview[]>();
-  for (const subject of subjects) {
-    const list = byDiscipline.get(subject.discipline) ?? [];
-    list.push(subject);
-    byDiscipline.set(subject.discipline, list);
-  }
-
-  const disciplines = [...byDiscipline.entries()]
-    .map(([discipline, items]) => {
-      const skillIds = items.flatMap((item) =>
-        item.skills.map((skill) => skill.id)
-      );
-      return {
-        discipline,
-        label: disciplineLabel(discipline),
-        themeCount: items.length,
-        skillCount: skillIds.length,
-        accuracy: accuracyOf(attemptsForSkills(attempts, skillIds)),
-      };
-    })
-    .sort((a, b) => a.label.localeCompare(b.label, 'pt-BR'));
+  const disciplines = groupSubjectsByDiscipline(subjects).map((group) => {
+    const skillIds = group.subjects.flatMap((subject) =>
+      subject.skills.map((skill) => skill.id)
+    );
+    return {
+      discipline: group.id,
+      label: group.label,
+      themeCount: group.subjects.length,
+      skillCount: skillIds.length,
+      accuracy: accuracyOf(attemptsForSkills(attempts, skillIds)),
+    };
+  });
 
   return (
     <div>
@@ -44,24 +38,17 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
 
       {disciplines.length === 0 ? (
         <div className="card empty">
-          <h2>Conteúdo indisponível</h2>
+          <h2>Catálogo vazio</h2>
           <p>
-            Não foi possível carregar as disciplinas agora. Tente recarregar a
-            página em instantes.
+            Nenhum tema foi publicado ainda. Rode o importador de conteúdo ou
+            volte mais tarde.
           </p>
         </div>
       ) : (
         <div className="grid g2">
           {disciplines.map((discipline) => {
             const value = discipline.accuracy ?? 0;
-            const className =
-              discipline.accuracy === null
-                ? ''
-                : value < 45
-                  ? 'low'
-                  : value >= 75
-                    ? 'hi'
-                    : '';
+            const className = accuracyClassName(discipline.accuracy);
 
             return (
               <Link

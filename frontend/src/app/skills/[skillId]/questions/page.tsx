@@ -1,6 +1,14 @@
 import Link from 'next/link';
+import { notFound } from 'next/navigation';
 import PracticeRunner from '@/components/practice/PracticeRunner';
-import { findSkillContext, loadSkillQuestions } from '@/lib/content';
+import ContentError from '@/components/content/ContentError';
+import {
+  findSkillContext,
+  loadPracticeSession,
+  SkillContext,
+} from '@/lib/content';
+import { PracticeSessionResponse } from '@/services/api';
+import { ApiError, friendlyApiMessage } from '@/services/api-error';
 
 export const dynamic = 'force-dynamic';
 
@@ -8,15 +16,34 @@ interface Props {
   params: Promise<{ skillId: string }>;
 }
 
+type Loaded =
+  | { ok: true; context: SkillContext; session: PracticeSessionResponse }
+  | { ok: false; message: string };
+
+async function load(skillId: string): Promise<Loaded> {
+  try {
+    const [context, session] = await Promise.all([
+      findSkillContext(skillId),
+      loadPracticeSession(skillId, { limit: 10 }),
+    ]);
+    return { ok: true, context, session };
+  } catch (error) {
+    if (error instanceof ApiError && error.kind === 'not-found') {
+      notFound();
+    }
+    return { ok: false, message: friendlyApiMessage(error) };
+  }
+}
+
 export default async function QuestionsPage({ params }: Props) {
   const { skillId } = await params;
-  const [context, questions] = await Promise.all([
-    findSkillContext(skillId),
-    loadSkillQuestions(skillId),
-  ]);
+  const loaded = await load(skillId);
 
-  const skillName = context?.skill.name ?? 'Prática';
-  const subjectTitle = context?.subject.title ?? 'Projeto Aprender';
+  if (!loaded.ok) {
+    return <ContentError message={loaded.message} />;
+  }
+
+  const { context, session } = loaded;
 
   return (
     <div>
@@ -25,16 +52,19 @@ export default async function QuestionsPage({ params }: Props) {
       </Link>
       <h1>Praticar</h1>
       <p className="lead">
-        {skillName} · {questions.length} questões no banco. A correção é feita
-        no servidor.
+        {context.skill.name} · {session.availableCount}{' '}
+        {session.availableCount === 1
+          ? 'questão disponível'
+          : 'questões disponíveis'}{' '}
+        · {session.items.length} nesta sessão. A correção é feita no servidor.
       </p>
 
       <PracticeRunner
-        key={`${skillId}-${questions.length}`}
-        questions={questions}
+        key={`${skillId}-${session.items.map((item) => item.id).join('-')}`}
+        questions={session.items}
         skillId={skillId}
-        skillName={skillName}
-        subjectTitle={subjectTitle}
+        skillName={context.skill.name}
+        subjectTitle={context.subjectTitle}
       />
     </div>
   );

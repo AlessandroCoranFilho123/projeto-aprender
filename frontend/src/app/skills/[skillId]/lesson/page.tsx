@@ -1,7 +1,10 @@
 import Link from 'next/link';
-import { api } from '@/services/api';
+import { notFound } from 'next/navigation';
 import MarkdownRenderer from '@/components/MarkdownRenderer';
-import { findSkillContext } from '@/lib/content';
+import ContentError from '@/components/content/ContentError';
+import { api, Lesson } from '@/services/api';
+import { ApiError, friendlyApiMessage } from '@/services/api-error';
+import { findSkillContext, SkillContext } from '@/lib/content';
 
 export const dynamic = 'force-dynamic';
 
@@ -9,33 +12,45 @@ interface Props {
   params: Promise<{ skillId: string }>;
 }
 
+type Loaded =
+  | { ok: true; context: SkillContext; lesson: Lesson }
+  | { ok: false; message: string };
+
+async function load(skillId: string): Promise<Loaded> {
+  try {
+    const [context, lesson] = await Promise.all([
+      findSkillContext(skillId),
+      api.getLesson(skillId),
+    ]);
+    return { ok: true, context, lesson };
+  } catch (error) {
+    if (error instanceof ApiError && error.kind === 'not-found') {
+      notFound();
+    }
+    return { ok: false, message: friendlyApiMessage(error) };
+  }
+}
+
 export default async function LessonPage({ params }: Props) {
   const { skillId } = await params;
+  const loaded = await load(skillId);
 
-  const [context, lesson] = await Promise.all([
-    findSkillContext(skillId),
-    api.getLesson(skillId),
-  ]);
+  if (!loaded.ok) {
+    return <ContentError message={loaded.message} />;
+  }
+
+  const { context, lesson } = loaded;
 
   return (
     <div>
-      <Link
-        href={context ? `/subjects/${context.subject.id}` : '/subjects'}
-        className="back"
-      >
+      <Link href={`/subjects/${context.subjectId}`} className="back">
         ← Voltar para a trilha
       </Link>
 
       <div className="meta" style={{ maxWidth: 880, marginBottom: 10 }}>
         <span>
-          {context ? (
-            <>
-              <span className="chip n">{context.subject.title}</span>{' '}
-              <span className="chip">{context.skill.name}</span>
-            </>
-          ) : (
-            <span className="chip n">Lição</span>
-          )}
+          <span className="chip n">{context.subjectTitle}</span>{' '}
+          <span className="chip">{context.skill.name}</span>
         </span>
         <span>Teoria e exemplos</span>
       </div>
@@ -48,10 +63,7 @@ export default async function LessonPage({ params }: Props) {
           <Link href={`/skills/${skillId}/questions`} className="btn">
             Praticar com questões
           </Link>
-          <Link
-            href={context ? `/subjects/${context.subject.id}` : '/subjects'}
-            className="btn o"
-          >
+          <Link href={`/subjects/${context.subjectId}`} className="btn o">
             Voltar à trilha
           </Link>
         </div>

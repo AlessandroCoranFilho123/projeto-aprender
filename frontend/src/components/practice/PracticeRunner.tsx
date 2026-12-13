@@ -6,7 +6,11 @@ import MarkdownRenderer, { RichText } from '@/components/MarkdownRenderer';
 import { api, AttemptResponse, Question } from '@/services/api';
 import { friendlyApiMessage } from '@/services/api-error';
 import { difficultyLabel } from '@/lib/content';
-import { recordAttempt, recordSession } from '@/lib/progress';
+import {
+  accuracyClassName,
+  recordAttempt,
+  recordSession,
+} from '@/lib/progress';
 
 // O pai deve remontar este componente com `key` quando a lista de questoes
 // muda; o estado interno nao e sincronizado por efeito de proposito.
@@ -16,6 +20,7 @@ type PracticeRunnerProps = {
   skillName: string;
   subjectTitle: string;
   onRestart?: () => void;
+  onExit?: () => void;
 };
 
 type AnswerState = {
@@ -29,6 +34,7 @@ export default function PracticeRunner({
   skillName,
   subjectTitle,
   onRestart,
+  onExit,
 }: PracticeRunnerProps) {
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<string | null>(null);
@@ -36,6 +42,7 @@ export default function PracticeRunner({
   const [result, setResult] = useState<AttemptResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
+  const [sessionRecorded, setSessionRecorded] = useState(false);
   const [finished, setFinished] = useState(questions.length === 0);
 
   function restart() {
@@ -44,6 +51,7 @@ export default function PracticeRunner({
     setAnswers({});
     setResult(null);
     setError(null);
+    setSessionRecorded(false);
     setFinished(questions.length === 0);
     onRestart?.();
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -81,9 +89,7 @@ export default function PracticeRunner({
         <p>
           <b>{percent}%</b> de acerto ({correct} de {questions.length}).
         </p>
-        <span
-          className={`track ${percent < 45 ? 'low' : percent >= 75 ? 'hi' : ''}`}
-        >
+        <span className={`track ${accuracyClassName(percent)}`}>
           <i style={{ width: `${percent}%` }} />
         </span>
         <p className="small muted" style={{ marginTop: 8 }}>
@@ -123,15 +129,20 @@ export default function PracticeRunner({
   function displayCorrectAnswer(): React.ReactNode {
     if (!result) return null;
 
+    const unavailable = 'Resposta correta indisponível.';
+    if (!result.correctAnswer) return unavailable;
+
     if (question.type === 'multiple_choice') {
       const option = question.options.find(
         (item) => item.optionId === result.correctAnswer
       );
-      return option ? <RichText text={option.text} /> : result.correctAnswer;
+      return option ? <RichText text={option.text} /> : unavailable;
     }
 
     if (question.type === 'true_false') {
-      return result.correctAnswer === 'true' ? 'Verdadeiro' : 'Falso';
+      if (result.correctAnswer === 'true') return 'Verdadeiro';
+      if (result.correctAnswer === 'false') return 'Falso';
+      return unavailable;
     }
 
     return result.correctAnswer;
@@ -145,17 +156,43 @@ export default function PracticeRunner({
     setError(null);
 
     try {
-      const response = await api.submitAttempt(skillId, question.id, selected);
+      const response = await api.submitAttempt(skillId, question.id, {
+        answer: selected,
+        questionVersionId: question.questionVersionId,
+      });
       recordAttempt({
         skillId,
+        skillName,
         questionId: question.id,
         correct: response.correct,
+        questionVersionId: response.questionVersionId,
+        versionNumber: response.versionNumber,
       });
-      setAnswers((current) => ({
-        ...current,
+
+      const nextAnswers: Record<string, AnswerState> = {
+        ...answers,
         [question.id]: { selected, result: response },
-      }));
+      };
+      setAnswers(nextAnswers);
       setResult(response);
+
+      // FUN-07: a sessao e gravada ao responder a ultima questao, mesmo que o
+      // usuario saia antes de clicar em "Finalizar sessao".
+      if (
+        !sessionRecorded &&
+        Object.keys(nextAnswers).length === questions.length
+      ) {
+        const correct = Object.values(nextAnswers).filter(
+          (answer) => answer.result.correct
+        ).length;
+        recordSession({
+          subjectTitle,
+          skillNames: [skillName],
+          total: questions.length,
+          correct,
+        });
+        setSessionRecorded(true);
+      }
     } catch (submitError) {
       setError(friendlyApiMessage(submitError));
     } finally {
@@ -165,15 +202,6 @@ export default function PracticeRunner({
 
   function nextQuestion() {
     if (index >= questions.length - 1) {
-      const correct = Object.values(answers).filter(
-        (answer) => answer.result.correct
-      ).length;
-      recordSession({
-        subjectTitle,
-        skillNames: [skillName],
-        total: questions.length,
-        correct,
-      });
       setFinished(true);
       window.scrollTo({ top: 0, behavior: 'smooth' });
       return;
@@ -186,6 +214,16 @@ export default function PracticeRunner({
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
+  const exitControl = onExit ? (
+    <button type="button" className="btn o" onClick={onExit}>
+      Encerrar sessão
+    </button>
+  ) : (
+    <Link href="/praticar" className="btn o">
+      Encerrar sessão
+    </Link>
+  );
+
   return (
     <form className="sheet" onSubmit={handleSubmit}>
       <div className="meta">
@@ -194,7 +232,8 @@ export default function PracticeRunner({
           <span className="chip n">{difficultyLabel(question.difficulty)}</span>
         </span>
         <span>
-          Questão {index + 1} de {questions.length}
+          Questão {index + 1} de {questions.length} · versão{' '}
+          {question.versionNumber}
         </span>
       </div>
 
@@ -267,9 +306,7 @@ export default function PracticeRunner({
           >
             {submitting ? 'Corrigindo…' : 'Responder'}
           </button>
-          <Link href="/praticar" className="btn o">
-            Encerrar sem salvar
-          </Link>
+          {exitControl}
         </div>
       ) : (
         <>
@@ -289,10 +326,11 @@ export default function PracticeRunner({
                 ? 'Próxima questão'
                 : 'Finalizar sessão'}
             </button>
-            <Link href="/praticar" className="btn o">
-              Encerrar sem salvar
-            </Link>
+            {exitControl}
           </div>
+          <p className="small muted" style={{ marginTop: 10 }}>
+            As respostas já corrigidas ficam no histórico deste navegador.
+          </p>
         </>
       )}
     </form>

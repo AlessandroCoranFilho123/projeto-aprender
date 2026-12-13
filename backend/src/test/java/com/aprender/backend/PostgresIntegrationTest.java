@@ -9,6 +9,7 @@ import com.aprender.backend.domain.QuestionOption;
 import com.aprender.backend.domain.QuestionSkill;
 import com.aprender.backend.domain.QuestionVersion;
 import com.aprender.backend.domain.Skill;
+import com.aprender.backend.dto.PracticeSessionDTO;
 import com.aprender.backend.dto.QuestionAttemptRequest;
 import com.aprender.backend.dto.QuestionAttemptResponse;
 import com.aprender.backend.dto.QuestionDTO;
@@ -139,24 +140,26 @@ class PostgresIntegrationTest {
         });
 
         RestClient client = RestClient.create("http://localhost:" + port);
-        QuestionDTO[] questions = client.get()
-                .uri("/api/skills/{skillId}/questions?difficulty=easy", skillId)
+        PracticeSessionDTO session = client.get()
+                .uri("/api/v1/skills/{skillId}/practice-session?difficulty=easy", skillId)
                 .retrieve()
-                .body(QuestionDTO[].class);
-        assertThat(questions).hasSize(1);
-        assertThat(questions[0].getStatement()).isEqualTo("Quanto é 2 + 3?");
+                .body(PracticeSessionDTO.class);
+        assertThat(session.getItems()).hasSize(1);
+        assertThat(session.getItems().get(0).getStatement()).isEqualTo("Quanto é 2 + 3?");
+        UUID displayedVersionId = session.getItems().get(0).getQuestionVersionId();
+        assertThat(displayedVersionId).isEqualTo(versionId);
 
         QuestionAttemptResponse correct = client.post()
-                .uri("/api/skills/{skillId}/questions/{questionId}/attempt", skillId, questionId)
-                .body(new QuestionAttemptRequest("b"))
+                .uri("/api/v1/skills/{skillId}/questions/{questionId}/attempt", skillId, questionId)
+                .body(new QuestionAttemptRequest("b", displayedVersionId))
                 .retrieve()
                 .body(QuestionAttemptResponse.class);
         assertThat(correct.isCorrect()).isTrue();
         assertThat(correct.getCorrectAnswer()).isEqualTo("b");
 
         QuestionAttemptResponse wrong = client.post()
-                .uri("/api/skills/{skillId}/questions/{questionId}/attempt", skillId, questionId)
-                .body(new QuestionAttemptRequest("a"))
+                .uri("/api/v1/skills/{skillId}/questions/{questionId}/attempt", skillId, questionId)
+                .body(new QuestionAttemptRequest("a", displayedVersionId))
                 .retrieve()
                 .body(QuestionAttemptResponse.class);
         assertThat(wrong.isCorrect()).isFalse();

@@ -1,0 +1,53 @@
+package com.aprender.contentimporter.parser;
+
+import com.aprender.contentimporter.YamlLoader;
+import com.aprender.contentimporter.model.ContentPack;
+import com.aprender.contentimporter.model.SkillDef;
+
+import java.io.IOException;
+import java.nio.file.Path;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+
+/**
+ * Lê skills.yml sem validar regras globais.
+ */
+public final class SkillsParser {
+
+    private SkillsParser() {
+    }
+
+    public static ContentPack parse(Path path) throws IOException {
+        Map<String, Object> raw = YamlLoader.loadMap(path);
+        ContentPack pack = new ContentPack();
+        pack.setDiscipline(YamlValues.asString(raw.get("discipline")));
+        pack.setSubject(YamlValues.asString(raw.get("subject")));
+        pack.setTitle(YamlValues.asString(raw.get("title")));
+        pack.setDescription(YamlValues.asString(raw.get("description")));
+        pack.setOrderIndex(YamlValues.orderIndex(raw.get("order_index"), path, "subject"));
+
+        if (!(raw.get("skills") instanceof List<?> skillList)) {
+            throw new IllegalArgumentException("Campo 'skills' ausente ou invalido em " + path);
+        }
+
+        List<SkillDef> skills = new ArrayList<>();
+        for (Object item : skillList) {
+            Map<String, Object> skillRaw = YamlValues.asMap(item, path, "skill");
+            SkillDef skill = new SkillDef();
+            skill.setId(YamlValues.asString(skillRaw.get("id")));
+            skill.setName(YamlValues.asString(skillRaw.get("name")));
+            skill.setDescription(YamlValues.asString(skillRaw.get("description")));
+            skill.setOrderIndex(YamlValues.orderIndex(
+                    skillRaw.get("order_index"), path, "skill " + skill.getId()));
+            Object prerequisites = skillRaw.get("prerequisites");
+            if (prerequisites != null) {
+                skill.setPrerequisites(YamlValues.asStringList(
+                        prerequisites, path, "prerequisites de " + skill.getId()));
+            }
+            skills.add(skill);
+        }
+        pack.setSkills(skills);
+        return pack;
+    }
+}

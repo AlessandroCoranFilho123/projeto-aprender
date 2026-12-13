@@ -1,9 +1,13 @@
 export type Attempt = {
   id: string;
   skillId: string;
+  skillName: string | null;
   questionId: string;
   correct: boolean;
   at: string;
+  // Tentativas migradas de v1 nao registravam a versao corrigida.
+  questionVersionId: string | null;
+  versionNumber: number | null;
 };
 
 export type PracticeSession = {
@@ -15,9 +19,23 @@ export type PracticeSession = {
   correct: number;
 };
 
+export type NewAttempt = {
+  skillId: string;
+  skillName?: string | null;
+  questionId: string;
+  correct: boolean;
+  questionVersionId: string;
+  versionNumber: number;
+};
+
 export const PROGRESS_EVENT = 'projeto-aprender:progress';
 
-const ATTEMPTS_KEY = 'projeto-aprender:attempts:v1';
+export const ACCURACY_LOW = 45;
+export const ACCURACY_TARGET = 75;
+export const WEAK_PREREQUISITE_ACCURACY = 50;
+
+const ATTEMPTS_KEY = 'projeto-aprender:attempts:v2';
+const LEGACY_ATTEMPTS_KEY = 'projeto-aprender:attempts:v1';
 const SESSIONS_KEY = 'projeto-aprender:sessions:v1';
 const MAX_ATTEMPTS = 1000;
 const MAX_SESSIONS = 50;
@@ -30,25 +48,33 @@ function canUseStorage(): boolean {
   }
 }
 
-function readList<T>(key: string): T[] {
-  if (!canUseStorage()) return [];
+function readRaw(key: string): string | null {
+  if (!canUseStorage()) return null;
 
   try {
-    const raw = window.localStorage.getItem(key);
-    if (!raw) return [];
-    const parsed: unknown = JSON.parse(raw);
-    return Array.isArray(parsed) ? (parsed as T[]) : [];
+    return window.localStorage.getItem(key);
   } catch {
-    return [];
+    return null;
   }
 }
 
-function writeList<T>(key: string, value: T[]): void {
+function parseArray(raw: string): unknown[] | null {
+  try {
+    const parsed: unknown = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeList<T>(key: string, value: T[], notify = true): void {
   if (!canUseStorage()) return;
 
   try {
     window.localStorage.setItem(key, JSON.stringify(value));
-    window.dispatchEvent(new Event(PROGRESS_EVENT));
+    if (notify) {
+      window.dispatchEvent(new Event(PROGRESS_EVENT));
+    }
   } catch {
     // Armazenamento cheio ou bloqueado: o app continua funcionando sem histórico.
   }
@@ -61,19 +87,142 @@ function uid(): string {
   return `${Date.now()}-${Math.random().toString(16).slice(2)}`;
 }
 
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
+function isNonEmptyString(value: unknown): value is string {
+  return typeof value === 'string' && value.length > 0;
+}
+
+function isValidDate(value: unknown): value is string {
+  return typeof value === 'string' && !Number.isNaN(Date.parse(value));
+}
+
+function toAttempt(value: unknown): Attempt | null {
+  if (!isRecord(value)) return null;
+  if (
+    !isNonEmptyString(value.id) ||
+    !isNonEmptyString(value.skillId) ||
+    !isNonEmptyString(value.questionId) ||
+    typeof value.correct !== 'boolean' ||
+    !isValidDate(value.at)
+  ) {
+    return null;
+  }
+
+  const questionVersionId =
+    typeof value.questionVersionId === 'string' &&
+    value.questionVersionId.length > 0
+      ? value.questionVersionId
+      : null;
+  const versionNumber =
+    typeof value.versionNumber === 'number' &&
+    Number.isInteger(value.versionNumber) &&
+    value.versionNumber > 0
+      ? value.versionNumber
+      : null;
+
+  return {
+    id: value.id,
+    skillId: value.skillId,
+    skillName: isNonEmptyString(value.skillName) ? value.skillName : null,
+    questionId: value.questionId,
+    correct: value.correct,
+    at: value.at,
+    questionVersionId,
+    versionNumber,
+  };
+}
+
+function toSession(value: unknown): PracticeSession | null {
+  if (!isRecord(value)) return null;
+  if (
+    !isNonEmptyString(value.id) ||
+    !isValidDate(value.at) ||
+    typeof value.subjectTitle !== 'string' ||
+    !Array.isArray(value.skillNames) ||
+    !value.skillNames.every((name) => typeof name === 'string') ||
+    typeof value.total !== 'number' ||
+    !Number.isInteger(value.total) ||
+    value.total < 0 ||
+    typeof value.correct !== 'number' ||
+    !Number.isInteger(value.correct) ||
+    value.correct < 0 ||
+    value.correct > value.total
+  ) {
+    return null;
+  }
+
+  return {
+    id: value.id,
+    at: value.at,
+    subjectTitle: value.subjectTitle,
+    skillNames: value.skillNames,
+    total: value.total,
+    correct: value.correct,
+  };
+}
+
+function readValidList<T>(
+  key: string,
+  parse: (value: unknown) => T | null
+): { found: boolean; items: T[] } {
+  const raw = readRaw(key);
+  if (raw === null) return { found: false, items: [] };
+
+  const parsed = parseArray(raw);
+  if (!parsed) return { found: true, items: [] };
+
+  const items = parsed.map(parse).filter((item): item is T => item !== null);
+
+  if (items.length !== parsed.length) {
+    // CQ-07: descarta apenas as entradas invalidas, preservando o restante.
+    writeList(key, items, false);
+  }
+
+  return { found: true, items };
+}
+
 export function readAttempts(): Attempt[] {
-  return readList<Attempt>(ATTEMPTS_KEY);
+  const current = readValidList(ATTEMPTS_KEY, toAttempt);
+  if (current.found) {
+    return current.items;
+  }
+
+  // Migracao unica de attempts:v1 (ADR-0012). O v1 nao e apagado para que uma
+  // eventual recuperacao manual continue possivel.
+  const legacy = readValidList(LEGACY_ATTEMPTS_KEY, toAttempt);
+  if (!legacy.found) {
+    return [];
+  }
+
+  const migrated = legacy.items.slice(-MAX_ATTEMPTS);
+  writeList(ATTEMPTS_KEY, migrated, false);
+  return migrated;
 }
 
 export function readSessions(): PracticeSession[] {
-  return readList<PracticeSession>(SESSIONS_KEY).sort(
-    (a, b) => new Date(b.at).getTime() - new Date(a.at).getTime()
-  );
+  const current = readValidList(SESSIONS_KEY, toSession);
+  return current.items
+    .slice(0, MAX_SESSIONS)
+    .sort((a, b) => new Date(b.at).getTime() - new Date(a.at).getTime());
 }
 
-export function recordAttempt(input: Omit<Attempt, 'id' | 'at'>): Attempt {
+export function recordAttempt(input: NewAttempt): Attempt {
+  if (
+    !input.questionVersionId ||
+    !Number.isInteger(input.versionNumber) ||
+    input.versionNumber < 1
+  ) {
+    throw new Error(
+      'A tentativa exige a versao da questao devolvida pela sessao.'
+    );
+  }
+
   const attempt: Attempt = {
     ...input,
+    skillName: input.skillName ?? null,
     id: uid(),
     at: new Date().toISOString(),
   };
@@ -101,6 +250,46 @@ export function accuracyOf(attempts: Attempt[]): number | null {
   if (attempts.length === 0) return null;
   const correct = attempts.filter((attempt) => attempt.correct).length;
   return Math.round((correct / attempts.length) * 100);
+}
+
+/** Classe da barra de progresso, centralizada para toda a interface. */
+export function accuracyClassName(accuracy: number | null): '' | 'low' | 'hi' {
+  if (accuracy === null) return '';
+  if (accuracy < ACCURACY_LOW) return 'low';
+  if (accuracy >= ACCURACY_TARGET) return 'hi';
+  return '';
+}
+
+/** Classe de chip coerente com a barra (`n` sem dados, `a` baixo, `g` meta). */
+export function accuracyChipClassName(
+  accuracy: number | null
+): '' | 'n' | 'a' | 'g' {
+  if (accuracy === null) return 'n';
+  if (accuracy >= ACCURACY_TARGET) return 'g';
+  if (accuracy < ACCURACY_LOW) return 'a';
+  return '';
+}
+
+/**
+ * Ultima tentativa de cada questao, da mais recente para a mais antiga.
+ * O historico agrupa por questao e preserva a versao corrigida (ADR-0012).
+ */
+export function latestAttemptsByQuestion(attempts: Attempt[]): Attempt[] {
+  const latest = new Map<string, Attempt>();
+
+  for (const attempt of attempts) {
+    const current = latest.get(attempt.questionId);
+    if (
+      !current ||
+      new Date(attempt.at).getTime() >= new Date(current.at).getTime()
+    ) {
+      latest.set(attempt.questionId, attempt);
+    }
+  }
+
+  return [...latest.values()].sort(
+    (a, b) => new Date(b.at).getTime() - new Date(a.at).getTime()
+  );
 }
 
 export function attemptsForSkill(

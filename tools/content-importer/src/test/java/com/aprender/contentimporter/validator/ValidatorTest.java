@@ -4,63 +4,78 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import com.aprender.contentimporter.model.CatalogSnapshot;
 import com.aprender.contentimporter.model.ContentPack;
+import com.aprender.contentimporter.model.LessonDef;
 import com.aprender.contentimporter.model.OptionDef;
 import com.aprender.contentimporter.model.QuestionDef;
 import com.aprender.contentimporter.model.SkillDef;
+import com.aprender.contentimporter.model.SubjectSnapshot;
+import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
-import java.util.Set;
 import org.junit.jupiter.api.Test;
 
 /**
- * Protege o validador do importador (TST-02): IDs, prerequisitos, ciclos e
- * coerencia entre tipo de questao e gabarito.
+ * Protege a validação global do importador (TST-02): IDs, prerequisitos,
+ * ciclos, lições únicas e coerência entre tipo de questão e gabarito.
  */
 class ValidatorTest {
 
     private final Validator validator = new Validator();
-    private final Set<String> knownSkills = Set.of("skill-a", "skill-b");
 
     @Test
-    void acceptsAValidPackWithPrerequisites() {
-        ContentPack pack = pack(skill("skill-a", 101), skill("skill-b", 102, "skill-a"));
+    void acceptsAValidCatalogWithPrerequisites() {
+        SubjectSnapshot subject = subject(pack(skill("skill-a", 101), skill("skill-b", 102, "skill-a")),
+                lesson("skill-a", "Lição A"));
 
-        Validator.ValidationResult result = validator.validate(pack);
+        Validator.ValidationResult result = validator.validate(catalog(subject));
 
-        assertTrue(result.valid());
+        assertTrue(result.valid(), () -> result.errors().toString());
         assertTrue(result.errors().isEmpty());
     }
 
     @Test
-    void rejectsAPackWithoutSkills() {
-        ContentPack pack = pack();
+    void rejectsACatalogWithoutSkills() {
+        SubjectSnapshot subject = subject(pack(), List.of(), List.of());
 
-        Validator.ValidationResult result = validator.validate(pack);
+        Validator.ValidationResult result = validator.validate(catalog(subject));
 
         assertFalse(result.valid());
         assertTrue(result.errors().stream()
-                .anyMatch(error -> error.contains("Nenhuma habilidade")));
+                .anyMatch(error -> error.contains("subject sem skills")));
+    }
+
+    @Test
+    void rejectsACatalogWithoutSubjects() {
+        Validator.ValidationResult result = validator.validate(
+                new CatalogSnapshot(List.of(), List.of()));
+
+        assertFalse(result.valid());
+        assertTrue(result.errors().stream()
+                .anyMatch(error -> error.contains("Nenhum skills.yml")));
     }
 
     @Test
     void rejectsDuplicateSkillIds() {
-        ContentPack pack = pack(skill("skill-a", 101), skill("skill-a", 102));
+        SubjectSnapshot subject = subject(pack(skill("skill-a", 101), skill("skill-a", 102)),
+                List.of(), List.of());
 
-        Validator.ValidationResult result = validator.validate(pack);
+        Validator.ValidationResult result = validator.validate(catalog(subject));
 
         assertFalse(result.valid());
         assertTrue(result.errors().stream()
-                .anyMatch(error -> error.contains("ID de skill duplicado")));
+                .anyMatch(error -> error.contains("codigo de skill duplicado")));
     }
 
     @Test
     void rejectsPrerequisiteThatDoesNotExist() {
-        ContentPack pack = pack(skill("skill-a", 101, "skill-inexistente"));
+        SubjectSnapshot subject = subject(pack(skill("skill-a", 101, "skill-inexistente")),
+                List.of(), List.of());
 
-        Validator.ValidationResult result = validator.validate(pack);
+        Validator.ValidationResult result = validator.validate(catalog(subject));
 
         assertFalse(result.valid());
         assertTrue(result.errors().stream()
@@ -69,26 +84,27 @@ class ValidatorTest {
 
     @Test
     void rejectsCycleInPrerequisiteGraph() {
-        ContentPack pack = pack(
+        SubjectSnapshot subject = subject(pack(
                 skill("skill-a", 101, "skill-b"),
-                skill("skill-b", 102, "skill-a"));
+                skill("skill-b", 102, "skill-a")), List.of(), List.of());
 
-        Validator.ValidationResult result = validator.validate(pack);
+        Validator.ValidationResult result = validator.validate(catalog(subject));
 
         assertFalse(result.valid());
         assertTrue(result.errors().stream()
-                .anyMatch(error -> error.contains("contem ciclos")));
+                .anyMatch(error -> error.contains("contem ciclo")));
     }
 
     @Test
     void acceptsValidQuestionsOfEachSupportedType() {
-        List<String> errors = new ArrayList<>();
+        SubjectSnapshot subject = subject(
+                pack(skill("skill-a", 101), skill("skill-b", 102)),
+                List.of(lesson("skill-a", "Lição A")),
+                List.of(multipleChoiceQuestion(), trueFalseQuestion(Boolean.TRUE), numericQuestion()));
 
-        validator.validateQuestion(multipleChoiceQuestion(), knownSkills, errors);
-        validator.validateQuestion(trueFalseQuestion(Boolean.TRUE), knownSkills, errors);
-        validator.validateQuestion(numericQuestion(), knownSkills, errors);
+        Validator.ValidationResult result = validator.validate(catalog(subject));
 
-        assertEquals(List.of(), errors);
+        assertTrue(result.valid(), () -> result.errors().toString());
     }
 
     @Test
@@ -98,13 +114,27 @@ class ValidatorTest {
 
         List<String> errors = validate(question);
 
-        assertEquals(List.of("Questao sem ID"), errors);
+        assertTrue(errors.stream().anyMatch(error -> error.contains("questao sem id")));
+    }
+
+    @Test
+    void rejectsDuplicateQuestionIds() {
+        QuestionDef question = multipleChoiceQuestion();
+        QuestionDef duplicate = multipleChoiceQuestion();
+
+        Validator.ValidationResult result = validator.validate(catalog(
+                subject(pack(skill("skill-a", 101)), question, duplicate)));
+
+        assertFalse(result.valid());
+        assertTrue(result.errors().stream()
+                .anyMatch(error -> error.contains("id de questao duplicado")));
     }
 
     @Test
     void rejectsQuestionLinkedToUnknownSkill() {
         QuestionDef question = multipleChoiceQuestion();
         question.setSkills(List.of("skill-inexistente"));
+        question.setPrimarySkill("skill-inexistente");
 
         List<String> errors = validate(question);
 
@@ -137,7 +167,7 @@ class ValidatorTest {
         List<String> errors = validate(question);
 
         assertTrue(errors.stream()
-                .anyMatch(error -> error.contains("gabarito nao e booleano")));
+                .anyMatch(error -> error.contains("gabarito true_false deve ser booleano")));
     }
 
     @Test
@@ -148,7 +178,7 @@ class ValidatorTest {
         List<String> errors = validate(question);
 
         assertTrue(errors.stream()
-                .anyMatch(error -> error.contains("gabarito deve ser objeto")));
+                .anyMatch(error -> error.contains("gabarito numeric deve ser objeto")));
     }
 
     @Test
@@ -174,15 +204,103 @@ class ValidatorTest {
                 .anyMatch(error -> error.contains("tipo desconhecido")));
     }
 
+    @Test
+    void rejectsMultipleSkillsWithoutExplicitPrimarySkill() {
+        QuestionDef question = multipleChoiceQuestion();
+        question.setSkills(List.of("skill-a", "skill-b"));
+        question.setPrimarySkill(null);
+
+        List<String> errors = validate(question);
+
+        assertTrue(errors.stream()
+                .anyMatch(error -> error.contains("primary_skill obrigatoria")));
+    }
+
+    @Test
+    void rejectsPrimarySkillOutsideSkillList() {
+        QuestionDef question = multipleChoiceQuestion();
+        question.setSkills(List.of("skill-a", "skill-b"));
+        question.setPrimarySkill("skill-c");
+
+        List<String> errors = validate(question);
+
+        assertTrue(errors.stream()
+                .anyMatch(error -> error.contains("primary_skill fora da lista")));
+    }
+
+    @Test
+    void acceptsExplicitPrimarySkillAmongMultipleSkills() {
+        QuestionDef question = multipleChoiceQuestion();
+        question.setSkills(List.of("skill-a", "skill-b"));
+        question.setPrimarySkill("skill-b");
+
+        List<String> errors = validate(question);
+
+        assertEquals(List.of(), errors);
+    }
+
+    @Test
+    void rejectsMoreThanOneLessonForTheSameSkill() {
+        SubjectSnapshot subject = subject(pack(skill("skill-a", 101)),
+                lesson("skill-a", "Primeira"), lesson("skill-a", "Segunda"));
+
+        Validator.ValidationResult result = validator.validate(catalog(subject));
+
+        assertFalse(result.valid());
+        assertTrue(result.errors().stream()
+                .anyMatch(error -> error.contains("mais de uma licao")));
+    }
+
+    @Test
+    void rejectsLessonWithoutSkillOrWithUnknownSkill() {
+        LessonDef withoutSkill = new LessonDef("Sem skill", null, "Conteúdo", 1, "licao.md");
+        LessonDef unknownSkill = new LessonDef("Skill errada", "skill-x", "Conteúdo", 2, "licao2.md");
+
+        Validator.ValidationResult result = validator.validate(catalog(
+                subject(pack(skill("skill-a", 101)), withoutSkill, unknownSkill)));
+
+        assertFalse(result.valid());
+        assertTrue(result.errors().stream()
+                .anyMatch(error -> error.contains("front matter 'skill:' obrigatorio")));
+        assertTrue(result.errors().stream()
+                .anyMatch(error -> error.contains("referencia skill inexistente: skill-x")));
+    }
+
     private List<String> validate(QuestionDef question) {
-        List<String> errors = new ArrayList<>();
-        validator.validateQuestion(question, knownSkills, errors);
-        return errors;
+        SubjectSnapshot subject = subject(pack(skill("skill-a", 101), skill("skill-b", 102)),
+                question);
+        return validator.validate(catalog(subject)).errors();
+    }
+
+    private CatalogSnapshot catalog(SubjectSnapshot... subjects) {
+        return new CatalogSnapshot(new ArrayList<>(Arrays.asList(subjects)), List.of());
+    }
+
+    private SubjectSnapshot subject(ContentPack pack, QuestionDef... questions) {
+        return subject(pack, List.of(), List.of(questions));
+    }
+
+    private SubjectSnapshot subject(ContentPack pack, LessonDef... lessons) {
+        return subject(pack, List.of(lessons), List.of());
+    }
+
+    private SubjectSnapshot subject(ContentPack pack, List<LessonDef> lessons,
+                                    List<QuestionDef> questions) {
+        return new SubjectSnapshot(
+                Path.of("content", "mathematics", "fundamentos"),
+                "mathematics",
+                "fundamentos",
+                pack,
+                new ArrayList<>(lessons),
+                new ArrayList<>(questions));
     }
 
     private ContentPack pack(SkillDef... skills) {
         ContentPack pack = new ContentPack();
+        pack.setDiscipline("mathematics");
+        pack.setSubject("fundamentos");
         pack.setTitle("Fundamentos");
+        pack.setOrderIndex(1);
         pack.setSkills(new ArrayList<>(Arrays.asList(skills)));
         return pack;
     }
@@ -194,6 +312,11 @@ class ValidatorTest {
         skill.setOrderIndex(orderIndex);
         skill.setPrerequisites(List.of(prerequisites));
         return skill;
+    }
+
+    private LessonDef lesson(String skillCode, String title) {
+        return new LessonDef(title, skillCode, "Conteúdo da lição", 1,
+                "content/mathematics/fundamentos/lessons/01-licao.md");
     }
 
     private QuestionDef multipleChoiceQuestion() {
@@ -212,11 +335,15 @@ class ValidatorTest {
     }
 
     private QuestionDef trueFalseQuestion(Object answer) {
-        return baseQuestion("true_false", answer);
+        QuestionDef question = baseQuestion("true_false", answer);
+        question.setId("q-002");
+        return question;
     }
 
     private QuestionDef numericQuestion() {
-        return baseQuestion("numeric", Map.of("type", "exact_integer", "value", 8));
+        QuestionDef question = baseQuestion("numeric", Map.of("type", "exact_integer", "value", 8));
+        question.setId("q-003");
+        return question;
     }
 
     private QuestionDef baseQuestion(String type, Object answer) {

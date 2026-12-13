@@ -66,13 +66,22 @@ class ContentImporterTest {
     @Test
     void importsThePackIsIdempotentAndReimportsUpdates() throws Exception {
         ContentImporter importer = new ContentImporter();
-        importer.run();
+        ContentImporter.ImportResult first = importer.run();
 
         assertImportedContent();
+        assertSingleCurrentVersionPerQuestion();
+        assertEquals(3, countRows("question_version"));
+        assertEquals(1, countRows("catalog_publication"));
+        assertEquals(first.checksum(), checksumOfLatestPublication());
 
-        importer.run();
+        ContentImporter.ImportResult second = importer.run();
 
         assertImportedContent();
+        assertSingleCurrentVersionPerQuestion();
+        assertEquals(3, countRows("question_version"));
+        assertEquals(2, countRows("catalog_publication"));
+        assertEquals(first.checksum(), second.checksum());
+        assertEquals(second.checksum(), checksumOfLatestPublication());
 
         Path subjectDir = tempDir.resolve("content")
                 .resolve("mathematics")
@@ -80,10 +89,18 @@ class ContentImporterTest {
         writeSkills(subjectDir, "Adição atualizada");
         writeQuestions(subjectDir, "Quanto é 4 + 3?", "a");
 
-        importer.run();
+        ContentImporter.ImportResult third = importer.run();
 
         try (Connection conn = DriverManager.getConnection(jdbcUrl, "postgres", "")) {
-            assertRowCounts(conn);
+            assertEquals(1, count(conn, "content_node"));
+            assertEquals(2, count(conn, "skill"));
+            assertEquals(1, count(conn, "skill_prerequisite"));
+            assertEquals(1, count(conn, "lesson"));
+            assertEquals(3, count(conn, "question"));
+            assertEquals(4, count(conn, "question_version"));
+            assertEquals(4, count(conn, "question_skill"));
+            assertEquals(4, count(conn, "question_option"));
+            assertEquals(3, count(conn, "catalog_publication"));
 
             try (Statement statement = conn.createStatement();
                  ResultSet rs = statement.executeQuery(
@@ -94,12 +111,20 @@ class ContentImporterTest {
 
             try (Statement statement = conn.createStatement();
                  ResultSet rs = statement.executeQuery("""
-                         select qv.statement_md, qv.answer_json #>> '{}' as answer_value
+                         select qv.version_number, qv.statement_md,
+                                qv.answer_json #>> '{}' as answer_value
                          from question q
                          join question_version qv on qv.question_id = q.id
                          where q.slug = 'q-mc-1'
+                         order by qv.version_number
                          """)) {
                 assertTrue(rs.next());
+                assertEquals(1, rs.getInt("version_number"));
+                assertEquals("Quanto é 2 + 3?", rs.getString("statement_md"));
+                assertEquals("b", rs.getString("answer_value"));
+
+                assertTrue(rs.next());
+                assertEquals(2, rs.getInt("version_number"));
                 assertEquals("Quanto é 4 + 3?", rs.getString("statement_md"));
                 assertEquals("a", rs.getString("answer_value"));
             }
@@ -108,6 +133,11 @@ class ContentImporterTest {
                  ResultSet rs = statement.executeQuery("""
                          select option_id, is_correct
                          from question_option
+                         where question_version_id = (
+                             select id from question_version
+                             where question_id = (select id from question where slug = 'q-mc-1')
+                               and is_current
+                         )
                          order by option_id
                          """)) {
                 assertTrue(rs.next());
@@ -118,6 +148,136 @@ class ContentImporterTest {
                 assertEquals("b", rs.getString("option_id"));
                 assertFalse(rs.getBoolean("is_correct"));
             }
+        }
+
+        assertSingleCurrentVersionPerQuestion();
+        assertEquals(third.checksum(), checksumOfLatestPublication());
+
+        Path contentRoot = tempDir.resolve("content");
+        writeSecondSubject(contentRoot);
+        importer.run();
+
+        try (Connection conn = DriverManager.getConnection(jdbcUrl, "postgres", "")) {
+            assertEquals(2, count(conn, "content_node"));
+            assertEquals(3, count(conn, "skill"));
+            assertEquals(1, count(conn, "skill_prerequisite"));
+            assertEquals(2, count(conn, "lesson"));
+            assertEquals(4, count(conn, "question"));
+            assertEquals(5, count(conn, "question_version"));
+            assertEquals(5, count(conn, "question_skill"));
+            assertEquals(6, count(conn, "question_option"));
+        }
+
+        deleteRecursively(contentRoot.resolve("mathematics").resolve("geometria"));
+        ContentImporter.ImportResult afterSubjectRemoval = importer.run();
+
+        try (Connection conn = DriverManager.getConnection(jdbcUrl, "postgres", "")) {
+            assertEquals(1, count(conn, "content_node"));
+            assertEquals(2, count(conn, "skill"));
+            assertEquals(1, count(conn, "lesson"));
+            assertEquals(3, count(conn, "question"));
+            assertEquals(4, count(conn, "question_version"));
+            assertEquals(4, count(conn, "question_skill"));
+            assertEquals(4, count(conn, "question_option"));
+        }
+        assertEquals(1, afterSubjectRemoval.reconciliation().deletedSubjects());
+        assertEquals(1, afterSubjectRemoval.reconciliation().deletedSkills());
+        assertEquals(1, afterSubjectRemoval.reconciliation().deletedLessons());
+        assertEquals(1, afterSubjectRemoval.reconciliation().deletedQuestions());
+
+        writeSkillsWithOnlyAddition(subjectDir);
+        writeQuestionsWithoutTrueFalse(subjectDir);
+        Files.delete(subjectDir.resolve("lessons").resolve("01-adicao.md"));
+        ContentImporter.ImportResult afterContentRemoval = importer.run();
+
+        try (Connection conn = DriverManager.getConnection(jdbcUrl, "postgres", "")) {
+            assertEquals(1, count(conn, "content_node"));
+            assertEquals(1, count(conn, "skill"));
+            assertEquals(0, count(conn, "skill_prerequisite"));
+            assertEquals(0, count(conn, "lesson"));
+            assertEquals(2, count(conn, "question"));
+            assertEquals(3, count(conn, "question_version"));
+            assertEquals(2, count(conn, "question_skill"));
+            assertEquals(4, count(conn, "question_option"));
+
+            try (Statement statement = conn.createStatement();
+                 ResultSet rs = statement.executeQuery(
+                         "select count(*) from question where slug = 'q-tf-1'")) {
+                assertTrue(rs.next());
+                assertEquals(0, rs.getInt(1));
+            }
+
+            try (Statement statement = conn.createStatement();
+                 ResultSet rs = statement.executeQuery("""
+                         select s.code
+                         from question_skill qs
+                         join skill s on s.id = qs.skill_id
+                         join question q on q.id = qs.question_id
+                         where q.slug = 'q-num-1'
+                         """)) {
+                assertTrue(rs.next());
+                assertEquals("test-add", rs.getString("code"));
+                assertFalse(rs.next());
+            }
+        }
+        assertEquals(1, afterContentRemoval.reconciliation().deletedQuestions());
+        assertEquals(1, afterContentRemoval.reconciliation().deletedSkills());
+        assertEquals(1, afterContentRemoval.reconciliation().deletedLessons());
+        assertEquals(0, afterContentRemoval.reconciliation().deletedSubjects());
+
+        int publicationsBeforeFailure = countRows("catalog_publication");
+        long skillsBeforeFailure = countRows("skill");
+        long versionsBeforeFailure = countRows("question_version");
+        Files.writeString(subjectDir.resolve("lessons").resolve("01-adicao.md"), """
+                ---
+                title: Adição de um dígito
+                skill: skill-inexistente
+                ---
+
+                Some os números.
+                """);
+
+        IllegalStateException failure = org.junit.jupiter.api.Assertions.assertThrows(
+                IllegalStateException.class, importer::run);
+
+        assertTrue(failure.getMessage().contains("Validacao global falhou"));
+        assertEquals(publicationsBeforeFailure + 1, countRows("catalog_publication"));
+        assertEquals(skillsBeforeFailure, countRows("skill"));
+        assertEquals(versionsBeforeFailure, countRows("question_version"));
+        assertEquals(1, failedPublicationCount());
+    }
+
+    private static void assertSingleCurrentVersionPerQuestion() throws SQLException {
+        try (Connection conn = DriverManager.getConnection(jdbcUrl, "postgres", "");
+             Statement statement = conn.createStatement();
+             ResultSet rs = statement.executeQuery("""
+                     select count(*) from (
+                         select question_id from question_version
+                         where is_current group by question_id having count(*) > 1
+                     ) duplicated
+                     """)) {
+            assertTrue(rs.next());
+            assertEquals(0, rs.getInt(1));
+        }
+    }
+
+    private static String checksumOfLatestPublication() throws SQLException {
+        try (Connection conn = DriverManager.getConnection(jdbcUrl, "postgres", "");
+             Statement statement = conn.createStatement();
+             ResultSet rs = statement.executeQuery("""
+                     select content_checksum from catalog_publication
+                     where status = 'succeeded'
+                     order by finished_at desc, started_at desc
+                     limit 1
+                     """)) {
+            assertTrue(rs.next());
+            return rs.getString(1).trim();
+        }
+    }
+
+    private static int countRows(String table) throws SQLException {
+        try (Connection conn = DriverManager.getConnection(jdbcUrl, "postgres", "")) {
+            return count(conn, table);
         }
     }
 
@@ -302,11 +462,117 @@ class ContentImporterTest {
                     skills:
                       - test-add
                       - test-sub
+                    primary_skill: test-add
                     statement: Quanto é 1/2?
                     answer:
                       type: exact_value
                       value: "1/2"
                     explanation: Metade.
                 """.formatted(multipleChoiceStatement, multipleChoiceAnswer));
+    }
+
+    private static void writeSkillsWithOnlyAddition(Path subjectDir) throws IOException {
+        Files.writeString(subjectDir.resolve("skills.yml"), """
+                discipline: mathematics
+                subject: fundamentos
+                title: Fundamentos de Matemática
+                description: Pack de teste do importador
+                order_index: 1
+                skills:
+                  - id: test-add
+                    name: Adição
+                    description: Somar números
+                    order_index: 101
+                """);
+    }
+
+    private static void writeQuestionsWithoutTrueFalse(Path subjectDir) throws IOException {
+        Files.writeString(subjectDir.resolve("questions").resolve("questoes.yml"), """
+                questions:
+                  - id: q-mc-1
+                    type: multiple_choice
+                    difficulty: easy
+                    skills:
+                      - test-add
+                    statement: Quanto é 4 + 3?
+                    options:
+                      - id: a
+                        text: "$4$"
+                        common_error: contou um a menos
+                      - id: b
+                        text: "$5$"
+                    answer: a
+                    explanation: 2 + 3 = 5.
+                  - id: q-num-1
+                    type: numeric
+                    difficulty: medium
+                    skills:
+                      - test-add
+                    statement: Quanto é 1/2?
+                    answer:
+                      type: exact_value
+                      value: "1/2"
+                    explanation: Metade.
+                """);
+    }
+
+    private static void writeSecondSubject(Path contentRoot) throws IOException {
+        Path subjectDir = contentRoot.resolve("mathematics").resolve("geometria");
+        Files.createDirectories(subjectDir.resolve("lessons"));
+        Files.createDirectories(subjectDir.resolve("questions"));
+        Files.writeString(subjectDir.resolve("skills.yml"), """
+                discipline: mathematics
+                subject: geometria
+                title: Geometria
+                description: Subject temporário para testar a remoção por snapshot
+                order_index: 2
+                skills:
+                  - id: geo-angulos
+                    name: Ângulos
+                    description: Medir e classificar ângulos
+                    order_index: 201
+                """);
+        Files.writeString(subjectDir.resolve("lessons").resolve("01-angulos.md"), """
+                ---
+                title: Ângulos
+                skill: geo-angulos
+                ---
+
+                Um ângulo reto mede 90 graus.
+                """);
+        Files.writeString(subjectDir.resolve("questions").resolve("questoes.yml"), """
+                questions:
+                  - id: q-geo-1
+                    type: multiple_choice
+                    difficulty: easy
+                    skills: [geo-angulos]
+                    statement: Qual ângulo mede 90 graus?
+                    options:
+                      - id: a
+                        text: Reto
+                        common_error: confundiu com raso
+                      - id: b
+                        text: Raso
+                    answer: a
+                    explanation: O ângulo reto mede 90 graus.
+                """);
+    }
+
+    private static void deleteRecursively(Path directory) throws IOException {
+        try (var paths = Files.walk(directory)) {
+            for (Path path : paths.sorted(java.util.Comparator.reverseOrder()).toList()) {
+                Files.delete(path);
+            }
+        }
+    }
+
+    private static int failedPublicationCount() throws SQLException {
+        try (Connection conn = DriverManager.getConnection(jdbcUrl, "postgres", "");
+             Statement statement = conn.createStatement();
+             ResultSet rs = statement.executeQuery(
+                     "select count(*) from catalog_publication where status = 'failed'")) {
+            assertTrue(rs.next());
+            return rs.getInt(1);
+        }
     }
 }

@@ -1,13 +1,25 @@
 package com.aprender.backend.dto;
 
+import io.swagger.v3.oas.annotations.media.Schema;
+
 import java.util.UUID;
 
+@Schema(description = "Lição de uma habilidade (no máximo uma por skill)")
 public class LessonDTO {
 
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private UUID id;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private UUID skillId;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private String title;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private String contentMarkdown;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private Integer orderIndex;
 
     public LessonDTO() {}

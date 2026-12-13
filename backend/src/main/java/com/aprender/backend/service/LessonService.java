@@ -3,30 +3,36 @@ package com.aprender.backend.service;
 import com.aprender.backend.domain.Lesson;
 import com.aprender.backend.dto.LessonDTO;
 import com.aprender.backend.repository.LessonRepository;
-import org.springframework.http.HttpStatus;
+import com.aprender.backend.repository.SkillRepository;
+import com.aprender.backend.web.ApiException;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-import org.springframework.web.server.ResponseStatusException;
-import java.util.List;
+
 import java.util.UUID;
-import java.util.stream.Collectors;
 
 @Service
 @Transactional(readOnly = true)
 public class LessonService {
 
     private final LessonRepository lessonRepository;
+    private final SkillRepository skillRepository;
 
-    public LessonService(LessonRepository lessonRepository) {
+    public LessonService(LessonRepository lessonRepository,
+                         SkillRepository skillRepository) {
         this.lessonRepository = lessonRepository;
+        this.skillRepository = skillRepository;
     }
 
+    /**
+     * Uma lição por skill (ADR-0014). Skill inexistente e skill sem lição
+     * têm códigos distintos (FUN-03, ADR-0018).
+     */
     public LessonDTO getLessonBySkill(UUID skillId) {
-        List<Lesson> lessons = lessonRepository.findBySkillIdOrderByOrderIndexAsc(skillId);
-        if (lessons.isEmpty()) {
-            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Nenhuma lição encontrada para a skill");
+        if (!skillRepository.existsById(skillId)) {
+            throw ApiException.skillNotFound();
         }
-        Lesson lesson = lessons.get(0);
+        Lesson lesson = lessonRepository.findBySkillId(skillId)
+                .orElseThrow(ApiException::lessonNotFound);
         return new LessonDTO(
                 lesson.getId(),
                 lesson.getSkillId(),

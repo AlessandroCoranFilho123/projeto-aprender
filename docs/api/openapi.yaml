@@ -1,0 +1,535 @@
+openapi: 3.1.0
+info:
+  title: Aprender+ API
+  description: API pública v1 do Projeto Aprender. Erros usam application/problem+json.
+  version: 1.0.0
+servers:
+- url: /
+  description: mesma origem
+tags:
+- name: Subjects
+  description: Temas do catálogo
+- name: Practice
+  description: Sessão amostrada e tentativa de resposta
+- name: Skills
+  description: Habilidades por tema ou por id
+- name: Lessons
+  description: Lição de uma habilidade
+paths:
+  /api/v1/skills/{skillId}/questions/{questionId}/attempt:
+    post:
+      tags:
+      - Practice
+      summary: Corrige a resposta exatamente na versão exibida
+      operationId: attempt
+      parameters:
+      - name: skillId
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: questionId
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/QuestionAttemptRequest"
+        required: true
+      responses:
+        "200":
+          description: Tentativa corrigida
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/QuestionAttemptResponse"
+        "400":
+          description: Resposta ou versão inválida
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/ApiProblem"
+        "404":
+          description: Questão não vinculada à habilidade
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/ApiProblem"
+        "500":
+          description: Erro interno
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/ApiProblem"
+  /api/v1/subjects:
+    get:
+      tags:
+      - Subjects
+      summary: Lista os temas ordenados por disciplina e orderIndex
+      operationId: listSubjects
+      parameters:
+      - name: If-None-Match
+        in: header
+        required: false
+        schema:
+          type: string
+      responses:
+        "200":
+          description: Temas do catálogo
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/SubjectDTO"
+        "304":
+          description: Conteúdo não modificado
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/SubjectDTO"
+        "500":
+          description: Erro interno
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/ApiProblem"
+  /api/v1/subjects/{slug}/skills:
+    get:
+      tags:
+      - Skills
+      summary: Lista as habilidades de um tema pelo slug
+      operationId: listSkills
+      parameters:
+      - name: slug
+        in: path
+        description: Slug do tema
+        required: true
+        schema:
+          type: string
+      - name: If-None-Match
+        in: header
+        required: false
+        schema:
+          type: string
+      responses:
+        "200":
+          description: Habilidades do tema
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/SkillDTO"
+        "304":
+          description: Conteúdo não modificado
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/SkillDTO"
+        "404":
+          description: Tema não encontrado
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/ApiProblem"
+        "500":
+          description: Erro interno
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/ApiProblem"
+  /api/v1/skills/{skillId}:
+    get:
+      tags:
+      - Skills
+      summary: "Obtém uma habilidade com contexto, contagens e pré-requisitos"
+      operationId: getSkill
+      parameters:
+      - name: skillId
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: If-None-Match
+        in: header
+        required: false
+        schema:
+          type: string
+      responses:
+        "200":
+          description: Habilidade encontrada
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/SkillDTO"
+        "304":
+          description: Conteúdo não modificado
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/SkillDTO"
+        "404":
+          description: Habilidade não encontrada
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/ApiProblem"
+        "500":
+          description: Erro interno
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/ApiProblem"
+  /api/v1/skills/{skillId}/practice-session:
+    get:
+      tags:
+      - Practice
+      summary: Cria uma sessão de prática amostrada sem expor o gabarito
+      operationId: practiceSession
+      parameters:
+      - name: skillId
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: difficulty
+        in: query
+        description: "easy, medium ou hard; ausente = todas"
+        required: false
+        schema:
+          type: string
+      - name: limit
+        in: query
+        description: Quantidade entre 1 e 50; padrão 10
+        required: false
+        schema:
+          type: string
+      responses:
+        "200":
+          description: Sessão criada
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/PracticeSessionDTO"
+        "400":
+          description: Limite ou dificuldade inválidos
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/ApiProblem"
+        "404":
+          description: Habilidade não encontrada
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/ApiProblem"
+        "500":
+          description: Erro interno
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/ApiProblem"
+  /api/v1/skills/{skillId}/lesson:
+    get:
+      tags:
+      - Lessons
+      summary: Obtém a lição da habilidade (uma por skill)
+      operationId: getLesson
+      parameters:
+      - name: skillId
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: If-None-Match
+        in: header
+        required: false
+        schema:
+          type: string
+      responses:
+        "200":
+          description: Lição encontrada
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/LessonDTO"
+        "304":
+          description: Conteúdo não modificado
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/LessonDTO"
+        "404":
+          description: Habilidade ou lição não encontrada
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/ApiProblem"
+        "500":
+          description: Erro interno
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/ApiProblem"
+components:
+  schemas:
+    QuestionAttemptRequest:
+      type: object
+      description: Tentativa de resposta para a versão exibida
+      properties:
+        answer:
+          type: string
+          description: "Resposta do estudante (texto, booleano ou número/fração)"
+        questionVersionId:
+          type: string
+          format: uuid
+          description: questionVersionId devolvido na sessão de prática
+      required:
+      - answer
+      - questionVersionId
+    ApiProblem:
+      type: object
+      description: Erro da API no formato application/problem+json
+      properties:
+        type:
+          type: string
+          format: uri
+          example: urn:aprender:problem:SKILL_NOT_FOUND
+        title:
+          type: string
+          example: Habilidade não encontrada
+        status:
+          type: integer
+          format: int32
+          example: 404
+        detail:
+          type: string
+        instance:
+          type: string
+          format: uri
+        code:
+          type: string
+          example: SKILL_NOT_FOUND
+        traceId:
+          type:
+          - string
+          - "null"
+          description: Identificador de correlação em erros 5xx
+      required:
+      - code
+      - detail
+      - status
+      - title
+      - type
+    QuestionAttemptResponse:
+      type: object
+      description: Correção da tentativa na versão informada
+      properties:
+        correct:
+          type: boolean
+        explanation:
+          type: string
+        correctAnswer:
+          type:
+          - string
+          - "null"
+          description: Gabarito correspondente à versão; nulo quando não representável
+        questionVersionId:
+          type: string
+          format: uuid
+        versionNumber:
+          type: integer
+          format: int32
+      required:
+      - correct
+      - explanation
+      - questionVersionId
+      - versionNumber
+    SubjectDTO:
+      type: object
+      description: "Tema do catálogo, ordenado por disciplina e orderIndex"
+      properties:
+        id:
+          type: string
+          format: uuid
+        title:
+          type: string
+        slug:
+          type: string
+        discipline:
+          type: string
+        orderIndex:
+          type: integer
+          format: int32
+      required:
+      - discipline
+      - id
+      - orderIndex
+      - slug
+      - title
+    SkillDTO:
+      type: object
+      description: Habilidade com contagens agregadas e contexto do tema
+      properties:
+        id:
+          type: string
+          format: uuid
+        code:
+          type: string
+        name:
+          type: string
+        description:
+          type:
+          - string
+          - "null"
+        orderIndex:
+          type: integer
+          format: int32
+        prerequisiteCodes:
+          type: array
+          items:
+            type: string
+        questionCount:
+          type: integer
+          format: int64
+        difficultyCounts:
+          type: object
+          additionalProperties:
+            type: integer
+            format: int64
+          description: Contagem de questões por dificuldade (easy/medium/hard)
+        subjectId:
+          type: string
+          format: uuid
+        subjectSlug:
+          type: string
+        subjectTitle:
+          type: string
+        discipline:
+          type: string
+      required:
+      - code
+      - difficultyCounts
+      - discipline
+      - id
+      - name
+      - orderIndex
+      - prerequisiteCodes
+      - questionCount
+      - subjectId
+      - subjectSlug
+      - subjectTitle
+    PracticeSessionDTO:
+      type: object
+      description: Sessão de prática amostrada no servidor
+      properties:
+        skillId:
+          type: string
+          format: uuid
+        limit:
+          type: integer
+          format: int32
+        availableCount:
+          type: integer
+          format: int64
+          description: Total de questões disponíveis para a skill e filtro
+        items:
+          type: array
+          items:
+            $ref: "#/components/schemas/QuestionDTO"
+      required:
+      - availableCount
+      - items
+      - limit
+      - skillId
+    QuestionDTO:
+      type: object
+      description: "Questão exibida na sessão de prática, sem gabarito"
+      properties:
+        id:
+          type: string
+          format: uuid
+        questionVersionId:
+          type: string
+          format: uuid
+          description: Versão exibida; deve ser enviada na tentativa
+        versionNumber:
+          type: integer
+          format: int32
+        type:
+          type: string
+          enum:
+          - multiple_choice
+          - true_false
+          - numeric
+        difficulty:
+          type: string
+          enum:
+          - easy
+          - medium
+          - hard
+        slug:
+          type: string
+        statement:
+          type: string
+        options:
+          type: array
+          description: Vazio para questões que não são de múltipla escolha
+          items:
+            $ref: "#/components/schemas/QuestionOptionDTO"
+      required:
+      - difficulty
+      - id
+      - options
+      - questionVersionId
+      - slug
+      - statement
+      - type
+      - versionNumber
+    QuestionOptionDTO:
+      type: object
+      description: Alternativa exibida antes da tentativa (sem indicar a correta)
+      properties:
+        optionId:
+          type: string
+        text:
+          type: string
+      required:
+      - optionId
+      - text
+    LessonDTO:
+      type: object
+      description: Lição de uma habilidade (no máximo uma por skill)
+      properties:
+        id:
+          type: string
+          format: uuid
+        skillId:
+          type: string
+          format: uuid
+        title:
+          type: string
+        contentMarkdown:
+          type: string
+        orderIndex:
+          type: integer
+          format: int32
+      required:
+      - contentMarkdown
+      - id
+      - orderIndex
+      - skillId
+      - title

@@ -1,8 +1,7 @@
-import React from 'react';
 import { act, render, screen } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 import SessionHistory from './SessionHistory';
-import { recordSession } from '@/lib/progress';
+import { recordAttempt, recordSession } from '@/lib/progress';
 
 describe('SessionHistory', () => {
   beforeEach(() => {
@@ -59,5 +58,54 @@ describe('SessionHistory', () => {
     expect(await screen.findByText('Adição')).toBeTruthy();
     expect(screen.queryByText('Nenhuma sessão ainda')).toBeNull();
     expect(screen.getAllByText('100%').length).toBeGreaterThan(0);
+  });
+
+  it('mostra tentativas mesmo sem sessão concluída e exibe a versão', async () => {
+    recordAttempt({
+      skillId: 'skill-1',
+      skillName: 'Adição',
+      questionId: 'q1',
+      correct: true,
+      questionVersionId: 'version-2',
+      versionNumber: 2,
+    });
+    recordAttempt({
+      skillId: 'skill-1',
+      skillName: 'Adição',
+      questionId: 'q2',
+      correct: false,
+      questionVersionId: 'version-1',
+      versionNumber: 1,
+    });
+
+    render(<SessionHistory />);
+
+    expect(await screen.findByText('Tentativas por questão')).toBeTruthy();
+    expect(screen.getAllByText('Adição')).toHaveLength(2);
+    expect(screen.getByText('versão 2')).toBeTruthy();
+    expect(screen.getByText('versão 1')).toBeTruthy();
+    expect(screen.getByText('Acertou')).toBeTruthy();
+    expect(screen.getByText('Errou')).toBeTruthy();
+    expect(screen.queryByText('sessões concluídas')).toBeNull();
+  });
+
+  it('não inventa versão para tentativa migrada de v1', async () => {
+    window.localStorage.setItem(
+      'projeto-aprender:attempts:v1',
+      JSON.stringify([
+        {
+          id: 'legacy',
+          skillId: 'skill-1',
+          questionId: 'q1',
+          correct: true,
+          at: new Date().toISOString(),
+        },
+      ])
+    );
+
+    render(<SessionHistory />);
+
+    expect(await screen.findByText('versão não registrada')).toBeTruthy();
+    expect(screen.getByText('Habilidade não registrada')).toBeTruthy();
   });
 });

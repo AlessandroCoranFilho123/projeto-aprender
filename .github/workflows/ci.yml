@@ -25,6 +25,8 @@ jobs:
           cache: maven
       - name: Build, testes, Jacoco e SpotBugs
         run: mvn -B -f backend/pom.xml verify
+      - name: Verificar drift do contrato OpenAPI
+        run: git diff --exit-code -- docs/api/openapi.yaml
 
   importer:
     name: Importador - testes e validacao de conteudo
@@ -59,6 +61,9 @@ jobs:
       - name: Verificar formatacao (Prettier)
         working-directory: frontend
         run: npm run format:check
+      - name: Verificar drift dos tipos gerados da API
+        working-directory: frontend
+        run: npm run check:api
       - name: Lint
         working-directory: frontend
         run: npm run lint

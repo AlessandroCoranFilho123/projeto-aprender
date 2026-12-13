@@ -1,0 +1,608 @@
+package com.aprender.contentimporter.reconcile;
+
+import com.aprender.contentimporter.model.CatalogSnapshot;
+import com.aprender.contentimporter.model.LessonDef;
+import com.aprender.contentimporter.model.OptionDef;
+import com.aprender.contentimporter.model.QuestionDef;
+import com.aprender.contentimporter.model.SkillDef;
+import com.aprender.contentimporter.model.SubjectSnapshot;
+import com.aprender.contentimporter.publish.CanonicalJson;
+import com.aprender.contentimporter.publish.ContentChecksum;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.ObjectMapper;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Optional;
+import java.util.Set;
+import java.util.UUID;
+
+/**
+ * Reconcilia o snapshot com o banco em uma única transação (ADR-0015):
+ * upserts, substituição de relações e deletes na ordem inversa das FKs.
+ * Versões históricas de questões existentes são preservadas (ADR-0012).
+ */
+public class SnapshotReconciler {
+
+    private final Connection conn;
+    private final ObjectMapper mapper;
+
+    public SnapshotReconciler(Connection conn, ObjectMapper mapper) {
+        this.conn = conn;
+        this.mapper = mapper;
+    }
+
+    public Reconciliation reconcile(CatalogSnapshot snapshot) throws Exception {
+        Map<String, SubjectSnapshot> subjectsByKey = indexSubjects(snapshot);
+        Map<String, SkillDef> skillsByCode = indexSkills(snapshot);
+        Map<String, QuestionDef> questionsByCode = indexQuestions(snapshot);
+        Map<String, UUID> existingSubjectIds = loadSubjectIds();
+        Map<String, UUID> existingSkillIds = loadSkillIds();
+        Map<String, UUID> existingQuestionIds = loadQuestionIds();
+
+        DeleteSummary deletes = deleteStaleContent(
+                snapshot, subjectsByKey, skillsByCode, questionsByCode, existingSubjectIds,
+                existingSkillIds, existingQuestionIds);
+
+        Map<String, UUID> subjectIds = upsertSubjects(subjectsByKey, existingSubjectIds);
+        Map<String, UUID> skillIds = upsertSkills(snapshot, skillsByCode, subjectIds, existingSkillIds);
+        replacePrerequisites(snapshot, skillIds);
+        upsertLessons(snapshot, skillIds);
+
+        int versionsCreated = 0;
+        for (CatalogSnapshot.QuestionRef ref : snapshot.allQuestions()) {
+            versionsCreated += upsertQuestion(ref.question(), skillIds, existingQuestionIds);
+        }
+
+        Map<String, Long> counts = loadCounts();
+        return new Reconciliation(counts, versionsCreated, deletes.questions,
+                deletes.skills, deletes.subjects, deletes.lessons);
+    }
+
+    /* ---------- índices do snapshot ---------- */
+
+    private Map<String, SubjectSnapshot> indexSubjects(CatalogSnapshot snapshot) {
+        Map<String, SubjectSnapshot> result = new LinkedHashMap<>();
+        for (SubjectSnapshot subject : snapshot.getSubjects()) {
+            result.put(subject.getDiscipline() + "::" + subject.getSlug(), subject);
+        }
+        return result;
+    }
+
+    private Map<String, SkillDef> indexSkills(CatalogSnapshot snapshot) {
+        Map<String, SkillDef> result = new LinkedHashMap<>();
+        for (CatalogSnapshot.SkillRef ref : snapshot.allSkills()) {
+            result.put(ref.skill().getId(), ref.skill());
+        }
+        return result;
+    }
+
+    private Map<String, QuestionDef> indexQuestions(CatalogSnapshot snapshot) {
+        Map<String, QuestionDef> result = new LinkedHashMap<>();
+        for (CatalogSnapshot.QuestionRef ref : snapshot.allQuestions()) {
+            result.put(ref.question().getId(), ref.question());
+        }
+        return result;
+    }
+
+    /* ---------- estado atual ---------- */
+
+    private Map<String, UUID> loadSubjectIds() throws SQLException {
+        Map<String, UUID> result = new HashMap<>();
+        try (PreparedStatement ps = conn.prepareStatement(
+                "SELECT id, discipline, slug FROM content_node WHERE type = 'subject'");
+             ResultSet rs = ps.executeQuery()) {
+            while (rs.next()) {
+                result.put(rs.getString("discipline") + "::" + rs.getString("slug"),
+                        (UUID) rs.getObject("id"));
+            }
+        }
+        return result;
+    }
+
+    private Map<String, UUID> loadSkillIds() throws SQLException {
+        Map<String, UUID> result = new HashMap<>();
+        try (PreparedStatement ps = conn.prepareStatement("SELECT id, code FROM skill");
+             ResultSet rs = ps.executeQuery()) {
+            while (rs.next()) {
+                result.put(rs.getString("code"), (UUID) rs.getObject("id"));
+            }
+        }
+        return result;
+    }
+
+    private Map<String, UUID> loadQuestionIds() throws SQLException {
+        Map<String, UUID> result = new HashMap<>();
+        try (PreparedStatement ps = conn.prepareStatement("SELECT id, slug FROM question");
+             ResultSet rs = ps.executeQuery()) {
+            while (rs.next()) {
+                result.put(rs.getString("slug"), (UUID) rs.getObject("id"));
+            }
+        }
+        return result;
+    }
+
+    /* ---------- deletes ---------- */
+
+    private DeleteSummary deleteStaleContent(CatalogSnapshot snapshot,
+                                             Map<String, SubjectSnapshot> subjectsByKey,
+                                             Map<String, SkillDef> skillsByCode,
+                                             Map<String, QuestionDef> questionsByCode,
+                                             Map<String, UUID> existingSubjectIds,
+                                             Map<String, UUID> existingSkillIds,
+                                             Map<String, UUID> existingQuestionIds) throws SQLException {
+        int deletedQuestions = 0;
+        for (Map.Entry<String, UUID> entry : existingQuestionIds.entrySet()) {
+            if (!questionsByCode.containsKey(entry.getKey())) {
+                deleteQuestion(entry.getValue());
+                deletedQuestions++;
+            }
+        }
+
+        int deletedSkills = 0;
+        int deletedLessons = 0;
+        for (Map.Entry<String, UUID> entry : existingSkillIds.entrySet()) {
+            if (!skillsByCode.containsKey(entry.getKey())) {
+                deletedLessons += deleteSkill(entry.getValue());
+                deletedSkills++;
+            }
+        }
+
+        int deletedSubjects = 0;
+        for (Map.Entry<String, UUID> entry : existingSubjectIds.entrySet()) {
+            if (!subjectsByKey.containsKey(entry.getKey())) {
+                deleteSubject(entry.getValue());
+                deletedSubjects++;
+            }
+        }
+
+        int staleLessons = deleteStaleLessons(snapshot, existingSkillIds);
+        return new DeleteSummary(deletedQuestions, deletedSkills, deletedSubjects,
+                deletedLessons + staleLessons);
+    }
+
+    private void deleteQuestion(UUID questionId) throws SQLException {
+        execute("DELETE FROM question_option WHERE question_version_id IN "
+                + "(SELECT id FROM question_version WHERE question_id = ?)", questionId);
+        execute("DELETE FROM question_version WHERE question_id = ?", questionId);
+        execute("DELETE FROM question_skill WHERE question_id = ?", questionId);
+        execute("DELETE FROM question WHERE id = ?", questionId);
+    }
+
+    private int deleteSkill(UUID skillId) throws SQLException {
+        execute("DELETE FROM question_skill WHERE skill_id = ?", skillId);
+        execute("DELETE FROM skill_prerequisite WHERE skill_id = ? OR prerequisite_skill_id = ?",
+                skillId, skillId);
+        int lessons = execute("DELETE FROM lesson WHERE skill_id = ?", skillId);
+        execute("DELETE FROM skill WHERE id = ?", skillId);
+        return lessons;
+    }
+
+    private void deleteSubject(UUID contentNodeId) throws SQLException {
+        execute("DELETE FROM content_node WHERE id = ?", contentNodeId);
+    }
+
+    private int deleteStaleLessons(CatalogSnapshot snapshot,
+                                   Map<String, UUID> existingSkillIds) throws SQLException {
+        Set<UUID> keep = new HashSet<>();
+        for (CatalogSnapshot.LessonRef ref : snapshot.allLessons()) {
+            UUID skillId = existingSkillIds.getOrDefault(
+                    ref.lesson().skillCode(), Ids.skill(ref.lesson().skillCode()));
+            keep.add(Ids.lesson(skillId));
+        }
+        List<UUID> stale = new ArrayList<>();
+        try (PreparedStatement ps = conn.prepareStatement("SELECT id FROM lesson");
+             ResultSet rs = ps.executeQuery()) {
+            while (rs.next()) {
+                UUID id = (UUID) rs.getObject("id");
+                if (!keep.contains(id)) {
+                    stale.add(id);
+                }
+            }
+        }
+        for (UUID id : stale) {
+            execute("DELETE FROM lesson WHERE id = ?", id);
+        }
+        return stale.size();
+    }
+
+    /* ---------- upserts ---------- */
+
+    private Map<String, UUID> upsertSubjects(Map<String, SubjectSnapshot> subjectsByKey,
+                                             Map<String, UUID> existingSubjectIds) throws SQLException {
+        Map<String, UUID> result = new HashMap<>();
+        for (Map.Entry<String, SubjectSnapshot> entry : subjectsByKey.entrySet()) {
+            SubjectSnapshot subject = entry.getValue();
+            UUID id = existingSubjectIds.getOrDefault(entry.getKey(),
+                    Ids.subject(subject.getDiscipline(), subject.getSlug()));
+            String sql = existingSubjectIds.containsKey(entry.getKey())
+                    ? "UPDATE content_node SET parent_id = NULL, type = 'subject', title = ?, "
+                    + "slug = ?, discipline = ?, order_index = ? WHERE id = ?"
+                    : "INSERT INTO content_node (id, parent_id, type, title, slug, discipline, order_index) "
+                    + "VALUES (?, NULL, 'subject', ?, ?, ?, ?)";
+            try (PreparedStatement ps = conn.prepareStatement(sql)) {
+                if (existingSubjectIds.containsKey(entry.getKey())) {
+                    ps.setString(1, subject.getPack().getTitle());
+                    ps.setString(2, subject.getSlug());
+                    ps.setString(3, subject.getDiscipline());
+                    ps.setInt(4, subject.getPack().getOrderIndex());
+                    ps.setObject(5, id);
+                } else {
+                    ps.setObject(1, id);
+                    ps.setString(2, subject.getPack().getTitle());
+                    ps.setString(3, subject.getSlug());
+                    ps.setString(4, subject.getDiscipline());
+                    ps.setInt(5, subject.getPack().getOrderIndex());
+                }
+                ps.executeUpdate();
+            }
+            result.put(entry.getKey(), id);
+        }
+        return result;
+    }
+
+    private Map<String, UUID> upsertSkills(CatalogSnapshot snapshot, Map<String, SkillDef> skillsByCode,
+                                           Map<String, UUID> subjectIds,
+                                           Map<String, UUID> existingSkillIds) throws SQLException {
+        Map<String, UUID> result = new HashMap<>();
+        for (CatalogSnapshot.SkillRef ref : snapshot.allSkills()) {
+            SkillDef skill = ref.skill();
+            String key = ref.subject().getDiscipline() + "::" + ref.subject().getSlug();
+            UUID contentNodeId = subjectIds.get(key);
+            UUID id = existingSkillIds.getOrDefault(skill.getId(), Ids.skill(skill.getId()));
+            String sql = existingSkillIds.containsKey(skill.getId())
+                    ? "UPDATE skill SET content_node_id = ?, name = ?, description = ?, order_index = ? "
+                    + "WHERE id = ?"
+                    : "INSERT INTO skill (id, content_node_id, code, name, description, order_index) "
+                    + "VALUES (?, ?, ?, ?, ?, ?)";
+            try (PreparedStatement ps = conn.prepareStatement(sql)) {
+                if (existingSkillIds.containsKey(skill.getId())) {
+                    ps.setObject(1, contentNodeId);
+                    ps.setString(2, skill.getName());
+                    ps.setString(3, skill.getDescription());
+                    ps.setInt(4, skill.getOrderIndex());
+                    ps.setObject(5, id);
+                } else {
+                    ps.setObject(1, id);
+                    ps.setObject(2, contentNodeId);
+                    ps.setString(3, skill.getId());
+                    ps.setString(4, skill.getName());
+                    ps.setString(5, skill.getDescription());
+                    ps.setInt(6, skill.getOrderIndex());
+                }
+                ps.executeUpdate();
+            }
+            result.put(skill.getId(), id);
+        }
+        return result;
+    }
+
+    private void replacePrerequisites(CatalogSnapshot snapshot, Map<String, UUID> skillIds)
+            throws SQLException {
+        for (CatalogSnapshot.SkillRef ref : snapshot.allSkills()) {
+            UUID skillId = skillIds.get(ref.skill().getId());
+            Set<UUID> desired = new HashSet<>();
+            if (ref.skill().getPrerequisites() != null) {
+                for (String code : ref.skill().getPrerequisites()) {
+                    UUID prerequisite = skillIds.get(code);
+                    if (prerequisite != null) {
+                        desired.add(prerequisite);
+                    }
+                }
+            }
+            Set<UUID> existing = new HashSet<>();
+            try (PreparedStatement ps = conn.prepareStatement(
+                    "SELECT prerequisite_skill_id FROM skill_prerequisite WHERE skill_id = ?")) {
+                ps.setObject(1, skillId);
+                try (ResultSet rs = ps.executeQuery()) {
+                    while (rs.next()) {
+                        existing.add((UUID) rs.getObject(1));
+                    }
+                }
+            }
+            for (UUID stale : existing) {
+                if (!desired.contains(stale)) {
+                    execute("DELETE FROM skill_prerequisite WHERE skill_id = ? AND prerequisite_skill_id = ?",
+                            skillId, stale);
+                }
+            }
+            for (UUID missing : desired) {
+                if (!existing.contains(missing)) {
+                    execute("INSERT INTO skill_prerequisite (skill_id, prerequisite_skill_id) VALUES (?, ?)",
+                            skillId, missing);
+                }
+            }
+        }
+    }
+
+    private void upsertLessons(CatalogSnapshot snapshot, Map<String, UUID> skillIds) throws SQLException {
+        for (SubjectSnapshot subject : snapshot.getSubjects()) {
+            for (LessonDef lesson : subject.getLessons()) {
+                UUID skillId = skillIds.get(lesson.skillCode());
+                if (skillId == null) {
+                    continue;
+                }
+                UUID id = Ids.lesson(skillId);
+                String sql = "SELECT id FROM lesson WHERE id = ?";
+                boolean exists;
+                try (PreparedStatement ps = conn.prepareStatement(sql)) {
+                    ps.setObject(1, id);
+                    try (ResultSet rs = ps.executeQuery()) {
+                        exists = rs.next();
+                    }
+                }
+                if (exists) {
+                    try (PreparedStatement ps = conn.prepareStatement(
+                            "UPDATE lesson SET skill_id = ?, title = ?, content_markdown = ?, order_index = ? "
+                                    + "WHERE id = ?")) {
+                        ps.setObject(1, skillId);
+                        ps.setString(2, lesson.title());
+                        ps.setString(3, lesson.body());
+                        ps.setInt(4, lesson.orderIndex());
+                        ps.setObject(5, id);
+                        ps.executeUpdate();
+                    }
+                } else {
+                    try (PreparedStatement ps = conn.prepareStatement(
+                            "INSERT INTO lesson (id, skill_id, title, content_markdown, order_index) "
+                                    + "VALUES (?, ?, ?, ?, ?)")) {
+                        ps.setObject(1, id);
+                        ps.setObject(2, skillId);
+                        ps.setString(3, lesson.title());
+                        ps.setString(4, lesson.body());
+                        ps.setInt(5, lesson.orderIndex());
+                        ps.executeUpdate();
+                    }
+                }
+            }
+        }
+    }
+
+    /* ---------- questões e versões ---------- */
+
+    private int upsertQuestion(QuestionDef question, Map<String, UUID> skillIds,
+                               Map<String, UUID> existingQuestionIds) throws Exception {
+        UUID questionId = existingQuestionIds.getOrDefault(
+                question.getId(), Ids.question(question.getId()));
+        String primaryCode = question.effectivePrimarySkill();
+        UUID primarySkillId = skillIds.get(primaryCode);
+
+        String sql = existingQuestionIds.containsKey(question.getId())
+                ? "UPDATE question SET primary_skill_id = ?, type = ?, difficulty = ?, slug = ? WHERE id = ?"
+                : "INSERT INTO question (id, primary_skill_id, type, difficulty, slug) VALUES (?, ?, ?, ?, ?)";
+        try (PreparedStatement ps = conn.prepareStatement(sql)) {
+            if (existingQuestionIds.containsKey(question.getId())) {
+                ps.setObject(1, primarySkillId);
+                ps.setString(2, question.getType());
+                ps.setString(3, question.getDifficulty());
+                ps.setString(4, question.getId());
+                ps.setObject(5, questionId);
+            } else {
+                ps.setObject(1, questionId);
+                ps.setObject(2, primarySkillId);
+                ps.setString(3, question.getType());
+                ps.setString(4, question.getDifficulty());
+                ps.setString(5, question.getId());
+            }
+            ps.executeUpdate();
+        }
+
+        replaceQuestionSkills(questionId, question, skillIds);
+
+        Optional<VersionRow> current = currentVersion(questionId);
+        List<Map<String, Object>> snapshotOptions = snapshotOptions(question);
+        String snapshotContent = contentHash(question.getStatement(), question.getAnswer(),
+                question.getExplanation(), snapshotOptions);
+
+        if (current.isPresent()
+                && current.get().contentHash().equals(snapshotContent)) {
+            return 0;
+        }
+
+        int nextVersion = nextVersionNumber(questionId);
+        execute("UPDATE question_version SET is_current = FALSE WHERE question_id = ? AND is_current = TRUE",
+                questionId);
+        UUID versionId = Ids.questionVersion(question.getId(), nextVersion);
+        String answerJson = mapper.writeValueAsString(question.getAnswer());
+        try (PreparedStatement ps = conn.prepareStatement(
+                "INSERT INTO question_version (id, question_id, version_number, statement_md, "
+                        + "answer_json, explanation_md, created_at, is_current) "
+                        + "VALUES (?, ?, ?, ?, ?::jsonb, ?, CURRENT_TIMESTAMP, TRUE)")) {
+            ps.setObject(1, versionId);
+            ps.setObject(2, questionId);
+            ps.setInt(3, nextVersion);
+            ps.setString(4, question.getStatement());
+            ps.setString(5, answerJson);
+            ps.setString(6, question.getExplanation());
+            ps.executeUpdate();
+        }
+        insertOptions(versionId, question);
+        return 1;
+    }
+
+    private void replaceQuestionSkills(UUID questionId, QuestionDef question,
+                                       Map<String, UUID> skillIds) throws SQLException {
+        Set<UUID> desired = new HashSet<>();
+        if (question.getSkills() != null) {
+            for (String code : question.getSkills()) {
+                UUID skillId = skillIds.get(code);
+                if (skillId != null) {
+                    desired.add(skillId);
+                }
+            }
+        }
+        Set<UUID> existing = new HashSet<>();
+        try (PreparedStatement ps = conn.prepareStatement(
+                "SELECT skill_id FROM question_skill WHERE question_id = ?")) {
+            ps.setObject(1, questionId);
+            try (ResultSet rs = ps.executeQuery()) {
+                while (rs.next()) {
+                    existing.add((UUID) rs.getObject(1));
+                }
+            }
+        }
+        for (UUID stale : existing) {
+            if (!desired.contains(stale)) {
+                execute("DELETE FROM question_skill WHERE question_id = ? AND skill_id = ?",
+                        questionId, stale);
+            }
+        }
+        for (UUID missing : desired) {
+            if (!existing.contains(missing)) {
+                execute("INSERT INTO question_skill (question_id, skill_id) VALUES (?, ?)",
+                        questionId, missing);
+            }
+        }
+    }
+
+    private Optional<VersionRow> currentVersion(UUID questionId) throws Exception {
+        try (PreparedStatement ps = conn.prepareStatement(
+                "SELECT id, version_number, statement_md, answer_json::text AS answer_text, explanation_md "
+                        + "FROM question_version WHERE question_id = ? AND is_current = TRUE")) {
+            ps.setObject(1, questionId);
+            try (ResultSet rs = ps.executeQuery()) {
+                if (!rs.next()) {
+                    return Optional.empty();
+                }
+                UUID versionId = (UUID) rs.getObject("id");
+                int versionNumber = rs.getInt("version_number");
+                String statement = rs.getString("statement_md");
+                String answerText = rs.getString("answer_text");
+                String explanation = rs.getString("explanation_md");
+                Object answer = mapper.readTree(answerText);
+                List<Map<String, Object>> options = new ArrayList<>();
+                try (PreparedStatement opt = conn.prepareStatement(
+                        "SELECT option_id, text_md, is_correct, common_error FROM question_option "
+                                + "WHERE question_version_id = ? ORDER BY option_id")) {
+                    opt.setObject(1, versionId);
+                    try (ResultSet ors = opt.executeQuery()) {
+                        while (ors.next()) {
+                            Map<String, Object> option = new LinkedHashMap<>();
+                            option.put("id", ors.getString("option_id"));
+                            option.put("text", ContentChecksum.normalize(ors.getString("text_md")));
+                            option.put("common_error", ContentChecksum.normalize(ors.getString("common_error")));
+                            option.put("is_correct", ors.getBoolean("is_correct"));
+                            options.add(option);
+                        }
+                    }
+                }
+                return Optional.of(new VersionRow(versionNumber,
+                        contentHash(statement, answer, explanation, options)));
+            }
+        }
+    }
+
+    private int nextVersionNumber(UUID questionId) throws SQLException {
+        try (PreparedStatement ps = conn.prepareStatement(
+                "SELECT COALESCE(MAX(version_number), 0) + 1 FROM question_version WHERE question_id = ?")) {
+            ps.setObject(1, questionId);
+            try (ResultSet rs = ps.executeQuery()) {
+                rs.next();
+                return rs.getInt(1);
+            }
+        }
+    }
+
+    private void insertOptions(UUID versionId, QuestionDef question) throws SQLException {
+        if (question.getOptions() == null) {
+            return;
+        }
+        for (OptionDef option : question.getOptions()) {
+            boolean correct = question.getAnswer() != null
+                    && question.getAnswer().toString().equals(option.getId());
+            UUID optionId = Ids.questionOption(versionId, option.getId());
+            try (PreparedStatement ps = conn.prepareStatement(
+                    "INSERT INTO question_option (id, question_version_id, option_id, text_md, "
+                            + "is_correct, common_error) VALUES (?, ?, ?, ?, ?, ?)")) {
+                ps.setObject(1, optionId);
+                ps.setObject(2, versionId);
+                ps.setString(3, option.getId());
+                ps.setString(4, option.getText());
+                ps.setBoolean(5, correct);
+                ps.setString(6, option.getCommonError());
+                ps.executeUpdate();
+            }
+        }
+    }
+
+    private List<Map<String, Object>> snapshotOptions(QuestionDef question) {
+        List<Map<String, Object>> options = new ArrayList<>();
+        if (question.getOptions() == null) {
+            return options;
+        }
+        for (OptionDef option : question.getOptions()) {
+            Map<String, Object> out = new LinkedHashMap<>();
+            out.put("id", option.getId());
+            out.put("text", ContentChecksum.normalize(option.getText()));
+            out.put("common_error", ContentChecksum.normalize(option.getCommonError()));
+            out.put("is_correct", question.getAnswer() != null
+                    && question.getAnswer().toString().equals(option.getId()));
+            options.add(out);
+        }
+        options.sort(Comparator.comparing(option -> String.valueOf(option.get("id"))));
+        return options;
+    }
+
+    private String contentHash(String statement, Object answer, String explanation,
+                               List<Map<String, Object>> options) throws Exception {
+        JsonNode answerNode = answer instanceof JsonNode node ? node : mapper.valueToTree(answer);
+        Map<String, Object> content = new LinkedHashMap<>();
+        content.put("statement", ContentChecksum.normalize(statement));
+        content.put("answer", answerNode);
+        content.put("explanation", ContentChecksum.normalize(explanation));
+        content.put("options", options);
+        return CanonicalJson.of(mapper, content);
+    }
+
+    /* ---------- contagens ---------- */
+
+    private Map<String, Long> loadCounts() throws SQLException {
+        Map<String, Long> counts = new LinkedHashMap<>();
+        counts.put("subjects", count("content_node WHERE type = 'subject'"));
+        counts.put("skills", count("skill"));
+        counts.put("prerequisites", count("skill_prerequisite"));
+        counts.put("lessons", count("lesson"));
+        counts.put("questions", count("question"));
+        counts.put("questionSkills", count("question_skill"));
+        counts.put("questionVersions", count("question_version"));
+        counts.put("questionOptions", count("question_option"));
+        return counts;
+    }
+
+    private long count(String tableAndWhere) throws SQLException {
+        try (PreparedStatement ps = conn.prepareStatement("SELECT count(*) FROM " + tableAndWhere);
+             ResultSet rs = ps.executeQuery()) {
+            rs.next();
+            return rs.getLong(1);
+        }
+    }
+
+    private int execute(String sql, Object... args) throws SQLException {
+        try (PreparedStatement ps = conn.prepareStatement(sql)) {
+            for (int i = 0; i < args.length; i++) {
+                ps.setObject(i + 1, args[i]);
+            }
+            return ps.executeUpdate();
+        }
+    }
+
+    private record VersionRow(int versionNumber, String contentHash) {
+    }
+
+    private record DeleteSummary(int questions, int skills, int subjects, int lessons) {
+    }
+
+    public record Reconciliation(Map<String, Long> counts, int versionsCreated,
+                                 int deletedQuestions, int deletedSkills, int deletedSubjects,
+                                 int deletedLessons) {
+    }
+}

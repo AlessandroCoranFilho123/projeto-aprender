@@ -1,11 +1,14 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   PROGRESS_EVENT,
+  accuracyChipClassName,
+  accuracyClassName,
   accuracyOf,
   attemptsByDay,
   attemptsForSkill,
   attemptsForSkills,
   attemptsInLastDays,
+  latestAttemptsByQuestion,
   masteredSkillIds,
   readAttempts,
   readSessions,
@@ -18,23 +21,32 @@ const attempts: Attempt[] = [
   {
     id: '1',
     skillId: 'a',
+    skillName: 'Habilidade A',
     questionId: 'q1',
     correct: true,
     at: new Date().toISOString(),
+    questionVersionId: 'v1',
+    versionNumber: 1,
   },
   {
     id: '2',
     skillId: 'a',
+    skillName: 'Habilidade A',
     questionId: 'q2',
     correct: true,
     at: new Date().toISOString(),
+    questionVersionId: 'v2',
+    versionNumber: 2,
   },
   {
     id: '3',
     skillId: 'b',
+    skillName: 'Habilidade B',
     questionId: 'q3',
     correct: false,
     at: new Date().toISOString(),
+    questionVersionId: 'v3',
+    versionNumber: 1,
   },
 ];
 
@@ -68,14 +80,17 @@ describe('progress', () => {
   it('considera apenas tentativas recentes em attemptsInLastDays', () => {
     const old = new Date();
     old.setDate(old.getDate() - 10);
-    const recent = [
+    const recent: Attempt[] = [
       ...attempts,
       {
         id: '4',
         skillId: 'a',
+        skillName: 'Habilidade A',
         questionId: 'q4',
         correct: true,
         at: old.toISOString(),
+        questionVersionId: null,
+        versionNumber: null,
       },
     ];
 
@@ -91,6 +106,8 @@ describe('progress', () => {
       skillId: 'a',
       questionId: 'q1',
       correct: true,
+      questionVersionId: 'version-1',
+      versionNumber: 1,
     });
 
     window.removeEventListener(PROGRESS_EVENT, listener);
@@ -99,6 +116,100 @@ describe('progress', () => {
     expect(attempt.id).toBeTruthy();
     expect(Number.isNaN(new Date(attempt.at).getTime())).toBe(false);
     expect(readAttempts()).toEqual([attempt]);
+  });
+
+  it('recusa registrar tentativa sem a versão corrigida', () => {
+    expect(() =>
+      recordAttempt({
+        skillId: 'a',
+        questionId: 'q1',
+        correct: true,
+        questionVersionId: '',
+        versionNumber: 0,
+      })
+    ).toThrow(/versao da questao/);
+
+    expect(readAttempts()).toEqual([]);
+  });
+
+  it('migra tentativas v1 uma única vez e marca a versão como desconhecida', () => {
+    const legacy = [
+      {
+        id: 'legacy-1',
+        skillId: 'a',
+        questionId: 'q1',
+        correct: true,
+        at: new Date().toISOString(),
+      },
+    ];
+    window.localStorage.setItem(
+      'projeto-aprender:attempts:v1',
+      JSON.stringify(legacy)
+    );
+
+    const migrated = readAttempts();
+    expect(migrated).toHaveLength(1);
+    expect(migrated[0]).toMatchObject({
+      id: 'legacy-1',
+      questionVersionId: null,
+      versionNumber: null,
+    });
+    expect(
+      window.localStorage.getItem('projeto-aprender:attempts:v2')
+    ).not.toBeNull();
+  });
+
+  it('descarta apenas entradas inválidas sem apagar o histórico válido', () => {
+    const valid = {
+      id: 'valid-1',
+      skillId: 'a',
+      skillName: 'Habilidade A',
+      questionId: 'q1',
+      correct: false,
+      at: new Date().toISOString(),
+      questionVersionId: 'version-1',
+      versionNumber: 4,
+    };
+    window.localStorage.setItem(
+      'projeto-aprender:attempts:v2',
+      JSON.stringify([valid, { id: 'broken' }])
+    );
+
+    expect(readAttempts()).toEqual([valid]);
+  });
+
+  it('agrupa tentativas por questão mantendo a mais recente', () => {
+    const older = {
+      ...attempts[0],
+      id: 'older',
+      questionId: 'q1',
+      correct: false,
+      at: new Date(Date.now() - 60_000).toISOString(),
+    };
+    const newer = {
+      ...attempts[0],
+      id: 'newer',
+      questionId: 'q1',
+      correct: true,
+      at: new Date().toISOString(),
+      versionNumber: 2,
+    };
+
+    const grouped = latestAttemptsByQuestion([older, newer, attempts[2]]);
+    expect(grouped).toHaveLength(2);
+    expect(grouped[0].id).toBe('newer');
+    expect(grouped[1].id).toBe('3');
+  });
+
+  it('classifica acurácia com os mesmos limiares em toda a interface', () => {
+    expect(accuracyClassName(null)).toBe('');
+    expect(accuracyClassName(44)).toBe('low');
+    expect(accuracyClassName(45)).toBe('');
+    expect(accuracyClassName(74)).toBe('');
+    expect(accuracyClassName(75)).toBe('hi');
+    expect(accuracyChipClassName(null)).toBe('n');
+    expect(accuracyChipClassName(44)).toBe('a');
+    expect(accuracyChipClassName(75)).toBe('g');
   });
 
   it('persiste sessões da mais recente para a mais antiga', () => {
@@ -140,6 +251,9 @@ describe('progress', () => {
     expect(readAttempts()).toEqual([]);
 
     window.localStorage.setItem('projeto-aprender:attempts:v1', '{"a":1}');
+    expect(readAttempts()).toEqual([]);
+
+    window.localStorage.setItem('projeto-aprender:attempts:v2', '{nao-e-json');
     expect(readAttempts()).toEqual([]);
 
     window.localStorage.setItem('projeto-aprender:sessions:v1', '"texto"');

@@ -7,4 +7,6 @@ import org.springframework.stereotype.Repository;
 
 @Repository
 public interface QuestionSkillRepository extends JpaRepository<QuestionSkill, QuestionSkillId> {
+
+    boolean existsByQuestionIdAndSkillId(java.util.UUID questionId, java.util.UUID skillId);
 }

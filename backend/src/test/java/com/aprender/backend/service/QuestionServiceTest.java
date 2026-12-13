@@ -8,11 +8,15 @@ import static org.mockito.Mockito.when;
 import com.aprender.backend.domain.Question;
 import com.aprender.backend.domain.QuestionOption;
 import com.aprender.backend.domain.QuestionVersion;
+import com.aprender.backend.dto.PracticeSessionDTO;
 import com.aprender.backend.dto.QuestionAttemptResponse;
 import com.aprender.backend.dto.QuestionDTO;
 import com.aprender.backend.repository.QuestionOptionRepository;
 import com.aprender.backend.repository.QuestionRepository;
+import com.aprender.backend.repository.QuestionSkillRepository;
 import com.aprender.backend.repository.QuestionVersionRepository;
+import com.aprender.backend.repository.SkillRepository;
+import com.aprender.backend.web.ApiException;
 import java.time.OffsetDateTime;
 import java.util.List;
 import java.util.Optional;
@@ -21,21 +25,19 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
-import org.springframework.http.HttpStatus;
-import org.springframework.web.server.ResponseStatusException;
 
 /**
- * Protege as regras centrais de correção e versionamento (TST-03).
- *
- * <p>Os testes são unitários para isolar a regra do banco: a cobertura de
- * persistência real fica com os testes de integração e com o PostgreSQL
- * embutido.</p>
+ * Protege as regras centrais de correção, versionamento e amostragem
+ * (ADR-0012/0019). Testes unitários isolam a regra do banco; a persistência
+ * real fica com os testes de integração com PostgreSQL embutido.
  */
 class QuestionServiceTest {
 
     private QuestionRepository questionRepository;
     private QuestionVersionRepository questionVersionRepository;
     private QuestionOptionRepository questionOptionRepository;
+    private QuestionSkillRepository questionSkillRepository;
+    private SkillRepository skillRepository;
     private QuestionService service;
 
     private final UUID skillId = UUID.randomUUID();
@@ -45,65 +47,73 @@ class QuestionServiceTest {
         questionRepository = mock(QuestionRepository.class);
         questionVersionRepository = mock(QuestionVersionRepository.class);
         questionOptionRepository = mock(QuestionOptionRepository.class);
+        questionSkillRepository = mock(QuestionSkillRepository.class);
+        skillRepository = mock(SkillRepository.class);
         service = new QuestionService(
-                questionRepository, questionVersionRepository, questionOptionRepository);
+                questionRepository, questionVersionRepository, questionOptionRepository,
+                questionSkillRepository, skillRepository);
     }
 
     @Test
     void multipleChoiceAcceptsOnlyTheCorrectOption() {
         Question question = givenQuestion("multiple_choice");
-        QuestionVersion version = givenCurrentVersion(question, "{\"type\":\"exact_text\",\"value\":\"b\"}");
-        when(questionOptionRepository.findByQuestionVersionIdAndIsCorrectTrue(version.getId()))
-                .thenReturn(new QuestionOption(
-                        UUID.randomUUID(), version.getId(), "b", "$5$", true, null));
+        QuestionVersion version = givenVersion(question, "{\"type\":\"exact_text\",\"value\":\"b\"}");
+        when(questionOptionRepository.findByQuestionVersionId(version.getId()))
+                .thenReturn(List.of(
+                        new QuestionOption(UUID.randomUUID(), version.getId(), "a", "$4$", false, null),
+                        new QuestionOption(UUID.randomUUID(), version.getId(), "b", "$5$", true, null)));
 
-        QuestionAttemptResponse correct = service.attempt(skillId, question.getId(), "b");
-        QuestionAttemptResponse wrong = service.attempt(skillId, question.getId(), "a");
+        QuestionAttemptResponse correct = service.attempt(
+                skillId, question.getId(), "b", version.getId());
+        QuestionAttemptResponse wrong = service.attempt(
+                skillId, question.getId(), "a", version.getId());
 
         assertThat(correct.isCorrect()).isTrue();
         assertThat(correct.getCorrectAnswer()).isEqualTo("b");
-        assertThat(correct.getExplanation()).isEqualTo("Explicação da versão corrente");
+        assertThat(correct.getExplanation()).isEqualTo("Explicação da versão");
+        assertThat(correct.getQuestionVersionId()).isEqualTo(version.getId());
+        assertThat(correct.getVersionNumber()).isEqualTo(1);
         assertThat(wrong.isCorrect()).isFalse();
         assertThat(wrong.getCorrectAnswer()).isEqualTo("b");
     }
 
     @Test
-    void multipleChoiceWithoutCorrectOptionNeverMarksAnAnswerAsCorrect() {
+    void multipleChoiceWithoutCorrectOptionIsAControlledInternalError() {
         Question question = givenQuestion("multiple_choice");
-        QuestionVersion version = givenCurrentVersion(question, "{\"type\":\"exact_text\",\"value\":\"b\"}");
-        when(questionOptionRepository.findByQuestionVersionIdAndIsCorrectTrue(version.getId()))
-                .thenReturn(null);
+        QuestionVersion version = givenVersion(question, "{\"type\":\"exact_text\",\"value\":\"b\"}");
+        when(questionOptionRepository.findByQuestionVersionId(version.getId()))
+                .thenReturn(List.of(
+                        new QuestionOption(UUID.randomUUID(), version.getId(), "a", "$4$", false, null)));
 
-        QuestionAttemptResponse response = service.attempt(skillId, question.getId(), "b");
-
-        assertThat(response.isCorrect()).isFalse();
-        assertThat(response.getCorrectAnswer()).isNull();
+        assertApiError(500, "INTERNAL_ERROR",
+                () -> service.attempt(skillId, question.getId(), "b", version.getId()));
     }
 
     @Test
     void trueFalseAcceptsBooleanJsonAndPlainTextIgnoringCase() {
         Question question = givenQuestion("true_false");
-        givenCurrentVersion(question, "{\"type\":\"exact_boolean\",\"value\":true}");
+        QuestionVersion version = givenVersion(question, "{\"type\":\"exact_boolean\",\"value\":true}");
 
-        assertThat(service.attempt(skillId, question.getId(), "true").isCorrect()).isTrue();
-        assertThat(service.attempt(skillId, question.getId(), "TRUE").isCorrect()).isTrue();
-        assertThat(service.attempt(skillId, question.getId(), "false").isCorrect()).isFalse();
+        assertThat(service.attempt(skillId, question.getId(), "true", version.getId()).isCorrect())
+                .isTrue();
+        assertThat(service.attempt(skillId, question.getId(), "TRUE", version.getId()).isCorrect())
+                .isTrue();
+        assertThat(service.attempt(skillId, question.getId(), "false", version.getId()).isCorrect())
+                .isFalse();
 
         Question plain = givenQuestion("true_false");
-        givenCurrentVersion(plain, "true");
-        assertThat(service.attempt(skillId, plain.getId(), "true").isCorrect()).isTrue();
+        QuestionVersion plainVersion = givenVersion(plain, "true");
+        assertThat(service.attempt(skillId, plain.getId(), "true", plainVersion.getId()).isCorrect())
+                .isTrue();
     }
 
     @Test
-    void trueFalseWithInvalidJsonIsIncorrectAndHasNoAnswerKey() {
+    void invalidAnswerKeyIsAnInternalErrorNeverASilentWrongAnswer() {
         Question question = givenQuestion("true_false");
-        givenCurrentVersion(question, "{invalido");
+        QuestionVersion version = givenVersion(question, "{invalido");
 
-        QuestionAttemptResponse response = service.attempt(skillId, question.getId(), "true");
-
-        assertThat(response.isCorrect()).isFalse();
-        assertThat(response.getCorrectAnswer()).isNull();
-        assertThat(response.getExplanation()).isEqualTo("Explicação da versão corrente");
+        assertApiError(500, "INTERNAL_ERROR",
+                () -> service.attempt(skillId, question.getId(), "true", version.getId()));
     }
 
     @ParameterizedTest(name = "{0} equivale a {1} => {2}")
@@ -119,92 +129,161 @@ class QuestionServiceTest {
             "'0,33', 1/3, false",
             "abc, 8, false"
     })
-    void numericCorrectionAcceptsEquivalentRepresentations(String answer, String expected, boolean correct) {
+    void numericCorrectionAcceptsEquivalentRepresentations(
+            String answer, String expected, boolean correct) {
         Question question = givenQuestion("numeric");
-        givenCurrentVersion(question, numericAnswer(expected));
+        QuestionVersion version = givenVersion(question, numericAnswer(expected));
 
-        QuestionAttemptResponse response = service.attempt(skillId, question.getId(), answer);
+        QuestionAttemptResponse response = service.attempt(
+                skillId, question.getId(), answer, version.getId());
 
         assertThat(response.isCorrect()).isEqualTo(correct);
         assertThat(response.getCorrectAnswer()).isEqualTo(expected);
     }
 
     @Test
-    void numericCorrectionRejectsEmptyAndNullAnswers() {
-        Question question = givenQuestion("numeric");
-        givenCurrentVersion(question, numericAnswer("8"));
-
-        assertThat(service.attempt(skillId, question.getId(), "").isCorrect()).isFalse();
-        assertThat(service.attempt(skillId, question.getId(), null).isCorrect()).isFalse();
-    }
-
-    @Test
-    void displayedVersionAndCorrectionUseTheVersionMarkedAsCurrent() {
+    void answerCorrectionUsesTheInformedVersionNotTheCurrentOne() {
         Question question = givenQuestion("numeric");
         UUID questionId = question.getId();
-        QuestionVersion current = version(questionId, 1, true, "Enunciado V1", numericAnswer("7"), "Explicação V1");
-        QuestionVersion newerButNotCurrent =
-                version(questionId, 2, false, "Enunciado V2", numericAnswer("8"), "Explicação V2");
-        when(questionVersionRepository.findByQuestionIdAndIsCurrentTrue(questionId)).thenReturn(current);
-        when(questionRepository.findByPrimarySkillId(skillId)).thenReturn(List.of(question));
-        when(questionOptionRepository.findByQuestionVersionId(current.getId())).thenReturn(List.of());
+        QuestionVersion current = version(
+                questionId, 1, true, "Enunciado V1", numericAnswer("7"), "Explicação V1");
+        QuestionVersion newerButNotCurrent = version(
+                questionId, 2, false, "Enunciado V2", numericAnswer("8"), "Explicação V2");
+        when(questionVersionRepository.findById(current.getId())).thenReturn(Optional.of(current));
+        when(questionVersionRepository.findById(newerButNotCurrent.getId()))
+                .thenReturn(Optional.of(newerButNotCurrent));
 
-        List<QuestionDTO> questions = service.listQuestionsBySkill(skillId, null);
-        QuestionAttemptResponse correct = service.attempt(skillId, questionId, "7");
-        QuestionAttemptResponse wrong = service.attempt(skillId, questionId, "8");
+        QuestionAttemptResponse oldVersion = service.attempt(
+                skillId, questionId, "7", current.getId());
+        QuestionAttemptResponse newVersion = service.attempt(
+                skillId, questionId, "8", newerButNotCurrent.getId());
 
-        assertThat(questions).hasSize(1);
-        assertThat(questions.get(0).getStatement()).isEqualTo(current.getStatementMd());
-        assertThat(questions.get(0).getStatement()).isNotEqualTo(newerButNotCurrent.getStatementMd());
-        assertThat(correct.isCorrect()).isTrue();
-        assertThat(correct.getExplanation()).isEqualTo("Explicação V1");
-        assertThat(wrong.isCorrect()).isFalse();
-        assertThat(wrong.getExplanation()).isEqualTo("Explicação V1");
+        assertThat(oldVersion.isCorrect()).isTrue();
+        assertThat(oldVersion.getExplanation()).isEqualTo("Explicação V1");
+        assertThat(newVersion.isCorrect()).isTrue();
+        assertThat(newVersion.getExplanation()).isEqualTo("Explicação V2");
+        assertThat(newVersion.getVersionNumber()).isEqualTo(2);
     }
 
     @Test
-    void listQuestionsRejectsUnsupportedDifficulty() {
-        assertThatThrownBy(() -> service.listQuestionsBySkill(skillId, "expert"))
-                .isInstanceOfSatisfying(ResponseStatusException.class, error ->
-                        assertThat(error.getStatusCode()).isEqualTo(HttpStatus.BAD_REQUEST));
-    }
-
-    @Test
-    void listQuestionsNormalizesDifficultyBeforeQuerying() {
-        when(questionRepository.findByPrimarySkillIdAndDifficulty(skillId, "easy")).thenReturn(List.of());
-
-        assertThat(service.listQuestionsBySkill(skillId, " EASY ")).isEmpty();
-    }
-
-    @Test
-    void attemptRejectsQuestionThatBelongsToAnotherSkill() {
+    void attemptRequiresQuestionVersion() {
         Question question = givenQuestion("numeric");
+
+        assertApiError(400, "QUESTION_VERSION_REQUIRED",
+                () -> service.attempt(skillId, question.getId(), "8", null));
+    }
+
+    @Test
+    void attemptRejectsVersionFromAnotherQuestionOrInexistentVersion() {
+        Question question = givenQuestion("numeric");
+        givenVersion(question, numericAnswer("8"));
+        Question other = givenQuestion("numeric");
+        QuestionVersion otherVersion = givenVersion(other, numericAnswer("9"));
+
+        assertApiError(400, "QUESTION_VERSION_MISMATCH",
+                () -> service.attempt(skillId, question.getId(), "8", otherVersion.getId()));
+        assertApiError(400, "QUESTION_VERSION_MISMATCH",
+                () -> service.attempt(skillId, question.getId(), "8", UUID.randomUUID()));
+    }
+
+    @Test
+    void attemptRejectsQuestionNotLinkedToTheSkill() {
+        Question question = givenQuestion("numeric");
+        QuestionVersion version = givenVersion(question, numericAnswer("8"));
         UUID otherSkill = UUID.randomUUID();
+        when(questionSkillRepository.existsByQuestionIdAndSkillId(question.getId(), otherSkill))
+                .thenReturn(false);
 
-        assertThatThrownBy(() -> service.attempt(otherSkill, question.getId(), "8"))
-                .isInstanceOfSatisfying(ResponseStatusException.class, error ->
-                        assertThat(error.getStatusCode()).isEqualTo(HttpStatus.NOT_FOUND));
+        assertApiError(404, "QUESTION_NOT_FOUND",
+                () -> service.attempt(otherSkill, question.getId(), "8", version.getId()));
     }
 
     @Test
-    void attemptRejectsQuestionWithoutCurrentVersion() {
+    void attemptRejectsInvalidAnswers() {
         Question question = givenQuestion("numeric");
-        when(questionVersionRepository.findByQuestionIdAndIsCurrentTrue(question.getId()))
-                .thenReturn(null);
+        QuestionVersion version = givenVersion(question, numericAnswer("8"));
 
-        assertThatThrownBy(() -> service.attempt(skillId, question.getId(), "8"))
-                .isInstanceOf(IllegalArgumentException.class)
-                .hasMessageContaining("Nenhuma versão corrente");
+        assertApiError(400, "INVALID_ANSWER",
+                () -> service.attempt(skillId, question.getId(), "   ", version.getId()));
+        assertApiError(400, "INVALID_ANSWER",
+                () -> service.attempt(skillId, question.getId(), "a".repeat(201), version.getId()));
+        assertApiError(400, "INVALID_ANSWER",
+                () -> service.attempt(skillId, question.getId(), null, version.getId()));
     }
 
     @Test
-    void attemptRejectsUnsupportedQuestionType() {
-        Question question = givenQuestion("essay");
-        givenCurrentVersion(question, numericAnswer("8"));
+    void practiceSessionSamplesAndDoesNotExposeTheAnswerKey() {
+        when(skillRepository.existsById(skillId)).thenReturn(true);
+        Question question = givenQuestion("multiple_choice");
+        QuestionVersion version = givenVersion(question, "{\"type\":\"exact_text\",\"value\":\"b\"}");
+        when(questionRepository.countBySkill(skillId)).thenReturn(1L);
+        when(questionRepository.findRandomSample(skillId, 10)).thenReturn(List.of(question));
+        when(questionVersionRepository.findByQuestionIdInAndIsCurrentTrue(List.of(question.getId())))
+                .thenReturn(List.of(version));
+        when(questionOptionRepository.findByQuestionVersionIdIn(List.of(version.getId())))
+                .thenReturn(List.of(
+                        new QuestionOption(UUID.randomUUID(), version.getId(), "a", "$4$", false, null),
+                        new QuestionOption(UUID.randomUUID(), version.getId(), "b", "$5$", true, null)));
 
-        assertThatThrownBy(() -> service.attempt(skillId, question.getId(), "8"))
-                .isInstanceOf(IllegalArgumentException.class)
-                .hasMessageContaining("Tipo de questão não suportado");
+        PracticeSessionDTO session = service.practiceSession(skillId, null, null);
+
+        assertThat(session.getSkillId()).isEqualTo(skillId);
+        assertThat(session.getLimit()).isEqualTo(10);
+        assertThat(session.getAvailableCount()).isEqualTo(1);
+        assertThat(session.getItems()).hasSize(1);
+        QuestionDTO item = session.getItems().get(0);
+        assertThat(item.getQuestionVersionId()).isEqualTo(version.getId());
+        assertThat(item.getVersionNumber()).isEqualTo(1);
+        assertThat(item.getOptions()).hasSize(2);
+        assertThat(item.getOptions()).allSatisfy(option -> {
+            assertThat(option.getOptionId()).isNotBlank();
+            assertThat(option.getText()).isNotBlank();
+        });
+    }
+
+    @Test
+    void practiceSessionAcceptsEmptySkillWith200Shape() {
+        when(skillRepository.existsById(skillId)).thenReturn(true);
+        when(questionRepository.countBySkill(skillId)).thenReturn(0L);
+        when(questionRepository.findRandomSample(skillId, 10)).thenReturn(List.of());
+
+        PracticeSessionDTO session = service.practiceSession(skillId, null, "10");
+
+        assertThat(session.getItems()).isEmpty();
+        assertThat(session.getAvailableCount()).isZero();
+    }
+
+    @Test
+    void practiceSessionValidatesLimitAndDifficulty() {
+        assertApiError(400, "INVALID_LIMIT",
+                () -> service.practiceSession(skillId, null, "0"));
+        assertApiError(400, "INVALID_LIMIT",
+                () -> service.practiceSession(skillId, null, "51"));
+        assertApiError(400, "INVALID_LIMIT",
+                () -> service.practiceSession(skillId, null, "abc"));
+        assertApiError(400, "UNKNOWN_DIFFICULTY",
+                () -> service.practiceSession(skillId, "expert", null));
+    }
+
+    @Test
+    void practiceSessionRejectsUnknownSkill() {
+        when(skillRepository.existsById(skillId)).thenReturn(false);
+
+        assertApiError(404, "SKILL_NOT_FOUND",
+                () -> service.practiceSession(skillId, null, null));
+    }
+
+    @Test
+    void practiceSessionFiltersByNormalizedDifficulty() {
+        when(skillRepository.existsById(skillId)).thenReturn(true);
+        when(questionRepository.countBySkillAndDifficulty(skillId, "medium")).thenReturn(0L);
+        when(questionRepository.findRandomSampleByDifficulty(skillId, "medium", 5))
+                .thenReturn(List.of());
+
+        PracticeSessionDTO session = service.practiceSession(skillId, " MEDIUM ", "5");
+
+        assertThat(session.getLimit()).isEqualTo(5);
+        assertThat(session.getItems()).isEmpty();
     }
 
     private Question givenQuestion(String type) {
@@ -212,14 +291,15 @@ class QuestionServiceTest {
         Question question = new Question(
                 questionId, skillId, type, "easy", "question-" + questionId);
         when(questionRepository.findById(questionId)).thenReturn(Optional.of(question));
+        when(questionSkillRepository.existsByQuestionIdAndSkillId(questionId, skillId))
+                .thenReturn(true);
         return question;
     }
 
-    private QuestionVersion givenCurrentVersion(Question question, String answerJson) {
+    private QuestionVersion givenVersion(Question question, String answerJson) {
         QuestionVersion version = version(
-                question.getId(), 1, true, "Enunciado", answerJson, "Explicação da versão corrente");
-        when(questionVersionRepository.findByQuestionIdAndIsCurrentTrue(question.getId()))
-                .thenReturn(version);
+                question.getId(), 1, true, "Enunciado", answerJson, "Explicação da versão");
+        when(questionVersionRepository.findById(version.getId())).thenReturn(Optional.of(version));
         return version;
     }
 
@@ -232,5 +312,13 @@ class QuestionServiceTest {
 
     private String numericAnswer(String value) {
         return "{\"type\":\"exact_value\",\"value\":\"" + value + "\"}";
+    }
+
+    private void assertApiError(int status, String code, Runnable call) {
+        assertThatThrownBy(call::run)
+                .isInstanceOfSatisfying(ApiException.class, error -> {
+                    assertThat(error.getStatus().value()).isEqualTo(status);
+                    assertThat(error.getCode()).isEqualTo(code);
+                });
     }
 }

@@ -1,4 +1,3 @@
-import React from 'react';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import PracticeRunner from './PracticeRunner';
@@ -14,6 +13,8 @@ vi.mock('@/services/api', () => ({
 
 const multipleChoice: Question = {
   id: 'q-mc',
+  questionVersionId: 'version-mc',
+  versionNumber: 3,
   type: 'multiple_choice',
   difficulty: 'easy',
   slug: 'q-mc',
@@ -26,6 +27,8 @@ const multipleChoice: Question = {
 
 const numeric: Question = {
   id: 'q-num',
+  questionVersionId: 'version-num',
+  versionNumber: 1,
   type: 'numeric',
   difficulty: 'medium',
   slug: 'q-num',
@@ -64,6 +67,8 @@ describe('PracticeRunner', () => {
       correct: true,
       explanation: '**Muito bem.**',
       correctAnswer: 'b',
+      questionVersionId: 'version-mc',
+      versionNumber: 3,
     });
 
     const onRestart = vi.fn();
@@ -74,13 +79,18 @@ describe('PracticeRunner', () => {
 
     expect(await screen.findByText('Correto.')).toBeTruthy();
     await waitFor(() => {
-      expect(api.submitAttempt).toHaveBeenCalledWith('skill-1', 'q-mc', 'b');
+      expect(api.submitAttempt).toHaveBeenCalledWith('skill-1', 'q-mc', {
+        answer: 'b',
+        questionVersionId: 'version-mc',
+      });
     });
     expect(readAttempts()).toHaveLength(1);
     expect(readAttempts()[0]).toMatchObject({
       skillId: 'skill-1',
       questionId: 'q-mc',
       correct: true,
+      questionVersionId: 'version-mc',
+      versionNumber: 3,
     });
 
     fireEvent.click(screen.getByRole('button', { name: 'Finalizar sessão' }));
@@ -107,6 +117,8 @@ describe('PracticeRunner', () => {
       correct: false,
       explanation: 'Revise a fração equivalente.',
       correctAnswer: '1/2',
+      questionVersionId: 'version-num',
+      versionNumber: 1,
     });
 
     renderRunner([numeric]);
@@ -120,7 +132,10 @@ describe('PracticeRunner', () => {
     const feedback = screen.getByRole('status');
     expect(feedback.textContent).toContain('Resposta correta:');
     expect(feedback.textContent).toContain('1/2');
-    expect(api.submitAttempt).toHaveBeenCalledWith('skill-1', 'q-num', '0,3');
+    expect(api.submitAttempt).toHaveBeenCalledWith('skill-1', 'q-num', {
+      answer: '0,3',
+      questionVersionId: 'version-num',
+    });
     expect(readAttempts()).toHaveLength(1);
     expect(readAttempts()[0]).toMatchObject({
       questionId: 'q-num',
@@ -128,9 +143,33 @@ describe('PracticeRunner', () => {
     });
   });
 
+  it('não inventa gabarito quando a API devolve correctAnswer nulo', async () => {
+    vi.mocked(api.submitAttempt).mockResolvedValue({
+      correct: false,
+      explanation: 'Sem gabarito para esta versão.',
+      correctAnswer: null,
+      questionVersionId: 'version-mc',
+      versionNumber: 3,
+    });
+
+    renderRunner([multipleChoice]);
+
+    fireEvent.click(screen.getByRole('button', { name: /A\s*4/ }));
+    submit();
+
+    expect(await screen.findByText('Não foi desta vez.')).toBeTruthy();
+    const feedback = screen.getByRole('status');
+    expect(feedback.textContent).toContain('Resposta correta indisponível.');
+    expect(feedback.textContent).not.toContain('undefined');
+  });
+
   it('mostra o erro da API e não registra tentativa quando a correção falha', async () => {
     vi.mocked(api.submitAttempt).mockRejectedValue(
-      new ApiError('API 500', { kind: 'server', status: 500 })
+      new ApiError('API 500', {
+        kind: 'server',
+        status: 500,
+        code: 'INTERNAL_ERROR',
+      })
     );
 
     renderRunner([multipleChoice]);
@@ -141,7 +180,7 @@ describe('PracticeRunner', () => {
     const alert = await screen.findByRole('alert');
     expect(alert.textContent).not.toContain('API 500');
     expect(alert.textContent).toContain(
-      'O servico de correcao esta indisponivel'
+      'O serviço está indisponível no momento'
     );
     expect(readAttempts()).toEqual([]);
     expect(screen.queryByText('Correto.')).toBeNull();
@@ -149,6 +188,25 @@ describe('PracticeRunner', () => {
       (screen.getByRole('button', { name: 'Responder' }) as HTMLButtonElement)
         .disabled
     ).toBe(false);
+  });
+
+  it('avisa que a versão da questão mudou quando o código é de conflito', async () => {
+    vi.mocked(api.submitAttempt).mockRejectedValue(
+      new ApiError('API 409', {
+        kind: 'unknown',
+        status: 409,
+        code: 'QUESTION_VERSION_MISMATCH',
+      })
+    );
+
+    renderRunner([multipleChoice]);
+
+    fireEvent.click(screen.getByRole('button', { name: /A\s*4/ }));
+    submit();
+
+    const alert = await screen.findByRole('alert');
+    expect(alert.textContent).toContain('A versão desta questão mudou');
+    expect(readAttempts()).toEqual([]);
   });
 
   it('não permite responder antes de selecionar uma alternativa', () => {

@@ -1,35 +1,66 @@
 package com.aprender.backend.dto;
 
-import java.util.UUID;
+import io.swagger.v3.oas.annotations.media.Schema;
+
 import java.util.List;
 import java.util.Map;
+import java.util.UUID;
 
+@Schema(description = "Habilidade com contagens agregadas e contexto do tema")
 public class SkillDTO {
 
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private UUID id;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private String code;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private String name;
+
+    @Schema(nullable = true)
     private String description;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private Integer orderIndex;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private List<String> prerequisiteCodes;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private long questionCount;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED,
+            description = "Contagem de questões por dificuldade (easy/medium/hard)")
     private Map<String, Long> difficultyCounts;
+
+    // Contexto da skill (ADR-0019): evita varrer subjects no frontend.
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
+    private UUID subjectId;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
+    private String subjectSlug;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
+    private String subjectTitle;
+
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
+    private String discipline;
 
     public SkillDTO() {}
 
     public SkillDTO(UUID id, String code, String name, String description,
-                    Integer orderIndex, List<String> prerequisiteCodes) {
-        this(id, code, name, description, orderIndex, prerequisiteCodes, 0);
+                    Integer orderIndex, List<String> prerequisiteCodes,
+                    long questionCount, Map<String, Long> difficultyCounts) {
+        this(id, code, name, description, orderIndex, prerequisiteCodes,
+                questionCount, difficultyCounts, null, null, null, null);
     }
 
     public SkillDTO(UUID id, String code, String name, String description,
-                    Integer orderIndex, List<String> prerequisiteCodes, long questionCount) {
-        this(id, code, name, description, orderIndex, prerequisiteCodes, questionCount, Map.of());
-    }
-
-    public SkillDTO(UUID id, String code, String name, String description,
-                    Integer orderIndex, List<String> prerequisiteCodes, long questionCount,
-                    Map<String, Long> difficultyCounts) {
+                    Integer orderIndex, List<String> prerequisiteCodes,
+                    long questionCount, Map<String, Long> difficultyCounts,
+                    UUID subjectId, String subjectSlug, String subjectTitle,
+                    String discipline) {
         this.id = id;
         this.code = code;
         this.name = name;
@@ -38,6 +69,10 @@ public class SkillDTO {
         this.prerequisiteCodes = prerequisiteCodes;
         this.questionCount = questionCount;
         this.difficultyCounts = difficultyCounts;
+        this.subjectId = subjectId;
+        this.subjectSlug = subjectSlug;
+        this.subjectTitle = subjectTitle;
+        this.discipline = discipline;
     }
 
     public UUID getId() { return id; }
@@ -65,4 +100,16 @@ public class SkillDTO {
     public void setDifficultyCounts(Map<String, Long> difficultyCounts) {
         this.difficultyCounts = difficultyCounts;
     }
+
+    public UUID getSubjectId() { return subjectId; }
+    public void setSubjectId(UUID subjectId) { this.subjectId = subjectId; }
+
+    public String getSubjectSlug() { return subjectSlug; }
+    public void setSubjectSlug(String subjectSlug) { this.subjectSlug = subjectSlug; }
+
+    public String getSubjectTitle() { return subjectTitle; }
+    public void setSubjectTitle(String subjectTitle) { this.subjectTitle = subjectTitle; }
+
+    public String getDiscipline() { return discipline; }
+    public void setDiscipline(String discipline) { this.discipline = discipline; }
 }

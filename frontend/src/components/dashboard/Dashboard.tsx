@@ -1,9 +1,10 @@
 'use client';
 
 import Link from 'next/link';
-import React from 'react';
-import { disciplineLabel, SubjectOverview } from '@/lib/content';
+import { groupSubjectsByDiscipline, SubjectOverview } from '@/lib/content';
 import {
+  ACCURACY_TARGET,
+  accuracyClassName,
   accuracyOf,
   attemptsByDay,
   attemptsForSkill,
@@ -20,53 +21,41 @@ export default function Dashboard({ subjects }: DashboardProps) {
   const { attempts, ready } = useProgress();
 
   const weekAttempts = attemptsInLastDays(attempts, 7);
-  const weekAccuracy = accuracyOf(weekAttempts) ?? accuracyOf(attempts);
+  const weekAccuracy = accuracyOf(weekAttempts);
   const days = attemptsByDay(attempts, 7);
   const maxDay = Math.max(1, ...days.map((day) => day.count));
 
-  const attemptsByDiscipline = new Map<string, number>();
-  for (const subject of subjects) {
-    const count = attemptsForSkills(
-      attempts,
-      subject.skills.map((skill) => skill.id)
-    ).length;
-    attemptsByDiscipline.set(
-      subject.discipline,
-      (attemptsByDiscipline.get(subject.discipline) ?? 0) + count
-    );
-  }
-  let mostStudiedDiscipline: string | null = null;
-  let mostStudiedCount = 0;
-  for (const [discipline, count] of attemptsByDiscipline) {
-    if (count > mostStudiedCount) {
-      mostStudiedCount = count;
-      mostStudiedDiscipline = discipline;
-    }
-  }
-  const mostStudiedLabel = mostStudiedDiscipline
-    ? disciplineLabel(mostStudiedDiscipline)
-    : subjects[0]
-      ? disciplineLabel(subjects[0].discipline)
-      : '—';
+  const groups = groupSubjectsByDiscipline(subjects);
 
-  const skillIdsByDiscipline = new Map<string, string[]>();
-  for (const subject of subjects) {
-    const skillIds = skillIdsByDiscipline.get(subject.discipline) ?? [];
-    skillIds.push(...subject.skills.map((skill) => skill.id));
-    skillIdsByDiscipline.set(subject.discipline, skillIds);
-  }
-
-  const disciplinePerformance = [...skillIdsByDiscipline.entries()]
-    .map(([discipline, skillIds]) => {
+  const disciplinePerformance = groups
+    .map((group) => {
+      const skillIds = group.subjects.flatMap((subject) =>
+        subject.skills.map((skill) => skill.id)
+      );
       const disciplineAttempts = attemptsForSkills(attempts, skillIds);
       return {
-        discipline,
-        label: disciplineLabel(discipline),
+        discipline: group.id,
+        label: group.label,
         answerCount: disciplineAttempts.length,
         accuracy: accuracyOf(disciplineAttempts),
       };
     })
     .sort((a, b) => a.label.localeCompare(b.label, 'pt-BR'));
+
+  const mostStudied = disciplinePerformance.reduce<{
+    label: string;
+    answerCount: number;
+  } | null>((current, discipline) => {
+    if (
+      discipline.answerCount > 0 &&
+      (!current || discipline.answerCount > current.answerCount)
+    ) {
+      return { label: discipline.label, answerCount: discipline.answerCount };
+    }
+    return current;
+  }, null);
+
+  const mostStudiedLabel = mostStudied ? mostStudied.label : '—';
 
   const weakSkills = subjects
     .flatMap((subject) =>
@@ -94,10 +83,10 @@ export default function Dashboard({ subjects }: DashboardProps) {
 
       {subjects.length === 0 ? (
         <div className="card empty">
-          <h2>Conteúdo indisponível</h2>
+          <h2>Catálogo vazio</h2>
           <p>
-            Não foi possível carregar os temas agora. Tente recarregar a página
-            em instantes.
+            Nenhum tema foi publicado ainda. Rode o importador de conteúdo ou
+            volte mais tarde.
           </p>
         </div>
       ) : (
@@ -109,7 +98,7 @@ export default function Dashboard({ subjects }: DashboardProps) {
             </div>
             <div className="card stat">
               <b>{weekAccuracy === null ? '—' : `${weekAccuracy}%`}</b>
-              <span>de acerto recente</span>
+              <span>de acerto nos últimos 7 dias</span>
             </div>
             <div className="card stat">
               <b className="word">{mostStudiedLabel}</b>
@@ -122,14 +111,7 @@ export default function Dashboard({ subjects }: DashboardProps) {
               <h2>Desempenho por disciplina</h2>
               {disciplinePerformance.map((discipline) => {
                 const value = discipline.accuracy ?? 0;
-                const className =
-                  discipline.accuracy === null
-                    ? ''
-                    : value < 45
-                      ? 'low'
-                      : value >= 75
-                        ? 'hi'
-                        : '';
+                const className = accuracyClassName(discipline.accuracy);
 
                 return (
                   <div className="bar" key={discipline.discipline}>
@@ -143,14 +125,17 @@ export default function Dashboard({ subjects }: DashboardProps) {
                     </div>
                     <span className={`track ${className}`}>
                       <i style={{ width: `${value}%` }} />
-                      <u style={{ left: '75%' }} aria-hidden="true" />
+                      <u
+                        style={{ left: `${ACCURACY_TARGET}%` }}
+                        aria-hidden="true"
+                      />
                     </span>
                   </div>
                 );
               })}
               <p className="small muted">
-                A linha escura é a meta de 75%. O progresso fica salvo neste
-                navegador.
+                A linha escura é a meta de {ACCURACY_TARGET}%. O progresso fica
+                salvo neste navegador.
               </p>
             </div>
 

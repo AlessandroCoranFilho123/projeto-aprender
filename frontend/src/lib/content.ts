@@ -1,4 +1,10 @@
-import { api, Question, Skill, Subject } from '@/services/api';
+import {
+  api,
+  PracticeSessionOptions,
+  PracticeSessionResponse,
+  Skill,
+  Subject,
+} from '@/services/api';
 
 export type SkillOverview = Skill;
 
@@ -8,8 +14,17 @@ export type SubjectOverview = Subject & {
 };
 
 export type SkillContext = {
-  subject: Subject;
+  subjectId: string;
+  subjectSlug: string;
+  subjectTitle: string;
+  discipline: string;
   skill: Skill;
+};
+
+export type DisciplineGroup = {
+  id: string;
+  label: string;
+  subjects: SubjectOverview[];
 };
 
 const DISCIPLINE_LABELS: Record<string, string> = {
@@ -41,13 +56,37 @@ export function difficultyLabel(difficulty: string | null | undefined): string {
   }
 }
 
+/**
+ * Agrupa temas por disciplina mantendo a ordem do currículo dentro de cada
+ * grupo e ordenando as disciplinas pelo rótulo em pt-BR (CQ-05).
+ */
+export function groupSubjectsByDiscipline(
+  subjects: SubjectOverview[]
+): DisciplineGroup[] {
+  const groups = new Map<string, SubjectOverview[]>();
+
+  for (const subject of subjects) {
+    const list = groups.get(subject.discipline) ?? [];
+    list.push(subject);
+    groups.set(subject.discipline, list);
+  }
+
+  return [...groups.entries()]
+    .map(([discipline, items]) => ({
+      id: discipline,
+      label: disciplineLabel(discipline),
+      subjects: [...items].sort((a, b) => a.orderIndex - b.orderIndex),
+    }))
+    .sort((a, b) => a.label.localeCompare(b.label, 'pt-BR'));
+}
+
 /** Carrega disciplinas, habilidades e a contagem de questões de cada habilidade. */
 export async function loadSubjectOverviews(): Promise<SubjectOverview[]> {
   const subjects = await api.listSubjects();
 
-  return Promise.all(
+  const overviews = await Promise.all(
     subjects.map(async (subject) => {
-      const skills = await api.listSkills(subject.id);
+      const skills = await api.listSkills(subject.slug);
 
       return {
         ...subject,
@@ -59,25 +98,28 @@ export async function loadSubjectOverviews(): Promise<SubjectOverview[]> {
       };
     })
   );
+
+  return overviews.sort(
+    (a, b) =>
+      a.discipline.localeCompare(b.discipline) || a.orderIndex - b.orderIndex
+  );
 }
 
-/** Descobre a disciplina e a habilidade de uma rota /skills/[skillId]. */
-export async function findSkillContext(
-  skillId: string
-): Promise<SkillContext | null> {
-  const subjects = await api.listSubjects();
-
-  for (const subject of subjects) {
-    const skills = await api.listSkills(subject.id);
-    const skill = skills.find((item) => item.id === skillId);
-    if (skill) {
-      return { subject, skill };
-    }
-  }
-
-  return null;
+/** Contexto da skill via endpoint direto, sem varrer subjects (ADR-0019). */
+export async function findSkillContext(skillId: string): Promise<SkillContext> {
+  const skill = await api.getSkill(skillId);
+  return {
+    subjectId: skill.subjectId,
+    subjectSlug: skill.subjectSlug,
+    subjectTitle: skill.subjectTitle,
+    discipline: skill.discipline,
+    skill,
+  };
 }
 
-export async function loadSkillQuestions(skillId: string): Promise<Question[]> {
-  return api.listQuestions(skillId);
+export async function loadPracticeSession(
+  skillId: string,
+  options: PracticeSessionOptions = {}
+): Promise<PracticeSessionResponse> {
+  return api.practiceSession(skillId, options);
 }

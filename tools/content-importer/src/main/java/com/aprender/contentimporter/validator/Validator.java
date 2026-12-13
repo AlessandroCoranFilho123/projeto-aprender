@@ -1,73 +1,297 @@
 package com.aprender.contentimporter.validator;
 
-import com.aprender.contentimporter.model.ContentPack;
+import com.aprender.contentimporter.model.CatalogSnapshot;
+import com.aprender.contentimporter.model.OptionDef;
 import com.aprender.contentimporter.model.QuestionDef;
 import com.aprender.contentimporter.model.SkillDef;
-import java.util.*;
+import com.aprender.contentimporter.model.SubjectSnapshot;
 
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+
+/**
+ * Validação global do catálogo inteiro, executada antes de abrir a transação
+ * de escrita (ADR-0015). Todos os erros são agregados para uma correção única.
+ */
 public class Validator {
 
-    public ValidationResult validate(ContentPack pack) {
-        List<String> errors = new ArrayList<>();
-        List<String> warnings = new ArrayList<>();
+    static final int MAX_SUBJECTS = 100;
+    static final int MAX_SKILLS = 5_000;
+    static final int MAX_QUESTIONS = 50_000;
 
-        if (pack.getSkills() == null || pack.getSkills().isEmpty()) {
-            errors.add("Nenhuma habilidade definida no content pack");
-            return new ValidationResult(false, errors, warnings);
+    private static final Set<String> QUESTION_TYPES =
+            Set.of("multiple_choice", "true_false", "numeric");
+    private static final Set<String> DIFFICULTIES = Set.of("easy", "medium", "hard");
+
+    public ValidationResult validate(CatalogSnapshot catalog) {
+        List<String> errors = new ArrayList<>(catalog.getParseErrors());
+
+        List<CatalogSnapshot.SkillRef> allSkills = catalog.allSkills();
+        List<CatalogSnapshot.QuestionRef> allQuestions = catalog.allQuestions();
+        List<CatalogSnapshot.LessonRef> allLessons = catalog.allLessons();
+
+        if (catalog.getSubjects().isEmpty()) {
+            errors.add("Nenhum skills.yml encontrado no diretorio de conteudo");
+        }
+        if (catalog.getSubjects().size() > MAX_SUBJECTS) {
+            errors.add("Catalogo excede o limite de " + MAX_SUBJECTS + " subjects: "
+                    + catalog.getSubjects().size());
+        }
+        if (allSkills.size() > MAX_SKILLS) {
+            errors.add("Catalogo excede o limite de " + MAX_SKILLS + " skills: " + allSkills.size());
+        }
+        if (allQuestions.size() > MAX_QUESTIONS) {
+            errors.add("Catalogo excede o limite de " + MAX_QUESTIONS + " questoes: "
+                    + allQuestions.size());
         }
 
-        // 1. IDs únicos de skills
-        Set<String> skillIds = new HashSet<>();
-        for (SkillDef skill : pack.getSkills()) {
-            if (skill.getId() == null || skill.getId().isBlank()) {
-                errors.add("Skill sem ID: " + skill.getName());
+        validateSubjects(catalog, errors);
+        Map<String, SkillDef> skillsByCode = validateSkills(allSkills, errors);
+        validatePrerequisiteGraph(allSkills, skillsByCode, errors);
+        validateLessons(allLessons, skillsByCode, errors);
+        validateQuestions(allQuestions, skillsByCode, errors);
+
+        return new ValidationResult(errors.isEmpty(), errors, List.of());
+    }
+
+    private void validateSubjects(CatalogSnapshot catalog, List<String> errors) {
+        Set<String> keys = new HashSet<>();
+        for (SubjectSnapshot subject : catalog.getSubjects()) {
+            String location = subject.getDirectory().toString();
+            String key = subject.getDiscipline() + "::" + subject.getSlug();
+            if (!keys.add(key)) {
+                errors.add(location + ": subject duplicado: " + key);
+            }
+            if (isBlank(subject.getPack().getTitle())) {
+                errors.add(location + ": subject sem titulo");
+            }
+            if (!subject.getDiscipline().equals(subject.getPack().getDiscipline())) {
+                errors.add(location + ": discipline do skills.yml (" + subject.getPack().getDiscipline()
+                        + ") difere do diretorio (" + subject.getDiscipline() + ")");
+            }
+            if (!subject.getSlug().equals(subject.getPack().getSubject())) {
+                errors.add(location + ": subject do skills.yml (" + subject.getPack().getSubject()
+                        + ") difere do diretorio (" + subject.getSlug() + ")");
+            }
+            if (subject.getPack().getSkills().isEmpty()) {
+                errors.add(location + ": subject sem skills");
+            }
+        }
+    }
+
+    private Map<String, SkillDef> validateSkills(List<CatalogSnapshot.SkillRef> allSkills,
+                                                 List<String> errors) {
+        Map<String, SkillDef> skillsByCode = new LinkedHashMap<>();
+        for (CatalogSnapshot.SkillRef ref : allSkills) {
+            SkillDef skill = ref.skill();
+            String location = ref.subject().getDirectory() + " [skill " + skill.getId() + "]";
+            if (isBlank(skill.getId())) {
+                errors.add(location + ": skill sem id");
                 continue;
             }
-            if (!skillIds.add(skill.getId())) {
-                errors.add("ID de skill duplicado: " + skill.getId());
+            if (skillsByCode.containsKey(skill.getId())) {
+                errors.add(location + ": codigo de skill duplicado no catalogo global");
+                continue;
             }
-        }
-
-        // 2. Toda skill referenciada como prereq existe
-        for (SkillDef skill : pack.getSkills()) {
+            skillsByCode.put(skill.getId(), skill);
+            if (isBlank(skill.getName())) {
+                errors.add(location + ": skill sem nome");
+            }
+            if (skill.getOrderIndex() < 0) {
+                errors.add(location + ": order_index negativo");
+            }
             if (skill.getPrerequisites() != null) {
-                for (String prereqId : skill.getPrerequisites()) {
-                    if (!skillIds.contains(prereqId)) {
-                        errors.add("Skill '" + skill.getId() + "' referencia prerequisito inexistente: " + prereqId);
+                Set<String> seen = new HashSet<>();
+                for (String prerequisite : skill.getPrerequisites()) {
+                    if (!seen.add(prerequisite)) {
+                        errors.add(location + ": prerequisito duplicado: " + prerequisite);
                     }
                 }
             }
         }
-
-        // 3. Ausência de ciclos no grafo de prerequisitos (DFS)
-        if (hasCycle(pack.getSkills())) {
-            errors.add("O grafo de pre-requisitos de habilidades contem ciclos");
-        }
-
-        // Questões (se houver arquivo de questoes carregado separadamente, validado no Importer)
-        // Aqui validamos apenas consistencia basica se questions vierem no pack
-        // (no formato atual, questoes estao em arquivo separado)
-
-        return new ValidationResult(errors.isEmpty(), errors, warnings);
+        return skillsByCode;
     }
 
-    private boolean hasCycle(List<SkillDef> skills) {
+    private void validatePrerequisiteGraph(List<CatalogSnapshot.SkillRef> allSkills,
+                                           Map<String, SkillDef> skillsByCode,
+                                           List<String> errors) {
         Map<String, List<String>> graph = new HashMap<>();
-        Set<String> allIds = new HashSet<>();
-        for (SkillDef s : skills) {
-            allIds.add(s.getId());
-            graph.putIfAbsent(s.getId(), new ArrayList<>());
-            if (s.getPrerequisites() != null) {
-                for (String p : s.getPrerequisites()) {
-                    graph.computeIfAbsent(p, k -> new ArrayList<>()).add(s.getId());
+        for (CatalogSnapshot.SkillRef ref : allSkills) {
+            SkillDef skill = ref.skill();
+            if (isBlank(skill.getId())) {
+                continue;
+            }
+            graph.putIfAbsent(skill.getId(), new ArrayList<>());
+            if (skill.getPrerequisites() == null) {
+                continue;
+            }
+            for (String prerequisite : skill.getPrerequisites()) {
+                if (!skillsByCode.containsKey(prerequisite)) {
+                    errors.add(ref.subject().getDirectory() + " [skill " + skill.getId()
+                            + "]: prerequisito inexistente: " + prerequisite);
+                    continue;
                 }
+                graph.computeIfAbsent(prerequisite, ignored -> new ArrayList<>()).add(skill.getId());
             }
         }
+        if (hasCycle(graph)) {
+            errors.add("O grafo global de pre-requisitos contem ciclo");
+        }
+    }
 
+    private void validateLessons(List<CatalogSnapshot.LessonRef> allLessons,
+                                 Map<String, SkillDef> skillsByCode,
+                                 List<String> errors) {
+        Map<String, String> lessonBySkill = new HashMap<>();
+        for (CatalogSnapshot.LessonRef ref : allLessons) {
+            String location = ref.lesson().sourceFile();
+            if (isBlank(ref.lesson().skillCode())) {
+                errors.add(location + ": front matter 'skill:' obrigatorio");
+                continue;
+            }
+            if (!skillsByCode.containsKey(ref.lesson().skillCode())) {
+                errors.add(location + ": referencia skill inexistente: " + ref.lesson().skillCode());
+            } else {
+                String previous = lessonBySkill.putIfAbsent(
+                        ref.lesson().skillCode(), ref.lesson().sourceFile());
+                if (previous != null) {
+                    errors.add(location + ": mais de uma licao para a skill "
+                            + ref.lesson().skillCode() + " (arquivos: " + previous
+                            + " e " + ref.lesson().sourceFile() + ")");
+                }
+            }
+            if (isBlank(ref.lesson().title())) {
+                errors.add(location + ": licao sem titulo");
+            }
+            if (isBlank(ref.lesson().body())) {
+                errors.add(location + ": licao sem conteudo");
+            }
+        }
+    }
+
+    private void validateQuestions(List<CatalogSnapshot.QuestionRef> allQuestions,
+                                   Map<String, SkillDef> skillsByCode,
+                                   List<String> errors) {
+        Set<String> questionIds = new HashSet<>();
+        for (CatalogSnapshot.QuestionRef ref : allQuestions) {
+            QuestionDef question = ref.question();
+            String location = question.getSourceFile() + " [" + question.getId() + "]";
+            if (isBlank(question.getId())) {
+                errors.add(question.getSourceFile() + ": questao sem id");
+                continue;
+            }
+            if (!questionIds.add(question.getId())) {
+                errors.add(location + ": id de questao duplicado no catalogo global");
+            }
+            if (question.getType() == null || !QUESTION_TYPES.contains(question.getType())) {
+                errors.add(location + ": tipo desconhecido: " + question.getType());
+            }
+            if (question.getDifficulty() == null || !DIFFICULTIES.contains(question.getDifficulty())) {
+                errors.add(location + ": dificuldade desconhecida: " + question.getDifficulty());
+            }
+            if (isBlank(question.getStatement())) {
+                errors.add(location + ": questao sem enunciado");
+            }
+            if (isBlank(question.getExplanation())) {
+                errors.add(location + ": questao sem explicacao");
+            }
+            validateQuestionSkills(question, skillsByCode, location, errors);
+            validateAnswer(question, location, errors);
+        }
+    }
+
+    private void validateQuestionSkills(QuestionDef question, Map<String, SkillDef> skillsByCode,
+                                        String location, List<String> errors) {
+        List<String> skills = question.getSkills();
+        if (skills == null || skills.isEmpty()) {
+            errors.add(location + ": questao sem skill");
+            return;
+        }
+        Set<String> seen = new HashSet<>();
+        for (String skill : skills) {
+            if (!seen.add(skill)) {
+                errors.add(location + ": skill duplicada na lista: " + skill);
+            }
+            if (!skillsByCode.containsKey(skill)) {
+                errors.add(location + ": referencia skill inexistente: " + skill);
+            }
+        }
+        if (skills.size() > 1 && isBlank(question.getPrimarySkill())) {
+            errors.add(location + ": primary_skill obrigatoria quando a questao tem mais de uma skill");
+        }
+        String primary = question.effectivePrimarySkill();
+        if (primary != null && !seen.contains(primary)) {
+            errors.add(location + ": primary_skill fora da lista de skills: " + primary);
+        }
+    }
+
+    private void validateAnswer(QuestionDef question, String location, List<String> errors) {
+        if (question.getType() == null) {
+            return;
+        }
+        switch (question.getType()) {
+            case "multiple_choice" -> validateMultipleChoice(question, location, errors);
+            case "true_false" -> {
+                Object answer = question.getAnswer();
+                boolean valid = answer instanceof Boolean
+                        || "true".equalsIgnoreCase(String.valueOf(answer))
+                        || "false".equalsIgnoreCase(String.valueOf(answer));
+                if (!valid) {
+                    errors.add(location + ": gabarito true_false deve ser booleano");
+                }
+            }
+            case "numeric" -> {
+                Map<String, Object> answer = question.answerAsMap();
+                if (answer == null || answer.get("type") == null || answer.get("value") == null) {
+                    errors.add(location + ": gabarito numeric deve ser objeto com type e value");
+                }
+            }
+            default -> {
+                // Tipo desconhecido já foi reportado.
+            }
+        }
+    }
+
+    private void validateMultipleChoice(QuestionDef question, String location, List<String> errors) {
+        List<OptionDef> options = question.getOptions();
+        if (options == null || options.isEmpty()) {
+            errors.add(location + ": multiple_choice sem alternativas");
+            return;
+        }
+        Set<String> optionIds = new HashSet<>();
+        for (OptionDef option : options) {
+            if (isBlank(option.getId())) {
+                errors.add(location + ": alternativa sem id");
+                continue;
+            }
+            if (!optionIds.add(option.getId())) {
+                errors.add(location + ": alternativa duplicada: " + option.getId());
+            }
+            if (isBlank(option.getText())) {
+                errors.add(location + ": alternativa sem texto: " + option.getId());
+            }
+        }
+        Object answer = question.getAnswer();
+        if (answer == null) {
+            errors.add(location + ": multiple_choice sem gabarito");
+            return;
+        }
+        String answerId = answer.toString();
+        if (!optionIds.contains(answerId)) {
+            errors.add(location + ": gabarito '" + answerId + "' nao corresponde a nenhuma alternativa");
+        }
+    }
+
+    private boolean hasCycle(Map<String, List<String>> graph) {
         Set<String> visited = new HashSet<>();
-        Set<String> recStack = new HashSet<>();
-        for (String id : allIds) {
-            if (dfsCycle(graph, id, visited, recStack)) {
+        Set<String> visiting = new HashSet<>();
+        for (String id : graph.keySet()) {
+            if (dfsCycle(graph, id, visited, visiting)) {
                 return true;
             }
         }
@@ -75,90 +299,26 @@ public class Validator {
     }
 
     private boolean dfsCycle(Map<String, List<String>> graph, String id,
-                             Set<String> visited, Set<String> recStack) {
-        if (recStack.contains(id)) return true;
-        if (visited.contains(id)) return false;
-        visited.add(id);
-        recStack.add(id);
-        for (String neighbor : graph.getOrDefault(id, List.of())) {
-            if (dfsCycle(graph, neighbor, visited, recStack)) return true;
+                             Set<String> visited, Set<String> visiting) {
+        if (visiting.contains(id)) {
+            return true;
         }
-        recStack.remove(id);
+        if (visited.contains(id)) {
+            return false;
+        }
+        visiting.add(id);
+        for (String next : graph.getOrDefault(id, List.of())) {
+            if (dfsCycle(graph, next, visited, visiting)) {
+                return true;
+            }
+        }
+        visiting.remove(id);
+        visited.add(id);
         return false;
     }
 
-    public void validateQuestion(QuestionDef q, Set<String> knownSkillIds, List<String> errors) {
-        if (q.getId() == null || q.getId().isBlank()) {
-            errors.add("Questao sem ID");
-            return;
-        }
-        if (q.getType() == null || q.getType().isBlank()) {
-            errors.add("Questao '" + q.getId() + "' sem tipo");
-        }
-        if (q.getSkills() == null || q.getSkills().isEmpty()) {
-            errors.add("Questao '" + q.getId() + "' nao vinculada a nenhuma habilidade");
-        } else {
-            for (String skillId : q.getSkills()) {
-                if (!knownSkillIds.contains(skillId)) {
-                    errors.add("Questao '" + q.getId() + "' referencia skill inexistente: " + skillId);
-                }
-            }
-        }
-        if (q.getStatement() == null || q.getStatement().isBlank()) {
-            errors.add("Questao '" + q.getId() + "' sem enunciado");
-        }
-        if (q.getExplanation() == null || q.getExplanation().isBlank()) {
-            errors.add("Questao '" + q.getId() + "' sem explicacao");
-        }
-
-        // Gabarito coerente com o tipo
-        switch (q.getType()) {
-            case "multiple_choice" -> {
-                if (q.getOptions() == null || q.getOptions().isEmpty()) {
-                    errors.add("Questao '" + q.getId() + "' (multiple_choice) sem alternativas");
-                } else {
-                    long correct = q.getOptions().stream()
-                            .filter(o -> Boolean.TRUE.equals(parseBoolean(o.getText() == null ? null : null)))
-                            .count();
-                    // verificacao simples: answer deve ser um option_id existente
-                    Object ans = q.getAnswer();
-                    if (ans == null) {
-                        errors.add("Questao '" + q.getId() + "' (multiple_choice) sem gabarito");
-                    } else {
-                        String answerStr = ans.toString();
-                        boolean existsOption = q.getOptions().stream()
-                                .anyMatch(o -> answerStr.equals(o.getId()));
-                        if (!existsOption) {
-                            errors.add("Questao '" + q.getId() + "' gabarito '" + answerStr +
-                                    "' nao corresponde a nenhuma alternativa");
-                        }
-                    }
-                }
-            }
-            case "true_false" -> {
-                Object ans = q.getAnswer();
-                if (ans == null) {
-                    errors.add("Questao '" + q.getId() + "' (true_false) sem gabarito");
-                } else if (!(ans instanceof Boolean) && !"true".equalsIgnoreCase(ans.toString())
-                        && !"false".equalsIgnoreCase(ans.toString())) {
-                    errors.add("Questao '" + q.getId() + "' (true_false) gabarito nao e booleano: " + ans);
-                }
-            }
-            case "numeric" -> {
-                Object ans = q.getAnswer();
-                if (ans == null) {
-                    errors.add("Questao '" + q.getId() + "' (numeric) sem gabarito");
-                } else if (!(ans instanceof Map)) {
-                    errors.add("Questao '" + q.getId() + "' (numeric) gabarito deve ser objeto com type/value");
-                }
-            }
-            default -> errors.add("Questao '" + q.getId() + "' tipo desconhecido: " + q.getType());
-        }
-    }
-
-    private Boolean parseBoolean(String s) {
-        if (s == null) return null;
-        return Boolean.parseBoolean(s);
+    private boolean isBlank(String value) {
+        return value == null || value.isBlank();
     }
 
     public record ValidationResult(boolean valid, List<String> errors, List<String> warnings) {}

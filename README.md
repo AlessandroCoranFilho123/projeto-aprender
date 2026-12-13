@@ -120,7 +120,11 @@ A UI usa o layout do design de referência (`docs/UI.md`): sidebar escura, fundo
 
 Rotas principais: `/` (painel), `/subjects` (trilha: disciplinas), `/disciplinas/[discipline]` (temas da disciplina, do básico ao avançado), `/subjects/[subjectId]` (habilidades por nível), `/praticar` (sessão de prática), `/skills/[skillId]/lesson` (lição), `/skills/[skillId]/questions` (questões), `/historico` e `/revisao`.
 
-Sem login na v1, o progresso fica no `localStorage` do navegador (`projeto-aprender:attempts:v1` e `projeto-aprender:sessions:v1`). O servidor nunca recebe o histórico; ele apenas corrige a resposta enviada.
+Sem login na v1, o progresso fica no `localStorage` do navegador (`projeto-aprender:attempts:v2` e `projeto-aprender:sessions:v1`). O `attempts:v1` é migrado automaticamente na primeira leitura, com a versão marcada como não registrada. O servidor nunca recebe o histórico; ele apenas corrige a resposta enviada.
+
+### Cobertura de prática (FUN-01)
+
+O currículo atual tem **434 habilidades e 434 lições**, mas a prática está completa apenas no tema inicial **Fundamentos**: 28 questões cobrindo 8 das 16 habilidades. A interface não promete prática onde ela não existe — a trilha mostra “Prática em breve” e a contagem de questões por habilidade — e ampliar o banco de questões é trabalho contínuo de conteúdo, fora do escopo das fases de engenharia.
 
 ## Segurança e repositório público
 

@@ -100,7 +100,7 @@ aponta `APP_DB_URL` para o Postgres do servico `postgres`).
 Verifique depois:
 
 ```powershell
-curl.exe https://projeto-aprender-api.onrender.com/api/subjects
+curl.exe https://projeto-aprender-api.onrender.com/api/v1/subjects
 ```
 
 ## 4. Frontend na Vercel
@@ -152,7 +152,7 @@ logs.
 
 ```powershell
 curl.exe https://projeto-aprender-api.onrender.com/api/v1/health
-curl.exe https://projeto-aprender-api.onrender.com/api/subjects
+curl.exe https://projeto-aprender-api.onrender.com/api/v1/subjects
 ```
 
 Abra a home da Vercel e confirme que as disciplinas/habilidades aparecem e que

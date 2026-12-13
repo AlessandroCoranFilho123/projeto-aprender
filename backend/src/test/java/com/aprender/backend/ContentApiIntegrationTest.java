@@ -7,6 +7,7 @@ import com.aprender.backend.domain.QuestionOption;
 import com.aprender.backend.domain.QuestionSkill;
 import com.aprender.backend.domain.QuestionVersion;
 import com.aprender.backend.domain.Skill;
+import com.aprender.backend.dto.QuestionDTO;
 import com.aprender.backend.repository.ContentNodeRepository;
 import com.aprender.backend.repository.LessonRepository;
 import com.aprender.backend.repository.QuestionOptionRepository;
@@ -14,6 +15,7 @@ import com.aprender.backend.repository.QuestionRepository;
 import com.aprender.backend.repository.QuestionSkillRepository;
 import com.aprender.backend.repository.QuestionVersionRepository;
 import com.aprender.backend.repository.SkillRepository;
+import com.aprender.backend.service.LessonService;
 import com.aprender.backend.service.QuestionService;
 import com.aprender.backend.service.SkillService;
 import com.aprender.backend.support.EmbeddedPostgresSupport;
@@ -24,8 +26,11 @@ import org.springframework.test.context.DynamicPropertyRegistry;
 import org.springframework.test.context.DynamicPropertySource;
 import org.springframework.transaction.PlatformTransactionManager;
 import org.springframework.transaction.support.TransactionTemplate;
+
 import java.util.List;
 import java.util.UUID;
+
+import static org.assertj.core.api.Assertions.assertThat;
 
 @SpringBootTest
 class ContentApiIntegrationTest {
@@ -54,103 +59,130 @@ class ContentApiIntegrationTest {
     @Autowired
     private SkillService skillService;
     @Autowired
+    private LessonService lessonService;
+    @Autowired
     private PlatformTransactionManager transactionManager;
 
     @Test
     void contextLoadsWithSchema() {
-        // apenas verifica que o contexto sobe com Flyway + entidades
-        assert contentNodeRepository != null;
+        assertThat(contentNodeRepository).isNotNull();
     }
 
     @Test
-    void skillAndLessonCrud() {
+    void skillLessonAndQuestionProjectionUseTheNewSchema() {
         UUID subjectId = UUID.randomUUID();
         ContentNode subject = new ContentNode(
-                subjectId, null, "subject", "Fundamentos", "fundamentos", "mathematics", 1);
+                subjectId, null, "subject", "Fundamentos", "fundamentos-conteudo-" + subjectId,
+                "mathematics", 1);
         contentNodeRepository.save(subject);
 
         UUID skillId = UUID.randomUUID();
         Skill skill = new Skill(
-                skillId, subjectId, "nat-add-single-digit",
+                skillId, subjectId, "nat-add-" + skillId,
                 "Adição de um dígito", "Somar números de um dígito", 2);
         skillRepository.save(skill);
 
         UUID lessonId = UUID.randomUUID();
-        Lesson lesson = new Lesson(
+        lessonRepository.save(new Lesson(
                 lessonId, skillId, "Adição de um dígito",
-                "# Adição\n\nConteúdo de exemplo.", 1);
-        lessonRepository.save(lesson);
-
-        // Verificações
-        assert skillRepository.findByContentNodeIdOrderByOrderIndexAsc(subjectId).size() == 1;
-        assert lessonRepository.findBySkillIdOrderByOrderIndexAsc(skillId).size() == 1;
-        assert lessonRepository.findBySkillIdOrderByOrderIndexAsc(skillId).get(0).getTitle()
-                .equals("Adição de um dígito");
-    }
-
-    @Test
-    void questionAndCorrectionData() {
-        UUID subjectId = UUID.randomUUID();
-        ContentNode subject = new ContentNode(
-                subjectId, null, "subject", "Fundamentos", "fundamentos-q", "mathematics", 1);
-        contentNodeRepository.save(subject);
-
-        UUID skillId = UUID.randomUUID();
-        Skill skill = new Skill(
-                skillId, subjectId, "nat-add-single-digit-q",
-                "Adição de um dígito", "Somar números de um dígito", 2);
-        skillRepository.save(skill);
+                "# Adição\n\nConteúdo de exemplo.", 1));
 
         UUID questionId = UUID.randomUUID();
         UUID versionId = UUID.randomUUID();
-        UUID optCorrectId = UUID.randomUUID();
-        UUID optWrongId = UUID.randomUUID();
         new TransactionTemplate(transactionManager).executeWithoutResult(status -> {
-            Question question = new Question(
-                    questionId, skillId, "multiple_choice", "easy", "nat-add-001");
-            questionRepository.save(question);
+            questionRepository.save(new Question(
+                    questionId, skillId, "multiple_choice", "easy", "nat-add-conteudo"));
             questionSkillRepository.save(new QuestionSkill(questionId, skillId));
-
-            QuestionVersion version = new QuestionVersion(
+            questionVersionRepository.save(new QuestionVersion(
                     versionId, questionId, 1,
                     "Quanto é 4 + 3?",
-                    "{\"type\":\"exact_integer\",\"value\":\"b\"}",
+                    "{\"type\":\"exact_text\",\"value\":\"b\"}",
                     "4 + 3 = 7.",
-                    java.time.OffsetDateTime.now(), true);
-            questionVersionRepository.save(version);
-
-            QuestionOption optCorrect = new QuestionOption(
-                    optCorrectId, versionId, "b", "$7$", true, null);
-            questionOptionRepository.save(optCorrect);
-
-            QuestionOption optWrong = new QuestionOption(
-                    optWrongId, versionId, "a", "$6$", false, "contou um número a menos");
-            questionOptionRepository.save(optWrong);
+                    java.time.OffsetDateTime.now(), true));
+            questionOptionRepository.save(new QuestionOption(
+                    UUID.randomUUID(), versionId, "b", "$7$", true, null));
+            questionOptionRepository.save(new QuestionOption(
+                    UUID.randomUUID(), versionId, "a", "$6$", false, "contou um a menos"));
         });
 
-        // Verificações
-        assert questionRepository.findByPrimarySkillId(skillId).size() == 1;
-        assert questionRepository.findByPrimarySkillIdAndDifficulty(skillId, "easy").size() == 1;
-        assert questionRepository.findByPrimarySkillIdAndDifficulty(skillId, "medium").isEmpty();
+        assertThat(lessonRepository.findBySkillId(skillId)).isPresent();
+        assertThat(lessonService.getLessonBySkill(skillId).getTitle())
+                .isEqualTo("Adição de um dígito");
+        assertThat(questionRepository.findBySkillId(skillId)).hasSize(1);
+        assertThat(questionRepository.countBySkill(skillId)).isEqualTo(1);
+        assertThat(questionRepository.countBySkillAndDifficulty(skillId, "easy")).isEqualTo(1);
 
-        var difficultyCounts = questionRepository
-                .countBySkillIdsGroupByDifficulty(List.of(skillId));
-        assert difficultyCounts.size() == 1;
-        assert difficultyCounts.get(0).getDifficulty().equals("easy");
-        assert difficultyCounts.get(0).getTotal() == 1;
+        var session = questionService.practiceSession(skillId, "easy", "10");
+        assertThat(session.getAvailableCount()).isEqualTo(1);
+        assertThat(session.getItems()).hasSize(1);
+        QuestionDTO item = session.getItems().get(0);
+        assertThat(item.getQuestionVersionId()).isEqualTo(versionId);
+        assertThat(item.getOptions()).hasSize(2);
 
-        assert questionService.listQuestionsBySkill(skillId, "easy").size() == 1;
-        assert questionService.listQuestionsBySkill(skillId, "hard").isEmpty();
+        var skillDto = skillService.getSkill(skillId);
+        assertThat(skillDto.getQuestionCount()).isEqualTo(1);
+        assertThat(skillDto.getDifficultyCounts()).containsEntry("easy", 1L);
+        assertThat(skillDto.getSubjectSlug()).isEqualTo(subject.getSlug());
+    }
 
-        var skillDto = skillService.getSkill(subjectId, skillId);
-        assert skillDto.getQuestionCount() == 1;
-        assert skillDto.getDifficultyCounts().get("easy") == 1;
+    @Test
+    void skillQuestionCountsAreAggregatedByQuestionSkill() {
+        UUID subjectId = UUID.randomUUID();
+        contentNodeRepository.save(new ContentNode(
+                subjectId, null, "subject", "Fundamentos", "fundamentos-contagem-" + subjectId,
+                "mathematics", 1));
+        UUID skillId = UUID.randomUUID();
+        skillRepository.save(new Skill(
+                skillId, subjectId, "nat-count-" + skillId, "Contagem", null, 101));
+        UUID secondarySkillId = UUID.randomUUID();
+        skillRepository.save(new Skill(
+                secondarySkillId, subjectId, "nat-count-b-" + skillId,
+                "Contagem associada", null, 102));
 
-        var current = questionVersionRepository.findByQuestionIdAndIsCurrentTrue(questionId);
-        assert current != null;
-        assert current.getStatementMd().equals("Quanto é 4 + 3?");
-        var correctOpt = questionOptionRepository.findByQuestionVersionIdAndIsCorrectTrue(versionId);
-        assert correctOpt != null;
-        assert correctOpt.getOptionId().equals("b");
+        saveNumericQuestion(skillId, "easy", "q1-" + skillId, 1);
+        saveNumericQuestion(skillId, "hard", "q2-" + skillId, 2);
+        saveNumericQuestion(List.of(skillId, secondarySkillId), "medium",
+                "q3-" + skillId, 3);
+
+        var counts = questionRepository
+                .countBySkillIds(List.of(skillId, secondarySkillId))
+                .stream()
+                .collect(java.util.stream.Collectors.toMap(
+                        QuestionRepository.SkillQuestionCount::getSkillId,
+                        QuestionRepository.SkillQuestionCount::getTotal));
+        assertThat(counts)
+                .containsEntry(skillId, 3L)
+                .containsEntry(secondarySkillId, 1L);
+
+        var byDifficulty = questionRepository
+                .countBySkillIdsGroupByDifficulty(List.of(skillId, secondarySkillId))
+                .stream()
+                .collect(java.util.stream.Collectors.toMap(
+                        row -> row.getSkillId() + ":" + row.getDifficulty(),
+                        QuestionRepository.SkillDifficultyCount::getTotal));
+        assertThat(byDifficulty)
+                .containsEntry(skillId + ":easy", 1L)
+                .containsEntry(skillId + ":hard", 1L)
+                .containsEntry(skillId + ":medium", 1L)
+                .containsEntry(secondarySkillId + ":medium", 1L);
+    }
+
+    private void saveNumericQuestion(UUID skillId, String difficulty, String slug, int answer) {
+        saveNumericQuestion(List.of(skillId), difficulty, slug, answer);
+    }
+
+    private void saveNumericQuestion(List<UUID> skillIds, String difficulty, String slug, int answer) {
+        UUID questionId = UUID.randomUUID();
+        new TransactionTemplate(transactionManager).executeWithoutResult(status -> {
+            questionRepository.save(new Question(
+                    questionId, skillIds.get(0), "numeric", difficulty, slug));
+            for (UUID skillId : skillIds) {
+                questionSkillRepository.save(new QuestionSkill(questionId, skillId));
+            }
+            questionVersionRepository.save(new QuestionVersion(
+                    UUID.randomUUID(), questionId, 1, "Quanto é?",
+                    "{\"type\":\"exact_integer\",\"value\":" + answer + "}",
+                    "Resposta: " + answer + ".", java.time.OffsetDateTime.now(), true));
+        });
     }
 }

@@ -25,6 +25,8 @@ Ordem sugerida **apenas como visão geral** (a ordem real vem do grafo de pré-r
 
 **Atualização:** o currículo completo de Matemática já está implementado em `content/mathematics/` (34 temas, 434 habilidades e 434 lições). A lista acima permanece como visão histórica das grandes áreas; a ordem real vem do grafo de pré-requisitos de cada tema.
 
+**Cobertura de prática (FUN-01):** a teoria cobre todo o currículo, mas o banco de questões cobre apenas o tema inicial Fundamentos — 28 questões em 8 das 16 habilidades. A UI declara essa lacuna (“Prática em breve” e contagem por habilidade); ampliar as questões é trabalho contínuo de conteúdo, não uma pendência de engenharia das fases atuais.
+
 ---
 
 ## Fases

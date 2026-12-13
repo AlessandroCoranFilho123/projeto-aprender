@@ -36,9 +36,9 @@ O painel e a trilha derivam tudo a partir das tentativas locais:
 
 ## Correção
 
-A API nunca devolve o gabarito antes da tentativa. `POST /api/skills/{skillId}/questions/{questionId}/attempt` devolve `correct`, `explanation` e `correctAnswer`. A UI só revela a resposta correta nesse momento.
+A API nunca devolve o gabarito antes da tentativa. `POST /api/v1/skills/{skillId}/questions/{questionId}/attempt` recebe `answer` e o `questionVersionId` exibido na sessão, e devolve `correct`, `explanation`, `correctAnswer` e a versão corrigida. A UI só revela a resposta correta nesse momento.
 
-`GET /api/skills/{skillId}/questions?difficulty=easy|medium|hard` filtra a dificuldade no servidor. A tela de prática mostra quantas questões existem em cada nível e não inicia uma sessão vazia.
+`GET /api/v1/skills/{skillId}/practice-session?limit=10&difficulty=easy|medium|hard` devolve uma amostra limitada pelo servidor (1 a 50). A tela de prática mostra quantas questões existem em cada nível e não inicia uma sessão vazia.
 
 ## CORS
 

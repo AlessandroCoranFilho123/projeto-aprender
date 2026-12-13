@@ -1,6 +1,8 @@
 import { notFound } from 'next/navigation';
 import TrailDetail from '@/components/roadmap/TrailDetail';
+import ContentError from '@/components/content/ContentError';
 import { loadSubjectOverviews, SubjectOverview } from '@/lib/content';
+import { friendlyApiMessage } from '@/services/api-error';
 
 export const dynamic = 'force-dynamic';
 
@@ -10,12 +12,12 @@ interface Props {
 
 export default async function SubjectRoadmapPage({ params }: Props) {
   const { subjectId } = await params;
+  let subjects: SubjectOverview[];
 
-  let subjects: SubjectOverview[] = [];
   try {
     subjects = await loadSubjectOverviews();
-  } catch {
-    subjects = [];
+  } catch (error) {
+    return <ContentError message={friendlyApiMessage(error)} />;
   }
 
   const subject = subjects.find((item) => item.id === subjectId);

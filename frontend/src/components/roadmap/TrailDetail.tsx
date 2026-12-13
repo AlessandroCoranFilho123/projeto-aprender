@@ -3,7 +3,14 @@
 import Link from 'next/link';
 import React from 'react';
 import { disciplineLabel, SubjectOverview } from '@/lib/content';
-import { accuracyOf, attemptsForSkill, masteredSkillIds } from '@/lib/progress';
+import {
+  ACCURACY_LOW,
+  WEAK_PREREQUISITE_ACCURACY,
+  accuracyClassName,
+  accuracyOf,
+  attemptsForSkill,
+  masteredSkillIds,
+} from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
 
 type TrailDetailProps = {
@@ -30,6 +37,9 @@ export default function TrailDetail({ subject }: TrailDetailProps) {
     name,
     skills: sorted.filter((skill) => levelOf(skill.orderIndex) === index),
   })).filter((level) => level.skills.length > 0);
+  const practiceSkills = sorted.filter(
+    (skill) => skill.questionCount > 0
+  ).length;
 
   return (
     <div>
@@ -44,6 +54,11 @@ export default function TrailDetail({ subject }: TrailDetailProps) {
         Do básico ao avançado. Você pode pular etapas; avisamos quando faltar
         base.
       </p>
+      <p className="small muted">
+        Prática disponível em {practiceSkills} de {sorted.length} habilidades
+        deste tema. As demais têm teoria e entram na prática quando receberem
+        questões.
+      </p>
 
       {levels.map((level) => (
         <section className="lvl" key={level.name}>
@@ -52,16 +67,17 @@ export default function TrailDetail({ subject }: TrailDetailProps) {
             {level.skills.map((skill) => {
               const skillAttempts = attemptsForSkill(attempts, skill.id);
               const accuracy = accuracyOf(skillAttempts);
+              const isMastered = mastered.has(skill.id);
               const status =
                 accuracy === null
                   ? { label: 'Não iniciado', className: 'n', color: '#9AA6BD' }
-                  : accuracy >= 75
+                  : isMastered
                     ? {
                         label: `Dominado ${accuracy}%`,
                         className: 'g',
                         color: '#1F9D6B',
                       }
-                    : accuracy >= 45
+                    : accuracy >= ACCURACY_LOW
                       ? {
                           label: `Em andamento ${accuracy}%`,
                           className: '',
@@ -92,7 +108,7 @@ export default function TrailDetail({ subject }: TrailDetailProps) {
                   (prerequisite) =>
                     prerequisite.attempts > 0 &&
                     prerequisite.accuracy !== null &&
-                    prerequisite.accuracy < 50
+                    prerequisite.accuracy < WEAK_PREREQUISITE_ACCURACY
                 );
 
               const dotStyle: React.CSSProperties = {
@@ -122,13 +138,7 @@ export default function TrailDetail({ subject }: TrailDetailProps) {
 
                   {skillAttempts.length > 0 ? (
                     <span
-                      className={`track ${
-                        accuracy !== null && accuracy < 45
-                          ? 'low'
-                          : accuracy !== null && accuracy >= 75
-                            ? 'hi'
-                            : ''
-                      }`}
+                      className={`track ${accuracyClassName(accuracy)}`}
                       style={{ marginTop: 10 }}
                     >
                       <i style={{ width: `${accuracy ?? 0}%` }} />
@@ -155,14 +165,19 @@ export default function TrailDetail({ subject }: TrailDetailProps) {
                     >
                       Estudar teoria
                     </Link>
-                    <Link
-                      href={`/skills/${skill.id}/questions`}
-                      className="btn sm"
-                    >
-                      Praticar este tema
-                    </Link>
+                    {skill.questionCount > 0 ? (
+                      <Link
+                        href={`/skills/${skill.id}/questions`}
+                        className="btn sm"
+                      >
+                        Praticar este tema
+                      </Link>
+                    ) : (
+                      <span className="chip n">Prática em breve</span>
+                    )}
                     <span className="small muted">
-                      {skill.questionCount} questões
+                      {skill.questionCount}{' '}
+                      {skill.questionCount === 1 ? 'questão' : 'questões'}
                     </span>
                   </div>
                 </article>
