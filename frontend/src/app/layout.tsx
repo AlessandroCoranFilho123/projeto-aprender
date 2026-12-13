@@ -10,7 +10,11 @@ export const metadata: Metadata = {
     'Plataforma de estudos orientada por métodos de aprendizagem com base em evidências',
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
     <html lang="pt-BR">
       <body>

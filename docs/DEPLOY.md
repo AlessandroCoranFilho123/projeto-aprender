@@ -192,8 +192,9 @@ Nenhum desses valores deve ser commitado; `.env` esta no `.gitignore`.
   atualizar, resolva o digest novo da tag no Docker Hub e atualize Dockerfile e
   `docker-compose.yml` juntos; depois rode `docker compose build` localmente.
 - O CI roda em todo push/PR: backend (testes + JaCoCo + SpotBugs), importador
-  (testes, validacao do conteudo), frontend (lint, tipos, testes com cobertura,
-  build, `npm audit --audit-level=high`), build das tres imagens Docker e
+  (testes, validacao do conteudo), frontend (format, lint, tipos, testes com cobertura,
+  build, `npm audit --audit-level=high`), E2E com Playwright (backend embutido +
+  Chromium, fluxo estudo -> pratica -> historico), build das tres imagens Docker e
   Gitleaks. O OSV-Scanner roda separado em `.github/workflows/osv-scan.yml`
   (binario oficial com checksum; a falha vira job vermelho). Quando o CI termina
   verde na `master`, `.github/workflows/deploy-backend.yml` dispara o deploy do
@@ -203,8 +204,9 @@ Nenhum desses valores deve ser commitado; `.env` esta no `.gitignore`.
 
 ## Limitacoes conhecidas
 
-- Nao ha E2E (Playwright) no CI ainda; o fluxo critico e coberto por testes de
-  componente e integracao.
+- O E2E roda no CI a cada push/PR (job `e2e`); localmente, `npm run test:e2e`
+  em `frontend/` sobe backend + Postgres embutido + importa o conteudo antes
+  de rodar os testes.
 - O rate limit e em memoria por instancia; com mais de uma instancia, o limite
   efetivo multiplica. Use o proxy (Render/Cloudflare) como limite primario.
 - `docker compose config` valida o Compose no CI, mas o build real roda apenas

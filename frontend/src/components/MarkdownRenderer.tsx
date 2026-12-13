@@ -218,7 +218,9 @@ function renderInline(text: string): React.ReactNode[] {
         return (
           <span
             key={index}
-            dangerouslySetInnerHTML={{ __html: renderMath(part.slice(2, -2), true) }}
+            dangerouslySetInnerHTML={{
+              __html: renderMath(part.slice(2, -2), true),
+            }}
           />
         );
       }
@@ -227,7 +229,9 @@ function renderInline(text: string): React.ReactNode[] {
         return (
           <span
             key={index}
-            dangerouslySetInnerHTML={{ __html: renderMath(part.slice(1, -1), false) }}
+            dangerouslySetInnerHTML={{
+              __html: renderMath(part.slice(1, -1), false),
+            }}
           />
         );
       }

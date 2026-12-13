@@ -96,8 +96,8 @@ export default function Dashboard({ subjects }: DashboardProps) {
         <div className="card empty">
           <h2>Conteúdo indisponível</h2>
           <p>
-            Não foi possível carregar os temas agora. Tente recarregar a
-            página em instantes.
+            Não foi possível carregar os temas agora. Tente recarregar a página
+            em instantes.
           </p>
         </div>
       ) : (

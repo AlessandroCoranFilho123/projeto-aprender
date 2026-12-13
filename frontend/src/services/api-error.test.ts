@@ -14,10 +14,14 @@ describe('api-error', () => {
 
   it('traduz cada classe para mensagem amigavel sem detalhe tecnico', () => {
     expect(
-      friendlyApiMessage(new ApiError('API 500', { kind: 'server', status: 500 }))
+      friendlyApiMessage(
+        new ApiError('API 500', { kind: 'server', status: 500 })
+      )
     ).not.toContain('API 500');
     expect(
-      friendlyApiMessage(new ApiError('API 429', { kind: 'rate-limited', status: 429 }))
+      friendlyApiMessage(
+        new ApiError('API 429', { kind: 'rate-limited', status: 429 })
+      )
     ).toContain('Muitas tentativas');
     expect(
       friendlyApiMessage(new ApiError('falha', { kind: 'network' }))

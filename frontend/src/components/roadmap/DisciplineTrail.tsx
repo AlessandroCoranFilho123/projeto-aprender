@@ -11,7 +11,10 @@ type DisciplineTrailProps = {
   subjects: SubjectOverview[];
 };
 
-export default function DisciplineTrail({ discipline, subjects }: DisciplineTrailProps) {
+export default function DisciplineTrail({
+  discipline,
+  subjects,
+}: DisciplineTrailProps) {
   const { attempts } = useProgress();
 
   return (
@@ -35,7 +38,13 @@ export default function DisciplineTrail({ discipline, subjects }: DisciplineTrai
           );
           const value = accuracy ?? 0;
           const className =
-            accuracy === null ? '' : value < 45 ? 'low' : value >= 75 ? 'hi' : '';
+            accuracy === null
+              ? ''
+              : value < 45
+                ? 'low'
+                : value >= 75
+                  ? 'hi'
+                  : '';
 
           return (
             <Link

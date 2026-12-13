@@ -17,7 +17,5 @@ export default async function PracticePage({ searchParams }: Props) {
     subjects = [];
   }
 
-  return (
-    <PracticeLauncher subjects={subjects} initialSkillId={skill} />
-  );
+  return <PracticeLauncher subjects={subjects} initialSkillId={skill} />;
 }

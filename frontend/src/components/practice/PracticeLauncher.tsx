@@ -2,7 +2,11 @@
 
 import React, { useState } from 'react';
 import PracticeRunner from '@/components/practice/PracticeRunner';
-import { difficultyLabel, disciplineLabel, SubjectOverview } from '@/lib/content';
+import {
+  difficultyLabel,
+  disciplineLabel,
+  SubjectOverview,
+} from '@/lib/content';
 import { api, Question } from '@/services/api';
 
 type PracticeLauncherProps = {
@@ -86,8 +90,8 @@ export default function PracticeLauncher({
   disciplines.sort((a, b) => a.label.localeCompare(b.label, 'pt-BR'));
 
   const disciplineSubjects =
-    disciplines.find((discipline) => discipline.id === disciplineId)?.subjects ??
-    [];
+    disciplines.find((discipline) => discipline.id === disciplineId)
+      ?.subjects ?? [];
   const subject =
     disciplineSubjects.find((item) => item.id === subjectId) ??
     disciplineSubjects[0];
@@ -97,9 +101,7 @@ export default function PracticeLauncher({
   const difficultyCounts = skill?.difficultyCounts ?? {};
   const totalAvailable = skill?.questionCount ?? 0;
   const available =
-    difficulty === 'all'
-      ? totalAvailable
-      : (difficultyCounts[difficulty] ?? 0);
+    difficulty === 'all' ? totalAvailable : (difficultyCounts[difficulty] ?? 0);
 
   function handleDisciplineChange(nextDisciplineId: string) {
     const nextDiscipline = disciplines.find(
@@ -156,7 +158,10 @@ export default function PracticeLauncher({
         return;
       }
 
-      questions = shuffle(questions).slice(0, Math.min(count, questions.length));
+      questions = shuffle(questions).slice(
+        0,
+        Math.min(count, questions.length)
+      );
 
       setActive({
         id: nextSessionId(skill.id),
@@ -181,11 +186,7 @@ export default function PracticeLauncher({
   if (active) {
     return (
       <div>
-        <button
-          type="button"
-          className="back"
-          onClick={() => setActive(null)}
-        >
+        <button type="button" className="back" onClick={() => setActive(null)}>
           ← Nova sessão
         </button>
         <h1>Praticar</h1>
@@ -224,8 +225,8 @@ export default function PracticeLauncher({
         <div className="card empty">
           <h2>Conteúdo indisponível</h2>
           <p>
-            Não foi possível carregar os temas agora. Tente recarregar a
-            página em instantes.
+            Não foi possível carregar os temas agora. Tente recarregar a página
+            em instantes.
           </p>
         </div>
       ) : (
@@ -235,9 +236,7 @@ export default function PracticeLauncher({
               Disciplina
               <select
                 value={disciplineId}
-                onChange={(event) =>
-                  handleDisciplineChange(event.target.value)
-                }
+                onChange={(event) => handleDisciplineChange(event.target.value)}
               >
                 {disciplines.map((discipline) => (
                   <option key={discipline.id} value={discipline.id}>
@@ -317,7 +316,9 @@ export default function PracticeLauncher({
             {skill
               ? available > 0
                 ? `${available} ${
-                    available === 1 ? 'questão disponível' : 'questões disponíveis'
+                    available === 1
+                      ? 'questão disponível'
+                      : 'questões disponíveis'
                   } ${levelText}. A sessão usa até ${sessionSize}.`
                 : `Nenhuma questão ${levelText}. ${
                     totalAvailable > 0

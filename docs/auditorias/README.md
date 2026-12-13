@@ -47,7 +47,7 @@ Severidade usada na consolidação da Fase 0:
 | 2 | Rede de proteção | Testes dos fluxos críticos e da persistência | 1 | Concluída — suíte crítica verde na CI (run #48998603502) |
 | 3 | Arquitetura | Limites, responsabilidades, acoplamento e contratos | 2 | Concluída — 10 ADRs (0012–0021) e handoff das Fases 4–6 |
 | 4 | Banco de dados | Modelo, constraints, migrations e índices estruturais | 3 | Concluída — migração V2 e suíte PostgreSQL real (backend 42, importador 14) |
-| 5 | Segurança estrutural, dependências e infraestrutura | Autorização, validação, upgrades, ambientes e CI/CD completo | 2, 4 | Parcial — segurança, CI e infra locais entregues; E2E pendente |
+| 5 | Segurança estrutural, dependências e infraestrutura | Autorização, validação, upgrades, ambientes e CI/CD completo | 2, 4 | Quase concluída — falta apenas a verificação ponta a ponta em produção |
 | 6 | Funcional e código | Bugs com teste primeiro, limpeza e cobertura | 3, 4, 5 | Pendente |
 | 7 | Desempenho e UI/UX | Medição de performance e estabilização da experiência | 4, 6 | Pendente |
 | 8 | Documentação e validação final | README, setup, ADRs, API e reexecução das auditorias | 7 | Pendente |
@@ -179,13 +179,14 @@ Subfases independentes, que podem ser feitas em qualquer ordem dentro da fase:
 
 **Critério de saída:** CI completo e bloqueante; `docker compose up` entrega ambiente utilizável; scan e headers verificáveis; nenhuma CVE crítica sem tratamento registrado.
 
-**Andamento (12/12/2026):** entregue, exceto E2E e verificação em produção:
+**Andamento (13/12/2026):** entregue, exceto a verificação ponta a ponta em produção:
 
 - **Segurança estrutural (SEC-01 a SEC-07):** `RateLimitFilter` por IP (300 leituras e 30 tentativas de resposta por minuto, configurável por `APP_RATE_LIMIT_*`), `ApiRequestLoggingFilter` (método, rota, status, duração; sem corpo, IP ou query), CSP/HSTS no frontend (HSTS só em produção; `unsafe-eval` só em dev), erros amigáveis por classe (`ApiError`/`friendlyApiMessage`), YAML com `SafeConstructor` + limites (chaves duplicadas, 50 níveis, 10 aliases, 2 MB), SQL local com identificador validado e citável, e mensagens de erro da API não renderizadas cruas no frontend.
 - **Dependências (DEP-01 a DEP-06):** OSV-Scanner no CI (`.github/workflows/osv-scan.yml`, binario oficial com checksum), Dependabot (npm, Maven, GitHub Actions), `npm audit --audit-level=high` no CI, enforcer Maven/Java 21 nos dois módulos, PostgreSQL Driver alinhado em 42.7.15, H2 removido do importador, Jackson 3.1.8 e SnakeYAML 2.7, JUnit 6.1.3/Surefire 3.5.4. DEP-07 (lockfile Maven) não tem solução nativa; DEP-04 (updates major de frontend) e DEP-06 (BOM/parent comum, bloqueado pelo contexto Docker `backend/` no Render) ficam documentados como aceitos.
 - **Infraestrutura (INF-01 a INF-09):** CI completo e bloqueante (backend com SpotBugs/JaCoCo, importador com validação de conteúdo real, frontend com lint/cobertura, build das 3 imagens, Gitleaks); compose com `importer` (perfil `import`), `read_only`, `cap_drop: ALL` para backend/frontend/importador, limits, healthchecks e digests nas imagens; `stop-dev.bat` só encerra processos do projeto; inventário de variáveis em `docs/DEPLOY.md`; imagens sem tags flutuantes.
-- **Gate de qualidade (CQ-01, TST-01, ESC-06/08/10):** ESLint flat config com `next/core-web-vitals` + TypeScript (zero warnings), JaCoCo >= 60% instrucao (medido 63,9%), cobertura frontend >= 65/55/75/65, SpotBugs sem achados. `npm run build` verde.
-- **Não concluído:** E2E/Playwright (TST-04), Prettier (CQ-01 parcial), e a verificação ponta a ponta em produção depende das variáveis da Vercel e do import no Neon. `docker compose` não foi executado aqui (sem Docker no ambiente); apenas `docker compose config` roda no CI.
+- **Gate de qualidade (CQ-01, TST-01, ESC-06/08/10):** ESLint flat config com `next/core-web-vitals` + TypeScript (zero warnings), Prettier com `format:check` bloqueante no CI, JaCoCo >= 60% instrucao (medido 63,9%), cobertura frontend >= 65/55/75/65, SpotBugs sem achados. `npm run build` verde.
+- **E2E (TST-04):** Playwright com Chromium, fluxo crítico coberto em `frontend/e2e/fluxo-principal.spec.ts` (trilha → lição → prática com correção no servidor → histórico; e filtro de dificuldade). O `global-setup` sobe o backend com PostgreSQL embutido, aguarda `/api/v1/health` e importa o conteúdo de forma idempotente; o `global-teardown` encerra a árvore de processos. Roda no job `e2e` do CI (`.github/workflows/ci.yml`) e localmente com `npm run test:e2e`. O E2E revelou e permitiu corrigir dois bugs reais de CSP: a diretiva `connect-src` não incluía a origem da API quando `NEXT_PUBLIC_API_URL` não estava definida (padrão `http://localhost:8080`, igual ao `api.ts`) e faltava permitir as fontes do Google (`style-src`/`font-src`), o que bloqueava o CSS de fontes no navegador.
+- **Não concluído:** a verificação ponta a ponta em produção depende das variáveis da Vercel e do import no Neon. `docker compose` não foi executado aqui (sem Docker no ambiente); apenas `docker compose config` roda no CI.
 
 ### Fase 6 — Funcional + código
 

@@ -7,10 +7,18 @@ import { useProgress } from '@/lib/useProgress';
 export default function SessionHistory() {
   const { sessions, ready } = useProgress();
 
-  const totalQuestions = sessions.reduce((total, session) => total + session.total, 0);
-  const totalCorrect = sessions.reduce((total, session) => total + session.correct, 0);
+  const totalQuestions = sessions.reduce(
+    (total, session) => total + session.total,
+    0
+  );
+  const totalCorrect = sessions.reduce(
+    (total, session) => total + session.correct,
+    0
+  );
   const average =
-    totalQuestions > 0 ? Math.round((totalCorrect / totalQuestions) * 100) : null;
+    totalQuestions > 0
+      ? Math.round((totalCorrect / totalQuestions) * 100)
+      : null;
 
   return (
     <div>
@@ -89,7 +97,9 @@ export default function SessionHistory() {
                         <td>{session.total}</td>
                         <td>{session.correct}</td>
                         <td>
-                          <span className={`chip ${chipClass}`}>{percent}%</span>
+                          <span className={`chip ${chipClass}`}>
+                            {percent}%
+                          </span>
                         </td>
                       </tr>
                     );

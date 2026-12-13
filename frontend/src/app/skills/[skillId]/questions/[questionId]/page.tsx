@@ -15,8 +15,11 @@ export default async function QuestionPage({ params }: Props) {
     loadSkillQuestions(skillId),
   ]);
 
-  const startIndex = questions.findIndex((question) => question.id === questionId);
-  const sessionQuestions = startIndex > 0 ? questions.slice(startIndex) : questions;
+  const startIndex = questions.findIndex(
+    (question) => question.id === questionId
+  );
+  const sessionQuestions =
+    startIndex > 0 ? questions.slice(startIndex) : questions;
   const skillName = context?.skill.name ?? 'Prática';
   const subjectTitle = context?.subject.title ?? 'Projeto Aprender';
 

@@ -14,7 +14,10 @@ export class ApiError extends Error {
     message: string,
     options: { kind: ApiErrorKind; status?: number; cause?: unknown }
   ) {
-    super(message, options.cause === undefined ? undefined : { cause: options.cause });
+    super(
+      message,
+      options.cause === undefined ? undefined : { cause: options.cause }
+    );
     this.name = 'ApiError';
     this.kind = options.kind;
     this.status = options.status;

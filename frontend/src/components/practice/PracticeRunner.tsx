@@ -81,7 +81,9 @@ export default function PracticeRunner({
         <p>
           <b>{percent}%</b> de acerto ({correct} de {questions.length}).
         </p>
-        <span className={`track ${percent < 45 ? 'low' : percent >= 75 ? 'hi' : ''}`}>
+        <span
+          className={`track ${percent < 45 ? 'low' : percent >= 75 ? 'hi' : ''}`}
+        >
           <i style={{ width: `${percent}%` }} />
         </span>
         <p className="small muted" style={{ marginTop: 8 }}>
@@ -222,8 +224,14 @@ export default function PracticeRunner({
         <div className="opts">
           {options.map((option) => {
             const isCorrect = result?.correctAnswer === option.value;
-            const isWrong = Boolean(result && !isCorrect && selected === option.value);
-            const className = isCorrect ? 'opt ok' : isWrong ? 'opt bad' : 'opt';
+            const isWrong = Boolean(
+              result && !isCorrect && selected === option.value
+            );
+            const className = isCorrect
+              ? 'opt ok'
+              : isWrong
+                ? 'opt bad'
+                : 'opt';
 
             return (
               <button

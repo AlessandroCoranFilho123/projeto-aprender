@@ -121,7 +121,9 @@ a {
   color: #c9d3e6;
   font-size: 15px;
   text-decoration: none;
-  transition: background 0.15s ease, color 0.15s ease;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
 }
 
 .nav a:hover {
@@ -157,7 +159,8 @@ main.main {
   min-width: 0;
   padding: 32px clamp(18px, 4vw, 52px) 52px;
   background-color: var(--paper);
-  background-image: linear-gradient(var(--grid) 1px, transparent 1px),
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
     linear-gradient(90deg, var(--grid) 1px, transparent 1px);
   background-size: 28px 28px;
 }
@@ -249,7 +252,9 @@ button.card {
   color: inherit;
   text-align: left;
   text-decoration: none;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
 }
 
 a.card:hover,
@@ -340,7 +345,9 @@ button.card:hover {
   font-weight: 600;
   line-height: 1.2;
   text-decoration: none;
-  transition: background 0.15s ease, border-color 0.15s ease;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease;
 }
 
 .btn:hover {
@@ -599,7 +606,9 @@ input[type='number']:focus {
   background: #fff;
   font-size: 15px;
   text-align: left;
-  transition: border-color 0.15s ease, background 0.15s ease;
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease;
 }
 
 .opt:hover:not(:disabled) {

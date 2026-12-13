@@ -46,8 +46,8 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
         <div className="card empty">
           <h2>Conteúdo indisponível</h2>
           <p>
-            Não foi possível carregar as disciplinas agora. Tente recarregar
-            a página em instantes.
+            Não foi possível carregar as disciplinas agora. Tente recarregar a
+            página em instantes.
           </p>
         </div>
       ) : (
@@ -74,7 +74,9 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
                     <span className="chip n">Disciplina</span>
                     <h2 style={{ margin: '8px 0 4px' }}>{discipline.label}</h2>
                   </div>
-                  <span className={`chip ${discipline.accuracy === null ? 'n' : 'g'}`}>
+                  <span
+                    className={`chip ${discipline.accuracy === null ? 'n' : 'g'}`}
+                  >
                     {discipline.accuracy === null
                       ? 'novo'
                       : `${discipline.accuracy}% acerto`}

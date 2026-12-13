@@ -103,11 +103,17 @@ export function accuracyOf(attempts: Attempt[]): number | null {
   return Math.round((correct / attempts.length) * 100);
 }
 
-export function attemptsForSkill(attempts: Attempt[], skillId: string): Attempt[] {
+export function attemptsForSkill(
+  attempts: Attempt[],
+  skillId: string
+): Attempt[] {
   return attempts.filter((attempt) => attempt.skillId === skillId);
 }
 
-export function attemptsForSkills(attempts: Attempt[], skillIds: string[]): Attempt[] {
+export function attemptsForSkills(
+  attempts: Attempt[],
+  skillIds: string[]
+): Attempt[] {
   const ids = new Set(skillIds);
   return attempts.filter((attempt) => ids.has(attempt.skillId));
 }

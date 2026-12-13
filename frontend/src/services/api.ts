@@ -10,7 +10,10 @@ const API_URL =
     ? process.env.INTERNAL_API_URL || PUBLIC_API_URL
     : PUBLIC_API_URL;
 
-async function request(path: string, options: RequestInit = {}): Promise<Response> {
+async function request(
+  path: string,
+  options: RequestInit = {}
+): Promise<Response> {
   let res: Response;
   try {
     res = await fetch(`${API_URL}${path}`, {
@@ -23,7 +26,10 @@ async function request(path: string, options: RequestInit = {}): Promise<Respons
     });
   } catch (cause) {
     console.error('[api] falha de rede', { path });
-    throw new ApiError('Falha de rede ao chamar a API', { kind: 'network', cause });
+    throw new ApiError('Falha de rede ao chamar a API', {
+      kind: 'network',
+      cause,
+    });
   }
   if (!res.ok) {
     // Drena o corpo sem renderiza-lo: detalhes internos ficam no console.
@@ -100,7 +106,9 @@ export const api = {
 
   async listSkills(subjectId: string): Promise<Skill[]> {
     try {
-      return await request(`/api/subjects/${subjectId}/skills`).then((r) => r.json());
+      return await request(`/api/subjects/${subjectId}/skills`).then((r) =>
+        r.json()
+      );
     } catch {
       return [];
     }
@@ -108,13 +116,16 @@ export const api = {
 
   async getLesson(skillId: string): Promise<Lesson> {
     try {
-      return await request(`/api/skills/${skillId}/lesson`).then((r) => r.json());
+      return await request(`/api/skills/${skillId}/lesson`).then((r) =>
+        r.json()
+      );
     } catch {
       return {
         id: '',
         skillId,
         title: 'Lição não disponível',
-        contentMarkdown: 'Não foi possível carregar a lição. Verifique se o backend está rodando.',
+        contentMarkdown:
+          'Não foi possível carregar a lição. Verifique se o backend está rodando.',
         orderIndex: 0,
       };
     }
@@ -128,18 +139,25 @@ export const api = {
       const query = difficulty
         ? `?difficulty=${encodeURIComponent(difficulty)}`
         : '';
-      return await request(`/api/skills/${skillId}/questions${query}`).then((r) =>
-        r.json()
+      return await request(`/api/skills/${skillId}/questions${query}`).then(
+        (r) => r.json()
       );
     } catch {
       return [];
     }
   },
 
-  async submitAttempt(skillId: string, questionId: string, answer: string): Promise<AttemptResponse> {
-    return await request(`/api/skills/${skillId}/questions/${questionId}/attempt`, {
-      method: 'POST',
-      body: JSON.stringify({ answer }),
-    }).then((r) => r.json());
+  async submitAttempt(
+    skillId: string,
+    questionId: string,
+    answer: string
+  ): Promise<AttemptResponse> {
+    return await request(
+      `/api/skills/${skillId}/questions/${questionId}/attempt`,
+      {
+        method: 'POST',
+        body: JSON.stringify({ answer }),
+      }
+    ).then((r) => r.json());
   },
 };

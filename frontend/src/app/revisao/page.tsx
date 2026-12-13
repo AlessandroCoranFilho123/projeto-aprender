@@ -15,7 +15,9 @@ export default function ReviewPage() {
 
       <div className="card narrow pad-lg">
         <span className="chip a">Planejado para a Fase 4</span>
-        <h2 style={{ marginTop: 12 }}>A revisão espaçada ainda não está ativa</h2>
+        <h2 style={{ marginTop: 12 }}>
+          A revisão espaçada ainda não está ativa
+        </h2>
         <p className="muted">
           A v1 não tem login: o progresso fica apenas no navegador, sem uma
           conta para sincronizar uma fila SM-2 entre dispositivos. Por isso a

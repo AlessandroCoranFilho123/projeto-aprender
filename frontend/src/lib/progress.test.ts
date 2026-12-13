@@ -15,9 +15,27 @@ import {
 } from './progress';
 
 const attempts: Attempt[] = [
-  { id: '1', skillId: 'a', questionId: 'q1', correct: true, at: new Date().toISOString() },
-  { id: '2', skillId: 'a', questionId: 'q2', correct: true, at: new Date().toISOString() },
-  { id: '3', skillId: 'b', questionId: 'q3', correct: false, at: new Date().toISOString() },
+  {
+    id: '1',
+    skillId: 'a',
+    questionId: 'q1',
+    correct: true,
+    at: new Date().toISOString(),
+  },
+  {
+    id: '2',
+    skillId: 'a',
+    questionId: 'q2',
+    correct: true,
+    at: new Date().toISOString(),
+  },
+  {
+    id: '3',
+    skillId: 'b',
+    questionId: 'q3',
+    correct: false,
+    at: new Date().toISOString(),
+  },
 ];
 
 describe('progress', () => {
@@ -50,13 +68,16 @@ describe('progress', () => {
   it('considera apenas tentativas recentes em attemptsInLastDays', () => {
     const old = new Date();
     old.setDate(old.getDate() - 10);
-    const recent = [...attempts, {
-      id: '4',
-      skillId: 'a',
-      questionId: 'q4',
-      correct: true,
-      at: old.toISOString(),
-    }];
+    const recent = [
+      ...attempts,
+      {
+        id: '4',
+        skillId: 'a',
+        questionId: 'q4',
+        correct: true,
+        at: old.toISOString(),
+      },
+    ];
 
     expect(attemptsInLastDays(recent, 7)).toHaveLength(3);
     expect(attemptsInLastDays(recent, 30)).toHaveLength(4);
@@ -66,7 +87,11 @@ describe('progress', () => {
     const listener = vi.fn();
     window.addEventListener(PROGRESS_EVENT, listener);
 
-    const attempt = recordAttempt({ skillId: 'a', questionId: 'q1', correct: true });
+    const attempt = recordAttempt({
+      skillId: 'a',
+      questionId: 'q1',
+      correct: true,
+    });
 
     window.removeEventListener(PROGRESS_EVENT, listener);
 

@@ -33,10 +33,7 @@ const numeric: Question = {
   options: [],
 };
 
-function renderRunner(
-  questions: Question[],
-  onRestart?: () => void
-) {
+function renderRunner(questions: Question[], onRestart?: () => void) {
   return render(
     <PracticeRunner
       questions={questions}
@@ -49,7 +46,9 @@ function renderRunner(
 }
 
 function submit() {
-  const form = screen.getByRole('button', { name: /Responder/ }).closest('form');
+  const form = screen
+    .getByRole('button', { name: /Responder/ })
+    .closest('form');
   fireEvent.submit(form as HTMLFormElement);
 }
 
@@ -141,7 +140,9 @@ describe('PracticeRunner', () => {
 
     const alert = await screen.findByRole('alert');
     expect(alert.textContent).not.toContain('API 500');
-    expect(alert.textContent).toContain('O servico de correcao esta indisponivel');
+    expect(alert.textContent).toContain(
+      'O servico de correcao esta indisponivel'
+    );
     expect(readAttempts()).toEqual([]);
     expect(screen.queryByText('Correto.')).toBeNull();
     expect(

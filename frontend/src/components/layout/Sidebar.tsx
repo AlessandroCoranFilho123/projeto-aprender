@@ -64,7 +64,9 @@ export default function Sidebar() {
               aria-current={active ? 'page' : undefined}
             >
               <span className="nav-label">{item.label}</span>
-              {item.badge ? <span className="nav-badge">{item.badge}</span> : null}
+              {item.badge ? (
+                <span className="nav-badge">{item.badge}</span>
+              ) : null}
             </Link>
           );
         })}

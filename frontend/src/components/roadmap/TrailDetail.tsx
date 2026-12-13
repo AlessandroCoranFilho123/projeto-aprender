@@ -3,11 +3,7 @@
 import Link from 'next/link';
 import React from 'react';
 import { disciplineLabel, SubjectOverview } from '@/lib/content';
-import {
-  accuracyOf,
-  attemptsForSkill,
-  masteredSkillIds,
-} from '@/lib/progress';
+import { accuracyOf, attemptsForSkill, masteredSkillIds } from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
 
 type TrailDetailProps = {
@@ -25,7 +21,9 @@ function levelOf(orderIndex: number): number {
 export default function TrailDetail({ subject }: TrailDetailProps) {
   const { attempts } = useProgress();
   const mastered = masteredSkillIds(attempts);
-  const sorted = [...subject.skills].sort((a, b) => a.orderIndex - b.orderIndex);
+  const sorted = [...subject.skills].sort(
+    (a, b) => a.orderIndex - b.orderIndex
+  );
   const skillsByCode = new Map(sorted.map((skill) => [skill.code, skill]));
 
   const levels = LEVEL_NAMES.map((name, index) => ({
@@ -58,19 +56,36 @@ export default function TrailDetail({ subject }: TrailDetailProps) {
                 accuracy === null
                   ? { label: 'Não iniciado', className: 'n', color: '#9AA6BD' }
                   : accuracy >= 75
-                    ? { label: `Dominado ${accuracy}%`, className: 'g', color: '#1F9D6B' }
+                    ? {
+                        label: `Dominado ${accuracy}%`,
+                        className: 'g',
+                        color: '#1F9D6B',
+                      }
                     : accuracy >= 45
-                      ? { label: `Em andamento ${accuracy}%`, className: '', color: '#2B50E6' }
-                      : { label: `Revisar ${accuracy}%`, className: 'a', color: '#E4572E' };
+                      ? {
+                          label: `Em andamento ${accuracy}%`,
+                          className: '',
+                          color: '#2B50E6',
+                        }
+                      : {
+                          label: `Revisar ${accuracy}%`,
+                          className: 'a',
+                          color: '#E4572E',
+                        };
 
               const weakPrerequisites = (skill.prerequisiteCodes ?? [])
                 .map((code) => skillsByCode.get(code))
-                .filter((prerequisite): prerequisite is NonNullable<typeof prerequisite> =>
-                  Boolean(prerequisite)
+                .filter(
+                  (
+                    prerequisite
+                  ): prerequisite is NonNullable<typeof prerequisite> =>
+                    Boolean(prerequisite)
                 )
                 .map((prerequisite) => ({
                   name: prerequisite.name,
-                  accuracy: accuracyOf(attemptsForSkill(attempts, prerequisite.id)),
+                  accuracy: accuracyOf(
+                    attemptsForSkill(attempts, prerequisite.id)
+                  ),
                   attempts: attemptsForSkill(attempts, prerequisite.id).length,
                 }))
                 .filter(
@@ -92,12 +107,17 @@ export default function TrailDetail({ subject }: TrailDetailProps) {
                     <div>
                       <b>{skill.name}</b>
                       {skill.description ? (
-                        <p className="small muted" style={{ margin: '4px 0 0' }}>
+                        <p
+                          className="small muted"
+                          style={{ margin: '4px 0 0' }}
+                        >
                           {skill.description}
                         </p>
                       ) : null}
                     </div>
-                    <span className={`chip ${status.className}`}>{status.label}</span>
+                    <span className={`chip ${status.className}`}>
+                      {status.label}
+                    </span>
                   </div>
 
                   {skillAttempts.length > 0 ? (
@@ -117,8 +137,12 @@ export default function TrailDetail({ subject }: TrailDetailProps) {
 
                   {weakPrerequisites.length > 0 ? (
                     <p className="wn">
-                      Base fraca: {weakPrerequisites
-                        .map((prerequisite) => `${prerequisite.name} (${prerequisite.accuracy}%)`)
+                      Base fraca:{' '}
+                      {weakPrerequisites
+                        .map(
+                          (prerequisite) =>
+                            `${prerequisite.name} (${prerequisite.accuracy}%)`
+                        )
                         .join(', ')}
                       .
                     </p>

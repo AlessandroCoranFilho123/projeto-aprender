@@ -5,8 +5,8 @@ export default function NotFound() {
     <div className="card empty">
       <h1>Página não encontrada</h1>
       <p>
-        O endereço que você abriu não existe. Volte para o painel e continue
-        sua trilha.
+        O endereço que você abriu não existe. Volte para o painel e continue sua
+        trilha.
       </p>
       <Link href="/" className="btn">
         Voltar ao painel

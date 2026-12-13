@@ -62,7 +62,9 @@ export async function loadSubjectOverviews(): Promise<SubjectOverview[]> {
 }
 
 /** Descobre a disciplina e a habilidade de uma rota /skills/[skillId]. */
-export async function findSkillContext(skillId: string): Promise<SkillContext | null> {
+export async function findSkillContext(
+  skillId: string
+): Promise<SkillContext | null> {
   const subjects = await api.listSubjects();
 
   for (const subject of subjects) {
