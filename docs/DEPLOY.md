@@ -37,6 +37,12 @@ Servico: `projeto-aprender-api`, regiao Oregon, branch `master`, root
 `backend/`, health check `/api/v1/health`, runtime **Docker** (o Render nao
 oferece runtime Java nativo).
 
+**Auto-deploy desligado.** O Render nao deve fazer deploy a cada push: o
+deploy do backend e disparado pelo GitHub Actions (`.github/workflows/deploy-backend.yml`)
+somente depois que o CI termina verde na `master`. No painel do Render, em
+**Settings > Build & Deploy**, defina **Auto-Deploy** como **Off**. Se estiver
+ligado, pushes quebrados vao para producao antes do CI terminar.
+
 Variaveis de ambiente obrigatorias:
 
 | Variavel | Valor |
@@ -116,6 +122,26 @@ Para previews da Vercel, o dominio muda a cada deploy. Se precisar que o
 navegador chame a API a partir de um preview, adicione o dominio de preview em
 `APP_CORS_ORIGINS` no Render (lista separada por virgula).
 
+## 4.1 Deploy continuo (CI verde -> Render)
+
+O backend so vai para producao depois que o CI passa na `master`:
+
+1. No Render, em **Settings > Build & Deploy**: **Auto-Deploy = Off**.
+2. No mesmo painel, em **Deploy Hook**, copie a URL gerada (algo como
+   `https://api.render.com/deploy/srv-...?key=...`).
+3. No GitHub, em **Settings > Secrets and variables > Actions**, crie o
+   secret `RENDER_DEPLOY_HOOK_URL` com essa URL.
+4. A partir daí, todo push na `master` roda o CI; quando o workflow `CI`
+   termina com sucesso, o workflow `Deploy Backend (Render)`
+   (`.github/workflows/deploy-backend.yml`) chama o deploy hook e o Render
+   constroi e publica a nova imagem. Se o CI falhar, nada e deployado.
+
+O workflow tambem aceita disparo manual em **Actions > Deploy Backend
+(Render) > Run workflow**, util para redeploy sem novo commit. O hook so
+funciona se o secret estiver configurado; sem ele o job falha rapido com uma
+mensagem clara. A URL do hook e um segredo: nao a commite nem a exponha em
+logs.
+
 ## 5. Ordem de deploy e smoke test
 
 1. Neon criado e variaveis configuradas no Render.
@@ -169,7 +195,9 @@ Nenhum desses valores deve ser commitado; `.env` esta no `.gitignore`.
   (testes, validacao do conteudo), frontend (lint, tipos, testes com cobertura,
   build, `npm audit --audit-level=high`), build das tres imagens Docker e
   Gitleaks. O OSV-Scanner roda separado em `.github/workflows/osv-scan.yml`
-  (binario oficial com checksum; a falha vira job vermelho).
+  (binario oficial com checksum; a falha vira job vermelho). Quando o CI termina
+  verde na `master`, `.github/workflows/deploy-backend.yml` dispara o deploy do
+  backend no Render (ver secao 4.1); o Auto-Deploy do Render fica desligado.
 - HSTS e `upgrade-insecure-requests` sao enviados apenas em producao
   (`next.config.mjs`); em desenvolvimento o CSP libera `unsafe-eval` para o HMR.
 
