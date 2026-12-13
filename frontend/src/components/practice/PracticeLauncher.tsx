@@ -224,10 +224,9 @@ export default function PracticeLauncher({
         <div className="card empty">
           <h2>Conteúdo indisponível</h2>
           <p>
-            Não foi possível carregar os temas. Verifique se o backend está
-            rodando e recarregue a página.
+            Não foi possível carregar os temas agora. Tente recarregar a
+            página em instantes.
           </p>
-          <code>start-dev.bat</code>
         </div>
       ) : (
         <div className="card narrow pad-lg">

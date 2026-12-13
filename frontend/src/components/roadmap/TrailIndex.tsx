@@ -46,10 +46,9 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
         <div className="card empty">
           <h2>Conteúdo indisponível</h2>
           <p>
-            Não foi possível carregar as disciplinas. Verifique se o backend
-            está rodando e recarregue a página.
+            Não foi possível carregar as disciplinas agora. Tente recarregar
+            a página em instantes.
           </p>
-          <code>start-dev.bat</code>
         </div>
       ) : (
         <div className="grid g2">
