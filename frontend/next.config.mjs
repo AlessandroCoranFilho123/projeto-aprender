@@ -17,12 +17,15 @@ const nextConfig = {
   },
   // Cabecalhos de defesa em profundidade (SEC-02). O CSP e gerado em
   // src/lib/security-headers.mjs; HSTS so em producao (HTTPS garantido).
+  // Sem NEXT_PUBLIC_API_URL, o CSP usa o mesmo default de src/services/api.ts
+  // (http://localhost:8080); definida, nao pode faltar do connect-src.
   async headers() {
+    const apiUrl = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:8080';
     return [
       {
         source: '/(.*)',
         headers: buildSecurityHeaders({
-          apiUrl: process.env.NEXT_PUBLIC_API_URL,
+          apiUrl,
           isProduction: process.env.NODE_ENV === 'production',
         }),
       },

@@ -18,8 +18,10 @@ describe('buildSecurityHeaders', () => {
     expect(csp).toContain("base-uri 'self'");
     expect(csp).toContain("frame-ancestors 'none'");
     expect(csp).toContain(
-      'connect-src \'self\' https://projeto-aprender-api.onrender.com'
+      "connect-src 'self' https://projeto-aprender-api.onrender.com"
     );
+    expect(csp).toContain('https://fonts.googleapis.com');
+    expect(csp).toContain('https://fonts.gstatic.com');
     expect(csp).toContain('upgrade-insecure-requests');
     expect(csp).not.toContain('unsafe-eval');
     expect(header(headers, 'Strict-Transport-Security')).toBe(
