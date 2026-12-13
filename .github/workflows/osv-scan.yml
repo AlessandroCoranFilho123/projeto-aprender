@@ -22,10 +22,11 @@ jobs:
           set -euo pipefail
           version=v2.7.1
           base="https://github.com/google/osv-scanner/releases/download/${version}"
-          curl -fsSL "${base}/osv-scanner_linux_amd64" -o /tmp/osv-scanner
-          curl -fsSL "${base}/osv-scanner_SHA256SUMS" -o /tmp/SHA256SUMS
-          grep ' osv-scanner_linux_amd64$' /tmp/SHA256SUMS | (cd /tmp && sha256sum -c -)
-          chmod +x /tmp/osv-scanner
+          curl -fsSL "${base}/osv-scanner_linux_amd64" -o /tmp/osv-scanner_linux_amd64
+          curl -fsSL "${base}/osv-scanner_SHA256SUMS" -o /tmp/osv-scanner_SHA256SUMS
+          cd /tmp && grep ' osv-scanner_linux_amd64$' osv-scanner_SHA256SUMS | sha256sum -c -
+          chmod +x /tmp/osv-scanner_linux_amd64
+          mv /tmp/osv-scanner_linux_amd64 /tmp/osv-scanner
           /tmp/osv-scanner --version
       - name: Escanear repositorio
         run: /tmp/osv-scanner scan source --recursive ./
