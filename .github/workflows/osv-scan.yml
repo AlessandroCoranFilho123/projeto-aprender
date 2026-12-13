@@ -29,4 +29,14 @@ jobs:
           mv /tmp/osv-scanner_linux_amd64 /tmp/osv-scanner
           /tmp/osv-scanner --version
       - name: Escanear repositorio
-        run: /tmp/osv-scanner scan source --recursive ./
+        # O enriquecimento de POMs consulta o Maven Central, que aplica rate
+        # limit (HTTP 429); tenta de novo algumas vezes antes de falhar.
+        run: |
+          for attempt in 1 2 3; do
+            echo "osv-scanner (tentativa ${attempt})";
+            if /tmp/osv-scanner scan source --recursive ./; then
+              exit 0;
+            fi
+            echo "falhou; nova tentativa em 30s" >&2; sleep 30;
+          done;
+          echo "osv-scanner falhou apos 3 tentativas" >&2; exit 1
