@@ -168,8 +168,8 @@ Nenhum desses valores deve ser commitado; `.env` esta no `.gitignore`.
 - O CI roda em todo push/PR: backend (testes + JaCoCo + SpotBugs), importador
   (testes, validacao do conteudo), frontend (lint, tipos, testes com cobertura,
   build, `npm audit --audit-level=high`), build das tres imagens Docker e
-  Gitleaks. O OSV-Scanner roda separado em `.github/workflows/osv-scan.yml` e
-  publica em Security > Code scanning.
+  Gitleaks. O OSV-Scanner roda separado em `.github/workflows/osv-scan.yml`
+  (binario oficial com checksum; a falha vira job vermelho).
 - HSTS e `upgrade-insecure-requests` sao enviados apenas em producao
   (`next.config.mjs`); em desenvolvimento o CSP libera `unsafe-eval` para o HMR.
 

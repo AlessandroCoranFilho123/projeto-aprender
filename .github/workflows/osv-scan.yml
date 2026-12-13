@@ -8,16 +8,24 @@ on:
     - cron: '30 12 * * 1'
 
 permissions:
-  actions: read
-  security-events: write
   contents: read
 
 jobs:
   osv-scan:
-    uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@v2.7.1
-    with:
-      scan-args: |-
-        --recursive
-        ./
-    permissions:
-      security-events: write
+    name: OSV-Scanner (backend, importador, frontend)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Instalar osv-scanner
+        run: |
+          set -euo pipefail
+          version=v2.7.1
+          base="https://github.com/google/osv-scanner/releases/download/${version}"
+          curl -fsSL "${base}/osv-scanner_linux_amd64" -o /tmp/osv-scanner
+          curl -fsSL "${base}/osv-scanner_SHA256SUMS" -o /tmp/SHA256SUMS
+          grep ' osv-scanner_linux_amd64$' /tmp/SHA256SUMS | (cd /tmp && sha256sum -c -)
+          chmod +x /tmp/osv-scanner
+          /tmp/osv-scanner --version
+      - name: Escanear repositorio
+        run: /tmp/osv-scanner scan source --recursive ./
