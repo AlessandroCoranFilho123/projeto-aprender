@@ -292,6 +292,43 @@ export function latestAttemptsByQuestion(attempts: Attempt[]): Attempt[] {
   );
 }
 
+export type SkillSummary = { count: number; correct: number };
+
+/**
+ * Índice único por skill (PERF-04): evita varrer o array de tentativas uma
+ * vez por skill/disciplina a cada render. Memoizar no componente com
+ * useMemo(() => summarizeAttemptsBySkill(attempts), [attempts]).
+ */
+export function summarizeAttemptsBySkill(
+  attempts: Attempt[]
+): Map<string, SkillSummary> {
+  const summary = new Map<string, SkillSummary>();
+  for (const attempt of attempts) {
+    const current = summary.get(attempt.skillId) ?? { count: 0, correct: 0 };
+    current.count += 1;
+    if (attempt.correct) current.correct += 1;
+    summary.set(attempt.skillId, current);
+  }
+  return summary;
+}
+
+/** Acurácia agregada (%) a partir do índice, ou null sem tentativas. */
+export function accuracyFromSummaries(
+  summaries: Map<string, SkillSummary>,
+  skillIds: Iterable<string>
+): number | null {
+  let count = 0;
+  let correct = 0;
+  for (const id of skillIds) {
+    const entry = summaries.get(id);
+    if (entry) {
+      count += entry.count;
+      correct += entry.correct;
+    }
+  }
+  return count === 0 ? null : Math.round((correct / count) * 100);
+}
+
 export function attemptsForSkill(
   attempts: Attempt[],
   skillId: string

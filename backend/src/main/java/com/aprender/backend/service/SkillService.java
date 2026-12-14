@@ -4,15 +4,11 @@ import com.aprender.backend.domain.ContentNode;
 import com.aprender.backend.domain.Skill;
 import com.aprender.backend.dto.SkillDTO;
 import com.aprender.backend.repository.ContentNodeRepository;
-import com.aprender.backend.repository.QuestionRepository;
-import com.aprender.backend.repository.SkillPrerequisiteRepository;
 import com.aprender.backend.repository.SkillRepository;
 import com.aprender.backend.web.ApiException;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import java.util.Collection;
-import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
@@ -23,18 +19,15 @@ import java.util.stream.Collectors;
 public class SkillService {
 
     private final SkillRepository skillRepository;
-    private final SkillPrerequisiteRepository skillPrerequisiteRepository;
-    private final QuestionRepository questionRepository;
     private final ContentNodeRepository contentNodeRepository;
+    private final SkillDtoAssembler skillDtoAssembler;
 
     public SkillService(SkillRepository skillRepository,
-                        SkillPrerequisiteRepository skillPrerequisiteRepository,
-                        QuestionRepository questionRepository,
-                        ContentNodeRepository contentNodeRepository) {
+                        ContentNodeRepository contentNodeRepository,
+                        SkillDtoAssembler skillDtoAssembler) {
         this.skillRepository = skillRepository;
-        this.skillPrerequisiteRepository = skillPrerequisiteRepository;
-        this.questionRepository = questionRepository;
         this.contentNodeRepository = contentNodeRepository;
+        this.skillDtoAssembler = skillDtoAssembler;
     }
 
     /**
@@ -50,17 +43,7 @@ public class SkillService {
             return List.of();
         }
         List<UUID> skillIds = skills.stream().map(Skill::getId).collect(Collectors.toList());
-        Map<UUID, Long> questionCounts = loadQuestionCounts(skillIds);
-        Map<UUID, Map<String, Long>> difficultyCounts = loadDifficultyCounts(skillIds);
-        Map<UUID, List<String>> prerequisiteCodes = loadPrerequisiteCodes(skillIds);
-        return skills.stream()
-                .map(skill -> toDto(
-                        skill,
-                        subject,
-                        questionCounts.getOrDefault(skill.getId(), 0L),
-                        difficultyCounts.getOrDefault(skill.getId(), Map.of()),
-                        prerequisiteCodes.getOrDefault(skill.getId(), List.of())))
-                .collect(Collectors.toList());
+        return toDtos(skills, subject, skillIds);
     }
 
     /**
@@ -72,75 +55,21 @@ public class SkillService {
                 .orElseThrow(ApiException::skillNotFound);
         ContentNode subject = contentNodeRepository.findById(skill.getContentNodeId())
                 .orElseThrow(ApiException::skillNotFound);
-        Map<String, Long> difficultyCounts = loadDifficultyCounts(List.of(skillId))
-                .getOrDefault(skillId, Map.of());
-        List<String> prerequisiteCodes = loadPrerequisiteCodes(List.of(skillId))
-                .getOrDefault(skillId, List.of());
-        return toDto(skill, subject, questionRepository.countBySkill(skillId),
-                difficultyCounts, prerequisiteCodes);
+        List<UUID> skillIds = List.of(skillId);
+        return skillDtoAssembler.toDto(
+                skill, subject,
+                skillDtoAssembler.loadQuestionCounts(skillIds),
+                skillDtoAssembler.loadDifficultyCounts(skillIds),
+                skillDtoAssembler.loadPrerequisiteCodes(skillIds));
     }
 
-    private Map<UUID, Long> loadQuestionCounts(Collection<UUID> skillIds) {
-        return questionRepository.countBySkillIds(List.copyOf(skillIds)).stream()
-                .collect(Collectors.toMap(
-                        QuestionRepository.SkillQuestionCount::getSkillId,
-                        QuestionRepository.SkillQuestionCount::getTotal));
-    }
-
-    private Map<UUID, Map<String, Long>> loadDifficultyCounts(Collection<UUID> skillIds) {
-        Map<UUID, Map<String, Long>> result = new HashMap<>();
-        for (QuestionRepository.SkillDifficultyCount count :
-                questionRepository.countBySkillIdsGroupByDifficulty(List.copyOf(skillIds))) {
-            result.computeIfAbsent(count.getSkillId(), key -> new HashMap<>())
-                    .put(count.getDifficulty(), count.getTotal());
-        }
-        return result;
-    }
-
-    /**
-     * Códigos dos pré-requisitos em duas consultas (relações + skills), não
-     * uma consulta por skill. A ordem de exibição segue a ordem das relações.
-     */
-    private Map<UUID, List<String>> loadPrerequisiteCodes(Collection<UUID> skillIds) {
-        List<com.aprender.backend.domain.SkillPrerequisite> prerequisites =
-                skillPrerequisiteRepository.findBySkillIdIn(List.copyOf(skillIds));
-        if (prerequisites.isEmpty()) {
-            return Map.of();
-        }
-        List<UUID> prerequisiteSkillIds = prerequisites.stream()
-                .map(com.aprender.backend.domain.SkillPrerequisite::getPrerequisiteSkillId)
-                .distinct()
+    private List<SkillDTO> toDtos(List<Skill> skills, ContentNode subject, List<UUID> skillIds) {
+        Map<UUID, Long> questionCounts = skillDtoAssembler.loadQuestionCounts(skillIds);
+        Map<UUID, Map<String, Long>> difficultyCounts = skillDtoAssembler.loadDifficultyCounts(skillIds);
+        Map<UUID, List<String>> prerequisiteCodes = skillDtoAssembler.loadPrerequisiteCodes(skillIds);
+        return skills.stream()
+                .map(skill -> skillDtoAssembler.toDto(
+                        skill, subject, questionCounts, difficultyCounts, prerequisiteCodes))
                 .collect(Collectors.toList());
-        Map<UUID, String> codesById = skillRepository.findAllById(prerequisiteSkillIds)
-                .stream()
-                .collect(Collectors.toMap(Skill::getId, Skill::getCode));
-
-        Map<UUID, List<String>> result = new HashMap<>();
-        for (com.aprender.backend.domain.SkillPrerequisite prerequisite : prerequisites) {
-            String code = codesById.get(prerequisite.getPrerequisiteSkillId());
-            if (code != null) {
-                result.computeIfAbsent(prerequisite.getSkillId(), key -> new java.util.ArrayList<>())
-                        .add(code);
-            }
-        }
-        return result;
-    }
-
-    private SkillDTO toDto(Skill skill, ContentNode subject, long questionCount,
-                           Map<String, Long> difficultyCounts,
-                           List<String> prerequisiteCodes) {
-        return new SkillDTO(
-                skill.getId(),
-                skill.getCode(),
-                skill.getName(),
-                skill.getDescription(),
-                skill.getOrderIndex(),
-                prerequisiteCodes,
-                questionCount,
-                difficultyCounts,
-                subject.getId(),
-                subject.getSlug(),
-                subject.getTitle(),
-                subject.getDiscipline());
     }
 }

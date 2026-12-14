@@ -11,9 +11,19 @@ const API_URL =
     ? process.env.INTERNAL_API_URL || PUBLIC_API_URL
     : PUBLIC_API_URL;
 
+// Conteudo do catalogo muda apenas quando o importador publica uma versao;
+// leituras publicas usam o Data Cache do Next por 5 minutos. As tags permitem
+// invalidacao sob demanda (revalidateTag('catalog')) apos uma importacao.
+// Pratica e tentativa nunca sao cacheadas.
+const CATALOG_CACHE = {
+  next: { revalidate: 300, tags: ['catalog'] },
+};
+const NO_STORE = { cache: 'no-store' as const };
+
 // Tipos de transporte derivados do contrato OpenAPI (ADR-0017). Nao declarar
 // novamente os campos: o gate de drift mantem estes aliases sincronizados.
 export type Subject = components['schemas']['SubjectDTO'];
+export type RoadmapSubject = components['schemas']['RoadmapSubjectDTO'];
 export type Skill = components['schemas']['SkillDTO'];
 export type Lesson = components['schemas']['LessonDTO'];
 export type Question = components['schemas']['QuestionDTO'];
@@ -56,7 +66,11 @@ async function readProblem(res: Response): Promise<ApiProblem | null> {
   }
 }
 
-async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
+async function request<T>(
+  path: string,
+  options: RequestInit = {},
+  cache: typeof CATALOG_CACHE | typeof NO_STORE = CATALOG_CACHE
+): Promise<T> {
   const headers = new Headers(options.headers);
   headers.set('Accept', 'application/json');
   if (options.body !== undefined && !headers.has('Content-Type')) {
@@ -67,7 +81,7 @@ async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
   try {
     res = await fetch(`${API_URL}${path}`, {
       ...options,
-      cache: 'no-store',
+      ...cache,
       headers,
     });
   } catch (cause) {
@@ -126,6 +140,10 @@ export const api = {
     return request('/api/v1/subjects');
   },
 
+  async listRoadmap(): Promise<RoadmapSubject[]> {
+    return request('/api/v1/roadmap');
+  },
+
   async listSkills(subjectSlug: string): Promise<Skill[]> {
     return request(
       `/api/v1/subjects/${encodeURIComponent(subjectSlug)}/skills`
@@ -155,7 +173,9 @@ export const api = {
     return request(
       `/api/v1/skills/${encodeURIComponent(skillId)}/practice-session${
         suffix ? `?${suffix}` : ''
-      }`
+      }`,
+      {},
+      NO_STORE
     );
   },
 
@@ -171,7 +191,8 @@ export const api = {
       {
         method: 'POST',
         body: JSON.stringify(attempt),
-      }
+      },
+      NO_STORE
     );
   },
 };

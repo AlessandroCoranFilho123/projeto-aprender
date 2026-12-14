@@ -4,9 +4,10 @@ import Link from 'next/link';
 import { groupSubjectsByDiscipline, SubjectOverview } from '@/lib/content';
 import {
   accuracyClassName,
-  accuracyOf,
-  attemptsForSkills,
+  accuracyFromSummaries,
+  summarizeAttemptsBySkill,
 } from '@/lib/progress';
+import { useMemo } from 'react';
 import { useProgress } from '@/lib/useProgress';
 
 type TrailIndexProps = {
@@ -15,19 +16,27 @@ type TrailIndexProps = {
 
 export default function TrailIndex({ subjects }: TrailIndexProps) {
   const { attempts } = useProgress();
+  const summaries = useMemo(
+    () => summarizeAttemptsBySkill(attempts),
+    [attempts]
+  );
 
-  const disciplines = groupSubjectsByDiscipline(subjects).map((group) => {
-    const skillIds = group.subjects.flatMap((subject) =>
-      subject.skills.map((skill) => skill.id)
-    );
-    return {
-      discipline: group.id,
-      label: group.label,
-      themeCount: group.subjects.length,
-      skillCount: skillIds.length,
-      accuracy: accuracyOf(attemptsForSkills(attempts, skillIds)),
-    };
-  });
+  const disciplines = useMemo(
+    () =>
+      groupSubjectsByDiscipline(subjects).map((group) => {
+        const skillIds = group.subjects.flatMap((subject) =>
+          subject.skills.map((skill) => skill.id)
+        );
+        return {
+          discipline: group.id,
+          label: group.label,
+          themeCount: group.subjects.length,
+          skillCount: skillIds.length,
+          accuracy: accuracyFromSummaries(summaries, skillIds),
+        };
+      }),
+    [subjects, summaries]
+  );
 
   return (
     <div>

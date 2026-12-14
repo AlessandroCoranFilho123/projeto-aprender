@@ -1,5 +1,7 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import katex from 'katex';
+// KaTeX so entra no bundle das rotas que renderizam conteudo rico, nao no layout raiz.
+import 'katex/dist/katex.min.css';
 
 type Block =
   | { type: 'heading'; level: number; content: string }
@@ -14,26 +16,35 @@ type Block =
  * Markdown simplificado do projeto: títulos, listas, citação, código,
  * negrito, `code` inline e LaTeX ($...$ e $$...$$) via KaTeX.
  */
-export default function MarkdownRenderer({
+function MarkdownRenderer({
   markdown,
   className,
 }: {
   markdown: string;
   className?: string;
 }) {
-  const blocks = parseBlocks(markdown);
+  const rendered = useMemo(
+    () =>
+      parseBlocks(markdown).map((block, index) => renderBlock(block, index)),
+    [markdown]
+  );
 
   return (
-    <div className={`md${className ? ` ${className}` : ''}`}>
-      {blocks.map((block, index) => renderBlock(block, index))}
-    </div>
+    <div className={`md${className ? ` ${className}` : ''}`}>{rendered}</div>
   );
 }
 
+export default React.memo(MarkdownRenderer);
+
 /** Versão inline para opções de múltipla escolha e chips. */
-export function RichText({ text }: { text: string }) {
-  return <span>{renderInline(text)}</span>;
-}
+export const RichText = React.memo(function RichText({
+  text,
+}: {
+  text: string;
+}) {
+  const content = useMemo(() => renderInline(text), [text]);
+  return <span>{content}</span>;
+});
 
 function parseBlocks(markdown: string): Block[] {
   const lines = markdown.replace(/\r\n/g, '\n').split('\n');

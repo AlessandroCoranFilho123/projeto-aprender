@@ -1,15 +1,14 @@
 'use client';
 
 import Link from 'next/link';
-import React from 'react';
+import React, { useMemo } from 'react';
 import { disciplineLabel, SubjectOverview } from '@/lib/content';
 import {
   ACCURACY_LOW,
   WEAK_PREREQUISITE_ACCURACY,
   accuracyClassName,
-  accuracyOf,
-  attemptsForSkill,
   masteredSkillIds,
+  summarizeAttemptsBySkill,
 } from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
 
@@ -27,9 +26,14 @@ function levelOf(orderIndex: number): number {
 
 export default function TrailDetail({ subject }: TrailDetailProps) {
   const { attempts } = useProgress();
-  const mastered = masteredSkillIds(attempts);
-  const sorted = [...subject.skills].sort(
-    (a, b) => a.orderIndex - b.orderIndex
+  const mastered = useMemo(() => masteredSkillIds(attempts), [attempts]);
+  const summaries = useMemo(
+    () => summarizeAttemptsBySkill(attempts),
+    [attempts]
+  );
+  const sorted = useMemo(
+    () => [...subject.skills].sort((a, b) => a.orderIndex - b.orderIndex),
+    [subject.skills]
   );
   const skillsByCode = new Map(sorted.map((skill) => [skill.code, skill]));
 
@@ -65,28 +69,35 @@ export default function TrailDetail({ subject }: TrailDetailProps) {
           <h2>{level.name}</h2>
           <div className="steps">
             {level.skills.map((skill) => {
-              const skillAttempts = attemptsForSkill(attempts, skill.id);
-              const accuracy = accuracyOf(skillAttempts);
+              const summary = summaries.get(skill.id);
+              const attemptCount = summary?.count ?? 0;
+              const accuracy = summary
+                ? Math.round((summary.correct / summary.count) * 100)
+                : null;
               const isMastered = mastered.has(skill.id);
               const status =
                 accuracy === null
-                  ? { label: 'Não iniciado', className: 'n', color: '#9AA6BD' }
+                  ? {
+                      label: 'Não iniciado',
+                      className: 'n',
+                      color: 'var(--muted)',
+                    }
                   : isMastered
                     ? {
                         label: `Dominado ${accuracy}%`,
                         className: 'g',
-                        color: '#1F9D6B',
+                        color: 'var(--green)',
                       }
                     : accuracy >= ACCURACY_LOW
                       ? {
                           label: `Em andamento ${accuracy}%`,
                           className: '',
-                          color: '#2B50E6',
+                          color: 'var(--blue)',
                         }
                       : {
                           label: `Revisar ${accuracy}%`,
                           className: 'a',
-                          color: '#E4572E',
+                          color: 'var(--coral)',
                         };
 
               const weakPrerequisites = (skill.prerequisiteCodes ?? [])
@@ -97,13 +108,20 @@ export default function TrailDetail({ subject }: TrailDetailProps) {
                   ): prerequisite is NonNullable<typeof prerequisite> =>
                     Boolean(prerequisite)
                 )
-                .map((prerequisite) => ({
-                  name: prerequisite.name,
-                  accuracy: accuracyOf(
-                    attemptsForSkill(attempts, prerequisite.id)
-                  ),
-                  attempts: attemptsForSkill(attempts, prerequisite.id).length,
-                }))
+                .map((prerequisite) => {
+                  const prerequisiteSummary = summaries.get(prerequisite.id);
+                  return {
+                    name: prerequisite.name,
+                    accuracy: prerequisiteSummary
+                      ? Math.round(
+                          (prerequisiteSummary.correct /
+                            prerequisiteSummary.count) *
+                            100
+                        )
+                      : null,
+                    attempts: prerequisiteSummary?.count ?? 0,
+                  };
+                })
                 .filter(
                   (prerequisite) =>
                     prerequisite.attempts > 0 &&
@@ -136,7 +154,7 @@ export default function TrailDetail({ subject }: TrailDetailProps) {
                     </span>
                   </div>
 
-                  {skillAttempts.length > 0 ? (
+                  {attemptCount > 0 ? (
                     <span
                       className={`track ${accuracyClassName(accuracy)}`}
                       style={{ marginTop: 10 }}

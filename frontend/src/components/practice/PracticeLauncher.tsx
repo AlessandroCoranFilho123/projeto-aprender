@@ -55,6 +55,7 @@ export default function PracticeLauncher({
   const [active, setActive] = useState<ActiveSession | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [skillQuery, setSkillQuery] = useState('');
 
   const disciplines: DisciplineGroup[] = groupSubjectsByDiscipline(subjects);
 
@@ -66,6 +67,30 @@ export default function PracticeLauncher({
     disciplineSubjects[0];
   const skills = subject?.skills ?? [];
   const skill = skills.find((item) => item.id === skillId) ?? skills[0];
+
+  const skillFilter = skillQuery.trim().toLowerCase();
+  const visibleSkills = skillFilter
+    ? skills.filter(
+        (item) =>
+          item.name.toLowerCase().includes(skillFilter) ||
+          item.code.toLowerCase().includes(skillFilter)
+      )
+    : skills;
+
+  function handleSkillFilter(value: string) {
+    setSkillQuery(value);
+    const query = value.trim().toLowerCase();
+    if (!query) return;
+    const matches = skills.filter(
+      (item) =>
+        item.name.toLowerCase().includes(query) ||
+        item.code.toLowerCase().includes(query)
+    );
+    if (matches.length > 0 && !matches.some((item) => item.id === skill?.id)) {
+      setSkillId(matches[0].id);
+      setError(null);
+    }
+  }
 
   const difficultyCounts = skill?.difficultyCounts ?? {};
   const totalAvailable = skill?.questionCount ?? 0;
@@ -81,6 +106,7 @@ export default function PracticeLauncher({
     setDisciplineId(nextDisciplineId);
     setSubjectId(nextSubject?.id ?? '');
     setSkillId(nextSubject?.skills[0]?.id ?? '');
+    setSkillQuery('');
     setError(null);
   }
 
@@ -91,6 +117,7 @@ export default function PracticeLauncher({
 
     setSubjectId(nextSubjectId);
     setSkillId(nextSubject?.skills[0]?.id ?? '');
+    setSkillQuery('');
     setError(null);
   }
 
@@ -219,18 +246,32 @@ export default function PracticeLauncher({
 
             <label>
               Habilidade
+              <input
+                type="search"
+                placeholder="Filtrar…"
+                aria-label="Filtrar opções"
+                value={skillQuery}
+                onChange={(event) => handleSkillFilter(event.target.value)}
+              />
               <select
+                aria-label="Habilidade"
                 value={skill?.id ?? ''}
                 onChange={(event) => {
                   setSkillId(event.target.value);
                   setError(null);
                 }}
               >
-                {skills.map((item) => (
-                  <option key={item.id} value={item.id}>
-                    {item.name}
+                {visibleSkills.length === 0 ? (
+                  <option value="" disabled>
+                    Nenhuma habilidade encontrada
                   </option>
-                ))}
+                ) : (
+                  visibleSkills.map((item) => (
+                    <option key={item.id} value={item.id}>
+                      {item.name}
+                    </option>
+                  ))
+                )}
               </select>
             </label>
 

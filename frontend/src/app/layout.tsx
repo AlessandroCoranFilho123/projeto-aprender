@@ -1,8 +1,22 @@
 import type { Metadata } from 'next';
 import React from 'react';
+import { Bricolage_Grotesque, Instrument_Sans } from 'next/font/google';
 import Sidebar from '@/components/layout/Sidebar';
-import 'katex/dist/katex.min.css';
 import './globals.css';
+
+const headingFont = Bricolage_Grotesque({
+  subsets: ['latin'],
+  weight: ['500', '600', '700'],
+  variable: '--font-head',
+  display: 'swap',
+});
+
+const bodyFont = Instrument_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600'],
+  variable: '--font-body',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
   title: 'Projeto Aprender',
@@ -16,7 +30,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="pt-BR">
+    <html
+      lang="pt-BR"
+      className={`${headingFont.variable} ${bodyFont.variable}`}
+    >
       <body>
         <div className="app">
           <Sidebar />

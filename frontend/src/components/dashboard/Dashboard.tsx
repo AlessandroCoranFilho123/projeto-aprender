@@ -1,15 +1,16 @@
 'use client';
 
 import Link from 'next/link';
+import { useMemo } from 'react';
 import { groupSubjectsByDiscipline, SubjectOverview } from '@/lib/content';
 import {
   ACCURACY_TARGET,
   accuracyClassName,
+  accuracyFromSummaries,
   accuracyOf,
   attemptsByDay,
-  attemptsForSkill,
-  attemptsForSkills,
   attemptsInLastDays,
+  summarizeAttemptsBySkill,
 } from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
 
@@ -20,27 +21,39 @@ type DashboardProps = {
 export default function Dashboard({ subjects }: DashboardProps) {
   const { attempts, ready } = useProgress();
 
-  const weekAttempts = attemptsInLastDays(attempts, 7);
+  const weekAttempts = useMemo(
+    () => attemptsInLastDays(attempts, 7),
+    [attempts]
+  );
   const weekAccuracy = accuracyOf(weekAttempts);
-  const days = attemptsByDay(attempts, 7);
+  const days = useMemo(() => attemptsByDay(attempts, 7), [attempts]);
   const maxDay = Math.max(1, ...days.map((day) => day.count));
+  const summaries = useMemo(
+    () => summarizeAttemptsBySkill(attempts),
+    [attempts]
+  );
 
-  const groups = groupSubjectsByDiscipline(subjects);
-
-  const disciplinePerformance = groups
-    .map((group) => {
-      const skillIds = group.subjects.flatMap((subject) =>
-        subject.skills.map((skill) => skill.id)
-      );
-      const disciplineAttempts = attemptsForSkills(attempts, skillIds);
-      return {
-        discipline: group.id,
-        label: group.label,
-        answerCount: disciplineAttempts.length,
-        accuracy: accuracyOf(disciplineAttempts),
-      };
-    })
-    .sort((a, b) => a.label.localeCompare(b.label, 'pt-BR'));
+  const disciplinePerformance = useMemo(
+    () =>
+      groupSubjectsByDiscipline(subjects)
+        .map((group) => {
+          const skillIds = group.subjects.flatMap((subject) =>
+            subject.skills.map((skill) => skill.id)
+          );
+          const answerCount = skillIds.reduce(
+            (total, id) => total + (summaries.get(id)?.count ?? 0),
+            0
+          );
+          return {
+            discipline: group.id,
+            label: group.label,
+            answerCount,
+            accuracy: accuracyFromSummaries(summaries, skillIds),
+          };
+        })
+        .sort((a, b) => a.label.localeCompare(b.label, 'pt-BR')),
+    [subjects, summaries]
+  );
 
   const mostStudied = disciplinePerformance.reduce<{
     label: string;
@@ -57,24 +70,35 @@ export default function Dashboard({ subjects }: DashboardProps) {
 
   const mostStudiedLabel = mostStudied ? mostStudied.label : '—';
 
-  const weakSkills = subjects
-    .flatMap((subject) =>
-      subject.skills.map((skill) => {
-        const skillAttempts = attemptsForSkill(attempts, skill.id);
-        return {
-          ...skill,
-          subjectTitle: subject.title,
-          answerCount: skillAttempts.length,
-          accuracy: accuracyOf(skillAttempts),
-        };
-      })
-    )
-    .filter(
-      (skill) =>
-        skill.accuracy !== null && skill.answerCount > 0 && skill.accuracy < 60
-    )
-    .sort((a, b) => (a.accuracy ?? 0) - (b.accuracy ?? 0))
-    .slice(0, 3);
+  const weakSkills = useMemo(
+    () =>
+      subjects
+        .flatMap((subject) =>
+          subject.skills.map((skill) => {
+            const summary = summaries.get(skill.id);
+            const answerCount = summary?.count ?? 0;
+            const accuracy =
+              !summary || answerCount === 0
+                ? null
+                : Math.round((summary.correct / answerCount) * 100);
+            return {
+              ...skill,
+              subjectTitle: subject.title,
+              answerCount,
+              accuracy,
+            };
+          })
+        )
+        .filter(
+          (skill) =>
+            skill.accuracy !== null &&
+            skill.answerCount > 0 &&
+            skill.accuracy < 60
+        )
+        .sort((a, b) => (a.accuracy ?? 0) - (b.accuracy ?? 0))
+        .slice(0, 3),
+    [subjects, summaries]
+  );
 
   return (
     <div aria-busy={!ready}>
@@ -179,6 +203,7 @@ export default function Dashboard({ subjects }: DashboardProps) {
               style={{ width: '100%', maxWidth: 520 }}
               role="img"
               aria-label="Questões respondidas por dia na última semana"
+              aria-describedby="weekly-attempts-table"
             >
               {days.map((day, index) => {
                 const height = (day.count / maxDay) * 72;
@@ -192,14 +217,14 @@ export default function Dashboard({ subjects }: DashboardProps) {
                       width={26}
                       height={Math.max(height, 2)}
                       rx={4}
-                      fill={day.count ? '#2B50E6' : '#CBD4E3'}
+                      fill={day.count ? 'var(--blue)' : 'var(--line)'}
                     />
                     <text
                       x={x + 13}
                       y={116}
                       fontSize={11}
                       textAnchor="middle"
-                      fill="#4A5873"
+                      fill="var(--ink2)"
                     >
                       {day.label}
                     </text>
@@ -209,7 +234,7 @@ export default function Dashboard({ subjects }: DashboardProps) {
                         y={y - 6}
                         fontSize={11}
                         textAnchor="middle"
-                        fill="#14213D"
+                        fill="var(--ink)"
                       >
                         {day.count}
                       </text>
@@ -218,6 +243,14 @@ export default function Dashboard({ subjects }: DashboardProps) {
                 );
               })}
             </svg>
+            <ul id="weekly-attempts-table" className="sr-only">
+              {days.map((day) => (
+                <li key={day.date}>
+                  {day.date}: {day.count}{' '}
+                  {day.count === 1 ? 'questão' : 'questões'}
+                </li>
+              ))}
+            </ul>
             <p className="small muted" style={{ marginTop: 8 }}>
               Cada resposta enviada entra neste gráfico, inclusive quando você
               erra.

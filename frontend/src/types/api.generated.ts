@@ -106,6 +106,23 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/roadmap": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Catálogo completo em uma resposta (temas, habilidades e contagens) */
+        get: operations["roadmap"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
 }
 export type webhooks = Record<string, never>;
 export interface components {
@@ -233,6 +250,22 @@ export interface components {
             contentMarkdown: string;
             /** Format: int32 */
             orderIndex: number;
+        };
+        /** @description Tema do catálogo com habilidades, pré-requisitos e contagens agregadas */
+        RoadmapSubjectDTO: {
+            /** Format: uuid */
+            id: string;
+            title: string;
+            slug: string;
+            discipline: string;
+            /** Format: int32 */
+            orderIndex: number;
+            /**
+             * Format: int64
+             * @description Total de questões do tema, somado das habilidades
+             */
+            questionCount: number;
+            skills: components["schemas"]["SkillDTO"][];
         };
     };
     responses: never;
@@ -532,6 +565,46 @@ export interface operations {
                 };
                 content: {
                     "application/problem+json": components["schemas"]["ApiProblem"];
+                };
+            };
+            /** @description Erro interno */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/problem+json": components["schemas"]["ApiProblem"];
+                };
+            };
+        };
+    };
+    roadmap: {
+        parameters: {
+            query?: never;
+            header?: {
+                "If-None-Match"?: string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Catálogo completo */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["RoadmapSubjectDTO"][];
+                };
+            };
+            /** @description Conteúdo não modificado */
+            304: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["RoadmapSubjectDTO"][];
                 };
             };
             /** @description Erro interno */

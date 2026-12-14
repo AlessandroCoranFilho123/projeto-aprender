@@ -3,6 +3,7 @@ import {
   PROGRESS_EVENT,
   accuracyChipClassName,
   accuracyClassName,
+  accuracyFromSummaries,
   accuracyOf,
   attemptsByDay,
   attemptsForSkill,
@@ -14,6 +15,7 @@ import {
   readSessions,
   recordAttempt,
   recordSession,
+  summarizeAttemptsBySkill,
   type Attempt,
 } from './progress';
 
@@ -199,6 +201,17 @@ describe('progress', () => {
     expect(grouped).toHaveLength(2);
     expect(grouped[0].id).toBe('newer');
     expect(grouped[1].id).toBe('3');
+  });
+
+  it('resume tentativas por skill em índice único', () => {
+    const summaries = summarizeAttemptsBySkill(attempts);
+
+    expect(summaries.get('a')).toEqual({ count: 2, correct: 2 });
+    expect(summaries.get('b')).toEqual({ count: 1, correct: 0 });
+    expect(accuracyFromSummaries(summaries, ['a'])).toBe(100);
+    expect(accuracyFromSummaries(summaries, ['a', 'b'])).toBe(67);
+    expect(accuracyFromSummaries(summaries, ['inexistente'])).toBeNull();
+    expect(accuracyFromSummaries(summaries, [])).toBeNull();
   });
 
   it('classifica acurácia com os mesmos limiares em toda a interface', () => {

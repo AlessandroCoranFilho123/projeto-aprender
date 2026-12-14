@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { useMemo } from 'react';
 import {
   accuracyChipClassName,
   latestAttemptsByQuestion,
@@ -34,7 +35,10 @@ export default function SessionHistory() {
 
   // Uma linha por questão, com a versão corrigida quando o registro a possui
   // (ADR-0012). Tentativas migradas de v1 aparecem sem versão inventada.
-  const latestAttempts = latestAttemptsByQuestion(attempts).slice(0, 20);
+  const latestAttempts = useMemo(
+    () => latestAttemptsByQuestion(attempts).slice(0, 20),
+    [attempts]
+  );
   const hasHistory = sessions.length > 0 || latestAttempts.length > 0;
 
   return (
@@ -82,14 +86,17 @@ export default function SessionHistory() {
               <div className="card">
                 <div className="table-wrap">
                   <table className="tbl">
+                    <caption className="sr-only">
+                      Sessões de prática concluídas neste navegador
+                    </caption>
                     <thead>
                       <tr>
-                        <th>Sessão</th>
-                        <th>Data</th>
-                        <th>Tema</th>
-                        <th>Questões</th>
-                        <th>Acertos</th>
-                        <th>%</th>
+                        <th scope="col">Sessão</th>
+                        <th scope="col">Data</th>
+                        <th scope="col">Tema</th>
+                        <th scope="col">Questões</th>
+                        <th scope="col">Acertos</th>
+                        <th scope="col">%</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -134,12 +141,16 @@ export default function SessionHistory() {
               </p>
               <div className="table-wrap">
                 <table className="tbl">
+                  <caption className="sr-only">
+                    Última tentativa registrada por questão, com a versão
+                    corrigida quando disponível
+                  </caption>
                   <thead>
                     <tr>
-                      <th>Data</th>
-                      <th>Habilidade</th>
-                      <th>Resultado</th>
-                      <th>Versão</th>
+                      <th scope="col">Data</th>
+                      <th scope="col">Habilidade</th>
+                      <th scope="col">Resultado</th>
+                      <th scope="col">Versão</th>
                     </tr>
                   </thead>
                   <tbody>

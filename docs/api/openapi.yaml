@@ -7,6 +7,8 @@ servers:
 - url: /
   description: mesma origem
 tags:
+- name: Roadmap
+  description: Catálogo agregado para páginas de conteúdo
 - name: Subjects
   description: Temas do catálogo
 - name: Practice
@@ -284,6 +286,41 @@ paths:
             application/problem+json:
               schema:
                 $ref: "#/components/schemas/ApiProblem"
+  /api/v1/roadmap:
+    get:
+      tags:
+      - Roadmap
+      summary: "Catálogo completo em uma resposta (temas, habilidades e contagens)"
+      operationId: roadmap
+      parameters:
+      - name: If-None-Match
+        in: header
+        required: false
+        schema:
+          type: string
+      responses:
+        "200":
+          description: Catálogo completo
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/RoadmapSubjectDTO"
+        "304":
+          description: Conteúdo não modificado
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/RoadmapSubjectDTO"
+        "500":
+          description: Erro interno
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/ApiProblem"
 components:
   schemas:
     QuestionAttemptRequest:
@@ -532,4 +569,36 @@ components:
       - id
       - orderIndex
       - skillId
+      - title
+    RoadmapSubjectDTO:
+      type: object
+      description: "Tema do catálogo com habilidades, pré-requisitos e contagens agregadas"
+      properties:
+        id:
+          type: string
+          format: uuid
+        title:
+          type: string
+        slug:
+          type: string
+        discipline:
+          type: string
+        orderIndex:
+          type: integer
+          format: int32
+        questionCount:
+          type: integer
+          format: int64
+          description: "Total de questões do tema, somado das habilidades"
+        skills:
+          type: array
+          items:
+            $ref: "#/components/schemas/SkillDTO"
+      required:
+      - discipline
+      - id
+      - orderIndex
+      - questionCount
+      - skills
+      - slug
       - title

@@ -1,11 +1,12 @@
 'use client';
 
 import Link from 'next/link';
+import { useMemo } from 'react';
 import { disciplineLabel, SubjectOverview } from '@/lib/content';
 import {
   accuracyClassName,
-  accuracyOf,
-  attemptsForSkills,
+  accuracyFromSummaries,
+  summarizeAttemptsBySkill,
 } from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
 
@@ -19,6 +20,10 @@ export default function DisciplineTrail({
   subjects,
 }: DisciplineTrailProps) {
   const { attempts } = useProgress();
+  const summaries = useMemo(
+    () => summarizeAttemptsBySkill(attempts),
+    [attempts]
+  );
 
   return (
     <div>
@@ -33,11 +38,9 @@ export default function DisciplineTrail({
 
       <div className="grid g2">
         {subjects.map((subject, index) => {
-          const accuracy = accuracyOf(
-            attemptsForSkills(
-              attempts,
-              subject.skills.map((skill) => skill.id)
-            )
+          const accuracy = accuracyFromSummaries(
+            summaries,
+            subject.skills.map((skill) => skill.id)
           );
           const value = accuracy ?? 0;
           const className = accuracyClassName(accuracy);

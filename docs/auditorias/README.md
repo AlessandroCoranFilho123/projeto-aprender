@@ -49,7 +49,7 @@ Severidade usada na consolidação da Fase 0:
 | 4 | Banco de dados | Modelo, constraints, migrations e índices estruturais | 3 | Concluída — migração V2 e suíte PostgreSQL real (backend 42, importador 14) |
 | 5 | Segurança estrutural, dependências e infraestrutura | Autorização, validação, upgrades, ambientes e CI/CD completo | 2, 4 | Concluída — E2E no CI, CSP corrigido e produção verificada (13/12/2026) |
 | 6 | Funcional e código | Bugs com teste primeiro, limpeza e cobertura | 3, 4, 5 | Concluída — API v1, importador e frontend migrados; suítes e gates verdes (13/12/2026) |
-| 7 | Desempenho e UI/UX | Medição de performance e estabilização da experiência | 4, 6 | Pendente |
+| 7 | Desempenho e UI/UX | Medição de performance e estabilização da experiência | 4, 6 | Concluída — fan-out eliminado, bundle medido, UX-03/04/06 fechados (13/12/2026) |
 | 8 | Documentação e validação final | README, setup, ADRs, API e reexecução das auditorias | 7 | Pendente |
 
 ### Fase 0 — Consolidação e linha de base
@@ -233,6 +233,24 @@ Escopo:
 - `ESC-05`: frontend dinâmico + `no-store`.
 
 **Critério de saída:** antes/depois medido e registrado; orçamento de performance definido; estados de erro/vazio e acessibilidade testados.
+
+**Andamento (13/12/2026):** entregue e verificada localmente:
+
+- **PERF-01 (fan-out):** novo `GET /api/v1/roadmap` agrega subjects + skills + pré-requisitos + contagens em uma resposta (ETag/304, mesmo esquema de conteúdo). Painel/trilha/prática passaram de **1 + N×(3–5)** requisições para **1**. Medido no teste de integração: **7 statements** (`prepareStatementCount`) contra ~171 esperados no padrão anterior; o teste falha se passar de 8 (regressão para N+1). Frontend consome via `loadSubjectOverviews()` (mesmo tipo `SubjectOverview`).
+- **PERF-02/06 (já concluídos):** sessão de prática com amostragem no servidor (ADR-0019); pool Hikari com timeouts explícitos em `application.properties`.
+- **PERF-03 / ESC-05 (cache):** leituras de catálogo usam `next: { revalidate: 300, tags: ['catalog'], }` (Next Data Cache, 5 min, invalidável via `revalidateTag`); `practice-session` e tentativa seguem `no-store`. Páginas continuam dinâmicas (SSR por requisição) mas sem hit no backend dentro da janela; ETag do backend evita corpo não modificado. `force-dynamic` foi mantido deliberadamente: ISR exigiria API disponível no build do Next.
+- **PERF-04 (progresso):** `summarizeAttemptsBySkill` indexa as tentativas por skill uma vez (`useMemo`); Dashboard, TrailDetail, TrailIndex e DisciplineTrail derivam de índices em vez de varrer o array por skill.
+- **PERF-05 (KaTeX/fontes):** CSS do KaTeX saiu do layout raiz para o `MarkdownRenderer` (só rotas com conteúdo rico); fontes do Google trocadas por `next/font` self-hosted; `parseBlocks` e renderização de blocos memoizados; `React.memo` em `MarkdownRenderer`/`RichText`. KaTeX só em praticar/lesson/questions (~1,4–1,5 MB cliente comprimido por rota); demais rotas ~336 KB.
+- **PERF-07:** resolvido na Fase 6 (contexto da skill embutido no DTO; sem varredura de subjects).
+- **PERF-08 (batch do importador):** **decisão de não fazer nesta fase.** O catálogo real completo foi importado em **768 ms** no E2E; adicionar batching sem gargalo medido violaria a regra da fase. Revisitar quando a importação exceder segundos.
+- **PERF-09 (medição):** `npm run analyze` (`next analyze -o`, Turbopack) gera o diagnóstico por rota (`frontend/.next/diagnostics/analyze*`). Base da medição (13/12/2026, após mudanças): `.next/static` ≈ 2,12 MB (fontes self-hosted agora contam localmente; antes ~1,97 MB sem elas e com KaTeX global); `/praticar` 2,10 MB (1,50 MB comprimido), `lesson` 1,81 MB (1,41 MB), demais rotas ~0,71–0,72 MB (~0,33 MB comprimido).
+- **UX-01/02/05:** concluídos na Fase 6 (erro ≠ vazio, sessão auto-registrada na última resposta, microcopy “Encerrar sessão” consistente).
+- **UX-03 (a11y):** tabelas do histórico com `<caption>` e `scope="col"`; gráfico semanal com alternativa textual (`ul.sr-only`) e `aria-describedby`; testes com `jest-axe` sem violações (painel e histórico); `sr-only` adicionado ao CSS.
+- **UX-04 (escala):** busca por habilidade na prática (`Filtrar opções` + auto-seleção do primeiro resultado); hierarquia disciplina → tema → habilidade já limita a navegação.
+- **UX-06 (tokens):** cores de status usam variáveis CSS (`--blue`, `--coral`, `--green`, `--ink`, `--ink2`, `--line`, novo `--muted`); hex soltos removidos dos TSX (as definições de token ficam apenas em `globals.css` e no `BrandMark`).
+- **Orçamento de performance (a manter):** rotas sem KaTeX ≤ ~350 KB de JS cliente comprimido; KaTeX permitido apenas em rotas de conteúdo matemático; `.next/static` não deve crescer sem justificativa registrada no PR; backend de leitura ≤ 8 statements por endpoint de conteúdo agregado.
+
+**Verificação (13/12/2026):** `mvn -f backend/pom.xml verify` (69 testes, incl. `RoadmapApiIntegrationTest`), `mvn -f tools/content-importer/pom.xml test` (31 testes), frontend `typecheck`/`lint`/`format:check`/`check:api`/`test` (8 arquivos, 44 testes, incl. axe)/`build`, `npm run test:e2e` (3/3, importando o catálogo real), `npm run analyze` e `git diff --check` verdes. Reimport do catálogo em produção (Neon) continua sendo passo de deploy e não foi executado.
 
 ### Fase 8 — Documentação e validação final
 

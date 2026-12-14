@@ -2,16 +2,13 @@ import {
   api,
   PracticeSessionOptions,
   PracticeSessionResponse,
+  RoadmapSubject,
   Skill,
-  Subject,
 } from '@/services/api';
 
 export type SkillOverview = Skill;
 
-export type SubjectOverview = Subject & {
-  questionCount: number;
-  skills: SkillOverview[];
-};
+export type SubjectOverview = RoadmapSubject;
 
 export type SkillContext = {
   subjectId: string;
@@ -80,29 +77,12 @@ export function groupSubjectsByDiscipline(
     .sort((a, b) => a.label.localeCompare(b.label, 'pt-BR'));
 }
 
-/** Carrega disciplinas, habilidades e a contagem de questões de cada habilidade. */
+/**
+ * Carrega o catálogo agregado em uma única chamada (PERF-01): temas, habilidades,
+ * pré-requisitos e contagens chegam juntos, evitando o fan-out de 1 + N HTTP.
+ */
 export async function loadSubjectOverviews(): Promise<SubjectOverview[]> {
-  const subjects = await api.listSubjects();
-
-  const overviews = await Promise.all(
-    subjects.map(async (subject) => {
-      const skills = await api.listSkills(subject.slug);
-
-      return {
-        ...subject,
-        skills,
-        questionCount: skills.reduce(
-          (total, skill) => total + skill.questionCount,
-          0
-        ),
-      };
-    })
-  );
-
-  return overviews.sort(
-    (a, b) =>
-      a.discipline.localeCompare(b.discipline) || a.orderIndex - b.orderIndex
-  );
+  return api.listRoadmap();
 }
 
 /** Contexto da skill via endpoint direto, sem varrer subjects (ADR-0019). */
