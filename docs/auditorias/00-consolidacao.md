@@ -8,6 +8,8 @@
 | Tag de linha de base | `baseline-auditorias` (commit da Fase 0; código idêntico ao baseline auditado) |
 | Artefato de controle | esta lista |
 
+> **Status em 14/12/2026:** a reexecução da Fase 8 está em [`13-reexecucao-fase-8.md`](13-reexecucao-fase-8.md). Dos 89 achados, 80 estão fechados, 7 aceitos com justificativa e 2 transferidos com destino; não há P0 nem P1 aberto sem decisão. A tabela abaixo permanece como registro histórico da Fase 0.
+
 ## 1. Como ler
 
 - **P0** — explorável agora ou perda de dados agora;

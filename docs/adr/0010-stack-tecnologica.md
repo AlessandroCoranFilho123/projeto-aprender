@@ -28,3 +28,15 @@ O documento original definia o stack: Java 21+, Spring Boot, REST/JSON, Spring D
 - Backend e frontend separados, comunicando via REST/JSON.
 - Spring Security não faz parte da v1; será adicionado junto com a autenticação por cookie HttpOnly.
 - Testes começam na Fase 1, não no fim.
+
+## Nota de implementação (14/12/2026)
+
+Esta ADR registra a decisão original; a implementação evoluiu sem mudar o objetivo do stack:
+
+- **Testes de integração:** Testcontainers foi substituído por **Zonky `embedded-postgres` 2.2.3** no backend e no importador. O motivo foi permitir PostgreSQL real em ambiente sem Docker (Windows local) e no CI, sem depender do daemon. H2 permanece apenas nos testes de contexto `@SpringBootTest`; o schema real é validado no Zonky e na migração Flyway.
+- **Análise estática:** **Spotless não foi adotado**; o backend usa apenas **SpotBugs 4.10.5.0** (effort Max, threshold High) no `verify`. A formatação do frontend é garantida por Prettier (`format:check`).
+- **Frontend:** a decisão "Next.js como cliente" foi substituída pela **ADR-0020** (Next.js híbrido com Server e Client Components). A ADR-0005 está marcada como substituída; esta nota não a reescreve.
+- **CI:** o GitHub Actions deixou de ser "planejado" e é bloqueante, com jobs de backend, importador, frontend, E2E, Docker, Gitleaks e OSV-Scanner.
+- **Versões reais:** Spring Boot 4.2.0, springdoc 3.2.1 (OpenAPI 3.1), Jackson 3 (`tools.jackson`), PostgreSQL Driver 42.7.15, JaCoCo 0.8.14 (mínimo 60% de instruções), Next 16.5.1, React 19.3.1, Vitest 5.1.2 e Playwright 1.66.
+
+O restante da decisão (Java 21, PostgreSQL/Neon, Flyway, Tailwind, KaTeX, conteúdo YAML/Markdown, importador separado e hospedagem Vercel/Render/Neon) permanece válido.

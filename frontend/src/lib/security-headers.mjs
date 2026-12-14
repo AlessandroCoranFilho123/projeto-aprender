@@ -3,8 +3,9 @@
  * next.config.mjs e os testes. O CSP usa 'unsafe-inline' apenas porque o
  * Next.js injeta o bootstrap inline no HTML; 'unsafe-eval' fica restrito ao
  * desenvolvimento e o connect-src e limitado a propria origem e a API.
- * As fontes Google carregadas por @import no globals.css exigem
- * fonts.googleapis.com (CSS) e fonts.gstatic.com (arquivos de fonte).
+ * As fontes usam next/font (self-hosted no build). A permissao para
+ * fonts.googleapis.com permanece por compatibilidade e pode ser removida
+ * quando a CSP for revisada; o teste acompanha essa decisao.
  */
 export function apiOrigin(apiUrl) {
   if (!apiUrl) {

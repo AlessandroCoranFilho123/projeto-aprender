@@ -50,7 +50,7 @@ Severidade usada na consolidação da Fase 0:
 | 5 | Segurança estrutural, dependências e infraestrutura | Autorização, validação, upgrades, ambientes e CI/CD completo | 2, 4 | Concluída — E2E no CI, CSP corrigido e produção verificada (13/12/2026) |
 | 6 | Funcional e código | Bugs com teste primeiro, limpeza e cobertura | 3, 4, 5 | Concluída — API v1, importador e frontend migrados; suítes e gates verdes (13/12/2026) |
 | 7 | Desempenho e UI/UX | Medição de performance e estabilização da experiência | 4, 6 | Concluída — fan-out eliminado, bundle medido, UX-03/04/06 fechados (13/12/2026) |
-| 8 | Documentação e validação final | README, setup, ADRs, API e reexecução das auditorias | 7 | Pendente |
+| 8 | Documentação e validação final | README, setup, ADRs, API e reexecução das auditorias | 7 | Concluída — documentação real, runbook e reexecução das 12 auditorias (14/12/2026) |
 
 ### Fase 0 — Consolidação e linha de base
 
@@ -238,7 +238,7 @@ Escopo:
 
 - **PERF-01 (fan-out):** novo `GET /api/v1/roadmap` agrega subjects + skills + pré-requisitos + contagens em uma resposta (ETag/304, mesmo esquema de conteúdo). Painel/trilha/prática passaram de **1 + N×(3–5)** requisições para **1**. Medido no teste de integração: **7 statements** (`prepareStatementCount`) contra ~171 esperados no padrão anterior; o teste falha se passar de 8 (regressão para N+1). Frontend consome via `loadSubjectOverviews()` (mesmo tipo `SubjectOverview`).
 - **PERF-02/06 (já concluídos):** sessão de prática com amostragem no servidor (ADR-0019); pool Hikari com timeouts explícitos em `application.properties`.
-- **PERF-03 / ESC-05 (cache):** leituras de catálogo usam `next: { revalidate: 300, tags: ['catalog'], }` (Next Data Cache, 5 min, invalidável via `revalidateTag`); `practice-session` e tentativa seguem `no-store`. Páginas continuam dinâmicas (SSR por requisição) mas sem hit no backend dentro da janela; ETag do backend evita corpo não modificado. `force-dynamic` foi mantido deliberadamente: ISR exigiria API disponível no build do Next.
+- **PERF-03 / ESC-05 (cache):** leituras de catálogo usam `next: { revalidate: 300, tags: ['catalog'], }` (Next Data Cache, 5 min; a tag permite `revalidateTag` sob demanda, mas nenhum fluxo a dispara hoje — a atualização ocorre pelo TTL); `practice-session` e tentativa seguem `no-store`. Páginas continuam dinâmicas (SSR por requisição) mas sem hit no backend dentro da janela; ETag do backend evita corpo não modificado. `force-dynamic` foi mantido deliberadamente: ISR exigiria API disponível no build do Next.
 - **PERF-04 (progresso):** `summarizeAttemptsBySkill` indexa as tentativas por skill uma vez (`useMemo`); Dashboard, TrailDetail, TrailIndex e DisciplineTrail derivam de índices em vez de varrer o array por skill.
 - **PERF-05 (KaTeX/fontes):** CSS do KaTeX saiu do layout raiz para o `MarkdownRenderer` (só rotas com conteúdo rico); fontes do Google trocadas por `next/font` self-hosted; `parseBlocks` e renderização de blocos memoizados; `React.memo` em `MarkdownRenderer`/`RichText`. KaTeX só em praticar/lesson/questions (~1,4–1,5 MB cliente comprimido por rota); demais rotas ~336 KB.
 - **PERF-07:** resolvido na Fase 6 (contexto da skill embutido no DTO; sem varredura de subjects).
@@ -264,6 +264,13 @@ Escopo:
 - registrar achados fechados, aceitos ou transferidos, com justificativa.
 
 **Critério de saída:** documentação sem estado aspiracional; auditorias reexecutadas; nenhum P0/P1 aberto sem decisão registrada.
+
+**Andamento (14/12/2026):** concluída e verificada localmente:
+
+- **Documentação real:** criados [`docs/README.md`](../README.md), [`API.md`](../API.md), [`CONTENT.md`](../CONTENT.md), [`TESTING.md`](../TESTING.md), [`SECURITY.md`](../SECURITY.md), [`DEVELOPMENT.md`](../DEVELOPMENT.md), [`SECURITY.md` da raiz](../../SECURITY.md) e as seções de backup/runbook de [`DEPLOY.md`](../DEPLOY.md); README, ARCHITECTURE, DATABASE, CONTRIBUTING, ROADMAP, PEDAGOGY e UI alinhados ao estado real; ADR-0010 recebeu nota de implementação, sem reescrever a decisão.
+- **Reexecução:** [`13-reexecucao-fase-8.md`](13-reexecucao-fase-8.md) classifica os 89 achados em **80 fechados, 7 aceitos com justificativa e 2 transferidos com destino**; nenhum P0 e nenhum P1 aberto sem decisão. `FUN-01` (questões) e `FUN-08` (8 lições) foram transferidos ao backlog de conteúdo; `ARQ-04` foi aceito como etapa explícita de deploy (ADR-0016).
+- **Verificação (14/12/2026):** `mvn -f backend/pom.xml verify` (69 testes, JaCoCo e SpotBugs), `mvn -f tools/content-importer/pom.xml verify` (31 testes), frontend `typecheck`/`lint`/`format:check`/`check:api`/`test:coverage`/`build`/`audit`, `--validate-only`, E2E e `git diff --check` — resultados em [`13-reexecucao-fase-8.md`](13-reexecucao-fase-8.md).
+- **Pendências operacionais (não bloqueiam a fase):** reimportar o catálogo no Neon, validar o deploy das Fases 6+7 e confirmar o CI remoto; Docker e CI remoto não são verificáveis neste ambiente.
 
 ## Regras de sequenciamento
 

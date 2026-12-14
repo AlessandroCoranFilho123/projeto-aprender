@@ -6,37 +6,62 @@ Referência de partida: **Dunlosky, Rawson, Marsh, Nathan & Willingham (2013), "
 
 ---
 
-## 1. Métodos implementados na v1
+## 1. Métodos e estado real
 
-| Método | Papel no produto | Nível de evidência | Observação |
+| Método | Papel no produto | Evidência | Estado na v1 |
 |---|---|---|---|
-| **Prática de recuperação (active recall)** | Exercícios antes de reler a teoria; o aluno tenta responder sem consultar. | Forte | O sistema coloca questões após exemplos resolvidos, forçando a recuperação da memória. |
-| **Repetição espaçada** | Fila de revisão com `review_state` por usuário e item (futuro, fase 4). Começar com **SM-2**; avaliar FSRS depois. | Forte | Ainda não implementado na v1 (sem login). Modelo preparado para comportar SM-2 e FSRS. |
-| **Exemplos resolvidos** | Exemplos apresentados antes dos exercícios, com retirada gradual de apoio. | Boa | Reduz carga cognitiva do iniciante; efeito de reversão de expertise para quem já domina. |
-| **Intercalação** | Listas de revisão mistas entre habilidades relacionadas. | Razoável | Iniciante precisa de blocos primeiro; a intercalação vem após domínio inicial. |
-| **Autoexplicação / Feynman** | Campo opcional "explique com suas palavras" (não corrigido automaticamente). | Pouca/específica | Apoio à autoexplicação; não vira gatekeeper de progresso. |
-| **Prática deliberada** | Recomendar questões na habilidade mais fraca. | Interpretação escolar | Baseada em desempenho; ainda não implementado na v1. |
+| **Prática de recuperação (active recall)** | Responder questões após estudar, sem consultar a resposta. | Forte | **Implementado**: prática por skill, correção no servidor e explicação após a tentativa. |
+| **Repetição espaçada** | Revisar itens errados/vencidos em intervalos crescentes (SM-2; avaliar FSRS depois). | Forte | **Não implementado**: depende de login e de `review_state`; a rota `/revisao` é um placeholder. |
+| **Exemplos resolvidos** | Teoria e exemplos passo a passo antes dos exercícios. | Boa | **Implementado** no conteúdo das lições, com KaTeX. |
+| **Intercalação** | Misturar habilidades relacionadas nas sessões. | Razoável | **Parcial**: a sessão amostra questões da skill escolhida; não há fila intercalada entre skills. |
+| **Autoexplicação / Feynman** | Campo opcional "explique com suas palavras". | Pouca/específica | **Não implementado**. |
+| **Prática deliberada** | Priorizar a habilidade mais fraca. | Interpretação escolar | **Parcial**: o painel mostra skills fracas e pré-requisitos fracos; não há recomendação automática de sessão. |
+| **Feedback corretivo** | Mostrar acerto/erro, resposta correta e explicação. | Forte | **Implementado** após cada tentativa. |
 
 ---
 
-## 2. Como cada método entra no sistema (v1 vs futuro)
+## 2. Como o fluxo funciona hoje
 
-- **v1 (sem login):** prática de recuperação via exercícios após exemplos; exemplos resolvidos com KaTeX; ordem natural de dificuldade (fácil → médio → difícil).
-- **Fase 4 (futuro, com login):** `review_state` com SM-2, fila de revisão de erradas/vencidas, recomendações por habilidade fraca.
+1. O aluno escolhe disciplina → tema → habilidade na trilha.
+2. Lê a lição (Markdown + LaTeX) com objetivo, pré-requisitos, teoria e exemplos.
+3. Inicia uma sessão de prática com dificuldade e quantidade (1–50).
+4. O servidor amostra questões **sem gabarito** e devolve a versão exibida.
+5. O aluno responde; o servidor corrige e devolve `correct`, `correctAnswer`, `explanation` e a versão.
+6. O frontend registra a tentativa no `localStorage` e atualiza o painel:
+   - **Dominado**: ≥ 2 tentativas e ≥ 75% de acerto;
+   - **Em andamento**: ≥ 45% de acerto;
+   - **Revisar**: < 45%;
+   - **Base fraca**: pré-requisito com tentativas e acerto < 50%.
+7. Ao final, a sessão é registrada no histórico local.
+
+O servidor não recebe o histórico; ele apenas corrige a resposta enviada. Limpar os dados do site apaga o progresso.
 
 ---
 
-## 3. Conteúdo matemático
+## 3. O que ainda não existe
 
-Todo texto matemático (teoria, enunciados, alternativas, explicações) é **Markdown com LaTeX**, renderizado com **KaTeX** no frontend. Isso foi definido antes de qualquer conteúdo ser escrito.
+- **Revisão espaçada (SM-2/FSRS):** exige usuário, item de revisão e persistência; hoje o progresso é local e não há fila de revisão.
+- **Recomendação automática:** o painel destaca pontos fracos, mas não monta uma sessão personalizada.
+- **Intercalação entre skills:** a sessão é sempre de uma skill; listas mistas ficam para quando houver mais questões.
+- **Autoexplicação:** não há campo de resposta aberta nem avaliação.
+- **Metacognição explícita:** não há solicitação de confiança antes da resposta.
+
+Essas lacunas estão registradas no [`ROADMAP.md`](ROADMAP.md). Qualquer implementação que envolva conta e dados pessoais exige ADR e revisão de segurança/LGPD.
 
 ---
 
-## 4. Questões e gabaritos
+## 4. Conteúdo matemático
+
+Todo texto matemático (teoria, enunciados, alternativas, explicações) é **Markdown com LaTeX**, renderizado com **KaTeX** no frontend. O renderer é próprio, sem HTML bruto; KaTeX usa `trust: false`.
+
+Regras editoriais:
 
 - Nenhum conteúdo matemático é inventado: todo gabarito e explicação deve ser verificável.
-- Ao gerar questões, a resolução é mostrada para revisão humana.
-- Correção sempre no servidor; o gabarito nunca é enviado ao frontend antes da tentativa.
+- A resolução é mostrada para revisão humana antes de publicar.
+- A correção é sempre no servidor; o gabarito nunca é enviado antes da tentativa.
+- Respostas numéricas aceitam fração não simplificada (`2/4` = `1/2`), vírgula decimal brasileira e tolerância de `1e-9`.
+
+A lacuna atual é de **quantidade de questões**, não de formato: 28 questões em 8 das 16 habilidades de Fundamentos (FUN-01).
 
 ---
 

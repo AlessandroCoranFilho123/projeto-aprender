@@ -5,11 +5,13 @@ Plataforma pública de estudos orientada por **métodos de aprendizagem com base
 **Repositório:** https://github.com/AlessandroCoranFilho123/projeto-aprender.git  
 **Licença:** MIT (código e conteúdo)
 
+Documentação completa em [`docs/README.md`](docs/README.md). Guias rápidos: [API](docs/API.md), [conteúdo](docs/CONTENT.md), [testes](docs/TESTING.md), [segurança](docs/SECURITY.md) e [desenvolvimento](docs/DEVELOPMENT.md).
+
 ---
 
 ## O que é o projeto-aprender
 
-Transformar o estudo em um processo organizado: o aluno segue um **roadmap por temas** como grafo de pré-requisitos, estuda a teoria, vê exemplos resolvidos, pratica com exercícios de um banco de questões, demonstra domínio e recebe revisões do que errou ou está esquecendo.
+Transformar o estudo em um processo organizado: o aluno segue um **roadmap por temas** como grafo de pré-requisitos, estuda a teoria, vê exemplos resolvidos, pratica com exercícios de um banco de questões, demonstra domínio e acompanha o que errou ou está esquecendo. A revisão espaçada é o próximo passo, ainda não implementado na v1.
 
 Diferencial: não é um clone de vídeo-aula. O conteúdo é **fonte de verdade versionada em Git** (`content/`), o banco de dados armazena apenas esse conteúdo, e as correções são sempre feitas no servidor.
 
@@ -20,13 +22,13 @@ Diferencial: não é um clone de vídeo-aula. O conteúdo é **fonte de verdade 
 | Decisão | Escolha | Motivo |
 |---|---|---|
 | Login / cadastro | **Não há** na v1 | Não lidar com dados sensíveis, evitar expor informações e não pesar o banco com contas de usuário |
-| Banco de dados | PostgreSQL (Neon, free tier) | Só armazena arquivos/conteúdo do projeto (questões, lições, habilidades) |
+| Banco de dados | PostgreSQL (Neon, free tier) | Só armazena o conteúdo do projeto (questões, lições, habilidades) |
 | Hospedagem frontend | Vercel | Otimizado para Next.js |
-| Hospedagem backend | Render | Java/Spring Boot rodando como serviço |
-| Banco | Neon | 1 GB grátis; suficiente para conteúdo de centenas de simulados |
+| Hospedagem backend | Render (Docker) | Java/Spring Boot em container; o Render não oferece runtime Java nativo |
 | Autenticação futura | Cookie HttpOnly | Evita localStorage e reduz risco de XSS |
-| Frontend | Next.js como cliente (sem API routes) + TypeScript + Tailwind | Implantação simples na Vercel, separação clara do backend |
-| Backend | Java 21 + Spring Boot + Spring Data JPA + Flyway + PostgreSQL | Maduro, forte tipagem, boas ferramentas de teste |
+| Frontend | Next.js 16 híbrido (Server Components + Client) + TypeScript + Tailwind | Conteúdo pesado renderiza no servidor; prática e progresso ficam no cliente (ADR-0020) |
+| Backend | Java 21 + Spring Boot 4 + Spring Data JPA + Flyway + PostgreSQL | Maduro, forte tipagem, boas ferramentas de teste |
+| Contrato da API | OpenAPI 3.1 versionado + tipos gerados no frontend | Impede drift entre Java e TypeScript (ADR-0017) |
 | Matemática no texto | Markdown + LaTeX renderizado com KaTeX | Padroniza enunciados, teoria e explicações |
 | Questões | Fonte de verdade em YAML/MD dentro de `content/` | Nunca no código do frontend; versionável e revisável |
 | Correção de respostas | Sempre no servidor | O gabarito nunca é enviado ao frontend antes da tentativa |
@@ -38,8 +40,8 @@ Diferencial: não é um clone de vídeo-aula. O conteúdo é **fonte de verdade 
 
 ```
 projeto-aprender/
-├── frontend/                 # Next.js (cliente), TypeScript, Tailwind, Vitest, Playwright
-├── backend/                  # Java 21, Spring Boot, JPA, Flyway, PostgreSQL embutido (dev)
+├── frontend/                 # Next.js 16 híbrido (Server + Client), React 19, TypeScript, Tailwind, Vitest, Playwright
+├── backend/                  # Java 21, Spring Boot 4, JPA, Flyway, PostgreSQL embutido (dev)
 ├── content/                  # Fonte de verdade do conteúdo (versionado no Git)
 │   └── mathematics/          # 34 temas, do básico ao avançado
 │       └── fundamentos/      # exemplo de pacote: skills.yml, lessons/, questions/
@@ -48,18 +50,26 @@ projeto-aprender/
 ├── tools/
 │   └── content-importer/     # valida e importa content/ para o banco
 ├── docs/
+│   ├── README.md             # índice da documentação
 │   ├── ARCHITECTURE.md
+│   ├── API.md                # contrato e uso da API
 │   ├── DATABASE.md
+│   ├── CONTENT.md            # formato de content/, validação e importação
+│   ├── TESTING.md            # estratégia, comandos e cobertura
+│   ├── SECURITY.md           # modelo de ameaça e controles
+│   ├── DEVELOPMENT.md        # setup multiplataforma e troubleshooting
 │   ├── PEDAGOGY.md
 │   ├── ROADMAP.md
 │   ├── CONTRIBUTING.md
-│   ├── DEPLOY.md              # Vercel + Render + Neon
+│   ├── DEPLOY.md             # Vercel + Render + Neon
 │   ├── UI.md                 # telas, rotas, progresso local e CORS
-│   └── adr/                  # decisões de arquitetura (ADR 0001 a 0011)
+│   ├── api/openapi.yaml      # contrato OpenAPI 3.1
+│   └── adr/                  # decisões de arquitetura (ADR-0001 a ADR-0021)
 ├── start-dev.bat             # sobe backend (Postgres embutido) + frontend e abre o navegador
 ├── stop-dev.bat              # encerra backend, frontend e o Postgres embutido
 ├── docker-compose.yml        # alternativa com Docker (Postgres + backend + frontend)
 ├── README.md
+├── SECURITY.md               # política de divulgação de vulnerabilidades
 ├── LICENSE                   # MIT - código
 ├── LICENSE-CONTENT           # MIT - conteúdo
 ├── .env.example
@@ -109,10 +119,10 @@ docker compose up
 - Backend (Render): https://projeto-aprender-api.onrender.com (health: `/api/v1/health`)
 - Banco: Neon (PostgreSQL), acessado apenas pelo Render
 
-O passo a passo de variaveis de ambiente, importacao do conteudo no Neon e
-smoke test esta em [`docs/DEPLOY.md`](docs/DEPLOY.md). O backend aceita
-`APP_DB_URL`/`APP_DB_USER`/`APP_DB_PASSWORD` e `APP_CORS_ORIGINS` (padrao do
-Render), alem de `PORT` injetada pela plataforma.
+O passo a passo de variáveis de ambiente, importação do conteúdo no Neon e
+smoke test está em [`docs/DEPLOY.md`](docs/DEPLOY.md). O backend aceita
+`APP_DB_URL`/`APP_DB_USER`/`APP_DB_PASSWORD` e `APP_CORS_ORIGINS` (padrão do
+Render), além de `PORT` injetada pela plataforma.
 
 ## Interface
 
@@ -124,7 +134,7 @@ Sem login na v1, o progresso fica no `localStorage` do navegador (`projeto-apren
 
 ### Cobertura de prática (FUN-01)
 
-O currículo atual tem **434 habilidades e 434 lições**, mas a prática está completa apenas no tema inicial **Fundamentos**: 28 questões cobrindo 8 das 16 habilidades. A interface não promete prática onde ela não existe — a trilha mostra “Prática em breve” e a contagem de questões por habilidade — e ampliar o banco de questões é trabalho contínuo de conteúdo, fora do escopo das fases de engenharia.
+O currículo atual tem **434 habilidades e 434 lições**, mas há questões apenas no tema inicial **Fundamentos**: 28 questões cobrindo 8 das 16 habilidades. A interface não promete prática onde ela não existe — a trilha mostra “Prática em breve” e a contagem de questões por habilidade — e ampliar o banco de questões é trabalho contínuo de conteúdo, fora do escopo das fases de engenharia.
 
 ## Segurança e repositório público
 
@@ -140,18 +150,32 @@ O currículo atual tem **434 habilidades e 434 lições**, mas a prática está 
 
 ## Roadmap por fases
 
-1. **Fase 0 — Fundação de decisões:** documentos, ADRs, DER aprovado, formato de conteúdo, regras de correção numérica.
-2. **Fase 1 - Esqueleto:** repositório, Docker Compose, backend e frontend "hello world" com testes.
-3. **Fase 2 — Conteúdo do tema inicial:** habilidades, grafo de pré-requisitos, lições, questões, importador com validação.
-4. **Fase 3 — Fatia vertical:** estudar, responder, corrigir, registrar tentativa, ver domínio por habilidade.
-5. **Fase 4 — Revisão:** fila de revisão (SM-2) e recomendações por habilidade fraca.
-6. **Fase 5 — Endurecimento:** testes E2E, segurança, performance, documentação de instalação.
+O projeto concluiu o **MVP de estudo e prática** e a **remediação das auditorias** (Fases 0–8). O roadmap detalhado e o que está fora de escopo ficam em [`docs/ROADMAP.md`](docs/ROADMAP.md).
+
+| Fase | Entrega | Status |
+|---|---|---|
+| 0 | Fundação de decisões, ADRs e DER | Concluída |
+| 1 | Esqueleto do monorepo, Docker Compose e hello world | Concluída |
+| 2 | Currículo de Matemática e importador validado | Concluída |
+| 3 | Fatia vertical: estudar, responder, corrigir e acompanhar | Concluída |
+| 4 | Banco: invariantes, versionamento e migração V2 | Concluída |
+| 5 | Segurança, dependências e infraestrutura de CI/CD | Concluída |
+| 6 | API v1, contrato OpenAPI, frontend e correções funcionais | Concluída |
+| 7 | Desempenho (roadmap agregado, cache, bundle) e UI/UX | Concluída |
+| 8 | Documentação real e reexecução das auditorias | Concluída |
+
+**Próximos passos (fora do escopo das fases concluídas):**
+
+- ampliar o banco de questões — hoje são 28 questões em 8 das 16 habilidades de Fundamentos (FUN-01);
+- revisão espaçada e recomendações, que dependem de login e de uma decisão de dados (ADR-0003/0004);
+- novas disciplinas, novos tipos de questão e questões paramétricas;
+- reimportar o catálogo no Neon e validar o deploy das Fases 6+7 (passo operacional).
 
 ---
 
 ## Como contribuir
 
-Veja `docs/CONTRIBUTING.md`. Toda nova disciplina no futuro deve ser **cadastrar conteúdo**, não reescrever a aplicação.
+Veja `docs/CONTRIBUTING.md` e `docs/CONTENT.md`. Toda nova disciplina no futuro deve ser **cadastrar conteúdo**, não reescrever a aplicação.
 
 ### Ferramentas para agentes
 

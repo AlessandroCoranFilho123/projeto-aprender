@@ -15,7 +15,7 @@ Este diretório registra as decisões estruturais do projeto. Uma ADR aceita é 
 | [0007](0007-resposta-numerica-fracao-nao-simplificada.md) | Resposta numérica: fração não simplificada é aceita | Aceita |
 | [0008](0008-tema-inicial-fundamentos.md) | Tema inicial: Fundamentos | Aceita |
 | [0009](0009-estrutura-monorepo.md) | Estrutura do repositório (monorepo público) | Aceita |
-| [0010](0010-stack-tecnologica.md) | Stack tecnológica | Aceita |
+| [0010](0010-stack-tecnologica.md) | Stack tecnológica | Aceita; nota de implementação (Zonky/SpotBugs) |
 | [0011](0011-esquema-inicial-banco-dados.md) | Esquema inicial do banco de dados | Aceita; evoluída por migrações aditivas |
 | [0012](0012-versionamento-questao-ponta-a-ponta.md) | Versionamento de questão de ponta a ponta | Aceita |
 | [0013](0013-semantica-question-skill.md) | Semântica de `question_skill` e skill primária explícita | Aceita |

@@ -161,6 +161,59 @@ CORS, confira `APP_CORS_ORIGINS` no Render: a origem deve ser exatamente
 `https://projeto-aprender-phi.vercel.app`, sem barra no final (o backend tambem
 normaliza barras, mas o valor correto evita duvidas).
 
+## 6. Backup e restauracao
+
+O conteudo versionado em `content/` e a fonte de verdade: o banco pode ser recriado com Flyway + importador. Ainda assim, antes de uma migracao destrutiva ou de uma reconciliacao que remova registros, tenha um ponto de restauracao.
+
+### 6.1 Neon
+
+- O Neon oferece restauracao por painel e Point-in-Time Restore; a janela depende do plano contratado. Confira o painel antes de assumir que um ponto existe.
+- Antes de migrar ou reimportar em producao, crie um **branch** do banco ou um export manual. O branch e descartavel e nao afeta o banco principal.
+- Nunca edite uma migracao ja aplicada para "corrigir" producao: crie `V3__...sql` e teste no banco embutido/CI.
+
+### 6.2 Export manual
+
+Com `pg_dump` instalado (a versao do cliente deve ser compativel com o servidor do Neon):
+
+```sh
+pg_dump "$APP_DB_URL" --format=custom --no-owner --file=aprender-$(date +%Y%m%d).dump
+```
+
+Sem `pg_dump` local, use uma imagem oficial do Postgres em Docker com a URL do Neon:
+
+```sh
+docker run --rm -e PGPASSWORD -v "$PWD:/backup" postgres:17 \
+  pg_dump "$APP_DB_URL" --format=custom --no-owner --file=/backup/aprender.dump
+```
+
+O arquivo contem o catalogo e o historico de publicacao; trate-o como dado operacional e nao o commite.
+
+### 6.3 Restauracao
+
+1. Crie um banco/branch vazio no Neon.
+2. Restaure com `pg_restore --no-owner --clean --if-exists -d "$APP_DB_URL" aprender.dump`.
+3. Suba o backend para o Flyway validar o schema.
+4. Rode o importador do commit correspondente e o smoke test da secao 5.
+
+Se o objetivo for apenas recuperar conteudo, prefira um banco novo + Flyway + importador: e mais simples, reproduzivel e nao depende de um dump antigo.
+
+## 7. Runbook de producao
+
+| Sintoma | Verificar | Acao |
+|---|---|---|
+| API indisponivel ou 5xx | Status do Render, logs do servico, `/api/v1/health`, status do Neon | Reativar o servico, conferir variaveis e conexao; se o CI esta verde, dispare **Deploy Backend (Render) > Run workflow** |
+| Primeira requisicao muito lenta | Free tier do Render hiberna | Aguardar o cold start; se recorrente, avaliar plano pago |
+| `429` inesperado | `X-RateLimit-*` e `Retry-After`; logs do filtro | E comportamento esperado; ajuste `APP_RATE_LIMIT_*` apenas com decisao registrada |
+| Erro de CORS no navegador | Origem exata (esquema, host, porta, sem barra final) em `APP_CORS_ORIGINS` | Corrigir a variavel no Render e reiniciar o servico |
+| Conteudo ausente ou desatualizado | `/api/v1/subjects`, checksum da ultima publicacao, execucao do importador | Rodar o importador com as variaveis de producao e repetir o smoke test |
+| Falha de migracao Flyway | Log do backend, versao aplicada, checksum da migracao | Restaurar branch/dump, corrigir com nova migracao e redeployar; nunca usar `baseline-on-migrate` para mascarar |
+| Deploy nao dispara | Resultado do workflow `CI`, secret `RENDER_DEPLOY_HOOK_URL`, Auto-Deploy do Render | Corrigir o CI ou recriar o hook; deploy manual pelo workflow |
+| Deploy quebrou a aplicacao | Logs do Render e commit implantado | Fazer rollback para a imagem anterior no Render ou reverter o commit e redeployar apos o CI verde |
+| Segredo exposto | Historico do Git, logs e paineis | Seguir a resposta a incidentes de [`SECURITY.md`](SECURITY.md): conter, rotacionar, investigar, recuperar |
+| Banco perto do limite | Consumo no painel do Neon | Revisar crescimento de versoes/publicacoes; avaliar plano ou limpeza com backup previo |
+
+Registre cada incidente com data, causa, correcao e acao preventiva. Mudancas de configuracao em producao devem ser refletidas no inventario de variaveis e, quando estruturais, em uma ADR.
+
 ## Inventario de variaveis
 
 | Variavel | Onde aparece | Sensivel | Uso |

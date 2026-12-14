@@ -10,8 +10,9 @@ const nextConfig = {
   turbopack: {
     root: import.meta.dirname,
   },
-  // Modo cliente: sem API routes próprias (ADR-0005)
-  // Todas as chamadas vão para o backend via NEXT_PUBLIC_API_URL
+  // Next.js híbrido: Server Components para conteúdo, Client Components para
+  // prática; sem API routes próprias (ADR-0020). Todas as chamadas vão para o
+  // backend via NEXT_PUBLIC_API_URL (navegador) ou INTERNAL_API_URL (servidor).
   async rewrites() {
     return [];
   },

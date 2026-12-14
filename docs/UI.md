@@ -1,6 +1,8 @@
-# Interface (v0.1)
+# Interface (v0.2)
 
 A interface segue o layout do design de referência `projeto-aprender-ui` v3: sidebar escura, fundo quadriculado, tipografia `Bricolage Grotesque` + `Instrument Sans`, azul `#2B50E6` como cor primária e fichas em papel com caderno de margens vermelhas.
+
+Stack: Next.js 16 (App Router), React 19, TypeScript, Tailwind e KaTeX. Páginas de catálogo usam Server Components; prática, progresso e histórico usam Client Components (ADR-0020).
 
 ## Rotas
 
@@ -10,20 +12,22 @@ A interface segue o layout do design de referência `projeto-aprender-ui` v3: si
 | `/subjects` | Trilha: um card por disciplina |
 | `/disciplinas/[discipline]` | Temas da disciplina, em ordem do básico ao avançado |
 | `/subjects/[subjectId]` | Tema detalhado: habilidades em níveis (Básico, Intermediário, Avançado), status e pré-requisitos fracos |
-| `/praticar` | Sessão de prática: escolhe disciplina, tema, habilidade, dificuldade e número de questões |
+| `/praticar` | Sessão de prática: escolhe disciplina, tema, habilidade, dificuldade e número de questões; inclui busca por habilidade |
 | `/skills/[skillId]/lesson` | Lição em Markdown + LaTeX (KaTeX) |
 | `/skills/[skillId]/questions` | Prática do tema, uma questão por vez, corrigida no servidor |
 | `/historico` | Sessões concluídas, salvas neste navegador |
-| `/revisao` | Placeholder da revisão espaçada (Fase 4, depende de login/ADR) |
+| `/revisao` | Placeholder da revisão espaçada; depende de login e de uma decisão de dados (ADR-0003/0004) |
 
 ## Progresso sem conta
 
-Não há login na v1 (ver ADR-0003). O progresso fica **somente no navegador**, em `localStorage`:
+Não há login na v1 (ADR-0003). O progresso fica **somente no navegador**, em `localStorage`:
 
 | Chave | Conteúdo |
 |---|---|
-| `projeto-aprender:attempts:v1` | Até 1000 tentativas (`skillId`, `questionId`, `correct`, data) |
+| `projeto-aprender:attempts:v2` | Até 1000 tentativas (`skillId`, `skillName`, `questionId`, `correct`, data, `questionVersionId`, `versionNumber`) |
 | `projeto-aprender:sessions:v1` | Até 50 sessões concluídas |
+
+O formato v1 (`projeto-aprender:attempts:v1`) é migrado automaticamente na primeira leitura; tentativas antigas ficam com versão marcada como não registrada. A migração é idempotente e não perde dados válidos.
 
 O servidor nunca recebe uma lista de tentativas; ele só corrige a resposta enviada. Limpar os dados do site apaga o progresso. Por isso as páginas não prometem sincronização entre dispositivos.
 
@@ -36,9 +40,15 @@ O painel e a trilha derivam tudo a partir das tentativas locais:
 
 ## Correção
 
-A API nunca devolve o gabarito antes da tentativa. `POST /api/v1/skills/{skillId}/questions/{questionId}/attempt` recebe `answer` e o `questionVersionId` exibido na sessão, e devolve `correct`, `explanation`, `correctAnswer` e a versão corrigida. A UI só revela a resposta correta nesse momento.
+A API nunca devolve o gabarito antes da tentativa. `POST /api/v1/skills/{skillId}/questions/{questionId}/attempt` recebe `answer` e o `questionVersionId` exibido na sessão, e devolve `correct`, `explanation`, `correctAnswer` e a versão corrigida. A UI só revela a resposta correta nesse momento; `correctAnswer` nulo é tratado sem quebrar a tela.
 
-`GET /api/v1/skills/{skillId}/practice-session?limit=10&difficulty=easy|medium|hard` devolve uma amostra limitada pelo servidor (1 a 50). A tela de prática mostra quantas questões existem em cada nível e não inicia uma sessão vazia.
+`GET /api/v1/skills/{skillId}/practice-session?limit=10&difficulty=easy|medium|hard` devolve uma amostra limitada pelo servidor (1 a 50). A tela de prática mostra quantas questões existem em cada nível e não inicia uma sessão vazia. A mesma questão pode aparecer em mais de uma skill quando o conteúdo usa `question_skill`.
+
+### Estados de erro e vazio
+
+- Falha de API é distinta de catálogo vazio: a primeira mostra mensagem com `traceId` (quando houver) e ação de tentar novamente; a segunda mostra “Prática em breve” ou lista vazia.
+- A sessão é registrada automaticamente na última resposta; o botão “Encerrar sessão” apenas antecipa o encerramento.
+- A busca por habilidade na prática filtra as opções e auto-seleciona o primeiro resultado.
 
 ## CORS
 
@@ -49,4 +59,18 @@ O backend expõe `APP_CORS_ORIGINS` (padrão `http://localhost:3000,http://127.0
 - Navegação principal com `aria-current`.
 - Foco visível em todos os controles.
 - Questões usam botões com `aria-pressed`; o resultado usa `role="status"`.
-- `prefers-reduced-motion` desativa animações/rolagem suave do sistema.
+- Tabelas do histórico com `<caption>` e `scope="col"`.
+- Gráfico semanal com alternativa textual (`ul.sr-only`) e `aria-describedby`.
+- `prefers-reduced-motion` desativa animações e rolagem suave.
+- Componentes-chave têm testes com `jest-axe` sem violações (painel e histórico).
+
+## Cabeçalhos e conteúdo
+
+O frontend aplica CSP, HSTS (produção), `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy` e `Permissions-Policy` via `next.config.mjs`. Markdown é renderizado por um parser próprio, sem HTML bruto, e KaTeX usa `trust: false`. Detalhes em [`SECURITY.md`](SECURITY.md).
+
+## Limitações conhecidas
+
+- Prática disponível apenas em Fundamentos (28 questões em 8 de 16 habilidades).
+- Sem login, sem sincronização e sem revisão espaçada.
+- Sem PWA/app mobile.
+- O histórico é local ao navegador e pode ser apagado pelo usuário.
