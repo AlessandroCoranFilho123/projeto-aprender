@@ -10,7 +10,7 @@ Guia para preparar o ambiente, subir a aplicação e resolver problemas comuns. 
 |---|---|---|
 | JDK | 21 | O backend e o importador exigem Java 21 |
 | Maven | 3.9+ | `mvn` no PATH; o wrapper não está versionado |
-| Node.js | 24 (CI) | Next.js exige `>=20.9`; use uma versão LTS ativa |
+| Node.js | 24 (CI) | `package.json` exige `^20.19.0 || >=22.12.0` (vitest 5 e ferramentas do lockfile) |
 | npm | incluído no Node | `npm ci` usa o `package-lock.json` |
 | Git | recente | Necessário para o fluxo de branches e checks |
 | Docker | opcional | Apenas para a alternativa com Compose |
@@ -40,7 +40,7 @@ O script:
 2. abre o backend em um terminal com o perfil `local` (PostgreSQL embutido em `5434`);
 3. abre o frontend em outro terminal (`http://localhost:3000`);
 4. aguarda as portas `8080` e `3000` responderem;
-5. importa `content/` de forma idempotente;
+5. importa `content/` (reconciliação idempotente; **se a importação falhar, o navegador não abre**);
 6. abre o navegador.
 
 Para encerrar apenas os processos do projeto:
@@ -56,9 +56,10 @@ O `stop-dev.bat` só encerra processos `java`/`node`/`npm` cujo comando contenha
 Em dois terminais, a partir da raiz:
 
 ```powershell
-# Terminal 1 — backend
+# Terminal 1 — backend (testClasspath=all traz o Zonky do perfil local;
+# o jar de producao nao carrega o PostgreSQL embutido)
 cd backend
-mvn spring-boot:run -Dspring-boot.run.profiles=local
+mvn spring-boot:run "-Dspring-boot.run.profiles=local" "-Dspring-boot.run.testClasspath=all"
 ```
 
 ```powershell
@@ -86,7 +87,7 @@ Não há script `.sh` equivalente ao `start-dev.bat`; use os comandos abaixo em 
 ```sh
 # Terminal 1 — backend com PostgreSQL embutido
 cd backend
-mvn spring-boot:run -Dspring-boot.run.profiles=local
+mvn spring-boot:run -Dspring-boot.run.profiles=local -Dspring-boot.run.testClasspath=all
 ```
 
 ```sh
@@ -178,7 +179,7 @@ Copie `.env.example` para `.env` apenas se for usar o Compose ou apontar para um
 | `NEXT_PUBLIC_API_URL` | `http://localhost:8080` | URL da API no navegador; pública por definição |
 | `INTERNAL_API_URL` | vazio (cai em `NEXT_PUBLIC_API_URL`) | URL usada pelo servidor Next dentro do Docker |
 
-Nunca coloque segredo em `NEXT_PUBLIC_*`: o valor vai para o bundle do navegador.
+Nunca coloque segredo em `NEXT_PUBLIC_*`: o valor vai para o bundle do navegador. Em builds na Vercel (`VERCEL=1`), a ausência de `NEXT_PUBLIC_API_URL` **derruba o build** propositalmente, para o deploy não subir um bundle apontando para `localhost:8080`.
 
 ### Importador
 
@@ -233,6 +234,9 @@ docker compose --profile import up importer
 
 ## 8. Troubleshooting
 
+- **Backend sobe em porta aleatória / Flyway "não roda" / banco H2 inesperado:** geralmente é `target/` desatualizado sombreando recursos (`mvn spring-boot:run` não apaga arquivos removidos de `src/test/resources`). Rode `mvn -f backend/pom.xml clean` e suba de novo. Os testes usam `application-test.properties` (perfil `test`); o antigo `application.properties` de teste foi removido por sombrear o principal.
+
+
 ### Porta em uso (`8080`, `3000` ou `5434`)
 
 No Windows:
@@ -276,7 +280,7 @@ Rode o importador e confira a contagem/checksum com `--validate-only`. O backend
 
 ### `npm ci` falha
 
-- Use a versão de Node compatível (24 no CI; `>=20.9` no Next).
+- Use a versão de Node compatível: 24 no CI (o `package.json` exige `^20.19.0 || >=22.12.0`; o Next em si pede apenas `>=20.9`).
 - Apague `node_modules` e rode `npm ci` novamente.
 - Não edite `package-lock.json` manualmente.
 

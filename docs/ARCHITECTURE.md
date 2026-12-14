@@ -6,7 +6,7 @@ Visão de alto nível da plataforma. Código e comentários técnicos em inglês
 
 ## 1. Visão geral
 
-O Aprender+ é uma plataforma pública de estudos orientada por métodos de aprendizagem com base em evidências. A v1 entrega a **trilha completa de Matemática, do básico ao avançado** (34 temas), com arquitetura preparada para outras disciplinas.
+O Projeto Aprender é uma plataforma pública de estudos orientada por métodos de aprendizagem com base em evidências. A v1 entrega a **trilha completa de Matemática, do básico ao avançado** (34 temas), com arquitetura preparada para outras disciplinas.
 
 **Decisões estruturais da v1:**
 
@@ -22,7 +22,7 @@ O Aprender+ é uma plataforma pública de estudos orientada por métodos de apre
 
 ```mermaid
 C4Context
-  title Contexto do Aprender+ (v1)
+  title Contexto do Projeto Aprender (v1)
 
   Person(aluno, "Aluno / visitante", "Estuda conteúdos e responde questões sem login")
 

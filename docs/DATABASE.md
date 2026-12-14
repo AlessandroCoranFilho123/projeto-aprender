@@ -128,7 +128,7 @@ erDiagram
 
 - `question.primary_skill_id` é a skill dona da questão (navegação e contagens principais).
 - `question_skill` contém todas as skills avaliadas, incluindo a primária.
-- A FK composta `(primary_skill_id, question_id)` → `question_skill(skill_id, question_id)` é **deferida** e garante que a skill primária esteja sempre na relação N:N.
+- A FK composta `question(id, primary_skill_id)` → `question_skill(question_id, skill_id)` é **deferida** e garante que a skill primária esteja sempre na relação N:N.
 - A sessão de prática pode servir a mesma questão em qualquer skill relacionada.
 
 ### 2.3 Publicação

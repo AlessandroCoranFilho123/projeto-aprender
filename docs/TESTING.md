@@ -44,6 +44,7 @@ mvn -f tools/content-importer/pom.xml exec:java "-Dexec.args=--validate-only"
 
 - `verify` roda os testes e empacota o jar sombreado.
 - `--validate-only` valida o catálogo sem tocar no banco; é o gate de conteúdo do CI.
+- `--plan` executa a reconciliação e desfaz (nada é gravado); `--max-delete-percent=NN` e `--allow-empty-snapshot` controlam o freio de remoção em massa (`DeleteGuardTest` cobre a regra).
 - Os testes de banco sobem um PostgreSQL embutido próprio; não exigem Docker.
 
 ### 2.3 Frontend
@@ -78,7 +79,9 @@ O comando:
 4. sobe o frontend de produção e executa o fluxo principal em Chromium;
 5. o `globalTeardown` encerra apenas os processos que ele mesmo iniciou.
 
-Requisitos: Maven no PATH, Chromium do Playwright instalado (`npx playwright install chromium`). Se já houver backend em `http://127.0.0.1:8080`, ele é reutilizado. Logs ficam em `frontend/e2e/.logs/` (ignorados pelo Git).
+Quando o próprio setup sobe o backend, ele usa um banco isolado do desenvolvimento (`backend/.pgdata/e2e`, porta `5435`), para nunca reconciliar o banco de dev. Se um backend já estiver em `http://127.0.0.1:8080`, ele é reutilizado **sem** reimportar — pare-o antes se quiser o E2E com banco limpo.
+
+Requisitos: Maven no PATH, Chromium do Playwright instalado (`npx playwright install chromium`). Logs ficam em `frontend/e2e/.logs/` (ignorados pelo Git).
 
 Variáveis úteis:
 
@@ -86,6 +89,7 @@ Variáveis úteis:
 |---|---|---|
 | `E2E_BASE_URL` | `http://localhost:3000` | URL do frontend |
 | `E2E_API_URL` | `http://127.0.0.1:8080` | URL do backend |
+| `E2E_PG_PORT` | `5435` | Porta do PostgreSQL embutido exclusivo do E2E |
 | `CI` | — | Ativa retry, reporter e desativa reutilização de servidor |
 
 ---
@@ -137,7 +141,7 @@ Variáveis úteis:
 ## 4. Fixtures e dados
 
 - **Conteúdo real:** os testes de integração e o E2E importam `content/` (34 subjects, 434 skills, 434 lições, 28 questões). Não há seed SQL separado.
-- **Banco embutido:** o perfil `local` usa Zonky na porta `5434` e persiste em `backend/.pgdata/dev`; os testes usam instâncias efêmeras.
+- **Banco embutido:** o perfil `local` usa Zonky na porta `5434` e persiste em `backend/.pgdata/dev`; os testes usam instâncias efêmeras; o E2E usa um terceiro banco em `.pgdata/e2e` na porta `5435`.
 - **Frontend:** o `localStorage` é limpo entre testes; os testes de progresso usam chaves e formatos reais (`projeto-aprender:attempts:v2`).
 - **Determinismo:** ids e checksum são determinísticos; a amostragem de questões é aleatória por design e testada pela quantidade/pertinência, não pela ordem.
 

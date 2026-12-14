@@ -62,6 +62,19 @@ A ADR-0005 permanece como registro histórico, mas seu modelo “apenas cliente,
 - A Fase 6 ajusta componentes e tratamento de erro; a Fase 7 mede cache, ISR e Web Vitals.
 - A documentação de arquitetura da Fase 8 deve refletir o modelo híbrido, não o “cliente puro”.
 
+## Estado da implementação (verificado em 14/12/2026)
+
+Implementado o meio-termo entre `force-dynamic` e ISR: as sete rotas de conteúdo usam `await connection()` (`next/server`) em vez de `force-dynamic`. A documentação do Next 16.5.1 (`docs/app/api-reference/functions/connection.md` e `guides/caching-without-cache-components.md`) confirma que:
+
+- `connection()` adia a renderização para o momento da requisição (nada é pré-renderizado no build, então **não é necessário que a API esteja no ar durante o `next build`**);
+- os `fetch` do segmento voltam a respeitar `next: { revalidate: 300, tags: ['catalog'], }` do `api.ts` — ou seja, as leituras de conteúdo passam pelo Data Cache (stale-while-revalidate, 5 min), em vez de bater no backend a cada visita;
+- fetches que falham **não** são cacheados (apenas respostas 200 entram no cache), então a tela de erro não fica presa;
+- páginas e `generateMetadata` que buscam dados chamam `connection()` explicitamente; o build termina com as rotas de conteúdo como `ƒ (Dynamic) server-rendered on demand`, verificado com a API fora do ar.
+
+Consequência prática: com a API fria (Render dormindo), as primeiras requisições dentro da janela de 5 min após um fetch bem-sucedido são servidas do Data Cache; apenas a primeira após a expiração paga o cold start. A invalidação por tag (`revalidateTag('catalog')`) continua disponível, mas nenhum fluxo a dispara hoje — o TTL de 5 min manda.
+
+Critérios de aceite: (1) atendido via `connection()` (nenhuma rota de conteúdo usa `force-dynamic`; prática segue `no-store`); (5) parcialmente — as rotas de conteúdo aparecem como dinâmicas (`ƒ`), não como ISR, porque a prerenderização completa foi descartada de propósito para não exigir a API no build nem cachear a tela de erro. O restante permanece como antes.
+
 ## Critério de aceite
 
 1. Nenhuma rota de conteúdo usa `force-dynamic`; nenhuma rota de prática é cacheada.

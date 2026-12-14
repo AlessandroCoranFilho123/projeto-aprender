@@ -50,9 +50,10 @@ O catálogo atual é pequeno, mas o modelo precisa crescer para centenas de skil
 ### 4. Cache de conteúdo
 
 - Respostas de conteúdo (`subjects`, skills, lição) enviam:
-  - `ETag` forte derivado do `content_checksum` da publicação e do caminho;
+  - `ETag` forte derivado do `content_checksum` da publicação, do caminho e de um identificador de build (timestamp do `build-info` do plugin do Spring Boot; sem build-info, uma versão de formato fixa);
   - `Cache-Control: public, max-age=0, must-revalidate`;
   - `304 Not Modified` quando `If-None-Match` corresponde.
+- O corpo só é montado quando o ETag não bate (corpo sob demanda); a consulta do checksum é memoizada por poucos segundos para não pagar uma query por requisição.
 - Reimportar o mesmo checksum não muda o `ETag`; uma publicação com conteúdo diferente muda.
 - `practice-session` e tentativas enviam `Cache-Control: no-store` (amostragem aleatória e resposta específica da requisição).
 - No Next.js, páginas de conteúdo usam revalidação por tempo curto (5 minutos) com tag de catálogo; a Fase 7 mede e ajusta o valor. Páginas de prática/progresso continuam dinâmicas.

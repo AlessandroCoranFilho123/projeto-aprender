@@ -31,12 +31,14 @@ O formato v1 (`projeto-aprender:attempts:v1`) é migrado automaticamente na prim
 
 O servidor nunca recebe uma lista de tentativas; ele só corrige a resposta enviada. Limpar os dados do site apaga o progresso. Por isso as páginas não prometem sincronização entre dispositivos.
 
-O painel e a trilha derivam tudo a partir das tentativas locais:
+O painel e a trilha derivam tudo a partir das tentativas locais. Uma habilidade só recebe rótulo de desempenho depois de pelo menos 2 tentativas:
 
-- **Dominado**: pelo menos 2 tentativas e 75% de acerto.
+- **Dominado**: pelo menos 2 questões distintas acertadas na janela dos últimos 30 dias, com 75% de acerto.
 - **Em andamento**: ao menos 45% de acerto.
 - **Revisar**: abaixo de 45%.
-- **Base fraca**: pré-requisito com tentativas e acerto abaixo de 50%.
+- **Base fraca**: pré-requisito com ao menos 2 tentativas e acerto abaixo de 45%.
+
+> Nota sobre a mudança de 14/12/2026: "Dominado" passou a exigir 2 **questões distintas** na janela de 30 dias com ≥75% de acerto; antes, bastavam 2 tentativas (a mesma questão repetida contava duas vezes). Quem já tinha progresso salvo pode ver uma habilidade "dominada" voltar para "em andamento" — não é perda de dados, é a regra nova sendo aplicada sobre o mesmo histórico. Tentativas migradas de `attempts:v1` não têm `questionVersionId`, mas contam normalmente pela `questionId` na contagem de questões distintas.
 
 ## Correção
 
@@ -46,7 +48,7 @@ A API nunca devolve o gabarito antes da tentativa. `POST /api/v1/skills/{skillId
 
 ### Estados de erro e vazio
 
-- Falha de API é distinta de catálogo vazio: a primeira mostra mensagem com `traceId` (quando houver) e ação de tentar novamente; a segunda mostra “Prática em breve” ou lista vazia.
+- Falha de API é distinta de catálogo vazio: a primeira mostra uma mensagem amigável e ação de tentar novamente; a segunda mostra “Prática em breve” ou lista vazia. O `traceId` de erros 5xx fica somente no log do servidor; a interface não o exibe.
 - A sessão é registrada automaticamente na última resposta; o botão “Encerrar sessão” apenas antecipa o encerramento.
 - A busca por habilidade na prática filtra as opções e auto-seleciona o primeiro resultado.
 

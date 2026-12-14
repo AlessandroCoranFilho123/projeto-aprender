@@ -56,7 +56,13 @@ Não há senhas de usuário, tokens de sessão, e-mail, CPF, dados de pagamento 
 
 - 300 leituras e 30 tentativas por IP a cada 60 segundos (configurável).
 - Cabeçalhos `X-RateLimit-Limit`, `X-RateLimit-Remaining` e `Retry-After`.
-- O IP vem do `RemoteAddr` resolvido pelo proxy confiável; `X-Forwarded-For` não é lido diretamente.
+- O IP do rate limit é resolvido pela própria aplicação (`ClientAddressResolver`), usando a **última** entrada de `X-Forwarded-For` — a acrescentada pelo proxy mais próximo (a Render), que o cliente não controla — com fallback para o peer TCP quando o cabeçalho está ausente ou inválido. O resolvedor é independente do `ForwardedHeaderFilter` do Spring (que usa a primeira entrada e, na prática, não está em vigor neste setup); não confie no `RemoteAddr` reescrito.
+- Entrada só de `X-Forwarded-For` forjável pelo cliente (as entradas à esquerda) é ignorada; IPv6 é agrupado por /64 e IPv4-mapeado em IPv6 é normalizado para IPv4.
+- Desligue a confiança no cabeçalho com `APP_RATE_LIMIT_TRUST_FORWARDED_FOR=false` se a aplicação ficar exposta diretamente, sem proxy.
+- Medição (14/12/2026): com 35 requisições de tentativa com entradas à esquerda aleatórias, exatamente 30 passam e 5 levam 429 — o bucket segue a última entrada, não a primeira.
+- As leituras feitas pelo Next (SSR) saem com os IPs de egresso da Vercel, poucos e compartilhados; o limite por IP é cego nesse caminho. Quem limita de verdade para o tráfego público é o proxy da Vercel/Render/Cloudflare; o limite da aplicação é a segunda linha.
+- O estado do limite é em memória por instância, sem agregação entre instâncias.
+- O 429 responde `application/problem+json` (`RATE_LIMITED`), e o filtro CORS roda antes do rate limit, então o navegador enxerga o 429 real (não um erro de CORS); `Retry-After` e `X-RateLimit-*` são expostos via `Access-Control-Expose-Headers`.
 - Estado em memória, adequado a uma instância. Em escala horizontal, o limite primário deve ficar no proxy/CDN.
 - O filtro não registra IP nem corpo; registra categoria, método, rota, limite e janela.
 
@@ -143,7 +149,7 @@ Gerados em `frontend/src/lib/security-headers.mjs` e aplicados pelo `next.config
 | PRs do Dependabot | Atualizações semanais | Revisar e rodar o CI completo antes do merge; grupos reduzem ruído |
 | Free tier do Neon/Render | Suspensão/limites | Aceito; healthcheck e runbook documentados |
 | CSP com `unsafe-inline` | Necessário ao Next | Aceito; `object-src`, `base-uri` e `frame-ancestors` restringem o impacto |
-| CSP permite `fonts.googleapis.com` | Fontes já são self-hosted via `next/font`; a permissão é legada | Baixo; remover em uma próxima revisão de CSP, atualizando o teste |
+| CSP restrita a origens self-hosted | Fontes já são self-hosted via `next/font`; permissões legadas do Google Fonts foram removidas | Fechado em 14/12/2026 |
 | Sem WAF dedicado | Proteção do Render | Aceito; rate limit e validação de entrada |
 
 ---
