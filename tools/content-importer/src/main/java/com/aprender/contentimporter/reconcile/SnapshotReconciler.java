@@ -35,10 +35,16 @@ public class SnapshotReconciler {
 
     private final Connection conn;
     private final ObjectMapper mapper;
+    private final DeleteGuard guard;
 
     public SnapshotReconciler(Connection conn, ObjectMapper mapper) {
+        this(conn, mapper, DeleteGuard.defaults());
+    }
+
+    public SnapshotReconciler(Connection conn, ObjectMapper mapper, DeleteGuard guard) {
         this.conn = conn;
         this.mapper = mapper;
+        this.guard = guard;
     }
 
     public Reconciliation reconcile(CatalogSnapshot snapshot) throws Exception {
@@ -140,34 +146,63 @@ public class SnapshotReconciler {
                                              Map<String, UUID> existingSubjectIds,
                                              Map<String, UUID> existingSkillIds,
                                              Map<String, UUID> existingQuestionIds) throws SQLException {
-        int deletedQuestions = 0;
+        // 1) Planeja as remoções (sem escrever) e aplica o freio antes de apagar nada.
+        List<UUID> staleQuestionIds = new ArrayList<>();
         for (Map.Entry<String, UUID> entry : existingQuestionIds.entrySet()) {
             if (!questionsByCode.containsKey(entry.getKey())) {
-                deleteQuestion(entry.getValue());
-                deletedQuestions++;
+                staleQuestionIds.add(entry.getValue());
             }
+        }
+        List<UUID> staleSkillIds = new ArrayList<>();
+        for (Map.Entry<String, UUID> entry : existingSkillIds.entrySet()) {
+            if (!skillsByCode.containsKey(entry.getKey())) {
+                staleSkillIds.add(entry.getValue());
+            }
+        }
+        List<UUID> staleSubjectIds = new ArrayList<>();
+        for (Map.Entry<String, UUID> entry : existingSubjectIds.entrySet()) {
+            if (!subjectsByKey.containsKey(entry.getKey())) {
+                staleSubjectIds.add(entry.getValue());
+            }
+        }
+        // Lições cujo skill some pela remoção do próprio skill não entram na conta,
+        // para não contar a mesma lição duas vezes no retentor nem no resumo.
+        List<UUID> staleLessonIds = staleLessonIds(snapshot, existingSkillIds,
+                new HashSet<>(staleSkillIds));
+
+        guard.check(new DeleteGuard.DeletePlan(
+                existingSubjectIds.size(), staleSubjectIds.size(),
+                existingSkillIds.size(), staleSkillIds.size(),
+                existingQuestionIds.size(), staleQuestionIds.size(),
+                count("lesson"), staleLessonIds.size(),
+                snapshot.getSubjects().isEmpty()
+                        && snapshot.allSkills().isEmpty()
+                        && snapshot.allQuestions().isEmpty()));
+
+        // 2) Executa as remoções aprovadas, na ordem inversa das FKs.
+        int deletedQuestions = 0;
+        for (UUID questionId : staleQuestionIds) {
+            deleteQuestion(questionId);
+            deletedQuestions++;
         }
 
         int deletedSkills = 0;
         int deletedLessons = 0;
-        for (Map.Entry<String, UUID> entry : existingSkillIds.entrySet()) {
-            if (!skillsByCode.containsKey(entry.getKey())) {
-                deletedLessons += deleteSkill(entry.getValue());
-                deletedSkills++;
-            }
+        for (UUID skillId : staleSkillIds) {
+            deletedLessons += deleteSkill(skillId);
+            deletedSkills++;
         }
 
         int deletedSubjects = 0;
-        for (Map.Entry<String, UUID> entry : existingSubjectIds.entrySet()) {
-            if (!subjectsByKey.containsKey(entry.getKey())) {
-                deleteSubject(entry.getValue());
-                deletedSubjects++;
-            }
+        for (UUID contentNodeId : staleSubjectIds) {
+            deleteSubject(contentNodeId);
+            deletedSubjects++;
         }
-
-        int staleLessons = deleteStaleLessons(snapshot, existingSkillIds);
+        for (UUID lessonId : staleLessonIds) {
+            execute("DELETE FROM lesson WHERE id = ?", lessonId);
+        }
         return new DeleteSummary(deletedQuestions, deletedSkills, deletedSubjects,
-                deletedLessons + staleLessons);
+                deletedLessons + staleLessonIds.size());
     }
 
     private void deleteQuestion(UUID questionId) throws SQLException {
@@ -191,8 +226,9 @@ public class SnapshotReconciler {
         execute("DELETE FROM content_node WHERE id = ?", contentNodeId);
     }
 
-    private int deleteStaleLessons(CatalogSnapshot snapshot,
-                                   Map<String, UUID> existingSkillIds) throws SQLException {
+    private List<UUID> staleLessonIds(CatalogSnapshot snapshot,
+                                      Map<String, UUID> existingSkillIds,
+                                      Set<UUID> deletingSkillIds) throws SQLException {
         Set<UUID> keep = new HashSet<>();
         for (CatalogSnapshot.LessonRef ref : snapshot.allLessons()) {
             UUID skillId = existingSkillIds.getOrDefault(
@@ -200,19 +236,22 @@ public class SnapshotReconciler {
             keep.add(Ids.lesson(skillId));
         }
         List<UUID> stale = new ArrayList<>();
-        try (PreparedStatement ps = conn.prepareStatement("SELECT id FROM lesson");
+        try (PreparedStatement ps = conn.prepareStatement("SELECT id, skill_id FROM lesson");
              ResultSet rs = ps.executeQuery()) {
             while (rs.next()) {
                 UUID id = (UUID) rs.getObject("id");
-                if (!keep.contains(id)) {
-                    stale.add(id);
+                UUID skillId = (UUID) rs.getObject("skill_id");
+                if (keep.contains(id)) {
+                    continue;
                 }
+                if (skillId != null && deletingSkillIds.contains(skillId)) {
+                    // A lição será removida junto com o skill; não conta duas vezes.
+                    continue;
+                }
+                stale.add(id);
             }
         }
-        for (UUID id : stale) {
-            execute("DELETE FROM lesson WHERE id = ?", id);
-        }
-        return stale.size();
+        return stale;
     }
 
     /* ---------- upserts ---------- */
