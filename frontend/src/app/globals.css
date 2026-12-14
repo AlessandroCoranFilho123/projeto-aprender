@@ -147,7 +147,7 @@ a {
   align-items: center;
   border-radius: 99px;
   padding: 0 7px;
-  background: var(--coral);
+  background: #b23a16;
   color: #fff;
   font-size: 10px;
   font-weight: 600;
@@ -825,6 +825,38 @@ input[type='number']:focus {
   border: 0;
 }
 
+/* ---------- Loading skeletons ---------- */
+
+.skeleton {
+  display: block;
+  height: 16px;
+  margin-top: 10px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #e9ecf3 25%, #f5f7fb 37%, #e9ecf3 63%);
+  background-size: 400% 100%;
+  animation: skeleton-shimmer 1.3s ease infinite;
+}
+
+.skeleton.title {
+  width: 60%;
+  height: 28px;
+  margin-top: 0;
+}
+
+.skeleton.short {
+  width: 70%;
+}
+
+@keyframes skeleton-shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+
+  100% {
+    background-position: 0 0;
+  }
+}
+
 /* ---------- Empty state ---------- */
 
 .empty {
@@ -851,6 +883,10 @@ input[type='number']:focus {
 
   .track i {
     transition: none;
+  }
+
+  .skeleton {
+    animation: none;
   }
 }
 

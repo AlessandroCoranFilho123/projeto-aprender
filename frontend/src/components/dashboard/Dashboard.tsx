@@ -4,7 +4,9 @@ import Link from 'next/link';
 import { useMemo } from 'react';
 import { groupSubjectsByDiscipline, SubjectOverview } from '@/lib/content';
 import {
+  ACCURACY_LOW,
   ACCURACY_TARGET,
+  MIN_ATTEMPTS_FOR_DIAGNOSIS,
   accuracyClassName,
   accuracyFromSummaries,
   accuracyOf,
@@ -92,8 +94,8 @@ export default function Dashboard({ subjects }: DashboardProps) {
         .filter(
           (skill) =>
             skill.accuracy !== null &&
-            skill.answerCount > 0 &&
-            skill.accuracy < 60
+            skill.answerCount >= MIN_ATTEMPTS_FOR_DIAGNOSIS &&
+            skill.accuracy < ACCURACY_LOW
         )
         .sort((a, b) => (a.accuracy ?? 0) - (b.accuracy ?? 0))
         .slice(0, 3),
@@ -108,10 +110,7 @@ export default function Dashboard({ subjects }: DashboardProps) {
       {subjects.length === 0 ? (
         <div className="card empty">
           <h2>Catálogo vazio</h2>
-          <p>
-            Nenhum tema foi publicado ainda. Rode o importador de conteúdo ou
-            volte mais tarde.
-          </p>
+          <p>O conteúdo ainda está sendo preparado. Volte em breve.</p>
         </div>
       ) : (
         <div className="stack">

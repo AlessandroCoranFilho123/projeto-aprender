@@ -5,15 +5,23 @@ import React, { useMemo } from 'react';
 import { disciplineLabel, SubjectOverview } from '@/lib/content';
 import {
   ACCURACY_LOW,
-  WEAK_PREREQUISITE_ACCURACY,
+  MIN_ATTEMPTS_FOR_DIAGNOSIS,
   accuracyClassName,
   masteredSkillIds,
   summarizeAttemptsBySkill,
 } from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
 
+type PrerequisiteSkill = {
+  id: string;
+  code: string;
+  name: string;
+};
+
 type TrailDetailProps = {
   subject: SubjectOverview;
+  /** Pré-requisitos que podem estar em outros temas; sem eles o aviso de base fraca nunca aparece fora deste tema. */
+  prerequisiteSkills?: PrerequisiteSkill[];
 };
 
 const LEVEL_NAMES = ['Básico', 'Intermediário', 'Avançado'] as const;
@@ -24,7 +32,10 @@ function levelOf(orderIndex: number): number {
   return 0;
 }
 
-export default function TrailDetail({ subject }: TrailDetailProps) {
+export default function TrailDetail({
+  subject,
+  prerequisiteSkills = [],
+}: TrailDetailProps) {
   const { attempts } = useProgress();
   const mastered = useMemo(() => masteredSkillIds(attempts), [attempts]);
   const summaries = useMemo(
@@ -35,7 +46,16 @@ export default function TrailDetail({ subject }: TrailDetailProps) {
     () => [...subject.skills].sort((a, b) => a.orderIndex - b.orderIndex),
     [subject.skills]
   );
-  const skillsByCode = new Map(sorted.map((skill) => [skill.code, skill]));
+  const skillsByCode = useMemo(() => {
+    const map = new Map<string, PrerequisiteSkill>();
+    for (const skill of prerequisiteSkills) {
+      map.set(skill.code, skill);
+    }
+    for (const skill of sorted) {
+      map.set(skill.code, skill);
+    }
+    return map;
+  }, [sorted, prerequisiteSkills]);
 
   const levels = LEVEL_NAMES.map((name, index) => ({
     name,
@@ -124,9 +144,9 @@ export default function TrailDetail({ subject }: TrailDetailProps) {
                 })
                 .filter(
                   (prerequisite) =>
-                    prerequisite.attempts > 0 &&
+                    prerequisite.attempts >= MIN_ATTEMPTS_FOR_DIAGNOSIS &&
                     prerequisite.accuracy !== null &&
-                    prerequisite.accuracy < WEAK_PREREQUISITE_ACCURACY
+                    prerequisite.accuracy < ACCURACY_LOW
                 );
 
               const dotStyle: React.CSSProperties = {

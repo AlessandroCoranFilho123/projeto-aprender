@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useMemo } from 'react';
 import { disciplineLabel, SubjectOverview } from '@/lib/content';
 import {
+  accuracyChipClassName,
   accuracyClassName,
   accuracyFromSummaries,
   summarizeAttemptsBySkill,
@@ -56,7 +57,7 @@ export default function DisciplineTrail({
                   <span className="chip n">Tema {index + 1}</span>
                   <h2 style={{ margin: '8px 0 4px' }}>{subject.title}</h2>
                 </div>
-                <span className={`chip ${accuracy === null ? 'n' : 'g'}`}>
+                <span className={`chip ${accuracyChipClassName(accuracy)}`}>
                   {accuracy === null ? 'novo' : `${accuracy}% acerto`}
                 </span>
               </div>

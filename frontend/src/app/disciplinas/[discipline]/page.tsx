@@ -1,16 +1,26 @@
+import type { Metadata } from 'next';
+import { connection } from 'next/server';
 import { notFound } from 'next/navigation';
 import DisciplineTrail from '@/components/roadmap/DisciplineTrail';
 import ContentError from '@/components/content/ContentError';
-import { loadSubjectOverviews, SubjectOverview } from '@/lib/content';
+import {
+  disciplineLabel,
+  loadSubjectOverviews,
+  SubjectOverview,
+} from '@/lib/content';
 import { friendlyApiMessage } from '@/services/api-error';
-
-export const dynamic = 'force-dynamic';
 
 interface Props {
   params: Promise<{ discipline: string }>;
 }
 
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { discipline } = await params;
+  return { title: disciplineLabel(discipline) };
+}
+
 export default async function DisciplineTrailPage({ params }: Props) {
+  await connection();
   const { discipline } = await params;
   let subjects: SubjectOverview[];
 

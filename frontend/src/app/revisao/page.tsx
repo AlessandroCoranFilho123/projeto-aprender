@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Revisão · Projeto Aprender',
+  title: 'Revisão',
 };
 
 export default function ReviewPage() {
@@ -14,14 +14,14 @@ export default function ReviewPage() {
       </p>
 
       <div className="card narrow pad-lg">
-        <span className="chip a">Planejado para a Fase 4</span>
+        <span className="chip n">Em preparação</span>
         <h2 style={{ marginTop: 12 }}>
           A revisão espaçada ainda não está ativa
         </h2>
         <p className="muted">
-          A v1 não tem login: o progresso fica apenas no navegador, sem uma
-          conta para sincronizar uma fila SM-2 entre dispositivos. Por isso a
-          revisão fica para depois, junto com a decisão de autenticação.
+          Como seus estudos ficam salvos apenas neste navegador, ainda não há
+          uma fila de revisão para organizar por aqui. Enquanto isso, o Painel
+          aponta onde você mais erra.
         </p>
         <p className="muted">
           Enquanto isso, o Painel já mostra seus pontos fracos com base nas

@@ -1,7 +1,7 @@
 import SessionHistory from '@/components/history/SessionHistory';
 
 export const metadata = {
-  title: 'Histórico · Projeto Aprender',
+  title: 'Histórico',
 };
 
 export default function HistoryPage() {

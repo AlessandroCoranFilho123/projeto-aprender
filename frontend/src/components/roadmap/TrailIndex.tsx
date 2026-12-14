@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { groupSubjectsByDiscipline, SubjectOverview } from '@/lib/content';
 import {
+  accuracyChipClassName,
   accuracyClassName,
   accuracyFromSummaries,
   summarizeAttemptsBySkill,
@@ -48,10 +49,7 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
       {disciplines.length === 0 ? (
         <div className="card empty">
           <h2>Catálogo vazio</h2>
-          <p>
-            Nenhum tema foi publicado ainda. Rode o importador de conteúdo ou
-            volte mais tarde.
-          </p>
+          <p>O conteúdo ainda está sendo preparado. Volte em breve.</p>
         </div>
       ) : (
         <div className="grid g2">
@@ -71,7 +69,7 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
                     <h2 style={{ margin: '8px 0 4px' }}>{discipline.label}</h2>
                   </div>
                   <span
-                    className={`chip ${discipline.accuracy === null ? 'n' : 'g'}`}
+                    className={`chip ${accuracyChipClassName(discipline.accuracy)}`}
                   >
                     {discipline.accuracy === null
                       ? 'novo'

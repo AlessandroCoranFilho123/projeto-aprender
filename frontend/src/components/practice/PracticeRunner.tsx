@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import MarkdownRenderer, { RichText } from '@/components/MarkdownRenderer';
 import { api, AttemptResponse, Question } from '@/services/api';
 import { friendlyApiMessage } from '@/services/api-error';
@@ -44,6 +44,24 @@ export default function PracticeRunner({
   const [submitting, setSubmitting] = useState(false);
   const [sessionRecorded, setSessionRecorded] = useState(false);
   const [finished, setFinished] = useState(questions.length === 0);
+  // Gerenciamento de foco: o botão "Responder" desmonta após a correção e o
+  // cabeçalho da questão muda de conteúdo; sem foco explícito o SR perde o
+  // contexto. Mantido em refs para os efeitos abaixo.
+  const nextButtonRef = useRef<HTMLButtonElement>(null);
+  const statementRef = useRef<HTMLDivElement>(null);
+  const finishedRef = useRef<HTMLHeadingElement>(null);
+
+  useEffect(() => {
+    if (result) {
+      nextButtonRef.current?.focus();
+    }
+  }, [result]);
+
+  useEffect(() => {
+    if (finished) {
+      finishedRef.current?.focus();
+    }
+  }, [finished]);
 
   function restart() {
     setIndex(0);
@@ -62,8 +80,8 @@ export default function PracticeRunner({
       <div className="card empty">
         <h2>Sem questões disponíveis</h2>
         <p>
-          Este tema ainda não tem questões importadas. Rode o importador de
-          conteúdo ou escolha outro tema.
+          Este tema ainda não tem questões. Escolha outro tema ou volte em
+          breve.
         </p>
         <div className="row" style={{ justifyContent: 'center' }}>
           <Link href="/subjects" className="btn">
@@ -85,7 +103,9 @@ export default function PracticeRunner({
 
     return (
       <div className="card narrow pad-lg">
-        <h2>Sessão concluída</h2>
+        <h2 tabIndex={-1} ref={finishedRef}>
+          Sessão concluída
+        </h2>
         <p>
           <b>{percent}%</b> de acerto ({correct} de {questions.length}).
         </p>
@@ -176,7 +196,7 @@ export default function PracticeRunner({
       setAnswers(nextAnswers);
       setResult(response);
 
-      // FUN-07: a sessao e gravada ao responder a ultima questao, mesmo que o
+      // A sessao e gravada ao responder a ultima questao, mesmo que o
       // usuario saia antes de clicar em "Finalizar sessao".
       if (
         !sessionRecorded &&
@@ -212,6 +232,8 @@ export default function PracticeRunner({
     setResult(null);
     setError(null);
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    // Após desmontar o painel de resultado, devolve o foco para o enunciado.
+    statementRef.current?.focus({ preventScroll: true });
   }
 
   const exitControl = onExit ? (
@@ -232,12 +254,11 @@ export default function PracticeRunner({
           <span className="chip n">{difficultyLabel(question.difficulty)}</span>
         </span>
         <span>
-          Questão {index + 1} de {questions.length} · versão{' '}
-          {question.versionNumber}
+          Questão {index + 1} de {questions.length}
         </span>
       </div>
 
-      <div className="stmt">
+      <div className="stmt" ref={statementRef} tabIndex={-1}>
         <MarkdownRenderer markdown={question.statement} />
       </div>
 
@@ -251,7 +272,7 @@ export default function PracticeRunner({
             className="answer-input"
             style={{ display: 'block', marginTop: 4 }}
             type="text"
-            inputMode="decimal"
+            inputMode="text"
             autoComplete="off"
             value={selected ?? ''}
             onChange={(event) => setSelected(event.target.value)}
@@ -310,7 +331,11 @@ export default function PracticeRunner({
         </div>
       ) : (
         <>
-          <div className={`fb ${result.correct ? 'ok' : 'bad'}`} role="status">
+          <div
+            className={`fb ${result.correct ? 'ok' : 'bad'}`}
+            role="status"
+            aria-live="polite"
+          >
             <h3>{result.correct ? 'Correto.' : 'Não foi desta vez.'}</h3>
             {!result.correct ? (
               <p>
@@ -321,7 +346,12 @@ export default function PracticeRunner({
           </div>
 
           <div className="row" style={{ marginTop: 16 }}>
-            <button type="button" className="btn" onClick={nextQuestion}>
+            <button
+              type="button"
+              className="btn"
+              onClick={nextQuestion}
+              ref={nextButtonRef}
+            >
               {index < questions.length - 1
                 ? 'Próxima questão'
                 : 'Finalizar sessão'}
