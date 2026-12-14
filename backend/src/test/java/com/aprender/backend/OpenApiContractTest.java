@@ -45,7 +45,7 @@ class OpenApiContractTest {
         ApiContract contract = ApiContract.parse(json);
 
         assertThat(contract.openapi()).startsWith("3.1");
-        assertThat(contract.infoTitle()).isEqualTo("Aprender+ API");
+        assertThat(contract.infoTitle()).isEqualTo("Projeto Aprender API");
         assertThat(contract.hasProblemJsonError()).isTrue();
         assertThat(contract.paths()).doesNotContain("/api/v1/hello", "/actuator/health");
         assertThat(contract.paths()).contains(

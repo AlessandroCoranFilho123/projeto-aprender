@@ -43,14 +43,27 @@ public class ApiException extends RuntimeException {
                 "A versão informada não existe ou não pertence a esta questão.");
     }
 
+    private static final int MAX_ECHOED_LENGTH = 40;
+
+    /** Ecoa o valor enviado pelo cliente sem virar vetor de payload gigante. */
+    private static String echo(String value) {
+        if (value == null) {
+            return "nulo";
+        }
+        String cleaned = value.strip().replaceAll("[\\p{Cntrl}]", " ");
+        return cleaned.length() <= MAX_ECHOED_LENGTH
+                ? cleaned
+                : cleaned.substring(0, MAX_ECHOED_LENGTH) + "…";
+    }
+
     public static ApiException unknownDifficulty(String value) {
         return new ApiException(HttpStatus.BAD_REQUEST, "UNKNOWN_DIFFICULTY",
-                "Dificuldade desconhecida: " + value + ". Use easy, medium ou hard.");
+                "Dificuldade desconhecida: " + echo(value) + ". Use easy, medium ou hard.");
     }
 
     public static ApiException invalidLimit(String value) {
         return new ApiException(HttpStatus.BAD_REQUEST, "INVALID_LIMIT",
-                "Limite inválido: " + value + ". Use um inteiro entre 1 e 50.");
+                "Limite inválido: " + echo(value) + ". Use um inteiro entre 1 e 50.");
     }
 
     public static ApiException subjectNotFound() {

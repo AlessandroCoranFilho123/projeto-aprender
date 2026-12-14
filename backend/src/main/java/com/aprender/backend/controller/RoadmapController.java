@@ -44,6 +44,6 @@ public class RoadmapController {
     public ResponseEntity<List<RoadmapSubjectDTO>> roadmap(
             @RequestHeader(value = HttpHeaders.IF_NONE_MATCH, required = false)
             String ifNoneMatch) {
-        return contentCache.cached("/api/v1/roadmap", ifNoneMatch, roadmapService.roadmap());
+        return contentCache.cached("/api/v1/roadmap", ifNoneMatch, () -> roadmapService.roadmap());
     }
 }

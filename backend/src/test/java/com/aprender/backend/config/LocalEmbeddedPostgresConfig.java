@@ -20,8 +20,9 @@ import java.util.regex.Pattern;
 
 /**
  * Banco de desenvolvimento sem instalação: sobe um PostgreSQL real embutido
- * (binários Zonky) na porta 5433, com dados persistidos em .pgdata/dev.
- * Ativo apenas com o perfil "local".
+ * (binários Zonky) na porta 5434, com dados persistidos em .pgdata/dev.
+ * Ativo apenas com o perfil "local" e quando o Zonky está no classpath
+ * (o jar de produção não o inclui; no dev use `-Dspring-boot.run.testClasspath=all`).
  */
 @Configuration
 @Profile("local")

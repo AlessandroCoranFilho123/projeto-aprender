@@ -7,13 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 import java.util.Map;
 
 @RestController
-public class HelloController {
-
-    @Hidden
-    @GetMapping("/api/v1/hello")
-    public Map<String, String> hello() {
-        return Map.of("message", "Olá, Aprender+!");
-    }
+public class HealthController {
 
     // Health operacional (Render/Docker) fora do contrato público documentado.
     // /api/health segue por compatibilidade com healthchecks antigos.

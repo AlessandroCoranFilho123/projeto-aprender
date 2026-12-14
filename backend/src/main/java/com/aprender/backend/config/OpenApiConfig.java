@@ -17,7 +17,7 @@ public class OpenApiConfig {
     @Bean
     public OpenAPI aprenderOpenApi() {
         return new OpenAPI().info(new Info()
-                        .title("Aprender+ API")
+                        .title("Projeto Aprender API")
                         .version("1.0.0")
                         .description("API pública v1 do Projeto Aprender. Erros usam application/problem+json."))
                 // URL relativa evita gravar localhost/porta aleatória no artefato.

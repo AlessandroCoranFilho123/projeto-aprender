@@ -52,7 +52,7 @@ public class SkillController {
             @RequestHeader(value = HttpHeaders.IF_NONE_MATCH, required = false)
             String ifNoneMatch) {
         return contentCache.cached("/api/v1/subjects/" + slug + "/skills", ifNoneMatch,
-                skillService.listSkillsBySubjectSlug(slug));
+                () -> skillService.listSkillsBySubjectSlug(slug));
     }
 
     @GetMapping("/skills/{skillId}")
@@ -72,6 +72,6 @@ public class SkillController {
             @RequestHeader(value = HttpHeaders.IF_NONE_MATCH, required = false)
             String ifNoneMatch) {
         return contentCache.cached("/api/v1/skills/" + skillId, ifNoneMatch,
-                skillService.getSkill(skillId));
+                () -> skillService.getSkill(skillId));
     }
 }

@@ -50,6 +50,6 @@ public class LessonController {
             @RequestHeader(value = HttpHeaders.IF_NONE_MATCH, required = false)
             String ifNoneMatch) {
         return contentCache.cached("/api/v1/skills/" + skillId + "/lesson", ifNoneMatch,
-                lessonService.getLessonBySkill(skillId));
+                () -> lessonService.getLessonBySkill(skillId));
     }
 }

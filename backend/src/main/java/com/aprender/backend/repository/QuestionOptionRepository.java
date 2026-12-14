@@ -12,6 +12,4 @@ public interface QuestionOptionRepository extends JpaRepository<QuestionOption, 
     List<QuestionOption> findByQuestionVersionId(UUID questionVersionId);
 
     List<QuestionOption> findByQuestionVersionIdIn(Collection<UUID> questionVersionIds);
-
-    QuestionOption findByQuestionVersionIdAndIsCorrectTrue(UUID questionVersionId);
 }
