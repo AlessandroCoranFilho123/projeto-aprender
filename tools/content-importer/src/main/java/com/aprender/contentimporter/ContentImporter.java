@@ -7,6 +7,8 @@ import com.aprender.contentimporter.model.SubjectSnapshot;
 import com.aprender.contentimporter.parser.CatalogParser;
 import com.aprender.contentimporter.publish.CatalogPublicationRepository;
 import com.aprender.contentimporter.publish.ContentChecksum;
+import com.aprender.contentimporter.reconcile.DeleteGuard;
+import com.aprender.contentimporter.reconcile.DeleteGuardException;
 import com.aprender.contentimporter.reconcile.SnapshotReconciler;
 import com.aprender.contentimporter.validator.Validator;
 import tools.jackson.databind.ObjectMapper;
@@ -36,14 +38,28 @@ public class ContentImporter {
     private final ObjectMapper mapper = new ObjectMapper();
     private final Validator validator = new Validator();
 
+    /**
+     * Uso:
+     * <pre>
+     *   --validate-only            valida o catálogo sem tocar no banco
+     *   --plan                     simula a reconciliação e desfaz (nada é gravado)
+     *   --max-delete-percent=NN    teto de remoção por categoria (padrão 20)
+     *   --allow-empty-snapshot     permite apagar o catálogo com snapshot vazio
+     * </pre>
+     * O freio padrão recusa apagar mais de {@value DeleteGuard#DEFAULT_MAX_DELETE_PERCENT}%
+     * (e pelo menos {@value DeleteGuard#ABSOLUTE_FLOOR} linhas) de qualquer categoria.
+     */
     public static void main(String[] args) {
         ContentImporter importer = new ContentImporter();
         try {
-            if (Arrays.asList(args).contains("--validate-only")) {
+            if (hasFlag(args, "--validate-only")) {
                 importer.validateContent();
             } else {
-                importer.run();
+                importer.run(args);
             }
+        } catch (DeleteGuardException guardFailure) {
+            System.err.println("Falha na importacao: " + guardFailure.getMessage());
+            System.exit(2);
         } catch (Exception e) {
             System.err.println("Falha na importacao: " + e.getMessage());
             System.exit(1);
@@ -51,7 +67,17 @@ public class ContentImporter {
     }
 
     public ImportResult run() throws Exception {
+        return run(new String[0]);
+    }
+
+    public ImportResult run(String[] args) throws Exception {
         Instant startedAt = Instant.now();
+        boolean planOnly = hasFlag(args, "--plan");
+        double maxDeletePercent = optionValue(args, "--max-delete-percent",
+                DeleteGuard.DEFAULT_MAX_DELETE_PERCENT);
+        boolean allowEmpty = hasFlag(args, "--allow-empty-snapshot");
+        DeleteGuard guard = new DeleteGuard(maxDeletePercent, allowEmpty);
+
         Path contentRoot = contentRoot();
         CatalogSnapshot snapshot = new CatalogParser(contentRoot).parse();
         String checksum = ContentChecksum.of(snapshot, mapper);
@@ -72,19 +98,50 @@ public class ContentImporter {
             try {
                 applyImportLock(conn);
                 SnapshotReconciler.Reconciliation reconciliation =
-                        new SnapshotReconciler(conn, mapper).reconcile(snapshot);
+                        new SnapshotReconciler(conn, mapper, guard).reconcile(snapshot);
+                if (planOnly) {
+                    conn.rollback();
+                    printPlan(startedAt, reconciliation);
+                    return new ImportResult(null, checksum, reconciliation);
+                }
                 Instant finishedAt = Instant.now();
                 UUID publicationId = new CatalogPublicationRepository(conn, mapper)
                         .succeeded(gitCommit(), checksum, reconciliation.counts(), startedAt, finishedAt);
                 conn.commit();
                 printSummary(publicationId, checksum, startedAt, finishedAt, reconciliation);
                 return new ImportResult(publicationId, checksum, reconciliation);
+            } catch (DeleteGuardException guardFailure) {
+                // O freio atuou antes de qualquer escrita: nada a registrar.
+                conn.rollback();
+                throw guardFailure;
             } catch (Exception e) {
                 conn.rollback();
                 publishFailure(checksum, snapshotCounts(snapshot), startedAt, diagnostic(e));
                 throw e;
             }
         }
+    }
+
+    private static boolean hasFlag(String[] args, String name) {
+        return args != null && Arrays.asList(args).contains(name);
+    }
+
+    private static double optionValue(String[] args, String name, double fallback) {
+        if (args == null) {
+            return fallback;
+        }
+        String prefix = name + "=";
+        for (String arg : args) {
+            if (arg.startsWith(prefix)) {
+                try {
+                    return Double.parseDouble(arg.substring(prefix.length()).trim());
+                } catch (NumberFormatException e) {
+                    throw new IllegalArgumentException(
+                            "Valor invalido para " + name + ": " + arg);
+                }
+            }
+        }
+        return fallback;
     }
 
     /**
@@ -152,6 +209,19 @@ public class ContentImporter {
         summary.put("deletedSubjects", reconciliation.deletedSubjects());
         summary.put("deletedLessons", reconciliation.deletedLessons());
         System.out.println("Importacao concluida: " + summary);
+    }
+
+    private void printPlan(Instant startedAt, SnapshotReconciler.Reconciliation reconciliation) {
+        Map<String, Object> plan = new LinkedHashMap<>();
+        plan.put("mode", "plan");
+        plan.put("committed", false);
+        plan.put("durationMs", Duration.between(startedAt, Instant.now()).toMillis());
+        plan.put("deletedQuestions", reconciliation.deletedQuestions());
+        plan.put("deletedSkills", reconciliation.deletedSkills());
+        plan.put("deletedSubjects", reconciliation.deletedSubjects());
+        plan.put("deletedLessons", reconciliation.deletedLessons());
+        plan.put("result", "ROLLBACK; reexecute sem --plan para aplicar");
+        System.out.println("Plano de importacao (nada foi gravado): " + plan);
     }
 
     private Map<String, Long> snapshotCounts(CatalogSnapshot snapshot) {

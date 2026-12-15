@@ -32,7 +32,14 @@ export const PROGRESS_EVENT = 'projeto-aprender:progress';
 
 export const ACCURACY_LOW = 45;
 export const ACCURACY_TARGET = 75;
-export const WEAK_PREREQUISITE_ACCURACY = 50;
+// Mínimo de tentativas registradas para considerar a acurácia de uma skill
+// representativa. Abaixo disso a interface trata o dado como "sem dados"
+// em vez de rotular a skill como fraca ou dominada.
+export const MIN_ATTEMPTS_FOR_DIAGNOSIS = 2;
+// "Dominado" exige questões distintas respondidas recentemente corretamente,
+// não a mesma questão repetida.
+export const MASTERY_MIN_QUESTIONS = 2;
+export const MASTERY_WINDOW_DAYS = 30;
 
 const ATTEMPTS_KEY = 'projeto-aprender:attempts:v2';
 const LEGACY_ATTEMPTS_KEY = 'projeto-aprender:attempts:v1';
@@ -345,18 +352,32 @@ export function attemptsForSkills(
 }
 
 export function masteredSkillIds(attempts: Attempt[]): Set<string> {
-  const bySkill = new Map<string, Attempt[]>();
+  // Considera apenas a janela recente. Repetir a mesma questão não conta
+  // como evidência de domínio: o que manda é acertar `MASTERY_MIN_QUESTIONS`
+  // questões distintas, mantidas na janela.
+  const recent = attemptsInLastDays(attempts, MASTERY_WINDOW_DAYS);
+  const bySkill = new Map<string, Map<string, Attempt>>();
 
-  for (const attempt of attempts) {
-    const list = bySkill.get(attempt.skillId) ?? [];
-    list.push(attempt);
-    bySkill.set(attempt.skillId, list);
+  for (const attempt of recent) {
+    const byQuestion =
+      bySkill.get(attempt.skillId) ?? new Map<string, Attempt>();
+    const current = byQuestion.get(attempt.questionId);
+    if (
+      !current ||
+      new Date(attempt.at).getTime() >= new Date(current.at).getTime()
+    ) {
+      byQuestion.set(attempt.questionId, attempt);
+    }
+    bySkill.set(attempt.skillId, byQuestion);
   }
 
   const mastered = new Set<string>();
-  bySkill.forEach((list, skillId) => {
-    const accuracy = accuracyOf(list);
-    if (list.length >= 2 && accuracy !== null && accuracy >= 75) {
+  bySkill.forEach((byQuestion, skillId) => {
+    const latest = [...byQuestion.values()];
+    if (latest.length < MASTERY_MIN_QUESTIONS) return;
+    const correct = latest.filter((attempt) => attempt.correct).length;
+    const accuracy = Math.round((correct / latest.length) * 100);
+    if (accuracy >= ACCURACY_TARGET) {
       mastered.add(skillId);
     }
   });

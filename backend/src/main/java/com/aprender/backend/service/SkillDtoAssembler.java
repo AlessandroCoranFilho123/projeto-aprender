@@ -60,7 +60,8 @@ public class SkillDtoAssembler {
 
     /**
      * Códigos dos pré-requisitos em duas consultas (relações + skills), não
-     * uma consulta por skill. A ordem de exibição segue a ordem das relações.
+     * uma consulta por skill. A ordem de exibição é estável (alfabética em pt-BR)
+     * para que o payload não dependa da ordem física das linhas do banco.
      */
     public Map<UUID, List<String>> loadPrerequisiteCodes(Collection<UUID> skillIds) {
         if (skillIds.isEmpty()) {
@@ -87,6 +88,8 @@ public class SkillDtoAssembler {
                         .add(code);
             }
         }
+        result.values().forEach(codes ->
+                codes.sort(String::compareToIgnoreCase));
         return result;
     }
 

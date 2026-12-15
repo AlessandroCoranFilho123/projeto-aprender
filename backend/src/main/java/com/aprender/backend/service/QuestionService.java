@@ -20,11 +20,14 @@ import org.springframework.transaction.annotation.Transactional;
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.ObjectMapper;
 
+import java.math.BigDecimal;
+import java.math.BigInteger;
+import java.math.MathContext;
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
+import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 
 @Service
@@ -34,6 +37,13 @@ public class QuestionService {
     private static final int DEFAULT_LIMIT = 10;
     private static final int MAX_LIMIT = 50;
     private static final int MAX_ANSWER_LENGTH = 200;
+    private static final Pattern DECIMAL_PATTERN =
+            Pattern.compile("[+-]?\\d+(?:[.,]\\d+)?");
+    private static final Pattern FRACTION_PATTERN =
+            Pattern.compile("[+-]?\\d+\\s*/\\s*[+-]?\\d+");
+    private static final Pattern THOUSANDS_GROUPED_PATTERN =
+            Pattern.compile("[+-]?[1-9]\\d{0,2}(?:\\.\\d{3})+");
+    private static final BigDecimal NUMERIC_TOLERANCE = new BigDecimal("1e-9");
 
     private final QuestionRepository questionRepository;
     private final QuestionVersionRepository questionVersionRepository;
@@ -255,53 +265,63 @@ public class QuestionService {
         }
     }
 
+    /**
+     * Compara respostas numéricas sem depender de {@code double}: o aluno pode
+     * responder inteiro, decimal (vírgula ou ponto) ou fração, inclusive não
+     * simplificada. A gramática é deliberadamente fechada para que sufixos do
+     * Java ({@code 8d}), hexadecimais e texto parcialmente válido nunca sejam
+     * interpretados como acerto.
+     */
     private boolean numericEquals(String userAnswer, String expected) {
-        if (userAnswer == null || expected == null) return false;
-        String u = userAnswer.trim().replace(',', '.');
-        String e = expected.trim().replace(',', '.');
-
-        if (u.equals(e)) return true;
-
-        // Aceita fração não simplificada: ex. "2/4" == "1/2"
-        if (u.contains("/") && e.contains("/")) {
-            return fractionEquals(u, e);
+        BigDecimal user = parseNumeric(userAnswer);
+        BigDecimal reference = parseNumeric(expected);
+        if (user == null || reference == null) {
+            return false;
         }
-        if (u.contains("/")) {
-            return fractionEqualsDecimal(u, e);
+        // A tolerância só absorve a diferença entre uma fração de expansão
+        // infinita e sua aproximação decimal digitada (ex.: 1/3 e 0,333333333).
+        return user.subtract(reference).abs().compareTo(NUMERIC_TOLERANCE) <= 0;
+    }
+
+    private BigDecimal parseNumeric(String raw) {
+        if (raw == null) {
+            return null;
         }
-        if (e.contains("/")) {
-            return fractionEqualsDecimal(e, u);
+        String value = raw.trim();
+        if (value.isEmpty()) {
+            return null;
+        }
+
+        if (FRACTION_PATTERN.matcher(value).matches()) {
+            String[] parts = value.split("/");
+            BigInteger numerator = new BigInteger(parts[0].trim());
+            BigInteger denominator = new BigInteger(parts[1].trim());
+            if (denominator.signum() == 0) {
+                return null;
+            }
+            return new BigDecimal(numerator)
+                    .divide(new BigDecimal(denominator), MathContext.DECIMAL128);
+        }
+
+        // "1.000" é agrupamento de milhar em pt-BR, não o decimal 1,0. O ponto
+        // só vira separador de milhar quando a cadeia inteira segue o padrão
+        // de grupos de três dígitos; nos demais casos vale o decimal usual.
+        if (THOUSANDS_GROUPED_PATTERN.matcher(value).matches()) {
+            try {
+                return new BigDecimal(value.replace(".", ""));
+            } catch (NumberFormatException ex) {
+                return null;
+            }
+        }
+
+        if (!DECIMAL_PATTERN.matcher(value).matches()) {
+            return null;
         }
 
         try {
-            double du = Double.parseDouble(u);
-            double de = Double.parseDouble(e);
-            return Math.abs(du - de) < 1e-9;
+            return new BigDecimal(value.replace(',', '.'));
         } catch (NumberFormatException ex) {
-            return false;
-        }
-    }
-
-    private boolean fractionEquals(String f1, String f2) {
-        try {
-            String[] p1 = f1.split("/");
-            String[] p2 = f2.split("/");
-            double v1 = Double.parseDouble(p1[0].trim()) / Double.parseDouble(p1[1].trim());
-            double v2 = Double.parseDouble(p2[0].trim()) / Double.parseDouble(p2[1].trim());
-            return Math.abs(v1 - v2) < 1e-9;
-        } catch (Exception ex) {
-            return false;
-        }
-    }
-
-    private boolean fractionEqualsDecimal(String fraction, String decimal) {
-        try {
-            String[] p = fraction.split("/");
-            double v = Double.parseDouble(p[0].trim()) / Double.parseDouble(p[1].trim());
-            double d = Double.parseDouble(decimal);
-            return Math.abs(v - d) < 1e-9;
-        } catch (Exception ex) {
-            return false;
+            return null;
         }
     }
 }

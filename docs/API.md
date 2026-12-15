@@ -151,6 +151,11 @@ Toda falha usa `application/problem+json` (RFC 9457) com um `code` estável. O `
 | `QUESTION_NOT_FOUND` | 404 | Questão inexistente ou não vinculada à skill |
 | `LESSON_NOT_FOUND` | 404 | Skill sem lição |
 | `INTERNAL_ERROR` | 500 | Falha inesperada; detalhes ficam apenas no log |
+| `NOT_FOUND` | 404 | Rota inexistente |
+| `METHOD_NOT_ALLOWED` | 405 | Método não suportado para a rota |
+| `UNSUPPORTED_MEDIA_TYPE` | 415 | `Content-Type` não suportado |
+| `NOT_ACCEPTABLE` | 406 | `Accept` sem tipo suportado |
+| `RATE_LIMITED` | 429 | Limite por IP excedido (ver §6) |
 
 A API não devolve stack trace, SQL, mensagem de framework nem gabarito antes da tentativa (ADR-0018).
 
@@ -161,7 +166,7 @@ A API não devolve stack trace, SQL, mensagem de framework nem gabarito antes da
 Endpoints de conteúdo (`/roadmap`, `/subjects`, skills e lições) respondem com:
 
 - `Cache-Control: public, max-age=0, must-revalidate`;
-- `ETag` forte derivado do `content_checksum` da última publicação bem-sucedida e do caminho pedido (ADR-0019).
+- `ETag` forte derivado do `content_checksum` da última publicação bem-sucedida, do caminho pedido e de uma versão de formato do payload; se o formato dos DTOs mudar, o ETag muda mesmo com o mesmo conteúdo (ADR-0019).
 
 Reimportar o mesmo conteúdo mantém o ETag; conteúdo diferente o altera. O cliente pode enviar `If-None-Match` e receber `304` sem corpo. A sessão de prática e a tentativa não são cacheadas.
 
@@ -176,13 +181,13 @@ Limite por IP em memória, com janela fixa de 60 segundos (configurável):
 | Leituras (`GET`) | 300 por janela | `APP_RATE_LIMIT_REQUESTS_PER_WINDOW` |
 | Tentativas (`POST .../attempt`) | 30 por janela | `APP_RATE_LIMIT_ATTEMPTS_PER_WINDOW` |
 
-Respostas incluem `X-RateLimit-Limit` e `X-RateLimit-Remaining`. Ao exceder, a API responde `429` com `Retry-After` em segundos. O estado é local à instância; em várias instâncias o limite primário deve ficar no proxy/CDN. O IP vem do `RemoteAddr` resolvido pelo proxy confiável (`server.forward-headers-strategy=framework`), nunca de `X-Forwarded-For` lido diretamente.
+Respostas incluem `X-RateLimit-Limit` e `X-RateLimit-Remaining`, expostos ao navegador via `Access-Control-Expose-Headers`. Ao exceder, a API responde `429` com `Retry-After` em segundos e corpo `application/problem+json` (`code`: `RATE_LIMITED`), emitido antes do roteamento; por isso ele não aparece no OpenAPI. O estado é local à instância; em várias instâncias o limite primário deve ficar no proxy/CDN. O IP é resolvido pela própria aplicação (`ClientAddressResolver`): vale a **última** entrada de `X-Forwarded-For` (a acrescentada pelo proxy mais próximo), com fallback para o peer TCP; entradas à esquerda, controláveis pelo cliente, são ignoradas. Sem proxy à frente, ajuste `APP_RATE_LIMIT_TRUST_FORWARDED_FOR=false`.
 
 ---
 
 ## 7. CORS
 
-Origens permitidas vêm de `APP_CORS_ORIGINS` (padrão `http://localhost:3000,http://127.0.0.1:3000`), separadas por vírgula e sem barra final. Métodos permitidos: `GET`, `POST`, `OPTIONS`; cabeçalhos liberados; `max-age=3600`. `APP_CORS_ALLOWED_ORIGINS` continua aceito por compatibilidade.
+Origens permitidas vêm de `APP_CORS_ORIGINS` (padrão `http://localhost:3000,http://127.0.0.1:3000`), separadas por vírgula e sem barra final. Métodos permitidos: `GET`, `POST`, `OPTIONS`; cabeçalhos liberados; `max-age=3600`. `APP_CORS_ALLOWED_ORIGINS` continua aceito por compatibilidade. O filtro CORS roda antes do rate limit, então mesmo um 429 chega ao navegador com os cabeçalhos de permissão e com `Retry-After`/`X-RateLimit-*` expostos.
 
 ---
 

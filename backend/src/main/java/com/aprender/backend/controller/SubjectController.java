@@ -45,6 +45,6 @@ public class SubjectController {
             @RequestHeader(value = HttpHeaders.IF_NONE_MATCH, required = false)
             String ifNoneMatch) {
         return contentCache.cached("/api/v1/subjects", ifNoneMatch,
-                subjectService.listSubjects());
+                () -> subjectService.listSubjects());
     }
 }

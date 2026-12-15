@@ -269,7 +269,20 @@ O importador:
 5. registra a publicação em `catalog_publication` com checksum, commit Git, contagens e horário;
 6. só então faz commit.
 
-Em caso de falha, a transação é revertida e uma publicação com status de falha é registrada quando o banco está acessível.
+Por segurança, antes de remover qualquer coisa o importador confere um **freio de remoção**: uma categoria (subjects, skills, questões ou lições) com pelo menos 10 linhas existentes e mais de 20% delas para remover aborta a importação sem gravar nada; um snapshot completamente vazio contra um banco preenchido também é recusado. Nada é removido em caso de recusa. Opções:
+
+```sh
+# Simulação: executa a reconciliação e desfaz (nada é gravado)
+mvn -f tools/content-importer/pom.xml compile exec:java "-Dexec.args=--plan"
+
+# Teto de remoção maior que 20% (ex.: remoção deliberada de um tema inteiro)
+mvn -f tools/content-importer/pom.xml compile exec:java "-Dexec.args=--max-delete-percent=50"
+
+# Zerar o catálogo de propósito (exige as duas flags)
+mvn -f tools/content-importer/pom.xml compile exec:java "-Dexec.args=--allow-empty-snapshot"
+```
+
+Em caso de falha, a transação é revertida e uma publicação com status de falha é registrada quando o banco está acessível. A recusa do freio de remoção não registra publicação: nada foi tentado.
 
 ### 7.3 Checksum
 

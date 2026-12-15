@@ -1,7 +1,7 @@
 // Encerra o backend iniciado pelo global-setup. Se um backend já estava no ar
 // (reused), não mexe nele. No Windows, kill via taskkill /T cobre a árvore
 // mvn -> java -> postgres embutido; por garantia, também derruba um postgres
-// embutido órfão ouvindo na porta 5434 (data-dir em %TEMP%/embedded-pg).
+// embutido órfão ouvindo na porta usada pelo E2E (padrão 5435).
 import { existsSync, readFileSync, rmSync } from 'node:fs';
 import { execSync, spawnSync } from 'node:child_process';
 import path from 'node:path';
@@ -11,11 +11,13 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const stateFile = path.join(here, '.state.json');
 const isWin = process.platform === 'win32';
 
-function killEmbeddedPostgresOn5434() {
+const E2E_PG_PORT = Number(process.env.E2E_PG_PORT ?? 5435);
+
+function killEmbeddedPostgresOnE2ePort() {
   if (!isWin) return;
   try {
     const ps =
-      '$c = Get-NetTCPConnection -LocalPort 5434 -State Listen -ErrorAction SilentlyContinue | Select-Object -First 1; ' +
+      `$c = Get-NetTCPConnection -LocalPort ${E2E_PG_PORT} -State Listen -ErrorAction SilentlyContinue | Select-Object -First 1; ` +
       'if ($c) { ' +
       '$p = Get-Process -Id $c.OwningProcess -ErrorAction SilentlyContinue; ' +
       "if ($p -and $p.Path -and ($p.Path -like '*embedded-pg*' -or $p.Path -like '*embedded-postgres*')) { " +
@@ -54,7 +56,7 @@ export default async function globalTeardown() {
         break;
       }
     }
-    killEmbeddedPostgresOn5434();
+    killEmbeddedPostgresOnE2ePort();
     return;
   }
   try {

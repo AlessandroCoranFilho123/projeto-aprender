@@ -1,3 +1,5 @@
+import type { Metadata } from 'next';
+import { connection } from 'next/server';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import MarkdownRenderer from '@/components/MarkdownRenderer';
@@ -6,10 +8,19 @@ import { api, Lesson } from '@/services/api';
 import { ApiError, friendlyApiMessage } from '@/services/api-error';
 import { findSkillContext, SkillContext } from '@/lib/content';
 
-export const dynamic = 'force-dynamic';
-
 interface Props {
   params: Promise<{ skillId: string }>;
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  await connection();
+  const { skillId } = await params;
+  try {
+    const lesson = await api.getLesson(skillId);
+    return { title: lesson.title };
+  } catch {
+    return { title: 'Lição' };
+  }
 }
 
 type Loaded =
@@ -32,6 +43,7 @@ async function load(skillId: string): Promise<Loaded> {
 }
 
 export default async function LessonPage({ params }: Props) {
+  await connection();
   const { skillId } = await params;
   const loaded = await load(skillId);
 

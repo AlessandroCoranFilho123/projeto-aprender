@@ -1,3 +1,5 @@
+import type { Metadata } from 'next';
+import { connection } from 'next/server';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import PracticeRunner from '@/components/practice/PracticeRunner';
@@ -10,10 +12,19 @@ import {
 import { PracticeSessionResponse } from '@/services/api';
 import { ApiError, friendlyApiMessage } from '@/services/api-error';
 
-export const dynamic = 'force-dynamic';
-
 interface Props {
   params: Promise<{ skillId: string }>;
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  await connection();
+  const { skillId } = await params;
+  try {
+    const context = await findSkillContext(skillId);
+    return { title: `Praticar ${context.skill.name}` };
+  } catch {
+    return { title: 'Praticar' };
+  }
 }
 
 type Loaded =
@@ -36,6 +47,7 @@ async function load(skillId: string): Promise<Loaded> {
 }
 
 export default async function QuestionsPage({ params }: Props) {
+  await connection();
   const { skillId } = await params;
   const loaded = await load(skillId);
 
@@ -56,7 +68,8 @@ export default async function QuestionsPage({ params }: Props) {
         {session.availableCount === 1
           ? 'questão disponível'
           : 'questões disponíveis'}{' '}
-        · {session.items.length} nesta sessão. A correção é feita no servidor.
+        · {session.items.length} nesta sessão. Você confere o resultado ao
+        responder.
       </p>
 
       <PracticeRunner

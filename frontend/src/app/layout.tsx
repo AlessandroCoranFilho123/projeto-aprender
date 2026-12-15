@@ -19,7 +19,10 @@ const bodyFont = Instrument_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'Projeto Aprender',
+  title: {
+    default: 'Projeto Aprender',
+    template: '%s · Projeto Aprender',
+  },
   description:
     'Plataforma de estudos orientada por métodos de aprendizagem com base em evidências',
 };

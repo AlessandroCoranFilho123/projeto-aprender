@@ -19,6 +19,8 @@ const CATALOG_CACHE = {
   next: { revalidate: 300, tags: ['catalog'] },
 };
 const NO_STORE = { cache: 'no-store' as const };
+// Evita que uma API indisponível (ex.: cold start) prenda a navegação para sempre.
+const API_TIMEOUT_MS = 12_000;
 
 // Tipos de transporte derivados do contrato OpenAPI (ADR-0017). Nao declarar
 // novamente os campos: o gate de drift mantem estes aliases sincronizados.
@@ -80,6 +82,7 @@ async function request<T>(
   let res: Response;
   try {
     res = await fetch(`${API_URL}${path}`, {
+      signal: AbortSignal.timeout(API_TIMEOUT_MS),
       ...options,
       ...cache,
       headers,
@@ -136,18 +139,8 @@ export type PracticeSessionOptions = {
 };
 
 export const api = {
-  async listSubjects(): Promise<Subject[]> {
-    return request('/api/v1/subjects');
-  },
-
   async listRoadmap(): Promise<RoadmapSubject[]> {
     return request('/api/v1/roadmap');
-  },
-
-  async listSkills(subjectSlug: string): Promise<Skill[]> {
-    return request(
-      `/api/v1/subjects/${encodeURIComponent(subjectSlug)}/skills`
-    );
   },
 
   async getSkill(skillId: string): Promise<Skill> {

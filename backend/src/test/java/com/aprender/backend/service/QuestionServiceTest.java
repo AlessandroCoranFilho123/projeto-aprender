@@ -141,6 +141,50 @@ class QuestionServiceTest {
         assertThat(response.getCorrectAnswer()).isEqualTo(expected);
     }
 
+    @ParameterizedTest(name = "{0} não é aceito como {1}")
+    @CsvSource({
+            "8d, 8",
+            "8f, 8",
+            "0x1p3, 8",
+            "1/2/3, 1/2",
+            "'1.000', 1",
+            "9007199254740993, 9007199254740992",
+            "NaN, 8",
+            "Infinity, 8",
+            "1/0, 0",
+            "'8abc', 8"
+    })
+    void numericCorrectionRejectsMalformedOrAmbiguousAnswers(String answer, String expected) {
+        Question question = givenQuestion("numeric");
+        QuestionVersion version = givenVersion(question, numericAnswer(expected));
+
+        QuestionAttemptResponse response = service.attempt(
+                skillId, question.getId(), answer, version.getId());
+
+        assertThat(response.isCorrect()).isFalse();
+    }
+
+    @ParameterizedTest(name = "{0} equivale a {1}")
+    @CsvSource({
+            "'1.000', 1000",
+            "'1.000.000', 1000000",
+            "'-1.000', -1000",
+            "'2 / 4', 1/2",
+            "'+8', 8",
+            "'-2,5', -2.5",
+            "9007199254740993, 9007199254740993",
+            "'0.333333333', 1/3"
+    })
+    void numericCorrectionKeepsValidRepresentations(String answer, String expected) {
+        Question question = givenQuestion("numeric");
+        QuestionVersion version = givenVersion(question, numericAnswer(expected));
+
+        QuestionAttemptResponse response = service.attempt(
+                skillId, question.getId(), answer, version.getId());
+
+        assertThat(response.isCorrect()).isTrue();
+    }
+
     @Test
     void answerCorrectionUsesTheInformedVersionNotTheCurrentOne() {
         Question question = givenQuestion("numeric");

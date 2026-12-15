@@ -6,12 +6,16 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
+import org.springframework.web.HttpMediaTypeNotAcceptableException;
+import org.springframework.web.HttpMediaTypeNotSupportedException;
+import org.springframework.web.HttpRequestMethodNotSupportedException;
 import org.springframework.web.bind.MissingServletRequestParameterException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 import org.springframework.web.context.request.ServletWebRequest;
 import org.springframework.web.context.request.WebRequest;
 import org.springframework.web.method.annotation.MethodArgumentTypeMismatchException;
+import org.springframework.web.servlet.resource.NoResourceFoundException;
 
 import java.net.URI;
 import java.util.Map;
@@ -37,7 +41,11 @@ public class ApiExceptionHandler {
             Map.entry("SKILL_NOT_FOUND", "Habilidade não encontrada"),
             Map.entry("QUESTION_NOT_FOUND", "Questão não encontrada"),
             Map.entry("LESSON_NOT_FOUND", "Lição não encontrada"),
-            Map.entry("INTERNAL_ERROR", "Erro interno")
+            Map.entry("INTERNAL_ERROR", "Erro interno"),
+            Map.entry("NOT_FOUND", "Recurso não encontrado"),
+            Map.entry("METHOD_NOT_ALLOWED", "Método não permitido"),
+            Map.entry("UNSUPPORTED_MEDIA_TYPE", "Tipo de conteúdo não suportado"),
+            Map.entry("NOT_ACCEPTABLE", "Tipo de resposta não aceito")
     );
 
     @ExceptionHandler(ApiException.class)
@@ -59,6 +67,33 @@ public class ApiExceptionHandler {
     public ResponseEntity<ApiProblem> handleBadRequest(Exception ex, WebRequest request) {
         return problem(HttpStatus.BAD_REQUEST, "INVALID_REQUEST",
                 "Corpo ou parâmetros da requisição são inválidos.", request, null);
+    }
+
+    @ExceptionHandler(NoResourceFoundException.class)
+    public ResponseEntity<ApiProblem> handleNotFound(NoResourceFoundException ex, WebRequest request) {
+        return problem(HttpStatus.NOT_FOUND, "NOT_FOUND",
+                "Recurso não encontrado.", request, null);
+    }
+
+    @ExceptionHandler(HttpRequestMethodNotSupportedException.class)
+    public ResponseEntity<ApiProblem> handleMethodNotAllowed(
+            HttpRequestMethodNotSupportedException ex, WebRequest request) {
+        return problem(HttpStatus.METHOD_NOT_ALLOWED, "METHOD_NOT_ALLOWED",
+                "Este endpoint não aceita o método " + ex.getMethod() + ".", request, null);
+    }
+
+    @ExceptionHandler(HttpMediaTypeNotSupportedException.class)
+    public ResponseEntity<ApiProblem> handleUnsupportedMediaType(
+            HttpMediaTypeNotSupportedException ex, WebRequest request) {
+        return problem(HttpStatus.UNSUPPORTED_MEDIA_TYPE, "UNSUPPORTED_MEDIA_TYPE",
+                "Tipo de conteúdo não suportado.", request, null);
+    }
+
+    @ExceptionHandler(HttpMediaTypeNotAcceptableException.class)
+    public ResponseEntity<ApiProblem> handleNotAcceptable(
+            HttpMediaTypeNotAcceptableException ex, WebRequest request) {
+        return problem(HttpStatus.NOT_ACCEPTABLE, "NOT_ACCEPTABLE",
+                "Este endpoint não produz o tipo pedido.", request, null);
     }
 
     @ExceptionHandler(Exception.class)

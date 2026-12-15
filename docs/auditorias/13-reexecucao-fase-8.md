@@ -85,7 +85,7 @@ Por severidade:
 | CQ-02 | Fechado | Importador separado em parser, validação, reconciliação, publicação e CLI. |
 | CQ-03 | Fechado | `Validator` sem código morto/NPE; casos de questão sem tipo cobertos por teste. |
 | CQ-04 | Fechado | `ApiExceptionHandler` centraliza `application/problem+json` com `code` estável. |
-| CQ-05 | Fechado | Limiares (45%/75%), `accuracyClassName` e agrupamento por disciplina centralizados em `progress.ts`. |
+| CQ-05 | Fechado (ressalva) | Limiares centralizados em `progress.ts`, mas a centralização estava incompleta: `Dashboard` usava 60 literal e `TrailDetail` 50 para pré-requisito, e "dominado" contava tentativas, não questões distintas. Corrigido em 14/12/2026 (ver §19). |
 | CQ-06 | Fechado | Componentes derivam estruturas com `useMemo`; agregações por skill usam índice único. |
 | CQ-07 | Fechado | `progress.ts` valida item a item e migra v1 → v2 sem perda. |
 | CQ-08 | Fechado | `MarkdownRenderer.test.tsx` cobre Markdown, KaTeX e ausência de HTML inseguro. |
@@ -131,7 +131,7 @@ Por severidade:
 | ID | Status | Evidência / decisão |
 |---|---|---|
 | PERF-02 | Fechado | Amostragem e limite no servidor (`practice-session`, 1–50), sem baixar todas as questões. |
-| PERF-03 | Fechado | Catálogo com Data Cache de 300 s e ETag/304; prática e tentativa `no-store`. |
+| PERF-03 | Parcial | ETag/304 e `no-store` estão corretos, mas o Data Cache de 300 s não tinha efeito: todas as rotas de conteúdo usavam `force-dynamic`. Corrigido parcialmente em 14/12/2026 (ETag/checksum memoizado; rendering segue `force-dynamic` até decisão de ISR). Ver ADR-0020 e §19. |
 | PERF-04 | Fechado | `summarizeAttemptsBySkill` indexa as tentativas uma vez; telas derivam de índices. |
 | PERF-05 | Fechado | KaTeX restrito às rotas de conteúdo, fontes via `next/font` e renderização memoizada. |
 | PERF-06 | Fechado | Pool Hikari pequeno com timeouts explícitos para Neon/Render. |
@@ -163,7 +163,7 @@ Por severidade:
 | FUN-04 | Fechado | Microcopy de encerramento corrigida; sessão é registrada na última resposta. |
 | FUN-05 | Fechado | Rótulos do painel alinhados aos dados (sem prometer domínio que não existe). |
 | FUN-06 | Fechado | Rota de questão acessível e com validação de ID. |
-| FUN-07 | Fechado | Histórico de sessões deriva do histórico de tentativas, sem divergência. |
+| FUN-07 | Fechado (ressalva) | Sessões são um armazenamento próprio (`sessions:v1`), gravado apenas ao responder a última questão; se o aluno sai no meio, há tentativas sem sessão. `SessionHistory` mescla as duas fontes, mas não há deduplicação formal. Ver §19. |
 | FUN-08 | **Transferido** | 426 de 434 lições seguem o template padrão; 8 lições de Fundamentos mantêm estrutura estendida (pré-requisitos, exemplos resolvidos, exercícios, autoexplicação). O template mínimo está em [`CONTENT.md`](../CONTENT.md); a validação automática de seções não foi implementada. Backlog de conteúdo. |
 
 ---
@@ -201,7 +201,7 @@ Por severidade:
 | ID | Status | Evidência / decisão |
 |---|---|---|
 | UX-02 | Fechado | Feedback de progresso/salvamento uniforme entre prática, lição e histórico. |
-| UX-03 | Fechado | Tabelas com `<caption>`/`scope`, gráfico com alternativa textual e testes `jest-axe`. |
+| UX-03 | Fechado (ressalva) | `<caption>`/`scope`, alternativa textual e `jest-axe` existem, mas o fluxo de teclado do runner de questões (foco após responder; botão "Responder" desmontado) e o contraste do badge coral (10 px) não foram verificados; contraste corrigido em 14/12/2026 (ver §19). |
 | UX-04 | Fechado | Busca por habilidade na prática + hierarquia disciplina → tema → skill. |
 | UX-06 | Fechado | Cores de status em variáveis CSS; sem hex solto nos TSX. |
 
@@ -288,7 +288,35 @@ As Fases 2–7 registraram, no [`README.md`](README.md), os testes e medições 
 
 ---
 
-## 18. Conclusão
+## 18. Retificação de 14/12/2026 (revisão independente)
+
+Uma revisão posterior ao fechamento desta auditoria encontrou itens marcados como "Fechado" que não resistiam à verificação. Correções já aplicadas:
+
+- **PERF-03**: `force-dynamic` em todas as rotas de conteúdo tornava o `revalidate: 300` inerte; o Data Cache nunca atuava. Registro atualizado acima e em ADR-0020. A decisão de migrar para ISR (e aceitar cache de erro) segue pendente.
+- **CQ-05**: limiares estavam espalhados (60 literal no painel, 50 para pré-requisito, 45 para a barra) e "dominado" contava tentativas, não questões distintas. Agora existe `MIN_ATTEMPTS_FOR_DIAGNOSIS`, o domínio exige 2 questões distintas corretas na janela de 30 dias com ≥75%, o painel exige o mesmo mínimo antes de rotular "ponto fraco" (limiar unificado em `ACCURACY_LOW`) e os chips de disciplina/tema usam `accuracyChipClassName`.
+- **FUN-07**: "histórico deriva das tentativas sem divergência" superestimava; o que existe é um merge das duas fontes no cliente.
+- **UX-03**: `.nav-badge` (branco sobre `#e4572e`, ~3,6:1 em 10 px) foi escurecido para `#b23a16` (~5,4:1). O fluxo de foco de teclado no runner continua sem tratamento explícito.
+- **Novos:** 429 do rate limit agora é `application/problem+json` e o CORS roda antes do filtro (o navegador não vê mais erro de CORS no 429); erros de rota/método/tipo (404/405/415) deixam de virar 500 `INTERNAL_ERROR`; correção numérica reescrita (sem `Double.parseDouble`, sem frações com mais de 2 partes, milhar pt-BR `1.000` tratado como 1000, inteiros > 2^53 exatos); `inputMode="text"` no campo de resposta; `HelloController` removido; `inputMode`/metadados/`loading.tsx`/`error.tsx` adicionados; importador documentado como reconciliação com delete (não "upsert idempotente"); `start-dev.bat` aborta se a importação falhar; ADR-0016 marcado como parcialmente implementado.
+
+Contagens desta reexecução (80 fechados etc.) ficam como estavam para preservar o histórico; os quatro itens acima não são "Fechado" sem as ressalvas anotadas.
+
+## 19. Segunda rodada de revisão (14/12/2026)
+
+Uma segunda revisão apontou que a primeira rodada deixou passar problemas que só aparecem rodando as coisas:
+
+- **Rate limit efetivamente desligado por configuração (novo, crítico para disponibilidade).** Medido ao vivo: 35 POSTs de tentativa com entradas de `X-Forwarded-For` aleatórias resultaram em 30×400 + 5×429 — todos dentro do bucket de `127.0.0.1`. O `server.forward-headers-strategy=framework` não estava reescrevendo `RemoteAddr` (e, se estivesse, usaria a **primeira** entrada do XFF, que é a forjável). O filtro agora resolve o IP pela **última** entrada do `X-Forwarded-For` (a que o proxy mais próximo acrescenta), com fallback para o peer TCP, normalização IPv4-mapeado e agregação IPv6 por /64 (`ClientAddressResolver`); `app.rate-limit.trust-forwarded-for=false` para exposição direta. Verificado ao vivo: leftmost aleatório não escapa mais do limite e clientes distintos (rightmost distintos) têm buckets independentes.
+- **E2E não rodava desde a introdução do `output: 'standalone'`**: `npm start` (`next start`) não é suportado com standalone. `npm start` agora executa `scripts/prepare-standalone.mjs` + `node .next/standalone/server.js` — o mesmo artefato do Dockerfile — e o Playwright config aponta para ele. Resultado: **3/3 testes E2E verdes**, com banco isolado em `.pgdata/e2e` (porta 5435) e `global-setup` nunca reimporta num backend reaproveitado.
+- **`global-setup` do E2E quebrava no Windows**: argumento com espaço quebrado pelo `cmd.exe` e, depois, `testClasspath=all` carregava o `application.properties` de teste (que fixava `server.port=0` e H2/Flyway off), abortando o boot do backend — e `target/` desatualizado podia sombrear recursos. O `application.properties` de teste virou `application-test.properties` (perfil `test`) nos dois únicos testes que precisavam de H2; `npm run clean` não existe, então `mvn -f backend/pom.xml clean` é o remédio documentado em DEVELOPMENT.md.
+- **`LocalEmbeddedPostgresConfig` movido para `src/test`** e Zonky marcado como `test` no pom: o jar de produção caiu de ~162 MB para **57,3 MB** (verificado por inspeção do jar).
+- **ISR vs `force-dynamic` resolvido na prática:** as 7 rotas de conteúdo usam `await connection()` (`next/server`) em vez de `force-dynamic`. O `fetch` com `revalidate: 300` volta a valer (Data Cache), a build não depende da API no ar, e fetches que falham não são cacheados (ADR-0020 atualizado).
+- **ETag ganhou identificador de build** (`build-info` do plugin do Spring Boot): todo deploy invalida ETags antigos, mesmo se o formato dos DTOs mudar; o fallback é a versão de schema fixa.
+- **`DeleteGuard`** (retentor de remoção em massa) passou a abortar importações que removeriam ≥10 linhas e >20% de qualquer categoria, ou que apagariam um banco não vazio com snapshot vazio; `--plan` reconcilia e desfaz para auditoria. Limitação documentada: não cobre categorias com menos de 10 linhas.
+- **Focus no runner:** o botão "Próxima questão" recebe foco após a correção; o painel de resultado é `aria-live="polite"`; ao avançar, o foco volta ao enunciado.
+- **Fail-fast de build na Vercel:** `next.config.mjs` aborta a build quando `VERCEL` está definida sem `NEXT_PUBLIC_API_URL` (antes, o site subia silenciosamente apontando para localhost:8080).
+
+Nenhum destes itens estava corretamente "Fechado" antes desta rodada; os gates foram refeitos: `mvn verify` (100 testes, JaCoCo, SpotBugs), `frontend` lint/typecheck/test (46)/build, `format:check`, `test:e2e` 3/3, `npm audit` 0 vulnerabilidades.
+
+## 20. Conclusão
 
 As 12 auditorias foram reexecutadas contra a árvore atual. Os 89 achados estão classificados: 80 fechados, 7 aceitos com justificativa e 2 transferidos com destino. Não há P0 e não há P1 aberto sem decisão. As lacunas remanescentes são de **conteúdo** (questões e uniformização de 8 lições) e **operação** (reimport no Neon, deploy e validação do CI), não de engenharia das fases concluídas.
 

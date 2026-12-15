@@ -201,17 +201,14 @@ export default function PracticeLauncher({
     <div>
       <h1>Praticar</h1>
       <p className="lead">
-        Escolha disciplina, tema e habilidade. A dificuldade filtra as questões
-        no servidor e o gabarito só aparece depois da sua tentativa.
+        Escolha disciplina, tema e habilidade. O gabarito só aparece depois da
+        sua resposta.
       </p>
 
       {subjects.length === 0 ? (
         <div className="card empty">
           <h2>Catálogo vazio</h2>
-          <p>
-            Nenhum tema foi publicado ainda. Rode o importador de conteúdo ou
-            volte mais tarde.
-          </p>
+          <p>O conteúdo ainda está sendo preparado. Volte em breve.</p>
         </div>
       ) : (
         <div className="card narrow pad-lg">

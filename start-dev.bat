@@ -35,7 +35,7 @@ echo.
 
 echo [1/3] Iniciando o BACKEND em um novo terminal (porta 8080)...
 echo       PostgreSQL embutido na porta 5434 (dados em backend\.pgdata).
-start "projeto-aprender Backend" cmd /k "cd /d %~dp0backend && mvn spring-boot:run -Dspring-boot.run.profiles=local"
+start "projeto-aprender Backend" cmd /k "cd /d %~dp0backend && mvn spring-boot:run -Dspring-boot.run.profiles=local -Dspring-boot.run.testClasspath=all"
 
 echo [2/3] Iniciando o FRONTEND em um novo terminal (porta 3000)...
 start "projeto-aprender Frontend" cmd /k "cd /d %~dp0frontend && npm run dev"
@@ -64,7 +64,11 @@ echo.
 echo Importando conteudo de content\ para o banco local...
 call mvn -q -f "%~dp0tools\content-importer\pom.xml" compile exec:java -Ddb.url=jdbc:postgresql://localhost:5434/aprender -Ddb.user=postgres -Ddb.pass=
 if errorlevel 1 (
-    echo [AVISO] Nao foi possivel importar o conteudo. O app abre mesmo assim.
+    echo.
+    echo [ERRO] A importacao do conteudo falhou. O app NAO sera aberto.
+    echo        Corrija o erro acima e rode este script novamente.
+    pause
+    exit /b 1
 ) else (
     echo [OK] Conteudo importado.
 )

@@ -63,11 +63,20 @@ Não será criada tabela de staging nesta fase. O catálogo atual cabe com folga
 - Reimportar o mesmo checksum não cria novas versões nem altera conteúdo; ainda assim registra a execução para auditoria.
 - O checksum é a base do `ETag` de conteúdo (ADR-0019), não o ID da publicação, para que reimportações idênticas não invalidem caches.
 
-### 5. Saída e observabilidade
+### 5. Remoção em massa (freio de segurança)
+
+Antes de qualquer `DELETE`, o importador calcula o impacto da reconciliação e recusa a execução quando:
+
+- o snapshot está completamente vazio (nenhum subject/skill/questão) e o banco não está; ou
+- uma categoria (subjects, skills, questões ou lições) perderia pelo menos 10 linhas **e** mais de 20% do total existente.
+
+A recusa acontece antes de escrever, aborta a transação e não registra publicação. Para remoções legítimas há `--max-delete-percent=NN` (0–100) e `--allow-empty-snapshot`; `--plan` executa a reconciliação e desfaz, mostrando o que mudaria sem gravar nada.
+
+### 6. Saída e observabilidade
 
 - A execução emite um resumo estruturado: publicação, checksum, commit, duração e contagens.
 - Erros de validação são listados de forma acionável; erros de banco não expõem SQL ou credenciais no relatório público.
-- O código de saída é `0` apenas em sucesso completo.
+- O código de saída é `0` apenas em sucesso completo; a recusa do freio de remoção usa o código `2`.
 
 ## Alternativas consideradas
 

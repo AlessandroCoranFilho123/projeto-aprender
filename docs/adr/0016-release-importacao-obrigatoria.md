@@ -1,7 +1,7 @@
 # ADR 0016 — Release com importação obrigatória e observável
 
 - **Data:** 12/12/2026
-- **Status:** Aceita
+- **Status:** Aceita — implementação parcial (ver "Estado da implementação" ao final)
 - **Decisores:** Projeto Aprender — Fase 3 da remediação das auditorias
 - **Achados relacionados:** `ARQ-04`, `INF-03`, `DB-06`
 
@@ -83,3 +83,11 @@ Uma importação que falha depois de uma publicação boa não derruba a instân
 4. Com `EXPECTED_CONTENT_CHECKSUM` divergente, o readiness fica `DOWN`.
 5. `start-dev.bat` não abre o navegador quando a importação falha.
 6. O CI falha quando a importação do catálogo real quebra.
+
+## Estado da implementação (verificado em 14/12/2026)
+
+**Não implementado:** os itens 1–4 e 6. O código não contém readiness de catálogo (nem `/actuator/health/readiness` separado), nada lê `EXPECTED_CONTENT_CHECKSUM`, o Compose só oferece o serviço `importer` (perfil `import`) sem `migrate`/`content-import` nem dependências de release, e o CI sobe o importador apenas em `--validate-only`, sem publicar de verdade nem exigir publicação `succeeded`. O `/api/v1/health` atual é liveness simples.
+
+**Corrigido em 14/12/2026:** o item 5 — `start-dev.bat` agora aborta com erro quando a importação falha, em vez de abrir o navegador.
+
+Até que os itens 1–4 e 6 sejam implementados, o deploy de conteúdo em produção continua sendo um passo manual: `Flyway` (automático no backend) → importador → conferência de `/api/v1/roadmap` e de `catalog_publication`. Tratar esta ADR como objetivo de release, não como garantia existente.

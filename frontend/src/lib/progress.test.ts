@@ -10,6 +10,8 @@ import {
   attemptsForSkills,
   attemptsInLastDays,
   latestAttemptsByQuestion,
+  MASTERY_WINDOW_DAYS,
+  MIN_ATTEMPTS_FOR_DIAGNOSIS,
   masteredSkillIds,
   readAttempts,
   readSessions,
@@ -71,6 +73,46 @@ describe('progress', () => {
 
   it('marca habilidades dominadas somente com pelo menos 2 acertos de 75%', () => {
     expect([...masteredSkillIds(attempts)]).toEqual(['a']);
+  });
+
+  it('conta questões distintas de tentativas migradas de attempts:v1 para o domínio', () => {
+    // Migradas do v1: sem questionVersionId/versionNumber, mas com questionId.
+    const migrated: Attempt[] = ['q1', 'q2'].map((questionId, index) => ({
+      id: `legacy-${index}`,
+      skillId: 'a',
+      skillName: 'Habilidade A',
+      questionId,
+      correct: true,
+      at: new Date().toISOString(),
+      questionVersionId: null,
+      versionNumber: null,
+    }));
+
+    expect([...masteredSkillIds(migrated)]).toEqual(['a']);
+  });
+
+  it('não marca como dominada a mesma questão repetida', () => {
+    const repeated: Attempt[] = Array.from({ length: 4 }, (_, index) => ({
+      ...attempts[0],
+      id: `repetida-${index}`,
+      questionId: 'q1',
+    }));
+
+    expect([...masteredSkillIds(repeated)]).toEqual([]);
+  });
+
+  it('exige duas questões distintas recentes para marcar domínio', () => {
+    const old = new Date();
+    old.setDate(old.getDate() - (MASTERY_WINDOW_DAYS + 1));
+    const stale: Attempt[] = ['q1', 'q2'].map((questionId, index) => ({
+      ...attempts[0],
+      id: `antiga-${index}`,
+      questionId,
+      at: old.toISOString(),
+    }));
+
+    expect([...masteredSkillIds(stale)]).toEqual([]);
+    expect(MIN_ATTEMPTS_FOR_DIAGNOSIS).toBe(2);
   });
 
   it('devolve a contagem dos últimos sete dias', () => {

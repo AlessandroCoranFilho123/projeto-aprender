@@ -70,6 +70,12 @@ versionado. A aplicacao escuta em `0.0.0.0:$PORT`.
 Na primeira subida o Flyway aplica `V1` e `V2` no banco vazio. O Render so
 considera o servico saudavel quando `/api/v1/health` responde `{"status":"UP"}`.
 
+Nota: `/api/v1/health` e apenas liveness. A ADR-0016 (readiness que exige
+publicacao `succeeded` e `EXPECTED_CONTENT_CHECKSUM` em producao) ainda nao
+esta implementada, entao uma instancia sem catalogo importado responde
+`UP`. Apos importar, confira tambem `catalog_publication` e
+`/api/v1/roadmap` antes de divulgar a URL.
+
 ## 3. Importar o conteudo no Neon
 
 O schema e criado pelo backend; depois importe o conteudo versionado em
@@ -83,8 +89,30 @@ mvn -f tools/content-importer/pom.xml exec:java
 ```
 
 Alternativa: preencha `APP_DB_URL`, `APP_DB_USER` e `APP_DB_PASSWORD` em um
-`.env` local e carregue antes de rodar o Maven. O importador valida o pacote,
-usa uma transacao e pode ser executado novamente (upsert idempotente).
+`.env` local e carregue antes de rodar o Maven.
+
+**Cuidado:** desde a ADR-0015 o importador **reconcilia**, nao apenas faz
+upsert: o que estiver no banco e nao estiver no snapshot de `content/` e
+**removido**. Rode sempre a partir do repositorio completo e na branch
+correta, valide o catalogo antes (`--validate-only`) e, antes da primeira
+execucao em producao (ou de qualquer importacao com risco de perda), tire um
+backup do Neon. Uma importacao parcial criada por `content/` incompleto apaga
+o que falta no snapshot.
+
+Vale validar a intencao da execucao sem tocar no banco? Use
+`--validate-only` (valida o pacote, nao compara com o banco) e, antes de
+reconciliar, confira `catalog_publication` e o checksum do ultimo sucesso.
+Para ver exatamente o que seria removido, rode com `--plan`: o importador
+reconcilia e desfaz a transacao no final, sem gravar nada (nenhuma publicacao
+e registrada). Desde que o retentor foi adicionado, uma importacao que
+removeria mais de 20% (e pelo menos 10 linhas) de qualquer categoria —
+subjects, skills, questoes ou licoes — e recusada com orientacao; para
+confirmar uma remocao legitima use `--max-delete-percent=NN` (0-100) ou, para
+zerar o catalogo, `--allow-empty-snapshot`. Ao rodar `--plan` (ou qualquer
+importacao) contra o Neon, lembre que a transacao segura o advisory lock por
+todo o diff: rode fora de pico ou com a producao estavel, e prefira CI/staging
+para simulacoes grandes. O freio nao cobre categorias pequenas (<10 linhas):
+revise o diff do snapshot nessas categorias antes de importar.
 
 Outra alternativa local, sem Java instalado, usa o Compose (banco e importador
 na mesma rede). O profile `import` nao sobe com o `docker compose up` normal:
@@ -117,6 +145,8 @@ Variaveis de ambiente (Production, e Preview se quiser testar previews):
 `NEXT_PUBLIC_API_URL` e embutida no build: depois de alterar, faca **Redeploy**
 (nao basta salvar a variavel). O valor deve ser a URL publica do Render, sem
 barra final. `NEXT_PUBLIC_*` e publica por definicao; nunca coloque segredo nela.
+Se a variavel faltar no build da Vercel, o build falha de proposito
+(`next.config.mjs`) em vez de subir um bundle apontando para `localhost:8080`.
 
 Para previews da Vercel, o dominio muda a cada deploy. Se precisar que o
 navegador chame a API a partir de um preview, adicione o dominio de preview em

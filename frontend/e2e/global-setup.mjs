@@ -1,6 +1,11 @@
 // Sobe o backend (PostgreSQL embutido + Flyway) e importa o conteúdo antes
-// dos testes E2E. Idempotente: se o backend já responde, reutiliza em vez de
-// subir outro processo. O frontend é gerenciado pelo `webServer` do Playwright.
+// dos testes E2E. Idempotente: se o backend já responde, NÃO importa de novo
+// (veja abaixo) — importar às cegas reconciliaria o banco de desenvolvimento.
+//
+// Isolamento: quando o próprio setup inicia o backend, ele usa um banco
+// separado do de desenvolvimento (.pgdata/e2e, porta 5435). Se um backend já
+// estiver ouvindo em 8080 (desenvolvimento), o setup reutiliza sem reimportar
+// e avisa: o E2E então roda sobre o banco que esse backend usa.
 import { spawn, spawnSync } from 'node:child_process';
 import { mkdirSync, openSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -12,6 +17,8 @@ const repoRoot = path.resolve(frontendDir, '..');
 const logsDir = path.join(here, '.logs');
 const stateFile = path.join(here, '.state.json');
 const API = process.env.E2E_API_URL ?? 'http://127.0.0.1:8080';
+const E2E_PG_PORT = Number(process.env.E2E_PG_PORT ?? 5435);
+const E2E_DATA_DIR = path.join(repoRoot, 'backend', '.pgdata', 'e2e');
 const isWin = process.platform === 'win32';
 const mvn = isWin ? 'mvn.cmd' : 'mvn';
 
@@ -31,12 +38,22 @@ export default async function globalSetup() {
 
   if (await isHealthy()) {
     writeFileSync(stateFile, JSON.stringify({ reused: true }));
-    console.log('[e2e] backend já responde; reutilizando instância existente.');
+    console.warn(
+      '[e2e] AVISO: um backend já responde em ' +
+        `${API}; ele será reutilizado SEM reimportar. ` +
+        'Se quiser um banco isolado, pare-o e rode de novo (o setup cria .pgdata/e2e).'
+    );
     return;
   }
 
   const out = openSync(path.join(logsDir, 'backend.log'), 'a');
   const err = openSync(path.join(logsDir, 'backend.err.log'), 'a');
+  // Os argumentos com espacos nao sobrevivem ao cmd.exe, entao as
+  // propriedades vao via SPRING_APPLICATION_JSON (JSON compacto, um token so).
+  const springJson = JSON.stringify({
+    'app.embedded-postgres.port': E2E_PG_PORT,
+    'app.embedded-postgres.data-dir': E2E_DATA_DIR.replaceAll('\\', '/'),
+  });
   const child = spawn(
     mvn,
     [
@@ -45,11 +62,19 @@ export default async function globalSetup() {
       'pom.xml',
       'spring-boot:run',
       '-Dspring-boot.run.profiles=local',
+      '-Dspring-boot.run.testClasspath=all',
     ],
     {
       cwd: path.join(repoRoot, 'backend'),
       detached: !isWin,
       shell: isWin,
+      // PORT explícito: um PORT vazio herdado do shell venceria o default do
+      // application.properties (${PORT:8080} resolve para vazio -> porta 0).
+      env: {
+        ...process.env,
+        SPRING_APPLICATION_JSON: springJson,
+        PORT: '8080',
+      },
       stdio: ['ignore', out, err],
     }
   );
@@ -70,7 +95,7 @@ export default async function globalSetup() {
     );
   }
 
-  // Importa o conteúdo de forma idempotente (snapshot reconciliado, ADR-0015).
+  // Importa o conteúdo no banco de E2E (porta própria), nunca no .pgdata/dev.
   const importer = spawnSync(
     mvn,
     [
@@ -79,7 +104,7 @@ export default async function globalSetup() {
       path.join('tools', 'content-importer', 'pom.xml'),
       'compile',
       'exec:java',
-      '-Ddb.url=jdbc:postgresql://localhost:5434/aprender',
+      `-Ddb.url=jdbc:postgresql://localhost:${E2E_PG_PORT}/aprender`,
       '-Ddb.user=postgres',
       '-Ddb.pass=',
     ],
@@ -90,5 +115,7 @@ export default async function globalSetup() {
   }
 
   writeFileSync(stateFile, JSON.stringify({ pid: child.pid, reused: false }));
-  console.log(`[e2e] backend no ar (pid ${child.pid}) e conteúdo importado.`);
+  console.log(
+    `[e2e] backend no ar (pid ${child.pid}) com banco isolado em .pgdata/e2e (porta ${E2E_PG_PORT}); conteúdo importado.`
+  );
 }

@@ -19,6 +19,8 @@ export default defineConfig({
   },
   webServer: {
     // Requer `npm run build` antes (o script test:e2e já encadeia o build).
+    // `npm start` sobe o servidor standalone (node .next/standalone/server.js),
+    // o mesmo artefato que o Dockerfile executa.
     command: 'npm run start',
     url: baseURL,
     timeout: 120_000,

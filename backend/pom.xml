@@ -8,7 +8,7 @@
     <artifactId>backend</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>aprender-backend</name>
-    <description>Aprender+ backend — Java 21, Spring Boot</description>
+    <description>Projeto Aprender backend — Java 21, Spring Boot</description>
 
     <parent>
         <groupId>org.springframework.boot</groupId>
@@ -56,11 +56,17 @@
             <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
             <version>3.2.1</version>
         </dependency>
-        <!-- Banco de desenvolvimento sem instalacao (perfil local) -->
+        <!--
+        PostgreSQL embutido (Zonky): apenas para testes e para o perfil local.
+        Fica fora do jar de producao (~107 MB de binarios de quatro plataformas);
+        para rodar localmente, use -Dspring-boot.run.testClasspath=all, que
+        inclui as classes de teste e as dependencias de teste no spring-boot:run.
+        -->
         <dependency>
             <groupId>io.zonky.test</groupId>
             <artifactId>embedded-postgres</artifactId>
             <version>2.2.3</version>
+            <scope>test</scope>
         </dependency>
         <dependency>
             <groupId>com.h2database</groupId>
@@ -81,6 +87,15 @@
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
+                <executions>
+                    <!-- Gera META-INF/build-info.properties: usado no ETag
+                         para invalidar caches entre deploys. -->
+                    <execution>
+                        <goals>
+                            <goal>build-info</goal>
+                        </goals>
+                    </execution>
+                </executions>
             </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>

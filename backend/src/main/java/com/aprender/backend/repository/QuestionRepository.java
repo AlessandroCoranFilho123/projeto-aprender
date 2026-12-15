@@ -15,10 +15,6 @@ public interface QuestionRepository extends JpaRepository<Question, UUID> {
             + "where qs.skillId = :skillId")
     List<Question> findBySkillId(@Param("skillId") UUID skillId);
 
-    @Query("select q.id from Question q join QuestionSkill qs on qs.questionId = q.id "
-            + "where qs.skillId = :skillId")
-    List<UUID> findIdsBySkillId(@Param("skillId") UUID skillId);
-
     @Query(value = "SELECT q.* FROM question q "
             + "JOIN question_skill qs ON qs.question_id = q.id "
             + "WHERE qs.skill_id = :skillId ORDER BY random() LIMIT :limit",
