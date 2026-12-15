@@ -3,12 +3,6 @@ skill: mat28-ortogonalizacao-de-gram-schmidt
 title: "Ortogonalização de Gram-Schmidt"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de construir bases ortogonais e ortonormais.
-
-## Teoria
-
 A álgebra linear estuda espaços vetoriais, transformações lineares e suas representações matriciais. Base, dimensão e autovalores revelam a estrutura dos espaços.
 
 No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
@@ -30,31 +24,4 @@ No nível avançado, espera-se que você conecte o tópico a definições mais g
 - Autovalor: $Av=\lambda v$, com $v\ne0$.
 - Polinômio característico: $\det(A-\lambda I)=0$.
 
-## Como estudar e resolver
-
-1. Identifique o espaço vetorial e o conjunto de vetores.
-2. Teste independência linear e geração.
-3. Determine uma base e a dimensão.
-4. Para autovalores, resolva $\det(A-\lambda I)=0$.
-
-## Exemplo
-
 **Exemplo.** Os vetores $(1,0)$ e $(0,1)$ formam a base canônica de $\mathbb{R}^2$, que tem dimensão $2$.
-
-## Erros comuns
-
-- Confundir independência linear com ortogonalidade.
-- Achar que todo conjunto gerador é base.
-- Esquecer que autovetores não podem ser nulos.
-
-## Conexões
-
-- **Pré-requisito:** Espaços com produto interno
-- **Próximo passo:** Formas quadráticas
-
-## Resumo
-
-- Ortogonalização de Gram-Schmidt faz parte de Álgebra linear — espaços vetoriais e transformações.
-- O objetivo principal é construir bases ortogonais e ortonormais.
-- Antes dele, revise **Espaços com produto interno**.
-- Depois, siga para **Formas quadráticas**.

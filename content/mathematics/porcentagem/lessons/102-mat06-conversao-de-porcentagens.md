@@ -3,12 +3,6 @@ skill: mat06-conversao-de-porcentagens
 title: "Conversão de porcentagens"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de converter porcentagens em frações e números decimais.
-
-## Teoria
-
 Porcentagem é uma razão com denominador 100. Ela padroniza comparações e aparece em descontos, aumentos, juros, impostos e variações.
 
 No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
@@ -29,35 +23,8 @@ No nível básico, a prioridade é compreender o significado, reconhecer os elem
 - Aumento de $p\%$: fator $1+\frac{p}{100}$. Desconto de $p\%$: fator $1-\frac{p}{100}$.
 - Variação percentual $=\frac{\text{valor final}-\text{valor inicial}}{\text{valor inicial}}\times100\%$.
 
-## Como estudar e resolver
-
-1. Converta a porcentagem em decimal ou fração.
-2. Identifique o valor de referência (o todo).
-3. Aplique o fator multiplicativo adequado.
-4. Em variações sucessivas, multiplique todos os fatores antes de calcular o total.
-
-## Exemplo
-
 **Exemplo.** Calcule $15\%$ de $240$ e depois um aumento de $10\%$.
 
 $$0{,}15\times240=36.$$
 
 Aumento: $240\times1{,}10=264$.
-
-## Erros comuns
-
-- Somar taxas sucessivas em vez de multiplicar fatores.
-- Usar o valor final como base da variação percentual.
-- Esquecer que $100\%$ representa o inteiro.
-
-## Conexões
-
-- **Pré-requisito:** Conceito de porcentagem
-- **Próximo passo:** Cálculo de porcentagens
-
-## Resumo
-
-- Conversão de porcentagens faz parte de Porcentagem — cálculos percentuais e aplicações.
-- O objetivo principal é converter porcentagens em frações e números decimais.
-- Antes dele, revise **Conceito de porcentagem**.
-- Depois, siga para **Cálculo de porcentagens**.

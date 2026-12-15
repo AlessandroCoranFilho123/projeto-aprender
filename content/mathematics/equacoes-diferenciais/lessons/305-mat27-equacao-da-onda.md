@@ -3,12 +3,6 @@ skill: mat27-equacao-da-onda
 title: "Equação da onda"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de modelar fenômenos de propagação de ondas.
-
-## Teoria
-
 Equações diferenciais relacionam uma função desconhecida às suas derivadas. Elas modelam crescimento, decaimento, oscilações e sistemas dinâmicos.
 
 No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
@@ -29,33 +23,6 @@ No nível avançado, espera-se que você conecte o tópico a definições mais g
 - Linear de 1ª ordem: $y'+P(x)y=Q(x)$; fator integrante $\mu=e^{\int P(x)dx}$.
 - Laplace: $\mathcal{L}\{y'\}=sY(s)-y(0)$.
 
-## Como estudar e resolver
-
-1. Classifique a equação: ordem, linearidade, separabilidade.
-2. Escolha o método de solução adequado.
-3. Encontre a solução geral e aplique as condições iniciais.
-4. Verifique substituindo a solução na equação original.
-
-## Exemplo
-
 **Exemplo.** Resolva $y'=2y$.
 
 $$\frac{dy}{y}=2\,dx\Rightarrow\ln|y|=2x+C\Rightarrow y=Ce^{2x}.$$
-
-## Erros comuns
-
-- Perder a solução constante ao separar variáveis.
-- Esquecer a constante de integração.
-- Aplicar a transformada de Laplace sem as condições iniciais.
-
-## Conexões
-
-- **Pré-requisito:** Equação do calor
-- **Próximo passo:** Equação de Laplace
-
-## Resumo
-
-- Equação da onda faz parte de Equações diferenciais — modelagem de fenômenos dinâmicos.
-- O objetivo principal é modelar fenômenos de propagação de ondas.
-- Antes dele, revise **Equação do calor**.
-- Depois, siga para **Equação de Laplace**.

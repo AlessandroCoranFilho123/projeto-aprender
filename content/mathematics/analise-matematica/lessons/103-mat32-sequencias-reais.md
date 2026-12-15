@@ -3,12 +3,6 @@ skill: mat32-sequencias-reais
 title: "Sequências reais"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de estudar convergência, divergência e limites de sequências.
-
-## Teoria
-
 A análise matemática fundamenta o cálculo com definições rigorosas de limite, continuidade, convergência e completude. Ela substitui intuições por demonstrações.
 
 No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
@@ -30,31 +24,4 @@ No nível básico, a prioridade é compreender o significado, reconhecer os elem
 - Critério da razão: se $\lim|a_{n+1}/a_n|<1$, a série converge.
 - Critério da comparação: se $0\le a_n\le b_n$ e $\sum b_n$ converge, então $\sum a_n$ converge.
 
-## Como estudar e resolver
-
-1. Escreva as definições com quantificadores.
-2. Escolha o critério de convergência adequado.
-3. Manipule desigualdades para encontrar o limite ou a cota.
-4. Conclua com justificativa formal, não apenas com exemplos.
-
-## Exemplo
-
 **Exemplo.** $a_n=1/n$ converge para $0$.
-
-## Erros comuns
-
-- Provar com exemplos em vez de demonstração geral.
-- Trocar a ordem dos quantificadores em definições.
-- Confundir convergência absoluta com condicional.
-
-## Conexões
-
-- **Pré-requisito:** Supremo e ínfimo
-- **Próximo passo:** Continuidade rigorosa
-
-## Resumo
-
-- Sequências reais faz parte de Análise matemática — fundamentos rigorosos do cálculo.
-- O objetivo principal é estudar convergência, divergência e limites de sequências.
-- Antes dele, revise **Supremo e ínfimo**.
-- Depois, siga para **Continuidade rigorosa**.

@@ -1,48 +1,35 @@
 ---
 skill: nat-add-multi-digit
-title: "Adição com retenção"
+title: "AdiÃ§Ã£o com retenÃ§Ã£o"
 ---
 
-## Objetivo
+Quando somamos nÃºmeros de vÃ¡rios dÃ­gitos, alinhamos as unidades embaixo de unidades, dezenas embaixo de dezenas, e somamos coluna por coluna, da direita para a esquerda.
 
-Ao final desta lição, você será capaz de somar números de vários dígitos com transporte (retenção) de unidades para dezenas e de dezenas para centenas.
+Se uma coluna der 10 ou mais, **retenimos** (transportamos) 1 para a coluna Ã  esquerda.
 
-## Pré-requisitos
-
-Você já deve dominar a adição de um dígito (até 9 + 9).
-
-## Teoria
-
-Quando somamos números de vários dígitos, alinhamos as unidades embaixo de unidades, dezenas embaixo de dezenas, e somamos coluna por coluna, da direita para a esquerda.
-
-Se uma coluna der 10 ou mais, **retenimos** (transportamos) 1 para a coluna à esquerda.
-
-### Exemplo com retenção
+### Exemplo com retenÃ§Ã£o
 
 $$
-\begin{array}{c@{\,}c@{\,}c}
- & 1 &  \\ \cline{2-3}
- & 2 & 7 \\
-+ & 3 & 5 \\ \cline{2-3}
+\begin{array}{c r r}
+ & \overset{1}{2} & 7 \\
++ & 3 & 5 \\ \hline
  & 6 & 2
 \end{array}
 $$
 
 Passo a passo:
 
-1. Unidades: $7 + 5 = 12$. Escreve-se 2 e retém-se 1 para as dezenas.
-2. Dezenas: $2 + 3 + 1$ (da retenção) $= 6$.
+1. Unidades: $7 + 5 = 12$. Escreve-se 2 e retÃ©m-se 1 para as dezenas.
+2. Dezenas: $2 + 3 + 1$ (da retenÃ§Ã£o) $= 6$.
 
 Resultado: $27 + 35 = 62$.
 
-## Exemplos resolvidos
-
 ### Exemplo 1
 
-Quanto é $46 + 28$?
+Quanto Ã© $46 + 28$?
 
-Resolução:
-- Unidades: $6 + 8 = 14$, escreve 4 e retém 1.
+ResoluÃ§Ã£o:
+- Unidades: $6 + 8 = 14$, escreve 4 e retÃ©m 1.
 - Dezenas: $4 + 2 + 1 = 7$.
 
 $$
@@ -51,25 +38,13 @@ $$
 
 ### Exemplo 2
 
-Quanto é $128 + 75$?
+Quanto Ã© $128 + 75$?
 
-Resolução:
-- Unidades: $8 + 5 = 13$, escreve 3 e retém 1.
-- Dezenas: $2 + 7 + 1 = 10$, escreve 0 e retém 1.
+ResoluÃ§Ã£o:
+- Unidades: $8 + 5 = 13$, escreve 3 e retÃ©m 1.
+- Dezenas: $2 + 7 + 1 = 10$, escreve 0 e retÃ©m 1.
 - Centenas: $1 + 1 = 2$.
 
 $$
 128 + 75 = 203
 $$
-
-## Exercícios
-
-Responda as questões a seguir. Tente resolver antes de olhar a teoria novamente.
-
-1. Quanto é $27 + 35$?
-2. Qual é o resultado de $46 + 28$?
-3. Qual é o resultado de $128 + 75$?
-
-## Autoexplicação (opcional)
-
-Tente explicar com suas palavras: o que acontece quando a soma de uma coluna passa de 9?

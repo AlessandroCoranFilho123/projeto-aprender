@@ -3,12 +3,6 @@ skill: mat23-matriz-identidade
 title: "Matriz identidade"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de compreender a matriz que funciona como elemento neutro da multiplicação matricial.
-
-## Teoria
-
 Matrizes organizam números em linhas e colunas e representam transformações lineares. Operações matriciais e determinantes sintetizam sistemas e mudanças de base.
 
 No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
@@ -29,33 +23,6 @@ No nível intermediário, você deve combinar esse conceito com os anteriores, e
 - $A^{-1}=\frac{1}{\det A}\operatorname{adj}(A)$.
 - $A\mathbf{x}=\mathbf{b}$ representa um sistema linear.
 
-## Como estudar e resolver
-
-1. Verifique as dimensões antes de operar.
-2. Para multiplicar, combine linha por coluna.
-3. Calcule determinantes e verifique se a matriz é invertível.
-4. Interprete o resultado como transformação ou sistema.
-
-## Exemplo
-
 **Exemplo.** Calcule o determinante de $A=\begin{pmatrix}2&3\\1&4\end{pmatrix}$.
 
 $$\det A=2\cdot4-3\cdot1=5.$$
-
-## Erros comuns
-
-- Multiplicar matrizes na ordem trocada.
-- Achar que toda matriz quadrada é invertível.
-- Somar matrizes de dimensões diferentes.
-
-## Conexões
-
-- **Pré-requisito:** Matriz transposta
-- **Próximo passo:** Determinantes
-
-## Resumo
-
-- Matriz identidade faz parte de Matrizes e determinantes — estruturas numéricas organizadas.
-- O objetivo principal é compreender a matriz que funciona como elemento neutro da multiplicação matricial.
-- Antes dele, revise **Matriz transposta**.
-- Depois, siga para **Determinantes**.

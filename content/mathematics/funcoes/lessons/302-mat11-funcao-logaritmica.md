@@ -3,12 +3,6 @@ skill: mat11-funcao-logaritmica
 title: "Função logarítmica"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de estudar funções logarítmicas, domínio, imagem e propriedades.
-
-## Teoria
-
 Funções descrevem como uma variável depende de outra. Elas conectam tabelas, fórmulas e gráficos e permitem modelar variações.
 
 No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
@@ -30,31 +24,4 @@ No nível avançado, espera-se que você conecte o tópico a definições mais g
 - Função quadrática: $f(x)=ax^2+bx+c$, vértice em $x_v=-b/(2a)$.
 - Composição: $(f\circ g)(x)=f(g(x))$.
 
-## Como estudar e resolver
-
-1. Determine o domínio observando restrições como denominador zero e raiz de negativo.
-2. Calcule alguns pares ordenados para reconhecer o formato do gráfico.
-3. Identifique crescimento, decrescimento, raízes e extremos.
-4. Interprete o resultado no contexto do problema.
-
-## Exemplo
-
 **Exemplo.** $\log_2 8=3$ porque $2^3=8$.
-
-## Erros comuns
-
-- Confundir $f(x)$ com a multiplicação de $f$ por $x$.
-- Ignorar restrições de domínio.
-- Trocar a ordem na composição de funções.
-
-## Conexões
-
-- **Pré-requisito:** Função exponencial
-- **Próximo passo:** Funções trigonométricas
-
-## Resumo
-
-- Função logarítmica faz parte de Funções — relações entre variáveis.
-- O objetivo principal é estudar funções logarítmicas, domínio, imagem e propriedades.
-- Antes dele, revise **Função exponencial**.
-- Depois, siga para **Funções trigonométricas**.

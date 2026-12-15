@@ -3,12 +3,6 @@ skill: mat32-teoremas-de-cauchy-e-residuos
 title: "Teoremas de Cauchy e resíduos"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de aplicar propriedades de funções complexas para resolver integrais e investigar singularidades.
-
-## Teoria
-
 A análise matemática fundamenta o cálculo com definições rigorosas de limite, continuidade, convergência e completude. Ela substitui intuições por demonstrações.
 
 No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
@@ -29,33 +23,6 @@ No nível avançado, espera-se que você conecte o tópico a definições mais g
 - Critério da razão: se $\lim|a_{n+1}/a_n|<1$, a série converge.
 - Critério da comparação: se $0\le a_n\le b_n$ e $\sum b_n$ converge, então $\sum a_n$ converge.
 
-## Como estudar e resolver
-
-1. Escreva as definições com quantificadores.
-2. Escolha o critério de convergência adequado.
-3. Manipule desigualdades para encontrar o limite ou a cota.
-4. Conclua com justificativa formal, não apenas com exemplos.
-
-## Exemplo
-
 **Exemplo.** Mostre que $\lim_{n\to\infty}\frac1n=0$.
 
 Dado $\varepsilon>0$, escolha $N>1/\varepsilon$. Para $n>N$, $|1/n-0|<\varepsilon$.
-
-## Erros comuns
-
-- Provar com exemplos em vez de demonstração geral.
-- Trocar a ordem dos quantificadores em definições.
-- Confundir convergência absoluta com condicional.
-
-## Conexões
-
-- **Pré-requisito:** Análise complexa
-- **Próximo passo:** pratique com questões e revisões.
-
-## Resumo
-
-- Teoremas de Cauchy e resíduos faz parte de Análise matemática — fundamentos rigorosos do cálculo.
-- O objetivo principal é aplicar propriedades de funções complexas para resolver integrais e investigar singularidades.
-- Antes dele, revise **Análise complexa**.
-- Ao terminar, pratique com questões e revise os erros.

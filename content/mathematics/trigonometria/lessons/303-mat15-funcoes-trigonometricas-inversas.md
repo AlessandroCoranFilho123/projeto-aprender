@@ -3,12 +3,6 @@ skill: mat15-funcoes-trigonometricas-inversas
 title: "Funções trigonométricas inversas"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de estudar arco-seno, arco-cosseno e arco-tangente.
-
-## Teoria
-
 A trigonometria relaciona ângulos, lados e funções periódicas. Ela conecta triângulos retângulos, o círculo unitário e fenômenos que se repetem.
 
 No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
@@ -30,33 +24,6 @@ No nível avançado, espera-se que você conecte o tópico a definições mais g
 - Lei dos senos: $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$.
 - Lei dos cossenos: $c^2=a^2+b^2-2ab\cos C$.
 
-## Como estudar e resolver
-
-1. Desenhe o triângulo e identifique ângulos e lados conhecidos.
-2. Escolha a razão trigonométrica ou a lei adequada.
-3. Substitua os valores e resolva a equação.
-4. Verifique se o resultado é compatível com o desenho e com o quadrante.
-
-## Exemplo
-
 **Exemplo.** Em um triângulo retângulo, o cateto oposto a $30^\circ$ mede $5$ cm. Qual é a hipotenusa?
 
 $$\sin30^\circ=\frac{5}{h}\Rightarrow \frac12=\frac{5}{h}\Rightarrow h=10\text{ cm}.$$
-
-## Erros comuns
-
-- Usar o cateto errado em seno ou cosseno.
-- Esquecer o sinal da função conforme o quadrante.
-- Aplicar a lei dos senos em triângulos sem ângulo conhecido.
-
-## Conexões
-
-- **Pré-requisito:** Inequações trigonométricas
-- **Próximo passo:** Séries de Fourier
-
-## Resumo
-
-- Funções trigonométricas inversas faz parte de Trigonometria — relações entre ângulos e medidas.
-- O objetivo principal é estudar arco-seno, arco-cosseno e arco-tangente.
-- Antes dele, revise **Inequações trigonométricas**.
-- Depois, siga para **Séries de Fourier**.
