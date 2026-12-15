@@ -26,6 +26,7 @@ const API_TIMEOUT_MS = 12_000;
 // novamente os campos: o gate de drift mantem estes aliases sincronizados.
 export type Subject = components['schemas']['SubjectDTO'];
 export type RoadmapSubject = components['schemas']['RoadmapSubjectDTO'];
+export type SubjectResource = components['schemas']['SubjectResourceDTO'];
 export type Skill = components['schemas']['SkillDTO'];
 export type Lesson = components['schemas']['LessonDTO'];
 export type Question = components['schemas']['QuestionDTO'];

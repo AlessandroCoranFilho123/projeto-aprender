@@ -39,6 +39,14 @@ order_index: 1
 title: "Fundamentos — números e operações básicas"
 description: "Trilha completa de Fundamentos."
 
+resources:
+  - title: "Toda Matéria — Frações"
+    url: "https://www.todamateria.com.br/fracoes/"
+    kind: article
+  - title: "Vídeo: frações em 11 minutos (Sandro Curió)"
+    url: "https://www.youtube.com/watch?v=BWFnqKYxgMo"
+    kind: video
+
 skills:
   - id: nat-numeros-naturais
     name: "Números naturais e contagem"
@@ -60,6 +68,10 @@ skills:
 | `order_index` | sim | Inteiro não negativo; ordena o tema dentro da disciplina |
 | `title` | sim | Título exibido na interface |
 | `description` | não | Texto de apoio |
+| `resources` | sim | Lista não vazia de vídeos e/ou leituras externas do tema |
+| `resources[].title` | sim | Título exibido no link |
+| `resources[].url` | sim | URL absoluta `http(s)`; sem duplicatas dentro do tema |
+| `resources[].kind` | sim | `video` (apenas YouTube) ou `article` (blog, curso ou referência) |
 | `skills` | sim | Lista não vazia |
 | `skills[].id` | sim | Código único **global**; estável para sempre |
 | `skills[].name` | sim | Nome exibido |
@@ -68,6 +80,12 @@ skills:
 | `skills[].prerequisites` | não | Lista de códigos de skill existentes; o grafo global deve ser acíclico |
 
 Não renomeie o `id` de uma skill existente: ele determina o UUID (`UUID.nameUUIDFromBytes(code)`), o vínculo com lições/questões e o progresso no navegador. Prefira criar uma nova skill e ajustar os pré-requisitos.
+
+### 2.1 Recursos externos do tema
+
+Cada tema deve apontar para **pelo menos um** vídeo do YouTube ou leitura externa (blog, curso ou referência). O importador valida que `url` é absoluta e usa `http(s)`, que `kind` é `video` ou `article`, que vídeos usam um domínio do YouTube e que não há URLs duplicadas no mesmo tema. O limite é de 20 recursos por tema.
+
+O conteúdo **não é embutido** na aplicação: não use iframe, player ou cópia do texto. A página do tema apenas mostra o link, que abre em outra aba com `rel="noopener noreferrer"`. O botão "Marcar como visto" grava a URL em `localStorage` (`projeto-aprender:resources:v1`), sem chamada de escrita à API e sem autenticação.
 
 ---
 

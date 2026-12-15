@@ -159,6 +159,7 @@ class ContentImporterTest {
 
         try (Connection conn = DriverManager.getConnection(jdbcUrl, "postgres", "")) {
             assertEquals(2, count(conn, "content_node"));
+            assertEquals(3, count(conn, "subject_resource"));
             assertEquals(3, count(conn, "skill"));
             assertEquals(1, count(conn, "skill_prerequisite"));
             assertEquals(2, count(conn, "lesson"));
@@ -173,6 +174,7 @@ class ContentImporterTest {
 
         try (Connection conn = DriverManager.getConnection(jdbcUrl, "postgres", "")) {
             assertEquals(1, count(conn, "content_node"));
+            assertEquals(2, count(conn, "subject_resource"));
             assertEquals(2, count(conn, "skill"));
             assertEquals(1, count(conn, "lesson"));
             assertEquals(3, count(conn, "question"));
@@ -192,6 +194,7 @@ class ContentImporterTest {
 
         try (Connection conn = DriverManager.getConnection(jdbcUrl, "postgres", "")) {
             assertEquals(1, count(conn, "content_node"));
+            assertEquals(1, count(conn, "subject_resource"));
             assertEquals(1, count(conn, "skill"));
             assertEquals(0, count(conn, "skill_prerequisite"));
             assertEquals(0, count(conn, "lesson"));
@@ -199,6 +202,14 @@ class ContentImporterTest {
             assertEquals(3, count(conn, "question_version"));
             assertEquals(2, count(conn, "question_skill"));
             assertEquals(4, count(conn, "question_option"));
+
+            try (Statement statement = conn.createStatement();
+                 ResultSet rs = statement.executeQuery(
+                         "select title from subject_resource")) {
+                assertTrue(rs.next());
+                assertEquals("Somatemática — Fundamentos atualizado", rs.getString("title"));
+                assertFalse(rs.next());
+            }
 
             try (Statement statement = conn.createStatement();
                  ResultSet rs = statement.executeQuery(
@@ -339,6 +350,7 @@ class ContentImporterTest {
 
     private static void assertRowCounts(Connection conn) throws SQLException {
         assertEquals(1, count(conn, "content_node"));
+        assertEquals(2, count(conn, "subject_resource"));
         assertEquals(2, count(conn, "skill"));
         assertEquals(1, count(conn, "skill_prerequisite"));
         assertEquals(1, count(conn, "lesson"));
@@ -416,6 +428,13 @@ class ContentImporterTest {
                 title: Fundamentos de Matemática
                 description: Pack de teste do importador
                 order_index: 1
+                resources:
+                  - title: Somatemática — Fundamentos
+                    url: https://www.somatematica.com.br/efund.php
+                    kind: article
+                  - title: Vídeo de adição
+                    url: https://www.youtube.com/watch?v=h3sFlP8Rmqc
+                    kind: video
                 skills:
                   - id: test-add
                     name: %s
@@ -478,6 +497,10 @@ class ContentImporterTest {
                 title: Fundamentos de Matemática
                 description: Pack de teste do importador
                 order_index: 1
+                resources:
+                  - title: Somatemática — Fundamentos atualizado
+                    url: https://www.somatematica.com.br/efund.php
+                    kind: article
                 skills:
                   - id: test-add
                     name: Adição
@@ -526,6 +549,10 @@ class ContentImporterTest {
                 title: Geometria
                 description: Subject temporário para testar a remoção por snapshot
                 order_index: 2
+                resources:
+                  - title: Toda Matéria — Geometria plana
+                    url: https://www.todamateria.com.br/geometria-plana/
+                    kind: article
                 skills:
                   - id: geo-angulos
                     name: Ângulos

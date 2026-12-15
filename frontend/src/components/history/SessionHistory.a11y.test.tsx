@@ -14,6 +14,7 @@ const subjects: SubjectOverview[] = [
     discipline: 'mathematics',
     orderIndex: 1,
     questionCount: 2,
+    resources: [],
     skills: [
       {
         id: 'skill-1',

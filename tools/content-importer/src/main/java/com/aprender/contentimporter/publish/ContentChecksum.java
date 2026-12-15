@@ -3,6 +3,7 @@ package com.aprender.contentimporter.publish;
 import com.aprender.contentimporter.model.CatalogSnapshot;
 import com.aprender.contentimporter.model.LessonDef;
 import com.aprender.contentimporter.model.QuestionDef;
+import com.aprender.contentimporter.model.ResourceDef;
 import com.aprender.contentimporter.model.SkillDef;
 import com.aprender.contentimporter.model.SubjectSnapshot;
 import tools.jackson.databind.ObjectMapper;
@@ -44,6 +45,13 @@ public final class ContentChecksum {
         out.put("description", subject.getPack().getDescription());
         out.put("order_index", subject.getPack().getOrderIndex());
 
+        List<Map<String, Object>> resources = new ArrayList<>();
+        subject.getPack().getResources().stream()
+                .sorted(Comparator.comparing(resource ->
+                        resource.getUrl() == null ? "" : resource.getUrl()))
+                .forEach(resource -> resources.add(resource(resource)));
+        out.put("resources", resources);
+
         List<Map<String, Object>> skills = new ArrayList<>();
         subject.getPack().getSkills().stream()
                 .sorted(Comparator.comparing(SkillDef::getId))
@@ -62,6 +70,14 @@ public final class ContentChecksum {
                 .sorted(Comparator.comparing(QuestionDef::getId))
                 .forEach(question -> questions.add(question(question)));
         out.put("questions", questions);
+        return out;
+    }
+
+    private static Map<String, Object> resource(ResourceDef resource) {
+        Map<String, Object> out = new LinkedHashMap<>();
+        out.put("title", resource.getTitle());
+        out.put("url", resource.getUrl());
+        out.put("kind", resource.getKind());
         return out;
     }
 

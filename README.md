@@ -128,7 +128,7 @@ Render), além de `PORT` injetada pela plataforma.
 
 A UI usa o layout do design de referência (`docs/UI.md`): sidebar escura, fundo quadriculado, tipografia `Bricolage Grotesque` + `Instrument Sans`.
 
-Rotas principais: `/` (painel), `/subjects` (trilha: disciplinas), `/disciplinas/[discipline]` (temas da disciplina, do básico ao avançado), `/subjects/[subjectId]` (habilidades por nível), `/praticar` (sessão de prática), `/skills/[skillId]/lesson` (lição), `/skills/[skillId]/questions` (questões), `/historico` e `/revisao`.
+Rotas principais: `/` (painel), `/subjects` (trilha: disciplinas), `/disciplinas/[discipline]` (temas da disciplina, do básico ao avançado), `/subjects/[subjectId]` (recursos externos do tema e habilidades por nível), `/praticar` (sessão de prática), `/simulados` (provas oficiais de ENEM, Fuvest, Unicamp e UFSC por ano), `/skills/[skillId]/lesson` (lição), `/skills/[skillId]/questions` (questões), `/historico` e `/revisao`.
 
 Sem login na v1, o progresso fica no `localStorage` do navegador (`projeto-aprender:attempts:v2` e `projeto-aprender:sessions:v1`). O `attempts:v1` é migrado automaticamente na primeira leitura, com a versão marcada como não registrada. O servidor nunca recebe o histórico; ele apenas corrige a resposta enviada.
 
