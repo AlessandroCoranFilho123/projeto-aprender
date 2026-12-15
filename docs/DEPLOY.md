@@ -79,7 +79,10 @@ esta implementada, entao uma instancia sem catalogo importado responde
 ## 3. Importar o conteudo no Neon
 
 O schema e criado pelo backend; depois importe o conteudo versionado em
-`content/` com o importador. O comando roda na raiz do repositorio:
+`content/` com o importador. Depois do setup inicial (secao 4.2), essa
+importacao roda automaticamente a cada merge na `master` que passa no CI; os
+comandos abaixo continuam valendo para a primeira carga e para rodar fora do
+CI. O comando roda na raiz do repositorio:
 
 ```powershell
 $env:APP_DB_URL = "jdbc:postgresql://<host-neon>/<database>?sslmode=require"
@@ -172,6 +175,33 @@ funciona se o secret estiver configurado; sem ele o job falha rapido com uma
 mensagem clara. A URL do hook e um segredo: nao a commite nem a exponha em
 logs.
 
+## 4.2 Deploy continuo de conteudo (CI verde -> Neon)
+
+Assim como o backend, o catalogo so vai para producao depois que o CI passa na
+`master`:
+
+1. No GitHub, em **Settings > Secrets and variables > Actions**, crie os
+   secrets `APP_DB_URL`, `APP_DB_USER` e `APP_DB_PASSWORD` com as credenciais
+   de producao do Neon (a mesma JDBC URL da secao 3, com `sslmode=require`).
+2. A partir daí, todo push na `master` roda o CI; quando o workflow `CI`
+   termina com sucesso, o workflow `Deploy Content (Neon)`
+   (`.github/workflows/deploy-content.yml`) faz checkout do commit que o CI
+   validou e roda o importador contra o Neon. Se o CI falhar, nada e
+   importado.
+3. O importador reconcilia o catalogo (ADR-0015) em uma transacao com advisory
+   lock e o freio de remocao continua valendo: se a importacao removesse mais
+   de 20% (e pelo menos 10 linhas) de qualquer categoria, ela e recusada e o
+   job falha sem gravar nada.
+
+O workflow tambem aceita disparo manual em **Actions > Deploy Content (Neon) >
+Run workflow**, util para reimportar sem novo commit ou apos restaurar o banco
+(secao 6.3). Cada importacao registra `catalog_publication` com o commit de
+origem (`SOURCE_VERSION`) e o checksum do conteudo.
+
+Depois de uma importacao, confira `/api/v1/roadmap` (secao 3): a API le o banco
+a cada requisicao, entao a Vercel passa a servir o catalogo novo sem redeploy
+do backend nem do frontend.
+
 ## 5. Ordem de deploy e smoke test
 
 1. Neon criado e variaveis configuradas no Render.
@@ -235,7 +265,7 @@ Se o objetivo for apenas recuperar conteudo, prefira um banco novo + Flyway + im
 | Primeira requisicao muito lenta | Free tier do Render hiberna | Aguardar o cold start; se recorrente, avaliar plano pago |
 | `429` inesperado | `X-RateLimit-*` e `Retry-After`; logs do filtro | E comportamento esperado; ajuste `APP_RATE_LIMIT_*` apenas com decisao registrada |
 | Erro de CORS no navegador | Origem exata (esquema, host, porta, sem barra final) em `APP_CORS_ORIGINS` | Corrigir a variavel no Render e reiniciar o servico |
-| Conteudo ausente ou desatualizado | `/api/v1/subjects`, checksum da ultima publicacao, execucao do importador | Rodar o importador com as variaveis de producao e repetir o smoke test |
+| Conteudo ausente ou desatualizado | `/api/v1/subjects`, checksum da ultima publicacao, execucoes do workflow `Deploy Content (Neon)` | Verificar o workflow na master; se falhou, corrigir e disparar **Run workflow** (ou rodar o importador manualmente, secao 3) e repetir o smoke test |
 | Falha de migracao Flyway | Log do backend, versao aplicada, checksum da migracao | Restaurar branch/dump, corrigir com nova migracao e redeployar; nunca usar `baseline-on-migrate` para mascarar |
 | Deploy nao dispara | Resultado do workflow `CI`, secret `RENDER_DEPLOY_HOOK_URL`, Auto-Deploy do Render | Corrigir o CI ou recriar o hook; deploy manual pelo workflow |
 | Deploy quebrou a aplicacao | Logs do Render e commit implantado | Fazer rollback para a imagem anterior no Render ou reverter o commit e redeployar apos o CI verde |
@@ -248,9 +278,9 @@ Registre cada incidente com data, causa, correcao e acao preventiva. Mudancas de
 
 | Variavel | Onde aparece | Sensivel | Uso |
 |---|---|---|---|
-| `APP_DB_URL` / `DB_URL` | backend, importador | nao (senha fica fora) | URL JDBC ou `postgresql://` do Neon |
-| `APP_DB_USER` / `DB_USERNAME` | backend, importador | sim | usuario do banco |
-| `APP_DB_PASSWORD` / `DB_PASSWORD` | backend, importador | sim | senha do banco |
+| `APP_DB_URL` / `DB_URL` | backend, importador, GitHub Actions (secrets) | nao (senha fica fora) | URL JDBC ou `postgresql://` do Neon |
+| `APP_DB_USER` / `DB_USERNAME` | backend, importador, GitHub Actions (secrets) | sim | usuario do banco |
+| `APP_DB_PASSWORD` / `DB_PASSWORD` | backend, importador, GitHub Actions (secrets) | sim | senha do banco |
 | `POSTGRES_PASSWORD` | compose local | sim | senha do Postgres local |
 | `APP_CORS_ORIGINS` | backend | nao | origens permitidas (virgula) |
 | `APP_RATE_LIMIT_*` | backend | nao | limites por IP |
