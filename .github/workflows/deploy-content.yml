@@ -1,0 +1,58 @@
+name: Deploy Content (Neon)
+
+on:
+  workflow_run:
+    workflows: ["CI"]
+    types: [completed]
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-content
+  cancel-in-progress: false
+
+jobs:
+  import:
+    name: Importar catalogo no Neon
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      github.event.workflow_run.conclusion == 'success'
+    steps:
+      # Importa exatamente o commit que o CI validou, mesmo que a master
+      # tenha avancado entretanto (workflow_run pode atrasar).
+      - name: Checkout do commit validado pelo CI
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Verificar secrets do banco
+        env:
+          APP_DB_URL: ${{ secrets.APP_DB_URL }}
+          APP_DB_USER: ${{ secrets.APP_DB_USER }}
+          APP_DB_PASSWORD: ${{ secrets.APP_DB_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [ -z "${APP_DB_URL:-}" ] || [ -z "${APP_DB_USER:-}" ] || [ -z "${APP_DB_PASSWORD:-}" ]; then
+            echo "::error::Secrets APP_DB_URL, APP_DB_USER e APP_DB_PASSWORD do Neon nao configurados. Crie os tres em Settings > Secrets and variables > Actions (ver docs/DEPLOY.md, secao 4.2)."
+            exit 1
+          fi
+          echo "Secrets do Neon presentes."
+      # O importador valida o pacote, reconcilia em transacao com advisory
+      # lock e aplica o freio de remocao (recusa apagar mais de 20% e pelo
+      # menos 10 linhas de qualquer categoria). Exit != 0 = nada publicado.
+      - name: Importar catalogo (reconciliacao)
+        env:
+          APP_DB_URL: ${{ secrets.APP_DB_URL }}
+          APP_DB_USER: ${{ secrets.APP_DB_USER }}
+          APP_DB_PASSWORD: ${{ secrets.APP_DB_PASSWORD }}
+          SOURCE_VERSION: ${{ github.event.workflow_run.head_sha || github.sha }}
+        run: mvn -B -f tools/content-importer/pom.xml compile exec:java
