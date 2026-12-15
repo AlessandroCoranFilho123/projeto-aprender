@@ -1,0 +1,136 @@
+// Utilitários compartilhados do gerador de questões do Fundamentos.
+// Todo gabarito é calculado aqui — nunca digitado à mão.
+// Determinístico: mesma semente => mesmo arquivo gerado.
+
+export function mulberry32(seed) {
+  let a = seed >>> 0;
+  return function () {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+export const rng = mulberry32(20261215);
+
+export const randint = (min, max) => Math.floor(rng() * (max - min + 1)) + min;
+export const pick = (list) => list[Math.floor(rng() * list.length)];
+
+export function shuffle(list) {
+  const arr = [...list];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+export const yamlString = (value) =>
+  String(value).replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/\n/g, ' ');
+
+const base = (id, difficulty, skill, statement, rest) => ({
+  id,
+  type: rest.type,
+  difficulty,
+  skills: [skill],
+  statement,
+  ...rest,
+});
+
+export const numeric = (id, difficulty, skill, statement, value, explanation) =>
+  base(id, difficulty, skill, statement, {
+    type: 'numeric',
+    answer: { type: 'exact_integer', value },
+    explanation,
+  });
+
+export const trueFalse = (id, difficulty, skill, statement, value, explanation) =>
+  base(id, difficulty, skill, statement, {
+    type: 'true_false',
+    answer: value,
+    explanation,
+  });
+
+/** 4 alternativas; as distrações vêm com common_error quando fizer sentido. */
+export function multipleChoice(id, difficulty, skill, statement, correctText, distractors, explanation) {
+  const entries = [
+    { text: correctText, common_error: null, correct: true },
+    ...distractors.map(([text, err]) => ({ text, common_error: err ?? null, correct: false })),
+  ];
+  const letters = shuffle(['a', 'b', 'c', 'd']);
+  const shuffled = shuffle(entries);
+  const options = shuffled.map((opt, index) => ({
+    id: letters[index],
+    text: opt.text,
+    ...(opt.common_error ? { common_error: opt.common_error } : {}),
+  }));
+  const answer = options[shuffled.findIndex((opt) => opt.correct)].id;
+  return base(id, difficulty, skill, statement, {
+    type: 'multiple_choice',
+    options,
+    answer,
+    explanation,
+  });
+}
+
+// Atalho: alternativa correta + 3 distrações simples (sem common_error)
+export function mc4(id, difficulty, skill, statement, correct, w1, w2, w3, explanation) {
+  return multipleChoice(id, difficulty, skill, statement, correct,
+    [[w1, null], [w2, null], [w3, null]], explanation);
+}
+
+/** Converte inteiro para exibição em R$ com vírgula. */
+// ---------- frações e matemática básica ----------
+
+export const gcd = (a, b) => {
+  a = Math.abs(a); b = Math.abs(b);
+  while (b) { [a, b] = [b, a % b]; }
+  return a || 1;
+};
+
+export const lcm = (a, b) => (a * b) / gcd(a, b);
+
+export const simplify = (n, d) => {
+  const g = gcd(n, d);
+  return { n: n / g, d: d / g };
+};
+
+export const fracAdd = (a, b, c, d) => simplify(a * d + c * b, b * d);
+export const fracSub = (a, b, c, d) => simplify(a * d - c * b, b * d);
+export const fracMul = (a, b, c, d) => simplify(a * c, b * d);
+export const fracDiv = (a, b, c, d) => simplify(a * d, b * c);
+
+export const fracText = (n, d) => (d === 1 ? String(n) : `${n}/${d}`);
+
+/** Converte inteiro para exibição em R$ com vírgula. */
+export const brl = (n) => String(n).replace('.', ',');
+
+export function toYaml(questions) {
+  const chunks = [];
+  for (const question of questions) {
+    const out = [`  - id: ${question.id}`];
+    out.push(`    type: ${question.type}`);
+    out.push(`    difficulty: ${question.difficulty}`);
+    out.push(`    skills: [${question.skills.join(', ')}]`);
+    out.push(`    statement: "${yamlString(question.statement)}"`);
+    if (question.type === 'multiple_choice') {
+      out.push('    options:');
+      for (const option of question.options) {
+        const err = option.common_error ? `, common_error: "${yamlString(option.common_error)}"` : '';
+        out.push(`      - { id: ${option.id}, text: "${yamlString(option.text)}"${err} }`);
+      }
+      out.push(`    answer: ${question.answer}`);
+    } else if (question.type === 'true_false') {
+      out.push(`    answer: ${question.answer}`);
+    } else {
+      out.push('    answer:');
+      out.push(`      type: ${question.answer.type}`);
+      out.push(`      value: ${question.answer.value}`);
+    }
+    out.push(`    explanation: "${yamlString(question.explanation)}"`);
+    chunks.push(out.join('\n'));
+  }
+  return chunks.join('\n\n');
+}

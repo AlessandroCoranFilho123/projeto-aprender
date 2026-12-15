@@ -3,12 +3,6 @@ skill: mat07-expressoes-algebricas
 title: "Expressões algébricas"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de construir e interpretar expressões envolvendo números, variáveis e operações.
-
-## Teoria
-
 A álgebra substitui números por variáveis e estuda expressões, igualdades e estruturas. O objetivo é generalizar padrões e manipular relações sem perder equivalência.
 
 No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
@@ -30,33 +24,6 @@ No nível básico, a prioridade é compreender o significado, reconhecer os elem
 - $(a+b)(a-b)=a^2-b^2$.
 - Fator comum: $ab+ac=a(b+c)$.
 
-## Como estudar e resolver
-
-1. Identifique termos semelhantes e reorganize a expressão.
-2. Procure produtos notáveis ou fatores comuns.
-3. Aplique a propriedade distributiva com cuidado com sinais.
-4. Substitua valores numéricos para conferir a equivalência.
-
-## Exemplo
-
 **Exemplo.** Simplifique $3x+2x-4+5$.
 
 $$3x+2x-4+5=5x+1.$$
-
-## Erros comuns
-
-- Somar expoentes ao somar termos semelhantes.
-- Perder o sinal negativo ao distribuir.
-- Cancelar termos que não são fatores comuns.
-
-## Conexões
-
-- **Pré-requisito:** Introdução à álgebra
-- **Próximo passo:** Termos algébricos
-
-## Resumo
-
-- Expressões algébricas faz parte de Álgebra — expressões e estruturas algébricas.
-- O objetivo principal é construir e interpretar expressões envolvendo números, variáveis e operações.
-- Antes dele, revise **Introdução à álgebra**.
-- Depois, siga para **Termos algébricos**.

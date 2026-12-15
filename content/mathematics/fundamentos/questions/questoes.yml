@@ -294,3 +294,1389 @@ questions:
       type: exact_integer
       value: 46
     explanation: "Unidades: 3 - 7, pega emprestado da dezena. Como a dezena é 0, pega emprestado da centena: 13 - 7 = 6. Dezenas: 9 - 5 = 4. Centenas: 0. Resultado: 46."
+  - id: nat-numeros-naturais-g01
+    type: numeric
+    difficulty: easy
+    skills: [nat-numeros-naturais]
+    statement: "Qual é o sucessor de 403?"
+    answer:
+      type: exact_integer
+      value: 404
+    explanation: "O sucessor de um número natural é o número seguinte: 403 + 1 = 404."
+
+  - id: nat-numeros-naturais-g02
+    type: numeric
+    difficulty: easy
+    skills: [nat-numeros-naturais]
+    statement: "Qual é o antecessor de 405?"
+    answer:
+      type: exact_integer
+      value: 404
+    explanation: "O antecessor de um número natural é o número anterior: 405 - 1 = 404."
+
+  - id: nat-numeros-naturais-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-numeros-naturais]
+    statement: "Quantos algarismos tem o número 86547?"
+    options:
+      - { id: c, text: "5" }
+      - { id: b, text: "6", common_error: "contou um algarismo a mais" }
+      - { id: d, text: "4", common_error: "contou um algarismo a menos" }
+      - { id: a, text: "3", common_error: "não conferiu" }
+    answer: c
+    explanation: "Um número de cinco casas decimais tem 5 algarismos."
+
+  - id: nat-numeros-naturais-g04
+    type: true_false
+    difficulty: easy
+    skills: [nat-numeros-naturais]
+    statement: "406 é o sucessor de 405."
+    answer: true
+    explanation: "405 + 1 = 406, então a afirmação é verdadeira."
+
+  - id: nat-numeros-naturais-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-numeros-naturais]
+    statement: "Qual é a leitura correta de 4.305?"
+    options:
+      - { id: a, text: "Quatro mil e trinta e cinco", common_error: "trocou as centenas pelas dezenas" }
+      - { id: b, text: "Quatro mil e trezentos e cinco" }
+      - { id: d, text: "Quatrocentos e trinta e cinco", common_error: "confundiu com 435" }
+      - { id: c, text: "Quatro mil, trezentos e cinquenta", common_error: "trocou 305 por 350" }
+    answer: b
+    explanation: "4.305 = 4.000 + 300 + 5: quatro mil e trezentos e cinco."
+
+  - id: nat-numeros-naturais-g06
+    type: numeric
+    difficulty: medium
+    skills: [nat-numeros-naturais]
+    statement: "Qual é o antecessor de 1.000?"
+    answer:
+      type: exact_integer
+      value: 999
+    explanation: "O antecessor de 1.000 é 1.000 − 1 = 999."
+
+  - id: nat-add-single-digit-g01
+    type: numeric
+    difficulty: easy
+    skills: [nat-add-single-digit]
+    statement: "Quanto é $3 + 5$?"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "$3 + 5 = 8$."
+
+  - id: nat-add-single-digit-g02
+    type: numeric
+    difficulty: easy
+    skills: [nat-add-single-digit]
+    statement: "Quanto é $7 + 4$?"
+    answer:
+      type: exact_integer
+      value: 11
+    explanation: "$7 + 4 = 11$."
+
+  - id: nat-add-single-digit-g03
+    type: numeric
+    difficulty: medium
+    skills: [nat-add-single-digit]
+    statement: "Quanto é $8 + 9$?"
+    answer:
+      type: exact_integer
+      value: 17
+    explanation: "$8 + 9 = 17$."
+
+  - id: nat-add-single-digit-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-add-single-digit]
+    statement: "Quanto é $6 + 8$?"
+    options:
+      - { id: c, text: "$12$", common_error: "somou de menos" }
+      - { id: d, text: "$13$", common_error: "errou a tabuada do 6" }
+      - { id: b, text: "$14$" }
+      - { id: a, text: "$16$", common_error: "somou de mais" }
+    answer: b
+    explanation: "$6 + 8 = 14$."
+
+  - id: nat-add-single-digit-g05
+    type: true_false
+    difficulty: easy
+    skills: [nat-add-single-digit]
+    statement: "A soma $9 + 6$ é igual a $15$."
+    answer: true
+    explanation: "$9 + 6 = 15$, a afirmação é verdadeira."
+
+  - id: nat-add-multi-digit-g01
+    type: numeric
+    difficulty: medium
+    skills: [nat-add-multi-digit]
+    statement: "Qual é a soma 740 + 102?"
+    answer:
+      type: exact_integer
+      value: 842
+    explanation: "740 + 102 = 842."
+
+  - id: nat-add-multi-digit-g02
+    type: numeric
+    difficulty: medium
+    skills: [nat-add-multi-digit]
+    statement: "Qual é a soma 447 + 71?"
+    answer:
+      type: exact_integer
+      value: 518
+    explanation: "447 + 71 = 518."
+
+  - id: nat-add-multi-digit-g03
+    type: numeric
+    difficulty: hard
+    skills: [nat-add-multi-digit]
+    statement: "Qual é a soma 196 + 626?"
+    answer:
+      type: exact_integer
+      value: 822
+    explanation: "196 + 626 = 822."
+
+  - id: nat-add-multi-digit-g04
+    type: numeric
+    difficulty: easy
+    skills: [nat-add-multi-digit]
+    statement: "Quanto é $36 + 47$?"
+    answer:
+      type: exact_integer
+      value: 83
+    explanation: "Unidades: 6 + 7 = 13; dezenas: 3 + 4 + 1 = 8. Logo, 83."
+
+  - id: nat-add-multi-digit-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-add-multi-digit]
+    statement: "Quanto é $58 + 27$?"
+    options:
+      - { id: b, text: "$85$" }
+      - { id: c, text: "$84$", common_error: "errou a soma das dezenas" }
+      - { id: a, text: "$75$", common_error: "esqueceu de carregar 1 na soma das unidades" }
+      - { id: d, text: "$86$", common_error: "somou as unidades duas vezes" }
+    answer: b
+    explanation: "Unidades: 8 + 7 = 15 (escreve 5, retém 1). Dezenas: 5 + 2 + 1 = 8. Resultado: 85."
+
+  - id: nat-add-multi-digit-g06
+    type: true_false
+    difficulty: easy
+    skills: [nat-add-multi-digit]
+    statement: "$145 + 238 = 383$."
+    answer: true
+    explanation: "Unidades: 5 + 8 = 13; dezenas: 4 + 3 + 1 = 8; centenas: 1 + 2 = 3. Logo, $145 + 238 = 383$."
+
+  - id: nat-sub-single-digit-g01
+    type: numeric
+    difficulty: easy
+    skills: [nat-sub-single-digit]
+    statement: "Quanto é $8 - 3$?"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "$8 - 3 = 5$."
+
+  - id: nat-sub-single-digit-g02
+    type: numeric
+    difficulty: easy
+    skills: [nat-sub-single-digit]
+    statement: "Quanto é $9 - 7$?"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$9 - 7 = 2$."
+
+  - id: nat-sub-single-digit-g03
+    type: numeric
+    difficulty: easy
+    skills: [nat-sub-single-digit]
+    statement: "Quanto é $7 - 2$?"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "$7 - 2 = 5$."
+
+  - id: nat-sub-single-digit-g04
+    type: numeric
+    difficulty: medium
+    skills: [nat-sub-single-digit]
+    statement: "Quanto é $15 - 6$?"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "$15 - 6 = 9$."
+
+  - id: nat-sub-single-digit-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-sub-single-digit]
+    statement: "Quanto é $12 - 4$?"
+    options:
+      - { id: d, text: "$16$", common_error: "somou em vez de subtrair" }
+      - { id: a, text: "$9$", common_error: "subtraiu errado" }
+      - { id: c, text: "$7$", common_error: "subtraiu de menos" }
+      - { id: b, text: "$8$" }
+    answer: b
+    explanation: "$12 - 4 = 8$."
+
+  - id: nat-sub-single-digit-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-sub-single-digit]
+    statement: "Quanto é $13 - 5$?"
+    options:
+      - { id: d, text: "$18$", common_error: "somou em vez de subtrair" }
+      - { id: a, text: "$8$" }
+      - { id: c, text: "$9$", common_error: "subtraiu errado" }
+      - { id: b, text: "$7$", common_error: "esqueceu de pedir emprestado" }
+    answer: a
+    explanation: "$13 - 5 = 8$: 13 − 5 = 8."
+
+  - id: nat-sub-single-digit-g07
+    type: true_false
+    difficulty: easy
+    skills: [nat-sub-single-digit]
+    statement: "$14 - 6 = 8$."
+    answer: true
+    explanation: "$14 - 6 = 8$, a afirmação é verdadeira."
+
+  - id: nat-sub-multi-digit-g01
+    type: numeric
+    difficulty: medium
+    skills: [nat-sub-multi-digit]
+    statement: "Quanto é $54 - 27$?"
+    answer:
+      type: exact_integer
+      value: 27
+    explanation: "Unidades: 4 − 7 não dá; empresta 1 (14 − 7 = 7). Dezenas: 5 virou 4; 4 − 2 = 2. Logo, 27."
+
+  - id: nat-sub-multi-digit-g02
+    type: numeric
+    difficulty: medium
+    skills: [nat-sub-multi-digit]
+    statement: "Quanto é $82 - 38$?"
+    answer:
+      type: exact_integer
+      value: 44
+    explanation: "Unidades: 2 − 8 não dá; empresta 1 (12 − 8 = 4). Dezenas: 8 virou 7; 7 − 3 = 4. Logo, 44."
+
+  - id: nat-sub-multi-digit-g03
+    type: numeric
+    difficulty: hard
+    skills: [nat-sub-multi-digit]
+    statement: "Quanto é $304 - 187$?"
+    answer:
+      type: exact_integer
+      value: 117
+    explanation: "Unidades: 4 − 7 não dá; a dezena é 0, então empresta 1 centena (9 dezenas e 14 unidades). 14 − 7 = 7; dezenas: 9 − 8 = 1; centenas: 2 − 1 = 1. Logo, 117."
+
+  - id: nat-sub-multi-digit-g04
+    type: numeric
+    difficulty: medium
+    skills: [nat-sub-multi-digit]
+    statement: "Quanto é $1000 - 1$?"
+    answer:
+      type: exact_integer
+      value: 999
+    explanation: "$1000 - 1 = 999$."
+
+  - id: nat-sub-multi-digit-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-sub-multi-digit]
+    statement: "Quanto é $70 - 28$?"
+    options:
+      - { id: d, text: "$42$" }
+      - { id: b, text: "$52$", common_error: "esqueceu de emprestar" }
+      - { id: c, text: "$98$", common_error: "somou em vez de subtrair" }
+      - { id: a, text: "$48$", common_error: "subtraiu errado as dezenas" }
+    answer: d
+    explanation: "Unidades: 0 − 8 não dá; empresta 1 dezena (10 − 8 = 2). Dezenas: 7 virou 6; 6 − 2 = 4. Logo, 42."
+
+  - id: nat-sub-multi-digit-g06
+    type: true_false
+    difficulty: easy
+    skills: [nat-sub-multi-digit]
+    statement: "$500 - 250 = 250$."
+    answer: true
+    explanation: "$500 - 250 = 250$, a afirmação é verdadeira."
+
+  - id: nat-sub-multi-digit-g07
+    type: numeric
+    difficulty: medium
+    skills: [nat-sub-multi-digit]
+    statement: "Quanto é $200 - 145$?"
+    answer:
+      type: exact_integer
+      value: 55
+    explanation: "Unidades: 0 − 5 não dá; empresta (10 − 5 = 5). Dezenas: eram 0, viram 9 (após emprestar da centena); 9 − 4 = 5. Centenas: 1 − 1 = 0. Logo, 55."
+
+  - id: nat-mul-single-digit-g01
+    type: numeric
+    difficulty: easy
+    skills: [nat-mul-single-digit]
+    statement: "Quanto é $4 \\times 7$?"
+    answer:
+      type: exact_integer
+      value: 28
+    explanation: "$4 \\times 7 = 28$."
+
+  - id: nat-mul-single-digit-g02
+    type: numeric
+    difficulty: easy
+    skills: [nat-mul-single-digit]
+    statement: "Quanto é $6 \\times 8$?"
+    answer:
+      type: exact_integer
+      value: 48
+    explanation: "$6 \\times 8 = 48$."
+
+  - id: nat-mul-single-digit-g03
+    type: numeric
+    difficulty: medium
+    skills: [nat-mul-single-digit]
+    statement: "Quanto é $9 \\times 6$?"
+    answer:
+      type: exact_integer
+      value: 54
+    explanation: "$9 \\times 6 = 54$."
+
+  - id: nat-mul-single-digit-g04
+    type: numeric
+    difficulty: easy
+    skills: [nat-mul-single-digit]
+    statement: "Quanto é $3 \\times 7$?"
+    answer:
+      type: exact_integer
+      value: 21
+    explanation: "$3 \\times 7 = 21$."
+
+  - id: nat-mul-single-digit-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-mul-single-digit]
+    statement: "Quanto é $5 \\times 7$?"
+    options:
+      - { id: b, text: "$35$" }
+      - { id: a, text: "$57$", common_error: "somou em vez de multiplicar" }
+      - { id: d, text: "$40$", common_error: "sobrou uma vez o 5" }
+      - { id: c, text: "$30$", common_error: "faltou uma vez o 5" }
+    answer: b
+    explanation: "$5 \\times 7 = 35$."
+
+  - id: nat-mul-single-digit-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-mul-single-digit]
+    statement: "Quanto é $8 \\times 8$?"
+    options:
+      - { id: c, text: "$72$", common_error: "multiplicou errado" }
+      - { id: b, text: "$56$", common_error: "errou a tabuada do 8" }
+      - { id: a, text: "$16$", common_error: "somou em vez de multiplicar" }
+      - { id: d, text: "$64$" }
+    answer: d
+    explanation: "$8 \\times 8 = 64$."
+
+  - id: nat-mul-single-digit-g07
+    type: true_false
+    difficulty: easy
+    skills: [nat-mul-single-digit]
+    statement: "$7 \\times 6 = 42$."
+    answer: true
+    explanation: "$7 \\times 6 = 42$, a afirmação é verdadeira."
+
+  - id: nat-div-single-digit-g01
+    type: numeric
+    difficulty: easy
+    skills: [nat-div-single-digit]
+    statement: "Quanto é $42 \\div 6$?"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "$42 \\div 6 = 7$."
+
+  - id: nat-div-single-digit-g02
+    type: numeric
+    difficulty: easy
+    skills: [nat-div-single-digit]
+    statement: "Quanto é $56 \\div 8$?"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "$56 \\div 8 = 7$."
+
+  - id: nat-div-single-digit-g03
+    type: numeric
+    difficulty: medium
+    skills: [nat-div-single-digit]
+    statement: "Quanto é $72 \\div 9$?"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "$72 \\div 9 = 8$."
+
+  - id: nat-div-single-digit-g04
+    type: numeric
+    difficulty: easy
+    skills: [nat-div-single-digit]
+    statement: "Quanto é $36 \\div 4$?"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "$36 \\div 4 = 9$."
+
+  - id: nat-div-single-digit-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-div-single-digit]
+    statement: "Quanto é $54 \\div 9$?"
+    options:
+      - { id: b, text: "$5$", common_error: "errou a tabuada do 9" }
+      - { id: a, text: "$45$", common_error: "multiplicou em vez de dividir" }
+      - { id: d, text: "$7$", common_error: "errou a tabuada do 9" }
+      - { id: c, text: "$6$" }
+    answer: c
+    explanation: "$54 \\div 9 = 6$."
+
+  - id: nat-div-single-digit-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-div-single-digit]
+    statement: "Quanto é $64 \\div 8$?"
+    options:
+      - { id: a, text: "$8$" }
+      - { id: c, text: "$9$", common_error: "errou a tabuada do 8" }
+      - { id: d, text: "$56$", common_error: "multiplicou por 8 em vez de dividir" }
+      - { id: b, text: "$7$", common_error: "errou a tabuada do 8" }
+    answer: a
+    explanation: "$64 \\div 8 = 8$."
+
+  - id: nat-div-single-digit-g07
+    type: true_false
+    difficulty: easy
+    skills: [nat-div-single-digit]
+    statement: "$63 \\div 7 = 9$."
+    answer: true
+    explanation: "$63 \\div 7 = 9$, a afirmação é verdadeira."
+
+  - id: nat-expressoes-g01
+    type: numeric
+    difficulty: medium
+    skills: [nat-expressoes]
+    statement: "Quanto é $3 + 4 \\times 2$?"
+    answer:
+      type: exact_integer
+      value: 11
+    explanation: "Primeiro a multiplicação: $4 \\times 2 = 8$; depois $3 + 8 = 11$."
+
+  - id: nat-expressoes-g02
+    type: numeric
+    difficulty: medium
+    skills: [nat-expressoes]
+    statement: "Quanto é $(3 + 4) \\times 2$?"
+    answer:
+      type: exact_integer
+      value: 14
+    explanation: "Primeiro o parêntese: $3 + 4 = 7$; depois $7 \\times 2 = 14$."
+
+  - id: nat-expressoes-g03
+    type: numeric
+    difficulty: hard
+    skills: [nat-expressoes]
+    statement: "Quanto é $2 \\times 3 + 4 \\times 2$?"
+    answer:
+      type: exact_integer
+      value: 14
+    explanation: "$2 \\times 3 = 6$ e $4 \\times 2 = 8$; $6 + 8 = 14$."
+
+  - id: nat-expressoes-g04
+    type: numeric
+    difficulty: hard
+    skills: [nat-expressoes]
+    statement: "Quanto é $20 - 2 \\times 6 + 1$?"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "Primeiro $2 \\times 6 = 12$; depois $20 - 12 + 1 = 9$."
+
+  - id: nat-expressoes-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-expressoes]
+    statement: "Quanto é $5 + 3 \\times 4$?"
+    options:
+      - { id: a, text: "$17$" }
+      - { id: c, text: "$23$", common_error: "errou a multiplicação" }
+      - { id: b, text: "$12$", common_error: "esqueceu de somar o 5" }
+      - { id: d, text: "$32$", common_error: "somou antes de multiplicar, sem respeitar a prioridade" }
+    answer: a
+    explanation: "Primeiro $3 \\times 4 = 12$; depois $5 + 12 = 17$."
+
+  - id: nat-expressoes-g06
+    type: true_false
+    difficulty: medium
+    skills: [nat-expressoes]
+    statement: "Na expressão $2 + 3 \\times 4$, o resultado é $20$."
+    answer: false
+    explanation: "Multiplicação primeiro: $3 \\times 4 = 12$; $2 + 12 = 14$. A afirmação é falsa."
+
+  - id: nat-expressoes-g07
+    type: numeric
+    difficulty: hard
+    skills: [nat-expressoes]
+    statement: "Quanto é $(8 + 4) \\div 2 - 1$?"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Primeiro o parêntese: $8 + 4 = 12$; depois $12 \\div 2 = 6$; finalmente $6 - 1 = 5$."
+
+  - id: nat-grandes-g01
+    type: numeric
+    difficulty: easy
+    skills: [nat-grandes]
+    statement: "Quantos algarismos tem o número $7.345.210$?"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Contando: 7 3 4 5 2 1 0 — são 7 algarismos."
+
+  - id: nat-grandes-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-grandes]
+    statement: "Qual é o maior número?"
+    options:
+      - { id: b, text: "$8.901$", common_error: "confundiu a ordem dos algarismos" }
+      - { id: d, text: "$8.999$", common_error: "olhou só para os últimos algarismos" }
+      - { id: a, text: "$9.081$" }
+      - { id: c, text: "$9.018$", common_error: "inverteu os algarismos do meio e do fim" }
+    answer: a
+    explanation: "Comparando algarismo a algarismo a partir da esquerda: 9.081 > 8.999 > 8.901."
+
+  - id: nat-grandes-g03
+    type: numeric
+    difficulty: medium
+    skills: [nat-grandes]
+    statement: "Qual é o sucessor de $9.999.999$?"
+    answer:
+      type: exact_integer
+      value: 10000000
+    explanation: "O sucessor de 9.999.999 é 10.000.000."
+
+  - id: nat-grandes-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-grandes]
+    statement: "Qual é a decomposição de $3.254$?"
+    options:
+      - { id: b, text: "$3.525$", common_error: "trocou as centenas pelas dezenas" }
+      - { id: c, text: "$554$", common_error: "esqueceu os milhares" }
+      - { id: a, text: "$3.245$", common_error: "trocou as dezenas pelas unidades" }
+      - { id: d, text: "$3.000 + 200 + 50 + 4$" }
+    answer: d
+    explanation: "$3.254 = 3.000 + 200 + 50 + 4$."
+
+  - id: nat-grandes-g05
+    type: true_false
+    difficulty: easy
+    skills: [nat-grandes]
+    statement: "Todo número natural tem um sucessor."
+    answer: true
+    explanation: "Para qualquer natural $n$, o sucessor é $n + 1$, que também é natural."
+
+  - id: nat-grandes-g06
+    type: numeric
+    difficulty: easy
+    skills: [nat-grandes]
+    statement: "Quantos zeros tem o número $4.000.000$?"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "$4.000.000 = 4 \\times 10^6$: seis zeros."
+
+  - id: nat-grandes-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-grandes]
+    statement: "Quanto valem 7 centenas de milhar?"
+    options:
+      - { id: d, text: "$7.000.000$", common_error: "acrescentou uma ordem a mais" }
+      - { id: b, text: "$700.000$" }
+      - { id: a, text: "$70.000.000$", common_error: "acrescentou duas ordens a mais" }
+      - { id: c, text: "$70.000$", common_error: "contou 6 algarismos a menos" }
+    answer: b
+    explanation: "1 centena de milhar = 100.000; 7 × 100.000 = 700.000."
+
+  - id: nat-grandes-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-grandes]
+    statement: "Em $17.345$, qual é o valor posicional do algarismo $7$?"
+    options:
+      - { id: b, text: "$7$", common_error: "ignorou a posição" }
+      - { id: d, text: "$70$", common_error: "contou mal a posição" }
+      - { id: a, text: "$700$", common_error: "confundou centenas com milhares" }
+      - { id: c, text: "$7.000$" }
+    answer: c
+    explanation: "O 7 está na casa dos milhares: 7.000."
+
+  - id: nat-grandes-g09
+    type: true_false
+    difficulty: easy
+    skills: [nat-grandes]
+    statement: "$999.999$ é o maior número natural de 6 algarismos."
+    answer: true
+    explanation: "O maior número de 6 algarismos tem 9 em todas as posições: 999.999."
+
+  - id: nat-grandes-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-grandes]
+    statement: "Em $502.318$, em que ordem está o algarismo $5$?"
+    options:
+      - { id: b, text: "Dezenas de milhar", common_error: "contou uma posição a menos" }
+      - { id: a, text: "Unidades de milhar", common_error: "contou duas posições a menos" }
+      - { id: c, text: "Centenas", common_error: "confundiu com as centenas" }
+      - { id: d, text: "Centenas de milhar" }
+    answer: d
+    explanation: "De trás para a frente: 8 (unidades), 1 (dezenas), 3 (centenas), 2 (milhares), 0 (dezenas de milhar), 5 (centenas de milhar)."
+
+  - id: nat-multiplos-divisores-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-multiplos-divisores]
+    statement: "Qual destes números é múltiplo de 7?"
+    options:
+      - { id: b, text: "$50$", common_error: "não pertence à tabuada do 7" }
+      - { id: d, text: "$28$" }
+      - { id: a, text: "$31$", common_error: "não pertence à tabuada do 7" }
+      - { id: c, text: "$45$", common_error: "não pertence à tabuada do 7" }
+    answer: d
+    explanation: "$28 = 7 \\times 4$, logo é múltiplo de 7."
+
+  - id: nat-multiplos-divisores-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-multiplos-divisores]
+    statement: "Qual destes números é múltiplo de 9?"
+    options:
+      - { id: d, text: "$82$", common_error: "não é múltiplo de 9" }
+      - { id: c, text: "$72$" }
+      - { id: a, text: "$64$", common_error: "é múltiplo de 8" }
+      - { id: b, text: "$91$", common_error: "é múltiplo de 7 e 13" }
+    answer: c
+    explanation: "$72 = 9 \\times 8$, logo é múltiplo de 9."
+
+  - id: nat-multiplos-divisores-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-multiplos-divisores]
+    statement: "Qual número é divisor de 36?"
+    options:
+      - { id: b, text: "$7$", common_error: "36 não é divisível por 7" }
+      - { id: a, text: "$9$" }
+      - { id: c, text: "$8$", common_error: "36 não é divisível por 8" }
+      - { id: d, text: "$5$", common_error: "36 não é divisível por 5" }
+    answer: a
+    explanation: "$36 = 9 \\times 4$, logo 9 é divisor de 36."
+
+  - id: nat-multiplos-divisores-g04
+    type: numeric
+    difficulty: medium
+    skills: [nat-multiplos-divisores]
+    statement: "Quantos múltiplos de 3 existem entre 1 e 20?"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Os múltiplos de 3 entre 1 e 20 são 3, 6, 9, 12, 15 e 18: são 6."
+
+  - id: nat-multiplos-divisores-g05
+    type: numeric
+    difficulty: medium
+    skills: [nat-multiplos-divisores]
+    statement: "Qual é o menor múltiplo de 8 maior que 30?"
+    answer:
+      type: exact_integer
+      value: 32
+    explanation: "$8 \\times 3 = 24$ (menos que 30); $8 \\times 4 = 32$ (maior que 30)."
+
+  - id: nat-multiplos-divisores-g06
+    type: true_false
+    difficulty: easy
+    skills: [nat-multiplos-divisores]
+    statement: "Todo múltiplo de 6 é também múltiplo de 3."
+    answer: true
+    explanation: "$6 = 2 \\times 3$: todo múltiplo de 6 é da forma $6k = 3 \\cdot (2k)$, múltiplo de 3."
+
+  - id: nat-multiplos-divisores-g07
+    type: true_false
+    difficulty: medium
+    skills: [nat-multiplos-divisores]
+    statement: "144 é divisível por 7."
+    answer: false
+    explanation: "$7 \\times 20 = 140$ e $144 - 140 = 4$; sobra 4, então 144 não é divisível por 7."
+
+  - id: nat-multiplos-divisores-g08
+    type: numeric
+    difficulty: medium
+    skills: [nat-multiplos-divisores]
+    statement: "Qual é o próximo múltiplo de 12 depois de 50?"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "$12 \\times 4 = 48$ (antes de 50); $12 \\times 5 = 60$ (depois de 50)."
+
+  - id: nat-multiplos-divisores-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-multiplos-divisores]
+    statement: "Qual número NÃO é múltiplo de 4?"
+    options:
+      - { id: d, text: "$30$" }
+      - { id: a, text: "$48$", common_error: "48 é múltiplo de 4 (12 × 4)" }
+      - { id: b, text: "$24$", common_error: "24 é múltiplo de 4 (6 × 4)" }
+      - { id: c, text: "$12$", common_error: "12 é múltiplo de 4 (3 × 4)" }
+    answer: d
+    explanation: "$30 \\div 4 = 7,5$ — não é múltiplo de 4."
+
+  - id: nat-multiplos-divisores-g10
+    type: true_false
+    difficulty: easy
+    skills: [nat-multiplos-divisores]
+    statement: "Todo número terminado em 0 ou 5 é divisível por 5."
+    answer: true
+    explanation: "Um número é divisível por 5 quando seu último algarismo é 0 ou 5."
+
+  - id: nat-primos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-primos]
+    statement: "Qual número é primo?"
+    options:
+      - { id: a, text: "$21$", common_error: "21 = 3 × 7" }
+      - { id: d, text: "$33$", common_error: "33 = 3 × 11" }
+      - { id: c, text: "$29$" }
+      - { id: b, text: "$27$", common_error: "27 = 3 × 9" }
+    answer: c
+    explanation: "29 só tem os divisores 1 e 29; os demais são compostos."
+
+  - id: nat-primos-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-primos]
+    statement: "Qual número é primo?"
+    options:
+      - { id: b, text: "$91$", common_error: "91 = 7 × 13" }
+      - { id: a, text: "$59$" }
+      - { id: c, text: "$57$", common_error: "57 = 3 × 19" }
+      - { id: d, text: "$51$", common_error: "51 = 3 × 17" }
+    answer: a
+    explanation: "59 não tem divisores além de 1 e 59; os demais são compostos."
+
+  - id: nat-primos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-primos]
+    statement: "Qual alternativa contém apenas números primos?"
+    options:
+      - { id: c, text: "$15, 17, 19$", common_error: "15 é composto (3 × 5)" }
+      - { id: d, text: "$21, 23, 29$", common_error: "21 é composto (3 × 7)" }
+      - { id: b, text: "$2, 9, 11$", common_error: "9 é composto (3 × 3)" }
+      - { id: a, text: "$11, 13, 17$" }
+    answer: a
+    explanation: "11, 13 e 17 são primos; nas outras opções há pelo menos um composto."
+
+  - id: nat-primos-g04
+    type: numeric
+    difficulty: medium
+    skills: [nat-primos]
+    statement: "Quantos números primos existem entre 10 e 30?"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Os primos entre 10 e 30 são 11, 13, 17, 19, 23 e 29: são 6."
+
+  - id: nat-primos-g05
+    type: true_false
+    difficulty: easy
+    skills: [nat-primos]
+    statement: "2 é o único número primo par."
+    answer: true
+    explanation: "Todo par maior que 2 é divisível por 2 e, portanto, composto."
+
+  - id: nat-primos-g06
+    type: true_false
+    difficulty: medium
+    skills: [nat-primos]
+    statement: "91 é um número primo."
+    answer: false
+    explanation: "$91 = 7 \\times 13$: 91 é composto."
+
+  - id: nat-primos-g07
+    type: numeric
+    difficulty: easy
+    skills: [nat-primos]
+    statement: "Qual é o menor primo maior que 20?"
+    answer:
+      type: exact_integer
+      value: 23
+    explanation: "21 = 3 × 7 e 22 = 2 × 11; 23 é primo."
+
+  - id: nat-primos-g08
+    type: numeric
+    difficulty: medium
+    skills: [nat-primos]
+    statement: "Qual é o maior primo menor que 30?"
+    answer:
+      type: exact_integer
+      value: 29
+    explanation: "29 é primo e 30 não é; o maior primo abaixo de 30 é 29."
+
+  - id: nat-primos-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-primos]
+    statement: "Qual número NÃO é primo?"
+    options:
+      - { id: b, text: "$29$", common_error: "29 é primo" }
+      - { id: a, text: "$33$" }
+      - { id: d, text: "$17$", common_error: "17 é primo" }
+      - { id: c, text: "$37$", common_error: "37 é primo" }
+    answer: a
+    explanation: "$33 = 3 \\times 11$, logo 33 não é primo."
+
+  - id: nat-primos-g10
+    type: true_false
+    difficulty: easy
+    skills: [nat-primos]
+    statement: "O número 1 é primo."
+    answer: false
+    explanation: "Por definição, um número primo tem exatamente dois divisores (1 e ele mesmo). O 1 tem apenas um divisor e não é primo."
+
+  - id: nat-mdc-mmc-g01
+    type: numeric
+    difficulty: easy
+    skills: [nat-mdc-mmc]
+    statement: "Qual é o MDC de 12 e 18?"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Divisores de 12: 1, 2, 3, 4, 6, 12. Divisores de 18: 1, 2, 3, 6, 9, 18. O maior comum é 6."
+
+  - id: nat-mdc-mmc-g02
+    type: numeric
+    difficulty: easy
+    skills: [nat-mdc-mmc]
+    statement: "Qual é o MDC de 8 e 12?"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Divisores de 8: 1, 2, 4, 8. Divisores de 12: 1, 2, 3, 4, 6, 12. O maior comum é 4."
+
+  - id: nat-mdc-mmc-g03
+    type: numeric
+    difficulty: medium
+    skills: [nat-mdc-mmc]
+    statement: "Qual é o MDC de 36 e 48?"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "$36 = 2^2 \\times 3^2$ e $48 = 2^4 \\times 3$. Logo MDC $= 2^2 \\times 3 = 12$."
+
+  - id: nat-mdc-mmc-g04
+    type: numeric
+    difficulty: easy
+    skills: [nat-mdc-mmc]
+    statement: "Qual é o MMC de 4 e 6?"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "Múltiplos de 4: 4, 8, 12, ... Múltiplos de 6: 6, 12, ... O menor comum é 12."
+
+  - id: nat-mdc-mmc-g05
+    type: numeric
+    difficulty: medium
+    skills: [nat-mdc-mmc]
+    statement: "Qual é o MMC de 6 e 8?"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "$6 = 2 \\times 3$ e $8 = 2^3$; MMC $= 2^3 \\times 3 = 24$."
+
+  - id: nat-mdc-mmc-g06
+    type: numeric
+    difficulty: medium
+    skills: [nat-mdc-mmc]
+    statement: "Qual é o MMC de 5 e 7?"
+    answer:
+      type: exact_integer
+      value: 35
+    explanation: "5 e 7 são coprimos; MMC $= 5 \\times 7 = 35$."
+
+  - id: nat-mdc-mmc-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-mdc-mmc]
+    statement: "Qual é o MDC de 18 e 24?"
+    options:
+      - { id: b, text: "$6$" }
+      - { id: a, text: "$3$", common_error: "esqueceu o fator 2" }
+      - { id: d, text: "$12$", common_error: "calculou o MMC e não o MDC" }
+      - { id: c, text: "$2$", common_error: "contou só os fatores comuns básicos" }
+    answer: b
+    explanation: "$18 = 2 \\times 3^2$ e $24 = 2^3 \\times 3$. MDC $= 2 \\times 3 = 6$."
+
+  - id: nat-mdc-mmc-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-mdc-mmc]
+    statement: "Qual é o MMC de 9 e 12?"
+    options:
+      - { id: a, text: "$24$", common_error: "confundiu com o MDC" }
+      - { id: b, text: "$36$" }
+      - { id: d, text: "$108$", common_error: "multiplicou sem simplificar" }
+      - { id: c, text: "$18$", common_error: "não considerou o 4 de 12" }
+    answer: b
+    explanation: "$9 = 3^2$ e $12 = 2^2 \\times 3$. MMC $= 2^2 \\times 3^2 = 36$."
+
+  - id: nat-mdc-mmc-g09
+    type: true_false
+    difficulty: easy
+    skills: [nat-mdc-mmc]
+    statement: "mdc(15, 20) = 5."
+    answer: true
+    explanation: "$15 = 3 \\times 5$ e $20 = 2^2 \\times 5$; o maior divisor comum é 5."
+
+  - id: nat-mdc-mmc-g10
+    type: true_false
+    difficulty: medium
+    skills: [nat-mdc-mmc]
+    statement: "mmc(4, 6) = 24."
+    answer: false
+    explanation: "$4 = 2^2$ e $6 = 2 \\times 3$; MMC $= 2^2 \\times 3 = 12$, não 24."
+
+  - id: nat-potenciacao-g01
+    type: numeric
+    difficulty: easy
+    skills: [nat-potenciacao]
+    statement: "Quanto é $2^5$?"
+    answer:
+      type: exact_integer
+      value: 32
+    explanation: "$2^5 = 2 \\times 2 \\times 2 \\times 2 \\times 2 = 32$."
+
+  - id: nat-potenciacao-g02
+    type: numeric
+    difficulty: easy
+    skills: [nat-potenciacao]
+    statement: "Quanto é $3^4$?"
+    answer:
+      type: exact_integer
+      value: 81
+    explanation: "$3^4 = 3 \\times 3 \\times 3 \\times 3 = 81$."
+
+  - id: nat-potenciacao-g03
+    type: numeric
+    difficulty: easy
+    skills: [nat-potenciacao]
+    statement: "Quanto é $5^2$?"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "$5^2 = 5 \\times 5 = 25$."
+
+  - id: nat-potenciacao-g04
+    type: numeric
+    difficulty: easy
+    skills: [nat-potenciacao]
+    statement: "Quanto é $2^0$?"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Todo número não nulo elevado a 0 é 1."
+
+  - id: nat-potenciacao-g05
+    type: numeric
+    difficulty: easy
+    skills: [nat-potenciacao]
+    statement: "Quanto é $7^1$?"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Qualquer número elevado a 1 é ele mesmo."
+
+  - id: nat-potenciacao-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-potenciacao]
+    statement: "Quanto é $3^3$?"
+    options:
+      - { id: a, text: "$27$" }
+      - { id: b, text: "$81$", common_error: "calculou $3^4$" }
+      - { id: d, text: "$9$", common_error: "calculou $3^2$" }
+      - { id: c, text: "$18$", common_error: "multiplicou 3 por 6" }
+    answer: a
+    explanation: "$3^3 = 3 \\times 3 \\times 3 = 27$."
+
+  - id: nat-potenciacao-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-potenciacao]
+    statement: "Quanto é $4^3$?"
+    options:
+      - { id: b, text: "$16$", common_error: "calculou $4^2$" }
+      - { id: d, text: "$64$" }
+      - { id: c, text: "$81$", common_error: "confundiu com $3^4$" }
+      - { id: a, text: "$12$", common_error: "multiplicou 4 por 3" }
+    answer: d
+    explanation: "$4^3 = 4 \\times 4 \\times 4 = 64$."
+
+  - id: nat-potenciacao-g08
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-potenciacao]
+    statement: "Quanto é $2^0$?"
+    options:
+      - { id: a, text: "$2$", common_error: "confundiu com expoente 1" }
+      - { id: c, text: "indefinido", common_error: "confundiu com 0 elevado a 0" }
+      - { id: b, text: "$1$" }
+      - { id: d, text: "$0$", common_error: "confundiu com divisão por zero" }
+    answer: b
+    explanation: "Todo número não nulo elevado a 0 é 1."
+
+  - id: nat-potenciacao-g09
+    type: true_false
+    difficulty: easy
+    skills: [nat-potenciacao]
+    statement: "Todo número natural diferente de zero elevado a 0 é 1."
+    answer: true
+    explanation: "Por definição, $a^0 = 1$ para todo $a \\ne 0$."
+
+  - id: nat-potenciacao-g10
+    type: true_false
+    difficulty: medium
+    skills: [nat-potenciacao]
+    statement: "$2^3 = 3^2$."
+    answer: false
+    explanation: "$2^3 = 8$ e $3^2 = 9$; logo, são diferentes."
+
+  - id: nat-radiciacao-g01
+    type: numeric
+    difficulty: easy
+    skills: [nat-radiciacao]
+    statement: "Quanto é $\\sqrt{144}$?"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "$12 \\times 12 = 144$, logo $\\sqrt{144} = 12$."
+
+  - id: nat-radiciacao-g02
+    type: numeric
+    difficulty: easy
+    skills: [nat-radiciacao]
+    statement: "Quanto é $\\sqrt{81}$?"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "$9 \\times 9 = 81$, logo $\\sqrt{81} = 9$."
+
+  - id: nat-radiciacao-g03
+    type: numeric
+    difficulty: easy
+    skills: [nat-radiciacao]
+    statement: "Quanto é $\\sqrt{49}$?"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "$7 \\times 7 = 49$, logo $\\sqrt{49} = 7$."
+
+  - id: nat-radiciacao-g04
+    type: numeric
+    difficulty: easy
+    skills: [nat-radiciacao]
+    statement: "Quanto é $\\sqrt[3]{27}$?"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "$3 \\times 3 \\times 3 = 27$, logo $\\sqrt[3]{27} = 3$."
+
+  - id: nat-radiciacao-g05
+    type: numeric
+    difficulty: medium
+    skills: [nat-radiciacao]
+    statement: "Quanto é $\\sqrt[3]{64}$?"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "$4 \\times 4 \\times 4 = 64$, logo $\\sqrt[3]{64} = 4$."
+
+  - id: nat-radiciacao-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-radiciacao]
+    statement: "Quanto é $\\sqrt{64}$?"
+    options:
+      - { id: b, text: "$7$", common_error: "errou a tabuada do 7" }
+      - { id: c, text: "$8$" }
+      - { id: d, text: "$16$", common_error: "dividiu ao meio" }
+      - { id: a, text: "$6$", common_error: "errou a tabuada do 8" }
+    answer: c
+    explanation: "$8 \\times 8 = 64$, logo $\\sqrt{64} = 8$."
+
+  - id: nat-radiciacao-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-radiciacao]
+    statement: "Quanto é $\\sqrt{36}$?"
+    options:
+      - { id: d, text: "$4$", common_error: "errou a tabuada do 6" }
+      - { id: b, text: "$6$" }
+      - { id: c, text: "$9$", common_error: "errou a tabuada do 6" }
+      - { id: a, text: "$18$", common_error: "somou em vez de extrair a raiz" }
+    answer: b
+    explanation: "$6 \\times 6 = 36$, logo $\\sqrt{36} = 6$."
+
+  - id: nat-radiciacao-g08
+    type: true_false
+    difficulty: easy
+    skills: [nat-radiciacao]
+    statement: "A raiz quadrada principal de 16 é 4."
+    answer: true
+    explanation: "$4 \\times 4 = 16$; a raiz quadrada principal é positiva."
+
+  - id: nat-radiciacao-g09
+    type: true_false
+    difficulty: medium
+    skills: [nat-radiciacao]
+    statement: "$\\sqrt{2}$ é um número inteiro."
+    answer: false
+    explanation: "$\\sqrt{2} \\approx 1{,}414$: fica entre 1 e 2, não é inteiro."
+
+  - id: nat-radiciacao-g10
+    type: numeric
+    difficulty: medium
+    skills: [nat-radiciacao]
+    statement: "Quanto é $\\sqrt{121}$?"
+    answer:
+      type: exact_integer
+      value: 11
+    explanation: "$11 \\times 11 = 121$, logo $\\sqrt{121} = 11$."
+
+  - id: nat-notacao-cientifica-g01
+    type: numeric
+    difficulty: easy
+    skills: [nat-notacao-cientifica]
+    statement: "Em $4{,}5 \\times 10^4$, qual é o expoente?"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "A forma científica é mantissa × 10^expoente: aqui o expoente é 4."
+
+  - id: nat-notacao-cientifica-g02
+    type: numeric
+    difficulty: easy
+    skills: [nat-notacao-cientifica]
+    statement: "Escrevendo $3000$ como $3 \\times 10^n$, qual é o valor de $n$?"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "$3000 = 3 \\times 1000 = 3 \\times 10^3$, logo $n = 3$."
+
+  - id: nat-notacao-cientifica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-notacao-cientifica]
+    statement: "Qual é a notação científica de $45.000$?"
+    options:
+      - { id: a, text: "$4{,}5 \\times 10^5$", common_error: "contou um zero a mais" }
+      - { id: c, text: "$45 \\times 10^3$", common_error: "a mantissa ficou maior ou igual a 10" }
+      - { id: d, text: "$4{,}5 \\times 10^4$" }
+      - { id: b, text: "$0{,}45 \\times 10^5$", common_error: "a mantissa ficou menor que 1" }
+    answer: d
+    explanation: "$45.000 = 4{,}5 \\times 10.000 = 4{,}5 \\times 10^4$."
+
+  - id: nat-notacao-cientifica-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-notacao-cientifica]
+    statement: "Qual número corresponde a $3{,}2 \\times 10^3$?"
+    options:
+      - { id: c, text: "$32.000$", common_error: "multiplicou por 10.000" }
+      - { id: b, text: "$32$", common_error: "dividiu em vez de multiplicar" }
+      - { id: d, text: "$320$", common_error: "multiplicou por 100" }
+      - { id: a, text: "$3.200$" }
+    answer: a
+    explanation: "$3{,}2 \\times 10^3 = 3{,}2 \\times 1000 = 3200$."
+
+  - id: nat-notacao-cientifica-g05
+    type: numeric
+    difficulty: easy
+    skills: [nat-notacao-cientifica]
+    statement: "Qual é o valor de $2 \\times 10^3$?"
+    answer:
+      type: exact_integer
+      value: 2000
+    explanation: "$2 \\times 1000 = 2000$."
+
+  - id: nat-notacao-cientifica-g06
+    type: true_false
+    difficulty: easy
+    skills: [nat-notacao-cientifica]
+    statement: "Em notação científica, a mantissa fica entre 1 e 10."
+    answer: true
+    explanation: "Por definição, a mantissa $a$ satisfaz $1 \\le a < 10$."
+
+  - id: nat-notacao-cientifica-g07
+    type: true_false
+    difficulty: easy
+    skills: [nat-notacao-cientifica]
+    statement: "$10^0 = 1$."
+    answer: true
+    explanation: "Todo número não nulo elevado a 0 é 1."
+
+  - id: nat-notacao-cientifica-g08
+    type: numeric
+    difficulty: easy
+    skills: [nat-notacao-cientifica]
+    statement: "Qual é o valor de $7 \\times 10^2$?"
+    answer:
+      type: exact_integer
+      value: 700
+    explanation: "$7 \\times 100 = 700$."
+
+  - id: nat-notacao-cientifica-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-notacao-cientifica]
+    statement: "Qual é a notação científica de $0{,}005$?"
+    options:
+      - { id: b, text: "$5 \\times 10^{3}$", common_error: "errou o sinal do expoente" }
+      - { id: a, text: "$0{,}5 \\times 10^{-2}$", common_error: "a mantissa ficou fora de [1,10)" }
+      - { id: d, text: "$5 \\times 10^{-3}$" }
+      - { id: c, text: "$5 \\times 10^{-2}$", common_error: "contou os zeros errados" }
+    answer: d
+    explanation: "$0{,}005 = 5 \\times 10^{-3}$ (mover a vírgula 3 casas para a direita exige expoente negativo)."
+
+  - id: nat-notacao-cientifica-g10
+    type: numeric
+    difficulty: medium
+    skills: [nat-notacao-cientifica]
+    statement: "Em $6{,}02 \\times 10^{23}$, qual é o expoente?"
+    answer:
+      type: exact_integer
+      value: 23
+    explanation: "É a famosa constante de Avogadro: expoente 23."
+
+  - id: nat-estimativas-g01
+    type: numeric
+    difficulty: easy
+    skills: [nat-estimativas]
+    statement: "Estime $48 + 31$ aproximando cada parcela para a dezena mais próxima."
+    answer:
+      type: exact_integer
+      value: 80
+    explanation: "$48 \\approx 50$ e $31 \\approx 30$; $50 + 30 = 80$."
+
+  - id: nat-estimativas-g02
+    type: numeric
+    difficulty: medium
+    skills: [nat-estimativas]
+    statement: "Estime $198 + 305$ aproximando cada parcela para a centena mais próxima."
+    answer:
+      type: exact_integer
+      value: 500
+    explanation: "$198 \\approx 200$ e $305 \\approx 300$; $200 + 300 = 500$."
+
+  - id: nat-estimativas-g03
+    type: numeric
+    difficulty: medium
+    skills: [nat-estimativas]
+    statement: "Estime $6 \\times 19$ aproximando 19 para 20."
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "$6 \\times 20 = 120$."
+
+  - id: nat-estimativas-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-estimativas]
+    statement: "Qual é a melhor estimativa para $49 \\times 21$?"
+    options:
+      - { id: a, text: "$100$", common_error: "subestimou demais" }
+      - { id: b, text: "$1.000$" }
+      - { id: d, text: "$500$", common_error: "aproximou só uma parcela" }
+      - { id: c, text: "$10.000$", common_error: "superestimou demais" }
+    answer: b
+    explanation: "$49 \\approx 50$ e $21 \\approx 20$; $50 \\times 20 = 1.000$."
+
+  - id: nat-estimativas-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [nat-estimativas]
+    statement: "Qual é a melhor estimativa para $398 + 205$?"
+    options:
+      - { id: c, text: "$600$" }
+      - { id: a, text: "$800$", common_error: "somou errado as centenas" }
+      - { id: d, text: "$500$", common_error: "aproximou 398 para 300" }
+      - { id: b, text: "$700$", common_error: "aproximou 205 para 300" }
+    answer: c
+    explanation: "$398 \\approx 400$ e $205 \\approx 200$; $400 + 200 = 600$."
+
+  - id: nat-estimativas-g06
+    type: true_false
+    difficulty: easy
+    skills: [nat-estimativas]
+    statement: "$48 \\times 3$ é aproximadamente 150."
+    answer: true
+    explanation: "$48 \\times 3 = 144$, que está próximo de 150."
+
+  - id: nat-estimativas-g07
+    type: numeric
+    difficulty: easy
+    skills: [nat-estimativas]
+    statement: "Quanto é $50 \\times 12$?"
+    answer:
+      type: exact_integer
+      value: 600
+    explanation: "$50 \\times 12 = 600$."
+
+  - id: nat-estimativas-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [nat-estimativas]
+    statement: "Qual é a melhor estimativa para $293 \\div 5$?"
+    options:
+      - { id: d, text: "$50$", common_error: "aproximou 293 para 250" }
+      - { id: a, text: "$60$" }
+      - { id: c, text: "$40$", common_error: "usou 200 em vez de 300" }
+      - { id: b, text: "$70$", common_error: "aproximou 293 para 350" }
+    answer: a
+    explanation: "$293 \\approx 300$ e $300 \\div 5 = 60$."
+
+  - id: nat-estimativas-g09
+    type: numeric
+    difficulty: easy
+    skills: [nat-estimativas]
+    statement: "Quanto é $7900 \\div 10$?"
+    answer:
+      type: exact_integer
+      value: 790
+    explanation: "$7900 \\div 10 = 790$."
+
+  - id: nat-estimativas-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [nat-estimativas]
+    statement: "Qual é a melhor estimativa para $48 \\times 52$?"
+    options:
+      - { id: b, text: "$2.400$", common_error: "aproximou só um fator" }
+      - { id: d, text: "$2.000$", common_error: "aproximou para 40 × 50" }
+      - { id: c, text: "$2.800$", common_error: "aproximou para 50 × 56" }
+      - { id: a, text: "$2.500$" }
+    answer: a
+    explanation: "$48 \\approx 50$ e $52 \\approx 50$; $50 \\times 50 = 2.500$."

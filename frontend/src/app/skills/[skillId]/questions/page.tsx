@@ -63,14 +63,16 @@ export default async function QuestionsPage({ params }: Props) {
         ← Voltar à lição
       </Link>
       <h1>Praticar</h1>
-      <p className="lead">
-        {context.skill.name} · {session.availableCount}{' '}
-        {session.availableCount === 1
-          ? 'questão disponível'
-          : 'questões disponíveis'}{' '}
-        · {session.items.length} nesta sessão. Você confere o resultado ao
-        responder.
-      </p>
+      <div className="meta" style={{ marginBottom: 14 }}>
+        <span className="chip">{context.skill.name}</span>
+        <span className="chip n">{context.subjectTitle}</span>
+        <span className="small muted">
+          {session.availableCount}{' '}
+          {session.availableCount === 1
+            ? 'questão disponível'
+            : 'questões disponíveis'}
+        </span>
+      </div>
 
       <PracticeRunner
         key={`${skillId}-${session.items.map((item) => item.id).join('-')}`}

@@ -1,14 +1,8 @@
 'use client';
 
 import Link from 'next/link';
-import { useMemo } from 'react';
 import { disciplineLabel, SubjectOverview } from '@/lib/content';
-import {
-  accuracyChipClassName,
-  accuracyClassName,
-  accuracyFromSummaries,
-  summarizeAttemptsBySkill,
-} from '@/lib/progress';
+import { distinctAttemptedQuestions, progressPercent } from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
 
 type DisciplineTrailProps = {
@@ -21,10 +15,6 @@ export default function DisciplineTrail({
   subjects,
 }: DisciplineTrailProps) {
   const { attempts } = useProgress();
-  const summaries = useMemo(
-    () => summarizeAttemptsBySkill(attempts),
-    [attempts]
-  );
 
   return (
     <div>
@@ -32,19 +22,14 @@ export default function DisciplineTrail({
         ← Voltar para disciplinas
       </Link>
       <h1>{disciplineLabel(discipline)}</h1>
-      <p className="lead">
-        Os temas aparecem em ordem, do básico ao avançado. Comece pelo primeiro
-        e avance no seu ritmo.
-      </p>
 
       <div className="grid g2">
         {subjects.map((subject, index) => {
-          const accuracy = accuracyFromSummaries(
-            summaries,
-            subject.skills.map((skill) => skill.id)
+          const skillIds = subject.skills.map((skill) => skill.id);
+          const value = progressPercent(
+            distinctAttemptedQuestions(attempts, skillIds),
+            subject.questionCount
           );
-          const value = accuracy ?? 0;
-          const className = accuracyClassName(accuracy);
 
           return (
             <Link
@@ -57,15 +42,13 @@ export default function DisciplineTrail({
                   <span className="chip n">Tema {index + 1}</span>
                   <h2 style={{ margin: '8px 0 4px' }}>{subject.title}</h2>
                 </div>
-                <span className={`chip ${accuracyChipClassName(accuracy)}`}>
-                  {accuracy === null ? 'novo' : `${accuracy}% acerto`}
-                </span>
+                <span className="chip n">{value}% progresso</span>
               </div>
               <p className="small muted" style={{ margin: '0 0 8px' }}>
                 {subject.skills.length}{' '}
                 {subject.skills.length === 1 ? 'habilidade' : 'habilidades'}
               </p>
-              <span className={`track ${className}`}>
+              <span className="track hi">
                 <i style={{ width: `${value}%` }} />
               </span>
             </Link>

@@ -3,12 +3,6 @@ skill: mat31-unidades-de-medida
 title: "Unidades de medida"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de converter unidades de comprimento, massa, tempo, área e volume.
-
-## Teoria
-
 A matemática aplicada transforma situações reais em modelos e métodos de solução. O foco é escolher hipóteses, medir, aproximar e validar resultados.
 
 No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
@@ -30,31 +24,4 @@ No nível básico, a prioridade é compreender o significado, reconhecer os elem
 - Otimização linear: maximize $c^Tx$ sujeito a $Ax\le b$, $x\ge0$.
 - Erro relativo: $\frac{|\text{valor aproximado}-\text{valor exato}|}{|\text{valor exato}|}$.
 
-## Como estudar e resolver
-
-1. Defina o problema, as variáveis e as unidades.
-2. Estabeleça hipóteses e restrições.
-3. Escolha o modelo ou método de solução.
-4. Valide o resultado e discuta a margem de erro.
-
-## Exemplo
-
 **Exemplo.** $72$ km/h $=20$ m/s.
-
-## Erros comuns
-
-- Misturar unidades no mesmo cálculo.
-- Aceitar um modelo sem verificar suas hipóteses.
-- Ignorar o erro de arredondamento em métodos numéricos.
-
-## Conexões
-
-- **Ponto de partida:** não há pré-requisito interno neste tema.
-- **Próximo passo:** Grandezas físicas
-
-## Resumo
-
-- Unidades de medida faz parte de Matemática aplicada — utilização da matemática em problemas reais.
-- O objetivo principal é converter unidades de comprimento, massa, tempo, área e volume.
-- Este é um bom ponto de partida do tema.
-- Depois, siga para **Grandezas físicas**.

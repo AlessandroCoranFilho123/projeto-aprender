@@ -173,12 +173,13 @@ export default function PracticeLauncher({
           ← Nova sessão
         </button>
         <h1>Praticar</h1>
-        <p className="lead">
-          {active.skillName} · {active.subjectTitle}
-          {active.difficulty === 'all'
-            ? ''
-            : ` · ${difficultyLabel(active.difficulty)}`}
-        </p>
+        <div className="meta" style={{ marginBottom: 14 }}>
+          <span className="chip">{active.skillName}</span>
+          <span className="chip n">{active.subjectTitle}</span>
+          {active.difficulty === 'all' ? null : (
+            <span className="chip n">{difficultyLabel(active.difficulty)}</span>
+          )}
+        </div>
         <PracticeRunner
           key={active.id}
           questions={active.questions}
@@ -200,10 +201,6 @@ export default function PracticeLauncher({
   return (
     <div>
       <h1>Praticar</h1>
-      <p className="lead">
-        Escolha disciplina, tema e habilidade. O gabarito só aparece depois da
-        sua resposta.
-      </p>
 
       {subjects.length === 0 ? (
         <div className="card empty">

@@ -29,7 +29,7 @@ O que o produto faz hoje:
 - histórico de sessões no navegador;
 - API pública v1 com contrato OpenAPI, cache/ETag, rate limit e erros tipados.
 
-**Lacuna conhecida (FUN-01):** a teoria cobre todo o currículo, mas o banco de questões cobre apenas **Fundamentos** — 28 questões em 8 das 16 habilidades. A UI declara “Prática em breve” e a contagem por habilidade; ampliar as questões é trabalho contínuo de conteúdo, não uma pendência de engenharia das fases concluídas.
+**Lacuna conhecida (FUN-01):** a teoria cobre todo o currículo. O banco de questões cobre 37 das 434 habilidades — **Fundamentos** (160 questões), **Frações** (110) e **Porcentagem** (100), com 10 questões por habilidade nesses temas — e os demais temas ainda não têm questões (meta: 10 por habilidade; o validador emite aviso). A UI declara "Prática em breve" e a contagem por habilidade; ampliar as questões é trabalho contínuo de conteúdo, não uma pendência de engenharia das fases concluídas.
 
 ---
 

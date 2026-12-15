@@ -3,12 +3,6 @@ skill: mat25-integrais-triplas
 title: "Integrais triplas"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de integrar funções de três variáveis em regiões do espaço.
-
-## Teoria
-
 O cálculo integral estuda acumulação e áreas. A integral recupera uma quantidade total a partir de uma taxa de variação.
 
 No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
@@ -30,35 +24,8 @@ No nível avançado, espera-se que você conecte o tópico a definições mais g
 - Substituição: $\int f(g(x))g'(x)\,dx=\int f(u)\,du$.
 - Partes: $\int u\,dv=uv-\int v\,du$.
 
-## Como estudar e resolver
-
-1. Identifique a função e os limites de integração.
-2. Procure uma primitiva imediata ou uma técnica adequada.
-3. Aplique substituição, partes ou frações parciais.
-4. Derive o resultado para conferir e some a constante na integral indefinida.
-
-## Exemplo
-
 **Exemplo.** Calcule $\int 2x\,dx$.
 
 $$\int 2x\,dx=x^2+C.$$
 
 Conferindo: $(x^2+C)'=2x$.
-
-## Erros comuns
-
-- Esquecer a constante $C$ na integral indefinida.
-- Trocar os limites ao usar substituição.
-- Integrar produtos termo a termo sem verificar a técnica.
-
-## Conexões
-
-- **Pré-requisito:** Integrais duplas
-- **Próximo passo:** Integrais de linha
-
-## Resumo
-
-- Integrais triplas faz parte de Cálculo integral — integrais e acumulação.
-- O objetivo principal é integrar funções de três variáveis em regiões do espaço.
-- Antes dele, revise **Integrais duplas**.
-- Depois, siga para **Integrais de linha**.

@@ -23,7 +23,7 @@ Referência de partida: **Dunlosky, Rawson, Marsh, Nathan & Willingham (2013), "
 ## 2. Como o fluxo funciona hoje
 
 1. O aluno escolhe disciplina → tema → habilidade na trilha.
-2. Lê a lição (Markdown + LaTeX) com objetivo, pré-requisitos, teoria e exemplos.
+2. Lê a lição (Markdown + LaTeX) com teoria e exemplos resolvidos.
 3. Inicia uma sessão de prática com dificuldade e quantidade (1–50).
 4. O servidor amostra questões **sem gabarito** e devolve a versão exibida.
 5. O aluno responde; o servidor corrige e devolve `correct`, `correctAnswer`, `explanation` e a versão.
@@ -61,7 +61,7 @@ Regras editoriais:
 - A correção é sempre no servidor; o gabarito nunca é enviado antes da tentativa.
 - Respostas numéricas aceitam fração não simplificada (`2/4` = `1/2`), vírgula decimal brasileira e tolerância de `1e-9`.
 
-A lacuna atual é de **quantidade de questões**, não de formato: 28 questões em 8 das 16 habilidades de Fundamentos (FUN-01).
+A lacuna atual é de **quantidade de questões**, não de formato: 370 questões em 37 das 434 habilidades — Fundamentos (160), Frações (110) e Porcentagem (100), com 10 questões por habilidade nesses temas; os demais temas ainda não têm questões (meta de 10 por habilidade; o validador emite aviso, FUN-01).
 
 ---
 

@@ -197,7 +197,7 @@ Ver [`DATABASE.md`](DATABASE.md).
 | Sem autenticação | API pública, sem dados pessoais, progresso local | ADR-0003 |
 | Rate limit em memória | Uma instância; proxy deve limitar em escala | [`SECURITY.md`](SECURITY.md) |
 | Sem paginação | Catálogo limitado na importação; `/roadmap` agregado | ADR-0019 |
-| Prática incompleta | 28 questões em 8 de 16 skills de Fundamentos | FUN-01, [`ROADMAP.md`](ROADMAP.md) |
+| Prática incompleta | 370 questões em 37 de 434 skills (Fundamentos, Frações e Porcentagem; 10 por skill) | FUN-01, [`ROADMAP.md`](ROADMAP.md) |
 | Revisão espaçada ausente | Depende de login e decisão de dados | ADR-0003/0004 |
 | Importação manual no Neon | Deploy exige passo operacional e smoke test | ADR-0016, [`DEPLOY.md`](DEPLOY.md) |
 

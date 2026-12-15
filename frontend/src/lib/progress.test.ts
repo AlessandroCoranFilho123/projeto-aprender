@@ -9,10 +9,12 @@ import {
   attemptsForSkill,
   attemptsForSkills,
   attemptsInLastDays,
+  distinctAttemptedQuestions,
   latestAttemptsByQuestion,
   MASTERY_WINDOW_DAYS,
   MIN_ATTEMPTS_FOR_DIAGNOSIS,
   masteredSkillIds,
+  progressPercent,
   readAttempts,
   readSessions,
   recordAttempt,
@@ -140,6 +142,34 @@ describe('progress', () => {
 
     expect(attemptsInLastDays(recent, 7)).toHaveLength(3);
     expect(attemptsInLastDays(recent, 30)).toHaveLength(4);
+  });
+
+  it('conta questões distintas respondidas para a barra de progresso', () => {
+    // Repetir a mesma questão não aumenta o progresso (conclusão), só o acerto.
+    const withRepeats: Attempt[] = [
+      ...attempts,
+      { ...attempts[0], id: '4', questionId: 'q1' },
+      { ...attempts[2], id: '5', questionId: 'q3' },
+    ];
+
+    expect(distinctAttemptedQuestions(attempts)).toBe(3);
+    expect(distinctAttemptedQuestions(withRepeats)).toBe(3);
+    expect(distinctAttemptedQuestions([])).toBe(0);
+    expect(distinctAttemptedQuestions(attempts, ['a'])).toBe(2);
+    expect(distinctAttemptedQuestions(attempts, new Set(['a', 'b']))).toBe(3);
+    expect(distinctAttemptedQuestions(attempts, ['c'])).toBe(0);
+    expect(distinctAttemptedQuestions(attempts, [])).toBe(0);
+  });
+
+  it('calcula o percentual de progresso limitado entre 0 e 100', () => {
+    expect(progressPercent(0, 10)).toBe(0);
+    expect(progressPercent(5, 10)).toBe(50);
+    expect(progressPercent(10, 10)).toBe(100);
+    expect(progressPercent(12, 10)).toBe(100);
+    expect(progressPercent(1, 3)).toBe(33);
+    expect(progressPercent(2, 3)).toBe(67);
+    expect(progressPercent(0, 0)).toBe(0);
+    expect(progressPercent(3, 0)).toBe(0);
   });
 
   it('persiste tentativas no localStorage e avisa os ouvintes', () => {
