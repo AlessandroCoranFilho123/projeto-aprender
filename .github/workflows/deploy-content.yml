@@ -58,3 +58,20 @@ jobs:
           APP_DB_PASSWORD: ${{ secrets.APP_DB_PASSWORD }}
           SOURCE_VERSION: ${{ github.event.workflow_run.head_sha || github.sha }}
         run: bash .github/scripts/mvn-with-retry.sh mvn -B -f tools/content-importer/pom.xml compile exec:java
+
+      # Smoke test publico pos-importacao (ADR-0016): a API de producao precisa
+      # servir o catalogo com subjects e questoes. O Render free tier hiberna,
+      # por isso os retries com folga no curl.
+      - name: Smoke test do catalogo publicado
+        env:
+          API_URL: https://projeto-aprender-api.onrender.com
+        run: |
+          set -euo pipefail
+          curl -fsS --retry 8 --retry-delay 15 --retry-all-errors "$API_URL/api/v1/health" > /dev/null
+          subjects=$(curl -fsS --retry 3 --retry-delay 10 --retry-all-errors "$API_URL/api/v1/roadmap" | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{const s=JSON.parse(d);if(!Array.isArray(s)||s.length===0)process.exit(1);console.log(s.length)})")
+          questions=$(curl -fsS --retry 3 --retry-delay 10 --retry-all-errors "$API_URL/api/v1/roadmap" | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{const s=JSON.parse(d);console.log(s.reduce((a,x)=>a+(x.questionCount||0),0))})")
+          if [ "$subjects" -lt 1 ] || [ "$questions" -lt 1 ]; then
+            echo "::error::Catálogo publicado vazio: subjects=$subjects questions=$questions"
+            exit 1
+          fi
+          echo "Smoke OK: $subjects subjects e $questions questoes servidos pela API de producao."

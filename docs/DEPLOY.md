@@ -67,14 +67,20 @@ O Render nao tem runtime Java nativo: o servico precisa usar **Docker**. O
 `backend/Dockerfile` faz build multi-stage com Java 21 e nao exige `target/`
 versionado. A aplicacao escuta em `0.0.0.0:$PORT`.
 
-Na primeira subida o Flyway aplica `V1` e `V2` no banco vazio. O Render so
-considera o servico saudavel quando `/api/v1/health` responde `{"status":"UP"}`.
+Na primeira subida o Flyway aplica as migracoes (`V1`, `V2`, `V3`) no banco
+vazio. O Render so considera o servico saudavel quando `/api/v1/health`
+responde `{"status":"UP"}`.
 
-Nota: `/api/v1/health` e apenas liveness. A ADR-0016 (readiness que exige
-publicacao `succeeded` e `EXPECTED_CONTENT_CHECKSUM` em producao) ainda nao
-esta implementada, entao uma instancia sem catalogo importado responde
-`UP`. Apos importar, confira tambem `catalog_publication` e
-`/api/v1/roadmap` antes de divulgar a URL.
+Nota: `/api/v1/health` e apenas liveness (o check que o Render usa). O
+readiness de catalogo da ADR-0016 (implementado em 15/12/2026) vive em
+`/actuator/health/readiness`: so fica `UP` havendo publicacao `succeeded` em
+`catalog_publication` e catalogo com subjects/skills; com
+`EXPECTED_CONTENT_CHECKSUM` definido, a publicacao mais recente tambem precisa
+carregar exatamente esse checksum. Com a importacao automatica
+(`Deploy Content (Neon)`) mantenha `EXPECTED_CONTENT_CHECKSUM` vazio para nao
+pinar o release a um checksum. O workflow termina com smoke test publico
+(`/api/v1/roadmap` com subjects e questoes > 0); em importacao manual, confira
+`catalog_publication` e o roadmap antes de divulgar a URL.
 
 ## 3. Importar o conteudo no Neon
 
@@ -196,7 +202,10 @@ Assim como o backend, o catalogo so vai para producao depois que o CI passa na
 O workflow tambem aceita disparo manual em **Actions > Deploy Content (Neon) >
 Run workflow**, util para reimportar sem novo commit ou apos restaurar o banco
 (secao 6.3). Cada importacao registra `catalog_publication` com o commit de
-origem (`SOURCE_VERSION`) e o checksum do conteudo.
+origem (`SOURCE_VERSION`) e o checksum do conteudo, e encerra com smoke test
+publico: `/api/v1/health` + roadmap com subjects e questoes > 0 (falha do
+smoke = workflow vermelho, ainda que a importacao ja tenha sido gravada no
+Neon; corrija a causa e reexecute).
 
 Depois de uma importacao, confira `/api/v1/roadmap` (secao 3): a API le o banco
 a cada requisicao, entao a Vercel passa a servir o catalogo novo sem redeploy
@@ -285,6 +294,7 @@ Registre cada incidente com data, causa, correcao e acao preventiva. Mudancas de
 | `APP_CORS_ORIGINS` | backend | nao | origens permitidas (virgula) |
 | `APP_RATE_LIMIT_*` | backend | nao | limites por IP |
 | `APP_DB_POOL_SIZE` | backend | nao | tamanho do pool Hikari |
+| `EXPECTED_CONTENT_CHECKSUM` | backend (opcional) | nao | checksum esperado da publicacao promovida; readiness fica `DOWN` em divergencia (ADR-0016). Com importacao automatica, manter vazio |
 | `PORT` | Render, backend | nao | porta HTTP (o Render injeta `10000`) |
 | `SPRING_PROFILES_ACTIVE` | backend | nao | `local`, `docker` ou vazio |
 | `CONTENT_ROOT` | importador/compose | nao | diretorio do conteudo (padrao `content`) |

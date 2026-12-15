@@ -12,4 +12,6 @@ public interface ContentNodeRepository extends JpaRepository<ContentNode, UUID> 
     List<ContentNode> findByTypeOrderByDisciplineAscOrderIndexAsc(String type);
 
     Optional<ContentNode> findByTypeAndSlug(String type, String slug);
+
+    long countByType(String type);
 }
