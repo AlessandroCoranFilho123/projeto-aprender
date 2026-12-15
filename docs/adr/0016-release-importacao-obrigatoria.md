@@ -84,10 +84,19 @@ Uma importação que falha depois de uma publicação boa não derruba a instân
 5. `start-dev.bat` não abre o navegador quando a importação falha.
 6. O CI falha quando a importação do catálogo real quebra.
 
-## Estado da implementação (verificado em 14/12/2026)
+## Estado da implementação (atualizado em 15/12/2026)
 
-**Não implementado:** os itens 1–4 e 6. O código não contém readiness de catálogo (nem `/actuator/health/readiness` separado), nada lê `EXPECTED_CONTENT_CHECKSUM`, o Compose só oferece o serviço `importer` (perfil `import`) sem `migrate`/`content-import` nem dependências de release, e o CI sobe o importador apenas em `--validate-only`, sem publicar de verdade nem exigir publicação `succeeded`. O `/api/v1/health` atual é liveness simples.
+**Implementado:**
 
-**Corrigido em 14/12/2026:** o item 5 — `start-dev.bat` agora aborta com erro quando a importação falha, em vez de abrir o navegador.
+- **Critérios 3 e 4 (readiness):** `CatalogHealthIndicator` (nome `catalog`) + grupo `readiness` do Actuator em `/actuator/health/readiness` — `UP` somente com publicação `succeeded` em `catalog_publication`, catálogo com subjects e skills e, se `EXPECTED_CONTENT_CHECKSUM` estiver definido, checksum exato da publicação `succeeded` mais recente. Detalhes não expostos (`show-details=never`); uma falha de banco vira `DOWN` sem vazar o erro. Coberto por `CatalogReadinessIntegrationTest` (banco novo por classe; cenários: sem publicação → DOWN, `failed` isolada → DOWN, catálogo vazio → DOWN, catálogo pronto → UP, checksum divergente → DOWN, igual/ausente → UP).
+- **Liveness preservado:** `/api/v1/health` (e `/api/health`) permanece o check simples que o Render usa; a readiness é um endpoint separado, sem impactar o deploy atual.
+- **Critério 6 (parcial — fumaça em produção):** o workflow `Deploy Content (Neon)` importa o catálogo real no Neon a cada merge na master com CI verde e termina com smoke test público (`/api/v1/health` + roadmap com subjects/questões > 0). O job de CI do importador roda testes (incluindo banco real) e `--validate-only`.
+- **Critério 5:** `start-dev.bat` aborta com erro quando a importação falha, em vez de abrir o navegador (corrigido em 14/12/2026).
+- A publicação `succeeded` já alimentava o ETag de conteúdo (ADR-0019) e continua sendo a fonte de verdade do release de conteúdo.
 
-Até que os itens 1–4 e 6 sejam implementados, o deploy de conteúdo em produção continua sendo um passo manual: `Flyway` (automático no backend) → importador → conferência de `/api/v1/roadmap` e de `catalog_publication`. Tratar esta ADR como objetivo de release, não como garantia existente.
+**Ainda não implementado:**
+
+- **Critérios 1 e 2 (Compose):** o `docker-compose.yml` não tem os serviços one-shot `migrate`/`content-import` com `service_completed_successfully`; o fluxo local continua via `start-dev.bat` e importador manual.
+- **Critério 6 (job de CI com importação real):** falta um job do CI que suba PostgreSQL, aplique Flyway, importe o catálogo real e execute consulta de fumaça dentro do CI (o smoke de produção hoje vive no workflow de deploy).
+
+Com a importação automatizada no Neon e a readiness implementada, o cenário "aplicação UP sem catálogo" em produção está coberto: instância sem publicação não é promovida (readiness `DOWN`) e o smoke do deploy falha de forma visível. Tratar os critérios 1, 2 e o job de CI do 6 como evolução registrada.
