@@ -1,13 +1,13 @@
 ---
 skill: nat-add-multi-digit
-title: "AdiÃ§Ã£o com retenÃ§Ã£o"
+title: "Adição com retenção"
 ---
 
-Quando somamos nÃºmeros de vÃ¡rios dÃ­gitos, alinhamos as unidades embaixo de unidades, dezenas embaixo de dezenas, e somamos coluna por coluna, da direita para a esquerda.
+Quando somamos números de vários dígitos, alinhamos as unidades embaixo de unidades, dezenas embaixo de dezenas, e somamos coluna por coluna, da direita para a esquerda.
 
-Se uma coluna der 10 ou mais, **retenimos** (transportamos) 1 para a coluna Ã  esquerda.
+Se uma coluna der 10 ou mais, **retenimos** (transportamos) 1 para a coluna à esquerda.
 
-### Exemplo com retenÃ§Ã£o
+### Exemplo com retenção
 
 $$
 \begin{array}{c r r}
@@ -19,17 +19,17 @@ $$
 
 Passo a passo:
 
-1. Unidades: $7 + 5 = 12$. Escreve-se 2 e retÃ©m-se 1 para as dezenas.
-2. Dezenas: $2 + 3 + 1$ (da retenÃ§Ã£o) $= 6$.
+1. Unidades: $7 + 5 = 12$. Escreve-se 2 e retém-se 1 para as dezenas.
+2. Dezenas: $2 + 3 + 1$ (da retenção) $= 6$.
 
 Resultado: $27 + 35 = 62$.
 
 ### Exemplo 1
 
-Quanto Ã© $46 + 28$?
+Quanto é $46 + 28$?
 
-ResoluÃ§Ã£o:
-- Unidades: $6 + 8 = 14$, escreve 4 e retÃ©m 1.
+Resolução:
+- Unidades: $6 + 8 = 14$, escreve 4 e retém 1.
 - Dezenas: $4 + 2 + 1 = 7$.
 
 $$
@@ -38,11 +38,11 @@ $$
 
 ### Exemplo 2
 
-Quanto Ã© $128 + 75$?
+Quanto é $128 + 75$?
 
-ResoluÃ§Ã£o:
-- Unidades: $8 + 5 = 13$, escreve 3 e retÃ©m 1.
-- Dezenas: $2 + 7 + 1 = 10$, escreve 0 e retÃ©m 1.
+Resolução:
+- Unidades: $8 + 5 = 13$, escreve 3 e retém 1.
+- Dezenas: $2 + 7 + 1 = 10$, escreve 0 e retém 1.
 - Centenas: $1 + 1 = 2$.
 
 $$

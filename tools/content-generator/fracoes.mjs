@@ -1,5 +1,5 @@
-// Gerador de questÃµes do tema FraÃ§Ãµes (11 skills Ã— 10 questÃµes = 110).
-// Todo gabarito Ã© conferido Ã  mÃ£o e/ou calculado aqui â€” nunca estimado.
+// Gerador de questões do tema Frações (11 skills × 10 questões = 110).
+// Todo gabarito é conferido à mão e/ou calculado aqui — nunca estimado.
 import { numeric, trueFalse, multipleChoice, mc4 } from './lib.mjs';
 
 const gen = [];
@@ -8,19 +8,19 @@ const gen = [];
 {
   const s = 'mat03-conceito-de-fracao';
   gen.push(
-    mc4('mat03-conceito-de-fracao-g01', 'easy', s, 'Qual fraÃ§Ã£o representa 3 partes pintadas de 8?', '$\\frac{3}{8}$', '$\\frac{3}{5}$', '$\\frac{8}{3}$', '$\\frac{5}{8}$', 'SÃ£o 3 partes pintadas (numerador) em 8 ao todo (denominador): $\\frac{3}{8}$.'),
-    mc4('mat03-conceito-de-fracao-g02', 'easy', s, 'Qual fraÃ§Ã£o representa 5 de 12 partes?', '$\\frac{5}{12}$', '$\\frac{12}{5}$', '$\\frac{7}{12}$', '$\\frac{5}{7}$', 'Numerador = partes tomadas (5); denominador = total de partes (12).'),
-    mc4('mat03-conceito-de-fracao-g03', 'easy', s, 'Como se lÃª a fraÃ§Ã£o $\\frac{3}{7}$?', 'trÃªs sÃ©timos', 'trÃªs quintos', 'sete terÃ§os', 'trÃªs oitavos', '$\\frac{3}{7}$ lÃª-se "trÃªs sÃ©timos".'),
-    trueFalse('mat03-conceito-de-fracao-g04', 'easy', s, 'Em $\\frac{5}{8}$, o nÃºmero 5 Ã© o numerador.', true,
-      'O numerador fica em cima: Ã© 5; o denominador Ã© 8.'),
-    mc4('mat03-conceito-de-fracao-g05', 'easy', s, 'Qual fraÃ§Ã£o representa a metade de um inteiro?', '$\\frac{1}{2}$', '$\\frac{1}{3}$', '$\\frac{2}{1}$', '$\\frac{1}{4}$', 'Metade Ã© 1 de 2 partes: $\\frac{1}{2}$.'),
-    mc4('mat03-conceito-de-fracao-g06', 'medium', s, 'Em $\\frac{7}{9}$, qual Ã© o denominador?', '$9$', '$7$', '$16$', '$2$', 'O denominador Ã© o nÃºmero de baixo: 9.'),
-    mc4('mat03-conceito-de-fracao-g07', 'medium', s, 'A que nÃºmero corresponde a fraÃ§Ã£o $\\frac{3}{3}$?', '$1$', '$0$', '$3$', '$\\frac{1}{3}$', 'Todo nÃºmero dividido por ele mesmo Ã© 1: $\\frac{3}{3} = 1$.'),
-    numeric('mat03-conceito-de-fracao-g08', 'easy', s, 'Qual Ã© o denominador de $\\frac{5}{11}$?', 11,
+    mc4('mat03-conceito-de-fracao-g01', 'easy', s, 'Qual fração representa 3 partes pintadas de 8?', '$\\frac{3}{8}$', '$\\frac{3}{5}$', '$\\frac{8}{3}$', '$\\frac{5}{8}$', 'São 3 partes pintadas (numerador) em 8 ao todo (denominador): $\\frac{3}{8}$.'),
+    mc4('mat03-conceito-de-fracao-g02', 'easy', s, 'Qual fração representa 5 de 12 partes?', '$\\frac{5}{12}$', '$\\frac{12}{5}$', '$\\frac{7}{12}$', '$\\frac{5}{7}$', 'Numerador = partes tomadas (5); denominador = total de partes (12).'),
+    mc4('mat03-conceito-de-fracao-g03', 'easy', s, 'Como se lê a fração $\\frac{3}{7}$?', 'três sétimos', 'três quintos', 'sete terços', 'três oitavos', '$\\frac{3}{7}$ lê-se "três sétimos".'),
+    trueFalse('mat03-conceito-de-fracao-g04', 'easy', s, 'Em $\\frac{5}{8}$, o número 5 é o numerador.', true,
+      'O numerador fica em cima: é 5; o denominador é 8.'),
+    mc4('mat03-conceito-de-fracao-g05', 'easy', s, 'Qual fração representa a metade de um inteiro?', '$\\frac{1}{2}$', '$\\frac{1}{3}$', '$\\frac{2}{1}$', '$\\frac{1}{4}$', 'Metade é 1 de 2 partes: $\\frac{1}{2}$.'),
+    mc4('mat03-conceito-de-fracao-g06', 'medium', s, 'Em $\\frac{7}{9}$, qual é o denominador?', '$9$', '$7$', '$16$', '$2$', 'O denominador é o número de baixo: 9.'),
+    mc4('mat03-conceito-de-fracao-g07', 'medium', s, 'A que número corresponde a fração $\\frac{3}{3}$?', '$1$', '$0$', '$3$', '$\\frac{1}{3}$', 'Todo número dividido por ele mesmo é 1: $\\frac{3}{3} = 1$.'),
+    numeric('mat03-conceito-de-fracao-g08', 'easy', s, 'Qual é o denominador de $\\frac{5}{11}$?', 11,
       'O denominador fica embaixo: 11.'),
     trueFalse('mat03-conceito-de-fracao-g09', 'easy', s, 'O denominador indica em quantas partes iguais o inteiro foi dividido.', true,
-      'O denominador Ã© o nÃºmero de partes iguais; o numerador indica quantas foram tomadas.'),
-    numeric('mat03-conceito-de-fracao-g10', 'medium', s, 'Qual Ã© a soma do numerador e do denominador de $\\frac{2}{5}$?', 7,
+      'O denominador é o número de partes iguais; o numerador indica quantas foram tomadas.'),
+    numeric('mat03-conceito-de-fracao-g10', 'medium', s, 'Qual é a soma do numerador e do denominador de $\\frac{2}{5}$?', 7,
       '$2 + 5 = 7$.'),
   );
 }
@@ -29,22 +29,22 @@ const gen = [];
 {
   const s = 'mat03-leitura-e-comparacao-de-fracoes';
   gen.push(
-    mc4('mat03-leitura-e-comparacao-de-fracoes-g01', 'easy', s, 'Como se lÃª $\\frac{2}{5}$?', 'dois quintos', 'dois terÃ§os', 'dois sextos', 'quintos de dois', '$\\frac{2}{5}$ lÃª-se "dois quintos".'),
-    mc4('mat03-leitura-e-comparacao-de-fracoes-g02', 'medium', s, 'Qual Ã© a maior: $\\frac{2}{3}$ ou $\\frac{3}{4}$?', '$\\frac{3}{4}$', '$\\frac{2}{3}$', 'SÃ£o iguais', 'NÃ£o dÃ¡ para comparar',
-      '$\\frac{2}{3} = \\frac{8}{12}$ e $\\frac{3}{4} = \\frac{9}{12}$; como $\\frac{9}{12} > \\frac{8}{12}$, $\\frac{3}{4}$ Ã© maior.'),
-    mc4('mat03-leitura-e-comparacao-de-fracoes-g03', 'easy', s, 'Qual Ã© a menor: $\\frac{1}{2}$, $\\frac{1}{3}$ ou $\\frac{1}{4}$?', '$\\frac{1}{4}$', '$\\frac{1}{2}$', '$\\frac{1}{3}$', 'Todas iguais',
-      'Com o mesmo numerador, quanto maior o denominador, menor a fraÃ§Ã£o: $\\frac{1}{4} < \\frac{1}{3} < \\frac{1}{2}$.'),
+    mc4('mat03-leitura-e-comparacao-de-fracoes-g01', 'easy', s, 'Como se lê $\\frac{2}{5}$?', 'dois quintos', 'dois terços', 'dois sextos', 'quintos de dois', '$\\frac{2}{5}$ lê-se "dois quintos".'),
+    mc4('mat03-leitura-e-comparacao-de-fracoes-g02', 'medium', s, 'Qual é a maior: $\\frac{2}{3}$ ou $\\frac{3}{4}$?', '$\\frac{3}{4}$', '$\\frac{2}{3}$', 'São iguais', 'Não dá para comparar',
+      '$\\frac{2}{3} = \\frac{8}{12}$ e $\\frac{3}{4} = \\frac{9}{12}$; como $\\frac{9}{12} > \\frac{8}{12}$, $\\frac{3}{4}$ é maior.'),
+    mc4('mat03-leitura-e-comparacao-de-fracoes-g03', 'easy', s, 'Qual é a menor: $\\frac{1}{2}$, $\\frac{1}{3}$ ou $\\frac{1}{4}$?', '$\\frac{1}{4}$', '$\\frac{1}{2}$', '$\\frac{1}{3}$', 'Todas iguais',
+      'Com o mesmo numerador, quanto maior o denominador, menor a fração: $\\frac{1}{4} < \\frac{1}{3} < \\frac{1}{2}$.'),
     trueFalse('mat03-leitura-e-comparacao-de-fracoes-g04', 'easy', s, '$\\frac{3}{5} > \\frac{2}{5}$.', true,
-      'Com denominadores iguais, o numerador maior indica a fraÃ§Ã£o maior: 3 > 2.'),
-    mc4('mat03-leitura-e-comparacao-de-fracoes-g05', 'medium', s, 'Qual Ã© a maior: $\\frac{3}{8}$ ou $\\frac{1}{2}$?', '$\\frac{1}{2}$', '$\\frac{3}{8}$', 'SÃ£o iguais', 'NÃ£o dÃ¡ para comparar',
+      'Com denominadores iguais, o numerador maior indica a fração maior: 3 > 2.'),
+    mc4('mat03-leitura-e-comparacao-de-fracoes-g05', 'medium', s, 'Qual é a maior: $\\frac{3}{8}$ ou $\\frac{1}{2}$?', '$\\frac{1}{2}$', '$\\frac{3}{8}$', 'São iguais', 'Não dá para comparar',
       '$\\frac{1}{2} = \\frac{4}{8}$ e $\\frac{4}{8} > \\frac{3}{8}$.'),
-    mc4('mat03-leitura-e-comparacao-de-fracoes-g06', 'easy', s, 'Qual fraÃ§Ã£o indica uma parte de 5 partes iguais?', '$\\frac{1}{5}$', '$\\frac{5}{1}$', '$\\frac{1}{4}$', '$\\frac{2}{5}$', 'Uma parte em 5 Ã© $\\frac{1}{5}$.'),
-    mc4('mat03-leitura-e-comparacao-de-fracoes-g07', 'medium', s, 'Qual Ã© a menor: $\\frac{2}{5}$ ou $\\frac{3}{5}$?', '$\\frac{2}{5}$', '$\\frac{3}{5}$', 'SÃ£o iguais', '$\\frac{5}{2}$', 'Com denominadores iguais, $\\frac{2}{5} < \\frac{3}{5}$.'),
+    mc4('mat03-leitura-e-comparacao-de-fracoes-g06', 'easy', s, 'Qual fração indica uma parte de 5 partes iguais?', '$\\frac{1}{5}$', '$\\frac{5}{1}$', '$\\frac{1}{4}$', '$\\frac{2}{5}$', 'Uma parte em 5 é $\\frac{1}{5}$.'),
+    mc4('mat03-leitura-e-comparacao-de-fracoes-g07', 'medium', s, 'Qual é a menor: $\\frac{2}{5}$ ou $\\frac{3}{5}$?', '$\\frac{2}{5}$', '$\\frac{3}{5}$', 'São iguais', '$\\frac{5}{2}$', 'Com denominadores iguais, $\\frac{2}{5} < \\frac{3}{5}$.'),
     trueFalse('mat03-leitura-e-comparacao-de-fracoes-g08', 'medium', s, '$\\frac{2}{4}$ e $\\frac{1}{2}$ representam a mesma quantidade.', true,
       'Simplificando $\\frac{2}{4}$ dividindo numerador e denominador por 2, obtemos $\\frac{1}{2}$.'),
     numeric('mat03-leitura-e-comparacao-de-fracoes-g09', 'medium', s, 'Quantos meios fazem 2 inteiros?', 4,
-      'Cada inteiro tem 2 meios; 2 inteiros tÃªm $2 \\times 2 = 4$ meios.'),
-    mc4('mat03-leitura-e-comparacao-de-fracoes-g10', 'medium', s, 'Quanto Ã© $\\frac{3}{2}$ na forma mista?', '$1\\frac{1}{2}$', '$1\\frac{1}{4}$', '$2\\frac{1}{2}$', '$3\\frac{1}{2}$', '$3 \\div 2 = 1$ com resto $1$: $\\frac{3}{2} = 1\\frac{1}{2}$.'),
+      'Cada inteiro tem 2 meios; 2 inteiros têm $2 \\times 2 = 4$ meios.'),
+    mc4('mat03-leitura-e-comparacao-de-fracoes-g10', 'medium', s, 'Quanto é $\\frac{3}{2}$ na forma mista?', '$1\\frac{1}{2}$', '$1\\frac{1}{4}$', '$2\\frac{1}{2}$', '$3\\frac{1}{2}$', '$3 \\div 2 = 1$ com resto $1$: $\\frac{3}{2} = 1\\frac{1}{2}$.'),
   );
 }
 
@@ -52,19 +52,19 @@ const gen = [];
 {
   const s = 'mat03-fracoes-proprias-improprias-e-aparentes';
   gen.push(
-    mc4('mat03-fracoes-proprias-improprias-e-aparentes-g01', 'easy', s, 'Qual Ã© uma fraÃ§Ã£o prÃ³pria?', '$\\frac{3}{4}$', '$\\frac{7}{3}$', '$\\frac{5}{5}$', '$\\frac{9}{4}$', 'PrÃ³pria: numerador menor que o denominador (3 < 4).'),
-    mc4('mat03-fracoes-proprias-improprias-e-aparentes-g02', 'easy', s, 'Qual Ã© uma fraÃ§Ã£o imprÃ³pria?', '$\\frac{7}{5}$', '$\\frac{3}{5}$', '$\\frac{2}{9}$', '$\\frac{7}{9}$', 'ImprÃ³pria: numerador maior ou igual ao denominador (7 â‰¥ 5).'),
-    trueFalse('mat03-fracoes-proprias-improprias-e-aparentes-g03', 'easy', s, '$\\frac{5}{5}$ Ã© uma fraÃ§Ã£o aparente.', true,
-      '$\\frac{5}{5} = 1$: representa um nÃºmero inteiro; fraÃ§Ãµes assim sÃ£o aparentes.'),
-    trueFalse('mat03-fracoes-proprias-improprias-e-aparentes-g04', 'easy', s, '$\\frac{3}{8}$ Ã© imprÃ³pria.', false,
-      '3 < 8: o numerador Ã© menor que o denominador, logo $\\frac{3}{8}$ Ã© prÃ³pria.'),
-    numeric('mat03-fracoes-proprias-improprias-e-aparentes-g05', 'medium', s, 'Em $\\frac{11}{4}$, quantas unidades inteiras hÃ¡?', 2,
+    mc4('mat03-fracoes-proprias-improprias-e-aparentes-g01', 'easy', s, 'Qual é uma fração própria?', '$\\frac{3}{4}$', '$\\frac{7}{3}$', '$\\frac{5}{5}$', '$\\frac{9}{4}$', 'Própria: numerador menor que o denominador (3 < 4).'),
+    mc4('mat03-fracoes-proprias-improprias-e-aparentes-g02', 'easy', s, 'Qual é uma fração imprópria?', '$\\frac{7}{5}$', '$\\frac{3}{5}$', '$\\frac{2}{9}$', '$\\frac{7}{9}$', 'Imprópria: numerador maior ou igual ao denominador (7 ≥ 5).'),
+    trueFalse('mat03-fracoes-proprias-improprias-e-aparentes-g03', 'easy', s, '$\\frac{5}{5}$ é uma fração aparente.', true,
+      '$\\frac{5}{5} = 1$: representa um número inteiro; frações assim são aparentes.'),
+    trueFalse('mat03-fracoes-proprias-improprias-e-aparentes-g04', 'easy', s, '$\\frac{3}{8}$ é imprópria.', false,
+      '3 < 8: o numerador é menor que o denominador, logo $\\frac{3}{8}$ é própria.'),
+    numeric('mat03-fracoes-proprias-improprias-e-aparentes-g05', 'medium', s, 'Em $\\frac{11}{4}$, quantas unidades inteiras há?', 2,
       '$11 \\div 4 = 2$, com resto 3: $\\frac{11}{4} = 2\\frac{3}{4}$.'),
-    mc4('mat03-fracoes-proprias-improprias-e-aparentes-g06', 'medium', s, 'A fraÃ§Ã£o $\\frac{12}{4}$ Ã©:', 'Aparente', 'PrÃ³pria', 'ImprÃ³pria nÃ£o aparente', 'Decimal',
-      '$\\frac{12}{4} = 3$: equivale a um inteiro â€” Ã© aparente.'),
-    trueFalse('mat03-fracoes-proprias-improprias-e-aparentes-g07', 'easy', s, 'Toda fraÃ§Ã£o imprÃ³pria tem numerador maior ou igual ao denominador.', true,
-      'Por definiÃ§Ã£o, imprÃ³pria Ã© aquela com numerador â‰¥ denominador.'),
-    mc4('mat03-fracoes-proprias-improprias-e-aparentes-g08', 'easy', s, 'Qual fraÃ§Ã£o Ã© aparente?', '$\\frac{6}{3}$', '$\\frac{5}{2}$', '$\\frac{7}{4}$', '$\\frac{3}{9}$', '$\\frac{6}{3} = 2$: fraÃ§Ã£o aparente.'),
+    mc4('mat03-fracoes-proprias-improprias-e-aparentes-g06', 'medium', s, 'A fração $\\frac{12}{4}$ é:', 'Aparente', 'Própria', 'Imprópria não aparente', 'Decimal',
+      '$\\frac{12}{4} = 3$: equivale a um inteiro — é aparente.'),
+    trueFalse('mat03-fracoes-proprias-improprias-e-aparentes-g07', 'easy', s, 'Toda fração imprópria tem numerador maior ou igual ao denominador.', true,
+      'Por definição, imprópria é aquela com numerador ≥ denominador.'),
+    mc4('mat03-fracoes-proprias-improprias-e-aparentes-g08', 'easy', s, 'Qual fração é aparente?', '$\\frac{6}{3}$', '$\\frac{5}{2}$', '$\\frac{7}{4}$', '$\\frac{3}{9}$', '$\\frac{6}{3} = 2$: fração aparente.'),
     numeric('mat03-fracoes-proprias-improprias-e-aparentes-g09', 'medium', s, 'Quantos inteiros tem $\\frac{17}{5}$?', 3,
       '$17 \\div 5 = 3$, com resto 2: $\\frac{17}{5} = 3\\frac{2}{5}$.'),
     numeric('mat03-fracoes-proprias-improprias-e-aparentes-g10', 'medium', s, 'Quantos inteiros tem $\\frac{23}{4}$?', 5,
@@ -76,19 +76,19 @@ const gen = [];
 {
   const s = 'mat03-simplificacao-de-fracoes';
   gen.push(
-    mc4('mat03-simplificacao-de-fracoes-g01', 'easy', s, '$\\frac{4}{8}$ simplificado Ã©:', '$\\frac{1}{2}$', '$\\frac{4}{2}$', '$\\frac{1}{4}$', '$\\frac{2}{6}$', 'Dividindo numerador e denominador por 4: $\\frac{1}{2}$.'),
-    mc4('mat03-simplificacao-de-fracoes-g02', 'easy', s, '$\\frac{6}{9}$ simplificado Ã©:', '$\\frac{2}{3}$', '$\\frac{3}{6}$', '$\\frac{1}{3}$', '$\\frac{3}{4}$', 'Dividindo por 3: $\\frac{2}{3}$.'),
-    mc4('mat03-simplificacao-de-fracoes-g03', 'easy', s, '$\\frac{10}{25}$ simplificado Ã©:', '$\\frac{2}{5}$', '$\\frac{1}{2}$', '$\\frac{2}{10}$', '$\\frac{4}{5}$', 'Dividindo por 5: $\\frac{2}{5}$.'),
-    mc4('mat03-simplificacao-de-fracoes-g04', 'medium', s, '$\\frac{12}{18}$ simplificado Ã©:', '$\\frac{2}{3}$', '$\\frac{4}{8}$', '$\\frac{3}{4}$', '$\\frac{4}{9}$', 'Dividindo por 6: $\\frac{2}{3}$.'),
-    mc4('mat03-simplificacao-de-fracoes-g05', 'medium', s, '$\\frac{9}{12}$ simplificado Ã©:', '$\\frac{3}{4}$', '$\\frac{1}{2}$', '$\\frac{2}{3}$', '$\\frac{9}{16}$', 'Dividindo por 3: $\\frac{3}{4}$.'),
-    trueFalse('mat03-simplificacao-de-fracoes-g06', 'easy', s, '$\\frac{6}{10}$ e $\\frac{3}{5}$ sÃ£o equivalentes.', true,
-      '$\\frac{6}{10}$ dividido por 2 dÃ¡ $\\frac{3}{5}$.'),
-    numeric('mat03-simplificacao-de-fracoes-g07', 'medium', s, 'Simplificando $\\frac{20}{25}$ obtemos $\\frac{a}{5}$. Qual Ã© $a$?', 4,
+    mc4('mat03-simplificacao-de-fracoes-g01', 'easy', s, '$\\frac{4}{8}$ simplificado é:', '$\\frac{1}{2}$', '$\\frac{4}{2}$', '$\\frac{1}{4}$', '$\\frac{2}{6}$', 'Dividindo numerador e denominador por 4: $\\frac{1}{2}$.'),
+    mc4('mat03-simplificacao-de-fracoes-g02', 'easy', s, '$\\frac{6}{9}$ simplificado é:', '$\\frac{2}{3}$', '$\\frac{3}{6}$', '$\\frac{1}{3}$', '$\\frac{3}{4}$', 'Dividindo por 3: $\\frac{2}{3}$.'),
+    mc4('mat03-simplificacao-de-fracoes-g03', 'easy', s, '$\\frac{10}{25}$ simplificado é:', '$\\frac{2}{5}$', '$\\frac{1}{2}$', '$\\frac{2}{10}$', '$\\frac{4}{5}$', 'Dividindo por 5: $\\frac{2}{5}$.'),
+    mc4('mat03-simplificacao-de-fracoes-g04', 'medium', s, '$\\frac{12}{18}$ simplificado é:', '$\\frac{2}{3}$', '$\\frac{4}{8}$', '$\\frac{3}{4}$', '$\\frac{4}{9}$', 'Dividindo por 6: $\\frac{2}{3}$.'),
+    mc4('mat03-simplificacao-de-fracoes-g05', 'medium', s, '$\\frac{9}{12}$ simplificado é:', '$\\frac{3}{4}$', '$\\frac{1}{2}$', '$\\frac{2}{3}$', '$\\frac{9}{16}$', 'Dividindo por 3: $\\frac{3}{4}$.'),
+    trueFalse('mat03-simplificacao-de-fracoes-g06', 'easy', s, '$\\frac{6}{10}$ e $\\frac{3}{5}$ são equivalentes.', true,
+      '$\\frac{6}{10}$ dividido por 2 dá $\\frac{3}{5}$.'),
+    numeric('mat03-simplificacao-de-fracoes-g07', 'medium', s, 'Simplificando $\\frac{20}{25}$ obtemos $\\frac{a}{5}$. Qual é $a$?', 4,
       '$\\frac{20}{25} = \\frac{4}{5}$ (dividindo por 5).'),
-    mc4('mat03-simplificacao-de-fracoes-g08', 'medium', s, '$\\frac{15}{45}$ simplificado Ã©:', '$\\frac{1}{3}$', '$\\frac{3}{5}$', '$\\frac{1}{5}$', '$\\frac{5}{9}$', 'Dividindo por 15: $\\frac{1}{3}$.'),
-    numeric('mat03-simplificacao-de-fracoes-g09', 'hard', s, 'Simplificando $\\frac{14}{21}$ obtemos $\\frac{a}{3}$. Qual Ã© $a$?', 2,
-      '$\\frac{14}{21}$ dividido por 7 dÃ¡ $\\frac{2}{3}$.'),
-    mc4('mat03-simplificacao-de-fracoes-g10', 'medium', s, 'Qual fraÃ§Ã£o Ã© equivalente a $\\frac{2}{3}$?', '$\\frac{4}{6}$', '$\\frac{2}{6}$', '$\\frac{3}{4}$', '$\\frac{3}{2}$', '$\\frac{4}{6} = \\frac{2}{3}$ (numerador e denominador Ã— 2).'),
+    mc4('mat03-simplificacao-de-fracoes-g08', 'medium', s, '$\\frac{15}{45}$ simplificado é:', '$\\frac{1}{3}$', '$\\frac{3}{5}$', '$\\frac{1}{5}$', '$\\frac{5}{9}$', 'Dividindo por 15: $\\frac{1}{3}$.'),
+    numeric('mat03-simplificacao-de-fracoes-g09', 'hard', s, 'Simplificando $\\frac{14}{21}$ obtemos $\\frac{a}{3}$. Qual é $a$?', 2,
+      '$\\frac{14}{21}$ dividido por 7 dá $\\frac{2}{3}$.'),
+    mc4('mat03-simplificacao-de-fracoes-g10', 'medium', s, 'Qual fração é equivalente a $\\frac{2}{3}$?', '$\\frac{4}{6}$', '$\\frac{2}{6}$', '$\\frac{3}{4}$', '$\\frac{3}{2}$', '$\\frac{4}{6} = \\frac{2}{3}$ (numerador e denominador × 2).'),
   );
 }
 
