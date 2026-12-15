@@ -124,6 +124,11 @@ smoke test está em [`docs/DEPLOY.md`](docs/DEPLOY.md). O backend aceita
 `APP_DB_URL`/`APP_DB_USER`/`APP_DB_PASSWORD` e `APP_CORS_ORIGINS` (padrão do
 Render), além de `PORT` injetada pela plataforma.
 
+O catálogo no Neon é atualizado automaticamente: quando o CI passa na `master`,
+o workflow `Deploy Content (Neon)` roda o importador contra o banco de produção
+(secrets `APP_DB_URL`/`APP_DB_USER`/`APP_DB_PASSWORD` no GitHub), então todo
+merge que altera `content/` chega à produção sem passo manual.
+
 ## Interface
 
 A UI usa o layout do design de referência (`docs/UI.md`): sidebar escura, fundo quadriculado, tipografia `Bricolage Grotesque` + `Instrument Sans`.
