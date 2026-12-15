@@ -3,16 +3,6 @@ skill: nat-mul-single-digit
 title: "Multiplicação de um dígito"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de multiplicar números de um dígito (tabuada até 9 × 9), entendendo a multiplicação como adição repetida.
-
-## Pré-requisitos
-
-Você já deve dominar a adição de vários dígitos (com retenção).
-
-## Teoria
-
 A **multiplicação** é uma soma repetida do mesmo número. Quando multiplicamos, chamamos os números de **fatores** e o resultado de **produto**:
 
 $$
@@ -29,7 +19,7 @@ Portanto $3 \times 4 = 12$.
 
 A multiplicação é comutativa: $a \times b = b \times a$. Assim, $3 \times 4 = 4 \times 3 = 12$.
 
-## Tabuada básica (até 5 × 5)
+### Tabuada básica (até 5 × 5)
 
 $$
 \begin{aligned}
@@ -45,8 +35,6 @@ $$
 4 \times 5 &= 20 & 5 \times 5 &= 25 & &
 \end{aligned}
 $$
-
-## Exemplos resolvidos
 
 ### Exemplo 1
 
@@ -67,14 +55,3 @@ Resolução: tabuada do 8: 8, 16, 24, 32, 40, 48, 56, 64, 72.
 $$
 8 \times 9 = 72
 $$
-
-## Exercícios
-
-Responda as questões a seguir. Tente resolver antes de olhar a teoria novamente.
-
-1. Quanto é $6 \times 7$?
-2. Qual é o resultado de $8 \times 9$?
-
-## Autoexplicação (opcional)
-
-Tente explicar com suas palavras: por que $3 \times 4$ dá o mesmo que $4 \times 3$?

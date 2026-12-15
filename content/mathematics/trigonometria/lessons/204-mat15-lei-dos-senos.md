@@ -3,12 +3,6 @@ skill: mat15-lei-dos-senos
 title: "Lei dos senos"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de resolver triângulos utilizando a relação entre lados e senos dos ângulos opostos.
-
-## Teoria
-
 A trigonometria relaciona ângulos, lados e funções periódicas. Ela conecta triângulos retângulos, o círculo unitário e fenômenos que se repetem.
 
 No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
@@ -31,31 +25,4 @@ No nível intermediário, você deve combinar esse conceito com os anteriores, e
 - Lei dos senos: $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$.
 - Lei dos cossenos: $c^2=a^2+b^2-2ab\cos C$.
 
-## Como estudar e resolver
-
-1. Desenhe o triângulo e identifique ângulos e lados conhecidos.
-2. Escolha a razão trigonométrica ou a lei adequada.
-3. Substitua os valores e resolva a equação.
-4. Verifique se o resultado é compatível com o desenho e com o quadrante.
-
-## Exemplo
-
 **Exemplo.** Se $a=8$, $A=30^\circ$ e $B=45^\circ$, então $b=8\sqrt2$.
-
-## Erros comuns
-
-- Usar o cateto errado em seno ou cosseno.
-- Esquecer o sinal da função conforme o quadrante.
-- Aplicar a lei dos senos em triângulos sem ângulo conhecido.
-
-## Conexões
-
-- **Pré-requisito:** Relações trigonométricas
-- **Próximo passo:** Lei dos cossenos
-
-## Resumo
-
-- Lei dos senos faz parte de Trigonometria — relações entre ângulos e medidas.
-- O objetivo principal é resolver triângulos utilizando a relação entre lados e senos dos ângulos opostos.
-- Antes dele, revise **Relações trigonométricas**.
-- Depois, siga para **Lei dos cossenos**.

@@ -3,12 +3,6 @@ skill: mat22-diferenca-de-conjuntos
 title: "Diferença de conjuntos"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de identificar elementos pertencentes a um conjunto e não a outro.
-
-## Teoria
-
 A teoria dos conjuntos fornece a linguagem básica para agrupar objetos e definir relações. Uniões, interseções, produtos e cardinalidade aparecem em quase toda a matemática.
 
 No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
@@ -30,31 +24,4 @@ No nível intermediário, você deve combinar esse conceito com os anteriores, e
 - $A\times B=\{(a,b)\mid a\in A,\ b\in B\}$.
 - $|\mathcal{P}(A)|=2^{|A|}$.
 
-## Como estudar e resolver
-
-1. Liste os elementos ou descreva a propriedade que os define.
-2. Identifique a operação pedida: união, interseção, diferença ou produto.
-3. Desenhe um diagrama ou use extensão para conferir.
-4. Conte os elementos respeitando repetições e inclusões.
-
-## Exemplo
-
 **Exemplo.** Se $A=\{1,2,3\}$ e $B=\{3,4\}$, então $A\cup B=\{1,2,3,4\}$ e $A\cap B=\{3\}$.
-
-## Erros comuns
-
-- Confundir pertinência ($\in$) com inclusão ($\subset$).
-- Contar elementos repetidos duas vezes.
-- Achar que todo conjunto infinito é enumerável.
-
-## Conexões
-
-- **Pré-requisito:** União e interseção
-- **Próximo passo:** Complementar de conjuntos
-
-## Resumo
-
-- Diferença de conjuntos faz parte de Teoria dos conjuntos — agrupamentos e relações matemáticas.
-- O objetivo principal é identificar elementos pertencentes a um conjunto e não a outro.
-- Antes dele, revise **União e interseção**.
-- Depois, siga para **Complementar de conjuntos**.

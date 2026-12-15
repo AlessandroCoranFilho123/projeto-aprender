@@ -3,12 +3,6 @@ skill: mat24-definicao-de-derivada
 title: "Definição de derivada"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de compreender derivadas como limites de taxas de variação.
-
-## Teoria
-
 O cálculo diferencial estuda limites, continuidade e taxas de variação. A derivada mede como uma função muda e permite otimizar e modelar movimentos.
 
 No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
@@ -30,31 +24,4 @@ No nível intermediário, você deve combinar esse conceito com os anteriores, e
 - $(f(g(x)))'=f'(g(x))g'(x)$.
 - Regra do quociente: $\left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}$.
 
-## Como estudar e resolver
-
-1. Identifique a função e o ponto de interesse.
-2. Escolha as regras de derivação adequadas.
-3. Derive passo a passo e simplifique.
-4. Interprete a derivada como taxa de variação ou inclinação.
-
-## Exemplo
-
 **Exemplo.** Para $f(x)=x^2$, $f'(x)=2x$; em $x=3$, a taxa é $6$.
-
-## Erros comuns
-
-- Esquecer a regra da cadeia em funções compostas.
-- Derivar produtos como se fossem somas.
-- Confundir derivada com integral.
-
-## Conexões
-
-- **Pré-requisito:** Continuidade
-- **Próximo passo:** Regras de derivação
-
-## Resumo
-
-- Definição de derivada faz parte de Cálculo diferencial — derivadas e taxas de variação.
-- O objetivo principal é compreender derivadas como limites de taxas de variação.
-- Antes dele, revise **Continuidade**.
-- Depois, siga para **Regras de derivação**.

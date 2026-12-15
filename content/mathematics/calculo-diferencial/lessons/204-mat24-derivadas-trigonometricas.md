@@ -3,12 +3,6 @@ skill: mat24-derivadas-trigonometricas
 title: "Derivadas trigonométricas"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de calcular derivadas de funções trigonométricas.
-
-## Teoria
-
 O cálculo diferencial estuda limites, continuidade e taxas de variação. A derivada mede como uma função muda e permite otimizar e modelar movimentos.
 
 No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
@@ -30,33 +24,6 @@ No nível intermediário, você deve combinar esse conceito com os anteriores, e
 - $(f(g(x)))'=f'(g(x))g'(x)$.
 - Regra do quociente: $\left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}$.
 
-## Como estudar e resolver
-
-1. Identifique a função e o ponto de interesse.
-2. Escolha as regras de derivação adequadas.
-3. Derive passo a passo e simplifique.
-4. Interprete a derivada como taxa de variação ou inclinação.
-
-## Exemplo
-
 **Exemplo.** Derive $f(x)=x^2+3x$.
 
 $$f'(x)=2x+3.$$
-
-## Erros comuns
-
-- Esquecer a regra da cadeia em funções compostas.
-- Derivar produtos como se fossem somas.
-- Confundir derivada com integral.
-
-## Conexões
-
-- **Pré-requisito:** Regra da cadeia
-- **Próximo passo:** Derivadas exponenciais e logarítmicas
-
-## Resumo
-
-- Derivadas trigonométricas faz parte de Cálculo diferencial — derivadas e taxas de variação.
-- O objetivo principal é calcular derivadas de funções trigonométricas.
-- Antes dele, revise **Regra da cadeia**.
-- Depois, siga para **Derivadas exponenciais e logarítmicas**.

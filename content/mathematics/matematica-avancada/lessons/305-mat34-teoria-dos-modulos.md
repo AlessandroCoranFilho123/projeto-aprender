@@ -3,12 +3,6 @@ skill: mat34-teoria-dos-modulos
 title: "Teoria dos módulos"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de generalizar conceitos de espaços vetoriais para estruturas algébricas mais gerais.
-
-## Teoria
-
 Esta área reúne estruturas e métodos especializados que generalizam ideias da álgebra, geometria, análise e probabilidade. O estudo exige maturidade matemática e conexão entre definições abstratas e exemplos.
 
 No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
@@ -29,31 +23,4 @@ No nível avançado, espera-se que você conecte o tópico a definições mais g
 - Registre as hipóteses antes de aplicar qualquer teorema.
 - Construa exemplos pequenos e contraexemplos para testar a compreensão.
 
-## Como estudar e resolver
-
-1. Leia a definição e reescreva com suas palavras.
-2. Encontre um exemplo simples e um caso-limite.
-3. Identifique quais teoremas conectam o tópico aos anteriores.
-4. Resuma a ideia central antes de memorizar notação.
-
-## Exemplo
-
 **Exemplo de estudo.** Escolha um objeto simples da teoria, verifique a definição passo a passo e tente construir um exemplo que satisfaça apenas parte das condições. Comparar os dois casos revela o papel de cada hipótese.
-
-## Erros comuns
-
-- Memorizar notação sem compreender as definições.
-- Aplicar teoremas sem verificar hipóteses.
-- Estudar apenas exemplos e não construir contraexemplos.
-
-## Conexões
-
-- **Pré-requisito:** Teoria dos anéis e corpos
-- **Próximo passo:** Teoria das categorias
-
-## Resumo
-
-- Teoria dos módulos faz parte de Matemática avançada e áreas especializadas.
-- O objetivo principal é generalizar conceitos de espaços vetoriais para estruturas algébricas mais gerais.
-- Antes dele, revise **Teoria dos anéis e corpos**.
-- Depois, siga para **Teoria das categorias**.

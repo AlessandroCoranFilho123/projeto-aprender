@@ -3,12 +3,6 @@ skill: mat31-simulacao-matematica
 title: "Simulação matemática"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de construir modelos computacionais de fenômenos reais.
-
-## Teoria
-
 A matemática aplicada transforma situações reais em modelos e métodos de solução. O foco é escolher hipóteses, medir, aproximar e validar resultados.
 
 No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
@@ -29,33 +23,6 @@ No nível avançado, espera-se que você conecte o tópico a definições mais g
 - Otimização linear: maximize $c^Tx$ sujeito a $Ax\le b$, $x\ge0$.
 - Erro relativo: $\frac{|\text{valor aproximado}-\text{valor exato}|}{|\text{valor exato}|}$.
 
-## Como estudar e resolver
-
-1. Defina o problema, as variáveis e as unidades.
-2. Estabeleça hipóteses e restrições.
-3. Escolha o modelo ou método de solução.
-4. Valide o resultado e discuta a margem de erro.
-
-## Exemplo
-
 **Exemplo.** Converta $72$ km/h para m/s.
 
 $$72\ \frac{\text{km}}{\text{h}}\cdot\frac{1000\text{ m}}{1\text{ km}}\cdot\frac{1\text{ h}}{3600\text{ s}}=20\text{ m/s}.$$
-
-## Erros comuns
-
-- Misturar unidades no mesmo cálculo.
-- Aceitar um modelo sem verificar suas hipóteses.
-- Ignorar o erro de arredondamento em métodos numéricos.
-
-## Conexões
-
-- **Pré-requisito:** Métodos numéricos
-- **Próximo passo:** Otimização linear
-
-## Resumo
-
-- Simulação matemática faz parte de Matemática aplicada — utilização da matemática em problemas reais.
-- O objetivo principal é construir modelos computacionais de fenômenos reais.
-- Antes dele, revise **Métodos numéricos**.
-- Depois, siga para **Otimização linear**.

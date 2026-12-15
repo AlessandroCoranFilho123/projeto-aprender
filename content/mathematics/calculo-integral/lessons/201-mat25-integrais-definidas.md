@@ -3,12 +3,6 @@ skill: mat25-integrais-definidas
 title: "Integrais definidas"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de calcular integrais em intervalos determinados.
-
-## Teoria
-
 O cálculo integral estuda acumulação e áreas. A integral recupera uma quantidade total a partir de uma taxa de variação.
 
 No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
@@ -30,31 +24,4 @@ No nível intermediário, você deve combinar esse conceito com os anteriores, e
 - Substituição: $\int f(g(x))g'(x)\,dx=\int f(u)\,du$.
 - Partes: $\int u\,dv=uv-\int v\,du$.
 
-## Como estudar e resolver
-
-1. Identifique a função e os limites de integração.
-2. Procure uma primitiva imediata ou uma técnica adequada.
-3. Aplique substituição, partes ou frações parciais.
-4. Derive o resultado para conferir e some a constante na integral indefinida.
-
-## Exemplo
-
 **Exemplo.** $\int_0^2 2x\,dx=[x^2]_0^2=4$.
-
-## Erros comuns
-
-- Esquecer a constante $C$ na integral indefinida.
-- Trocar os limites ao usar substituição.
-- Integrar produtos termo a termo sem verificar a técnica.
-
-## Conexões
-
-- **Pré-requisito:** Integrais indefinidas
-- **Próximo passo:** Teorema fundamental do cálculo
-
-## Resumo
-
-- Integrais definidas faz parte de Cálculo integral — integrais e acumulação.
-- O objetivo principal é calcular integrais em intervalos determinados.
-- Antes dele, revise **Integrais indefinidas**.
-- Depois, siga para **Teorema fundamental do cálculo**.

@@ -3,12 +3,6 @@ skill: mat23-adicao-e-subtracao-de-matrizes
 title: "Adição e subtração de matrizes"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de realizar operações entre matrizes de mesma dimensão.
-
-## Teoria
-
 Matrizes organizam números em linhas e colunas e representam transformações lineares. Operações matriciais e determinantes sintetizam sistemas e mudanças de base.
 
 No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
@@ -29,33 +23,6 @@ No nível intermediário, você deve combinar esse conceito com os anteriores, e
 - $A^{-1}=\frac{1}{\det A}\operatorname{adj}(A)$.
 - $A\mathbf{x}=\mathbf{b}$ representa um sistema linear.
 
-## Como estudar e resolver
-
-1. Verifique as dimensões antes de operar.
-2. Para multiplicar, combine linha por coluna.
-3. Calcule determinantes e verifique se a matriz é invertível.
-4. Interprete o resultado como transformação ou sistema.
-
-## Exemplo
-
 **Exemplo.** Calcule o determinante de $A=\begin{pmatrix}2&3\\1&4\end{pmatrix}$.
 
 $$\det A=2\cdot4-3\cdot1=5.$$
-
-## Erros comuns
-
-- Multiplicar matrizes na ordem trocada.
-- Achar que toda matriz quadrada é invertível.
-- Somar matrizes de dimensões diferentes.
-
-## Conexões
-
-- **Pré-requisito:** Representação matricial
-- **Próximo passo:** Multiplicação por escalar
-
-## Resumo
-
-- Adição e subtração de matrizes faz parte de Matrizes e determinantes — estruturas numéricas organizadas.
-- O objetivo principal é realizar operações entre matrizes de mesma dimensão.
-- Antes dele, revise **Representação matricial**.
-- Depois, siga para **Multiplicação por escalar**.

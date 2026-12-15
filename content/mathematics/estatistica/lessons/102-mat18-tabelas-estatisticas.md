@@ -3,12 +3,6 @@ skill: mat18-tabelas-estatisticas
 title: "Tabelas estatísticas"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de organizar dados em tabelas e distribuições de frequência.
-
-## Teoria
-
 A estatística coleta, organiza, resume e interpreta dados. Ela permite descrever um conjunto e tirar conclusões sobre populações a partir de amostras.
 
 No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
@@ -30,33 +24,6 @@ No nível básico, a prioridade é compreender o significado, reconhecer os elem
 - Desvio padrão: $\sigma=\sqrt{\sigma^2}$.
 - Escore padronizado: $z=\frac{x-\mu}{\sigma}$.
 
-## Como estudar e resolver
-
-1. Organize os dados em ordem crescente.
-2. Identifique se o problema pede média, mediana, moda ou dispersão.
-3. Calcule a medida escolhida e interprete no contexto.
-4. Compare com a distribuição e verifique se há valores extremos.
-
-## Exemplo
-
 **Exemplo.** Para os dados $4,7,9,10$, calcule a média.
 
 $$\bar{x}=\frac{4+7+9+10}{4}=7{,}5.$$
-
-## Erros comuns
-
-- Usar a média quando há valores extremos e a mediana é mais adequada.
-- Confundir variância com desvio padrão.
-- Interpretar correlação como causalidade.
-
-## Conexões
-
-- **Pré-requisito:** Introdução à estatística
-- **Próximo passo:** Gráficos estatísticos
-
-## Resumo
-
-- Tabelas estatísticas faz parte de Estatística — análise e interpretação de dados.
-- O objetivo principal é organizar dados em tabelas e distribuições de frequência.
-- Antes dele, revise **Introdução à estatística**.
-- Depois, siga para **Gráficos estatísticos**.

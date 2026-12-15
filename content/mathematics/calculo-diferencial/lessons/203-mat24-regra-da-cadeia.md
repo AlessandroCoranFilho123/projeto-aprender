@@ -3,12 +3,6 @@ skill: mat24-regra-da-cadeia
 title: "Regra da cadeia"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de derivar funções compostas.
-
-## Teoria
-
 O cálculo diferencial estuda limites, continuidade e taxas de variação. A derivada mede como uma função muda e permite otimizar e modelar movimentos.
 
 No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
@@ -30,31 +24,4 @@ No nível intermediário, você deve combinar esse conceito com os anteriores, e
 - $(x^n)'=nx^{n-1}$; $(e^x)'=e^x$; $(\ln x)'=1/x$.
 - Regra do quociente: $\left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}$.
 
-## Como estudar e resolver
-
-1. Identifique a função e o ponto de interesse.
-2. Escolha as regras de derivação adequadas.
-3. Derive passo a passo e simplifique.
-4. Interprete a derivada como taxa de variação ou inclinação.
-
-## Exemplo
-
 **Exemplo.** $h(x)=(3x+1)^2$ tem $h'(x)=2(3x+1)\cdot3=18x+6$.
-
-## Erros comuns
-
-- Esquecer a regra da cadeia em funções compostas.
-- Derivar produtos como se fossem somas.
-- Confundir derivada com integral.
-
-## Conexões
-
-- **Pré-requisito:** Regras de derivação
-- **Próximo passo:** Derivadas trigonométricas
-
-## Resumo
-
-- Regra da cadeia faz parte de Cálculo diferencial — derivadas e taxas de variação.
-- O objetivo principal é derivar funções compostas.
-- Antes dele, revise **Regras de derivação**.
-- Depois, siga para **Derivadas trigonométricas**.
