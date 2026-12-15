@@ -26,6 +26,8 @@ O que o produto faz hoje:
 - lições em Markdown/LaTeX renderizadas com KaTeX;
 - prática com correção no servidor para múltipla escolha, verdadeiro/falso e resposta numérica;
 - progresso local por skill (domínio, em andamento, revisar, pré-requisito fraco);
+- recursos externos por tema (vídeos e leituras) com marcação de "visto" no navegador;
+- catálogo de simulados oficiais (ENEM, Fuvest, Unicamp e UFSC) organizado por ano;
 - histórico de sessões no navegador;
 - API pública v1 com contrato OpenAPI, cache/ETag, rate limit e erros tipados.
 
@@ -89,7 +91,8 @@ O currículo completo está em `content/mathematics/`; a ordem e os pré-requisi
 
 - Contas públicas e sincronização de progresso entre dispositivos.
 - Contribuições públicas de conteúdo.
-- Simulados, gamificação e notificações.
+- Simulados interativos com correção automática.
+- Gamificação e notificações.
 - Correção automática de resposta textual aberta.
 - Bloqueio rígido de progressão.
 - App mobile.

@@ -594,11 +594,33 @@ components:
           type: array
           items:
             $ref: "#/components/schemas/SkillDTO"
+        resources:
+          type: array
+          description: "Vídeos e leituras externas do tema, na ordem editorial"
+          items:
+            $ref: "#/components/schemas/SubjectResourceDTO"
       required:
       - discipline
       - id
       - orderIndex
       - questionCount
+      - resources
       - skills
       - slug
       - title
+    SubjectResourceDTO:
+      type: object
+      description: Recurso externo de estudo do tema (vídeo ou leitura)
+      properties:
+        title:
+          type: string
+        url:
+          type: string
+          description: URL externa http(s); a interface abre em outra aba
+        kind:
+          type: string
+          description: "Tipo do recurso: video ou article"
+      required:
+      - kind
+      - title
+      - url

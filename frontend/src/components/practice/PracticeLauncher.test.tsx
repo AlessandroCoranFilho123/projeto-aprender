@@ -26,6 +26,7 @@ function subject(
     discipline,
     orderIndex,
     questionCount: 2,
+    resources: [],
     skills: [
       {
         id: `skill-${id}`,

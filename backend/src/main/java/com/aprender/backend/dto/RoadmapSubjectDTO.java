@@ -30,10 +30,20 @@ public class RoadmapSubjectDTO {
     @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private List<SkillDTO> skills;
 
+    @Schema(requiredMode = Schema.RequiredMode.REQUIRED,
+            description = "Vídeos e leituras externas do tema, na ordem editorial")
+    private List<SubjectResourceDTO> resources;
+
     public RoadmapSubjectDTO() {}
 
     public RoadmapSubjectDTO(UUID id, String title, String slug, String discipline,
                              Integer orderIndex, long questionCount, List<SkillDTO> skills) {
+        this(id, title, slug, discipline, orderIndex, questionCount, skills, List.of());
+    }
+
+    public RoadmapSubjectDTO(UUID id, String title, String slug, String discipline,
+                             Integer orderIndex, long questionCount, List<SkillDTO> skills,
+                             List<SubjectResourceDTO> resources) {
         this.id = id;
         this.title = title;
         this.slug = slug;
@@ -41,6 +51,7 @@ public class RoadmapSubjectDTO {
         this.orderIndex = orderIndex;
         this.questionCount = questionCount;
         this.skills = skills;
+        this.resources = resources;
     }
 
     public UUID getId() { return id; }
@@ -63,4 +74,7 @@ public class RoadmapSubjectDTO {
 
     public List<SkillDTO> getSkills() { return skills; }
     public void setSkills(List<SkillDTO> skills) { this.skills = skills; }
+
+    public List<SubjectResourceDTO> getResources() { return resources; }
+    public void setResources(List<SubjectResourceDTO> resources) { this.resources = resources; }
 }

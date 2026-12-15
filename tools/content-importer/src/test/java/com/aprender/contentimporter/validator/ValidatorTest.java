@@ -9,6 +9,7 @@ import com.aprender.contentimporter.model.ContentPack;
 import com.aprender.contentimporter.model.LessonDef;
 import com.aprender.contentimporter.model.OptionDef;
 import com.aprender.contentimporter.model.QuestionDef;
+import com.aprender.contentimporter.model.ResourceDef;
 import com.aprender.contentimporter.model.SkillDef;
 import com.aprender.contentimporter.model.SubjectSnapshot;
 import java.nio.file.Path;
@@ -267,6 +268,62 @@ class ValidatorTest {
     }
 
     @Test
+    void rejectsSubjectWithoutExternalResources() {
+        ContentPack pack = pack(skill("skill-a", 101));
+        pack.setResources(List.of());
+
+        Validator.ValidationResult result = validator.validate(
+                catalog(subject(pack, List.of(), List.of())));
+
+        assertFalse(result.valid());
+        assertTrue(result.errors().stream()
+                .anyMatch(error -> error.contains("sem recursos externos")));
+    }
+
+    @Test
+    void rejectsMalformedOrDuplicateResources() {
+        ContentPack pack = pack(skill("skill-a", 101));
+        pack.setResources(List.of(
+                resource(null, "https://exemplo.com/leitura", "article"),
+                resource("Curso", "ftp://exemplo.com/arquivo", "article"),
+                resource("Podcast", "https://exemplo.com/podcast", "podcast"),
+                resource("Vídeo fora do YouTube", "https://vimeo.com/123", "video"),
+                resource("Duplicado", "https://exemplo.com/leitura", "article")));
+
+        Validator.ValidationResult result = validator.validate(
+                catalog(subject(pack, List.of(), List.of())));
+
+        assertFalse(result.valid());
+        assertTrue(result.errors().stream()
+                .anyMatch(error -> error.contains("recurso sem titulo")));
+        assertTrue(result.errors().stream()
+                .anyMatch(error -> error.contains("http ou https")));
+        assertTrue(result.errors().stream()
+                .anyMatch(error -> error.contains("tipo de recurso desconhecido")));
+        assertTrue(result.errors().stream()
+                .anyMatch(error -> error.contains("video deve ser uma url do YouTube")));
+        assertTrue(result.errors().stream()
+                .anyMatch(error -> error.contains("url duplicada")));
+    }
+
+    @Test
+    void rejectsResourcesLongerThanDatabaseColumns() {
+        ContentPack pack = pack(skill("skill-a", 101));
+        pack.setResources(List.of(
+                resource("a".repeat(201), "https://exemplo.com/leitura", "article"),
+                resource("Curso", "https://exemplo.com/" + "a".repeat(500), "article")));
+
+        Validator.ValidationResult result = validator.validate(
+                catalog(subject(pack, List.of(), List.of())));
+
+        assertFalse(result.valid());
+        assertTrue(result.errors().stream()
+                .anyMatch(error -> error.contains("titulo do recurso excede")));
+        assertTrue(result.errors().stream()
+                .anyMatch(error -> error.contains("url do recurso excede")));
+    }
+
+    @Test
     void warnsWhenSkillDoesNotReachThePerSkillQuestionTarget() {
         SkillDef skillA = skill("skill-a", 101);
         SubjectSnapshot subject = subject(pack(skillA, skill("skill-b", 102)),
@@ -335,8 +392,19 @@ class ValidatorTest {
         pack.setSubject("fundamentos");
         pack.setTitle("Fundamentos");
         pack.setOrderIndex(1);
+        pack.setResources(List.of(
+                resource("Toda Matéria — Fundamentos",
+                        "https://www.todamateria.com.br/matematica/", "article")));
         pack.setSkills(new ArrayList<>(Arrays.asList(skills)));
         return pack;
+    }
+
+    private ResourceDef resource(String title, String url, String kind) {
+        ResourceDef resource = new ResourceDef();
+        resource.setTitle(title);
+        resource.setUrl(url);
+        resource.setKind(kind);
+        return resource;
     }
 
     private SkillDef skill(String id, int orderIndex, String... prerequisites) {
