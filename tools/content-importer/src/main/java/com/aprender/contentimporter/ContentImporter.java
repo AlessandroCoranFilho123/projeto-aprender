@@ -38,6 +38,12 @@ public class ContentImporter {
     private final ObjectMapper mapper = new ObjectMapper();
     private final Validator validator = new Validator();
 
+    private static void printWarnings(Validator.ValidationResult validation) {
+        for (String warning : validation.warnings()) {
+            System.out.println("AVISO: " + warning);
+        }
+    }
+
     /**
      * Uso:
      * <pre>
@@ -92,6 +98,7 @@ public class ContentImporter {
             throw new IllegalStateException(
                     "Validacao global falhou com " + validation.errors().size() + " erro(s)");
         }
+        printWarnings(validation);
 
         try (Connection conn = openConnection()) {
             conn.setAutoCommit(false);
@@ -159,6 +166,7 @@ public class ContentImporter {
             throw new IllegalStateException(
                     "Validacao de conteudo falhou com " + validation.errors().size() + " erro(s)");
         }
+        printWarnings(validation);
         System.out.println("Validacao de conteudo OK: "
                 + snapshot.getSubjects().size() + " subject(s), "
                 + snapshot.allSkills().size() + " skill(s), "

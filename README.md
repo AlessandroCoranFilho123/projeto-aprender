@@ -134,7 +134,7 @@ Sem login na v1, o progresso fica no `localStorage` do navegador (`projeto-apren
 
 ### Cobertura de prática (FUN-01)
 
-O currículo atual tem **434 habilidades e 434 lições**, mas há questões apenas no tema inicial **Fundamentos**: 28 questões cobrindo 8 das 16 habilidades. A interface não promete prática onde ela não existe — a trilha mostra “Prática em breve” e a contagem de questões por habilidade — e ampliar o banco de questões é trabalho contínuo de conteúdo, fora do escopo das fases de engenharia.
+O currículo atual tem **434 habilidades e 434 lições**. Há questões em três temas — **Fundamentos** (160 questões, 16 habilidades), **Frações** (110 questões, 11 habilidades) e **Porcentagem** (100 questões, 10 habilidades) — com exatamente **10 questões por habilidade** nesses temas (370 questões em 37 habilidades). Os demais temas ainda não têm questões: a interface não promete prática onde ela não existe — a trilha mostra “Prática em breve” e a contagem de questões por habilidade. A meta, o aviso do validador e o gerador estão em [`docs/CONTENT.md`](docs/CONTENT.md); ampliar o banco de questões é trabalho contínuo de conteúdo, fora do escopo das fases de engenharia.
 
 ## Segurança e repositório público
 
@@ -166,7 +166,7 @@ O projeto concluiu o **MVP de estudo e prática** e a **remediação das auditor
 
 **Próximos passos (fora do escopo das fases concluídas):**
 
-- ampliar o banco de questões — hoje são 28 questões em 8 das 16 habilidades de Fundamentos (FUN-01);
+- ampliar o banco de questões — hoje são 370 questões em 37 das 434 habilidades (Fundamentos, Frações e Porcentagem, 10 por habilidade; meta de 10 para todas, FUN-01);
 - revisão espaçada e recomendações, que dependem de login e de uma decisão de dados (ADR-0003/0004);
 - novas disciplinas, novos tipos de questão e questões paramétricas;
 - reimportar o catálogo no Neon e validar o deploy das Fases 6+7 (passo operacional).
