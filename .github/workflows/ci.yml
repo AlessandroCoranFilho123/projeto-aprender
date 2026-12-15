@@ -24,7 +24,7 @@ jobs:
           java-version: '21'
           cache: maven
       - name: Build, testes, Jacoco e SpotBugs
-        run: mvn -B -f backend/pom.xml verify
+        run: bash .github/scripts/mvn-with-retry.sh mvn -B -f backend/pom.xml verify
       - name: Verificar drift do contrato OpenAPI
         run: git diff --exit-code -- docs/api/openapi.yaml
 
@@ -40,9 +40,9 @@ jobs:
           java-version: '21'
           cache: maven
       - name: Testar importador
-        run: mvn -B -f tools/content-importer/pom.xml verify
+        run: bash .github/scripts/mvn-with-retry.sh mvn -B -f tools/content-importer/pom.xml verify
       - name: Validar conteudo versionado
-        run: mvn -B -f tools/content-importer/pom.xml exec:java -Dexec.args=--validate-only
+        run: bash .github/scripts/mvn-with-retry.sh mvn -B -f tools/content-importer/pom.xml exec:java -Dexec.args=--validate-only
 
   frontend:
     name: Frontend - lint, tipos, testes e build
