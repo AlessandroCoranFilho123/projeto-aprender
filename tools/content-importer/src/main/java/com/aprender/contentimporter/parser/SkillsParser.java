@@ -2,6 +2,7 @@ package com.aprender.contentimporter.parser;
 
 import com.aprender.contentimporter.YamlLoader;
 import com.aprender.contentimporter.model.ContentPack;
+import com.aprender.contentimporter.model.ResourceDef;
 import com.aprender.contentimporter.model.SkillDef;
 
 import java.io.IOException;
@@ -26,6 +27,24 @@ public final class SkillsParser {
         pack.setTitle(YamlValues.asString(raw.get("title")));
         pack.setDescription(YamlValues.asString(raw.get("description")));
         pack.setOrderIndex(YamlValues.orderIndex(raw.get("order_index"), path, "subject"));
+
+        Object resourcesRaw = raw.get("resources");
+        if (resourcesRaw != null) {
+            if (!(resourcesRaw instanceof List<?> resourceList)) {
+                throw new IllegalArgumentException(
+                        "Campo 'resources' deve ser uma lista em " + path);
+            }
+            List<ResourceDef> resources = new ArrayList<>();
+            for (Object item : resourceList) {
+                Map<String, Object> resourceRaw = YamlValues.asMap(item, path, "resource");
+                ResourceDef resource = new ResourceDef();
+                resource.setTitle(YamlValues.asString(resourceRaw.get("title")));
+                resource.setUrl(YamlValues.asString(resourceRaw.get("url")));
+                resource.setKind(YamlValues.asString(resourceRaw.get("kind")));
+                resources.add(resource);
+            }
+            pack.setResources(resources);
+        }
 
         if (!(raw.get("skills") instanceof List<?> skillList)) {
             throw new IllegalArgumentException("Campo 'skills' ausente ou invalido em " + path);

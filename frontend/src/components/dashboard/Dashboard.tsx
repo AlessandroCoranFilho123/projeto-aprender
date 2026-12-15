@@ -148,10 +148,6 @@ export default function Dashboard({ subjects }: DashboardProps) {
                   </div>
                 );
               })}
-              <p className="small muted">
-                Percentual de questões distintas respondidas no escopo de cada
-                disciplina. O progresso fica salvo neste navegador.
-              </p>
             </div>
 
             <div className="card">
@@ -175,10 +171,7 @@ export default function Dashboard({ subjects }: DashboardProps) {
                 </>
               ) : (
                 <>
-                  <p className="muted small">
-                    Ainda não há dados suficientes. Responda algumas questões
-                    para descobrir onde focar.
-                  </p>
+                  <p className="muted small">Nenhum</p>
                   <Link href="/praticar" className="btn o mt-16">
                     Ir para Praticar
                   </Link>
@@ -242,10 +235,6 @@ export default function Dashboard({ subjects }: DashboardProps) {
                 </li>
               ))}
             </ul>
-            <p className="small muted" style={{ marginTop: 8 }}>
-              Cada resposta enviada entra neste gráfico, inclusive quando você
-              erra.
-            </p>
           </div>
         </div>
       )}

@@ -266,6 +266,16 @@ export interface components {
              */
             questionCount: number;
             skills: components["schemas"]["SkillDTO"][];
+            /** @description Vídeos e leituras externas do tema, na ordem editorial */
+            resources: components["schemas"]["SubjectResourceDTO"][];
+        };
+        /** @description Recurso externo de estudo do tema (vídeo ou leitura) */
+        SubjectResourceDTO: {
+            title: string;
+            /** @description URL externa http(s); a interface abre em outra aba */
+            url: string;
+            /** @description Tipo do recurso: video ou article */
+            kind: string;
         };
     };
     responses: never;

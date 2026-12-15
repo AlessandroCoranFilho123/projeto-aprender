@@ -3,9 +3,12 @@ package com.aprender.contentimporter.validator;
 import com.aprender.contentimporter.model.CatalogSnapshot;
 import com.aprender.contentimporter.model.OptionDef;
 import com.aprender.contentimporter.model.QuestionDef;
+import com.aprender.contentimporter.model.ResourceDef;
 import com.aprender.contentimporter.model.SkillDef;
 import com.aprender.contentimporter.model.SubjectSnapshot;
 
+import java.net.URI;
+import java.net.URISyntaxException;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -27,6 +30,12 @@ public class Validator {
     private static final Set<String> QUESTION_TYPES =
             Set.of("multiple_choice", "true_false", "numeric");
     private static final Set<String> DIFFICULTIES = Set.of("easy", "medium", "hard");
+    private static final Set<String> RESOURCE_KINDS = Set.of("video", "article");
+    private static final Set<String> YOUTUBE_HOSTS =
+            Set.of("youtube.com", "www.youtube.com", "m.youtube.com", "youtu.be");
+    static final int MAX_RESOURCES_PER_SUBJECT = 20;
+    static final int MAX_RESOURCE_TITLE_LENGTH = 200;
+    static final int MAX_RESOURCE_URL_LENGTH = 500;
     // Meta de questoes por skill: o catalogo inteiro deve convergir para 10
     // por habilidade. Enquanto nao converge, vira aviso (nao bloqueia o import).
     static final int QUESTION_COUNT_TARGET = 10;
@@ -125,6 +134,80 @@ public class Validator {
             if (subject.getPack().getSkills().isEmpty()) {
                 errors.add(location + ": subject sem skills");
             }
+            validateResources(subject, location, errors);
+        }
+    }
+
+    /**
+     * Todo tema precisa de ao menos um recurso externo de estudo: um video do
+     * YouTube ou uma leitura (blog, curso ou referencia). O link nunca e
+     * embutido na pagina; a interface abre em outra aba e permite marcar como
+     * visto no navegador.
+     */
+    private void validateResources(SubjectSnapshot subject, String location,
+                                   List<String> errors) {
+        List<ResourceDef> resources = subject.getPack().getResources();
+        if (resources == null || resources.isEmpty()) {
+            errors.add(location + ": subject sem recursos externos "
+                    + "(informe ao menos um video ou artigo)");
+            return;
+        }
+        if (resources.size() > MAX_RESOURCES_PER_SUBJECT) {
+            errors.add(location + ": subject excede o limite de "
+                    + MAX_RESOURCES_PER_SUBJECT + " recursos externos");
+        }
+        Set<String> urls = new HashSet<>();
+        for (int index = 0; index < resources.size(); index++) {
+            ResourceDef resource = resources.get(index);
+            String item = location + " [resource " + (index + 1) + "]";
+            if (isBlank(resource.getTitle())) {
+                errors.add(item + ": recurso sem titulo");
+            } else if (resource.getTitle().trim().length() > MAX_RESOURCE_TITLE_LENGTH) {
+                errors.add(item + ": titulo do recurso excede "
+                        + MAX_RESOURCE_TITLE_LENGTH + " caracteres");
+            }
+            if (isBlank(resource.getUrl())) {
+                errors.add(item + ": recurso sem url");
+                continue;
+            }
+            String url = resource.getUrl().trim();
+            if (url.length() > MAX_RESOURCE_URL_LENGTH) {
+                errors.add(item + ": url do recurso excede "
+                        + MAX_RESOURCE_URL_LENGTH + " caracteres");
+                continue;
+            }
+            if (!urls.add(url)) {
+                errors.add(item + ": url duplicada no tema: " + url);
+            }
+            URI uri = parseHttpUri(url);
+            if (uri == null) {
+                errors.add(item + ": url deve ser absoluta e usar http ou https: " + url);
+                continue;
+            }
+            if (resource.getKind() == null || !RESOURCE_KINDS.contains(resource.getKind())) {
+                errors.add(item + ": tipo de recurso desconhecido: " + resource.getKind());
+                continue;
+            }
+            if ("video".equals(resource.getKind())
+                    && !YOUTUBE_HOSTS.contains(uri.getHost().toLowerCase())) {
+                errors.add(item + ": video deve ser uma url do YouTube: " + url);
+            }
+        }
+    }
+
+    private URI parseHttpUri(String url) {
+        try {
+            URI uri = new URI(url);
+            if (!uri.isAbsolute() || uri.getHost() == null) {
+                return null;
+            }
+            String scheme = uri.getScheme().toLowerCase();
+            if (!"http".equals(scheme) && !"https".equals(scheme)) {
+                return null;
+            }
+            return uri;
+        } catch (URISyntaxException e) {
+            return null;
         }
     }
 

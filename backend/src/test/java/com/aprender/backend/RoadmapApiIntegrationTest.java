@@ -8,12 +8,14 @@ import com.aprender.backend.domain.QuestionSkill;
 import com.aprender.backend.domain.QuestionVersion;
 import com.aprender.backend.domain.Skill;
 import com.aprender.backend.domain.SkillPrerequisite;
+import com.aprender.backend.domain.SubjectResource;
 import com.aprender.backend.repository.ContentNodeRepository;
 import com.aprender.backend.repository.QuestionRepository;
 import com.aprender.backend.repository.QuestionSkillRepository;
 import com.aprender.backend.repository.QuestionVersionRepository;
 import com.aprender.backend.repository.SkillPrerequisiteRepository;
 import com.aprender.backend.repository.SkillRepository;
+import com.aprender.backend.repository.SubjectResourceRepository;
 import com.aprender.backend.support.EmbeddedPostgresSupport;
 import java.time.OffsetDateTime;
 import java.util.List;
@@ -65,6 +67,8 @@ class RoadmapApiIntegrationTest {
     @Autowired
     private SkillPrerequisiteRepository skillPrerequisiteRepository;
     @Autowired
+    private SubjectResourceRepository subjectResourceRepository;
+    @Autowired
     private PlatformTransactionManager transactionManager;
     @Autowired
     private LocalContainerEntityManagerFactoryBean entityManagerFactory;
@@ -81,6 +85,10 @@ class RoadmapApiIntegrationTest {
         linkPrerequisite(skillA2, skillA1);
         saveNumericQuestion(skillA1, "easy", "roadmap-easy-" + skillA1, 2);
         saveNumericQuestion(skillA1, "medium", "roadmap-medium-" + skillA1, 3);
+        saveResource(subjectA, "Toda Matéria — Fundamentos",
+                "https://www.todamateria.com.br/fracoes/", "article", 0);
+        saveResource(subjectA, "Vídeo de frações",
+                "https://www.youtube.com/watch?v=BWFnqKYxgMo", "video", 1);
 
         UUID subjectB = saveSubject("matematica-roadmap-b-" + UUID.randomUUID(), "Frações", 2);
         UUID skillB1 = saveSkill(subjectB, 201);
@@ -122,6 +130,10 @@ class RoadmapApiIntegrationTest {
         assertThat(a.get("skills").get(0).get("difficultyCounts").get("easy").asLong()).isEqualTo(1);
         assertThat(a.get("skills").get(1).get("prerequisiteCodes").get(0).asString()).isNotBlank();
         assertThat(b.get("skills").get(0).get("discipline").asString()).isEqualTo("mathematics");
+        assertThat(a.get("resources")).hasSize(2);
+        assertThat(a.get("resources").get(0).get("kind").asString()).isEqualTo("article");
+        assertThat(a.get("resources").get(1).get("url").asString()).contains("youtube.com");
+        assertThat(b.get("resources")).isEmpty();
 
         // ETag: segunda chamada com If-None-Match devolve 304.
         ResponseEntity<String> cached = client().get()
@@ -158,6 +170,11 @@ class RoadmapApiIntegrationTest {
 
     private void linkPrerequisite(UUID skillId, UUID prerequisiteSkillId) {
         skillPrerequisiteRepository.save(new SkillPrerequisite(skillId, prerequisiteSkillId));
+    }
+
+    private void saveResource(UUID subjectId, String title, String url, String kind, int orderIndex) {
+        subjectResourceRepository.save(new SubjectResource(
+                UUID.randomUUID(), subjectId, title, url, kind, orderIndex));
     }
 
     private void saveNumericQuestion(UUID skillId, String difficulty, String slug, int answer) {

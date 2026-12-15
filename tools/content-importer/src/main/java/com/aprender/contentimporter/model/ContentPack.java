@@ -9,6 +9,7 @@ public class ContentPack {
     private String title;
     private String description;
     private int orderIndex;
+    private List<ResourceDef> resources = List.of();
     private List<SkillDef> skills;
 
     public String getDiscipline() { return discipline; }
@@ -25,6 +26,11 @@ public class ContentPack {
 
     public int getOrderIndex() { return orderIndex; }
     public void setOrderIndex(int orderIndex) { this.orderIndex = orderIndex; }
+
+    public List<ResourceDef> getResources() { return resources; }
+    public void setResources(List<ResourceDef> resources) {
+        this.resources = resources == null ? List.of() : resources;
+    }
 
     public List<SkillDef> getSkills() { return skills; }
     public void setSkills(List<SkillDef> skills) { this.skills = skills; }

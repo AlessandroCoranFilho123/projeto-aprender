@@ -486,6 +486,63 @@ input[type='number']:focus {
   margin-bottom: 22px;
 }
 
+.resources {
+  margin: 18px 0 28px;
+}
+
+.resources h2 {
+  margin: 0;
+}
+
+.res-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.res {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.res-link {
+  flex: 1 1 260px;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.res-link:hover {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.res-check {
+  margin-left: auto;
+}
+
+.res-check.seen {
+  border-color: var(--green);
+  background: var(--gbg);
+  color: #116b49;
+}
+
+.sim-section {
+  margin-top: 30px;
+}
+
+.sim-section h2 {
+  margin: 0 0 4px;
+}
+
 .steps {
   display: flex;
   flex-direction: column;
