@@ -266,6 +266,40 @@ class ValidatorTest {
                 .anyMatch(error -> error.contains("referencia skill inexistente: skill-x")));
     }
 
+    @Test
+    void warnsWhenSkillDoesNotReachThePerSkillQuestionTarget() {
+        SkillDef skillA = skill("skill-a", 101);
+        SubjectSnapshot subject = subject(pack(skillA, skill("skill-b", 102)),
+                List.of(), List.of(multipleChoiceQuestion()));
+
+        Validator.ValidationResult result = validator.validate(catalog(subject));
+
+        assertTrue(result.valid(), () -> result.errors().toString());
+        assertTrue(result.warnings().stream()
+                        .anyMatch(w -> w.contains("skill-a") || w.contains("skills fora") || w.contains("Skills fora")),
+                () -> result.warnings().toString());
+        assertFalse(result.warnings().isEmpty());
+    }
+
+    @Test
+    void noWarningWhenEverySkillHasExactlyTenQuestions() {
+        List<QuestionDef> questions = new ArrayList<>();
+        for (int i = 1; i <= 10; i++) {
+            QuestionDef q = numericQuestion();
+            q.setId("q-num-" + i);
+            questions.add(q);
+        }
+        SubjectSnapshot subject = subject(
+                pack(skill("skill-a", 101)),
+                List.of(),
+                questions);
+
+        Validator.ValidationResult result = validator.validate(catalog(subject));
+
+        assertTrue(result.valid(), () -> result.errors().toString());
+        assertTrue(result.warnings().isEmpty(), () -> result.warnings().toString());
+    }
+
     private List<String> validate(QuestionDef question) {
         SubjectSnapshot subject = subject(pack(skill("skill-a", 101), skill("skill-b", 102)),
                 question);

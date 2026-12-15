@@ -18,6 +18,13 @@ Stack: Next.js 16 (App Router), React 19, TypeScript, Tailwind e KaTeX. Páginas
 | `/historico` | Sessões concluídas, salvas neste navegador |
 | `/revisao` | Placeholder da revisão espaçada; depende de login e de uma decisão de dados (ADR-0003/0004) |
 
+### Decisões visuais
+
+- As telas não têm subtítulos `.lead`: a informação essencial virou chips (ex.: tema e skill na lição e nas questões). O título principal (`h1`) permanece.
+- A barra verde representa **progresso (conclusão)**, não acerto: é o percentual de questões distintas já respondidas ao menos uma vez em relação ao total de questões disponível do escopo (skill, tema ou disciplina), lido de `localStorage` e dos `questionCount` do catálogo. Repetir a mesma questão não aumenta a barra; o valor satura em 100%. Os rótulos de desempenho continuam por acurácia.
+- O selo “novo” saiu dos cards da trilha; a bolinha verde fica centralizada verticalmente no card.
+- As lições mostram somente teoria e exemplos resolvidos — sem “Objetivo”, “Pré-requisitos”, “Exercícios”, “Autoexplicação” e sem o título “Teoria”.
+
 ## Progresso sem conta
 
 Não há login na v1 (ADR-0003). O progresso fica **somente no navegador**, em `localStorage`:
@@ -72,7 +79,7 @@ O frontend aplica CSP, HSTS (produção), `X-Content-Type-Options`, `X-Frame-Opt
 
 ## Limitações conhecidas
 
-- Prática disponível apenas em Fundamentos (28 questões em 8 de 16 habilidades).
+- Prática disponível em Fundamentos (160 questões, 16 habilidades), Frações (110, 11) e Porcentagem (100, 10); os demais temas ainda não têm questões (meta de 10 questões por habilidade).
 - Sem login, sem sincronização e sem revisão espaçada.
 - Sem PWA/app mobile.
 - O histórico é local ao navegador e pode ser apagado pelo usuário.
