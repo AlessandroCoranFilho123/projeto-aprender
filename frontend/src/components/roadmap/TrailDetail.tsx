@@ -6,8 +6,9 @@ import { disciplineLabel, SubjectOverview } from '@/lib/content';
 import {
   ACCURACY_LOW,
   MIN_ATTEMPTS_FOR_DIAGNOSIS,
-  accuracyClassName,
+  distinctAttemptedQuestions,
   masteredSkillIds,
+  progressPercent,
   summarizeAttemptsBySkill,
 } from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
@@ -61,10 +62,6 @@ export default function TrailDetail({
     name,
     skills: sorted.filter((skill) => levelOf(skill.orderIndex) === index),
   })).filter((level) => level.skills.length > 0);
-  const practiceSkills = sorted.filter(
-    (skill) => skill.questionCount > 0
-  ).length;
-
   return (
     <div>
       <Link
@@ -74,15 +71,6 @@ export default function TrailDetail({
         ← Voltar para {disciplineLabel(subject.discipline)}
       </Link>
       <h1>{subject.title}</h1>
-      <p className="lead">
-        Do básico ao avançado. Você pode pular etapas; avisamos quando faltar
-        base.
-      </p>
-      <p className="small muted">
-        Prática disponível em {practiceSkills} de {sorted.length} habilidades
-        deste tema. As demais têm teoria e entram na prática quando receberem
-        questões.
-      </p>
 
       {levels.map((level) => (
         <section className="lvl" key={level.name}>
@@ -90,7 +78,6 @@ export default function TrailDetail({
           <div className="steps">
             {level.skills.map((skill) => {
               const summary = summaries.get(skill.id);
-              const attemptCount = summary?.count ?? 0;
               const accuracy = summary
                 ? Math.round((summary.correct / summary.count) * 100)
                 : null;
@@ -174,14 +161,16 @@ export default function TrailDetail({
                     </span>
                   </div>
 
-                  {attemptCount > 0 ? (
-                    <span
-                      className={`track ${accuracyClassName(accuracy)}`}
-                      style={{ marginTop: 10 }}
-                    >
-                      <i style={{ width: `${accuracy ?? 0}%` }} />
-                    </span>
-                  ) : null}
+                  <span className="track hi" style={{ marginTop: 10 }}>
+                    <i
+                      style={{
+                        width: `${progressPercent(
+                          distinctAttemptedQuestions(attempts, [skill.id]),
+                          skill.questionCount
+                        )}%`,
+                      }}
+                    />
+                  </span>
 
                   {weakPrerequisites.length > 0 ? (
                     <p className="wn">

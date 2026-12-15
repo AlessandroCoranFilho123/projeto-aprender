@@ -5,13 +5,12 @@ import { useMemo } from 'react';
 import { groupSubjectsByDiscipline, SubjectOverview } from '@/lib/content';
 import {
   ACCURACY_LOW,
-  ACCURACY_TARGET,
   MIN_ATTEMPTS_FOR_DIAGNOSIS,
-  accuracyClassName,
-  accuracyFromSummaries,
   accuracyOf,
   attemptsByDay,
   attemptsInLastDays,
+  distinctAttemptedQuestions,
+  progressPercent,
   summarizeAttemptsBySkill,
 } from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
@@ -35,13 +34,18 @@ export default function Dashboard({ subjects }: DashboardProps) {
     [attempts]
   );
 
-  const disciplinePerformance = useMemo(
+  const disciplineProgress = useMemo(
     () =>
       groupSubjectsByDiscipline(subjects)
         .map((group) => {
           const skillIds = group.subjects.flatMap((subject) =>
             subject.skills.map((skill) => skill.id)
           );
+          const totalQuestions = group.subjects.reduce(
+            (total, subject) => total + subject.questionCount,
+            0
+          );
+          const done = distinctAttemptedQuestions(attempts, skillIds);
           const answerCount = skillIds.reduce(
             (total, id) => total + (summaries.get(id)?.count ?? 0),
             0
@@ -50,14 +54,14 @@ export default function Dashboard({ subjects }: DashboardProps) {
             discipline: group.id,
             label: group.label,
             answerCount,
-            accuracy: accuracyFromSummaries(summaries, skillIds),
+            progress: progressPercent(done, totalQuestions),
           };
         })
         .sort((a, b) => a.label.localeCompare(b.label, 'pt-BR')),
-    [subjects, summaries]
+    [subjects, summaries, attempts]
   );
 
-  const mostStudied = disciplinePerformance.reduce<{
+  const mostStudied = disciplineProgress.reduce<{
     label: string;
     answerCount: number;
   } | null>((current, discipline) => {
@@ -105,7 +109,6 @@ export default function Dashboard({ subjects }: DashboardProps) {
   return (
     <div aria-busy={!ready}>
       <h1>Painel</h1>
-      <p className="lead">Seu desempenho recente e onde focar.</p>
 
       {subjects.length === 0 ? (
         <div className="card empty">
@@ -131,34 +134,23 @@ export default function Dashboard({ subjects }: DashboardProps) {
 
           <div className="grid g2">
             <div className="card">
-              <h2>Desempenho por disciplina</h2>
-              {disciplinePerformance.map((discipline) => {
-                const value = discipline.accuracy ?? 0;
-                const className = accuracyClassName(discipline.accuracy);
-
+              <h2>Progresso por disciplina</h2>
+              {disciplineProgress.map((discipline) => {
                 return (
                   <div className="bar" key={discipline.discipline}>
                     <div>
                       <span>{discipline.label}</span>
-                      <span>
-                        {discipline.accuracy === null
-                          ? 'sem dados'
-                          : `${discipline.accuracy}%`}
-                      </span>
+                      <span>{discipline.progress}%</span>
                     </div>
-                    <span className={`track ${className}`}>
-                      <i style={{ width: `${value}%` }} />
-                      <u
-                        style={{ left: `${ACCURACY_TARGET}%` }}
-                        aria-hidden="true"
-                      />
+                    <span className="track hi">
+                      <i style={{ width: `${discipline.progress}%` }} />
                     </span>
                   </div>
                 );
               })}
               <p className="small muted">
-                A linha escura é a meta de {ACCURACY_TARGET}%. O progresso fica
-                salvo neste navegador.
+                Percentual de questões distintas respondidas no escopo de cada
+                disciplina. O progresso fica salvo neste navegador.
               </p>
             </div>
 

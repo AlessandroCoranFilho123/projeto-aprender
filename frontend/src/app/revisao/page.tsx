@@ -8,10 +8,6 @@ export default function ReviewPage() {
   return (
     <div>
       <h1>Revisão</h1>
-      <p className="lead">
-        Itens no ponto de serem esquecidos. Quanto melhor você lembra, maior o
-        intervalo até a próxima revisão.
-      </p>
 
       <div className="card narrow pad-lg">
         <span className="chip n">Em preparação</span>

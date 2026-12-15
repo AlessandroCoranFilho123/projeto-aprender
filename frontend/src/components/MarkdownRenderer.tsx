@@ -220,8 +220,16 @@ function renderBlock(block: Block, key: number): React.ReactNode {
 
 const INLINE_PATTERN = /(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$|`[^`]+`|\*\*[^*]+\*\*)/g;
 
+// "\$" é um cifrão literal (ex.: "R\$ 1.000"): nunca abre nem fecha matemática.
+// Mascaramos com um caractere de controle antes de tokenizar e desfazemos
+// na hora de renderizar.
+const DOLLAR = '\u0001';
+const maskDollars = (text: string) => text.replace(/\\\$/g, DOLLAR);
+const unmaskForKaTeX = (text: string) => text.split(DOLLAR).join('\\$');
+const unmaskForText = (text: string) => text.split(DOLLAR).join('$');
+
 function renderInline(text: string): React.ReactNode[] {
-  return text
+  return maskDollars(text)
     .split(INLINE_PATTERN)
     .filter((part) => part !== '')
     .map((part, index) => {
@@ -230,7 +238,7 @@ function renderInline(text: string): React.ReactNode[] {
           <span
             key={index}
             dangerouslySetInnerHTML={{
-              __html: renderMath(part.slice(2, -2), true),
+              __html: renderMath(unmaskForKaTeX(part.slice(2, -2)), true),
             }}
           />
         );
@@ -241,21 +249,25 @@ function renderInline(text: string): React.ReactNode[] {
           <span
             key={index}
             dangerouslySetInnerHTML={{
-              __html: renderMath(part.slice(1, -1), false),
+              __html: renderMath(unmaskForKaTeX(part.slice(1, -1)), false),
             }}
           />
         );
       }
 
       if (part.startsWith('`') && part.endsWith('`') && part.length > 2) {
-        return <code key={index}>{part.slice(1, -1)}</code>;
+        return <code key={index}>{unmaskForText(part.slice(1, -1))}</code>;
       }
 
       if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
-        return <strong key={index}>{renderInline(part.slice(2, -2))}</strong>;
+        return (
+          <strong key={index}>
+            {renderInline(unmaskForText(part.slice(2, -2)))}
+          </strong>
+        );
       }
 
-      return <React.Fragment key={index}>{part}</React.Fragment>;
+      return <React.Fragment key={index}>{unmaskForText(part)}</React.Fragment>;
     });
 }
 

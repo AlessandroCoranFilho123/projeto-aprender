@@ -2,12 +2,7 @@
 
 import Link from 'next/link';
 import { groupSubjectsByDiscipline, SubjectOverview } from '@/lib/content';
-import {
-  accuracyChipClassName,
-  accuracyClassName,
-  accuracyFromSummaries,
-  summarizeAttemptsBySkill,
-} from '@/lib/progress';
+import { distinctAttemptedQuestions, progressPercent } from '@/lib/progress';
 import { useMemo } from 'react';
 import { useProgress } from '@/lib/useProgress';
 
@@ -17,10 +12,6 @@ type TrailIndexProps = {
 
 export default function TrailIndex({ subjects }: TrailIndexProps) {
   const { attempts } = useProgress();
-  const summaries = useMemo(
-    () => summarizeAttemptsBySkill(attempts),
-    [attempts]
-  );
 
   const disciplines = useMemo(
     () =>
@@ -28,23 +19,25 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
         const skillIds = group.subjects.flatMap((subject) =>
           subject.skills.map((skill) => skill.id)
         );
+        const questionCount = group.subjects.reduce(
+          (total, subject) => total + subject.questionCount,
+          0
+        );
+        const done = distinctAttemptedQuestions(attempts, skillIds);
         return {
           discipline: group.id,
           label: group.label,
           themeCount: group.subjects.length,
           skillCount: skillIds.length,
-          accuracy: accuracyFromSummaries(summaries, skillIds),
+          progress: progressPercent(done, questionCount),
         };
       }),
-    [subjects, summaries]
+    [subjects, attempts]
   );
 
   return (
     <div>
       <h1>Trilha</h1>
-      <p className="lead">
-        Escolha uma disciplina para ver os temas, do básico ao avançado.
-      </p>
 
       {disciplines.length === 0 ? (
         <div className="card empty">
@@ -54,8 +47,7 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
       ) : (
         <div className="grid g2">
           {disciplines.map((discipline) => {
-            const value = discipline.accuracy ?? 0;
-            const className = accuracyClassName(discipline.accuracy);
+            const value = discipline.progress;
 
             return (
               <Link
@@ -68,12 +60,8 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
                     <span className="chip n">Disciplina</span>
                     <h2 style={{ margin: '8px 0 4px' }}>{discipline.label}</h2>
                   </div>
-                  <span
-                    className={`chip ${accuracyChipClassName(discipline.accuracy)}`}
-                  >
-                    {discipline.accuracy === null
-                      ? 'novo'
-                      : `${discipline.accuracy}% acerto`}
+                  <span className="chip n">
+                    {discipline.progress}% progresso
                   </span>
                 </div>
                 <p className="small muted" style={{ margin: '0 0 8px' }}>
@@ -82,7 +70,7 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
                   {discipline.skillCount}{' '}
                   {discipline.skillCount === 1 ? 'habilidade' : 'habilidades'}
                 </p>
-                <span className={`track ${className}`}>
+                <span className="track hi">
                   <i style={{ width: `${value}%` }} />
                 </span>
               </Link>
