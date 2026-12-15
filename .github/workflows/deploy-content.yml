@@ -49,10 +49,12 @@ jobs:
       # O importador valida o pacote, reconcilia em transacao com advisory
       # lock e aplica o freio de remocao (recusa apagar mais de 20% e pelo
       # menos 10 linhas de qualquer categoria). Exit != 0 = nada publicado.
+      # O retry so atua em falha de rede transiente (429 do Maven Central);
+      # falha real de validacao/reconciliacao encerra na hora.
       - name: Importar catalogo (reconciliacao)
         env:
           APP_DB_URL: ${{ secrets.APP_DB_URL }}
           APP_DB_USER: ${{ secrets.APP_DB_USER }}
           APP_DB_PASSWORD: ${{ secrets.APP_DB_PASSWORD }}
           SOURCE_VERSION: ${{ github.event.workflow_run.head_sha || github.sha }}
-        run: mvn -B -f tools/content-importer/pom.xml compile exec:java
+        run: bash .github/scripts/mvn-with-retry.sh mvn -B -f tools/content-importer/pom.xml compile exec:java
