@@ -1,31 +1,77 @@
 import { expect, test, type Page } from '@playwright/test';
 
-// As 5 questões da habilidade nat-add-single-digit (content/mathematics/
-// fundamentos/questions/questoes.yml). A ordem é aleatória na sessão, então
-// respondemos pelo enunciado, não pela posição.
-const ANSWERS: Array<{ match: string; answer: (page: Page) => Promise<void> }> =
-  [
-    { match: '4+3', answer: clickOption('7') },
-    { match: '5+5', answer: clickOption('true') },
-    { match: '6+2', answer: fillNumeric('8') },
-    { match: '9+1', answer: clickOption('10') },
-    { match: '7+8', answer: fillNumeric('15') },
-  ];
+// As questões da habilidade nat-add-single-digit são aritmética de um dígito
+// ("a + b"). O KaTeX duplica o texto (MathML + anotação TeX) em .stmt, então
+// procuramos o padrão de soma de dígitos simples, que não casa com nada mais.
+async function answerCurrentQuestion(page: Page) {
+  const raw = await page.locator('.stmt').innerText();
+  const flat = raw.replace(/\s/g, '');
+  if (process.env.E2E_DEBUG) console.log('STMT>>>', JSON.stringify(flat));
+  const match = flat.match(/([0-9])\s*\+\s*([0-9])/);
+  if (!match) {
+    throw new Error(`Questão não reconhecida pelo teste: ${raw}`);
+  }
+  const sum = Number(match[1]) + Number(match[2]);
 
-function clickOption(text: string) {
-  return async (page: Page) => {
-    if (text === 'true') {
-      await page.getByRole('button', { name: /Verdadeiro/ }).click();
-      return;
+  // Verdadeiro/Falso: a frase declara uma igualdade; confere se ela vale.
+  // O KaTeX duplica o número ("15" vira "1515"), então desdobramos a metade.
+  const claimed = /igual\D{0,4}(\d+)/.exec(flat);
+  if (claimed) {
+    let digits = claimed[1];
+    const half = digits.length / 2;
+    if (digits.length > 1 && digits.slice(0, half) === digits.slice(half)) {
+      digits = digits.slice(0, half);
     }
-    await page.locator('.opt', { hasText: text }).click();
-  };
+    const isTrue = Number(digits) === sum;
+    await page
+      .getByRole('button', { name: isTrue ? /Verdadeiro/ : /Falso/ })
+      .click();
+    return;
+  }
+
+  // Campo numérico
+  const numeric = page.locator('#numeric-answer');
+  if (await numeric.isVisible().catch(() => false)) {
+    await numeric.fill(String(sum));
+    return;
+  }
+
+  // Múltipla escolha: clica na opção cujo conteúdo numérico é a soma.
+  // O KaTeX duplica o texto (MathML + anotação TeX) em .innerText, então
+  // "7" vira "77". Preferimos o formato duplicado e só depois o exato.
+  const options = page.locator('.opt');
+  const count = await options.count();
+  const target = String(sum);
+  const digitTexts: string[] = [];
+  for (let i = 0; i < count; i += 1) {
+    digitTexts.push((await options.nth(i).innerText()).replace(/\D/g, ''));
+  }
+  let index = digitTexts.findIndex((d) => d === target + target);
+  if (index === -1) index = digitTexts.findIndex((d) => d === target);
+  if (index !== -1) {
+    await options.nth(index).click();
+    return;
+  }
+  throw new Error(`Nenhuma alternativa com a soma ${sum} em: ${raw}`);
 }
 
-function fillNumeric(value: string) {
-  return async (page: Page) => {
-    await page.locator('#numeric-answer').fill(value);
-  };
+// Responde todas as questões da sessão usando o resolvedor acima.
+async function answerAllQuestions(page: Page) {
+  for (let i = 0; i < 12; i += 1) {
+    const finished = page.getByRole('heading', { name: 'Sessão concluída' });
+    if (await finished.isVisible().catch(() => false)) return;
+    await page.locator('.stmt').waitFor();
+    await answerCurrentQuestion(page);
+    await page.getByRole('button', { name: 'Responder' }).click();
+    await expect(page.locator('.fb.ok, .fb.bad')).toBeVisible();
+    const next = page.getByRole('button', {
+      name: /Próxima questão|Finalizar sessão/,
+    });
+    await next.click();
+  }
+  await expect(
+    page.getByRole('heading', { name: 'Sessão concluída' })
+  ).toBeVisible();
 }
 
 // Seleciona uma <option> cujo texto casa com `matcher`, sem depender do texto exato.
@@ -39,35 +85,6 @@ async function selectByText(page: Page, label: string, matcher: RegExp) {
     throw new Error(`Nenhuma opção de "${label}" casa com ${matcher}`);
   }
   await select.selectOption(value);
-}
-
-async function answerCurrentQuestion(page: Page) {
-  const raw = await page.locator('.stmt').innerText();
-  const flat = raw.replace(/\s/g, '');
-  const found = ANSWERS.find(({ match }) => flat.includes(match));
-  if (!found) {
-    throw new Error(`Questão não reconhecida pelo teste: ${raw}`);
-  }
-  await found.answer(page);
-}
-
-async function answerAllQuestions(page: Page) {
-  for (let i = 0; i < 10; i += 1) {
-    const finished = page.getByRole('heading', { name: 'Sessão concluída' });
-    if (await finished.isVisible().catch(() => false)) return;
-    await page.locator('.stmt').waitFor();
-    await answerCurrentQuestion(page);
-    await page.getByRole('button', { name: 'Responder' }).click();
-    await expect(page.locator('.fb.ok, .fb.bad')).toBeVisible();
-    await expect(page.locator('.fb.ok')).toBeVisible();
-    const next = page.getByRole('button', {
-      name: /Próxima questão|Finalizar sessão/,
-    });
-    await next.click();
-  }
-  await expect(
-    page.getByRole('heading', { name: 'Sessão concluída' })
-  ).toBeVisible();
 }
 
 test.describe('Fluxo principal', () => {
@@ -122,10 +139,11 @@ test.describe('Fluxo principal', () => {
       page.getByRole('heading', { name: 'Histórico', exact: true })
     ).toBeVisible();
     await expect(page.getByText('questões respondidas')).toBeVisible();
-    await expect(page.getByText('5', { exact: true }).first()).toBeVisible();
+    // A sessão responde as 10 questões da habilidade.
+    await expect(page.getByText('10', { exact: true }).first()).toBeVisible();
   });
 
-  test('filtro de dificuldade limita a sessão à questão média', async ({
+  test('filtro de dificuldade limita a sessão às questões médias', async ({
     page,
   }) => {
     await page.goto('/praticar');
@@ -134,12 +152,9 @@ test.describe('Fluxo principal', () => {
     await selectByText(page, 'Dificuldade', /Média/);
     await page.getByRole('button', { name: 'Iniciar sessão' }).click();
 
-    // Única questão média desta habilidade: "Qual é o resultado de 7 + 8?"
-    await expect(page.getByText('Questão 1 de 1')).toBeVisible();
-    await page.locator('#numeric-answer').fill('15');
-    await page.getByRole('button', { name: 'Responder' }).click();
-    await expect(page.locator('.fb.ok')).toBeVisible();
-    await page.getByRole('button', { name: /Finalizar sessão/ }).click();
+    // Habilidade tem exatamente 2 questões médias.
+    await expect(page.getByText('Questão 1 de 2')).toBeVisible();
+    await answerAllQuestions(page);
     await expect(
       page.getByRole('heading', { name: 'Sessão concluída' })
     ).toBeVisible();

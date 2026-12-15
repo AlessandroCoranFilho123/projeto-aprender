@@ -41,6 +41,28 @@ export const MIN_ATTEMPTS_FOR_DIAGNOSIS = 2;
 export const MASTERY_MIN_QUESTIONS = 2;
 export const MASTERY_WINDOW_DAYS = 30;
 
+/** Conta questões distintas respondidas dentro de um escopo (ex.: uma disciplina,
+ * um tema ou uma lista de skills). É a base da barra de "progresso": quanto do
+ * catálogo o estudante já respondeu ao menos uma vez. */
+export function distinctAttemptedQuestions(
+  attempts: Attempt[],
+  skillIds?: Iterable<string>
+): number {
+  const filter = skillIds ? new Set(skillIds) : null;
+  const seen = new Set<string>();
+  for (const attempt of attempts) {
+    if (filter && !filter.has(attempt.skillId)) continue;
+    seen.add(attempt.questionId);
+  }
+  return seen.size;
+}
+
+/** Percentual (0–100) respondido do total; total 0 devolve 0. */
+export function progressPercent(done: number, total: number): number {
+  if (total <= 0) return 0;
+  return Math.min(100, Math.round((done / total) * 100));
+}
+
 const ATTEMPTS_KEY = 'projeto-aprender:attempts:v2';
 const LEGACY_ATTEMPTS_KEY = 'projeto-aprender:attempts:v1';
 const SESSIONS_KEY = 'projeto-aprender:sessions:v1';

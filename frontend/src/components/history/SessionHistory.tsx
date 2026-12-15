@@ -44,10 +44,6 @@ export default function SessionHistory() {
   return (
     <div>
       <h1>Histórico</h1>
-      <p className="lead">
-        Sessões de prática e tentativas salvas neste navegador. Use para
-        comparar seu desempenho ao longo do tempo.
-      </p>
 
       {!ready ? (
         <div className="card empty">
