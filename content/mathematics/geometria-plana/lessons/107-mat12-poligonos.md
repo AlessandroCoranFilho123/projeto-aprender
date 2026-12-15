@@ -3,12 +3,6 @@ skill: mat12-poligonos
 title: "Polígonos"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de compreender polígonos, lados, vértices, diagonais e ângulos internos.
-
-## Teoria
-
 A geometria plana estuda figuras em duas dimensões, suas medidas, posições e relações. Demonstrações e fórmulas permitem deduzir propriedades sem medir tudo diretamente.
 
 No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
@@ -29,33 +23,6 @@ No nível básico, a prioridade é compreender o significado, reconhecer os elem
 - Área do círculo: $A=\pi r^2$; comprimento: $C=2\pi r$.
 - Soma dos ângulos internos de um polígono: $(n-2)\cdot180^\circ$.
 
-## Como estudar e resolver
-
-1. Desenhe a figura e marque os dados conhecidos.
-2. Identifique relações: paralelismo, perpendicularidade, congruência ou semelhança.
-3. Escolha a fórmula ou teorema adequado.
-4. Confira unidades e se o resultado é compatível com a figura.
-
-## Exemplo
-
 **Exemplo.** Um retângulo tem base $8$ cm e altura $5$ cm. Calcule área e perímetro.
 
 $$A=8\cdot5=40\text{ cm}^2;\quad P=2(8+5)=26\text{ cm}.$$
-
-## Erros comuns
-
-- Usar a fórmula de área quando o problema pede perímetro.
-- Misturar unidades de comprimento e de área.
-- Aplicar semelhança sem verificar se os ângulos correspondentes são iguais.
-
-## Conexões
-
-- **Pré-requisito:** Quadriláteros
-- **Próximo passo:** Perímetro
-
-## Resumo
-
-- Polígonos faz parte de Geometria plana — figuras e propriedades bidimensionais.
-- O objetivo principal é compreender polígonos, lados, vértices, diagonais e ângulos internos.
-- Antes dele, revise **Quadriláteros**.
-- Depois, siga para **Perímetro**.

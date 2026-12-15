@@ -3,12 +3,6 @@ skill: mat15-lei-dos-cossenos
 title: "Lei dos cossenos"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de resolver triângulos não retângulos utilizando relações entre lados e ângulos.
-
-## Teoria
-
 A trigonometria relaciona ângulos, lados e funções periódicas. Ela conecta triângulos retângulos, o círculo unitário e fenômenos que se repetem.
 
 No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
@@ -31,31 +25,4 @@ No nível intermediário, você deve combinar esse conceito com os anteriores, e
 - Lei dos senos: $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$.
 - Lei dos cossenos: $c^2=a^2+b^2-2ab\cos C$.
 
-## Como estudar e resolver
-
-1. Desenhe o triângulo e identifique ângulos e lados conhecidos.
-2. Escolha a razão trigonométrica ou a lei adequada.
-3. Substitua os valores e resolva a equação.
-4. Verifique se o resultado é compatível com o desenho e com o quadrante.
-
-## Exemplo
-
 **Exemplo.** $a=5$, $b=7$, $C=60^\circ$: $c^2=25+49-35=39$.
-
-## Erros comuns
-
-- Usar o cateto errado em seno ou cosseno.
-- Esquecer o sinal da função conforme o quadrante.
-- Aplicar a lei dos senos em triângulos sem ângulo conhecido.
-
-## Conexões
-
-- **Pré-requisito:** Lei dos senos
-- **Próximo passo:** Equações trigonométricas
-
-## Resumo
-
-- Lei dos cossenos faz parte de Trigonometria — relações entre ângulos e medidas.
-- O objetivo principal é resolver triângulos não retângulos utilizando relações entre lados e ângulos.
-- Antes dele, revise **Lei dos senos**.
-- Depois, siga para **Equações trigonométricas**.

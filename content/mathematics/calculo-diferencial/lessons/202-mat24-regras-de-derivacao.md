@@ -3,12 +3,6 @@ skill: mat24-regras-de-derivacao
 title: "Regras de derivação"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de aplicar regras da potência, soma, produto e quociente.
-
-## Teoria
-
 O cálculo diferencial estuda limites, continuidade e taxas de variação. A derivada mede como uma função muda e permite otimizar e modelar movimentos.
 
 No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
@@ -31,31 +25,4 @@ No nível intermediário, você deve combinar esse conceito com os anteriores, e
 - $(f(g(x)))'=f'(g(x))g'(x)$.
 - Regra do quociente: $\left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}$.
 
-## Como estudar e resolver
-
-1. Identifique a função e o ponto de interesse.
-2. Escolha as regras de derivação adequadas.
-3. Derive passo a passo e simplifique.
-4. Interprete a derivada como taxa de variação ou inclinação.
-
-## Exemplo
-
 **Exemplo.** $f(x)=x^3+2x$ tem $f'(x)=3x^2+2$.
-
-## Erros comuns
-
-- Esquecer a regra da cadeia em funções compostas.
-- Derivar produtos como se fossem somas.
-- Confundir derivada com integral.
-
-## Conexões
-
-- **Pré-requisito:** Definição de derivada
-- **Próximo passo:** Regra da cadeia
-
-## Resumo
-
-- Regras de derivação faz parte de Cálculo diferencial — derivadas e taxas de variação.
-- O objetivo principal é aplicar regras da potência, soma, produto e quociente.
-- Antes dele, revise **Definição de derivada**.
-- Depois, siga para **Regra da cadeia**.

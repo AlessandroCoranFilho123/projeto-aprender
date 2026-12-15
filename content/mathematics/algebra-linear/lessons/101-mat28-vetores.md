@@ -3,12 +3,6 @@ skill: mat28-vetores
 title: "Vetores"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de compreender vetores, operações e combinações lineares.
-
-## Teoria
-
 A álgebra linear estuda espaços vetoriais, transformações lineares e suas representações matriciais. Base, dimensão e autovalores revelam a estrutura dos espaços.
 
 No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
@@ -31,31 +25,4 @@ No nível básico, a prioridade é compreender o significado, reconhecer os elem
 - Autovalor: $Av=\lambda v$, com $v\ne0$.
 - Polinômio característico: $\det(A-\lambda I)=0$.
 
-## Como estudar e resolver
-
-1. Identifique o espaço vetorial e o conjunto de vetores.
-2. Teste independência linear e geração.
-3. Determine uma base e a dimensão.
-4. Para autovalores, resolva $\det(A-\lambda I)=0$.
-
-## Exemplo
-
 **Exemplo.** $(1,2)+(3,-1)=(4,1)$ e $2(1,2)=(2,4)$.
-
-## Erros comuns
-
-- Confundir independência linear com ortogonalidade.
-- Achar que todo conjunto gerador é base.
-- Esquecer que autovetores não podem ser nulos.
-
-## Conexões
-
-- **Ponto de partida:** não há pré-requisito interno neste tema.
-- **Próximo passo:** Espaços vetoriais
-
-## Resumo
-
-- Vetores faz parte de Álgebra linear — espaços vetoriais e transformações.
-- O objetivo principal é compreender vetores, operações e combinações lineares.
-- Este é um bom ponto de partida do tema.
-- Depois, siga para **Espaços vetoriais**.

@@ -81,13 +81,11 @@ skill: nat-numeros-naturais
 title: "Números naturais e contagem"
 ---
 
-## Objetivo
+Texto de teoria em Markdown com LaTeX: $2 + 3 = 5$.
 
-Ao final desta lição, você será capaz de…
+### Exemplo 1
 
-## Teoria
-
-Texto em Markdown com LaTeX: $2 + 3 = 5$.
+Quanto é $2 + 3$? Resolução: $2 + 3 = 5$.
 ```
 
 | Campo | Obrigatório | Regra |
@@ -103,22 +101,13 @@ Regras adicionais:
 - Não repita o título da lição em um `H1` no corpo: a página renderiza `lesson.title`.
 - Markdown e LaTeX são renderizados com KaTeX com `trust: false`; não use HTML bruto ou comandos que dependam de confiança.
 - Evite `\href`, `\url` e macros customizadas; o conteúdo deve funcionar apenas com o que o KaTeX suporta com segurança.
+- Os arquivos usam UTF-8 e o KaTeX do projeto **não suporta** `@{}` de espaçamento de coluna nem `\cline` (notação de contas armadas); use `\overset{n}{d}` para a retenção e `\hline` para as linhas. Cifrão literal em texto (ex.: preços) deve ser escapado com `\$` (`R\$ 1.000`) para não confundir o parser de matemática.
 
-### Template das lições
+### Formato das lições
 
-O formato padrão, usado por 426 das 434 lições, tem as seções:
+As lições trazem **somente teoria e exemplos resolvidos**, sem as seções de meta-instrução `## Objetivo`, `## Pré-requisitos`, `## Como estudar e resolver`, `## Exercícios`, `## Autoexplicação (opcional)`, `## Erros comuns`, `## Conexões`, `## Resumo` e sem o título `## Teoria` — a página já renderiza o título da lição. Os exemplos resolvidos aparecem como subtítulos `### Exemplo` (ou `### Exemplo 1`, `### Exemplo 2`…). O importador valida front matter, skill única e corpo não vazio, mas **não exige headings específicos**.
 
-```markdown
-## Objetivo
-## Teoria
-## Como estudar e resolver
-## Exemplo
-## Erros comuns
-## Conexões
-## Resumo
-```
-
-As 8 lições de Fundamentos usam um formato estendido, com `## Pré-requisitos`, `## Exemplos resolvidos`, `## Exercícios` e `## Autoexplicação (opcional)`; algumas seções do formato padrão (`## Exemplo` e `## Erros comuns`) não aparecem nelas. O importador hoje valida front matter, skill única e corpo não vazio, mas **não exige headings específicos**; uniformizar as 8 lições ou validar formalmente os dois formatos é backlog de conteúdo (`FUN-08`).
+O LaTeX de todo o conteúdo é validado em modo estrito pelo teste `frontend/src/lib/content-math.test.ts` (roda no `npm test` do frontend): cada bloco `$…$`/`$$…$$` de `content/**/*.md` precisa ser aceito pelo KaTeX com `strict: 'error'`. LaTeX inválido quebra o teste.
 
 ---
 
@@ -198,6 +187,24 @@ questions:
 
 O `primary_skill` define a skill dona da questão (contagens e navegação); as demais skills em `skills` também recebem a questão na sessão de prática.
 
+### 4.5 Meta de 10 questões por skill
+
+A meta editorial é ter **10 questões por skill** em todos os temas. O validador emite um **aviso** (não bloqueia a validação) listando quantas skills estão fora da meta; o catálogo continua válido e o importador prossegue. Hoje estão completos Fundamentos (160 questões, 16 skills), Frações (110, 11) e Porcentagem (100, 10) — 37 das 434 skills.
+
+Para gerar as questões de um tema sem digitar gabaritos à mão, use `tools/content-generator/`:
+
+```sh
+# simula: mostra a contagem por skill, sem gravar
+node tools/content-generator/run.mjs tools/content-generator/fundamentos.mjs content/mathematics/fundamentos/questions/questoes.yml
+# grava o YAML mesclando as questões geradas às curadas existentes
+node tools/content-generator/run.mjs tools/content-generator/fundamentos.mjs content/mathematics/fundamentos/questions/questoes.yml --write
+```
+
+- Os gabaritos são **calculados** no gerador (nunca digitados à mão), com RNG semeado — a saída é determinística.
+- As questões geradas têm IDs no padrão `<skill>-gNN`; o gerador recusa sobrescrever IDs existentes (o merge preserva as questões curadas).
+- Cada tema tem seu gerador (`fundamentos.mjs`, `fracoes.mjs`, `porcentagem.mjs`) importando os utilitários de `lib.mjs` (`numeric` só aceita inteiro; `multipleChoice`/`mc4` para 4 alternativas distintas; `trueFalse`).
+- Todo distrator deve ter valor diferente do correto (inclusive frações equivalentes, como `4/10` = `2/5`), e o enunciado precisa deixar claro o que é pedido (ex.: "em reais", "só o número").
+
 ---
 
 ## 5. Validações globais
@@ -212,6 +219,7 @@ O importador valida o catálogo inteiro antes de gravar. Principais regras:
 - Questões com tipo/dificuldade conhecidos, enunciado, explicação e ao menos uma skill válida.
 - Gabarito coerente: alternativa existente, booleano válido ou objeto numérico com `type`/`value`.
 - YAML carregado com `SafeConstructor`, sem chaves duplicadas, com limites de tamanho (2 milhões de code points), aninhamento (50) e aliases (10).
+- Aviso de cobertura: skills fora da meta de 10 questões são listadas em `AVISO:` (não bloqueiam a validação).
 
 Falhas de parsing são agregadas para reportar o máximo de problemas antes de qualquer escrita. O código de saída é `0` apenas em sucesso completo.
 
@@ -247,7 +255,7 @@ Consequências:
 mvn -f tools/content-importer/pom.xml exec:java "-Dexec.args=--validate-only"
 ```
 
-O comando imprime a contagem de subjects, skills, lições e questões e o checksum canônico do catálogo.
+O comando imprime a contagem de subjects, skills, lições e questões e o checksum canônico do catálogo. Skills fora da meta de 10 questões geram um bloco `AVISO:` (não é erro).
 
 ### 7.2 Importar
 
@@ -298,7 +306,7 @@ A ordem de release é sempre **migrate → import → smoke test** (ADR-0016). O
 
 1. Crie ou edite `content/<disciplina>/<tema>/skills.yml` mantendo `discipline`/`subject` iguais aos diretórios.
 2. Adicione lições em `lessons/` com front matter `skill:` e `title:`; no máximo uma por skill.
-3. Adicione questões em `questions/questoes.yml` com `skills`, gabarito e explicação verificáveis.
+3. Adicione questões em `questions/questoes.yml` com `skills`, gabarito e explicação verificáveis (meta: 10 questões por skill; use `tools/content-generator/` quando o gabarito for calculável).
 4. Use `primary_skill` quando a questão avaliar mais de uma skill.
 5. Não reutilize IDs e não renomeie IDs existentes.
 6. Rode a validação (`--validate-only`) e os testes do importador.

@@ -140,7 +140,8 @@ Variáveis úteis:
 
 ## 4. Fixtures e dados
 
-- **Conteúdo real:** os testes de integração e o E2E importam `content/` (34 subjects, 434 skills, 434 lições, 28 questões). Não há seed SQL separado.
+- **Conteúdo real:** os testes de integração e o E2E importam `content/` (34 subjects, 434 skills, 434 lições, 370 questões). Não há seed SQL separado.
+- **LaTeX estrito:** `src/lib/content-math.test.ts` valida todos os blocos `$…$`/`$$…$$` de `content/**/*.md` no KaTeX com `strict: 'error'`; LaTeX inválido quebra o `npm test` do frontend.
 - **Banco embutido:** o perfil `local` usa Zonky na porta `5434` e persiste em `backend/.pgdata/dev`; os testes usam instâncias efêmeras; o E2E usa um terceiro banco em `.pgdata/e2e` na porta `5435`.
 - **Frontend:** o `localStorage` é limpo entre testes; os testes de progresso usam chaves e formatos reais (`projeto-aprender:attempts:v2`).
 - **Determinismo:** ids e checksum são determinísticos; a amostragem de questões é aleatória por design e testada pela quantidade/pertinência, não pela ordem.

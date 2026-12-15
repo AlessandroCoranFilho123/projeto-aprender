@@ -3,12 +3,6 @@ skill: mat31-escalas-e-proporcoes
 title: "Escalas e proporções"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de aplicar relações matemáticas em mapas, plantas e modelos.
-
-## Teoria
-
 A matemática aplicada transforma situações reais em modelos e métodos de solução. O foco é escolher hipóteses, medir, aproximar e validar resultados.
 
 No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
@@ -29,33 +23,6 @@ No nível básico, a prioridade é compreender o significado, reconhecer os elem
 - Otimização linear: maximize $c^Tx$ sujeito a $Ax\le b$, $x\ge0$.
 - Erro relativo: $\frac{|\text{valor aproximado}-\text{valor exato}|}{|\text{valor exato}|}$.
 
-## Como estudar e resolver
-
-1. Defina o problema, as variáveis e as unidades.
-2. Estabeleça hipóteses e restrições.
-3. Escolha o modelo ou método de solução.
-4. Valide o resultado e discuta a margem de erro.
-
-## Exemplo
-
 **Exemplo.** Converta $72$ km/h para m/s.
 
 $$72\ \frac{\text{km}}{\text{h}}\cdot\frac{1000\text{ m}}{1\text{ km}}\cdot\frac{1\text{ h}}{3600\text{ s}}=20\text{ m/s}.$$
-
-## Erros comuns
-
-- Misturar unidades no mesmo cálculo.
-- Aceitar um modelo sem verificar suas hipóteses.
-- Ignorar o erro de arredondamento em métodos numéricos.
-
-## Conexões
-
-- **Pré-requisito:** Grandezas físicas
-- **Próximo passo:** Modelagem matemática
-
-## Resumo
-
-- Escalas e proporções faz parte de Matemática aplicada — utilização da matemática em problemas reais.
-- O objetivo principal é aplicar relações matemáticas em mapas, plantas e modelos.
-- Antes dele, revise **Grandezas físicas**.
-- Depois, siga para **Modelagem matemática**.

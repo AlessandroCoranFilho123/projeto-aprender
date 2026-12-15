@@ -3,12 +3,6 @@ skill: mat25-integrais-indefinidas
 title: "Integrais indefinidas"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de calcular integrais sem limites de integração.
-
-## Teoria
-
 O cálculo integral estuda acumulação e áreas. A integral recupera uma quantidade total a partir de uma taxa de variação.
 
 No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
@@ -31,31 +25,4 @@ No nível básico, a prioridade é compreender o significado, reconhecer os elem
 - Substituição: $\int f(g(x))g'(x)\,dx=\int f(u)\,du$.
 - Partes: $\int u\,dv=uv-\int v\,du$.
 
-## Como estudar e resolver
-
-1. Identifique a função e os limites de integração.
-2. Procure uma primitiva imediata ou uma técnica adequada.
-3. Aplique substituição, partes ou frações parciais.
-4. Derive o resultado para conferir e some a constante na integral indefinida.
-
-## Exemplo
-
 **Exemplo.** $\int 3x^2\,dx=x^3+C$.
-
-## Erros comuns
-
-- Esquecer a constante $C$ na integral indefinida.
-- Trocar os limites ao usar substituição.
-- Integrar produtos termo a termo sem verificar a técnica.
-
-## Conexões
-
-- **Pré-requisito:** Antiderivadas
-- **Próximo passo:** Integrais definidas
-
-## Resumo
-
-- Integrais indefinidas faz parte de Cálculo integral — integrais e acumulação.
-- O objetivo principal é calcular integrais sem limites de integração.
-- Antes dele, revise **Antiderivadas**.
-- Depois, siga para **Integrais definidas**.

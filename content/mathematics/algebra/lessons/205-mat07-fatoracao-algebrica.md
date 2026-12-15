@@ -3,12 +3,6 @@ skill: mat07-fatoracao-algebrica
 title: "Fatoração algébrica"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de decompor expressões utilizando fator comum, agrupamento, diferença de quadrados e trinômios quadrados perfeitos.
-
-## Teoria
-
 A álgebra substitui números por variáveis e estuda expressões, igualdades e estruturas. O objetivo é generalizar padrões e manipular relações sem perder equivalência.
 
 No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
@@ -31,31 +25,4 @@ No nível intermediário, você deve combinar esse conceito com os anteriores, e
 - $(a+b)(a-b)=a^2-b^2$.
 - Fator comum: $ab+ac=a(b+c)$.
 
-## Como estudar e resolver
-
-1. Identifique termos semelhantes e reorganize a expressão.
-2. Procure produtos notáveis ou fatores comuns.
-3. Aplique a propriedade distributiva com cuidado com sinais.
-4. Substitua valores numéricos para conferir a equivalência.
-
-## Exemplo
-
 **Exemplo.** $x^2-9=(x-3)(x+3)$.
-
-## Erros comuns
-
-- Somar expoentes ao somar termos semelhantes.
-- Perder o sinal negativo ao distribuir.
-- Cancelar termos que não são fatores comuns.
-
-## Conexões
-
-- **Pré-requisito:** Produtos notáveis
-- **Próximo passo:** Frações algébricas
-
-## Resumo
-
-- Fatoração algébrica faz parte de Álgebra — expressões e estruturas algébricas.
-- O objetivo principal é decompor expressões utilizando fator comum, agrupamento, diferença de quadrados e trinômios quadrados perfeitos.
-- Antes dele, revise **Produtos notáveis**.
-- Depois, siga para **Frações algébricas**.

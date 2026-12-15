@@ -27,6 +27,9 @@ public class Validator {
     private static final Set<String> QUESTION_TYPES =
             Set.of("multiple_choice", "true_false", "numeric");
     private static final Set<String> DIFFICULTIES = Set.of("easy", "medium", "hard");
+    // Meta de questoes por skill: o catalogo inteiro deve convergir para 10
+    // por habilidade. Enquanto nao converge, vira aviso (nao bloqueia o import).
+    static final int QUESTION_COUNT_TARGET = 10;
 
     public ValidationResult validate(CatalogSnapshot catalog) {
         List<String> errors = new ArrayList<>(catalog.getParseErrors());
@@ -56,7 +59,48 @@ public class Validator {
         validateLessons(allLessons, skillsByCode, errors);
         validateQuestions(allQuestions, skillsByCode, errors);
 
-        return new ValidationResult(errors.isEmpty(), errors, List.of());
+        List<String> warnings = questionCountWarnings(allSkills, allQuestions);
+        return new ValidationResult(errors.isEmpty(), errors, warnings);
+    }
+
+    /**
+     * Avisa quais skills estao fora da meta de {@value #QUESTION_COUNT_TARGET} questoes.
+     * Nao bloqueia o import: o catalogo inteiro ainda esta em construcao.
+     */
+    private List<String> questionCountWarnings(List<CatalogSnapshot.SkillRef> allSkills,
+                                               List<CatalogSnapshot.QuestionRef> allQuestions) {
+        Map<String, Long> perSkill = new HashMap<>();
+        for (CatalogSnapshot.QuestionRef ref : allQuestions) {
+            List<String> skills = ref.question().getSkills();
+            if (skills == null) {
+                continue;
+            }
+            for (String code : skills) {
+                perSkill.merge(code, 1L, Long::sum);
+            }
+        }
+        List<String> warnings = new ArrayList<>();
+        List<String> outOfTarget = new ArrayList<>();
+        long missing = 0;
+        for (CatalogSnapshot.SkillRef ref : allSkills) {
+            String code = ref.skill().getId();
+            if (code == null) {
+                continue;
+            }
+            long count = perSkill.getOrDefault(code, 0L);
+            if (count != QUESTION_COUNT_TARGET) {
+                missing++;
+                if (outOfTarget.size() < 10) {
+                    outOfTarget.add(code + " (" + count + ")");
+                }
+            }
+        }
+        if (missing > 0) {
+            warnings.add("Skills fora da meta de " + QUESTION_COUNT_TARGET + " questoes: "
+                    + missing + " de " + allSkills.size()
+                    + (outOfTarget.isEmpty() ? "" : "; ex.: " + String.join(", ", outOfTarget)));
+        }
+        return warnings;
     }
 
     private void validateSubjects(CatalogSnapshot catalog, List<String> errors) {

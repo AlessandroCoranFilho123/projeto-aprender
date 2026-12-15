@@ -3,12 +3,6 @@ skill: mat26-matriz-hessiana
 title: "Matriz Hessiana"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de analisar derivadas de segunda ordem e classificar pontos críticos.
-
-## Teoria
-
 O cálculo multivariável estende limites, derivadas e integrais para funções de várias variáveis. Derivadas parciais e gradientes descrevem mudanças em diferentes direções.
 
 No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
@@ -30,33 +24,6 @@ No nível avançado, espera-se que você conecte o tópico a definições mais g
 - Lagrange: $\nabla f=\lambda\nabla g$ em extremos com restrição.
 - Hessiana: $H=\begin{pmatrix}f_{xx}&f_{xy}\\f_{yx}&f_{yy}\end{pmatrix}$.
 
-## Como estudar e resolver
-
-1. Identifique as variáveis independentes e o domínio.
-2. Calcule derivadas parciais na ordem necessária.
-3. Encontre pontos críticos e classifique com a Hessiana.
-4. Em problemas com restrição, use multiplicadores de Lagrange.
-
-## Exemplo
-
 **Exemplo.** Para $f(x,y)=x^2y+y^3$, calcule as derivadas parciais.
 
 $$f_x=2xy,\qquad f_y=x^2+3y^2.$$
-
-## Erros comuns
-
-- Derivar em relação a $x$ e tratar $y$ como constante, mas esquecer isso no segundo termo.
-- Confundir gradiente com derivada direcional.
-- Classificar ponto crítico apenas pelo sinal de uma derivada parcial.
-
-## Conexões
-
-- **Pré-requisito:** Multiplicadores de Lagrange
-- **Próximo passo:** Campos vetoriais
-
-## Resumo
-
-- Matriz Hessiana faz parte de Cálculo multivariável — funções de várias variáveis.
-- O objetivo principal é analisar derivadas de segunda ordem e classificar pontos críticos.
-- Antes dele, revise **Multiplicadores de Lagrange**.
-- Depois, siga para **Campos vetoriais**.

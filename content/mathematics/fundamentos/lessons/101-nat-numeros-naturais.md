@@ -3,16 +3,6 @@ skill: nat-numeros-naturais
 title: "Números naturais e contagem"
 ---
 
-## Objetivo
-
-Ao final desta lição, você será capaz de ler, escrever e ordenar números naturais, além de entender o sistema de numeração decimal.
-
-## Pré-requisitos
-
-Nenhum. Esta é a primeira habilidade do roadmap de Matemática.
-
-## Teoria
-
 Os **números naturais** são os números que usamos para contar objetos: 1, 2, 3, 4, 5, ...
 
 $$
@@ -45,8 +35,6 @@ $$
 7 < 12 < 25 < 100
 $$
 
-## Exemplos resolvidos
-
 ### Exemplo 1
 
 Escreva por extenso o número 42.
@@ -62,15 +50,3 @@ Resolução: 13 tem dois dígitos e 8 tem um dígito, portanto 13 é maior que 8
 $$
 13 > 8
 $$
-
-## Exercícios
-
-Responda as questões a seguir. Tente resolver antes de olhar a teoria novamente.
-
-1. Qual número vem logo depois de 19?
-2. Qual é menor: 7 ou 12?
-3. Quantos números naturais há de 1 até 5?
-
-## Autoexplicação (opcional)
-
-Tente explicar com suas palavras: para que servem os dígitos 0 a 9?
