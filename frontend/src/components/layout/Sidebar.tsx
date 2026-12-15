@@ -31,6 +31,11 @@ const items: NavItem[] = [
     match: (pathname) => pathname.startsWith('/praticar'),
   },
   {
+    href: '/simulados',
+    label: 'Simulados',
+    match: (pathname) => pathname.startsWith('/simulados'),
+  },
+  {
     href: '/historico',
     label: 'Histórico',
     match: (pathname) => pathname.startsWith('/historico'),

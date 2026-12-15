@@ -12,6 +12,7 @@ import {
   summarizeAttemptsBySkill,
 } from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
+import SubjectResources from './SubjectResources';
 
 type PrerequisiteSkill = {
   id: string;
@@ -71,6 +72,8 @@ export default function TrailDetail({
         ← Voltar para {disciplineLabel(subject.discipline)}
       </Link>
       <h1>{subject.title}</h1>
+
+      <SubjectResources resources={subject.resources ?? []} />
 
       {levels.map((level) => (
         <section className="lvl" key={level.name}>
