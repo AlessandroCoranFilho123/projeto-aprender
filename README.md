@@ -173,8 +173,7 @@ O projeto concluiu o **MVP de estudo e prática** e a **remediação das auditor
 
 - ampliar o banco de questões — hoje são 370 questões em 37 das 434 habilidades (Fundamentos, Frações e Porcentagem, 10 por habilidade; meta de 10 para todas, FUN-01);
 - revisão espaçada e recomendações, que dependem de login e de uma decisão de dados (ADR-0003/0004);
-- novas disciplinas, novos tipos de questão e questões paramétricas;
-- reimportar o catálogo no Neon e validar o deploy das Fases 6+7 (passo operacional).
+- novas disciplinas, novos tipos de questão e questões paramétricas.
 
 ---
 

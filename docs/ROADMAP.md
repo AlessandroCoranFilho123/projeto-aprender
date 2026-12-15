@@ -29,7 +29,8 @@ O que o produto faz hoje:
 - recursos externos por tema (vídeos e leituras) com marcação de "visto" no navegador;
 - catálogo de simulados oficiais (ENEM, Fuvest, Unicamp e UFSC) organizado por ano;
 - histórico de sessões no navegador;
-- API pública v1 com contrato OpenAPI, cache/ETag, rate limit e erros tipados.
+- API pública v1 com contrato OpenAPI, cache/ETag, rate limit e erros tipados;
+- deploy contínuo de conteúdo: merge na master com CI verde importa o catálogo no Neon automaticamente (workflow `Deploy Content (Neon)`).
 
 **Lacuna conhecida (FUN-01):** a teoria cobre todo o currículo. O banco de questões cobre 37 das 434 habilidades — **Fundamentos** (160 questões), **Frações** (110) e **Porcentagem** (100), com 10 questões por habilidade nesses temas — e os demais temas ainda não têm questões (meta: 10 por habilidade; o validador emite aviso). A UI declara "Prática em breve" e a contagem por habilidade; ampliar as questões é trabalho contínuo de conteúdo, não uma pendência de engenharia das fases concluídas.
 
@@ -62,8 +63,7 @@ O currículo completo está em `content/mathematics/`; a ordem e os pré-requisi
 
 ### 3.1 Conteúdo (prioridade de produto)
 
-- Ampliar o banco de questões de Fundamentos e cobrir as 8 habilidades restantes.
-- Levar prática para os demais temas, começando pelos que têm mais habilidades dependentes.
+- Ampliar o banco de questões: Fundamentos, Frações e Porcentagem estão completos (370 questões, 10 por habilidade); faltam 397 habilidades em 31 temas — começar pelos que têm mais habilidades dependentes (meta: 10 por habilidade, FUN-01).
 - Revisar gabaritos e explicações com revisão humana antes de publicar.
 
 ### 3.2 Revisão espaçada e recomendações
@@ -81,7 +81,6 @@ O currículo completo está em `content/mathematics/`; a ordem e os pré-requisi
 
 ### 3.4 Operação
 
-- Reimportar o catálogo no Neon e validar o deploy das Fases 6+7 (passo operacional).
 - Executar o smoke test e o runbook de [`DEPLOY.md`](DEPLOY.md).
 - Monitorar o custo/limite do Neon e do Render.
 
