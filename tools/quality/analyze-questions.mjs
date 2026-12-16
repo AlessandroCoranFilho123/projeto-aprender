@@ -268,6 +268,34 @@ const errors = allIssues.filter((i) => i.severity === 'error');
 const warnings = allIssues.filter((i) => i.severity === 'warn');
 
 const mode = process.argv[2];
+if (mode === '--review') {
+  // Dump legível para revisão humana de gabaritos (ROADMAP: "revisar gabaritos
+  // e explicações com revisão humana antes de publicar"). Redirecione para um
+  // arquivo: node tools/quality/analyze-questions.mjs --review > revisao.txt
+  for (const t of themes) {
+    if (t.questions.length === 0) continue;
+    console.log(`\n# ${t.title} (${t.slug}) — ${t.questions.length} questões`);
+    const bySkill = new Map();
+    for (const q of t.questions) {
+      const sk = q.skills?.[0] ?? '(sem skill)';
+      if (!bySkill.has(sk)) bySkill.set(sk, []);
+      bySkill.get(sk).push(q);
+    }
+    for (const [sk, qs] of bySkill) {
+      console.log(`\n## ${sk} (${qs.length})`);
+      for (const q of qs) {
+        const ans = q.type === 'multiple_choice'
+          ? (q.options.find((o) => o.id === q.answer)?.text ?? '?')
+          : q.type === 'numeric' ? String(q.answer?.value ?? '?') : String(q.answer);
+        console.log(`- [${q.type}/${q.difficulty}] ${q.id}`);
+        console.log(`  Q: ${q.statement}`);
+        console.log(`  Gabarito: ${ans}`);
+        console.log(`  Explicação: ${q.explanation}`);
+      }
+    }
+  }
+  process.exit(0);
+}
 if (mode === '--rank') {
   console.log('Temas sem meta 10/skill, ordenados por impacto em habilidades dependentes:');
   for (const r of rankUncovered(themes, covBySlug)) {
