@@ -73,6 +73,8 @@ jobs:
       - name: Testes com cobertura
         working-directory: frontend
         run: npm run test:coverage
+      - name: Analise de qualidade editorial das questoes
+        run: node tools/quality/analyze-questions.mjs
       - name: Build do frontend
         working-directory: frontend
         run: npm run build
