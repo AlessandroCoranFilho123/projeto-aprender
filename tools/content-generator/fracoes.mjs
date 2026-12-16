@@ -115,7 +115,7 @@ const gen = [];
   const s = 'mat03-multiplicacao-de-fracoes';
   gen.push(
     mc4('mat03-multiplicacao-de-fracoes-g01', 'easy', s, 'Quanto é $\\frac{2}{3} \\times \\frac{3}{4}$?', '$\\frac{1}{2}$', '$\\frac{6}{8}$', '$\\frac{6}{7}$', '$\\frac{5}{7}$', '$\\frac{2 \\times 3}{3 \\times 4} = \\frac{6}{12} = \\frac{1}{2}$.'),
-    mc4('mat03-multiplicacao-de-fracoes-g02', 'easy', s, 'Quanto é $\\frac{1}{2} \\times \\frac{1}{2}$?', '$\\frac{1}{4}$', '$\\frac{2}{4}$', '$\\frac{1}{2}$', '$\\frac{1}{1}$', '$\\frac{1 \\times 1}{2 \\times 2} = \\frac{1}{4}$.'),
+    mc4('mat03-multiplicacao-de-fracoes-g02', 'easy', s, 'Quanto é $\\frac{1}{2} \\times \\frac{1}{2}$?', '$\\frac{1}{4}$', '$\\frac{1}{8}$', '$\\frac{1}{2}$', '$\\frac{1}{1}$', '$\\frac{1 \\times 1}{2 \\times 2} = \\frac{1}{4}$.'),
     mc4('mat03-multiplicacao-de-fracoes-g03', 'medium', s, 'Quanto é $\\frac{2}{5} \\times \\frac{5}{8}$?', '$\\frac{1}{4}$', '$\\frac{10}{35}$', '$\\frac{7}{13}$', '$\\frac{1}{2}$', '$\\frac{2 \\times 5}{5 \\times 8} = \\frac{10}{40} = \\frac{1}{4}$.'),
     mc4('mat03-multiplicacao-de-fracoes-g04', 'easy', s, 'Quanto é $3 \\times \\frac{2}{5}$?', '$\\frac{6}{5}$', '$\\frac{2}{15}$', '$\\frac{3}{10}$', '$\\frac{6}{15}$', '$3 = \\frac{3}{1}$; $\\frac{3}{1} \\times \\frac{2}{5} = \\frac{6}{5}$.'),
     mc4('mat03-multiplicacao-de-fracoes-g05', 'medium', s, 'Quanto é $\\frac{4}{9} \\times 3$?', '$\\frac{4}{3}$', '$\\frac{4}{27}$', '$\\frac{12}{27}$', '$\\frac{1}{3}$', '$\\frac{4}{9} \\times \\frac{3}{1} = \\frac{12}{9} = \\frac{4}{3}$.'),
@@ -183,7 +183,7 @@ const gen = [];
       '$\\frac{1}{5} \\times 45 = 9$.'),
     trueFalse('mat03-fracoes-complexas-g09', 'easy', s, 'Metade da metade é um quarto.', true,
       '$\\frac{1}{2}$ de $\\frac{1}{2}$ é $\\frac{1}{4}$.'),
-    mc4('mat03-fracoes-complexas-g10', 'hard', s, 'Quanto é $\\frac{1}{3}$ de $\\frac{1}{6}$?', '$\\frac{1}{18}$', '$\\frac{1}{9}$', '$\\frac{2}{18}$', '$\\frac{1}{3}$', '$\\frac{1}{3} \\times \\frac{1}{6} = \\frac{1}{18}$.'),
+    mc4('mat03-fracoes-complexas-g10', 'hard', s, 'Quanto é $\\frac{1}{3}$ de $\\frac{1}{6}$?', '$\\frac{1}{18}$', '$\\frac{1}{9}$', '$\\frac{1}{2}$', '$\\frac{1}{3}$', '$\\frac{1}{3} \\times \\frac{1}{6} = \\frac{1}{18}$.'),
   );
 }
 
@@ -194,12 +194,12 @@ const gen = [];
     mc4('mat03-expressoes-fracionarias-g01', 'medium', s, 'Quanto é $\\frac{1}{2} + \\frac{1}{3} \\times 3$?', '$\\frac{3}{2}$', '$\\frac{5}{2}$', '$\\frac{2}{3}$', '$\\frac{5}{6}$', 'Primeiro a multiplicação: $\\frac{1}{3} \\times 3 = 1$; depois $\\frac{1}{2} + 1 = \\frac{3}{2}$.'),
     mc4('mat03-expressoes-fracionarias-g02', 'easy', s, 'Quanto é $(\\frac{1}{2} + \\frac{1}{2}) \\times 3$?', '$3$', '$1$', '$\\frac{3}{2}$', '$6$', 'Primeiro o parêntese: $1$; depois $1 \\times 3 = 3$.'),
     mc4('mat03-expressoes-fracionarias-g03', 'easy', s, 'Quanto é $2 - \\frac{1}{2}$?', '$\\frac{3}{2}$', '$\\frac{1}{2}$', '$1$', '$\\frac{5}{2}$', '$2 = \\frac{4}{2}$; $\\frac{4}{2} - \\frac{1}{2} = \\frac{3}{2}$.'),
-    mc4('mat03-expressoes-fracionarias-g04', 'easy', s, 'Quanto é $\\frac{1}{4} + \\frac{1}{4} + \\frac{1}{4}$?', '$\\frac{3}{4}$', '$\\frac{3}{12}$', '$\\frac{1}{4}$', '$1$', '$\\frac{1+1+1}{4} = \\frac{3}{4}$.'),
+    mc4('mat03-expressoes-fracionarias-g04', 'easy', s, 'Quanto é $\\frac{1}{4} + \\frac{1}{4} + \\frac{1}{4}$?', '$\\frac{3}{4}$', '$\\frac{3}{12}$', '$\\frac{1}{2}$', '$1$', '$\\frac{1+1+1}{4} = \\frac{3}{4}$.'),
     mc4('mat03-expressoes-fracionarias-g05', 'hard', s, 'Quanto é $\\frac{3}{4} \\times \\frac{2}{3} + \\frac{1}{2}$?', '$1$', '$\\frac{1}{2}$', '$\\frac{3}{4}$', '$2$', 'Primeiro o produto: $\\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$; depois $\\frac{1}{2} + \\frac{1}{2} = 1$.'),
     mc4('mat03-expressoes-fracionarias-g06', 'medium', s, 'Quanto é $\\frac{1}{2} \\div (\\frac{1}{4} + \\frac{1}{4})$?', '$1$', '$\\frac{1}{2}$', '$2$', '$\\frac{1}{4}$', '$\\frac{1}{2} \\div \\frac{1}{2} = 1$.'),
     mc4('mat03-expressoes-fracionarias-g07', 'medium', s, 'Quanto é $1 - \\frac{1}{3} - \\frac{1}{3}$?', '$\\frac{1}{3}$', '$\\frac{2}{3}$', '$\\frac{1}{9}$', '$0$', '$1 - \\frac{2}{3} = \\frac{1}{3}$.'),
     mc4('mat03-expressoes-fracionarias-g08', 'easy', s, 'Quanto é $2 \\times (\\frac{1}{4} + \\frac{1}{4})$?', '$1$', '$\\frac{1}{2}$', '$2$', '$\\frac{1}{4}$', '$\\frac{1}{4} + \\frac{1}{4} = \\frac{1}{2}$; $2 \\times \\frac{1}{2} = 1$.'),
-    mc4('mat03-expressoes-fracionarias-g09', 'medium', s, 'Quanto é $\\frac{1}{10} + \\frac{1}{10} + \\frac{1}{10}$?', '$\\frac{3}{10}$', '$\\frac{3}{30}$', '$\\frac{1}{10}$', '$\\frac{1}{30}$', '$\\frac{3}{10}$.'),
+    mc4('mat03-expressoes-fracionarias-g09', 'medium', s, 'Quanto é $\\frac{1}{10} + \\frac{1}{10} + \\frac{1}{10}$?', '$\\frac{3}{10}$', '$\\frac{3}{30}$', '$\\frac{1}{5}$', '$\\frac{1}{30}$', '$\\frac{3}{10}$.'),
     mc4('mat03-expressoes-fracionarias-g10', 'medium', s, 'Quanto é $3 - \\frac{1}{2}$?', '$\\frac{5}{2}$', '$\\frac{3}{2}$', '$2$', '$\\frac{7}{2}$', '$3 = \\frac{6}{2}$; $\\frac{6}{2} - \\frac{1}{2} = \\frac{5}{2}$.'),
   );
 }
