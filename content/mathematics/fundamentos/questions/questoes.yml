@@ -95,7 +95,7 @@ questions:
       - { id: c, text: "$5$", common_error: "número não citado" }
       - { id: d, text: "$10$", common_error: "número não citado" }
     answer: a
-    explanation: "7 é menor que 12."
+    explanation: "Na reta numérica, 7 vem antes de 12; por isso, 7 é o menor dos dois números."
 
   - id: nat-addm-001
     type: multiple_choice
@@ -366,7 +366,7 @@ questions:
     answer:
       type: exact_integer
       value: 8
-    explanation: "$3 + 5 = 8$."
+    explanation: "Juntando 3 unidades com 5 unidades e contando até o fim, chegamos a 8: $3 + 5 = 8$."
 
   - id: nat-add-single-digit-g02
     type: numeric
@@ -376,7 +376,7 @@ questions:
     answer:
       type: exact_integer
       value: 11
-    explanation: "$7 + 4 = 11$."
+    explanation: "Somando 3 a 7 completamos 10 e sobra 1 unidade: $7 + 4 = 11$."
 
   - id: nat-add-single-digit-g03
     type: numeric
@@ -386,7 +386,7 @@ questions:
     answer:
       type: exact_integer
       value: 17
-    explanation: "$8 + 9 = 17$."
+    explanation: "Somando 2 a 8 chegamos a 10 e restam 7 unidades: $8 + 9 = 17$."
 
   - id: nat-add-single-digit-g04
     type: multiple_choice
@@ -399,7 +399,7 @@ questions:
       - { id: b, text: "$14$" }
       - { id: a, text: "$16$", common_error: "somou de mais" }
     answer: b
-    explanation: "$6 + 8 = 14$."
+    explanation: "Somando 4 a 6 chegamos a 10 e restam 4 unidades: $6 + 8 = 14$."
 
   - id: nat-add-single-digit-g05
     type: true_false
@@ -417,7 +417,7 @@ questions:
     answer:
       type: exact_integer
       value: 842
-    explanation: "740 + 102 = 842."
+    explanation: "Somando por colunas: unidades $0+2=2$, dezenas $4+0=4$ e centenas $7+1=8$; logo, $740 + 102 = 842$."
 
   - id: nat-add-multi-digit-g02
     type: numeric
@@ -427,7 +427,7 @@ questions:
     answer:
       type: exact_integer
       value: 518
-    explanation: "447 + 71 = 518."
+    explanation: "Unidades: $7+1=8$; dezenas: $4+7=11$ (fica 1 e leva 1); centenas: $4+1=5$; logo, $447 + 71 = 518$."
 
   - id: nat-add-multi-digit-g03
     type: numeric
@@ -437,7 +437,7 @@ questions:
     answer:
       type: exact_integer
       value: 822
-    explanation: "196 + 626 = 822."
+    explanation: "Unidades: $6+6=12$ (leva 1); dezenas: $9+2+1=12$ (leva 1); centenas: $1+6+1=8$; logo, $196 + 626 = 822$."
 
   - id: nat-add-multi-digit-g04
     type: numeric
@@ -478,7 +478,7 @@ questions:
     answer:
       type: exact_integer
       value: 5
-    explanation: "$8 - 3 = 5$."
+    explanation: "Tirando 3 unidades de 8, sobraram 5: $8 - 3 = 5$."
 
   - id: nat-sub-single-digit-g02
     type: numeric
@@ -488,7 +488,7 @@ questions:
     answer:
       type: exact_integer
       value: 2
-    explanation: "$9 - 7 = 2$."
+    explanation: "Tirando 7 unidades de 9, sobraram 2: $9 - 7 = 2$."
 
   - id: nat-sub-single-digit-g03
     type: numeric
@@ -498,7 +498,7 @@ questions:
     answer:
       type: exact_integer
       value: 5
-    explanation: "$7 - 2 = 5$."
+    explanation: "Tirando 2 unidades de 7, sobraram 5: $7 - 2 = 5$."
 
   - id: nat-sub-single-digit-g04
     type: numeric
@@ -508,7 +508,7 @@ questions:
     answer:
       type: exact_integer
       value: 9
-    explanation: "$15 - 6 = 9$."
+    explanation: "Decompondo o 6: $15 - 5 = 10$ e $10 - 1 = 9$; logo, $15 - 6 = 9$."
 
   - id: nat-sub-single-digit-g05
     type: multiple_choice
@@ -521,7 +521,7 @@ questions:
       - { id: c, text: "$7$", common_error: "subtraiu de menos" }
       - { id: b, text: "$8$" }
     answer: b
-    explanation: "$12 - 4 = 8$."
+    explanation: "Tirando 4 de 12 restam 8 unidades, pois $8 + 4 = 12$: logo, $12 - 4 = 8$."
 
   - id: nat-sub-single-digit-g06
     type: multiple_choice
@@ -540,7 +540,7 @@ questions:
     type: true_false
     difficulty: easy
     skills: [nat-sub-single-digit]
-    statement: "$14 - 6 = 8$."
+    statement: "Ao calcular $14 - 6$, o resultado é $8$."
     answer: true
     explanation: "$14 - 6 = 8$, a afirmação é verdadeira."
 
@@ -582,7 +582,7 @@ questions:
     answer:
       type: exact_integer
       value: 999
-    explanation: "$1000 - 1 = 999$."
+    explanation: "Ao tirar 1 unidade de 1000, todas as casas se tornam 9: $1000 - 1 = 999$."
 
   - id: nat-sub-multi-digit-g05
     type: multiple_choice
@@ -623,7 +623,7 @@ questions:
     answer:
       type: exact_integer
       value: 28
-    explanation: "$4 \\times 7 = 28$."
+    explanation: "Multiplicar é somar 4 sete vezes: $4+4+4+4+4+4+4 = 28$, logo $4 \\times 7 = 28$."
 
   - id: nat-mul-single-digit-g02
     type: numeric
@@ -633,7 +633,7 @@ questions:
     answer:
       type: exact_integer
       value: 48
-    explanation: "$6 \\times 8 = 48$."
+    explanation: "Somando 6 oito vezes, segundo a tabuada do 6: $6 \\times 8 = 48$."
 
   - id: nat-mul-single-digit-g03
     type: numeric
@@ -643,7 +643,7 @@ questions:
     answer:
       type: exact_integer
       value: 54
-    explanation: "$9 \\times 6 = 54$."
+    explanation: "Somando 9 seis vezes, segundo a tabuada do 9: $9 \\times 6 = 54$."
 
   - id: nat-mul-single-digit-g04
     type: numeric
@@ -653,7 +653,7 @@ questions:
     answer:
       type: exact_integer
       value: 21
-    explanation: "$3 \\times 7 = 21$."
+    explanation: "Somando 3 sete vezes, segundo a tabuada do 3: $3 \\times 7 = 21$."
 
   - id: nat-mul-single-digit-g05
     type: multiple_choice
@@ -666,7 +666,7 @@ questions:
       - { id: d, text: "$40$", common_error: "sobrou uma vez o 5" }
       - { id: c, text: "$30$", common_error: "faltou uma vez o 5" }
     answer: b
-    explanation: "$5 \\times 7 = 35$."
+    explanation: "Somando 5 sete vezes chegamos a 35: $5 \\times 7 = 35$."
 
   - id: nat-mul-single-digit-g06
     type: multiple_choice
@@ -679,7 +679,7 @@ questions:
       - { id: a, text: "$16$", common_error: "somou em vez de multiplicar" }
       - { id: d, text: "$64$" }
     answer: d
-    explanation: "$8 \\times 8 = 64$."
+    explanation: "Somando 8 oito vezes, segundo a tabuada do 8: $8 \\times 8 = 64$."
 
   - id: nat-mul-single-digit-g07
     type: true_false
@@ -697,7 +697,7 @@ questions:
     answer:
       type: exact_integer
       value: 7
-    explanation: "$42 \\div 6 = 7$."
+    explanation: "Dividir é descobrir quantas vezes o divisor cabe no dividendo: como $6 \\times 7 = 42$, $42 \\div 6 = 7$."
 
   - id: nat-div-single-digit-g02
     type: numeric
@@ -707,7 +707,7 @@ questions:
     answer:
       type: exact_integer
       value: 7
-    explanation: "$56 \\div 8 = 7$."
+    explanation: "Como $8 \\times 7 = 56$, o 8 cabe 7 vezes no 56: $56 \\div 8 = 7$."
 
   - id: nat-div-single-digit-g03
     type: numeric
@@ -717,7 +717,7 @@ questions:
     answer:
       type: exact_integer
       value: 8
-    explanation: "$72 \\div 9 = 8$."
+    explanation: "Como $9 \\times 8 = 72$, o 9 cabe 8 vezes no 72: $72 \\div 9 = 8$."
 
   - id: nat-div-single-digit-g04
     type: numeric
@@ -727,7 +727,7 @@ questions:
     answer:
       type: exact_integer
       value: 9
-    explanation: "$36 \\div 4 = 9$."
+    explanation: "Como $4 \\times 9 = 36$, o 4 cabe 9 vezes no 36: $36 \\div 4 = 9$."
 
   - id: nat-div-single-digit-g05
     type: multiple_choice
@@ -740,7 +740,7 @@ questions:
       - { id: d, text: "$7$", common_error: "errou a tabuada do 9" }
       - { id: c, text: "$6$" }
     answer: c
-    explanation: "$54 \\div 9 = 6$."
+    explanation: "Como $9 \\times 6 = 54$, o 9 cabe 6 vezes no 54: $54 \\div 9 = 6$."
 
   - id: nat-div-single-digit-g06
     type: multiple_choice
@@ -753,7 +753,7 @@ questions:
       - { id: d, text: "$56$", common_error: "multiplicou por 8 em vez de dividir" }
       - { id: b, text: "$7$", common_error: "errou a tabuada do 8" }
     answer: a
-    explanation: "$64 \\div 8 = 8$."
+    explanation: "Como $8 \\times 8 = 64$, o 8 cabe 8 vezes no 64: $64 \\div 8 = 8$."
 
   - id: nat-div-single-digit-g07
     type: true_false
@@ -767,11 +767,11 @@ questions:
     type: numeric
     difficulty: medium
     skills: [nat-expressoes]
-    statement: "Quanto é $3 + 4 \\times 2$?"
+    statement: "Quanto é $5 + 3 \\times 2$?"
     answer:
       type: exact_integer
       value: 11
-    explanation: "Primeiro a multiplicação: $4 \\times 2 = 8$; depois $3 + 8 = 11$."
+    explanation: "Pela ordem das operações, primeiro a multiplicação: $3 \\times 2 = 6$; depois $5 + 6 = 11$."
 
   - id: nat-expressoes-g02
     type: numeric
@@ -1068,7 +1068,7 @@ questions:
     type: multiple_choice
     difficulty: medium
     skills: [nat-primos]
-    statement: "Qual número é primo?"
+    statement: "Qual das opções abaixo é um número primo?"
     options:
       - { id: b, text: "$91$", common_error: "91 = 7 × 13" }
       - { id: a, text: "$59$" }
@@ -1339,7 +1339,7 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [nat-potenciacao]
-    statement: "Quanto é $2^0$?"
+    statement: "Qual é o valor de $2^0$?"
     options:
       - { id: a, text: "$2$", common_error: "confundiu com expoente 1" }
       - { id: c, text: "indefinido", common_error: "confundiu com 0 elevado a 0" }
@@ -1360,7 +1360,7 @@ questions:
     type: true_false
     difficulty: medium
     skills: [nat-potenciacao]
-    statement: "$2^3 = 3^2$."
+    statement: "Os valores de $2^3$ e de $3^2$ são iguais."
     answer: false
     explanation: "$2^3 = 8$ e $3^2 = 9$; logo, são diferentes."
 
@@ -1534,7 +1534,7 @@ questions:
     type: true_false
     difficulty: easy
     skills: [nat-notacao-cientifica]
-    statement: "$10^0 = 1$."
+    statement: "O valor de $10^0$ é igual a $1$."
     answer: true
     explanation: "Todo número não nulo elevado a 0 é 1."
 
