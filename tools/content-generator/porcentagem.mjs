@@ -52,8 +52,8 @@ const gen = [];
   gen.push(
     numeric('mat06-calculo-de-porcentagens-g01', 'easy', s, 'Quanto é $10\\%$ de 350?', 35,
       '$10\\% = \\frac{1}{10}$; $\\frac{1}{10} \\times 350 = 35$.'),
-    numeric('mat06-calculo-de-porcentagens-g02', 'easy', s, 'Quanto é $25\\%$ de 80?', 20,
-      '$25\\% = \\frac{1}{4}$; $\\frac{1}{4} \\times 80 = 20$.'),
+    numeric('mat06-calculo-de-porcentagens-g02', 'easy', s, 'Quanto é $25\\%$ de 200?', 50,
+      '$25\\% = \\frac{1}{4}$; $\\frac{1}{4} \\times 200 = 50$.'),
     numeric('mat06-calculo-de-porcentagens-g03', 'medium', s, 'Quanto é $60\\%$ de 150?', 90,
       '$60\\% = \\frac{6}{10}$; $0{,}6 \\times 150 = 90$.'),
     numeric('mat06-calculo-de-porcentagens-g04', 'medium', s, 'Quanto é $15\\%$ de 200?', 30,
