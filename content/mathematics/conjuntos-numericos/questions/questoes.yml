@@ -1,0 +1,836 @@
+questions:
+  - id: mat02-numeros-naturais-g01
+    type: true_false
+    difficulty: easy
+    skills: [mat02-numeros-naturais]
+    statement: "Todo número natural é também um número inteiro."
+    answer: true
+    explanation: "$\\mathbb{N}\\subset\\mathbb{Z}$: cada natural é inteiro (ex.: 7 = 7/1)."
+
+  - id: mat02-numeros-naturais-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat02-numeros-naturais]
+    statement: "Em qual destes conjuntos o número $-3$ NÃO pertence?"
+    options:
+      - { id: d, text: "$\\mathbb{R}$" }
+      - { id: a, text: "$\\mathbb{Z}$" }
+      - { id: c, text: "$\\mathbb{Q}$" }
+      - { id: b, text: "$\\mathbb{N}$" }
+    answer: b
+    explanation: "$-3$ é inteiro, racional e real; só não é natural (naturais não incluem negativos)."
+
+  - id: mat02-numeros-naturais-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat02-numeros-naturais]
+    statement: "Quantos elementos DISTINTOS tem o conjunto $\\{3, 7, 7, 12, 21\\}$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Elementos distintos: 3, 7, 12 e 21 — repetição não conta: cardinalidade 4."
+
+  - id: mat02-numeros-naturais-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat02-numeros-naturais]
+    statement: "A soma de dois números naturais é sempre um número natural."
+    answer: true
+    explanation: "Naturais são fechados para adição: juntar objetos nunca sai do conjunto."
+
+  - id: mat02-numeros-naturais-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat02-numeros-naturais]
+    statement: "A subtração de dois números naturais é sempre um número natural."
+    answer: false
+    explanation: "Contraexemplo: 3 − 5 = −2, que não é natural (ℕ não é fechado para subtração)."
+
+  - id: mat02-numeros-naturais-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat02-numeros-naturais]
+    statement: "Qual das alternativas contém APENAS números naturais?"
+    options:
+      - { id: a, text: "$\\{1, 2, 3\\}$" }
+      - { id: c, text: "$\\{-1, 0, 1\\}$" }
+      - { id: d, text: "$\\{1, \\frac{1}{2}, 2\\}$" }
+      - { id: b, text: "$\\{2, 3, \\sqrt{2}\\}$" }
+    answer: a
+    explanation: "−1 é negativo, 1/2 é fração e √2 é irracional: só {1, 2, 3} contém apenas naturais."
+
+  - id: mat02-numeros-naturais-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat02-numeros-naturais]
+    statement: "Qual é o sucessor de 199? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 200
+    explanation: "Sucessor é o próximo natural: 199 + 1 = 200."
+
+  - id: mat02-numeros-naturais-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat02-numeros-naturais]
+    statement: "Qual é o antecessor de 8? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Antecessor é o anterior: 8 − 1 = 7."
+
+  - id: mat02-numeros-naturais-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat02-numeros-naturais]
+    statement: "Existe um número natural menor que 0."
+    answer: false
+    explanation: "Naturais são 0, 1, 2, 3, ... (ou 1, 2, 3, ...): em nenhuma das convenções há natural negativo."
+
+  - id: mat02-numeros-naturais-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat02-numeros-naturais]
+    statement: "A equação $x + 5 = 2$ tem solução no conjunto dos naturais?"
+    options:
+      - { id: c, text: "Sim, $x = 7$" }
+      - { id: a, text: "Sim, $x = 3$" }
+      - { id: d, text: "Não" }
+      - { id: b, text: "Sim, $x = -3$" }
+    answer: d
+    explanation: "A solução seria x = 2 − 5 = −3, que não é natural: em ℕ a equação não tem solução (em ℤ tem)."
+
+  - id: mat02-numeros-inteiros-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat02-numeros-inteiros]
+    statement: "Quanto é o módulo (valor absoluto) de $-7$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "|−7| é a distância de −7 até 0 na reta: 7 unidades."
+
+  - id: mat02-numeros-inteiros-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat02-numeros-inteiros]
+    statement: "$-3$ é maior que $-8$."
+    answer: true
+    explanation: "Na reta numérica, −3 está à direita de −8: dívidas menores são \"maiores\"."
+
+  - id: mat02-numeros-inteiros-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-numeros-inteiros]
+    statement: "Qual destes números está mais à ESQUERDA na reta numérica?"
+    options:
+      - { id: c, text: "$3$" }
+      - { id: d, text: "$0$" }
+      - { id: a, text: "$-5$" }
+      - { id: b, text: "$-1$" }
+    answer: a
+    explanation: "Quanto mais à esquerda, menor: −5 < −1 < 0 < 3."
+
+  - id: mat02-numeros-inteiros-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat02-numeros-inteiros]
+    statement: "Quanto é $-4 + 9$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Partir de −4 e somar 9: 9 − 4 = 5."
+
+  - id: mat02-numeros-inteiros-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat02-numeros-inteiros]
+    statement: "Quanto é $3 - 8$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -5
+    explanation: "3 − 8 = −(8 − 3) = −5: o sinal vem do número de maior módulo (−8)."
+
+  - id: mat02-numeros-inteiros-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat02-numeros-inteiros]
+    statement: "Todo inteiro negativo é também racional."
+    answer: true
+    explanation: "Todo inteiro é fração de denominador 1: −5 = −5/1, com −5 e 1 inteiros."
+
+  - id: mat02-numeros-inteiros-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat02-numeros-inteiros]
+    statement: "Os módulos de $-6$ e de $6$ são iguais."
+    answer: true
+    explanation: "|−6| = |6| = 6: ambos estão a 6 unidades de 0 (mesma distância, lados opostos)."
+
+  - id: mat02-numeros-inteiros-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat02-numeros-inteiros]
+    statement: "Quanto é $(-3) \\times (-4)$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "Menos com menos dá mais: 3 × 4 = 12."
+
+  - id: mat02-numeros-inteiros-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-numeros-inteiros]
+    statement: "A temperatura era $-2$ °C e caiu 5 °C. Qual é a nova temperatura?"
+    options:
+      - { id: d, text: "$-3$ °C" }
+      - { id: c, text: "$3$ °C" }
+      - { id: b, text: "$7$ °C" }
+      - { id: a, text: "$-7$ °C" }
+    answer: a
+    explanation: "−2 − 5 = −7: cair significa subtrair, e o resultado continua negativo."
+
+  - id: mat02-numeros-inteiros-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat02-numeros-inteiros]
+    statement: "$-9$ é maior que $-10$."
+    answer: true
+    explanation: "−9 está à direita de −10 na reta: entre negativos, o \"menos ruim\" é o maior."
+
+  - id: mat02-numeros-racionais-g01
+    type: true_false
+    difficulty: easy
+    skills: [mat02-numeros-racionais]
+    statement: "Todo número que pode ser escrito como fração de dois inteiros (com denominador diferente de zero) é racional."
+    answer: true
+    explanation: "É a definição de $\\mathbb{Q}$: $\\{a/b \\mid a, b \\in \\mathbb{Z},\\ b \\ne 0\\}$."
+
+  - id: mat02-numeros-racionais-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat02-numeros-racionais]
+    statement: "Qual destes números NÃO é racional?"
+    options:
+      - { id: c, text: "$\\frac{3}{4}$" }
+      - { id: a, text: "$0{,}25$" }
+      - { id: d, text: "$\\sqrt{2}$" }
+      - { id: b, text: "$-7$" }
+    answer: d
+    explanation: "√2 não é fração de inteiros (é irracional); os outros são: 3/4, 1/4 e −7/1."
+
+  - id: mat02-numeros-racionais-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat02-numeros-racionais]
+    statement: "A dízima $0{,}333\\ldots$ representa um número racional."
+    answer: true
+    explanation: "Dízima periódica é racional: 0,333... = 1/3 (fração geratriz: período sobre noves)."
+
+  - id: mat02-numeros-racionais-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat02-numeros-racionais]
+    statement: "Quanto é $\\frac{3}{4} + \\frac{1}{4}$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Denominadores iguais: (3+1)/4 = 4/4 = 1."
+
+  - id: mat02-numeros-racionais-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-numeros-racionais]
+    statement: "O decimal $0{,}125$ é igual a qual fração irredutível?"
+    options:
+      - { id: c, text: "$\\frac{1}{4}$" }
+      - { id: a, text: "$\\frac{1}{125}$" }
+      - { id: d, text: "$\\frac{1}{8}$" }
+      - { id: b, text: "$\\frac{5}{8}$" }
+    answer: d
+    explanation: "0,125 = 125/1000 = 1/8 (simplificando por 125): um oitavo."
+
+  - id: mat02-numeros-racionais-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat02-numeros-racionais]
+    statement: "Toda dízima periódica é um número racional."
+    answer: true
+    explanation: "Toda dízima tem fração geratriz (período sobre noves/zeros), logo é racional."
+
+  - id: mat02-numeros-racionais-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-numeros-racionais]
+    statement: "Qual destes números é racional E negativo?"
+    options:
+      - { id: d, text: "$-\\frac{2}{3}$" }
+      - { id: a, text: "$-\\sqrt{2}$" }
+      - { id: b, text: "$\\pi$" }
+      - { id: c, text: "$0$" }
+    answer: d
+    explanation: "−2/3 é fração de inteiros e negativa; −√2 e π são irracionais; 0 não é negativo."
+
+  - id: mat02-numeros-racionais-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat02-numeros-racionais]
+    statement: "Quanto é $\\frac{1}{2}$ de 50? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "1/2 de 50 = 50 ÷ 2 = 25."
+
+  - id: mat02-numeros-racionais-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat02-numeros-racionais]
+    statement: "Todo decimal finito é racional."
+    answer: true
+    explanation: "Decimal finito é fração de denominador potência de 10: 0,25 = 25/100 = 1/4."
+
+  - id: mat02-numeros-racionais-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat02-numeros-racionais]
+    statement: "A dízima $0{,}999\\ldots$ equivale a:"
+    options:
+      - { id: a, text: "$0{,}99$" }
+      - { id: b, text: "$1$" }
+      - { id: c, text: "$\\frac{9}{10}$" }
+      - { id: d, text: "$\\frac{9}{100}$" }
+    answer: b
+    explanation: "Geratriz: 99/99 = 1. A dízima 0,999... NÃO é \"quase 1\" — é exatamente 1 (racional)."
+
+  - id: mat02-numeros-irracionais-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat02-numeros-irracionais]
+    statement: "Qual destes números é irracional?"
+    options:
+      - { id: a, text: "$0{,}75$" }
+      - { id: b, text: "$-3$" }
+      - { id: c, text: "$\\frac{1}{2}$" }
+      - { id: d, text: "$\\sqrt{2}$" }
+    answer: d
+    explanation: "√2 ≈ 1,4142... não termina nem periodiza: não é fração de inteiros. Os demais são racionais."
+
+  - id: mat02-numeros-irracionais-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat02-numeros-irracionais]
+    statement: "$\\sqrt{9}$ é racional."
+    answer: true
+    explanation: "√9 = 3 (exato): raiz de quadrado perfeito é inteira, logo racional."
+
+  - id: mat02-numeros-irracionais-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat02-numeros-irracionais]
+    statement: "$\\pi$ é racional."
+    answer: false
+    explanation: "π ≈ 3,14159... não é fração de inteiros: é irracional (dízima não periódica infinita)."
+
+  - id: mat02-numeros-irracionais-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-numeros-irracionais]
+    statement: "Qual das opções NÃO é irracional?"
+    options:
+      - { id: d, text: "$\\sqrt{3}$" }
+      - { id: b, text: "$\\pi$" }
+      - { id: c, text: "$\\sqrt{16}$" }
+      - { id: a, text: "$\\sqrt{5}$" }
+    answer: c
+    explanation: "√16 = 4 (exato, racional); √3 ≈ 1,732..., π e √5 ≈ 2,236... são irracionais."
+
+  - id: mat02-numeros-irracionais-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat02-numeros-irracionais]
+    statement: "Quanto é $\\sqrt{49}$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "7 × 7 = 49: raiz exata de quadrado perfeito."
+
+  - id: mat02-numeros-irracionais-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat02-numeros-irracionais]
+    statement: "A soma de um racional com um irracional é sempre irracional."
+    answer: true
+    explanation: "Se r + x fosse racional q, então x = q − r seria racional (contradição): a soma é irracional."
+
+  - id: mat02-numeros-irracionais-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-numeros-irracionais]
+    statement: "Entre quais inteiros consecutivos está $\\sqrt{2}$?"
+    options:
+      - { id: b, text: "entre $2$ e $3$" }
+      - { id: d, text: "entre $1$ e $2$" }
+      - { id: a, text: "entre $3$ e $4$" }
+      - { id: c, text: "entre $0$ e $1$" }
+    answer: d
+    explanation: "1² = 1 < 2 < 4 = 2², logo 1 < √2 < 2 (√2 ≈ 1,4142...)."
+
+  - id: mat02-numeros-irracionais-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat02-numeros-irracionais]
+    statement: "$\\pi$ é a razão entre o comprimento de uma circunferência e o seu diâmetro."
+    answer: true
+    explanation: "Essa é a definição de π — constante matemática irracional (aproximada por 22/7, que NÃO é igual a π)."
+
+  - id: mat02-numeros-irracionais-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-numeros-irracionais]
+    statement: "Qual é uma aproximação decimal de $\\sqrt{2}$?"
+    options:
+      - { id: a, text: "$1{,}25$" }
+      - { id: d, text: "$1{,}41$" }
+      - { id: b, text: "$1{,}5$" }
+      - { id: c, text: "$1{,}73$" }
+    answer: d
+    explanation: "√2 ≈ 1,4142...: 1,41 aproxima por baixo; 1,73 é √3; 1,25 e 1,5 são racionais distantes."
+
+  - id: mat02-numeros-irracionais-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat02-numeros-irracionais]
+    statement: "Toda raiz quadrada de número natural é irracional."
+    answer: false
+    explanation: "Contraexemplo: √4 = 2, √9 = 3, √16 = 4 — quadrados perfeitos dão raízes racionais."
+
+  - id: mat02-numeros-reais-g01
+    type: true_false
+    difficulty: easy
+    skills: [mat02-numeros-reais]
+    statement: "Todo número racional é também real."
+    answer: true
+    explanation: "$\\mathbb{Q}\\subset\\mathbb{R}$: racionais estão na reta real."
+
+  - id: mat02-numeros-reais-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat02-numeros-reais]
+    statement: "Todo número irracional é também real."
+    answer: true
+    explanation: "Irracionais (√2, π...) também têm posição na reta real: $\\mathbb{R} = \\mathbb{Q} \\cup$ irracionais."
+
+  - id: mat02-numeros-reais-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat02-numeros-reais]
+    statement: "O conjunto dos números reais (ℝ) é a união de:"
+    options:
+      - { id: a, text: "frações com decimais finitos" }
+      - { id: d, text: "naturais com inteiros" }
+      - { id: c, text: "inteiros com zeros" }
+      - { id: b, text: "racionais com irracionais" }
+    answer: b
+    explanation: "ℝ = ℚ ∪ irracionais: toda posição da reta é racional ou irracional."
+
+  - id: mat02-numeros-reais-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat02-numeros-reais]
+    statement: "Cada ponto da reta real corresponde a um número real, e cada número real a um ponto."
+    answer: true
+    explanation: "A reta real é uma \"foto\" completa de ℝ: sem buracos (ao contrário de ℚ, que tem buracos em √2, π...)."
+
+  - id: mat02-numeros-reais-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-numeros-reais]
+    statement: "Qual destes números NÃO pertence a ℝ?"
+    options:
+      - { id: c, text: "$-\\frac{3}{5}$" }
+      - { id: d, text: "$i$" }
+      - { id: a, text: "$\\pi$" }
+      - { id: b, text: "$\\sqrt{2}$" }
+    answer: d
+    explanation: "i (unidade imaginária, i² = −1) não está na reta real: pertence a ℂ \\ ℝ. Os demais são reais."
+
+  - id: mat02-numeros-reais-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat02-numeros-reais]
+    statement: "Quanto é $\\sqrt{144}$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "12 × 12 = 144: raiz exata, portanto um número real racional."
+
+  - id: mat02-numeros-reais-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat02-numeros-reais]
+    statement: "Os números $0{,}5$ e $\\sqrt{2}$ são ambos reais."
+    answer: true
+    explanation: "0,5 é racional e √2 é irracional — os dois estão na reta real."
+
+  - id: mat02-numeros-reais-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-numeros-reais]
+    statement: "Como se chama o conjunto dos números reais que NÃO são racionais?"
+    options:
+      - { id: a, text: "inteiros" }
+      - { id: c, text: "fracionários" }
+      - { id: b, text: "naturais" }
+      - { id: d, text: "irracionais" }
+    answer: d
+    explanation: "ℝ \\ ℚ = irracionais: dízimas não periódicas infinitas e raízes não exatas."
+
+  - id: mat02-numeros-reais-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat02-numeros-reais]
+    statement: "Toda dízima periódica é um número real."
+    answer: true
+    explanation: "Dízima periódica é racional (= fração geratriz), e todo racional é real."
+
+  - id: mat02-numeros-reais-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat02-numeros-reais]
+    statement: "Qual número irracional está entre $1{,}41$ e $1{,}42$?"
+    options:
+      - { id: a, text: "$\\sqrt{3}$" }
+      - { id: d, text: "$\\frac{10}{7}$" }
+      - { id: b, text: "$1{,}415$" }
+      - { id: c, text: "$\\sqrt{2}$" }
+    answer: c
+    explanation: "√2 ≈ 1,4142 ∈ (1,41; 1,42). 1,415 e 10/7 são racionais; √3 ≈ 1,73 está fora do intervalo."
+
+  - id: mat02-numeros-complexos-g01
+    type: true_false
+    difficulty: easy
+    skills: [mat02-numeros-complexos]
+    statement: "A unidade imaginária $i$ satisfaz $i^2 = -1$."
+    answer: true
+    explanation: "É a definição de i: nenhum número real ao quadrado dá −1, então i foi criado para resolver equações como x² + 1 = 0."
+
+  - id: mat02-numeros-complexos-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat02-numeros-complexos]
+    statement: "Qual é a parte real de $3 + 4i$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Em z = a + bi, a é a parte real: Re(3 + 4i) = 3."
+
+  - id: mat02-numeros-complexos-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat02-numeros-complexos]
+    statement: "Qual é a parte imaginária de $3 + 4i$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Em z = a + bi, b é a parte imaginária (número real): Im(3 + 4i) = 4."
+
+  - id: mat02-numeros-complexos-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-numeros-complexos]
+    statement: "Qual destes números é imaginário puro?"
+    options:
+      - { id: a, text: "$3$" }
+      - { id: d, text: "$3 + 4i$" }
+      - { id: c, text: "$5i$" }
+      - { id: b, text: "$1$" }
+    answer: c
+    explanation: "Imaginário puro tem parte real zero e parte imaginária não nula: 5i = 0 + 5i. 3 e 1 são reais; 3+4i tem parte real."
+
+  - id: mat02-numeros-complexos-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat02-numeros-complexos]
+    statement: "Todo número real é também complexo."
+    answer: true
+    explanation: "$\\mathbb{R}\\subset\\mathbb{C}$: todo real é complexo com parte imaginária 0 (ex.: 5 = 5 + 0i)."
+
+  - id: mat02-numeros-complexos-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat02-numeros-complexos]
+    statement: "Qual é a parte real de $-2 - 7i$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -2
+    explanation: "Re(−2 − 7i) = −2: o sinal faz parte do número (a = −2, b = −7)."
+
+  - id: mat02-numeros-complexos-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-numeros-complexos]
+    statement: "Para $z = a + bi$, quando $z$ é um número real?"
+    options:
+      - { id: d, text: "quando $b = 0$" }
+      - { id: c, text: "sempre" }
+      - { id: b, text: "nunca" }
+      - { id: a, text: "quando $a = 0$" }
+    answer: d
+    explanation: "b = 0 elimina a parte imaginária: z = a (real). a = 0 dá imaginário puro (se b ≠ 0)."
+
+  - id: mat02-numeros-complexos-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat02-numeros-complexos]
+    statement: "$\\sqrt{-4}$ é um número real."
+    answer: false
+    explanation: "√(−4) = 2i (pois (2i)² = 4i² = −4): não há real ao quadrado igual a −4."
+
+  - id: mat02-numeros-complexos-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat02-numeros-complexos]
+    statement: "Quanto é $i^3$?"
+    options:
+      - { id: d, text: "$1$" }
+      - { id: c, text: "$i$" }
+      - { id: a, text: "$-1$" }
+      - { id: b, text: "$-i$" }
+    answer: b
+    explanation: "i³ = i² · i = (−1) · i = −i."
+
+  - id: mat02-numeros-complexos-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-numeros-complexos]
+    statement: "O número complexo $2 + 0i$ é classificado como:"
+    options:
+      - { id: c, text: "imaginário puro" }
+      - { id: d, text: "irracional" }
+      - { id: a, text: "real" }
+      - { id: b, text: "sem classificação" }
+    answer: a
+    explanation: "Parte imaginária 0: 2 + 0i = 2, um real (todo real é complexo)."
+
+  - id: mat02-forma-algebrica-e-polar-dos-complexos-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat02-forma-algebrica-e-polar-dos-complexos]
+    statement: "Qual é o módulo de $3 + 4i$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "|3 + 4i| = √(3² + 4²) = √(9 + 16) = √25 = 5 (tríade pitagórica 3-4-5)."
+
+  - id: mat02-forma-algebrica-e-polar-dos-complexos-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat02-forma-algebrica-e-polar-dos-complexos]
+    statement: "Qual é o módulo de $6 + 8i$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "|6 + 8i| = √(36 + 64) = √100 = 10 (tríade 6-8-10, o dobro da 3-4-5)."
+
+  - id: mat02-forma-algebrica-e-polar-dos-complexos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-forma-algebrica-e-polar-dos-complexos]
+    statement: "Para $z = a + bi$, o módulo de $z$ é dado por:"
+    options:
+      - { id: d, text: "$a^2 + b^2$" }
+      - { id: b, text: "$\\sqrt{a^2 + b^2}$" }
+      - { id: a, text: "$\\sqrt{a^2 - b^2}$" }
+      - { id: c, text: "$a + b$" }
+    answer: b
+    explanation: "|z| = √(a² + b²): distância de (a, b) à origem no plano complexo (Pitágoras)."
+
+  - id: mat02-forma-algebrica-e-polar-dos-complexos-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-forma-algebrica-e-polar-dos-complexos]
+    statement: "Na forma polar $z = r(\\cos\\theta + i\\sin\\theta)$, o $r$ representa:"
+    options:
+      - { id: b, text: "o módulo de $z$" }
+      - { id: a, text: "o argumento de $z$" }
+      - { id: c, text: "a parte real de $z$" }
+      - { id: d, text: "a parte imaginária de $z$" }
+    answer: b
+    explanation: "r = |z| (distância à origem); θ é o argumento (ângulo com o eixo real positivo)."
+
+  - id: mat02-forma-algebrica-e-polar-dos-complexos-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat02-forma-algebrica-e-polar-dos-complexos]
+    statement: "Qual é o módulo de $-3$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Real: |−3| = 3 (no plano complexo, −3 = −3 + 0i, distância 3 até a origem)."
+
+  - id: mat02-forma-algebrica-e-polar-dos-complexos-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-forma-algebrica-e-polar-dos-complexos]
+    statement: "Qual é o argumento (em graus) de $1 + i$?"
+    options:
+      - { id: c, text: "$30^\\circ$" }
+      - { id: b, text: "$60^\\circ$" }
+      - { id: d, text: "$45^\\circ$" }
+      - { id: a, text: "$90^\\circ$" }
+    answer: d
+    explanation: "tan θ = b/a = 1/1 → θ = 45°: ponto (1,1) na bissetriz do primeiro quadrante."
+
+  - id: mat02-forma-algebrica-e-polar-dos-complexos-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat02-forma-algebrica-e-polar-dos-complexos]
+    statement: "O módulo de um número complexo real é o seu valor absoluto."
+    answer: true
+    explanation: "Para real a: |a + 0i| = √(a² + 0) = |a| — o valor absoluto de sempre."
+
+  - id: mat02-forma-algebrica-e-polar-dos-complexos-g08
+    type: numeric
+    difficulty: hard
+    skills: [mat02-forma-algebrica-e-polar-dos-complexos]
+    statement: "Se $|z| = 5$ e a parte real de $z$ é $3$, quanto vale o MÓDULO da parte imaginária? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "5² = 3² + b² → b² = 25 − 9 = 16 → |b| = 4 (tríade 3-4-5)."
+
+  - id: mat02-forma-algebrica-e-polar-dos-complexos-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat02-forma-algebrica-e-polar-dos-complexos]
+    statement: "A forma trigonométrica de $z$ com módulo 2 e argumento $60^\\circ$ é:"
+    options:
+      - { id: b, text: "$2(\\cos 60^\\circ - i\\sin 60^\\circ)$" }
+      - { id: c, text: "$60(\\cos 60^\\circ + i\\sin 60^\\circ)$" }
+      - { id: a, text: "$2(\\cos 60^\\circ + i\\sin 60^\\circ)$" }
+      - { id: d, text: "$2(\\sin 60^\\circ + i\\cos 60^\\circ)$" }
+    answer: a
+    explanation: "z = r(cos θ + i sin θ) com r = 2 e θ = 60°: módulo fora do parênteses, cosseno com i em cima do seno."
+
+  - id: mat02-forma-algebrica-e-polar-dos-complexos-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat02-forma-algebrica-e-polar-dos-complexos]
+    statement: "Dois números complexos iguais têm o mesmo módulo e o mesmo argumento."
+    answer: true
+    explanation: "Igualdade de complexos = mesma posição no plano: mesmo r (módulo) e mesmo θ (argumento, a menos de voltas completas)."
+
+  - id: mat02-operacoes-com-numeros-complexos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat02-operacoes-com-numeros-complexos]
+    statement: "Quanto é $(2 + 3i) + (1 - 4i)$?"
+    options:
+      - { id: d, text: "$3 - i$" }
+      - { id: b, text: "$3 + 7i$" }
+      - { id: a, text: "$3 + i$" }
+      - { id: c, text: "$1 - 12i$" }
+    answer: d
+    explanation: "Some partes reais e imaginárias separadamente: (2+1) + (3−4)i = 3 − i."
+
+  - id: mat02-operacoes-com-numeros-complexos-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat02-operacoes-com-numeros-complexos]
+    statement: "Quanto é $(1 + i)(1 - i)$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "(1+i)(1−i) = 1 − i² = 1 − (−1) = 2: produto da forma (a+bi)(a−bi) = a² + b²."
+
+  - id: mat02-operacoes-com-numeros-complexos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-operacoes-com-numeros-complexos]
+    statement: "Qual é o conjugado de $3 - 4i$?"
+    options:
+      - { id: c, text: "$-3 - 4i$" }
+      - { id: d, text: "$-3 + 4i$" }
+      - { id: a, text: "$3 + 4i$" }
+      - { id: b, text: "$4 - 3i$" }
+    answer: a
+    explanation: "Conjugado troca o sinal da parte imaginária: conj(3 − 4i) = 3 + 4i (z·conj(z) = |z|²)."
+
+  - id: mat02-operacoes-com-numeros-complexos-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat02-operacoes-com-numeros-complexos]
+    statement: "Quanto é $i^{2026}$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -1
+    explanation: "Potências de i repetem a cada 4: i¹=i, i²=−1, i³=−i, i⁴=1. 2026 ÷ 4 dá resto 2 → i^2026 = i² = −1."
+
+  - id: mat02-operacoes-com-numeros-complexos-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat02-operacoes-com-numeros-complexos]
+    statement: "Quanto é $i^{100}$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "100 é múltiplo de 4 (100 = 4 × 25): i^100 = (i⁴)^25 = 1²⁵ = 1."
+
+  - id: mat02-operacoes-com-numeros-complexos-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-operacoes-com-numeros-complexos]
+    statement: "Quanto é $(2 + i)^2$?"
+    options:
+      - { id: a, text: "$4 + 4i$" }
+      - { id: b, text: "$3 + 4i$" }
+      - { id: d, text: "$3 - 4i$" }
+      - { id: c, text: "$4 + i$" }
+    answer: b
+    explanation: "(2+i)² = 4 + 4i + i² = 4 + 4i − 1 = 3 + 4i (lembrando i² = −1)."
+
+  - id: mat02-operacoes-com-numeros-complexos-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat02-operacoes-com-numeros-complexos]
+    statement: "Quanto é $(1 + 2i) + (3 - 2i)$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Partes imaginárias se cancelam (+2i − 2i = 0): resultado 4 + 0i = 4 (real)."
+
+  - id: mat02-operacoes-com-numeros-complexos-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat02-operacoes-com-numeros-complexos]
+    statement: "Quanto é $i \\cdot i^3$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "i · i³ = i⁴ = (i²)² = (−1)² = 1."
+
+  - id: mat02-operacoes-com-numeros-complexos-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat02-operacoes-com-numeros-complexos]
+    statement: "Qual é a forma algébrica de $\\dfrac{1}{i}$?"
+    options:
+      - { id: a, text: "$-i$" }
+      - { id: d, text: "$i$" }
+      - { id: b, text: "$-1$" }
+      - { id: c, text: "$1$" }
+    answer: a
+    explanation: "Multipique por i/i: 1/i = i/i² = i/(−1) = −i."
+
+  - id: mat02-operacoes-com-numeros-complexos-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat02-operacoes-com-numeros-complexos]
+    statement: "Quanto é $(3 + 2i) - (1 + 5i)$?"
+    options:
+      - { id: d, text: "$2 + 3i$" }
+      - { id: a, text: "$4 - 3i$" }
+      - { id: c, text: "$2 - 3i$" }
+      - { id: b, text: "$2 - 7i$" }
+    answer: c
+    explanation: "(3−1) + (2−5)i = 2 − 3i: subtraia partes reais e imaginárias separadamente."
