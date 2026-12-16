@@ -1,0 +1,1607 @@
+questions:
+  - id: mat24-limites-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat24-limites]
+    statement: "Qual é o limite de 2x + 1 quando x tende para 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Funções contínuas (polinômios) aceitam substituição direta: 2×3 + 1 = 7."
+
+  - id: mat24-limites-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat24-limites]
+    statement: "Qual é o limite de x² quando x tende para 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Substituição direta: 2² = 4."
+
+  - id: mat24-limites-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat24-limites]
+    statement: "Se f é contínua em a, então o limite de f(x) quando x tende para a é:"
+    options:
+      - { id: d, text: "sempre maior que f(a)" }
+      - { id: a, text: "0" }
+      - { id: c, text: "indefinido" }
+      - { id: b, text: "f(a)" }
+    answer: b
+    explanation: "Continuidade É isso: limite = valor da função no ponto."
+
+  - id: mat24-limites-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat24-limites]
+    statement: "Qual é o limite de (x² − 1)/(x − 1) quando x tende para 1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "0/0 é indeterminação: fatorando, (x−1)(x+1)/(x−1) = x + 1 → 1 + 1 = 2."
+
+  - id: mat24-limites-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat24-limites]
+    statement: "O limite descreve o comportamento de f PERTO do ponto, não necessariamente NO ponto."
+    answer: true
+    explanation: "f pode nem estar definida no ponto: o limite olha as proximidades, não o valor no ponto."
+
+  - id: mat24-limites-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-limites]
+    statement: "O limite de (3x + 1)/x quando x tende ao infinito é:"
+    options:
+      - { id: a, text: "$3$" }
+      - { id: c, text: "$0$" }
+      - { id: d, text: "$1$" }
+      - { id: b, text: "$\\infty$" }
+    answer: a
+    explanation: "Dividindo por x: (3 + 1/x) → 3 + 0 = 3 (os termos de grau igual dominam)."
+
+  - id: mat24-limites-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat24-limites]
+    statement: "Qual é o limite de uma constante (por exemplo, 10) quando x tende a qualquer valor? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Constantes não variam: o limite de 10 é 10 (o valor fica sempre no mesmo)."
+
+  - id: mat24-limites-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat24-limites]
+    statement: "O limite de f em a existe quando os limites laterais (esquerdo e direito) existem e são iguais."
+    answer: true
+    explanation: "Convergência exige os dois lados: se chegam a valores diferentes, não há limite único."
+
+  - id: mat24-limites-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-limites]
+    statement: "O limite clássico sen(x)/x quando x tende para 0 vale:"
+    options:
+      - { id: c, text: "não existe" }
+      - { id: a, text: "$0$" }
+      - { id: d, text: "$1$" }
+      - { id: b, text: "$\\infty$" }
+    answer: d
+    explanation: "Resultado fundamental do cálculo: sen x ~ x perto de 0, então o quociente tende a 1."
+
+  - id: mat24-limites-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat24-limites]
+    statement: "Qual é o limite de √x quando x tende para 4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "√4 = 2 (raiz é contínua nos positivos: substituição direta)."
+
+  - id: mat24-limites-laterais-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat24-limites-laterais]
+    statement: "Seja f(x) = 2x para x < 2 e f(x) = x + 3 para x ≥ 2. Qual é o limite pela ESQUERDA de 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Aproximando por valores menores que 2, usa-se a 1ª regra: 2×2 = 4."
+
+  - id: mat24-limites-laterais-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat24-limites-laterais]
+    statement: "No mesmo f(x) = 2x (x < 2) e x + 3 (x ≥ 2), qual é o limite pela DIREITA de 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Aproximando por valores maiores que 2, usa-se a 2ª regra: 2 + 3 = 5."
+
+  - id: mat24-limites-laterais-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat24-limites-laterais]
+    statement: "No mesmo f(x), qual é o salto (diferença entre os limites laterais) em x = 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Direita − esquerda = 5 − 4 = 1 (descontinuidade de salto — o limite não existe)."
+
+  - id: mat24-limites-laterais-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat24-limites-laterais]
+    statement: "O limite de f em um ponto existe somente se os limites lateral esquerdo e direito são iguais."
+    answer: true
+    explanation: "Igualdade dos dois lados é condição necessária e suficiente para o limite existir."
+
+  - id: mat24-limites-laterais-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-limites-laterais]
+    statement: "Quando x tende para 0 pela direita, 1/x tende para:"
+    options:
+      - { id: c, text: "$1$" }
+      - { id: d, text: "$-\\infty$" }
+      - { id: a, text: "$+\\infty$" }
+      - { id: b, text: "$0$" }
+    answer: a
+    explanation: "Dividendo 1 por números cada vez menores e positivos, o quociente explode positivamente."
+
+  - id: mat24-limites-laterais-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-limites-laterais]
+    statement: "O limite à direita de f em a é o valor que f atinge quando x se aproxima de a:"
+    options:
+      - { id: d, text: "exatamente em a" }
+      - { id: c, text: "pelos valores MENORES que a" }
+      - { id: b, text: "de trás para frente" }
+      - { id: a, text: "pelos valores MAIORES que a" }
+    answer: a
+    explanation: "Direita = vinda da direita do eixo: x → a⁺ (valores maiores que a)."
+
+  - id: mat24-limites-laterais-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat24-limites-laterais]
+    statement: "Se f(x) = x² (em todo o domínio), qual é o limite pela esquerda de 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "Função contínua: qualquer lado dá o mesmo valor, 3² = 9."
+
+  - id: mat24-limites-laterais-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-limites-laterais]
+    statement: "f(x) = |x|/x NÃO tem limite em 0 porque:"
+    options:
+      - { id: c, text: "f(0) = 0" }
+      - { id: a, text: "a função é contínua" }
+      - { id: d, text: "os limites laterais são diferentes (−1 à esquerda e +1 à direita)" }
+      - { id: b, text: "o limite é infinito" }
+    answer: d
+    explanation: "Para x < 0 o quociente é −1; para x > 0 é +1: lados diferentes, limite inexistente."
+
+  - id: mat24-limites-laterais-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat24-limites-laterais]
+    statement: "Uma função com descontinuidade de salto tem limites laterais diferentes no ponto."
+    answer: true
+    explanation: "Salto = os dois lados chegam a alturas distintas (a diferença é o \"salto\")."
+
+  - id: mat24-limites-laterais-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat24-limites-laterais]
+    statement: "Se f(x) = 3x + 1, qual é o limite pela direita de 1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Contínua: 3×1 + 1 = 4 (qualquer lado dá o mesmo)."
+
+  - id: mat24-continuidade-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-continuidade]
+    statement: "Para f ser contínua em a, é necessário e suficiente que:"
+    options:
+      - { id: c, text: "f(a) exista apenas" }
+      - { id: a, text: "o limite em a exista apenas" }
+      - { id: d, text: "o limite em a exista, f(a) esteja definido e limite = f(a)" }
+      - { id: b, text: "f seja derivável em a" }
+    answer: d
+    explanation: "Os três ingredientes: limite existe, função está definida, e os dois coincidem."
+
+  - id: mat24-continuidade-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat24-continuidade]
+    statement: "Em que valor de x a função f(x) = 1/(x − 3) é descontínua? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Em x = 3 o denominador zera: função indefinida → descontinuidade (assíntota vertical)."
+
+  - id: mat24-continuidade-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat24-continuidade]
+    statement: "Toda função polinomial é contínua em todo ponto da reta."
+    answer: true
+    explanation: "Polinômios não têm frações nem raízes restritivas: gráfico é uma curva sem quebras."
+
+  - id: mat24-continuidade-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-continuidade]
+    statement: "f(x) = 1/x é descontínua em x = 0 porque:"
+    options:
+      - { id: d, text: "não está definida nesse ponto" }
+      - { id: a, text: "o limite não é infinito" }
+      - { id: b, text: "f(0) = 0" }
+      - { id: c, text: "a função é par" }
+    answer: d
+    explanation: "Divisão por zero: o ponto nem existe no gráfico — descontinuidade infinita."
+
+  - id: mat24-continuidade-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat24-continuidade]
+    statement: "A composição de funções contínuas é contínua."
+    answer: true
+    explanation: "Continuidade \"passa\" dentro de dentro: se g e f são contínuas, f(g(x)) também."
+
+  - id: mat24-continuidade-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-continuidade]
+    statement: "Uma descontinuidade REMOVÍVEL ocorre quando:"
+    options:
+      - { id: a, text: "os limites laterais são diferentes" }
+      - { id: b, text: "o limite existe, mas f(a) é diferente dele ou não está definido" }
+      - { id: c, text: "os limites laterais são infinitos" }
+      - { id: d, text: "a função é constante" }
+    answer: b
+    explanation: "'Removível' dá para consertar: reposiciona-se f(a) no valor do limite (fica só um furo no gráfico)."
+
+  - id: mat24-continuidade-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat24-continuidade]
+    statement: "f(x) = x² é contínua em 2. Quanto vale f(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "4: limite, valor da função e vizinhança tudo coincide em 4."
+
+  - id: mat24-continuidade-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat24-continuidade]
+    statement: "Toda função racional é contínua onde o denominador não é zero."
+    answer: true
+    explanation: "Fora das raízes do denominador, quociente de contínuas é contínuo."
+
+  - id: mat24-continuidade-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat24-continuidade]
+    statement: "Intuitivamente, o gráfico de uma função contínua pode ser desenhado:"
+    options:
+      - { id: a, text: "com saltos obrigatórios" }
+      - { id: b, text: "somente em intervalos fechados" }
+      - { id: c, text: "apenas com régua" }
+      - { id: d, text: "sem tirar o lápis do papel" }
+    answer: d
+    explanation: "Continuidade = gráfico sem quebras, saltos ou furos — traçado de um jeito só."
+
+  - id: mat24-continuidade-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat24-continuidade]
+    statement: "f(x) = |x| é contínua em 0. Quanto vale f(0)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "|0| = 0: o \"V\" do módulo não tem quebra em 0 (só não é DERIVÁVEL ali)."
+
+  - id: mat24-definicao-de-derivada-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-definicao-de-derivada]
+    statement: "A derivada de f em um ponto é definida como o limite da:"
+    options:
+      - { id: d, text: "soma dos valores da função" }
+      - { id: b, text: "diferença entre máximos e mínimos" }
+      - { id: c, text: "relação de incremento (taxa de variação média)" }
+      - { id: a, text: "área sob a curva" }
+    answer: c
+    explanation: "f'(a) = limite de [f(a+h) − f(a)]/h quando h → 0: a taxa instantânea."
+
+  - id: mat24-definicao-de-derivada-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-definicao-de-derivada]
+    statement: "Geometricamente, a derivada em um ponto é a inclinação (coeficiente angular) da:"
+    options:
+      - { id: b, text: "normal à curva" }
+      - { id: d, text: "reta tangente à curva naquele ponto" }
+      - { id: a, text: "assíntota vertical" }
+      - { id: c, text: "reta secante" }
+    answer: d
+    explanation: "A tangente \"toca\" a curva no ponto: seu declive é f'(a)."
+
+  - id: mat24-definicao-de-derivada-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat24-definicao-de-derivada]
+    statement: "Para f(x) = x², quanto vale f'(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Regra da potência (que decorre da definição): f'(x) = 2x → f'(3) = 6."
+
+  - id: mat24-definicao-de-derivada-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat24-definicao-de-derivada]
+    statement: "A derivada mede a taxa de variação instantânea de uma grandeza."
+    answer: true
+    explanation: "Velocidade instantânea, crescimento por unidade: é o que a derivada captura."
+
+  - id: mat24-definicao-de-derivada-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-definicao-de-derivada]
+    statement: "Se f'(a) = 0 e f passa de crescente para decrescente em a, então a é ponto de:"
+    options:
+      - { id: a, text: "inflexão" }
+      - { id: d, text: "máximo local" }
+      - { id: b, text: "descontinuidade" }
+      - { id: c, text: "mínimo local" }
+    answer: d
+    explanation: "Subida vira descida no topo: máximo local (a derivada troca de + para −)."
+
+  - id: mat24-definicao-de-derivada-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat24-definicao-de-derivada]
+    statement: "Se f é derivável em um ponto, então f é contínua nesse ponto."
+    answer: true
+    explanation: "Derivar exige continuidade (o limite da razão só existe se não há quebra); o inverso não vale."
+
+  - id: mat24-definicao-de-derivada-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-definicao-de-derivada]
+    statement: "A taxa de variação MÉDIA de f em [a, b] corresponde à inclinação da:"
+    options:
+      - { id: a, text: "normal em b" }
+      - { id: d, text: "reta tangente em a" }
+      - { id: c, text: "assíntota" }
+      - { id: b, text: "reta secante que liga (a, f(a)) e (b, f(b))" }
+    answer: b
+    explanation: "Secante = média no intervalo; tangente = instantânea em um ponto."
+
+  - id: mat24-definicao-de-derivada-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat24-definicao-de-derivada]
+    statement: "Se f(x) = 5 (função constante), quanto vale f'(x)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Constante não varia: taxa de variação zero em todo ponto."
+
+  - id: mat24-definicao-de-derivada-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-definicao-de-derivada]
+    statement: "f(x) = |x| NÃO é derivável em 0 porque:"
+    options:
+      - { id: c, text: "f não é contínua em 0" }
+      - { id: d, text: "o gráfico tem \"quina\" — os limites laterais da razão são diferentes" }
+      - { id: a, text: "f é crescente em 0" }
+      - { id: b, text: "f(0) não existe" }
+    answer: d
+    explanation: "Esquerda dá −1 e direita +1: sem inclinação única, não há derivada (mas f é contínua)."
+
+  - id: mat24-definicao-de-derivada-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat24-definicao-de-derivada]
+    statement: "s(t) = t² é a posição de um móvel. Qual é a velocidade MÉDIA entre t = 0 e t = 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Δs/Δt = (4 − 0)/(2 − 0) = 2 (a secante; a instantânea seria s'(t) = 2t)."
+
+  - id: mat24-regras-de-derivacao-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat24-regras-de-derivacao]
+    statement: "A regra da potência para a derivada de x^n é:"
+    options:
+      - { id: a, text: "$x^{n-1}$" }
+      - { id: c, text: "$\\frac{x^{n+1}}{n+1}$" }
+      - { id: b, text: "$nx^n$" }
+      - { id: d, text: "$nx^{n-1}$" }
+    answer: d
+    explanation: "Desce o expoente multiplicando e subtrai 1 do expoente: (x³)' = 3x²."
+
+  - id: mat24-regras-de-derivacao-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat24-regras-de-derivacao]
+    statement: "Se f(x) = x³, quanto vale f'(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "f'(x) = 3x² → f'(2) = 3 × 4 = 12."
+
+  - id: mat24-regras-de-derivacao-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat24-regras-de-derivacao]
+    statement: "Se f(x) = 4x³, quanto vale f'(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 48
+    explanation: "f'(x) = 12x² → f'(2) = 12 × 4 = 48."
+
+  - id: mat24-regras-de-derivacao-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat24-regras-de-derivacao]
+    statement: "A derivada de uma soma é a soma das derivadas."
+    answer: true
+    explanation: "(f + g)' = f' + g': derivar distribui sobre soma (e sobre diferença)."
+
+  - id: mat24-regras-de-derivacao-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-regras-de-derivacao]
+    statement: "A regra do produto (f · g)' é:"
+    options:
+      - { id: a, text: "$f'g - fg'$" }
+      - { id: d, text: "$\\frac{f'}{g'}$" }
+      - { id: b, text: "$f'g'$" }
+      - { id: c, text: "$f'g + fg'$" }
+    answer: c
+    explanation: "\"Primeira × segunda + primeira × derivada da segunda\" — simétrica nas duas."
+
+  - id: mat24-regras-de-derivacao-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-regras-de-derivacao]
+    statement: "A regra do quociente (f/g)' é:"
+    options:
+      - { id: a, text: "$\\frac{f'}{g'}$" }
+      - { id: d, text: "$\\frac{f'g + fg'}{g^2}$" }
+      - { id: c, text: "$\\frac{f'g - fg'}{g^2}$" }
+      - { id: b, text: "$f'g - fg'$" }
+    answer: c
+    explanation: "\"Alto deriva baixo menos baixo deriva alto, sobre baixo ao quadrado\" (com sinal de MENOS)."
+
+  - id: mat24-regras-de-derivacao-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat24-regras-de-derivacao]
+    statement: "Se f(x) = x² + 3x, quanto vale f'(1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "f'(x) = 2x + 3 → f'(1) = 2 + 3 = 5."
+
+  - id: mat24-regras-de-derivacao-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat24-regras-de-derivacao]
+    statement: "Se f(x) = 7, quanto vale f'(x)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Derivada de constante é sempre zero."
+
+  - id: mat24-regras-de-derivacao-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat24-regras-de-derivacao]
+    statement: "A regra do múltiplo constante (c·f)' é:"
+    options:
+      - { id: d, text: "$c \\cdot f'$" }
+      - { id: c, text: "$f' / c$" }
+      - { id: b, text: "$c + f'$" }
+      - { id: a, text: "$c \\cdot f$" }
+    answer: d
+    explanation: "A constante \"sai\" da derivada multiplicando: (3x²)' = 3 × 2x = 6x."
+
+  - id: mat24-regras-de-derivacao-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat24-regras-de-derivacao]
+    statement: "Se f(x) = 2x², quanto vale f'(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "f'(x) = 4x → f'(3) = 12."
+
+  - id: mat24-regra-da-cadeia-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-regra-da-cadeia]
+    statement: "A regra da cadeia é usada para derivar:"
+    options:
+      - { id: d, text: "somas de polinômios" }
+      - { id: c, text: "funções constantes" }
+      - { id: a, text: "funções racionais apenas" }
+      - { id: b, text: "funções compostas (f dentro de g)" }
+    answer: b
+    explanation: "Se y = f(g(x)), então y' = f'(g(x)) · g'(x): derivada de fora × derivada de dentro."
+
+  - id: mat24-regra-da-cadeia-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-regra-da-cadeia]
+    statement: "A derivada de (3x + 1)^5 é:"
+    options:
+      - { id: c, text: "$5(3x+1)^4$" }
+      - { id: d, text: "$3(3x+1)^4$" }
+      - { id: a, text: "$15(3x+1)^4$" }
+      - { id: b, text: "$15(3x+1)^5$" }
+    answer: a
+    explanation: "Fora: 5(...)⁴; dentro: (3x+1)' = 3; produto: 15(3x+1)⁴."
+
+  - id: mat24-regra-da-cadeia-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat24-regra-da-cadeia]
+    statement: "Se f(x) = (2x)², quanto vale f'(1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "(2x)² = 4x² → f'(x) = 8x → f'(1) = 8. (Pela cadeia: 2(2x)·2 = 8x — mesmo resultado.)"
+
+  - id: mat24-regra-da-cadeia-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat24-regra-da-cadeia]
+    statement: "Se f(x) = (x³ + 1)², quanto vale f'(1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "f'(x) = 2(x³+1) · 3x²; em x=1: 2×2×3×1 = 12."
+
+  - id: mat24-regra-da-cadeia-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat24-regra-da-cadeia]
+    statement: "A regra da cadeia multiplica a derivada de fora pela derivada de dentro."
+    answer: true
+    explanation: "É o princípio das camadas: cada função \"de dentro\" contribui com sua derivada no produto."
+
+  - id: mat24-regra-da-cadeia-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-regra-da-cadeia]
+    statement: "A derivada de √x é:"
+    options:
+      - { id: d, text: "$2\\sqrt{x}$" }
+      - { id: b, text: "$\\frac{1}{2\\sqrt{x}}$" }
+      - { id: a, text: "$\\sqrt{x}$" }
+      - { id: c, text: "$\\frac{1}{\\sqrt{x}}$" }
+    answer: b
+    explanation: "√x = x^(1/2) → (1/2)x^(−1/2) = 1/(2√x)."
+
+  - id: mat24-regra-da-cadeia-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-regra-da-cadeia]
+    statement: "A derivada de (x² + 1)^8 é:"
+    options:
+      - { id: b, text: "$16x(x^2+1)^7$" }
+      - { id: a, text: "$8(x^2+1)^7$" }
+      - { id: c, text: "$8x(x^2+1)^7$" }
+      - { id: d, text: "$16(x^2+1)^7$" }
+    answer: b
+    explanation: "Fora: 8(...)⁷; dentro: (x²+1)' = 2x; produto: 16x(x²+1)⁷."
+
+  - id: mat24-regra-da-cadeia-g08
+    type: numeric
+    difficulty: hard
+    skills: [mat24-regra-da-cadeia]
+    statement: "Se f(x) = (3x)³, quanto vale f'(1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 81
+    explanation: "(3x)³ = 27x³ → f'(x) = 81x² → f'(1) = 81. (Cadeia: 3(3x)²·3 = 81x² — confere.)"
+
+  - id: mat24-regra-da-cadeia-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat24-regra-da-cadeia]
+    statement: "Para derivar (2x + 1)^4, deriva-se primeiro a potência e multiplica-se pela derivada de 2x + 1 (que é 2)."
+    answer: true
+    explanation: "Resultado: 4(2x+1)³ × 2 = 8(2x+1)³ — a cadeia em duas camadas."
+
+  - id: mat24-regra-da-cadeia-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-regra-da-cadeia]
+    statement: "A derivada de sen(3x) é:"
+    options:
+      - { id: c, text: "$\\cos(3x)$" }
+      - { id: b, text: "$-3\\sin(3x)$" }
+      - { id: d, text: "$3\\cos(3x)$" }
+      - { id: a, text: "$3\\sin(3x)$" }
+    answer: d
+    explanation: "Derivada do seno é cosseno; multiplicada pela derivada de dentro (3): 3cos(3x)."
+
+  - id: mat24-derivadas-trigonometricas-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-derivadas-trigonometricas]
+    statement: "A derivada de sen x é:"
+    options:
+      - { id: b, text: "$-\\cos x$" }
+      - { id: c, text: "$\\tan x$" }
+      - { id: a, text: "$\\cos x$" }
+      - { id: d, text: "$-\\sin x$" }
+    answer: a
+    explanation: "Par clássico: (sen)' = cos; (cos)' = −sen (com o sinal negativo)."
+
+  - id: mat24-derivadas-trigonometricas-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-derivadas-trigonometricas]
+    statement: "A derivada de cos x é:"
+    options:
+      - { id: d, text: "$-\\sin x$" }
+      - { id: b, text: "$-\\cos x$" }
+      - { id: a, text: "$\\sin x$" }
+      - { id: c, text: "$\\sec^2 x$" }
+    answer: d
+    explanation: "O cosseno deriva com MENOS: (cos)' = −sen (confira em x=0: cos cai a partir de 1)."
+
+  - id: mat24-derivadas-trigonometricas-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat24-derivadas-trigonometricas]
+    statement: "Se f(x) = sen x, quanto vale f'(0)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "f'(x) = cos x → f'(0) = cos 0 = 1 (a senoide sobe no máximo em 0)."
+
+  - id: mat24-derivadas-trigonometricas-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat24-derivadas-trigonometricas]
+    statement: "Se f(x) = cos x, quanto vale f'(0)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "f'(x) = −sen x → f'(0) = −sen 0 = 0 (no pico do cosseno a tangente é horizontal)."
+
+  - id: mat24-derivadas-trigonometricas-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-derivadas-trigonometricas]
+    statement: "A derivada de tan x é:"
+    options:
+      - { id: c, text: "$\\frac{1}{\\sin^2 x}$" }
+      - { id: d, text: "$-\\sin x$" }
+      - { id: a, text: "$\\frac{1}{\\cos^2 x}$ (ou sec²x)" }
+      - { id: b, text: "$\\cos^2 x$" }
+    answer: a
+    explanation: "tan = sen/cos pela regra do quociente: (cos² + sen²)/cos² = 1/cos² x."
+
+  - id: mat24-derivadas-trigonometricas-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat24-derivadas-trigonometricas]
+    statement: "A derivada do cosseno é menos seno (com sinal negativo)."
+    answer: true
+    explanation: "(cos x)' = −sen x: o sinal negativo reflete que o cosseno DECRESCE após 0."
+
+  - id: mat24-derivadas-trigonometricas-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-derivadas-trigonometricas]
+    statement: "A derivada de sen(2x) é:"
+    options:
+      - { id: a, text: "$\\cos(2x)$" }
+      - { id: b, text: "$2\\cos(2x)$" }
+      - { id: d, text: "$-2\\sin(2x)$" }
+      - { id: c, text: "$2\\sin(2x)$" }
+    answer: b
+    explanation: "Cadeia com ângulo 2x: cos(2x) × (2x)' = 2cos(2x)."
+
+  - id: mat24-derivadas-trigonometricas-g08
+    type: numeric
+    difficulty: hard
+    skills: [mat24-derivadas-trigonometricas]
+    statement: "Se f(x) = sen x, quanto vale f'(π/2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "f'(π/2) = cos(π/2) = 0 (no topo da senoide, a tangente é horizontal)."
+
+  - id: mat24-derivadas-trigonometricas-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-derivadas-trigonometricas]
+    statement: "A derivada de cos(2x) é:"
+    options:
+      - { id: a, text: "$-2\\sin(2x)$" }
+      - { id: d, text: "$2\\sin(2x)$" }
+      - { id: b, text: "$2\\cos(2x)$" }
+      - { id: c, text: "$-\\sin(2x)$" }
+    answer: a
+    explanation: "−sen(2x) multiplicada pela derivada de dentro (2) = −2sen(2x)."
+
+  - id: mat24-derivadas-trigonometricas-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat24-derivadas-trigonometricas]
+    statement: "Nas funções trigonométricas compostas, aplica-se também a regra da cadeia."
+    answer: true
+    explanation: "sen(ax+b)' = a·cos(ax+b): o \"a\" interno multiplica sempre."
+
+  - id: mat24-derivadas-exponenciais-e-logaritmicas-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-derivadas-exponenciais-e-logaritmicas]
+    statement: "A derivada de $e^x$ é:"
+    options:
+      - { id: d, text: "$xe^{x-1}$" }
+      - { id: a, text: "$e^{x+1}$" }
+      - { id: c, text: "$e^x$" }
+      - { id: b, text: "$\\frac{1}{x}$" }
+    answer: c
+    explanation: "$e^x$ é a função \"mágica\": igual à sua própria derivada (a base natural do cálculo)."
+
+  - id: mat24-derivadas-exponenciais-e-logaritmicas-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat24-derivadas-exponenciais-e-logaritmicas]
+    statement: "Se f(x) = $e^x$, quanto vale f'(0)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "f'(x) = $e^x$ → f'(0) = $e^0$ = 1."
+
+  - id: mat24-derivadas-exponenciais-e-logaritmicas-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-derivadas-exponenciais-e-logaritmicas]
+    statement: "A derivada de ln x é:"
+    options:
+      - { id: c, text: "$\\ln x$" }
+      - { id: d, text: "$\\frac{1}{x}$" }
+      - { id: a, text: "$x$" }
+      - { id: b, text: "$\\frac{1}{e^x}$" }
+    answer: d
+    explanation: "(ln x)' = 1/x: o logaritmo natural deriva em hipérbole."
+
+  - id: mat24-derivadas-exponenciais-e-logaritmicas-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat24-derivadas-exponenciais-e-logaritmicas]
+    statement: "Se f(x) = ln x, quanto vale f'(1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "f'(x) = 1/x → f'(1) = 1/1 = 1."
+
+  - id: mat24-derivadas-exponenciais-e-logaritmicas-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-derivadas-exponenciais-e-logaritmicas]
+    statement: "A derivada de $a^x$ (base geral) é:"
+    options:
+      - { id: c, text: "$\\frac{a^x}{\\ln a}$" }
+      - { id: d, text: "$a^x$" }
+      - { id: b, text: "$a^x \\ln a$" }
+      - { id: a, text: "$xa^{x-1}$" }
+    answer: b
+    explanation: "Base geral puxa um ln a: ($2^x$)' = $2^x \\ln 2$ (para a = e, ln e = 1 e volta a $e^x$)."
+
+  - id: mat24-derivadas-exponenciais-e-logaritmicas-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat24-derivadas-exponenciais-e-logaritmicas]
+    statement: "Se f(x) = 2 ln x, quanto vale f'(1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "f'(x) = 2/x → f'(1) = 2."
+
+  - id: mat24-derivadas-exponenciais-e-logaritmicas-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat24-derivadas-exponenciais-e-logaritmicas]
+    statement: "A função $e^x$ é igual à sua própria derivada."
+    answer: true
+    explanation: "Propriedade única que define a base $e$: derivar não muda nada."
+
+  - id: mat24-derivadas-exponenciais-e-logaritmicas-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-derivadas-exponenciais-e-logaritmicas]
+    statement: "A derivada de ln(3x) é:"
+    options:
+      - { id: c, text: "$\\frac{1}{x}$" }
+      - { id: a, text: "$\\frac{3}{x}$" }
+      - { id: d, text: "$\\frac{1}{3x}$" }
+      - { id: b, text: "$\\ln 3$" }
+    answer: c
+    explanation: "ln(3x) = ln 3 + ln x; a constante ln 3 deriva em 0 → resta 1/x (a cadeia dá 3/(3x) = 1/x)."
+
+  - id: mat24-derivadas-exponenciais-e-logaritmicas-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat24-derivadas-exponenciais-e-logaritmicas]
+    statement: "Se f(x) = $e^x$ + x, quanto vale f'(0)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "f'(x) = $e^x$ + 1 → f'(0) = 1 + 1 = 2."
+
+  - id: mat24-derivadas-exponenciais-e-logaritmicas-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat24-derivadas-exponenciais-e-logaritmicas]
+    statement: "O logaritmo natural ln x é o logaritmo de base $e$ (aproximadamente 2,718)."
+    answer: true
+    explanation: "ln = logaritmo na base $e$: a base \"natural\" aparece no crescimento contínuo."
+
+  - id: mat24-derivadas-implicitas-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-derivadas-implicitas]
+    statement: "A derivação implícita é usada quando:"
+    options:
+      - { id: b, text: "y não está isolado (a relação mistura x e y)" }
+      - { id: c, text: "y já está na forma y = f(x)" }
+      - { id: a, text: "só existem valores de x" }
+      - { id: d, text: "a função é constante" }
+    answer: b
+    explanation: "Relações como x² + y² = 25 não isolam y: deriva-se tudo em relação a x tratando y como função de x."
+
+  - id: mat24-derivadas-implicitas-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-derivadas-implicitas]
+    statement: "Derivando x² + y² = 25 em relação a x, obtemos:"
+    options:
+      - { id: d, text: "$2x - 2y \\cdot y' = 0$" }
+      - { id: c, text: "$x + y = 0$" }
+      - { id: a, text: "$2x + 2y = 0$" }
+      - { id: b, text: "$2x + 2y \\cdot y' = 0$" }
+    answer: b
+    explanation: "Cada termo deriva com sua cadeia: (y²)' = 2y·y' (y é função de x!)."
+
+  - id: mat24-derivadas-implicitas-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-derivadas-implicitas]
+    statement: "De 2x + 2y·y' = 0, isolando y', temos:"
+    options:
+      - { id: d, text: "$y' = -\\frac{x}{y}$" }
+      - { id: b, text: "$y' = \\frac{y}{x}$" }
+      - { id: a, text: "$y' = \\frac{x}{y}$" }
+      - { id: c, text: "$y' = -xy$" }
+    answer: d
+    explanation: "2y·y' = −2x → y' = −x/y."
+
+  - id: mat24-derivadas-implicitas-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-derivadas-implicitas]
+    statement: "Na circunferência x² + y² = 25, no ponto (3, 4), a derivada y' vale:"
+    options:
+      - { id: c, text: "$-\\frac{3}{4}$" }
+      - { id: b, text: "$-\\frac{4}{3}$" }
+      - { id: d, text: "$\\frac{3}{4}$" }
+      - { id: a, text: "$\\frac{4}{3}$" }
+    answer: c
+    explanation: "y' = −x/y = −3/4 (a tangente no ponto desce: coeficiente angular negativo)."
+
+  - id: mat24-derivadas-implicitas-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat24-derivadas-implicitas]
+    statement: "Na derivação implícita, a derivada de y em relação a x é y' (pela regra da cadeia)."
+    answer: true
+    explanation: "(y²)' = 2y·y' e não 2y: todo termo com y carrega o fator y'."
+
+  - id: mat24-derivadas-implicitas-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-derivadas-implicitas]
+    statement: "A derivada de y³ em relação a x é:"
+    options:
+      - { id: b, text: "$y^2 \\cdot y'$" }
+      - { id: c, text: "$3y$" }
+      - { id: a, text: "$3y^2 \\cdot y'$" }
+      - { id: d, text: "$3y^2$" }
+    answer: a
+    explanation: "Cadeia com y = y(x): 3y² vezes y'."
+
+  - id: mat24-derivadas-implicitas-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat24-derivadas-implicitas]
+    statement: "A derivação implícita é uma aplicação da regra da cadeia."
+    answer: true
+    explanation: "Tratar y como função de x é exatamente compor: cada derivada de y traz o fator y'."
+
+  - id: mat24-derivadas-implicitas-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-derivadas-implicitas]
+    statement: "Na curva x² + y² = r², a tangente é HORIZONTAL onde:"
+    options:
+      - { id: b, text: "y' = 0, ou seja, x = 0 (pontos do eixo y)" }
+      - { id: a, text: "x = y" }
+      - { id: d, text: "y = 0 (pontos do eixo x)" }
+      - { id: c, text: "na origem" }
+    answer: b
+    explanation: "y' = −x/y = 0 quando x = 0: topo e fundo da circunferência (tangentes deitadas)."
+
+  - id: mat24-derivadas-implicitas-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat24-derivadas-implicitas]
+    statement: "Nos pontos (±r, 0) da circunferência, a tangente é vertical."
+    answer: true
+    explanation: "Em y = 0 o denominador de −x/y zera: inclinação infinita — tangente em pé."
+
+  - id: mat24-derivadas-implicitas-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-derivadas-implicitas]
+    statement: "A derivação implícita permite calcular dy/dx mesmo quando:"
+    options:
+      - { id: c, text: "y é constante" }
+      - { id: a, text: "x não aparece na equação" }
+      - { id: d, text: "não conseguimos isolar y explicitamente em função de x" }
+      - { id: b, text: "a curva é uma reta" }
+    answer: d
+    explanation: "É a vantagem do método: relações não isoláveis (elipses, cúbicas) derivam do mesmo jeito."
+
+  - id: mat24-aplicacoes-de-derivadas-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat24-aplicacoes-de-derivadas]
+    statement: "A posição de um móvel é s(t) = t². Qual é a velocidade em t = 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "v(t) = s'(t) = 2t → v(3) = 6."
+
+  - id: mat24-aplicacoes-de-derivadas-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat24-aplicacoes-de-derivadas]
+    statement: "A velocidade instantânea é a derivada da posição em relação ao tempo."
+    answer: true
+    explanation: "Derivar s(t) transforma posição em velocidade: a taxa de variação instantânea."
+
+  - id: mat24-aplicacoes-de-derivadas-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat24-aplicacoes-de-derivadas]
+    statement: "Com s(t) = t² + 3t, qual é a aceleração do móvel? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "v(t) = 2t + 3; a(t) = v'(t) = 2 (constante — movimento uniformemente variado)."
+
+  - id: mat24-aplicacoes-de-derivadas-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat24-aplicacoes-de-derivadas]
+    statement: "A aceleração é a derivada da:"
+    options:
+      - { id: a, text: "posição em relação ao tempo" }
+      - { id: d, text: "distância em relação à velocidade" }
+      - { id: c, text: "velocidade em relação ao tempo" }
+      - { id: b, text: "aceleração em relação ao tempo" }
+    answer: c
+    explanation: "Cada derivação \"desce\" um degrau: posição → velocidade → aceleração."
+
+  - id: mat24-aplicacoes-de-derivadas-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat24-aplicacoes-de-derivadas]
+    statement: "Se s(t) = 2t², qual é a velocidade em t = 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "v(t) = 4t → v(2) = 8."
+
+  - id: mat24-aplicacoes-de-derivadas-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat24-aplicacoes-de-derivadas]
+    statement: "Quando v(t) > 0, a posição está aumentando."
+    answer: true
+    explanation: "Velocidade positiva = móvel avança na direção positiva (s cresce)."
+
+  - id: mat24-aplicacoes-de-derivadas-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-aplicacoes-de-derivadas]
+    statement: "A velocidade instantânea é:"
+    options:
+      - { id: b, text: "a distância total dividida pelo tempo total" }
+      - { id: d, text: "sempre igual à velocidade média" }
+      - { id: c, text: "o limite das velocidades médias em intervalos que encolhem em torno do instante" }
+      - { id: a, text: "a derivada da velocidade" }
+    answer: c
+    explanation: "Δt → 0 na razão Δs/Δt: a média em intervalos cada vez menores."
+
+  - id: mat24-aplicacoes-de-derivadas-g08
+    type: numeric
+    difficulty: hard
+    skills: [mat24-aplicacoes-de-derivadas]
+    statement: "A altura de um projétil é h(t) = 40t − 5t². Qual é a velocidade em t = 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "v(t) = h'(t) = 40 − 10t → v(2) = 40 − 20 = 20 (ainda subindo)."
+
+  - id: mat24-aplicacoes-de-derivadas-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat24-aplicacoes-de-derivadas]
+    statement: "No ponto mais alto da trajetória de um projétil, a velocidade vertical é zero."
+    answer: true
+    explanation: "No topo o projétil \"para\" de subir antes de cair: v = 0 (máximo da altura)."
+
+  - id: mat24-aplicacoes-de-derivadas-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-aplicacoes-de-derivadas]
+    statement: "Na economia, o custo marginal é aproximado por:"
+    options:
+      - { id: d, text: "a média dos custos" }
+      - { id: a, text: "a soma dos custos fixos" }
+      - { id: b, text: "a derivada da função custo" }
+      - { id: c, text: "o custo total dividido pela produção" }
+    answer: b
+    explanation: "Custo marginal = custo de UMA unidade a mais: a derivada da função custo mede exatamente isso."
+
+  - id: mat24-maximos-e-minimos-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat24-maximos-e-minimos]
+    statement: "Em que valor de x a função f(x) = x² − 4x + 3 atinge seu mínimo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "f'(x) = 2x − 4 = 0 → x = 2 (vértice da parábola com concavidade para cima)."
+
+  - id: mat24-maximos-e-minimos-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-maximos-e-minimos]
+    statement: "Pontos críticos de f ocorrem onde f' é:"
+    options:
+      - { id: a, text: "sempre zero" }
+      - { id: b, text: "zero ou não existe" }
+      - { id: d, text: "igual a f" }
+      - { id: c, text: "sempre positiva" }
+    answer: b
+    explanation: "Estacionária (f' = 0) ou não derivável (quina, vertical): ambos são candidatos."
+
+  - id: mat24-maximos-e-minimos-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat24-maximos-e-minimos]
+    statement: "Em que valor de x a função f(x) = −x² atinge seu máximo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "f'(x) = −2x = 0 → x = 0 (topo da parábola voltada para baixo)."
+
+  - id: mat24-maximos-e-minimos-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat24-maximos-e-minimos]
+    statement: "Se f' troca de positivo para negativo em um ponto, ali há máximo local."
+    answer: true
+    explanation: "Sobe antes, desce depois: o ponto é o \"topo\" local."
+
+  - id: mat24-maximos-e-minimos-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-maximos-e-minimos]
+    statement: "No teste da segunda derivada, se f'(c) = 0 e f''(c) > 0, então c é ponto de:"
+    options:
+      - { id: d, text: "descontinuidade" }
+      - { id: c, text: "mínimo local" }
+      - { id: b, text: "máximo local" }
+      - { id: a, text: "inflexão" }
+    answer: c
+    explanation: "Curvatura para cima (f'' > 0) com tangente deitada = \"vale\" = mínimo local."
+
+  - id: mat24-maximos-e-minimos-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat24-maximos-e-minimos]
+    statement: "Em que valor de x a função f(x) = x² − 6x atinge seu mínimo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "f'(x) = 2x − 6 = 0 → x = 3."
+
+  - id: mat24-maximos-e-minimos-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat24-maximos-e-minimos]
+    statement: "Uma função pode ter vários máximos e mínimos locais ao mesmo tempo."
+    answer: true
+    explanation: "Polinômios de grau alto oscilam: cada \"subida vira descida\" é um máximo local."
+
+  - id: mat24-maximos-e-minimos-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-maximos-e-minimos]
+    statement: "O valor MÁXIMO absoluto de uma função contínua em um intervalo fechado pode ocorrer:"
+    options:
+      - { id: d, text: "apenas onde f' = 0" }
+      - { id: a, text: "em ponto crítico ou nos extremos do intervalo" }
+      - { id: b, text: "somente nas extremidades" }
+      - { id: c, text: "somente em ponto crítico" }
+    answer: a
+    explanation: "Testar candidatos: pontos críticos DENTRO + as bordas [a, b] (o maior deles é o máximo absoluto)."
+
+  - id: mat24-maximos-e-minimos-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat24-maximos-e-minimos]
+    statement: "Os pontos críticos de f(x) = x³ − 3x são x = 1 e x = −1. Qual é o MENOR deles? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -1
+    explanation: "f'(x) = 3x² − 3 = 0 → x² = 1 → x = ±1; o menor é −1 (máximo local; o maior, 1, é mínimo)."
+
+  - id: mat24-maximos-e-minimos-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat24-maximos-e-minimos]
+    statement: "Máximos e mínimos LOCAIS são também chamados:"
+    options:
+      - { id: c, text: "máximos e mínimos absolutos" }
+      - { id: a, text: "máximos e mínimos relativos" }
+      - { id: b, text: "pontos de inflexão" }
+      - { id: d, text: "assíntotas" }
+    answer: a
+    explanation: "'Relativo' = melhor da vizinhança; 'absoluto' = melhor do domínio todo."
+
+  - id: mat24-problemas-de-otimizacao-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat24-problemas-de-otimizacao]
+    statement: "De todos os retângulos de perímetro 20, o de MÁXIMA área é um quadrado de lado quanto? (responda apenas com o número, na unidade de medida)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Perímetro fixo ⇒ área máxima no quadrado: lado = 20 ÷ 4 = 5."
+
+  - id: mat24-problemas-de-otimizacao-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat24-problemas-de-otimizacao]
+    statement: "Qual é a área MÁXIMA de um retângulo de perímetro 20? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "Quadrado de lado 5: área = 25 (qualquer outro retângulo com P = 20 tem área menor)."
+
+  - id: mat24-problemas-de-otimizacao-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat24-problemas-de-otimizacao]
+    statement: "Dois números somam 10. Qual é o MÁXIMO produto possível entre eles? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "Soma fixa ⇒ produto máximo com os iguais: 5 × 5 = 25 (pela parábola P = x(10−x))."
+
+  - id: mat24-problemas-de-otimizacao-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat24-problemas-de-otimizacao]
+    statement: "Problemas de otimização usam derivadas para encontrar máximos e mínimos."
+    answer: true
+    explanation: "Modelar → derivar → igualar a zero → verificar (segunda derivada ou teste de sinal)."
+
+  - id: mat24-problemas-de-otimizacao-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat24-problemas-de-otimizacao]
+    statement: "O primeiro passo ao resolver um problema de otimização é:"
+    options:
+      - { id: d, text: "igualar a derivada a um" }
+      - { id: b, text: "derivar a função" }
+      - { id: c, text: "definir as variáveis e a função a ser otimizada" }
+      - { id: a, text: "desenhar o gráfico final" }
+    answer: c
+    explanation: "Sem modelo (o que varia, o que maximiza) não há o que derivar."
+
+  - id: mat24-problemas-de-otimizacao-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat24-problemas-de-otimizacao]
+    statement: "Um projétil sobe segundo h(t) = 20t − 5t². Em que instante t ele atinge a altura MÁXIMA? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "v(t) = 20 − 10t = 0 → t = 2 (no topo, velocidade vertical nula)."
+
+  - id: mat24-problemas-de-otimizacao-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat24-problemas-de-otimizacao]
+    statement: "No mesmo projétil h(t) = 20t − 5t², qual é a ALTURA máxima? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "h(2) = 40 − 20 = 20 (substituir o instante do máximo na função altura)."
+
+  - id: mat24-problemas-de-otimizacao-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat24-problemas-de-otimizacao]
+    statement: "Entre todos os retângulos de mesmo perímetro, o quadrado tem a maior área."
+    answer: true
+    explanation: "Resultado clássico da otimização: simetria (lados iguais) maximiza a área."
+
+  - id: mat24-problemas-de-otimizacao-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat24-problemas-de-otimizacao]
+    statement: "Com 100 m de cerca, quer-se cercar um terreno RETANGULAR com um lado sobre um muro (3 lados com cerca). O lado perpendicular ao muro que maximiza a área mede quanto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "2x + y = 100; A = x(100 − 2x) = 100x − 2x²; A' = 100 − 4x = 0 → x = 25 (y = 50)."
+
+  - id: mat24-problemas-de-otimizacao-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat24-problemas-de-otimizacao]
+    statement: "No problema anterior (100 m de cerca, um lado no muro), qual é a área MÁXIMA? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1250
+    explanation: "x = 25 e y = 50: área = 25 × 50 = 1250 m²."
+
+  - id: mat24-concavidade-e-pontos-de-inflexao-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-concavidade-e-pontos-de-inflexao]
+    statement: "Se f''(x) > 0 em um intervalo, o gráfico de f nesse intervalo é:"
+    options:
+      - { id: c, text: "concavo para baixo" }
+      - { id: a, text: "constante" }
+      - { id: b, text: "uma reta" }
+      - { id: d, text: "concavo para cima (convexo)" }
+    answer: d
+    explanation: "Segunda derivada positiva = curvatura \"segurando água\" (forma de taça)."
+
+  - id: mat24-concavidade-e-pontos-de-inflexao-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat24-concavidade-e-pontos-de-inflexao]
+    statement: "Em que valor de x a curva f(x) = x³ tem ponto de inflexão? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "f''(x) = 6x = 0 → x = 0, e f'' troca de sinal ali: inflexão na origem."
+
+  - id: mat24-concavidade-e-pontos-de-inflexao-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat24-concavidade-e-pontos-de-inflexao]
+    statement: "Ponto de inflexão é o ponto onde a concavidade da curva muda."
+    answer: true
+    explanation: "De \"taça\" para \"colher\" (ou vice-versa): a curvatura inverte o sinal."
+
+  - id: mat24-concavidade-e-pontos-de-inflexao-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat24-concavidade-e-pontos-de-inflexao]
+    statement: "O estudo da concavidade usa a derivada:"
+    options:
+      - { id: b, text: "primeira" }
+      - { id: c, text: "não usa derivada" }
+      - { id: d, text: "segunda" }
+      - { id: a, text: "terceira" }
+    answer: d
+    explanation: "f'' > 0 concava p/ cima; f'' < 0 concava p/ baixo; f'' = 0 (com troca de sinal) = inflexão."
+
+  - id: mat24-concavidade-e-pontos-de-inflexao-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat24-concavidade-e-pontos-de-inflexao]
+    statement: "Para f(x) = x³ − 3x, f''(x) = 6x. Em que x há inflexão? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "6x = 0 → x = 0; f'' é negativa antes e positiva depois: concavidade muda."
+
+  - id: mat24-concavidade-e-pontos-de-inflexao-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat24-concavidade-e-pontos-de-inflexao]
+    statement: "A função f(x) = x⁴ tem ponto de inflexão em x = 0."
+    answer: false
+    explanation: "f''(x) = 12x² ≥ 0 em toda a reta: a concavidade NÃO muda (0 é mínimo, não inflexão)."
+
+  - id: mat24-concavidade-e-pontos-de-inflexao-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat24-concavidade-e-pontos-de-inflexao]
+    statement: "Se f''(x) < 0 em um intervalo, o gráfico é:"
+    options:
+      - { id: d, text: "concavo para cima" }
+      - { id: c, text: "uma reta crescente" }
+      - { id: b, text: "uma parábola de concavidade positiva" }
+      - { id: a, text: "concavo para baixo (côncavo)" }
+    answer: a
+    explanation: "Curvatura \"derramando\" (forma de colher): segunda derivada negativa."
+
+  - id: mat24-concavidade-e-pontos-de-inflexao-g08
+    type: numeric
+    difficulty: hard
+    skills: [mat24-concavidade-e-pontos-de-inflexao]
+    statement: "Para f(x) = x³ − 6x² + 9x, f''(x) = 6x − 12. Em que x há inflexão? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "6x − 12 = 0 → x = 2; f'' é negativo antes e positivo depois: a concavidade muda."
+
+  - id: mat24-concavidade-e-pontos-de-inflexao-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat24-concavidade-e-pontos-de-inflexao]
+    statement: "Num ponto de inflexão, f'' vale zero ou não existe (condição necessária)."
+    answer: true
+    explanation: "Necessária, não suficiente: x⁴ tem f''(0) = 0 mas NÃO é inflexão (sem troca de sinal)."
+
+  - id: mat24-concavidade-e-pontos-de-inflexao-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat24-concavidade-e-pontos-de-inflexao]
+    statement: "O gráfico de f(x) = x² é:"
+    options:
+      - { id: c, text: "uma reta" }
+      - { id: b, text: "sem concavidade definida" }
+      - { id: a, text: "concavo para baixo em todos os pontos" }
+      - { id: d, text: "concavo para cima em todos os pontos" }
+    answer: d
+    explanation: "f''(x) = 2 > 0 sempre: parábola \"sorrindo\" em toda a reta."
+
+  - id: mat24-teoremas-do-calculo-diferencial-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-teoremas-do-calculo-diferencial]
+    statement: "O teorema de Rolle garante a existência de c com f'(c) = 0 quando f é:"
+    options:
+      - { id: b, text: "derivável e crescente" }
+      - { id: c, text: "qualquer função periódica" }
+      - { id: d, text: "contínua em [a,b], derivável em (a,b) e f(a) = f(b)" }
+      - { id: a, text: "contínua em qualquer intervalo" }
+    answer: d
+    explanation: "Alturas iguais nas bordas + curva lisa ⇒ algum topo/fundo no meio (tangente deitada)."
+
+  - id: mat24-teoremas-do-calculo-diferencial-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat24-teoremas-do-calculo-diferencial]
+    statement: "O teorema de Rolle é um caso particular do teorema do valor médio."
+    answer: true
+    explanation: "Rolle exige f(a) = f(b); o TVM vale para quaisquer alturas — Rolle é o caso de taxa média zero."
+
+  - id: mat24-teoremas-do-calculo-diferencial-g03
+    type: numeric
+    difficulty: hard
+    skills: [mat24-teoremas-do-calculo-diferencial]
+    statement: "Para f(x) = x² em [0, 2], o teorema do valor médio garante c com f'(c) igual à taxa média. Qual é c? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Taxa média = (4 − 0)/2 = 2; f'(c) = 2c = 2 → c = 1 (bem no meio do intervalo)."
+
+  - id: mat24-teoremas-do-calculo-diferencial-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-teoremas-do-calculo-diferencial]
+    statement: "O teorema do valor médio garante um c em (a, b) tal que f'(c) é igual a:"
+    options:
+      - { id: a, text: "a f(a) + f(b)" }
+      - { id: d, text: "a zero sempre" }
+      - { id: b, text: "à taxa de variação média (f(b) − f(a))/(b − a)" }
+      - { id: c, text: "a f''(c)" }
+    answer: b
+    explanation: "Em algum instante a velocidade instantânea iguala a média do trecho: em algum ponto a tangente é paralela à secante."
+
+  - id: mat24-teoremas-do-calculo-diferencial-g05
+    type: true_false
+    difficulty: hard
+    skills: [mat24-teoremas-do-calculo-diferencial]
+    statement: "f(x) = |x| em [−1, 1] NÃO satisfaz as hipóteses de Rolle porque não é derivável em 0."
+    answer: true
+    explanation: "A \"quina\" em 0 quebra a derivabilidade: Rolle não se aplica (e f(−1) = f(1) mesmo assim, sem tangente deitada)."
+
+  - id: mat24-teoremas-do-calculo-diferencial-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-teoremas-do-calculo-diferencial]
+    statement: "Se f'(x) > 0 em um intervalo, então f nesse intervalo é:"
+    options:
+      - { id: c, text: "crescente" }
+      - { id: a, text: "constante" }
+      - { id: b, text: "decrescente" }
+      - { id: d, text: "par" }
+    answer: c
+    explanation: "Derivada positiva = taxa de variação positiva = função subindo no intervalo."
+
+  - id: mat24-teoremas-do-calculo-diferencial-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat24-teoremas-do-calculo-diferencial]
+    statement: "Se f'(x) = g'(x) em um intervalo, então f e g diferem por uma constante."
+    answer: true
+    explanation: "Duas antiderivadas da mesma função só mudam por +C (corolário do TVM)."
+
+  - id: mat24-teoremas-do-calculo-diferencial-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat24-teoremas-do-calculo-diferencial]
+    statement: "Qual é a taxa de variação média de f(x) = x² em [1, 3]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "(9 − 1)/(3 − 1) = 8/2 = 4 (a secante dos pontos (1,1) e (3,9))."
+
+  - id: mat24-teoremas-do-calculo-diferencial-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-teoremas-do-calculo-diferencial]
+    statement: "Com f(a) = f(b) e as hipóteses de Rolle verificadas, existe c em (a, b) tal que:"
+    options:
+      - { id: a, text: "f'(c) = 0" }
+      - { id: d, text: "f''(c) = 0" }
+      - { id: b, text: "f(c) = 0" }
+      - { id: c, text: "f(c) = f(a)" }
+    answer: a
+    explanation: "A tangente em c é horizontal: máximo ou mínimo local no interior."
+
+  - id: mat24-teoremas-do-calculo-diferencial-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat24-teoremas-do-calculo-diferencial]
+    statement: "O teorema de Bolzano (dos valores intermediários) garante raiz de f contínua quando f(a) e f(b) têm sinais opostos."
+    answer: true
+    explanation: "Curva contínua que troca de lado cruza o eixo em algum ponto: existência de raiz garantida."
+
+  - id: mat24-derivadas-de-ordem-superior-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat24-derivadas-de-ordem-superior]
+    statement: "Se f(x) = x⁴, quanto vale f''(1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "f'(x) = 4x³; f''(x) = 12x² → f''(1) = 12."
+
+  - id: mat24-derivadas-de-ordem-superior-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat24-derivadas-de-ordem-superior]
+    statement: "Se f(x) = x⁴, quanto vale f'''(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 48
+    explanation: "f'''(x) = 24x → f'''(2) = 48."
+
+  - id: mat24-derivadas-de-ordem-superior-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat24-derivadas-de-ordem-superior]
+    statement: "A segunda derivada de uma posição mede:"
+    options:
+      - { id: b, text: "o deslocamento" }
+      - { id: c, text: "a massa" }
+      - { id: d, text: "a velocidade" }
+      - { id: a, text: "a aceleração (taxa de variação da velocidade)" }
+    answer: a
+    explanation: "Posição →(1ª)→ velocidade →(2ª)→ aceleração: a curvatura do gráfico de posição."
+
+  - id: mat24-derivadas-de-ordem-superior-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat24-derivadas-de-ordem-superior]
+    statement: "A quarta derivada (f'''') obtém-se derivando a função quatro vezes."
+    answer: true
+    explanation: "Notação com quatro apostrophos (f''''): derivadas sucessivas além da segunda."
+
+  - id: mat24-derivadas-de-ordem-superior-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat24-derivadas-de-ordem-superior]
+    statement: "Se f(x) = x⁵, quanto vale f''(1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "f'(x) = 5x⁴; f''(x) = 20x³ → f''(1) = 20."
+
+  - id: mat24-derivadas-de-ordem-superior-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat24-derivadas-de-ordem-superior]
+    statement: "Se s(t) é a posição de um móvel, s''(t) é:"
+    options:
+      - { id: b, text: "o deslocamento médio" }
+      - { id: a, text: "a aceleração" }
+      - { id: d, text: "a velocidade" }
+      - { id: c, text: "a massa" }
+    answer: a
+    explanation: "Duas derivadas da posição chegam à aceleração."
+
+  - id: mat24-derivadas-de-ordem-superior-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat24-derivadas-de-ordem-superior]
+    statement: "Se f(x) = 3x², quanto vale f''(x)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "f'(x) = 6x; f''(x) = 6 (constante — a parábola tem curvatura fixa)."
+
+  - id: mat24-derivadas-de-ordem-superior-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat24-derivadas-de-ordem-superior]
+    statement: "A derivada de uma função linear (grau 1) é constante."
+    answer: true
+    explanation: "(ax + b)' = a: a primeira derivada já \"gasta\" o grau — a segunda é zero."
+
+  - id: mat24-derivadas-de-ordem-superior-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat24-derivadas-de-ordem-superior]
+    statement: "Para f(x) = $e^x$, todas as derivadas sucessivas são:"
+    options:
+      - { id: b, text: "$xe^x$" }
+      - { id: d, text: "zeros" }
+      - { id: c, text: "$e^{x-1}$" }
+      - { id: a, text: "$e^x$" }
+    answer: a
+    explanation: "A exponencial de base $e$ é invariante: f' = f'' = f''' = ... = $e^x$."
+
+  - id: mat24-derivadas-de-ordem-superior-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat24-derivadas-de-ordem-superior]
+    statement: "Se f(x) = x³, quanto vale f'''(x)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "f'(x) = 3x²; f''(x) = 6x; f'''(x) = 6 (constante)."

@@ -1,0 +1,1682 @@
+questions:
+  - id: mat19-conceitos-fundamentais-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-conceitos-fundamentais]
+    statement: "Um experimento cujo resultado não se pode prever com certeza, mas cujos resultados possíveis são conhecidos, é chamado:"
+    options:
+      - { id: d, text: "processo contínuo" }
+      - { id: a, text: "experimento determinístico" }
+      - { id: c, text: "cenário fixo" }
+      - { id: b, text: "experimento aleatório" }
+    answer: b
+    explanation: "Aleatório: o resultado varia (cara ou coroa); determinístico: sempre o mesmo (2+2 = 4)."
+
+  - id: mat19-conceitos-fundamentais-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat19-conceitos-fundamentais]
+    statement: "Quantos resultados possíveis tem o espaço amostral de um lançamento de dado comum? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "O dado tem 6 faces: {1, 2, 3, 4, 5, 6} — 6 resultados possíveis."
+
+  - id: mat19-conceitos-fundamentais-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat19-conceitos-fundamentais]
+    statement: "Quantos resultados tem o espaço amostral de dois lançamentos de moeda? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "2 × 2 = 4: {CC, CK, KC, KK} (C = cara, K = coroa)."
+
+  - id: mat19-conceitos-fundamentais-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-conceitos-fundamentais]
+    statement: "O conjunto de todos os resultados possíveis de um experimento chama-se:"
+    options:
+      - { id: a, text: "espaço amostral" }
+      - { id: c, text: "evento complementar" }
+      - { id: d, text: "variável aleatória" }
+      - { id: b, text: "amostra estatística" }
+    answer: a
+    explanation: "Espaço amostral (S): o \"universo\" dos resultados possíveis."
+
+  - id: mat19-conceitos-fundamentais-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat19-conceitos-fundamentais]
+    statement: "Um evento é um subconjunto do espaço amostral."
+    answer: true
+    explanation: "Evento = conjunto de resultados favoráveis; ex.: \"par\" no dado = {2, 4, 6} ⊆ S."
+
+  - id: mat19-conceitos-fundamentais-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-conceitos-fundamentais]
+    statement: "\"Obter um número par\" no lançamento de um dado é um exemplo de:"
+    options:
+      - { id: c, text: "amostra censitária" }
+      - { id: a, text: "espaço amostral" }
+      - { id: d, text: "evento" }
+      - { id: b, text: "experimento determinístico" }
+    answer: d
+    explanation: "Evento: a condição que alguns resultados satisfazem ({2, 4, 6})."
+
+  - id: mat19-conceitos-fundamentais-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat19-conceitos-fundamentais]
+    statement: "Quantos resultados tem o espaço amostral de três lançamentos de moeda? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "2 × 2 × 2 = 8 resultados (cada moeda dobra as possibilidades)."
+
+  - id: mat19-conceitos-fundamentais-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat19-conceitos-fundamentais]
+    statement: "Em um único lançamento de dado, é impossível obter 2 e 5 ao mesmo tempo."
+    answer: true
+    explanation: "Resultados de um lançamento são mutuamente exclusivos: um só valor sai por vez."
+
+  - id: mat19-conceitos-fundamentais-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-conceitos-fundamentais]
+    statement: "Jogar uma moeda e observar se sai cara ou coroa é um exemplo de:"
+    options:
+      - { id: c, text: "processo contínuo" }
+      - { id: d, text: "censo estatístico" }
+      - { id: a, text: "experimento aleatório com dois resultados equiprováveis" }
+      - { id: b, text: "experimento determinístico" }
+    answer: a
+    explanation: "Moeda honesta: dois resultados igualmente prováveis (50% cada) — o experimento aleatório clássico."
+
+  - id: mat19-conceitos-fundamentais-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat19-conceitos-fundamentais]
+    statement: "Uma urna tem 5 bolas numeradas de 1 a 5. Retirando uma bola, quantos resultados possíveis há? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Uma bola por vez: 5 resultados possíveis (um para cada bola)."
+
+  - id: mat19-probabilidade-simples-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat19-probabilidade-simples]
+    statement: "Uma urna tem 2 bolas vermelhas e 6 brancas. Qual a probabilidade de tirar uma vermelha, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "2 favoráveis de 8 possíveis: 2/8 = 0,25 = 25%."
+
+  - id: mat19-probabilidade-simples-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat19-probabilidade-simples]
+    statement: "Qual a probabilidade de sair um número ímpar em um lançamento de dado, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "3 ímpares (1, 3, 5) de 6 faces: 3/6 = 50%."
+
+  - id: mat19-probabilidade-simples-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat19-probabilidade-simples]
+    statement: "Em um baralho de 52 cartas, qual a probabilidade de sair uma carta de copas, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "13 copas de 52 cartas: 13/52 = 1/4 = 25%."
+
+  - id: mat19-probabilidade-simples-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-probabilidade-simples]
+    statement: "Na probabilidade de Laplace (casos equiprováveis), P(evento) é:"
+    options:
+      - { id: d, text: "a soma dos casos favoráveis" }
+      - { id: c, text: "número de casos possíveis dividido pelo número de casos favoráveis" }
+      - { id: b, text: "o número de resultados menos um" }
+      - { id: a, text: "número de casos favoráveis dividido pelo número de casos possíveis" }
+    answer: a
+    explanation: "P = favoráveis/possíveis: o \"quanto\" do evento dentro do \"total\"."
+
+  - id: mat19-probabilidade-simples-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat19-probabilidade-simples]
+    statement: "Toda probabilidade está entre 0 (impossível) e 1 (certo), ou seja, entre 0% e 100%."
+    answer: true
+    explanation: "A probabilidade mede a razão favoráveis/possíveis: nunca negativa, nunca acima do todo."
+
+  - id: mat19-probabilidade-simples-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat19-probabilidade-simples]
+    statement: "Em uma turma de 25 alunos, 10 são meninas. Qual a probabilidade de sortear uma menina, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 40
+    explanation: "10 de 25: 10/25 = 0,4 = 40%."
+
+  - id: mat19-probabilidade-simples-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-probabilidade-simples]
+    statement: "Se P(evento) = 0, o evento é:"
+    options:
+      - { id: c, text: "certo" }
+      - { id: a, text: "provável" }
+      - { id: d, text: "impossível" }
+      - { id: b, text: "meio provável" }
+    answer: d
+    explanation: "Zero casos favoráveis: o evento nunca acontece (P = 1 seria o certo)."
+
+  - id: mat19-probabilidade-simples-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat19-probabilidade-simples]
+    statement: "Qual a probabilidade de sair cara em um lançamento de moeda honesta, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "1 favorável de 2: 1/2 = 50%."
+
+  - id: mat19-probabilidade-simples-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat19-probabilidade-simples]
+    statement: "Uma caixa tem 3 bolas verdes e 7 pretas. Qual a probabilidade de sair a preta, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 70
+    explanation: "7 de 10: 7/10 = 70%."
+
+  - id: mat19-probabilidade-simples-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat19-probabilidade-simples]
+    statement: "A probabilidade de um evento certo é 1 (ou 100%)."
+    answer: true
+    explanation: "Todos os casos são favoráveis: P = total/total = 1."
+
+  - id: mat19-eventos-complementares-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat19-eventos-complementares]
+    statement: "Se P(A) = 30%, qual é P(não A), em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 70
+    explanation: "P(não A) = 100% − 30% = 70% (o evento ou acontece ou não acontece)."
+
+  - id: mat19-eventos-complementares-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat19-eventos-complementares]
+    statement: "P(A) + P(não A) = 100%."
+    answer: true
+    explanation: "Um dos dois sempre acontece: as probabilidades somam o evento certo (1)."
+
+  - id: mat19-eventos-complementares-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat19-eventos-complementares]
+    statement: "Se a probabilidade de chover é 45%, qual a probabilidade de NÃO chover, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 55
+    explanation: "P(não chover) = 100% − 45% = 55% (o evento e seu complemento somam 100%)."
+
+  - id: mat19-eventos-complementares-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-eventos-complementares]
+    statement: "O complemento do evento \"todos aprovados\" é:"
+    options:
+      - { id: c, text: "todos reprovados" }
+      - { id: a, text: "exatamente um reprovado" }
+      - { id: d, text: "ao menos um reprovado" }
+      - { id: b, text: "nenhum aprovado" }
+    answer: d
+    explanation: "'Todos aprovados' só falha se ALGUM reprovado aparecer: o complemento é \"ao menos um reprovado\" (e não \"todos reprovados\")."
+
+  - id: mat19-eventos-complementares-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat19-eventos-complementares]
+    statement: "Se P(não A) = 80%, qual é P(A), em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "P(A) = 100% − 80% = 20%."
+
+  - id: mat19-eventos-complementares-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat19-eventos-complementares]
+    statement: "O complemento do evento \"pelo menos um\" é o evento \"nenhum\"."
+    answer: true
+    explanation: "'Ao menos um' só falha quando não ocorre nenhum: os dois cobrem tudo sem sobreposição."
+
+  - id: mat19-eventos-complementares-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat19-eventos-complementares]
+    statement: "Se P(sair par no dado) = 50%, qual a probabilidade de NÃO sair par, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "100% − 50% = 50% (ímpar e par dividem o dado igualmente)."
+
+  - id: mat19-eventos-complementares-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-eventos-complementares]
+    statement: "A probabilidade de \"A ou não A\" vale:"
+    options:
+      - { id: d, text: "100%" }
+      - { id: a, text: "P(A)" }
+      - { id: b, text: "0" }
+      - { id: c, text: "depende de P(A)" }
+    answer: d
+    explanation: "Um dos dois sempre acontece: é o evento certo, P = 1 = 100%."
+
+  - id: mat19-eventos-complementares-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat19-eventos-complementares]
+    statement: "Em uma família de 2 filhos, qual a probabilidade de haver pelo menos uma menina, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 75
+    explanation: "4 casos equiprováveis (MM, MK, KM, KK); 3 têm pelo menos uma menina: 75%. Atalho: 1 − P(MM) = 1 − 25%."
+
+  - id: mat19-eventos-complementares-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat19-eventos-complementares]
+    statement: "Calcular pelo complemento (\"1 menos\") é estratégia válida para eventos do tipo \"pelo menos um\"."
+    answer: true
+    explanation: "'Pelo menos um' tem muitos casos favoráveis; o complemento \"nenhum\" costuma ter um só — conta menos."
+
+  - id: mat19-uniao-e-intersecao-de-eventos-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat19-uniao-e-intersecao-de-eventos]
+    statement: "Se P(A) = 40%, P(B) = 50% e P(A e B) = 10%, qual é P(A ou B), em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 80
+    explanation: "P(A∪B) = P(A) + P(B) − P(A∩B) = 40 + 50 − 10 = 80% (a interseção seria contada duas vezes)."
+
+  - id: mat19-uniao-e-intersecao-de-eventos-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat19-uniao-e-intersecao-de-eventos]
+    statement: "Eventos mutuamente exclusivos não podem ocorrer ao mesmo tempo: P(A e B) = 0."
+    answer: true
+    explanation: "Exclusivos = sem interseção (ex.: sair par e sair ímpar no mesmo lançamento)."
+
+  - id: mat19-uniao-e-intersecao-de-eventos-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat19-uniao-e-intersecao-de-eventos]
+    statement: "Se P(A) = 30% e P(B) = 20% e os eventos são mutuamente exclusivos, qual é P(A ou B), em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "Sem interseção: P(A∪B) = 30 + 20 = 50%."
+
+  - id: mat19-uniao-e-intersecao-de-eventos-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-uniao-e-intersecao-de-eventos]
+    statement: "A regra da adição para eventos QUE NÃO são exclusivos diz que P(A ou B) é:"
+    options:
+      - { id: a, text: "P(A) × P(B)" }
+      - { id: b, text: "P(A) + P(B) − P(A e B)" }
+      - { id: c, text: "P(A) + P(B)" }
+      - { id: d, text: "P(A) − P(B)" }
+    answer: b
+    explanation: "Sem subtrair a interseção, os resultados comuns seriam contados duas vezes."
+
+  - id: mat19-uniao-e-intersecao-de-eventos-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat19-uniao-e-intersecao-de-eventos]
+    statement: "A interseção A e B corresponde aos resultados em que os dois eventos ocorrem ao mesmo tempo."
+    answer: true
+    explanation: "Interseção = \"e\" (ambos); união = \"ou\" (um ou outro ou ambos)."
+
+  - id: mat19-uniao-e-intersecao-de-eventos-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-uniao-e-intersecao-de-eventos]
+    statement: "A expressão \"A ou B\" em probabilidade corresponde à:"
+    options:
+      - { id: a, text: "diferença A−B" }
+      - { id: b, text: "complemento de A" }
+      - { id: c, text: "interseção A∩B" }
+      - { id: d, text: "união A∪B" }
+    answer: d
+    explanation: "'Ou' (inclusivo): um, outro ou ambos — é a união dos conjuntos de resultados."
+
+  - id: mat19-uniao-e-intersecao-de-eventos-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-uniao-e-intersecao-de-eventos]
+    statement: "A expressão \"A e B\" em probabilidade corresponde à:"
+    options:
+      - { id: d, text: "união A∪B" }
+      - { id: b, text: "complemento de A" }
+      - { id: c, text: "interseção A∩B" }
+      - { id: a, text: "diferença B−A" }
+    answer: c
+    explanation: "'E': os dois ao mesmo tempo — a sobreposição dos conjuntos."
+
+  - id: mat19-uniao-e-intersecao-de-eventos-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat19-uniao-e-intersecao-de-eventos]
+    statement: "Se P(A) = 60%, P(B) = 30% e P(A e B) = 20%, qual é P(A ou B), em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 70
+    explanation: "Regra da adição: 60 + 30 − 20 = 70% (a interseção é contada uma única vez)."
+
+  - id: mat19-uniao-e-intersecao-de-eventos-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat19-uniao-e-intersecao-de-eventos]
+    statement: "P(A ou B) é sempre maior ou igual a P(A)."
+    answer: true
+    explanation: "A união contém todos os casos de A (e possivelmente mais): nunca pode ser menor."
+
+  - id: mat19-uniao-e-intersecao-de-eventos-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-uniao-e-intersecao-de-eventos]
+    statement: "O diagrama de Venn é usado para representar:"
+    options:
+      - { id: b, text: "a frequência relativa" }
+      - { id: d, text: "relações entre eventos (união, interseção, complemento)" }
+      - { id: a, text: "a distribuição normal" }
+      - { id: c, text: "a média de um conjunto" }
+    answer: d
+    explanation: "Círculos sobrepostos mostram visualmente quem está dentro de cada evento e na interseção."
+
+  - id: mat19-eventos-independentes-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat19-eventos-independentes]
+    statement: "Se P(A) = 50% e P(B) = 50% e os eventos são independentes, qual é P(A e B), em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "Independentes multiplicam: 0,5 × 0,5 = 0,25 = 25%."
+
+  - id: mat19-eventos-independentes-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat19-eventos-independentes]
+    statement: "Eventos independentes: um ocorrer não altera a probabilidade do outro."
+    answer: true
+    explanation: "Moeda honesta: cada lançamento tem 50% de cara, não importa o histórico."
+
+  - id: mat19-eventos-independentes-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat19-eventos-independentes]
+    statement: "Lançando duas moedas honestas, qual a probabilidade de sair cara nas duas, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "1/2 × 1/2 = 1/4 = 25% (4 resultados: CC, CK, KC, KK)."
+
+  - id: mat19-eventos-independentes-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-eventos-independentes]
+    statement: "A regra do produto para eventos independentes é:"
+    options:
+      - { id: a, text: "P(A e B) = P(A)/P(B)" }
+      - { id: d, text: "P(A e B) = P(A) × P(B)" }
+      - { id: b, text: "P(A e B) = P(A) − P(B)" }
+      - { id: c, text: "P(A e B) = P(A) + P(B)" }
+    answer: d
+    explanation: "'E' de independentes MULTIPLICA probabilidades (a união é que soma)."
+
+  - id: mat19-eventos-independentes-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat19-eventos-independentes]
+    statement: "Após cinco caras seguidas, a probabilidade de cara no sexto lançamento continua 50%."
+    answer: true
+    explanation: "A moeda não tem memória: lançamentos são independentes — nenhum \"equilíbrio automático\" corrige o histórico no curto prazo."
+
+  - id: mat19-eventos-independentes-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-eventos-independentes]
+    statement: "Achar que \"deve sair coroa\" após várias caras seguidas é:"
+    options:
+      - { id: a, text: "a regra do produto" }
+      - { id: d, text: "uma estratégia vencedora" }
+      - { id: c, text: "o teorema de Bayes" }
+      - { id: b, text: "a falácia do apostador" }
+    answer: b
+    explanation: "Falácia do apostador: em eventos independentes, o histórico não muda a próxima chance."
+
+  - id: mat19-eventos-independentes-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat19-eventos-independentes]
+    statement: "Se P(A) = 40% e P(B) = 50%, independentes, qual é P(A e B), em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "0,4 × 0,5 = 0,2 = 20%."
+
+  - id: mat19-eventos-independentes-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat19-eventos-independentes]
+    statement: "Retirar uma bola, devolvê-la e retirar outra: os dois sorteios são independentes."
+    answer: true
+    explanation: "Com reposição, a urna volta ao estado inicial: a segunda retirada não é afetada pela primeira."
+
+  - id: mat19-eventos-independentes-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-eventos-independentes]
+    statement: "Se A e B são independentes, P(B | A) é igual a:"
+    options:
+      - { id: c, text: "P(A) × P(B)" }
+      - { id: d, text: "P(B)" }
+      - { id: a, text: "1 − P(B)" }
+      - { id: b, text: "P(A)" }
+    answer: d
+    explanation: "Saber A não muda nada em B (independência): a condicional \"desaparece\"."
+
+  - id: mat19-eventos-independentes-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat19-eventos-independentes]
+    statement: "Se P(A) = 20% e P(B) = 50%, independentes, qual é P(A e B), em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "0,2 × 0,5 = 0,1 = 10%."
+
+  - id: mat19-probabilidade-condicional-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-probabilidade-condicional]
+    statement: "A probabilidade condicional P(B|A) lê-se:"
+    options:
+      - { id: a, text: "probabilidade de A e B" }
+      - { id: c, text: "probabilidade de A ou B" }
+      - { id: b, text: "probabilidade de A dado que B ocorreu" }
+      - { id: d, text: "probabilidade de B dado que A ocorreu" }
+    answer: d
+    explanation: "Na notação P(B|A), a condição (o \"dado que\") vem depois da barra: B é o evento, A o que já ocorreu."
+
+  - id: mat19-probabilidade-condicional-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-probabilidade-condicional]
+    statement: "A fórmula da probabilidade condicional é:"
+    options:
+      - { id: a, text: "P(B|A) = P(A) × P(B)" }
+      - { id: d, text: "P(B|A) = P(A) + P(B)" }
+      - { id: b, text: "P(B|A) = P(A e B) / P(B)" }
+      - { id: c, text: "P(B|A) = P(A e B) / P(A)" }
+    answer: c
+    explanation: "Restringimos ao mundo onde A ocorreu: dividimos a interseção pelo \"novo todo\" P(A)."
+
+  - id: mat19-probabilidade-condicional-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat19-probabilidade-condicional]
+    statement: "Uma urna tem 3 vermelhas e 2 azuis. Tirando 2 bolas SEM reposição, qual a probabilidade de a segunda ser vermelha dado que a primeira foi vermelha, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "Depois de retirar 1 vermelha, restam 2 vermelhas e 2 azuis (4 bolas): P = 2/4 = 50%."
+
+  - id: mat19-probabilidade-condicional-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat19-probabilidade-condicional]
+    statement: "Na mesma urna (3 vermelhas, 2 azuis), tirando 2 sem reposição, qual a probabilidade de as duas serem vermelhas, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "3/5 × 2/4 = 6/20 = 30% (a segunda depende da primeira: sem reposição)."
+
+  - id: mat19-probabilidade-condicional-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat19-probabilidade-condicional]
+    statement: "A probabilidade condicional restringe o espaço amostral aos casos em que a condição ocorreu."
+    answer: true
+    explanation: "O \"dado que A\" transforma A no novo universo: só os resultados de A valem."
+
+  - id: mat19-probabilidade-condicional-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-probabilidade-condicional]
+    statement: "Se P(B|A) = P(B), então:"
+    options:
+      - { id: a, text: "A e B são mutuamente exclusivos" }
+      - { id: d, text: "A está contido em B" }
+      - { id: c, text: "A e B são independentes" }
+      - { id: b, text: "B está contido em A" }
+    answer: c
+    explanation: "A condição não altera B: é exatamente a definição de independência."
+
+  - id: mat19-probabilidade-condicional-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat19-probabilidade-condicional]
+    statement: "Num baralho, qual a probabilidade de a carta ser de copas dado que ela é vermelha, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "26 vermelhas (13 copas + 13 ouros): 13/26 = 50%."
+
+  - id: mat19-probabilidade-condicional-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat19-probabilidade-condicional]
+    statement: "Sorteios sem reposição geram eventos dependentes."
+    answer: true
+    explanation: "Cada retirada muda a composição da urna: a probabilidade seguinte muda com a anterior."
+
+  - id: mat19-probabilidade-condicional-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-probabilidade-condicional]
+    statement: "A árvore de probabilidades é útil para:"
+    options:
+      - { id: d, text: "visualizar eventos sequenciais e suas condições" }
+      - { id: c, text: "representar a distribuição normal" }
+      - { id: b, text: "substituir o cálculo de interseção" }
+      - { id: a, text: "calcular médias ponderadas" }
+    answer: d
+    explanation: "Ramos sequenciais mostram cada etapa e sua probabilidade condicional."
+
+  - id: mat19-probabilidade-condicional-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat19-probabilidade-condicional]
+    statement: "Em uma escola, 60% dos alunos são meninas; entre as meninas, 50% usam óculos. Qual a probabilidade de sortear uma aluna que seja menina E use óculos, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "0,6 × 0,5 = 0,3 = 30% (regra do produto com condicional)."
+
+  - id: mat19-principio-fundamental-da-contagem-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat19-principio-fundamental-da-contagem]
+    statement: "Um guarda-roupa tem 3 camisas e 4 calças. Quantas combinações de conjunto camisa + calça podem ser formadas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "3 × 4 = 12 (cada camisa pode acompanhar qualquer calça)."
+
+  - id: mat19-principio-fundamental-da-contagem-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat19-principio-fundamental-da-contagem]
+    statement: "Quantos resultados tem o espaço amostral de dois lançamentos simultâneos de dados? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 36
+    explanation: "6 × 6 = 36 (cada dado contribui com 6 possibilidades)."
+
+  - id: mat19-principio-fundamental-da-contagem-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-principio-fundamental-da-contagem]
+    statement: "O princípio fundamental da contagem afirma que, para etapas sequenciais, o total de casos é:"
+    options:
+      - { id: d, text: "o maior valor entre as etapas" }
+      - { id: c, text: "a soma das possibilidades de cada etapa" }
+      - { id: a, text: "a média das etapas" }
+      - { id: b, text: "o produto das possibilidades de cada etapa" }
+    answer: b
+    explanation: "'Etapa 1 E etapa 2' MULTIPLICA; 'etapa 1 OU etapa 2' SOMA."
+
+  - id: mat19-principio-fundamental-da-contagem-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat19-principio-fundamental-da-contagem]
+    statement: "Quantas senhas de 3 algarismos distintos podem ser formadas com dígitos de 0 a 9? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 720
+    explanation: "10 × 9 × 8 = 720 (cada dígito usado reduz as opções seguintes)."
+
+  - id: mat19-principio-fundamental-da-contagem-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat19-principio-fundamental-da-contagem]
+    statement: "Uma placa tem 2 letras (26 opções cada, com repetição) e 3 dígitos (10 opções cada). Quantas placas distintas existem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 676000
+    explanation: "26 × 26 × 10 × 10 × 10 = 676.000 placas."
+
+  - id: mat19-principio-fundamental-da-contagem-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat19-principio-fundamental-da-contagem]
+    statement: "Se a etapa 1 tem 3 opções e a etapa 2 tem 4, o total de duplas ordenadas é 12."
+    answer: true
+    explanation: "3 × 4 = 12: o princípio da multiplicação para etapas em sequência."
+
+  - id: mat19-principio-fundamental-da-contagem-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat19-principio-fundamental-da-contagem]
+    statement: "Em uma corrida com 5 atletas (sem empates), de quantas maneiras pode se formar o pódio (ouro, prata, bronze)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "5 × 4 × 3 = 60 (ordem importa: é um arranjo)."
+
+  - id: mat19-principio-fundamental-da-contagem-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-principio-fundamental-da-contagem]
+    statement: "A soma de possibilidades é usada quando:"
+    options:
+      - { id: c, text: "temos etapas sequenciais (um \"e\")" }
+      - { id: d, text: "contamos permutações" }
+      - { id: a, text: "escolhemos UMA opção entre alternativas mutuamente exclusivas (um \"ou\")" }
+      - { id: b, text: "calculamos probabilidades condicionais" }
+    answer: a
+    explanation: "'Ou' soma casos exclusivos; 'e' multiplica etapas — os dois princípios da contagem."
+
+  - id: mat19-principio-fundamental-da-contagem-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat19-principio-fundamental-da-contagem]
+    statement: "Um menu oferece 2 entradas, 3 pratos principais e 2 sobremesas. Quantas refeições completas podem ser montadas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "2 × 3 × 2 = 12 (uma escolha por etapa)."
+
+  - id: mat19-principio-fundamental-da-contagem-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat19-principio-fundamental-da-contagem]
+    statement: "Com 2 opções na etapa 1, 3 na etapa 2 e 4 na etapa 3, há 24 combinações possíveis."
+    answer: true
+    explanation: "2 × 3 × 4 = 24: o produto das etapas (com repetição livre entre elas)."
+
+  - id: mat19-analise-combinatoria-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat19-analise-combinatoria]
+    statement: "De quantas maneiras 4 pessoas podem formar uma fila? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "4! = 4 × 3 × 2 × 1 = 24 permutações."
+
+  - id: mat19-analise-combinatoria-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat19-analise-combinatoria]
+    statement: "De quantas maneiras 5 pessoas podem formar uma fila? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "5! = 120 (cada escolha reduz as opções seguintes: 5 × 4 × 3 × 2 × 1)."
+
+  - id: mat19-analise-combinatoria-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-analise-combinatoria]
+    statement: "Quando a ORDEM dos elementos importa, usamos:"
+    options:
+      - { id: d, text: "união de conjuntos" }
+      - { id: b, text: "arranjo (ou permutação, quando são todos)" }
+      - { id: a, text: "diagrama de Venn" }
+      - { id: c, text: "combinação" }
+    answer: b
+    explanation: "Ordem importa → arranjo/permutação; ordem não importa → combinação."
+
+  - id: mat19-analise-combinatoria-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-analise-combinatoria]
+    statement: "Quando a ORDEM não importa (apenas o grupo escolhido), usamos:"
+    options:
+      - { id: b, text: "combinação" }
+      - { id: a, text: "arranjo" }
+      - { id: c, text: "permutação circular" }
+      - { id: d, text: "princípio da adição" }
+    answer: b
+    explanation: "Combinação = \"grupo\": {A,B} é o mesmo que {B,A} — C(n,p) = A(n,p)/p!."
+
+  - id: mat19-analise-combinatoria-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat19-analise-combinatoria]
+    statement: "De quantas maneiras podemos escolher uma dupla de representantes em uma turma de 5 alunos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "C(5,2) = (5 × 4)/(2 × 1) = 10 (a ordem dentro da dupla não importa)."
+
+  - id: mat19-analise-combinatoria-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat19-analise-combinatoria]
+    statement: "De quantas maneiras podemos escolher um 1º e um 2º lugares em uma prova com 5 competidores? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "A(5,2) = 5 × 4 = 20 (agora a ordem importa: pódios diferentes)."
+
+  - id: mat19-analise-combinatoria-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat19-analise-combinatoria]
+    statement: "De quantas formas 8 pessoas podem ocupar os cargos de presidente, vice e secretário? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 336
+    explanation: "8 × 7 × 6 = 336 (cargos distintos: ordem/importância importa — arranjo)."
+
+  - id: mat19-analise-combinatoria-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-analise-combinatoria]
+    statement: "C(10, 2) é igual a:"
+    options:
+      - { id: c, text: "$20$" }
+      - { id: b, text: "$90$" }
+      - { id: d, text: "$45$" }
+      - { id: a, text: "$100$" }
+    answer: d
+    explanation: "C(10,2) = (10 × 9)/2 = 45 (÷ 2! porque a ordem do par não importa)."
+
+  - id: mat19-analise-combinatoria-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat19-analise-combinatoria]
+    statement: "O fatorial n! é o produto n × (n−1) × ... × 2 × 1."
+    answer: true
+    explanation: "Definição: 4! = 4×3×2×1 = 24; por convenção 0! = 1."
+
+  - id: mat19-analise-combinatoria-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat19-analise-combinatoria]
+    statement: "Por convenção matemática, 0! (zero fatorial) vale quanto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "0! = 1 por definição (mantém fórmulas como C(n,0) = 1 consistentes)."
+
+  - id: mat19-teorema-de-bayes-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-teorema-de-bayes]
+    statement: "O teorema de Bayes serve para:"
+    options:
+      - { id: b, text: "verificar a independência de eventos" }
+      - { id: c, text: "contar permutações" }
+      - { id: a, text: "atualizar probabilidades ao considerar novas evidências" }
+      - { id: d, text: "calcular médias ponderadas" }
+    answer: a
+    explanation: "Bayes inverte a condicional: de P(evidência|causa) para P(causa|evidência)."
+
+  - id: mat19-teorema-de-bayes-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-teorema-de-bayes]
+    statement: "O teorema de Bayes expressa P(A|B) como:"
+    options:
+      - { id: d, text: "P(B|A) × P(A) / P(B)" }
+      - { id: b, text: "P(A) × P(B)" }
+      - { id: a, text: "P(A|B) × P(B) / P(A)" }
+      - { id: c, text: "P(B) / P(A)" }
+    answer: d
+    explanation: "Posterior = (verossimilhança × prior) / evidência total."
+
+  - id: mat19-teorema-de-bayes-g03
+    type: numeric
+    difficulty: hard
+    skills: [mat19-teorema-de-bayes]
+    statement: "Uma doença atinge 50% de uma população. O teste acerta 90% dos doentes e dá falso positivo em 10% dos sadios. Considerando teste positivo, qual a probabilidade de a pessoa ser doente, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 90
+    explanation: "Positivos: 45% (doentes) + 5% (sadios) = 50%; dos positivos, 45/50 = 90% são doentes."
+
+  - id: mat19-teorema-de-bayes-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat19-teorema-de-bayes]
+    statement: "O teorema de Bayes permite \"inverter\" probabilidades condicionais."
+    answer: true
+    explanation: "De P(B|A) conhecemos P(A|B): é a inversão bayesiana, base da atualização de crenças."
+
+  - id: mat19-teorema-de-bayes-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-teorema-de-bayes]
+    statement: "A probabilidade total de um teste positivo, P(+), calcula-se como:"
+    options:
+      - { id: c, text: "P(+|doente)×P(doente)" }
+      - { id: d, text: "P(+|sadio)×P(sadio)" }
+      - { id: a, text: "P(+|doente)×P(doente) + P(+|sadio)×P(sadio)" }
+      - { id: b, text: "P(doente)×P(sadio)" }
+    answer: a
+    explanation: "Lei da probabilidade total: soma dos positivos de TODOS os caminhos (doente e sadio)."
+
+  - id: mat19-teorema-de-bayes-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat19-teorema-de-bayes]
+    statement: "No cenário do enunciado anterior (50% doentes, teste com 90% de sensibilidade e 10% de falso positivo), qual a probabilidade TOTAL de um teste dar positivo, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "0,5×0,9 + 0,5×0,1 = 0,45 + 0,05 = 0,5 = 50% (denominador de Bayes)."
+
+  - id: mat19-teorema-de-bayes-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat19-teorema-de-bayes]
+    statement: "Um teste muito acurado não garante probabilidade alta de doença diante de positivo se a doença for rara."
+    answer: true
+    explanation: "Com doença rara, os falsos positivos superam os verdadeiros: a prevalência (taxa base) domina o posterior."
+
+  - id: mat19-teorema-de-bayes-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-teorema-de-bayes]
+    statement: "Concluir P(doente|positivo) ≈ P(positivo|doente) é:"
+    options:
+      - { id: a, text: "um teorema válido" }
+      - { id: b, text: "um erro: confusão da inversa (esquecer a taxa base)" }
+      - { id: d, text: "correto quando o teste é acurado" }
+      - { id: c, text: "correto quando a doença é rara" }
+    answer: b
+    explanation: "As duas condicionais são diferentes: ignorar a prevalência é a \"falácia da confusão da inversa\"."
+
+  - id: mat19-teorema-de-bayes-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat19-teorema-de-bayes]
+    statement: "Uma doença atinge 20% da população; o teste acerta 80% dos doentes e dá falso positivo em 20% dos sadios. Diante de um positivo, a probabilidade de ser doente é quanto, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "Positivos: 16% (doentes) + 16% (sadios) = 32%; 16/32 = 50% (prevalência baixa derruba o posterior)."
+
+  - id: mat19-teorema-de-bayes-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat19-teorema-de-bayes]
+    statement: "Em Bayes, a evidência nova transforma a crença inicial (prior) em crença atualizada (posterior)."
+    answer: true
+    explanation: "Prior → verossimilhança → posterior: o Ciclo de atualização bayesiano."
+
+  - id: mat19-variaveis-aleatorias-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-variaveis-aleatorias]
+    statement: "Uma variável que associa valores numéricos aos resultados de um experimento aleatório chama-se:"
+    options:
+      - { id: a, text: "variável aleatória" }
+      - { id: d, text: "variável dependente" }
+      - { id: b, text: "parâmetro populacional" }
+      - { id: c, text: "estatística descritiva" }
+    answer: a
+    explanation: "Variável aleatória \"puxa\" o número do resultado: X(moedas) = número de caras."
+
+  - id: mat19-variaveis-aleatorias-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-variaveis-aleatorias]
+    statement: "O número de caras em 2 lançamentos de moeda é uma variável aleatória:"
+    options:
+      - { id: d, text: "contínua" }
+      - { id: a, text: "normal" }
+      - { id: c, text: "discreta" }
+      - { id: b, text: "constante" }
+    answer: c
+    explanation: "Discreta: assume valores isolados {0, 1, 2} (contáveis)."
+
+  - id: mat19-variaveis-aleatorias-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat19-variaveis-aleatorias]
+    statement: "X = número de caras em 2 moedas honestas. Qual P(X = 1), em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "2 dos 4 resultados (CK, KC) têm exatamente 1 cara: 50%."
+
+  - id: mat19-variaveis-aleatorias-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat19-variaveis-aleatorias]
+    statement: "A altura de pessoas (com casas decimais) é uma variável aleatória contínua."
+    answer: true
+    explanation: "Contínua: assume qualquer valor num intervalo (infinitos valores possíveis)."
+
+  - id: mat19-variaveis-aleatorias-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-variaveis-aleatorias]
+    statement: "O conjunto de valores possíveis de X = número de caras em 3 moedas é:"
+    options:
+      - { id: c, text: "{0, 1, 2, 3, 4}" }
+      - { id: d, text: "{0, 1, 2, 3}" }
+      - { id: a, text: "{0, 1, 2}" }
+      - { id: b, text: "{1, 2, 3}" }
+    answer: d
+    explanation: "De 0 (todas coroas) a 3 (todas caras): 4 valores inteiros."
+
+  - id: mat19-variaveis-aleatorias-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat19-variaveis-aleatorias]
+    statement: "Com X = número de caras em 2 moedas honestas, qual P(X = 0), em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "Só KK dá zero caras: 1 de 4 = 25%."
+
+  - id: mat19-variaveis-aleatorias-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-variaveis-aleatorias]
+    statement: "A distribuição de probabilidade de uma variável aleatória discreta lista:"
+    options:
+      - { id: c, text: "a média e o desvio" }
+      - { id: d, text: "apenas as probabilidades" }
+      - { id: b, text: "cada valor possível e sua probabilidade" }
+      - { id: a, text: "apenas os valores possíveis" }
+    answer: b
+    explanation: "Tabela valor→probabilidade: todos os valores com suas chances (somando 100%)."
+
+  - id: mat19-variaveis-aleatorias-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat19-variaveis-aleatorias]
+    statement: "A soma das probabilidades de todos os valores de uma variável aleatória discreta é 100%."
+    answer: true
+    explanation: "Certeza total: um dos valores sempre sai — as chances somam o evento certo (1 = 100%)."
+
+  - id: mat19-variaveis-aleatorias-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-variaveis-aleatorias]
+    statement: "Para uma variável discreta que só assume valores inteiros, P(X = 2,5) é:"
+    options:
+      - { id: c, text: "0 (valor impossível)" }
+      - { id: a, text: "0,5" }
+      - { id: d, text: "1" }
+      - { id: b, text: "indefinida" }
+    answer: c
+    explanation: "2,5 não está no conjunto de valores: a probabilidade é zero."
+
+  - id: mat19-variaveis-aleatorias-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat19-variaveis-aleatorias]
+    statement: "Com X = número de caras em 2 moedas honestas, qual P(X ≥ 1), em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 75
+    explanation: "3 de 4 resultados têm ao menos 1 cara (ou: 1 − P(X=0) = 1 − 25% = 75%)."
+
+  - id: mat19-esperanca-matematica-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-esperanca-matematica]
+    statement: "A esperança matemática (valor esperado) de uma variável aleatória é:"
+    options:
+      - { id: b, text: "a média ponderada dos seus valores pelas probabilidades" }
+      - { id: c, text: "o valor mais frequente" }
+      - { id: a, text: "a soma simples dos valores" }
+      - { id: d, text: "o valor central ordenado" }
+    answer: b
+    explanation: "E[X] = Σ x·P(x): cada valor \"pesa\" na proporção da sua chance."
+
+  - id: mat19-esperanca-matematica-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat19-esperanca-matematica]
+    statement: "X assume os valores 2, 4 e 6 com probabilidades iguais. Qual é E[X]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "(2 + 4 + 6) ÷ 3 = 4 (probabilidades iguais ⇒ média simples)."
+
+  - id: mat19-esperanca-matematica-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat19-esperanca-matematica]
+    statement: "Um jogo custa R$ 2 para jogar e paga R$ 10 com probabilidade 1/5. Qual é o prêmio esperado do jogo? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "10 × 1/5 = R$ 2 (o valor médio que o jogo devolve por jogada)."
+
+  - id: mat19-esperanca-matematica-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat19-esperanca-matematica]
+    statement: "A esperança matemática é a média de longo prazo de muitas repetições do experimento."
+    answer: true
+    explanation: "Na média de 1000 jogadas, o rendimento por jogo tende ao valor esperado (lei dos grandes números)."
+
+  - id: mat19-esperanca-matematica-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat19-esperanca-matematica]
+    statement: "X = número de caras em 2 moedas honestas. Qual é E[X]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "(0×1 + 1×2 + 2×1)/4 = 4/4 = 1 (metade de 2 lançamentos: 1 cara em média)."
+
+  - id: mat19-esperanca-matematica-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-esperanca-matematica]
+    statement: "Pela linearidade da esperança, E[X + Y] é igual a:"
+    options:
+      - { id: d, text: "E[X] − E[Y]" }
+      - { id: c, text: "E[X·Y]" }
+      - { id: a, text: "E[X] × E[Y]" }
+      - { id: b, text: "E[X] + E[Y]" }
+    answer: b
+    explanation: "A esperança é linear: soma (ou diferença) sempre, mesmo com dependência."
+
+  - id: mat19-esperanca-matematica-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat19-esperanca-matematica]
+    statement: "A esperança pode ser um valor que nunca ocorre na prática (ex.: média de 1,5 filho por família)."
+    answer: true
+    explanation: "É uma média de longo prazo: valores como 1,5 são normais como expectativa (não como resultado único)."
+
+  - id: mat19-esperanca-matematica-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat19-esperanca-matematica]
+    statement: "X assume 1 e 5 com probabilidades iguais. Qual é E[X]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "(1 + 5) ÷ 2 = 3 (ponto médio dos dois valores equiprováveis)."
+
+  - id: mat19-esperanca-matematica-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-esperanca-matematica]
+    statement: "Um jogo é chamado de \"justo\" (fair) quando:"
+    options:
+      - { id: d, text: "sua esperança é zero (nenhum lucro esperado)" }
+      - { id: b, text: "ele tem prêmio único" }
+      - { id: a, text: "sua esperança é positiva" }
+      - { id: c, text: "ele nunca é perdido" }
+    answer: d
+    explanation: "Justo = custo esperado igual prêmio esperado: E = 0 para o jogador."
+
+  - id: mat19-esperanca-matematica-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat19-esperanca-matematica]
+    statement: "X vale 10 com probabilidade 10% e 0 com probabilidade 90%. Qual é E[X]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "10 × 0,1 + 0 × 0,9 = 1."
+
+  - id: mat19-variancia-e-desvio-padrao-probabilisticos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-variancia-e-desvio-padrao-probabilisticos]
+    statement: "A variância de uma variável aleatória mede:"
+    options:
+      - { id: c, text: "a dispersão dos valores em torno da esperança" }
+      - { id: b, text: "a média dos valores" }
+      - { id: d, text: "o valor mais provável" }
+      - { id: a, text: "a probabilidade do evento certo" }
+    answer: c
+    explanation: "Quanto mais espalhados os valores em torno de E[X], maior a variância."
+
+  - id: mat19-variancia-e-desvio-padrao-probabilisticos-g02
+    type: numeric
+    difficulty: hard
+    skills: [mat19-variancia-e-desvio-padrao-probabilisticos]
+    statement: "X vale 0 ou 2 com probabilidades iguais (E[X] = 1). Qual é Var(X)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Desvios −1 e +1 → quadrados 1 e 1 → média: (1+1)/2 = 1."
+
+  - id: mat19-variancia-e-desvio-padrao-probabilisticos-g03
+    type: true_false
+    difficulty: hard
+    skills: [mat19-variancia-e-desvio-padrao-probabilisticos]
+    statement: "Var(X) = E[X²] − (E[X])²."
+    answer: true
+    explanation: "Fórmula de compactação: variância = média dos quadrados menos quadrado da média."
+
+  - id: mat19-variancia-e-desvio-padrao-probabilisticos-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat19-variancia-e-desvio-padrao-probabilisticos]
+    statement: "Se a variância de X é 9, qual é o desvio padrão de X? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "σ = √Var = √9 = 3 (mesma unidade de X)."
+
+  - id: mat19-variancia-e-desvio-padrao-probabilisticos-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-variancia-e-desvio-padrao-probabilisticos]
+    statement: "A variância de uma variável aleatória é sempre:"
+    options:
+      - { id: b, text: "igual à esperança" }
+      - { id: c, text: "maior que 1" }
+      - { id: a, text: "maior ou igual a zero" }
+      - { id: d, text: "negativa" }
+    answer: a
+    explanation: "Média de quadrados de desvios: nunca negativa (zero só quando X é constante)."
+
+  - id: mat19-variancia-e-desvio-padrao-probabilisticos-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat19-variancia-e-desvio-padrao-probabilisticos]
+    statement: "X vale 1 ou 3 com probabilidades iguais (E[X] = 2). Qual é Var(X)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Desvios −1 e +1 → quadrados 1 e 1 → (1+1)/2 = 1."
+
+  - id: mat19-variancia-e-desvio-padrao-probabilisticos-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat19-variancia-e-desvio-padrao-probabilisticos]
+    statement: "Somar uma constante a X não altera Var(X)."
+    answer: true
+    explanation: "Desvios (x + c) − (E[X] + c) são os mesmos: a dispersão não muda com deslocamento."
+
+  - id: mat19-variancia-e-desvio-padrao-probabilisticos-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-variancia-e-desvio-padrao-probabilisticos]
+    statement: "Multiplicando X por 3, Var(3X) vale:"
+    options:
+      - { id: b, text: "9 × Var(X)" }
+      - { id: a, text: "Var(X)" }
+      - { id: d, text: "3 × Var(X)" }
+      - { id: c, text: "6 × Var(X)" }
+    answer: b
+    explanation: "Var(aX) = a²Var(X): o fator sai AO QUADRADO (3² = 9)."
+
+  - id: mat19-variancia-e-desvio-padrao-probabilisticos-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat19-variancia-e-desvio-padrao-probabilisticos]
+    statement: "Para a binomial com n = 4 e p = 1/2, Var(X) = np(1−p) vale quanto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "4 × 0,5 × 0,5 = 1 (fórmula da variância binomial)."
+
+  - id: mat19-variancia-e-desvio-padrao-probabilisticos-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat19-variancia-e-desvio-padrao-probabilisticos]
+    statement: "Quanto menor o desvio padrão, mais concentrada a distribuição em torno da média."
+    answer: true
+    explanation: "Desvio pequeno = valores \"colados\" na esperança; grande = dispersão ampla."
+
+  - id: mat19-distribuicao-binomial-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-distribuicao-binomial]
+    statement: "A distribuição binomial modela experimentos com:"
+    options:
+      - { id: c, text: "eventos em intervalo de tempo contínuo" }
+      - { id: a, text: "resultados contínuos" }
+      - { id: d, text: "número fixo de ensaios independentes, dois resultados e probabilidade constante" }
+      - { id: b, text: "apenas um ensaio" }
+    answer: d
+    explanation: "Binomial: n tentativas, sucesso/fracasso, p fixo, independência (ex.: caras em n moedas)."
+
+  - id: mat19-distribuicao-binomial-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat19-distribuicao-binomial]
+    statement: "Lançando 4 moedas honestas, de quantas das 16 resultados exatamente 2 têm cara? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "C(4,2) = 6 posições para as 2 caras entre 4 lançamentos."
+
+  - id: mat19-distribuicao-binomial-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-distribuicao-binomial]
+    statement: "Na binomial, P(X = k) é dada por:"
+    options:
+      - { id: a, text: "$C(n,k) \\cdot k^p \\cdot (1-p)^{n}$" }
+      - { id: d, text: "$C(k,p) \\cdot n^{k} \\cdot (1-p)$" }
+      - { id: c, text: "$C(n,k) \\cdot p^k \\cdot (1-p)^{n-k}$" }
+      - { id: b, text: "$n^k \\cdot p^{n-k}$" }
+    answer: c
+    explanation: "Escolhe-se QUAIS ensaios são sucessos (C(n,k)) e multiplica-se as chances de cada cenário."
+
+  - id: mat19-distribuicao-binomial-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat19-distribuicao-binomial]
+    statement: "Para a binomial com n = 4 e p = 1/2, E[X] = np vale quanto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "E[X] = n·p = 4 × 0,5 = 2 sucessos em média."
+
+  - id: mat19-distribuicao-binomial-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat19-distribuicao-binomial]
+    statement: "Para a binomial com n = 8 e p = 1/2, Var(X) = np(1−p) vale quanto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "8 × 0,5 × 0,5 = 2 (a variância binomial cresce junto com n)."
+
+  - id: mat19-distribuicao-binomial-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat19-distribuicao-binomial]
+    statement: "A binomial conta o número de sucessos em n ensaios independentes com probabilidade constante."
+    answer: true
+    explanation: "Contagem de sucessos: 0, 1, ..., n — variável discreta."
+
+  - id: mat19-distribuicao-binomial-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-distribuicao-binomial]
+    statement: "Na notação da binomial, q = 1 − p representa:"
+    options:
+      - { id: b, text: "a probabilidade de sucesso" }
+      - { id: d, text: "o número de ensaios" }
+      - { id: c, text: "a probabilidade de fracasso" }
+      - { id: a, text: "a variância" }
+    answer: c
+    explanation: "p = sucesso, q = fracasso; p + q = 1 em cada ensaio."
+
+  - id: mat19-distribuicao-binomial-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat19-distribuicao-binomial]
+    statement: "Lançando 3 moedas honestas, de quantas das 8 resultados exatamente 1 tem cara? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "C(3,1) = 3 (a cara pode estar em qualquer um dos 3 lançamentos)."
+
+  - id: mat19-distribuicao-binomial-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat19-distribuicao-binomial]
+    statement: "Na binomial, a probabilidade p permanece constante em todos os ensaios."
+    answer: true
+    explanation: "Constância de p + independência: se p mudasse (sem reposição), seria outro modelo (hipergeométrica)."
+
+  - id: mat19-distribuicao-binomial-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-distribuicao-binomial]
+    statement: "Qual situação é um experimento binomial?"
+    options:
+      - { id: d, text: "medir a altura de uma pessoa" }
+      - { id: a, text: "contar acidentes numa estrada até o primeiro" }
+      - { id: b, text: "contar caras em 10 lançamentos de uma moeda" }
+      - { id: c, text: "esperar o tempo até a próxima ônibus" }
+    answer: b
+    explanation: "n fixo (10), dois resultados, p constante e independência: binomial. As outras misturam contínuas ou \"até o primeiro\" (geométrica/Poisson)."
+
+  - id: mat19-distribuicao-de-poisson-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-distribuicao-de-poisson]
+    statement: "A distribuição de Poisson modela:"
+    options:
+      - { id: a, text: "o tempo entre eventos" }
+      - { id: b, text: "o número de eventos em um intervalo fixo de tempo ou espaço" }
+      - { id: d, text: "a média de um conjunto" }
+      - { id: c, text: "apenas dois resultados" }
+    answer: b
+    explanation: "Poisson conta ocorrências (chamadas/hora, acidentes/mês); a TEMPO entre elas é exponencial."
+
+  - id: mat19-distribuicao-de-poisson-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat19-distribuicao-de-poisson]
+    statement: "Em Poisson, λ (lambda) é a taxa média de eventos por intervalo."
+    answer: true
+    explanation: "λ = média do intervalo de referência; para outro intervalo, escala com o tamanho."
+
+  - id: mat19-distribuicao-de-poisson-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat19-distribuicao-de-poisson]
+    statement: "Um centro de contato recebe em média 2 chamadas por hora. Em média, quantas chamadas ele recebe em 3 horas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "λ escala com o intervalo: 2 × 3 = 6 chamadas em média."
+
+  - id: mat19-distribuicao-de-poisson-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-distribuicao-de-poisson]
+    statement: "A média (esperança) de uma distribuição de Poisson com parâmetro λ é:"
+    options:
+      - { id: d, text: "1/λ" }
+      - { id: c, text: "λ" }
+      - { id: b, text: "λ²" }
+      - { id: a, text: "√λ" }
+    answer: c
+    explanation: "E[X] = λ e, curiosamente, Var(X) = λ também."
+
+  - id: mat19-distribuicao-de-poisson-g05
+    type: true_false
+    difficulty: hard
+    skills: [mat19-distribuicao-de-poisson]
+    statement: "Na distribuição de Poisson, a variância é igual à média (λ)."
+    answer: true
+    explanation: "Propriedade marcante: média = variância = λ (na binomial seria np e npq)."
+
+  - id: mat19-distribuicao-de-poisson-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat19-distribuicao-de-poisson]
+    statement: "Uma loja recebe em média 4 clientes por hora. Em média, quantos clientes em 2 horas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "4 × 2 = 8 clientes em média (λ proporcional ao tempo)."
+
+  - id: mat19-distribuicao-de-poisson-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat19-distribuicao-de-poisson]
+    statement: "Em um processo de Poisson, eventos em intervalos não sobrepostos são independentes."
+    answer: true
+    explanation: "Independência dos incrementos: o que acontece em 1h-2h não interfere em 2h-3h."
+
+  - id: mat19-distribuicao-de-poisson-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat19-distribuicao-de-poisson]
+    statement: "Poisson é o limite da binomial quando n é grande e p é pequeno (com np fixo)."
+    answer: true
+    explanation: "Limites raros: muitos ensaios, pouca chance cada — a \"lei dos números raros\" de Poisson."
+
+  - id: mat19-distribuicao-de-poisson-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat19-distribuicao-de-poisson]
+    statement: "Qual é uma aplicação típica de Poisson?"
+    options:
+      - { id: d, text: "nota média de uma prova" }
+      - { id: a, text: "número de acidentes por mês em um trecho de rodovia" }
+      - { id: b, text: "probabilidade de cara em uma moeda" }
+      - { id: c, text: "altura média de uma turma" }
+    answer: a
+    explanation: "Contagem de eventos raros em intervalo fixo: acidentes, chamadas, chegadas, erros de digitação."
+
+  - id: mat19-distribuicao-de-poisson-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat19-distribuicao-de-poisson]
+    statement: "Em Poisson, P(X = k) > 0 para todo inteiro k ≥ 0."
+    answer: true
+    explanation: "Qualquer contagem é possível (0, 1, 2, ...): todos os termos da fórmula são positivos."
+
+  - id: mat19-distribuicao-exponencial-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-distribuicao-exponencial]
+    statement: "A distribuição exponencial modela:"
+    options:
+      - { id: c, text: "o número de eventos por hora" }
+      - { id: a, text: "o tempo entre eventos de um processo de Poisson" }
+      - { id: b, text: "apenas resultados discretos" }
+      - { id: d, text: "a média amostral" }
+    answer: a
+    explanation: "Poisson conta eventos; a exponencial mede o TEMPO até o próximo (espera entre chegadas)."
+
+  - id: mat19-distribuicao-exponencial-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat19-distribuicao-exponencial]
+    statement: "A distribuição exponencial é contínua."
+    answer: true
+    explanation: "Tempo assume qualquer valor ≥ 0: variável contínua (diferente da contagem de Poisson)."
+
+  - id: mat19-distribuicao-exponencial-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat19-distribuicao-exponencial]
+    statement: "Eventos seguem taxa λ = 0,2 por minuto. Qual é o tempo MÉDIO entre eventos, em minutos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Média = 1/λ = 1/0,2 = 5 minutos entre eventos."
+
+  - id: mat19-distribuicao-exponencial-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-distribuicao-exponencial]
+    statement: "A média da distribuição exponencial com taxa λ é:"
+    options:
+      - { id: d, text: "$\\lambda^2$" }
+      - { id: b, text: "$\\lambda$" }
+      - { id: c, text: "$1/\\lambda$" }
+      - { id: a, text: "$\\sqrt{\\lambda}$" }
+    answer: c
+    explanation: "E[X] = 1/λ: taxa alta ⇒ espera curta (e vice-versa)."
+
+  - id: mat19-distribuicao-exponencial-g05
+    type: true_false
+    difficulty: hard
+    skills: [mat19-distribuicao-exponencial]
+    statement: "A distribuição exponencial é \"memoryless\" (sem memória)."
+    answer: true
+    explanation: "O tempo já decorrido não altera a espera restante: a próxima ocorrência \"esquece\" o passado."
+
+  - id: mat19-distribuicao-exponencial-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-distribuicao-exponencial]
+    statement: "\"Sem memória\" significa que:"
+    options:
+      - { id: c, text: "o processo nunca se repete" }
+      - { id: a, text: "os eventos são dependentes" }
+      - { id: b, text: "a média é sempre zero" }
+      - { id: d, text: "a probabilidade de esperar mais um tempo t não depende do tempo já decorrido" }
+    answer: d
+    explanation: "Já esperou 10 min? A chance de aguardar mais 5 é a mesma de quem acabou de chegar."
+
+  - id: mat19-distribuicao-exponencial-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat19-distribuicao-exponencial]
+    statement: "Com taxa λ = 1/4 por hora, qual o tempo médio de espera, em horas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "1/λ = 1/(1/4) = 4 horas em média entre eventos."
+
+  - id: mat19-distribuicao-exponencial-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat19-distribuicao-exponencial]
+    statement: "Quanto maior a taxa λ, menor o tempo médio entre eventos."
+    answer: true
+    explanation: "Média = 1/λ: λ alto ⇒ eventos frequentes ⇒ esperas curtas."
+
+  - id: mat19-distribuicao-exponencial-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-distribuicao-exponencial]
+    statement: "Ônibus passam segundo um processo de Poisson com intervalo médio de 10 minutos. O tempo até o próximo ônibus segue distribuição:"
+    options:
+      - { id: b, text: "binomial" }
+      - { id: c, text: "normal" }
+      - { id: d, text: "exponencial" }
+      - { id: a, text: "uniforme" }
+    answer: d
+    explanation: "Tempo até o próximo evento de Poisson = exponencial (média 10 min)."
+
+  - id: mat19-distribuicao-exponencial-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat19-distribuicao-exponencial]
+    statement: "Para uma variável contínua como a exponencial, P(X = valor exato) = 0."
+    answer: true
+    explanation: "Em contínuas, probabilidade é ÁREA: um ponto exato tem área zero; falamos em probabilidade de intervalo."
+
+  - id: mat19-processos-estocasticos-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-processos-estocasticos]
+    statement: "Um processo estocástico é:"
+    options:
+      - { id: d, text: "uma sequência determinística de números" }
+      - { id: c, text: "um único experimento aleatório" }
+      - { id: b, text: "uma distribuição normal" }
+      - { id: a, text: "uma família de variáveis aleatórias indexadas pelo tempo" }
+    answer: a
+    explanation: "Evolução probabilística no tempo: cada instante carrega sua variável aleatória."
+
+  - id: mat19-processos-estocasticos-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-processos-estocasticos]
+    statement: "Em uma cadeia de Markov, o próximo estado depende:"
+    options:
+      - { id: c, text: "apenas do estado inicial" }
+      - { id: b, text: "de nenhum estado" }
+      - { id: a, text: "de todo o histórico" }
+      - { id: d, text: "apenas do estado atual" }
+    answer: d
+    explanation: "Propriedade de Markov: o presente resume tudo — o passado não adiciona informação."
+
+  - id: mat19-processos-estocasticos-g03
+    type: true_false
+    difficulty: hard
+    skills: [mat19-processos-estocasticos]
+    statement: "A propriedade de Markov afirma que, dado o estado presente, o futuro é independente do passado."
+    answer: true
+    explanation: "É a definição de Markov: P(futuro | presente, passado) = P(futuro | presente)."
+
+  - id: mat19-processos-estocasticos-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-processos-estocasticos]
+    statement: "Passeio aleatório (random walk) em que o ponto salta ±1 a cada passo é exemplo de:"
+    options:
+      - { id: b, text: "distribuição uniforme" }
+      - { id: c, text: "sequência aritmética" }
+      - { id: d, text: "processo estocástico" }
+      - { id: a, text: "função determinística" }
+    answer: d
+    explanation: "Cada passo é sorteado: trajetória aleatória — modelo clássico do movimento de partículas e de preços."
+
+  - id: mat19-processos-estocasticos-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat19-processos-estocasticos]
+    statement: "Um processo de Poisson conta eventos que chegam ao longo do tempo."
+    answer: true
+    explanation: "Chegadas (chamadas, clientes, acidentes) num fluxo no tempo: o processo de Poisson."
+
+  - id: mat19-processos-estocasticos-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-processos-estocasticos]
+    statement: "Numa cadeia de Markov, as chances de ir de um estado a outro formam:"
+    options:
+      - { id: a, text: "uma regressão linear" }
+      - { id: d, text: "um histograma" }
+      - { id: b, text: "uma matriz de transição" }
+      - { id: c, text: "um diagrama de Venn" }
+    answer: b
+    explanation: "Matriz estocástica: linha = estado atual, coluna = próximo, cada linha soma 1."
+
+  - id: mat19-processos-estocasticos-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat19-processos-estocasticos]
+    statement: "Os estados de uma cadeia de Markov podem ser discretos ou contínuos."
+    answer: true
+    explanation: "Cadeia de Markov com estados discretos (clima) ou processo com estados contínuos (movimento browniano)."
+
+  - id: mat19-processos-estocasticos-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat19-processos-estocasticos]
+    statement: "A teoria das filas (espera em bancos, caixas e chamadas) pertence ao estudo de:"
+    options:
+      - { id: c, text: "processos estocásticos" }
+      - { id: a, text: "números complexos" }
+      - { id: b, text: "geometria analítica" }
+      - { id: d, text: "lógica matemática" }
+    answer: c
+    explanation: "Chegadas aleatórias + serviço aleatório = filas (modelos de Markov/Poisson)."
+
+  - id: mat19-processos-estocasticos-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat19-processos-estocasticos]
+    statement: "No passeio aleatório simples, cada passo é independente dos anteriores."
+    answer: true
+    explanation: "Passos independentes e identicamente distribuídos: a trajetória é sorteio a cada passo."
+
+  - id: mat19-processos-estocasticos-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat19-processos-estocasticos]
+    statement: "O movimento browniano (partículas em suspensão) foi historicamente o primeiro processo estocástico estudado por:"
+    options:
+      - { id: a, text: "Bachelier e Einstein" }
+      - { id: d, text: "Gauss e Laplace apenas" }
+      - { id: b, text: "Fermat e Pascal" }
+      - { id: c, text: "Markov e Chebyshev" }
+    answer: a
+    explanation: "1900 (Bachelier) e 1905 (Einstein): difusão de partículas — marco dos processos estocásticos."

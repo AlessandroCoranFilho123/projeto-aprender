@@ -1,0 +1,1510 @@
+questions:
+  - id: mat25-antiderivadas-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat25-antiderivadas]
+    statement: "Uma antiderivada (primitiva) de f é uma função F tal que:"
+    options:
+      - { id: d, text: "F'(x) = f'(x)" }
+      - { id: a, text: "F(x) = f'(x)" }
+      - { id: c, text: "F(x) = f(x)²" }
+      - { id: b, text: "F'(x) = f(x)" }
+    answer: b
+    explanation: "Antiderivar \"desfaz\" derivar: a primitiva de f é quem deriva em f."
+
+  - id: mat25-antiderivadas-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat25-antiderivadas]
+    statement: "Uma antiderivada de 2x é:"
+    options:
+      - { id: a, text: "$x^2$" }
+      - { id: c, text: "$2x^2$" }
+      - { id: d, text: "$x$" }
+      - { id: b, text: "$2$" }
+    answer: a
+    explanation: "(x²)' = 2x: a primitiva de 2x é x² (+ C)."
+
+  - id: mat25-antiderivadas-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat25-antiderivadas]
+    statement: "Uma antiderivada de 3x² é:"
+    options:
+      - { id: c, text: "$6x$" }
+      - { id: a, text: "$3x^3$" }
+      - { id: d, text: "$x^3$" }
+      - { id: b, text: "$x^2$" }
+    answer: d
+    explanation: "(x³)' = 3x²: sobe o expoente e divide pelo novo expoente."
+
+  - id: mat25-antiderivadas-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat25-antiderivadas]
+    statement: "As antiderivadas de uma função formam uma família que difere por uma constante C."
+    answer: true
+    explanation: "(x²)' = (x²+5)' = 2x: somar constante não muda a derivada — daí o \"+ C\"."
+
+  - id: mat25-antiderivadas-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-antiderivadas]
+    statement: "A família de todas as antiderivadas de f é escrita como:"
+    options:
+      - { id: c, text: "$f(x) + F(x)$" }
+      - { id: d, text: "$F'(x) + C$" }
+      - { id: a, text: "$F(x) + C$" }
+      - { id: b, text: "$C \\cdot f(x)$" }
+    answer: a
+    explanation: "F é UMA primitiva; C percorre todas as outras (translações verticais da curva)."
+
+  - id: mat25-antiderivadas-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat25-antiderivadas]
+    statement: "F(x) = x² é uma antiderivada de f. Quanto vale f(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "f = F' = 2x → f(3) = 6."
+
+  - id: mat25-antiderivadas-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat25-antiderivadas]
+    statement: "Uma antiderivada de 1 (função constante) é:"
+    options:
+      - { id: d, text: "$0$" }
+      - { id: c, text: "$1$" }
+      - { id: b, text: "$\\frac{1}{2}x^2$" }
+      - { id: a, text: "$x$" }
+    answer: a
+    explanation: "(x)' = 1: a primitiva de 1 é x (+ C)."
+
+  - id: mat25-antiderivadas-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat25-antiderivadas]
+    statement: "Derivar e antiderrivar são operações inversas."
+    answer: true
+    explanation: "Derivar mata o C; antiderrivar traz o C de volta — operações espelhadas."
+
+  - id: mat25-antiderivadas-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-antiderivadas]
+    statement: "Uma antiderivada de cos x é:"
+    options:
+      - { id: c, text: "$-\\sin x$" }
+      - { id: a, text: "$\\cos x$" }
+      - { id: d, text: "$\\sin x$" }
+      - { id: b, text: "$-\\cos x$" }
+    answer: d
+    explanation: "(sen x)' = cos x: a primitiva de cos é sen (+ C)."
+
+  - id: mat25-antiderivadas-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat25-antiderivadas]
+    statement: "F(x) = x³ − x é uma antiderivada de f. Quanto vale f(1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "f = F' = 3x² − 1 → f(1) = 3 − 1 = 2."
+
+  - id: mat25-integrais-indefinidas-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat25-integrais-indefinidas]
+    statement: "$\\int x^2\\,dx$ é igual a:"
+    options:
+      - { id: c, text: "$\\frac{x^3}{3}$" }
+      - { id: a, text: "$2x + C$" }
+      - { id: d, text: "$\\frac{x^3}{3} + C$" }
+      - { id: b, text: "$x^3 + C$" }
+    answer: d
+    explanation: "Regra da potência invertida: sobe o expoente (3) e divide por ele, mais C."
+
+  - id: mat25-integrais-indefinidas-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat25-integrais-indefinidas]
+    statement: "$\\int 2x\\,dx$ é igual a:"
+    options:
+      - { id: d, text: "$x^2 + C$" }
+      - { id: a, text: "$2x^2 + C$" }
+      - { id: b, text: "$x + C$" }
+      - { id: c, text: "$2 + C$" }
+    answer: d
+    explanation: "Primitiva de 2x é x² (confira: (x²)' = 2x)."
+
+  - id: mat25-integrais-indefinidas-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-indefinidas]
+    statement: "$\\int (2x + 1)\\,dx$ é igual a:"
+    options:
+      - { id: a, text: "$x^2 + 1 + C$" }
+      - { id: b, text: "$x^2 + x + C$" }
+      - { id: c, text: "$2x^2 + x + C$" }
+      - { id: d, text: "$2 + C$" }
+    answer: b
+    explanation: "Integral distribui na soma: x² + x (+ C)."
+
+  - id: mat25-integrais-indefinidas-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-indefinidas]
+    statement: "Uma integral indefinida representa uma FAMÍLIA de funções (que diferem por uma constante)."
+    answer: true
+    explanation: "Sem limites, não há um número: há todas as curvas, translações verticais uma da outra."
+
+  - id: mat25-integrais-indefinidas-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat25-integrais-indefinidas]
+    statement: "$\\int 3x^2\\,dx$ é igual a:"
+    options:
+      - { id: a, text: "$\\frac{x^3}{3} + C$" }
+      - { id: b, text: "$6x + C$" }
+      - { id: c, text: "$3x^3 + C$" }
+      - { id: d, text: "$x^3 + C$" }
+    answer: d
+    explanation: "Sobe o expoente a 3 e divide por 3: x³ (+ C) — o 3 cancela."
+
+  - id: mat25-integrais-indefinidas-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-indefinidas]
+    statement: "$\\int x^3\\,dx$ é igual a:"
+    options:
+      - { id: d, text: "$\\frac{x^4}{4}$" }
+      - { id: b, text: "$3x^2 + C$" }
+      - { id: c, text: "$\\frac{x^4}{4} + C$" }
+      - { id: a, text: "$x^4 + C$" }
+    answer: c
+    explanation: "Expoente 3 → 4, divide por 4, mais C."
+
+  - id: mat25-integrais-indefinidas-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-indefinidas]
+    statement: "A constante multiplicativa sai da integral: ∫k·f(x) dx = k∫f(x) dx."
+    answer: true
+    explanation: "Linearidade: somas separam e constantes saem — a base de todo cálculo integral."
+
+  - id: mat25-integrais-indefinidas-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-indefinidas]
+    statement: "$\\int (3x^2 + 2x)\\,dx$ é igual a:"
+    options:
+      - { id: b, text: "$x^3 + x + C$" }
+      - { id: d, text: "$x^3 + x^2 + C$" }
+      - { id: a, text: "$x^2 + x^2 + C$" }
+      - { id: c, text: "$3x^3 + 2x^2 + C$" }
+    answer: d
+    explanation: "Potência a potência: 3x² → x³; 2x → x²; mais C."
+
+  - id: mat25-integrais-indefinidas-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat25-integrais-indefinidas]
+    statement: "Na notação de integrais indefinidas, a constante de integração é representada por:"
+    options:
+      - { id: a, text: "$D$" }
+      - { id: d, text: "$C$" }
+      - { id: b, text: "não se usa constante" }
+      - { id: c, text: "$K$ apenas" }
+    answer: d
+    explanation: "O \"+ C\" marca a família infinita de primitivas."
+
+  - id: mat25-integrais-indefinidas-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat25-integrais-indefinidas]
+    statement: "$\\int x\\,dx = \\frac{x^2}{2} + C$."
+    answer: true
+    explanation: "(x²/2)' = x: confere pela derivada."
+
+  - id: mat25-integrais-definidas-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat25-integrais-definidas]
+    statement: "Qual é o valor de $\\int_0^2 3x^2\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Primitiva x³: F(2) − F(0) = 8 − 0 = 8."
+
+  - id: mat25-integrais-definidas-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat25-integrais-definidas]
+    statement: "Qual é o valor de $\\int_0^1 (3x^2 + 2x)\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Primitiva x³ + x²: em 1 dá 1 + 1 = 2; em 0 dá 0."
+
+  - id: mat25-integrais-definidas-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat25-integrais-definidas]
+    statement: "Qual é o valor de $\\int_0^3 2x\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "Primitiva x²: 3² − 0² = 9."
+
+  - id: mat25-integrais-definidas-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat25-integrais-definidas]
+    statement: "Qual é o valor de $\\int_1^2 2x\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Primitiva x²: 2² − 1² = 4 − 1 = 3."
+
+  - id: mat25-integrais-definidas-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat25-integrais-definidas]
+    statement: "Uma integral definida com limites numéricos resulta em um NÚMERO (não em uma família de funções)."
+    answer: true
+    explanation: "Os limites \"consomem\" o C: F(b) − F(a) é um valor único (uma área assinada)."
+
+  - id: mat25-integrais-definidas-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat25-integrais-definidas]
+    statement: "Qual é o valor de $\\int_0^1 6x^2\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Primitiva 2x³: 2×1 − 0 = 2."
+
+  - id: mat25-integrais-definidas-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-definidas]
+    statement: "Geometricamente, $\\int_a^b f(x)\\,dx$ (com f ≥ 0) representa:"
+    options:
+      - { id: a, text: "a inclinação da reta secante" }
+      - { id: d, text: "o perímetro da curva" }
+      - { id: c, text: "o volume do sólido" }
+      - { id: b, text: "a área sob a curva de f entre a e b" }
+    answer: b
+    explanation: "Integral definida = área (assinada) entre a curva e o eixo x."
+
+  - id: mat25-integrais-definidas-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat25-integrais-definidas]
+    statement: "Qual é o valor de $\\int_0^2 (2x + 3)\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Primitiva x² + 3x: em 2 dá 4 + 6 = 10."
+
+  - id: mat25-integrais-definidas-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-definidas]
+    statement: "Para qualquer função integrável, $\\int_a^a f(x)\\,dx = 0$ (limites iguais)."
+    answer: true
+    explanation: "Sem intervalo não há área: F(a) − F(a) = 0 sempre."
+
+  - id: mat25-integrais-definidas-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat25-integrais-definidas]
+    statement: "Qual é o valor de $\\int_0^4 x\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Primitiva x²/2: 16/2 − 0 = 8 (área do triângulo de base 4 e altura 4)."
+
+  - id: mat25-teorema-fundamental-do-calculo-g01
+    type: true_false
+    difficulty: medium
+    skills: [mat25-teorema-fundamental-do-calculo]
+    statement: "O teorema fundamental do cálculo liga derivação e integração como operações inversas."
+    answer: true
+    explanation: "É a \"ponte\" do cálculo: integrar calcula áreas; derivar calcula taxas — e uma desfaz a outra."
+
+  - id: mat25-teorema-fundamental-do-calculo-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-teorema-fundamental-do-calculo]
+    statement: "Se F é uma primitiva de f, então $\\int_a^b f(x)\\,dx$ é igual a:"
+    options:
+      - { id: c, text: "$F(b) + F(a)$" }
+      - { id: d, text: "$F(b) - F(a)$" }
+      - { id: a, text: "$F'(b) - F'(a)$" }
+      - { id: b, text: "$F(a) - F(b)$" }
+    answer: d
+    explanation: "Regra de Barrow: avalia a primitiva nos limites e subtrai (alta menos baixa)."
+
+  - id: mat25-teorema-fundamental-do-calculo-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-teorema-fundamental-do-calculo]
+    statement: "Pelo teorema fundamental, $\\frac{d}{dx}\\int_0^x t^2\\,dt$ é igual a:"
+    options:
+      - { id: a, text: "$\\frac{x^3}{3}$" }
+      - { id: c, text: "$t^2$" }
+      - { id: b, text: "$2x$" }
+      - { id: d, text: "$x^2$" }
+    answer: d
+    explanation: "Derivar a integral com limite variável DEVOLVE o integrando no limite: x²."
+
+  - id: mat25-teorema-fundamental-do-calculo-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat25-teorema-fundamental-do-calculo]
+    statement: "Com a primitiva F(x) = x³, qual é $\\int_0^2 3x^2\\,dx = F(2) - F(0)$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "8 − 0 = 8 (mesmo resultado da regra de Barrow)."
+
+  - id: mat25-teorema-fundamental-do-calculo-g05
+    type: true_false
+    difficulty: hard
+    skills: [mat25-teorema-fundamental-do-calculo]
+    statement: "A derivada da integral de f de a até x devolve f(x) (onde f é contínua)."
+    answer: true
+    explanation: "Primeira parte do TFC: derivar a integral com limite superior x devolve o integrando em x — a integral \"desfeita\" pela derivada."
+
+  - id: mat25-teorema-fundamental-do-calculo-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-teorema-fundamental-do-calculo]
+    statement: "$\\int_0^x \\cos t\\,dt$ é igual a:"
+    options:
+      - { id: a, text: "$-\\sin x$" }
+      - { id: d, text: "$\\sin x + C$" }
+      - { id: b, text: "$\\cos x$" }
+      - { id: c, text: "$\\sin x$" }
+    answer: c
+    explanation: "Primitiva de cos é sen; em 0 vale 0: sen x − sen 0 = sen x."
+
+  - id: mat25-teorema-fundamental-do-calculo-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat25-teorema-fundamental-do-calculo]
+    statement: "Com F(x) = x², qual é $\\int_0^3 2x\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "Primitiva x²: F(3) − F(0) = 9 − 0 = 9 (regra de Barrow)."
+
+  - id: mat25-teorema-fundamental-do-calculo-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat25-teorema-fundamental-do-calculo]
+    statement: "Integração \"desfaz\" derivação — e vice-versa, a menos de uma constante."
+    answer: true
+    explanation: "Derivar depois de integrar devolve f; integrar depois de derivar devolve f + C."
+
+  - id: mat25-teorema-fundamental-do-calculo-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-teorema-fundamental-do-calculo]
+    statement: "$\\frac{d}{dx}\\int_1^x e^t\\,dt$ é igual a:"
+    options:
+      - { id: a, text: "$e^x - e$" }
+      - { id: d, text: "$e$" }
+      - { id: c, text: "$e^x$" }
+      - { id: b, text: "$e^{x} + C$" }
+    answer: c
+    explanation: "O TFC devolve o integrando avaliado no limite superior: $e^x$ (a constante some na derivada)."
+
+  - id: mat25-teorema-fundamental-do-calculo-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat25-teorema-fundamental-do-calculo]
+    statement: "Qual é o valor de $\\int_0^1 (2x + 1)\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Primitiva x² + x: em 1 dá 1 + 1 = 2."
+
+  - id: mat25-tecnicas-de-integracao-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-tecnicas-de-integracao]
+    statement: "A integração por substituição é o processo reverso de:"
+    options:
+      - { id: d, text: "a regra da cadeia (derivação)" }
+      - { id: c, text: "a regra do quociente" }
+      - { id: b, text: "a regra da potência" }
+      - { id: a, text: "a regra do produto" }
+    answer: d
+    explanation: "Se (f(g(x)))' = f'(g(x))·g'(x), então ∫f'(g(x))·g'(x) dx = f(g(x)) + C: a substituição \"desfaz\" a cadeia."
+
+  - id: mat25-tecnicas-de-integracao-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-tecnicas-de-integracao]
+    statement: "Com a substituição u = x², $\\int 2x\\cos(x^2)\\,dx$ resulta em:"
+    options:
+      - { id: d, text: "$2\\sin(x^2) + C$" }
+      - { id: c, text: "$\\cos(x^2) + C$" }
+      - { id: a, text: "$-\\sin(x^2) + C$" }
+      - { id: b, text: "$\\sin(x^2) + C$" }
+    answer: b
+    explanation: "du = 2x dx encaixa exato: ∫cos(u) du = sen(u) + C = sen(x²) + C."
+
+  - id: mat25-tecnicas-de-integracao-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-tecnicas-de-integracao]
+    statement: "A integração por partes baseia-se na derivada de:"
+    options:
+      - { id: c, text: "uma soma (u+v)' = u' + v'" }
+      - { id: d, text: "um quociente" }
+      - { id: a, text: "um produto (uv)' = u'v + uv'" }
+      - { id: b, text: "uma cadeia" }
+    answer: a
+    explanation: "Reorganizando: ∫u dv = uv − ∫v du (a fórmula das partes)."
+
+  - id: mat25-tecnicas-de-integracao-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-tecnicas-de-integracao]
+    statement: "$\\int x e^x\\,dx$ (por partes com u = x) é igual a:"
+    options:
+      - { id: d, text: "$\\frac{x^2}{2}e^x + C$" }
+      - { id: b, text: "$xe^x - e^x + C$" }
+      - { id: a, text: "$e^x + C$" }
+      - { id: c, text: "$xe^x + e^x + C$" }
+    answer: b
+    explanation: "Com u = x e dv = $e^x\\,dx$: uv − ∫v du = $xe^x - e^x + C$ (a parte polinomial deriva para 1)."
+
+  - id: mat25-tecnicas-de-integracao-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat25-tecnicas-de-integracao]
+    statement: "A fórmula da integração por partes é ∫u dv = uv − ∫v du."
+    answer: true
+    explanation: "Veio de (uv)' = u'v + uv' reorganizada e integrada."
+
+  - id: mat25-tecnicas-de-integracao-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-tecnicas-de-integracao]
+    statement: "Frações parciais são usadas para integrar:"
+    options:
+      - { id: b, text: "funções racionais (quocientes de polinômios)" }
+      - { id: a, text: "funções exponenciais apenas" }
+      - { id: c, text: "funções trigonométricas apenas" }
+      - { id: d, text: "funções constantes" }
+    answer: b
+    explanation: "Decompor 1/(x²−1) em frações simples torna cada parcela integrável na hora (logaritmo de cada fração)."
+
+  - id: mat25-tecnicas-de-integracao-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-tecnicas-de-integracao]
+    statement: "Para integrar $\\frac{1}{x^2 - 1}$, a primeira etapa é:"
+    options:
+      - { id: c, text: "integrar por partes" }
+      - { id: b, text: "substituir u = x²" }
+      - { id: d, text: "decompor em frações parciais" }
+      - { id: a, text: "aplicar a regra do trapézio" }
+    answer: d
+    explanation: "x² − 1 = (x−1)(x+1): 1/((x−1)(x+1)) = A/(x−1) + B/(x+1)."
+
+  - id: mat25-tecnicas-de-integracao-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat25-tecnicas-de-integracao]
+    statement: "Em $\\int x e^x\\,dx$, escolher u = x simplifica a integral (a parte polinomial \"deriva para fora\")."
+    answer: true
+    explanation: "u = x deriva em 1 (mais simples); u = $e^x$ não ajudaria (continua complicando)."
+
+  - id: mat25-tecnicas-de-integracao-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-tecnicas-de-integracao]
+    statement: "Com u = sen x, $\\int \\sin x \\cos x\\,dx$ resulta em:"
+    options:
+      - { id: b, text: "$-\\frac{\\sin^2 x}{2} + C$" }
+      - { id: c, text: "$\\sin x \\cos x + C$" }
+      - { id: a, text: "$\\frac{\\sin^2 x}{2} + C$" }
+      - { id: d, text: "$\\frac{\\cos^2 x}{2} + C$" }
+    answer: a
+    explanation: "du = cos x dx: ∫u du = u²/2 + C = sen²(x)/2 + C."
+
+  - id: mat25-tecnicas-de-integracao-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat25-tecnicas-de-integracao]
+    statement: "Na substituição u = g(x), é necessário trocar também dx por g'(x) dx."
+    answer: true
+    explanation: "A substituição completa: u = g(x) E dx = du/g'(x) — sem a troca, a integral não fecha."
+
+  - id: mat25-integrais-trigonometricas-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-trigonometricas]
+    statement: "$\\int \\sin x\\,dx$ é igual a:"
+    options:
+      - { id: d, text: "$-\\cos x + C$" }
+      - { id: b, text: "$\\sin x + C$" }
+      - { id: a, text: "$\\cos x + C$" }
+      - { id: c, text: "$-\\sin x + C$" }
+    answer: d
+    explanation: "Derivando: (−cos x)' = sen x ✓ (o sinal negativo é a marca do seno)."
+
+  - id: mat25-integrais-trigonometricas-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-trigonometricas]
+    statement: "$\\int \\cos x\\,dx$ é igual a:"
+    options:
+      - { id: c, text: "$-\\sin x + C$" }
+      - { id: d, text: "$\\cos x + C$" }
+      - { id: a, text: "$\\sin x + C$" }
+      - { id: b, text: "$\\tan x + C$" }
+    answer: a
+    explanation: "(sen x)' = cos x: a primitiva de cos é sen, sem sinal negativo."
+
+  - id: mat25-integrais-trigonometricas-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat25-integrais-trigonometricas]
+    statement: "Qual é o valor de $\\int_0^{\\pi} \\sin x\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Primitiva −cos x: (−cos π) − (−cos 0) = 1 + 1 = 2 (área de um arco da senoide)."
+
+  - id: mat25-integrais-trigonometricas-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat25-integrais-trigonometricas]
+    statement: "Qual é o valor de $\\int_0^{\\pi/2} \\cos x\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Primitiva sen x: sen(π/2) − sen 0 = 1 − 0 = 1."
+
+  - id: mat25-integrais-trigonometricas-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-trigonometricas]
+    statement: "A primitiva de cos x é menos sen x."
+    answer: false
+    explanation: "Cuidado com o sinal: (sen x)' = +cos x, então ∫cos = +sen; quem tem −cos é a primitiva de SEN x."
+
+  - id: mat25-integrais-trigonometricas-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-integrais-trigonometricas]
+    statement: "Para integrar potências pares como $\\int \\sin^2 x\\,dx$, usa-se:"
+    options:
+      - { id: a, text: "integração por partes simples" }
+      - { id: b, text: "a fórmula do arco metade (redução de potência)" }
+      - { id: d, text: "frações parciais" }
+      - { id: c, text: "substituição u = sen²x" }
+    answer: b
+    explanation: "sen²x = (1 − cos 2x)/2: o expoente vira coseno do dobro — integrável na hora."
+
+  - id: mat25-integrais-trigonometricas-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-integrais-trigonometricas]
+    statement: "$\\int \\sec^2 x\\,dx$ é igual a:"
+    options:
+      - { id: a, text: "$\\tan x + C$" }
+      - { id: d, text: "$\\sec x + C$" }
+      - { id: b, text: "$-\\cot x + C$" }
+      - { id: c, text: "$\\sin x + C$" }
+    answer: a
+    explanation: "(tan x)' = sec² x: é uma das primitivas \"decoreba\" do cálculo."
+
+  - id: mat25-integrais-trigonometricas-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-trigonometricas]
+    statement: "$\\int_0^{\\pi} \\sin x\\,dx = 2$ (a área de um arco completo da senoide)."
+    answer: true
+    explanation: "O arco de 0 a π fica acima do eixo: área 2 (calculada via primitiva −cos x)."
+
+  - id: mat25-integrais-trigonometricas-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-integrais-trigonometricas]
+    statement: "$\\int \\frac{1}{1 + x^2}\\,dx$ é igual a:"
+    options:
+      - { id: d, text: "$\\ln|1 + x^2| + C$" }
+      - { id: a, text: "$\\arcsin x + C$" }
+      - { id: c, text: "$\\arctan x + C$" }
+      - { id: b, text: "$\\frac{1}{2}\\ln x + C$" }
+    answer: c
+    explanation: "Primitiva clássica do arco-tangente (derivar arctan devolve 1/(1+x²))."
+
+  - id: mat25-integrais-trigonometricas-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-trigonometricas]
+    statement: "$\\int \\cos(2x)\\,dx = \\frac{\\sin(2x)}{2} + C$."
+    answer: true
+    explanation: "Cadeia reversa: derivar sen(2x)/2 devolve cos(2x) ✓."
+
+  - id: mat25-integrais-improprias-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-improprias]
+    statement: "Uma integral imprópria é aquela que possui:"
+    options:
+      - { id: c, text: "função par" }
+      - { id: d, text: "limite infinito ou integrando descontínuo no intervalo" }
+      - { id: a, text: "integrando constante" }
+      - { id: b, text: "limites numéricos quaisquer" }
+    answer: d
+    explanation: "Os dois tipos: limites no infinito OU descontinuidade (assíntota) dentro do intervalo."
+
+  - id: mat25-integrais-improprias-g02
+    type: numeric
+    difficulty: hard
+    skills: [mat25-integrais-improprias]
+    statement: "Qual é o valor de $\\int_1^{\\infty} \\frac{1}{x^2}\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Primitiva −1/x: limite em ∞ dá 0, menos (−1/1) = 1 — converge para 1."
+
+  - id: mat25-integrais-improprias-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-integrais-improprias]
+    statement: "$\\int_1^{\\infty} \\frac{1}{x}\\,dx$ é:"
+    options:
+      - { id: c, text: "igual a ln 1" }
+      - { id: d, text: "igual a 0" }
+      - { id: b, text: "divergente" }
+      - { id: a, text: "igual a 1" }
+    answer: b
+    explanation: "Primitiva ln x: ln(∞) − ln(1) = ∞ — o \"1/x\" decai devagar demais (p = 1 não basta)."
+
+  - id: mat25-integrais-improprias-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-improprias]
+    statement: "Uma integral imprópria CONVERGENTE tem valor finito."
+    answer: true
+    explanation: "Convergir = o limite das integrais parciais existe e é finito; divergir = explode."
+
+  - id: mat25-integrais-improprias-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-integrais-improprias]
+    statement: "$\\int_1^{\\infty} \\frac{1}{x^p}\\,dx$ converge quando:"
+    options:
+      - { id: c, text: "p > 1" }
+      - { id: a, text: "p = 1" }
+      - { id: d, text: "p < 1" }
+      - { id: b, text: "para todo p" }
+    answer: c
+    explanation: "Critério do p-integral: p > 1 converge (decai rápido); p ≤ 1 diverge."
+
+  - id: mat25-integrais-improprias-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat25-integrais-improprias]
+    statement: "Qual é o valor de $\\int_0^1 \\frac{1}{\\sqrt{x}}\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Primitiva 2√x: 2√1 − 2√0 = 2 (descontinuidade em 0, mas a área converge)."
+
+  - id: mat25-integrais-improprias-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-improprias]
+    statement: "Convergência de uma integral imprópria significa que:"
+    options:
+      - { id: b, text: "o limite das integrais parciais existe e é finito" }
+      - { id: c, text: "a função é contínua" }
+      - { id: a, text: "os limites são iguais" }
+      - { id: d, text: "a área é negativa" }
+    answer: b
+    explanation: "Impróprias são limites: converge quando o limite existe (finito)."
+
+  - id: mat25-integrais-improprias-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat25-integrais-improprias]
+    statement: "Uma integral com assíntota vertical dentro do intervalo pode convergir."
+    answer: true
+    explanation: "Exemplo: ∫₀¹ 1/√x dx = 2 — perto de 0 a função explode, mas a área total é finita."
+
+  - id: mat25-integrais-improprias-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-integrais-improprias]
+    statement: "$\\int_0^{\\infty} e^{-x}\\,dx$ é igual a:"
+    options:
+      - { id: d, text: "$\\infty$" }
+      - { id: c, text: "$e$" }
+      - { id: a, text: "$0$" }
+      - { id: b, text: "$1$" }
+    answer: b
+    explanation: "Primitiva −e^(−x): em ∞ vale 0, menos (−1) = 1 (a exponencial decai rápido o bastante)."
+
+  - id: mat25-integrais-improprias-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-improprias]
+    statement: "$\\int_1^{\\infty} \\frac{1}{x^2}\\,dx = 1$: limite infinito, área total finita."
+    answer: true
+    explanation: "Converge por p = 2 > 1: a cauda \"1/x²\" encolhe rápido e a soma fecha em 1."
+
+  - id: mat25-aplicacoes-geometricas-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat25-aplicacoes-geometricas]
+    statement: "Qual é a área sob a curva y = x² de x = 0 a x = 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "∫₀³ x² dx = x³/3 em 3 = 27/3 = 9."
+
+  - id: mat25-aplicacoes-geometricas-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-aplicacoes-geometricas]
+    statement: "A área entre duas curvas f (em cima) e g (embaixo) de a a b é:"
+    options:
+      - { id: d, text: "$\\int_a^b [f(x) - g(x)]\\,dx$" }
+      - { id: b, text: "$f(b) - g(a)$" }
+      - { id: a, text: "$\\int_a^b [f(x) + g(x)]\\,dx$" }
+      - { id: c, text: "$\\int_a^b f(x)\\,dx - \\int_b^a g(x)\\,dx$" }
+    answer: d
+    explanation: "Alta menos baixa, integrada: a diferença das alturas é a \"faixa\" de área."
+
+  - id: mat25-aplicacoes-geometricas-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat25-aplicacoes-geometricas]
+    statement: "A integral definida de uma função não negativa dá a área sob sua curva."
+    answer: true
+    explanation: "Área = ∫f dx quando f ≥ 0; se f assume valores negativos, a integral é ASSINADA."
+
+  - id: mat25-aplicacoes-geometricas-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-aplicacoes-geometricas]
+    statement: "Pelo método dos discos, o volume do sólido gerado pela rotação de y = f(x) em torno do eixo x é:"
+    options:
+      - { id: c, text: "$V = \\pi \\int_a^b [f(x)]^2\\,dx$" }
+      - { id: b, text: "$V = \\pi \\int_a^b f(x)\\,dx$" }
+      - { id: d, text: "$V = 2\\pi \\int_a^b f(x)\\,dx$" }
+      - { id: a, text: "$V = \\int_a^b [f(x)]^2\\,dx$" }
+    answer: c
+    explanation: "Cada disco tem raio f(x): área π·f(x)² empilhada ao longo do eixo."
+
+  - id: mat25-aplicacoes-geometricas-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat25-aplicacoes-geometricas]
+    statement: "Qual é o valor de $\\int_0^2 4\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "4x de 0 a 2 = 8 (área do retângulo 2 × 4)."
+
+  - id: mat25-aplicacoes-geometricas-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-aplicacoes-geometricas]
+    statement: "$\\int_{-1}^{1} x^3\\,dx$ vale zero porque:"
+    options:
+      - { id: b, text: "a integral de x³ é constante" }
+      - { id: c, text: "os limites são iguais" }
+      - { id: a, text: "a função é ímpar e o intervalo é simétrico em torno de 0" }
+      - { id: d, text: "x³ é sempre positivo" }
+    answer: a
+    explanation: "Áreas simétricas se cancelam: a parte negativa (−1 a 0) anula a positiva (0 a 1)."
+
+  - id: mat25-aplicacoes-geometricas-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat25-aplicacoes-geometricas]
+    statement: "Qual é o valor de $\\int_0^1 3\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "3x de 0 a 1 = 3 (retângulo 1 × 3)."
+
+  - id: mat25-aplicacoes-geometricas-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat25-aplicacoes-geometricas]
+    statement: "Quando parte da curva está abaixo do eixo x, a integral definida fornece a área ASSINADA (partes negativas subtraem)."
+    answer: true
+    explanation: "Para área geométrica total, separa-se em trechos e toma-se o módulo de cada um."
+
+  - id: mat25-aplicacoes-geometricas-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-aplicacoes-geometricas]
+    statement: "O comprimento de arco de uma curva y = f(x) de a a b é dado por:"
+    options:
+      - { id: b, text: "$\\int_a^b \\sqrt{1 + [f'(x)]^2}\\,dx$" }
+      - { id: a, text: "$\\int_a^b [f'(x)]^2\\,dx$" }
+      - { id: d, text: "$\\int_a^b \\sqrt{f'(x)}\\,dx$" }
+      - { id: c, text: "$\\int_a^b f(x)\\,dx$" }
+    answer: b
+    explanation: "Pitágoras microscópico: cada pedacinho mede √(dx² + dy²) = √(1 + (f')²) dx."
+
+  - id: mat25-aplicacoes-geometricas-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat25-aplicacoes-geometricas]
+    statement: "Qual é o valor de $\\int_0^2 (x + 2)\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Primitiva x²/2 + 2x: em 2 dá 2 + 4 = 6 (trapézio de bases 2 e 4, altura 2)."
+
+  - id: mat25-aplicacoes-fisicas-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat25-aplicacoes-fisicas]
+    statement: "Um móvel tem velocidade v(t) = 2t. Qual é o deslocamento de t = 0 a t = 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "∫₀³ 2t dt = t² de 0 a 3 = 9 (área do triângulo sob v)."
+
+  - id: mat25-aplicacoes-fisicas-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat25-aplicacoes-fisicas]
+    statement: "O deslocamento é a integral da velocidade em relação ao tempo."
+    answer: true
+    explanation: "v = ds/dt ⇒ s = ∫v dt: integrar velocidade devolve posição/deslocamento."
+
+  - id: mat25-aplicacoes-fisicas-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat25-aplicacoes-fisicas]
+    statement: "Uma força variável F(x) = 3x age de x = 0 a x = 2. Qual é o trabalho realizado? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "W = ∫₀² 3x dx = (3/2)x² de 0 a 2 = 6."
+
+  - id: mat25-aplicacoes-fisicas-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-aplicacoes-fisicas]
+    statement: "O trabalho de uma força variável F(x) ao longo de um eixo é:"
+    options:
+      - { id: c, text: "$F \\cdot x$ sempre" }
+      - { id: a, text: "$F + x$" }
+      - { id: d, text: "$\\int F(x)\\,dx$" }
+      - { id: b, text: "$\\frac{F}{x}$" }
+    answer: d
+    explanation: "F·v só vale para força CONSTANTE; variável exige integral (soma de F·dx infinitésimos)."
+
+  - id: mat25-aplicacoes-fisicas-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat25-aplicacoes-fisicas]
+    statement: "Se a velocidade é a derivada da posição, a posição é uma antiderivada da velocidade."
+    answer: true
+    explanation: "Operações inversas: integrar v(t) devolve s(t) (+ constante inicial)."
+
+  - id: mat25-aplicacoes-fisicas-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-aplicacoes-fisicas]
+    statement: "Em um gráfico velocidade × tempo, a área sob a curva representa:"
+    options:
+      - { id: a, text: "a aceleração" }
+      - { id: d, text: "a força" }
+      - { id: c, text: "o deslocamento do móvel" }
+      - { id: b, text: "a massa" }
+    answer: c
+    explanation: "v·t = distância: a área acumulada é o quanto o móvel andou."
+
+  - id: mat25-aplicacoes-fisicas-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat25-aplicacoes-fisicas]
+    statement: "Com v(t) = 3t², qual é o deslocamento de t = 0 a t = 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "∫₀² 3t² dt = t³ de 0 a 2 = 8."
+
+  - id: mat25-aplicacoes-fisicas-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat25-aplicacoes-fisicas]
+    statement: "A integral da aceleração em relação ao tempo dá a variação da velocidade."
+    answer: true
+    explanation: "a = dv/dt ⇒ ∫a dt = Δv: acelerar acumulando muda a velocidade."
+
+  - id: mat25-aplicacoes-fisicas-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-aplicacoes-fisicas]
+    statement: "O centro de massa de um sólido de densidade variável é calculado com:"
+    options:
+      - { id: b, text: "apenas a média das coordenadas" }
+      - { id: d, text: "a derivada do volume" }
+      - { id: c, text: "integrais ponderadas pela densidade" }
+      - { id: a, text: "a soma dos vértices" }
+    answer: c
+    explanation: "Coordenada média = ∫(posição × densidade) / ∫densidade: integrais com peso."
+
+  - id: mat25-aplicacoes-fisicas-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat25-aplicacoes-fisicas]
+    statement: "Uma força CONSTANTE de 5 N desloca um corpo 4 m na direção da força. Qual é o trabalho? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "W = F·d = 5 × 4 = 20 (caso constante: sem integral necessária)."
+
+  - id: mat25-integrais-duplas-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-duplas]
+    statement: "A integral dupla de 1 sobre uma região R do plano dá:"
+    options:
+      - { id: d, text: "o volume de R" }
+      - { id: a, text: "o perímetro de R" }
+      - { id: b, text: "a área da região R" }
+      - { id: c, text: "a massa de R" }
+    answer: b
+    explanation: "∫∫_R 1 dA = área: somar \"quadradinhos\" unitários da região."
+
+  - id: mat25-integrais-duplas-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat25-integrais-duplas]
+    statement: "Qual é o valor de $\\int_0^3\\int_0^2 1\\,dy\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Integral dupla de 1 no retângulo [0,3]×[0,2] = área = 3 × 2 = 6."
+
+  - id: mat25-integrais-duplas-g03
+    type: true_false
+    difficulty: hard
+    skills: [mat25-integrais-duplas]
+    statement: "Em integrais iteradas bem-comportadas (Teorema de Fubini), a ordem de integração pode ser trocada."
+    answer: true
+    explanation: "Fubini: ∫∫ f dy dx = ∫∫ f dx dy na mesma região — praticidade para escolher a ordem fácil."
+
+  - id: mat25-integrais-duplas-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-duplas]
+    statement: "Para uma constante k, $\\iint_R k\\,dA$ vale:"
+    options:
+      - { id: a, text: "k vezes o perímetro de R" }
+      - { id: b, text: "k vezes a área de R" }
+      - { id: d, text: "a área de R" }
+      - { id: c, text: "k ao quadrado" }
+    answer: b
+    explanation: "Constante sai da integral: k∫∫dA = k·Área(R)."
+
+  - id: mat25-integrais-duplas-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat25-integrais-duplas]
+    statement: "Qual é o valor de $\\int_0^1\\int_0^2 3\\,dy\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "3 × área do retângulo [0,2]×[0,1] = 3 × 2 = 6."
+
+  - id: mat25-integrais-duplas-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat25-integrais-duplas]
+    statement: "A integral dupla de uma função positivo f sobre R pode representar o volume sob o gráfico de f."
+    answer: true
+    explanation: "∫∫_R f dA = volume entre a superfície z = f(x,y) e a região R (f ≥ 0)."
+
+  - id: mat25-integrais-duplas-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-duplas]
+    statement: "O volume do sólido limitado por z = f(x,y) (f ≥ 0) em cima e a região R embaixo é:"
+    options:
+      - { id: d, text: "$\\iint_R f'\\,dA$" }
+      - { id: c, text: "$\\iint_R f(x,y)\\,dA$" }
+      - { id: b, text: "$\\iint_R 1\\,dA$" }
+      - { id: a, text: "$2\\iint_R f\\,dA$" }
+    answer: c
+    explanation: "Altura f empilhada sobre cada pedacinho de área: soma = volume."
+
+  - id: mat25-integrais-duplas-g08
+    type: numeric
+    difficulty: hard
+    skills: [mat25-integrais-duplas]
+    statement: "Qual é o valor de $\\int_0^2\\int_0^1 (2x + 2y)\\,dy\\,dx$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Interna em y: 2xy + y² de 0 a 1 = 2x + 1; externa em x: x² + x de 0 a 2 = 4 + 2 = 6."
+
+  - id: mat25-integrais-duplas-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-duplas]
+    statement: "A região de integração em uma integral dupla define:"
+    options:
+      - { id: d, text: "a ordem das derivadas" }
+      - { id: a, text: "os limites de cada integral iterada" }
+      - { id: b, text: "a constante de integração" }
+      - { id: c, text: "apenas o gráfico da função" }
+    answer: a
+    explanation: "Retângulos/regiões viram os limites: x de a a b, y de g(x) a h(x)."
+
+  - id: mat25-integrais-duplas-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-duplas]
+    statement: "A integral dupla de uma função positiva sobre uma região é positiva."
+    answer: true
+    explanation: "Alturas positivas empilhadas sobre área positiva: volume positivo."
+
+  - id: mat25-integrais-triplas-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-triplas]
+    statement: "A integral tripla de 1 sobre um sólido V dá:"
+    options:
+      - { id: c, text: "a área da superfície de V" }
+      - { id: a, text: "o volume do sólido V" }
+      - { id: b, text: "a massa de V" }
+      - { id: d, text: "o centro de V" }
+    answer: a
+    explanation: "Três dimensões de \"quadradinhos\" unitários: ∫∫∫_V 1 dV = volume."
+
+  - id: mat25-integrais-triplas-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat25-integrais-triplas]
+    statement: "Qual é o volume do paralelepípedo 2 × 3 × 4 calculado como integral tripla de 1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "∫∫∫ 1 dV sobre o box = volume = 2 × 3 × 4 = 24."
+
+  - id: mat25-integrais-triplas-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-triplas]
+    statement: "As integrais triplas generalizam as duplas para regiões do espaço (3 dimensões)."
+    answer: true
+    explanation: "Uma dimensão a mais na região e uma integral a mais no iterado."
+
+  - id: mat25-integrais-triplas-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-integrais-triplas]
+    statement: "A massa de um sólido de densidade ρ(x,y,z) é dada por:"
+    options:
+      - { id: d, text: "$2\\iiint_V \\rho\\,dV$" }
+      - { id: b, text: "$\\iiint_V 1\\,dV$" }
+      - { id: c, text: "$\\iiint_V \\rho\\,dV$" }
+      - { id: a, text: "$\\iiint_V \\rho'\\,dV$" }
+    answer: c
+    explanation: "Densidade pondera cada pedacinho de volume: massa = ∫ρ dV."
+
+  - id: mat25-integrais-triplas-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat25-integrais-triplas]
+    statement: "Qual é o valor de $\\int_0^1\\int_0^1\\int_0^1 6\\,dx\\,dy\\,dz$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "6 × volume do cubo unitário (1) = 6."
+
+  - id: mat25-integrais-triplas-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-triplas]
+    statement: "Em coordenadas cartesianas, uma integral tripla iterada integra em:"
+    options:
+      - { id: c, text: "apenas x" }
+      - { id: a, text: "somente coordenadas polares" }
+      - { id: b, text: "duas variáveis" }
+      - { id: d, text: "três variáveis (por exemplo x, y e z, em qualquer ordem válida)" }
+    answer: d
+    explanation: "∫∫∫ f dx dy dz: cada variável com seus limites (conforme a região)."
+
+  - id: mat25-integrais-triplas-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat25-integrais-triplas]
+    statement: "O valor médio de f sobre um sólido é a integral de f dividida pelo volume do sólido."
+    answer: true
+    explanation: "Média = ∫∫∫f dV / ∫∫∫1 dV: soma ponderada pelo volume."
+
+  - id: mat25-integrais-triplas-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-triplas]
+    statement: "Coordenadas cilíndricas são convenientes para sólidos com:"
+    options:
+      - { id: b, text: "simetria esférica apenas" }
+      - { id: c, text: "formato de cubo apenas" }
+      - { id: d, text: "simetria cilíndrica (eixo de revolução)" }
+      - { id: a, text: "nenhuma simetria" }
+    answer: d
+    explanation: "Eixos/parafusos/tubos: (r, θ, z) acompanham a geometria (r dr dθ dz)."
+
+  - id: mat25-integrais-triplas-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat25-integrais-triplas]
+    statement: "Qual é o volume de um cubo de aresta 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 27
+    explanation: "3³ = 27 (a integral tripla de 1 devolve o volume)."
+
+  - id: mat25-integrais-triplas-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-triplas]
+    statement: "Coordenadas esféricas simplificam integrais sobre regiões com simetria de esfera."
+    answer: true
+    explanation: "Bolas/cascos: (ρ, φ, θ) com o fator jacobiano ρ² sen φ."
+
+  - id: mat25-integrais-de-linha-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-de-linha]
+    statement: "Uma integral de linha integra uma função ao longo de:"
+    options:
+      - { id: d, text: "uma região do plano" }
+      - { id: c, text: "um sólido" }
+      - { id: b, text: "um ponto" }
+      - { id: a, text: "uma curva no plano ou no espaço" }
+    answer: a
+    explanation: "O domínio é o CAMINHO (curva C), não uma região: soma-se ao longo de C."
+
+  - id: mat25-integrais-de-linha-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-de-linha]
+    statement: "O trabalho de um campo de força ao longo de uma trajetória é uma integral de linha."
+    answer: true
+    explanation: "W = ∫_C F·dr: força variável somada ao longo do percurso."
+
+  - id: mat25-integrais-de-linha-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-de-linha]
+    statement: "A integral de linha $\\int_C \\mathbf{F} \\cdot d\\mathbf{r}$ mede:"
+    options:
+      - { id: c, text: "o volume limitado por C" }
+      - { id: b, text: "a curvatura de C" }
+      - { id: a, text: "a área sob C" }
+      - { id: d, text: "o trabalho do campo F ao longo da curva C" }
+    answer: d
+    explanation: "Produto escalar entre a força e o deslocamento acumulado ao longo do caminho: trabalho."
+
+  - id: mat25-integrais-de-linha-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-de-linha]
+    statement: "A integral de linha de um campo escalar em relação ao comprimento de arco soma valores ao longo da curva."
+    answer: true
+    explanation: "∫_C f ds: média ponderada do campo de f pelo comprimento do caminho."
+
+  - id: mat25-integrais-de-linha-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-integrais-de-linha]
+    statement: "Se o campo F é conservativo, a integral de linha entre dois pontos depende apenas de:"
+    options:
+      - { id: b, text: "da curvatura do caminho" }
+      - { id: c, text: "do comprimento do caminho" }
+      - { id: d, text: "dos pontos inicial e final" }
+      - { id: a, text: "do caminho escolhido" }
+    answer: d
+    explanation: "Campo conservativo = trabalho de caminho independente: só as extremidades importam."
+
+  - id: mat25-integrais-de-linha-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat25-integrais-de-linha]
+    statement: "Em um campo conservativo, a integral de linha em qualquer caminho FECHADO é zero."
+    answer: true
+    explanation: "Ida e volta ao mesmo ponto: trabalho total nulo (força gravitacional é o exemplo)."
+
+  - id: mat25-integrais-de-linha-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-integrais-de-linha]
+    statement: "Num campo conservativo, o potencial V está relacionado ao campo por:"
+    options:
+      - { id: a, text: "$V = \\int \\mathbf{F}\\,dt$" }
+      - { id: d, text: "$\\mathbf{F} = V^2$" }
+      - { id: b, text: "$\\mathbf{F} = \\nabla V$ (gradiente)" }
+      - { id: c, text: "$\\mathbf{F} = \\nabla \\times V$" }
+    answer: b
+    explanation: "O campo é o gradiente do potencial: a \"ladeira\" energética que empurra."
+
+  - id: mat25-integrais-de-linha-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-de-linha]
+    statement: "Integrais de linha generalizam a integral definida de uma variável para curvas."
+    answer: true
+    explanation: "Parametrizando C(t), a integral de linha vira uma definida no parâmetro t."
+
+  - id: mat25-integrais-de-linha-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-integrais-de-linha]
+    statement: "A circulação de um campo ao longo de uma curva fechada mede:"
+    options:
+      - { id: c, text: "a tendência do campo de \"girar\" em torno da curva" }
+      - { id: a, text: "o volume do sólido" }
+      - { id: b, text: "a área limitada pela curva" }
+      - { id: d, text: "a divergência do campo" }
+    answer: c
+    explanation: "∮F·dr: quanto o campo \"empurra na direção do percurso\" — rotação líquida."
+
+  - id: mat25-integrais-de-linha-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-de-linha]
+    statement: "Parametrizar a curva é o passo essencial para calcular integrais de linha."
+    answer: true
+    explanation: "A parametrização r(t) transforma ∫_C em $\\int_a^b F(r(t)) \\cdot r'(t)\\,dt$: uma definida comum no parâmetro."
+
+  - id: mat25-integrais-de-superficie-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-de-superficie]
+    statement: "Uma integral de superfície integra sobre:"
+    options:
+      - { id: a, text: "uma superfície no espaço (2 dimensões em 3D)" }
+      - { id: d, text: "um sólido" }
+      - { id: b, text: "uma curva no plano" }
+      - { id: c, text: "um ponto" }
+    answer: a
+    explanation: "O domínio é uma superfície 2D no espaço: membranas, cascas de esfera, telhados."
+
+  - id: mat25-integrais-de-superficie-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-de-superficie]
+    statement: "O fluxo de um campo vetorial através de uma superfície é uma integral de superfície."
+    answer: true
+    explanation: "Fluxo = quanto do campo \"atravessa\" a superfície: ∬_S F·n dS."
+
+  - id: mat25-integrais-de-superficie-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-de-superficie]
+    statement: "O fluxo de um campo através de uma superfície mede:"
+    options:
+      - { id: b, text: "a curvatura média" }
+      - { id: c, text: "a densidade do campo" }
+      - { id: d, text: "a área da superfície" }
+      - { id: a, text: "a quantidade de campo que atravessa a superfície" }
+    answer: a
+    explanation: "Campo × normal × área efetiva: \"vento\" atravessando uma rede."
+
+  - id: mat25-integrais-de-superficie-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-de-superficie]
+    statement: "A área de uma superfície S é obtida integrando-se 1 sobre S."
+    answer: true
+    explanation: "∬_S 1 dS = área: a versão superfície de \"∬ 1 dA = área\" no plano."
+
+  - id: mat25-integrais-de-superficie-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-de-superficie]
+    statement: "Uma superfície orientada é aquela em que:"
+    options:
+      - { id: b, text: "a superfície é plana" }
+      - { id: a, text: "escolheu-se um campo normal (para cada lado)" }
+      - { id: d, text: "a superfície é fechada" }
+      - { id: c, text: "o campo é conservativo" }
+    answer: a
+    explanation: "Orientação = direção do normal n (para fora ou para dentro): define o sinal do fluxo."
+
+  - id: mat25-integrais-de-superficie-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-de-superficie]
+    statement: "O fluxo depende da orientação escolhida (trocar a normal inverte o sinal)."
+    answer: true
+    explanation: "n → −n troca F·n de sinal: fluxo \"para fora\" positivo, \"para dentro\" negativo."
+
+  - id: mat25-integrais-de-superficie-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-integrais-de-superficie]
+    statement: "No teorema de Gauss, a superfície fechada de um sólido usa a normal:"
+    options:
+      - { id: b, text: "tangente à superfície" }
+      - { id: d, text: "voltada para DENTRO" }
+      - { id: c, text: "nula" }
+      - { id: a, text: "voltada para FORA do sólido" }
+    answer: a
+    explanation: "Convenção de Gauss: normal externa (o sólido \"irradia\" fluxo para fora)."
+
+  - id: mat25-integrais-de-superficie-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat25-integrais-de-superficie]
+    statement: "Integrais de superfície e duplas se relacionam por parametrizações da superfície."
+    answer: true
+    explanation: "Parametrizar r(u,v) transforma ∬_S em uma dupla no domínio (u,v) com o jacobiano."
+
+  - id: mat25-integrais-de-superficie-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat25-integrais-de-superficie]
+    statement: "A integral de um campo escalar sobre uma superfície é computada com o elemento:"
+    options:
+      - { id: c, text: "$dS$ (elemento de área)" }
+      - { id: a, text: "$dx$ apenas" }
+      - { id: b, text: "$dr$" }
+      - { id: d, text: "$dV$" }
+    answer: c
+    explanation: "dS é o \"pedacinho\" de área da superfície: ∬_S f dS soma f peso área."
+
+  - id: mat25-integrais-de-superficie-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat25-integrais-de-superficie]
+    statement: "O fluxo de um campo constante através de uma região plana vale o campo vezes a área projetada."
+    answer: true
+    explanation: "Campo uniforme × área × cosseno do ângulo: o \"vento\" constante atravessando uma janela."
+
+  - id: mat25-teoremas-integrais-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-teoremas-integrais]
+    statement: "O teorema de Green relaciona uma integral de linha ao longo de uma curva fechada plana com:"
+    options:
+      - { id: b, text: "a área do círculo" }
+      - { id: c, text: "uma integral dupla sobre a região que ela limita" }
+      - { id: d, text: "uma integral tripla sobre um sólido" }
+      - { id: a, text: "a derivada da curva" }
+    answer: c
+    explanation: "∮_C F·dr = ∬_R (rotacional) dA: o \"contorno\" conhece o \"conteúdo\" plano."
+
+  - id: mat25-teoremas-integrais-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-teoremas-integrais]
+    statement: "O teorema de Gauss (da divergência) relaciona o fluxo através de uma superfície fechada com:"
+    options:
+      - { id: d, text: "a massa do sólido" }
+      - { id: a, text: "a integral de linha no contorno" }
+      - { id: b, text: "a integral tripla da divergência no sólido que ela limita" }
+      - { id: c, text: "a integral dupla na superfície" }
+    answer: b
+    explanation: "∬_S F·n dS = ∫∫∫_V div F dV: fontes internas explicam o fluxo externo."
+
+  - id: mat25-teoremas-integrais-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-teoremas-integrais]
+    statement: "O teorema de Stokes relaciona a integral de superfície do rotacional com:"
+    options:
+      - { id: a, text: "a integral tripla do volume" }
+      - { id: b, text: "o gradiente do campo" }
+      - { id: d, text: "a integral dupla da área" }
+      - { id: c, text: "a integral de linha ao longo da curva fronteira da superfície" }
+    answer: c
+    explanation: "∬_S curl F·n dS = ∮_∂S F·dr: o \"redemoinho\" na casca = circulação no bordo."
+
+  - id: mat25-teoremas-integrais-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat25-teoremas-integrais]
+    statement: "O teorema de Green se aplica a regiões planas com contorno suave por partes, orientado no sentido positivo."
+    answer: true
+    explanation: "Sentido positivo = contorno percorrido com a região à esquerda (anti-horário)."
+
+  - id: mat25-teoremas-integrais-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-teoremas-integrais]
+    statement: "A divergência de um campo mede:"
+    options:
+      - { id: a, text: "a área do campo" }
+      - { id: d, text: "a tendência do campo de \"se espalhar\" a partir de um ponto (fonte)" }
+      - { id: c, text: "a rotação do campo" }
+      - { id: b, text: "a temperatura do campo" }
+    answer: d
+    explanation: "div F > 0 = fonte (emite); div F < 0 = sumidouro (absorve)."
+
+  - id: mat25-teoremas-integrais-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat25-teoremas-integrais]
+    statement: "O rotacional (curl) de um campo mede sua tendência de rotação local."
+    answer: true
+    explanation: "curl ≠ 0 = o campo \"gira\" em torno do ponto (redemoinho)."
+
+  - id: mat25-teoremas-integrais-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat25-teoremas-integrais]
+    statement: "O teorema de Gauss é também chamado:"
+    options:
+      - { id: c, text: "teorema de Stokes" }
+      - { id: a, text: "teorema da divergência" }
+      - { id: b, text: "teorema de Green" }
+      - { id: d, text: "teorema de Fubini" }
+    answer: a
+    explanation: "Gauss = divergência: fluxo na casca = fontes dentro (mesma ideia, nomes diferentes)."
+
+  - id: mat25-teoremas-integrais-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat25-teoremas-integrais]
+    statement: "Os teoremas de Green, Gauss e Stokes generalizam o teorema fundamental do cálculo para dimensões superiores."
+    answer: true
+    explanation: "Fundamental (1D: intervalo) → Green (2D: região plana) → Stokes/Gauss (3D: casca e sólido)."
+
+  - id: mat25-teoremas-integrais-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat25-teoremas-integrais]
+    statement: "O teorema de Stokes generaliza, para superfícies no espaço, o teorema de:"
+    options:
+      - { id: d, text: "Green" }
+      - { id: c, text: "Gauss apenas" }
+      - { id: a, text: "Bolzano" }
+      - { id: b, text: "Fubini" }
+    answer: d
+    explanation: "Stokes = Green em 3D: superfície no espaço com fronteira curva no espaço."
+
+  - id: mat25-teoremas-integrais-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat25-teoremas-integrais]
+    statement: "Os teoremas integrais conectam integrais de dimensões diferentes (linha, superfície, volume)."
+    answer: true
+    explanation: "Cada teorema \"traduz\" uma integral de dimensão n-1 para dimensão n: contorno ↔ conteúdo."
