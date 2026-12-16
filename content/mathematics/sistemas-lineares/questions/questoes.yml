@@ -1,0 +1,1163 @@
+questions:
+  - id: mat10-sistemas-de-duas-equacoes-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat10-sistemas-de-duas-equacoes]
+    statement: "A solução de um sistema 2×2 é:"
+    options:
+      - { id: d, text: "a soma das duas equações" }
+      - { id: a, text: "qualquer par que satisfaça uma das equações" }
+      - { id: c, text: "apenas o valor de x" }
+      - { id: b, text: "o par (x, y) que satisfaz as duas equações ao mesmo tempo" }
+    answer: b
+    explanation: "Satisfazer AMBAS é o que define a solução do sistema."
+
+  - id: mat10-sistemas-de-duas-equacoes-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat10-sistemas-de-duas-equacoes]
+    statement: "No sistema x + y = 10 e x − y = 2, quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Somando as equações: 2x = 12 → x = 6 (e y = 4)."
+
+  - id: mat10-sistemas-de-duas-equacoes-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat10-sistemas-de-duas-equacoes]
+    statement: "No sistema x + y = 7 com x = 3, quanto vale y? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "y = 7 − 3 = 4 (conferindo: 3 + 4 = 7 ✓)."
+
+  - id: mat10-sistemas-de-duas-equacoes-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat10-sistemas-de-duas-equacoes]
+    statement: "Graficamente, a solução de um sistema de duas retas é o ponto onde elas se cruzam."
+    answer: true
+    explanation: "Cruzamento único = solução única; paralelas = nenhuma; coincidentes = infinitas."
+
+  - id: mat10-sistemas-de-duas-equacoes-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat10-sistemas-de-duas-equacoes]
+    statement: "No sistema 2x + y = 8 com x = 2, quanto vale y? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "2·2 + y = 8 → y = 8 − 4 = 4."
+
+  - id: mat10-sistemas-de-duas-equacoes-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-sistemas-de-duas-equacoes]
+    statement: "Duas retas paralelas distintas dão um sistema com:"
+    options:
+      - { id: a, text: "nenhuma solução (incompatível)" }
+      - { id: c, text: "uma solução" }
+      - { id: d, text: "infinitas soluções" }
+      - { id: b, text: "duas soluções" }
+    answer: a
+    explanation: "Paralelas nunca se cruzam: não há par que satisfaça as duas."
+
+  - id: mat10-sistemas-de-duas-equacoes-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat10-sistemas-de-duas-equacoes]
+    statement: "No sistema x + y = 5 e 2x − y = 4, quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Somando: 3x = 9 → x = 3 (e y = 2)."
+
+  - id: mat10-sistemas-de-duas-equacoes-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat10-sistemas-de-duas-equacoes]
+    statement: "Retas coincidentes dão um sistema com infinitas soluções (sistema possível e indeterminado)."
+    answer: true
+    explanation: "As duas equações descrevem a MESMA reta: todo ponto serve."
+
+  - id: mat10-sistemas-de-duas-equacoes-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat10-sistemas-de-duas-equacoes]
+    statement: "No sistema x − y = 1 e x + y = 3, quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Somando: 2x = 4 → x = 2 (e y = 1)."
+
+  - id: mat10-sistemas-de-duas-equacoes-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-sistemas-de-duas-equacoes]
+    statement: "O par (2, 3) é solução do sistema:"
+    options:
+      - { id: c, text: "x − y = 5 e x + y = 1" }
+      - { id: a, text: "x + y = 5 e x − y = 1" }
+      - { id: d, text: "x + y = 5 e x − y = −1" }
+      - { id: b, text: "x + y = 6 e x − y = −1" }
+    answer: d
+    explanation: "2 + 3 = 5 ✓ e 2 − 3 = −1 ✓: o par satisfaz a primeira opção."
+
+  - id: mat10-metodo-da-substituicao-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat10-metodo-da-substituicao]
+    statement: "O método da substituição consiste em:"
+    options:
+      - { id: c, text: "grafar as retas" }
+      - { id: d, text: "multiplicar as equações" }
+      - { id: a, text: "isolar uma variável numa equação e substituí-la na outra" }
+      - { id: b, text: "somar as duas equações" }
+    answer: a
+    explanation: "Isolar e trocar: o sistema vira uma equação numa variável só."
+
+  - id: mat10-metodo-da-substituicao-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat10-metodo-da-substituicao]
+    statement: "No sistema x + y = 12 e x = 2y, quanto vale y? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "2y + y = 12 → 3y = 12 → y = 4 (e x = 8)."
+
+  - id: mat10-metodo-da-substituicao-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat10-metodo-da-substituicao]
+    statement: "No sistema x = y + 1 e x + y = 9, quanto vale y? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "(y + 1) + y = 9 → 2y = 8 → y = 4 (e x = 5)."
+
+  - id: mat10-metodo-da-substituicao-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat10-metodo-da-substituicao]
+    statement: "A substituição funciona para qualquer sistema linear."
+    answer: true
+    explanation: "É método universal: sempre que há solução, ela é alcançada."
+
+  - id: mat10-metodo-da-substituicao-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat10-metodo-da-substituicao]
+    statement: "No sistema 2x + y = 7 e y = x + 1, quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "2x + x + 1 = 7 → 3x = 6 → x = 2 (e y = 3)."
+
+  - id: mat10-metodo-da-substituicao-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-metodo-da-substituicao]
+    statement: "A substituição é mais direta quando:"
+    options:
+      - { id: d, text: "o sistema tem três variáveis" }
+      - { id: c, text: "os coeficientes são grandes" }
+      - { id: b, text: "as retas são paralelas" }
+      - { id: a, text: "uma variável já aparece isolada (ou com coeficiente 1)" }
+    answer: a
+    explanation: "Coeficiente 1 dispensa a etapa de isolar: menos conta, menos erro."
+
+  - id: mat10-metodo-da-substituicao-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat10-metodo-da-substituicao]
+    statement: "No sistema x − y = 3 com y = 2, quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "x = 3 + y = 3 + 2 = 5."
+
+  - id: mat10-metodo-da-substituicao-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat10-metodo-da-substituicao]
+    statement: "Após a substituição, resta uma equação com uma única variável."
+    answer: true
+    explanation: "O objetivo do método: reduzir a um grau de liberdade só."
+
+  - id: mat10-metodo-da-substituicao-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat10-metodo-da-substituicao]
+    statement: "No sistema 3x + 2y = 16 com x = 2, quanto vale y? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "6 + 2y = 16 → 2y = 10 → y = 5."
+
+  - id: mat10-metodo-da-substituicao-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat10-metodo-da-substituicao]
+    statement: "No sistema x + 2y = 11 e x = y + 2, quanto vale y? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "(y + 2) + 2y = 11 → 3y = 9 → y = 3 (e x = 5)."
+
+  - id: mat10-metodo-da-adicao-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-metodo-da-adicao]
+    statement: "O método da adição (eliminação) consiste em:"
+    options:
+      - { id: c, text: "isolar uma variável e substituir" }
+      - { id: a, text: "igualar as duas expressões de x" }
+      - { id: d, text: "somar (ou subtrair) as equações para eliminar uma variável" }
+      - { id: b, text: "multiplicar as equações entre si" }
+    answer: d
+    explanation: "Termos opostos se cancelam na soma: sobra uma equação só."
+
+  - id: mat10-metodo-da-adicao-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat10-metodo-da-adicao]
+    statement: "No sistema x + y = 8 e x − y = 2, quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Somando: 2x = 10 → x = 5 (e y = 3)."
+
+  - id: mat10-metodo-da-adicao-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat10-metodo-da-adicao]
+    statement: "No sistema x + y = 10 e x − y = 4, quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "2x = 14 → x = 7 (e y = 3)."
+
+  - id: mat10-metodo-da-adicao-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat10-metodo-da-adicao]
+    statement: "No sistema 2x + y = 9 e x − y = 3, quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Somando: 3x = 12 → x = 4 (e y = 1)."
+
+  - id: mat10-metodo-da-adicao-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat10-metodo-da-adicao]
+    statement: "Multiplicar uma equação por uma constante não nula antes de somar é passo válido do método."
+    answer: true
+    explanation: "Equação multiplicada é equivalente: as soluções não mudam."
+
+  - id: mat10-metodo-da-adicao-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat10-metodo-da-adicao]
+    statement: "No sistema 3x + 2y = 16 e 3x − 2y = 8, quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Somando: 6x = 24 → x = 4 (e y = 2)."
+
+  - id: mat10-metodo-da-adicao-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat10-metodo-da-adicao]
+    statement: "O método da adição também é chamado de:"
+    options:
+      - { id: c, text: "método de substituição" }
+      - { id: a, text: "método de Cramer" }
+      - { id: d, text: "método da eliminação" }
+      - { id: b, text: "método gráfico" }
+    answer: d
+    explanation: "Elimina-se uma variável: \"eliminação\" é o sinônimo."
+
+  - id: mat10-metodo-da-adicao-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat10-metodo-da-adicao]
+    statement: "No sistema x + y = 13 e x − y = 5, quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "2x = 18 → x = 9 (e y = 4)."
+
+  - id: mat10-metodo-da-adicao-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat10-metodo-da-adicao]
+    statement: "Somar membro a membro duas equações válidas produz uma equação válida."
+    answer: true
+    explanation: "Igualdade mais igualdade é igualdade: o passo é logicamente seguro."
+
+  - id: mat10-metodo-da-adicao-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat10-metodo-da-adicao]
+    statement: "No sistema 2x + 3y = 12 e 2x + y = 4, subtraindo a segunda da primeira, quanto vale y? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "2y = 8 → y = 4 (e então 2x = 0 → x = 0)."
+
+  - id: mat10-metodo-da-comparacao-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-metodo-da-comparacao]
+    statement: "O método da comparação consiste em:"
+    options:
+      - { id: d, text: "isolar a mesma variável nas duas equações e igualá-las" }
+      - { id: a, text: "somar as equações" }
+      - { id: b, text: "substituir uma equação na outra" }
+      - { id: c, text: "multiplicar as equações" }
+    answer: d
+    explanation: "x vale uma coisa numa e outra noutra: as duas expressões se igualam."
+
+  - id: mat10-metodo-da-comparacao-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat10-metodo-da-comparacao]
+    statement: "No sistema x + y = 10 e x − y = 2, isolando x nas duas equações (x = 10 − y e x = 2 + y) e comparando, quanto vale y? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "10 − y = 2 + y → 8 = 2y → y = 4 (e x = 6)."
+
+  - id: mat10-metodo-da-comparacao-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat10-metodo-da-comparacao]
+    statement: "A comparação usa a propriedade transitiva: se a = c e b = c, então a = b."
+    answer: true
+    explanation: "As duas expressões de x \"apontam\" para o mesmo valor: igualam-se."
+
+  - id: mat10-metodo-da-comparacao-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat10-metodo-da-comparacao]
+    statement: "No sistema 2x + y = 8 e x − y = 1, igualando y = 8 − 2x com y = x − 1, quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "8 − 2x = x − 1 → 9 = 3x → x = 3 (e y = 2)."
+
+  - id: mat10-metodo-da-comparacao-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-metodo-da-comparacao]
+    statement: "A comparação é mais natural quando:"
+    options:
+      - { id: a, text: "o sistema é homogêneo" }
+      - { id: b, text: "as duas equações já estão com a mesma variável isolada" }
+      - { id: c, text: "os coeficientes são ímpares" }
+      - { id: d, text: "há três incógnitas" }
+    answer: b
+    explanation: "Isolar x nas duas e igualar: o método \"nasce\" dessa forma."
+
+  - id: mat10-metodo-da-comparacao-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat10-metodo-da-comparacao]
+    statement: "Igualando y = 10 − 2x (de 2x+y=10) com y = 6 − x (de x+y=6), quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "10 − 2x = 6 − x → 4 = x (e y = 2)."
+
+  - id: mat10-metodo-da-comparacao-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat10-metodo-da-comparacao]
+    statement: "Substituição, adição e comparação conduzem à mesma solução quando ela existe e é única."
+    answer: true
+    explanation: "Métodos diferentes, mesmo destino: equivalência das equações."
+
+  - id: mat10-metodo-da-comparacao-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat10-metodo-da-comparacao]
+    statement: "No sistema x + y = 14 e x − y = 6, quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Somando: 2x = 20 → x = 10 (e y = 4)."
+
+  - id: mat10-metodo-da-comparacao-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-metodo-da-comparacao]
+    statement: "A escolha do método (substituição, adição ou comparação) depende de:"
+    options:
+      - { id: a, text: "do dia da semana" }
+      - { id: b, text: "da cor do papel" }
+      - { id: c, text: "do alfabeto" }
+      - { id: d, text: "do formato dos coeficientes do sistema" }
+    answer: d
+    explanation: "Coeficiente 1 favorece substituição; termos opostos favorecem adição."
+
+  - id: mat10-metodo-da-comparacao-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat10-metodo-da-comparacao]
+    statement: "Igualando y = 11 − 3x (de 3x+y=11) com y = x − 1 (de x−y=1), quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "11 − 3x = x − 1 → 12 = 4x → x = 3 (e y = 2)."
+
+  - id: mat10-sistemas-de-tres-incognitas-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-sistemas-de-tres-incognitas]
+    statement: "Um sistema 3×3 (três incógnitas) tem, em geral, solução única quando:"
+    options:
+      - { id: d, text: "há apenas duas equações" }
+      - { id: b, text: "as retas são paralelas" }
+      - { id: c, text: "as três equações são independentes" }
+      - { id: a, text: "o sistema é homogêneo com lado direito zero" }
+    answer: c
+    explanation: "Três equações independentes \"travam\" as três incógnitas."
+
+  - id: mat10-sistemas-de-tres-incognitas-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat10-sistemas-de-tres-incognitas]
+    statement: "Com x + y + z = 6, x = 1 e y = 2, quanto vale z? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "z = 6 − 1 − 2 = 3 (a soma fecha: 1 + 2 + 3 = 6)."
+
+  - id: mat10-sistemas-de-tres-incognitas-g03
+    type: numeric
+    difficulty: hard
+    skills: [mat10-sistemas-de-tres-incognitas]
+    statement: "No sistema x+y=5, y+z=7, x+z=6, a soma das três equações dá 2(x+y+z)=18. Quanto vale x+y+z? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "18 ÷ 2 = 9: a soma geral sai de graça."
+
+  - id: mat10-sistemas-de-tres-incognitas-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat10-sistemas-de-tres-incognitas]
+    statement: "O escalonamento gaussiano transforma o sistema em outro equivalente, em forma triangular."
+    answer: true
+    explanation: "Operações elementares preservam soluções: o sistema \"evolui\" sem mudar de gente."
+
+  - id: mat10-sistemas-de-tres-incognitas-g05
+    type: numeric
+    difficulty: hard
+    skills: [mat10-sistemas-de-tres-incognitas]
+    statement: "Com x+y+z=9, y+z=7 (do sistema x+y=5, y+z=7, x+z=6), quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "x = (x+y+z) − (y+z) = 9 − 7 = 2."
+
+  - id: mat10-sistemas-de-tres-incognitas-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-sistemas-de-tres-incognitas]
+    statement: "A regra de Cramer para sistemas 3×3 usa:"
+    options:
+      - { id: b, text: "derivadas parciais" }
+      - { id: d, text: "determinantes de ordem 3" }
+      - { id: a, text: "integrais" }
+      - { id: c, text: "apenas somas" }
+    answer: d
+    explanation: "Cada incógnita troca sua coluna no determinante e divide pelo determinante geral."
+
+  - id: mat10-sistemas-de-tres-incognitas-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat10-sistemas-de-tres-incognitas]
+    statement: "Com x + y + z = 10, x = 3 e y = 4, quanto vale z? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "z = 10 − 3 − 4 = 3 (a soma fecha: 3 + 4 + 3 = 10 ✓)."
+
+  - id: mat10-sistemas-de-tres-incognitas-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat10-sistemas-de-tres-incognitas]
+    statement: "Um sistema 3×3 pode ter solução única, infinitas soluções ou nenhuma."
+    answer: true
+    explanation: "Os três cenários existem: independente, dependente e incompatível."
+
+  - id: mat10-sistemas-de-tres-incognitas-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat10-sistemas-de-tres-incognitas]
+    statement: "Com x + y + z = 9, x = 2 e y = 3, quanto vale z? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "z = 9 − 2 − 3 = 4 (conferindo: 2 + 3 + 4 = 9 ✓)."
+
+  - id: mat10-sistemas-de-tres-incognitas-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-sistemas-de-tres-incognitas]
+    statement: "Geometricamente, a solução única de um sistema 3×3 é:"
+    options:
+      - { id: a, text: "um plano" }
+      - { id: d, text: "o ponto comum a três planos" }
+      - { id: b, text: "uma esfera" }
+      - { id: c, text: "uma reta" }
+    answer: d
+    explanation: "Cada equação é um plano do espaço: solução única = interseção num ponto."
+
+  - id: mat10-interpretacao-geometrica-de-sistemas-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-interpretacao-geometrica-de-sistemas]
+    statement: "Um sistema possível e determinado (solução única) corresponde, no plano, a:"
+    options:
+      - { id: a, text: "duas retas coincidentes" }
+      - { id: d, text: "duas retas paralelas" }
+      - { id: c, text: "uma reta e uma circunferência" }
+      - { id: b, text: "duas retas concorrentes (que se cruzam em um ponto)" }
+    answer: b
+    explanation: "Cruzamento único: um e só um par (x, y) satisfaz as duas."
+
+  - id: mat10-interpretacao-geometrica-de-sistemas-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-interpretacao-geometrica-de-sistemas]
+    statement: "Um sistema impossível (sem solução) corresponde, no plano, a:"
+    options:
+      - { id: c, text: "duas retas coincidentes" }
+      - { id: d, text: "duas retas paralelas distintas" }
+      - { id: a, text: "um ponto" }
+      - { id: b, text: "duas retas concorrentes" }
+    answer: d
+    explanation: "Paralelas nunca se encontram: nenhum par satisfaz as duas."
+
+  - id: mat10-interpretacao-geometrica-de-sistemas-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-interpretacao-geometrica-de-sistemas]
+    statement: "Um sistema possível e indeterminado (infinitas soluções) corresponde a:"
+    options:
+      - { id: a, text: "duas retas concorrentes" }
+      - { id: c, text: "uma parábola" }
+      - { id: b, text: "duas retas paralelas" }
+      - { id: d, text: "duas retas coincidentes (a mesma reta)" }
+    answer: d
+    explanation: "Mesma reta: todos os seus pontos são soluções."
+
+  - id: mat10-interpretacao-geometrica-de-sistemas-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat10-interpretacao-geometrica-de-sistemas]
+    statement: "Duas retas distintas e paralelas nunca se cruzam."
+    answer: true
+    explanation: "Mesma inclinação, alturas diferentes: distância constante, zero encontros."
+
+  - id: mat10-interpretacao-geometrica-de-sistemas-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat10-interpretacao-geometrica-de-sistemas]
+    statement: "As retas y = x e y = −x + 4 cruzam-se em um ponto. Qual é a coordenada x desse ponto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "x = −x + 4 → 2x = 4 → x = 2 (ponto (2, 2))."
+
+  - id: mat10-interpretacao-geometrica-de-sistemas-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-interpretacao-geometrica-de-sistemas]
+    statement: "O ponto de encontro das retas y = 2x e y = 6 − x tem coordenada x igual a:"
+    options:
+      - { id: a, text: "1" }
+      - { id: d, text: "6" }
+      - { id: b, text: "3" }
+      - { id: c, text: "2" }
+    answer: c
+    explanation: "2x = 6 − x → 3x = 6 → x = 2 (ponto (2, 4))."
+
+  - id: mat10-interpretacao-geometrica-de-sistemas-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat10-interpretacao-geometrica-de-sistemas]
+    statement: "Dois sistemas com o mesmo conjunto-solução representam pares de retas com o mesmo ponto de encontro (ou a mesma reta)."
+    answer: true
+    explanation: "Soluções iguais ⇒ geometria igual: mesmo cruzamento (ou coincidência)."
+
+  - id: mat10-interpretacao-geometrica-de-sistemas-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat10-interpretacao-geometrica-de-sistemas]
+    statement: "As retas x + y = 4 e x − y = 2 cruzam-se em (3, 1). Qual é a coordenada y? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Somando: 2x = 6 → x = 3; logo y = 4 − 3 = 1."
+
+  - id: mat10-interpretacao-geometrica-de-sistemas-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat10-interpretacao-geometrica-de-sistemas]
+    statement: "Três planos que se cruzam em um único ponto correspondem a um sistema 3×3:"
+    options:
+      - { id: a, text: "impossível" }
+      - { id: d, text: "possível e indeterminado" }
+      - { id: c, text: "possível e determinado" }
+      - { id: b, text: "sem interpretação geométrica" }
+    answer: c
+    explanation: "Um ponto só: solução única — o caso \"determinado\" no espaço."
+
+  - id: mat10-interpretacao-geometrica-de-sistemas-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat10-interpretacao-geometrica-de-sistemas]
+    statement: "No espaço, dois planos não paralelos se intersectam segundo uma reta."
+    answer: true
+    explanation: "Planos inclinados um em relação ao outro cruzam-se numa linha de encontro."
+
+  - id: mat10-classificacao-de-sistemas-lineares-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-classificacao-de-sistemas-lineares]
+    statement: "Um sistema é COMPATÍVEL quando:"
+    options:
+      - { id: d, text: "tem pelo menos uma solução" }
+      - { id: c, text: "tem infinitas soluções" }
+      - { id: b, text: "é homogêneo" }
+      - { id: a, text: "não tem solução" }
+    answer: d
+    explanation: "Compatível = \"convivível\": existe solução (única ou não)."
+
+  - id: mat10-classificacao-de-sistemas-lineares-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-classificacao-de-sistemas-lineares]
+    statement: "Um sistema é INCOMPATÍVEL quando:"
+    options:
+      - { id: d, text: "tem infinitas soluções" }
+      - { id: c, text: "tem solução única" }
+      - { id: a, text: "é homogêneo" }
+      - { id: b, text: "não tem solução alguma" }
+    answer: b
+    explanation: "Equações que \"se contradizem\": nenhum par satisfaz todas."
+
+  - id: mat10-classificacao-de-sistemas-lineares-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-classificacao-de-sistemas-lineares]
+    statement: "Um sistema compatível e DETERMINADO tem:"
+    options:
+      - { id: c, text: "nenhuma solução" }
+      - { id: d, text: "infinitas soluções" }
+      - { id: a, text: "exatamente uma solução" }
+      - { id: b, text: "duas soluções" }
+    answer: a
+    explanation: "Determinado = \"fixado\": uma única solução."
+
+  - id: mat10-classificacao-de-sistemas-lineares-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-classificacao-de-sistemas-lineares]
+    statement: "Um sistema compatível e INDETERMINADO tem:"
+    options:
+      - { id: d, text: "nenhuma solução" }
+      - { id: b, text: "infinitas soluções" }
+      - { id: a, text: "solução inteira" }
+      - { id: c, text: "uma solução" }
+    answer: b
+    explanation: "Indeterminado = \"com liberdade\": uma família de soluções."
+
+  - id: mat10-classificacao-de-sistemas-lineares-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat10-classificacao-de-sistemas-lineares]
+    statement: "Todo sistema determinado é compatível."
+    answer: true
+    explanation: "Determinado é UM CASO de compatível: uma solução já é \"pelo menos uma\"."
+
+  - id: mat10-classificacao-de-sistemas-lineares-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat10-classificacao-de-sistemas-lineares]
+    statement: "No sistema x + y = 2, 2x + 2y = 4, quantas equações são linearmente independentes? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "A segunda é o dobro da primeira: só uma informação independente."
+
+  - id: mat10-classificacao-de-sistemas-lineares-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat10-classificacao-de-sistemas-lineares]
+    statement: "Pelo teorema de Rouché-Frobenius, o sistema é determinado quando:"
+    options:
+      - { id: b, text: "posto da matriz dos coeficientes = posto da ampliada = número de incógnitas" }
+      - { id: a, text: "posto da ampliada > posto dos coeficientes" }
+      - { id: c, text: "o sistema é homogêneo" }
+      - { id: d, text: "posto < número de incógnitas" }
+    answer: b
+    explanation: "Postos iguais e cheios: solução única, sem liberdade nem contradição."
+
+  - id: mat10-classificacao-de-sistemas-lineares-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat10-classificacao-de-sistemas-lineares]
+    statement: "Se o posto da matriz dos coeficientes é menor que o posto da matriz ampliada, o sistema é incompatível."
+    answer: true
+    explanation: "Postos diferentes = contradição escondida: sem solução."
+
+  - id: mat10-classificacao-de-sistemas-lineares-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat10-classificacao-de-sistemas-lineares]
+    statement: "Quantas soluções tem o sistema x = 3, y = 4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "As duas incógnitas fixadas: solução única (3, 4)."
+
+  - id: mat10-classificacao-de-sistemas-lineares-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-classificacao-de-sistemas-lineares]
+    statement: "Um sistema homogêneo (todos os lados direitos nulos) é sempre:"
+    options:
+      - { id: c, text: "incompatível" }
+      - { id: b, text: "determinado" }
+      - { id: d, text: "compatível (tem ao menos a solução trivial)" }
+      - { id: a, text: "indeterminado" }
+    answer: d
+    explanation: "x = 0 sempre funciona: compatibilidade garantida."
+
+  - id: mat10-escalonamento-de-sistemas-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-escalonamento-de-sistemas]
+    statement: "A eliminação gaussiana opera sobre:"
+    options:
+      - { id: b, text: "os determinantes" }
+      - { id: c, text: "apenas a diagonal" }
+      - { id: a, text: "a matriz ampliada do sistema, usando operações elementares" }
+      - { id: d, text: "as variáveis isoladas" }
+    answer: a
+    explanation: "Linhas da ampliada são \"remexidas\" até a forma escada."
+
+  - id: mat10-escalonamento-de-sistemas-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat10-escalonamento-de-sistemas]
+    statement: "As operações elementares não alteram o conjunto-solução do sistema."
+    answer: true
+    explanation: "Cada operação é reversível: o sistema \"troca de forma\", não de soluções."
+
+  - id: mat10-escalonamento-de-sistemas-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-escalonamento-de-sistemas]
+    statement: "Na forma escalonada, os pivôs (primeiros não nulos de cada linha):"
+    options:
+      - { id: d, text: "avançam para a direita a cada linha descendente" }
+      - { id: b, text: "são sempre iguais a 1" }
+      - { id: a, text: "ficam todos na coluna 1" }
+      - { id: c, text: "desaparecem" }
+    answer: d
+    explanation: "A \"escada\" desce e avança: cada linha trava uma variável nova."
+
+  - id: mat10-escalonamento-de-sistemas-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat10-escalonamento-de-sistemas]
+    statement: "No sistema x + y = 5, x − y = 1, a subtração da 1ª pela 2ª equação dá 2y = quanto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Subtraindo a segunda da primeira: (x+y) − (x−y) = 5 − 1 → 2y = 4."
+
+  - id: mat10-escalonamento-de-sistemas-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat10-escalonamento-de-sistemas]
+    statement: "Trocar duas linhas da matriz ampliada é uma operação elementar válida."
+    answer: true
+    explanation: "A ordem das equações não importa: permutar é seguro."
+
+  - id: mat10-escalonamento-de-sistemas-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat10-escalonamento-de-sistemas]
+    statement: "Quantas colunas tem a matriz ampliada de um sistema 2×2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "2 colunas de coeficientes + 1 do lado direito = 3."
+
+  - id: mat10-escalonamento-de-sistemas-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-escalonamento-de-sistemas]
+    statement: "A matriz ampliada de um sistema reúne:"
+    options:
+      - { id: c, text: "as duas soluções" }
+      - { id: d, text: "os determinantes e as variáveis" }
+      - { id: a, text: "a matriz dos coeficientes e a coluna dos lados direitos" }
+      - { id: b, text: "as retas e os planos" }
+    answer: a
+    explanation: "O \"livro-razão\" do sistema: coeficientes à esquerda, termos independentes à direita."
+
+  - id: mat10-escalonamento-de-sistemas-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat10-escalonamento-de-sistemas]
+    statement: "Multiplicar uma linha por constante não nula é operação elementar válida."
+    answer: true
+    explanation: "Escalar equação inteira: solução preservada."
+
+  - id: mat10-escalonamento-de-sistemas-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat10-escalonamento-de-sistemas]
+    statement: "Quantas linhas tem a matriz ampliada de um sistema 2×2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Uma linha por equação: duas equações, duas linhas."
+
+  - id: mat10-escalonamento-de-sistemas-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-escalonamento-de-sistemas]
+    statement: "A retrosubstituição (substituição para trás) começa pela:"
+    options:
+      - { id: a, text: "primeira linha" }
+      - { id: b, text: "última linha da forma escalonada" }
+      - { id: d, text: "linha do meio" }
+      - { id: c, text: "coluna do lado direito" }
+    answer: b
+    explanation: "A última equação tem uma incógnita só: sobe-se a escada desimpedindo."
+
+  - id: mat10-regra-de-cramer-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-regra-de-cramer]
+    statement: "A regra de Cramer pode ser aplicada quando:"
+    options:
+      - { id: a, text: "o determinante da matriz dos coeficientes é não nulo" }
+      - { id: d, text: "o sistema tem mais equações que incógnitas" }
+      - { id: b, text: "as retas são paralelas" }
+      - { id: c, text: "o sistema é homogêneo" }
+    answer: a
+    explanation: "D ≠ 0 garante solução única: as fórmulas de Cramer valem."
+
+  - id: mat10-regra-de-cramer-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat10-regra-de-cramer]
+    statement: "Para o sistema x + y = 3, x − y = 1, quanto vale o determinante D dos coeficientes? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -2
+    explanation: "D = 1×(−1) − 1×1 = −1 − 1 = −2."
+
+  - id: mat10-regra-de-cramer-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat10-regra-de-cramer]
+    statement: "Para o sistema x + y = 3, x − y = 1, quanto vale Dx (coluna dos resultados no lugar da 1ª)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -4
+    explanation: "Dx = 3×(−1) − 1×1 = −3 − 1 = −4 (e x = Dx/D = 2)."
+
+  - id: mat10-regra-de-cramer-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat10-regra-de-cramer]
+    statement: "Com D = 0, a regra de Cramer não se aplica."
+    answer: true
+    explanation: "Divisão por zero: o sistema é indeterminado ou impossível."
+
+  - id: mat10-regra-de-cramer-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat10-regra-de-cramer]
+    statement: "Para a matriz [[2, 1], [1, 3]], quanto vale o determinante? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "2×3 − 1×1 = 6 − 1 = 5."
+
+  - id: mat10-regra-de-cramer-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-regra-de-cramer]
+    statement: "Pela regra de Cramer, x é dado por:"
+    options:
+      - { id: d, text: "D/Dx" }
+      - { id: a, text: "Dy/D" }
+      - { id: c, text: "Dx/D" }
+      - { id: b, text: "D·Dx" }
+    answer: c
+    explanation: "Troca-se a coluna de x pelos resultados: o quociente dá x."
+
+  - id: mat10-regra-de-cramer-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat10-regra-de-cramer]
+    statement: "Para o sistema x + y = 5, x − y = 1 (D = −2, Dx = −6), quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "x = Dx/D = (−6)/(−2) = 3."
+
+  - id: mat10-regra-de-cramer-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat10-regra-de-cramer]
+    statement: "A regra de Cramer generaliza para sistemas n×n via determinantes de ordem n."
+    answer: true
+    explanation: "Mesma ideia em qualquer dimensão: n+1 determinantes de ordem n."
+
+  - id: mat10-regra-de-cramer-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat10-regra-de-cramer]
+    statement: "Para o sistema x + y = 5, x − y = 1, quanto vale Dy (coluna dos resultados na 2ª)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -4
+    explanation: "Dy = 1×1 − 5×1 = −4 (e y = Dy/D = 2)."
+
+  - id: mat10-regra-de-cramer-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-regra-de-cramer]
+    statement: "A regra de Cramer é mais útil na prática para:"
+    options:
+      - { id: c, text: "sistemas incompatíveis" }
+      - { id: d, text: "sistemas pequenos (2×2, 3×3), com soluções simbólicas" }
+      - { id: a, text: "sistemas sem determinante" }
+      - { id: b, text: "sistemas com milhares de equações" }
+    answer: d
+    explanation: "Custo cresce fatorialmente: em sistemas grandes, escalonamento vence."
+
+  - id: mat10-sistemas-lineares-matriciais-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat10-sistemas-lineares-matriciais]
+    statement: "Na forma matricial, um sistema linear é escrito como:"
+    options:
+      - { id: c, text: "Ax = 0 sempre" }
+      - { id: d, text: "x/A = b" }
+      - { id: b, text: "Ax = b" }
+      - { id: a, text: "A + x = b" }
+    answer: b
+    explanation: "Matriz dos coeficientes vezes o vetor das incógnitas igual ao vetor dos resultados."
+
+  - id: mat10-sistemas-lineares-matriciais-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat10-sistemas-lineares-matriciais]
+    statement: "Se A é inversível, a solução única do sistema Ax = b é x = A⁻¹b."
+    answer: true
+    explanation: "Multiplicar pela inversa \"desfaz\" A: o vetor x aparece sozinho."
+
+  - id: mat10-sistemas-lineares-matriciais-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat10-sistemas-lineares-matriciais]
+    statement: "Para A = [[2, 0], [0, 1]] e b = (4, 3), quanto vale a primeira componente de x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Diagonal: 2x₁ = 4 → x₁ = 2 (e x₂ = 3)."
+
+  - id: mat10-sistemas-lineares-matriciais-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-sistemas-lineares-matriciais]
+    statement: "Se A é singular (det = 0), o sistema Ax = b:"
+    options:
+      - { id: c, text: "pode não ter solução ou ter infinitas" }
+      - { id: a, text: "tem sempre solução única" }
+      - { id: d, text: "não pode ser escrito" }
+      - { id: b, text: "tem exatamente duas soluções" }
+    answer: c
+    explanation: "Sem inversa: os dois cenários (impossível ou indeterminado) existem."
+
+  - id: mat10-sistemas-lineares-matriciais-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat10-sistemas-lineares-matriciais]
+    statement: "O sistema homogêneo Ax = 0 sempre tem a solução trivial x = 0."
+    answer: true
+    explanation: "Zero sempre funciona: a questão é se existe algo além dele."
+
+  - id: mat10-sistemas-lineares-matriciais-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat10-sistemas-lineares-matriciais]
+    statement: "Para A = [[1, 1], [1, −1]] e x = (2, 1), quanto vale a primeira componente de Ax? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "1×2 + 1×1 = 3 (a segunda seria 2 − 1 = 1)."
+
+  - id: mat10-sistemas-lineares-matriciais-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-sistemas-lineares-matriciais]
+    statement: "O sistema homogêneo Ax = 0 com det(A) ≠ 0 tem:"
+    options:
+      - { id: b, text: "apenas a solução trivial" }
+      - { id: c, text: "infinitas soluções" }
+      - { id: a, text: "duas soluções" }
+      - { id: d, text: "nenhuma solução" }
+    answer: b
+    explanation: "D não nulo ⇒ A inversível ⇒ x = A⁻¹·0 = 0 é a única."
+
+  - id: mat10-sistemas-lineares-matriciais-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat10-sistemas-lineares-matriciais]
+    statement: "A notação matricial compacta sistemas com muitas equações e incógnitas."
+    answer: true
+    explanation: "Ax = b cabe linhas e colunas: a álgebra linear vira notação enxuta."
+
+  - id: mat10-sistemas-lineares-matriciais-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat10-sistemas-lineares-matriciais]
+    statement: "Para A = identidade 2×2 e b = (7, −2), quanto vale a segunda componente de x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -2
+    explanation: "A = I não altera nada: x = b, logo x₂ = −2."
+
+  - id: mat10-sistemas-lineares-matriciais-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat10-sistemas-lineares-matriciais]
+    statement: "O conjunto das soluções de Ax = 0 (núcleo de A) é:"
+    options:
+      - { id: d, text: "um único vetor" }
+      - { id: c, text: "um cone sem estrutura" }
+      - { id: a, text: "sempre vazio" }
+      - { id: b, text: "um subespaço vetorial" }
+    answer: b
+    explanation: "Fechado sob soma e escala: o núcleo é subespaço do domínio."
+
+  - id: mat10-sistemas-sobredeterminados-e-subdeterminados-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-sistemas-sobredeterminados-e-subdeterminados]
+    statement: "Um sistema SOBREdeterminado tem:"
+    options:
+      - { id: d, text: "mais equações do que incógnitas" }
+      - { id: b, text: "nenhuma incógnita" }
+      - { id: a, text: "menos equações do que incógnitas" }
+      - { id: c, text: "exatamente uma equação" }
+    answer: d
+    explanation: "\"De mais\": sobram equações — algumas podem se contradizer."
+
+  - id: mat10-sistemas-sobredeterminados-e-subdeterminados-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-sistemas-sobredeterminados-e-subdeterminados]
+    statement: "Um sistema SUBdeterminado tem:"
+    options:
+      - { id: c, text: "menos equações do que incógnitas" }
+      - { id: b, text: "equações quadráticas" }
+      - { id: d, text: "mais equações do que incógnitas" }
+      - { id: a, text: "nenhuma solução forçada" }
+    answer: c
+    explanation: "\"De menos\": sobram graus de liberdade — parâmetros na solução."
+
+  - id: mat10-sistemas-sobredeterminados-e-subdeterminados-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat10-sistemas-sobredeterminados-e-subdeterminados]
+    statement: "Um sistema superdeterminado pode ser incompatível (equações em excesso podem se contradizer)."
+    answer: true
+    explanation: "Dados em número demais: risco real de contradição."
+
+  - id: mat10-sistemas-sobredeterminados-e-subdeterminados-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat10-sistemas-sobredeterminados-e-subdeterminados]
+    statement: "Um sistema com 3 equações e 2 incógnitas, consistente com equações independentes, tem quantas equações independentes no total? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Com 2 incógnitas, no máximo 2 informações independentes existem."
+
+  - id: mat10-sistemas-sobredeterminados-e-subdeterminados-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat10-sistemas-sobredeterminados-e-subdeterminados]
+    statement: "Num sistema subdeterminado consistente, a solução geral contém parâmetros livres."
+    answer: true
+    explanation: "Graus de liberdade viram parâmetros: a solução é uma família."
+
+  - id: mat10-sistemas-sobredeterminados-e-subdeterminados-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat10-sistemas-sobredeterminados-e-subdeterminados]
+    statement: "Variáveis livres em um sistema correspondem a:"
+    options:
+      - { id: b, text: "determinantes nulos" }
+      - { id: c, text: "equações redundantes" }
+      - { id: a, text: "parâmetros na solução geral" }
+      - { id: d, text: "erros do sistema" }
+    answer: a
+    explanation: "Cada variável livre é um \"botão de ajuste\" da família de soluções."
+
+  - id: mat10-sistemas-sobredeterminados-e-subdeterminados-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat10-sistemas-sobredeterminados-e-subdeterminados]
+    statement: "Um sistema com 5 incógnitas e 3 equações independentes tem quantos parâmetros livres? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "5 − 3 = 2 parâmetros: o posto 3 consome 3 graus de liberdade."
+
+  - id: mat10-sistemas-sobredeterminados-e-subdeterminados-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat10-sistemas-sobredeterminados-e-subdeterminados]
+    statement: "Quando um sistema superdeterminado é incompatível, usa-se o método dos mínimos quadrados para aproximá-lo."
+    answer: true
+    explanation: "Não dá para satisfazer todas: minimiza-se o erro total ao quadrado."
+
+  - id: mat10-sistemas-sobredeterminados-e-subdeterminados-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat10-sistemas-sobredeterminados-e-subdeterminados]
+    statement: "Quando o posto da matriz dos coeficientes iguala o número de incógnitas, o sistema (consistente) tem:"
+    options:
+      - { id: b, text: "nenhum parâmetro livre (solução única)" }
+      - { id: a, text: "nenhuma solução" }
+      - { id: d, text: "infinitos parâmetros" }
+      - { id: c, text: "posto zero" }
+    answer: b
+    explanation: "Posto cheio consome todos os graus de liberdade: solução rígida."
+
+  - id: mat10-sistemas-sobredeterminados-e-subdeterminados-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat10-sistemas-sobredeterminados-e-subdeterminados]
+    statement: "Dados excessivos e inconsistentes em sistemas superdeterminados motivam métodos de ajuste e aproximação."
+    answer: true
+    explanation: "Regresão e mínimos quadrados nasceram dessa necessidade prática."
