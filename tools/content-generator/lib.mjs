@@ -95,6 +95,12 @@ export function optionValueKey(text) {
 
 /** 4 alternativas; as distrações vêm com common_error quando fizer sentido. */
 export function multipleChoice(id, difficulty, skill, statement, correctText, distractors, explanation) {
+  if (!Array.isArray(distractors) || distractors.some((d) => !Array.isArray(d))) {
+    throw new TypeError(
+      `Questão ${id}: distratores devem ser lista de pares [texto, common_error?] — ` +
+      'para 3 distratores simples sem erro comum, use mc4'
+    );
+  }
   // Guarda de qualidade: todo distrator precisa ter valor diferente do
   // gabarito e um do outro — inclusive frações equivalentes (4/10 = 2/5 =
   // 0.4). A violação lança em tempo de geração; a guarda não consome o RNG,
