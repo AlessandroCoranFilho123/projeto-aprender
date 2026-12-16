@@ -1,0 +1,899 @@
+questions:
+  - id: mat04-introducao-aos-numeros-decimais-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat04-introducao-aos-numeros-decimais]
+    statement: "Em $3{,}47$, qual é o algarismo da casa das centésimas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Casas decimais: $3{,}47$ = 3 unidades + 4 décimos + 7 centésimas. O algarismo das centésimas é 7."
+
+  - id: mat04-introducao-aos-numeros-decimais-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat04-introducao-aos-numeros-decimais]
+    statement: "Em $0{,}83$, qual é o algarismo da casa dos décimos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Em 0,83 o 8 está na primeira casa decimal: vale 8 décimos."
+
+  - id: mat04-introducao-aos-numeros-decimais-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat04-introducao-aos-numeros-decimais]
+    statement: "Em $12{,}075$, qual é o algarismo da casa dos milésimos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "12,075 = 12 unidades + 0 décimos + 7 centésimos + 5 milésimos."
+
+  - id: mat04-introducao-aos-numeros-decimais-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat04-introducao-aos-numeros-decimais]
+    statement: "Em $5{,}26$, o algarismo 2 representa:"
+    options:
+      - { id: d, text: "$2$ milésimos" }
+      - { id: a, text: "$2$ centésimos" }
+      - { id: c, text: "$2$ unidades" }
+      - { id: b, text: "$2$ décimos" }
+    answer: b
+    explanation: "O 2 está na primeira casa decimal (décimos): vale $2 \\times \\frac{1}{10} = 0{,}2$."
+
+  - id: mat04-introducao-aos-numeros-decimais-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat04-introducao-aos-numeros-decimais]
+    statement: "Qual número representa \"três milésimos\"?"
+    options:
+      - { id: a, text: "$0{,}003$" }
+      - { id: c, text: "$0{,}03$" }
+      - { id: d, text: "$0{,}3$" }
+      - { id: b, text: "$3$" }
+    answer: a
+    explanation: "Três milésimos = $\\frac{3}{1000} = 0{,}003$ (duas casas vazias antes do 3)."
+
+  - id: mat04-introducao-aos-numeros-decimais-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat04-introducao-aos-numeros-decimais]
+    statement: "Quantas centésimas tem $4{,}75$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 475
+    explanation: "4,75 = 475 centésimas (4 unidades = 400 centésimas + 75 centésimas)."
+
+  - id: mat04-introducao-aos-numeros-decimais-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat04-introducao-aos-numeros-decimais]
+    statement: "$0{,}7$ e $7$ representam a mesma quantidade."
+    answer: true
+    explanation: "Zeros à direita não alteram o valor: 0,7 = 0,70 = 7 décimos = 70 centésimos."
+
+  - id: mat04-introducao-aos-numeros-decimais-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-introducao-aos-numeros-decimais]
+    statement: "Em $0{,}09$, o algarismo 9 está na casa dos:"
+    options:
+      - { id: c, text: "unidades", common_error: "confundiu com o 9 de 9 unidades" }
+      - { id: a, text: "décimos", common_error: "leu 0,09 como 0,9" }
+      - { id: d, text: "centésimos" }
+      - { id: b, text: "milésimos", common_error: "contou uma casa a mais" }
+    answer: d
+    explanation: "0,09 = $\\frac{9}{100}$: o 9 está na segunda casa decimal, dos centésimos."
+
+  - id: mat04-introducao-aos-numeros-decimais-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat04-introducao-aos-numeros-decimais]
+    statement: "Quanto é $3$ décimos + $4$ centésimos, em centésimos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 34
+    explanation: "3 décimos = 30 centésimas; 30 + 4 = 34 centésimas (0,34)."
+
+  - id: mat04-introducao-aos-numeros-decimais-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat04-introducao-aos-numeros-decimais]
+    statement: "Qual decimal representa \"cinco unidades, dois décimos e oito milésimos\"?"
+    options:
+      - { id: c, text: "$5{,}82$" }
+      - { id: d, text: "$5{,}028$" }
+      - { id: a, text: "$5{,}208$" }
+      - { id: b, text: "$5{,}28$" }
+    answer: a
+    explanation: "5 + $\\frac{2}{10}$ + $\\frac{8}{1000}$ = 5,208: as centésimas são 0 (casa preenchida com zero)."
+
+  - id: mat04-comparacao-de-numeros-decimais-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat04-comparacao-de-numeros-decimais]
+    statement: "Qual é maior: $0{,}7$ ou $0{,}65$?"
+    options:
+      - { id: d, text: "São iguais" }
+      - { id: c, text: "$0{,}65$" }
+      - { id: b, text: "Não dá para comparar" }
+      - { id: a, text: "$0{,}7$" }
+    answer: a
+    explanation: "Iguale as casas: 0,7 = 0,70. 70 centésimos > 65 centésimos, então 0,7 > 0,65."
+
+  - id: mat04-comparacao-de-numeros-decimais-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat04-comparacao-de-numeros-decimais]
+    statement: "Qual é menor: $0{,}8$ ou $0{,}79$?"
+    options:
+      - { id: c, text: "$0{,}8$" }
+      - { id: a, text: "São iguais" }
+      - { id: d, text: "$0{,}79$" }
+      - { id: b, text: "Não dá para comparar" }
+    answer: d
+    explanation: "0,8 = 0,80 > 0,79: mais dígitos não significa número maior."
+
+  - id: mat04-comparacao-de-numeros-decimais-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat04-comparacao-de-numeros-decimais]
+    statement: "$0{,}5$ é maior que $0{,}499$."
+    answer: true
+    explanation: "0,50 = 0,500 > 0,499: completando com zeros, 500 milésimos > 499 milésimos."
+
+  - id: mat04-comparacao-de-numeros-decimais-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-comparacao-de-numeros-decimais]
+    statement: "Qual símbolo completa corretamente: $0{,}6$ ___ $6$?"
+    options:
+      - { id: c, text: "$>$" }
+      - { id: a, text: "$<$" }
+      - { id: d, text: "$=$" }
+      - { id: b, text: "Depende do contexto" }
+    answer: d
+    explanation: "0,6 = 0,60: zeros à direita depois da vírgula não mudam o valor."
+
+  - id: mat04-comparacao-de-numeros-decimais-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-comparacao-de-numeros-decimais]
+    statement: "Qual é o menor entre $0{,}08$, $0{,}8$, $0{,}88$ e $0{,}088$?"
+    options:
+      - { id: d, text: "$0{,}08$" }
+      - { id: a, text: "$0{,}088$" }
+      - { id: b, text: "$0{,}88$" }
+      - { id: c, text: "$0{,}8$" }
+    answer: d
+    explanation: "Com zeros completando: 0,080 < 0,088 < 0,800 < 0,880. O menor é 0,08."
+
+  - id: mat04-comparacao-de-numeros-decimais-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat04-comparacao-de-numeros-decimais]
+    statement: "$0{,}9$ > $0{,}123$."
+    answer: true
+    explanation: "0,9 = 0,900 > 0,123: 900 milésimos > 123 milésimos (número de dígitos não decide)."
+
+  - id: mat04-comparacao-de-numeros-decimais-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-comparacao-de-numeros-decimais]
+    statement: "Qual é maior: $1{,}05$ ou $1{,}5$?"
+    options:
+      - { id: a, text: "São iguais" }
+      - { id: b, text: "$1{,}5$" }
+      - { id: c, text: "$1{,}05$" }
+      - { id: d, text: "Não dá para comparar" }
+    answer: b
+    explanation: "0,5 = 0,50 > 0,05: compare casa a casa — 5 décimos > 0 décimos."
+
+  - id: mat04-comparacao-de-numeros-decimais-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat04-comparacao-de-numeros-decimais]
+    statement: "Para comparar decimais, completamos com zeros à direita até ter a mesma quantidade de casas."
+    answer: true
+    explanation: "Com as mesmas casas, a comparação vira inteiro: 0,5 vs 0,45 → 50 vs 45."
+
+  - id: mat04-comparacao-de-numeros-decimais-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-comparacao-de-numeros-decimais]
+    statement: "Entre $0{,}45$ e $0{,}5$, qual é maior?"
+    options:
+      - { id: a, text: "São iguais" }
+      - { id: b, text: "Não dá para comparar" }
+      - { id: c, text: "$0{,}45$" }
+      - { id: d, text: "$0{,}5$" }
+    answer: d
+    explanation: "0,5 = 0,50 > 0,45: 50 centésimos > 45 centésimos."
+
+  - id: mat04-comparacao-de-numeros-decimais-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat04-comparacao-de-numeros-decimais]
+    statement: "Dentre $2{,}01$, $2{,}1$, $2{,}011$ e $2{,}11$, qual é o segundo menor?"
+    options:
+      - { id: d, text: "$2{,}01$" }
+      - { id: b, text: "$2{,}1$" }
+      - { id: c, text: "$2{,}011$" }
+      - { id: a, text: "$2{,}11$" }
+    answer: c
+    explanation: "Ordem crescente: 2,010 < 2,011 < 2,100 < 2,110. O segundo menor é 2,011."
+
+  - id: mat04-adicao-e-subtracao-de-decimais-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat04-adicao-e-subtracao-de-decimais]
+    statement: "Quanto é $2{,}5$ + $3{,}5$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "2,5 + 3,5 = 6,0 = 6: alinhe o ponto decimal e some casa a casa."
+
+  - id: mat04-adicao-e-subtracao-de-decimais-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat04-adicao-e-subtracao-de-decimais]
+    statement: "Quanto é $1{,}75$ + $0{,}25$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "1,75 + 0,25 = 2,00: 75 centésimos + 25 centésimos formam uma unidade."
+
+  - id: mat04-adicao-e-subtracao-de-decimais-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat04-adicao-e-subtracao-de-decimais]
+    statement: "Quanto é $4{,}2$ - $1{,}2$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "4,2 - 1,2 = 3,0: subtraia alinhando o ponto decimal."
+
+  - id: mat04-adicao-e-subtracao-de-decimais-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-adicao-e-subtracao-de-decimais]
+    statement: "Quanto é $1{,}25$ + $2{,}4$?"
+    options:
+      - { id: b, text: "$3{,}49$", common_error: "somou 24 como se fossem centésimos" }
+      - { id: d, text: "$3{,}65$" }
+      - { id: a, text: "$36{,}5$", common_error: "escala errada no resultado" }
+      - { id: c, text: "$1{,}49$", common_error: "tratou 2,4 como 0,24 (erro de casas decimais)" }
+    answer: d
+    explanation: "1,25 + 2,40 = 3,65: complete 2,4 com zero (2,40) antes de somar."
+
+  - id: mat04-adicao-e-subtracao-de-decimais-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat04-adicao-e-subtracao-de-decimais]
+    statement: "Quanto é $7{,}5$ - $1{,}5$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "7,5 - 1,5 = 6,0: 75 décimos - 15 décimos = 60 décimos."
+
+  - id: mat04-adicao-e-subtracao-de-decimais-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat04-adicao-e-subtracao-de-decimais]
+    statement: "Para somar decimais, alinhamos os números pelo ponto decimal."
+    answer: true
+    explanation: "Alinhar o ponto decimal garante que décimos somem com décimos e centésimos com centésimos."
+
+  - id: mat04-adicao-e-subtracao-de-decimais-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat04-adicao-e-subtracao-de-decimais]
+    statement: "Quanto é $0{,}75$ + $0{,}25$ + $1$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "0,75 + 0,25 = 1,00; 1 + 1 = 2."
+
+  - id: mat04-adicao-e-subtracao-de-decimais-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-adicao-e-subtracao-de-decimais]
+    statement: "Quanto é $10$ - $3{,}75$?"
+    options:
+      - { id: a, text: "$6{,}75$", common_error: "errou o empréstimo nas décimas" }
+      - { id: d, text: "$6{,}25$" }
+      - { id: b, text: "$13{,}75$", common_error: "somou em vez de subtrair" }
+      - { id: c, text: "$7{,}25$", common_error: "errou o empréstimo (10 - 3,75 → 7,25)" }
+    answer: d
+    explanation: "10,00 - 3,75 = 6,25: empréstimo em cascata (100 - 75 = 25; 9 - 3 = 6)."
+
+  - id: mat04-adicao-e-subtracao-de-decimais-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat04-adicao-e-subtracao-de-decimais]
+    statement: "Quanto é $2{,}475$ + $2{,}525$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "2,475 + 2,525 = 5,000: 475 + 525 = 1000 milésimos = 1 unidade."
+
+  - id: mat04-adicao-e-subtracao-de-decimais-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-adicao-e-subtracao-de-decimais]
+    statement: "Quanto é $5{,}4$ - $2{,}65$?"
+    options:
+      - { id: a, text: "$3{,}75$", common_error: "copiou 2,65 como 1,65" }
+      - { id: d, text: "$2{,}25$", common_error: "não fez o empréstimo correto nas décimas" }
+      - { id: c, text: "$8{,}05$", common_error: "somou em vez de subtrair" }
+      - { id: b, text: "$2{,}75$" }
+    answer: b
+    explanation: "5,40 - 2,65 = 2,75: complete 5,4 com zero (5,40) e empreste nas casas."
+
+  - id: mat04-multiplicacao-de-decimais-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat04-multiplicacao-de-decimais]
+    statement: "Quanto é $0{,}5$ \\times 8? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "0,5 × 8 = 4,0: metade de 8 é 4."
+
+  - id: mat04-multiplicacao-de-decimais-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat04-multiplicacao-de-decimais]
+    statement: "Quanto é $1{,}2$ \\times 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "1,2 × 5 = 6,0: 12 décimos × 5 = 60 décimos."
+
+  - id: mat04-multiplicacao-de-decimais-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat04-multiplicacao-de-decimais]
+    statement: "Quanto é $0{,}25$ \\times 4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "0,25 × 4 = 1,00: um quarto de 4 é 1."
+
+  - id: mat04-multiplicacao-de-decimais-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-multiplicacao-de-decimais]
+    statement: "Quanto é $0{,}2$ \\times $0{,}3$?"
+    options:
+      - { id: c, text: "$0{,}05$", common_error: "somou em vez de multiplicar (2 + 3 = 5)" }
+      - { id: d, text: "$0{,}06$" }
+      - { id: a, text: "$6$", common_error: "ignorou as casas e ampliou o resultado" }
+      - { id: b, text: "$0{,}6$", common_error: "ignorou as casas decimais (2 × 3 = 6 \"virou\" 0,6)" }
+    answer: d
+    explanation: "0,2 × 0,3: 2 × 3 = 6 e o resultado tem 2 casas decimais → 0,06."
+
+  - id: mat04-multiplicacao-de-decimais-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-multiplicacao-de-decimais]
+    statement: "Quanto é $1{,}5$ \\times $0{,}1$?"
+    options:
+      - { id: a, text: "$0{,}015$", common_error: "colocou uma casa decimal a mais" }
+      - { id: c, text: "$15$", common_error: "ignorou as casas decimais" }
+      - { id: b, text: "$1{,}5$", common_error: "achou que multiplicar por 0,1 não altera o número" }
+      - { id: d, text: "$0{,}15$" }
+    answer: d
+    explanation: "1,5 × 0,1 = 0,15: multiplicar por 0,1 desloca a vírgula uma casa à esquerda."
+
+  - id: mat04-multiplicacao-de-decimais-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat04-multiplicacao-de-decimais]
+    statement: "Multiplicar por $0{,}1$ é o mesmo que dividir por $10$."
+    answer: true
+    explanation: "Multiplicar por 0,1 = $\\times \\frac{1}{10}$ = dividir por 10 (a vírgula anda uma casa)."
+
+  - id: mat04-multiplicacao-de-decimais-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-multiplicacao-de-decimais]
+    statement: "Quanto é $0{,}5$ \\times $0{,}5$?"
+    options:
+      - { id: a, text: "$1$", common_error: "somou 0,5 + 0,5 em vez de multiplicar" }
+      - { id: d, text: "$0{,}025$", common_error: "errou a contagem de casas decimais" }
+      - { id: b, text: "$0{,}5$", common_error: "pensou que o produto seria igual aos fatores" }
+      - { id: c, text: "$0{,}25$" }
+    answer: c
+    explanation: "0,5 × 0,5: 5 × 5 = 25 com 2 casas decimais → 0,25 (metade de 0,5 é 0,25)."
+
+  - id: mat04-multiplicacao-de-decimais-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat04-multiplicacao-de-decimais]
+    statement: "Quanto é $2{,}5$ \\times 4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "2,5 × 4 = 10: 25 décimos × 4 = 100 décimos."
+
+  - id: mat04-multiplicacao-de-decimais-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-multiplicacao-de-decimais]
+    statement: "Quanto é $1{,}1$ \\times $1{,}1$?"
+    options:
+      - { id: a, text: "$1{,}1$", common_error: "achou que 1,1 × 1,1 não muda o número" }
+      - { id: d, text: "$2{,}2$", common_error: "somou 1,1 + 1,1" }
+      - { id: c, text: "$1{,}21$" }
+      - { id: b, text: "$1{,}11$", common_error: "multiplicou algarismo a algarismo (1×1 e 1×1)" }
+    answer: c
+    explanation: "1,1 × 1,1: 11 × 11 = 121 com 2 casas decimais → 1,21."
+
+  - id: mat04-multiplicacao-de-decimais-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat04-multiplicacao-de-decimais]
+    statement: "Se um fator é menor que 1 (e positivo), o produto é menor que o outro fator."
+    answer: true
+    explanation: "Multiplicar por um fator < 1 é tirar uma parte: 0,5 × 0,5 = 0,25 < 0,5."
+
+  - id: mat04-divisao-de-decimais-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat04-divisao-de-decimais]
+    statement: "Quanto é $1{,}5$ \\div $0{,}5$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "1,5 ÷ 0,5: multiplicando os dois por 10, vira 15 ÷ 5 = 3."
+
+  - id: mat04-divisao-de-decimais-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat04-divisao-de-decimais]
+    statement: "Quanto é $2{,}4$ \\div $0{,}2$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "2,4 ÷ 0,2 = 24 ÷ 2 = 12 (vírgula do divisor anda uma casa)."
+
+  - id: mat04-divisao-de-decimais-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat04-divisao-de-decimais]
+    statement: "Quanto é $6{,}3$ \\div $0{,}7$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "6,3 ÷ 0,7 = 63 ÷ 7 = 9."
+
+  - id: mat04-divisao-de-decimais-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat04-divisao-de-decimais]
+    statement: "Dividir por $0{,}1$ é o mesmo que multiplicar por $10$."
+    answer: true
+    explanation: "Dividir por 0,1 = ÷ (1/10) = × 10 (a vírgula anda uma casa à direita)."
+
+  - id: mat04-divisao-de-decimais-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-divisao-de-decimais]
+    statement: "Quanto é $1$ \\div $0{,}5$?"
+    options:
+      - { id: d, text: "$2$" }
+      - { id: c, text: "$0{,}2$" }
+      - { id: b, text: "$5$" }
+      - { id: a, text: "$0{,}5$" }
+    answer: d
+    explanation: "1 ÷ 0,5 = 10 ÷ 5 = 2. Erros comuns: multiplicar em vez de dividir (0,5), ler 0,5 como 5 (0,2) ou inverter (5)."
+
+  - id: mat04-divisao-de-decimais-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-divisao-de-decimais]
+    statement: "Quanto é $0{,}48$ \\div $0{,}2$?"
+    options:
+      - { id: d, text: "$0{,}24$", common_error: "moveu a vírgula do quociente para a esquerda" }
+      - { id: c, text: "$24$", common_error: "moveu a vírgula do quociente para a direita (48 ÷ 2 = 24 \"virou\" 240)" }
+      - { id: a, text: "$4{,}8$", common_error: "leu o divisor como 0,1" }
+      - { id: b, text: "$2{,}4$" }
+    answer: b
+    explanation: "0,48 ÷ 0,2 = 4,8 ÷ 2 = 2,4: o divisor vira inteiro e a vírgula do dividendo anda junto."
+
+  - id: mat04-divisao-de-decimais-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat04-divisao-de-decimais]
+    statement: "Quanto é $5$ \\div $0{,}5$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "5 ÷ 0,5 = 50 ÷ 5 = 10: há dez meias unidades em 5."
+
+  - id: mat04-divisao-de-decimais-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat04-divisao-de-decimais]
+    statement: "$3{,}6$ \\div $0{,}6$ é maior que $3{,}6$."
+    answer: true
+    explanation: "3,6 ÷ 0,6 = 6 > 3,6: dividir por um número menor que 1 aumenta o resultado."
+
+  - id: mat04-divisao-de-decimais-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat04-divisao-de-decimais]
+    statement: "Quanto é $0{,}75$ \\div $0{,}5$?"
+    options:
+      - { id: c, text: "$0{,}375$", common_error: "multiplicou em vez de dividir (0,75 × 0,5)" }
+      - { id: d, text: "$0{,}75$", common_error: "achou que dividir por 0,5 não altera" }
+      - { id: a, text: "$1{,}5$" }
+      - { id: b, text: "$7{,}5$", common_error: "errou a vírgula do quociente (×10)" }
+    answer: a
+    explanation: "0,75 ÷ 0,5 = 7,5 ÷ 5 = 1,5: dividir por 0,5 é o mesmo que dobrar."
+
+  - id: mat04-divisao-de-decimais-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat04-divisao-de-decimais]
+    statement: "Quanto é $7{,}2$ \\div $0{,}24$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "7,2 ÷ 0,24 = 720 ÷ 24 = 30."
+
+  - id: mat04-conversao-entre-fracoes-e-decimais-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat04-conversao-entre-fracoes-e-decimais]
+    statement: "Quanto vale $\\frac{1}{2}$ em decimal?"
+    options:
+      - { id: d, text: "$0{,}05$" }
+      - { id: b, text: "$0{,}5$" }
+      - { id: a, text: "$5$" }
+      - { id: c, text: "$0{,}25$" }
+    answer: b
+    explanation: "$\\frac{1}{2} = \\frac{5}{10} = 0{,}5$: metade de uma unidade."
+
+  - id: mat04-conversao-entre-fracoes-e-decimais-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat04-conversao-entre-fracoes-e-decimais]
+    statement: "Quanto vale $\\frac{3}{4}$ em decimal?"
+    options:
+      - { id: b, text: "$0{,}75$" }
+      - { id: a, text: "$0{,}34$" }
+      - { id: c, text: "$0{,}075$" }
+      - { id: d, text: "$7{,}5$" }
+    answer: b
+    explanation: "$\\frac{3}{4} = \\frac{75}{100} = 0{,}75$: três quartos de uma unidade."
+
+  - id: mat04-conversao-entre-fracoes-e-decimais-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat04-conversao-entre-fracoes-e-decimais]
+    statement: "Quanto vale $\\frac{1}{4}$ em decimal?"
+    options:
+      - { id: c, text: "$0{,}42$" }
+      - { id: b, text: "$1{,}4$" }
+      - { id: d, text: "$0{,}25$" }
+      - { id: a, text: "$0{,}025$" }
+    answer: d
+    explanation: "$\\frac{1}{4} = \\frac{25}{100} = 0{,}25$: um quarto é 25 centésimos."
+
+  - id: mat04-conversao-entre-fracoes-e-decimais-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-conversao-entre-fracoes-e-decimais]
+    statement: "Quanto vale $\\frac{1}{5}$ em decimal?"
+    options:
+      - { id: b, text: "$0{,}02$" }
+      - { id: c, text: "$1{,}2$" }
+      - { id: a, text: "$0{,}2$" }
+      - { id: d, text: "$0{,}5$" }
+    answer: a
+    explanation: "$\\frac{1}{5} = \\frac{2}{10} = 0{,}2$: um quinto é 2 décimos."
+
+  - id: mat04-conversao-entre-fracoes-e-decimais-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat04-conversao-entre-fracoes-e-decimais]
+    statement: "Escreva $0{,}6$ como fração irredutível $\\frac{3}{x}$: quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "0,6 = $\\frac{6}{10}$; simplificando por 2: $\\frac{3}{5}$ — o denominador é 5."
+
+  - id: mat04-conversao-entre-fracoes-e-decimais-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-conversao-entre-fracoes-e-decimais]
+    statement: "Quanto vale $\\frac{3}{5}$ em decimal?"
+    options:
+      - { id: d, text: "$0{,}6$" }
+      - { id: b, text: "$3{,}5$" }
+      - { id: a, text: "$0{,}35$" }
+      - { id: c, text: "$0{,}06$" }
+    answer: d
+    explanation: "$\\frac{3}{5} = \\frac{6}{10} = 0{,}6$: amplie o denominador para 10."
+
+  - id: mat04-conversao-entre-fracoes-e-decimais-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-conversao-entre-fracoes-e-decimais]
+    statement: "Quanto vale $0{,}8$ como fração irredutível?"
+    options:
+      - { id: c, text: "$\\frac{4}{10}$", common_error: "dividiu só o numerador por 2" }
+      - { id: d, text: "$\\frac{8}{100}$", common_error: "colocou duas casas decimais a mais" }
+      - { id: a, text: "$\\frac{4}{5}$" }
+      - { id: b, text: "$\\frac{8}{1000}$", common_error: "colocou três casas decimais" }
+    answer: a
+    explanation: "0,8 = $\\frac{8}{10}$ = $\\frac{4}{5}$ (simplificando por 2)."
+
+  - id: mat04-conversao-entre-fracoes-e-decimais-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat04-conversao-entre-fracoes-e-decimais]
+    statement: "Escreva $0{,}35$ como fração irredutível $\\frac{7}{x}$: quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "0,35 = $\\frac{35}{100}$; simplificando por 5: $\\frac{7}{20}$ — o denominador é 20."
+
+  - id: mat04-conversao-entre-fracoes-e-decimais-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-conversao-entre-fracoes-e-decimais]
+    statement: "Quanto vale $\\frac{1}{8}$ em decimal?"
+    options:
+      - { id: a, text: "$0{,}18$" }
+      - { id: b, text: "$0{,}125$" }
+      - { id: d, text: "$1{,}8$" }
+      - { id: c, text: "$0{,}0125$" }
+    answer: b
+    explanation: "$\\frac{1}{8} = 1 \\div 8 = 0{,}125$ (um oitavo é 125 milésimos)."
+
+  - id: mat04-conversao-entre-fracoes-e-decimais-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat04-conversao-entre-fracoes-e-decimais]
+    statement: "Todo número decimal finito pode ser escrito como fração."
+    answer: true
+    explanation: "Decimal finito = casas decimais sobre potências de 10: 0,25 = $\\frac{25}{100}$."
+
+  - id: mat04-dizimas-periodicas-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat04-dizimas-periodicas]
+    statement: "Qual é o período da dízima $0{,}333\\ldots$?"
+    options:
+      - { id: a, text: "$3$" }
+      - { id: d, text: "$33$" }
+      - { id: b, text: "$333$" }
+      - { id: c, text: "$0{,}3$" }
+    answer: a
+    explanation: "O período é o algarismo que se repete indefinidamente: 3."
+
+  - id: mat04-dizimas-periodicas-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat04-dizimas-periodicas]
+    statement: "Qual é o período da dízima $0{,}121212\\ldots$?"
+    options:
+      - { id: d, text: "$1$" }
+      - { id: a, text: "$2$" }
+      - { id: c, text: "$12$" }
+      - { id: b, text: "$121$" }
+    answer: c
+    explanation: "O bloco que se repete é 12: 0,121212... = 0,(12)."
+
+  - id: mat04-dizimas-periodicas-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-dizimas-periodicas]
+    statement: "$0{,}555\\ldots$ é uma dízima:"
+    options:
+      - { id: c, text: "não é dízima" }
+      - { id: d, text: "simples" }
+      - { id: a, text: "finita" }
+      - { id: b, text: "composta" }
+    answer: d
+    explanation: "Dízima simples: a parte periódica começa logo depois da vírgula (período 5)."
+
+  - id: mat04-dizimas-periodicas-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-dizimas-periodicas]
+    statement: "$0{,}1666\\ldots$ é uma dízima:"
+    options:
+      - { id: c, text: "não é dízima" }
+      - { id: d, text: "finita" }
+      - { id: b, text: "composta" }
+      - { id: a, text: "simples" }
+    answer: b
+    explanation: "Há parte não periódica (1) antes do período (6): dízima composta."
+
+  - id: mat04-dizimas-periodicas-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-dizimas-periodicas]
+    statement: "A fração geratriz de $0{,}333\\ldots$ é:"
+    options:
+      - { id: c, text: "$\\frac{1}{3}$" }
+      - { id: a, text: "$\\frac{3}{10}$", common_error: "trocou a dízima pelo decimal truncado (0,3)" }
+      - { id: d, text: "$\\frac{1}{9}$", common_error: "usou 1 período em vez de 3 no numerador" }
+      - { id: b, text: "$\\frac{33}{100}$", common_error: "usou a aproximação finita 0,33" }
+    answer: c
+    explanation: "Dízima simples: período sobre noves → $\\frac{3}{9} = \\frac{1}{3}$."
+
+  - id: mat04-dizimas-periodicas-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-dizimas-periodicas]
+    statement: "A fração geratriz de $0{,}666\\ldots$ é:"
+    options:
+      - { id: b, text: "$\\frac{2}{3}$" }
+      - { id: c, text: "$\\frac{1}{3}$", common_error: "usou o período errado" }
+      - { id: a, text: "$\\frac{2}{9}$", common_error: "errou o numerador da geratriz" }
+      - { id: d, text: "$\\frac{6}{10}$", common_error: "trocou a dízima pelo decimal truncado (0,6)" }
+    answer: b
+    explanation: "$\\frac{6}{9} = \\frac{2}{3}$: período 6 sobre um 9, simplificado."
+
+  - id: mat04-dizimas-periodicas-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat04-dizimas-periodicas]
+    statement: "O período da dízima $2{,}3151515\\ldots$ tem quantos algarismos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "O bloco que se repete é 15: dois algarismos (dízima composta com parte não periódica 3)."
+
+  - id: mat04-dizimas-periodicas-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat04-dizimas-periodicas]
+    statement: "Toda dízima periódica pode ser escrita como fração."
+    answer: true
+    explanation: "Toda dízima periódica é um número racional: tem fração geratriz (regra do período sobre noves/zeros)."
+
+  - id: mat04-dizimas-periodicas-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat04-dizimas-periodicas]
+    statement: "A fração geratriz de $0{,}1212\\ldots$ é $\\frac{12}{99}$."
+    answer: true
+    explanation: "Dízima simples composta de 2 algarismos: período 12 sobre dois 9 → $\\frac{12}{99} = \\frac{4}{33}$."
+
+  - id: mat04-dizimas-periodicas-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat04-dizimas-periodicas]
+    statement: "A fração geratriz de $0{,}1666\\ldots$ é:"
+    options:
+      - { id: d, text: "$\\frac{1}{9}$", common_error: "usou só o período sem a regra da casa não periódica" }
+      - { id: c, text: "$\\frac{15}{100}$", common_error: "cortou a dízima como se fosse decimal finito" }
+      - { id: a, text: "$\\frac{16}{90}$", common_error: "esqueceu de subtrair a parte não periódica no numerador" }
+      - { id: b, text: "$\\frac{1}{6}$" }
+    answer: b
+    explanation: "Composta: (16 − 1)/90 = $\\frac{15}{90} = \\frac{1}{6}$ (um 9 pelo período, um 0 pela casa não periódica)."
+
+  - id: mat04-operacoes-combinadas-com-decimais-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat04-operacoes-combinadas-com-decimais]
+    statement: "Quanto é $0{,}5$ + $0{,}5$ \\times 2?"
+    options:
+      - { id: d, text: "$1{,}5$" }
+      - { id: b, text: "$0{,}5$", common_error: "multiplicou tudo: 0,5 × 0,5 × 2" }
+      - { id: a, text: "$2$", common_error: "somou antes de multiplicar: (0,5 + 0,5) × 2" }
+      - { id: c, text: "$1$", common_error: "esqueceu o primeiro 0,5" }
+    answer: d
+    explanation: "Multiplicação antes da adição: 0,5 × 2 = 1; 0,5 + 1 = 1,5."
+
+  - id: mat04-operacoes-combinadas-com-decimais-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat04-operacoes-combinadas-com-decimais]
+    statement: "Quanto é $2{,}5$ \\times $0{,}4$ + 1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "2,5 × 0,4 = 1; 1 + 1 = 2."
+
+  - id: mat04-operacoes-combinadas-com-decimais-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat04-operacoes-combinadas-com-decimais]
+    statement: "Quanto é ($1{,}2$ + $0{,}8$) \\div $0{,}5$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Parênteses primeiro: 1,2 + 0,8 = 2; 2 ÷ 0,5 = 4."
+
+  - id: mat04-operacoes-combinadas-com-decimais-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-operacoes-combinadas-com-decimais]
+    statement: "Quanto é $0{,}1^2$?"
+    options:
+      - { id: c, text: "$0{,}01$" }
+      - { id: b, text: "$0{,}001$" }
+      - { id: d, text: "$0{,}1$" }
+      - { id: a, text: "$0{,}2$" }
+    answer: c
+    explanation: "0,1² = 0,1 × 0,1: 1 × 1 = 1 com 2 casas decimais → 0,01 (elevar ao quadrado NÃO é ×2)."
+
+  - id: mat04-operacoes-combinadas-com-decimais-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-operacoes-combinadas-com-decimais]
+    statement: "Quanto é $1{,}5^2$?"
+    options:
+      - { id: b, text: "$3$" }
+      - { id: c, text: "$0{,}225$" }
+      - { id: a, text: "$2{,}25$" }
+      - { id: d, text: "$1{,}5$" }
+    answer: a
+    explanation: "1,5² = 1,5 × 1,5: 15 × 15 = 225 com 2 casas decimais → 2,25 (não é dobrar o número)."
+
+  - id: mat04-operacoes-combinadas-com-decimais-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-operacoes-combinadas-com-decimais]
+    statement: "Quanto é $\\sqrt{0{,}04}$?"
+    options:
+      - { id: b, text: "$0{,}2$" }
+      - { id: a, text: "$0{,}4$" }
+      - { id: d, text: "$0{,}02$" }
+      - { id: c, text: "$0{,}002$" }
+    answer: b
+    explanation: "0,04 = $\\frac{4}{100}$; $\\sqrt{\\frac{4}{100}} = \\frac{2}{10} = 0{,}2$ (raiz de 4 é 2; a vírgula anda metade das casas)."
+
+  - id: mat04-operacoes-combinadas-com-decimais-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat04-operacoes-combinadas-com-decimais]
+    statement: "Quanto é $0{,}1$ \\times $0{,}1$ \\times 100? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "0,1 × 0,1 = 0,01; 0,01 × 100 = 1."
+
+  - id: mat04-operacoes-combinadas-com-decimais-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat04-operacoes-combinadas-com-decimais]
+    statement: "Quanto é $\\sqrt{1{,}44}$?"
+    options:
+      - { id: c, text: "$0{,}72$" }
+      - { id: a, text: "$0{,}12$" }
+      - { id: d, text: "$1{,}2$" }
+      - { id: b, text: "$12$" }
+    answer: d
+    explanation: "1,44 = $\\frac{144}{100}$; $\\sqrt{\\frac{144}{100}} = \\frac{12}{10} = 1{,}2$ (12² = 144)."
+
+  - id: mat04-operacoes-combinadas-com-decimais-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat04-operacoes-combinadas-com-decimais]
+    statement: "Quanto é $0{,}8$ + \\frac{1}{5}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "0,8 + 0,2 = 1: $\\frac{1}{5} = 0{,}2$."
+
+  - id: mat04-operacoes-combinadas-com-decimais-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat04-operacoes-combinadas-com-decimais]
+    statement: "Quanto é 2 - $0{,}4$ \\times $0{,}5$?"
+    options:
+      - { id: a, text: "$0{,}8$", common_error: "subtraiu antes de multiplicar: (2 − 0,4) × 0,5" }
+      - { id: d, text: "$0{,}2$", common_error: "achou que 0,4 × 0,5 = 2" }
+      - { id: c, text: "$1{,}8$" }
+      - { id: b, text: "$1{,}6$", common_error: "esqueceu a multiplicação (2 − 0,4)" }
+    answer: c
+    explanation: "Multiplicação primeiro: 0,4 × 0,5 = 0,2; 2 − 0,2 = 1,8."
