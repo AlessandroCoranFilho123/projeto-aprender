@@ -1,0 +1,2192 @@
+questions:
+  - id: mat12-ponto-reta-e-plano-g01
+    type: true_false
+    difficulty: easy
+    skills: [mat12-ponto-reta-e-plano]
+    statement: "Por dois pontos distintos passa uma e uma única reta."
+    answer: true
+    explanation: "É um postulado da geometria: dados dois pontos distintos, existe exatamente UMA reta que os contém."
+
+  - id: mat12-ponto-reta-e-plano-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat12-ponto-reta-e-plano]
+    statement: "Qual é o número mínimo de pontos NÃO colineares que determinam um plano? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Três pontos fora de uma mesma reta determinam um plano único; se forem colineares, há infinitos planos."
+
+  - id: mat12-ponto-reta-e-plano-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat12-ponto-reta-e-plano]
+    statement: "Uma reta contém infinitos pontos."
+    answer: true
+    explanation: "Entre dois pontos quaisquer de uma reta há sempre outros pontos: a reta não tem fim nos dois sentidos."
+
+  - id: mat12-ponto-reta-e-plano-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat12-ponto-reta-e-plano]
+    statement: "Quantos pontos em comum duas retas paralelas distintas possuem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Paralelas nunca se cruzam: a interseção é o conjunto vazio — zero pontos."
+
+  - id: mat12-ponto-reta-e-plano-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-ponto-reta-e-plano]
+    statement: "Uma reta contida em um plano divide esse plano em:"
+    options:
+      - { id: d, text: "dois triângulos" }
+      - { id: a, text: "um semiplano" }
+      - { id: c, text: "quatro semiplanos" }
+      - { id: b, text: "dois semiplanos" }
+    answer: b
+    explanation: "Cada lado da reta dentro do plano é um semiplano: a reta é a fronteira entre eles."
+
+  - id: mat12-ponto-reta-e-plano-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat12-ponto-reta-e-plano]
+    statement: "Três pontos quaisquer determinam um plano."
+    answer: false
+    explanation: "Só três pontos NÃO colineares determinam um plano único. Se forem colineares, infinitos planos passam por eles."
+
+  - id: mat12-ponto-reta-e-plano-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat12-ponto-reta-e-plano]
+    statement: "Quantas retas passam por dois pontos distintos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Exatamente uma: é o postulado da reta que une dois pontos distintos."
+
+  - id: mat12-ponto-reta-e-plano-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-ponto-reta-e-plano]
+    statement: "A interseção de dois planos distintos (quando se intersectam) é:"
+    options:
+      - { id: a, text: "uma reta" }
+      - { id: c, text: "um ponto" }
+      - { id: d, text: "um segmento" }
+      - { id: b, text: "outro plano" }
+    answer: a
+    explanation: "Dois planos que se cruzam encontram-se ao longo de uma reta completa (se compartilhassem só um ponto, isso seria impossível)."
+
+  - id: mat12-ponto-reta-e-plano-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat12-ponto-reta-e-plano]
+    statement: "Um plano tem extensão finita."
+    answer: false
+    explanation: "O plano é ilimitado nas duas direções: ele se estende infinitamente em comprimento e largura."
+
+  - id: mat12-ponto-reta-e-plano-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-ponto-reta-e-plano]
+    statement: "Uma semirreta é caracterizada por:"
+    options:
+      - { id: c, text: "nenhuma origem" }
+      - { id: a, text: "duas origens" }
+      - { id: d, text: "uma origem e extensão infinita em um só sentido" }
+      - { id: b, text: "dois extremos e extensão finita" }
+    answer: d
+    explanation: "A semirreta tem ponto de origem fixo e cresce indefinidamente para um único lado (o segmento é que é finito)."
+
+  - id: mat12-segmentos-de-reta-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat12-segmentos-de-reta]
+    statement: "O segmento AB mede 12 cm e M é o ponto médio de AB. Quanto mede AM? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Ponto médio divide em duas partes iguais: AM = 12 ÷ 2 = 6 cm."
+
+  - id: mat12-segmentos-de-reta-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat12-segmentos-de-reta]
+    statement: "Os pontos A, B e C são colineares, com B entre A e C. Se AB = 7 cm e BC = 4 cm, quanto mede AC? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 11
+    explanation: "Com B entre A e C: AC = AB + BC = 7 + 4 = 11 cm."
+
+  - id: mat12-segmentos-de-reta-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat12-segmentos-de-reta]
+    statement: "O ponto médio de um segmento divide-o em dois segmentos congruentes."
+    answer: true
+    explanation: "Congruentes = mesmos comprimentos: cada parte mede exatamente a metade do todo."
+
+  - id: mat12-segmentos-de-reta-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat12-segmentos-de-reta]
+    statement: "No segmento AB = 20 cm, M está entre A e B com AM = 8 cm. Quanto mede MB? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "MB = AB − AM = 20 − 8 = 12 cm."
+
+  - id: mat12-segmentos-de-reta-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat12-segmentos-de-reta]
+    statement: "B está entre A e C, com AB = 3x e BC = 2x. Se AC = 25 cm, quanto mede AB? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "3x + 2x = 25 → 5x = 25 → x = 5; AB = 3 × 5 = 15 cm."
+
+  - id: mat12-segmentos-de-reta-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat12-segmentos-de-reta]
+    statement: "Em uma reta, AB = 10 cm e BC = 15 cm, com B entre A e C. Quanto mede AC? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "AC = AB + BC = 10 + 15 = 25 cm."
+
+  - id: mat12-segmentos-de-reta-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat12-segmentos-de-reta]
+    statement: "Se B está entre A e C, então AB + BC = AC."
+    answer: true
+    explanation: "É a propriedade da soma de segmentos colineares: a parte mais completa é a soma das partes."
+
+  - id: mat12-segmentos-de-reta-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat12-segmentos-de-reta]
+    statement: "O segmento AB mede 24 cm. Quanto mede a metade de AB? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "24 ÷ 2 = 12 cm."
+
+  - id: mat12-segmentos-de-reta-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-segmentos-de-reta]
+    statement: "Um segmento de 32 cm é reduzido à metade e o resultado é reduzido à metade novamente. O segmento final mede:"
+    options:
+      - { id: c, text: "64 cm" }
+      - { id: d, text: "4 cm" }
+      - { id: a, text: "8 cm" }
+      - { id: b, text: "16 cm" }
+    answer: a
+    explanation: "32 ÷ 2 = 16 e 16 ÷ 2 = 8 cm (reduzir à metade duas vezes é o mesmo que dividir por 4)."
+
+  - id: mat12-segmentos-de-reta-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat12-segmentos-de-reta]
+    statement: "Em um segmento AC = 30 cm, sabe-se que AB = 12 cm (com B entre A e C). Quanto mede BC? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 18
+    explanation: "BC = AC − AB = 30 − 12 = 18 cm."
+
+  - id: mat12-angulos-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat12-angulos]
+    statement: "Qual é o complemento de um ângulo de 35°? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 55
+    explanation: "Complementares somam 90°: 90 − 35 = 55°."
+
+  - id: mat12-angulos-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat12-angulos]
+    statement: "Qual é o suplemento de um ângulo de 110°? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 70
+    explanation: "Suplementares somam 180°: 180 − 110 = 70°."
+
+  - id: mat12-angulos-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat12-angulos]
+    statement: "Um ângulo agudo mede menos de 90°."
+    answer: true
+    explanation: "Classificação: agudo < 90° < reto = 90° < obtuso < 180° (raso)."
+
+  - id: mat12-angulos-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-angulos]
+    statement: "Um ângulo de 130° é classificado como:"
+    options:
+      - { id: d, text: "reto" }
+      - { id: c, text: "agudo" }
+      - { id: b, text: "raso" }
+      - { id: a, text: "obtusângulo" }
+    answer: a
+    explanation: "130° está entre 90° e 180°: é obtusângulo (maior que o reto, menor que o raso)."
+
+  - id: mat12-angulos-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat12-angulos]
+    statement: "Qual é o complemento de um ângulo de 45°? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 45
+    explanation: "90 − 45 = 45°: o complemento de 45° é ele próprio."
+
+  - id: mat12-angulos-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-angulos]
+    statement: "Um ângulo que mede exatamente 90° é chamado:"
+    options:
+      - { id: c, text: "agudo" }
+      - { id: a, text: "obtusângulo" }
+      - { id: d, text: "reto" }
+      - { id: b, text: "raso" }
+    answer: d
+    explanation: "Reto = 90° (o ângulo do canto de uma folha de papel ou das duas bordas de uma cruz)."
+
+  - id: mat12-angulos-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat12-angulos]
+    statement: "Dois ângulos suplementares somam 180°."
+    answer: true
+    explanation: "Por definição: suplementares completam um ângulo raso (180°); complementares completam 90°."
+
+  - id: mat12-angulos-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat12-angulos]
+    statement: "Qual é o suplemento de um ângulo de 90°? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 90
+    explanation: "180 − 90 = 90°: o suplemento do ângulo reto é ele próprio (dois retos formam uma reta)."
+
+  - id: mat12-angulos-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-angulos]
+    statement: "Um ângulo de 12° é classificado como:"
+    options:
+      - { id: c, text: "reto" }
+      - { id: a, text: "obtusângulo" }
+      - { id: d, text: "agudo" }
+      - { id: b, text: "raso" }
+    answer: d
+    explanation: "12° < 90°: agudo — todo ângulo menor que o reto é agudo, não importa quão pequeno."
+
+  - id: mat12-angulos-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat12-angulos]
+    statement: "Qual é o complemento de um ângulo de 80°? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "90 − 80 = 10°."
+
+  - id: mat12-retas-paralelas-e-perpendiculares-g01
+    type: true_false
+    difficulty: easy
+    skills: [mat12-retas-paralelas-e-perpendiculares]
+    statement: "No mesmo plano, duas retas paralelas distintas nunca se intersectam."
+    answer: true
+    explanation: "Paralelas mantêm distância constante e jamais se cruzam — é a definição de paralelismo no plano."
+
+  - id: mat12-retas-paralelas-e-perpendiculares-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-retas-paralelas-e-perpendiculares]
+    statement: "Duas retas paralelas cortadas por uma transversal formam ângulos correspondentes:"
+    options:
+      - { id: d, text: "congruentes (iguais)" }
+      - { id: a, text: "suplementares" }
+      - { id: b, text: "complementares" }
+      - { id: c, text: "sempre retos" }
+    answer: d
+    explanation: "Com paralelas, os ângulos correspondentes são sempre iguais (a transversal corta as duas retas da mesma maneira)."
+
+  - id: mat12-retas-paralelas-e-perpendiculares-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat12-retas-paralelas-e-perpendiculares]
+    statement: "Duas retas perpendiculares formam ângulos de quantos graus? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 90
+    explanation: "Perpendicular = forma um ângulo reto: exatamente 90° no ponto de encontro."
+
+  - id: mat12-retas-paralelas-e-perpendiculares-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat12-retas-paralelas-e-perpendiculares]
+    statement: "Retas perpendiculares são retas que se intersectam formando ângulos retos."
+    answer: true
+    explanation: "Além de se cruzar, o cruzamento é \"em pé\": os quatro ângulos formados medem 90° cada."
+
+  - id: mat12-retas-paralelas-e-perpendiculares-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat12-retas-paralelas-e-perpendiculares]
+    statement: "Se r e s são paralelas e a reta t é perpendicular a r, então t é:"
+    options:
+      - { id: a, text: "perpendicular a nenhuma das duas" }
+      - { id: b, text: "também perpendicular a s" }
+      - { id: c, text: "paralela a s" }
+      - { id: d, text: "secante de s sem formar ângulo reto" }
+    answer: b
+    explanation: "Uma reta perpendicular a uma de um feixe de paralelas é perpendicular a todas: o ângulo de 90° se repete em cada corte."
+
+  - id: mat12-retas-paralelas-e-perpendiculares-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat12-retas-paralelas-e-perpendiculares]
+    statement: "Duas retas paralelas são cortadas por uma transversal. Se um ângulo correspondente mede 65°, quanto mede o outro? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 65
+    explanation: "Correspondentes com paralelas são congruentes: o outro também mede 65°."
+
+  - id: mat12-retas-paralelas-e-perpendiculares-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-retas-paralelas-e-perpendiculares]
+    statement: "Com retas paralelas cortadas por uma transversal, os ângulos alternos interno são:"
+    options:
+      - { id: a, text: "complementares" }
+      - { id: b, text: "iguais apenas se as retas forem perpendiculares" }
+      - { id: c, text: "suplementares" }
+      - { id: d, text: "congruentes" }
+    answer: d
+    explanation: "Alternos interno são o \"zigue-zague\" entre as paralelas: sempre iguais (congruentes)."
+
+  - id: mat12-retas-paralelas-e-perpendiculares-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat12-retas-paralelas-e-perpendiculares]
+    statement: "No mesmo plano, duas retas distintas ou são paralelas ou se intersectam."
+    answer: true
+    explanation: "No plano não há outra opção: ou nunca se cruzam (paralelas) ou cruzam-se em exatamente um ponto."
+
+  - id: mat12-retas-paralelas-e-perpendiculares-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat12-retas-paralelas-e-perpendiculares]
+    statement: "Retas paralelas cortadas por uma transversal: se um ângulo colateral interno mede 120°, quanto mede o outro do mesmo par? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "Colateras internos (do mesmo lado da transversal) são suplementares: 180 − 120 = 60°."
+
+  - id: mat12-retas-paralelas-e-perpendiculares-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-retas-paralelas-e-perpendiculares]
+    statement: "A distância entre duas retas paralelas é medida por:"
+    options:
+      - { id: d, text: "qualquer segmento que una as duas retas" }
+      - { id: b, text: "um segmento paralelo às retas" }
+      - { id: c, text: "um segmento perpendicular a elas (constante)" }
+      - { id: a, text: "um valor que varia conforme o ponto escolhido" }
+    answer: c
+    explanation: "O segmento perpendicular é o menor possível e o mesmo em qualquer posição: por isso a distância é constante."
+
+  - id: mat12-triangulos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-triangulos]
+    statement: "Quanto aos lados, o triângulo de lados 3, 4 e 5 é:"
+    options:
+      - { id: b, text: "isósceles" }
+      - { id: d, text: "escaleno" }
+      - { id: a, text: "não forma triângulo" }
+      - { id: c, text: "equilátero" }
+    answer: d
+    explanation: "Os três lados são diferentes: escaleno. (Ele é também retângulo, pois 3² + 4² = 5².)"
+
+  - id: mat12-triangulos-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat12-triangulos]
+    statement: "A soma dos ângulos interno de um triângulo é 180°."
+    answer: true
+    explanation: "Resultado clássico: os três ângulos internos sempre somam um ângulo raso (180°)."
+
+  - id: mat12-triangulos-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat12-triangulos]
+    statement: "Dois ângulos interno de um triângulo medem 50° e 60°. Quanto mede o terceiro? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 70
+    explanation: "180 − 50 − 60 = 70° (soma interna é 180°)."
+
+  - id: mat12-triangulos-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-triangulos]
+    statement: "O triângulo de ângulos 90°, 45° e 45° é:"
+    options:
+      - { id: a, text: "escaleno" }
+      - { id: d, text: "retângulo isósceles" }
+      - { id: b, text: "obtusângulo isósceles" }
+      - { id: c, text: "equilátero" }
+    answer: d
+    explanation: "Tem um ângulo reto (retângulo) e dois lados iguais frente aos ângulos iguais de 45° (isósceles)."
+
+  - id: mat12-triangulos-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat12-triangulos]
+    statement: "Quanto mede cada ângulo interno de um triângulo equilátero? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "Os três ângulos são congruentes e somam 180°: cada um mede 180 ÷ 3 = 60°."
+
+  - id: mat12-triangulos-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat12-triangulos]
+    statement: "Todo triângulo equilátero também é equiângulo."
+    answer: true
+    explanation: "Lados iguais ⇒ ângulos iguais (teorema inverso): o equilátero é também equiângulo — os três ângulos de 60°."
+
+  - id: mat12-triangulos-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-triangulos]
+    statement: "Quanto aos lados, o triângulo de lados 5, 5 e 8 é:"
+    options:
+      - { id: a, text: "escaleno" }
+      - { id: d, text: "equilátero" }
+      - { id: c, text: "nenhuma das anteriores" }
+      - { id: b, text: "isósceles" }
+    answer: b
+    explanation: "Dois lados iguais (5 e 5) e um diferente (8): isósceles."
+
+  - id: mat12-triangulos-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-triangulos]
+    statement: "O triângulo de ângulos 30°, 60° e 90° é:"
+    options:
+      - { id: c, text: "equilátero" }
+      - { id: d, text: "retângulo escaleno" }
+      - { id: a, text: "obtusângulo escaleno" }
+      - { id: b, text: "retângulo isósceles" }
+    answer: d
+    explanation: "Ângulo de 90° ⇒ retângulo; os três ângulos diferentes ⇒ lados todos diferentes ⇒ escaleno."
+
+  - id: mat12-triangulos-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat12-triangulos]
+    statement: "Um triângulo pode ter dois ângulos retos."
+    answer: false
+    explanation: "Dois ângulos de 90° somariam 180° sem sobrar nada para o terceiro — impossível, pois a soma interna é exatamente 180°."
+
+  - id: mat12-triangulos-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat12-triangulos]
+    statement: "Em um triângulo isósceles, o ângulo do topo mede 40°. Quanto mede cada ângulo da base? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 70
+    explanation: "Os dois ângulos da base são iguais: (180 − 40) ÷ 2 = 70° cada."
+
+  - id: mat12-quadrilateros-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-quadrilateros]
+    statement: "Um quadrilátero com 4 lados iguais e 4 ângulos retos chama-se:"
+    options:
+      - { id: a, text: "losango" }
+      - { id: c, text: "trapézio" }
+      - { id: b, text: "retângulo" }
+      - { id: d, text: "quadrado" }
+    answer: d
+    explanation: "Lados iguais + ângulos retos = quadrado. (Retângulo só exige ângulos retos; losango só exige lados iguais.)"
+
+  - id: mat12-quadrilateros-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat12-quadrilateros]
+    statement: "Todo quadrado é também um retângulo."
+    answer: true
+    explanation: "O quadrado tem os 4 ângulos retos — exatamente a definição de retângulo — com a condição extra de lados iguais."
+
+  - id: mat12-quadrilateros-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-quadrilateros]
+    statement: "O quadrilátero com exatamente um par de lados paralelos é o:"
+    options:
+      - { id: a, text: "retângulo" }
+      - { id: d, text: "losango" }
+      - { id: b, text: "paralelogramo" }
+      - { id: c, text: "trapézio" }
+    answer: c
+    explanation: "Trapézio: apenas UM par de lados paralelos (os outros dois pares \"fecham\" a figura)."
+
+  - id: mat12-quadrilateros-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat12-quadrilateros]
+    statement: "Em um paralelogramo, um lado mede 7 cm. Quanto mede o lado oposto? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Em todo paralelogramo os lados opostos são congruentes: o oposto também mede 7 cm."
+
+  - id: mat12-quadrilateros-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat12-quadrilateros]
+    statement: "Todo retângulo é também um quadrado."
+    answer: false
+    explanation: "Contraexemplo: um retângulo de 4 cm por 6 cm tem ângulos retos mas lados desiguais — retângulo, não quadrado."
+
+  - id: mat12-quadrilateros-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-quadrilateros]
+    statement: "Um quadrilátero com dois pares de lados paralelos é chamado de:"
+    options:
+      - { id: a, text: "trapézio" }
+      - { id: d, text: "losango" }
+      - { id: c, text: "paralelogramo" }
+      - { id: b, text: "retângulo" }
+    answer: c
+    explanation: "Dois pares de lados paralelos = paralelogramo. (Losango e retângulo são casos particulares com condições extras.)"
+
+  - id: mat12-quadrilateros-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-quadrilateros]
+    statement: "Em um paralelogramo, dois ângulos consecutivos (vizinhos) são:"
+    options:
+      - { id: d, text: "suplementares" }
+      - { id: c, text: "complementares" }
+      - { id: b, text: "iguais e retos" }
+      - { id: a, text: "congruentes" }
+    answer: d
+    explanation: "Lados paralelos + transversal: vizinhos são colaterais internos — suplementares (somam 180°)."
+
+  - id: mat12-quadrilateros-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-quadrilateros]
+    statement: "As diagonais de um retângulo são:"
+    options:
+      - { id: d, text: "desiguais" }
+      - { id: c, text: "perpendiculares" }
+      - { id: a, text: "não se cruzam" }
+      - { id: b, text: "congruentes e cortam-se no meio" }
+    answer: b
+    explanation: "No retângulo as diagonais têm o mesmo comprimento e se dividem ao meio (no centro); a perpendicularidade só vale no quadrado."
+
+  - id: mat12-quadrilateros-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat12-quadrilateros]
+    statement: "Todo quadrado é também um losango."
+    answer: true
+    explanation: "Losango exige 4 lados iguais — o quadrado tem; quadrado é losango com ângulos retos."
+
+  - id: mat12-quadrilateros-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat12-quadrilateros]
+    statement: "As diagonais de um losango são:"
+    options:
+      - { id: c, text: "congruentes" }
+      - { id: d, text: "paralelas" }
+      - { id: a, text: "perpendiculares e cortam-se no meio" }
+      - { id: b, text: "não se cruzam" }
+    answer: a
+    explanation: "No losango as diagonais se cruzam em ângulo reto e se dividem ao meio; congruentes só no caso do quadrado."
+
+  - id: mat12-poligonos-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat12-poligonos]
+    statement: "Quantas diagonais tem um hexágono? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "Fórmula n(n−3)/2: o hexágono tem 6 × 3 / 2 = 9 diagonais."
+
+  - id: mat12-poligonos-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat12-poligonos]
+    statement: "Quantas diagonais tem um decágono? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 35
+    explanation: "n(n−3)/2: 10 × 7 / 2 = 35 diagonais."
+
+  - id: mat12-poligonos-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat12-poligonos]
+    statement: "Um heptágono tem 7 lados, 7 vértices e 7 ângulos interno."
+    answer: true
+    explanation: "Em todo polígono, número de lados = número de vértices = número de ângulos interno."
+
+  - id: mat12-poligonos-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat12-poligonos]
+    statement: "Quantas diagonais tem um pentágono? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "n(n−3)/2: 5 × 2 / 2 = 5 diagonais."
+
+  - id: mat12-poligonos-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-poligonos]
+    statement: "Um polígono de 12 lados é chamado:"
+    options:
+      - { id: d, text: "hendecágono" }
+      - { id: b, text: "dodecágono" }
+      - { id: a, text: "octógono" }
+      - { id: c, text: "decágono" }
+    answer: b
+    explanation: "Dodecágono = 12 lados (déca = 10, endeca = 11, dodeca = 12, octo = 8)."
+
+  - id: mat12-poligonos-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat12-poligonos]
+    statement: "Quantas diagonais partem de um único vértice de um octógono? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "De cada vértice saem n − 3 diagonais (não contam o próprio vértice nem os dois lados vizinhos): 8 − 3 = 5."
+
+  - id: mat12-poligonos-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat12-poligonos]
+    statement: "Um triângulo não possui diagonais."
+    answer: true
+    explanation: "n(n−3)/2 com n = 3 dá zero: entre dois vértices já existe um lado — não há diagonal."
+
+  - id: mat12-poligonos-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat12-poligonos]
+    statement: "Quantas diagonais tem um quadrado? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "n(n−3)/2: 4 × 1 / 2 = 2 diagonais (as duas que ligam vértices opostos)."
+
+  - id: mat12-poligonos-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-poligonos]
+    statement: "Um polígono de 8 lados é chamado:"
+    options:
+      - { id: b, text: "octógono" }
+      - { id: a, text: "hexágono" }
+      - { id: c, text: "heptágono" }
+      - { id: d, text: "eneágono" }
+    answer: b
+    explanation: "Octógono = 8 lados (octo = 8; hexa = 6, hepta = 7, enea = 9)."
+
+  - id: mat12-poligonos-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat12-poligonos]
+    statement: "Quantas diagonais tem um eneágono (polígono de 9 lados)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 27
+    explanation: "n(n−3)/2: 9 × 6 / 2 = 27 diagonais."
+
+  - id: mat12-perimetro-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat12-perimetro]
+    statement: "Qual é o perímetro de um quadrado de lado 7 cm? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 28
+    explanation: "P = 4 × lado = 4 × 7 = 28 cm."
+
+  - id: mat12-perimetro-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat12-perimetro]
+    statement: "Qual é o perímetro de um retângulo de 8 cm por 5 cm? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 26
+    explanation: "P = 2 × (comprimento + largura) = 2 × 13 = 26 cm."
+
+  - id: mat12-perimetro-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat12-perimetro]
+    statement: "Qual é o perímetro de um triângulo equilátero de lado 9 cm? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 27
+    explanation: "P = 3 × lado = 3 × 9 = 27 cm."
+
+  - id: mat12-perimetro-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat12-perimetro]
+    statement: "O perímetro de uma figura é o comprimento do seu contorno."
+    answer: true
+    explanation: "Perímetro é a \"cerca\" ao redor da figura: soma de todos os lados (ou do contorno curvo)."
+
+  - id: mat12-perimetro-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat12-perimetro]
+    statement: "Qual é o perímetro de um triângulo escaleno de lados 5 cm, 6 cm e 7 cm? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 18
+    explanation: "P = 5 + 6 + 7 = 18 cm (soma de todos os lados)."
+
+  - id: mat12-perimetro-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat12-perimetro]
+    statement: "Qual é o perímetro de um hexágono regular de lado 4 cm? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "Hexágono regular tem 6 lados iguais: P = 6 × 4 = 24 cm."
+
+  - id: mat12-perimetro-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-perimetro]
+    statement: "Se o lado de um quadrado é dobrado, o perímetro dele:"
+    options:
+      - { id: c, text: "quadruplica" }
+      - { id: b, text: "fica igual" }
+      - { id: d, text: "também dobra" }
+      - { id: a, text: "cai à metade" }
+    answer: d
+    explanation: "P = 4 × lado: dobrar o lado dobra o perímetro (ex.: lado 2 dá P = 8; lado 4 dá P = 16 — o dobro)."
+
+  - id: mat12-perimetro-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat12-perimetro]
+    statement: "Um retângulo tem perímetro 30 cm e comprimento 9 cm. Quanto mede a largura? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "P = 2 × (c + l) → 30 = 2 × (9 + l) → 9 + l = 15 → l = 6 cm."
+
+  - id: mat12-perimetro-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat12-perimetro]
+    statement: "Qual é o perímetro de um losango de lado 11 cm? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 44
+    explanation: "Losango tem 4 lados iguais: P = 4 × 11 = 44 cm."
+
+  - id: mat12-perimetro-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat12-perimetro]
+    statement: "Duas figuras com o mesmo perímetro têm necessariamente a mesma área."
+    answer: false
+    explanation: "Contraexemplo: retângulo 4 × 6 e quadrado 5 × 5 têm perímetro 20, mas áreas 24 e 25 — perímetro igual não garante área igual."
+
+  - id: mat12-area-de-figuras-planas-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat12-area-de-figuras-planas]
+    statement: "Qual é a área de um retângulo de 8 cm por 5 cm? (responda apenas com o número, em cm²)"
+    answer:
+      type: exact_integer
+      value: 40
+    explanation: "A = comprimento × largura = 8 × 5 = 40 cm²."
+
+  - id: mat12-area-de-figuras-planas-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat12-area-de-figuras-planas]
+    statement: "Qual é a área de um quadrado de lado 9 cm? (responda apenas com o número, em cm²)"
+    answer:
+      type: exact_integer
+      value: 81
+    explanation: "A = lado² = 9 × 9 = 81 cm²."
+
+  - id: mat12-area-de-figuras-planas-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat12-area-de-figuras-planas]
+    statement: "Qual é a área de um triângulo de base 10 cm e altura 6 cm? (responda apenas com o número, em cm²)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "A = base × altura / 2 = 10 × 6 / 2 = 30 cm²."
+
+  - id: mat12-area-de-figuras-planas-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat12-area-de-figuras-planas]
+    statement: "A área de um triângulo é a metade do produto da base pela altura."
+    answer: true
+    explanation: "O triângulo é exatamente \"metade de um retângulo\" de mesma base e altura: A = b·h/2."
+
+  - id: mat12-area-de-figuras-planas-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat12-area-de-figuras-planas]
+    statement: "Qual é a área de um paralelogramo de base 12 cm e altura 5 cm? (responda apenas com o número, em cm²)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "A = base × altura = 12 × 5 = 60 cm² (a altura é sempre perpendicular à base)."
+
+  - id: mat12-area-de-figuras-planas-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat12-area-de-figuras-planas]
+    statement: "Qual é a área de um trapézio de bases 8 cm e 12 cm e altura 5 cm? (responda apenas com o número, em cm²)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "A = (base maior + base menor) × altura / 2 = (8 + 12) × 5 / 2 = 20 × 5 / 2 = 50 cm²."
+
+  - id: mat12-area-de-figuras-planas-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-area-de-figuras-planas]
+    statement: "Se a base de um triângulo é dobrada mantendo a altura, a área:"
+    options:
+      - { id: b, text: "cai à metade" }
+      - { id: c, text: "fica igual" }
+      - { id: a, text: "também dobra" }
+      - { id: d, text: "quadruplica" }
+    answer: a
+    explanation: "A = b·h/2 com h fixo: A é proporcional à base — dobrar b dobra A."
+
+  - id: mat12-area-de-figuras-planas-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat12-area-de-figuras-planas]
+    statement: "Qual é a área de um triângulo de base 7 cm e altura 8 cm? (responda apenas com o número, em cm²)"
+    answer:
+      type: exact_integer
+      value: 28
+    explanation: "A = 7 × 8 / 2 = 56 / 2 = 28 cm²."
+
+  - id: mat12-area-de-figuras-planas-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat12-area-de-figuras-planas]
+    statement: "Um quadrado de lado 10 cm e um retângulo de 20 cm por 5 cm têm a mesma área."
+    answer: true
+    explanation: "Quadrado: 10² = 100 cm²; retângulo: 20 × 5 = 100 cm² — áreas iguais (perímetros diferentes: 40 e 50)."
+
+  - id: mat12-area-de-figuras-planas-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat12-area-de-figuras-planas]
+    statement: "A área de um quadrado é 64 cm². Quanto mede o lado? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "lado² = 64 → lado = √64 = 8 cm."
+
+  - id: mat12-circunferencia-e-circulo-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat12-circunferencia-e-circulo]
+    statement: "Qual é o diâmetro de uma circunferência de raio 5 cm? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "d = 2 × r = 2 × 5 = 10 cm."
+
+  - id: mat12-circunferencia-e-circulo-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat12-circunferencia-e-circulo]
+    statement: "O diâmetro de uma circunferência mede o dobro do raio."
+    answer: true
+    explanation: "O diâmetro é a corda que passa pelo centro: une dois pontos da circunferência atravessando o centro — duas vezes o raio."
+
+  - id: mat12-circunferencia-e-circulo-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat12-circunferencia-e-circulo]
+    statement: "Qual é o raio de uma circunferência de diâmetro 18 cm? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "r = d / 2 = 18 ÷ 2 = 9 cm."
+
+  - id: mat12-circunferencia-e-circulo-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-circunferencia-e-circulo]
+    statement: "O comprimento de uma circunferência de raio r é dado por:"
+    options:
+      - { id: d, text: "$C = 2\\pi r$" }
+      - { id: b, text: "$C = \\pi d^2$" }
+      - { id: a, text: "$C = \\pi r^2$" }
+      - { id: c, text: "$C = 2r$" }
+    answer: d
+    explanation: "C = 2πr (ou πd, pois d = 2r). A fórmula com r² é a do ÁREA do círculo, não do comprimento."
+
+  - id: mat12-circunferencia-e-circulo-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-circunferencia-e-circulo]
+    statement: "Uma corda que passa pelo centro de uma circunferência chama-se:"
+    options:
+      - { id: c, text: "raio" }
+      - { id: d, text: "apótema" }
+      - { id: a, text: "diâmetro" }
+      - { id: b, text: "tangente" }
+    answer: a
+    explanation: "Corda qualquer liga dois pontos da circunferência; se passa pelo centro, é o diâmetro — a maior de todas."
+
+  - id: mat12-circunferencia-e-circulo-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat12-circunferencia-e-circulo]
+    statement: "Toda corda de uma circunferência é um diâmetro."
+    answer: false
+    explanation: "Corda qualquer liga dois pontos quaisquer; só a corda que passa pelo centro é diâmetro. As demais são menores."
+
+  - id: mat12-circunferencia-e-circulo-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-circunferencia-e-circulo]
+    statement: "A maior corda possível de uma circunferência é:"
+    options:
+      - { id: a, text: "o raio" }
+      - { id: b, text: "o diâmetro" }
+      - { id: d, text: "uma corda que não passa pelo centro" }
+      - { id: c, text: "o apótema" }
+    answer: b
+    explanation: "Qualquer corda sem passar pelo centro é menor que o diâmetro (a distância máximo entre dois pontos da circunferência)."
+
+  - id: mat12-circunferencia-e-circulo-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat12-circunferencia-e-circulo]
+    statement: "Qual é o diâmetro de uma circunferência de raio 12 cm? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "d = 2 × 12 = 24 cm."
+
+  - id: mat12-circunferencia-e-circulo-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat12-circunferencia-e-circulo]
+    statement: "A circunferência é o conjunto de pontos do plano equidistantes de um ponto fixo, chamado centro."
+    answer: true
+    explanation: "Essa é a definição: todos os pontos estão à mesma distância (o raio) do centro."
+
+  - id: mat12-circunferencia-e-circulo-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-circunferencia-e-circulo]
+    statement: "Um arco maior que uma semicircunferência é chamado:"
+    options:
+      - { id: a, text: "arco maior" }
+      - { id: d, text: "arco menor" }
+      - { id: b, text: "ângulo central" }
+      - { id: c, text: "semicircunferência" }
+    answer: a
+    explanation: "A corda (ou o diâmetro) divide a circunferência em dois arcos: o maior que a metade é o arco maior; o menor, arco menor."
+
+  - id: mat12-area-do-circulo-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-area-do-circulo]
+    statement: "A área de um círculo de raio r é dada por:"
+    options:
+      - { id: d, text: "$A = 2\\pi r$" }
+      - { id: a, text: "$A = \\pi d^2$" }
+      - { id: c, text: "$A = \\pi r^2$" }
+      - { id: b, text: "$A = r^2$" }
+    answer: c
+    explanation: "A = πr². A fórmula 2πr é o COMPRIMENTO da circunferência — não confundir as duas."
+
+  - id: mat12-area-do-circulo-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-area-do-circulo]
+    statement: "Qual é a área de um círculo de raio 5 cm? (use π na resposta)"
+    options:
+      - { id: c, text: "$50\\pi$ cm²" }
+      - { id: d, text: "$25\\pi$ cm²" }
+      - { id: a, text: "$5\\pi$ cm²" }
+      - { id: b, text: "$10\\pi$ cm²" }
+    answer: d
+    explanation: "A = πr² = π × 5² = 25π cm² (r² = 25, não 2×5 = 10)."
+
+  - id: mat12-area-do-circulo-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat12-area-do-circulo]
+    statement: "Se o raio de um círculo é dobrado, a área quadruplica."
+    answer: true
+    explanation: "A = πr²: com r → 2r, a área vai para π(2r)² = 4πr² — quatro vezes maior (o quadrado do fator 2)."
+
+  - id: mat12-area-do-circulo-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-area-do-circulo]
+    statement: "Qual é a área de um círculo de diâmetro 6 cm? (use π na resposta)"
+    options:
+      - { id: c, text: "$3\\pi$ cm²" }
+      - { id: d, text: "$36\\pi$ cm²" }
+      - { id: b, text: "$9\\pi$ cm²" }
+      - { id: a, text: "$6\\pi$ cm²" }
+    answer: b
+    explanation: "Primeiro o raio: r = 6/2 = 3; A = π × 3² = 9π cm² (usar o diâmetro no lugar do raio é o erro clássico)."
+
+  - id: mat12-area-do-circulo-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-area-do-circulo]
+    statement: "Um círculo tem área 16π cm². Quanto mede o raio?"
+    options:
+      - { id: c, text: "4 cm" }
+      - { id: a, text: "8 cm" }
+      - { id: d, text: "16 cm" }
+      - { id: b, text: "2 cm" }
+    answer: c
+    explanation: "πr² = 16π → r² = 16 → r = 4 cm."
+
+  - id: mat12-area-do-circulo-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat12-area-do-circulo]
+    statement: "A área de um círculo é proporcional ao quadrado do raio."
+    answer: true
+    explanation: "A = πr²: dobrar r quadruplica a área, triplicar r torna a área nove vezes maior — sempre o quadrado da razão."
+
+  - id: mat12-area-do-circulo-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat12-area-do-circulo]
+    statement: "Qual é a área de um semicírculo de raio 10 cm? (use π na resposta)"
+    options:
+      - { id: b, text: "$50\\pi$ cm²" }
+      - { id: c, text: "$100\\pi$ cm²" }
+      - { id: a, text: "$20\\pi$ cm²" }
+      - { id: d, text: "$25\\pi$ cm²" }
+    answer: b
+    explanation: "Círculo cheio: π × 10² = 100π; o semicírculo é a metade: 50π cm²."
+
+  - id: mat12-area-do-circulo-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-area-do-circulo]
+    statement: "Se o raio de um círculo é triplicado, a área passa a ser:"
+    options:
+      - { id: d, text: "6 vezes maior" }
+      - { id: c, text: "12 vezes maior" }
+      - { id: a, text: "3 vezes maior" }
+      - { id: b, text: "9 vezes maior" }
+    answer: b
+    explanation: "A = πr²: o fator 3 se multiplica duas vezes (uma em cada r) → 3² = 9 vezes maior."
+
+  - id: mat12-area-do-circulo-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-area-do-circulo]
+    statement: "Qual é o comprimento de uma circunferência de raio 3 cm? (use π na resposta)"
+    options:
+      - { id: d, text: "$6\\pi$ cm" }
+      - { id: b, text: "$12\\pi$ cm" }
+      - { id: a, text: "$9\\pi$ cm" }
+      - { id: c, text: "$3\\pi$ cm" }
+    answer: d
+    explanation: "C = 2πr = 2π × 3 = 6π cm (aqui o raio aparece elevado a 1ª potência — comprimento, não área)."
+
+  - id: mat12-area-do-circulo-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat12-area-do-circulo]
+    statement: "A área de um círculo de raio 10 cm é maior que a de um círculo de raio 11 cm."
+    answer: false
+    explanation: "Áreas: 100π e 121π — a de raio 11 é maior. Como A cresce com r², maior raio ⇒ maior área, sempre."
+
+  - id: mat12-angulos-em-poligonos-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat12-angulos-em-poligonos]
+    statement: "Qual é a soma dos ângulos interno de um quadrilátero? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 360
+    explanation: "S = (n − 2) × 180° = (4 − 2) × 180 = 360° (dois triângulos)."
+
+  - id: mat12-angulos-em-poligonos-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat12-angulos-em-poligonos]
+    statement: "Qual é a soma dos ângulos interno de um hexágono? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 720
+    explanation: "S = (6 − 2) × 180 = 4 × 180 = 720° (o hexágono se decompõe em 4 triângulos)."
+
+  - id: mat12-angulos-em-poligonos-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat12-angulos-em-poligonos]
+    statement: "A soma dos ângulos externo de qualquer polígono convexo é 360°."
+    answer: true
+    explanation: "Dando uma volta completa na figura, você gira exatamente 360° — independentemente do número de lados."
+
+  - id: mat12-angulos-em-poligonos-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat12-angulos-em-poligonos]
+    statement: "Qual é a soma dos ângulos interno de um pentágono? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 540
+    explanation: "S = (5 − 2) × 180 = 3 × 180 = 540° (três triângulos)."
+
+  - id: mat12-angulos-em-poligonos-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-angulos-em-poligonos]
+    statement: "A soma dos ângulos interno de um polígono convexo de n lados é:"
+    options:
+      - { id: c, text: "$(n-2) \\cdot 180^\\circ$" }
+      - { id: b, text: "$n \\cdot 180^\\circ$" }
+      - { id: d, text: "$(n-1) \\cdot 180^\\circ$" }
+      - { id: a, text: "$360^\\circ \\cdot n$" }
+    answer: c
+    explanation: "O polígono se decompõe em (n − 2) triângulos a partir de um vértice: cada um traz 180°."
+
+  - id: mat12-angulos-em-poligonos-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat12-angulos-em-poligonos]
+    statement: "Quanto mede cada ângulo interno de um hexágono regular? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "Soma 720° dividida igualmente entre 6 ângulos: 720 ÷ 6 = 120° cada."
+
+  - id: mat12-angulos-em-poligonos-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat12-angulos-em-poligonos]
+    statement: "Quanto mede cada ângulo interno de um pentágono regular? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 108
+    explanation: "Soma 540° ÷ 5 = 108° cada."
+
+  - id: mat12-angulos-em-poligonos-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat12-angulos-em-poligonos]
+    statement: "Um ângulo externo de um polígono é suplementar ao ângulo interno vizinho."
+    answer: true
+    explanation: "Interno + externo formam um par de reta (180°): externo = 180° − interno."
+
+  - id: mat12-angulos-em-poligonos-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat12-angulos-em-poligonos]
+    statement: "Quanto mede cada ângulo interno de um octógono regular? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 135
+    explanation: "S = (8 − 2) × 180 = 1.080°; cada ângulo: 1.080 ÷ 8 = 135°."
+
+  - id: mat12-angulos-em-poligonos-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat12-angulos-em-poligonos]
+    statement: "Qual é a soma dos ângulos interno de um heptágono? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 900
+    explanation: "S = (7 − 2) × 180 = 5 × 180 = 900°."
+
+  - id: mat12-congruencia-de-figuras-g01
+    type: true_false
+    difficulty: easy
+    skills: [mat12-congruencia-de-figuras]
+    statement: "Figuras congruentes têm a mesma forma e o mesmo tamanho."
+    answer: true
+    explanation: "Congruência = sobreposição exata: forma e dimensões idênticas (mesma área E mesmo perímetro)."
+
+  - id: mat12-congruencia-de-figuras-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-congruencia-de-figuras]
+    statement: "Duas figuras congruentes têm áreas e perímetros:"
+    options:
+      - { id: b, text: "com perímetros iguais mas áreas diferentes" }
+      - { id: c, text: "sem relação nenhuma" }
+      - { id: a, text: "iguais" }
+      - { id: d, text: "com áreas iguais mas perímetros diferentes" }
+    answer: a
+    explanation: "Sobrepondo-se perfeitamente, ocupam o mesmo espaço (área) e o mesmo contorno (perímetro)."
+
+  - id: mat12-congruencia-de-figuras-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat12-congruencia-de-figuras]
+    statement: "Figuras semelhantes são sempre congruentes."
+    answer: false
+    explanation: "Semelhança exige só a MESMA FORMA (lados proporcionais). Congruência é semelhança com razão 1 — o caso especial."
+
+  - id: mat12-congruencia-de-figuras-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-congruencia-de-figuras]
+    statement: "O caso de congruência LAL (lado-ângulo-lado) exige:"
+    options:
+      - { id: b, text: "dois lados e o ângulo entre eles" }
+      - { id: a, text: "três ângulos iguais" }
+      - { id: d, text: "dois lados e qualquer ângulo" }
+      - { id: c, text: "um lado e um ângulo" }
+    answer: b
+    explanation: "O ângulo PRECISA estar entre os dois lados (inclusive); qualquer outro posicionamento não garante a congruência."
+
+  - id: mat12-congruencia-de-figuras-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat12-congruencia-de-figuras]
+    statement: "Dois quadrados de lado 5 cm são congruentes."
+    answer: true
+    explanation: "Mesma forma (quadrados) e mesmo tamanho (lado 5): sobreponível um ao outro — congruentes."
+
+  - id: mat12-congruencia-de-figuras-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat12-congruencia-de-figuras]
+    statement: "Qual caso NÃO garante a congruência de dois triângulos?"
+    options:
+      - { id: c, text: "LLL (três lados)" }
+      - { id: a, text: "ALA (ângulo-lado-ângulo)" }
+      - { id: d, text: "LLA (lado-lado-ângulo, com o ângulo NÃO entre os lados)" }
+      - { id: b, text: "LAL (lado-ângulo-lado)" }
+    answer: d
+    explanation: "LLL, LAL e ALA são casos válidos de congruência; no LLA o ângulo fora do intervalo entre os lados pode gerar duas figuras diferentes — não garante."
+
+  - id: mat12-congruencia-de-figuras-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat12-congruencia-de-figuras]
+    statement: "Figuras congruentes têm áreas iguais."
+    answer: true
+    explanation: "Sobreposição perfeita ⇒ mesma quantidade de plano coberto: áreas (e perímetros) idênticas."
+
+  - id: mat12-congruencia-de-figuras-g08
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-congruencia-de-figuras]
+    statement: "O símbolo matemático usado para indicar congruência entre figuras é:"
+    options:
+      - { id: a, text: "$\\sim$" }
+      - { id: d, text: "$\\perp$" }
+      - { id: c, text: "$\\cong$" }
+      - { id: b, text: "$\\parallel$" }
+    answer: c
+    explanation: "≅ marca congruência; ~ é usado para semelhança, ∥ para paralelas e ⊥ para perpendiculares."
+
+  - id: mat12-congruencia-de-figuras-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat12-congruencia-de-figuras]
+    statement: "Dois triângulos equiláteros, um de lado 3 cm e outro de lado 5 cm, são congruentes."
+    answer: false
+    explanation: "Mesma forma (equiláteros) mas tamanhos diferentes: são SEMELHANTES (razão 3/5), não congruentes."
+
+  - id: mat12-congruencia-de-figuras-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-congruencia-de-figuras]
+    statement: "Duas figuras congruentes podem ser sobrepostas por meio de:"
+    options:
+      - { id: b, text: "deformações livres" }
+      - { id: d, text: "apenas ampliações" }
+      - { id: c, text: "transformações rígidas (translação, rotação ou reflexão)" }
+      - { id: a, text: "apenas reduções" }
+    answer: c
+    explanation: "Transformações rígidas preservam distâncias — é exatamente o que a congruência exige (ampliar/reduzir muda o tamanho)."
+
+  - id: mat12-semelhanca-de-figuras-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat12-semelhanca-de-figuras]
+    statement: "Dois triângulos semelhantes têm razão de semelhança 2:1. Se o lado menor mede 4 cm, quanto mede o lado correspondente do maior? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Razão 2:1 ⇒ cada lado do maior é o dobro: 4 × 2 = 8 cm."
+
+  - id: mat12-semelhanca-de-figuras-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat12-semelhanca-de-figuras]
+    statement: "Figuras semelhantes têm a mesma forma, mas não necessariamente o mesmo tamanho."
+    answer: true
+    explanation: "Semelhança preserva os ângulos e a forma; os lados crescem (ou diminuem) na mesma proporção."
+
+  - id: mat12-semelhanca-de-figuras-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat12-semelhanca-de-figuras]
+    statement: "A razão de semelhança entre dois polígonos é 3:2. Se o lado maior mede 12 cm, quanto mede o lado correspondente do menor? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "3:2 ⇒ menor = maior × 2/3 = 12 × 2/3 = 8 cm."
+
+  - id: mat12-semelhanca-de-figuras-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-semelhanca-de-figuras]
+    statement: "Em figuras semelhantes, é sempre correto afirmar que são iguais:"
+    options:
+      - { id: d, text: "os lados" }
+      - { id: a, text: "as áreas" }
+      - { id: b, text: "os ângulos" }
+      - { id: c, text: "os perímetros" }
+    answer: b
+    explanation: "Semelhança garante ângulos congruentes; lados, perímetros e ÁREAS mudam na proporção (área ao quadrado da razão)."
+
+  - id: mat12-semelhanca-de-figuras-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat12-semelhanca-de-figuras]
+    statement: "Toda figura congruente é também semelhante, com razão 1."
+    answer: true
+    explanation: "Congruência é semelhança com razão 1: mesma forma E mesmo tamanho (caso particular)."
+
+  - id: mat12-semelhanca-de-figuras-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat12-semelhanca-de-figuras]
+    statement: "Dois retângulos semelhantes têm razão 2:3. Se o perímetro do menor é 20 cm, quanto mede o perímetro do maior? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "Perímetros seguem a MESMA razão dos lados: 20 × 3/2 = 30 cm."
+
+  - id: mat12-semelhanca-de-figuras-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-semelhanca-de-figuras]
+    statement: "Ampliando uma figura na razão 3, a área dela passa a ser:"
+    options:
+      - { id: a, text: "3 vezes maior" }
+      - { id: b, text: "9 vezes maior" }
+      - { id: d, text: "27 vezes maior" }
+      - { id: c, text: "6 vezes maior" }
+    answer: b
+    explanation: "Área escala com o QUADRADO da razão: 3² = 9 (perímetro escala com a razão simples: 3×)."
+
+  - id: mat12-semelhanca-de-figuras-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat12-semelhanca-de-figuras]
+    statement: "Ampliando uma figura na razão 2, o perímetro dela dobra."
+    answer: true
+    explanation: "Perímetro é soma de lados: cada lado dobra ⇒ a soma dobra (razão 2, não 4 — ao contrário da área)."
+
+  - id: mat12-semelhanca-de-figuras-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat12-semelhanca-de-figuras]
+    statement: "Triângulos semelhantes com razão 1:3. Se a altura do menor é 4 cm, qual é a altura do maior? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "Alturas são segmentos correspondentes: multiplicam pela razão — 4 × 3 = 12 cm."
+
+  - id: mat12-semelhanca-de-figuras-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-semelhanca-de-figuras]
+    statement: "O caso de semelhança AA exige:"
+    options:
+      - { id: d, text: "três lados proporcionais" }
+      - { id: c, text: "dois ângulos iguais em cada figura" }
+      - { id: b, text: "dois lados iguais" }
+      - { id: a, text: "um ângulo igual" }
+    answer: c
+    explanation: "Se dois ângulos coincidem, o terceiro também (soma 180°) e os lados ficam automaticamente proporcionais."
+
+  - id: mat12-teorema-de-tales-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat12-teorema-de-tales]
+    statement: "Três retas paralelas são cortadas por duas transversais. Na primeira, os segmentos medem 3 e 6; na segunda, 4 e x. Quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Tales: 3/6 = 4/x → multiplicação cruzada 3x = 24 → x = 8."
+
+  - id: mat12-teorema-de-tales-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat12-teorema-de-tales]
+    statement: "O teorema de Tales afirma que retas paralelas cortadas por transversais determinam segmentos proporcionais."
+    answer: true
+    explanation: "É o teorema: em um feixe de paralelas, as transversais são cortadas em segmentos que mantêm a mesma razão."
+
+  - id: mat12-teorema-de-tales-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat12-teorema-de-tales]
+    statement: "Retas paralelas cortam duas transversais em segmentos 2 e 5 numa delas, e 4 e x na outra. Quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "2/5 = 4/x → 2x = 20 → x = 10."
+
+  - id: mat12-teorema-de-tales-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-teorema-de-tales]
+    statement: "O teorema de Tales se aplica quando:"
+    options:
+      - { id: d, text: "as retas são perpendiculares entre si" }
+      - { id: a, text: "um feixe de retas paralelas é cortado por duas transversais" }
+      - { id: b, text: "apenas dentro de triângulos" }
+      - { id: c, text: "quaisquer duas retas se cruzam" }
+    answer: a
+    explanation: "A configuração exigida é o feixe de PARALELAS + transversais; sem paralelas, o teorema não vale."
+
+  - id: mat12-teorema-de-tales-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat12-teorema-de-tales]
+    statement: "Em um feixe de paralelas cortado por duas transversais, os segmentos de uma valem 5 e 10 e os da outra, 3 e x. Quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "5/10 = 3/x → 5x = 30 → x = 6."
+
+  - id: mat12-teorema-de-tales-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat12-teorema-de-tales]
+    statement: "O teorema de Tales vale mesmo quando as retas não são paralelas."
+    answer: false
+    explanation: "Sem paralelismo não há proporcionalidade garantida: o teorema exige o feixe paralelo explicitamente."
+
+  - id: mat12-teorema-de-tales-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat12-teorema-de-tales]
+    statement: "Duas transversais cortam três paralelas. Numa, os segmentos medem 4 e 6; na outra, 8 e x. Quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "4/6 = 8/x → 4x = 48 → x = 12."
+
+  - id: mat12-teorema-de-tales-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-teorema-de-tales]
+    statement: "Retas r e s são paralelas e são cortadas por duas transversais. Numa transversal, os segmentos medem 3 e 5; na outra, 6 e x. Então x vale:"
+    options:
+      - { id: c, text: "$9$" }
+      - { id: a, text: "$10$" }
+      - { id: b, text: "$12$" }
+      - { id: d, text: "$15$" }
+    answer: a
+    explanation: "3/5 = 6/x → 3x = 30 → x = 10 (a razão 5/3 se repete: 6 × 5/3 = 10)."
+
+  - id: mat12-teorema-de-tales-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat12-teorema-de-tales]
+    statement: "Em um feixe de paralelas, uma transversal é cortada em segmentos 10 e 15 e a outra em segmentos 8 e x. Quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "10/15 = 8/x → 10x = 120 → x = 12 (razão 2/3 entre as transversais)."
+
+  - id: mat12-teorema-de-tales-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat12-teorema-de-tales]
+    statement: "O teorema de Tales é consequência do teorema da semelhança de triângulos."
+    answer: true
+    explanation: "Os triângulos formados pelas paralelas e transversais são semelhantes — Tales é o caso particular dessa semelhança."
+
+  - id: mat12-teorema-de-pitagoras-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat12-teorema-de-pitagoras]
+    statement: "Em um triângulo retângulo, os catetos medem 3 e 4. Quanto mede a hipotenusa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "h² = 3² + 4² = 9 + 16 = 25 → h = 5 (o terno 3-4-5)."
+
+  - id: mat12-teorema-de-pitagoras-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat12-teorema-de-pitagoras]
+    statement: "Em um triângulo retângulo, os catetos medem 6 e 8. Quanto mede a hipotenusa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "h² = 36 + 64 = 100 → h = 10 (terno 3-4-5 ampliado por 2)."
+
+  - id: mat12-teorema-de-pitagoras-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat12-teorema-de-pitagoras]
+    statement: "Num triângulo retângulo, o quadrado da hipotenusa é igual à soma dos quadrados dos catetos."
+    answer: true
+    explanation: "É o teorema: o quadrado da hipotenusa (h²) é a soma dos quadrados dos dois catetos."
+
+  - id: mat12-teorema-de-pitagoras-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat12-teorema-de-pitagoras]
+    statement: "A hipotenusa de um triângulo retângulo mede 13 e um cateto mede 5. Quanto mede o outro cateto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "c² = 13² − 5² = 169 − 25 = 144 → c = 12 (terno 5-12-13)."
+
+  - id: mat12-teorema-de-pitagoras-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-teorema-de-pitagoras]
+    statement: "O triângulo de lados 5, 12 e 13 é:"
+    options:
+      - { id: d, text: "obtusângulo" }
+      - { id: b, text: "equilátero" }
+      - { id: c, text: "retângulo" }
+      - { id: a, text: "não existe" }
+    answer: c
+    explanation: "5² + 12² = 25 + 144 = 169 = 13²: o teorema se verifica — triângulo retângulo (terno 5-12-13)."
+
+  - id: mat12-teorema-de-pitagoras-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat12-teorema-de-pitagoras]
+    statement: "Em um triângulo retângulo, os catetos medem 5 e 12. Quanto mede a hipotenusa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "h² = 25 + 144 = 169 → h = 13."
+
+  - id: mat12-teorema-de-pitagoras-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat12-teorema-de-pitagoras]
+    statement: "O triângulo de lados 4, 5 e 6 é retângulo."
+    answer: false
+    explanation: "4² + 5² = 41, mas 6² = 36: 41 ≠ 36 — Pitágoras não se verifica, não é retângulo."
+
+  - id: mat12-teorema-de-pitagoras-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat12-teorema-de-pitagoras]
+    statement: "A hipotenusa mede 25 e um cateto mede 7. Quanto mede o outro cateto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "c² = 625 − 49 = 576 → c = 24 (terno 7-24-25)."
+
+  - id: mat12-teorema-de-pitagoras-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-teorema-de-pitagoras]
+    statement: "Em um triângulo retângulo, a hipotenusa é:"
+    options:
+      - { id: c, text: "o menor lado" }
+      - { id: a, text: "o lado adjacente ao ângulo reto" }
+      - { id: b, text: "qualquer um dos catetos" }
+      - { id: d, text: "o lado oposto ao ângulo reto (o maior lado)" }
+    answer: d
+    explanation: "A hipotenusa fica frente ao ângulo de 90° e é sempre o maior lado (h² supera o quadrado de cada cateto isoladamente)."
+
+  - id: mat12-teorema-de-pitagoras-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat12-teorema-de-pitagoras]
+    statement: "Em um triângulo retângulo, os catetos medem 9 e 12. Quanto mede a hipotenusa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "h² = 81 + 144 = 225 → h = 15 (terno 3-4-5 ampliado por 3)."
+
+  - id: mat12-relacoes-metricas-no-triangulo-retangulo-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat12-relacoes-metricas-no-triangulo-retangulo]
+    statement: "Num triângulo retângulo, a altura sobre a hipotenusa divide-a em projeções de 4 e 9. Quanto mede essa altura? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "h² = p × q = 4 × 9 = 36 → h = 6 (média geométrica das projeções)."
+
+  - id: mat12-relacoes-metricas-no-triangulo-retangulo-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat12-relacoes-metricas-no-triangulo-retangulo]
+    statement: "O quadrado da altura relativa à hipotenusa é igual ao produto das projeções dos catetos."
+    answer: true
+    explanation: "h² = p × q: a altura é a média geométrica entre as duas projeções da hipotenusa."
+
+  - id: mat12-relacoes-metricas-no-triangulo-retangulo-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat12-relacoes-metricas-no-triangulo-retangulo]
+    statement: "As projeções da hipotenusa medem 2 e 8. Quanto mede a altura sobre a hipotenusa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "h² = 2 × 8 = 16 → h = 4."
+
+  - id: mat12-relacoes-metricas-no-triangulo-retangulo-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat12-relacoes-metricas-no-triangulo-retangulo]
+    statement: "Num triângulo retângulo, um cateto projeta 4 sobre a hipotenusa, que mede 9. Quanto mede esse cateto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "cateto² = projeção × hipotenusa = 4 × 9 = 36 → cateto = 6."
+
+  - id: mat12-relacoes-metricas-no-triangulo-retangulo-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-relacoes-metricas-no-triangulo-retangulo]
+    statement: "A altura relativa à hipotenusa divide o triângulo retângulo original em:"
+    options:
+      - { id: b, text: "dois triângulos equiláteros" }
+      - { id: c, text: "um quadrado e um triângulo" }
+      - { id: d, text: "dois triângulos semelhantes a ele" }
+      - { id: a, text: "dois triângulos congruentes entre si" }
+    answer: d
+    explanation: "Os dois triângulos menores são semelhantes ao original (e entre si) — é a base das relações métricas."
+
+  - id: mat12-relacoes-metricas-no-triangulo-retangulo-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat12-relacoes-metricas-no-triangulo-retangulo]
+    statement: "As projeções da hipotenusa medem 1 e 9. Quanto mede a altura sobre a hipotenusa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "h² = 1 × 9 = 9 → h = 3."
+
+  - id: mat12-relacoes-metricas-no-triangulo-retangulo-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat12-relacoes-metricas-no-triangulo-retangulo]
+    statement: "Cada cateto é média proporcional entre a hipotenusa e a sua própria projeção."
+    answer: true
+    explanation: "cateto² = hipotenusa × projeção do próprio cateto — a mesma ideia de média geométrica, aplicada aos catetos."
+
+  - id: mat12-relacoes-metricas-no-triangulo-retangulo-g08
+    type: numeric
+    difficulty: hard
+    skills: [mat12-relacoes-metricas-no-triangulo-retangulo]
+    statement: "Um cateto mede 6 e sua projeção sobre a hipotenusa mede 4. Quanto mede a hipotenusa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "cateto² = p × h → 36 = 4 × h → h = 9."
+
+  - id: mat12-relacoes-metricas-no-triangulo-retangulo-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-relacoes-metricas-no-triangulo-retangulo]
+    statement: "As projeções dos catetos sobre a hipotenusa medem 4 e 16. A hipotenusa mede:"
+    options:
+      - { id: d, text: "64" }
+      - { id: c, text: "8" }
+      - { id: b, text: "10" }
+      - { id: a, text: "20" }
+    answer: a
+    explanation: "hipotenusa = soma das projeções: 4 + 16 = 20 (e a altura seria √(4×16) = 8)."
+
+  - id: mat12-relacoes-metricas-no-triangulo-retangulo-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat12-relacoes-metricas-no-triangulo-retangulo]
+    statement: "Um cateto mede 10 e a hipotenusa mede 25. Quanto mede a projeção desse cateto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "cateto² = p × h → 100 = p × 25 → p = 4."
+
+  - id: mat12-trigonometria-no-triangulo-retangulo-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-trigonometria-no-triangulo-retangulo]
+    statement: "Quanto vale o seno de 30°?"
+    options:
+      - { id: c, text: "$\\frac{\\sqrt{3}}{2}$" }
+      - { id: b, text: "$1$" }
+      - { id: a, text: "$\\frac{\\sqrt{2}}{2}$" }
+      - { id: d, text: "$\\frac{1}{2}$" }
+    answer: d
+    explanation: "sen 30° = 1/2 (no triângulo 30-60-90, o cateto oposto a 30° é metade da hipotenusa)."
+
+  - id: mat12-trigonometria-no-triangulo-retangulo-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-trigonometria-no-triangulo-retangulo]
+    statement: "Quanto vale o cosseno de 60°?"
+    options:
+      - { id: b, text: "$\\frac{\\sqrt{2}}{2}$" }
+      - { id: c, text: "$1$" }
+      - { id: d, text: "$\\frac{1}{2}$" }
+      - { id: a, text: "$\\frac{\\sqrt{3}}{2}$" }
+    answer: d
+    explanation: "cos 60° = 1/2 — e coincidentemente sen 30° = cos 60° (ângulos complementares trocam sen por cos)."
+
+  - id: mat12-trigonometria-no-triangulo-retangulo-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat12-trigonometria-no-triangulo-retangulo]
+    statement: "Quanto vale a tangente de 45°? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "tan 45° = 1: no triângulo 45-45-90 os catetos são iguais, e tan = oposto/adjacente = 1."
+
+  - id: mat12-trigonometria-no-triangulo-retangulo-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-trigonometria-no-triangulo-retangulo]
+    statement: "Quanto vale o seno de 45°?"
+    options:
+      - { id: a, text: "$\\frac{\\sqrt{3}}{2}$" }
+      - { id: d, text: "$\\frac{1}{2}$" }
+      - { id: b, text: "$\\frac{\\sqrt{2}}{2}$" }
+      - { id: c, text: "$1$" }
+    answer: b
+    explanation: "sen 45° = √2/2 ≈ 0,707 (triângulo 45-45-90 com catetos 1 e hipotenusa √2)."
+
+  - id: mat12-trigonometria-no-triangulo-retangulo-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat12-trigonometria-no-triangulo-retangulo]
+    statement: "Num triângulo retângulo, o seno de um ângulo é a razão entre o cateto oposto e a hipotenusa."
+    answer: true
+    explanation: "sen = oposto/hipotenusa (e cos = adjacente/hipotenusa, tan = oposto/adjacente)."
+
+  - id: mat12-trigonometria-no-triangulo-retangulo-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-trigonometria-no-triangulo-retangulo]
+    statement: "Quanto vale o cosseno de 30°?"
+    options:
+      - { id: c, text: "$\\frac{\\sqrt{3}}{2}$" }
+      - { id: a, text: "$\\frac{\\sqrt{2}}{2}$" }
+      - { id: b, text: "$\\frac{1}{2}$" }
+      - { id: d, text: "$1$" }
+    answer: c
+    explanation: "cos 30° = √3/2 ≈ 0,866 (e sen 60° = √3/2: complementares trocam sen por cos)."
+
+  - id: mat12-trigonometria-no-triangulo-retangulo-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-trigonometria-no-triangulo-retangulo]
+    statement: "Quanto vale a tangente de 30°?"
+    options:
+      - { id: a, text: "$\\frac{\\sqrt{3}}{3}$" }
+      - { id: d, text: "$\\frac{1}{2}$" }
+      - { id: b, text: "$\\sqrt{3}$" }
+      - { id: c, text: "$\\frac{\\sqrt{2}}{2}$" }
+    answer: a
+    explanation: "tan 30° = sen 30°/cos 30° = (1/2)/(√3/2) = 1/√3 = √3/3 ≈ 0,577."
+
+  - id: mat12-trigonometria-no-triangulo-retangulo-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat12-trigonometria-no-triangulo-retangulo]
+    statement: "O seno e o cosseno de um mesmo ângulo agudo são sempre iguais."
+    answer: false
+    explanation: "Só são iguais em 45° (sen 45° = cos 45° = √2/2). Em geral sen α ≠ cos α: em 30°, por exemplo, 1/2 ≠ √3/2."
+
+  - id: mat12-trigonometria-no-triangulo-retangulo-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat12-trigonometria-no-triangulo-retangulo]
+    statement: "No triângulo retângulo de catetos 3 e 4 e hipotenusa 5, o seno do menor ângulo é:"
+    options:
+      - { id: b, text: "$\\frac{3}{4}$" }
+      - { id: c, text: "$\\frac{5}{3}$" }
+      - { id: d, text: "$\\frac{4}{5}$" }
+      - { id: a, text: "$\\frac{3}{5}$" }
+    answer: a
+    explanation: "O menor ângulo fica frente ao menor cateto (3): sen = oposto/hipotenusa = 3/5."
+
+  - id: mat12-trigonometria-no-triangulo-retangulo-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat12-trigonometria-no-triangulo-retangulo]
+    statement: "Se sen α = 0,6, então cos(90° − α) vale:"
+    options:
+      - { id: b, text: "$0{,}8$" }
+      - { id: a, text: "$0{,}6$" }
+      - { id: d, text: "$0{,}4$" }
+      - { id: c, text: "$1$" }
+    answer: a
+    explanation: "Complementares trocam sen por cos: cos(90° − α) = sen α = 0,6."
+
+  - id: mat12-geometria-de-triangulos-avancada-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-geometria-de-triangulos-avancada]
+    statement: "A mediana de um triângulo é o segmento que liga um vértice ao:"
+    options:
+      - { id: b, text: "incentro do triângulo" }
+      - { id: d, text: "pé da altura desse vértice" }
+      - { id: c, text: "qualquer ponto do lado oposto" }
+      - { id: a, text: "ponto médio do lado oposto" }
+    answer: a
+    explanation: "Mediana = vértice → ponto MÉDIO do lado oposto (a altura vai ao pé perpendicular; bissetriz divide o ângulo)."
+
+  - id: mat12-geometria-de-triangulos-avancada-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat12-geometria-de-triangulos-avancada]
+    statement: "As três medianas de um triângulo são concorrentes no baricentro (centro de massa)."
+    answer: true
+    explanation: "As medianas se encontram num ponto interno — o baricentro, centro de equilíbrio da figura."
+
+  - id: mat12-geometria-de-triangulos-avancada-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat12-geometria-de-triangulos-avancada]
+    statement: "O baricentro divide cada mediana na razão 2:1 (a partir do vértice). Se a parte do vértice até o baricentro mede 6 cm, quanto mede a parte do baricentro até o lado? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Razão 2:1 ⇒ a parte menor é metade da maior: 6 ÷ 2 = 3 cm."
+
+  - id: mat12-geometria-de-triangulos-avancada-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-geometria-de-triangulos-avancada]
+    statement: "A bissetriz interna de um ângulo de um triângulo é o segmento que:"
+    options:
+      - { id: c, text: "divide o ângulo em dois ângulos congruentes" }
+      - { id: a, text: "sempre está fora do triângulo" }
+      - { id: b, text: "liga o vértice ao ponto médio do lado oposto" }
+      - { id: d, text: "é perpendicular ao lado oposto" }
+    answer: c
+    explanation: "Bissetriz \"divide ao meio\" o ângulo (bis = dois): os dois ângulos em que ela divide têm a mesma medida."
+
+  - id: mat12-geometria-de-triangulos-avancada-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat12-geometria-de-triangulos-avancada]
+    statement: "O incentro de um triângulo é equidistante dos três lados."
+    answer: true
+    explanation: "O incentro (centro da circunferência injetada) está nas três bistrizes e toca os três lados à mesma distância (o raio)."
+
+  - id: mat12-geometria-de-triangulos-avancada-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-geometria-de-triangulos-avancada]
+    statement: "A altura de um triângulo é:"
+    options:
+      - { id: b, text: "a mediana relativa àquele vértice" }
+      - { id: c, text: "o segmento de um vértice perpendicular ao lado oposto (ou à sua extensão)" }
+      - { id: d, text: "o segmento até o ponto médio do lado oposto" }
+      - { id: a, text: "a bissetriz do ângulo do vértice" }
+    answer: c
+    explanation: "Altura = perpendicular ao lado (base); mediana = ao ponto médio; bissetriz = divide o ângulo."
+
+  - id: mat12-geometria-de-triangulos-avancada-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat12-geometria-de-triangulos-avancada]
+    statement: "O ortocentro de um triângulo está sempre dentro do triângulo."
+    answer: false
+    explanation: "No triângulo retângulo o ortocentro é o próprio vértice do ângulo reto; no obtusângulo, fica para FORA da figura."
+
+  - id: mat12-geometria-de-triangulos-avancada-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-geometria-de-triangulos-avancada]
+    statement: "O ponto equidistante dos três vértices de um triângulo é o:"
+    options:
+      - { id: d, text: "ortocentro" }
+      - { id: a, text: "baricentro" }
+      - { id: b, text: "circuncentro" }
+      - { id: c, text: "incentro" }
+    answer: b
+    explanation: "Circuncentro = centro da circunferência circunscrita (passa pelos 3 vértices); é o encontro das mediatrizes."
+
+  - id: mat12-geometria-de-triangulos-avancada-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat12-geometria-de-triangulos-avancada]
+    statement: "Uma mediana de um triângulo mede 12 cm. Quanto mede o segmento do vértice até o baricentro? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "O baricentro fica a 2/3 da mediana a partir do vértice: 12 × 2/3 = 8 cm."
+
+  - id: mat12-geometria-de-triangulos-avancada-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-geometria-de-triangulos-avancada]
+    statement: "O incentro é o ponto de concorrência das:"
+    options:
+      - { id: a, text: "medianas" }
+      - { id: b, text: "mediatrizes" }
+      - { id: d, text: "alturas" }
+      - { id: c, text: "bissetrizes internas" }
+    answer: c
+    explanation: "Bissetrizes → incentro (circunferência injetada); medianas → baricentro; alturas → ortocentro; mediatrizes → circuncentro."
+
+  - id: mat12-potencia-de-ponto-g01
+    type: numeric
+    difficulty: hard
+    skills: [mat12-potencia-de-ponto]
+    statement: "De um ponto externo P traçam-se duas secantes a uma circunferência. A primeira encontra-a aos 4 cm e 9 cm de P (segmento externo e secante total). A segunda tem parte externa de 3 cm. Qual é o comprimento total da segunda secante? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "Potência: externo × total é constante → 4 × 9 = 36 = 3 × x → x = 12 cm."
+
+  - id: mat12-potencia-de-ponto-g02
+    type: true_false
+    difficulty: hard
+    skills: [mat12-potencia-de-ponto]
+    statement: "A potência de um ponto em relação a uma circunferência é o mesmo produto para qualquer secante traçada por ele."
+    answer: true
+    explanation: "PA × PB = PC × PD para TODAS as secantes pelo mesmo ponto P: é a invariância da potência."
+
+  - id: mat12-potencia-de-ponto-g03
+    type: numeric
+    difficulty: hard
+    skills: [mat12-potencia-de-ponto]
+    statement: "De um ponto externo traçam-se uma tangente (medindo 6 cm) e uma secante com parte externa de 4 cm. Qual é o comprimento total da secante? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "tangente² = externo × total → 36 = 4 × x → x = 9 cm."
+
+  - id: mat12-potencia-de-ponto-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-potencia-de-ponto]
+    statement: "Se duas secantes partem do mesmo ponto externo e intersectam a circunferência, então:"
+    options:
+      - { id: a, text: "os comprimentos totais são iguais" }
+      - { id: d, text: "o produto parte externa × secante total é igual nas duas" }
+      - { id: c, text: "as partes externas são iguais" }
+      - { id: b, text: "as duas secantes são congruentes" }
+    answer: d
+    explanation: "É a potência de ponto: PA × PB = PC × PD (os produtos batem, mesmo que os segmentos individuais não)."
+
+  - id: mat12-potencia-de-ponto-g05
+    type: numeric
+    difficulty: hard
+    skills: [mat12-potencia-de-ponto]
+    statement: "Uma tangente a uma circunferência mede 8 cm e uma secante do mesmo ponto tem parte externa de 2 cm. Qual é o comprimento total da secante? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 32
+    explanation: "8² = 64 = 2 × x → x = 32 cm."
+
+  - id: mat12-potencia-de-ponto-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat12-potencia-de-ponto]
+    statement: "A tangente traçada de um ponto externo é média geométrica entre a parte externa e a secante total dessa secante."
+    answer: true
+    explanation: "tangente² = externo × total ⇒ tangente = √(externo × total): é a média geométrica dos dois segmentos."
+
+  - id: mat12-potencia-de-ponto-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat12-potencia-de-ponto]
+    statement: "Duas secantes de um mesmo ponto externo: a primeira encontra a circunferência aos 3 cm e 12 cm; a segunda tem parte externa de 4 cm. Qual é o total da segunda? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "3 × 12 = 36 = 4 × x → x = 9 cm."
+
+  - id: mat12-potencia-de-ponto-g08
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-potencia-de-ponto]
+    statement: "Uma reta tangente a uma circunferência é sempre:"
+    options:
+      - { id: c, text: "paralela ao raio" }
+      - { id: a, text: "perpendicular ao raio no ponto de tangência" }
+      - { id: b, text: "igual ao raio em comprimento" }
+      - { id: d, text: "uma reta que passa pelo centro" }
+    answer: a
+    explanation: "No ponto de contato, tangente ⊥ raio — se não fosse, a reta cortaria a circunferência em dois pontos (seria secante)."
+
+  - id: mat12-potencia-de-ponto-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat12-potencia-de-ponto]
+    statement: "Os dois segmentos de tangente traçados de um mesmo ponto externo têm o mesmo comprimento."
+    answer: true
+    explanation: "Simetria: os triângulos retângulos formados (raio, tangente, segmento até o centro) são congruentes — tangentes iguais."
+
+  - id: mat12-potencia-de-ponto-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat12-potencia-de-ponto]
+    statement: "A partir de um ponto externo, uma secante tem parte externa 5 cm e total 20 cm. Qual é o comprimento da tangente traçada do mesmo ponto? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "tangente² = 5 × 20 = 100 → tangente = 10 cm."
+
+  - id: mat12-geometria-de-poligonos-regulares-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat12-geometria-de-poligonos-regulares]
+    statement: "Qual é o apótema de um quadrado de lado 8 cm? (responda apenas com o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "No quadrado o apótema (centro até o lado) é metade do lado: 8 ÷ 2 = 4 cm."
+
+  - id: mat12-geometria-de-poligonos-regulares-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat12-geometria-de-poligonos-regulares]
+    statement: "O apótema de um polígono regular é:"
+    options:
+      - { id: d, text: "o segmento do centro perpendicular a um lado (raio da circunferência injetada)" }
+      - { id: c, text: "o segmento do centro a um vértice" }
+      - { id: a, text: "uma diagonal do polígono" }
+      - { id: b, text: "qualquer raio da circunferência circunscrita" }
+    answer: d
+    explanation: "Apótema = centro → lado, sempre perpendicular (é o raio do círculo INSCRITO); centro → vértice é o raio circunscrito."
+
+  - id: mat12-geometria-de-poligonos-regulares-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat12-geometria-de-poligonos-regulares]
+    statement: "Qual é o apótema de um hexágono regular de lado 4 cm?"
+    options:
+      - { id: a, text: "$2\\sqrt{3}$ cm" }
+      - { id: b, text: "$4$ cm" }
+      - { id: d, text: "$2$ cm" }
+      - { id: c, text: "$4\\sqrt{3}$ cm" }
+    answer: a
+    explanation: "No hexágono regular, apótema = lado × √3/2 = 4 × √3/2 = 2√3 cm (triângulo 30-60-90 com metade do lado)."
+
+  - id: mat12-geometria-de-poligonos-regulares-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat12-geometria-de-poligonos-regulares]
+    statement: "Num polígono regular, o apótema, o raio circunscrito e metade do lado formam um triângulo retângulo."
+    answer: true
+    explanation: "O apótema é perpendicular ao lado e encontra-o no ponto médio: catetos apótema e l/2, hipotenusa o raio circunscrito."
+
+  - id: mat12-geometria-de-poligonos-regulares-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat12-geometria-de-poligonos-regulares]
+    statement: "Um quadrado de lado 8 cm tem área calculada por perímetro × apótema ÷ 2. Quanto vale essa área? (responda apenas com o número, em cm²)"
+    answer:
+      type: exact_integer
+      value: 64
+    explanation: "Perímetro = 32, apótema = 4: A = 32 × 4 ÷ 2 = 64 cm² (mesmo resultado de lado²)."
+
+  - id: mat12-geometria-de-poligonos-regulares-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat12-geometria-de-poligonos-regulares]
+    statement: "Um polígono regular tem perímetro 36 cm e apótema 4 cm. Qual é a sua área? (responda apenas com o número, em cm²)"
+    answer:
+      type: exact_integer
+      value: 72
+    explanation: "A = perímetro × apótema / 2 = 36 × 4 / 2 = 72 cm²."
+
+  - id: mat12-geometria-de-poligonos-regulares-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat12-geometria-de-poligonos-regulares]
+    statement: "A área de um polígono regular é dada por:"
+    options:
+      - { id: b, text: "$\\frac{a^2}{2}$" }
+      - { id: a, text: "$\\frac{P \\cdot a}{2}$" }
+      - { id: d, text: "$\\frac{P}{2}$" }
+      - { id: c, text: "$P \\cdot a$" }
+    answer: a
+    explanation: "A = (perímetro × apótema) / 2: o polígono se decompõe em triângulos de base cada lado e altura o apótema."
+
+  - id: mat12-geometria-de-poligonos-regulares-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat12-geometria-de-poligonos-regulares]
+    statement: "Num polígono regular, todos os ângulos interno são congruentes."
+    answer: true
+    explanation: "\"Regular\" = lados iguais E ângulos iguais: cada ângulo interno mede (n − 2) × 180° / n."
+
+  - id: mat12-geometria-de-poligonos-regulares-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat12-geometria-de-poligonos-regulares]
+    statement: "Qual é a medida do ângulo central de um triângulo equilátero? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "Ângulo central = 360° / n: no equilátero (n = 3), 360 ÷ 3 = 120°."
+
+  - id: mat12-geometria-de-poligonos-regulares-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat12-geometria-de-poligonos-regulares]
+    statement: "Um polígono regular tem ângulo central de 60°. Quantos lados ele tem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "360° / n = 60° → n = 360/60 = 6 lados (hexágono regular)."
