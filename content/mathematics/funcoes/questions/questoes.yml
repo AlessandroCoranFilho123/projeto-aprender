@@ -1,0 +1,1903 @@
+questions:
+  - id: mat11-conceito-de-funcao-g01
+    type: true_false
+    difficulty: easy
+    skills: [mat11-conceito-de-funcao]
+    statement: "Numa função, cada elemento do domínio corresponde a exatamente um elemento do contradomínio."
+    answer: true
+    explanation: "É a definição de função: uma entrada gera UMA saída (nunca duas)."
+
+  - id: mat11-conceito-de-funcao-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-conceito-de-funcao]
+    statement: "Uma relação em que um mesmo x recebe dois valores diferentes de y é:"
+    options:
+      - { id: d, text: "uma função injetora" }
+      - { id: a, text: "uma função do 1º grau" }
+      - { id: c, text: "uma função constante" }
+      - { id: b, text: "uma relação que não é função" }
+    answer: b
+    explanation: "Função exige saída única: um x com dois y viola a definição."
+
+  - id: mat11-conceito-de-funcao-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat11-conceito-de-funcao]
+    statement: "Se f(x) = 2x, quanto vale f(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Substitua x por 3: f(3) = 2 × 3 = 6."
+
+  - id: mat11-conceito-de-funcao-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat11-conceito-de-funcao]
+    statement: "Se f(x) = x² + 1, quanto vale f(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "f(2) = 2² + 1 = 4 + 1 = 5."
+
+  - id: mat11-conceito-de-funcao-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-conceito-de-funcao]
+    statement: "O conjunto de todos os valores de entrada de uma função é chamado:"
+    options:
+      - { id: a, text: "domínio" }
+      - { id: c, text: "contradomínio" }
+      - { id: d, text: "imagem" }
+      - { id: b, text: "gráfico" }
+    answer: a
+    explanation: "Domínio = valores admissíveis de x; imagem = efetivamente assumidos por f."
+
+  - id: mat11-conceito-de-funcao-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat11-conceito-de-funcao]
+    statement: "A imagem de uma função está contida no seu contradomínio."
+    answer: true
+    explanation: "Contradomínio = conjunto onde as saídas VIVE; imagem = parte dele que f realmente atinge."
+
+  - id: mat11-conceito-de-funcao-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat11-conceito-de-funcao]
+    statement: "Se f(x) = 3x − 1, quanto vale f(4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 11
+    explanation: "f(4) = 3 × 4 − 1 = 12 − 1 = 11."
+
+  - id: mat11-conceito-de-funcao-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-conceito-de-funcao]
+    statement: "O teste da reta vertical serve para verificar se um gráfico representa:"
+    options:
+      - { id: c, text: "um conjunto vazio" }
+      - { id: a, text: "uma proporcionalidade" }
+      - { id: d, text: "uma função" }
+      - { id: b, text: "uma parábola" }
+    answer: d
+    explanation: "Se qualquer reta vertical corta o gráfico em mais de um ponto, há um x com dois y: não é função."
+
+  - id: mat11-conceito-de-funcao-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat11-conceito-de-funcao]
+    statement: "Se f(x) = x + 5, quanto vale f(0)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "f(0) = 0 + 5 = 5 (substituindo x por 0 na expressão)."
+
+  - id: mat11-conceito-de-funcao-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat11-conceito-de-funcao]
+    statement: "Dois elementos diferentes do domínio podem corresponder ao mesmo elemento do contradomínio."
+    answer: true
+    explanation: "Muitos-para-um é permitido (só um-para-muitos é proibido): f(x) = x² dá f(2) = f(−2) = 4."
+
+  - id: mat11-representacao-de-funcoes-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-representacao-de-funcoes]
+    statement: "Uma tabela de valores representa uma função quando:"
+    options:
+      - { id: c, text: "a tabela não tem ordem" }
+      - { id: d, text: "há um x com dois y diferentes" }
+      - { id: a, text: "cada valor de x aparece uma única vez, com seu par correspondente" }
+      - { id: b, text: "cada valor de y aparece duas vezes" }
+    answer: a
+    explanation: "Regra da função na tabela: uma linha por x, um y por x."
+
+  - id: mat11-representacao-de-funcoes-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat11-representacao-de-funcoes]
+    statement: "Uma tabela dá f(1) = 3, f(2) = 5 e f(3) = 7 (regra f(x) = 2x + 1). Quanto vale f(4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "A regra é f(x) = 2x + 1: f(4) = 8 + 1 = 9."
+
+  - id: mat11-representacao-de-funcoes-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat11-representacao-de-funcoes]
+    statement: "Num diagrama de setas de uma função, um mesmo elemento de partida não pode ter duas setas saindo dele."
+    answer: true
+    explanation: "Duas setas de um mesmo x significariam duas imagens: viola a unicidade da função."
+
+  - id: mat11-representacao-de-funcoes-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-representacao-de-funcoes]
+    statement: "O gráfico de uma função cruza o eixo vertical (eixo y) em, no máximo:"
+    options:
+      - { id: d, text: "três pontos" }
+      - { id: c, text: "dois pontos" }
+      - { id: b, text: "infinitos pontos" }
+      - { id: a, text: "um ponto" }
+    answer: a
+    explanation: "Se cruzasse duas vezes, haveria um x (o do eixo y) com duas imagens: não seria função."
+
+  - id: mat11-representacao-de-funcoes-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat11-representacao-de-funcoes]
+    statement: "Se f(x) = 2x + 3, quanto vale f(1) + f(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "f(1) = 5 e f(2) = 7; juntos: 5 + 7 = 12."
+
+  - id: mat11-representacao-de-funcoes-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat11-representacao-de-funcoes]
+    statement: "A expressão f(x) = x² define uma função."
+    answer: true
+    explanation: "Cada x tem um único x²: é função (de segundo grau, parábola)."
+
+  - id: mat11-representacao-de-funcoes-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-representacao-de-funcoes]
+    statement: "O conjunto de todas as imagens assumidas pela função é chamado:"
+    options:
+      - { id: c, text: "domínio" }
+      - { id: a, text: "contradomínio" }
+      - { id: d, text: "imagem" }
+      - { id: b, text: "núcleo" }
+    answer: d
+    explanation: "Imagem (contradomínio efetivo): subconjunto do contradomínio atingido por f."
+
+  - id: mat11-representacao-de-funcoes-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat11-representacao-de-funcoes]
+    statement: "Se f(x) = 5 − x, quanto vale f(5)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "f(5) = 5 − 5 = 0 (o gráfico cruza o eixo x em x = 5)."
+
+  - id: mat11-representacao-de-funcoes-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-representacao-de-funcoes]
+    statement: "Numa relação x → y por setas, o elemento x é chamado de:"
+    options:
+      - { id: c, text: "saída" }
+      - { id: a, text: "imagem" }
+      - { id: d, text: "entrada (elemento do domínio)" }
+      - { id: b, text: "par ordenado invertido" }
+    answer: d
+    explanation: "x é o elemento de entrada; y = f(x) é a saída/imagem."
+
+  - id: mat11-representacao-de-funcoes-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat11-representacao-de-funcoes]
+    statement: "Se f(x) = 2x, quanto vale f(3) × f(1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "f(3) = 6 e f(1) = 2; produto: 6 × 2 = 12."
+
+  - id: mat11-plano-cartesiano-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat11-plano-cartesiano]
+    statement: "Qual é a abscissa (coordenada x) do ponto (3, −5)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "No par ordenado (x, y), a abscissa é o primeiro número: 3."
+
+  - id: mat11-plano-cartesiano-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat11-plano-cartesiano]
+    statement: "Qual é a ordenada (coordenada y) do ponto (7, −2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -2
+    explanation: "A ordenada é o segundo número: −2."
+
+  - id: mat11-plano-cartesiano-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-plano-cartesiano]
+    statement: "O ponto (−2, 3) está no quadrante:"
+    options:
+      - { id: d, text: "segundo quadrante (Q2)" }
+      - { id: a, text: "primeiro quadrante (Q1)" }
+      - { id: b, text: "terceiro quadrante (Q3)" }
+      - { id: c, text: "quarto quadrante (Q4)" }
+    answer: d
+    explanation: "x < 0 e y > 0 ⇒ Q2 (sobe à esquerda)."
+
+  - id: mat11-plano-cartesiano-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-plano-cartesiano]
+    statement: "O ponto (4, −1) está no quadrante:"
+    options:
+      - { id: a, text: "segundo quadrante (Q2)" }
+      - { id: b, text: "quarto quadrante (Q4)" }
+      - { id: c, text: "primeiro quadrante (Q1)" }
+      - { id: d, text: "terceiro quadrante (Q3)" }
+    answer: b
+    explanation: "x > 0 e y < 0 ⇒ Q4 (descende à direita)."
+
+  - id: mat11-plano-cartesiano-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat11-plano-cartesiano]
+    statement: "Todo ponto do eixo x tem ordenada igual a 0."
+    answer: true
+    explanation: "No eixo x não há deslocamento vertical: y = 0 (pontos da forma (a, 0))."
+
+  - id: mat11-plano-cartesiano-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat11-plano-cartesiano]
+    statement: "Qual é a soma das coordenadas do ponto (7, −3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Abscissa + ordenada: 7 + (−3) = 4."
+
+  - id: mat11-plano-cartesiano-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-plano-cartesiano]
+    statement: "O ponto (0, 5) está localizado:"
+    options:
+      - { id: a, text: "na origem" }
+      - { id: b, text: "no primeiro quadrante (interior)" }
+      - { id: c, text: "sobre o eixo x" }
+      - { id: d, text: "sobre o eixo y" }
+    answer: d
+    explanation: "x = 0 ⇒ o ponto está sobre o eixo vertical (y), a 5 unidades da origem."
+
+  - id: mat11-plano-cartesiano-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat11-plano-cartesiano]
+    statement: "Num par ordenado, a primeira coordenada é a abscissa."
+    answer: true
+    explanation: "Convenção (x, y): abscissa (x) primeiro, ordenada (y) depois."
+
+  - id: mat11-plano-cartesiano-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat11-plano-cartesiano]
+    statement: "Qual é a distância do ponto (3, 4) até a origem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Pitágoras: √(3² + 4²) = √25 = 5 (o terno 3-4-5)."
+
+  - id: mat11-plano-cartesiano-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-plano-cartesiano]
+    statement: "O ponto (−3, −3) está no quadrante:"
+    options:
+      - { id: d, text: "primeiro quadrante (Q1)" }
+      - { id: b, text: "segundo quadrante (Q2)" }
+      - { id: c, text: "terceiro quadrante (Q3)" }
+      - { id: a, text: "quarto quadrante (Q4)" }
+    answer: c
+    explanation: "x < 0 e y < 0 ⇒ Q3 (desce à esquerda)."
+
+  - id: mat11-funcao-afim-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-funcao-afim]
+    statement: "Uma função da forma f(x) = ax + b, com a ≠ 0, é chamada:"
+    options:
+      - { id: b, text: "função constante" }
+      - { id: d, text: "função afim (do 1º grau)" }
+      - { id: a, text: "função modular" }
+      - { id: c, text: "função quadrática" }
+    answer: d
+    explanation: "Afim = grau 1: a é o coeficiente angular e b o linear (exemplo clássico: valor fixo + taxa por unidade)."
+
+  - id: mat11-funcao-afim-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-afim]
+    statement: "Se f(x) = 2x + 3, quanto vale f(5)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "f(5) = 2 × 5 + 3 = 10 + 3 = 13."
+
+  - id: mat11-funcao-afim-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-afim]
+    statement: "Na função f(x) = −3x + 7, qual é o coeficiente angular (a)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -3
+    explanation: "O coeficiente angular é o número que multiplica x: −3 (reta decrescente)."
+
+  - id: mat11-funcao-afim-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-afim]
+    statement: "Na função f(x) = 5x − 2, qual é o coeficiente linear (b)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -2
+    explanation: "O coeficiente linear é o termo constante: −2 (a reta cruza o eixo y em −2)."
+
+  - id: mat11-funcao-afim-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat11-funcao-afim]
+    statement: "O gráfico de uma função afim é uma reta."
+    answer: true
+    explanation: "Grau 1 ⇒ reta: duas coordenadas (a e b) determinam o gráfico completamente."
+
+  - id: mat11-funcao-afim-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-funcao-afim]
+    statement: "Se o coeficiente angular a > 0, a função afim é:"
+    options:
+      - { id: a, text: "constante" }
+      - { id: d, text: "crescente" }
+      - { id: b, text: "par" }
+      - { id: c, text: "decrescente" }
+    answer: d
+    explanation: "a > 0 ⇒ quanto maior x, maior f(x): reta subindo da esquerda para a direita."
+
+  - id: mat11-funcao-afim-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-afim]
+    statement: "Na função f(x) = 4x, qual é o coeficiente angular? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "f(x) = 4x é afim com b = 0: o angular é 4 (reta que passa na origem)."
+
+  - id: mat11-funcao-afim-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcao-afim]
+    statement: "A raiz (zero) da função f(x) = 2x − 6 é:"
+    options:
+      - { id: a, text: "x = 6" }
+      - { id: d, text: "x = −3" }
+      - { id: c, text: "x = 2" }
+      - { id: b, text: "x = 3" }
+    answer: b
+    explanation: "2x − 6 = 0 → 2x = 6 → x = 3 (onde a reta cruza o eixo x)."
+
+  - id: mat11-funcao-afim-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-afim]
+    statement: "Se f(x) = x + 10, quanto vale f(−4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "f(−4) = −4 + 10 = 6."
+
+  - id: mat11-funcao-afim-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat11-funcao-afim]
+    statement: "O gráfico de f(x) = 2x + 1 cruza o eixo y no ponto de ordenada 1."
+    answer: true
+    explanation: "Coeficiente linear b = 1: em x = 0, f(0) = 1 — é a \"altura\" em que a reta começa."
+
+  - id: mat11-funcao-linear-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-funcao-linear]
+    statement: "Uma função da forma f(x) = ax é chamada:"
+    options:
+      - { id: c, text: "função quadrática" }
+      - { id: d, text: "função linear (proporcional)" }
+      - { id: a, text: "função constante" }
+      - { id: b, text: "função afim completa" }
+    answer: d
+    explanation: "Linear = afim com b = 0: y é proporcional a x, com constante k = a."
+
+  - id: mat11-funcao-linear-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat11-funcao-linear]
+    statement: "O gráfico de uma função linear passa pela origem."
+    answer: true
+    explanation: "Em x = 0, f(0) = a × 0 = 0: a reta sempre cruza (0, 0)."
+
+  - id: mat11-funcao-linear-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-linear]
+    statement: "Se f(x) = 3x, quanto vale f(4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "f(4) = 3 × 4 = 12 (proporcionalidade direta com k = 3)."
+
+  - id: mat11-funcao-linear-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat11-funcao-linear]
+    statement: "Se f(x) = 5x e f(x) = 35, quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "5x = 35 → x = 35 ÷ 5 = 7."
+
+  - id: mat11-funcao-linear-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcao-linear]
+    statement: "Numa função linear f(x) = ax, y é diretamente proporcional a x com constante de proporcionalidade igual a:"
+    options:
+      - { id: a, text: "f(x)" }
+      - { id: c, text: "0" }
+      - { id: b, text: "x" }
+      - { id: d, text: "a (o coeficiente angular)" }
+    answer: d
+    explanation: "y/x = a em todo ponto: a razão entre saída e entrada é constante."
+
+  - id: mat11-funcao-linear-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat11-funcao-linear]
+    statement: "Um carro percorre 12 km com 1 litro de gasolina. A distância d em km em função da gasolina g em litros é d(g) = 12g. Quanto vale d(5)? (responda apenas com o número, em km)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "d(5) = 12 × 5 = 60 km (proporcionalidade direta)."
+
+  - id: mat11-funcao-linear-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat11-funcao-linear]
+    statement: "Dobrando o valor de x numa função linear, o valor de f(x) dobra."
+    answer: true
+    explanation: "f(2x) = a·2x = 2·f(x): dobrar a entrada dobra a saída (proporção constante)."
+
+  - id: mat11-funcao-linear-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcao-linear]
+    statement: "O gráfico de f(x) = −2x é:"
+    options:
+      - { id: a, text: "uma parábola" }
+      - { id: d, text: "uma reta horizontal" }
+      - { id: b, text: "uma reta crescente" }
+      - { id: c, text: "uma reta decrescente que passa na origem" }
+    answer: c
+    explanation: "a = −2 < 0 ⇒ decrescente; b = 0 ⇒ passa em (0, 0)."
+
+  - id: mat11-funcao-linear-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-linear]
+    statement: "Se f(x) = 2x, quanto vale f(0)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "f(0) = 0: toda função linear zera na origem."
+
+  - id: mat11-funcao-linear-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat11-funcao-linear]
+    statement: "Se f(x) = 7x e f(a) = 49, quanto vale a? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "7a = 49 → a = 49 ÷ 7 = 7."
+
+  - id: mat11-funcao-quadratica-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-funcao-quadratica]
+    statement: "O gráfico de uma função quadrática chama-se:"
+    options:
+      - { id: a, text: "reta" }
+      - { id: d, text: "hipérbole" }
+      - { id: c, text: "parábola" }
+      - { id: b, text: "circunferência" }
+    answer: c
+    explanation: "f(x) = ax² + bx + c com a ≠ 0 gera a curva parabólica (eixo de simetria vertical)."
+
+  - id: mat11-funcao-quadratica-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-funcao-quadratica]
+    statement: "Se a > 0 em f(x) = ax² + bx + c, a concavidade da parábola é voltada para:"
+    options:
+      - { id: d, text: "cima" }
+      - { id: c, text: "a esquerda" }
+      - { id: b, text: "a direita" }
+      - { id: a, text: "baixo" }
+    answer: d
+    explanation: "a > 0 ⇒ \"sorrindo\" (concavidade para cima); a < 0 ⇒ \"chorando\" (para baixo)."
+
+  - id: mat11-funcao-quadratica-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-quadratica]
+    statement: "Se f(x) = x², quanto vale f(−3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "f(−3) = (−3)² = 9 (quadrado de negativo é positivo)."
+
+  - id: mat11-funcao-quadratica-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat11-funcao-quadratica]
+    statement: "Qual é a SOMA das raízes da função f(x) = x² − 5x + 6? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Por Vieta, soma = −b/a = 5 (raízes 2 e 3: 2 + 3 = 5)."
+
+  - id: mat11-funcao-quadratica-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat11-funcao-quadratica]
+    statement: "Qual é o PRODUTO das raízes da função f(x) = x² − 5x + 6? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Por Vieta, produto = c/a = 6 (raízes 2 e 3: 2 × 3 = 6)."
+
+  - id: mat11-funcao-quadratica-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat11-funcao-quadratica]
+    statement: "Toda função quadrática cruza o eixo x em exatamente dois pontos."
+    answer: false
+    explanation: "Depende do discriminante: Δ < 0 não há interseção; Δ = 0 há tangência (um ponto só)."
+
+  - id: mat11-funcao-quadratica-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-quadratica]
+    statement: "O vértice da parábola f(x) = x² está sobre o eixo y. Em que valor de x ele ocorre? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "f(x) = x² tem eixo de simetria x = −b/2a = 0: o vértice é (0, 0)."
+
+  - id: mat11-funcao-quadratica-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcao-quadratica]
+    statement: "O vértice da parábola f(x) = (x − 2)² + 3 está no ponto:"
+    options:
+      - { id: d, text: "$(2, -3)$" }
+      - { id: c, text: "$(-2, 3)$" }
+      - { id: a, text: "$(-2, -3)$" }
+      - { id: b, text: "$(2, 3)$" }
+    answer: b
+    explanation: "Na forma f(x) = (x − h)² + k o vértice é (h, k): aqui (2, 3)."
+
+  - id: mat11-funcao-quadratica-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-quadratica]
+    statement: "Se f(x) = 2x², quanto vale f(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 18
+    explanation: "f(3) = 2 × 3² = 2 × 9 = 18."
+
+  - id: mat11-funcao-quadratica-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat11-funcao-quadratica]
+    statement: "A reta de simetria da parábola f(x) = x² − 4x + 3 é:"
+    options:
+      - { id: c, text: "x = −2" }
+      - { id: d, text: "x = 3" }
+      - { id: a, text: "x = 2" }
+      - { id: b, text: "x = 4" }
+    answer: a
+    explanation: "Eixo de simetria: x = −b/2a = 4/2 = 2 (equidista das raízes 1 e 3)."
+
+  - id: mat11-funcao-modular-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-modular]
+    statement: "Se f(x) = |x|, quanto vale f(−7)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "O módulo transforma em positivo: |−7| = 7."
+
+  - id: mat11-funcao-modular-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat11-funcao-modular]
+    statement: "Para todo número real a, vale |−a| = |a|."
+    answer: true
+    explanation: "Módulo é a distância à origem: −3 e +3 ficam igual distantes — mesmo valor."
+
+  - id: mat11-funcao-modular-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-modular]
+    statement: "Se f(x) = |2x|, quanto vale f(−3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "|2 × (−3)| = |−6| = 6."
+
+  - id: mat11-funcao-modular-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-funcao-modular]
+    statement: "O gráfico de f(x) = |x| tem formato de:"
+    options:
+      - { id: d, text: "uma parábola voltada para cima" }
+      - { id: b, text: "um \"V\" com vértice na origem" }
+      - { id: a, text: "uma hipérbole" }
+      - { id: c, text: "uma reta" }
+    answer: b
+    explanation: "Esquerda: reta descendente (y = −x); direita: reta ascendente (y = x) — o \"V\" em (0,0)."
+
+  - id: mat11-funcao-modular-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-modular]
+    statement: "Se f(x) = |x − 3|, quanto vale f(0)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "|0 − 3| = |−3| = 3 (o módulo transforma em positivo)."
+
+  - id: mat11-funcao-modular-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-modular]
+    statement: "Se f(x) = |x + 2|, quanto vale f(−2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "|−2 + 2| = |0| = 0 (o vértice da função está em x = −2)."
+
+  - id: mat11-funcao-modular-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcao-modular]
+    statement: "As soluções da equação |x| = 5 são:"
+    options:
+      - { id: b, text: "x = 5 ou x = −5" }
+      - { id: a, text: "apenas x = 5" }
+      - { id: c, text: "apenas x = −5" }
+      - { id: d, text: "x = 25" }
+    answer: b
+    explanation: "Dois números estão a distância 5 da origem: +5 e −5."
+
+  - id: mat11-funcao-modular-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat11-funcao-modular]
+    statement: "O valor absoluto de um número é sempre não negativo."
+    answer: true
+    explanation: "Módulo é distância: distância nunca é negativa (|x| ≥ 0 sempre)."
+
+  - id: mat11-funcao-modular-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-modular]
+    statement: "Se f(x) = 3|x|, quanto vale f(−2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "3 × |−2| = 3 × 2 = 6."
+
+  - id: mat11-funcao-modular-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcao-modular]
+    statement: "O vértice do gráfico de f(x) = |x − 2| está no ponto:"
+    options:
+      - { id: c, text: "$(-2, 0)$" }
+      - { id: b, text: "$(2, 2)$" }
+      - { id: d, text: "$(2, 0)$" }
+      - { id: a, text: "$(0, 2)$" }
+    answer: d
+    explanation: "O \"V\" toca o eixo x onde x − 2 = 0: vértice em (2, 0) — deslocado 2 unidades à direita."
+
+  - id: mat11-funcao-definida-por-partes-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat11-funcao-definida-por-partes]
+    statement: "Seja f(x) = x + 1 quando x < 0 e f(x) = x² quando x ≥ 0. Quanto vale f(−2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -1
+    explanation: "−2 < 0 ⇒ usa a 1ª regra: f(−2) = −2 + 1 = −1."
+
+  - id: mat11-funcao-definida-por-partes-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat11-funcao-definida-por-partes]
+    statement: "Seja f(x) = 2x quando x > 1 e f(x) = x² + 1 quando x ≤ 1. Quanto vale f(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "2 > 1 ⇒ usa a 1ª regra: f(2) = 2 × 2 = 4."
+
+  - id: mat11-funcao-definida-por-partes-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat11-funcao-definida-por-partes]
+    statement: "Uma função definida por partes usa expressões diferentes conforme o intervalo de x."
+    answer: true
+    explanation: "Cada \"parte\" vale numa condição: identificar a condição correta é o passo essencial."
+
+  - id: mat11-funcao-definida-por-partes-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat11-funcao-definida-por-partes]
+    statement: "Seja f(x) = x quando x é par e f(x) = 2x quando x é ímpar. Quanto vale f(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "3 é ímpar ⇒ segunda regra: f(3) = 2 × 3 = 6."
+
+  - id: mat11-funcao-definida-por-partes-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcao-definida-por-partes]
+    statement: "O domínio de uma função definida por partes é:"
+    options:
+      - { id: b, text: "sempre todos os reais" }
+      - { id: c, text: "a interseção dos intervalos" }
+      - { id: a, text: "a união dos intervalos das partes" }
+      - { id: d, text: "apenas o intervalo da primeira parte" }
+    answer: a
+    explanation: "Cada parte cobre seu intervalo; o domínio total é a união deles."
+
+  - id: mat11-funcao-definida-por-partes-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat11-funcao-definida-por-partes]
+    statement: "Seja f(x) = 5 − x quando x ≤ 2 e f(x) = 3x quando x > 2. Quanto vale f(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "3 > 2 ⇒ segunda regra: f(3) = 3 × 3 = 9."
+
+  - id: mat11-funcao-definida-por-partes-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat11-funcao-definida-por-partes]
+    statement: "Seja f(x) = x² quando x ≤ 1 e f(x) = 2x quando x > 1. Então f(1) = 1."
+    answer: true
+    explanation: "x = 1 cai na PRIMEIRA regra (x ≤ 1): f(1) = 1² = 1 (usar 2×1 = 2 seria o erro clássico)."
+
+  - id: mat11-funcao-definida-por-partes-g08
+    type: numeric
+    difficulty: hard
+    skills: [mat11-funcao-definida-por-partes]
+    statement: "Seja f(x) = x + 3 quando x < 1 e f(x) = x² quando x ≥ 1. Quanto vale f(0) + f(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "0 < 1 ⇒ f(0) = 3; 2 ≥ 1 ⇒ f(2) = 4; juntos: 3 + 4 = 7."
+
+  - id: mat11-funcao-definida-por-partes-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat11-funcao-definida-por-partes]
+    statement: "A função f(x) = x quando x ≥ 0 e f(x) = −x quando x < 0 é igual a:"
+    options:
+      - { id: d, text: "f(x) = |x|" }
+      - { id: b, text: "f(x) = 2x" }
+      - { id: a, text: "f(x) = x²" }
+      - { id: c, text: "f(x) = −|x|" }
+    answer: d
+    explanation: "É exatamente a definição de módulo: x se positivo, −x se negativo."
+
+  - id: mat11-funcao-definida-por-partes-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat11-funcao-definida-por-partes]
+    statement: "Seja f(x) = 2x quando x ≥ 0 e f(x) = −x quando x < 0. Quanto vale f(3) + f(−3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "f(3) = 6 e f(−3) = −(−3) = 3; juntos: 6 + 3 = 9."
+
+  - id: mat11-composicao-de-funcoes-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat11-composicao-de-funcoes]
+    statement: "Se f(x) = 2x e g(x) = x + 1, quanto vale f(g(2))? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Primeiro g(2) = 3; depois f(3) = 2 × 3 = 6."
+
+  - id: mat11-composicao-de-funcoes-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat11-composicao-de-funcoes]
+    statement: "Se f(x) = x² e g(x) = x + 3, quanto vale g(f(2))? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Primeiro f(2) = 4; depois g(4) = 4 + 3 = 7."
+
+  - id: mat11-composicao-de-funcoes-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat11-composicao-de-funcoes]
+    statement: "Em geral, f(g(x)) é diferente de g(f(x))."
+    answer: true
+    explanation: "Composição não é comutativa: com f(x) = 2x e g(x) = x + 1, f(g(x)) = 2x + 2 mas g(f(x)) = 2x + 1."
+
+  - id: mat11-composicao-de-funcoes-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat11-composicao-de-funcoes]
+    statement: "Se f(x) = 3x e g(x) = 2x, quanto vale f(g(1))? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "g(1) = 2; f(2) = 3 × 2 = 6."
+
+  - id: mat11-composicao-de-funcoes-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-composicao-de-funcoes]
+    statement: "A composição f∘g (\"f círculo g\") significa:"
+    options:
+      - { id: c, text: "aplicar f primeiro e depois g" }
+      - { id: d, text: "multiplicar f por g" }
+      - { id: a, text: "aplicar g primeiro e depois f" }
+      - { id: b, text: "aplicar f duas vezes" }
+    answer: a
+    explanation: "(f∘g)(x) = f(g(x)): a de DENTRO (g) age primeiro; a de fora (f) depois."
+
+  - id: mat11-composicao-de-funcoes-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat11-composicao-de-funcoes]
+    statement: "Se f(x) = x + 5 e g(x) = 2x, quanto vale (f∘g)(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 11
+    explanation: "g(3) = 6; f(6) = 6 + 5 = 11."
+
+  - id: mat11-composicao-de-funcoes-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat11-composicao-de-funcoes]
+    statement: "Se f(x) = 2x + 1 e g(x) = x − 1, quanto vale f(g(4))? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "g(4) = 3; f(3) = 2×3 + 1 = 7."
+
+  - id: mat11-composicao-de-funcoes-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat11-composicao-de-funcoes]
+    statement: "Para f(x) = 2x e g(x) = 3x, vale f(g(x)) = g(f(x))."
+    answer: true
+    explanation: "f(g(x)) = 2·(3x) = 6x e g(f(x)) = 3·(2x) = 6x: com multiplicações puras a ordem não importa."
+
+  - id: mat11-composicao-de-funcoes-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat11-composicao-de-funcoes]
+    statement: "Se f(x) = x² e g(x) = 5 (função constante), quanto vale g(f(3))? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "g devolve 5 para QUALQUER entrada: g(f(3)) = g(9) = 5."
+
+  - id: mat11-composicao-de-funcoes-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat11-composicao-de-funcoes]
+    statement: "Se f(x) = 2x e g(f(x)) = 6x + 2, então g(x) é:"
+    options:
+      - { id: a, text: "$2x + 2$" }
+      - { id: b, text: "$3x + 2$" }
+      - { id: d, text: "$6x + 2$" }
+      - { id: c, text: "$x + 2$" }
+    answer: b
+    explanation: "Teste g(x) = 3x + 2: g(f(x)) = g(2x) = 3·(2x) + 2 = 6x + 2 ✓."
+
+  - id: mat11-funcao-inversa-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-funcao-inversa]
+    statement: "A função inversa f⁻¹ de f é aquela que:"
+    options:
+      - { id: a, text: "desfaz a ação de f, devolvendo cada imagem à sua preimagem" }
+      - { id: d, text: "é sempre maior que f" }
+      - { id: b, text: "multiplica f por −1" }
+      - { id: c, text: "tem o mesmo gráfico de f" }
+    answer: a
+    explanation: "f⁻¹ inverte o caminho: se f(x) = y, então f⁻¹(y) = x."
+
+  - id: mat11-funcao-inversa-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat11-funcao-inversa]
+    statement: "Se f(x) = 2x, quanto vale f⁻¹(8)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "f⁻¹ desfaz o dobro: 8 ÷ 2 = 4 (pois f(4) = 8)."
+
+  - id: mat11-funcao-inversa-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat11-funcao-inversa]
+    statement: "Compondo uma função com a sua inversa, vale f(f⁻¹(x)) = x (nos domínios adequados)."
+    answer: true
+    explanation: "A inversa anula a função: entrada → saída → entrada de volta."
+
+  - id: mat11-funcao-inversa-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat11-funcao-inversa]
+    statement: "Se f(x) = 3x − 6, quanto vale f⁻¹(6)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "3x − 6 = 6 → 3x = 12 → x = 4 (f(4) = 12 − 6 = 6 ✓)."
+
+  - id: mat11-funcao-inversa-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-funcao-inversa]
+    statement: "Se f(2) = 5, então f⁻¹(5) é igual a:"
+    options:
+      - { id: d, text: "5" }
+      - { id: a, text: "−2" }
+      - { id: c, text: "2" }
+      - { id: b, text: "indeterminado" }
+    answer: c
+    explanation: "A inversa troca papéis: quem produziu 5 a partir de 2 recebe 5 e devolve 2."
+
+  - id: mat11-funcao-inversa-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-inversa]
+    statement: "Se f(x) = x + 4, quanto vale f⁻¹(10)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "A inversa de \"somar 4\" é \"subtrair 4\": 10 − 4 = 6."
+
+  - id: mat11-funcao-inversa-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat11-funcao-inversa]
+    statement: "O gráfico de f⁻¹ é o reflexo do gráfico de f em relação à reta y = x."
+    answer: true
+    explanation: "Inverter (x, y) → (y, x) é exatamente a reflexão na bissetriz y = x."
+
+  - id: mat11-funcao-inversa-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcao-inversa]
+    statement: "Uma função possui inversa (também função) quando é:"
+    options:
+      - { id: c, text: "constante" }
+      - { id: d, text: "injetora (valores diferentes de x geram valores diferentes de y)" }
+      - { id: a, text: "ímpar" }
+      - { id: b, text: "par" }
+    answer: d
+    explanation: "Sem injetividade, um y viria de dois x — a \"inversa\" não seria função. Constante nem tem inversa."
+
+  - id: mat11-funcao-inversa-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat11-funcao-inversa]
+    statement: "Se f(x) = x/2, quanto vale f⁻¹(7)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 14
+    explanation: "A inversa de \"dividir por 2\" é \"multiplicar por 2\": 7 × 2 = 14."
+
+  - id: mat11-funcao-inversa-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat11-funcao-inversa]
+    statement: "A inversa da função f(x) = 2x + 4 é:"
+    options:
+      - { id: c, text: "$f^{-1}(x) = 4 - 2x$" }
+      - { id: d, text: "$f^{-1}(x) = \\frac{x + 4}{2}$" }
+      - { id: b, text: "$f^{-1}(x) = \\frac{x - 4}{2}$" }
+      - { id: a, text: "$f^{-1}(x) = 2x - 4$" }
+    answer: b
+    explanation: "Desfazendo: y = 2x + 4 → x = (y − 4)/2. Conferência: f⁻¹(10) = 3 e f(3) = 10 ✓."
+
+  - id: mat11-funcao-exponencial-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-funcao-exponencial]
+    statement: "Numa função exponencial, a variável independente aparece:"
+    options:
+      - { id: c, text: "no expoente" }
+      - { id: a, text: "na base" }
+      - { id: d, text: "como coeficiente" }
+      - { id: b, text: "dentro de um módulo" }
+    answer: c
+    explanation: "f(x) = $a^x$ com a > 0 e a ≠ 1: o x sobe — por isso \"exponencial\"."
+
+  - id: mat11-funcao-exponencial-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-exponencial]
+    statement: "Se f(x) = $2^x$, quanto vale f(4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "2⁴ = 2 × 2 × 2 × 2 = 16."
+
+  - id: mat11-funcao-exponencial-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-exponencial]
+    statement: "Se f(x) = $3^x$, quanto vale f(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 27
+    explanation: "3³ = 3 × 3 × 3 = 27."
+
+  - id: mat11-funcao-exponencial-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat11-funcao-exponencial]
+    statement: "Se a base a > 1, a função exponencial f(x) = $a^x$ é crescente."
+    answer: true
+    explanation: "Multiplicar por a > 1 a cada unidade de x faz o valor crescer ($2^x$: 2, 4, 8, 16...)."
+
+  - id: mat11-funcao-exponencial-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcao-exponencial]
+    statement: "Se 0 < a < 1, a função exponencial f(x) = $a^x$ é:"
+    options:
+      - { id: b, text: "decrescente" }
+      - { id: c, text: "crescente" }
+      - { id: a, text: "par" }
+      - { id: d, text: "constante" }
+    answer: b
+    explanation: "Base fração ⇒ decaimento: $(1/2)^x$ dá 1, 1/2, 1/4, 1/8..."
+
+  - id: mat11-funcao-exponencial-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-exponencial]
+    statement: "Se f(x) = $5^x$, quanto vale f(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "5² = 5 × 5 = 25 (expoente 2 = dois fatores iguais)."
+
+  - id: mat11-funcao-exponencial-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat11-funcao-exponencial]
+    statement: "O gráfico de uma função exponencial nunca cruza o eixo x."
+    answer: true
+    explanation: "$a^x$ > 0 para todo x: a reta y = 0 é assíntota (o gráfico se aproxima mas nunca toca)."
+
+  - id: mat11-funcao-exponencial-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat11-funcao-exponencial]
+    statement: "Uma população de 100 habitantes dobra a cada ano. Qual é a população após 3 anos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 800
+    explanation: "100 → 200 → 400 → 800: três dobraduras (100 × 2³ = 800)."
+
+  - id: mat11-funcao-exponencial-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcao-exponencial]
+    statement: "O gráfico de f(x) = $2^x$ cruza o eixo y no ponto:"
+    options:
+      - { id: d, text: "$(0, 0)$" }
+      - { id: c, text: "$(0, 2)$" }
+      - { id: a, text: "$(1, 0)$" }
+      - { id: b, text: "$(0, 1)$" }
+    answer: b
+    explanation: "Todo exponencial tem f(0) = a⁰ = 1: cruza o eixo y em 1."
+
+  - id: mat11-funcao-exponencial-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-exponencial]
+    statement: "Se f(x) = $4^x$, quanto vale f(0)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Todo número (≠ 0) elevado a 0 vale 1: f(0) = 1."
+
+  - id: mat11-funcao-logaritmica-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-logaritmica]
+    statement: "Quanto vale log₂ 8? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "log₂ 8 pergunta: \"2 elevado a quanto dá 8?\" — 2³ = 8, logo 3."
+
+  - id: mat11-funcao-logaritmica-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-logaritmica]
+    statement: "Quanto vale log₃ 81? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "3⁴ = 81: o expoente é 4."
+
+  - id: mat11-funcao-logaritmica-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat11-funcao-logaritmica]
+    statement: "Para qualquer base válida a, vale log_a 1 = 0."
+    answer: true
+    explanation: "a⁰ = 1 sempre: o logaritmo de 1 é 0 em qualquer base."
+
+  - id: mat11-funcao-logaritmica-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-logaritmica]
+    statement: "Quanto vale log₁₀ 1000? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "10³ = 1000: logaritmo decimal de 1000 é 3."
+
+  - id: mat11-funcao-logaritmica-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcao-logaritmica]
+    statement: "O domínio da função f(x) = log(x) (base qualquer válida) é:"
+    options:
+      - { id: d, text: "x > 0 (após positivos)" }
+      - { id: b, text: "x ≠ 0" }
+      - { id: a, text: "x ≥ 0" }
+      - { id: c, text: "todos os reais" }
+    answer: d
+    explanation: "Não existe expoente de base positiva que gere 0 ou negativo: só x > 0 tem log."
+
+  - id: mat11-funcao-logaritmica-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-logaritmica]
+    statement: "Quanto vale log₂ 32? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "2⁵ = 32: o expoente que transforma 2 em 32 é 5."
+
+  - id: mat11-funcao-logaritmica-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat11-funcao-logaritmica]
+    statement: "log_a a = 1 para qualquer base válida a."
+    answer: true
+    explanation: "a¹ = a: o logaritmo de uma base nela mesma é 1."
+
+  - id: mat11-funcao-logaritmica-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcao-logaritmica]
+    statement: "A afirmação log₂ 16 = 4 significa que:"
+    options:
+      - { id: c, text: "2⁴ = 16" }
+      - { id: b, text: "16² = 4" }
+      - { id: d, text: "4² = 16" }
+      - { id: a, text: "2 × 4 = 16" }
+    answer: c
+    explanation: "Logaritmo é expoente: log₂ 16 = 4 ⇔ 2 elevado a 4 é 16."
+
+  - id: mat11-funcao-logaritmica-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-logaritmica]
+    statement: "Quanto vale log₅ 1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "5⁰ = 1: logaritmo de 1 é sempre 0."
+
+  - id: mat11-funcao-logaritmica-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcao-logaritmica]
+    statement: "Quanto vale log₂ 64? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "2⁶ = 64: logo log₂ 64 = 6."
+
+  - id: mat11-funcoes-trigonometricas-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcoes-trigonometricas]
+    statement: "O período da função seno é:"
+    options:
+      - { id: b, text: "$\\frac{\\pi}{2}$" }
+      - { id: c, text: "$4\\pi$" }
+      - { id: a, text: "$2\\pi$" }
+      - { id: d, text: "$\\pi$" }
+    answer: a
+    explanation: "sen x repete o ciclo a cada volta completa: período 2π (360°)."
+
+  - id: mat11-funcoes-trigonometricas-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcoes-trigonometricas]
+    statement: "Quanto vale sen 0 (ângulo nulo)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "No círculo unitário, o ângulo 0 está em (1, 0): o seno (ordenada) é 0."
+
+  - id: mat11-funcoes-trigonometricas-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcoes-trigonometricas]
+    statement: "Quanto vale cos 0? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "No ângulo nulo, o cosseno (abscissa) é 1: ponto (1, 0) do círculo unitário."
+
+  - id: mat11-funcoes-trigonometricas-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcoes-trigonometricas]
+    statement: "A imagem da função seno é:"
+    options:
+      - { id: b, text: "$[-1, 1]$" }
+      - { id: a, text: "$\\mathbb{R}$ (todos os reais)" }
+      - { id: d, text: "$[0, +\\infty)$" }
+      - { id: c, text: "$[-2\\pi, 2\\pi]$" }
+    answer: b
+    explanation: "A ordenada do círculo unitário nunca sai de −1 a +1."
+
+  - id: mat11-funcoes-trigonometricas-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat11-funcoes-trigonometricas]
+    statement: "A função tangente não está definida quando o cosseno é zero."
+    answer: true
+    explanation: "tan = sen/cos: dividir por zero (em 90°, 270°...) não existe — ali há assíntotas."
+
+  - id: mat11-funcoes-trigonometricas-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcoes-trigonometricas]
+    statement: "O período da função tangente é:"
+    options:
+      - { id: c, text: "$2\\pi$" }
+      - { id: a, text: "$4\\pi$" }
+      - { id: d, text: "$\\pi$" }
+      - { id: b, text: "$\\frac{\\pi}{2}$" }
+    answer: d
+    explanation: "tan repete a cada meia volta: período π (180°) — metade do seno."
+
+  - id: mat11-funcoes-trigonometricas-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcoes-trigonometricas]
+    statement: "Quanto vale sen 90°? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Em 90° o ponto do círculo unitário é (0, 1): ordenada (seno) = 1 (valor máximo)."
+
+  - id: mat11-funcoes-trigonometricas-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcoes-trigonometricas]
+    statement: "Quanto vale cos 90°? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Em 90° a abscissa é 0: cosseno nulo (é ali que a tangente explode)."
+
+  - id: mat11-funcoes-trigonometricas-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat11-funcoes-trigonometricas]
+    statement: "A função seno é ímpar: sen(−x) = −sen(x)."
+    answer: true
+    explanation: "Reflexão na origem: ângulos negativos devolvem o seno trocado de sinal."
+
+  - id: mat11-funcoes-trigonometricas-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcoes-trigonometricas]
+    statement: "O gráfico da função cosseno é:"
+    options:
+      - { id: a, text: "uma reta" }
+      - { id: d, text: "uma exponencial crescente" }
+      - { id: c, text: "uma onda (senoide) entre −1 e 1" }
+      - { id: b, text: "uma parábola" }
+    answer: c
+    explanation: "Mesmo formato de onda do seno, defasado: começa no máximo (cos 0 = 1)."
+
+  - id: mat11-funcoes-racionais-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat11-funcoes-racionais]
+    statement: "Uma função racional é o quociente de:"
+    options:
+      - { id: b, text: "dois números fixos" }
+      - { id: d, text: "um polinômio por uma constante" }
+      - { id: c, text: "dois polinômios (com divisor não nulo)" }
+      - { id: a, text: "duas raízes quadradas" }
+    answer: c
+    explanation: "f(x) = P(x)/Q(x) com Q ≠ 0: o caso clássico é f(x) = 1/x."
+
+  - id: mat11-funcoes-racionais-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcoes-racionais]
+    statement: "Se f(x) = 4/x, quanto vale f(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "f(2) = 4 ÷ 2 = 2 (numeral fixo sobre a variável)."
+
+  - id: mat11-funcoes-racionais-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat11-funcoes-racionais]
+    statement: "O domínio de f(x) = 1/x é todo exceto x = 0."
+    answer: true
+    explanation: "Divisão por zero não existe: x = 0 fica de fora do domínio."
+
+  - id: mat11-funcoes-racionais-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcoes-racionais]
+    statement: "Se f(x) = 6/x, quanto vale f(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "f(3) = 6 ÷ 3 = 2 (constante sobre a variável no denominador)."
+
+  - id: mat11-funcoes-racionais-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcoes-racionais]
+    statement: "O gráfico de f(x) = 1/x é chamado:"
+    options:
+      - { id: d, text: "parábola" }
+      - { id: a, text: "reta" }
+      - { id: b, text: "hipérbole (equilátera)" }
+      - { id: c, text: "circunferência" }
+    answer: b
+    explanation: "Dois ramos em quadrantes opostos, com os eixos como assíntotas."
+
+  - id: mat11-funcoes-racionais-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat11-funcoes-racionais]
+    statement: "Os gráficos de f(x) = 1/x têm os eixos coordenados como assíntotas."
+    answer: true
+    explanation: "x → ±∞: y → 0 (o eixo x é assíntota); x → 0: y explode (o eixo y é assíntota)."
+
+  - id: mat11-funcoes-racionais-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcoes-racionais]
+    statement: "Se f(x) = 10/x, quanto vale f(5)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "f(5) = 10 ÷ 5 = 2 (hipérbole: y cai quando x cresce)."
+
+  - id: mat11-funcoes-racionais-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcoes-racionais]
+    statement: "Quando x cresce indefinidamente, f(x) = 8/x se aproxima de:"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "0" }
+      - { id: d, text: "−8" }
+      - { id: c, text: "infinito" }
+    answer: b
+    explanation: "Divisor gigante ⇒ quociente minúsculo: y → 0 (assíntota horizontal)."
+
+  - id: mat11-funcoes-racionais-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat11-funcoes-racionais]
+    statement: "Uma função racional pode assumir o valor zero (quando o numerador é zero e o denominador não)."
+    answer: true
+    explanation: "Fração vale zero com numerador 0 e denominador ≠ 0: ex.: f(x) = (x−1)/x zera em x = 1."
+
+  - id: mat11-funcoes-racionais-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat11-funcoes-racionais]
+    statement: "Se f(x) = (x² − 1)/(x − 1) para x ≠ 1, quanto vale f(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "(9 − 1) ÷ (3 − 1) = 8 ÷ 2 = 4."
+
+  - id: mat11-funcoes-irracionais-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcoes-irracionais]
+    statement: "Se f(x) = √x, quanto vale f(9)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "√9 = 3 (raiz principal, não negativa)."
+
+  - id: mat11-funcoes-irracionais-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat11-funcoes-irracionais]
+    statement: "O domínio de f(x) = √x é x ≥ 0."
+    answer: true
+    explanation: "Raiz quadrada de negativo não existe nos reais: só entradas não negativas."
+
+  - id: mat11-funcoes-irracionais-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcoes-irracionais]
+    statement: "Se f(x) = √(x + 1), quanto vale f(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "√(3 + 1) = √4 = 2 (raiz principal, sempre não negativa)."
+
+  - id: mat11-funcoes-irracionais-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcoes-irracionais]
+    statement: "O domínio de f(x) = √(x − 4) é:"
+    options:
+      - { id: d, text: "x ≤ 4" }
+      - { id: c, text: "x ≥ 4" }
+      - { id: b, text: "x > 4" }
+      - { id: a, text: "todos os reais" }
+    answer: c
+    explanation: "Radiciando ≥ 0: x − 4 ≥ 0 → x ≥ 4."
+
+  - id: mat11-funcoes-irracionais-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcoes-irracionais]
+    statement: "Se f(x) = √(2x), quanto vale f(8)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "√(2 × 8) = √16 = 4 (16 é quadrado perfeito)."
+
+  - id: mat11-funcoes-irracionais-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat11-funcoes-irracionais]
+    statement: "Para todo real x, vale √(x²) = |x|."
+    answer: true
+    explanation: "A raiz principal é não negativa: √((-3)²) = √9 = 3 = |−3|."
+
+  - id: mat11-funcoes-irracionais-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcoes-irracionais]
+    statement: "O gráfico de f(x) = √x é:"
+    options:
+      - { id: d, text: "uma hipérbole" }
+      - { id: a, text: "a metade de uma parábola deitada (só o ramo superior direito)" }
+      - { id: b, text: "uma circunferência" }
+      - { id: c, text: "uma reta" }
+    answer: a
+    explanation: "Elevar ao quadrado dá y² = x: parábola deitada; a função raiz pega só o ramo com y ≥ 0."
+
+  - id: mat11-funcoes-irracionais-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcoes-irracionais]
+    statement: "Se f(x) = √x, quanto vale f(0)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "√0 = 0: o gráfico começa na origem."
+
+  - id: mat11-funcoes-irracionais-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcoes-irracionais]
+    statement: "A imagem de f(x) = √x é:"
+    options:
+      - { id: c, text: "todos os reais" }
+      - { id: a, text: "os reais não negativos (y ≥ 0)" }
+      - { id: b, text: "os reais positivos estritos" }
+      - { id: d, text: "apenas inteiros" }
+    answer: a
+    explanation: "Raiz principal nunca é negativa: y ∈ [0, +∞)."
+
+  - id: mat11-funcoes-irracionais-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat11-funcoes-irracionais]
+    statement: "Se f(x) = √(3x), quanto vale f(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "√(3 × 3) = √9 = 3 (o radicando é um quadrado perfeito)."
+
+  - id: mat11-funcoes-hiperbolicas-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat11-funcoes-hiperbolicas]
+    statement: "O seno hiperbólico é definido por:"
+    options:
+      - { id: d, text: "$\\sinh x = \\frac{e^{-x} - e^x}{2}$" }
+      - { id: b, text: "$\\sinh x = \\frac{e^x + e^{-x}}{2}$" }
+      - { id: c, text: "$\\sinh x = \\frac{e^x - e^{-x}}{2}$" }
+      - { id: a, text: "$\\sinh x = e^{2x}$" }
+    answer: c
+    explanation: "sinh é a parte ÍMPAR de $e^x$: $(e^x - e^{-x})/2$ (cosh é a parte PAR: $(e^x + e^{-x})/2$)."
+
+  - id: mat11-funcoes-hiperbolicas-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat11-funcoes-hiperbolicas]
+    statement: "O cosseno hiperbólico é definido por:"
+    options:
+      - { id: c, text: "$\\cosh x = \\frac{e^x - e^{-x}}{2}$" }
+      - { id: a, text: "$\\cosh x = 1 - \\frac{e^x}{2}$" }
+      - { id: b, text: "$\\cosh x = e^x + e^{-x}$" }
+      - { id: d, text: "$\\cosh x = \\frac{e^x + e^{-x}}{2}$" }
+    answer: d
+    explanation: "cosh é a parte PAR de $e^x$: $(e^x + e^{-x})/2$ — sempre ≥ 1."
+
+  - id: mat11-funcoes-hiperbolicas-g03
+    type: true_false
+    difficulty: hard
+    skills: [mat11-funcoes-hiperbolicas]
+    statement: "Para todo real x, vale cosh²x − sinh²x = 1."
+    answer: true
+    explanation: "Identidade fundamental (versão hiperbólica de sen² + cos² = 1, com sinal trocado)."
+
+  - id: mat11-funcoes-hiperbolicas-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-funcoes-hiperbolicas]
+    statement: "O gráfico de f(x) = cosh x é chamado:"
+    options:
+      - { id: b, text: "parábola" }
+      - { id: c, text: "circunferência" }
+      - { id: d, text: "catenária (a curva dos fios suspensos)" }
+      - { id: a, text: "hipérbole" }
+    answer: d
+    explanation: "A catenária é a forma de um cabo pendurado — descrita por cosh (daí o nome \"hyperbolic cosine\")."
+
+  - id: mat11-funcoes-hiperbolicas-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat11-funcoes-hiperbolicas]
+    statement: "Quanto vale sinh 0? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "(e⁰ − e⁰)/2 = (1 − 1)/2 = 0: sinh é ímpar e zera na origem."
+
+  - id: mat11-funcoes-hiperbolicas-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat11-funcoes-hiperbolicas]
+    statement: "Quanto vale cosh 0? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "(e⁰ + e⁰)/2 = (1 + 1)/2 = 1: valor mínimo do cosh."
+
+  - id: mat11-funcoes-hiperbolicas-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat11-funcoes-hiperbolicas]
+    statement: "Para todo real x, cosh x ≥ 1."
+    answer: true
+    explanation: "Por AM ≥ GM (média aritmética ≥ geométrica), $e^x + e^{-x} geq 2sqrt{e^x cdot e^{-x}} = 2$ ⇒ cosh x ≥ 1."
+
+  - id: mat11-funcoes-hiperbolicas-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat11-funcoes-hiperbolicas]
+    statement: "A derivada de sinh x é:"
+    options:
+      - { id: d, text: "$-\\cosh x$" }
+      - { id: c, text: "$\\sinh x$" }
+      - { id: b, text: "$2\\cosh x$" }
+      - { id: a, text: "$\\cosh x$" }
+    answer: a
+    explanation: "Derivar $(e^x - e^{-x})/2$ dá $(e^x + e^{-x})/2$: cosh x (o termo $-e^{-x}$ vira positivo ao derivar)."
+
+  - id: mat11-funcoes-hiperbolicas-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat11-funcoes-hiperbolicas]
+    statement: "A função sinh x é ímpar."
+    answer: true
+    explanation: "sinh(−x) = $(e^{-x} - e^{x})/2$ = −sinh x: simetria em torno da origem."
+
+  - id: mat11-funcoes-hiperbolicas-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat11-funcoes-hiperbolicas]
+    statement: "A derivada de cosh x é:"
+    options:
+      - { id: c, text: "$\\cosh x$" }
+      - { id: b, text: "$2\\sinh x$" }
+      - { id: a, text: "$-\\sinh x$" }
+      - { id: d, text: "$\\sinh x$" }
+    answer: d
+    explanation: "Derivar $(e^x + e^{-x})/2$ dá $(e^x - e^{-x})/2$: sinh x."
+
+  - id: mat11-transformacoes-de-funcoes-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-transformacoes-de-funcoes]
+    statement: "O gráfico de f(x) + k, com k > 0, é o gráfico de f deslocado:"
+    options:
+      - { id: b, text: "k unidades à direita" }
+      - { id: c, text: "k unidades à esquerda" }
+      - { id: d, text: "k unidades para cima" }
+      - { id: a, text: "k unidades para baixo" }
+    answer: d
+    explanation: "Somar fora da função age no VALOR (y): sobe o gráfico inteiro."
+
+  - id: mat11-transformacoes-de-funcoes-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-transformacoes-de-funcoes]
+    statement: "O gráfico de f(x + h), com h > 0, é o gráfico de f deslocado:"
+    options:
+      - { id: a, text: "h unidades para cima" }
+      - { id: d, text: "h unidades para a direita" }
+      - { id: b, text: "h unidades para a esquerda" }
+      - { id: c, text: "h unidades para baixo" }
+    answer: b
+    explanation: "Somar DENTRO age na entrada (x): o efeito é \"antiintuitivo\" — para a esquerda."
+
+  - id: mat11-transformacoes-de-funcoes-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat11-transformacoes-de-funcoes]
+    statement: "O gráfico de f(x) + k é uma translação vertical."
+    answer: true
+    explanation: "Todo ponto sobe k unidades: forma e dimensões intactas, só a posição muda."
+
+  - id: mat11-transformacoes-de-funcoes-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-transformacoes-de-funcoes]
+    statement: "O gráfico de −f(x) é o gráfico de f refletido em relação ao:"
+    options:
+      - { id: c, text: "eixo x" }
+      - { id: a, text: "origem" }
+      - { id: b, text: "eixo y" }
+      - { id: d, text: "primeiro quadrante" }
+    answer: c
+    explanation: "Sinal trocado no VALOR (y): cada ponto (x, y) vira (x, −y) — espelho horizontal."
+
+  - id: mat11-transformacoes-de-funcoes-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-transformacoes-de-funcoes]
+    statement: "O gráfico de f(−x) é o gráfico de f refletido em relação ao:"
+    options:
+      - { id: a, text: "eixo y" }
+      - { id: d, text: "origem" }
+      - { id: b, text: "eixo x" }
+      - { id: c, text: "eixo x e ao eixo y ao mesmo tempo" }
+    answer: a
+    explanation: "Sinal trocado na ENTRADA (x): cada ponto (x, y) vira (−x, y) — espelho vertical."
+
+  - id: mat11-transformacoes-de-funcoes-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat11-transformacoes-de-funcoes]
+    statement: "O vértice da parábola f(x) = x² está em (0, 0). A soma das coordenadas do vértice de g(x) = (x − 3)² + 2 é quanto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Vértice de (x − h)² + k é (h, k) = (3, 2): soma 3 + 2 = 5."
+
+  - id: mat11-transformacoes-de-funcoes-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat11-transformacoes-de-funcoes]
+    statement: "O gráfico de 2f(x) é um alongamento vertical do gráfico de f por fator 2."
+    answer: true
+    explanation: "Cada y dobra: a figura \"estica\" na vertical mantendo a forma horizontal."
+
+  - id: mat11-transformacoes-de-funcoes-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-transformacoes-de-funcoes]
+    statement: "O gráfico de f(x − 2) + 3 é o gráfico de f deslocado:"
+    options:
+      - { id: b, text: "2 para a direita e 3 para baixo" }
+      - { id: c, text: "2 para a esquerda e 3 para baixo" }
+      - { id: d, text: "2 para a esquerda e 3 para cima" }
+      - { id: a, text: "2 para a direita e 3 para cima" }
+    answer: a
+    explanation: "Dentro (x − 2): direita; fora (+3): cima — as duas convenções juntas."
+
+  - id: mat11-transformacoes-de-funcoes-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat11-transformacoes-de-funcoes]
+    statement: "O gráfico de f(x) = x² passa por (2, 4). Quanto vale g(2), se g(x) = f(x) + 1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "g(2) = f(2) + 1 = 4 + 1 = 5 (translação vertical de 1)."
+
+  - id: mat11-transformacoes-de-funcoes-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat11-transformacoes-de-funcoes]
+    statement: "O gráfico de f(|x|) mantém a parte de f à direita do eixo y e a reflete para a esquerda."
+    answer: true
+    explanation: "Com |x|, valores negativos de x usam o ramo positivo: simetria resultante em torno do eixo y."
+
+  - id: mat11-estudo-completo-de-funcoes-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-estudo-completo-de-funcoes]
+    statement: "Uma função é crescente quando:"
+    options:
+      - { id: b, text: "f(x₁) = f(x₂) sempre" }
+      - { id: a, text: "x₁ < x₂ implica f(x₁) < f(x₂)" }
+      - { id: d, text: "x₁ < x₂ implica f(x₁) > f(x₂)" }
+      - { id: c, text: "a função é paralela ao eixo x" }
+    answer: a
+    explanation: "Crescer = acompanhar x: entradas maiores geram saídas maiores."
+
+  - id: mat11-estudo-completo-de-funcoes-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat11-estudo-completo-de-funcoes]
+    statement: "O domínio de f(x) = 1/(x − 2) é todos os reais exceto 2."
+    answer: true
+    explanation: "x = 2 anula o denominador: ponto excluído do domínio."
+
+  - id: mat11-estudo-completo-de-funcoes-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat11-estudo-completo-de-funcoes]
+    statement: "Qual é o valor mínimo da função f(x) = x²? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "x² ≥ 0 com igualdade em x = 0: o mínimo é 0 (vértice da parábola)."
+
+  - id: mat11-estudo-completo-de-funcoes-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-estudo-completo-de-funcoes]
+    statement: "Uma função par satisfaz:"
+    options:
+      - { id: b, text: "f(x) = 0" }
+      - { id: d, text: "f(−x) = −f(x)" }
+      - { id: c, text: "f(−x) = 1/f(x)" }
+      - { id: a, text: "f(−x) = f(x)" }
+    answer: a
+    explanation: "Par = simétrica ao eixo y: x e −x dão a MESMA saída (ex.: x², cos x)."
+
+  - id: mat11-estudo-completo-de-funcoes-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-estudo-completo-de-funcoes]
+    statement: "Uma função ímpar satisfaz:"
+    options:
+      - { id: c, text: "f(−x) = −f(x)" }
+      - { id: a, text: "f(−x) = 1/f(x)" }
+      - { id: b, text: "f(x) = x²" }
+      - { id: d, text: "f(−x) = f(x)" }
+    answer: c
+    explanation: "Ímpar = simétrica em torno da origem: sinal trocado (ex.: x³, sen x)."
+
+  - id: mat11-estudo-completo-de-funcoes-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat11-estudo-completo-de-funcoes]
+    statement: "O gráfico de uma função par é simétrico em relação ao eixo y."
+    answer: true
+    explanation: "f(−x) = f(x) significa que os pontos se espelham verticalmente."
+
+  - id: mat11-estudo-completo-de-funcoes-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat11-estudo-completo-de-funcoes]
+    statement: "Se f é ímpar e f(3) = 7, quanto vale f(−3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -7
+    explanation: "Ímpar: f(−x) = −f(x) → f(−3) = −7."
+
+  - id: mat11-estudo-completo-de-funcoes-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat11-estudo-completo-de-funcoes]
+    statement: "Uma assíntota horizontal descreve o comportamento da função quando x tende para:"
+    options:
+      - { id: b, text: "seu valor mínimo" }
+      - { id: c, text: "±∞" }
+      - { id: d, text: "0 apenas" }
+      - { id: a, text: "1" }
+    answer: c
+    explanation: "Assíntota horizontal = valor que f persegue com x longe (ex.: 1/x → 0)."
+
+  - id: mat11-estudo-completo-de-funcoes-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat11-estudo-completo-de-funcoes]
+    statement: "Qual é o valor mínimo da função f(x) = |x|? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Módulo ≥ 0 com igualdade em x = 0: mínimo 0 (vértice do \"V\")."
+
+  - id: mat11-estudo-completo-de-funcoes-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat11-estudo-completo-de-funcoes]
+    statement: "A função f(x) = 3x − 2 é crescente em todo o conjunto dos reais."
+    answer: true
+    explanation: "Coeficiente angular 3 > 0: reta sempre subindo (crescimento em todo o conjunto real)."
