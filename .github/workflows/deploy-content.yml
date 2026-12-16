@@ -18,7 +18,10 @@ jobs:
   import:
     name: Importar catalogo no Neon
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # Import full do catálogo (4340 questões) faz milhares de round-trips até o
+    # Neon (~30ms cada): 15min eram insuficientes no primeiro insert em massa.
+    # 45min dão folga; runs subsequentes são incrementais e rápidos de novo.
+    timeout-minutes: 45
     if: >-
       github.event_name == 'workflow_dispatch' ||
       github.event.workflow_run.conclusion == 'success'
