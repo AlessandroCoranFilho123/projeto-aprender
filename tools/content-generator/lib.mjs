@@ -53,8 +53,63 @@ export const trueFalse = (id, difficulty, skill, statement, value, explanation) 
     explanation,
   });
 
+function rationalKey(num, den) {
+  if (den < 0) { num = -num; den = -den; }
+  const g = gcd(Math.abs(num), den) || 1;
+  return `@${num / g}/${den / g}`;
+}
+
+/**
+ * Chave canônica do valor de uma alternativa: frações (incluindo
+ * \frac{a}{b}), decimais (vírgula ou ponto brasileira) e inteiros com
+ * separador de milhar pt-BR (7.000 = 7000 ≠ 7) comparam por valor racional
+ * (0.5 = 1/2 = 2/4). Texto não numérico compara em caixa minúscula.
+ */
+export function optionValueKey(text) {
+  let t = String(text)
+    .replace(/\\\$/g, '')
+    .replace(/\$/g, '')
+    .replace(/\\%/g, '%')
+    .replace(/%/g, '')
+    .replace(/R\s*/g, '')
+    .replace(/\s+/g, '')
+    .toLowerCase();
+  t = t.replace(/\\d?frac\{(-?\d+)\}\{(\d+)\}/g, '$1/$2');
+  t = t.replace(/[{}]/g, '');
+  const frac = t.match(/^(-?\d+)\/(\d+)$/);
+  if (frac && Number(frac[2]) !== 0) return rationalKey(Number(frac[1]), Number(frac[2]));
+  // Separador de milhar pt-BR: parte inteira com 1+ dígitos sem zero à
+  // esquerda e grupos de exatamente 3 dígitos (7.000, 1.000.000).
+  if (/^(-?[1-9]\d*)([.,]\d{3})+$/.test(t)) {
+    return rationalKey(Number(t.replace(/[.,]/g, '')), 1);
+  }
+  const dec = t.match(/^(-?\d+)?[.,](\d+)$/);
+  if (dec) {
+    const sign = t.startsWith('-') ? -1 : 1;
+    const intDigits = dec[1] ? dec[1].replace('-', '') : '0';
+    return rationalKey(sign * Number(intDigits + dec[2]), 10 ** dec[2].length);
+  }
+  if (/^-?\d+$/.test(t)) return rationalKey(Number(t), 1);
+  return t;
+}
+
 /** 4 alternativas; as distrações vêm com common_error quando fizer sentido. */
 export function multipleChoice(id, difficulty, skill, statement, correctText, distractors, explanation) {
+  // Guarda de qualidade: todo distrator precisa ter valor diferente do
+  // gabarito e um do outro — inclusive frações equivalentes (4/10 = 2/5 =
+  // 0.4). A violação lança em tempo de geração; a guarda não consome o RNG,
+  // então a determinismo da saída é preservado.
+  const seen = new Map([[optionValueKey(correctText), correctText]]);
+  for (const [text] of distractors) {
+    const key = optionValueKey(text);
+    if (seen.has(key)) {
+      throw new Error(
+        `Questão ${id}: distrator "${text}" equivale a ${seen.get(key)} — ` +
+        'gabarito e distratores precisam de valores distintos'
+      );
+    }
+    seen.set(key, text);
+  }
   const entries = [
     { text: correctText, common_error: null, correct: true },
     ...distractors.map(([text, err]) => ({ text, common_error: err ?? null, correct: false })),
