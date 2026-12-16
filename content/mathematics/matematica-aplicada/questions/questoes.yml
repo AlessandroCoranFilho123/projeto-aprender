@@ -1,0 +1,1374 @@
+questions:
+  - id: mat31-unidades-de-medida-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat31-unidades-de-medida]
+    statement: "Quantos metros há em 1 quilômetro? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1000
+    explanation: "O prefixo \"quilo-\" significa mil: 1 km = 1000 m."
+
+  - id: mat31-unidades-de-medida-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat31-unidades-de-medida]
+    statement: "Quantos minutos há em 1 hora? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "A hora é dividida em 60 minutos (e cada minuto em 60 segundos)."
+
+  - id: mat31-unidades-de-medida-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat31-unidades-de-medida]
+    statement: "1 quilograma equivale a:"
+    options:
+      - { id: d, text: "10 gramas" }
+      - { id: a, text: "100 gramas" }
+      - { id: c, text: "10000 gramas" }
+      - { id: b, text: "1000 gramas" }
+    answer: b
+    explanation: "O prefixo \"quilo-\" multiplica por mil: 1 kg = 1000 g."
+
+  - id: mat31-unidades-de-medida-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat31-unidades-de-medida]
+    statement: "Quantos metros há em 2,5 km? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2500
+    explanation: "2,5 × 1000 = 2500 m."
+
+  - id: mat31-unidades-de-medida-g05
+    type: numeric
+    difficulty: hard
+    skills: [mat31-unidades-de-medida]
+    statement: "Quantos centímetros quadrados há em 1 metro quadrado? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10000
+    explanation: "1 m = 100 cm, então 1 m² = 100 × 100 = 10000 cm² (área escala ao quadrado)."
+
+  - id: mat31-unidades-de-medida-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat31-unidades-de-medida]
+    statement: "Quantos minutos há em 3 horas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 180
+    explanation: "3 × 60 = 180 minutos."
+
+  - id: mat31-unidades-de-medida-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-unidades-de-medida]
+    statement: "1 metro cúbico equivale a:"
+    options:
+      - { id: a, text: "1000 litros" }
+      - { id: c, text: "100 litros" }
+      - { id: d, text: "10 litros" }
+      - { id: b, text: "10000 litros" }
+    answer: a
+    explanation: "1 m³ = 1000 dm³ e 1 dm³ = 1 litro: a conversão clássica de volume."
+
+  - id: mat31-unidades-de-medida-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat31-unidades-de-medida]
+    statement: "Quantos metros há em 500 cm? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "500 ÷ 100 = 5 m (cada metro tem 100 cm)."
+
+  - id: mat31-unidades-de-medida-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat31-unidades-de-medida]
+    statement: "1 metro quadrado equivale a 100 centímetros quadrados."
+    answer: false
+    explanation: "O erro comum: área escala ao quadrado, logo 1 m² = 10000 cm², não 100."
+
+  - id: mat31-unidades-de-medida-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat31-unidades-de-medida]
+    statement: "Quantas horas há em 2 dias? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 48
+    explanation: "2 dias × 24 horas por dia = 48 horas."
+
+  - id: mat31-grandezas-fisicas-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat31-grandezas-fisicas]
+    statement: "Um carro percorre 200 km em 4 horas. Qual é a velocidade média em km/h? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "Velocidade média = distância ÷ tempo = 200 ÷ 4 = 50 km/h."
+
+  - id: mat31-grandezas-fisicas-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat31-grandezas-fisicas]
+    statement: "Um objeto tem massa 100 g e volume 50 cm³. Qual é a densidade em g/cm³? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Densidade = massa ÷ volume = 100 ÷ 50 = 2 g/cm³."
+
+  - id: mat31-grandezas-fisicas-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat31-grandezas-fisicas]
+    statement: "Dentre as grandezas abaixo, qual é ESCALAR (sem direção)?"
+    options:
+      - { id: c, text: "a aceleração" }
+      - { id: a, text: "a velocidade" }
+      - { id: d, text: "a massa" }
+      - { id: b, text: "a força" }
+    answer: d
+    explanation: "Escalar tem só módulo (massa, tempo, temperatura); vetorial tem direção e sentido."
+
+  - id: mat31-grandezas-fisicas-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat31-grandezas-fisicas]
+    statement: "Uma massa de 2 kg acelerando a 3 m/s² produz quanta força, em newtons? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Segunda lei de Newton: F = m × a = 2 × 3 = 6 N."
+
+  - id: mat31-grandezas-fisicas-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat31-grandezas-fisicas]
+    statement: "A 60 km/h durante 3 horas, quantos km são percorridos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 180
+    explanation: "Distância = velocidade × tempo = 60 × 3 = 180 km."
+
+  - id: mat31-grandezas-fisicas-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat31-grandezas-fisicas]
+    statement: "Velocidade é grandeza vetorial: tem módulo, direção e sentido."
+    answer: true
+    explanation: "Diferença de escala: velocidade 50 km/h para o norte não é igual a 50 km/h para o sul."
+
+  - id: mat31-grandezas-fisicas-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat31-grandezas-fisicas]
+    statement: "Com g = 10 m/s², qual é o peso (em N) de uma massa de 5 kg? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "Peso = massa × aceleração da gravidade = 5 × 10 = 50 N."
+
+  - id: mat31-grandezas-fisicas-g08
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat31-grandezas-fisicas]
+    statement: "A velocidade média é calculada por:"
+    options:
+      - { id: c, text: "raiz da distância pelo tempo" }
+      - { id: d, text: "tempo dividido pela distância" }
+      - { id: a, text: "distância total dividida pelo tempo total" }
+      - { id: b, text: "distância multiplicada pelo tempo" }
+    answer: a
+    explanation: "VM = Δs/Δt: o quanto foi percorrido por unidade de tempo."
+
+  - id: mat31-grandezas-fisicas-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat31-grandezas-fisicas]
+    statement: "Um dispositivo consume 2 A sob tensão de 6 V. Qual é a resistência, em ohms? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Primeira lei de Ohm: R = V ÷ I = 6 ÷ 2 = 3 Ω."
+
+  - id: mat31-grandezas-fisicas-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat31-grandezas-fisicas]
+    statement: "A densidade de um corpo é a razão entre sua massa e seu volume."
+    answer: true
+    explanation: "d = m/V: quanto mais massa empacotada no mesmo volume, maior a densidade."
+
+  - id: mat31-escalas-e-proporcoes-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-escalas-e-proporcoes]
+    statement: "Num mapa na escala 1:100000, 1 cm no mapa representa na realidade:"
+    options:
+      - { id: d, text: "10 km" }
+      - { id: c, text: "1 m" }
+      - { id: b, text: "100 m" }
+      - { id: a, text: "1 km" }
+    answer: a
+    explanation: "100000 cm = 1000 m = 1 km: o \"1\" do mapa vira \"1 km\" no terreno."
+
+  - id: mat31-escalas-e-proporcoes-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat31-escalas-e-proporcoes]
+    statement: "Escala 1:50000. Quantos km do mundo real correspondem a 4 cm no mapa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "4 cm × 50000 = 200000 cm = 2 km."
+
+  - id: mat31-escalas-e-proporcoes-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat31-escalas-e-proporcoes]
+    statement: "Escala 1:200000. Quantos km correspondem a 3 cm no mapa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "3 × 200000 = 600000 cm = 6 km."
+
+  - id: mat31-escalas-e-proporcoes-g04
+    type: true_false
+    difficulty: hard
+    skills: [mat31-escalas-e-proporcoes]
+    statement: "Quanto MENOR o denominador da escala (ex.: 1:1000 vs 1:100000), mais detalhe o mapa tem."
+    answer: true
+    explanation: "Escala grande = fração maior = menos área em mais detalhe: o mapa de bairro é 1:1000."
+
+  - id: mat31-escalas-e-proporcoes-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat31-escalas-e-proporcoes]
+    statement: "Uma receita para 4 pessoas usa 300 g de arroz. Para 12 pessoas, quantos gramas são necessários? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 900
+    explanation: "12 ÷ 4 = 3: tudo multiplica por 3, logo 300 × 3 = 900 g."
+
+  - id: mat31-escalas-e-proporcoes-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat31-escalas-e-proporcoes]
+    statement: "Escala 1:250000. Quantos km correspondem a 2 cm no mapa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "2 × 250000 = 500000 cm = 5 km."
+
+  - id: mat31-escalas-e-proporcoes-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat31-escalas-e-proporcoes]
+    statement: "Na proporção 2/3 = x/12, quanto vale x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Multiplicação cruzada: 3x = 24 → x = 8."
+
+  - id: mat31-escalas-e-proporcoes-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat31-escalas-e-proporcoes]
+    statement: "Escala 1:100000. Quantos km do mundo real correspondem a 5 cm no mapa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "5 × 100000 = 500000 cm = 5 km."
+
+  - id: mat31-escalas-e-proporcoes-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat31-escalas-e-proporcoes]
+    statement: "A escala é uma razão entre grandezas: depois de converter as unidades, ela fica sem unidade."
+    answer: true
+    explanation: "1 cm : 1 km vira 1 : 100000 (ambos em cm): a razão é pura comparação."
+
+  - id: mat31-escalas-e-proporcoes-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat31-escalas-e-proporcoes]
+    statement: "Maquete na escala 1:50. Quantos cm da maquete representam uma peça real de 200 cm? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "200 ÷ 50 = 4 cm: a peça real é 50 vezes maior que a maquete."
+
+  - id: mat31-modelagem-matematica-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-modelagem-matematica]
+    statement: "\"O dobro de um número aumentado de 3 é 15\" traduz-se para a equação:"
+    options:
+      - { id: c, text: "2x − 3 = 15" }
+      - { id: a, text: "x + 3 = 15" }
+      - { id: d, text: "2x + 3 = 15" }
+      - { id: b, text: "2(x + 3) = 15" }
+    answer: d
+    explanation: "Dobro é 2x; \"aumentado de 3\" soma 3; \"é 15\" fecha a igualdade."
+
+  - id: mat31-modelagem-matematica-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat31-modelagem-matematica]
+    statement: "Modelagem matemática é:"
+    options:
+      - { id: c, text: "decorar fórmulas" }
+      - { id: a, text: "apenas calcular com calculadora" }
+      - { id: d, text: "traduzir um problema real para linguagem matemática e resolvê-lo" }
+      - { id: b, text: "desenhar gráficos bonitos" }
+    answer: d
+    explanation: "O ciclo: problema → modelo → solução → interpretação no mundo real."
+
+  - id: mat31-modelagem-matematica-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat31-modelagem-matematica]
+    statement: "Todo modelo matemático simplifica a realidade por meio de hipóteses."
+    answer: true
+    explanation: "Modelos são retratos parciais: simplificam a realidade de propósito para serem úteis."
+
+  - id: mat31-modelagem-matematica-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat31-modelagem-matematica]
+    statement: "Uma população de 1000 cresce 10% ao ano. Quantos indivíduos após 1 ano? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1100
+    explanation: "10% de 1000 = 100; total = 1000 + 100 = 1100."
+
+  - id: mat31-modelagem-matematica-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-modelagem-matematica]
+    statement: "\"Três vezes um número menos 5 é 16\" traduz-se para:"
+    options:
+      - { id: d, text: "3x − 5 = 16" }
+      - { id: a, text: "3x + 5 = 16" }
+      - { id: b, text: "3(x − 5) = 16" }
+      - { id: c, text: "x/3 − 5 = 16" }
+    answer: d
+    explanation: "Três vezes o número é 3x; \"menos 5\" subtrai; \"é 16\" iguala."
+
+  - id: mat31-modelagem-matematica-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat31-modelagem-matematica]
+    statement: "Um salário de 2000 recebe reajuste de 5%. Qual passa a ser o novo salário? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2100
+    explanation: "5% de 2000 = 100; novo salário = 2100."
+
+  - id: mat31-modelagem-matematica-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat31-modelagem-matematica]
+    statement: "Um bom modelo é validado comparando suas previsões com dados reais."
+    answer: true
+    explanation: "Modelo que não prevê bem o mundo é refutado pelos dados: é o teste da modelagem."
+
+  - id: mat31-modelagem-matematica-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-modelagem-matematica]
+    statement: "Um modelo de crescimento linear tem a forma:"
+    options:
+      - { id: a, text: "y = k/t" }
+      - { id: b, text: "y = y₀ + kt (acréscimo constante por unidade de tempo)" }
+      - { id: c, text: "y = y₀·k^t (acréscimo proporcional ao valor atual)" }
+      - { id: d, text: "y = y₀ sem variação" }
+    answer: b
+    explanation: "Linear soma o mesmo tanto a cada passo; exponencial multiplica: ritmos diferentes."
+
+  - id: mat31-modelagem-matematica-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat31-modelagem-matematica]
+    statement: "Um carro a 80 km/h constantes percorre quantos km em 3 horas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 240
+    explanation: "Movimento uniforme: d = v × t = 80 × 3 = 240 km."
+
+  - id: mat31-modelagem-matematica-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat31-modelagem-matematica]
+    statement: "No longo prazo, um crescimento exponencial (taxa fixa percentual) acaba crescendo:"
+    options:
+      - { id: a, text: "no mesmo ritmo de um linear" }
+      - { id: b, text: "de forma oscilatória" }
+      - { id: c, text: "mais devagar que um linear" }
+      - { id: d, text: "mais rápido que qualquer linear" }
+    answer: d
+    explanation: "A exponencial multiplica o estado atual: a curva \"detona\" e supera toda reta."
+
+  - id: mat31-otimizacao-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat31-otimizacao]
+    statement: "Um retângulo tem perímetro 20. Para área máxima, quanto mede cada lado? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Perímetro fixo favorece o quadrado: lado = 20 ÷ 4 = 5."
+
+  - id: mat31-otimizacao-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat31-otimizacao]
+    statement: "Qual é a área máxima de um retângulo de perímetro 32? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 64
+    explanation: "O ótimo é o quadrado de lado 8 (32 ÷ 4): área = 64."
+
+  - id: mat31-otimizacao-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat31-otimizacao]
+    statement: "Qual é a área máxima de um retângulo de perímetro 24? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 36
+    explanation: "Lado ótimo = 24 ÷ 4 = 6; área = 36."
+
+  - id: mat31-otimizacao-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat31-otimizacao]
+    statement: "Com o perímetro fixo, o retângulo de maior área é:"
+    options:
+      - { id: d, text: "um retângulo muito longo" }
+      - { id: b, text: "um retângulo quadrado alongado" }
+      - { id: c, text: "o quadrado" }
+      - { id: a, text: "qualquer retângulo" }
+    answer: c
+    explanation: "Simetria vence: equilibrar os lados maximiza o produto base × altura."
+
+  - id: mat31-otimizacao-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat31-otimizacao]
+    statement: "Otimização busca o melhor valor (máximo ou mínimo) de uma grandeza sob restrições."
+    answer: true
+    explanation: "Otimizar é achar o máximo (pico) ou o mínimo (vale) de uma grandeza sob a restrição."
+
+  - id: mat31-otimizacao-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat31-otimizacao]
+    statement: "Dois números positivos com soma 10 têm produto máximo igual a quanto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "Produto máximo com soma fixa: os números iguais, 5 e 5 → 25."
+
+  - id: mat31-otimizacao-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-otimizacao]
+    statement: "Os passos típicos de um problema de otimização são:"
+    options:
+      - { id: b, text: "testar ao acaso até acertar" }
+      - { id: d, text: "modelar, achar pontos críticos e verificar se é máximo ou mínimo" }
+      - { id: a, text: "derivar, integrar e pronto" }
+      - { id: c, text: "desenhar, medir e pintar" }
+    answer: d
+    explanation: "O modelo vem antes do cálculo; a verificação distingue pico de vale."
+
+  - id: mat31-otimizacao-g08
+    type: numeric
+    difficulty: hard
+    skills: [mat31-otimizacao]
+    statement: "Dois números positivos com soma 12 têm produto máximo igual a quanto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 36
+    explanation: "Iguais dá o máximo: 6 × 6 = 36."
+
+  - id: mat31-otimizacao-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat31-otimizacao]
+    statement: "Todo ponto crítico de uma função é automaticamente um ponto de máximo."
+    answer: false
+    explanation: "Ponto crítico pode ser mínimo ou sela: é preciso testar (2ª derivada ou vizinhança)."
+
+  - id: mat31-otimizacao-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat31-otimizacao]
+    statement: "Um fazendeiro tem 40 m de cerca para 3 lados de um retângulo (o quarto lado é um muro). Qual a área máxima? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "Lados x, x e 40 − 2x: área x(40 − 2x) máxima em x = 10 → 100 m²."
+
+  - id: mat31-interpolacao-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat31-interpolacao]
+    statement: "Interpolando linearmente entre os pontos (0, 10) e (10, 30), qual é o valor em x = 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "Ponto médio do segmento: valor = (10 + 30) ÷ 2 = 20."
+
+  - id: mat31-interpolacao-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat31-interpolacao]
+    statement: "Interpolando linearmente entre (1, 3) e (5, 11), qual é o valor em x = 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "x = 3 é o ponto médio: valor = (3 + 11) ÷ 2 = 7."
+
+  - id: mat31-interpolacao-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat31-interpolacao]
+    statement: "A interpolação linear estima valores usando:"
+    options:
+      - { id: a, text: "apenas o primeiro ponto" }
+      - { id: d, text: "o segmento de reta que liga dois pontos conhecidos" }
+      - { id: b, text: "uma média de todos os dados" }
+      - { id: c, text: "uma parábola ajustada a todos os pontos" }
+    answer: d
+    explanation: "\"Linear\" = reta entre vizinhos: simples e local."
+
+  - id: mat31-interpolacao-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat31-interpolacao]
+    statement: "Interpolando linearmente entre (0, 0) e (4, 8), qual é o valor em x = 1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Reta y = 2x: em x = 1, o valor é 2."
+
+  - id: mat31-interpolacao-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat31-interpolacao]
+    statement: "Interpolar é estimar DENTRO da faixa dos dados conhecidos; extrapolar é estimar fora dela."
+    answer: true
+    explanation: "Dentro há apoio dos dois lados; fora, o modelo \"chuta\" sem garantia."
+
+  - id: mat31-interpolacao-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat31-interpolacao]
+    statement: "Às 2h a temperatura era 10°C e às 6h, 20°C. Estimativa linear para às 4h? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "4h é o ponto médio: (10 + 20) ÷ 2 = 15°C."
+
+  - id: mat31-interpolacao-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-interpolacao]
+    statement: "A extrapolação é mais arriscada que a interpolação porque:"
+    options:
+      - { id: a, text: "exige calculadora" }
+      - { id: d, text: "usa menos dados" }
+      - { id: c, text: "só funciona com retas" }
+      - { id: b, text: "projeta o modelo para fora da região onde ele foi calibrado" }
+    answer: b
+    explanation: "Fora da faixa, o comportamento real pode fugir completamente do modelo."
+
+  - id: mat31-interpolacao-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat31-interpolacao]
+    statement: "O preço é 4 por 2 kg e 10 por 4 kg. Estimativa linear para 3 kg? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "3 kg é o ponto médio de 2 e 4: preço = (4 + 10) ÷ 2 = 7."
+
+  - id: mat31-interpolacao-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat31-interpolacao]
+    statement: "Para uma função linear, a interpolação linear é exata (não há erro)."
+    answer: true
+    explanation: "A reta que liga dois pontos de uma reta é a própria reta."
+
+  - id: mat31-interpolacao-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat31-interpolacao]
+    statement: "Interpolando linearmente entre (2, 5) e (6, 13), qual é o valor em x = 4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "x = 4 é o ponto médio: (5 + 13) ÷ 2 = 9."
+
+  - id: mat31-metodos-numericos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-metodos-numericos]
+    statement: "O método da bisseção (divisão ao meio) para achar raízes consiste em:"
+    options:
+      - { id: c, text: "somar a função termo a termo" }
+      - { id: d, text: "dividir repetidamente ao meio um intervalo que contém a raiz" }
+      - { id: a, text: "sortear pontos aleatórios" }
+      - { id: b, text: "derivar a função até zerar" }
+    answer: d
+    explanation: "A cada passo, o intervalo encolhe pela metade mantendo a raiz dentro."
+
+  - id: mat31-metodos-numericos-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat31-metodos-numericos]
+    statement: "No método da bisseção aplicado ao intervalo [1, 3], qual é o primeiro ponto médio testado? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Ponto médio do intervalo: (1 + 3) ÷ 2 = 2 (o sinal troca decide qual metade manter)."
+
+  - id: mat31-metodos-numericos-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat31-metodos-numericos]
+    statement: "No método da bisseção aplicado ao intervalo [2, 6], qual é o primeiro ponto médio testado? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Ponto médio do intervalo: (2 + 6) ÷ 2 = 4."
+
+  - id: mat31-metodos-numericos-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat31-metodos-numericos]
+    statement: "A bisseção exige que a função troque de sinal nos extremos do intervalo inicial."
+    answer: true
+    explanation: "Sinal oposto garante raiz no meio (teorema do valor intermediário)."
+
+  - id: mat31-metodos-numericos-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-metodos-numericos]
+    statement: "O método de Newton para achar raízes usa:"
+    options:
+      - { id: a, text: "sorteio de valores" }
+      - { id: c, text: "integração numérica" }
+      - { id: b, text: "apenas o ponto médio" }
+      - { id: d, text: "a reta tangente à curva para saltar para uma aproximação melhor" }
+    answer: d
+    explanation: "A tangente no chute atual corta o eixo num ponto mais próximo da raiz."
+
+  - id: mat31-metodos-numericos-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat31-metodos-numericos]
+    statement: "Qual é a raiz positiva de x² − 4 = 0? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "x² = 4: a raiz positiva é 2 (alvo clássico de métodos numéricos)."
+
+  - id: mat31-metodos-numericos-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat31-metodos-numericos]
+    statement: "Métodos numéricos produzem aproximações, com erro controlado, não valores exatos."
+    answer: true
+    explanation: "Computador calcula perto: a arte é garantir que \"perto\" seja bom o bastante."
+
+  - id: mat31-metodos-numericos-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-metodos-numericos]
+    statement: "Uma iteração converge quando:"
+    options:
+      - { id: a, text: "oscila entre dois valores" }
+      - { id: d, text: "para de calcular" }
+      - { id: b, text: "os valores aumentam para sempre" }
+      - { id: c, text: "a sequência de aproximações se aproxima cada vez mais da raiz" }
+    answer: c
+    explanation: "Convergência = os chutes \"encolhem\" em volta da solução."
+
+  - id: mat31-metodos-numericos-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat31-metodos-numericos]
+    statement: "No método da bisseção aplicado ao intervalo [1, 5], qual é o primeiro ponto médio testado? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Ponto médio do intervalo: (1 + 5) ÷ 2 = 3."
+
+  - id: mat31-metodos-numericos-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat31-metodos-numericos]
+    statement: "Quanto mais iterações o método numérico executar, menor tende a ser o erro."
+    answer: true
+    explanation: "Cada iteração refina: o erro encolhe até a precisão desejada (ou estaciona)."
+
+  - id: mat31-simulacao-matematica-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-simulacao-matematica]
+    statement: "O método de Monte Carlo estima grandezas usando:"
+    options:
+      - { id: a, text: "apenas fórmulas fechadas" }
+      - { id: d, text: "derivadas sucessivas" }
+      - { id: c, text: "números aleatórios e amostragem repetida" }
+      - { id: b, text: "tabelas-verdade" }
+    answer: c
+    explanation: "Jogar \"dados\" suficientes transforma acaso em estimativa estável."
+
+  - id: mat31-simulacao-matematica-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat31-simulacao-matematica]
+    statement: "Jogando 1000 pontos aleatórios num quadrado, 785 caem no quarto de círculo. A estimativa de π é próxima de:"
+    options:
+      - { id: d, text: "3,14" }
+      - { id: c, text: "1,57" }
+      - { id: b, text: "4,14" }
+      - { id: a, text: "2,71" }
+    answer: d
+    explanation: "Proporção 785/1000 ≈ π/4: multiplicando por 4, chega-se a ≈ 3,14."
+
+  - id: mat31-simulacao-matematica-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat31-simulacao-matematica]
+    statement: "Simulação matemática é a repetição de experimentos virtuais para aproximar o comportamento de um sistema."
+    answer: true
+    explanation: "O modelo roda \"no computador\": cada execução é um experimento sintético."
+
+  - id: mat31-simulacao-matematica-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-simulacao-matematica]
+    statement: "Aumentar o número de tentativas em uma simulação Monte Carlo:"
+    options:
+      - { id: d, text: "não muda nada" }
+      - { id: c, text: "piora a estimativa" }
+      - { id: a, text: "torna o resultado aleatório de novo" }
+      - { id: b, text: "tende a melhorar a precisão da estimativa" }
+    answer: b
+    explanation: "Lei dos grandes números: mais amostras, estimativa mais estável."
+
+  - id: mat31-simulacao-matematica-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat31-simulacao-matematica]
+    statement: "Uma simulação estocástica incorpora acaso; uma determinística não."
+    answer: true
+    explanation: "Estocástica sorteia componentes aleatórias; determinística repete o mesmo caminho."
+
+  - id: mat31-simulacao-matematica-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat31-simulacao-matematica]
+    statement: "Ao lançar um dado comum 60 vezes, quantas vezes cada face sai em média? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "60 ÷ 6 faces = 10 ocorrências esperadas por face (equilíbrio uniforme)."
+
+  - id: mat31-simulacao-matematica-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-simulacao-matematica]
+    statement: "Aplicações típicas de simulação incluem:"
+    options:
+      - { id: c, text: "apenas decoração de sites" }
+      - { id: d, text: "somente problemas de geometria" }
+      - { id: a, text: "filas de atendimento, risco financeiro e jogos" }
+      - { id: b, text: "exclusivamente prova de teoremas" }
+    answer: a
+    explanation: "Onde há incerteza e custo caro de testar no mundo real, simula-se."
+
+  - id: mat31-simulacao-matematica-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat31-simulacao-matematica]
+    statement: "Pela lei dos grandes números, a frequência relativa de eventos se estabiliza com muitas repetições."
+    answer: true
+    explanation: "Moeda \"justa\": quanto mais lançamentos, mais a proporção de caras converge para 1/2."
+
+  - id: mat31-simulacao-matematica-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat31-simulacao-matematica]
+    statement: "Uma simulação confiável exige:"
+    options:
+      - { id: d, text: "números-sorteados maiores" }
+      - { id: b, text: "um modelo validado contra dados ou comportamento real" }
+      - { id: a, text: "gráficos coloridos" }
+      - { id: c, text: "apenas muito processamento" }
+    answer: b
+    explanation: "Sem validação, a simulação é eficiente apenas em gerar números errados."
+
+  - id: mat31-simulacao-matematica-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat31-simulacao-matematica]
+    statement: "Em 200 lançamentos de moeda, quantas caras são esperadas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "Moeda equilibrada: metade dos lançamentos, 200 ÷ 2 = 100."
+
+  - id: mat31-otimizacao-linear-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-otimizacao-linear]
+    statement: "Numa programação linear, o máximo de uma função objetivo linear numa região viável poligonal ocorre em:"
+    options:
+      - { id: b, text: "um vértice da região viável" }
+      - { id: a, text: "o centro da região" }
+      - { id: c, text: "sempre na origem" }
+      - { id: d, text: "pontos não são ótimos" }
+    answer: b
+    explanation: "Objetivo linear \"incha\" até o canto: o ótimo fica numa aresta ou vértice."
+
+  - id: mat31-otimizacao-linear-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat31-otimizacao-linear]
+    statement: "A região viável de um problema de programação linear é um poliedro convexo."
+    answer: true
+    explanation: "Interseção de semiespaços (desigualdades lineares): convexa garantida."
+
+  - id: mat31-otimizacao-linear-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat31-otimizacao-linear]
+    statement: "As restrições de um problema de programação linear são:"
+    options:
+      - { id: c, text: "sempre quadráticas" }
+      - { id: b, text: "sempre exponenciais" }
+      - { id: d, text: "inequações ou equações lineares" }
+      - { id: a, text: "inequações com módulos" }
+    answer: d
+    explanation: "\"Linear\" está no nome: tudo é grau 1 nas variáveis."
+
+  - id: mat31-otimizacao-linear-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat31-otimizacao-linear]
+    statement: "Maximizar z = x + y com x ≤ 3 e y ≤ 4 (x, y ≥ 0). Qual é o valor máximo de z? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "O vértice ótimo é (3, 4): z = 3 + 4 = 7."
+
+  - id: mat31-otimizacao-linear-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-otimizacao-linear]
+    statement: "O método simples (simplex) navega:"
+    options:
+      - { id: b, text: "as desigualdades diretamente" }
+      - { id: c, text: "apenas o interior da região" }
+      - { id: a, text: "de vértice em vértice da região viável, melhorando o objetivo a cada passo" }
+      - { id: d, text: "pontos aleatórios do plano" }
+    answer: a
+    explanation: "Simplex: \"escada\" de vértices — cada degrau não piora z."
+
+  - id: mat31-otimizacao-linear-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat31-otimizacao-linear]
+    statement: "Se a região viável é limitada e não vazia, o problema de programação linear tem ótimo."
+    answer: true
+    explanation: "Região compacta + função contínua: máximo e mínimo existem (teorema fundamental)."
+
+  - id: mat31-otimizacao-linear-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat31-otimizacao-linear]
+    statement: "Maximizar z = 2x + 3y com x ≤ 4 e y ≤ 2 (x, y ≥ 0). Qual é o valor máximo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 14
+    explanation: "Vértice (4, 2): z = 8 + 6 = 14."
+
+  - id: mat31-otimizacao-linear-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat31-otimizacao-linear]
+    statement: "Se a região viável é ilimitada na direção de crescimento do objetivo, então:"
+    options:
+      - { id: d, text: "o problema pode não ter solução finita (objetivo ilimitado)" }
+      - { id: b, text: "a solução é a origem" }
+      - { id: a, text: "sempre há solução máxima" }
+      - { id: c, text: "o problema fica inconsistente" }
+    answer: d
+    explanation: "Sem \"teto\" viável, z cresce para sempre: caso ilimitado (não confudir com infactível)."
+
+  - id: mat31-otimizacao-linear-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat31-otimizacao-linear]
+    statement: "A programação inteira acrescenta a exigência de que as variáveis sejam números inteiros."
+    answer: true
+    explanation: "Decisões \"discretas\" (0/1, contagens) exigem integralidade: modelo mais duro."
+
+  - id: mat31-otimizacao-linear-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat31-otimizacao-linear]
+    statement: "Maximizar z = 3x + 2y com x ≤ 2 e y ≤ 5 (x, y ≥ 0). Qual é o valor máximo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "Vértice (2, 5): z = 6 + 10 = 16."
+
+  - id: mat31-otimizacao-nao-linear-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-otimizacao-nao-linear]
+    statement: "A otimização não linear é o caso em que:"
+    options:
+      - { id: c, text: "tudo é linear" }
+      - { id: d, text: "só há uma variável" }
+      - { id: a, text: "a função objetivo ou alguma restrição não é linear" }
+      - { id: b, text: "não há restrições" }
+    answer: a
+    explanation: "Curvas no lugar de retas: picos, vales e múltiplos ótimos locais."
+
+  - id: mat31-otimizacao-nao-linear-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat31-otimizacao-nao-linear]
+    statement: "Problemas não lineares podem ter vários mínimos locais diferentes."
+    answer: true
+    explanation: "O \"terreno\" com morros: cada vale local engana métodos que só olham em volta."
+
+  - id: mat31-otimizacao-nao-linear-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-otimizacao-nao-linear]
+    statement: "O método do gradiente para minimização avança na direção:"
+    options:
+      - { id: a, text: "do gradiente (maxima subida)" }
+      - { id: b, text: "do gradiente negativo (maior descida)" }
+      - { id: d, text: "aleatória" }
+      - { id: c, text: "perpendicular ao gradiente" }
+    answer: b
+    explanation: "Descer onde a inclinação é mais forte: o gradiente aponta \"subida\", então inverte-se."
+
+  - id: mat31-otimizacao-nao-linear-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat31-otimizacao-nao-linear]
+    statement: "Um mínimo local nem sempre é um mínimo global."
+    answer: true
+    explanation: "Vale local profundo pode esconder um vale ainda mais fundo em outra região."
+
+  - id: mat31-otimizacao-nao-linear-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat31-otimizacao-nao-linear]
+    statement: "O método de Newton em otimização usa:"
+    options:
+      - { id: a, text: "a matriz hessiana (segundas derivadas) para orientar o passo" }
+      - { id: d, text: "apenas a derivada primeira" }
+      - { id: b, text: "integrais duplas" }
+      - { id: c, text: "sorteio de pontos" }
+    answer: a
+    explanation: "A curvatura local (hessiana) permite \"saltar\" melhor que o gradiente puro."
+
+  - id: mat31-otimizacao-nao-linear-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat31-otimizacao-nao-linear]
+    statement: "Em problemas convexos, todo mínimo local é também global."
+    answer: true
+    explanation: "Convexidade não deixa vales escondidos: qualquer vale fundo É o mais fundo."
+
+  - id: mat31-otimizacao-nao-linear-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat31-otimizacao-nao-linear]
+    statement: "Dentre as funções abaixo, qual é NÃO linear (serve de objetivo não linear)?"
+    options:
+      - { id: d, text: "3x + 2y" }
+      - { id: a, text: "x − y" }
+      - { id: c, text: "x² + y²" }
+      - { id: b, text: "7" }
+    answer: c
+    explanation: "O termo x² quebra a linearidade: superfície paraboloide, não plano."
+
+  - id: mat31-otimizacao-nao-linear-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat31-otimizacao-nao-linear]
+    statement: "Num problema sem restrições, pontos críticos (gradiente nulo) candidatam-se a ótimos."
+    answer: true
+    explanation: "Gradiente zero = \"chapéu de fundo\": máximo, mínimo ou sela — daí a verificação."
+
+  - id: mat31-otimizacao-nao-linear-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-otimizacao-nao-linear]
+    statement: "A busca linear (line search) em métodos de otimização determina:"
+    options:
+      - { id: c, text: "a derivada da função" }
+      - { id: d, text: "o tamanho do passo ao longo de uma direção de descida" }
+      - { id: a, text: "se o problema tem solução" }
+      - { id: b, text: "qual direção seguir" }
+    answer: d
+    explanation: "A direção vem do gradiente; a busca linear decide \"até onde\" andar nela."
+
+  - id: mat31-otimizacao-nao-linear-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat31-otimizacao-nao-linear]
+    statement: "Métodos de penalidade transformam restrições em termos adicionados à função objetivo."
+    answer: true
+    explanation: "Violar a restrição \"custa caro\" no objetivo: o otimizador evita a fronteira sozinho."
+
+  - id: mat31-pesquisa-operacional-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat31-pesquisa-operacional]
+    statement: "A pesquisa operacional usa:"
+    options:
+      - { id: c, text: "exclusivamente cálculo diferencial" }
+      - { id: d, text: "somente simulados de jogos" }
+      - { id: b, text: "modelos matemáticos para apoiar decisões e alocar recursos" }
+      - { id: a, text: "apenas estatística descritiva" }
+    answer: b
+    explanation: "PO é a \"ciência da decisão\": otimizar filas, rotas, estoques, alocações."
+
+  - id: mat31-pesquisa-operacional-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-pesquisa-operacional]
+    statement: "O problema de alocação (assignment) clássico consiste em:"
+    options:
+      - { id: c, text: "associar agentes a tarefas minimizando custo total" }
+      - { id: a, text: "sortear tarefas ao acaso" }
+      - { id: d, text: "dividir tarefas ao meio" }
+      - { id: b, text: "maximizar o número de tarefas" }
+    answer: c
+    explanation: "Cada agente faz uma tarefa; a soma dos custos é otimizada."
+
+  - id: mat31-pesquisa-operacional-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat31-pesquisa-operacional]
+    statement: "O problema de transporte é um caso particular da programação linear."
+    answer: true
+    explanation: "Fluxos de fontes para destinos com restrições lineares: encaixe direto em LP."
+
+  - id: mat31-pesquisa-operacional-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-pesquisa-operacional]
+    statement: "A teoria de filas estuda:"
+    options:
+      - { id: b, text: "esperas e atendimentos em sistemas de serviço" }
+      - { id: c, text: "apenas filas de banco" }
+      - { id: a, text: "estruturas de repetição" }
+      - { id: d, text: "ordenamento de números" }
+    answer: b
+    explanation: "Chegadas, servidores e tempo de espera: dimensionar capacidade sem frustrar clientes."
+
+  - id: mat31-pesquisa-operacional-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat31-pesquisa-operacional]
+    statement: "Árvores de decisão representam escolhas sequenciais com probabilidades e valores."
+    answer: true
+    explanation: "Cada galho é um desfecho; o valor esperado escolhe o ramo de maior retorno."
+
+  - id: mat31-pesquisa-operacional-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-pesquisa-operacional]
+    statement: "A teoria dos jogos, aplicada na pesquisa operacional, estuda:"
+    options:
+      - { id: d, text: "tabuleiros apenas" }
+      - { id: c, text: "jogos de azar apenas" }
+      - { id: a, text: "sorteios de moeda" }
+      - { id: b, text: "decisões estratégicas em conflito ou cooperação entre agentes" }
+    answer: b
+    explanation: "Otimiza-se contra (ou com) oponentes que reagem às escolhas."
+
+  - id: mat31-pesquisa-operacional-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat31-pesquisa-operacional]
+    statement: "De quantas maneiras 3 trabalhadores podem ser alocados em 3 tarefas distintas (um por tarefa)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Permutações: 3 × 2 × 1 = 6 alocações possíveis."
+
+  - id: mat31-pesquisa-operacional-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat31-pesquisa-operacional]
+    statement: "O modelo de lote econômico de pedidos (EOQ) equilibra:"
+    options:
+      - { id: d, text: "custos de pedir (fornecedores) e custos de estocar" }
+      - { id: b, text: "estoque zero com estoque infinito" }
+      - { id: a, text: "lucro e prejuízo" }
+      - { id: c, text: "salários e horas" }
+    answer: d
+    explanation: "Pedir menos reduz estoque, aumenta pedidos: o ótimo fica no meio-termo."
+
+  - id: mat31-pesquisa-operacional-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat31-pesquisa-operacional]
+    statement: "A análise de sensibilidade estuda como mudanças nos dados afetam a solução ótima."
+    answer: true
+    explanation: "\"E se a custos subirem 10%?\": a resposta mede a robustez da decisão."
+
+  - id: mat31-pesquisa-operacional-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-pesquisa-operacional]
+    statement: "O agendamento de projetos (PERT/CPM) usa:"
+    options:
+      - { id: c, text: "redes de tarefas com durações para achar o caminho crítico" }
+      - { id: b, text: "apenas médias móveis" }
+      - { id: d, text: "tabelas-verdade" }
+      - { id: a, text: "sorteio de datas" }
+    answer: c
+    explanation: "O caminho mais longo da rede dita o prazo mínimo do projeto."
+
+  - id: mat31-analise-numerica-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat31-analise-numerica]
+    statement: "O número de condição de um problema mede:"
+    options:
+      - { id: b, text: "a velocidade do algoritmo" }
+      - { id: c, text: "o número de iterações" }
+      - { id: a, text: "quanto a solução reage a pequenas perturbações nos dados" }
+      - { id: d, text: "o tamanho da entrada" }
+    answer: a
+    explanation: "Mal condicionada = \"amplificador de erro\": dados quase certos, solução errada."
+
+  - id: mat31-analise-numerica-g02
+    type: true_false
+    difficulty: hard
+    skills: [mat31-analise-numerica]
+    statement: "Problemas mal condicionados amplificam erros pequenos dos dados em erros grandes na solução."
+    answer: true
+    explanation: "Dividir por algo quase zero: o menor tropeço nos dados explode no resultado."
+
+  - id: mat31-analise-numerica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-analise-numerica]
+    statement: "Um algoritmo é numericamente estável quando:"
+    options:
+      - { id: b, text: "erros de arredondamento não crescem de forma incontrolável ao longo do cálculo" }
+      - { id: a, text: "usa menos memória" }
+      - { id: d, text: "é sempre o mais rápido" }
+      - { id: c, text: "não usa iterações" }
+    answer: b
+    explanation: "Estabilidade é resistir ao \"efeito bola de neve\" dos erros."
+
+  - id: mat31-analise-numerica-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat31-analise-numerica]
+    statement: "A representação em ponto flutuante é aproximada: nem todo número real cabe no computador."
+    answer: true
+    explanation: "Frações como 1/3 não têm fim em binário: arredondamento é onipresente."
+
+  - id: mat31-analise-numerica-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-analise-numerica]
+    statement: "Propagação de erros refere-se a:"
+    options:
+      - { id: c, text: "erros de digitação" }
+      - { id: a, text: "erros que somem sozinhos" }
+      - { id: d, text: "erros que se acumulam e se espalham pelos passos do cálculo" }
+      - { id: b, text: "erros de sinal apenas" }
+    answer: d
+    explanation: "Cada operação carrega e transmite imprecisão: a análise numérica mede isso."
+
+  - id: mat31-analise-numerica-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat31-analise-numerica]
+    statement: "O número 1/3 na forma decimal é:"
+    options:
+      - { id: a, text: "finito (0,33)" }
+      - { id: d, text: "irracional" }
+      - { id: c, text: "dízima periódica (0,333...), não representável exatamente" }
+      - { id: b, text: "um inteiro" }
+    answer: c
+    explanation: "Período infinito: o computador guarda uma aproximação truncada."
+
+  - id: mat31-analise-numerica-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat31-analise-numerica]
+    statement: "O arredondamento introduz um erro chamado erro de arredondamento."
+    answer: true
+    explanation: "Cortar ou aproximar dígitos desloca o valor: o desvio é o erro de arredondamento."
+
+  - id: mat31-analise-numerica-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-analise-numerica]
+    statement: "Um problema bem condicionado tem a propriedade de que:"
+    options:
+      - { id: b, text: "pequenas mudanças produzem grandes mudanças" }
+      - { id: d, text: "não tem solução" }
+      - { id: c, text: "pequenas mudanças nos dados produzem pequenas mudanças na solução" }
+      - { id: a, text: "tem solução infinita" }
+    answer: c
+    explanation: "Bem condicionada = \"estável sob perturbação\": reação proporcional."
+
+  - id: mat31-analise-numerica-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat31-analise-numerica]
+    statement: "A diferença entre a aproximação 3,14159 e o valor verdadeiro de π é um exemplo de:"
+    options:
+      - { id: d, text: "erro de sinal" }
+      - { id: a, text: "erro de digitação" }
+      - { id: b, text: "erro de truncamento" }
+      - { id: c, text: "erro de algoritmo" }
+    answer: b
+    explanation: "Truncar a expansão infinita de π deixa um resíduo: truncamento."
+
+  - id: mat31-analise-numerica-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat31-analise-numerica]
+    statement: "Na análise retroativa de erros, pergunta-se: que perturbação nos dados explicaria a resposta obtida?"
+    answer: true
+    explanation: "Olhar \"de dentro para fora\": a resposta é exata para dados levemente diferentes."
+
+  - id: mat31-matematica-computacional-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-matematica-computacional]
+    statement: "A complexidade de algoritmos estuda:"
+    options:
+      - { id: a, text: "quanto custa a calculadora" }
+      - { id: b, text: "como tempo e memória crescem com o tamanho da entrada" }
+      - { id: d, text: "o consumo de energia da tomada" }
+      - { id: c, text: "a velocidade do processador" }
+    answer: b
+    explanation: "n grande domina: o que importa é o ritmo de crescimento, não o custo fixo."
+
+  - id: mat31-matematica-computacional-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-matematica-computacional]
+    statement: "A notação O grande O descreve:"
+    options:
+      - { id: d, text: "o número de linhas de código" }
+      - { id: c, text: "um limite superior do crescimento da função de tempo" }
+      - { id: b, text: "o tempo exato de execução" }
+      - { id: a, text: "a memória mínima" }
+    answer: c
+    explanation: "\"No pior caso, não passa disto\": cota assintótica para comparar algoritmos."
+
+  - id: mat31-matematica-computacional-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat31-matematica-computacional]
+    statement: "Algoritmos polinomiais são amplamente considerados eficientes."
+    answer: true
+    explanation: "Crescimento n^k é administrável: o padrão-ouro de \"resolvível em escala\"."
+
+  - id: mat31-matematica-computacional-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat31-matematica-computacional]
+    statement: "Um algoritmo que executa n² operações para n = 100 executa quantas operações? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10000
+    explanation: "100² = 10000 operações."
+
+  - id: mat31-matematica-computacional-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat31-matematica-computacional]
+    statement: "A aritmética em ponto flutuante tem precisão limitada, o que implica:"
+    options:
+      - { id: d, text: "não se pode somar" }
+      - { id: a, text: "resultados podem sofrer arredondamento e erros acumulados" }
+      - { id: b, text: "números inteiros ficam errados" }
+      - { id: c, text: "todo cálculo é exato" }
+    answer: a
+    explanation: "Bits finitos para infinitos valores: aproximações com riscos controláveis."
+
+  - id: mat31-matematica-computacional-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat31-matematica-computacional]
+    statement: "Paralelizar um cálculo divide o trabalho entre vários processadores."
+    answer: true
+    explanation: "Trocar tarefas entre núcleos encurta o tempo total (quando dá para dividir)."
+
+  - id: mat31-matematica-computacional-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat31-matematica-computacional]
+    statement: "São exemplos de software numérico amplamente usados:"
+    options:
+      - { id: c, text: "apenas editores de texto" }
+      - { id: a, text: "ferramentas como Python com bibliotecas científicas ou MATLAB" }
+      - { id: b, text: "somente planilhas de preços" }
+      - { id: d, text: "exclusivamente jogos" }
+    answer: a
+    explanation: "Bibliotecas científicas implementam álgebra linear, otimização e estatística."
+
+  - id: mat31-matematica-computacional-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat31-matematica-computacional]
+    statement: "Por definição, um algoritmo deve terminar em um número finito de passos para toda entrada."
+    answer: true
+    explanation: "Terminação é axioma: um programa em loop infinito não é algoritmo."
+
+  - id: mat31-matematica-computacional-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat31-matematica-computacional]
+    statement: "Um algoritmo que executa n³ operações para n = 10 executa quantas operações? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1000
+    explanation: "10³ = 1000 operações."
+
+  - id: mat31-matematica-computacional-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat31-matematica-computacional]
+    statement: "A correção de um algoritmo pode ser estabelecida por:"
+    options:
+      - { id: d, text: "medindo o tempo" }
+      - { id: b, text: "apenas testes aleatórios" }
+      - { id: c, text: "prova de correção (indução, invariantes) ou teste exaustivo em domínios finitos" }
+      - { id: a, text: "comparando com planilhas" }
+    answer: c
+    explanation: "Testador acha bugs; provador garante ausência — cada um com seu papel."

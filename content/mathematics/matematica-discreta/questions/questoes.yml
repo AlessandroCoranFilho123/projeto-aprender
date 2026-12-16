@@ -1,0 +1,1364 @@
+questions:
+  - id: mat29-conjuntos-finitos-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat29-conjuntos-finitos]
+    statement: "Quantos elementos tem o conjunto {1, 2, 3}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Contagem direta: três elementos listados."
+
+  - id: mat29-conjuntos-finitos-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat29-conjuntos-finitos]
+    statement: "Quantos subsets (partes) o conjunto {1, 2, 3} possui? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Cada elemento entra ou não: 2³ = 8 subsets (incluindo vazio e o próprio)."
+
+  - id: mat29-conjuntos-finitos-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat29-conjuntos-finitos]
+    statement: "Se |A| = 2 e |B| = 3, quantos elementos tem o produto cartesiano A × B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Cada par liga um elemento de A a um de B: 2 × 3 = 6 pares."
+
+  - id: mat29-conjuntos-finitos-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat29-conjuntos-finitos]
+    statement: "Se A e B são disjuntos com 3 e 4 elementos, quantos tem A ∪ B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Sem interseção: a união soma as cardinalidades, 3 + 4 = 7."
+
+  - id: mat29-conjuntos-finitos-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat29-conjuntos-finitos]
+    statement: "Com |A| = 5, |B| = 4 e |A ∩ B| = 2, quantos elementos tem A ∪ B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Inclusão-exclusão: 5 + 4 − 2 = 7 (a interseção contada duas vez sai uma)."
+
+  - id: mat29-conjuntos-finitos-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat29-conjuntos-finitos]
+    statement: "A cardinalidade do conjunto vazio é:"
+    options:
+      - { id: d, text: "−1" }
+      - { id: a, text: "1" }
+      - { id: c, text: "indefinida" }
+      - { id: b, text: "0" }
+    answer: b
+    explanation: "O vazio não tem elementos: cardinalidade zero."
+
+  - id: mat29-conjuntos-finitos-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat29-conjuntos-finitos]
+    statement: "Quantos subsets tem um conjunto com 4 elementos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "2⁴ = 16 subsets: cada elemento dobra as escolhas."
+
+  - id: mat29-conjuntos-finitos-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat29-conjuntos-finitos]
+    statement: "Se A está contido em B, então a cardinalidade de A é menor ou igual à de B."
+    answer: true
+    explanation: "Subconjunto \"cabe\" dentro: não pode ter mais elementos que o todo."
+
+  - id: mat29-conjuntos-finitos-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat29-conjuntos-finitos]
+    statement: "Quantos pares ordenados (x, y) com x e y em {1, 2, 3} existem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "3 escolhas para x vezes 3 para y: 9 pares."
+
+  - id: mat29-conjuntos-finitos-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat29-conjuntos-finitos]
+    statement: "A cardinalidade de um conjunto finito é:"
+    options:
+      - { id: a, text: "o número de elementos que ele possui" }
+      - { id: c, text: "a soma dos elementos" }
+      - { id: d, text: "o maior elemento" }
+      - { id: b, text: "o produto dos elementos" }
+    answer: a
+    explanation: "Cardinalidade \"conta\": quantos itens, não quanto valem."
+
+  - id: mat29-relacoes-e-funcoes-discretas-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat29-relacoes-e-funcoes-discretas]
+    statement: "Quantas funções existem de um conjunto com 3 elementos para um com 2 elementos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Cada um dos 3 elementos escolhe 1 de 2 imagens: 2³ = 8 funções."
+
+  - id: mat29-relacoes-e-funcoes-discretas-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-relacoes-e-funcoes-discretas]
+    statement: "Uma função é INJETORA quando:"
+    options:
+      - { id: c, text: "ela é constante" }
+      - { id: a, text: "todo elemento do contradomínio é atingido" }
+      - { id: d, text: "elementos distintos têm imagens distintas" }
+      - { id: b, text: "cada elemento tem duas imagens" }
+    answer: d
+    explanation: "\"Um-para-um\": sem repetição de imagem, sem colisões."
+
+  - id: mat29-relacoes-e-funcoes-discretas-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-relacoes-e-funcoes-discretas]
+    statement: "Uma função é SOBREJETORA quando:"
+    options:
+      - { id: c, text: "não tem imagens" }
+      - { id: d, text: "ela é constante" }
+      - { id: a, text: "todo elemento do contradomínio é imagem de algum elemento" }
+      - { id: b, text: "elementos distintos têm imagens distintas" }
+    answer: a
+    explanation: "\"Sobre\" tudo: nenhum elemento do alvo fica órfão."
+
+  - id: mat29-relacoes-e-funcoes-discretas-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat29-relacoes-e-funcoes-discretas]
+    statement: "Quantas bijeções existem entre dois conjuntos com 3 elementos cada? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Bijação é permutação: 3! = 6 emparelhamentos perfeitos."
+
+  - id: mat29-relacoes-e-funcoes-discretas-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat29-relacoes-e-funcoes-discretas]
+    statement: "Uma função associa cada elemento do domínio a exatamente uma imagem."
+    answer: true
+    explanation: "Definição mesma: uma imagem só — duas imagens quebraria a função."
+
+  - id: mat29-relacoes-e-funcoes-discretas-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat29-relacoes-e-funcoes-discretas]
+    statement: "Quantas relações binárias existem num conjunto com 2 elementos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "Relação é subconjunto do produto: 2² = 4 pares possíveis, cada um entra ou não: 2⁴ = 16."
+
+  - id: mat29-relacoes-e-funcoes-discretas-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-relacoes-e-funcoes-discretas]
+    statement: "Uma relação de equivalência exige ser:"
+    options:
+      - { id: d, text: "apenas simétrica" }
+      - { id: c, text: "apenas reflexiva" }
+      - { id: b, text: "antissimétrica" }
+      - { id: a, text: "reflexiva, simétrica e transitiva" }
+    answer: a
+    explanation: "Os três axiomas particionam o conjunto em classes de equivalência."
+
+  - id: mat29-relacoes-e-funcoes-discretas-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat29-relacoes-e-funcoes-discretas]
+    statement: "A composição de duas funções é uma função."
+    answer: true
+    explanation: "Compor \"faz e depois\" preserva a unicidade da imagem final."
+
+  - id: mat29-relacoes-e-funcoes-discretas-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat29-relacoes-e-funcoes-discretas]
+    statement: "Quantas funções existem de um conjunto com 2 elementos para ele mesmo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Cada elemento escolhe entre 2 imagens: 2² = 4 (incluindo identidade e constante)."
+
+  - id: mat29-relacoes-e-funcoes-discretas-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat29-relacoes-e-funcoes-discretas]
+    statement: "A função identidade é aquela que:"
+    options:
+      - { id: c, text: "mapeia tudo para zero" }
+      - { id: a, text: "inverte a ordem" }
+      - { id: d, text: "mapeia cada elemento a ele mesmo" }
+      - { id: b, text: "não tem imagens" }
+    answer: d
+    explanation: "Identidade \"não faz nada\": x vai para x, em qualquer estrutura."
+
+  - id: mat29-principios-de-contagem-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat29-principios-de-contagem]
+    statement: "De quantas maneiras 3 camisas e 4 calças formam conjuntos (uma peça de cada)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "Princípio multiplicativo: 3 × 4 = 12 conjuntos."
+
+  - id: mat29-principios-de-contagem-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat29-principios-de-contagem]
+    statement: "Uma refeição tem 2 entradas, 3 pratos principais e 2 sobremesas. De quantas refeições completas se dispõe? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "2 × 3 × 2 = 12 combinações (escolha independente em cada etapa)."
+
+  - id: mat29-principios-de-contagem-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat29-principios-de-contagem]
+    statement: "O princípio multiplicativo afirma que, para etapas independentes, o total de escolha é:"
+    options:
+      - { id: c, text: "a soma das opções" }
+      - { id: a, text: "o máximo das opções" }
+      - { id: d, text: "o produto das opções de cada etapa" }
+      - { id: b, text: "a média das opções" }
+    answer: d
+    explanation: "Etapas em série multiplicam: cada caminho abre todos os próximos."
+
+  - id: mat29-principios-de-contagem-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat29-principios-de-contagem]
+    statement: "Quantos placas de 4 dígitos com todos os dígitos distintos podem ser formados com 10 dígitos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5040
+    explanation: "10 × 9 × 8 × 7 = 5040: cada dígito gasta um recurso do pool."
+
+  - id: mat29-principios-de-contagem-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat29-principios-de-contagem]
+    statement: "Quantos resultados possíveis existem ao lançar uma moeda 3 vezes? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "2 opções por lançamento: 2³ = 8 sequências."
+
+  - id: mat29-principios-de-contagem-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat29-principios-de-contagem]
+    statement: "Quantos resultados existem ao lançar dois dados comuns (ordenados)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 36
+    explanation: "6 × 6 = 36 pares ordenados de faces."
+
+  - id: mat29-principios-de-contagem-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat29-principios-de-contagem]
+    statement: "O princípio aditivo (soma) aplica-se a casos mutuamente exclusivos."
+    answer: true
+    explanation: "\"Ou isto ou aquilo\": sem sobreposição, os casos somam."
+
+  - id: mat29-principios-de-contagem-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat29-principios-de-contagem]
+    statement: "De quantas maneiras 6 pessoas podem formar uma fila? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 720
+    explanation: "Permutações: 6! = 720 ordens distintas."
+
+  - id: mat29-principios-de-contagem-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-principios-de-contagem]
+    statement: "Com repetição permitida, quantos códigos de 3 dígitos existem usando dígitos de 0 a 9?"
+    options:
+      - { id: d, text: "1000" }
+      - { id: a, text: "100" }
+      - { id: b, text: "720" }
+      - { id: c, text: "30" }
+    answer: d
+    explanation: "10 × 10 × 10 = 1000: cada posição tem todos os dígitos disponíveis."
+
+  - id: mat29-principios-de-contagem-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat29-principios-de-contagem]
+    statement: "Quantas bandeiras distintas (ordenadas, sem repetição) podem ser penduradas com 4 cores disponíveis para 3 vagas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "4 × 3 × 2 = 24: cada vaga consome uma cor já usada."
+
+  - id: mat29-teoria-dos-grafos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-teoria-dos-grafos]
+    statement: "O lema do aperto de mãos afirma que a soma dos graus de todos os vértices é:"
+    options:
+      - { id: a, text: "o dobro do número de vértices" }
+      - { id: b, text: "o dobro do número de arestas" }
+      - { id: c, text: "igual ao número de vértices" }
+      - { id: d, text: "igual ao número de arestas" }
+    answer: b
+    explanation: "Cada aresta contribui com 1 para cada uma das suas duas pontas."
+
+  - id: mat29-teoria-dos-grafos-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat29-teoria-dos-grafos]
+    statement: "Um grafo tem 4 vértices, cada um de grau 3. Quantas arestas ele tem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Soma dos graus 12 = 2×arestas ⇒ arestas = 6."
+
+  - id: mat29-teoria-dos-grafos-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat29-teoria-dos-grafos]
+    statement: "Quantas arestas tem o grafo completo K5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Todo par de vértices ligado: C(5,2) = 10 arestas."
+
+  - id: mat29-teoria-dos-grafos-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat29-teoria-dos-grafos]
+    statement: "Quantas arestas tem o grafo completo K4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "C(4,2) = 6 arestas: todos contra todos."
+
+  - id: mat29-teoria-dos-grafos-g05
+    type: true_false
+    difficulty: hard
+    skills: [mat29-teoria-dos-grafos]
+    statement: "Um grafo conexo com todos os graus pares possui um circuito euleriano."
+    answer: true
+    explanation: "Graus pares permitem \"entrar e sair\" de cada vértice: o passeio fecha o ciclo."
+
+  - id: mat29-teoria-dos-grafos-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat29-teoria-dos-grafos]
+    statement: "Quantas arestas tem uma árvore com 5 vértices? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Árvore com n vértices tem n − 1 arestas: 4."
+
+  - id: mat29-teoria-dos-grafos-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-teoria-dos-grafos]
+    statement: "Um circuito euleriano é um passeio que:"
+    options:
+      - { id: a, text: "usa cada vértice duas vezes" }
+      - { id: b, text: "não repete vértices jamais" }
+      - { id: c, text: "visita todo vértice uma vez" }
+      - { id: d, text: "percorre toda aresta exatamente uma vez e volta ao início" }
+    answer: d
+    explanation: "Euler e Königsberg: as pontes eram arestas — o passeio impossível virou teoria."
+
+  - id: mat29-teoria-dos-grafos-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat29-teoria-dos-grafos]
+    statement: "Qual é a soma dos graus dos 4 vértices de K4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "Cada vértice liga-se aos outros 3: 4 × 3 = 12 (= 2 × 6 arestas)."
+
+  - id: mat29-teoria-dos-grafos-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat29-teoria-dos-grafos]
+    statement: "Um grafo simples não possui laços nem múltiplas arestas entre dois vértices."
+    answer: true
+    explanation: "\"Simples\" = sem laço e sem aresta dupla: o modelo mais limpo."
+
+  - id: mat29-teoria-dos-grafos-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat29-teoria-dos-grafos]
+    statement: "Quantas arestas tem o grafo completo bipartite K2,3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Cada vértice de um lado liga-se a todos do outro: 2 × 3 = 6."
+
+  - id: mat29-arvores-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat29-arvores]
+    statement: "Quantas arestas tem uma árvore com 6 vértices? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Árvore com n vértices tem n − 1 arestas: com 6 vértices, 5 arestas."
+
+  - id: mat29-arvores-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat29-arvores]
+    statement: "Uma árvore em teoria dos grafos é:"
+    options:
+      - { id: d, text: "um grafo com ciclos" }
+      - { id: b, text: "um grafo completo" }
+      - { id: c, text: "um grafo conexo e sem ciclos" }
+      - { id: a, text: "um grafo direcionado" }
+    answer: c
+    explanation: "Conexo + acíclico: a estrutura mínima de \"parentesco\" entre vértices."
+
+  - id: mat29-arvores-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat29-arvores]
+    statement: "Em uma árvore, existe um único caminho entre quaisquer dois vértices."
+    answer: true
+    explanation: "Ciclo criaria desvio; sem ciclo, o caminho é único: propriedade definidora."
+
+  - id: mat29-arvores-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-arvores]
+    statement: "A árvore geradora mínima de um grafo conexo com n vértices tem:"
+    options:
+      - { id: b, text: "n + 1 arestas" }
+      - { id: d, text: "n − 1 arestas" }
+      - { id: a, text: "n·(n−1)/2 arestas" }
+      - { id: c, text: "n arestas" }
+    answer: d
+    explanation: "Geradora abrange todos com o mínimo: só o suficiente para conectar."
+
+  - id: mat29-arvores-g05
+    type: numeric
+    difficulty: hard
+    skills: [mat29-arvores]
+    statement: "Quantos nós tem uma árvore binária completa de profundidade 3 (níveis 0 a 3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "1 + 2 + 4 + 8 = 15 nós (cada nível dobra)."
+
+  - id: mat29-arvores-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat29-arvores]
+    statement: "Adicionar uma aresta a uma árvore cria exatamente um ciclo."
+    answer: true
+    explanation: "Já havia um caminho único entre as pontas: a nova aresta fecha um laço."
+
+  - id: mat29-arvores-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-arvores]
+    statement: "Uma floresta em teoria dos grafos é:"
+    options:
+      - { id: a, text: "um grafo completo" }
+      - { id: d, text: "um grafo acíclico (união de árvores disjuntas)" }
+      - { id: b, text: "uma árvore com ciclos" }
+      - { id: c, text: "uma árvore com raiz" }
+    answer: d
+    explanation: "Várias árvores separadas: acíclico, mas possivelmente desconexo."
+
+  - id: mat29-arvores-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat29-arvores]
+    statement: "Quantas arestas tem a árvore geradora de um grafo com 4 vértices? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "n − 1 = 3 arestas: o mínimo necessário para conectar 4 vértices."
+
+  - id: mat29-arvores-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat29-arvores]
+    statement: "Um grafo conexo com n vértices e n − 1 arestas é necessariamente uma árvore."
+    answer: true
+    explanation: "Conexo + arestas mínimas ⇒ sem ciclos: as duas caracterizações se equivalcem."
+
+  - id: mat29-arvores-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat29-arvores]
+    statement: "Numa árvore com raiz, a raiz é:"
+    options:
+      - { id: a, text: "um vértice isolado" }
+      - { id: d, text: "a folha com maior grau" }
+      - { id: c, text: "sempre a última folha" }
+      - { id: b, text: "o vértice distinguido que serve de origem a todas as hierarquias" }
+    answer: b
+    explanation: "Hierarquia nasce da raiz: descendência se define a partir dela."
+
+  - id: mat29-recorrencia-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat29-recorrencia]
+    statement: "Na sequência de Fibonacci 1, 1, 2, 3, 5, 8, qual é o próximo termo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "Cada termo é a soma dos dois anteriores: 5 + 8 = 13."
+
+  - id: mat29-recorrencia-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat29-recorrencia]
+    statement: "Com a₁ = 3 e aₙ = 2·aₙ₋₁, quanto vale a₄? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "3, 6, 12, 24: cada termo dobra o anterior."
+
+  - id: mat29-recorrencia-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat29-recorrencia]
+    statement: "Com a₁ = 1 e aₙ = aₙ₋₁ + 2, quanto vale a₅? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "1, 3, 5, 7, 9: Progressão aritmética de razão 2."
+
+  - id: mat29-recorrencia-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat29-recorrencia]
+    statement: "Quantos movimentos mínimo a torre de Hanói exige com 3 discos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "2ⁿ − 1 com n = 3: 7 movimentos."
+
+  - id: mat29-recorrencia-g05
+    type: numeric
+    difficulty: hard
+    skills: [mat29-recorrencia]
+    statement: "Quantos movimentos mínimo a torre de Hanói exige com 4 discos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "2⁴ − 1 = 15 movimentos."
+
+  - id: mat29-recorrencia-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat29-recorrencia]
+    statement: "Uma recorrência define:"
+    options:
+      - { id: c, text: "todos os termos de uma fórmula fechada" }
+      - { id: d, text: "cada termo a partir de termos anteriores" }
+      - { id: a, text: "nenhum termo" }
+      - { id: b, text: "apenas o primeiro termo" }
+    answer: d
+    explanation: "\"Recorrer ao passado\": aₙ depende de aₙ₋₁, aₙ₋₂, ..."
+
+  - id: mat29-recorrencia-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat29-recorrencia]
+    statement: "A sequência de Fibonacci satisfaz aₙ = aₙ₋₁ + aₙ₋₂ para n ≥ 3."
+    answer: true
+    explanation: "1, 1, 2, 3, 5, 8: cada termo soma os dois vizinhos anteriores."
+
+  - id: mat29-recorrencia-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat29-recorrencia]
+    statement: "Com a₁ = 1 e aₙ = n·aₙ₋₁, quanto vale a₄? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "1, 2, 6, 24: a recorrência do fatorial (a₄ = 4!)."
+
+  - id: mat29-recorrencia-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat29-recorrencia]
+    statement: "A forma fechada da recorrência da torre de Hanói (hₙ = 2hₙ₋₁ + 1, h₁ = 1) é:"
+    options:
+      - { id: a, text: "hₙ = n²" }
+      - { id: c, text: "hₙ = 2ⁿ" }
+      - { id: b, text: "hₙ = 2n" }
+      - { id: d, text: "hₙ = 2ⁿ − 1" }
+    answer: d
+    explanation: "Resolver a recorrência dá 2ⁿ − 1: o clássico \"menos um\" de Hanói."
+
+  - id: mat29-recorrencia-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat29-recorrencia]
+    statement: "Com a₁ = 2 e aₙ = 3·aₙ₋₁, quanto vale a₃? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 18
+    explanation: "2, 6, 18: cada termo triplica o anterior."
+
+  - id: mat29-aritmetica-modular-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat29-aritmetica-modular]
+    statement: "Quanto vale 17 mod 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "17 = 3×5 + 2: o resto é 2."
+
+  - id: mat29-aritmetica-modular-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat29-aritmetica-modular]
+    statement: "São 10 horas. Daqui a 5 horas, que horas serão no relógio de 12h? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "10 + 5 = 15; 15 − 12 = 3 horas (aritmética de relógio)."
+
+  - id: mat29-aritmetica-modular-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat29-aritmetica-modular]
+    statement: "Quanto vale 25 mod 7? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "25 = 3×7 + 4: resto 4."
+
+  - id: mat29-aritmetica-modular-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat29-aritmetica-modular]
+    statement: "A aritmética modular é chamada de \"aritmética do relógio\" por sua analogia com os ciclos."
+    answer: true
+    explanation: "Após 12 vem 1 de novo: o \"resto\" mede a posição no ciclo."
+
+  - id: mat29-aritmetica-modular-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat29-aritmetica-modular]
+    statement: "Quanto vale (13 + 9) mod 10? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "22 mod 10 = 2: o resto de 22 dividido por 10."
+
+  - id: mat29-aritmetica-modular-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-aritmetica-modular]
+    statement: "a ≡ b (mod n) significa que:"
+    options:
+      - { id: a, text: "a é menor que b" }
+      - { id: d, text: "n divide a e b" }
+      - { id: b, text: "a é múltiplo de b" }
+      - { id: c, text: "n divide a diferença a − b" }
+    answer: c
+    explanation: "Congruência = mesma posição no ciclo de passo n."
+
+  - id: mat29-aritmetica-modular-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat29-aritmetica-modular]
+    statement: "Quanto vale 100 mod 9? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "100 = 11×9 + 1: resto 1 (truque do \"dígito de controle\": 100 ≡ 1)."
+
+  - id: mat29-aritmetica-modular-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat29-aritmetica-modular]
+    statement: "15 ≡ 3 (mod 6) é verdadeiro, pois 6 divide 15 − 3 = 12."
+    answer: true
+    explanation: "Diferença 12 é múltipla de 6: os dois estão na mesma classe."
+
+  - id: mat29-aritmetica-modular-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat29-aritmetica-modular]
+    statement: "Quanto vale 7² mod 10? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "49 mod 10 = 9: só o último dígito importa no módulo 10."
+
+  - id: mat29-aritmetica-modular-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat29-aritmetica-modular]
+    statement: "O representante de −1 na classe dos resíduos módulo 5 (em {0, 1, 2, 3, 4}) é:"
+    options:
+      - { id: a, text: "1" }
+      - { id: d, text: "0" }
+      - { id: c, text: "4" }
+      - { id: b, text: "−1" }
+    answer: c
+    explanation: "−1 + 5 = 4: −1 e 4 dão o mesmo resto na divisão por 5."
+
+  - id: mat29-inducao-matematica-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat29-inducao-matematica]
+    statement: "Qual é a soma dos primeiros 4 números pares (2 + 4 + 6 + 8)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "2 + 4 + 6 + 8 = 20 (fórmula n(n+1) com n = 4)."
+
+  - id: mat29-inducao-matematica-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat29-inducao-matematica]
+    statement: "Qual é a soma dos primeiros 5 números pares (2 + 4 + ... + 10)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "Até 10: 30 (= 5 × 6 pela fórmula n(n+1))."
+
+  - id: mat29-inducao-matematica-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat29-inducao-matematica]
+    statement: "A soma dos primeiros n números pares é n(n + 1)."
+    answer: true
+    explanation: "2 + 4 + ... + 2n = 2·(1 + 2 + ... + n) = 2·n(n+1)/2 = n(n+1)."
+
+  - id: mat29-inducao-matematica-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat29-inducao-matematica]
+    statement: "Na indução forte, o passo indutivo pode supor:"
+    options:
+      - { id: d, text: "que P vale para todos os casos de 1 até k, ao provar P(k+1)" }
+      - { id: c, text: "que P(k+1) já vale" }
+      - { id: b, text: "nenhum caso anterior" }
+      - { id: a, text: "apenas que P(k) vale" }
+    answer: d
+    explanation: "Indução forte usa todo o histórico: útil em divisões de números e árvores."
+
+  - id: mat29-inducao-matematica-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat29-inducao-matematica]
+    statement: "Na indução forte, o passo indutivo pode usar todos os casos anteriores como hipótese."
+    answer: true
+    explanation: "Hipótese mais forte permite provas que a indução fraca não alcança sozinha."
+
+  - id: mat29-inducao-matematica-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat29-inducao-matematica]
+    statement: "Qual é a soma 2⁰ + 2¹ + 2² + 2³ + 2⁴? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 31
+    explanation: "1 + 2 + 4 + 8 + 16 = 31 (= 2⁵ − 1)."
+
+  - id: mat29-inducao-matematica-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat29-inducao-matematica]
+    statement: "A indução matemática generaliza-se para estruturas:"
+    options:
+      - { id: d, text: "numéricas apenas" }
+      - { id: c, text: "finitas apenas" }
+      - { id: a, text: "ordenadas apenas" }
+      - { id: b, text: "bem fundadas (onde todo subconjunto não vazio tem elemento mínimo)" }
+    answer: b
+    explanation: "Sem cadeia infinita descendente, a \"queda do dominó\" se mantém."
+
+  - id: mat29-inducao-matematica-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat29-inducao-matematica]
+    statement: "O passo indutivo deve valer para todo k a partir do caso base."
+    answer: true
+    explanation: "Um único k falho quebra a cadeia: a indução exige universalidade no passo."
+
+  - id: mat29-inducao-matematica-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat29-inducao-matematica]
+    statement: "Qual é a soma dos primeiros 3 múltiplos de 3 (3 + 6 + 9)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 18
+    explanation: "3 + 6 + 9 = 18 (= 3 × (1 + 2 + 3) = 3 × 6)."
+
+  - id: mat29-inducao-matematica-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat29-inducao-matematica]
+    statement: "A prova pelo menor contraexemplo é logicamente equivalente à:"
+    options:
+      - { id: c, text: "análise combinatória" }
+      - { id: d, text: "aritmética modular" }
+      - { id: a, text: "indução matemática (via boa ordenação)" }
+      - { id: b, text: "teoria dos grafos" }
+    answer: a
+    explanation: "Se houvesse contraexemplo, o menor deles seria refutado pelo passo indutivo: contradição."
+
+  - id: mat29-algoritmos-combinatorios-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-algoritmos-combinatorios]
+    statement: "Backtracking (retrocessão) consiste em:"
+    options:
+      - { id: d, text: "sortear soluções aleatórias" }
+      - { id: b, text: "construir candidaturas passo a passo e abandoná-las quando falham" }
+      - { id: a, text: "ignorar restrições" }
+      - { id: c, text: "testar todas as soluções de uma vez" }
+    answer: b
+    explanation: "Errar cedo e voltar atrás poda árvores enormes de possibilidades."
+
+  - id: mat29-algoritmos-combinatorios-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat29-algoritmos-combinatorios]
+    statement: "A busca exhaustiva (força bruta) avalia:"
+    options:
+      - { id: b, text: "todas as possibilidades do espaço de busca" }
+      - { id: a, text: "apenas algumas possibilidades" }
+      - { id: c, text: "somente soluções conhecidas" }
+      - { id: d, text: "nenhuma possibilidade" }
+    answer: b
+    explanation: "Garantia total ao custo de lentidão: o padrão quando nada mais funciona."
+
+  - id: mat29-algoritmos-combinatorios-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat29-algoritmos-combinatorios]
+    statement: "Heurísticas trocam a garantia de solução ótima por velocidade na prática."
+    answer: true
+    explanation: "\"Quase sempre ótimo, quase sempre rápido\": o acordo dos algoritmos heurísticos."
+
+  - id: mat29-algoritmos-combinatorios-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat29-algoritmos-combinatorios]
+    statement: "Quantas permutações existem de 4 elementos distintos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "4! = 24 ordenações distintas."
+
+  - id: mat29-algoritmos-combinatorios-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-algoritmos-combinatorios]
+    statement: "Gerar combinações em ordem lexicográfica serve para:"
+    options:
+      - { id: c, text: "escolher combinações ao acaso" }
+      - { id: b, text: "ordenar do maior para o menor" }
+      - { id: d, text: "enumerar todas as combinações de forma sistemática e sem repetição" }
+      - { id: a, text: "gerar apenas a primeira combinação" }
+    answer: d
+    explanation: "Como dicionário: cada próxima combinação é a \"palavra\" seguinte."
+
+  - id: mat29-algoritmos-combinatorios-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat29-algoritmos-combinatorios]
+    statement: "A busca exhaustiva garante encontrar solução sempre que ela existe."
+    answer: true
+    explanation: "Testar tudo inclui testar a solução: garantia ao preço do tempo."
+
+  - id: mat29-algoritmos-combinatorios-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat29-algoritmos-combinatorios]
+    statement: "Quantas combinações de 5 elementos tomados 2 a 2 existem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "C(5,2) = 10: a ordem não importa nos pares."
+
+  - id: mat29-algoritmos-combinatorios-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat29-algoritmos-combinatorios]
+    statement: "Poda (pruning) em backtracking significa:"
+    options:
+      - { id: b, text: "duplicar ramos promissores" }
+      - { id: c, text: "aleatorizar a busca" }
+      - { id: a, text: "descartar ramos parciais que não podem levar a solução" }
+      - { id: d, text: "cortar a árvore ao meio" }
+    answer: a
+    explanation: "Restrição violada => todo o ramo descendente também viola: pular o ramo economiza."
+
+  - id: mat29-algoritmos-combinatorios-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat29-algoritmos-combinatorios]
+    statement: "Gerar todas as permutações de n elementos custa tempo fatorial."
+    answer: true
+    explanation: "n! cresce mais rápido que exponencial: n = 12 já passa de 475 milhões."
+
+  - id: mat29-algoritmos-combinatorios-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat29-algoritmos-combinatorios]
+    statement: "Quantas combinações de 6 elementos tomados 3 a 3 um algoritmo exaustivo enumeraria? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "C(6,3) = 20: o algoritmo testaria 20 grupos de 3 elementos."
+
+  - id: mat29-grafos-ponderados-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat29-grafos-ponderados]
+    statement: "Num grafo ponderado, o peso de uma aresta representa:"
+    options:
+      - { id: d, text: "um custo, distância ou capacidade associada à ligação" }
+      - { id: b, text: "o grau do vértice" }
+      - { id: a, text: "a cor do vértice" }
+      - { id: c, text: "o número de arestas" }
+    answer: d
+    explanation: "Estrada com pedágio, fibra com latência, cano com vazão: peso é \"quanto custa\"."
+
+  - id: mat29-grafos-ponderados-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat29-grafos-ponderados]
+    statement: "Qual é o peso total de um caminho cujas arestas pesam 3, 4 e 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "3 + 4 + 2 = 9: o caminho cobra a soma das arestas."
+
+  - id: mat29-grafos-ponderados-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat29-grafos-ponderados]
+    statement: "Grafos ponderados modelam redes rodoviárias com distâncias entre cidades."
+    answer: true
+    explanation: "Vértices = cidades, arestas = estradas, peso = distância: o caso clássico."
+
+  - id: mat29-grafos-ponderados-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-grafos-ponderados]
+    statement: "A árvore geradora mínima de um grafo ponderado conexo minimiza:"
+    options:
+      - { id: c, text: "o número de vértices" }
+      - { id: d, text: "o maior peso individual" }
+      - { id: a, text: "a soma dos pesos das arestas escolhidas" }
+      - { id: b, text: "o diâmetro do grafo" }
+    answer: a
+    explanation: "Conectar tudo gastando o mínimo: a rede de fibra ótima."
+
+  - id: mat29-grafos-ponderados-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat29-grafos-ponderados]
+    statement: "Para conectar 4 vértices com as arestas mais baratas disponíveis (pesos 1, 2, 3, 4), a árvore geradora mínima soma qual peso? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "3 arestas mais leves: 1 + 2 + 3 = 6."
+
+  - id: mat29-grafos-ponderados-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat29-grafos-ponderados]
+    statement: "Todo grafo conexo e ponderado possui árvore geradora mínima."
+    answer: true
+    explanation: "Conexo ⇒ existe árvore geradora; finitas arestas ⇒ a mínima existe (e é única se pesos distintos)."
+
+  - id: mat29-grafos-ponderados-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-grafos-ponderados]
+    statement: "O algoritmo de Kruskal funciona:"
+    options:
+      - { id: a, text: "crescendo a partir de um vértice inicial" }
+      - { id: b, text: "ordenando as arestas por peso e adicionando as que não formam ciclo" }
+      - { id: d, text: "calculando matrizes de adjacência" }
+      - { id: c, text: "colorindo os vértices" }
+    answer: b
+    explanation: "Guloso do mais barato: união-find detecta ciclo antes de adicionar."
+
+  - id: mat29-grafos-ponderados-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-grafos-ponderados]
+    statement: "O algoritmo de Prim cresce a árvore:"
+    options:
+      - { id: a, text: "a partir de um vértice, adicionando sempre a aresta mais barata que sai dela" }
+      - { id: d, text: "ordenando todas as arestas de uma vez" }
+      - { id: b, text: "aleatoriamente" }
+      - { id: c, text: "removendo arestas pesadas" }
+    answer: a
+    explanation: "Expansão única: a fronteira cresce escolhendo a melhor aresta disponível a cada passo."
+
+  - id: mat29-grafos-ponderados-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat29-grafos-ponderados]
+    statement: "Um caminho de 2 até 5 passa pelas arestas 2→3 (peso 4) e 3→5 (peso 3). Qual o peso total? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "4 + 3 = 7: soma dos pesos do trajeto."
+
+  - id: mat29-grafos-ponderados-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat29-grafos-ponderados]
+    statement: "Pesos negativos podem invalidar o algoritmo de Dijkstra."
+    answer: true
+    explanation: "Dijkstra assume \"o prefixo mínimo já é final\"; peso negativo rever isso: use Bellman-Ford."
+
+  - id: mat29-caminhos-minimos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-caminhos-minimos]
+    statement: "O algoritmo de Dijkstra encontra:"
+    options:
+      - { id: d, text: "o caminho mais longo" }
+      - { id: a, text: "todos os ciclos do grafo" }
+      - { id: c, text: "caminhos mais curtos de uma origem, com pesos não negativos" }
+      - { id: b, text: "a coloração mínima" }
+    answer: c
+    explanation: "Expansão por \"custo acumulado mínimo\": a base dos GPS."
+
+  - id: mat29-caminhos-minimos-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat29-caminhos-minimos]
+    statement: "Dijkstra exige pesos de aresta não negativos."
+    answer: true
+    explanation: "Com peso negativo, o \"já finalizado\" pode ser melhorado depois: a premissa quebra."
+
+  - id: mat29-caminhos-minimos-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat29-caminhos-minimos]
+    statement: "O algoritmo de Bellman-Ford lida com:"
+    options:
+      - { id: c, text: "somente árvores" }
+      - { id: d, text: "arestas de peso negativo (e detecta ciclos negativos)" }
+      - { id: a, text: "apenas grafos não direcionados" }
+      - { id: b, text: "apenas pesos positivos" }
+    answer: d
+    explanation: "Relaxa todas as arestas V−1 vezes: tolera o \"barato negativo\"."
+
+  - id: mat29-caminhos-minimos-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat29-caminhos-minimos]
+    statement: "Numa reta de vértices 1—2—3 com arestas de peso 2 e 3, qual o custo de 1 até 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "2 + 3 = 5: único caminho possível na reta."
+
+  - id: mat29-caminhos-minimos-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat29-caminhos-minimos]
+    statement: "A busca em largura (BFS) encontra caminhos mínimos em grafos não ponderados (em número de arestas)."
+    answer: true
+    explanation: "Explorar por \"camadas\" garante o menor número de arestas até cada vértice."
+
+  - id: mat29-caminhos-minimos-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-caminhos-minimos]
+    statement: "A BFS explora o grafo:"
+    options:
+      - { id: c, text: "pelos pesos das arestas" }
+      - { id: d, text: "aleatoriamente" }
+      - { id: b, text: "camada por camada, a partir da origem" }
+      - { id: a, text: "em profundidade até o fim" }
+    answer: b
+    explanation: "Primeiro vizinhos, depois os vizinhos dos vizinhos: onda expandindo."
+
+  - id: mat29-caminhos-minimos-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat29-caminhos-minimos]
+    statement: "Qual o peso total de um caminho com arestas de peso 5, 1 e 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Soma dos pesos do trajeto: 5 + 1 + 2 = 8."
+
+  - id: mat29-caminhos-minimos-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat29-caminhos-minimos]
+    statement: "O caminho mínimo entre dois pontos nem sempre é único."
+    answer: true
+    explanation: "Dois trajetos de mesmo custo empatam: o mínimo é o valor, não o traçado."
+
+  - id: mat29-caminhos-minimos-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat29-caminhos-minimos]
+    statement: "O algoritmo de Floyd-Warshall calcula:"
+    options:
+      - { id: c, text: "caminhos mínimos entre todos os pares de vértices" }
+      - { id: a, text: "apenas partindo de uma origem" }
+      - { id: d, text: "apenas árvores geradoras" }
+      - { id: b, text: "somente ciclos" }
+    answer: c
+    explanation: "Programação dinâmica sobre \"vértices intermediários permitidos\": tudo contra tudo."
+
+  - id: mat29-caminhos-minimos-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat29-caminhos-minimos]
+    statement: "Num grafo, a origem é vizinha direta de 3 vértices. Quantos vértices estão a distância 1 da origem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Distância 1 = vizinhança direta: os 3 ligados por uma aresta."
+
+  - id: mat29-coloracao-de-grafos-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat29-coloracao-de-grafos]
+    statement: "Qual é o número cromático de um triângulo (K3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Três vértices todos ligados: cada um precisa de cor própria."
+
+  - id: mat29-coloracao-de-grafos-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat29-coloracao-de-grafos]
+    statement: "Qual é o número cromático de um ciclo com 4 vértices (C4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Ciclo par alterna duas cores sem conflito: 2 bastam."
+
+  - id: mat29-coloracao-de-grafos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-coloracao-de-grafos]
+    statement: "Um grafo bipartido (com arestas) tem número cromático:"
+    options:
+      - { id: b, text: "2" }
+      - { id: c, text: "1" }
+      - { id: a, text: "igual ao número de vértices" }
+      - { id: d, text: "3" }
+    answer: b
+    explanation: "Lados pintados com cores opostas: toda aresta liga lados diferentes."
+
+  - id: mat29-coloracao-de-grafos-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat29-coloracao-de-grafos]
+    statement: "Pelo teorema das quatro cores, todo grafo planário é 4-colorável."
+    answer: true
+    explanation: "A conjectura dos mapas (1852, prova de 1976): quatro cores bastam no plano."
+
+  - id: mat29-coloracao-de-grafos-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat29-coloracao-de-grafos]
+    statement: "Qual é o número cromático de K5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Completo: todos contra todos exigem 5 cores distintas."
+
+  - id: mat29-coloracao-de-grafos-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-coloracao-de-grafos]
+    statement: "A coloração gulosa (greedy) pinta cada vértice com:"
+    options:
+      - { id: d, text: "a cor do vizinho" }
+      - { id: c, text: "uma cor sorteada" }
+      - { id: a, text: "sempre a primeira cor" }
+      - { id: b, text: "a menor cor disponível entre as dos vizinhos já pintados" }
+    answer: b
+    explanation: "Rápida e razoável: nem sempre ótima, mas nunca conflita."
+
+  - id: mat29-coloracao-de-grafos-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat29-coloracao-de-grafos]
+    statement: "O número cromático é sempre maior ou igual ao tamanho da maior clique."
+    answer: true
+    explanation: "Cliques de k exigem k cores: o máximo deles é piso inferior."
+
+  - id: mat29-coloracao-de-grafos-g08
+    type: numeric
+    difficulty: hard
+    skills: [mat29-coloracao-de-grafos]
+    statement: "Qual é o número cromático de um ciclo ímpar com 5 vértices (C5)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Ciclo ímpar não alterna com 2 cores: a \"costura\" força uma terceira."
+
+  - id: mat29-coloracao-de-grafos-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat29-coloracao-de-grafos]
+    statement: "Colorir mapas equivale, em teoria dos grafos, a:"
+    options:
+      - { id: d, text: "colorir o grafo dual, onde regiões são vértices e vizinhanças são arestas" }
+      - { id: b, text: "dividir o mapa em metades" }
+      - { id: a, text: "pintar arestas de mapas reais" }
+      - { id: c, text: "colorir vértices isolados" }
+    answer: d
+    explanation: "Regiões vizinhas viram vértices ligados: o mapa vira grafo planar."
+
+  - id: mat29-coloracao-de-grafos-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat29-coloracao-de-grafos]
+    statement: "Um grafo com ciclo de comprimento ímpar não é bipartido."
+    answer: true
+    explanation: "Bipartido ⇔ sem ciclo ímpar: a \"costura\" de um ciclo ímpar quebra a partição."
+
+  - id: mat29-teoria-da-complexidade-computacional-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-teoria-da-complexidade-computacional]
+    statement: "A classe P é formada por problemas:"
+    options:
+      - { id: c, text: "resolvíveis por algoritmos em tempo polinomial" }
+      - { id: b, text: "irresolvíveis" }
+      - { id: d, text: "verificáveis em tempo polinomial" }
+      - { id: a, text: "que exigem exponencial" }
+    answer: c
+    explanation: "O \"P\" vem de polinomial: dá para RESOLVER rápido (em tempo polinomial)."
+
+  - id: mat29-teoria-da-complexidade-computacional-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-teoria-da-complexidade-computacional]
+    statement: "A classe NP é formada por problemas em que:"
+    options:
+      - { id: b, text: "a verificação é impossível" }
+      - { id: c, text: "só há solução numérica" }
+      - { id: a, text: "toda resposta positiva tem verificação em tempo polinomial" }
+      - { id: d, text: "não existe solução" }
+    answer: a
+    explanation: "O \"NP\" vem de não-determinístico polinomial: rápido CONFERIR, nem sempre rápido RESOLVER."
+
+  - id: mat29-teoria-da-complexidade-computacional-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat29-teoria-da-complexidade-computacional]
+    statement: "Todo problema em P também está em NP."
+    answer: true
+    explanation: "Quem resolve rápido também verifica rápido: P ⊆ NP."
+
+  - id: mat29-teoria-da-complexidade-computacional-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat29-teoria-da-complexidade-computacional]
+    statement: "Um problema NP-completo é:"
+    options:
+      - { id: b, text: "tão difícil quanto qualquer problema de NP (por reduções polinomiais)" }
+      - { id: a, text: "fora de NP" }
+      - { id: d, text: "mais fácil que qualquer problema" }
+      - { id: c, text: "irresolvível por definição" }
+    answer: b
+    explanation: "O \"topo\" de NP: difícil o bastante para codificar todos os outros."
+
+  - id: mat29-teoria-da-complexidade-computacional-g05
+    type: true_false
+    difficulty: hard
+    skills: [mat29-teoria-da-complexidade-computacional]
+    statement: "Se algum problema NP-completo obtiver algoritmo polinomial, então P = NP."
+    answer: true
+    explanation: "Todo NP se reduz a ele: a solução polinomial \"vaza\" para toda a classe."
+
+  - id: mat29-teoria-da-complexidade-computacional-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat29-teoria-da-complexidade-computacional]
+    statement: "Para n grande, um algoritmo O(n²) é assintoticamente:"
+    options:
+      - { id: c, text: "mais lento que um O(n³)" }
+      - { id: a, text: "incomparável" }
+      - { id: d, text: "mais rápido que um O(n³)" }
+      - { id: b, text: "igual a um O(n³)" }
+    answer: d
+    explanation: "Crescer menos é ganhar: para n grande, n² sempre bate n³."
+
+  - id: mat29-teoria-da-complexidade-computacional-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat29-teoria-da-complexidade-computacional]
+    statement: "O problema do caixeiro-viajante (versão de otimização) é NP-difícil."
+    answer: true
+    explanation: "Sem algoritmo polinomial conhecido; heurísticas e casos especiais resolvem na prática."
+
+  - id: mat29-teoria-da-complexidade-computacional-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat29-teoria-da-complexidade-computacional]
+    statement: "Uma redução polinomial de A para B transforma:"
+    options:
+      - { id: a, text: "instâncias de B em A, mudando a resposta" }
+      - { id: d, text: "apenas casos finitos" }
+      - { id: c, text: "instâncias de A em instâncias de B, preservando a resposta" }
+      - { id: b, text: "apenas soluções ótimas" }
+    answer: c
+    explanation: "Se B resolvesse rápido, A também resolveria: a dificuldade \"transfere\"."
+
+  - id: mat29-teoria-da-complexidade-computacional-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat29-teoria-da-complexidade-computacional]
+    statement: "O problema da satisfatibilidade (SAT) foi o primeiro provado NP-completo (teorema de Cook-Levin)."
+    answer: true
+    explanation: "1971: a pedra fundamental que abriu a teoria da NP-completude."
+
+  - id: mat29-teoria-da-complexidade-computacional-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat29-teoria-da-complexidade-computacional]
+    statement: "O problema em aberto P vs NP pergunta se:"
+    options:
+      - { id: b, text: "P contém NP ou não" }
+      - { id: d, text: "NP é vazia" }
+      - { id: c, text: "toda solução verificável rapidamente também é resolvível rapidamente" }
+      - { id: a, text: "existem problemas fora de NP" }
+    answer: c
+    explanation: "A maior questão não resolvida da computação: \"rápido conferir\" implica \"rápido resolver\"?"
