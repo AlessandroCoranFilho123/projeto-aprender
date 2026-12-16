@@ -1,0 +1,919 @@
+questions:
+  - id: mat16-padroes-numericos-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat16-padroes-numericos]
+    statement: "Qual o próximo número da sequência 2, 4, 6, 8, ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Padrão: somar 2 a cada termo (8 + 2 = 10)."
+
+  - id: mat16-padroes-numericos-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat16-padroes-numericos]
+    statement: "Qual o próximo número da sequência 1, 4, 9, 16, ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "São os quadrados perfeitos: 1², 2², 3², 4² e o próximo é 5² = 25."
+
+  - id: mat16-padroes-numericos-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat16-padroes-numericos]
+    statement: "Qual é a regra da sequência 3, 6, 9, 12, ...?"
+    options:
+      - { id: d, text: "multiplicar por 3" }
+      - { id: a, text: "somar 2" }
+      - { id: c, text: "somar 6" }
+      - { id: b, text: "somar 3" }
+    answer: b
+    explanation: "Cada termo é o anterior mais 3 (múltiplos de 3). Multiplicar por 3 daria 3, 9, 27..."
+
+  - id: mat16-padroes-numericos-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat16-padroes-numericos]
+    statement: "Qual o próximo número da sequência 100, 95, 90, 85, ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 80
+    explanation: "Padrão: subtrair 5 a cada termo (85 − 5 = 80)."
+
+  - id: mat16-padroes-numericos-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat16-padroes-numericos]
+    statement: "Qual o próximo número da sequência 1, 2, 4, 8, 16, ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 32
+    explanation: "Padrão: dobrar cada termo (16 × 2 = 32) — potências de 2."
+
+  - id: mat16-padroes-numericos-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat16-padroes-numericos]
+    statement: "Na sequência 5, 10, 20, 40, a regra é somar 10."
+    answer: false
+    explanation: "A regra é MULTIPLICAR por 2 (5×2=10, 10×2=20...); somar 10 daria 5, 15, 25..."
+
+  - id: mat16-padroes-numericos-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat16-padroes-numericos]
+    statement: "Qual o próximo número da sequência 81, 27, 9, 3, ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Padrão: dividir por 3 a cada termo (3 ÷ 3 = 1)."
+
+  - id: mat16-padroes-numericos-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat16-padroes-numericos]
+    statement: "Na sequência 2, 5, 10, 17, 26, ..., a diferença entre termos consecutivos:"
+    options:
+      - { id: a, text: "aumenta 2 a cada passo (3, 5, 7, 9, ...)" }
+      - { id: c, text: "é sempre a mesma" }
+      - { id: d, text: "dobra a cada passo" }
+      - { id: b, text: "decresce a cada passo" }
+    answer: a
+    explanation: "Diferenças: 3, 5, 7, 9 — crescem de 2 em 2 (próximo termo: 26 + 11 = 37)."
+
+  - id: mat16-padroes-numericos-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat16-padroes-numericos]
+    statement: "Qual o próximo número da sequência 1, 3, 7, 15, 31, ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 63
+    explanation: "Regra: dobrar e somar 1 (31 × 2 + 1 = 63) — equival a 2ⁿ − 1."
+
+  - id: mat16-padroes-numericos-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat16-padroes-numericos]
+    statement: "Na sequência triangular 1, 3, 6, 10, ..., o próximo termo é 15."
+    answer: true
+    explanation: "Triangulares somam a posição atual: T4 + 5 = 15 (1, 3, 6, 10, 15, 21...)."
+
+  - id: mat16-sequencias-aritmeticas-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat16-sequencias-aritmeticas]
+    statement: "Qual é a razão (diferença comum) da PA 5, 8, 11, 14, ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Razão = termo menos anterior: 8 − 5 = 3 (mesma em todo par: 11 − 8 = 3)."
+
+  - id: mat16-sequencias-aritmeticas-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat16-sequencias-aritmeticas]
+    statement: "Qual o próximo termo da PA 7, 12, 17, 22, ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 27
+    explanation: "Razão 5: 22 + 5 = 27."
+
+  - id: mat16-sequencias-aritmeticas-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat16-sequencias-aritmeticas]
+    statement: "Numa sequência aritmética (PA), a diferença entre termos consecutivos é constante."
+    answer: true
+    explanation: "É a definição de PA: cada termo é o anterior somado sempre à mesma razão r."
+
+  - id: mat16-sequencias-aritmeticas-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat16-sequencias-aritmeticas]
+    statement: "Qual é a razão da PA 10, 7, 4, 1, ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -3
+    explanation: "7 − 10 = −3: razão negativa gera PA decrescente."
+
+  - id: mat16-sequencias-aritmeticas-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat16-sequencias-aritmeticas]
+    statement: "A sequência 2, 4, 7, 11, 16, ... é uma PA?"
+    options:
+      - { id: c, text: "sim, razão 3" }
+      - { id: a, text: "sim, razão 2" }
+      - { id: d, text: "não: as diferenças (2, 3, 4, 5) não são constantes" }
+      - { id: b, text: "sim, razão 4" }
+    answer: d
+    explanation: "As diferenças crescem (2, 3, 4, 5): sem diferença constante, não é PA."
+
+  - id: mat16-sequencias-aritmeticas-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat16-sequencias-aritmeticas]
+    statement: "Qual é o 6º termo da PA (2, 5, 8, ...)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 17
+    explanation: "a6 = a1 + 5r = 2 + 5×3 = 17."
+
+  - id: mat16-sequencias-aritmeticas-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat16-sequencias-aritmeticas]
+    statement: "Na PA (4, 9, 14, ...), o 5º termo é 24."
+    answer: true
+    explanation: "a5 = 4 + 4×5 = 24 (razão 5)."
+
+  - id: mat16-sequencias-aritmeticas-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat16-sequencias-aritmeticas]
+    statement: "Quantos termos tem a PA 3, 7, 11, ..., 31? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "n = (último − primeiro)/r + 1 = (31 − 3)/4 + 1 = 8 termos."
+
+  - id: mat16-sequencias-aritmeticas-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat16-sequencias-aritmeticas]
+    statement: "Uma PA tem a1 = 5 e r = 4. O termo geral an é:"
+    options:
+      - { id: c, text: "$5n + 4$" }
+      - { id: d, text: "$4n - 5$" }
+      - { id: a, text: "$4n + 1$" }
+      - { id: b, text: "$5 + 4n$" }
+    answer: a
+    explanation: "an = a1 + (n−1)r = 5 + 4(n−1) = 4n + 1 (conferindo: n=1 dá 5 ✓)."
+
+  - id: mat16-sequencias-aritmeticas-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat16-sequencias-aritmeticas]
+    statement: "Se a1 = 3 e r = 2, o 10º termo é 21."
+    answer: true
+    explanation: "a10 = 3 + 9×2 = 21."
+
+  - id: mat16-progressao-aritmetica-pa-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat16-progressao-aritmetica-pa]
+    statement: "Qual é a razão da PA (2, 7, 12, 17, ...)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "7 − 2 = 5 (e 12 − 7 = 5: mesma diferença)."
+
+  - id: mat16-progressao-aritmetica-pa-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat16-progressao-aritmetica-pa]
+    statement: "Numa PA com a1 = 8 e r = 3, quanto vale a10? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 35
+    explanation: "a10 = 8 + 9×3 = 35."
+
+  - id: mat16-progressao-aritmetica-pa-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat16-progressao-aritmetica-pa]
+    statement: "Numa PA com a1 = 20 e r = −4, quanto vale a6? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "a6 = 20 + 5×(−4) = 20 − 20 = 0."
+
+  - id: mat16-progressao-aritmetica-pa-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat16-progressao-aritmetica-pa]
+    statement: "O termo geral de uma PA é:"
+    options:
+      - { id: d, text: "$a_n = a_1 + nr$" }
+      - { id: c, text: "$a_n = a_1 \\cdot q^{n-1}$" }
+      - { id: b, text: "$a_n = a_1 \\cdot n$" }
+      - { id: a, text: "$a_n = a_1 + (n-1)r$" }
+    answer: a
+    explanation: "Cada termo soma a razão r uma vez a mais: an = a1 + (n−1)r. A fórmula com q^n-1 é da PG."
+
+  - id: mat16-progressao-aritmetica-pa-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat16-progressao-aritmetica-pa]
+    statement: "Em que posição está o número 41 na PA (6, 11, 16, ...)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "n = (41 − 6)/5 + 1 = 7 + 1 = 8: a8 = 6 + 7×5 = 41."
+
+  - id: mat16-progressao-aritmetica-pa-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat16-progressao-aritmetica-pa]
+    statement: "Toda PA com razão negativa é decrescente."
+    answer: true
+    explanation: "r < 0 significa subtrair a cada passo: a1 > a2 > a3 > ... (PA decrescente)."
+
+  - id: mat16-progressao-aritmetica-pa-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat16-progressao-aritmetica-pa]
+    statement: "Uma PA tem a1 = 3, último termo 27 e 13 termos. Qual é a razão? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "r = (an − a1)/(n − 1) = (27 − 3)/12 = 2."
+
+  - id: mat16-progressao-aritmetica-pa-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat16-progressao-aritmetica-pa]
+    statement: "Quantos termos tem a PA 5, 9, 13, ..., 97? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "n = (97 − 5)/4 + 1 = 23 + 1 = 24 termos."
+
+  - id: mat16-progressao-aritmetica-pa-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat16-progressao-aritmetica-pa]
+    statement: "Na PA (−2, 1, 4, ...), o 8º termo é 19."
+    answer: true
+    explanation: "a8 = −2 + 7×3 = −2 + 21 = 19 (razão 3)."
+
+  - id: mat16-progressao-aritmetica-pa-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat16-progressao-aritmetica-pa]
+    statement: "Se (x+1, 3x, 4x+2) são três termos consecutivos de uma PA, x vale:"
+    options:
+      - { id: c, text: "$2$" }
+      - { id: a, text: "$4$" }
+      - { id: d, text: "$3$" }
+      - { id: b, text: "$6$" }
+    answer: d
+    explanation: "Diferenças iguais: 3x − (x+1) = (4x+2) − 3x → 2x − 1 = x + 2 → x = 3 (termos 4, 9, 14: razão 5)."
+
+  - id: mat16-progressao-geometrica-pg-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat16-progressao-geometrica-pg]
+    statement: "Qual é a razão da PG (3, 6, 12, 24, ...)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Razão = termo dividido pelo anterior: 6 ÷ 3 = 2 (12 ÷ 6 = 2)."
+
+  - id: mat16-progressao-geometrica-pg-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat16-progressao-geometrica-pg]
+    statement: "Numa PG com a1 = 2 e q = 3, quanto vale a5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 162
+    explanation: "a5 = a1 × q⁴ = 2 × 81 = 162."
+
+  - id: mat16-progressao-geometrica-pg-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat16-progressao-geometrica-pg]
+    statement: "O termo geral de uma PG é:"
+    options:
+      - { id: c, text: "$a_n = a_1 + (n-1)q$" }
+      - { id: a, text: "$a_n = a_1 \\cdot q^n$" }
+      - { id: d, text: "$a_n = a_1 \\cdot q^{n-1}$" }
+      - { id: b, text: "$a_n = a_1 + q(n-1)$" }
+    answer: d
+    explanation: "Cada termo multiplica por q uma vez a mais: an = a1·q^(n−1). A fórmula com (n−1)q é da PA."
+
+  - id: mat16-progressao-geometrica-pg-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat16-progressao-geometrica-pg]
+    statement: "Qual é a razão da PG (8, 4, 2, 1, ...)?"
+    options:
+      - { id: d, text: "$\\frac{1}{2}$" }
+      - { id: a, text: "$2$" }
+      - { id: b, text: "$-2$" }
+      - { id: c, text: "$\\frac{1}{4}$" }
+    answer: d
+    explanation: "4 ÷ 8 = 1/2: razão fracionária gera PG decrescente (decaimento)."
+
+  - id: mat16-progressao-geometrica-pg-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat16-progressao-geometrica-pg]
+    statement: "Uma PG com q > 1 e a1 > 0 é crescente."
+    answer: true
+    explanation: "Multiplicar sempre por algo maior que 1 aumenta os termos: a1 < a2 < a3 < ..."
+
+  - id: mat16-progressao-geometrica-pg-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat16-progressao-geometrica-pg]
+    statement: "Numa PG com a1 = 5 e q = 2, quanto vale a6? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 160
+    explanation: "a6 = 5 × 2⁵ = 5 × 32 = 160."
+
+  - id: mat16-progressao-geometrica-pg-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat16-progressao-geometrica-pg]
+    statement: "Na PG (2, 6, 18, ...), o 4º termo é 54."
+    answer: true
+    explanation: "a4 = 2 × 3³ = 2 × 27 = 54 (razão 3)."
+
+  - id: mat16-progressao-geometrica-pg-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat16-progressao-geometrica-pg]
+    statement: "Qual é o 5º termo da PG (1, 3, 9, ...)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 81
+    explanation: "a5 = 1 × 3⁴ = 81 (potências de 3: 1, 3, 9, 27, 81)."
+
+  - id: mat16-progressao-geometrica-pg-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat16-progressao-geometrica-pg]
+    statement: "Se q = 1, a PG é:"
+    options:
+      - { id: a, text: "decrescente" }
+      - { id: b, text: "constante" }
+      - { id: c, text: "crescente" }
+      - { id: d, text: "alternante" }
+    answer: b
+    explanation: "Multiplicar sempre por 1 não altera os termos: a1 = a2 = a3 = ... (PG constante)."
+
+  - id: mat16-progressao-geometrica-pg-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat16-progressao-geometrica-pg]
+    statement: "Numa PG, a3 = 12 e q = 2. Quanto vale a1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "a3 = a1 × q² → a1 = 12 ÷ 4 = 3 (PG: 3, 6, 12)."
+
+  - id: mat16-soma-de-progressoes-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat16-soma-de-progressoes]
+    statement: "Qual é a soma 1 + 2 + 3 + ... + 10? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 55
+    explanation: "Soma = n(a1+an)/2 = 10 × 11 / 2 = 55."
+
+  - id: mat16-soma-de-progressoes-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat16-soma-de-progressoes]
+    statement: "Qual é a soma dos 10 primeiros números pares (2 + 4 + ... + 20)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 110
+    explanation: "S = 10 × (2 + 20)/2 = 10 × 11 = 110."
+
+  - id: mat16-soma-de-progressoes-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat16-soma-de-progressoes]
+    statement: "Qual é a soma da PA 5 + 10 + 15 + ... + 50 (10 termos)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 275
+    explanation: "S = 10 × (5 + 50)/2 = 10 × 27,5 = 275."
+
+  - id: mat16-soma-de-progressoes-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat16-soma-de-progressoes]
+    statement: "A soma dos n primeiros termos de uma PA é:"
+    options:
+      - { id: a, text: "$\\frac{a_1 + a_n}{2}$" }
+      - { id: b, text: "$n(a_1 + a_n)$" }
+      - { id: c, text: "$n \\cdot a_1$" }
+      - { id: d, text: "$\\frac{n(a_1 + a_n)}{2}$" }
+    answer: d
+    explanation: "n termos, cada par (primeiro+último) soma a1+an: há n/2 pares → S = n(a1+an)/2."
+
+  - id: mat16-soma-de-progressoes-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat16-soma-de-progressoes]
+    statement: "Qual é a soma 1 + 2 + 4 + 8 + 16 + 32? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 63
+    explanation: "Soma de potências de 2: 2⁶ − 1 = 64 − 1 = 63 (falta 1 para fechar a próxima potência)."
+
+  - id: mat16-soma-de-progressoes-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat16-soma-de-progressoes]
+    statement: "Qual é a soma dos 15 primeiros termos da PA (3, 7, 11, ...)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 465
+    explanation: "a15 = 3 + 14×4 = 59; S = 15 × (3 + 59)/2 = 15 × 31 = 465."
+
+  - id: mat16-soma-de-progressoes-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat16-soma-de-progressoes]
+    statement: "A soma dos n primeiros números ímpares é n²."
+    answer: true
+    explanation: "1 = 1², 1+3 = 4 = 2², 1+3+5 = 9 = 3²: os ímpares constroem os quadrados perfeitos."
+
+  - id: mat16-soma-de-progressoes-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat16-soma-de-progressoes]
+    statement: "Qual é a soma 1 + 3 + 5 + ... + 19 (10 termos)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "São os 10 primeiros ímpares: a soma é 10² = 100 (conferindo: 10×(1+19)/2 = 100)."
+
+  - id: mat16-soma-de-progressoes-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat16-soma-de-progressoes]
+    statement: "A soma de 1 a 100 é 5.050."
+    answer: true
+    explanation: "S = 100 × 101/2 = 5.050 (a história do pequeno Gauss)."
+
+  - id: mat16-soma-de-progressoes-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat16-soma-de-progressoes]
+    statement: "Qual é a soma dos 3 primeiros termos da PG (1, 3, 9)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "1 + 3 + 9 = 13 (soma finita: some os termos; a fórmula de PG infinita vem a seguir no tema)."
+
+  - id: mat16-recorrencia-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat16-recorrencia]
+    statement: "Se f(1) = 2 e f(n) = f(n−1) + 3, quanto vale f(4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 11
+    explanation: "2, 5, 8, 11: três somas de 3 a partir de f(1) → f(4) = 11."
+
+  - id: mat16-recorrencia-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat16-recorrencia]
+    statement: "Na sequência de Fibonacci (1, 1, 2, 3, 5, 8, 13, ...), quanto vale o 8º termo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 21
+    explanation: "Cada termo é a soma dos dois anteriores: ..., 8, 13, 21 → o 8º termo é 21."
+
+  - id: mat16-recorrencia-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat16-recorrencia]
+    statement: "A sucessão com f(1) = 3 e f(n) = f(n−1) × 2 é:"
+    options:
+      - { id: d, text: "uma PA de razão 2" }
+      - { id: b, text: "uma sequência constante" }
+      - { id: c, text: "uma PG de razão 2" }
+      - { id: a, text: "uma sequência decrescente" }
+    answer: c
+    explanation: "3, 6, 12, 24: cada termo é o anterior DOBRADO — progressão geométrica (q = 2)."
+
+  - id: mat16-recorrencia-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat16-recorrencia]
+    statement: "Se f(1) = 1 e f(n) = f(n−1) + n, quanto vale f(5)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "f(5) = 1 + 2 + 3 + 4 + 5 = 15 (soma dos primeiros 5 naturais)."
+
+  - id: mat16-recorrencia-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat16-recorrencia]
+    statement: "Na sequência de Fibonacci, cada termo a partir do terceiro é a soma dos dois anteriores."
+    answer: true
+    explanation: "1+1=2, 1+2=3, 2+3=5, 3+5=8...: é a relação de recorrência de Fibonacci."
+
+  - id: mat16-recorrencia-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat16-recorrencia]
+    statement: "Se f(1) = 5 e f(n) = f(n−1) − 2, quanto vale f(4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -1
+    explanation: "5, 3, 1, −1: três subtrações de 2 → f(4) = −1."
+
+  - id: mat16-recorrencia-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat16-recorrencia]
+    statement: "Na sequência de Lucas (2, 1, 3, 4, 7, 11, ...), qual é o próximo termo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 18
+    explanation: "Mesma regra de Fibonacci (soma dos dois anteriores): 7 + 11 = 18."
+
+  - id: mat16-recorrencia-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat16-recorrencia]
+    statement: "Com f(1) = 3 e f(n) = 2·f(n−1), vale f(4) = 24."
+    answer: true
+    explanation: "3, 6, 12, 24: três dobraduras a partir de f(1)."
+
+  - id: mat16-recorrencia-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat16-recorrencia]
+    statement: "Se f(1) = 2, f(2) = 3 e f(n) = f(n−1) + f(n−2), quanto vale f(4)?"
+    options:
+      - { id: b, text: "$6$" }
+      - { id: d, text: "$8$" }
+      - { id: a, text: "$10$" }
+      - { id: c, text: "$7$" }
+    answer: d
+    explanation: "2, 3, 5, 8: Fibonacci a partir de outros seeds — f(3) = 2+3 = 5, f(4) = 3+5 = 8."
+
+  - id: mat16-recorrencia-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat16-recorrencia]
+    statement: "Se f(1) = 8 e f(n) = f(n−1) ÷ 2, quanto vale f(4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "8, 4, 2, 1: três metades → f(4) = 1."
+
+  - id: mat16-sequencias-especiais-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat16-sequencias-especiais]
+    statement: "Qual é o 6º número triangular? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 21
+    explanation: "Tn = n(n+1)/2: T6 = 6×7/2 = 21 (1, 3, 6, 10, 15, 21)."
+
+  - id: mat16-sequencias-especiais-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat16-sequencias-especiais]
+    statement: "Qual é o 7º quadrado perfeito? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 49
+    explanation: "Os quadrados perfeitos são 1², 2², ...: o 7º é 7² = 49."
+
+  - id: mat16-sequencias-especiais-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat16-sequencias-especiais]
+    statement: "A sequência 1, 1, 2, 3, 5, 8, 13, ... é:"
+    options:
+      - { id: a, text: "os quadrados perfeitos" }
+      - { id: d, text: "a sequência de Fibonacci" }
+      - { id: b, text: "os números pares" }
+      - { id: c, text: "a sequência dos triangulares" }
+    answer: d
+    explanation: "Cada termo (a partir do 3º) é a soma dos dois anteriores: Fibonacci."
+
+  - id: mat16-sequencias-especiais-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat16-sequencias-especiais]
+    statement: "Qual é o 8º número triangular? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 36
+    explanation: "T8 = 8×9/2 = 36."
+
+  - id: mat16-sequencias-especiais-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat16-sequencias-especiais]
+    statement: "Todo quadrado perfeito é também número triangular."
+    answer: false
+    explanation: "Contraexemplo: 4 é quadrado (2²) mas não triangular (T2 = 3, T3 = 6 — o 4 fica entre eles)."
+
+  - id: mat16-sequencias-especiais-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat16-sequencias-especiais]
+    statement: "Na sequência de Fibonacci 1, 1, 2, 3, 5, 8, 13, 21, ..., qual é o 10º termo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 55
+    explanation: "Continuando a recorrência: 13+21 = 34 (9º termo) e 21+34 = 55 → o 10º termo é 55."
+
+  - id: mat16-sequencias-especiais-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat16-sequencias-especiais]
+    statement: "Na sequência 1, 2, 4, 8, 16, 32, ..., qual é o 7º termo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 64
+    explanation: "Potências de 2: o 7º termo é 2⁶ = 64."
+
+  - id: mat16-sequencias-especiais-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat16-sequencias-especiais]
+    statement: "Qual é o 12º quadrado perfeito? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 144
+    explanation: "12² = 144."
+
+  - id: mat16-sequencias-especiais-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat16-sequencias-especiais]
+    statement: "O 5º número triangular é 15."
+    answer: true
+    explanation: "T5 = 5×6/2 = 15 (1, 3, 6, 10, 15)."
+
+  - id: mat16-sequencias-especiais-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat16-sequencias-especiais]
+    statement: "A sequência 1, 4, 9, 16, 25, ... é formada por:"
+    options:
+      - { id: a, text: "números de Fibonacci" }
+      - { id: d, text: "números triangulares" }
+      - { id: c, text: "números pares" }
+      - { id: b, text: "quadrados perfeitos" }
+    answer: b
+    explanation: "São os quadrados de 1, 2, 3, 4, 5: 1², 2², 3², 4², 5²."
+
+  - id: mat16-limites-de-sequencias-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat16-limites-de-sequencias]
+    statement: "Qual é o limite de 1/n quando n cresce indefinidamente? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "1/n fica tão pequeno quanto se queira (1/1000 = 0,001; 1/1000000 = 0,000001): o limite é 0."
+
+  - id: mat16-limites-de-sequencias-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat16-limites-de-sequencias]
+    statement: "A sequência 1, 1/2, 1/3, 1/4, ... :"
+    options:
+      - { id: c, text: "diverge (cresce sem limite)" }
+      - { id: d, text: "converge para 0" }
+      - { id: a, text: "oscila sem parar" }
+      - { id: b, text: "converge para 1" }
+    answer: d
+    explanation: "Os termos decrescem e se aproximam cada vez mais de 0: limite 0."
+
+  - id: mat16-limites-de-sequencias-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat16-limites-de-sequencias]
+    statement: "Qual é o limite de (n+1)/n quando n cresce indefinidamente? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "(n+1)/n = 1 + 1/n e 1/n → 0: o limite é 1 (ex.: 101/100 = 1,01; 1001/1000 = 1,001)."
+
+  - id: mat16-limites-de-sequencias-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat16-limites-de-sequencias]
+    statement: "A sequência 2, 4, 6, 8, ... tem limite finito."
+    answer: false
+    explanation: "Cresce sem limite (diverge): não há número finito que ela se aproxime indefinidamente."
+
+  - id: mat16-limites-de-sequencias-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat16-limites-de-sequencias]
+    statement: "A sequência 0,9; 0,99; 0,999; 0,9999; ... converge para:"
+    options:
+      - { id: a, text: "$0$" }
+      - { id: c, text: "não converge" }
+      - { id: b, text: "$0{,}9$" }
+      - { id: d, text: "$1$" }
+    answer: d
+    explanation: "Os termos se aproximam cada vez mais de 1: a dízima 0,999... é exatamente 1."
+
+  - id: mat16-limites-de-sequencias-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat16-limites-de-sequencias]
+    statement: "Toda sequência convergente tem limite único."
+    answer: true
+    explanation: "Se convergisse a dois valores diferentes, os termos teriam de ficar perto de dois ao mesmo tempo — impossível."
+
+  - id: mat16-limites-de-sequencias-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat16-limites-de-sequencias]
+    statement: "Qual é o limite da sequência constante 5, 5, 5, ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Todos os termos valem 5: a sequência já \"chegou\" ao limite 5."
+
+  - id: mat16-limites-de-sequencias-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat16-limites-de-sequencias]
+    statement: "A sequência (−1)ⁿ, ou seja −1, 1, −1, 1, ... :"
+    options:
+      - { id: a, text: "converge para 0" }
+      - { id: d, text: "cresce sem limite" }
+      - { id: b, text: "converge para 1" }
+      - { id: c, text: "oscila entre −1 e 1 (não converge)" }
+    answer: c
+    explanation: "Os termos alternam entre dois valores e nunca se aproximam de um único número: divergem por oscilação."
+
+  - id: mat16-limites-de-sequencias-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat16-limites-de-sequencias]
+    statement: "A sequência 1/2, 1/4, 1/8, 1/16, ... converge para 0."
+    answer: true
+    explanation: "Os termos são cortados ao meio a cada passo: aproximam-se de 0 sem jamais alcançá-lo."
+
+  - id: mat16-limites-de-sequencias-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat16-limites-de-sequencias]
+    statement: "Qual é o valor de 0,999... (a dízima com infinitos noves)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "A dízima 0,999... tem geratriz 9/9 = 1: vale exatamente 1 (a sequência 0,9; 0,99; 0,999; ... tem limite 1)."
+
+  - id: mat16-series-numericas-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat16-series-numericas]
+    statement: "Qual é a soma da série geométrica infinita 1 + 1/2 + 1/4 + 1/8 + ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Série geométrica infinita: S = a1/(1−q) = 1/(1 − 1/2) = 2 (converge porque |q| < 1)."
+
+  - id: mat16-series-numericas-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat16-series-numericas]
+    statement: "Uma série geométrica infinita converge quando:"
+    options:
+      - { id: a, text: "$|q| > 1$" }
+      - { id: d, text: "$q = 1$" }
+      - { id: c, text: "$|q| < 1$" }
+      - { id: b, text: "sempre converge" }
+    answer: c
+    explanation: "Com |q| < 1 os termos decrescem rápido o bastante para a soma ser finita (com |q| ≥ 1 a série diverge)."
+
+  - id: mat16-series-numericas-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat16-series-numericas]
+    statement: "A soma 0,3 + 0,03 + 0,003 + ... equivale a:"
+    options:
+      - { id: d, text: "$\\frac{1}{3}$" }
+      - { id: c, text: "$\\frac{1}{9}$" }
+      - { id: b, text: "$\\frac{33}{100}$" }
+      - { id: a, text: "$\\frac{3}{10}$" }
+    answer: d
+    explanation: "É a dízima 0,333...: geratriz 3/9 = 1/3 (série geométrica com a1 = 0,3 e q = 0,1: 0,3/0,9 = 1/3)."
+
+  - id: mat16-series-numericas-g04
+    type: true_false
+    difficulty: hard
+    skills: [mat16-series-numericas]
+    statement: "A série harmônica 1 + 1/2 + 1/3 + 1/4 + ... diverge."
+    answer: true
+    explanation: "Apesar dos termos irem a 0, a soma cresce sem limite (clássico: agrupando em blocos, cada bloco adiciona ≥ 1/2)."
+
+  - id: mat16-series-numericas-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat16-series-numericas]
+    statement: "A série 1 + 2 + 4 + 8 + ... diverge."
+    answer: true
+    explanation: "q = 2 > 1: os termos crescem e a soma dispara sem limite."
+
+  - id: mat16-series-numericas-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat16-series-numericas]
+    statement: "Qual é a soma da série infinita 1/2 + 1/4 + 1/8 + ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "S = a1/(1−q) = (1/2)/(1 − 1/2) = (1/2)/(1/2) = 1."
+
+  - id: mat16-series-numericas-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat16-series-numericas]
+    statement: "A série 1 − 1 + 1 − 1 + ... :"
+    options:
+      - { id: d, text: "converge para 1/2" }
+      - { id: c, text: "converge para 0" }
+      - { id: a, text: "diverge para o infinito" }
+      - { id: b, text: "não converge (as somas parciais oscilam entre 1 e 0)" }
+    answer: b
+    explanation: "Somas parciais: 1, 0, 1, 0, ... — oscilam sem se aproximar de um único valor (série de Grandi)."
+
+  - id: mat16-series-numericas-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat16-series-numericas]
+    statement: "A soma 0,1 + 0,01 + 0,001 + ... equivale a:"
+    options:
+      - { id: c, text: "$\\frac{1}{10}$" }
+      - { id: d, text: "$\\frac{1}{100}$" }
+      - { id: a, text: "$\\frac{1}{9}$" }
+      - { id: b, text: "$\\frac{10}{9}$" }
+    answer: a
+    explanation: "Dízima 0,111...: geratriz 1/9 (série com a1 = 0,1 e q = 0,1: 0,1/0,9 = 1/9)."
+
+  - id: mat16-series-numericas-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat16-series-numericas]
+    statement: "A série 1 + 1/2 + 1/4 + 1/8 + ... converge para 2."
+    answer: true
+    explanation: "S = 1/(1 − 1/2) = 2: cada termo novo preenche metade do que falta (1 + 0,5 + 0,25 + ... → 2)."
+
+  - id: mat16-series-numericas-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat16-series-numericas]
+    statement: "Toda série geométrica infinita com |q| ≥ 1 diverge (não tem soma finita)."
+    answer: true
+    explanation: "Com |q| ≥ 1 os termos não decrescem o bastante: as somas parciais crescem (ou oscilam, q = −1) sem limite."
