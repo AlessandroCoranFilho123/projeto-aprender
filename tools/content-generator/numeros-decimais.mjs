@@ -2,7 +2,7 @@
 // Todo gabarito é calculado aqui, com aritmética inteira em milésimos
 // (decimais × 1000) — sem ponto flutuante. Distratores são erros clássicos
 // de casa decimal/posicional, calculados a partir dos próprios operandos.
-import { numeric, trueFalse, multipleChoice, mc4 } from './lib.mjs';
+import { numeric, trueFalse, tfEq, tfGt, multipleChoice, mc4 } from './lib.mjs';
 
 // decimal em milésimos -> LaTeX pt-BR: 3750 -> "$3{,}75$"; 6000 -> "$6$".
 const fmt = (t) => {
@@ -53,8 +53,11 @@ const gen = [];
       `Quantas centésimas tem ${fmt(4750)}? (responda apenas com o número)`,
       exact(Math.round(4750 / 10), 'centésimas em 4,75'),
       `4,75 = 475 centésimas (4 unidades = 400 centésimas + 75 centésimas).`),
-    trueFalse('mat04-introducao-aos-numeros-decimais-g07', 'easy', s,
-      `${fmt(700)} e ${fmt(7000)} representam a mesma quantidade.`, true,
+    // fmt() normaliza zeros à direita (não expressa "0,70"): a representação
+    // não canônica vai literal no enunciado; o gabarito é CALCULADO dos
+    // operandos semânticos (0,7 = 0,70 = 700 milésimos) — nunca digitado.
+    tfEq('mat04-introducao-aos-numeros-decimais-g07', 'easy', s,
+      '$0{,}7$ e $0{,}70$ representam a mesma quantidade.', 700, 700,
       `Zeros à direita não alteram o valor: 0,7 = 0,70 = 7 décimos = 70 centésimos.`),
     multipleChoice('mat04-introducao-aos-numeros-decimais-g08', 'medium', s,
       `Em ${fmt(90)}, o algarismo 9 está na casa dos:`,
@@ -84,8 +87,8 @@ const gen = [];
       `Qual é menor: ${fmt(800)} ou ${fmt(790)}?`,
       fmt(790), fmt(800), 'São iguais', 'Não dá para comparar',
       `0,8 = 0,80 > 0,79: mais dígitos não significa número maior.`),
-    trueFalse('mat04-comparacao-de-numeros-decimais-g03', 'easy', s,
-      `${fmt(500)} é maior que ${fmt(499)}.`, true,
+    tfGt('mat04-comparacao-de-numeros-decimais-g03', 'easy', s,
+      `${fmt(500)} é maior que ${fmt(499)}.`, 500, 499,
       `0,50 = 0,500 > 0,499: completando com zeros, 500 milésimos > 499 milésimos.`),
     mc4('mat04-comparacao-de-numeros-decimais-g04', 'medium', s,
       `Qual símbolo completa corretamente: ${fmt(600)} ___ ${fmt(6000)}?`,
@@ -95,8 +98,8 @@ const gen = [];
       `Qual é o menor entre ${fmt(80)}, ${fmt(800)}, ${fmt(880)} e ${fmt(88)}?`,
       fmt(80), fmt(88), fmt(880), fmt(800),
       `Com zeros completando: 0,080 < 0,088 < 0,800 < 0,880. O menor é 0,08.`),
-    trueFalse('mat04-comparacao-de-numeros-decimais-g06', 'medium', s,
-      `${fmt(900)} > ${fmt(123)}.`, true,
+    tfGt('mat04-comparacao-de-numeros-decimais-g06', 'medium', s,
+      `${fmt(900)} > ${fmt(123)}.`, 900, 123,
       `0,9 = 0,900 > 0,123: 900 milésimos > 123 milésimos (número de dígitos não decide).`),
     mc4('mat04-comparacao-de-numeros-decimais-g07', 'medium', s,
       `Qual é maior: ${fmt(1050)} ou ${fmt(1500)}?`,
@@ -262,8 +265,9 @@ const gen = [];
       `Quanto é ${fmt(5000)} \\div ${fmt(500)}? (responda apenas com o número)`,
       exact(5000 / 500, '5÷0,5'),
       `5 ÷ 0,5 = 50 ÷ 5 = 10: há dez meias unidades em 5.`),
-    trueFalse('mat04-divisao-de-decimais-g08', 'medium', s,
-      `${fmt(3600)} \\div ${fmt(600)} é maior que ${fmt(3600)}.`, true,
+    tfGt('mat04-divisao-de-decimais-g08', 'medium', s,
+      `${fmt(3600)} \\div ${fmt(600)} é maior que ${fmt(3600)}.`,
+      exact((3600 / 600) * 1000, 'quociente 3,6÷0,6'), 3600,
       `3,6 ÷ 0,6 = 6 > 3,6: dividir por um número menor que 1 aumenta o resultado.`),
     multipleChoice('mat04-divisao-de-decimais-g09', 'hard', s,
       `Quanto é ${fmt(750)} \\div ${fmt(500)}?`,

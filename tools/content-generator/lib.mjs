@@ -53,6 +53,18 @@ export const trueFalse = (id, difficulty, skill, statement, value, explanation) 
     explanation,
   });
 
+/**
+ * TF com gabarito CALCULADO: a resposta é derivada dos operandos (mesmos
+ * valores usados no enunciado), nunca digitada — elimina a classe de bug em
+ * que a frase e o gabarito divergem (ex.: "0,7 e 7 são iguais" é false,
+ * não true). Para valores decimais, operandos em milésimos (inteiros).
+ */
+export const tfEq = (id, difficulty, skill, statement, a, b, explanation) =>
+  trueFalse(id, difficulty, skill, statement, a === b, explanation);
+
+export const tfGt = (id, difficulty, skill, statement, a, b, explanation) =>
+  trueFalse(id, difficulty, skill, statement, a > b, explanation);
+
 function rationalKey(num, den) {
   if (den < 0) { num = -num; den = -den; }
   const g = gcd(Math.abs(num), den) || 1;
