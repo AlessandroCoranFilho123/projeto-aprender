@@ -1,0 +1,1067 @@
+questions:
+  - id: mat33-espacos-topologicos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-espacos-topologicos]
+    statement: "Uma topologia num conjunto X é:"
+    options:
+      - { id: d, text: "uma função de X em R" }
+      - { id: a, text: "uma métrica sobre X" }
+      - { id: c, text: "uma ordem total em X" }
+      - { id: b, text: "uma família de subconjuntos de X satisfazendo três axiomas" }
+    answer: b
+    explanation: "Os axiomas: ∅ e X abertos, uniões arbitrárias e interseções finitas fechadas."
+
+  - id: mat33-espacos-topologicos-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat33-espacos-topologicos]
+    statement: "Toda topologia de X contém o conjunto vazio e o próprio X."
+    answer: true
+    explanation: "Os dois \"extremos\" são abertos por definição: o axioma fundamental."
+
+  - id: mat33-espacos-topologicos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-espacos-topologicos]
+    statement: "A topologia discreta de X é aquela em que:"
+    options:
+      - { id: a, text: "todo subconjunto de X é aberto" }
+      - { id: c, text: "só ∅ e X são abertos" }
+      - { id: d, text: "nenhum subconjunto é aberto" }
+      - { id: b, text: "apenas os finitos são abertos" }
+    answer: a
+    explanation: "Máximo de abertos: a família potência inteira."
+
+  - id: mat33-espacos-topologicos-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-espacos-topologicos]
+    statement: "A topologia indiscreta (trivial) de X é:"
+    options:
+      - { id: c, text: "só os subconjuntos unitários" }
+      - { id: a, text: "todos os subconjuntos" }
+      - { id: d, text: "{∅, X}" }
+      - { id: b, text: "só os subconjuntos finitos" }
+    answer: d
+    explanation: "Mínimo de abertos: apenas os dois extremos."
+
+  - id: mat33-espacos-topologicos-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat33-espacos-topologicos]
+    statement: "A interseção finita de abertos é sempre aberta."
+    answer: true
+    explanation: "Interseções FINITAS: o axioma não garante o caso infinito."
+
+  - id: mat33-espacos-topologicos-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-espacos-topologicos]
+    statement: "A união ARBITRÁRIA (finita ou infinita) de conjuntos abertos é:"
+    options:
+      - { id: c, text: "nenhuma das anteriores" }
+      - { id: d, text: "nem sempre aberta" }
+      - { id: a, text: "sempre aberta" }
+      - { id: b, text: "sempre fechada" }
+    answer: a
+    explanation: "Uniões não têm limite de cardinalidade no axioma: sempre abertas."
+
+  - id: mat33-espacos-topologicos-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat33-espacos-topologicos]
+    statement: "Quantos conjuntos abertos tem a topologia discreta de um conjunto com 3 elementos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Todos os subsets: 2³ = 8 (a família potência)."
+
+  - id: mat33-espacos-topologicos-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat33-espacos-topologicos]
+    statement: "Na topologia indiscreta, os únicos conjuntos abertos são o vazio e X."
+    answer: true
+    explanation: "Definição mesma: a topologia mais \"pobre\" possível."
+
+  - id: mat33-espacos-topologicos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-espacos-topologicos]
+    statement: "Uma vizinhança de um ponto x é:"
+    options:
+      - { id: d, text: "um conjunto fechado qualquer" }
+      - { id: c, text: "apenas o ponto x" }
+      - { id: b, text: "um subconjunto finito" }
+      - { id: a, text: "qualquer conjunto que contém um aberto que contém x" }
+    answer: a
+    explanation: "A vizinhança \"abraça\" x com espaço: precisa de aberto por dentro."
+
+  - id: mat33-espacos-topologicos-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat33-espacos-topologicos]
+    statement: "Toda métrica induz uma topologia (abertos = uniões de bolas abertas)."
+    answer: true
+    explanation: "Distância gera noções de \"perto\": as bolas são os blocos construtores."
+
+  - id: mat33-conjuntos-abertos-e-fechados-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-conjuntos-abertos-e-fechados]
+    statement: "Um conjunto é FECHADO quando:"
+    options:
+      - { id: c, text: "ele mesmo é aberto" }
+      - { id: a, text: "é finito" }
+      - { id: d, text: "seu complemento é aberto" }
+      - { id: b, text: "contém a origem" }
+    answer: d
+    explanation: "Fechado = \"espelho aberto\": o fora é aberto, o dentro se fecha."
+
+  - id: mat33-conjuntos-abertos-e-fechados-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat33-conjuntos-abertos-e-fechados]
+    statement: "O vazio e o X inteiro são simultaneamente abertos e fechados (clopen)."
+    answer: true
+    explanation: "Complementares um do outro E ambos abertos: os casos-limite."
+
+  - id: mat33-conjuntos-abertos-e-fechados-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat33-conjuntos-abertos-e-fechados]
+    statement: "No espaço real com a topologia usual, o intervalo aberto (0, 1) é:"
+    options:
+      - { id: c, text: "um conjunto fechado" }
+      - { id: a, text: "aberto e fechado" }
+      - { id: d, text: "um conjunto aberto" }
+      - { id: b, text: "nenhum dos dois" }
+    answer: d
+    explanation: "Cada ponto tem \"folga\": bolinhas inteiras cabem dentro."
+
+  - id: mat33-conjuntos-abertos-e-fechados-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat33-conjuntos-abertos-e-fechados]
+    statement: "No espaço real com a topologia usual, o intervalo fechado [0, 1] é:"
+    options:
+      - { id: d, text: "um conjunto fechado" }
+      - { id: a, text: "um conjunto aberto" }
+      - { id: b, text: "aberto e fechado" }
+      - { id: c, text: "um conjunto finito" }
+    answer: d
+    explanation: "Contém todos os seus pontos limite: fecha-se em cima."
+
+  - id: mat33-conjuntos-abertos-e-fechados-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat33-conjuntos-abertos-e-fechados]
+    statement: "A união FINITA de fechados é fechada."
+    answer: true
+    explanation: "Finito fecha; o infinito precisa de cautela (pode abrir)."
+
+  - id: mat33-conjuntos-abertos-e-fechados-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat33-conjuntos-abertos-e-fechados]
+    statement: "A interseção FINITA de abertos é aberta."
+    answer: true
+    explanation: "O axioma da topologia: interseções finitas permanecem abertas."
+
+  - id: mat33-conjuntos-abertos-e-fechados-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-conjuntos-abertos-e-fechados]
+    statement: "O conjunto (0, 1) é fechado na topologia usual de R?"
+    options:
+      - { id: a, text: "Não: conjuntos abertos só existem em R²" }
+      - { id: b, text: "Não: o complemento (−∞, 0] ∪ [1, +∞) não é aberto" }
+      - { id: c, text: "Sim: todo conjunto limitado é fechado" }
+      - { id: d, text: "Sim: é finito" }
+    answer: b
+    explanation: "O complemento contém 0 e 1 sem \"folga\": não é aberto, logo (0,1) não fecha."
+
+  - id: mat33-conjuntos-abertos-e-fechados-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat33-conjuntos-abertos-e-fechados]
+    statement: "Num espaço desconexo, podem existir conjuntos não triviais que são abertos E fechados."
+    answer: true
+    explanation: "Componentes conexas são clopen: o \"descolamento\" cria clopens."
+
+  - id: mat33-conjuntos-abertos-e-fechados-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-conjuntos-abertos-e-fechados]
+    statement: "Num espaço discreto, todo conjunto é:"
+    options:
+      - { id: a, text: "apenas fechado" }
+      - { id: b, text: "fechado e conexo" }
+      - { id: c, text: "apenas aberto" }
+      - { id: d, text: "aberto e fechado" }
+    answer: d
+    explanation: "Topologia discreta: potência inteira de abertos; complementos também."
+
+  - id: mat33-conjuntos-abertos-e-fechados-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat33-conjuntos-abertos-e-fechados]
+    statement: "A interseção ARBITRÁRIA (qualquer quantidade) de fechados é fechada."
+    answer: true
+    explanation: "Por De Morgan: uniões arbitrárias de abertos são abertas, e o complemento acompanha."
+
+  - id: mat33-continuidade-topologica-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-continuidade-topologica]
+    statement: "Topologicamente, f é contínua quando:"
+    options:
+      - { id: d, text: "a imagem de todo aberto é aberta" }
+      - { id: b, text: "f é derivável" }
+      - { id: c, text: "a pré-imagem de todo aberto é aberta" }
+      - { id: a, text: "f é injetora" }
+    answer: c
+    explanation: "Olhar para TRÁS: quem chega em aberto veio de aberto."
+
+  - id: mat33-continuidade-topologica-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat33-continuidade-topologica]
+    statement: "Entre espaços métricos, continuidade no sentido ε-δ implica continuidade topológica."
+    answer: true
+    explanation: "As duas definições coincidem: bolas geram a topologia usual."
+
+  - id: mat33-continuidade-topologica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-continuidade-topologica]
+    statement: "Equivalentemente, f é contínua quando:"
+    options:
+      - { id: b, text: "a imagem de todo fechado é aberta" }
+      - { id: d, text: "a pré-imagem de todo fechado é fechada" }
+      - { id: a, text: "f é constante" }
+      - { id: c, text: "a pré-imagem de todo aberto é fechada" }
+    answer: d
+    explanation: "Complementar de aberto é fechado: as duas formulações se espelham."
+
+  - id: mat33-continuidade-topologica-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat33-continuidade-topologica]
+    statement: "A composição de duas funções contínuas é contínua."
+    answer: true
+    explanation: "Pré-imagens se \"empilham\": composta preserva a continuidade."
+
+  - id: mat33-continuidade-topologica-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-continuidade-topologica]
+    statement: "Um homeomorfismo é:"
+    options:
+      - { id: a, text: "uma aplicação linear" }
+      - { id: d, text: "uma bijeção contínua com inversa contínua" }
+      - { id: b, text: "uma função constante" }
+      - { id: c, text: "qualquer função contínua" }
+    answer: d
+    explanation: "De ida e volta contínua: os espaços são \"topologicamente iguais\"."
+
+  - id: mat33-continuidade-topologica-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat33-continuidade-topologica]
+    statement: "Toda função constante é contínua."
+    answer: true
+    explanation: "Pré-imagens só podem ser ∅ ou X: sempre abertas."
+
+  - id: mat33-continuidade-topologica-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat33-continuidade-topologica]
+    statement: "A aplicação identidade de um espaço em si mesma é:"
+    options:
+      - { id: a, text: "contínua apenas em pontos isolados" }
+      - { id: d, text: "descontínua" }
+      - { id: c, text: "uma bijeção não contínua" }
+      - { id: b, text: "contínua" }
+    answer: b
+    explanation: "Pré-imagem de aberto é ele mesmo: contínua por definição."
+
+  - id: mat33-continuidade-topologica-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat33-continuidade-topologica]
+    statement: "Em espaços métricos, f é contínua se, para toda sequência xₙ → x, tem-se f(xₙ) → f(x)."
+    answer: true
+    explanation: "Caráter sequencial: equivalência clássica com a definição topológica."
+
+  - id: mat33-continuidade-topologica-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-continuidade-topologica]
+    statement: "A função de Dirichlet (vale 1 nos racionais e 0 nos irracionais) é:"
+    options:
+      - { id: c, text: "contínua nos irracionais" }
+      - { id: d, text: "contínua em nenhum ponto" }
+      - { id: a, text: "contínua em todo R" }
+      - { id: b, text: "contínua nos racionais" }
+    answer: d
+    explanation: "Racionais e irracionais se emaranham: toda vizinhança tem \"troca\" de valor."
+
+  - id: mat33-continuidade-topologica-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-continuidade-topologica]
+    statement: "Com vizinhanças, f é contínua em x quando:"
+    options:
+      - { id: a, text: "x é vizinhança de f(x)" }
+      - { id: c, text: "f é injetora" }
+      - { id: b, text: "f(x) é vizinhança de x" }
+      - { id: d, text: "a pré-imagem de toda vizinhança de f(x) é vizinhança de x" }
+    answer: d
+    explanation: "A definição \"vizinhança a vizinhança\": continuidade sem ε-δ."
+
+  - id: mat33-compacidade-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-compacidade]
+    statement: "Um conjunto é COMPACTO quando:"
+    options:
+      - { id: a, text: "é fechado" }
+      - { id: d, text: "é conexo" }
+      - { id: b, text: "é limitado" }
+      - { id: c, text: "toda cobertura por abertos admite subcobertura finita" }
+    answer: c
+    explanation: "Coberturas \"encolhem\" para finitas: compacidade é controle finito."
+
+  - id: mat33-compacidade-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-compacidade]
+    statement: "Pelo teorema de Heine-Borel, em Rⁿ um conjunto é compacto se, e somente se:"
+    options:
+      - { id: a, text: "for aberto" }
+      - { id: d, text: "for conexo" }
+      - { id: c, text: "for fechado e limitado" }
+      - { id: b, text: "for finito" }
+    answer: c
+    explanation: "Em Rⁿ os dois critérios juntos caracterizam: fechado + limitado."
+
+  - id: mat33-compacidade-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat33-compacidade]
+    statement: "O intervalo aberto (0, 1) NÃO é compacto."
+    answer: true
+    explanation: "Limitado mas não fechado: falta \"pegar\" os extremos."
+
+  - id: mat33-compacidade-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat33-compacidade]
+    statement: "O intervalo fechado [0, 1] é compacto."
+    answer: true
+    explanation: "Fechado e limitado: Heine-Borel aprova."
+
+  - id: mat33-compacidade-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-compacidade]
+    statement: "A imagem de um conjunto compacto por função contínua é:"
+    options:
+      - { id: d, text: "compacta" }
+      - { id: c, text: "finita" }
+      - { id: b, text: "conexa necessariamente" }
+      - { id: a, text: "aberta" }
+    answer: d
+    explanation: "Continuidade \"transporta\" compacidade: imagem compacta."
+
+  - id: mat33-compacidade-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat33-compacidade]
+    statement: "Todo subconjunto fechado de um compacto é compacto."
+    answer: true
+    explanation: "Fechar dentro de compacto mantém o controle: subconjuntos herdam."
+
+  - id: mat33-compacidade-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-compacidade]
+    statement: "Em espaços métricos, compacidade equivale a:"
+    options:
+      - { id: d, text: "limitação apenas" }
+      - { id: c, text: "conexidade" }
+      - { id: a, text: "fechamento apenas" }
+      - { id: b, text: "compacidade sequencial (toda sequência tem subssequência convergente)" }
+    answer: b
+    explanation: "Bolas de Lebesgue e Bolzano-Weierstrass: as noções se confundem em métricos."
+
+  - id: mat33-compacidade-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat33-compacidade]
+    statement: "O conjunto dos números naturais N, em R, é fechado mas não compacto."
+    answer: true
+    explanation: "Fechado (sem pontos de acumulação) mas ilimitado: Heine-Borel veta."
+
+  - id: mat33-compacidade-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-compacidade]
+    statement: "O teorema do valor extremo (função contínua atinge máximo e mínimo) decorre de:"
+    options:
+      - { id: c, text: "conexidade do domínio" }
+      - { id: d, text: "derivabilidade" }
+      - { id: a, text: "compacidade do domínio" }
+      - { id: b, text: "injetividade" }
+    answer: a
+    explanation: "Compacto + contínua = imagem compacta em R: fechado e limitado, logo tem sup e ínfimo atingidos."
+
+  - id: mat33-compacidade-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat33-compacidade]
+    statement: "Todo conjunto finito é compacto."
+    answer: true
+    explanation: "Coberturas finitas já são finitas: o axioma se satisfaz sozinho."
+
+  - id: mat33-conexidade-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-conexidade]
+    statement: "Um espaço é CONEXO quando:"
+    options:
+      - { id: d, text: "é finito" }
+      - { id: b, text: "não pode ser escrito como união de dois abertos disjuntos e não vazios" }
+      - { id: a, text: "tem um ponto isolado" }
+      - { id: c, text: "é compacto" }
+    answer: b
+    explanation: "Conexo = \"num pedaço\": sem corte em duas metades abertas."
+
+  - id: mat33-conexidade-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat33-conexidade]
+    statement: "A reta real R é conexa."
+    answer: true
+    explanation: "Sem \"cortes\": qualquer divisão exigiria abrir um buraco."
+
+  - id: mat33-conexidade-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-conexidade]
+    statement: "O espaço R sem um ponto (por exemplo, sem o zero) é:"
+    options:
+      - { id: b, text: "desconexo" }
+      - { id: a, text: "conexo" }
+      - { id: c, text: "compacto" }
+      - { id: d, text: "finito" }
+    answer: b
+    explanation: "O buraco separa os dois lados: dois abertos disjuntos."
+
+  - id: mat33-conexidade-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat33-conexidade]
+    statement: "A imagem contínua de um conjunto conexo é conexa."
+    answer: true
+    explanation: "Continuidade não \"quebra\" pedaços: conexidade viaja."
+
+  - id: mat33-conexidade-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-conexidade]
+    statement: "Os conjuntos conexos de R são exatamente:"
+    options:
+      - { id: c, text: "os pontos" }
+      - { id: b, text: "os fechados" }
+      - { id: d, text: "os intervalos" }
+      - { id: a, text: "os finitos" }
+    answer: d
+    explanation: "Intervalos (abertos, fechados, meias-retas e R): o catálogo completo."
+
+  - id: mat33-conexidade-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat33-conexidade]
+    statement: "A união de conjuntos conexos com ponto comum é conexa."
+    answer: true
+    explanation: "Colados num ponto: um só pedaço continuado."
+
+  - id: mat33-conexidade-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-conexidade]
+    statement: "Conexidade por caminhos implica:"
+    options:
+      - { id: b, text: "discreção" }
+      - { id: c, text: "metrizabilidade" }
+      - { id: a, text: "conexidade" }
+      - { id: d, text: "compacidade" }
+    answer: a
+    explanation: "Caminho é \"conexidade com trajeto\": mais forte, implica a fraca."
+
+  - id: mat33-conexidade-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat33-conexidade]
+    statement: "Conexidade implica conexidade por caminhos em todo espaço."
+    answer: false
+    explanation: "Contraexemplo: a curva seno do topólogo — conexa, mas sem caminho até o \"pico\"."
+
+  - id: mat33-conexidade-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-conexidade]
+    statement: "As componentes conexas de um espaço são:"
+    options:
+      - { id: d, text: "os maiores subconjuntos conexos (maximais)" }
+      - { id: b, text: "os conjuntos abertos" }
+      - { id: a, text: "os pontos isolados" }
+      - { id: c, text: "as bolas" }
+    answer: d
+    explanation: "Cada componente é um \"pedaço maximal\": não cabe em outro maior."
+
+  - id: mat33-conexidade-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat33-conexidade]
+    statement: "Um espaço discreto com dois ou mais pontos é desconexo."
+    answer: true
+    explanation: "Cada ponto é aberto: singletons disjuntos formam o corte explícito."
+
+  - id: mat33-homeomorfismos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-homeomorfismos]
+    statement: "Dois espaços são HOMEOMORFOS quando:"
+    options:
+      - { id: c, text: "têm o mesmo número de pontos" }
+      - { id: d, text: "são ambos compactos" }
+      - { id: a, text: "existe uma bijeção contínua entre eles com inversa contínua" }
+      - { id: b, text: "um é subconjunto do outro" }
+    answer: a
+    explanation: "Deformações contínuas sem rasgo nem colagem: equivalência topológica."
+
+  - id: mat33-homeomorfismos-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat33-homeomorfismos]
+    statement: "A relação \"ser homeomorfo a\" é uma relação de equivalência."
+    answer: true
+    explanation: "Reflexiva, simétrica e transitiva: identidades e composições fecham."
+
+  - id: mat33-homeomorfismos-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat33-homeomorfismos]
+    statement: "A piada topológica clássica diz que uma xícara de café e um toro (rosca) são:"
+    options:
+      - { id: a, text: "desconexos" }
+      - { id: b, text: "homeomorfos (um furo cada)" }
+      - { id: d, text: "compactos diferentes" }
+      - { id: c, text: "a mesma figura plana" }
+    answer: b
+    explanation: "Massa maleável: o cabo é o furo — a topologia ignora o \"café\"."
+
+  - id: mat33-homeomorfismos-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat33-homeomorfismos]
+    statement: "Espaços homeomorfos compartilham todas as propriedades topológicas."
+    answer: true
+    explanation: "Invariantes topológicos: homeomorfismo os preserva todos."
+
+  - id: mat33-homeomorfismos-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-homeomorfismos]
+    statement: "A propriedade \"ser conexo\" é:"
+    options:
+      - { id: a, text: "um invariante topológico" }
+      - { id: d, text: "uma propriedade métrica" }
+      - { id: b, text: "uma propriedade algébrica" }
+      - { id: c, text: "dependente da métrica" }
+    answer: a
+    explanation: "Homeomorfos têm a mesma conexão: invariante puro."
+
+  - id: mat33-homeomorfismos-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat33-homeomorfismos]
+    statement: "O intervalo fechado [0, 1] NÃO é homeomorfo à reta R."
+    answer: true
+    explanation: "Compacto versus não compacto: tirar o ponto médio desconecta [0,1], não R."
+
+  - id: mat33-homeomorfismos-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-homeomorfismos]
+    statement: "A propriedade \"ser compacto\" é:"
+    options:
+      - { id: d, text: "preservada apenas por isometrias" }
+      - { id: a, text: "dependente do embedding" }
+      - { id: c, text: "um invariante topológico" }
+      - { id: b, text: "uma propriedade de métrica" }
+    answer: c
+    explanation: "Coberturas finitas são puramente topológicas: o invariante vale."
+
+  - id: mat33-homeomorfismos-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat33-homeomorfismos]
+    statement: "O intervalo aberto (0, 1) é homeomorfo à reta R."
+    answer: true
+    explanation: "Funções como a tangente esticam o aberto até o infinito: bijeção contínua."
+
+  - id: mat33-homeomorfismos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-homeomorfismos]
+    statement: "Propriedades topológicas são aquelas:"
+    options:
+      - { id: c, text: "que valem só em Rⁿ" }
+      - { id: d, text: "preservadas por homeomorfismos" }
+      - { id: a, text: "que dependem de distância" }
+      - { id: b, text: "preservadas por rotações apenas" }
+    answer: d
+    explanation: "A definição viva de \"topológica\": sobrevive à deformação contínua."
+
+  - id: mat33-homeomorfismos-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat33-homeomorfismos]
+    statement: "Um quadrado (contorno ou disco) é homeomorfo a um disco."
+    answer: true
+    explanation: "Deformar cantos e bordas num disco: possível sem rasgos."
+
+  - id: mat33-topologia-algebrica-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-topologia-algebrica]
+    statement: "A topologia algébrica associa a cada espaço:"
+    options:
+      - { id: c, text: "gráficos de função" }
+      - { id: d, text: "somente coordenadas" }
+      - { id: b, text: "invariantes algébricos (grupos) que o classificam" }
+      - { id: a, text: "apenas métricas" }
+    answer: b
+    explanation: "Grupos \"escutam\" a forma: álgebra como instrumento de topologia."
+
+  - id: mat33-topologia-algebrica-g02
+    type: true_false
+    difficulty: hard
+    skills: [mat33-topologia-algebrica]
+    statement: "Equivalência por homotopia é mais fraca que equivalência por homeomorfismo."
+    answer: true
+    explanation: "Homotopia \"encolhe/expande\": todo homeomorfismo é equivalência de homotopia."
+
+  - id: mat33-topologia-algebrica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-topologia-algebrica]
+    statement: "Espaços equivalentes por homotopia têm:"
+    options:
+      - { id: c, text: "os mesmos invariantes algébricos (homologia, grupo fundamental)" }
+      - { id: a, text: "a mesma métrica" }
+      - { id: d, text: "o mesmo número de pontos" }
+      - { id: b, text: "a mesma dimensão euclidiana" }
+    answer: c
+    explanation: "Os invariantes \"atravessam\" a homotopia: grupos iguais."
+
+  - id: mat33-topologia-algebrica-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat33-topologia-algebrica]
+    statement: "O grupo fundamental é um invariante topológico."
+    answer: true
+    explanation: "Homeomorfos têm grupos fundamentalmente isomorfos: invariante clássico."
+
+  - id: mat33-topologia-algebrica-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-topologia-algebrica]
+    statement: "Os grupos de homologia de um espaço contam:"
+    options:
+      - { id: b, text: "\"buracos\" de várias dimensões" }
+      - { id: c, text: "apenas vértices" }
+      - { id: a, text: "somente componentes" }
+      - { id: d, text: "apenas arestas" }
+    answer: b
+    explanation: "H₀ pedaços, H₁ laços, H₂ cavidades: a contagem de buracos por dimensão."
+
+  - id: mat33-topologia-algebrica-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat33-topologia-algebrica]
+    statement: "A homologia é invariante de homotopia."
+    answer: true
+    explanation: "Grupos de homologia \"ignoram\" distorções contínuas: homotopia-invariante."
+
+  - id: mat33-topologia-algebrica-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-topologia-algebrica]
+    statement: "Uma retração por deformação generalize a ideia de:"
+    options:
+      - { id: d, text: "perfurar o espaço" }
+      - { id: c, text: "colorir o espaço" }
+      - { id: a, text: "dobrar o espaço" }
+      - { id: b, text: "\"encolher\" o espaço até um subespaço, mantendo esse subespaço fixo" }
+    answer: b
+    explanation: "O espaço \"escoa\" até o subespaço: mesmo tipo homotópico."
+
+  - id: mat33-topologia-algebrica-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat33-topologia-algebrica]
+    statement: "Espaços contráteis têm todos os grupos de homotopia triviais."
+    answer: true
+    explanation: "Dá para encolher a ponto: laços e esferas \"desincham\"."
+
+  - id: mat33-topologia-algebrica-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-topologia-algebrica]
+    statement: "O objetivo da topologia algébrica é:"
+    options:
+      - { id: d, text: "distinguir espaços usando ferramentas da álgebra" }
+      - { id: b, text: "classificar números primos" }
+      - { id: a, text: "calcular integrais" }
+      - { id: c, text: "resolver equações diferenciais" }
+    answer: d
+    explanation: "Traduzir \"forma\" em \"grupo\": álgebra responde perguntas de topologia."
+
+  - id: mat33-topologia-algebrica-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat33-topologia-algebrica]
+    statement: "A homologia é functorial: mapas contínuos induzem homomorfismos entre grupos."
+    answer: true
+    explanation: "Mapas viram homomorfismos: a estrutura algébrica acompanha a topologia."
+
+  - id: mat33-grupo-fundamental-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-grupo-fundamental]
+    statement: "O grupo fundamental π₁(X, x) é formado por:"
+    options:
+      - { id: c, text: "classes de homotopia de laços em X com origem x" }
+      - { id: b, text: "subconjuntos abertos" }
+      - { id: d, text: "pontos de X" }
+      - { id: a, text: "funções contínuas" }
+    answer: c
+    explanation: "Laços \"contados\" por homotopia: enrolações e voltas."
+
+  - id: mat33-grupo-fundamental-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-grupo-fundamental]
+    statement: "O grupo fundamental do círculo S¹ é:"
+    options:
+      - { id: b, text: "Z × Z" }
+      - { id: c, text: "finito com 2 elementos" }
+      - { id: a, text: "Z (os inteiros, pelo número de voltas)" }
+      - { id: d, text: "trivial" }
+    answer: a
+    explanation: "Cada volta inteira é uma classe: π₁(S¹) = Z."
+
+  - id: mat33-grupo-fundamental-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat33-grupo-fundamental]
+    statement: "O grupo fundamental de R (ou de qualquer conjunto convexo) é trivial."
+    answer: true
+    explanation: "Sem buracos: todo laço encolhe a ponto."
+
+  - id: mat33-grupo-fundamental-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-grupo-fundamental]
+    statement: "Um espaço com grupo fundamental trivial é chamado:"
+    options:
+      - { id: b, text: "simplesmente conexo" }
+      - { id: a, text: "compacto" }
+      - { id: d, text: "conexo" }
+      - { id: c, text: "contrátil sempre" }
+    answer: b
+    explanation: "Todos os laços encolhem a ponto: a conexão é \"simples\" na linguagem dos laços."
+
+  - id: mat33-grupo-fundamental-g05
+    type: true_false
+    difficulty: hard
+    skills: [mat33-grupo-fundamental]
+    statement: "O grupo fundamental do toro é Z × Z."
+    answer: true
+    explanation: "Duas voltas independentes (meridiana e longitudal): produto direto."
+
+  - id: mat33-grupo-fundamental-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-grupo-fundamental]
+    statement: "Em espaços conexos por caminhos, o grupo fundamental não depende (a menos de isomorfismo) da:"
+    options:
+      - { id: c, text: "escolha do espaço" }
+      - { id: a, text: "escolha da métrica" }
+      - { id: d, text: "escolha do ponto-base" }
+      - { id: b, text: "escolha do laço" }
+    answer: d
+    explanation: "Mudar o ponto-base \"transporta\" o grupo: isomorfia garantida."
+
+  - id: mat33-grupo-fundamental-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat33-grupo-fundamental]
+    statement: "O grupo fundamental da esfera S² é trivial."
+    answer: true
+    explanation: "Toda laço na esfera encolhe: só a \"casca\" sem buraco 1D."
+
+  - id: mat33-grupo-fundamental-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-grupo-fundamental]
+    statement: "O número de voltas (winding number) de um laço no plano em torno de um ponto classify:"
+    options:
+      - { id: a, text: "os pontos do plano" }
+      - { id: d, text: "as retas do plano" }
+      - { id: c, text: "as classes de homotopia de laços no plano sem aquele ponto" }
+      - { id: b, text: "os ângulos do plano" }
+    answer: c
+    explanation: "Voltar 2 vezes ≠ voltar 1 vez: o inteiro classifica o laço."
+
+  - id: mat33-grupo-fundamental-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat33-grupo-fundamental]
+    statement: "O grupo fundamental é um funtor da categoria de espaços ponteados para a categoria de grupos."
+    answer: true
+    explanation: "Mapas pontoados induzem homomorfismos: functorialidade clássica."
+
+  - id: mat33-grupo-fundamental-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-grupo-fundamental]
+    statement: "O teorema de Seifert-van Kampen calcula:"
+    options:
+      - { id: b, text: "a homologia de esferas" }
+      - { id: d, text: "o número de componentes" }
+      - { id: c, text: "o grupo fundamental de uma união a partir dos grupos das partes" }
+      - { id: a, text: "a dimensão de variedades" }
+    answer: c
+    explanation: "Laços \"quebram\" nas partes: os grupos se fundem por amalgamação."
+
+  - id: mat33-homologia-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-homologia]
+    statement: "Os grupos de homologia Hₙ de um espaço medem:"
+    options:
+      - { id: d, text: "apenas o número de vértices" }
+      - { id: a, text: "a curvatura" }
+      - { id: b, text: "\"buracos\" de dimensão n" }
+      - { id: c, text: "a métrica" }
+    answer: b
+    explanation: "Cadeias e ciclos: homologia conta cavidades por dimensão."
+
+  - id: mat33-homologia-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-homologia]
+    statement: "O primeiro número de Betti b₁ conta:"
+    options:
+      - { id: a, text: "componentes conexas" }
+      - { id: b, text: "\"buracos\" unidimensionais (laços independentes)" }
+      - { id: d, text: "pontos isolados" }
+      - { id: c, text: "cavidades tridimensionais" }
+    answer: b
+    explanation: "Laços que não encolhem: b₁ é o \"contador de alças\"."
+
+  - id: mat33-homologia-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat33-homologia]
+    statement: "O grupo de homologia H₀ conta as componentes conexas."
+    answer: true
+    explanation: "Zero dimensão = pedaços: H₀ \"enumera\" os componentes."
+
+  - id: mat33-homologia-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-homologia]
+    statement: "O círculo S¹ tem b₀ = 1 e b₁ igual a:"
+    options:
+      - { id: d, text: "3" }
+      - { id: c, text: "1" }
+      - { id: b, text: "2" }
+      - { id: a, text: "0" }
+    answer: c
+    explanation: "Um laço gerador: π₁ = Z e b₁ = 1."
+
+  - id: mat33-homologia-g05
+    type: true_false
+    difficulty: hard
+    skills: [mat33-homologia]
+    statement: "O toro tem b₁ = 2."
+    answer: true
+    explanation: "Meridiana e longitudal: dois laços independentes."
+
+  - id: mat33-homologia-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-homologia]
+    statement: "A esfera S² tem b₁ igual a:"
+    options:
+      - { id: d, text: "3" }
+      - { id: a, text: "0" }
+      - { id: b, text: "2" }
+      - { id: c, text: "1" }
+    answer: a
+    explanation: "Sem laços essenciais em \"casca\": todo ciclo encolhe pela superfície."
+
+  - id: mat33-homologia-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat33-homologia]
+    statement: "A homologia é, em geral, mais fácil de calcular que o grupo fundamental."
+    answer: true
+    explanation: "Grupos abelianos e funtoriais: a máquina de contadores funciona."
+
+  - id: mat33-homologia-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-homologia]
+    statement: "O n-ésimo número de Betti (com coeficientes racionais) é:"
+    options:
+      - { id: c, text: "a ordem de Hₙ" }
+      - { id: a, text: "o posto (rank) do grupo Hₙ" }
+      - { id: b, text: "o número de componentes" }
+      - { id: d, text: "a dimensão da métrica" }
+    answer: a
+    explanation: "Posto livre: quanto de \"buraco livre\" existe na dimensão n."
+
+  - id: mat33-homologia-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat33-homologia]
+    statement: "Espaços homeomorfos têm grupos de homologia isomorfos."
+    answer: true
+    explanation: "Invariante topológico puro: homeomorfismo induce isomorfismo."
+
+  - id: mat33-homologia-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-homologia]
+    statement: "A característica de Euler via homologia é:"
+    options:
+      - { id: d, text: "o produto dos Betti" }
+      - { id: b, text: "a soma dos Betti" }
+      - { id: c, text: "a soma alternada dos números de Betti" }
+      - { id: a, text: "o maior Betti" }
+    answer: c
+    explanation: "χ = b₀ − b₁ + b₂ − ...: a soma alternada dos Betti unifica a fórmula."
+
+  - id: mat33-variedades-topologicas-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-variedades-topologicas]
+    statement: "Uma variedade (manifold) topológica de dimensão n é:"
+    options:
+      - { id: c, text: "um subespaço de Rⁿ" }
+      - { id: a, text: "um poliedro" }
+      - { id: b, text: "um espaço compacto" }
+      - { id: d, text: "um espaço que localmente se parece com Rⁿ" }
+    answer: d
+    explanation: "Lupa em qualquer ponto: a \"vizinhança\" é um pedaço de Rⁿ."
+
+  - id: mat33-variedades-topologicas-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat33-variedades-topologicas]
+    statement: "A esfera S² é uma variedade 2-dimensional."
+    answer: true
+    explanation: "Cada ponto tem vizinhança parecido com um disco: variedade 2D."
+
+  - id: mat33-variedades-topologicas-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-variedades-topologicas]
+    statement: "O toro é uma variedade de dimensão:"
+    options:
+      - { id: b, text: "1" }
+      - { id: c, text: "4" }
+      - { id: d, text: "2" }
+      - { id: a, text: "3" }
+    answer: d
+    explanation: "Superfície de \"rosca\": localmente um disco em cada ponto."
+
+  - id: mat33-variedades-topologicas-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat33-variedades-topologicas]
+    statement: "Variedades são, por definição, localmente euclidianas."
+    answer: true
+    explanation: "O axioma fundador: carta local ≅ aberto de Rⁿ."
+
+  - id: mat33-variedades-topologicas-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat33-variedades-topologicas]
+    statement: "A dimensão de uma variedade é:"
+    options:
+      - { id: d, text: "dependente da carta" }
+      - { id: c, text: "sempre igual a 1" }
+      - { id: b, text: "indeterminada" }
+      - { id: a, text: "bem definida (invariante)" }
+    answer: a
+    explanation: "Cartas se sobrepondo consistentemente: n é o mesmo em todo lugar."
+
+  - id: mat33-variedades-topologicas-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat33-variedades-topologicas]
+    statement: "O Rⁿ mesmo é uma variedade n-dimensional."
+    answer: true
+    explanation: "O exemplo-modelo: identidade como carta global."
+
+  - id: mat33-variedades-topologicas-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-variedades-topologicas]
+    statement: "Uma carta (chart) de uma variedade é:"
+    options:
+      - { id: c, text: "uma função contínua qualquer" }
+      - { id: b, text: "um ponto especial" }
+      - { id: a, text: "uma métrica da variedade" }
+      - { id: d, text: "um homeomorfismo de um aberto da variedade para um aberto de Rⁿ" }
+    answer: d
+    explanation: "A \"coordenada local\": tradutor entre variedade e espaço plano."
+
+  - id: mat33-variedades-topologicas-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat33-variedades-topologicas]
+    statement: "Um atlas é uma coleção de cartas cujos domínios cobrem a variedade."
+    answer: true
+    explanation: "Várias cartas se completam: o atlas \"veste\" a variedade inteira."
+
+  - id: mat33-variedades-topologicas-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat33-variedades-topologicas]
+    statement: "A faixa de Möbius é:"
+    options:
+      - { id: b, text: "um poliedro" }
+      - { id: c, text: "um espaço desconexo" }
+      - { id: d, text: "uma variedade 2-dimensional com bordo, não orientável" }
+      - { id: a, text: "uma variedade fechada" }
+    answer: d
+    explanation: "Uma face só: girar 180° e voltar \"do outro lado\" — não orientável."
+
+  - id: mat33-variedades-topologicas-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat33-variedades-topologicas]
+    statement: "Na definição padrão de variedade, exige-se também Hausdorff e numerável por base."
+    answer: true
+    explanation: "Convenções que evitam \"variedades patológicas\": separação e contabilidade."

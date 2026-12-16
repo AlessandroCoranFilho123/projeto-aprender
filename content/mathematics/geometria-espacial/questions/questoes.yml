@@ -1,0 +1,1062 @@
+questions:
+  - id: mat13-solidos-geometricos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat13-solidos-geometricos]
+    statement: "Um cubo possui:"
+    options:
+      - { id: d, text: "uma face curva" }
+      - { id: a, text: "4 faces triangulares" }
+      - { id: c, text: "8 faces retangulares" }
+      - { id: b, text: "6 faces quadradas iguais" }
+    answer: b
+    explanation: "Seis quadrados congruentes, doze arestas e oito vértices: o sólido mais simétrico."
+
+  - id: mat13-solidos-geometricos-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat13-solidos-geometricos]
+    statement: "Quantas faces tem um prisma triangular? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "2 bases triangulares + 3 faces laterais retangulares = 5."
+
+  - id: mat13-solidos-geometricos-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat13-solidos-geometricos]
+    statement: "Um cilindro é formado por:"
+    options:
+      - { id: a, text: "duas bases circulares e uma superfície curva lateral" }
+      - { id: c, text: "seis faces retangulares" }
+      - { id: d, text: "uma base e um vértice" }
+      - { id: b, text: "quatro faces triangulares" }
+    answer: a
+    explanation: "Rolos e latas: o \"perfil\" é o círculo girado."
+
+  - id: mat13-solidos-geometricos-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat13-solidos-geometricos]
+    statement: "Uma esfera não possui faces, arestas ou vértices no sentido poliédrico."
+    answer: true
+    explanation: "Superfície curva lisa: sem quinas nem linhas retas."
+
+  - id: mat13-solidos-geometricos-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat13-solidos-geometricos]
+    statement: "Quantos vértices tem uma pirâmide de base quadrada? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "4 da base + 1 do ápice = 5 vértices."
+
+  - id: mat13-solidos-geometricos-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat13-solidos-geometricos]
+    statement: "Um cone possui:"
+    options:
+      - { id: c, text: "uma base quadrada" }
+      - { id: a, text: "duas bases circulares" }
+      - { id: d, text: "uma base circular e um vértice (ápice)" }
+      - { id: b, text: "seis faces" }
+    answer: d
+    explanation: "Chapéus e sorvetes: a base redonda converge ao ápice."
+
+  - id: mat13-solidos-geometricos-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat13-solidos-geometricos]
+    statement: "Quantas arestas tem um cubo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "4 da base + 4 do topo + 4 verticais = 12."
+
+  - id: mat13-solidos-geometricos-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat13-solidos-geometricos]
+    statement: "Um prisma é nomeado pelo polígono de sua base (prisma triangular, hexagonal etc.)."
+    answer: true
+    explanation: "O nome descreve a base: prisma hexagonal tem base hexagonal."
+
+  - id: mat13-solidos-geometricos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-solidos-geometricos]
+    statement: "Dentre os sólidos abaixo, qual é um POLIEDRO (só faces planas)?"
+    options:
+      - { id: c, text: "a esfera" }
+      - { id: d, text: "o cone" }
+      - { id: a, text: "o tetraedro" }
+      - { id: b, text: "o cilindro" }
+    answer: a
+    explanation: "Poliedro = faces planas: o tetraedro (4 triângulos) qualifica; os outros têm superfícies curvas."
+
+  - id: mat13-solidos-geometricos-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat13-solidos-geometricos]
+    statement: "Quantas faces tem um paralelepípedo reto (caixa)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Caixas têm 6 faces retangulares: em pares opostos iguais."
+
+  - id: mat13-elementos-dos-solidos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-elementos-dos-solidos]
+    statement: "Num poliedro, as arestas são:"
+    options:
+      - { id: d, text: "as superfícies planas" }
+      - { id: c, text: "os pontos onde as faces se tocam" }
+      - { id: b, text: "as diagonais internas" }
+      - { id: a, text: "os segmentos onde duas faces se encontram" }
+    answer: a
+    explanation: "Aresta = \"dobra\" entre duas faces: o segmento de encontro."
+
+  - id: mat13-elementos-dos-solidos-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat13-elementos-dos-solidos]
+    statement: "Num cubo, V = 8, A = 12 e F = 6. Quanto vale V + F − A? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "8 + 6 − 12 = 2: a fórmula de Euler em ação."
+
+  - id: mat13-elementos-dos-solidos-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat13-elementos-dos-solidos]
+    statement: "Um vértice é o ponto onde se encontram as arestas de um poliedro."
+    answer: true
+    explanation: "O \"canto\" do sólido: quina de três ou mais faces."
+
+  - id: mat13-elementos-dos-solidos-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat13-elementos-dos-solidos]
+    statement: "Um octaedro tem 8 faces e 12 arestas. Quantos vértices tem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Euler: V = 2 + A − F = 2 + 12 − 8 = 6."
+
+  - id: mat13-elementos-dos-solidos-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-elementos-dos-solidos]
+    statement: "A diagonal de um sólido liga:"
+    options:
+      - { id: c, text: "dois vértices de uma mesma face" }
+      - { id: a, text: "duas faces opostas" }
+      - { id: d, text: "dois vértices que não estão na mesma face" }
+      - { id: b, text: "o centro às arestas" }
+    answer: d
+    explanation: "Diagonal interna \"atravessa\" o sólido: fora de cada face."
+
+  - id: mat13-elementos-dos-solidos-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat13-elementos-dos-solidos]
+    statement: "Uma pirâmide quadrada tem F = 5 e V = 5. Quantas arestas ela tem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Euler: A = V + F − 2 = 5 + 5 − 2 = 8."
+
+  - id: mat13-elementos-dos-solidos-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat13-elementos-dos-solidos]
+    statement: "O tetraedro tem 4 faces, 6 arestas e 4 vértices."
+    answer: true
+    explanation: "O poliedro mais simples: 4 + 4 − 6 = 2 (Euler confere)."
+
+  - id: mat13-elementos-dos-solidos-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat13-elementos-dos-solidos]
+    statement: "Quantas faces tem um prisma hexagonal? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "2 bases hexagonais + 6 laterais = 8 faces."
+
+  - id: mat13-elementos-dos-solidos-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat13-elementos-dos-solidos]
+    statement: "Um ângulo diedro é o ângulo entre:"
+    options:
+      - { id: c, text: "duas arestas qualquer" }
+      - { id: a, text: "uma face e uma diagonal" }
+      - { id: d, text: "duas faces consecutivas do poliedro" }
+      - { id: b, text: "três vértices" }
+    answer: d
+    explanation: "A \"dobradica\" entre faces vizinhas: o diedro mede sua abertura."
+
+  - id: mat13-elementos-dos-solidos-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat13-elementos-dos-solidos]
+    statement: "Num octaedro, V = 6, F = 8 e A = 12. Quanto vale V + F − A? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "6 + 8 − 12 = 2: Euler de novo, em outro poliedro."
+
+  - id: mat13-volume-de-solidos-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat13-volume-de-solidos]
+    statement: "Qual é o volume de um cubo de aresta 6? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 216
+    explanation: "V = a³ = 6 × 6 × 6 = 216."
+
+  - id: mat13-volume-de-solidos-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat13-volume-de-solidos]
+    statement: "Qual é o volume de uma caixa de dimensões 2, 3 e 4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "V = 2 × 3 × 4 = 24 (produto das três dimensões)."
+
+  - id: mat13-volume-de-solidos-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat13-volume-de-solidos]
+    statement: "O volume de um prisma é dado por:"
+    options:
+      - { id: d, text: "área da base vezes a altura" }
+      - { id: a, text: "perímetro da base vezes a altura" }
+      - { id: b, text: "um terço da base pela altura" }
+      - { id: c, text: "a soma das faces" }
+    answer: d
+    explanation: "Prismas \"empilham\" a base: volume = base × altura."
+
+  - id: mat13-volume-de-solidos-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat13-volume-de-solidos]
+    statement: "Um prisma tem base de área 6 e altura 5. Qual é o volume? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "V = base × altura = 6 × 5 = 30."
+
+  - id: mat13-volume-de-solidos-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat13-volume-de-solidos]
+    statement: "Uma pirâmide tem base quadrada de lado 3 e altura 4. Qual é o volume? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "V = (1/3) × 9 × 4 = 12."
+
+  - id: mat13-volume-de-solidos-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-volume-de-solidos]
+    statement: "O volume de uma esfera de raio r é:"
+    options:
+      - { id: a, text: "(4/3)πr²" }
+      - { id: b, text: "(4/3)πr³" }
+      - { id: c, text: "πr²" }
+      - { id: d, text: "2πr³" }
+    answer: b
+    explanation: "A fórmula de Arquimedes: o \"quatro terços\" do cilindro circunscrito."
+
+  - id: mat13-volume-de-solidos-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat13-volume-de-solidos]
+    statement: "Qual é o volume de um cubo de aresta 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 125
+    explanation: "V = 5 × 5 × 5 = 125."
+
+  - id: mat13-volume-de-solidos-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat13-volume-de-solidos]
+    statement: "Dobrar a aresta de um cubo multiplica seu volume por 8."
+    answer: true
+    explanation: "(2a)³ = 8a³: volume escala ao CUBO da aresta."
+
+  - id: mat13-volume-de-solidos-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat13-volume-de-solidos]
+    statement: "Uma caixa tem volume 60 e área da base 12. Qual é a altura? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "h = V ÷ base = 60 ÷ 12 = 5."
+
+  - id: mat13-volume-de-solidos-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-volume-de-solidos]
+    statement: "O volume de uma pirâmide é:"
+    options:
+      - { id: a, text: "o dobro do prisma" }
+      - { id: b, text: "um quarto do prisma" }
+      - { id: c, text: "igual ao do prisma de mesma base e altura" }
+      - { id: d, text: "um terço do volume do prisma de mesma base e altura" }
+    answer: d
+    explanation: "Três pirâmides enchem um prisma: o fator 1/3 é clássico."
+
+  - id: mat13-area-superficial-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat13-area-superficial]
+    statement: "Qual é a área total de um cubo de aresta 4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 96
+    explanation: "6 faces × (4 × 4) = 96."
+
+  - id: mat13-area-superficial-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat13-area-superficial]
+    statement: "A área total de um cubo é:"
+    options:
+      - { id: d, text: "4 vezes a área de uma face" }
+      - { id: b, text: "a área de uma face" }
+      - { id: c, text: "6 vezes a área de uma face" }
+      - { id: a, text: "12 vezes a aresta" }
+    answer: c
+    explanation: "Seis quadrados congruentes: 6a²."
+
+  - id: mat13-area-superficial-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat13-area-superficial]
+    statement: "Qual é a área total de uma caixa de dimensões 2, 3 e 4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 52
+    explanation: "2 × (6 + 8 + 12) = 2 × 26 = 52."
+
+  - id: mat13-area-superficial-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat13-area-superficial]
+    statement: "Qual é a área total de um cubo de aresta 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "6 faces × 2² = 6 × 4 = 24."
+
+  - id: mat13-area-superficial-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-area-superficial]
+    statement: "A área lateral de um cilindro de raio r e altura h é:"
+    options:
+      - { id: b, text: "2πr²h" }
+      - { id: d, text: "2πrh" }
+      - { id: a, text: "πrh" }
+      - { id: c, text: "πr²h" }
+    answer: d
+    explanation: "A \"etiqueta\" enrolada: perímetro da base (2πr) vezes a altura."
+
+  - id: mat13-area-superficial-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat13-area-superficial]
+    statement: "Um prisma reto de base quadrada de lado 3 e altura 5. Qual é a área lateral? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "4 faces de 3 × 5 = 60."
+
+  - id: mat13-area-superficial-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat13-area-superficial]
+    statement: "Área de superfície é medida em unidades quadradas (cm², m² etc.)."
+    answer: true
+    explanation: "Cobertura de faces: cada face contribui com sua área."
+
+  - id: mat13-area-superficial-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat13-area-superficial]
+    statement: "Qual é a área total de um cubo de aresta 1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "6 faces × 1² = 6 unidades de área."
+
+  - id: mat13-area-superficial-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-area-superficial]
+    statement: "A área TOTAL de um cone é:"
+    options:
+      - { id: a, text: "o dobro da lateral" }
+      - { id: d, text: "área lateral mais a área da base" }
+      - { id: b, text: "a área da base apenas" }
+      - { id: c, text: "só a área lateral" }
+    answer: d
+    explanation: "Total = tudo que se vê: superfície lateral + disco da base."
+
+  - id: mat13-area-superficial-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat13-area-superficial]
+    statement: "Qual é a área total de uma caixa de dimensões 1, 1 e 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "2 × (1 + 2 + 2) = 10."
+
+  - id: mat13-planificacao-de-solidos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat13-planificacao-de-solidos]
+    statement: "A planificação (desenvolvimento) de um sólido é:"
+    options:
+      - { id: a, text: "o corte longitudinal" }
+      - { id: d, text: "a sombra do sólido" }
+      - { id: c, text: "a planta baixa" }
+      - { id: b, text: "a representação do sólido \"aberto\" no plano" }
+    answer: b
+    explanation: "Desdobar as faces: cada face vira um polígono plano."
+
+  - id: mat13-planificacao-de-solidos-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat13-planificacao-de-solidos]
+    statement: "Ao cortar um sólido pelas arestas e abrir as faces, obtém-se sua planificação."
+    answer: true
+    explanation: "O sólido \"desaba\" no plano: as faces mantêm forma e tamanho."
+
+  - id: mat13-planificacao-de-solidos-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat13-planificacao-de-solidos]
+    statement: "Quantos quadrados tem a planificação de um cubo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Uma vez por face: 6 quadrados (e existem 11 planificações distintas do cubo)."
+
+  - id: mat13-planificacao-de-solidos-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-planificacao-de-solidos]
+    statement: "A planificação de um cilindro é composta por:"
+    options:
+      - { id: c, text: "dois retângulos" }
+      - { id: d, text: "um retângulo e dois círculos" }
+      - { id: a, text: "seis quadrados" }
+      - { id: b, text: "um círculo e um triângulo" }
+    answer: d
+    explanation: "A \"etiqueta\" (retângulo) + as duas tampas (círculos)."
+
+  - id: mat13-planificacao-de-solidos-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat13-planificacao-de-solidos]
+    statement: "A área da planificação é igual à área de superfície do sólido."
+    answer: true
+    explanation: "Desdobrar não estica nem encolhe: as áreas se conservam."
+
+  - id: mat13-planificacao-de-solidos-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat13-planificacao-de-solidos]
+    statement: "Qual é a área total da planificação de uma caixa 2×2×3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 32
+    explanation: "2 × (4 + 6 + 6) = 32."
+
+  - id: mat13-planificacao-de-solidos-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat13-planificacao-de-solidos]
+    statement: "Sobre as planificações de um cubo, é correto afirmar que:"
+    options:
+      - { id: a, text: "qualquer arranjo de 6 quadrados funciona" }
+      - { id: c, text: "existem exatamente 6" }
+      - { id: b, text: "só existe uma" }
+      - { id: d, text: "existem várias (11) e nem todo arranjo de 6 quadrados forma cubo" }
+    answer: d
+    explanation: "O resultado clássico: 11 hexaminós fecham um cubo; os outros 15 não."
+
+  - id: mat13-planificacao-de-solidos-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat13-planificacao-de-solidos]
+    statement: "Planificações diferentes podem representar o mesmo sólido."
+    answer: true
+    explanation: "Cortar por arestas diferentes gera \"mapas\" distintos do mesmo sólido."
+
+  - id: mat13-planificacao-de-solidos-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat13-planificacao-de-solidos]
+    statement: "Quantas faces tem a planificação de um prisma triangular? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "2 triângulos + 3 retângulos: uma face por face do sólido."
+
+  - id: mat13-planificacao-de-solidos-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-planificacao-de-solidos]
+    statement: "A planificação é especialmente útil para calcular:"
+    options:
+      - { id: a, text: "o ângulo diedro" }
+      - { id: d, text: "a diagonal interna" }
+      - { id: b, text: "o volume com precisão" }
+      - { id: c, text: "a área de superfície (somando as áreas planas)" }
+    answer: c
+    explanation: "Cada face vira figura plana conhecida: somar é direto."
+
+  - id: mat13-relacao-de-euler-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-relacao-de-euler]
+    statement: "A fórmula de Euler para poliedros convexos é:"
+    options:
+      - { id: a, text: "V + A + F = 2" }
+      - { id: d, text: "V × A = 2F" }
+      - { id: c, text: "V − A + F = 2" }
+      - { id: b, text: "V − F = 2A" }
+    answer: c
+    explanation: "Vértices menos arestas mais faces: sempre 2 (característica de Euler)."
+
+  - id: mat13-relacao-de-euler-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat13-relacao-de-euler]
+    statement: "Para o cubo (V = 8, A = 12, F = 6), quanto vale V − A + F? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "8 − 12 + 6 = 2: a fórmula se verifica."
+
+  - id: mat13-relacao-de-euler-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat13-relacao-de-euler]
+    statement: "Um poliedro tem V = 6 e F = 8. Quantas arestas ele tem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "A = V + F − 2 = 6 + 8 − 2 = 12."
+
+  - id: mat13-relacao-de-euler-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat13-relacao-de-euler]
+    statement: "A fórmula de Euler vale para todo poliedro convexo."
+    answer: true
+    explanation: "Convexidade garante a validade: V − A + F = 2 sempre."
+
+  - id: mat13-relacao-de-euler-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat13-relacao-de-euler]
+    statement: "Com V − A + F = 2, V = 5 e A = 8, quantas faces tem o poliedro? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "F = A − V + 2 = 8 − 5 + 2 = 5."
+
+  - id: mat13-relacao-de-euler-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat13-relacao-de-euler]
+    statement: "A característica de Euler V − A + F = 2 vale também para:"
+    options:
+      - { id: d, text: "superfícies equivalentes à esfera (como o octaedro e o dodecaedro)" }
+      - { id: c, text: "apenas cubos" }
+      - { id: b, text: "apenas tetraedros" }
+      - { id: a, text: "o toro (rosca), que tem característica 0" }
+    answer: d
+    explanation: "A fórmula distingue esferas de toros: característica 2 versus 0."
+
+  - id: mat13-relacao-de-euler-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat13-relacao-de-euler]
+    statement: "Para o tetraedro (V = 4, A = 6, F = 4), quanto vale V − A + F? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "4 − 6 + 4 = 2: o tetraedro confirma a fórmula de Euler."
+
+  - id: mat13-relacao-de-euler-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat13-relacao-de-euler]
+    statement: "Um poliedro com V = 10 e A = 15 tem F = 7."
+    answer: true
+    explanation: "10 − 15 + F = 2 → F = 7: a fórmula fecha a conta."
+
+  - id: mat13-relacao-de-euler-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat13-relacao-de-euler]
+    statement: "Com V = 20 e F = 12, quantas arestas tem o poliedro convexo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "A = V + F − 2 = 20 + 12 − 2 = 30."
+
+  - id: mat13-relacao-de-euler-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat13-relacao-de-euler]
+    statement: "A característica de Euler de um toro (superfície em forma de rosca) é:"
+    options:
+      - { id: d, text: "1" }
+      - { id: c, text: "2" }
+      - { id: a, text: "−2" }
+      - { id: b, text: "0" }
+    answer: b
+    explanation: "Topologia distingue: toros têm χ = 0, esferas χ = 2."
+
+  - id: mat13-geometria-espacial-analitica-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat13-geometria-espacial-analitica]
+    statement: "Qual é a abscissa do ponto médio do segmento de (0, 0, 0) a (2, 4, 6)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "(0 + 2) ÷ 2 = 1 (e os demais meios: 2 e 3)."
+
+  - id: mat13-geometria-espacial-analitica-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat13-geometria-espacial-analitica]
+    statement: "Qual é a ordenada do ponto médio do segmento de (1, 1, 1) a (5, 3, 7)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Média das ordenadas: (1 + 3) ÷ 2 = 2."
+
+  - id: mat13-geometria-espacial-analitica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-geometria-espacial-analitica]
+    statement: "O baricentro (centro de gravidade) de um triângulo no espaço tem coordenadas:"
+    options:
+      - { id: c, text: "somas das coordenadas" }
+      - { id: d, text: "distâncias até a origem" }
+      - { id: a, text: "médias das coordenadas dos três vértices" }
+      - { id: b, text: "produtos das coordenadas" }
+    answer: a
+    explanation: "Ponto médio generalizado: (x₁+x₂+x₃)/3 em cada eixo."
+
+  - id: mat13-geometria-espacial-analitica-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat13-geometria-espacial-analitica]
+    statement: "Qual é a abscissa do baricentro do triângulo de vértices (0, 0, 0), (6, 0, 0) e (0, 6, 0)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "(0 + 6 + 0) ÷ 3 = 2."
+
+  - id: mat13-geometria-espacial-analitica-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat13-geometria-espacial-analitica]
+    statement: "Um ponto que está sobre o eixo x tem y = 0 e z = 0."
+    answer: true
+    explanation: "Só a abcissa varia: os outros dois eixos ficam zerados."
+
+  - id: mat13-geometria-espacial-analitica-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat13-geometria-espacial-analitica]
+    statement: "Qual é a abscissa do ponto médio do segmento de (−2, 0, 4) a (2, 0, 4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "(−2 + 2) ÷ 2 = 0: o ponto médio está sobre o eixo z."
+
+  - id: mat13-geometria-espacial-analitica-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-geometria-espacial-analitica]
+    statement: "A distância entre dois pontos no espaço usa, na fórmula:"
+    options:
+      - { id: d, text: "a soma das coordenadas" }
+      - { id: b, text: "as diferenças das três coordenadas ao quadrado" }
+      - { id: a, text: "o produto das coordenadas" }
+      - { id: c, text: "apenas as duas primeiras coordenadas" }
+    answer: b
+    explanation: "Pitágoras triplo: (x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²."
+
+  - id: mat13-geometria-espacial-analitica-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat13-geometria-espacial-analitica]
+    statement: "Qual é a cota (z) do ponto médio do segmento de (0, 0, 0) a (10, 10, 10)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Média da cota: (0 + 10) ÷ 2 = 5."
+
+  - id: mat13-geometria-espacial-analitica-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat13-geometria-espacial-analitica]
+    statement: "O segmento que liga os pontos médios de dois lados de um triângulo é paralelo ao terceiro lado (no plano e no espaço)."
+    answer: true
+    explanation: "Teorema da base média: metade do comprimento e mesma direção."
+
+  - id: mat13-geometria-espacial-analitica-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat13-geometria-espacial-analitica]
+    statement: "Qual é a abscissa do baricentro do triângulo de vértices (1, 2, 3), (4, 5, 6) e (7, 8, 9)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "(1 + 4 + 7) ÷ 3 = 4 (e as ordenadas dão 5, as cotas 6)."
+
+  - id: mat13-intersecoes-de-solidos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-intersecoes-de-solidos]
+    statement: "Um plano paralelo à base de um prisma corta o sólido segundo:"
+    options:
+      - { id: b, text: "uma seção congruente à base" }
+      - { id: a, text: "um triângulo" }
+      - { id: c, text: "um círculo" }
+      - { id: d, text: "um ponto" }
+    answer: b
+    explanation: "Cortar \"em pé\" num prisma reto: a mesma base deslizada."
+
+  - id: mat13-intersecoes-de-solidos-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat13-intersecoes-de-solidos]
+    statement: "Uma seção plana de um cubo pode ser um triângulo."
+    answer: true
+    explanation: "Cortando um \"canto\": três faces se encontram num triângulo."
+
+  - id: mat13-intersecoes-de-solidos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-intersecoes-de-solidos]
+    statement: "Um plano paralelo à base de um cilindro corta o sólido segundo:"
+    options:
+      - { id: c, text: "um retângulo" }
+      - { id: b, text: "um triângulo" }
+      - { id: d, text: "um círculo" }
+      - { id: a, text: "uma elipse" }
+    answer: d
+    explanation: "A seção paralela à base copia a base: círculo."
+
+  - id: mat13-intersecoes-de-solidos-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat13-intersecoes-de-solidos]
+    statement: "Uma seção de um cone que passa pelo vértice é um triângulo."
+    answer: true
+    explanation: "Duas geratrizes + a corda da base: o \"fatia de sorvete\"."
+
+  - id: mat13-intersecoes-de-solidos-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat13-intersecoes-de-solidos]
+    statement: "Um cubo de aresta 2 cortado por plano paralelo a uma face, passando pelo centro. Qual é a área da seção? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Seção quadrada igual às faces: 2 × 2 = 4."
+
+  - id: mat13-intersecoes-de-solidos-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat13-intersecoes-de-solidos]
+    statement: "O polígono de maior número de lados que uma seção plana de um cubo pode ser:"
+    options:
+      - { id: b, text: "quadrado" }
+      - { id: c, text: "octógono" }
+      - { id: a, text: "hexágono" }
+      - { id: d, text: "pentágono" }
+    answer: a
+    explanation: "O cubo tem 6 faces: a seção cruza no máximo 6 (hexágono irregular)."
+
+  - id: mat13-intersecoes-de-solidos-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat13-intersecoes-de-solidos]
+    statement: "Uma seção plana de uma esfera é sempre um círculo (ou um ponto)."
+    answer: true
+    explanation: "A \"impressão\" do plano na bola: discos de tamanhos variados."
+
+  - id: mat13-intersecoes-de-solidos-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat13-intersecoes-de-solidos]
+    statement: "Qual é a área da seção de um cubo de aresta 3 por plano paralelo a uma face? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "Quadrado de lado 3: 9."
+
+  - id: mat13-intersecoes-de-solidos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-intersecoes-de-solidos]
+    statement: "A seção de uma pirâmide por plano paralelo à base é:"
+    options:
+      - { id: d, text: "um polígono semelhante à base" }
+      - { id: b, text: "um triângulo" }
+      - { id: a, text: "igual à base" }
+      - { id: c, text: "um círculo" }
+    answer: d
+    explanation: "Mesma forma, tamanho menor: semelhança com razão dependente da altura."
+
+  - id: mat13-intersecoes-de-solidos-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat13-intersecoes-de-solidos]
+    statement: "A seção diagonal de um cubo (plano por duas arestas opostas) é um retângulo."
+    answer: true
+    explanation: "Base = diagonal da face, altura = aresta: ângulos retos mantidos."
+
+  - id: mat13-geometria-dos-poliedros-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat13-geometria-dos-poliedros]
+    statement: "Um poliedro platônico (sólido de Platão) tem:"
+    options:
+      - { id: c, text: "faces de tipos diferentes" }
+      - { id: d, text: "apenas faces triangulares" }
+      - { id: a, text: "faces regulares congruentes entre si e vértices todos iguais" }
+      - { id: b, text: "bases quadradas" }
+    answer: a
+    explanation: "Regularidade total: cada face igual, cada vértice idêntico."
+
+  - id: mat13-geometria-dos-poliedros-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat13-geometria-dos-poliedros]
+    statement: "Quantos sólidos platônicos existem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Tetraedro, cubo, octaedro, dodecaedro e icosaedro: cinco."
+
+  - id: mat13-geometria-dos-poliedros-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-geometria-dos-poliedros]
+    statement: "Os cinco sólidos platônicos são o tetraedro, o cubo, o octaedro, o dodecaedro e:"
+    options:
+      - { id: a, text: "o prisma" }
+      - { id: b, text: "o icosaedro" }
+      - { id: d, text: "a pirâmide" }
+      - { id: c, text: "o cilindro" }
+    answer: b
+    explanation: "O último da lista: 20 faces triangulares."
+
+  - id: mat13-geometria-dos-poliedros-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat13-geometria-dos-poliedros]
+    statement: "O dodecaedro tem 12 faces pentagonais."
+    answer: true
+    explanation: "\"Dodeca\" = 12: cada face um pentágono regular."
+
+  - id: mat13-geometria-dos-poliedros-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat13-geometria-dos-poliedros]
+    statement: "Quantas faces triangulares tem o icosaedro? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "\"Icosa\" = 20: vinte triângulos equiláteros."
+
+  - id: mat13-geometria-dos-poliedros-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat13-geometria-dos-poliedros]
+    statement: "Um sólido arquimediano caracteriza-se por:"
+    options:
+      - { id: a, text: "faces regulares de dois ou mais tipos, com vértices iguais" }
+      - { id: d, text: "faces apenas quadradas" }
+      - { id: b, text: "ter faces de tamanhos diferentes" }
+      - { id: c, text: "não ter vértices" }
+    answer: a
+    explanation: "O meio-termo: faces regulares de tipos distintos, com todos os vértices equivalentes."
+
+  - id: mat13-geometria-dos-poliedros-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat13-geometria-dos-poliedros]
+    statement: "A existência de apenas 5 sólidos platônicos decorre da restrição angular nos vértices."
+    answer: true
+    explanation: "A soma dos ângulos no vértice deve dar menos de 360°: só 5 combinações fecham."
+
+  - id: mat13-geometria-dos-poliedros-g08
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat13-geometria-dos-poliedros]
+    statement: "O cubo também é chamado de:"
+    options:
+      - { id: d, text: "pentaedro" }
+      - { id: a, text: "octaedro" }
+      - { id: c, text: "hexaedro" }
+      - { id: b, text: "icosaedro" }
+    answer: c
+    explanation: "\"Hexa\" = 6 faces: o nome grego conta as faces."
+
+  - id: mat13-geometria-dos-poliedros-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-geometria-dos-poliedros]
+    statement: "O sólido platônico com menor número de faces é:"
+    options:
+      - { id: c, text: "o dodecaedro (12 faces)" }
+      - { id: d, text: "o tetraedro (4 faces)" }
+      - { id: a, text: "o octaedro (8 faces)" }
+      - { id: b, text: "o cubo (6 faces)" }
+    answer: d
+    explanation: "O mais simples possível: 4 triângulos, 4 vértices."
+
+  - id: mat13-geometria-dos-poliedros-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat13-geometria-dos-poliedros]
+    statement: "Todo sólido platônico pode ser inscrito numa esfera (todos os vértices sobre a superfície)."
+    answer: true
+    explanation: "Simetria total: os vértices distam o mesmo do centro — esfera os contém."
+
+  - id: mat13-solidos-de-revolucao-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-solidos-de-revolucao]
+    statement: "O cilindro é o sólido gerado pelo giro de:"
+    options:
+      - { id: c, text: "um trapézio" }
+      - { id: d, text: "um semicírculo em torno do diâmetro" }
+      - { id: b, text: "um retângulo em torno de um de seus lados" }
+      - { id: a, text: "um triângulo em torno de um lado" }
+    answer: b
+    explanation: "O lado fixo vira o eixo: o giro varre o cilindro."
+
+  - id: mat13-solidos-de-revolucao-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-solidos-de-revolucao]
+    statement: "O cone é o sólido gerado pelo giro de:"
+    options:
+      - { id: c, text: "um triângulo retângulo em torno de um de seus catetos" }
+      - { id: a, text: "um retângulo em torno de um lado" }
+      - { id: d, text: "um semicírculo" }
+      - { id: b, text: "um quadrado" }
+    answer: c
+    explanation: "O cateto-eixo fica parado; a hipotenusa varre a superfície lateral do cone."
+
+  - id: mat13-solidos-de-revolucao-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-solidos-de-revolucao]
+    statement: "A esfera é gerada pelo giro de:"
+    options:
+      - { id: b, text: "um semicírculo em torno de seu diâmetro" }
+      - { id: c, text: "um círculo em torno de uma corda" }
+      - { id: a, text: "um retângulo" }
+      - { id: d, text: "um triângulo" }
+    answer: b
+    explanation: "O diâmetro é o eixo: cada ponto do semicírculo traça um círculo."
+
+  - id: mat13-solidos-de-revolucao-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat13-solidos-de-revolucao]
+    statement: "Cilindro, cone e esfera são sólidos de revolução."
+    answer: true
+    explanation: "Gerados por giro em torno de um eixo: a família clássica."
+
+  - id: mat13-solidos-de-revolucao-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat13-solidos-de-revolucao]
+    statement: "Uma hemisfera obtém-se:"
+    options:
+      - { id: d, text: "achatando uma esfera" }
+      - { id: c, text: "perfurando a esfera" }
+      - { id: a, text: "girando um semicírculo completo" }
+      - { id: b, text: "cortando uma esfera ao meio por um plano que passa pelo centro" }
+    answer: b
+    explanation: "O corte diametral divide a bola em duas metades."
+
+  - id: mat13-solidos-de-revolucao-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat13-solidos-de-revolucao]
+    statement: "Um círculo de raio 3 girado em torno de seu diâmetro gera uma esfera de raio quanto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "O raio do círculo vira o raio da esfera: 3."
+
+  - id: mat13-solidos-de-revolucao-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat13-solidos-de-revolucao]
+    statement: "O eixo de revolução é a reta fixa em torno da qual o plano gira."
+    answer: true
+    explanation: "A \"espinha\" do giro: tudo distâncias dela varre o sólido."
+
+  - id: mat13-solidos-de-revolucao-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat13-solidos-de-revolucao]
+    statement: "O cone truncado é gerado pelo giro de:"
+    options:
+      - { id: d, text: "um trapézio retângulo em torno do lado perpendicular às bases" }
+      - { id: b, text: "um semicírculo" }
+      - { id: a, text: "um triângulo completo" }
+      - { id: c, text: "um retângulo" }
+    answer: d
+    explanation: "Tira-se o \"topo\": a base menor gera o disco superior."
+
+  - id: mat13-solidos-de-revolucao-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat13-solidos-de-revolucao]
+    statement: "Um retângulo de 3 por 4 gira em torno do lado de comprimento 4. Qual é o raio do cilindro gerado? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "O lado perpendicular ao eixo (3) varre o raio: r = 3 (altura 4)."
+
+  - id: mat13-solidos-de-revolucao-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat13-solidos-de-revolucao]
+    statement: "O toro (rosca) é gerado pelo giro de um círculo em torno de um eixo no mesmo plano, sem tocá-lo."
+    answer: true
+    explanation: "O \"donut\": círculo órfão do eixo varre a superfície toroidal."
