@@ -1,0 +1,1375 @@
+questions:
+  - id: mat32-conjuntos-numericos-e-propriedades-dos-reais-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat32-conjuntos-numericos-e-propriedades-dos-reais]
+    statement: "O conjunto dos números reais é formado por:"
+    options:
+      - { id: d, text: "apenas positivos" }
+      - { id: a, text: "apenas racionais" }
+      - { id: c, text: "apenas inteiros" }
+      - { id: b, text: "racionais e irracionais" }
+    answer: b
+    explanation: "R = Q ∪ (R\\Q): todo decimal finito/dízima é racional; os demais (√2, π) são irracionais."
+
+  - id: mat32-conjuntos-numericos-e-propriedades-dos-reais-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat32-conjuntos-numericos-e-propriedades-dos-reais]
+    statement: "Entre dois números reais distintos existe sempre um número racional."
+    answer: true
+    explanation: "Densidade de Q em R: entre 1 e 2 está 1,5; entre qualquer par, infinitos racionais."
+
+  - id: mat32-conjuntos-numericos-e-propriedades-dos-reais-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat32-conjuntos-numericos-e-propriedades-dos-reais]
+    statement: "O número √2 (raiz quadrada de 2) é:"
+    options:
+      - { id: a, text: "irracional" }
+      - { id: c, text: "racional" }
+      - { id: d, text: "inteiro" }
+      - { id: b, text: "natural" }
+    answer: a
+    explanation: "Não é razão de inteiros (prova por contradição dos pitagóricos): decimal não periódico."
+
+  - id: mat32-conjuntos-numericos-e-propriedades-dos-reais-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat32-conjuntos-numericos-e-propriedades-dos-reais]
+    statement: "Pela tricotomia, para quaisquer reais a e b vale exatamente uma das relações: a < b, a = b ou a > b."
+    answer: true
+    explanation: "A ordem total de R não deixa \"empates\": toda dupla é comparável de um único jeito."
+
+  - id: mat32-conjuntos-numericos-e-propriedades-dos-reais-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat32-conjuntos-numericos-e-propriedades-dos-reais]
+    statement: "Todo número inteiro é também um número racional."
+    answer: true
+    explanation: "n = n/1: inteiros são racionais de denominador 1 (N ⊂ Z ⊂ Q ⊂ R)."
+
+  - id: mat32-conjuntos-numericos-e-propriedades-dos-reais-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-conjuntos-numericos-e-propriedades-dos-reais]
+    statement: "Um número irracional tem expansão decimal:"
+    options:
+      - { id: c, text: "sempre negativa" }
+      - { id: a, text: "periódica" }
+      - { id: d, text: "não periódica e não finita" }
+      - { id: b, text: "finita" }
+    answer: d
+    explanation: "Irracionais \"fugiam\" da periodicidade: √2 = 1,41421356... sem padrão que se repita."
+
+  - id: mat32-conjuntos-numericos-e-propriedades-dos-reais-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat32-conjuntos-numericos-e-propriedades-dos-reais]
+    statement: "A soma de um racional não nulo com um irracional é sempre irracional."
+    answer: true
+    explanation: "Se a + b fosse racional (a racional, b irracional), b = racional − racional = racional: contradição."
+
+  - id: mat32-conjuntos-numericos-e-propriedades-dos-reais-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat32-conjuntos-numericos-e-propriedades-dos-reais]
+    statement: "Qual é o menor inteiro positivo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Os naturais positivos começam em 1 (o zero é inteiro mas não positivo)."
+
+  - id: mat32-conjuntos-numericos-e-propriedades-dos-reais-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-conjuntos-numericos-e-propriedades-dos-reais]
+    statement: "O número π pertence ao conjunto:"
+    options:
+      - { id: c, text: "dos naturais" }
+      - { id: d, text: "dos inteiros" }
+      - { id: a, text: "dos irracionais (e dos reais)" }
+      - { id: b, text: "dos racionais" }
+    answer: a
+    explanation: "π = 3,14159... não periódico: transcendente (Lindemann, 1882), logo irracional."
+
+  - id: mat32-conjuntos-numericos-e-propriedades-dos-reais-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat32-conjuntos-numericos-e-propriedades-dos-reais]
+    statement: "Os reais formam um corpo ordenado (operações + ordem compatíveis)."
+    answer: true
+    explanation: "Corpo (soma, produto, inversos) + ordem total compatível: a estrutura de base da análise."
+
+  - id: mat32-supremo-e-infimo-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-supremo-e-infimo]
+    statement: "O supremo de um conjunto é:"
+    options:
+      - { id: d, text: "a média dos elementos" }
+      - { id: c, text: "o maior elemento do conjunto" }
+      - { id: b, text: "o menor elemento" }
+      - { id: a, text: "o menor limite superior (menor cota superior)" }
+    answer: a
+    explanation: "sup = \"teto mínimo\": cota superior que nenhuma outra supera."
+
+  - id: mat32-supremo-e-infimo-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat32-supremo-e-infimo]
+    statement: "Qual é o supremo do intervalo aberto (0, 1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "1 é cota superior e nenhuma menor serve: sup = 1 (embora 1 NÃO pertença ao intervalo)."
+
+  - id: mat32-supremo-e-infimo-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat32-supremo-e-infimo]
+    statement: "Qual é o ínfimo do intervalo aberto (0, 1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "0 é a menor cota inferior: inf = 0 (fora do intervalo, como sup)."
+
+  - id: mat32-supremo-e-infimo-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat32-supremo-e-infimo]
+    statement: "O supremo de um conjunto pode ou não pertencer a ele."
+    answer: true
+    explanation: "Em (0,1), sup = 1 ∉ conjunto; em [0,1], sup = 1 ∈ conjunto (aí é máximo)."
+
+  - id: mat32-supremo-e-infimo-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat32-supremo-e-infimo]
+    statement: "Qual é o supremo do conjunto {1, 2, 3}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Conjuntos finitos têm máximo = supremo: 3."
+
+  - id: mat32-supremo-e-infimo-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-supremo-e-infimo]
+    statement: "O supremo do conjunto {1 − 1/n : n = 1, 2, 3, ...} é:"
+    options:
+      - { id: c, text: "$0$" }
+      - { id: a, text: "$-1$" }
+      - { id: d, text: "$1$" }
+      - { id: b, text: "não existe" }
+    answer: d
+    explanation: "Os termos 0; 1/2; 2/3; 3/4... sobem rumo a 1 SEM atingir: sup = 1 (limite, nunca máximo)."
+
+  - id: mat32-supremo-e-infimo-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat32-supremo-e-infimo]
+    statement: "Se o supremo pertence ao conjunto, ele é o máximo."
+    answer: true
+    explanation: "Máximo = supremo que está dentro: a definição diferencia os dois casos."
+
+  - id: mat32-supremo-e-infimo-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat32-supremo-e-infimo]
+    statement: "Qual é o supremo do intervalo fechado [2, 5]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "No fechado, o supremo é o próprio máximo: 5 pertence ao conjunto."
+
+  - id: mat32-supremo-e-infimo-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-supremo-e-infimo]
+    statement: "O conjunto {x real : x < 0} tem:"
+    options:
+      - { id: c, text: "máximo igual a 0" }
+      - { id: a, text: "supremo igual a −1" }
+      - { id: d, text: "superímo igual a 0 e nenhum máximo" }
+      - { id: b, text: "nenhum supremo" }
+    answer: d
+    explanation: "0 é cota superior e nenhum negativo serve; mas 0 ∉ conjunto: sup sem máximo."
+
+  - id: mat32-supremo-e-infimo-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat32-supremo-e-infimo]
+    statement: "Qual é o ínfimo do conjunto {−1, 0, 3}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -1
+    explanation: "Menor elemento = ínfimo em conjuntos finitos: −1."
+
+  - id: mat32-sequencias-reais-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-sequencias-reais]
+    statement: "Uma sequência converge para L quando:"
+    options:
+      - { id: d, text: "os termos se aproximam de L tanto quanto se queira (para todo ε existe um índice além do qual a distância até L é menor que ε)" }
+      - { id: a, text: "os termos são sempre crescentes" }
+      - { id: b, text: "a sequência é finita" }
+      - { id: c, text: "L é o primeiro termo" }
+    answer: d
+    explanation: "A definição ε-N: depois de algum índice N, TODOS os termos ficam a menos de ε de L."
+
+  - id: mat32-sequencias-reais-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat32-sequencias-reais]
+    statement: "Qual é o limite de 1 + 1/n quando n cresce indefinidamente? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "1/n → 0: a sequência 1 + 1/n (1; 1,5; 1,33; 1,25...) tende a 1."
+
+  - id: mat32-sequencias-reais-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat32-sequencias-reais]
+    statement: "Toda sequência convergente é limitada."
+    answer: true
+    explanation: "Convergir ⇒ \"parar perto de L\" ⇒ todos os termos cabem num intervalo finito: limitada."
+
+  - id: mat32-sequencias-reais-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat32-sequencias-reais]
+    statement: "Qual é o limite de (2n + 1)/n quando n cresce indefinidamente? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "(2n+1)/n = 2 + 1/n → 2 + 0 = 2."
+
+  - id: mat32-sequencias-reais-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-sequencias-reais]
+    statement: "A sequência −1, 1, −1, 1, ... (termos (−1)ⁿ):"
+    options:
+      - { id: a, text: "converge para −1" }
+      - { id: b, text: "diverge (oscila entre dois valores)" }
+      - { id: c, text: "converge para 1" }
+      - { id: d, text: "converge para 0" }
+    answer: b
+    explanation: "Não se estabiliza em nada: sem limite (divergência por oscilação)."
+
+  - id: mat32-sequencias-reais-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat32-sequencias-reais]
+    statement: "Toda sequência monótona e limitada converge."
+    answer: true
+    explanation: "Teorema da monotonia: crescer sem \"escapar\" força a convergência (sup como limite)."
+
+  - id: mat32-sequencias-reais-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat32-sequencias-reais]
+    statement: "Qual é o limite de 1/2ⁿ quando n cresce indefinidamente? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "1/2, 1/4, 1/8, 1/16...: metade a cada passo → 0."
+
+  - id: mat32-sequencias-reais-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-sequencias-reais]
+    statement: "Uma sequência tende a +∞ quando:"
+    options:
+      - { id: a, text: "oscila entre dois valores" }
+      - { id: b, text: "tem limite 0" }
+      - { id: c, text: "é sempre crescente" }
+      - { id: d, text: "seus termos acabam superando qualquer limite M, por maior que ele" }
+    answer: d
+    explanation: "Crescimento sem teto: para todo M, a partir de certo índice os termos superam M."
+
+  - id: mat32-sequencias-reais-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat32-sequencias-reais]
+    statement: "Toda sequência limitada converge."
+    answer: false
+    explanation: "Contraexemplo: (−1)ⁿ está limitada (entre −1 e 1) mas oscila sem limite."
+
+  - id: mat32-sequencias-reais-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat32-sequencias-reais]
+    statement: "Qual é o limite de (n² + 1)/n² quando n cresce indefinidamente? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "(n²+1)/n² = 1 + 1/n² → 1 + 0 = 1 (os graus iguais dominam)."
+
+  - id: mat32-continuidade-rigorosa-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-continuidade-rigorosa]
+    statement: "f é contínua em a na definição ε-δ quando:"
+    options:
+      - { id: d, text: "f(a) existe apenas" }
+      - { id: b, text: "f é derivável em a" }
+      - { id: c, text: "para todo ε > 0 existe δ > 0 tal que |x − a| < δ implica |f(x) − f(a)| < ε" }
+      - { id: a, text: "o gráfico é contínuo visualmente" }
+    answer: c
+    explanation: "Controlar a saída (ε) escolhendo a entrada (δ): continuidade sem \"aproximação visual\"."
+
+  - id: mat32-continuidade-rigorosa-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat32-continuidade-rigorosa]
+    statement: "Toda função derivável em um ponto é contínua nesse ponto."
+    answer: true
+    explanation: "Derivável ⇒ contínua; o inverso falha (|x| é contínua e não derivável em 0)."
+
+  - id: mat32-continuidade-rigorosa-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-continuidade-rigorosa]
+    statement: "f(x) = 1/x é contínua no seu domínio porque:"
+    options:
+      - { id: b, text: "funções racionais são sempre contínuas" }
+      - { id: d, text: "o domínio exclui 0, e em todo ponto do domínio a função é contínua" }
+      - { id: a, text: "não é contínua em lugar nenhum" }
+      - { id: c, text: "é contínua em 0 também" }
+    answer: d
+    explanation: "Continuidade é relativa ao domínio: em todo x ≠ 0, o quociente de contínuas é contínuo."
+
+  - id: mat32-continuidade-rigorosa-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat32-continuidade-rigorosa]
+    statement: "Soma, diferença e produto de funções contínuas são contínuas."
+    answer: true
+    explanation: "As operações preservam continuidade (composição também)."
+
+  - id: mat32-continuidade-rigorosa-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat32-continuidade-rigorosa]
+    statement: "Uma função descontínua em um ponto apresenta no gráfico:"
+    options:
+      - { id: a, text: "simetria" }
+      - { id: d, text: "quebra, salto ou furo" }
+      - { id: b, text: "assíntota horizontal obrigatória" }
+      - { id: c, text: "um pico obrigatório" }
+    answer: d
+    explanation: "Descontinuidade = \"quebrar o traçado\": falta o ponto, o limite difere ou os lados não colam."
+
+  - id: mat32-continuidade-rigorosa-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat32-continuidade-rigorosa]
+    statement: "Uma função é contínua em um intervalo quando é contínua em cada ponto dele."
+    answer: true
+    explanation: "Continuidade em intervalo = continuidade pontual em todos os pontos."
+
+  - id: mat32-continuidade-rigorosa-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-continuidade-rigorosa]
+    statement: "A definição ε-δ formaliza a ideia intuitiva de:"
+    options:
+      - { id: a, text: "o gráfico ser desenhável" }
+      - { id: d, text: "a função ser crescente" }
+      - { id: c, text: "a função ter raízes" }
+      - { id: b, text: "f(x) pode ser tornado tão próximo de f(a) quanto se queira, tomando x suficientemente próximo de a" }
+    answer: b
+    explanation: "ε (saída) pequeno o bastante ⇒ existe δ (entrada) que garante |f(x) − f(a)| < ε."
+
+  - id: mat32-continuidade-rigorosa-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat32-continuidade-rigorosa]
+    statement: "f é contínua em a se, e somente se, toda sequência cujos termos tendem a a tem imagens que tendem a f(a)."
+    answer: true
+    explanation: "Caráter sequencial: equivalência clássica entre ε-δ e limites de sequência."
+
+  - id: mat32-continuidade-rigorosa-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat32-continuidade-rigorosa]
+    statement: "Para f(x) = 2x + 1 (contínua), quanto vale o limite de f(x) quando x tende para 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Contínua ⇒ substituição direta: 6 + 1 = 7."
+
+  - id: mat32-continuidade-rigorosa-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-continuidade-rigorosa]
+    statement: "A composição de duas funções contínuas é:"
+    options:
+      - { id: c, text: "derivável" }
+      - { id: d, text: "contínua" }
+      - { id: a, text: "períódica" }
+      - { id: b, text: "descontínua" }
+    answer: d
+    explanation: "g contínua em a e f contínua em g(a) ⇒ f∘g contínua em a."
+
+  - id: mat32-convergencia-de-sequencias-e-series-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat32-convergencia-de-sequencias-e-series]
+    statement: "Qual é a soma da série geométrica 1 + 1/2 + 1/4 + 1/8 + ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "S = a1/(1−q) = 1/(1 − 1/2) = 2 (converge pois |q| = 1/2 < 1)."
+
+  - id: mat32-convergencia-de-sequencias-e-series-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-convergencia-de-sequencias-e-series]
+    statement: "Uma série geométrica infinita converge se, e somente se:"
+    options:
+      - { id: a, text: "q = 1" }
+      - { id: c, text: "q > 0" }
+      - { id: b, text: "|q| > 1" }
+      - { id: d, text: "|q| < 1" }
+    answer: d
+    explanation: "Razão menor que 1 em módulo ⇒ termos decaem rápido o bastante para somar finito."
+
+  - id: mat32-convergencia-de-sequencias-e-series-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat32-convergencia-de-sequencias-e-series]
+    statement: "Qual é a soma de 1/2 + 1/4 + 1/8 + 1/16 + ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "S = (1/2)/(1 − 1/2) = 1 (metade da série anterior)."
+
+  - id: mat32-convergencia-de-sequencias-e-series-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat32-convergencia-de-sequencias-e-series]
+    statement: "Se uma série converge, seus termos tendem a zero."
+    answer: true
+    explanation: "Condição NECESSária: a \"soma parada\" tem de estabilizar ⇒ os acréscimos vanecem."
+
+  - id: mat32-convergencia-de-sequencias-e-series-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat32-convergencia-de-sequencias-e-series]
+    statement: "Termos tendendo a zero NÃO garante convergência da série."
+    answer: true
+    explanation: "Contraexemplo: a série harmônica 1 + 1/2 + 1/3 + ... tem termos → 0 mas a soma diverge."
+
+  - id: mat32-convergencia-de-sequencias-e-series-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-convergencia-de-sequencias-e-series]
+    statement: "A série harmônica 1 + 1/2 + 1/3 + 1/4 + ... :"
+    options:
+      - { id: a, text: "converge para 2" }
+      - { id: d, text: "converge para ln 2" }
+      - { id: b, text: "converge para 1" }
+      - { id: c, text: "diverge" }
+    answer: c
+    explanation: "Clássico: agrupando em blocos (1/2; 1/3+1/4 ≥ 1/2; 5 termos ≥ 1/2...), a soma cresce sem limite."
+
+  - id: mat32-convergencia-de-sequencias-e-series-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat32-convergencia-de-sequencias-e-series]
+    statement: "Qual é a soma da série telescópica com termos 1/n − 1/(n+1), de n = 1 até o infinito? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Somas parciais: 1 − 1/(N+1) → 1: quase tudo se cancela em cadeia."
+
+  - id: mat32-convergencia-de-sequencias-e-series-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-convergencia-de-sequencias-e-series]
+    statement: "O critério da razão (d'Alembert) testa:"
+    options:
+      - { id: a, text: "a soma dos termos ao quadrado" }
+      - { id: d, text: "a derivada dos termos" }
+      - { id: c, text: "o limite do quociente entre termos consecutivos" }
+      - { id: b, text: "o sinal dos termos" }
+    answer: c
+    explanation: "Se o quociente entre termos consecutivos tende a L < 1, converge absolutamente; se L > 1, diverge."
+
+  - id: mat32-convergencia-de-sequencias-e-series-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat32-convergencia-de-sequencias-e-series]
+    statement: "Se o limite da razão entre termos consecutivos é menor que 1, a série converge absolutamente."
+    answer: true
+    explanation: "É o conteúdo do teste da razão: decaimento geométrico domina a cauda."
+
+  - id: mat32-convergencia-de-sequencias-e-series-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat32-convergencia-de-sequencias-e-series]
+    statement: "Qual é a soma de 1/2 + 1/4 + 1/8 + ... (série Σ 1/2ⁿ de n = 1 ao infinito)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Primeiro termo 1/2, razão 1/2: S = (1/2)/(1/2) = 1."
+
+  - id: mat32-series-de-potencias-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-series-de-potencias]
+    statement: "Uma série de potências com centro c tem a forma:"
+    options:
+      - { id: d, text: "a₀ + a₁(x−c) + a₂(x−c)² + a₃(x−c)³ + ..." }
+      - { id: c, text: "apenas a₀" }
+      - { id: b, text: "a₁(x−c) sem termos constantes" }
+      - { id: a, text: "a₀ + a₁x + a₂x² (sem centro)" }
+    answer: d
+    explanation: "Potências de (x − c) com coeficientes fixos: o \"espectro\" de funções analíticas."
+
+  - id: mat32-series-de-potencias-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-series-de-potencias]
+    statement: "O raio de convergência R determina:"
+    options:
+      - { id: d, text: "o centro da série" }
+      - { id: c, text: "a soma da série" }
+      - { id: a, text: "se a série diverge sempre" }
+      - { id: b, text: "o intervalo em torno do centro onde a série converge (|x − c| < R)" }
+    answer: b
+    explanation: "Dentro de R converge (absolutamente); fora, diverge; nos extremos, caso a caso."
+
+  - id: mat32-series-de-potencias-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat32-series-de-potencias]
+    statement: "Dentro do raio de convergência, uma série de potências pode ser derivada termo a termo."
+    answer: true
+    explanation: "A série derivada tem o MESMO raio: funções analíticas são infinitamente deriváveis."
+
+  - id: mat32-series-de-potencias-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat32-series-de-potencias]
+    statement: "Qual é o raio de convergência da série 1 + x + x² + x³ + ...? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Geométrica de razão x: converge para |x| < 1 — raio 1."
+
+  - id: mat32-series-de-potencias-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-series-de-potencias]
+    statement: "A série de potências da função exponencial (soma de xⁿ/n!) tem raio de convergência:"
+    options:
+      - { id: c, text: "1" }
+      - { id: d, text: "0" }
+      - { id: a, text: "infinito (converge para todo x real)" }
+      - { id: b, text: "2" }
+    answer: a
+    explanation: "n! cresce mais rápido que qualquer xⁿ: a série \"segura\" todos os x (e^z é inteira)."
+
+  - id: mat32-series-de-potencias-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat32-series-de-potencias]
+    statement: "Toda série de potências converge no seu centro."
+    answer: true
+    explanation: "Em x = c todos os termos se anulam (exceto a₀): soma vale a₀."
+
+  - id: mat32-series-de-potencias-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat32-series-de-potencias]
+    statement: "Qual é o raio de convergência da série soma de n!·xⁿ? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "n! explode: a razão entre termos consecutivos vale (n+1)|x|, que tende ao infinito para x ≠ 0 — só x = 0 converge (raio 0)."
+
+  - id: mat32-series-de-potencias-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-series-de-potencias]
+    statement: "A série de Taylor de f em torno de a usa:"
+    options:
+      - { id: d, text: "as integrais de f" }
+      - { id: b, text: "as derivadas de f calculadas em a" }
+      - { id: a, text: "os limites de f" }
+      - { id: c, text: "apenas os valores de f" }
+    answer: b
+    explanation: "Cada coeficiente é a n-ésima derivada de f em a dividida por n fatorial."
+
+  - id: mat32-series-de-potencias-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat32-series-de-potencias]
+    statement: "Dentro do raio de convergência, uma série de potências representa uma função analítica."
+    answer: true
+    explanation: "Analyticidade é consequência: a série é derivável termo a termo, infinitas vezes."
+
+  - id: mat32-series-de-potencias-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat32-series-de-potencias]
+    statement: "A série de Maclaurin é a série de Taylor centrada em:"
+    options:
+      - { id: b, text: "0" }
+      - { id: a, text: "1" }
+      - { id: c, text: "a qualquer" }
+      - { id: d, text: "−1" }
+    answer: b
+    explanation: "Maclaurin = Taylor em torno da origem (c = 0)."
+
+  - id: mat32-convergencia-uniforme-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-convergencia-uniforme]
+    statement: "A convergência UNIFORME de uma sequência de funções para f significa que o índice N:"
+    options:
+      - { id: c, text: "depende de ε e de x" }
+      - { id: b, text: "é o mesmo para todas as funções" }
+      - { id: d, text: "depende apenas de ε (o mesmo N serve para todo x)" }
+      - { id: a, text: "não existe" }
+    answer: d
+    explanation: "Uniforme = \"velocidade igual em todos os pontos\": um N só para o domínio inteiro."
+
+  - id: mat32-convergencia-uniforme-g02
+    type: true_false
+    difficulty: hard
+    skills: [mat32-convergencia-uniforme]
+    statement: "A convergência uniforme permite trocar limite e integral."
+    answer: true
+    explanation: "∫lim = lim∫: a troca é garantida (com dominância/uniformidade adequadas)."
+
+  - id: mat32-convergencia-uniforme-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-convergencia-uniforme]
+    statement: "Na convergência PONTO A PONTO, o índice N pode depender de:"
+    options:
+      - { id: b, text: "nada (N fixo)" }
+      - { id: c, text: "apenas x" }
+      - { id: a, text: "ε e do ponto x" }
+      - { id: d, text: "apenas ε" }
+    answer: a
+    explanation: "Pontual = \"cada x tem sua velocidade\": N(ε, x) varia de ponto a ponto."
+
+  - id: mat32-convergencia-uniforme-g04
+    type: true_false
+    difficulty: hard
+    skills: [mat32-convergencia-uniforme]
+    statement: "O limite uniforme de funções contínuas é contínuo."
+    answer: true
+    explanation: "Pontual NÃO basta (xⁿ limita para algo descontínuo); uniforme preserva continuidade."
+
+  - id: mat32-convergencia-uniforme-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-convergencia-uniforme]
+    statement: "O exemplo clássico em que a convergência pontual NÃO é uniforme é:"
+    options:
+      - { id: d, text: "a sequência de potências xⁿ em [0, 1]" }
+      - { id: b, text: "a sequência identidade em [0, 1]" }
+      - { id: a, text: "a sequência constante zero em [0, 1]" }
+      - { id: c, text: "qualquer sequência constante" }
+    answer: d
+    explanation: "xⁿ → 0 para x < 1 e → 1 em x = 1: limite descontínuo ⇒ convergência não pode ser uniforme."
+
+  - id: mat32-convergencia-uniforme-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat32-convergencia-uniforme]
+    statement: "Sob hipóteses adicionais (derivadas convergentes uniformemente), limite e derivada podem ser trocados."
+    answer: true
+    explanation: "A troca com derivada exige mais cuidado: se as funções e as derivadas convergem uniformemente, a derivada do limite é o limite das derivadas."
+
+  - id: mat32-convergencia-uniforme-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-convergencia-uniforme]
+    statement: "O teste M de Weierstrass garante convergência uniforme via:"
+    options:
+      - { id: c, text: "derivadas limitadas" }
+      - { id: d, text: "integrais iguais" }
+      - { id: a, text: "série numérica dominante (cada função dominada em módulo pelos termos de uma série convergente)" }
+      - { id: b, text: "pontos de descontinuidade" }
+    answer: a
+    explanation: "Dominar termo a termo por uma série convergente \"prende\" a cauda uniformemente."
+
+  - id: mat32-convergencia-uniforme-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat32-convergencia-uniforme]
+    statement: "Se uma sequência de funções integráveis converge uniformemente, a integral do limite é o limite das integrais."
+    answer: true
+    explanation: "É o teorema da convergência dominada/uniforme: integrar o limite equivale a limitar as integrais."
+
+  - id: mat32-convergencia-uniforme-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-convergencia-uniforme]
+    statement: "No intervalo [0, 1], a sequência xⁿ converge pontualmente para:"
+    options:
+      - { id: a, text: "a função constante 1" }
+      - { id: b, text: "a função igual a 0 em [0, 1) e 1 no ponto 1" }
+      - { id: d, text: "a função identidade" }
+      - { id: c, text: "nenhuma função (não converge)" }
+    answer: b
+    explanation: "Para x < 1 as potências decaem a 0; só x = 1 sustenta 1 para sempre: o limite é um \"degrau\"."
+
+  - id: mat32-convergencia-uniforme-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat32-convergencia-uniforme]
+    statement: "Convergência uniforme implica convergência pontual, mas o inverso não vale."
+    answer: true
+    explanation: "Uniforme é mais forte: um N para todos; pontual aceita N por ponto."
+
+  - id: mat32-espacos-metricos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-espacos-metricos]
+    statement: "Uma função distância (métrica) deve satisfazer:"
+    options:
+      - { id: a, text: "positividade, identidade de indiscerníveis, simetria e desigualdade triangular" }
+      - { id: d, text: "apenas simetria" }
+      - { id: b, text: "associatividade e comutatividade" }
+      - { id: c, text: "apenas positividade" }
+    answer: a
+    explanation: "Os quatro axiomas: d ≥ 0, d(x,y) = 0 ⇔ x = y, d(x,y) = d(y,x), d(x,z) ≤ d(x,y) + d(y,z)."
+
+  - id: mat32-espacos-metricos-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat32-espacos-metricos]
+    statement: "Na reta real, qual é a distância entre 3 e 7? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "d(3, 7) = |7 − 3| = 4 (métrica usual da reta)."
+
+  - id: mat32-espacos-metricos-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat32-espacos-metricos]
+    statement: "A desigualdade triangular afirma que d(x, z) ≤ d(x, y) + d(y, z)."
+    answer: true
+    explanation: "\"Ir direto é mais curto que desviar por y\": o atalho nunca piora."
+
+  - id: mat32-espacos-metricos-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat32-espacos-metricos]
+    statement: "Um espaço métrico é um conjunto equipado com:"
+    options:
+      - { id: d, text: "uma ordem total" }
+      - { id: a, text: "uma operação de produto interno obrigatória" }
+      - { id: c, text: "uma métrica (noção de distância entre pares de pontos)" }
+      - { id: b, text: "uma topologia discreta" }
+    answer: c
+    explanation: "A métrica vem antes da topologia: distâncias definem \"bolhas\", vizinhanças, convergência."
+
+  - id: mat32-espacos-metricos-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat32-espacos-metricos]
+    statement: "Em R² com a distância usual, qual é a distância entre (0, 0) e (3, 4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Pitágoras: √(9 + 16) = 5."
+
+  - id: mat32-espacos-metricos-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat32-espacos-metricos]
+    statement: "Para todo ponto x, vale d(x, x) = 0."
+    answer: true
+    explanation: "A distância de um ponto a si mesmo é zero (positividade com identidade)."
+
+  - id: mat32-espacos-metricos-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-espacos-metricos]
+    statement: "A convergência de sequências em espaço métrico é definida via:"
+    options:
+      - { id: c, text: "bases de Hilbert" }
+      - { id: d, text: "distâncias (a sequência converge para a quando as distâncias até a tendem a zero)" }
+      - { id: a, text: "integrais" }
+      - { id: b, text: "derivadas" }
+    answer: d
+    explanation: "A métrica generaliza a distância usual: \"ficar perto\" ganha sentido em qualquer espaço com distância."
+
+  - id: mat32-espacos-metricos-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat32-espacos-metricos]
+    statement: "Na distância de Manhattan (taxi) em R², qual é a distância entre (0, 0) e (3, 4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "|3| + |4| = 7: somam-se os deslocamentos horizontais e verticais (ruas em grade)."
+
+  - id: mat32-espacos-metricos-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat32-espacos-metricos]
+    statement: "Toda métrica induce no conjunto noções de aberto, convergência e continuidade."
+    answer: true
+    explanation: "As \"bolhas\" de raio ε geram a topologia métrica: análise faz sentido em qualquer espaço métrico."
+
+  - id: mat32-espacos-metricos-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-espacos-metricos]
+    statement: "Na métrica discreta, a distância entre dois pontos distintos é:"
+    options:
+      - { id: c, text: "infinita" }
+      - { id: d, text: "igual à soma das coordenadas" }
+      - { id: b, text: "1" }
+      - { id: a, text: "0" }
+    answer: b
+    explanation: "d(x,y) = 1 se x ≠ y (e 0 se x = y): todo conjunto vira espaço métrico \"no piloto\"."
+
+  - id: mat32-analise-funcional-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-analise-funcional]
+    statement: "A análise funcional estuda:"
+    options:
+      - { id: c, text: "espaços de funções e operadores lineares entre eles" }
+      - { id: a, text: "equações diferenciais ordinárias apenas" }
+      - { id: d, text: "números primos" }
+      - { id: b, text: "superfícies algébricas" }
+    answer: c
+    explanation: "Funções VIRAM vetores (em espaços infinitos): a álgebra linear ganha dimensão infinita."
+
+  - id: mat32-analise-funcional-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat32-analise-funcional]
+    statement: "O espaço das funções limitadas com a norma do supremo é um espaço de Banach."
+    answer: true
+    explanation: "Completude + norma: B(X) (funções limitadas) é o exemplo clássico de Banach."
+
+  - id: mat32-analise-funcional-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-analise-funcional]
+    statement: "Um operador linear é limitado quando:"
+    options:
+      - { id: b, text: "mapeia conjuntos limitados em conjuntos limitados (equivale à continuidade)" }
+      - { id: c, text: "é contínuo apenas na origem" }
+      - { id: a, text: "é bijetivo" }
+      - { id: d, text: "tem norma infinita" }
+    answer: b
+    explanation: "Em espaços normados, limitado ⇔ contínuo: a norma mede o \"ganho\" máximo."
+
+  - id: mat32-analise-funcional-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat32-analise-funcional]
+    statement: "Em espaços normados, continuidade de um operador linear equivale a ser limitado."
+    answer: true
+    explanation: "Continuidade em um ponto (a origem) já implica continuidade global para lineares."
+
+  - id: mat32-analise-funcional-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-analise-funcional]
+    statement: "O espaço L² (funções de quadrado integrável) é exemplo de:"
+    options:
+      - { id: d, text: "anel de funções" }
+      - { id: c, text: "corpo ordenado" }
+      - { id: a, text: "espaço métrico não vetorial" }
+      - { id: b, text: "espaço de Hilbert" }
+    answer: b
+    explanation: "Com o produto interno (integral do produto f·g), L² é completo: Hilbert-modelo da análise."
+
+  - id: mat32-analise-funcional-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat32-analise-funcional]
+    statement: "O teorema de Hahn-Banach permite estender funcionais lineares limitados preservando a norma."
+    answer: true
+    explanation: "Extensões \"sem custo\": o funcional estendido mantém a mesma norma — ferramenta central."
+
+  - id: mat32-analise-funcional-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-analise-funcional]
+    statement: "O espaço dual de X é formado por:"
+    options:
+      - { id: d, text: "todos os funcionais lineares contínuos definidos em X" }
+      - { id: b, text: "as funções contínuas limitadas de X em X" }
+      - { id: a, text: "os vetores de X" }
+      - { id: c, text: "as matrizes de X" }
+    answer: d
+    explanation: "X* = espaço dos \"medidores\" contínuos de X (forma linear contínua)."
+
+  - id: mat32-analise-funcional-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat32-analise-funcional]
+    statement: "O princípio da limitação uniforme (Banach-Steinhaus) relaciona limitação pontual com limitação uniforme de famílias de operadores."
+    answer: true
+    explanation: "Pontualmente limitado ⇒ uniformemente limitado: a \"surpresa\" clássica do princípio da limitação uniforme."
+
+  - id: mat32-analise-funcional-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-analise-funcional]
+    statement: "O teorema da aplicação aberta e o teorema do grafo fechado são resultados de:"
+    options:
+      - { id: c, text: "análise funcional em espaços de Banach" }
+      - { id: b, text: "teoria dos números" }
+      - { id: d, text: "geometria diferencial" }
+      - { id: a, text: "álgebra linear finita" }
+    answer: c
+    explanation: "Dois pilares: operadores \"abertos\" sobrejetam; grafos fechados ⇒ continuidade."
+
+  - id: mat32-analise-funcional-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat32-analise-funcional]
+    statement: "Num espaço reflexivo, o mergulho canônico no bidual (X**) é sobrejetor."
+    answer: true
+    explanation: "Reflexividade: X ≅ X** via avaliação — os espaços L^p (1 < p < ∞) são reflexivos."
+
+  - id: mat32-espacos-de-banach-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-espacos-de-banach]
+    statement: "Um espaço de Banach é:"
+    options:
+      - { id: b, text: "um espaço com produto interno" }
+      - { id: c, text: "um espaço métrico arbitrário" }
+      - { id: a, text: "um espaço vetorial normado e completo" }
+      - { id: d, text: "qualquer espaço vetorial" }
+    answer: a
+    explanation: "Banach = normado + completo (toda sequência de Cauchy converge DENTRO dele)."
+
+  - id: mat32-espacos-de-banach-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat32-espacos-de-banach]
+    statement: "Todo espaço vetorial de dimensão finita com norma é um espaço de Banach."
+    answer: true
+    explanation: "Em dimensão finita todas as normas são equivalentes e a completude vem de graça."
+
+  - id: mat32-espacos-de-banach-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-espacos-de-banach]
+    statement: "Completude significa que toda sequência de Cauchy:"
+    options:
+      - { id: b, text: "converge para um ponto do espaço" }
+      - { id: a, text: "tem termo nulo" }
+      - { id: d, text: "é limitada" }
+      - { id: c, text: "diverge" }
+    answer: b
+    explanation: "\"Sem buracos\": os limites que as sequências \"sonham\" existem dentro do espaço."
+
+  - id: mat32-espacos-de-banach-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat32-espacos-de-banach]
+    statement: "Os racionais Q com a distância usual NÃO formam um espaço de Banach."
+    answer: true
+    explanation: "Sequências racionais de Cauchy convergem para irracionais (√2): os limites \"fugiram\" de Q."
+
+  - id: mat32-espacos-de-banach-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-espacos-de-banach]
+    statement: "Qual dos abaixo É um espaço de Banach?"
+    options:
+      - { id: c, text: "Q (racionais com valor absoluto)" }
+      - { id: a, text: "N (naturais)" }
+      - { id: d, text: "C[0,1] (funções contínuas com a norma do supremo)" }
+      - { id: b, text: "o intervalo aberto (0, 1)" }
+    answer: d
+    explanation: "Funções contínuas em compacto são completas com ||f||∞: espaço clássico (e separável)."
+
+  - id: mat32-espacos-de-banach-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat32-espacos-de-banach]
+    statement: "Todo espaço normado de dimensão finita é completo."
+    answer: true
+    explanation: "Dimensão finita ⇒ isomorfo a Rⁿ com norma equivalente: completude garantida."
+
+  - id: mat32-espacos-de-banach-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-espacos-de-banach]
+    statement: "O espaço l¹ (sequências absolutamente somáveis) com a norma da soma é:"
+    options:
+      - { id: a, text: "não completo" }
+      - { id: d, text: "um corpo" }
+      - { id: c, text: "um espaço de Banach" }
+      - { id: b, text: "um espaço de dimensão finita" }
+    answer: c
+    explanation: "Séries absolutamente convergentes \"fecham\": somas parciais de Cauchy têm limite em l¹."
+
+  - id: mat32-espacos-de-banach-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat32-espacos-de-banach]
+    statement: "A completude não depende da escolha de norma dentro de uma mesma classe de equivalência."
+    answer: true
+    explanation: "Normas equivalentes têm as MESMAS sequências de Cauchy: completude é invariante."
+
+  - id: mat32-espacos-de-banach-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-espacos-de-banach]
+    statement: "O completamento de um espaço normado X é:"
+    options:
+      - { id: b, text: "o espaço dual de X" }
+      - { id: d, text: "X com a norma trocada" }
+      - { id: c, text: "o menor espaço de Banach contendo X (fechando os \"buracos\")" }
+      - { id: a, text: "um espaço de dimensão maior que X + 1" }
+    answer: c
+    explanation: "R é o completamento de Q: preencher todos os limites que faltavam."
+
+  - id: mat32-espacos-de-banach-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat32-espacos-de-banach]
+    statement: "Os espaços L^p (para p ≥ 1) são espaços de Banach."
+    answer: true
+    explanation: "Completude de L^p (lema de Riesz-Fischer): a base da análise harmônica."
+
+  - id: mat32-espacos-de-hilbert-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-espacos-de-hilbert]
+    statement: "Um espaço de Hilbert é:"
+    options:
+      - { id: d, text: "um espaço normado qualquer" }
+      - { id: a, text: "um espaço métrico finito" }
+      - { id: b, text: "um espaço vetorial com produto interno completo" }
+      - { id: c, text: "um corpo ordenado completo" }
+    answer: b
+    explanation: "Hilbert = Banach com produto interno: ângulos, ortogonalidade e projeções."
+
+  - id: mat32-espacos-de-hilbert-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat32-espacos-de-hilbert]
+    statement: "Todo espaço de Hilbert é também um espaço de Banach (com a norma induzida pelo produto interno)."
+    answer: true
+    explanation: "A norma induzida (raiz do produto interno de x consigo mesmo) completa a estrutura: Hilbert ⇒ Banach (o inverso não vale)."
+
+  - id: mat32-espacos-de-hilbert-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat32-espacos-de-hilbert]
+    statement: "O Rⁿ com o produto interno usual (soma dos produtos das componentes) é:"
+    options:
+      - { id: a, text: "apenas um espaço vetorial" }
+      - { id: b, text: "um espaço de Hilbert" }
+      - { id: d, text: "um espaço métrico sem norma" }
+      - { id: c, text: "não completo" }
+    answer: b
+    explanation: "Dimensão finita + produto interno + completo: Hilbert \"caseiro\"."
+
+  - id: mat32-espacos-de-hilbert-g04
+    type: true_false
+    difficulty: hard
+    skills: [mat32-espacos-de-hilbert]
+    statement: "Em um espaço de Hilbert, todo conjunto fechado e convexo tem ponto mais próximo único de qualquer ponto."
+    answer: true
+    explanation: "Projeção sobre convexos fechados: existe e é única (base dos mínimos quadrados)."
+
+  - id: mat32-espacos-de-hilbert-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat32-espacos-de-hilbert]
+    statement: "Qual é o produto interno de (2, 1) com (1, 3) em R²? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "2×1 + 1×3 = 2 + 3 = 5."
+
+  - id: mat32-espacos-de-hilbert-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-espacos-de-hilbert]
+    statement: "Uma base ortonormal permite, em espaços de Hilbert, representar vetores por:"
+    options:
+      - { id: d, text: "integrais de linha" }
+      - { id: c, text: "séries de Fourier (somas generalizadas com coeficientes dados por produto interno)" }
+      - { id: b, text: "apenas matrizes" }
+      - { id: a, text: "derivadas parciais" }
+    answer: c
+    explanation: "Cada coordenada é o produto interno de x com os elementos da base — a generalização de Fourier."
+
+  - id: mat32-espacos-de-hilbert-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat32-espacos-de-hilbert]
+    statement: "A lei do paralelogramo caracteriza as normas induzidas por produto interno."
+    answer: true
+    explanation: "A identidade dos paralelogramos (soma dos quadrados das diagonais = soma dos quadrados dos lados) vale ⇔ a norma vem de um produto interno."
+
+  - id: mat32-espacos-de-hilbert-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-espacos-de-hilbert]
+    statement: "O espaço l² (sequências de soma de quadrados convergente) é:"
+    options:
+      - { id: d, text: "sem produto interno natural" }
+      - { id: a, text: "um espaço de Hilbert" }
+      - { id: b, text: "de dimensão finita" }
+      - { id: c, text: "não completo" }
+    answer: a
+    explanation: "Com o produto interno usual (soma dos produtos das componentes conjugadas): completo e separável — o exemplo-modelo de Hilbert de dimensão infinita."
+
+  - id: mat32-espacos-de-hilbert-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat32-espacos-de-hilbert]
+    statement: "Todo espaço de Hilbert possui base ortonormal (pode ser não contável)."
+    answer: true
+    explanation: "Lema de Zorn garante a existência; em dimensão infinita, as combinações envolvem fechamentos por séries."
+
+  - id: mat32-espacos-de-hilbert-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat32-espacos-de-hilbert]
+    statement: "Qual é a norma de (5, 12) em R² com o produto interno usual? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "√(25 + 144) = √169 = 13 (terno 5-12-13)."
+
+  - id: mat32-analise-complexa-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-analise-complexa]
+    statement: "Uma função de variável complexa é holomorfa quando:"
+    options:
+      - { id: c, text: "é contínua" }
+      - { id: a, text: "é derivável complexa em um entorno de cada ponto da região" }
+      - { id: b, text: "tem derivada real" }
+      - { id: d, text: "é limitada" }
+    answer: a
+    explanation: "Holomorfa = \"complexamente derivável\": muito mais forte que continuidade (⇒ analítica)."
+
+  - id: mat32-analise-complexa-g02
+    type: true_false
+    difficulty: hard
+    skills: [mat32-analise-complexa]
+    statement: "Toda função holomorfa é infinitamente derivável."
+    answer: true
+    explanation: "Derivável uma vez ⇒ derivável para sempre: rigidez impressionante do mundo complexo."
+
+  - id: mat32-analise-complexa-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-analise-complexa]
+    statement: "As equações de Cauchy-Riemann são:"
+    options:
+      - { id: d, text: "válidas apenas em R²" }
+      - { id: b, text: "irrelevantes na análise complexa" }
+      - { id: c, text: "condições necessárias (e suficientes, com derivadas parciais contínuas) para derivabilidade complexa" }
+      - { id: a, text: "condições de continuidade" }
+    answer: c
+    explanation: "∂u/∂x = ∂v/∂y e ∂u/∂y = −∂v/∂x: as partes real e imaginaria \"dançam\" juntas."
+
+  - id: mat32-analise-complexa-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat32-analise-complexa]
+    statement: "Quanto vale i² (i é a unidade imaginária)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -1
+    explanation: "i² = −1 por definição: a raiz de −1 que abre o plano complexo."
+
+  - id: mat32-analise-complexa-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat32-analise-complexa]
+    statement: "Todo polinômio com coeficientes complexos é uma função inteira (holomorfa em todo o C)."
+    answer: true
+    explanation: "Somas e produtos de holomorfas são holomorfas: polinômios não têm singularidades."
+
+  - id: mat32-analise-complexa-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-analise-complexa]
+    statement: "Uma função é inteira quando:"
+    options:
+      - { id: c, text: "é um inteiro" }
+      - { id: a, text: "tem grau inteiro" }
+      - { id: b, text: "é limitada em R" }
+      - { id: d, text: "é holomorfa em todo o plano complexo (ex.: $e^z$)" }
+    answer: d
+    explanation: "Inteira = \"sem singularidades em C\": e^z, sen z, polinômios."
+
+  - id: mat32-analise-complexa-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat32-analise-complexa]
+    statement: "Qual é o módulo |3 + 4i|? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "√(3² + 4²) = √25 = 5 (distância até a origem no plano complexo)."
+
+  - id: mat32-analise-complexa-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat32-analise-complexa]
+    statement: "O módulo de um produto é o produto dos módulos."
+    answer: true
+    explanation: "|z·w| = |z|·|w|: multiplicar complexos soma ângulos e MULTIPLICA módulos."
+
+  - id: mat32-analise-complexa-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-analise-complexa]
+    statement: "O teorema de Liouville afirma que:"
+    options:
+      - { id: b, text: "toda função inteira é limitada" }
+      - { id: c, text: "holomorfas são polinômios" }
+      - { id: d, text: "toda função inteira e limitada é constante" }
+      - { id: a, text: "funções limitadas são contínuas" }
+    answer: d
+    explanation: "Limitada + inteira ⇒ constante: o teorema que \"proíbe\" excesso de crescimento."
+
+  - id: mat32-analise-complexa-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat32-analise-complexa]
+    statement: "Qual é a parte imaginária do conjugado de 2 − 5i? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Conjugado de 2 − 5i é 2 + 5i: parte imaginária +5."
+
+  - id: mat32-teoremas-de-cauchy-e-residuos-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-teoremas-de-cauchy-e-residuos]
+    statement: "O teorema integral de Cauchy afirma que a integral de uma função holomorfa em um caminho fechado (simplesmente conectado) é:"
+    options:
+      - { id: d, text: "igual ao dobro do perímetro" }
+      - { id: c, text: "infinita" }
+      - { id: b, text: "igual ao valor no centro" }
+      - { id: a, text: "zero" }
+    answer: a
+    explanation: "Sem singularidades dentro, a \"circulação\" fecha em zero."
+
+  - id: mat32-teoremas-de-cauchy-e-residuos-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-teoremas-de-cauchy-e-residuos]
+    statement: "A integral de 1/z ao redor da circunferência unitária (sentido positivo) vale:"
+    options:
+      - { id: c, text: "$1$" }
+      - { id: b, text: "$2\\pi$" }
+      - { id: a, text: "$0$" }
+      - { id: d, text: "$2\\pi i$" }
+    answer: d
+    explanation: "Resíduo em 0 é 1: integral = 2πi × resíduo = 2πi."
+
+  - id: mat32-teoremas-de-cauchy-e-residuos-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-teoremas-de-cauchy-e-residuos]
+    statement: "O teorema dos resíduos permite calcular:"
+    options:
+      - { id: b, text: "apenas integrais reais" }
+      - { id: c, text: "séries de potências" }
+      - { id: d, text: "integrais em contornos fechados via somas de resíduos nas singularidades" }
+      - { id: a, text: "derivadas de primeira ordem" }
+    answer: d
+    explanation: "∮f = 2πi × Σ resíduos: singularidades \"cobram\" pedágio no contorno."
+
+  - id: mat32-teoremas-de-cauchy-e-residuos-g04
+    type: true_false
+    difficulty: hard
+    skills: [mat32-teoremas-de-cauchy-e-residuos]
+    statement: "Uma singularidade removível tem resíduo zero."
+    answer: true
+    explanation: "Removível = \"consertável\": sem parte principal no Laurent, o resíduo (coeficiente de 1/z) é 0."
+
+  - id: mat32-teoremas-de-cauchy-e-residuos-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat32-teoremas-de-cauchy-e-residuos]
+    statement: "O resíduo de 1/z em z = 0 é:"
+    options:
+      - { id: a, text: "$2\\pi i$" }
+      - { id: d, text: "$0$" }
+      - { id: b, text: "$1$" }
+      - { id: c, text: "não existe" }
+    answer: b
+    explanation: "Coeficiente de 1/z no Laurent: 1 (por isso a integral fecha em 2πi)."
+
+  - id: mat32-teoremas-de-cauchy-e-residuos-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat32-teoremas-de-cauchy-e-residuos]
+    statement: "O resíduo de um polo simples pode ser calculado por uma fórmula de limite."
+    answer: true
+    explanation: "res = lim(z−z₀)·f(z) em polos simples: fórmula prática do teorema."
+
+  - id: mat32-teoremas-de-cauchy-e-residuos-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-teoremas-de-cauchy-e-residuos]
+    statement: "A fórmula integral de Cauchy expressa f(a) como:"
+    options:
+      - { id: c, text: "uma integral de f(z)/(z−a) ao redor de a" }
+      - { id: a, text: "a soma dos resíduos de f" }
+      - { id: b, text: "a derivada de f em a" }
+      - { id: d, text: "o valor médio de f no disco" }
+    answer: c
+    explanation: "f(a) = (1/2πi) ∮ f(z)/(z−a) dz: o valor interno é \"reconstruído\" pelo contorno."
+
+  - id: mat32-teoremas-de-cauchy-e-residuos-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat32-teoremas-de-cauchy-e-residuos]
+    statement: "Singularidades isoladas classificam-se em removíveis, polos ou essenciais."
+    answer: true
+    explanation: "Três classes: some ao consertar, explode como potência negativa finita, ou \"caótica\" (e^1/z)."
+
+  - id: mat32-teoremas-de-cauchy-e-residuos-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-teoremas-de-cauchy-e-residuos]
+    statement: "O princípio do argumento relaciona contornos fechados a:"
+    options:
+      - { id: a, text: "zeros e polos de f no interior (via variação do argumento de f)" }
+      - { id: d, text: "integrais de linha em R²" }
+      - { id: b, text: "derivadas reais de f" }
+      - { id: c, text: "séries de Taylor" }
+    answer: a
+    explanation: "Δarg f ao longo do contorno = 2π × (zeros − polos): \"contagem\" por giro."
+
+  - id: mat32-teoremas-de-cauchy-e-residuos-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat32-teoremas-de-cauchy-e-residuos]
+    statement: "O resíduo de e^z/z em z = 0 é:"
+    options:
+      - { id: b, text: "$e$" }
+      - { id: c, text: "$2\\pi$" }
+      - { id: d, text: "$0$" }
+      - { id: a, text: "$1$" }
+    answer: a
+    explanation: "Laurent: e^z/z = 1/z + 1 + z/2 + ...: coeficiente de 1/z é e⁰ = 1."
