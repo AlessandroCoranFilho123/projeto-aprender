@@ -25,6 +25,7 @@ import java.util.Arrays;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Properties;
 import java.util.UUID;
 import java.util.concurrent.TimeUnit;
 
@@ -185,8 +186,14 @@ public class ContentImporter {
     }
 
     private Connection openConnection() throws SQLException {
-        return DriverManager.getConnection(
-                DatabaseSettings.url(), DatabaseSettings.user(), DatabaseSettings.password());
+        Properties props = new Properties();
+        props.setProperty("user", DatabaseSettings.user());
+        props.setProperty("password", DatabaseSettings.password());
+        // Funde cada lote de INSERTs em um statement multi-linha. Sem isso o
+        // import do catálogo completo faz dezenas de milhares de round-trips
+        // (~30ms cada até o Neon) e o job estoura o timeout mesmo com 45min.
+        props.setProperty("reWriteBatchedInserts", "true");
+        return DriverManager.getConnection(DatabaseSettings.url(), props);
     }
 
     private void publishFailure(String checksum, Map<String, Long> counts,

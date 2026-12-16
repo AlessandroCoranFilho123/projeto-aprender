@@ -34,6 +34,9 @@ import java.util.UUID;
  */
 public class SnapshotReconciler {
 
+    /** Teto de parâmetros por statement, abaixo do limite do protocolo PostgreSQL (65535). */
+    private static final int PARAMETER_BUDGET = 60_000;
+
     private final Connection conn;
     private final ObjectMapper mapper;
     private final DeleteGuard guard;
@@ -67,9 +70,17 @@ public class SnapshotReconciler {
         upsertLessons(snapshot, skillIds);
 
         int versionsCreated = 0;
+        List<QuestionDef> freshQuestions = new ArrayList<>();
         for (CatalogSnapshot.QuestionRef ref : snapshot.allQuestions()) {
-            versionsCreated += upsertQuestion(ref.question(), skillIds, existingQuestionIds);
+            QuestionDef question = ref.question();
+            UUID existingId = existingQuestionIds.get(question.getId());
+            if (existingId != null) {
+                versionsCreated += upsertExistingQuestion(question, skillIds, existingId);
+            } else {
+                freshQuestions.add(question);
+            }
         }
+        versionsCreated += insertFreshQuestions(freshQuestions, skillIds);
 
         Map<String, Long> counts = loadCounts();
         return new Reconciliation(counts, versionsCreated, deletes.questions,
@@ -462,30 +473,24 @@ public class SnapshotReconciler {
 
     /* ---------- questões e versões ---------- */
 
-    private int upsertQuestion(QuestionDef question, Map<String, UUID> skillIds,
-                               Map<String, UUID> existingQuestionIds) throws Exception {
-        UUID questionId = existingQuestionIds.getOrDefault(
-                question.getId(), Ids.question(question.getId()));
+    /**
+     * Atualiza questão já existente e cria nova versão quando o conteúdo mudou
+     * (versões históricas são preservadas, ADR-0012). Questões inéditas passam
+     * por {@link #insertFreshQuestions}, que as grava em lote.
+     */
+    private int upsertExistingQuestion(QuestionDef question, Map<String, UUID> skillIds,
+                                       UUID questionId) throws Exception {
         String primaryCode = question.effectivePrimarySkill();
         UUID primarySkillId = skillIds.get(primaryCode);
 
-        String sql = existingQuestionIds.containsKey(question.getId())
-                ? "UPDATE question SET primary_skill_id = ?, type = ?, difficulty = ?, slug = ? WHERE id = ?"
-                : "INSERT INTO question (id, primary_skill_id, type, difficulty, slug) VALUES (?, ?, ?, ?, ?)";
-        try (PreparedStatement ps = conn.prepareStatement(sql)) {
-            if (existingQuestionIds.containsKey(question.getId())) {
-                ps.setObject(1, primarySkillId);
-                ps.setString(2, question.getType());
-                ps.setString(3, question.getDifficulty());
-                ps.setString(4, question.getId());
-                ps.setObject(5, questionId);
-            } else {
-                ps.setObject(1, questionId);
-                ps.setObject(2, primarySkillId);
-                ps.setString(3, question.getType());
-                ps.setString(4, question.getDifficulty());
-                ps.setString(5, question.getId());
-            }
+        try (PreparedStatement ps = conn.prepareStatement(
+                "UPDATE question SET primary_skill_id = ?, type = ?, difficulty = ?, slug = ? "
+                        + "WHERE id = ?")) {
+            ps.setObject(1, primarySkillId);
+            ps.setString(2, question.getType());
+            ps.setString(3, question.getDifficulty());
+            ps.setString(4, question.getId());
+            ps.setObject(5, questionId);
             ps.executeUpdate();
         }
 
@@ -520,6 +525,111 @@ public class SnapshotReconciler {
         }
         insertOptions(versionId, question);
         return 1;
+    }
+
+    /**
+     * Insere questões inéditas em lote. Questão nova não tem linhas correlatas
+     * no banco, então os SELECTs de reconciliação (versão atual, próximo número
+     * de versão, skills existentes) são pulados e os INSERTs viram batches.
+     * Sem isso, um catálogo de milhares de questões faz dezenas de milhares de
+     * round-trips individuais — a ~30ms cada até o Neon, o job de import da CI
+     * estourava o timeout mesmo com 45 minutos (runs #5 e #6).
+     *
+     * <p>Semântica idêntica ao caminho individual: cada questão inédita recebe
+     * exatamente uma versão ({@code version_number = 1}, {@code is_current}).
+     */
+    private int insertFreshQuestions(List<QuestionDef> questions,
+                                     Map<String, UUID> skillIds) throws Exception {
+        if (questions.isEmpty()) {
+            return 0;
+        }
+        List<Object[]> questionRows = new ArrayList<>(questions.size());
+        List<Object[]> questionSkillRows = new ArrayList<>();
+        List<Object[]> versionRows = new ArrayList<>(questions.size());
+        List<Object[]> optionRows = new ArrayList<>();
+        for (QuestionDef question : questions) {
+            UUID questionId = Ids.question(question.getId());
+            questionRows.add(new Object[] {
+                    questionId,
+                    skillIds.get(question.effectivePrimarySkill()),
+                    question.getType(),
+                    question.getDifficulty(),
+                    question.getId()});
+
+            Set<UUID> skills = new HashSet<>();
+            if (question.getSkills() != null) {
+                for (String code : question.getSkills()) {
+                    UUID skillId = skillIds.get(code);
+                    if (skillId != null) {
+                        skills.add(skillId);
+                    }
+                }
+            }
+            for (UUID skillId : skills) {
+                questionSkillRows.add(new Object[] {questionId, skillId});
+            }
+
+            UUID versionId = Ids.questionVersion(question.getId(), 1);
+            versionRows.add(new Object[] {
+                    versionId,
+                    questionId,
+                    1,
+                    question.getStatement(),
+                    mapper.writeValueAsString(question.getAnswer()),
+                    question.getExplanation()});
+
+            if (question.getOptions() != null) {
+                for (OptionDef option : question.getOptions()) {
+                    boolean correct = question.getAnswer() != null
+                            && question.getAnswer().toString().equals(option.getId());
+                    optionRows.add(new Object[] {
+                            Ids.questionOption(versionId, option.getId()),
+                            versionId,
+                            option.getId(),
+                            option.getText(),
+                            correct,
+                            option.getCommonError()});
+                }
+            }
+        }
+
+        executeBatch("INSERT INTO question (id, primary_skill_id, type, difficulty, slug) "
+                + "VALUES (?, ?, ?, ?, ?)", questionRows);
+        executeBatch("INSERT INTO question_skill (question_id, skill_id) VALUES (?, ?)",
+                questionSkillRows);
+        executeBatch("INSERT INTO question_version (id, question_id, version_number, statement_md, "
+                + "answer_json, explanation_md, created_at, is_current) "
+                + "VALUES (?, ?, ?, ?, ?::jsonb, ?, CURRENT_TIMESTAMP, TRUE)", versionRows);
+        executeBatch("INSERT INTO question_option (id, question_version_id, option_id, text_md, "
+                + "is_correct, common_error) VALUES (?, ?, ?, ?, ?, ?)", optionRows);
+        return questions.size();
+    }
+
+    /**
+     * Executa um lote de INSERTs idênticos em pedaços, mantendo cada statement
+     * abaixo do limite de 65535 parâmetros do protocolo PostgreSQL. Com
+     * {@code reWriteBatchedInserts=true} (ver {@code ContentImporter}) cada
+     * pedaço vira um único INSERT multi-linha: um round-trip por pedaço.
+     */
+    private void executeBatch(String sql, List<Object[]> rows) throws SQLException {
+        if (rows.isEmpty()) {
+            return;
+        }
+        int paramsPerRow = rows.get(0).length;
+        int maxRowsPerStatement = Math.max(1, PARAMETER_BUDGET / paramsPerRow);
+        try (PreparedStatement ps = conn.prepareStatement(sql)) {
+            for (int start = 0; start < rows.size(); start += maxRowsPerStatement) {
+                int end = Math.min(start + maxRowsPerStatement, rows.size());
+                for (int i = start; i < end; i++) {
+                    Object[] row = rows.get(i);
+                    for (int column = 0; column < row.length; column++) {
+                        ps.setObject(column + 1, row[column]);
+                    }
+                    ps.addBatch();
+                }
+                ps.executeBatch();
+            }
+        }
     }
 
     private void replaceQuestionSkills(UUID questionId, QuestionDef question,
