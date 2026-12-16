@@ -1,0 +1,2124 @@
+questions:
+  - id: mat18-introducao-a-estatistica-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-introducao-a-estatistica]
+    statement: "O conjunto de TODOS os elementos de interesse de um estudo estatístico chama-se:"
+    options:
+      - { id: d, text: "variável" }
+      - { id: a, text: "amostra" }
+      - { id: c, text: "censitário" }
+      - { id: b, text: "população" }
+    answer: b
+    explanation: "População = o todo; amostra = parte dela investigada."
+
+  - id: mat18-introducao-a-estatistica-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-introducao-a-estatistica]
+    statement: "Um subconjunto da população selecionado para a pesquisa é chamado:"
+    options:
+      - { id: a, text: "amostra" }
+      - { id: c, text: "população" }
+      - { id: d, text: "censitário" }
+      - { id: b, text: "recenseamento" }
+    answer: a
+    explanation: "Amostra = subconjunto representativo investigado para inferir sobre o todo."
+
+  - id: mat18-introducao-a-estatistica-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat18-introducao-a-estatistica]
+    statement: "Um censo investiga todos os elementos da população."
+    answer: true
+    explanation: "Censitário = pesquisa completa (cada elemento); amostragem = só parte."
+
+  - id: mat18-introducao-a-estatistica-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-introducao-a-estatistica]
+    statement: "Uma fábrica produz 5.000 peças e inspeciona 200 delas. As 200 peças inspecionadas representam:"
+    options:
+      - { id: c, text: "a variabilidade" }
+      - { id: a, text: "a população" }
+      - { id: d, text: "a amostra" }
+      - { id: b, text: "o censo" }
+    answer: d
+    explanation: "Os 200 inspecionados são a parte investigada (amostra); as 5.000 são a população."
+
+  - id: mat18-introducao-a-estatistica-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-introducao-a-estatistica]
+    statement: "A variável \"altura em cm\" é classificada como:"
+    options:
+      - { id: c, text: "nominal" }
+      - { id: d, text: "attributiva" }
+      - { id: a, text: "quantitativa" }
+      - { id: b, text: "qualitativa" }
+    answer: a
+    explanation: "Quantitativa: se expressa em números e admite operações (altura, peso, idade)."
+
+  - id: mat18-introducao-a-estatistica-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-introducao-a-estatistica]
+    statement: "A variável \"cor dos olhos\" é classificada como:"
+    options:
+      - { id: d, text: "discreta" }
+      - { id: c, text: "quantitativa" }
+      - { id: b, text: "numérica" }
+      - { id: a, text: "qualitativa" }
+    answer: a
+    explanation: "Qualitativa: descreve atributos/categorias, sem medida numérica."
+
+  - id: mat18-introducao-a-estatistica-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat18-introducao-a-estatistica]
+    statement: "A estatística permite tirar conclusões sobre uma população a partir dos dados de uma amostra."
+    answer: true
+    explanation: "É a essência da inferência estatística: da parte (amostra) para o todo (população)."
+
+  - id: mat18-introducao-a-estatistica-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat18-introducao-a-estatistica]
+    statement: "Uma escola tem 800 alunos. Em uma amostragem sistemática que seleciona 1 aluno a cada 10, quantos alunos entram na amostra? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 80
+    explanation: "800 ÷ 10 = 80 alunos (1 a cada 10 = 10% da população)."
+
+  - id: mat18-introducao-a-estatistica-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat18-introducao-a-estatistica]
+    statement: "Uma amostra deve ser representativa da população."
+    answer: true
+    explanation: "Sem representatividade, as conclusões da amostra não valem para o todo (viés de seleção)."
+
+  - id: mat18-introducao-a-estatistica-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-introducao-a-estatistica]
+    statement: "Pesquisar TODAS as famílias de um bairro caracteriza:"
+    options:
+      - { id: c, text: "uma amostragem" }
+      - { id: a, text: "um experimento" }
+      - { id: d, text: "um censo (recenseamento)" }
+      - { id: b, text: "uma inferência" }
+    answer: d
+    explanation: "Investigar todos os elementos = censo; só parte = amostragem."
+
+  - id: mat18-tabelas-estatisticas-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat18-tabelas-estatisticas]
+    statement: "Uma tabela de frequências tem classes com frequências 5, 12, 8 e 5. Qual é o total de observações? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "O total é a soma das frequências absolutas: 5 + 12 + 8 + 5 = 30."
+
+  - id: mat18-tabelas-estatisticas-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat18-tabelas-estatisticas]
+    statement: "Em uma distribuição de 40 observações, uma classe tem frequência 12. Qual é a frequência relativa dessa classe, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "Frequência relativa = 12/40 = 0,3 = 30%."
+
+  - id: mat18-tabelas-estatisticas-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat18-tabelas-estatisticas]
+    statement: "A soma de todas as frequências absolutas de uma distribuição é igual ao número total de observações."
+    answer: true
+    explanation: "Cada observação pertence a exatamente uma classe: somando as frequências chega-se ao total."
+
+  - id: mat18-tabelas-estatisticas-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat18-tabelas-estatisticas]
+    statement: "Qual é a soma de todas as frequências relativas de uma distribuição, expressa em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "As frequências relativas somam 1 (ou 100%): representam as partes de um todo."
+
+  - id: mat18-tabelas-estatisticas-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-tabelas-estatisticas]
+    statement: "O número de vezes que uma classe ou valor aparece nos dados é chamado:"
+    options:
+      - { id: c, text: "frequência relativa" }
+      - { id: a, text: "frequência acumulada" }
+      - { id: d, text: "frequência absoluta" }
+      - { id: b, text: "amplitude total" }
+    answer: d
+    explanation: "Absoluta = contagem simples; relativa = proporção; acumulada = soma progressiva."
+
+  - id: mat18-tabelas-estatisticas-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat18-tabelas-estatisticas]
+    statement: "As frequências absolutas de três classes são 3, 7 e 10. Qual é a frequência acumulada até a segunda classe? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Acumulada soma as frequências anteriores: 3 + 7 = 10."
+
+  - id: mat18-tabelas-estatisticas-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat18-tabelas-estatisticas]
+    statement: "A frequência acumulada é sempre não decrescente ao longo das classes."
+    answer: true
+    explanation: "Cada classe soma sua frequência ao total anterior: o valor só cresce (ou fica igual, se frequência 0)."
+
+  - id: mat18-tabelas-estatisticas-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat18-tabelas-estatisticas]
+    statement: "Em uma pesquisa com 50 pessoas, 15 responderam \"sim\". Qual é a frequência relativa dos \"sim\", em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "15 ÷ 50 = 0,3; multiplicando por 100: 30%."
+
+  - id: mat18-tabelas-estatisticas-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-tabelas-estatisticas]
+    statement: "A diferença entre o limite superior e o inferior de uma classe é chamada:"
+    options:
+      - { id: d, text: "amplitude da classe" }
+      - { id: a, text: "frequência da classe" }
+      - { id: b, text: "amplitude total" }
+      - { id: c, text: "modo da classe" }
+    answer: d
+    explanation: "Amplitude da classe = limite superior − inferior (ex.: 10⊢25 tem amplitude 15)."
+
+  - id: mat18-tabelas-estatisticas-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat18-tabelas-estatisticas]
+    statement: "Qual é a amplitude da classe 10 ⊢ 25? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "Amplitude da classe = limite superior − inferior: 25 − 10 = 15."
+
+  - id: mat18-graficos-estatisticos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-graficos-estatisticos]
+    statement: "O gráfico que melhor mostra as partes de um todo (percentuais) é o:"
+    options:
+      - { id: a, text: "histograma" }
+      - { id: b, text: "gráfico de setores (pizza)" }
+      - { id: c, text: "gráfico de linhas" }
+      - { id: d, text: "gráfico de dispersão" }
+    answer: b
+    explanation: "Setores proporcionais às fatias percentuais de um todo."
+
+  - id: mat18-graficos-estatisticos-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-graficos-estatisticos]
+    statement: "O gráfico de barras é mais indicado para:"
+    options:
+      - { id: a, text: "mostrar a distribuição de frequências contínuas" }
+      - { id: b, text: "relacionar duas variáveis numéricas" }
+      - { id: c, text: "mostrar partes de um todo" }
+      - { id: d, text: "comparar quantidades entre categorias" }
+    answer: d
+    explanation: "Barras comparam valores discretos por categoria; pizza mostra partes do todo."
+
+  - id: mat18-graficos-estatisticos-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat18-graficos-estatisticos]
+    statement: "No histograma as barras são desenhadas unas com as outras (sem intervalo), pois os dados são contínuos."
+    answer: true
+    explanation: "No histograma o eixo x é contínuo (classes de intervalo): não há separação entre barras."
+
+  - id: mat18-graficos-estatisticos-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-graficos-estatisticos]
+    statement: "O gráfico de linhas é mais adequado para mostrar:"
+    options:
+      - { id: d, text: "a comparação entre categorias" }
+      - { id: b, text: "as partes de um todo" }
+      - { id: c, text: "a variação dos dados ao longo do tempo" }
+      - { id: a, text: "a correlação entre variáveis" }
+    answer: c
+    explanation: "Linhas temporais (séries) mostram tendência e variação ao longo do tempo."
+
+  - id: mat18-graficos-estatisticos-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat18-graficos-estatisticos]
+    statement: "Em um gráfico de setores, a fatia que representa 25% de 200 observações contém quantas observações? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "25% de 200 = 200 ÷ 4 = 50 observações."
+
+  - id: mat18-graficos-estatisticos-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-graficos-estatisticos]
+    statement: "Em um histograma, a área de cada barra é proporcional à:"
+    options:
+      - { id: b, text: "média da classe" }
+      - { id: d, text: "frequência da classe" }
+      - { id: a, text: "mediana da classe" }
+      - { id: c, text: "amplitude da classe" }
+    answer: d
+    explanation: "Área = base × altura: nos histogramas uniformes a área reflete a frequência (não só a altura)."
+
+  - id: mat18-graficos-estatisticos-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat18-graficos-estatisticos]
+    statement: "Pictogramas (infográficos) usam símbolos ou imagens para representar quantidades."
+    answer: true
+    explanation: "Cada símbolo vale uma quantidade fixa — leitura rápida, mas menos precisa que barras."
+
+  - id: mat18-graficos-estatisticos-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat18-graficos-estatisticos]
+    statement: "Em um gráfico de setores, que ângulo (em graus) corresponde a uma categoria de 25%? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 90
+    explanation: "A pizza tem 360°: 25% = 360 ÷ 4 = 90°."
+
+  - id: mat18-graficos-estatisticos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-graficos-estatisticos]
+    statement: "Um gráfico com eixo vertical truncado (começando acima de zero) pode:"
+    options:
+      - { id: a, text: "mudar os valores da tabela" }
+      - { id: d, text: "distorcer visualmente a comparação entre barras" }
+      - { id: b, text: "eliminar classes da distribuição" }
+      - { id: c, text: "aumentar a frequência dos dados" }
+    answer: d
+    explanation: "O truncamento exagera visualmente as diferenças — prática reconhecida como enganosa."
+
+  - id: mat18-graficos-estatisticos-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat18-graficos-estatisticos]
+    statement: "Em um gráfico de barras, a categoria A tem 40 e a categoria B tem 25. Qual é a diferença entre elas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "Diferença entre as barras: 40 − 25 = 15 unidades."
+
+  - id: mat18-media-aritmetica-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat18-media-aritmetica]
+    statement: "Qual é a média aritmética de 4, 8, 10 e 14? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "Soma = 36; média = 36 ÷ 4 = 9."
+
+  - id: mat18-media-aritmetica-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat18-media-aritmetica]
+    statement: "Qual é a média aritmética de 60, 70 e 80? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 70
+    explanation: "(60 + 70 + 80) ÷ 3 = 210 ÷ 3 = 70 (o termo do meio)."
+
+  - id: mat18-media-aritmetica-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat18-media-aritmetica]
+    statement: "Um aluno tirou 6, 8 e 9 em três provas. Qual nota ele precisa na quarta prova para a média ficar em 8? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "Média 8 em 4 provas exige soma 32; já tem 23 → falta 32 − 23 = 9."
+
+  - id: mat18-media-aritmetica-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat18-media-aritmetica]
+    statement: "A média aritmética é sensível a valores extremos (outliers)."
+    answer: true
+    explanation: "Um valor muito alto (ou baixo) puxa a média — por isso a mediana é mais robusta."
+
+  - id: mat18-media-aritmetica-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat18-media-aritmetica]
+    statement: "Qual é a média de 2, 4, 6, 8 e 10? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Soma = 30; 30 ÷ 5 = 6 (o termo do meio, pois são números em progressão)."
+
+  - id: mat18-media-aritmetica-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-media-aritmetica]
+    statement: "Se todos os valores de um conjunto são aumentados em 5, a média:"
+    options:
+      - { id: a, text: "fica igual" }
+      - { id: d, text: "aumenta 25" }
+      - { id: c, text: "aumenta 10" }
+      - { id: b, text: "aumenta 5" }
+    answer: b
+    explanation: "Cada valor sobe 5 → a soma sobe 5n → a média sobe exatamente 5."
+
+  - id: mat18-media-aritmetica-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat18-media-aritmetica]
+    statement: "A média de 5 números é 12. Qual é a soma desses números? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "média = soma/n → soma = média × n = 12 × 5 = 60."
+
+  - id: mat18-media-aritmetica-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat18-media-aritmetica]
+    statement: "Em um conjunto de números consecutivos com quantidade ímpar de termos, a média é igual ao termo do meio."
+    answer: true
+    explanation: "Os extremos se compensam em torno do centro: em 3, 4, 5 a média é 4 (o do meio)."
+
+  - id: mat18-media-aritmetica-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat18-media-aritmetica]
+    statement: "Qual é a média aritmética simples de 7 e 9? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Média simples: (7 + 9) ÷ 2 = 16 ÷ 2 = 8."
+
+  - id: mat18-media-aritmetica-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-media-aritmetica]
+    statement: "Se todos os valores de um conjunto são multiplicados por 2, a média:"
+    options:
+      - { id: c, text: "fica igual" }
+      - { id: d, text: "dobra" }
+      - { id: a, text: "cai à metade" }
+      - { id: b, text: "quadruplica" }
+    answer: d
+    explanation: "Cada valor dobra → a soma dobra → a média dobra (regra geral: multiplicar por k multiplica a média por k)."
+
+  - id: mat18-media-ponderada-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat18-media-ponderada]
+    statement: "Uma nota 6 tem peso 2 e uma nota 9 tem peso 1. Qual é a média ponderada? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "(6×2 + 9×1) ÷ (2+1) = 21 ÷ 3 = 7."
+
+  - id: mat18-media-ponderada-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat18-media-ponderada]
+    statement: "Em um curso, a prova vale peso 2 e o trabalho vale peso 1. Com prova 9 e trabalho 6, qual é a média ponderada? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "(9×2 + 6×1) ÷ 3 = 24 ÷ 3 = 8."
+
+  - id: mat18-media-ponderada-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat18-media-ponderada]
+    statement: "Na média ponderada, cada valor contribui para o resultado na proporção do seu peso."
+    answer: true
+    explanation: "Peso maior = mais \"voz\": a nota 10 com peso 3 pesa mais que a nota 5 com peso 1."
+
+  - id: mat18-media-ponderada-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat18-media-ponderada]
+    statement: "As notas 5 (peso 1), 7 (peso 1) e 8 (peso 2) dão qual média ponderada? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "(5 + 7 + 16) ÷ 4 = 28 ÷ 4 = 7."
+
+  - id: mat18-media-ponderada-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-media-ponderada]
+    statement: "Quando todos os pesos são iguais, a média ponderada é:"
+    options:
+      - { id: a, text: "sempre menor que a aritmética" }
+      - { id: c, text: "indefinida" }
+      - { id: b, text: "sempre maior que a aritmética" }
+      - { id: d, text: "a média aritmética simples" }
+    answer: d
+    explanation: "Pesos iguais cancelam na fórmula: ponderada vira aritmética (caso particular)."
+
+  - id: mat18-media-ponderada-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat18-media-ponderada]
+    statement: "Uma loja vendeu 3 produtos a R$ 10 e 7 produtos a R$ 20. Qual foi o preço médio por produto? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 17
+    explanation: "(3×10 + 7×20) ÷ 10 = 170 ÷ 10 = R$ 17 (a média ponderada pelas quantidades vendidas)."
+
+  - id: mat18-media-ponderada-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat18-media-ponderada]
+    statement: "A média ponderada sempre está entre o menor e o maior valor do conjunto."
+    answer: true
+    explanation: "É uma média convexa: ponderar nunca extrapola a faixa [mínimo, máximo]."
+
+  - id: mat18-media-ponderada-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat18-media-ponderada]
+    statement: "Um aluno tem notas 7, 8 e 9 com pesos 1, 1 e 1. Qual é a média? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Pesos iguais ⇒ média aritmética: (7 + 8 + 9) ÷ 3 = 8."
+
+  - id: mat18-media-ponderada-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-media-ponderada]
+    statement: "Um valor com peso 4 contribui para a média ponderada:"
+    options:
+      - { id: a, text: "4 vezes menos que um de peso 1" }
+      - { id: d, text: "o dobro de um de peso 2" }
+      - { id: b, text: "o mesmo que um valor de peso 1" }
+      - { id: c, text: "4 vezes mais que um valor de peso 1" }
+    answer: c
+    explanation: "O peso é o multiplicador: peso 4 significa contribuição quadruplicada."
+
+  - id: mat18-media-ponderada-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat18-media-ponderada]
+    statement: "Foram comprados 2 itens a R$ 5, 3 itens a R$ 10 e 5 itens a R$ 2. Qual o preço médio por item? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "(10 + 30 + 10) ÷ 10 = 50 ÷ 10 = R$ 5."
+
+  - id: mat18-mediana-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat18-mediana]
+    statement: "Qual é a mediana do conjunto 3, 7, 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Ordene: 3, 5, 7 → o valor do meio é 5."
+
+  - id: mat18-mediana-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat18-mediana]
+    statement: "Qual é a mediana do conjunto 1, 2, 4, 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Quantidade par: média dos dois do meio → (2 + 4) ÷ 2 = 3."
+
+  - id: mat18-mediana-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat18-mediana]
+    statement: "Para calcular a mediana, é necessário ordenar os dados primeiro."
+    answer: true
+    explanation: "A mediana é o valor CENTRAL — sem ordenação não há \"meio\"."
+
+  - id: mat18-mediana-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat18-mediana]
+    statement: "Qual é a mediana de 10, 20, 30, 40 e 50? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "5 valores ordenados: o 3º (central) é 30."
+
+  - id: mat18-mediana-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-mediana]
+    statement: "Em um conjunto com número PAR de observações, a mediana é:"
+    options:
+      - { id: a, text: "o maior dos dois centrais" }
+      - { id: d, text: "o menor dos dois centrais" }
+      - { id: c, text: "a média dos dois valores centrais" }
+      - { id: b, text: "a soma dos dois centrais" }
+    answer: c
+    explanation: "Com quantidade par não existe valor central único: tira-se a média dos dois do meio."
+
+  - id: mat18-mediana-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat18-mediana]
+    statement: "Qual é a mediana de 2, 3, 5, 7, 11 e 13? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "(5 + 7) ÷ 2 = 6 (os dois centrais de 6 valores)."
+
+  - id: mat18-mediana-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat18-mediana]
+    statement: "Aproximadamente metade dos valores está abaixo da mediana e metade acima."
+    answer: true
+    explanation: "É a definição operacional: a mediana divide o conjunto ordenado ao meio (50%/50%)."
+
+  - id: mat18-mediana-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat18-mediana]
+    statement: "Qual é a mediana de 1, 1, 2, 2, 2, 3, 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "7 valores ordenados: o 4º é 2 (repetições não impedem a mediana)."
+
+  - id: mat18-mediana-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-mediana]
+    statement: "Comparada à média, a mediana é menos sensível a:"
+    options:
+      - { id: d, text: "valores extremos" }
+      - { id: c, text: "frações" }
+      - { id: b, text: "números decimais" }
+      - { id: a, text: "valores negativos" }
+    answer: d
+    explanation: "Um outlier extremo move a média mas quase não move a mediana (que depende só da posição)."
+
+  - id: mat18-mediana-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat18-mediana]
+    statement: "Qual é a mediana de 4, 6, 6, 8, 10 e 12? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Conjunto par: média dos dois centrais (6 + 8) ÷ 2 = 7."
+
+  - id: mat18-moda-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat18-moda]
+    statement: "Qual é a moda do conjunto 2, 3, 3, 5, 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "O 3 aparece 3 vezes (mais que qualquer outro): moda = 3."
+
+  - id: mat18-moda-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-moda]
+    statement: "Um conjunto com dois valores empatados como mais frequentes é chamado:"
+    options:
+      - { id: d, text: "uniforme" }
+      - { id: c, text: "amodal" }
+      - { id: a, text: "simétrico" }
+      - { id: b, text: "bimodal" }
+    answer: b
+    explanation: "Bi = dois modais (ex.: 2, 2, 5, 5, 7 → modas 2 e 5)."
+
+  - id: mat18-moda-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat18-moda]
+    statement: "Todo conjunto de dados possui moda."
+    answer: false
+    explanation: "Se todos os valores aparecem uma única vez (ex.: 1, 2, 3, 4), não há moda (conjunto amodal)."
+
+  - id: mat18-moda-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat18-moda]
+    statement: "Qual é a moda do conjunto 1, 4, 4, 4, 7, 9? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "O 4 aparece 3 vezes: moda = 4."
+
+  - id: mat18-moda-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-moda]
+    statement: "A moda do conjunto 1, 2, 3, 4, 5 é:"
+    options:
+      - { id: c, text: "5" }
+      - { id: d, text: "1" }
+      - { id: a, text: "inexistente (todos aparecem uma vez)" }
+      - { id: b, text: "a média do conjunto" }
+    answer: a
+    explanation: "Sem repetição não há valor mais frequente: conjunto amodal."
+
+  - id: mat18-moda-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-moda]
+    statement: "As modas do conjunto 5, 5, 6, 6, 7 são:"
+    options:
+      - { id: d, text: "apenas 6" }
+      - { id: b, text: "5 e 6" }
+      - { id: a, text: "7" }
+      - { id: c, text: "apenas 5" }
+    answer: b
+    explanation: "5 e 6 empatam com 2 aparições cada: distribuição bimodal."
+
+  - id: mat18-moda-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat18-moda]
+    statement: "A moda é o valor mais frequente de um conjunto de dados."
+    answer: true
+    explanation: "Definição direta: quem mais aparece é a moda."
+
+  - id: mat18-moda-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat18-moda]
+    statement: "Na sequência de números de casas 12, 12, 12, 15, 20, qual é a moda? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "O 12 aparece 3 vezes: moda = 12."
+
+  - id: mat18-moda-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-moda]
+    statement: "Qual medida de tendência central pode ser usada em dados qualitativos (ex.: cor mais comum)?"
+    options:
+      - { id: b, text: "a moda" }
+      - { id: a, text: "a média" }
+      - { id: c, text: "a mediana" }
+      - { id: d, text: "a variância" }
+    answer: b
+    explanation: "Média e mediana exigem números ordenáveis/somáveis; só a moda funciona com categorias."
+
+  - id: mat18-moda-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat18-moda]
+    statement: "Qual é a moda do conjunto 7, 3, 7, 3, 7? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "O 7 aparece 3 vezes e o 3 duas: moda = 7 (empate seria bimodal)."
+
+  - id: mat18-amplitude-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat18-amplitude]
+    statement: "Qual é a amplitude do conjunto 4, 9, 2, 15, 7? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "maior − menor = 15 − 2 = 13."
+
+  - id: mat18-amplitude-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat18-amplitude]
+    statement: "A amplitude é a diferença entre o maior e o menor valor."
+    answer: true
+    explanation: "Amplitude total = xmax − xmin: a \"largura\" do conjunto."
+
+  - id: mat18-amplitude-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat18-amplitude]
+    statement: "Qual é a amplitude do conjunto 100, 85, 92, 78? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 22
+    explanation: "Amplitude = maior − menor = 100 − 78 = 22."
+
+  - id: mat18-amplitude-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-amplitude]
+    statement: "A amplitude é muito sensível a:"
+    options:
+      - { id: c, text: "a quantidade de dados" }
+      - { id: b, text: "valores negativos" }
+      - { id: d, text: "valores extremos" }
+      - { id: a, text: "a média aritmética" }
+    answer: d
+    explanation: "Basta UM outlier para inflar a amplitude (ela só usa máximo e mínimo)."
+
+  - id: mat18-amplitude-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat18-amplitude]
+    statement: "Em um conjunto, o maior valor é 50 e o menor é 18. Qual é a amplitude? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 32
+    explanation: "50 − 18 = 32 (a \"largura\" do conjunto)."
+
+  - id: mat18-amplitude-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat18-amplitude]
+    statement: "Uma amplitude pequena indica dados concentrados em torno de um centro."
+    answer: true
+    explanation: "Pouca dispersão entre extremos ⇒ valores próximos entre si (mas confirme com variância/desvio)."
+
+  - id: mat18-amplitude-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat18-amplitude]
+    statement: "Qual é a amplitude das temperaturas −3, 5, 12 e 8? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "12 − (−3) = 12 + 3 = 15 (subtrair negativo soma)."
+
+  - id: mat18-amplitude-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat18-amplitude]
+    statement: "Na construção de uma tabela de frequências, a amplitude total dividida pelo número de classes fornece:"
+    options:
+      - { id: b, text: "a moda" }
+      - { id: c, text: "a mediana" }
+      - { id: a, text: "a amplitude de cada classe" }
+      - { id: d, text: "a frequência relativa" }
+    answer: a
+    explanation: "Amplitude total / nº de classes = tamanho (amplitude) de cada classe da distribuição."
+
+  - id: mat18-amplitude-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat18-amplitude]
+    statement: "Qual é a amplitude do conjunto 6, 6, 6, 6? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "6 − 6 = 0: todos os valores iguais ⇒ amplitude nula."
+
+  - id: mat18-amplitude-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat18-amplitude]
+    statement: "A amplitude considera apenas dois valores do conjunto (o maior e o menor)."
+    answer: true
+    explanation: "Por isso ela é simples, mas pouco informativa: ignora como os demais valores se distribuem."
+
+  - id: mat18-variancia-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat18-variancia]
+    statement: "Considere o conjunto 2, 4, 4, 4, 5, 5, 7, 9 (média = 5). Qual é a variância populacional? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Desvios ao quadrado: 9+1+1+1+0+0+4+16 = 32; 32 ÷ 8 = 4."
+
+  - id: mat18-variancia-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat18-variancia]
+    statement: "A variância mede o quão afastados os valores estão da média."
+    answer: true
+    explanation: "Média dos quadrados dos desvios: quanto maior, mais dispersos os dados."
+
+  - id: mat18-variancia-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat18-variancia]
+    statement: "Qual é a variância do conjunto 1, 1, 1, 1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Todos os desvios são 0 → variância 0 (dados perfeitamente concentrados)."
+
+  - id: mat18-variancia-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-variancia]
+    statement: "A variância de um conjunto de dados é sempre:"
+    options:
+      - { id: d, text: "maior ou igual a zero" }
+      - { id: b, text: "igual à média" }
+      - { id: a, text: "negativa" }
+      - { id: c, text: "maior que a amplitude" }
+    answer: d
+    explanation: "É média de QUADRADOS (sempre ≥ 0): só é zero quando todos os valores são iguais."
+
+  - id: mat18-variancia-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat18-variancia]
+    statement: "Considere o conjunto 3, 5, 7, 9 (média = 6). Qual é a variância populacional? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Desvios ao quadrado: 9+1+1+9 = 20; 20 ÷ 4 = 5."
+
+  - id: mat18-variancia-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat18-variancia]
+    statement: "Se todos os valores de um conjunto são iguais, a variância é zero."
+    answer: true
+    explanation: "Sem afastamento da média, cada desvio é 0 — e 0 ao quadrado também."
+
+  - id: mat18-variancia-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat18-variancia]
+    statement: "Qual é a variância populacional do conjunto 2, 6? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Média 4; desvios −2 e +2 → quadrados 4 e 4; (4+4) ÷ 2 = 4."
+
+  - id: mat18-variancia-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-variancia]
+    statement: "As unidades da variância são:"
+    options:
+      - { id: c, text: "as mesmas dos dados" }
+      - { id: d, text: "percentuais" }
+      - { id: a, text: "ao quadrado das unidades dos dados" }
+      - { id: b, text: "adimensionais" }
+    answer: a
+    explanation: "Somam-se quadrados de desvios: se os dados estão em cm, a variância está em cm²."
+
+  - id: mat18-variancia-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat18-variancia]
+    statement: "Considere o conjunto 1, 2, 3, 4, 10 (média = 4). Qual é a variância populacional? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Desvios ao quadrado: 9+4+1+0+36 = 50; 50 ÷ 5 = 10 (o 10 extremo quase dobrou a variância)."
+
+  - id: mat18-variancia-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat18-variancia]
+    statement: "Somar uma constante a todos os valores não altera a variância."
+    answer: true
+    explanation: "Os desvios (x − média) não mudam: todos sobem juntos, mantendo as distâncias relativas."
+
+  - id: mat18-desvio-padrao-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat18-desvio-padrao]
+    statement: "Se a variância de um conjunto é 4, qual é o desvio padrão? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Desvio padrão = √variância = √4 = 2 (mesma unidade dos dados)."
+
+  - id: mat18-desvio-padrao-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat18-desvio-padrao]
+    statement: "O desvio padrão é a raiz quadrada da variância."
+    answer: true
+    explanation: "É a definição: devolve a medida à unidade original dos dados."
+
+  - id: mat18-desvio-padrao-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-desvio-padrao]
+    statement: "Um desvio padrão pequeno indica que:"
+    options:
+      - { id: a, text: "os dados são muito dispersos" }
+      - { id: b, text: "os dados estão concentrados em torno da média" }
+      - { id: d, text: "a média é alta" }
+      - { id: c, text: "há muitos valores extremos" }
+    answer: b
+    explanation: "Pouca dispersão ⇒ valores colados na média ⇒ desvio pequeno."
+
+  - id: mat18-desvio-padrao-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat18-desvio-padrao]
+    statement: "Qual é o desvio padrão de um conjunto com variância 9? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Desvio padrão = √variância = √9 = 3."
+
+  - id: mat18-desvio-padrao-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat18-desvio-padrao]
+    statement: "Qual é o desvio padrão de um conjunto com variância 16? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "√16 = 4 (o desvio padrão desfaz o quadrado da variância)."
+
+  - id: mat18-desvio-padrao-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat18-desvio-padrao]
+    statement: "O desvio padrão está na mesma unidade dos dados originais."
+    answer: true
+    explanation: "Ao contrário da variância (unidade ao quadrado), o desvio volta à unidade original (cm, R$, kg...)."
+
+  - id: mat18-desvio-padrao-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-desvio-padrao]
+    statement: "Se o desvio padrão de um conjunto é 0, então:"
+    options:
+      - { id: a, text: "todos os valores são iguais" }
+      - { id: d, text: "a média é zero" }
+      - { id: b, text: "o conjunto é vazio" }
+      - { id: c, text: "há dois valores extremos" }
+    answer: a
+    explanation: "Dispersão zero só acontece com todos os valores idênticos (variância 0)."
+
+  - id: mat18-desvio-padrao-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat18-desvio-padrao]
+    statement: "Qual é o desvio padrão de um conjunto com variância 25? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "√25 = 5 (mesma unidade dos dados, diferente da variância)."
+
+  - id: mat18-desvio-padrao-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat18-desvio-padrao]
+    statement: "O desvio padrão pode ser negativo."
+    answer: false
+    explanation: "É uma raiz quadrada (de grandeza não negativa): sempre ≥ 0."
+
+  - id: mat18-desvio-padrao-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-desvio-padrao]
+    statement: "Comparando dois conjuntos com a mesma média, o de menor desvio padrão tem dados:"
+    options:
+      - { id: d, text: "mais dispersos" }
+      - { id: a, text: "com média maior" }
+      - { id: c, text: "mais homogêneos (mais concentrados)" }
+      - { id: b, text: "necessariamente iguais entre si" }
+    answer: c
+    explanation: "Mesma média + menor dispersão = dados mais \"compactos\" em torno do centro."
+
+  - id: mat18-quartis-e-percentis-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-quartis-e-percentis]
+    statement: "O segundo quartil (Q2) de um conjunto de dados corresponde à:"
+    options:
+      - { id: c, text: "amplitude" }
+      - { id: d, text: "mediana" }
+      - { id: a, text: "moda" }
+      - { id: b, text: "média" }
+    answer: d
+    explanation: "Q2 divide os dados em 50%/50% — exatamente a mediana."
+
+  - id: mat18-quartis-e-percentis-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat18-quartis-e-percentis]
+    statement: "Os quartis dividem um conjunto de dados em 4 partes iguais."
+    answer: true
+    explanation: "Q1 (25%), Q2 (50%) e Q3 (75%) cortam a distribuição em 4 blocos de 25% cada."
+
+  - id: mat18-quartis-e-percentis-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-quartis-e-percentis]
+    statement: "Juntos, Q1, Q2 e Q3 dividem os dados em partes contendo cada uma:"
+    options:
+      - { id: c, text: "10% dos valores" }
+      - { id: d, text: "50% dos valores" }
+      - { id: b, text: "25% dos valores" }
+      - { id: a, text: "33% dos valores" }
+    answer: b
+    explanation: "Três cortes em 25%, 50% e 75% → quatro partes de 25% (quartis)."
+
+  - id: mat18-quartis-e-percentis-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat18-quartis-e-percentis]
+    statement: "Em uma turma de 40 alunos, quantos alunos estão abaixo do Q1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Q1 marca os 25% iniciais: 40 ÷ 4 = 10 alunos."
+
+  - id: mat18-quartis-e-percentis-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat18-quartis-e-percentis]
+    statement: "O percentil 50 coincide com a mediana."
+    answer: true
+    explanation: "Percentil 50 = metade dos dados abaixo = Q2 = mediana."
+
+  - id: mat18-quartis-e-percentis-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-quartis-e-percentis]
+    statement: "O percentil 75 é o valor abaixo do qual se encontram:"
+    options:
+      - { id: c, text: "75% dos dados" }
+      - { id: a, text: "25% dos dados" }
+      - { id: d, text: "50% dos dados" }
+      - { id: b, text: "90% dos dados" }
+    answer: c
+    explanation: "Percentil k: k% dos valores estão abaixo dele (P75 = Q3)."
+
+  - id: mat18-quartis-e-percentis-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat18-quartis-e-percentis]
+    statement: "Em um conjunto de 100 valores, aproximadamente quantos valores estão abaixo do percentil 90? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 90
+    explanation: "P90 = 90% dos dados abaixo: 90 de 100 valores."
+
+  - id: mat18-quartis-e-percentis-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat18-quartis-e-percentis]
+    statement: "Os decis dividem um conjunto de dados em 10 partes iguais."
+    answer: true
+    explanation: "Decis = 10 cortes (D1 a D9, cada um de 10%); percentis = 100 partes; quartis = 4."
+
+  - id: mat18-quartis-e-percentis-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-quartis-e-percentis]
+    statement: "A amplitude interquartílica (AIQ) é definida como:"
+    options:
+      - { id: b, text: "Q3 − Q1" }
+      - { id: c, text: "Q2 − Q1" }
+      - { id: a, text: "Q3 + Q1" }
+      - { id: d, text: "Q3 − Q2" }
+    answer: b
+    explanation: "AIQ = Q3 − Q1: a faixa dos 50% centrais dos dados (robusta a outliers)."
+
+  - id: mat18-quartis-e-percentis-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat18-quartis-e-percentis]
+    statement: "Se Q1 = 10 e Q3 = 20, qual é a amplitude interquartílica? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "AIQ = Q3 − Q1 = 20 − 10 = 10."
+
+  - id: mat18-distribuicoes-de-probabilidade-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "Uma variável aleatória que assume valores contáveis (0, 1, 2, ...) é chamada:"
+    options:
+      - { id: d, text: "normal" }
+      - { id: c, text: "composta" }
+      - { id: a, text: "contínua" }
+      - { id: b, text: "discreta" }
+    answer: b
+    explanation: "Discreta = valores isolados/contáveis (número de filhos); contínua = qualquer valor num intervalo."
+
+  - id: mat18-distribuicoes-de-probabilidade-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "A altura de uma pessoa, medida com casas decimais, é variável:"
+    options:
+      - { id: d, text: "contínua" }
+      - { id: b, text: "finita" }
+      - { id: a, text: "discreta" }
+      - { id: c, text: "qualitativa" }
+    answer: d
+    explanation: "Altura assume qualquer valor em um intervalo (pode haver infinitos valores entre dois pontos)."
+
+  - id: mat18-distribuicoes-de-probabilidade-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "Em uma distribuição de probabilidade, a soma de todas as probabilidades é 1 (ou 100%)."
+    answer: true
+    explanation: "Certeza total: o espaço amostral inteiro tem probabilidade 1 — as partes somam o todo."
+
+  - id: mat18-distribuicoes-de-probabilidade-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "Ao lançar um dado comum, qual é a probabilidade de sair um número par, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "3 resultados favoráveis (2, 4, 6) de 6 possíveis: 3/6 = 50%."
+
+  - id: mat18-distribuicoes-de-probabilidade-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "Uma urna tem 3 bolas vermelhas e 7 azuis. Qual é a probabilidade de tirar uma vermelha, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "3 favoráveis de 10: 3/10 = 30%."
+
+  - id: mat18-distribuicoes-de-probabilidade-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "A probabilidade de um evento impossível é 0."
+    answer: true
+    explanation: "Escala de probabilidade: 0 = impossível, 1 = certo; tudo entre eles é possível."
+
+  - id: mat18-distribuicoes-de-probabilidade-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "Na mesma urna (3 vermelhas, 7 azuis), qual é a probabilidade de tirar uma azul, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 70
+    explanation: "7/10 = 70% (e 30% + 70% = 100%: complementares somam 1)."
+
+  - id: mat18-distribuicoes-de-probabilidade-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "A distribuição binomial modela:"
+    options:
+      - { id: c, text: "o número de sucessos em um número fixo de ensaios independentes" }
+      - { id: b, text: "a correlação entre variáveis" }
+      - { id: d, text: "alturas de uma população" }
+      - { id: a, text: "apenas eventos impossíveis" }
+    answer: c
+    explanation: "Binomial: n ensaios, probabilidade p fixa, ensaios independentes (ex.: caras em moedas)."
+
+  - id: mat18-distribuicoes-de-probabilidade-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "Cada probabilidade individual está entre 0 e 1 (inclusive)."
+    answer: true
+    explanation: "Nenhuma probabilidade pode ser negativa ou maior que 1 (certeza)."
+
+  - id: mat18-distribuicoes-de-probabilidade-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "Lançando duas moedas honestas, qual é a probabilidade de sair cara nas duas, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "Cada moeda: 1/2; juntas: 1/2 × 1/2 = 1/4 = 25% (4 resultados: CC, CK, KC, KK)."
+
+  - id: mat18-distribuicao-normal-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-distribuicao-normal]
+    statement: "Na distribuição normal, aproximadamente 68% dos valores estão entre:"
+    options:
+      - { id: b, text: "μ − 3 desvios e μ + 3 desvios" }
+      - { id: c, text: "apenas acima da média" }
+      - { id: a, text: "μ − 1 desvio padrão e μ + 1 desvio padrão" }
+      - { id: d, text: "μ − 2 desvios e μ + 2 desvios" }
+    answer: a
+    explanation: "Regra empírica (68-95-99,7): 1σ ≈ 68%, 2σ ≈ 95%, 3σ ≈ 99,7%."
+
+  - id: mat18-distribuicao-normal-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat18-distribuicao-normal]
+    statement: "Alturas seguem distribuição normal com média 170 cm e desvio 10 cm. Se 68% dos valores estão entre 160 e 180, que porcento está FORA dessa faixa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 32
+    explanation: "100% − 68% = 32% (divididos igualmente nas duas caudas: 16% acima e 16% abaixo)."
+
+  - id: mat18-distribuicao-normal-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-distribuicao-normal]
+    statement: "Na distribuição normal, aproximadamente 95% dos valores estão em até quantos desvios padrão da média?"
+    options:
+      - { id: b, text: "2" }
+      - { id: a, text: "3" }
+      - { id: d, text: "1" }
+      - { id: c, text: "4" }
+    answer: b
+    explanation: "Regra empírica: μ ± 2σ ≈ 95% (± 1σ ≈ 68%, ± 3σ ≈ 99,7%)."
+
+  - id: mat18-distribuicao-normal-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-distribuicao-normal]
+    statement: "A curva da distribuição normal (gaussiana) é:"
+    options:
+      - { id: c, text: "assimétrica com cauda só à direita" }
+      - { id: a, text: "uma reta horizontal" }
+      - { id: d, text: "simétrica em torno da média" }
+      - { id: b, text: "sempre crescente" }
+    answer: d
+    explanation: "Formato de sino perfeitamente simétrico: média = mediana = moda no centro."
+
+  - id: mat18-distribuicao-normal-g05
+    type: numeric
+    difficulty: hard
+    skills: [mat18-distribuicao-normal]
+    statement: "Em uma distribuição normal com média 50 e desvio 5, que porcento (aproximado) dos valores está ACIMA de 55? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "55 = μ + 1σ: 68% ficam entre 45 e 55, sobram 32% fora — metade acima: 16%."
+
+  - id: mat18-distribuicao-normal-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat18-distribuicao-normal]
+    statement: "Na distribuição normal, média, mediana e moda coincidem."
+    answer: true
+    explanation: "Simetria perfeita em torno do centro: as três medidas de tendência central caem no mesmo ponto."
+
+  - id: mat18-distribuicao-normal-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat18-distribuicao-normal]
+    statement: "Na distribuição normal, aproximadamente 99,7% dos valores estão em até quantos desvios padrão da média? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Regra empírica: μ ± 3σ ≈ 99,7% (praticamente todos os valores)."
+
+  - id: mat18-distribuicao-normal-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-distribuicao-normal]
+    statement: "A regra empírica (68-95-99,7) vale para distribuições:"
+    options:
+      - { id: a, text: "quaisquer distribuições" }
+      - { id: d, text: "uniformes" }
+      - { id: c, text: "normais" }
+      - { id: b, text: "binominais apenas" }
+    answer: c
+    explanation: "A regra é característica da campânula normal; outras formas exigem cálculo específico."
+
+  - id: mat18-distribuicao-normal-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat18-distribuicao-normal]
+    statement: "Em uma normal com média 80 e desvio 4, os valores de 72 a 88 estão em até quantos desvios padrão da média? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "72 = 80 − 2×4 e 88 = 80 + 2×4: faixa de ±2σ (≈ 95% dos valores)."
+
+  - id: mat18-distribuicao-normal-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat18-distribuicao-normal]
+    statement: "Por simetria, em uma normal há igual probabilidade de um valor cair acima ou abaixo da média."
+    answer: true
+    explanation: "A curva é espelhada em torno de μ: 50% acima, 50% abaixo."
+
+  - id: mat18-assimetria-e-curtose-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-assimetria-e-curtose]
+    statement: "Uma distribuição com cauda longa à direita é chamada:"
+    options:
+      - { id: b, text: "assimétrica negativa (à esquerda)" }
+      - { id: d, text: "simétrica" }
+      - { id: c, text: "assimétrica positiva (à direita)" }
+      - { id: a, text: "bimodal" }
+    answer: c
+    explanation: "A cauda puxa a média para a direita: média > mediana > moda (assimetria positiva)."
+
+  - id: mat18-assimetria-e-curtose-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-assimetria-e-curtose]
+    statement: "A assimetria de uma distribuição simétrica é:"
+    options:
+      - { id: d, text: "positiva" }
+      - { id: a, text: "negativa" }
+      - { id: b, text: "zero" }
+      - { id: c, text: "infinita" }
+    answer: b
+    explanation: "Sem cauda preferencial, o desequilíbrio é nulo: a assimetria é zero."
+
+  - id: mat18-assimetria-e-curtose-g03
+    type: true_false
+    difficulty: hard
+    skills: [mat18-assimetria-e-curtose]
+    statement: "Numa distribuição assimétrica positiva, tipicamente média > moda."
+    answer: true
+    explanation: "A cauda direita estica a média; a moda fica no pico (à esquerda): média > mediana > moda."
+
+  - id: mat18-assimetria-e-curtose-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-assimetria-e-curtose]
+    statement: "A curtose de uma distribuição descreve:"
+    options:
+      - { id: a, text: "a média dos dados" }
+      - { id: b, text: "o pico e o peso das caudas em comparação com a normal" }
+      - { id: d, text: "a correlação entre variáveis" }
+      - { id: c, text: "a amplitude total" }
+    answer: b
+    explanation: "Curtose = \"afinamento\": pico mais alto (leptocúrtica) ou mais chato (platicúrtica) que a gaussiana."
+
+  - id: mat18-assimetria-e-curtose-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat18-assimetria-e-curtose]
+    statement: "Uma distribuição com caudas mais pesadas que a normal é chamada:"
+    options:
+      - { id: d, text: "simétrica" }
+      - { id: c, text: "leptocúrtica" }
+      - { id: b, text: "platicúrtica" }
+      - { id: a, text: "mesocúrtica" }
+    answer: c
+    explanation: "Lepto = \"fina/alta\": pico mais concentrado e caudas mais pesadas (meso = igual à normal; plat = chata)."
+
+  - id: mat18-assimetria-e-curtose-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat18-assimetria-e-curtose]
+    statement: "Uma distribuição mesocúrtica tem curtose igual à da distribuição normal."
+    answer: true
+    explanation: "Meso = \"meio\": mesmo perfil de pico e caudas da gaussiana (referência)."
+
+  - id: mat18-assimetria-e-curtose-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat18-assimetria-e-curtose]
+    statement: "Quando média < mediana < moda, a distribuição é:"
+    options:
+      - { id: d, text: "uniforme" }
+      - { id: a, text: "assimétrica negativa (à esquerda)" }
+      - { id: b, text: "simétrica" }
+      - { id: c, text: "assimétrica positiva (à direita)" }
+    answer: a
+    explanation: "Cauda longa à esquerda puxa a média para baixo: média < mediana < moda."
+
+  - id: mat18-assimetria-e-curtose-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat18-assimetria-e-curtose]
+    statement: "Distribuições platicúrticas têm pico mais achatado que a normal."
+    answer: true
+    explanation: "Plato = \"chato\": dados mais espalhados pelo centro, caudas mais leves."
+
+  - id: mat18-assimetria-e-curtose-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-assimetria-e-curtose]
+    statement: "Em uma distribuição perfeitamente simétrica, média e mediana são:"
+    options:
+      - { id: c, text: "a média é sempre maior" }
+      - { id: a, text: "iguais" }
+      - { id: b, text: "a mediana é sempre maior" }
+      - { id: d, text: "incomparáveis" }
+    answer: a
+    explanation: "Simetria coloca ambas no centro da distribuições: coincidem."
+
+  - id: mat18-assimetria-e-curtose-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat18-assimetria-e-curtose]
+    statement: "Qual é a média do conjunto 1, 2, 3, 4 e 100? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 22
+    explanation: "Soma 110 ÷ 5 = 22 — muito acima da mediana (3): o extremo 100 puxou a média para a direita (assimetria positiva)."
+
+  - id: mat18-correlacao-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-correlacao]
+    statement: "O coeficiente de correlação linear r varia entre:"
+    options:
+      - { id: d, text: "−100 e 100" }
+      - { id: b, text: "0 e 1" }
+      - { id: c, text: "−1 e +1" }
+      - { id: a, text: "0 e 100" }
+    answer: c
+    explanation: "r ∈ [−1, +1]: +1 = positiva perfeita, −1 = negativa perfeita, 0 = sem correlação linear."
+
+  - id: mat18-correlacao-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-correlacao]
+    statement: "O coeficiente de correlação r = +1 indica:"
+    options:
+      - { id: c, text: "ausência de relação" }
+      - { id: a, text: "causalidade entre as variáveis" }
+      - { id: b, text: "correlação negativa forte" }
+      - { id: d, text: "correlação linear positiva perfeita" }
+    answer: d
+    explanation: "Todos os pontos da dispersão ficam exatamente sobre uma reta crescente."
+
+  - id: mat18-correlacao-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat18-correlacao]
+    statement: "r = 0 indica ausência de correlação LINEAR entre as variáveis."
+    answer: true
+    explanation: "Pode haver relação não linear (ex.: quadrática) mesmo com r = 0 — o r mede só o linear."
+
+  - id: mat18-correlacao-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-correlacao]
+    statement: "Quando horas de estudo aumentam e as notas também aumentam, a correlação é:"
+    options:
+      - { id: b, text: "negativa" }
+      - { id: c, text: "inversa" }
+      - { id: d, text: "positiva" }
+      - { id: a, text: "nula" }
+    answer: d
+    explanation: "Mesma direção (ambas sobem): correlação positiva (0 < r ≤ 1)."
+
+  - id: mat18-correlacao-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-correlacao]
+    statement: "Quando o preço sobe e a quantidade procurada cai, a correlação é:"
+    options:
+      - { id: d, text: "positiva" }
+      - { id: c, text: "nula" }
+      - { id: b, text: "perfeita" }
+      - { id: a, text: "negativa" }
+    answer: a
+    explanation: "Direções opostas: correlação negativa (−1 ≤ r < 0)."
+
+  - id: mat18-correlacao-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat18-correlacao]
+    statement: "Correlação implica causalidade."
+    answer: false
+    explanation: "Regra clássica: correlação não prova causa. Pode haver variável de confusão explicando ambas."
+
+  - id: mat18-correlacao-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-correlacao]
+    statement: "Quanto mais próximo de 1 (ou −1) o valor de |r|, mais:"
+    options:
+      - { id: c, text: "maior é a média" }
+      - { id: b, text: "maior é a variância" }
+      - { id: a, text: "fraca é a correlação" }
+      - { id: d, text: "forte é a correlação linear" }
+    answer: d
+    explanation: "|r| mede intensidade: perto de 1 = pontos colados numa reta; perto de 0 = nuvem difusa."
+
+  - id: mat18-correlacao-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-correlacao]
+    statement: "r = −0,9 indica:"
+    options:
+      - { id: b, text: "correlação nula" }
+      - { id: c, text: "causalidade negativa comprovada" }
+      - { id: d, text: "correlação negativa forte" }
+      - { id: a, text: "correlação positiva forte" }
+    answer: d
+    explanation: "Sinal negativo (direção oposta) + magnitude 0,9 (bem forte): quase reta decrescente."
+
+  - id: mat18-correlacao-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat18-correlacao]
+    statement: "A correlação mede intensidade e direção da relação linear entre duas variáveis."
+    answer: true
+    explanation: "Os dois atributos do coeficiente: sinal (direção) e módulo (intensidade)."
+
+  - id: mat18-correlacao-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-correlacao]
+    statement: "O gráfico de dispersão (scatter plot) serve para visualizar:"
+    options:
+      - { id: a, text: "as partes de um todo" }
+      - { id: d, text: "a frequência de uma classe" }
+      - { id: b, text: "a relação entre duas variáveis numéricas" }
+      - { id: c, text: "a média móvel mensal" }
+    answer: b
+    explanation: "Cada ponto é um par (x, y): o desenho mostra direção, forma e intensidade da relação."
+
+  - id: mat18-regressao-linear-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat18-regressao-linear]
+    statement: "Na reta de regressão y = 2x + 1, qual é o valor de y quando x = 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 11
+    explanation: "y = 2×5 + 1 = 11 (previsão direta no modelo)."
+
+  - id: mat18-regressao-linear-g02
+    type: true_false
+    difficulty: hard
+    skills: [mat18-regressao-linear]
+    statement: "No método dos mínimos quadrados, a reta de regressão minimiza a soma dos quadrados dos resíduos."
+    answer: true
+    explanation: "Cada resíduo (observado − previsto) é elevado ao quadrado e somado; a reta ideal minimiza essa soma."
+
+  - id: mat18-regressao-linear-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat18-regressao-linear]
+    statement: "Os pontos (1, 2), (2, 4) e (3, 6) estão exatamente alinhados. Com que valor y a reta de regressão prevê x = 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Reta exata y = 2x (todos os pontos satisfazem): y = 2×5 = 10 (resíduo zero)."
+
+  - id: mat18-regressao-linear-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-regressao-linear]
+    statement: "O resíduo de um ponto em relação à reta de regressão é:"
+    options:
+      - { id: c, text: "valor observado menos valor previsto" }
+      - { id: a, text: "a média dos residuals" }
+      - { id: b, text: "valor previsto menos valor observado" }
+      - { id: d, text: "a distância até a origem" }
+    answer: c
+    explanation: "Resíduo = y observado − y previsto: o \"erro\" que a reta deixou de explicar."
+
+  - id: mat18-regressao-linear-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat18-regressao-linear]
+    statement: "Na reta y = 3x − 2, qual é o valor de y quando x = 4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "y = 3 × 4 − 2 = 12 − 2 = 10 (previsão direta no modelo)."
+
+  - id: mat18-regressao-linear-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat18-regressao-linear]
+    statement: "O coeficiente de determinação R² varia entre 0 e 1."
+    answer: true
+    explanation: "R² = fração da variância de y explicada pelo modelo: 0 (nada) a 1 (tudo)."
+
+  - id: mat18-regressao-linear-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat18-regressao-linear]
+    statement: "R² = 0,81 significa que:"
+    options:
+      - { id: a, text: "81% da variação de y é explicada pelo modelo de regressão" }
+      - { id: d, text: "81% dos pontos estão sobre a reta" }
+      - { id: b, text: "a correlação é 0,81" }
+      - { id: c, text: "o modelo erra 81% das vezes" }
+    answer: a
+    explanation: "R² é proporção de variância explicada (a correlação seria r = √0,81 = 0,9)."
+
+  - id: mat18-regressao-linear-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat18-regressao-linear]
+    statement: "Um modelo prevê salário y = 50 + 2x (x em anos de experiência). Qual é a previsão para 10 anos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 70
+    explanation: "y = 50 + 2×10 = 70 (50 fixo + 2 por ano)."
+
+  - id: mat18-regressao-linear-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat18-regressao-linear]
+    statement: "Extrapolar a reta de regressão muito além da faixa dos dados é arriscado."
+    answer: true
+    explanation: "Fora da amostra, o comportamento pode deixar de ser linear — a previsão perde validade."
+
+  - id: mat18-regressao-linear-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat18-regressao-linear]
+    statement: "O método dos mínimos quadrados escolhe a reta que:"
+    options:
+      - { id: b, text: "minimiza a soma das distâncias horizontais" }
+      - { id: c, text: "cruza o maior número de pontos" }
+      - { id: d, text: "passa pelo primeiro e último ponto" }
+      - { id: a, text: "minimiza a soma dos quadrados das distâncias verticais até os pontos" }
+    answer: a
+    explanation: "É o critério dos QUADRADOS (não das somas simples nem das horizontais): daí o nome."
+
+  - id: mat18-inferencia-estatistica-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-inferencia-estatistica]
+    statement: "Usar dados de uma amostra para estimar parâmetros da população é chamado:"
+    options:
+      - { id: b, text: "censo" }
+      - { id: a, text: "inferência estatística" }
+      - { id: d, text: "estatística descritiva" }
+      - { id: c, text: "amostragem estratificada" }
+    answer: a
+    explanation: "Descritiva resume os dados; inferência vai além — conclui sobre o todo a partir da parte."
+
+  - id: mat18-inferencia-estatistica-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat18-inferencia-estatistica]
+    statement: "Amostras maiores tendem a produzir estimativas mais confiáveis."
+    answer: true
+    explanation: "Mais dados ⇒ menos erro amostral ⇒ estimativas mais precisas (lei dos grandes números)."
+
+  - id: mat18-inferencia-estatistica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-inferencia-estatistica]
+    statement: "O erro amostral é:"
+    options:
+      - { id: b, text: "a diferença entre média e mediana" }
+      - { id: d, text: "um erro de digitação na coleta" }
+      - { id: c, text: "um vício do questionário" }
+      - { id: a, text: "a diferença entre o estimado da amostra e o valor populacional" }
+    answer: a
+    explanation: "Todo erro amostral é esperado (não é falha): reflete a variação natural entre amostras."
+
+  - id: mat18-inferencia-estatistica-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat18-inferencia-estatistica]
+    statement: "Uma pesquisa ouve 200 pessoas de uma população de 20.000. A amostra representa que porcento da população? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "200/20.000 = 0,01 = 1%."
+
+  - id: mat18-inferencia-estatistica-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-inferencia-estatistica]
+    statement: "A amostragem aleatória tem como objetivo principal:"
+    options:
+      - { id: c, text: "evitar viés de seleção" }
+      - { id: a, text: "eliminar a necessidade de amostra" }
+      - { id: b, text: "garantir a mesma opinião" }
+      - { id: d, text: "reduzir o custo da pesquisa" }
+    answer: c
+    explanation: "Sorteio dá a cada elemento chance conhecida: a amostra tende a representar o todo."
+
+  - id: mat18-inferencia-estatistica-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat18-inferencia-estatistica]
+    statement: "A estatística descritiva resume os dados coletados; a inferência vai além deles."
+    answer: true
+    explanation: "Descritiva: tabelas, médias, gráficos. Inferência: estimativas e testes sobre a população."
+
+  - id: mat18-inferencia-estatistica-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat18-inferencia-estatistica]
+    statement: "Em uma amostra, 45 de 150 pessoas apoiam um candidato. Qual é a proporção da amostra, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "45/150 = 0,3 = 30% (estimativa pontual para a população)."
+
+  - id: mat18-inferencia-estatistica-g08
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat18-inferencia-estatistica]
+    statement: "A diferença fundamental entre censo e amostragem é que no censo:"
+    options:
+      - { id: b, text: "a amostra é maior que a população" }
+      - { id: c, text: "todos os elementos da população são investigados" }
+      - { id: d, text: "só especialistas são entrevistados" }
+      - { id: a, text: "não há coleta de dados" }
+    answer: c
+    explanation: "Censo = todo; amostragem = parte representativa."
+
+  - id: mat18-inferencia-estatistica-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat18-inferencia-estatistica]
+    statement: "Amostras não probabilísticas permitem generalizações estatísticas rigorosas."
+    answer: false
+    explanation: "Sem sorteio, não há como medir o erro amostral: generalizações perdem validade científica."
+
+  - id: mat18-inferencia-estatistica-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-inferencia-estatistica]
+    statement: "A estimativa pontual de um parâmetro é:"
+    options:
+      - { id: d, text: "um chute sem base em dados" }
+      - { id: a, text: "sempre o valor verdadeiro" }
+      - { id: b, text: "um único valor calculado a partir da amostra" }
+      - { id: c, text: "uma faixa de valores" }
+    answer: b
+    explanation: "Pontual = um número (ex.: média amostral); por intervalo = faixa com margem (ver intervalo de confiança)."
+
+  - id: mat18-testes-de-hipoteses-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-testes-de-hipoteses]
+    statement: "A hipótese que supõe \"nenhum efeito\" ou \"nenhuma diferença\" é chamada:"
+    options:
+      - { id: a, text: "hipótese alternativa (H1)" }
+      - { id: b, text: "hipótese estatística" }
+      - { id: d, text: "hipótese conclusiva" }
+      - { id: c, text: "hipótese nula (H0)" }
+    answer: c
+    explanation: "H0 é o status quo: o teste procura evidências CONTRA ela."
+
+  - id: mat18-testes-de-hipoteses-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-testes-de-hipoteses]
+    statement: "A hipótese que contradiz H0 (o que se pretende demonstrar) é:"
+    options:
+      - { id: a, text: "hipótese amostral" }
+      - { id: d, text: "hipótese alternativa (H1)" }
+      - { id: c, text: "hipótese nula" }
+      - { id: b, text: "hipótese de confiança" }
+    answer: d
+    explanation: "H1 é o que se pretende demonstrar (o efeito existe): evidências contra H0 dão suporte a H1."
+
+  - id: mat18-testes-de-hipoteses-g03
+    type: true_false
+    difficulty: hard
+    skills: [mat18-testes-de-hipoteses]
+    statement: "O nível de significância α é a probabilidade de rejeitar H0 quando ela é verdadeira."
+    answer: true
+    explanation: "α = risco de erro tipo I aceito pelo pesquisador (tipicamente 0,05 = 5%)."
+
+  - id: mat18-testes-de-hipoteses-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat18-testes-de-hipoteses]
+    statement: "O erro tipo I consiste em:"
+    options:
+      - { id: c, text: "não rejeitar H0 quando ela é falsa" }
+      - { id: a, text: "rejeitar H0 quando ela é verdadeira" }
+      - { id: b, text: "aumentar o tamanho da amostra" }
+      - { id: d, text: "calcular a média errada" }
+    answer: a
+    explanation: "Tipo I = \"falso positivo\" (acusar o inofensivo); probabilidade = α."
+
+  - id: mat18-testes-de-hipoteses-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat18-testes-de-hipoteses]
+    statement: "O erro tipo II consiste em:"
+    options:
+      - { id: d, text: "não rejeitar H0 quando ela é falsa" }
+      - { id: c, text: "rejeitar H0 quando ela é verdadeira" }
+      - { id: a, text: "trocar H0 por H1" }
+      - { id: b, text: "usar amostra grande demais" }
+    answer: d
+    explanation: "Tipo II = \"falso negativo\" (perder o efeito que existe); probabilidade = β."
+
+  - id: mat18-testes-de-hipoteses-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat18-testes-de-hipoteses]
+    statement: "Se o p-valor é menor que α, rejeita-se a hipótese nula."
+    answer: true
+    explanation: "p < α = evidência forte contra H0: o resultado é estatisticamente significante."
+
+  - id: mat18-testes-de-hipoteses-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-testes-de-hipoteses]
+    statement: "Com p-valor = 0,03 e α = 0,05, a conclusão correta é:"
+    options:
+      - { id: a, text: "rejeitar H0 (resultado significante)" }
+      - { id: b, text: "não rejeitar H0" }
+      - { id: d, text: "aceitar H1 como certeza absoluta" }
+      - { id: c, text: "aumentar α para 0,03" }
+    answer: a
+    explanation: "0,03 < 0,05: o evento é raro sob H0 — rejeita-se H0 (com 5% de risco de erro tipo I)."
+
+  - id: mat18-testes-de-hipoteses-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-testes-de-hipoteses]
+    statement: "Com p-valor = 0,10 e α = 0,05, a conclusão correta é:"
+    options:
+      - { id: b, text: "provar que H0 é verdadeira" }
+      - { id: a, text: "não rejeitar H0 (evidência insuficiente)" }
+      - { id: d, text: "rejeitar H1" }
+      - { id: c, text: "rejeitar H0" }
+    answer: a
+    explanation: "0,10 > 0,05: os dados não são raros o bastante — falta evidência (não é prova de H0)."
+
+  - id: mat18-testes-de-hipoteses-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat18-testes-de-hipoteses]
+    statement: "Não rejeitar H0 prova que H0 é verdadeira."
+    answer: false
+    explanation: "Ausência de evidência contra ≠ evidência de ausência: o teste pode ter baixo poder (amostra pequena)."
+
+  - id: mat18-testes-de-hipoteses-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat18-testes-de-hipoteses]
+    statement: "O nível de significância α = 0,05 corresponde a quantos porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "0,05 = 5%: o risco aceito de rejeitar H0 sendo verdadeira."
+
+  - id: mat18-intervalos-de-confianca-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat18-intervalos-de-confianca]
+    statement: "A interpretação correta de um intervalo de confiança de 95% é:"
+    options:
+      - { id: c, text: "o parâmetro varia de amostra para amostra" }
+      - { id: b, text: "há 95% de certeza de que o parâmetro está neste intervalo específico" }
+      - { id: a, text: "se o processo de amostragem se repetisse, cerca de 95% dos intervalos construídos conteriam o parâmetro verdadeiro" }
+      - { id: d, text: "95% dos dados estão dentro do intervalo" }
+    answer: a
+    explanation: "A aleatoriedade está no MÉTODO (os intervalos), não no parâmetro (fixo): 95% dos métodos acertam."
+
+  - id: mat18-intervalos-de-confianca-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat18-intervalos-de-confianca]
+    statement: "Uma pesquisa estima média 50 com margem de erro ±4. Qual é o limite SUPERIOR do intervalo de confiança? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 54
+    explanation: "50 + 4 = 54 (o intervalo vai de 46 a 54)."
+
+  - id: mat18-intervalos-de-confianca-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat18-intervalos-de-confianca]
+    statement: "Com a mesma amostra, um nível de confiança maior produz um intervalo mais largo."
+    answer: true
+    explanation: "Mais confiança exige mais cobertura: 99% > 95% > 90% em amplitude (margem maior)."
+
+  - id: mat18-intervalos-de-confianca-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-intervalos-de-confianca]
+    statement: "A margem de erro de uma estimativa diminui quando:"
+    options:
+      - { id: c, text: "o tamanho da amostra aumenta" }
+      - { id: b, text: "o nível de confiança aumenta" }
+      - { id: a, text: "a variabilidade dos dados aumenta" }
+      - { id: d, text: "a média amostral aumenta" }
+    answer: c
+    explanation: "Erro ~ σ/√n: mais dados ⇒ mais precisão (√n no denominador)."
+
+  - id: mat18-intervalos-de-confianca-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat18-intervalos-de-confianca]
+    statement: "Uma estimativa tem média 100 e margem de erro ±5. Qual é o limite INFERIOR do intervalo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 95
+    explanation: "100 − 5 = 95 (intervalo [95, 105])."
+
+  - id: mat18-intervalos-de-confianca-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat18-intervalos-de-confianca]
+    statement: "O intervalo de confiança serve para estimar um parâmetro populacional."
+    answer: true
+    explanation: "Da amostra (estatística) para o todo (parâmetro): é a ferramenta central da inferência."
+
+  - id: mat18-intervalos-de-confianca-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-intervalos-de-confianca]
+    statement: "Aumentando o tamanho da amostra (mantendo o nível de confiança), o intervalo de confiança tende a:"
+    options:
+      - { id: b, text: "ficar mais estreito" }
+      - { id: a, text: "ficar mais largo" }
+      - { id: c, text: "ficar igual" }
+      - { id: d, text: "desaparecer" }
+    answer: b
+    explanation: "Mais dados ⇒ margem menor (σ/√n) ⇒ intervalo mais preciso (estreito)."
+
+  - id: mat18-intervalos-de-confianca-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat18-intervalos-de-confianca]
+    statement: "Um intervalo de confiança é [20, 30]. Qual é a estimativa pontual (ponto médio)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "(20 + 30) ÷ 2 = 25 (a estimativa pontual fica no centro do intervalo)."
+
+  - id: mat18-intervalos-de-confianca-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat18-intervalos-de-confianca]
+    statement: "No mesmo intervalo [20, 30], qual é a margem de erro? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "(30 − 20) ÷ 2 = 5 (metade da amplitude: 25 ± 5)."
+
+  - id: mat18-intervalos-de-confianca-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat18-intervalos-de-confianca]
+    statement: "Em intervalos simétricos, a estimativa pontual é o centro do intervalo de confiança."
+    answer: true
+    explanation: "Pontual ± margem: o ponto médio recupera a estimativa (ex.: 25 em [20, 30])."
+
+  - id: mat18-regressao-multipla-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-regressao-multipla]
+    statement: "A regressão múltipla modela uma variável dependente y em função de:"
+    options:
+      - { id: a, text: "somente variáveis categóricas" }
+      - { id: d, text: "apenas uma variável explicativa" }
+      - { id: c, text: "nenhuma variável" }
+      - { id: b, text: "duas ou mais variáveis explicativas" }
+    answer: b
+    explanation: "Múltipla = vários preditores: ŷ = b₀ + b₁x₁ + b₂x₂ + ..."
+
+  - id: mat18-regressao-multipla-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat18-regressao-multipla]
+    statement: "No modelo ŷ = 2 + 3x₁ + 4x₂, qual é o valor previsto quando x₁ = 1 e x₂ = 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "ŷ = 2 + 3×1 + 4×2 = 2 + 3 + 8 = 13."
+
+  - id: mat18-regressao-multipla-g03
+    type: true_false
+    difficulty: hard
+    skills: [mat18-regressao-multipla]
+    statement: "Em regressão múltipla, cada coeficiente mede o efeito da sua variável mantendo as outras constantes."
+    answer: true
+    explanation: "É a leitura \"ceteris paribus\": b₁ é o efeito de x₁ isolado, com x₂ fixo."
+
+  - id: mat18-regressao-multipla-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat18-regressao-multipla]
+    statement: "Num modelo com coeficiente 5 para x₁, isso significa que ao aumentar x₁ em 1 unidade (x₂ fixado):"
+    options:
+      - { id: c, text: "x₂ aumenta 5 unidades" }
+      - { id: a, text: "ŷ aumenta 5%" }
+      - { id: b, text: "ŷ aumenta 5 unidades" }
+      - { id: d, text: "ŷ não muda" }
+    answer: b
+    explanation: "Coeficiente = variação de ŷ por unidade de x₁, nas outras variáveis constantes."
+
+  - id: mat18-regressao-multipla-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat18-regressao-multipla]
+    statement: "No modelo ŷ = 10 − 2x₁ + x₂, qual é o valor previsto quando x₁ = 3 e x₂ = 7? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 11
+    explanation: "ŷ = 10 − 6 + 7 = 11 (o −2 reduz a cada unidade de x₁)."
+
+  - id: mat18-regressao-multipla-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat18-regressao-multipla]
+    statement: "O R² ajustado difere do R² simples por:"
+    options:
+      - { id: a, text: "ser sempre maior que o R²" }
+      - { id: c, text: "considerar apenas variáveis categóricas" }
+      - { id: b, text: "não usar quadrados" }
+      - { id: d, text: "penalizar a inclusão de variáveis explicativas desnecessárias" }
+    answer: d
+    explanation: "R² ajustado corrige pelo nº de preditores: só cresce se a variável nova justificar a \"custo\"."
+
+  - id: mat18-regressao-multipla-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat18-regressao-multipla]
+    statement: "Adicionar variáveis irrelevantes a um modelo pode inflar artificialmente o R²."
+    answer: true
+    explanation: "R² nunca diminui ao adicionar preditores (mesmo ruído) — por isso existe o R² ajustado."
+
+  - id: mat18-regressao-multipla-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat18-regressao-multipla]
+    statement: "Multicolinearidade ocorre quando:"
+    options:
+      - { id: c, text: "a variável dependente é constante" }
+      - { id: b, text: "os resíduos são todos zero" }
+      - { id: a, text: "o modelo tem muitas observações" }
+      - { id: d, text: "as variáveis explicativas são altamente correlacionadas entre si" }
+    answer: d
+    explanation: "Preditores \"duplicados\" confundem-se: os coeficientes ficam instáveis e pouco interpretáveis."
+
+  - id: mat18-regressao-multipla-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat18-regressao-multipla]
+    statement: "No modelo ŷ = 5 + 0,5x, qual é o valor previsto quando x = 20? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "ŷ = 5 + 0,5×20 = 5 + 10 = 15."
+
+  - id: mat18-regressao-multipla-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat18-regressao-multipla]
+    statement: "A equação geral da reta de regressão múltipla com duas variáveis é:"
+    options:
+      - { id: c, text: "ŷ = b₀(x₁ + x₂)" }
+      - { id: d, text: "ŷ = b₀ + b₁x₁ + b₂x₂" }
+      - { id: a, text: "ŷ = b₀ + b₁x" }
+      - { id: b, text: "ŷ = b₁x₁ · b₂x₂" }
+    answer: d
+    explanation: "Intercepto b₀ + efeito linear de cada preditor: a forma padrão da regressão múltipla."
