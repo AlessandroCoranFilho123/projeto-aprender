@@ -1,0 +1,1354 @@
+questions:
+  - id: mat21-proposicoes-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat21-proposicoes]
+    statement: "Uma proposição é:"
+    options:
+      - { id: d, text: "uma ordem ou comando" }
+      - { id: a, text: "qualquer frase qualquer" }
+      - { id: c, text: "uma pergunta" }
+      - { id: b, text: "uma frase declarativa que pode ser classificada como verdadeira ou falsa" }
+    answer: b
+    explanation: "Só frases declarativas têm valor lógico: afirmações que podem ser V ou F."
+
+  - id: mat21-proposicoes-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat21-proposicoes]
+    statement: "A sentença \"2 + 2 = 4\" é uma proposição verdadeira."
+    answer: true
+    explanation: "Declarativa e sempre verdadeira: é proposição (o tipo mais básico)."
+
+  - id: mat21-proposicoes-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat21-proposicoes]
+    statement: "A frase \"Feche a porta.\" NÃO é proposição porque é:"
+    options:
+      - { id: a, text: "uma ordem (frase imperativa)" }
+      - { id: c, text: "muito curta" }
+      - { id: d, text: "escrita em português" }
+      - { id: b, text: "uma equação" }
+    answer: a
+    explanation: "Ordens não têm valor lógico: não há como dizer se são verdadeiras ou falsas."
+
+  - id: mat21-proposicoes-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat21-proposicoes]
+    statement: "A sentença aberta \"x + 1 = 2\" (sem especificar x) não é proposição."
+    answer: true
+    explanation: "Sem valor para x não há como avaliar: é função proposicional, não proposição."
+
+  - id: mat21-proposicoes-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat21-proposicoes]
+    statement: "A frase \"Que horas são?\" não é proposição porque é:"
+    options:
+      - { id: c, text: "uma contradição" }
+      - { id: a, text: "uma ordem" }
+      - { id: d, text: "uma pergunta" }
+      - { id: b, text: "uma tautologia" }
+    answer: d
+    explanation: "Perguntas não afirmam nada: não há valor lógico a atribuir."
+
+  - id: mat21-proposicoes-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat21-proposicoes]
+    statement: "A sentença \"Toda bola é quadrada\" é uma proposição (falsa)."
+    answer: true
+    explanation: "Declarativa e avaliável: é falsa, mas isso a torna proposição sim."
+
+  - id: mat21-proposicoes-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat21-proposicoes]
+    statement: "A frase \"Esta frase é falsa\" (paradoxo do mentiroso) é problemática porque:"
+    options:
+      - { id: c, text: "não está em linguagem formal" }
+      - { id: d, text: "é uma ordem disfarçada" }
+      - { id: a, text: "se verdadeira seria falsa, e se falsa seria verdadeira" }
+      - { id: b, text: "é muito curta" }
+    answer: a
+    explanation: "Autorreferência gera ciclo: cada hipótese de valor lógico se contradiz."
+
+  - id: mat21-proposicoes-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat21-proposicoes]
+    statement: "Toda proposição tem exatamente um valor lógico (verdadeiro ou falso, não ambos)."
+    answer: true
+    explanation: "Princípio da não contradição e do terc excluso: um valor só."
+
+  - id: mat21-proposicoes-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-proposicoes]
+    statement: "A proposição \"Todo número é primo\" é:"
+    options:
+      - { id: d, text: "não é proposição" }
+      - { id: c, text: "verdadeira" }
+      - { id: b, text: "uma pergunta" }
+      - { id: a, text: "falsa (contraexemplo: 4)" }
+    answer: a
+    explanation: "Basta um contraexemplo: 4 = 2 × 2 não é primo, logo a afirmação universal cai."
+
+  - id: mat21-proposicoes-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat21-proposicoes]
+    statement: "Frases interrogativas, imperativas e exclamativas não são proposições."
+    answer: true
+    explanation: "Só declarativas afirmam algo avaliável: as outras cumprem outras funções."
+
+  - id: mat21-conectivos-logicos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat21-conectivos-logicos]
+    statement: "A conjunção \"p e q\" é verdadeira quando:"
+    options:
+      - { id: c, text: "p ou q é verdadeira" }
+      - { id: a, text: "p e q são ambas falsas" }
+      - { id: d, text: "p e q são ambas verdadeiras" }
+      - { id: b, text: "exatamente uma é verdadeira" }
+    answer: d
+    explanation: "Conjunção exige as duas: \"e\" só passa com ambos os lados verdadeiros."
+
+  - id: mat21-conectivos-logicos-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat21-conectivos-logicos]
+    statement: "A disjunção \"p ou q\" é falsa somente quando p e q são ambas falsas."
+    answer: true
+    explanation: "Basta uma verdadeira para a disjunção valer: o \"ou\" é inclusivo."
+
+  - id: mat21-conectivos-logicos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-conectivos-logicos]
+    statement: "A condicional \"se p, então q\" é falsa somente quando:"
+    options:
+      - { id: c, text: "p é falsa e q é verdadeira" }
+      - { id: a, text: "ambas são falsas" }
+      - { id: d, text: "p é verdadeira e q é falsa" }
+      - { id: b, text: "ambas são verdadeiras" }
+    answer: d
+    explanation: "A promessa só quebra quando a hipótese se cumpre e a tese falha."
+
+  - id: mat21-conectivos-logicos-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat21-conectivos-logicos]
+    statement: "A bicondicional \"p se e somente se q\" é verdadeira quando p e q têm o mesmo valor lógico."
+    answer: true
+    explanation: "Verdadeiras juntas ou falsas juntas: equivalência de valores lógicos."
+
+  - id: mat21-conectivos-logicos-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat21-conectivos-logicos]
+    statement: "A negação de uma proposição p é:"
+    options:
+      - { id: d, text: "a proposição de valor lógico oposto" }
+      - { id: a, text: "a conjunção de p com p" }
+      - { id: b, text: "a disjunção de p com p" }
+      - { id: c, text: "uma cópia de p" }
+    answer: d
+    explanation: "Negação inverte: V vira F e F vira V, nada mais."
+
+  - id: mat21-conectivos-logicos-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat21-conectivos-logicos]
+    statement: "Na lógica, o \"ou\" é inclusivo: \"p ou q\" também vale quando os dois valem."
+    answer: true
+    explanation: "Inclusivo ≠ exclusivo: na lógica clássica, \"ou\" permite ambos verdadeiros."
+
+  - id: mat21-conectivos-logicos-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-conectivos-logicos]
+    statement: "A negação de \"Ana estuda e Beto trabalha\" é:"
+    options:
+      - { id: a, text: "Ana estuda ou Beto trabalha" }
+      - { id: b, text: "Ana não estuda ou Beto não trabalha" }
+      - { id: c, text: "Ana não estuda e Beto não trabalha" }
+      - { id: d, text: "Ana estuda e Beto não trabalha" }
+    answer: b
+    explanation: "Negar \"e\" gera \"ou\" com cada parcela negada: De Morgan em ação."
+
+  - id: mat21-conectivos-logicos-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat21-conectivos-logicos]
+    statement: "Na condicional \"se p, então q\", p é a hipótese (antecedente) e q é a tese (consequente)."
+    answer: true
+    explanation: "Hipótese é o \"se\"; tese é o \"então\": a direção da implicação."
+
+  - id: mat21-conectivos-logicos-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat21-conectivos-logicos]
+    statement: "A afirmação \"Se chove, então o trânsito fica lento\" é falsificada quando:"
+    options:
+      - { id: a, text: "não chove e o trânsito fica lento" }
+      - { id: b, text: "não chove e o trânsito não fica lento" }
+      - { id: c, text: "chove e o trânsito fica lento" }
+      - { id: d, text: "chove e o trânsito NÃO fica lento" }
+    answer: d
+    explanation: "Só cumpre a promessa com chuva; sem chuva, a promessa nem chega a ser testada."
+
+  - id: mat21-conectivos-logicos-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat21-conectivos-logicos]
+    statement: "A conjunção é comutativa: p e q equivale a q e p."
+    answer: true
+    explanation: "Ambas exigem as duas verdades: a ordem não muda o valor lógico."
+
+  - id: mat21-tabelas-verdade-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat21-tabelas-verdade]
+    statement: "Quantas linhas tem uma tabela-verdade de 2 proposições? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "2 × 2 = 4 combinações de valores lógicos (VV, VF, FV, FF)."
+
+  - id: mat21-tabelas-verdade-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat21-tabelas-verdade]
+    statement: "Quantas linhas tem uma tabela-verdade de 3 proposições? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "2³ = 8 combinações possíveis."
+
+  - id: mat21-tabelas-verdade-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat21-tabelas-verdade]
+    statement: "Quantas linhas tem uma tabela-verdade de 4 proposições? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "2⁴ = 16 combinações: o dobro a cada proposição acrescentada."
+
+  - id: mat21-tabelas-verdade-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-tabelas-verdade]
+    statement: "Uma tautologia é:"
+    options:
+      - { id: d, text: "uma composta falsa em todas as linhas" }
+      - { id: b, text: "uma proposição simples" }
+      - { id: c, text: "uma composta verdadeira em todas as linhas da tabela" }
+      - { id: a, text: "uma tabela com duas colunas" }
+    answer: c
+    explanation: "Tautologia = \"sempre verdadeira\": todas as linhas do lado V."
+
+  - id: mat21-tabelas-verdade-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat21-tabelas-verdade]
+    statement: "Uma contradição é uma composta falsa em todas as linhas da tabela-verdade."
+    answer: true
+    explanation: "Inverso da tautologia: nunca vale, em nenhuma combinação."
+
+  - id: mat21-tabelas-verdade-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-tabelas-verdade]
+    statement: "A condicional p → q é logicamente equivalente a:"
+    options:
+      - { id: b, text: "¬p ∧ q" }
+      - { id: d, text: "¬p ∨ q" }
+      - { id: a, text: "p ∧ ¬q" }
+      - { id: c, text: "p ∨ q" }
+    answer: d
+    explanation: "Ou se falsifica a hipótese (¬p) ou se confirma a tese (q): as duas formas coincidem linha a linha."
+
+  - id: mat21-tabelas-verdade-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat21-tabelas-verdade]
+    statement: "Quantas linhas tem uma tabela-verdade de 5 proposições? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 32
+    explanation: "2⁵ = 32: dobrar a cada proposição extra."
+
+  - id: mat21-tabelas-verdade-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat21-tabelas-verdade]
+    statement: "A composta \"p ou não p\" é uma tautologia."
+    answer: true
+    explanation: "Terceiro excluído: todo valor lógico satisfaz p ∨ ¬p."
+
+  - id: mat21-tabelas-verdade-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-tabelas-verdade]
+    statement: "Uma contingência é:"
+    options:
+      - { id: a, text: "sempre falsa" }
+      - { id: d, text: "verdadeira em algumas linhas e falsa em outras" }
+      - { id: b, text: "uma tabela sem colunas" }
+      - { id: c, text: "sempre verdadeira" }
+    answer: d
+    explanation: "\"Depende do caso\": nem tautologia, nem contradição."
+
+  - id: mat21-tabelas-verdade-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat21-tabelas-verdade]
+    statement: "Duas proposições são logicamente equivalenceis quando suas colunas na tabela-verdade coincidem."
+    answer: true
+    explanation: "Equivalência = mesmo valor lógico em TODAS as combinações: colunas idênticas."
+
+  - id: mat21-equivalencias-logicas-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-equivalencias-logicas]
+    statement: "A contrapositiva de \"se p, então q\" é:"
+    options:
+      - { id: a, text: "se não p, então não q" }
+      - { id: d, text: "se q, então p" }
+      - { id: c, text: "p e não q" }
+      - { id: b, text: "se não q, então não p" }
+    answer: b
+    explanation: "Inverte e nega: ¬q → ¬p. Equivale à condicional original."
+
+  - id: mat21-equivalencias-logicas-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat21-equivalencias-logicas]
+    statement: "Uma condicional é logicamente equivalente à sua contrapositiva."
+    answer: true
+    explanation: "p → q e ¬q → ¬p têm colunas idênticas: é o que permite provar por contrapositiva."
+
+  - id: mat21-equivalencias-logicas-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-equivalencias-logicas]
+    statement: "A negação de \"p e q\" é logicamente equivalente a:"
+    options:
+      - { id: c, text: "p ∨ q" }
+      - { id: d, text: "¬p ∨ ¬q" }
+      - { id: a, text: "¬p → q" }
+      - { id: b, text: "¬p ∧ ¬q" }
+    answer: d
+    explanation: "De Morgan: negar a conjunção gera disjunção das negações."
+
+  - id: mat21-equivalencias-logicas-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat21-equivalencias-logicas]
+    statement: "A condicional p → q equivale a ¬p ∨ q."
+    answer: true
+    explanation: "As duas falham só no caso V→F: nas demais linhas, os valores coincidem."
+
+  - id: mat21-equivalencias-logicas-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat21-equivalencias-logicas]
+    statement: "A bicondicional p ↔ q equivale a:"
+    options:
+      - { id: a, text: "¬p ↔ ¬q" }
+      - { id: c, text: "p ∧ q" }
+      - { id: b, text: "(p → q) ∨ (q → p)" }
+      - { id: d, text: "(p → q) ∧ (q → p)" }
+    answer: d
+    explanation: "Equivalentes nos dois sentidos: as duas implicadas juntas."
+
+  - id: mat21-equivalencias-logicas-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat21-equivalencias-logicas]
+    statement: "A negação de \"p ou q\" equivale a \"não p e não q\"."
+    answer: true
+    explanation: "De Morgan dual: ¬(p ∨ q) = ¬p ∧ ¬q — negar a disjunção exige ambas falsas."
+
+  - id: mat21-equivalencias-logicas-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat21-equivalencias-logicas]
+    statement: "A dupla negação de p equivale a:"
+    options:
+      - { id: a, text: "p ∧ ¬p" }
+      - { id: d, text: "p ∨ ¬p" }
+      - { id: b, text: "¬p" }
+      - { id: c, text: "p" }
+    answer: c
+    explanation: "Negar a negação devolve o valor original: duas inversões se cancelam."
+
+  - id: mat21-equivalencias-logicas-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat21-equivalencias-logicas]
+    statement: "As leis de De Morgan valem para qualquer número de proposições conectadas."
+    answer: true
+    explanation: "A generalização é direta: negar uma conjunção grande troca o \"e\" por \"ou\" e nega cada parcela."
+
+  - id: mat21-equivalencias-logicas-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-equivalencias-logicas]
+    statement: "A equivalência obtida ao negar e inverter uma condicional (de p → q para ¬q → ¬p) chama-se:"
+    options:
+      - { id: a, text: "recíproca" }
+      - { id: d, text: "inversa" }
+      - { id: c, text: "contrapositiva" }
+      - { id: b, text: "conjunção" }
+    answer: c
+    explanation: "Negar as duas parcelas e inverter a ordem gera a contrapositiva, sempre equivalente à original."
+
+  - id: mat21-equivalencias-logicas-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat21-equivalencias-logicas]
+    statement: "Pela lei da absorção, p ∨ (p ∧ q) equivale a p."
+    answer: true
+    explanation: "Se p vale, a disjunção já vale; se p falha, a conjunção falha com ele."
+
+  - id: mat21-implicacao-logica-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-implicacao-logica]
+    statement: "A recíproca (conversa) de \"se p, então q\" é:"
+    options:
+      - { id: d, text: "se q, então p" }
+      - { id: c, text: "se não q, então não p" }
+      - { id: b, text: "p e q" }
+      - { id: a, text: "se não p, então não q" }
+    answer: d
+    explanation: "Recíproca troca hipótese e tese: q → p."
+
+  - id: mat21-implicacao-logica-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat21-implicacao-logica]
+    statement: "Uma condicional e sua recíproca não são, em geral, logicamente equivalentes."
+    answer: true
+    explanation: "\"Se é gato, é mamífero\" não se inverte: mamífero não é todo gato."
+
+  - id: mat21-implicacao-logica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-implicacao-logica]
+    statement: "A inversa de \"se p, então q\" é:"
+    options:
+      - { id: d, text: "se não q, então não p" }
+      - { id: c, text: "se q, então p" }
+      - { id: a, text: "não p e q" }
+      - { id: b, text: "se não p, então não q" }
+    answer: b
+    explanation: "Inversa nega as duas sem trocar: ¬p → ¬q."
+
+  - id: mat21-implicacao-logica-g04
+    type: true_false
+    difficulty: hard
+    skills: [mat21-implicacao-logica]
+    statement: "A recíproca e a inversa de uma condicional são logicamente equivalentes entre si."
+    answer: true
+    explanation: "A inversa é a contrapositiva da recíproca: equivalentes por dupla verificação."
+
+  - id: mat21-implicacao-logica-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-implicacao-logica]
+    statement: "Em \"p → q\", dizer que p é condição SUFICIENTE de q significa que:"
+    options:
+      - { id: c, text: "verificar q garante p" }
+      - { id: d, text: "p e q são sempre falsas" }
+      - { id: a, text: "verificar p garante q" }
+      - { id: b, text: "p é necessariamente falsa" }
+    answer: a
+    explanation: "Suficiente = \"já basta\": a hipótese sozinha garante a tese."
+
+  - id: mat21-implicacao-logica-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat21-implicacao-logica]
+    statement: "Em \"p → q\", q é condição necessária de p (sem q, p não ocorre)."
+    answer: true
+    explanation: "Necessária = \"sem ela não dá\": falhar q força falhar p (pelo contrapositivo)."
+
+  - id: mat21-implicacao-logica-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat21-implicacao-logica]
+    statement: "A expressão \"p somente quando q\" formaliza-se como:"
+    options:
+      - { id: d, text: "p ↔ q" }
+      - { id: b, text: "p → q" }
+      - { id: a, text: "p ∧ q" }
+      - { id: c, text: "q → p" }
+    answer: b
+    explanation: "\"Somente quando\" delimita q como necessário: sem q, p cai — p → q."
+
+  - id: mat21-implicacao-logica-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat21-implicacao-logica]
+    statement: "Pelo modus ponens, de p e de \"p → q\" segue-se q."
+    answer: true
+    explanation: "Afirmação da hipótese liberando a tese: a regra básica da implicação."
+
+  - id: mat21-implicacao-logica-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-implicacao-logica]
+    statement: "Pelo modus tollens, de ¬q e de \"p → q\" segue-se:"
+    options:
+      - { id: b, text: "¬p" }
+      - { id: a, text: "p" }
+      - { id: c, text: "q" }
+      - { id: d, text: "¬q" }
+    answer: b
+    explanation: "Negar a tese força negar a hipótese: sem q, p nunca se realizou."
+
+  - id: mat21-implicacao-logica-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat21-implicacao-logica]
+    statement: "Raciocinar \"q; p → q; logo p\" é uma falácia (afirmação do consequente)."
+    answer: true
+    explanation: "A tese não volta para a hipótese: mamífero não prova que é gato."
+
+  - id: mat21-leis-de-de-morgan-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-leis-de-de-morgan]
+    statement: "A negação de \"p e q\" é:"
+    options:
+      - { id: c, text: "¬p ∧ ¬q" }
+      - { id: b, text: "p ∨ q" }
+      - { id: d, text: "¬p ∨ ¬q" }
+      - { id: a, text: "¬p → q" }
+    answer: d
+    explanation: "Negar a conjunção: basta uma falhar — disjunção das negações."
+
+  - id: mat21-leis-de-de-morgan-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-leis-de-de-morgan]
+    statement: "A negação de \"p ou q\" é:"
+    options:
+      - { id: b, text: "¬p → ¬q" }
+      - { id: c, text: "p ∧ q" }
+      - { id: a, text: "¬p ∧ ¬q" }
+      - { id: d, text: "¬p ∨ ¬q" }
+    answer: a
+    explanation: "Negar a disjunção: ambas precisam falhar — conjunção das negações."
+
+  - id: mat21-leis-de-de-morgan-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat21-leis-de-de-morgan]
+    statement: "Ao negar, a conjunção transforma-se em disjunção (e vice-versa)."
+    answer: true
+    explanation: "As duas leis trocam o conectivo: \"e\" vira \"ou\" e \"ou\" vira \"e\"."
+
+  - id: mat21-leis-de-de-morgan-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat21-leis-de-de-morgan]
+    statement: "A negação de \"as duas são verdadeiras\" é \"pelo menos uma é falsa\"."
+    answer: true
+    explanation: "Conjunção só vive com ambas V: derrubá-la exige uma F — \"pelo menos uma\"."
+
+  - id: mat21-leis-de-de-morgan-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat21-leis-de-de-morgan]
+    statement: "A negação de \"x > 2 e x < 5\" é:"
+    options:
+      - { id: d, text: "x ≤ 2 ou x ≥ 5" }
+      - { id: b, text: "x > 2 ou x < 5" }
+      - { id: a, text: "x ≤ 2 e x ≥ 5" }
+      - { id: c, text: "x < 2 e x > 5" }
+    answer: d
+    explanation: "Nega cada parcela (vira ≤ e ≥) e troca e por ou: fora do intervalo."
+
+  - id: mat21-leis-de-de-morgan-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat21-leis-de-de-morgan]
+    statement: "As leis levam o nome do matemático Augustus De Morgan."
+    answer: true
+    explanation: "Lógica do século XIX: De Morgan formalizou as duas leis junto com Boole."
+
+  - id: mat21-leis-de-de-morgan-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-leis-de-de-morgan]
+    statement: "A negação de \"Ana e Beto são altos\" é:"
+    options:
+      - { id: c, text: "Ana e Beto não são altos" }
+      - { id: d, text: "Ana é alta ou Beto é alto" }
+      - { id: a, text: "pelo menos um deles não é alto" }
+      - { id: b, text: "nenhum dos dois é alto" }
+    answer: a
+    explanation: "Derrubar o \"e\" exige uma falha: um basta para falsificar a dupla."
+
+  - id: mat21-leis-de-de-morgan-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat21-leis-de-de-morgan]
+    statement: "A negação de \"p ou q ou r\" equivale a \"¬p e ¬q e ¬r\"."
+    answer: true
+    explanation: "Generalização para três parcelas: todas falsas para derrubar a disjunção."
+
+  - id: mat21-leis-de-de-morgan-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-leis-de-de-morgan]
+    statement: "Na teoria dos conjuntos, De Morgan afirma que o complemento da interseção é:"
+    options:
+      - { id: a, text: "a interseção dos complementos" }
+      - { id: b, text: "a união dos complementos" }
+      - { id: d, text: "o conjunto vazio" }
+      - { id: c, text: "o conjunto universal" }
+    answer: b
+    explanation: "O complemento da interseção é a união dos complementos: estar fora de ambas é estar fora de pelo menos uma."
+
+  - id: mat21-leis-de-de-morgan-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat21-leis-de-de-morgan]
+    statement: "Se uma composta é tautologia, sua dual por De Morgan (trocando ∧ por ∨ e V por F) também é tautologia."
+    answer: true
+    explanation: "Dualidade: as leis valem \"espelhadas\" — tautologia dual de tautologia."
+
+  - id: mat21-quantificadores-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat21-quantificadores]
+    statement: "O quantificador ∀ significa:"
+    options:
+      - { id: a, text: "para todo (quantificação universal)" }
+      - { id: d, text: "existe um (quantificação existencial)" }
+      - { id: b, text: "talvez" }
+      - { id: c, text: "nenhum" }
+    answer: a
+    explanation: "∀ = \"para todo\": afirma a propriedade de todos os elementos do domínio."
+
+  - id: mat21-quantificadores-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat21-quantificadores]
+    statement: "O quantificador ∃ significa:"
+    options:
+      - { id: d, text: "para todo" }
+      - { id: a, text: "nenhum" }
+      - { id: c, text: "existe pelo menos um" }
+      - { id: b, text: "exatamente dois" }
+    answer: c
+    explanation: "∃ = \"existe\": basta um único exemplar no domínio para satisfazer a afirmação."
+
+  - id: mat21-quantificadores-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat21-quantificadores]
+    statement: "A negação de \"∀x P(x)\" é \"∃x ¬P(x)\"."
+    answer: true
+    explanation: "Negar o universal exige um contraexemplo: existe um x onde P falha."
+
+  - id: mat21-quantificadores-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat21-quantificadores]
+    statement: "A negação de \"∃x P(x)\" é \"∀x ¬P(x)\"."
+    answer: true
+    explanation: "Negar o existencial: nenhum elemento satisfaz P — todos falham."
+
+  - id: mat21-quantificadores-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-quantificadores]
+    statement: "\"Todo cachorro late\" formaliza-se como:"
+    options:
+      - { id: c, text: "∃x (cachorro(x) ∧ late(x))" }
+      - { id: d, text: "∀x (cachorro(x) → late(x))" }
+      - { id: a, text: "∃x (cachorro(x) → late(x))" }
+      - { id: b, text: "∀x (cachorro(x) ∧ late(x))" }
+    answer: d
+    explanation: "Universal com restrição usa condicional: se é cachorro, então late."
+
+  - id: mat21-quantificadores-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-quantificadores]
+    statement: "\"Existe número par primo\" formaliza-se como:"
+    options:
+      - { id: c, text: "∀x (par(x) → primo(x))" }
+      - { id: d, text: "∀x (par(x) ∧ primo(x))" }
+      - { id: b, text: "∃x (par(x) ∧ primo(x))" }
+      - { id: a, text: "∃x (par(x) → primo(x))" }
+    answer: b
+    explanation: "Existencial se combina com conjunção: existe um que é par E primo (o 2)."
+
+  - id: mat21-quantificadores-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat21-quantificadores]
+    statement: "Afirmações universais com restrição de domínio formalizam-se com condicional dentro do ∀."
+    answer: true
+    explanation: "\"Todo A é B\" vira ∀x (A(x) → B(x)): a condicional só ativa o caso A."
+
+  - id: mat21-quantificadores-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-quantificadores]
+    statement: "A negação de \"Todos os alunos passaram\" é:"
+    options:
+      - { id: c, text: "existe um aluno que não passou" }
+      - { id: a, text: "todos os alunos reprovaram" }
+      - { id: d, text: "nenhum aluno passou" }
+      - { id: b, text: "existe um aluno que passou" }
+    answer: c
+    explanation: "Universal negado vira existencial da negação: um basta para derrubar."
+
+  - id: mat21-quantificadores-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat21-quantificadores]
+    statement: "\"Existe x tal que P(x) e Q(x)\" usa a conjunção dentro do existencial."
+    answer: true
+    explanation: "∃ exige um elemento que satisfaça as duas condições ao mesmo tempo."
+
+  - id: mat21-quantificadores-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat21-quantificadores]
+    statement: "\"Para todo x no conjunto vazio, P(x)\" é verdadeira (verdadeira por vacuidade)."
+    answer: true
+    explanation: "Sem elementos para testar, não há contraexemplo possível: a afirmação universal vale vazia."
+
+  - id: mat21-predicados-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-predicados]
+    statement: "Um predicado P(x) é:"
+    options:
+      - { id: b, text: "uma sentença aberta que se torna proposição ao atribuir valores a x" }
+      - { id: c, text: "uma proposição já completa" }
+      - { id: a, text: "um axioma" }
+      - { id: d, text: "uma pergunta" }
+    answer: b
+    explanation: "Com a variável livre, P(x) pendura de x: satisfazendo um valor vira proposição."
+
+  - id: mat21-predicados-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat21-predicados]
+    statement: "O domínio de discurso determina quais valores x pode assumir no predicado."
+    answer: true
+    explanation: "Dizer \"para todo x\" exige saber sobre qual conjunto x percorre."
+
+  - id: mat21-predicados-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-predicados]
+    statement: "No domínio {−2, 2}, quantos valores satisfazem o predicado x² = 4?"
+    options:
+      - { id: d, text: "0" }
+      - { id: c, text: "4" }
+      - { id: a, text: "1" }
+      - { id: b, text: "2" }
+    answer: b
+    explanation: "Ambos: (−2)² = 4 e 2² = 4 — duas soluções no domínio."
+
+  - id: mat21-predicados-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat21-predicados]
+    statement: "Com domínio os naturais, o predicado \"x > 3\" é satisfeito por 4, 5, 6 e por todos os naturais maiores que 3."
+    answer: true
+    explanation: "Basta testar cada candidato: a partir de 4, todos passam."
+
+  - id: mat21-predicados-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-predicados]
+    statement: "A extensão (conjunto-verificação) de um predicado é:"
+    options:
+      - { id: d, text: "o conjunto dos elementos do domínio que o satisfaz" }
+      - { id: b, text: "o domínio completo" }
+      - { id: a, text: "a definição em palavras do predicado" }
+      - { id: c, text: "a negação do predicado" }
+    answer: d
+    explanation: "Intensão é a condição; extensão é a lista de quem cumpre."
+
+  - id: mat21-predicados-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat21-predicados]
+    statement: "Quantos elementos do domínio {−3, −2, −1, 0, 1} satisfazem o predicado \"x < 0\"? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "−3, −2 e −1: três elementos negativos (0 e 1 não satisfazem)."
+
+  - id: mat21-predicados-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat21-predicados]
+    statement: "Um predicado com variável livre não tem valor lógico definido."
+    answer: true
+    explanation: "Sentença aberta: o valor só nasce ao quantificar ou atribuir x."
+
+  - id: mat21-predicados-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat21-predicados]
+    statement: "A diferença entre intensão e extensão de um predicado é:"
+    options:
+      - { id: c, text: "intensão é a condição que o define; extensão é o conjunto de quem o satisfaz" }
+      - { id: b, text: "ambas são sinônimos" }
+      - { id: d, text: "intensão é o conjunto; extensão é a condição" }
+      - { id: a, text: "intensão se aplica só a números" }
+    answer: c
+    explanation: "A condição (intensão) gera o grupo de elementos (extensão) que a cumpre."
+
+  - id: mat21-predicados-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat21-predicados]
+    statement: "Quantos divisores positivos de 6 existem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "1, 2, 3 e 6: quatro divisores (predicado \"divide 6\" no domínio dos naturais)."
+
+  - id: mat21-predicados-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat21-predicados]
+    statement: "Ampliar o domínio de um predicado só pode aumentar (ou manter) sua extensão."
+    answer: true
+    explanation: "Elementos novos que satisfizerem entram; nenhum existente sai: monotonia."
+
+  - id: mat21-logica-de-predicados-g01
+    type: true_false
+    difficulty: medium
+    skills: [mat21-logica-de-predicados]
+    statement: "O escopo de um quantificador é a fórmula que ele governa."
+    answer: true
+    explanation: "Os parênteses (ou a convenção) delimitam até onde o ∀ ou ∃ vale."
+
+  - id: mat21-logica-de-predicados-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat21-logica-de-predicados]
+    statement: "A fórmula ∀x ∃y P(x, y) significa que:"
+    options:
+      - { id: b, text: "não existem pares que satisfazem P" }
+      - { id: c, text: "todo x é igual a todo y" }
+      - { id: a, text: "para cada x existe um y (que pode depender de x)" }
+      - { id: d, text: "existe um y que serve para todo x" }
+    answer: a
+    explanation: "A ordem dos quantificadores muda tudo: y \"perseguidor\" de x."
+
+  - id: mat21-logica-de-predicados-g03
+    type: true_false
+    difficulty: hard
+    skills: [mat21-logica-de-predicados]
+    statement: "A afirmação ∃y ∀x P(x, y) é mais forte que ∀x ∃y P(x, y)."
+    answer: true
+    explanation: "Um y fixo para todos é mais exigente que um y por x: a forte implica a fraca."
+
+  - id: mat21-logica-de-predicados-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-logica-de-predicados]
+    statement: "\"Toda pessoa tem uma mãe\" versus \"existe uma mãe de todas as pessoas\" são frases:"
+    options:
+      - { id: b, text: "distintas em lógica de predicados" }
+      - { id: a, text: "ambas falsas" }
+      - { id: d, text: "logicamente equivalentes" }
+      - { id: c, text: "ambas tautologias" }
+    answer: b
+    explanation: "∀∃ versus ∃∀: cada pessoa tem sua própria mãe (a primeira) contra uma única mãe para todas (a segunda)."
+
+  - id: mat21-logica-de-predicados-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat21-logica-de-predicados]
+    statement: "Variável ligada é a que está sob o escopo de um quantificador; a livre não está."
+    answer: true
+    explanation: "Ligada: \"finge\" um valor qualquer; livre: depende do contexto."
+
+  - id: mat21-logica-de-predicados-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat21-logica-de-predicados]
+    statement: "A forma normal prenex de uma fórmula coloca:"
+    options:
+      - { id: c, text: "todos os conectivos no início" }
+      - { id: a, text: "as variáveis em ordem alfabética" }
+      - { id: d, text: "todos os quantificadores no início da fórmula" }
+      - { id: b, text: "nenhum quantificador" }
+    answer: d
+    explanation: "Prefixo de quantificadores + matriz sem quantificadores: forma padrão de análise."
+
+  - id: mat21-logica-de-predicados-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat21-logica-de-predicados]
+    statement: "∀x (P(x) ∧ Q(x)) equivale a ∀x P(x) ∧ ∀x Q(x)."
+    answer: true
+    explanation: "O universal distribui sobre a conjunção: ambos valem para todo x."
+
+  - id: mat21-logica-de-predicados-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat21-logica-de-predicados]
+    statement: "A relação entre ∃x (P(x) ∧ Q(x)) e ∃x P(x) ∧ ∃x Q(x) é:"
+    options:
+      - { id: a, text: "são logicamente equivalentes" }
+      - { id: d, text: "não há relação lógica entre elas" }
+      - { id: c, text: "a primeira implica a segunda, mas não o inverso" }
+      - { id: b, text: "a segunda implica a primeira, mas não o inverso" }
+    answer: c
+    explanation: "Um elemento servindo aos dois exige menos que um para cada: a forte implica a fraca."
+
+  - id: mat21-logica-de-predicados-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat21-logica-de-predicados]
+    statement: "∀x (P(x) ∨ Q(x)) NÃO implica ∀x P(x) ∨ ∀x Q(x)."
+    answer: true
+    explanation: "Pode haver um x com P e outro com Q: nenhum dos universais isolados vale."
+
+  - id: mat21-logica-de-predicados-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat21-logica-de-predicados]
+    statement: "A skolemização, em lógica de predicados, elimina quantificadores existenciais introduzindo:"
+    options:
+      - { id: b, text: "novos axiomas" }
+      - { id: d, text: "variáveis livres" }
+      - { id: c, text: "funções (ou constantes) de Skolem" }
+      - { id: a, text: "regras de inferência" }
+    answer: c
+    explanation: "Cada existencial depende dos universais à esquerda: vira função dessas variáveis."
+
+  - id: mat21-metodos-de-demonstracao-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat21-metodos-de-demonstracao]
+    statement: "Uma demonstração direta procede:"
+    options:
+      - { id: d, text: "supondo a negação da tese e buscando absurdo" }
+      - { id: a, text: "testando alguns casos" }
+      - { id: b, text: "supondo a hipótese e deduzindo a tese por passos válidos" }
+      - { id: c, text: "invertendo hipótese e tese" }
+    answer: b
+    explanation: "Caminho limpo: da hipótese, encadeia-se inferências até a conclusão."
+
+  - id: mat21-metodos-de-demonstracao-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-metodos-de-demonstracao]
+    statement: "Provar por contrapositiva significa demonstrar:"
+    options:
+      - { id: a, text: "se p, então q" }
+      - { id: b, text: "se não q, então não p" }
+      - { id: d, text: "que p e q são ambas falsas" }
+      - { id: c, text: "se q, então p" }
+    answer: b
+    explanation: "Equivalente à original: nega-se a tese e deduz-se a negação da hipótese."
+
+  - id: mat21-metodos-de-demonstracao-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat21-metodos-de-demonstracao]
+    statement: "A demonstração por contradição supõe a negação da tese e deriva um absurdo."
+    answer: true
+    explanation: "Reductio ad absurdum: a negação \"não para em pé\" e colapsa em inconsistência."
+
+  - id: mat21-metodos-de-demonstracao-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-metodos-de-demonstracao]
+    statement: "Para refutar a afirmação \"todo x tem a propriedade P\", basta:"
+    options:
+      - { id: d, text: "usar indução" }
+      - { id: c, text: "apresentar um contraexemplo (um x sem P)" }
+      - { id: b, text: "provar para todos os x" }
+      - { id: a, text: "assumir a hipótese" }
+    answer: c
+    explanation: "O universal morre com um único caso: o contraexemplo."
+
+  - id: mat21-metodos-de-demonstracao-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat21-metodos-de-demonstracao]
+    statement: "A indução matemática prova propriedades de todos os números naturais de uma vez."
+    answer: true
+    explanation: "Base + passo indutivo = dominó infinito: vale para todo n natural."
+
+  - id: mat21-metodos-de-demonstracao-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat21-metodos-de-demonstracao]
+    statement: "O método de exaustão (analisar todos os casos) é válido quando:"
+    options:
+      - { id: d, text: "não há casos possível" }
+      - { id: a, text: "o domínio tem um número finito de casos" }
+      - { id: b, text: "a propriedade é sempre falsa" }
+      - { id: c, text: "o domínio é infinito" }
+    answer: a
+    explanation: "Finito dá para verificar um a um; infinito exige outro método."
+
+  - id: mat21-metodos-de-demonstracao-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat21-metodos-de-demonstracao]
+    statement: "Uma demonstração trivial é aquela que segue diretamente de definições ou axiomas, sem esforço."
+    answer: true
+    explanation: "\"Claro por definição\": a verificação dispensa passos intermediários."
+
+  - id: mat21-metodos-de-demonstracao-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-metodos-de-demonstracao]
+    statement: "Para demonstrar \"p se e somente se q\", deve-se provar:"
+    options:
+      - { id: c, text: "apenas p → q" }
+      - { id: a, text: "as duas direções (p → q e q → p)" }
+      - { id: b, text: "apenas q → p" }
+      - { id: d, text: "apenas a negação" }
+    answer: a
+    explanation: "Equivalência exige ida e volta: duas demonstrações condicionais."
+
+  - id: mat21-metodos-de-demonstracao-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat21-metodos-de-demonstracao]
+    statement: "Demonstrações construtivas exibem o objeto; as não construtivas apenas garantem existência."
+    answer: true
+    explanation: "\"Existe por absurdo\" sem apontar o objeto: contraste com a construção explícita."
+
+  - id: mat21-metodos-de-demonstracao-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-metodos-de-demonstracao]
+    statement: "O passo indutivo de uma demonstração por indução demonstra:"
+    options:
+      - { id: d, text: "que P é verdadeira para alguns k" }
+      - { id: b, text: "que P(1) vale" }
+      - { id: c, text: "se P(k) vale, então P(k+1) também vale" }
+      - { id: a, text: "que P é falsa para algum k" }
+    answer: c
+    explanation: "Base cuida do primeiro dominó; o passo garante a queda em cadeia."
+
+  - id: mat21-inducao-matematica-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-inducao-matematica]
+    statement: "Uma demonstração por indução matemática exige:"
+    options:
+      - { id: c, text: "apenas o caso base" }
+      - { id: a, text: "verificar alguns casos" }
+      - { id: b, text: "apenas o passo indutivo" }
+      - { id: d, text: "caso base e passo indutivo" }
+    answer: d
+    explanation: "Base (P(1)) + passo (P(k) ⇒ P(k+1)): o dominó completo."
+
+  - id: mat21-inducao-matematica-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat21-inducao-matematica]
+    statement: "Qual é a soma 1 + 2 + 3 + ... + 15? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "Fórmula n(n+1)/2 com n = 15: 15 × 16 ÷ 2 = 120."
+
+  - id: mat21-inducao-matematica-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat21-inducao-matematica]
+    statement: "Qual é a soma 1 + 2 + 3 + ... + 20? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 210
+    explanation: "Fórmula n(n+1)/2 com n = 20: 20 × 21 ÷ 2 = 210."
+
+  - id: mat21-inducao-matematica-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat21-inducao-matematica]
+    statement: "A soma dos primeiros n números ímpares é igual a n²."
+    answer: true
+    explanation: "1 = 1²; 1+3 = 4 = 2²; 1+3+5 = 9 = 3²: o padrão exato (prova por indução)."
+
+  - id: mat21-inducao-matematica-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat21-inducao-matematica]
+    statement: "Qual é a soma dos primeiros 4 números ímpares (1 + 3 + 5 + 7)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "n² com n = 4: 16 (conferindo: 1 + 3 + 5 + 7 = 16 ✓)."
+
+  - id: mat21-inducao-matematica-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat21-inducao-matematica]
+    statement: "Qual é a soma dos primeiros 6 números ímpares? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 36
+    explanation: "Soma dos primeiros n ímpares vale n²: com n = 6, 36 (1+3+5+7+9+11 = 36 ✓)."
+
+  - id: mat21-inducao-matematica-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat21-inducao-matematica]
+    statement: "Na analogia das dominós, o caso base derruba o primeiro dominó e o passo indutivo garante que cada um derruba o seguinte."
+    answer: true
+    explanation: "Base + cadeia: nenhum dominó fica de fora da queda."
+
+  - id: mat21-inducao-matematica-g08
+    type: numeric
+    difficulty: hard
+    skills: [mat21-inducao-matematica]
+    statement: "Qual é a soma dos quadrados 1² + 2² + 3² + 4² + 5²? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 55
+    explanation: "Fórmula n(n+1)(2n+1)/6 com n = 5: 5 × 6 × 11 ÷ 6 = 55 (conferindo: 1+4+9+16+25 = 55 ✓)."
+
+  - id: mat21-inducao-matematica-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat21-inducao-matematica]
+    statement: "Pela fórmula n(n+1)/2, quanto vale 1 + 2 + 3 + 4 + 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "Fórmula n(n+1)/2 com n = 5: 5 × 6 ÷ 2 = 15 (conferindo: 1+2+3+4+5 = 15 ✓)."
+
+  - id: mat21-inducao-matematica-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat21-inducao-matematica]
+    statement: "A indução matemática funciona em conjuntos bem ordenados, como os naturais."
+    answer: true
+    explanation: "Bem ordenado = todo subconjunto não vazio tem mínimo: a base do princípio."
+
+  - id: mat21-logica-formal-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-logica-formal]
+    statement: "Uma linguagem formal define principalmente:"
+    options:
+      - { id: b, text: "o significado de cada símbolo" }
+      - { id: c, text: "apenas regras de inferência" }
+      - { id: d, text: "a sintaxe: quais combinações de símbolos são fórmulas bem formadas" }
+      - { id: a, text: "apenas axiomas" }
+    answer: d
+    explanation: "Sintaxe é o \"gramática\": formas válidas sem conteúdo."
+
+  - id: mat21-logica-formal-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat21-logica-formal]
+    statement: "A semântica atribui valores de verdade às fórmulas por meio de interpretações (modelos)."
+    answer: true
+    explanation: "Semântica é o \"sentido\": o que cada fórmula significa em cada modelo."
+
+  - id: mat21-logica-formal-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat21-logica-formal]
+    statement: "A regra de inferência modus ponens permite derivar:"
+    options:
+      - { id: d, text: "p a partir de q e de p → q" }
+      - { id: c, text: "¬q a partir de p → q" }
+      - { id: b, text: "p ∧ q a partir de p" }
+      - { id: a, text: "q a partir de p e de p → q" }
+    answer: a
+    explanation: "Afirmar a hipótese de uma implicação libera a tese."
+
+  - id: mat21-logica-formal-g04
+    type: true_false
+    difficulty: hard
+    skills: [mat21-logica-formal]
+    statement: "Um sistema formal é CORRETO (sound) quando tudo que é demonstrável é também verdadeiro."
+    answer: true
+    explanation: "Correção: a prova não produz falsidades — demonstrável implica verdadeiro."
+
+  - id: mat21-logica-formal-g05
+    type: true_false
+    difficulty: hard
+    skills: [mat21-logica-formal]
+    statement: "A completude de um sistema afirma que tudo que é válido (verdadeiro em todos os modelos) é demonstrável."
+    answer: true
+    explanation: "Completude: nenhuma validade fica fora do alcance das regras."
+
+  - id: mat21-logica-formal-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat21-logica-formal]
+    statement: "Axiomas em um sistema formal são:"
+    options:
+      - { id: c, text: "regras de inferência" }
+      - { id: b, text: "fórmulas mal formadas" }
+      - { id: a, text: "teoremas já provados" }
+      - { id: d, text: "proposições assumidas sem demonstração" }
+    answer: d
+    explanation: "Pontos de partida: aceitos como base para deduzir o resto."
+
+  - id: mat21-logica-formal-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat21-logica-formal]
+    statement: "Consistência significa que nenhuma proposição e sua negação são ambas demonstráveis."
+    answer: true
+    explanation: "Sem contradição interna: o sistema não pode provar V e F da mesma afirmação."
+
+  - id: mat21-logica-formal-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-logica-formal]
+    statement: "Dedução natural e sistemas axiomáticos diferem principalmente por:"
+    options:
+      - { id: b, text: "linguagem formal utilizada" }
+      - { id: c, text: "presença de semântica" }
+      - { id: d, text: "estilos de prova: regras intuitivas versus poucos axiomas e muitas inferências" }
+      - { id: a, text: "validez lógica" }
+    answer: d
+    explanation: "Ambos provam o mesmo; muda a estética e a quantidade de axiomas."
+
+  - id: mat21-logica-formal-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat21-logica-formal]
+    statement: "As regras de inferência são aplicáveis mecanicamente (verificação mecânica de provas)."
+    answer: true
+    explanation: "Sintáticas: basta conferir a forma — é isso que permite verificação por computador."
+
+  - id: mat21-logica-formal-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat21-logica-formal]
+    statement: "Um teorema em um sistema formal é:"
+    options:
+      - { id: a, text: "uma hipótese não provada" }
+      - { id: d, text: "um axioma disfarçado" }
+      - { id: b, text: "uma fórmula demonstrável a partir dos axiomas" }
+      - { id: c, text: "uma fórmula mal formada" }
+    answer: b
+    explanation: "Demonstrado = derivado das premissas: teorema é ouro do sistema."
+
+  - id: mat21-logica-matematica-avancada-g01
+    type: true_false
+    difficulty: hard
+    skills: [mat21-logica-matematica-avancada]
+    statement: "O teorema da completude de Gödel (1930) afirma que toda consequência lógica válida em lógica de primeira ordem é demonstrável."
+    answer: true
+    explanation: "Semântica e sintaxe coincidem em primeira ordem: válido ⇔ demonstrável."
+
+  - id: mat21-logica-matematica-avancada-g02
+    type: true_false
+    difficulty: hard
+    skills: [mat21-logica-matematica-avancada]
+    statement: "Pelos teoremas da incompletude de Gödel, todo sistema formal consistente capaz de aritmética possui enunciados verdadeiros não demonstráveis."
+    answer: true
+    explanation: "A verdade ultrapassa a prova: há afirmações reais que o sistema não alcança."
+
+  - id: mat21-logica-matematica-avancada-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-logica-matematica-avancada]
+    statement: "A lógica proposicional é:"
+    options:
+      - { id: c, text: "decidível (tabelas-verdade decidem qualquer fórmula)" }
+      - { id: a, text: "incompleta" }
+      - { id: b, text: "indecidível" }
+      - { id: d, text: "inconsistente" }
+    answer: c
+    explanation: "Número finito de linhas: sempre dá para checar todas."
+
+  - id: mat21-logica-matematica-avancada-g04
+    type: true_false
+    difficulty: hard
+    skills: [mat21-logica-matematica-avancada]
+    statement: "A lógica de primeira ordem é indecidível (não existe algoritmo geral que decida toda fórmula)."
+    answer: true
+    explanation: "Teorema de Church-Turing: o problema da validade em primeira ordem é indecidível."
+
+  - id: mat21-logica-matematica-avancada-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat21-logica-matematica-avancada]
+    statement: "A aritmética de Peano, pelos teoremas de Gödel, é:"
+    options:
+      - { id: a, text: "incompleta (existem afirmações verdadeiras não demonstráveis)" }
+      - { id: d, text: "inconsistente" }
+      - { id: b, text: "completa e decidível" }
+      - { id: c, text: "indecidível por tabelas" }
+    answer: a
+    explanation: "Capaz de aritmética + consistente ⇒ sempre deixa verdades de fora."
+
+  - id: mat21-logica-matematica-avancada-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat21-logica-matematica-avancada]
+    statement: "O segundo teorema da incompletude afirma que um sistema capaz de aritmética não prova sua própria consistência."
+    answer: true
+    explanation: "Auto-prova de consistência está vedada: só de fora (de um sistema mais forte)."
+
+  - id: mat21-logica-matematica-avancada-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat21-logica-matematica-avancada]
+    statement: "Decidibilidade de uma classe de fórmulas significa que existe um algoritmo que:"
+    options:
+      - { id: b, text: "lista todos os axiomas" }
+      - { id: c, text: "traduz fórmulas" }
+      - { id: d, text: "prova todos os teoremas" }
+      - { id: a, text: "decide se qualquer fórmula da classe é válida ou não" }
+    answer: a
+    explanation: "Sim/para todo input: o algoritmo sempre termina com a resposta."
+
+  - id: mat21-logica-matematica-avancada-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat21-logica-matematica-avancada]
+    statement: "A teoria dos conjuntos ZFC é o sistema axiomático padrão da matemática."
+    answer: true
+    explanation: "Zermelo-Fraenkel com escolha: fundação aceita da maioria da matemática."
+
+  - id: mat21-logica-matematica-avancada-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat21-logica-matematica-avancada]
+    statement: "Pelo teorema da compacidade, um conjunto de fórmulas é satisfazível quando:"
+    options:
+      - { id: b, text: "é consistente e completa" }
+      - { id: a, text: "toda sua subcoleção finita é satisfazível" }
+      - { id: d, text: "toda sua subcoleção infinita é satisfazível" }
+      - { id: c, text: "tem apenas modelos numeráveis" }
+    answer: a
+    explanation: "Se cada pedaço finito tem modelo, o todo também tem (compactidade lógica)."
+
+  - id: mat21-logica-matematica-avancada-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat21-logica-matematica-avancada]
+    statement: "Pelo teorema de Löwenheim-Skolem, toda teoria de primeira ordem com modelo infinito tem modelos de todas as cardinalidades infinitas."
+    answer: true
+    explanation: "Primeira ordem não fixa tamanho: infinitos \"tamanhos\" de modelos coexistem."

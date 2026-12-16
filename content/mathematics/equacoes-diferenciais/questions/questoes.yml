@@ -1,0 +1,1366 @@
+questions:
+  - id: mat27-introducao-as-equacoes-diferenciais-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-introducao-as-equacoes-diferenciais]
+    statement: "Uma equação diferencial é:"
+    options:
+      - { id: d, text: "uma inequação entre funções" }
+      - { id: a, text: "uma equação algébrica sem derivadas" }
+      - { id: c, text: "uma identidade válida para todos os números" }
+      - { id: b, text: "uma equação que relaciona uma função desconhecida com suas derivadas" }
+    answer: b
+    explanation: "O que se busca é a própria função: a equação involve suas taxas de variação."
+
+  - id: mat27-introducao-as-equacoes-diferenciais-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat27-introducao-as-equacoes-diferenciais]
+    statement: "Qual é a ordem da equação y'' + 3y' + 2y = 0? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "A ordem é a derivada mais alta presente: aqui, a segunda derivada y''."
+
+  - id: mat27-introducao-as-equacoes-diferenciais-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat27-introducao-as-equacoes-diferenciais]
+    statement: "Uma solução de uma equação diferencial é uma função que a satisfaz quando substituída nela."
+    answer: true
+    explanation: "Basta substituir a função e suas derivadas e conferir a igualdade."
+
+  - id: mat27-introducao-as-equacoes-diferenciais-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-introducao-as-equacoes-diferenciais]
+    statement: "Qual das alternativas é uma equação diferencial ordinária (EDO)?"
+    options:
+      - { id: a, text: "y' = 2x" }
+      - { id: c, text: "∂u/∂t = ∂²u/∂x²" }
+      - { id: d, text: "x² + y² = 1" }
+      - { id: b, text: "x + 1 = 4" }
+    answer: a
+    explanation: "EDO tem uma única variável independente e derivadas ordinárias; a alternativa com derivadas parciais é uma EDP."
+
+  - id: mat27-introducao-as-equacoes-diferenciais-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat27-introducao-as-equacoes-diferenciais]
+    statement: "A função y = x² satisfaz y' = 2x. Quanto vale y(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "y(3) = 3² = 9 (conferindo com a equação: a derivada de x² é 2x ✓)."
+
+  - id: mat27-introducao-as-equacoes-diferenciais-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat27-introducao-as-equacoes-diferenciais]
+    statement: "A solução geral de uma equação diferencial de primeira ordem contém uma constante arbitrária."
+    answer: true
+    explanation: "Integrar uma vez introduz uma constante; cada condição inicial a fixa."
+
+  - id: mat27-introducao-as-equacoes-diferenciais-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat27-introducao-as-equacoes-diferenciais]
+    statement: "A ordem de uma equação diferencial é dada por:"
+    options:
+      - { id: c, text: "o número de variáveis independentes" }
+      - { id: a, text: "o número de termos da equação" }
+      - { id: d, text: "a derivada de maior ordem presente na equação" }
+      - { id: b, text: "o maior expoente de y" }
+    answer: d
+    explanation: "Ordem = derivada mais alta: y'' dá ordem 2, y''' dá ordem 3."
+
+  - id: mat27-introducao-as-equacoes-diferenciais-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat27-introducao-as-equacoes-diferenciais]
+    statement: "Se y = x³ é solução de y' = 3x², quanto vale y(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "y(2) = 2³ = 8 (conferindo com a equação: derivada de x³ é 3x² ✓)."
+
+  - id: mat27-introducao-as-equacoes-diferenciais-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat27-introducao-as-equacoes-diferenciais]
+    statement: "Equações diferenciais são usadas para modelar fenômenos com taxas de variação."
+    answer: true
+    explanation: "Crescimento populacional, resfriamento, ondas e circuitos são modelos clássicos."
+
+  - id: mat27-introducao-as-equacoes-diferenciais-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-introducao-as-equacoes-diferenciais]
+    statement: "Qual alternativa apresenta uma equação diferencial de primeira ordem?"
+    options:
+      - { id: c, text: "∂²u/∂x² + ∂²u/∂y² = 0" }
+      - { id: d, text: "y'' + y' = 1" }
+      - { id: a, text: "y' + 2y = 0" }
+      - { id: b, text: "y'' − y = 0" }
+    answer: a
+    explanation: "A primeira ordem só chega até y': as demais têm segunda derivada ou derivadas parciais."
+
+  - id: mat27-equacoes-diferenciais-ordinarias-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacoes-diferenciais-ordinarias]
+    statement: "Uma equação diferencial ordinária (EDO) envolve:"
+    options:
+      - { id: d, text: "apenas números e operações algébricas" }
+      - { id: c, text: "derivadas parciais de funções de várias variáveis" }
+      - { id: b, text: "integrais definidas" }
+      - { id: a, text: "derivadas ordinárias de uma função de uma variável independente" }
+    answer: a
+    explanation: "EDO: uma variável independente, derivadas ordinárias (d/dx)."
+
+  - id: mat27-equacoes-diferenciais-ordinarias-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat27-equacoes-diferenciais-ordinarias]
+    statement: "A equação y'' + (y')³ = 0 é uma EDO."
+    answer: true
+    explanation: "Só uma variável independente e derivadas ordinárias: é EDO, ainda que não linear."
+
+  - id: mat27-equacoes-diferenciais-ordinarias-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat27-equacoes-diferenciais-ordinarias]
+    statement: "Qual é a ordem de d³y/dx³ + y' = 0? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "A derivada mais alta é a terceira: ordem 3."
+
+  - id: mat27-equacoes-diferenciais-ordinarias-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacoes-diferenciais-ordinarias]
+    statement: "Qual das alternativas é uma equação diferencial em derivadas parciais (EDP)?"
+    options:
+      - { id: c, text: "y' = 2x" }
+      - { id: a, text: "y'' + y = 0" }
+      - { id: d, text: "∂u/∂t = ∂²u/∂x²" }
+      - { id: b, text: "x² − 4 = 0" }
+    answer: d
+    explanation: "Derivadas parciais de u(t, x): é a equação do calor, uma EDP de segunda ordem."
+
+  - id: mat27-equacoes-diferenciais-ordinarias-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat27-equacoes-diferenciais-ordinarias]
+    statement: "Uma EDO pode conter termos não lineares, como (y')³ ou o seno de y."
+    answer: true
+    explanation: "Linearidade exige y e derivadas na primeira potência, sem produtos entre eles."
+
+  - id: mat27-equacoes-diferenciais-ordinarias-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat27-equacoes-diferenciais-ordinarias]
+    statement: "Uma EDO é LINEAR quando:"
+    options:
+      - { id: c, text: "tem coeficientes inteiros" }
+      - { id: a, text: "tem solução exponencial" }
+      - { id: d, text: "y e todas as suas derivadas aparecem na primeira potência, sem produtos entre si" }
+      - { id: b, text: "é homogênea" }
+    answer: d
+    explanation: "Os coeficientes podem depender de x; o que conta é a primeira potência de y e das derivadas."
+
+  - id: mat27-equacoes-diferenciais-ordinarias-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat27-equacoes-diferenciais-ordinarias]
+    statement: "Qual é a ordem de d⁴y/dx⁴ + y = 0? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "A derivada mais alta é a quarta: ordem 4."
+
+  - id: mat27-equacoes-diferenciais-ordinarias-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat27-equacoes-diferenciais-ordinarias]
+    statement: "Toda EDO tem solução expressível por funções elementares (polinômios, exponenciais, trigonométricas)."
+    answer: false
+    explanation: "Muitas EDOs só têm soluções numéricas ou especiais: fórmula fechada é exceção, não regra."
+
+  - id: mat27-equacoes-diferenciais-ordinarias-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacoes-diferenciais-ordinarias]
+    statement: "A solução geral de uma EDO linear de ordem n contém:"
+    options:
+      - { id: d, text: "n constantes arbitrárias" }
+      - { id: a, text: "1 constante" }
+      - { id: b, text: "n − 1 constantes" }
+      - { id: c, text: "nenhuma constante" }
+    answer: d
+    explanation: "Integrar n vezes introduz n constantes: é o que as condições iniciais fixam."
+
+  - id: mat27-equacoes-diferenciais-ordinarias-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat27-equacoes-diferenciais-ordinarias]
+    statement: "Se y' = 0 para todo x, quanto vale y(7) − y(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Derivada zero em todo intervalo força y constante: a diferença é 0."
+
+  - id: mat27-equacoes-de-primeira-ordem-g01
+    type: true_false
+    difficulty: medium
+    skills: [mat27-equacoes-de-primeira-ordem]
+    statement: "Uma equação separável pode ser escrita na forma g(y) dy = f(x) dx."
+    answer: true
+    explanation: "Separar as variáveis é o método direto: integra-se cada lado independentemente."
+
+  - id: mat27-equacoes-de-primeira-ordem-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat27-equacoes-de-primeira-ordem]
+    statement: "Resolva y' = 2x com y(0) = 4. Quanto vale y(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "y = x² + C com y(0) = 4 dá C = 4; logo y(3) = 9 + 4 = 13."
+
+  - id: mat27-equacoes-de-primeira-ordem-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat27-equacoes-de-primeira-ordem]
+    statement: "O fator integrante de y' + p(x)y = 0 é:"
+    options:
+      - { id: a, text: "$\\int p(x)\\,dx$" }
+      - { id: b, text: "$e^{\\int p(x)\\,dx}$" }
+      - { id: c, text: "$e^{-\\int p(x)\\,dx}$" }
+      - { id: d, text: "$p(x) \\cdot x$" }
+    answer: b
+    explanation: "Multiplicar pelo fator integrante transforma o lado esquerdo em derivada de um produto."
+
+  - id: mat27-equacoes-de-primeira-ordem-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat27-equacoes-de-primeira-ordem]
+    statement: "Resolva y' = 3x² com y(0) = 1. Quanto vale y(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "y = x³ + 1; y(2) = 8 + 1 = 9."
+
+  - id: mat27-equacoes-de-primeira-ordem-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat27-equacoes-de-primeira-ordem]
+    statement: "A equação y' = ky tem solução da forma C multiplicado por e elevado a kx."
+    answer: true
+    explanation: "A derivada de e elevado a kx é k vezes ele mesmo: a função se reproduz ao derivar."
+
+  - id: mat27-equacoes-de-primeira-ordem-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacoes-de-primeira-ordem]
+    statement: "A solução de y' = y com y(0) = 1 é:"
+    options:
+      - { id: a, text: "$y = e^{-x}$" }
+      - { id: b, text: "$y = \\ln x$" }
+      - { id: c, text: "$y = x$" }
+      - { id: d, text: "$y = e^x$" }
+    answer: d
+    explanation: "e^x é a única função (a menos de múltiplo) igual à própria derivada."
+
+  - id: mat27-equacoes-de-primeira-ordem-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat27-equacoes-de-primeira-ordem]
+    statement: "Uma equação M dx + N dy = 0 é exata quando ∂M/∂y = ∂N/∂x."
+    answer: true
+    explanation: "É a condição para existir um potencial cujas derivadas parciais são M e N."
+
+  - id: mat27-equacoes-de-primeira-ordem-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat27-equacoes-de-primeira-ordem]
+    statement: "Resolva y' = 4 com y(1) = 10. Quanto vale y(5)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 26
+    explanation: "y = 4x + C; y(1) = 10 dá C = 6; y(5) = 20 + 6 = 26."
+
+  - id: mat27-equacoes-de-primeira-ordem-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacoes-de-primeira-ordem]
+    statement: "A solução geral de y' + 2y = 0 é:"
+    options:
+      - { id: d, text: "$y = C e^{2x}$" }
+      - { id: b, text: "$y = 2x + C$" }
+      - { id: c, text: "$y = C e^{-2x}$" }
+      - { id: a, text: "$y = C/x$" }
+    answer: c
+    explanation: "O expoente −2x traz fator −2 ao derivar, cancelando o +2y da equação."
+
+  - id: mat27-equacoes-de-primeira-ordem-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat27-equacoes-de-primeira-ordem]
+    statement: "Sob condições de regularidade adequadas, um problema de valor inicial de primeira ordem tem solução única."
+    answer: true
+    explanation: "É o teorema de Picard-Lindelöf: existência e unicidade garantidas localmente."
+
+  - id: mat27-equacoes-de-segunda-ordem-g01
+    type: numeric
+    difficulty: hard
+    skills: [mat27-equacoes-de-segunda-ordem]
+    statement: "A equação característica de y'' − 5y' + 6y = 0 é r² − 5r + 6 = 0. Qual é a MAIOR raiz? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "r² − 5r + 6 = (r − 2)(r − 3): raízes 2 e 3; a maior é 3."
+
+  - id: mat27-equacoes-de-segunda-ordem-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat27-equacoes-de-segunda-ordem]
+    statement: "A solução geral de y'' − y = 0 é:"
+    options:
+      - { id: b, text: "$y = C_1 + C_2 x$" }
+      - { id: d, text: "$y = C_1 e^x + C_2 e^{-x}$" }
+      - { id: a, text: "$y = C_1 e^{2x} + C_2 e^{-2x}$" }
+      - { id: c, text: "$y = C_1 \\sin x + C_2 \\cos x$" }
+    answer: d
+    explanation: "A característica r² − 1 = 0 dá r = ±1: base formada por e elevado a x e por e elevado a −x."
+
+  - id: mat27-equacoes-de-segunda-ordem-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat27-equacoes-de-segunda-ordem]
+    statement: "As funções seno e cosseno são soluções de y'' + y = 0."
+    answer: true
+    explanation: "A derivada segunda do seno é menos o seno: a soma com y zera."
+
+  - id: mat27-equacoes-de-segunda-ordem-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat27-equacoes-de-segunda-ordem]
+    statement: "y'' = 0 com y(0) = 1 e y'(0) = 3. Quanto vale y(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "y'' = 0 dá y = 3x + 1 (reta); y(2) = 6 + 1 = 7."
+
+  - id: mat27-equacoes-de-segunda-ordem-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacoes-de-segunda-ordem]
+    statement: "As raízes da equação característica r² − 4 = 0 são:"
+    options:
+      - { id: a, text: "2 apenas" }
+      - { id: d, text: "2 e −2" }
+      - { id: b, text: "0 e 4" }
+      - { id: c, text: "4 e −4" }
+    answer: d
+    explanation: "r² = 4: raízes ±2, fatorando (r − 2)(r + 2)."
+
+  - id: mat27-equacoes-de-segunda-ordem-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat27-equacoes-de-segunda-ordem]
+    statement: "Se r é raiz dupla da equação característica, então $e^{rx}$ e $x e^{rx}$ são soluções."
+    answer: true
+    explanation: "A segunda solução independente vem multiplicada por x: o método cobre o caso de raiz repetida."
+
+  - id: mat27-equacoes-de-segunda-ordem-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat27-equacoes-de-segunda-ordem]
+    statement: "y'' = 2 com y(0) = 0 e y'(0) = 0. Quanto vale y(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "Integrando duas vezes: y = x² + C₁x + C₂; as condições dão y = x²; y(3) = 9."
+
+  - id: mat27-equacoes-de-segunda-ordem-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat27-equacoes-de-segunda-ordem]
+    statement: "Raízes complexas conjugadas α ± βi da equação característica dão soluções da forma:"
+    options:
+      - { id: a, text: "$C_1 + C_2 x$" }
+      - { id: d, text: "$C_1 e^{\\alpha x} + C_2 e^{\\beta x}$" }
+      - { id: c, text: "$\\ln|x| + C$" }
+      - { id: b, text: "$e^{\\alpha x}(C_1 \\cos \\beta x + C_2 \\sin \\beta x)$" }
+    answer: b
+    explanation: "As partes real e imaginária de e elevado a (α + βi)x geram cosseno e seno: oscilação com envelope exponencial."
+
+  - id: mat27-equacoes-de-segunda-ordem-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat27-equacoes-de-segunda-ordem]
+    statement: "A soma de duas soluções de uma EDO linear homogênea também é solução."
+    answer: true
+    explanation: "Princípio da superposição: derivar é linear, então a soma preserva a equação."
+
+  - id: mat27-equacoes-de-segunda-ordem-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat27-equacoes-de-segunda-ordem]
+    statement: "Qual é a raiz POSITIVA da equação característica de y'' − 9y = 0? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "r² − 9 = 0: raízes ±3; a positiva é 3."
+
+  - id: mat27-problemas-de-valor-inicial-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-problemas-de-valor-inicial]
+    statement: "Um problema de valor inicial especifica:"
+    options:
+      - { id: c, text: "os valores nos dois extremos do domínio" }
+      - { id: d, text: "o valor da função (e de derivadas) em um mesmo ponto" }
+      - { id: a, text: "somente a solução geral" }
+      - { id: b, text: "apenas a equação diferencial" }
+    answer: d
+    explanation: "Valor inicial: tudo em um ponto só; valor de contorno: valores em pontos distintos."
+
+  - id: mat27-problemas-de-valor-inicial-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat27-problemas-de-valor-inicial]
+    statement: "y' = 2x com y(0) = 3. Quanto vale y(1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "y = x² + 3; y(1) = 1 + 3 = 4."
+
+  - id: mat27-problemas-de-valor-inicial-g03
+    type: numeric
+    difficulty: hard
+    skills: [mat27-problemas-de-valor-inicial]
+    statement: "y'' = 6 com y(0) = 1 e y'(0) = 2. Quanto vale y(1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "y = 3x² + 2x + 1; y(1) = 3 + 2 + 1 = 6."
+
+  - id: mat27-problemas-de-valor-inicial-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat27-problemas-de-valor-inicial]
+    statement: "O problema de valor inicial determina as constantes da solução geral."
+    answer: true
+    explanation: "Cada condição inicial fixa uma constante: n condições para uma equação de ordem n."
+
+  - id: mat27-problemas-de-valor-inicial-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat27-problemas-de-valor-inicial]
+    statement: "y' = 5 com y(2) = 1. Quanto vale y(6)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 21
+    explanation: "y = 5x + C; y(2) = 1 dá C = −9; y(6) = 30 − 9 = 21."
+
+  - id: mat27-problemas-de-valor-inicial-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat27-problemas-de-valor-inicial]
+    statement: "Para determinar as constantes de uma EDO de segunda ordem, o problema de valor inicial precisa de:"
+    options:
+      - { id: a, text: "3 condições" }
+      - { id: c, text: "nenhuma condição" }
+      - { id: b, text: "1 condição" }
+      - { id: d, text: "2 condições" }
+    answer: d
+    explanation: "Ordem 2 exige duas constantes, fixadas por duas condições (valor e derivada no mesmo ponto)."
+
+  - id: mat27-problemas-de-valor-inicial-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat27-problemas-de-valor-inicial]
+    statement: "Sob hipóteses clássicas (coeficientes contínuos), o problema de valor inicial linear tem solução única."
+    answer: true
+    explanation: "Existência e unicidade: o teorema clássico garante exatamente uma solução."
+
+  - id: mat27-problemas-de-valor-inicial-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat27-problemas-de-valor-inicial]
+    statement: "y' = 2x com y(1) = 0. Quanto vale y(3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "y = x² + C; y(1) = 0 dá C = −1; y(3) = 9 − 1 = 8."
+
+  - id: mat27-problemas-de-valor-inicial-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-problemas-de-valor-inicial]
+    statement: "Em modelos físicos, y(0) em um problema de valor inicial representa:"
+    options:
+      - { id: a, text: "a solução geral" }
+      - { id: d, text: "o valor assintótico" }
+      - { id: b, text: "a derivada inicial" }
+      - { id: c, text: "o estado inicial do sistema" }
+    answer: c
+    explanation: "A condição inicial é a \"fotografia\" do estado no instante zero."
+
+  - id: mat27-problemas-de-valor-inicial-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat27-problemas-de-valor-inicial]
+    statement: "y'' = 0 com y(0) = 2 e y'(0) = −4. Quanto vale y(1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -2
+    explanation: "y = −4x + 2; y(1) = −4 + 2 = −2."
+
+  - id: mat27-equacoes-diferenciais-homogeneas-g01
+    type: true_false
+    difficulty: medium
+    skills: [mat27-equacoes-diferenciais-homogeneas]
+    statement: "Uma equação diferencial linear é homogênea quando seu termo independente é zero."
+    answer: true
+    explanation: "L[y] = 0: só termos com y e derivadas; o lado direito é nulo."
+
+  - id: mat27-equacoes-diferenciais-homogeneas-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat27-equacoes-diferenciais-homogeneas]
+    statement: "A equação y'' + 3y' + 2y = 0 é:"
+    options:
+      - { id: a, text: "não linear" }
+      - { id: d, text: "de terceira ordem" }
+      - { id: c, text: "linear e homogênea, com coeficientes constantes" }
+      - { id: b, text: "uma EDP" }
+    answer: c
+    explanation: "Todas as potências primeiras e lado direito zero: linear homogênea de coeficientes constantes."
+
+  - id: mat27-equacoes-diferenciais-homogeneas-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat27-equacoes-diferenciais-homogeneas]
+    statement: "A equação y' = y/x é homogênea no sentido de depender apenas de y/x. Quanto vale y'(1) quando y(1) = 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "y' = y/x = 2/1 = 2 no ponto dado."
+
+  - id: mat27-equacoes-diferenciais-homogeneas-g04
+    type: true_false
+    difficulty: hard
+    skills: [mat27-equacoes-diferenciais-homogeneas]
+    statement: "A substituição v = y/x transforma equações homogêneas do tipo y' = f(y/x) em separáveis."
+    answer: true
+    explanation: "Com y = vx, a equação se torna em outra em v e x que separa as variáveis."
+
+  - id: mat27-equacoes-diferenciais-homogeneas-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat27-equacoes-diferenciais-homogeneas]
+    statement: "A função identicamente nula y ≡ 0 é sempre solução de uma equação linear homogênea."
+    answer: true
+    explanation: "Substituindo: todos os termos têm y como fator, então tudo zera."
+
+  - id: mat27-equacoes-diferenciais-homogeneas-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat27-equacoes-diferenciais-homogeneas]
+    statement: "O conjunto das soluções de uma EDO linear homogênea forma:"
+    options:
+      - { id: d, text: "um espaço vetorial" }
+      - { id: c, text: "um anel não comutativo" }
+      - { id: b, text: "nenhuma estrutura algébrica" }
+      - { id: a, text: "apenas um conjunto finito" }
+    answer: d
+    explanation: "Fechado sob soma e múltiplo escalar (superposição): estrutura vetorial completa."
+
+  - id: mat27-equacoes-diferenciais-homogeneas-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat27-equacoes-diferenciais-homogeneas]
+    statement: "y' = 2y/x com y(1) = 3. Quanto vale y(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "Separando: log y = 2 log x + c ⇒ y = Cx²; y(1) = 3 dá C = 3; y(2) = 3 × 4 = 12."
+
+  - id: mat27-equacoes-diferenciais-homogeneas-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacoes-diferenciais-homogeneas]
+    statement: "O princípio da superposição se aplica a:"
+    options:
+      - { id: d, text: "qualquer equação diferencial" }
+      - { id: c, text: "equações não lineares" }
+      - { id: a, text: "inequações" }
+      - { id: b, text: "equações lineares homogêneas" }
+    answer: b
+    explanation: "Só a linearidade homogênea garante que combinações de soluções sejam soluções."
+
+  - id: mat27-equacoes-diferenciais-homogeneas-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat27-equacoes-diferenciais-homogeneas]
+    statement: "Se y₁ e y₂ são soluções de uma EDO linear homogênea, então C₁y₁ + C₂y₂ também é solução."
+    answer: true
+    explanation: "Combinação linear de soluções é solução: é o que permite construir a solução geral."
+
+  - id: mat27-equacoes-diferenciais-homogeneas-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat27-equacoes-diferenciais-homogeneas]
+    statement: "Quanto vale o wronskiano das funções $e^{2x}$ e $e^{-2x}$ no ponto x = 0? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -4
+    explanation: "W = y₁y₂' − y₂y₁' = 1·(−2) − 1·2 = −4 (não nulo: as soluções são independentes)."
+
+  - id: mat27-sistemas-de-equacoes-diferenciais-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat27-sistemas-de-equacoes-diferenciais]
+    statement: "As soluções do sistema linear x' = Ax são construídas a partir de:"
+    options:
+      - { id: c, text: "integrais de A" }
+      - { id: d, text: "determinantes de somas" }
+      - { id: a, text: "autovalores e autovetores da matriz A" }
+      - { id: b, text: "traços apenas" }
+    answer: a
+    explanation: "Cada autovalor λ gera soluções do tipo e elevado a λt na direção do autovetor correspondente."
+
+  - id: mat27-sistemas-de-equacoes-diferenciais-g02
+    type: numeric
+    difficulty: hard
+    skills: [mat27-sistemas-de-equacoes-diferenciais]
+    statement: "Um sistema tem autovalores −1 e −3. Qual é a soma dos autovalores? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -4
+    explanation: "−1 + (−3) = −4 (a soma dos autovalores também é o traço de A)."
+
+  - id: mat27-sistemas-de-equacoes-diferenciais-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat27-sistemas-de-equacoes-diferenciais]
+    statement: "Autovalores reais negativos de um sistema linear indicam equilíbrios estáveis."
+    answer: true
+    explanation: "Soluções do tipo e elevado a λt com λ negativo decaem para zero: retorno ao equilíbrio."
+
+  - id: mat27-sistemas-de-equacoes-diferenciais-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-sistemas-de-equacoes-diferenciais]
+    statement: "Um equilíbrio de sistema linear é assintoticamente estável quando todos os autovalores têm:"
+    options:
+      - { id: d, text: "parte imaginária nula" }
+      - { id: b, text: "parte real negativa" }
+      - { id: a, text: "módulo 1" }
+      - { id: c, text: "parte real positiva" }
+    answer: b
+    explanation: "Parte real negativa implica decaimento exponencial em todas as direções."
+
+  - id: mat27-sistemas-de-equacoes-diferenciais-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat27-sistemas-de-equacoes-diferenciais]
+    statement: "Um sistema tem autovalores 2 e −5. Qual é a soma dos autovalores? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -3
+    explanation: "2 + (−5) = −3 (igual ao traço da matriz)."
+
+  - id: mat27-sistemas-de-equacoes-diferenciais-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat27-sistemas-de-equacoes-diferenciais]
+    statement: "Toda EDO de ordem n pode ser reescrita como um sistema de n equações de primeira ordem."
+    answer: true
+    explanation: "Variáveis de estado y, y', y'' até a derivada de ordem (n−1): a ordem n vira sistema de dimensão n."
+
+  - id: mat27-sistemas-de-equacoes-diferenciais-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-sistemas-de-equacoes-diferenciais]
+    statement: "Se a matriz do sistema tem autovalor 0, a solução correspondente:"
+    options:
+      - { id: b, text: "é constante no tempo" }
+      - { id: a, text: "cresce exponencialmente" }
+      - { id: c, text: "decai a zero" }
+      - { id: d, text: "oscila" }
+    answer: b
+    explanation: "Elevado a 0·t vale 1: a direção do autovalor 0 não evolui."
+
+  - id: mat27-sistemas-de-equacoes-diferenciais-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat27-sistemas-de-equacoes-diferenciais]
+    statement: "Autovalores reais de sinais opostos produzem equilíbrio do tipo:"
+    options:
+      - { id: c, text: "nó estável" }
+      - { id: b, text: "foco estável" }
+      - { id: d, text: "ponto de sela (instável)" }
+      - { id: a, text: "centro" }
+    answer: d
+    explanation: "Atrai numa direção e repele na outra: as trajetórias de sela fogem, exceto ao longo da direção estável."
+
+  - id: mat27-sistemas-de-equacoes-diferenciais-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat27-sistemas-de-equacoes-diferenciais]
+    statement: "Sistemas lineares com coeficientes constantes podem ser resolvidos via matriz exponencial $e^{At}$."
+    answer: true
+    explanation: "A solução é x(t) = e elevado a At vezes x(0): o análogo matricial da exponencial escalar."
+
+  - id: mat27-sistemas-de-equacoes-diferenciais-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat27-sistemas-de-equacoes-diferenciais]
+    statement: "Qual é a dimensão do espaço de fases de um sistema de 3 equações diferenciais de primeira ordem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Cada equação de primeira ordem contribui com uma dimensão: 3 equações ⇒ 3 dimensões."
+
+  - id: mat27-transformada-de-laplace-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat27-transformada-de-laplace]
+    statement: "A transformada de Laplace de 1 é:"
+    options:
+      - { id: b, text: "$1/(s-1)$" }
+      - { id: c, text: "$s$" }
+      - { id: a, text: "$1/s$" }
+      - { id: d, text: "$1/s^2$" }
+    answer: a
+    explanation: "A integral de e elevado a −st, de 0 ao infinito, vale 1/s (para s positivo)."
+
+  - id: mat27-transformada-de-laplace-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat27-transformada-de-laplace]
+    statement: "Quanto vale o numerador da transformada de Laplace do seno de 3t? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "A transformada do seno de at é a sobre (s² + a²): com a = 3, o numerador é 3."
+
+  - id: mat27-transformada-de-laplace-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-transformada-de-laplace]
+    statement: "A transformada de Laplace de $e^{at}$ é:"
+    options:
+      - { id: d, text: "$1/(s-a)$" }
+      - { id: b, text: "$s/(s^2+a^2)$" }
+      - { id: a, text: "$1/(s+a)$" }
+      - { id: c, text: "$1/s$" }
+    answer: d
+    explanation: "A integral de e elevado a −(s − a)t vale 1/(s − a) para s maior que a."
+
+  - id: mat27-transformada-de-laplace-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat27-transformada-de-laplace]
+    statement: "Quanto vale o numerador da transformada de Laplace de t³? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "A transformada de t^n é n fatorial sobre s elevado a n + 1: com n = 3, 3! = 6."
+
+  - id: mat27-transformada-de-laplace-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat27-transformada-de-laplace]
+    statement: "A transformada de Laplace transforma derivadas em expressões algébricas."
+    answer: true
+    explanation: "A transformada da derivada é s vezes a transformada menos o valor inicial: derivada vira álgebra."
+
+  - id: mat27-transformada-de-laplace-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat27-transformada-de-laplace]
+    statement: "A transformada de Laplace de t é:"
+    options:
+      - { id: c, text: "$1/s$" }
+      - { id: d, text: "$2/s^3$" }
+      - { id: a, text: "$1/s^2$" }
+      - { id: b, text: "$1/(s-1)$" }
+    answer: a
+    explanation: "Pela fórmula do fatorial: com n = 1, 1 fatorial sobre s² vale 1/s²."
+
+  - id: mat27-transformada-de-laplace-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat27-transformada-de-laplace]
+    statement: "Quanto vale a constante somada a s² no denominador da transformada de Laplace do cosseno de 5t? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "A transformada do cosseno de at é s sobre (s² + a²): com a = 5, a constante é 25."
+
+  - id: mat27-transformada-de-laplace-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat27-transformada-de-laplace]
+    statement: "A transformada de Laplace é linear: a transformada de uma combinação linear é a mesma combinação das transformadas."
+    answer: true
+    explanation: "Linearidade da integral: soma e múltiplo escalar atravessam o integral."
+
+  - id: mat27-transformada-de-laplace-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-transformada-de-laplace]
+    statement: "Resolver EDOs via Laplace consiste em transformar a equação em:"
+    options:
+      - { id: a, text: "uma integral imprópria" }
+      - { id: b, text: "uma equação algébrica para a transformada" }
+      - { id: d, text: "uma inequação" }
+      - { id: c, text: "um sistema não linear" }
+    answer: b
+    explanation: "Derivadas viram polinômios em s: resolve-se em s e inverte-se a transformada."
+
+  - id: mat27-transformada-de-laplace-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat27-transformada-de-laplace]
+    statement: "A transformada de Laplace do seno hiperbólico de t é 1/(s² − 1). Quanto vale a constante do denominador? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -1
+    explanation: "A transformada do seno hiperbólico de at é a sobre (s² − a²): com a = 1, a constante é −1."
+
+  - id: mat27-equacoes-diferenciais-parciais-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat27-equacoes-diferenciais-parciais]
+    statement: "Uma equação diferencial em derivadas parciais (EDP) envolve:"
+    options:
+      - { id: a, text: "derivadas parciais de uma função de duas ou mais variáveis" }
+      - { id: d, text: "derivadas ordinárias de uma única variável" }
+      - { id: b, text: "integrais definidas" }
+      - { id: c, text: "apenas números e operações" }
+    answer: a
+    explanation: "Mais de uma variável independente: a função depende de várias (como t e x)."
+
+  - id: mat27-equacoes-diferenciais-parciais-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat27-equacoes-diferenciais-parciais]
+    statement: "A equação do calor é uma equação diferencial em derivadas parciais."
+    answer: true
+    explanation: "u(t, x) depende do tempo e da posição: derivadas parciais em ambas as variáveis."
+
+  - id: mat27-equacoes-diferenciais-parciais-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacoes-diferenciais-parciais]
+    statement: "Qual alternativa é a equação do calor?"
+    options:
+      - { id: d, text: "$u_{tt} = c^2 u_{xx}$" }
+      - { id: a, text: "$u_{xx} + u_{yy} = 0$" }
+      - { id: c, text: "$u_t = k\\,u_{xx}$" }
+      - { id: b, text: "$u_x + u_y = 0$" }
+    answer: c
+    explanation: "Primeira ordem no tempo e segunda no espaço: difusão de calor."
+
+  - id: mat27-equacoes-diferenciais-parciais-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat27-equacoes-diferenciais-parciais]
+    statement: "Qual é a ordem da equação do calor $u_t = k\\,u_{xx}$ (maior derivada presente)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "A maior derivada é a segunda espacial: ordem 2 (embora no tempo seja primeira ordem)."
+
+  - id: mat27-equacoes-diferenciais-parciais-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacoes-diferenciais-parciais]
+    statement: "A equação da onda é:"
+    options:
+      - { id: c, text: "$u_t + u_x = 0$" }
+      - { id: d, text: "$u_{tt} = c^2 u_{xx}$" }
+      - { id: a, text: "$u_{xx} + u_{yy} = 0$" }
+      - { id: b, text: "$u_t = k\\,u_{xx}$" }
+    answer: d
+    explanation: "Segunda derivada em tempo igual a c² vezes a espacial: propagação com velocidade c."
+
+  - id: mat27-equacoes-diferenciais-parciais-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat27-equacoes-diferenciais-parciais]
+    statement: "A equação de Laplace em duas variáveis é $u_{xx} + u_{yy} = 0$."
+    answer: true
+    explanation: "Soma das derivadas segundas puras vale zero: equação do equilíbrio."
+
+  - id: mat27-equacoes-diferenciais-parciais-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat27-equacoes-diferenciais-parciais]
+    statement: "A equação $u_{xx} + u_{yy} = 0$ é classificada como:"
+    options:
+      - { id: c, text: "mista" }
+      - { id: d, text: "hiperbólica" }
+      - { id: b, text: "elíptica" }
+      - { id: a, text: "parabólica" }
+    answer: b
+    explanation: "No discriminante, o termo misto é zero e os coeficientes de $u_{xx}$ e $u_{yy}$ têm o mesmo sinal: caso elíptico."
+
+  - id: mat27-equacoes-diferenciais-parciais-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat27-equacoes-diferenciais-parciais]
+    statement: "A equação do calor $u_t = k\\,u_{xx}$ é classificada como:"
+    options:
+      - { id: c, text: "parabólica" }
+      - { id: a, text: "elíptica" }
+      - { id: d, text: "hiperbólica" }
+      - { id: b, text: "mista" }
+    answer: c
+    explanation: "O discriminante se anula: caso parabólico, com uma família de características."
+
+  - id: mat27-equacoes-diferenciais-parciais-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat27-equacoes-diferenciais-parciais]
+    statement: "A equação da onda $u_{tt} = c^2 u_{xx}$ é classificada como:"
+    options:
+      - { id: b, text: "hiperbólica" }
+      - { id: c, text: "elíptica" }
+      - { id: a, text: "degenerada" }
+      - { id: d, text: "parabólica" }
+    answer: b
+    explanation: "Discriminante positivo: duas famílias de características — é o comportamento das ondas."
+
+  - id: mat27-equacoes-diferenciais-parciais-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat27-equacoes-diferenciais-parciais]
+    statement: "EDO de segunda ordem em duas variáveis classifica-se em elíptica, parabólica ou hiperbólica via discriminante."
+    answer: true
+    explanation: "O tipo depende do sinal do discriminante: os três modelos clássicos da física matemática."
+
+  - id: mat27-equacao-do-calor-g01
+    type: true_false
+    difficulty: easy
+    skills: [mat27-equacao-do-calor]
+    statement: "A equação do calor modela a difusão de temperatura em um meio."
+    answer: true
+    explanation: "O gradiente de temperatura comanda o fluxo de calor: do ponto quente para o frio."
+
+  - id: mat27-equacao-do-calor-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacao-do-calor]
+    statement: "Em $u_t = k\\,u_{xx}$, o parâmetro k representa:"
+    options:
+      - { id: d, text: "a temperatura inicial" }
+      - { id: c, text: "a condutividade elétrica" }
+      - { id: a, text: "a velocidade da onda" }
+      - { id: b, text: "a difusividade térmica" }
+    answer: b
+    explanation: "k controla a rapidez da difusão: quanto maior, mais rápido o calor se espalha."
+
+  - id: mat27-equacao-do-calor-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat27-equacao-do-calor]
+    statement: "Soluções da equação do calor tornam-se mais suaves com o tempo."
+    answer: true
+    explanation: "As altas frequências decaem mais rápido: o \"ruído\" inicial alisa-se."
+
+  - id: mat27-equacao-do-calor-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacao-do-calor]
+    statement: "O regime estacionário da equação do calor é caracterizado por:"
+    options:
+      - { id: d, text: "a solução deixar de depender do tempo ($u_t = 0$)" }
+      - { id: b, text: "a derivada temporal ser máxima" }
+      - { id: a, text: "a solução ser sempre constante em todo lugar" }
+      - { id: c, text: "o gradiente ser máximo" }
+    answer: d
+    explanation: "Sem variação temporal sobra o equilíbrio: a solução vira reta (segunda derivada espacial nula)."
+
+  - id: mat27-equacao-do-calor-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacao-do-calor]
+    statement: "Em um intervalo finito, a equação do calor é resolvida via:"
+    options:
+      - { id: c, text: "séries de Fourier (separação de variáveis)" }
+      - { id: b, text: "apenas substituições algébricas" }
+      - { id: d, text: "fórmula de Bhaskara" }
+      - { id: a, text: "método de eliminação de Gauss" }
+    answer: c
+    explanation: "Modos normais do tipo seno com decaimento exponencial: a base de Fourier resolve o problema."
+
+  - id: mat27-equacao-do-calor-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat27-equacao-do-calor]
+    statement: "Regime estacionário em [0, 1] com u(0) = 4 e u(1) = 16. Qual é a temperatura no ponto médio? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "u(x) = 4 + 12x (reta entre as bordas); no ponto médio x = 1/2: u = 4 + 6 = 10."
+
+  - id: mat27-equacao-do-calor-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat27-equacao-do-calor]
+    statement: "O problema inverso da equação do calor (retroceder no tempo) é mal posto."
+    answer: true
+    explanation: "Pequenas perturbações no estado final explodem ao retroceder: irreversibilidade do calor."
+
+  - id: mat27-equacao-do-calor-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacao-do-calor]
+    statement: "Condições de contorno do tipo Dirichlet especificam:"
+    options:
+      - { id: b, text: "a massa total" }
+      - { id: c, text: "a temperatura inicial" }
+      - { id: a, text: "o valor da solução na borda" }
+      - { id: d, text: "a derivada na borda" }
+    answer: a
+    explanation: "Dirichlet fixa o valor na borda; Neumann fixa o fluxo (derivada normal)."
+
+  - id: mat27-equacao-do-calor-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat27-equacao-do-calor]
+    statement: "Modos espaciais de alta frequência decaem mais rápido na equação do calor."
+    answer: true
+    explanation: "O modo n decai como exponencial com frequência ao quadrado no expoente: altas frequências morrem primeiro."
+
+  - id: mat27-equacao-do-calor-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacao-do-calor]
+    statement: "Condições de contorno do tipo Neumann especificam:"
+    options:
+      - { id: b, text: "o fluxo (derivada normal) na borda" }
+      - { id: a, text: "a solução inicial" }
+      - { id: d, text: "o valor da solução na borda" }
+      - { id: c, text: "a temperatura média" }
+    answer: b
+    explanation: "Derivada normal nula na borda significa borda isolada: nenhum fluxo de calor atravessa."
+
+  - id: mat27-equacao-da-onda-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacao-da-onda]
+    statement: "A equação da onda unidimensional é:"
+    options:
+      - { id: c, text: "$u_t = k\\,u_{xx}$" }
+      - { id: a, text: "$u_{tt} + u_{xx} = 0$" }
+      - { id: d, text: "$u_{tt} = c^2 u_{xx}$" }
+      - { id: b, text: "$u_{xx} + u_{yy} = 0$" }
+    answer: d
+    explanation: "Segunda derivada temporal igual a c² vezes a espacial: c é a velocidade de propagação."
+
+  - id: mat27-equacao-da-onda-g02
+    type: true_false
+    difficulty: hard
+    skills: [mat27-equacao-da-onda]
+    statement: "Pela solução de d'Alembert, toda solução da equação da onda é da forma f(x − ct) + g(x + ct), com f e g arbitrárias."
+    answer: true
+    explanation: "Uma onda à direita e outra à esquerda: cada parcela viaja preservando seu formato."
+
+  - id: mat27-equacao-da-onda-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat27-equacao-da-onda]
+    statement: "Com velocidade c = 3, quanto vale o argumento x − ct no ponto x = 10, t = 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "x − ct = 10 − 6 = 4 (a parcela à direita é constante ao longo dessas retas)."
+
+  - id: mat27-equacao-da-onda-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat27-equacao-da-onda]
+    statement: "Na equação $u_{tt} = 9\\,u_{xx}$, quanto vale a velocidade de propagação c? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "c² = 9 ⇒ c = 3: a velocidade é a raiz do coeficiente."
+
+  - id: mat27-equacao-da-onda-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat27-equacao-da-onda]
+    statement: "Em uma dimensão, perturbações na equação da onda se propagam sem dispersão (mantêm o formato)."
+    answer: true
+    explanation: "Cada parcela f(x ± ct) mantém o perfil: em 1D a onda não se dispersa."
+
+  - id: mat27-equacao-da-onda-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat27-equacao-da-onda]
+    statement: "Uma perturbação viaja a 5 m/s. Quantos segundos para percorrer 35 metros? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "t = distância ÷ velocidade = 35 ÷ 5 = 7 s."
+
+  - id: mat27-equacao-da-onda-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacao-da-onda]
+    statement: "O som produzido por uma corda vibrante é decomposto em:"
+    options:
+      - { id: a, text: "uma única frequência" }
+      - { id: d, text: "corrente contínua" }
+      - { id: c, text: "modos normais (harmônicos), via séries de Fourier" }
+      - { id: b, text: "ruído branco" }
+    answer: c
+    explanation: "Cada harmônico é um modo normal; o timbre é a mistura de harmônicos."
+
+  - id: mat27-equacao-da-onda-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat27-equacao-da-onda]
+    statement: "A equação da onda é reversível no tempo: se u(t, x) é solução, u(−t, x) também é."
+    answer: true
+    explanation: "Só aparece a segunda derivada em t: trocar t por −t não altera a equação."
+
+  - id: mat27-equacao-da-onda-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat27-equacao-da-onda]
+    statement: "Com c = 4, quanto vale x + ct no ponto x = 2, t = 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 14
+    explanation: "x + ct = 2 + 12 = 14 (característica da parcela que viaja à esquerda)."
+
+  - id: mat27-equacao-da-onda-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat27-equacao-da-onda]
+    statement: "A relação entre velocidade v, frequência f e comprimento de onda é:"
+    options:
+      - { id: b, text: "v = λ/f" }
+      - { id: d, text: "v = f/λ" }
+      - { id: c, text: "v = λ·f" }
+      - { id: a, text: "v = λ + f" }
+    answer: c
+    explanation: "Velocidade = comprimento de onda vezes frequência: quantas cristas passam por segundo."
+
+  - id: mat27-equacao-de-laplace-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat27-equacao-de-laplace]
+    statement: "A equação de Laplace em duas variáveis é:"
+    options:
+      - { id: d, text: "$u_t = k\\,u_{xx}$" }
+      - { id: a, text: "$u_{tt} = c^2 u_{xx}$" }
+      - { id: b, text: "$u_{xx} + u_{yy} = 0$" }
+      - { id: c, text: "$u_x + u_y = 0$" }
+    answer: b
+    explanation: "Soma das segundas derivadas puras nula: equação do equilíbrio (regime estacionário)."
+
+  - id: mat27-equacao-de-laplace-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat27-equacao-de-laplace]
+    statement: "Soluções da equação de Laplace chamam-se funções harmônicas."
+    answer: true
+    explanation: "Harmônica é solução de Laplace zero: aparece em eletrostática, gravitação e calor estacionário."
+
+  - id: mat27-equacao-de-laplace-g03
+    type: true_false
+    difficulty: hard
+    skills: [mat27-equacao-de-laplace]
+    statement: "Funções harmônicas satisfazem o princípio do máximo: o máximo está na fronteira do domínio."
+    answer: true
+    explanation: "Sem fontes internas, o extremo só pode estar na borda: princípio típico de equilíbrios."
+
+  - id: mat27-equacao-de-laplace-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat27-equacao-de-laplace]
+    statement: "Dentre as funções abaixo, qual NÃO é harmônica?"
+    options:
+      - { id: a, text: "$x$" }
+      - { id: b, text: "$x^2 + y^2$" }
+      - { id: d, text: "$e^x \\cos y$" }
+      - { id: c, text: "$x^2 - y^2$" }
+    answer: b
+    explanation: "A soma das segundas derivadas de $x^2 + y^2$ vale 4 (não zero); as outras três têm soma nula."
+
+  - id: mat27-equacao-de-laplace-g05
+    type: true_false
+    difficulty: hard
+    skills: [mat27-equacao-de-laplace]
+    statement: "Pela propriedade da média, o valor no centro de um círculo é a média dos valores na circunferência."
+    answer: true
+    explanation: "Harmônicas são \"planas em média\": o centro iguala a média da borda."
+
+  - id: mat27-equacao-de-laplace-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacao-de-laplace]
+    statement: "Fenômenos de equilíbrio (calor estacionário, campo elétrico sem fontes) são regidos por:"
+    options:
+      - { id: d, text: "a equação logística" }
+      - { id: c, text: "a equação de Laplace" }
+      - { id: b, text: "a equação do calor" }
+      - { id: a, text: "a equação da onda" }
+    answer: c
+    explanation: "Sem variação temporal e sem fontes: o campo é harmônico, solução de Laplace."
+
+  - id: mat27-equacao-de-laplace-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat27-equacao-de-laplace]
+    statement: "Funções harmônicas são infinitamente deriváveis (suaves) no interior do domínio."
+    answer: true
+    explanation: "Regularidade automática: soluções de Laplace não têm \"quinas\", sem precisar hipótese extra."
+
+  - id: mat27-equacao-de-laplace-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-equacao-de-laplace]
+    statement: "Em uma dimensão, as soluções de u'' = 0 são:"
+    options:
+      - { id: d, text: "parábolas" }
+      - { id: a, text: "funções afins (retas)" }
+      - { id: b, text: "senoides" }
+      - { id: c, text: "exponenciais" }
+    answer: a
+    explanation: "Integrar duas vezes uma reta: a solução geral é u = ax + b."
+
+  - id: mat27-equacao-de-laplace-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat27-equacao-de-laplace]
+    statement: "Solução linear em [0, 4] com u(0) = 6 e u(4) = 26. Quanto vale u(2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "u(x) = 6 + 5x; u(2) = 6 + 10 = 16 (no meio do caminho: média das bordas)."
+
+  - id: mat27-equacao-de-laplace-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat27-equacao-de-laplace]
+    statement: "Toda função harmônica e limitada em todo o plano é constante (Liouville)."
+    answer: true
+    explanation: "Generalização do teorema de Liouville: harmônicas limitadas em todo o plano não variam."
+
+  - id: mat27-sistemas-dinamicos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-sistemas-dinamicos]
+    statement: "Um ponto de equilíbrio (ponto fixo) de x' = f(x) ocorre quando:"
+    options:
+      - { id: c, text: "f(x) > 0" }
+      - { id: a, text: "f(x) = 0" }
+      - { id: b, text: "x = 0 sempre" }
+      - { id: d, text: "f é contínua" }
+    answer: a
+    explanation: "Equilíbrio é o estado que não muda: a taxa de variação se anula."
+
+  - id: mat27-sistemas-dinamicos-g02
+    type: numeric
+    difficulty: hard
+    skills: [mat27-sistemas-dinamicos]
+    statement: "Os pontos de equilíbrio de x' = x(x − 3) são as raízes dessa expressão. Qual é o MAIOR? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "x(x − 3) = 0: equilíbrios em 0 e 3; o maior é 3."
+
+  - id: mat27-sistemas-dinamicos-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat27-sistemas-dinamicos]
+    statement: "Quantos pontos de equilíbrio tem x' = x(x − 3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Raízes de x(x − 3): exatamente dois equilíbrios (0 e 3)."
+
+  - id: mat27-sistemas-dinamicos-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat27-sistemas-dinamicos]
+    statement: "Um equilíbrio é estável quando trajetórias próximas convergem para ele."
+    answer: true
+    explanation: "Estabilidade: perturbações pequenas são absorvidas e o sistema volta ao ponto."
+
+  - id: mat27-sistemas-dinamicos-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-sistemas-dinamicos]
+    statement: "Na equação logística x' = rx(1 − x/K), o ponto de equilíbrio não nulo é:"
+    options:
+      - { id: d, text: "0" }
+      - { id: b, text: "r" }
+      - { id: c, text: "K (a capacidade de suporte)" }
+      - { id: a, text: "−K" }
+    answer: c
+    explanation: "Em x = K o crescimento para quando os recursos esgotam: é o teto logístico."
+
+  - id: mat27-sistemas-dinamicos-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat27-sistemas-dinamicos]
+    statement: "Na equação logística com K = 5, qual é o equilíbrio não nulo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "O equilíbrio não nulo da logística é exatamente K = 5."
+
+  - id: mat27-sistemas-dinamicos-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat27-sistemas-dinamicos]
+    statement: "Ciclo limite é uma órbita fechada isolada no plano de fase."
+    answer: true
+    explanation: "Oscilação auto-sustentada: vizinhanças próximas espiralam para dentro ou para fora dela."
+
+  - id: mat27-sistemas-dinamicos-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat27-sistemas-dinamicos]
+    statement: "Uma bifurcação é:"
+    options:
+      - { id: c, text: "divisão de uma equação em duas" }
+      - { id: a, text: "um tipo de solução periódica" }
+      - { id: b, text: "sempre um salto para o infinito" }
+      - { id: d, text: "mudança qualitativa na dinâmica causada por variação de parâmetro" }
+    answer: d
+    explanation: "Ao mexer em um parâmetro, o tipo de equilíbrio pode mudar (por exemplo, de nó para sela)."
+
+  - id: mat27-sistemas-dinamicos-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat27-sistemas-dinamicos]
+    statement: "A linearização ao redor de um equilíbrio usa a derivada (matriz jacobiana) de f."
+    answer: true
+    explanation: "Perto do equilíbrio, f é bem aproximada pela linearização: o jacobiano comanda a estabilidade."
+
+  - id: mat27-sistemas-dinamicos-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat27-sistemas-dinamicos]
+    statement: "O plano de fase de um sistema autônomo mostra:"
+    options:
+      - { id: b, text: "apenas gráficos de y em função de x" }
+      - { id: c, text: "gráficos das derivadas" }
+      - { id: d, text: "trajetórias no espaço de estados e sua evolução temporal" }
+      - { id: a, text: "somente os pontos de equilíbrio" }
+    answer: d
+    explanation: "Cada ponto é um estado; as setas mostram para onde o sistema evolui."

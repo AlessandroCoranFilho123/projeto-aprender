@@ -1,0 +1,1358 @@
+questions:
+  - id: mat14-sistema-de-coordenadas-cartesianas-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat14-sistema-de-coordenadas-cartesianas]
+    statement: "Um par ordenado (x, y) no plano cartesiano representa:"
+    options:
+      - { id: d, text: "um vetor obrigatoriamente unitário" }
+      - { id: a, text: "um segmento de reta" }
+      - { id: c, text: "uma distância entre dois pontos" }
+      - { id: b, text: "um ponto com abscissa x e ordenada y" }
+    answer: b
+    explanation: "Primeira coordenada: deslocamento horizontal (abscissa); segunda: vertical (ordenada)."
+
+  - id: mat14-sistema-de-coordenadas-cartesianas-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat14-sistema-de-coordenadas-cartesianas]
+    statement: "No par ordenado (3, 5), o número 3 é a abscissa do ponto."
+    answer: true
+    explanation: "Abscissa é a primeira coordenada (eixo horizontal); 5 é a ordenada."
+
+  - id: mat14-sistema-de-coordenadas-cartesianas-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat14-sistema-de-coordenadas-cartesianas]
+    statement: "Um ponto que está sobre o eixo x tem:"
+    options:
+      - { id: a, text: "ordenada igual a zero" }
+      - { id: c, text: "abscissa igual a zero" }
+      - { id: d, text: "as duas coordenadas nulas" }
+      - { id: b, text: "coordenadas iguais" }
+    answer: a
+    explanation: "Sobre o eixo x não há deslocamento vertical: y = 0 (ex.: (7, 0))."
+
+  - id: mat14-sistema-de-coordenadas-cartesianas-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat14-sistema-de-coordenadas-cartesianas]
+    statement: "Qual é a ordenada do ponto (7, −2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -2
+    explanation: "Ordenada é a segunda coordenada: −2 (abscissa seria 7)."
+
+  - id: mat14-sistema-de-coordenadas-cartesianas-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-sistema-de-coordenadas-cartesianas]
+    statement: "O ponto (−5, −2) está no quadrante:"
+    options:
+      - { id: c, text: "IV" }
+      - { id: a, text: "II" }
+      - { id: d, text: "III" }
+      - { id: b, text: "I" }
+    answer: d
+    explanation: "As duas coordenadas negativas situam o ponto no quadrante inferior esquerdo (III)."
+
+  - id: mat14-sistema-de-coordenadas-cartesianas-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat14-sistema-de-coordenadas-cartesianas]
+    statement: "No quadrante III, as duas coordenadas são negativas."
+    answer: true
+    explanation: "Quadrante III: x < 0 e y < 0 (inferior esquerdo do plano)."
+
+  - id: mat14-sistema-de-coordenadas-cartesianas-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat14-sistema-de-coordenadas-cartesianas]
+    statement: "Qual é a abscissa do ponto (−4, 9)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -4
+    explanation: "Abscissa é a primeira coordenada: −4."
+
+  - id: mat14-sistema-de-coordenadas-cartesianas-g08
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat14-sistema-de-coordenadas-cartesianas]
+    statement: "A origem do plano cartesiano é o ponto:"
+    options:
+      - { id: c, text: "(1, 0)" }
+      - { id: d, text: "(0, 1)" }
+      - { id: a, text: "(0, 0)" }
+      - { id: b, text: "(1, 1)" }
+    answer: a
+    explanation: "Origem: onde os dois eixos se cruzam, ambas as coordenadas nulas."
+
+  - id: mat14-sistema-de-coordenadas-cartesianas-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat14-sistema-de-coordenadas-cartesianas]
+    statement: "Em geral, (3, 5) e (5, 3) são pontos diferentes do plano."
+    answer: true
+    explanation: "A ordem importa: (3, 5) e (5, 3) trocam os papéis dos eixos — são pontos distintos."
+
+  - id: mat14-sistema-de-coordenadas-cartesianas-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat14-sistema-de-coordenadas-cartesianas]
+    statement: "Qual é a soma das coordenadas do ponto (5, 6)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 11
+    explanation: "Somando as coordenadas: 5 + 6 = 11 (abscissa mais ordenada)."
+
+  - id: mat14-distancia-entre-dois-pontos-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat14-distancia-entre-dois-pontos]
+    statement: "Qual é a distância entre os pontos (1, 2) e (4, 6)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Diferenças 3 e 4: √(3² + 4²) = √25 = 5 (terno 3-4-5)."
+
+  - id: mat14-distancia-entre-dois-pontos-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat14-distancia-entre-dois-pontos]
+    statement: "Qual é a distância entre a origem (0, 0) e o ponto (6, 8)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "√(36 + 64) = √100 = 10 (terno 6-8-10)."
+
+  - id: mat14-distancia-entre-dois-pontos-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat14-distancia-entre-dois-pontos]
+    statement: "Qual é a distância entre a origem (0, 0) e o ponto (5, 12)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "√(25 + 144) = √169 = 13 (terno 5-12-13)."
+
+  - id: mat14-distancia-entre-dois-pontos-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat14-distancia-entre-dois-pontos]
+    statement: "A fórmula da distância entre dois pontos decorre de:"
+    options:
+      - { id: d, text: "da relação de Stifel" }
+      - { id: c, text: "da fórmula de Bhaskara" }
+      - { id: b, text: "do teorema da soma ângulos internos" }
+      - { id: a, text: "do teorema de Pitágoras" }
+    answer: a
+    explanation: "As diferenças de coordenadas formam os catetos; a distância é a hipotenusa."
+
+  - id: mat14-distancia-entre-dois-pontos-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat14-distancia-entre-dois-pontos]
+    statement: "Qual é a distância entre os pontos (2, 3) e (2, 3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "O ponto coincide consigo mesmo: distância zero."
+
+  - id: mat14-distancia-entre-dois-pontos-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat14-distancia-entre-dois-pontos]
+    statement: "Qual é a distância entre os pontos (−3, 0) e (0, 4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Diferenças 3 e 4 em módulo: √(9 + 16) = 5."
+
+  - id: mat14-distancia-entre-dois-pontos-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat14-distancia-entre-dois-pontos]
+    statement: "A distância é simétrica: ir de A até B dá a mesma distância de B até A."
+    answer: true
+    explanation: "As diferenças de coordenadas mudam só de sinal, e o quadrado apaga o sinal."
+
+  - id: mat14-distancia-entre-dois-pontos-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat14-distancia-entre-dois-pontos]
+    statement: "Qual é a distância entre os pontos (1, 1) e (4, 5)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Diferenças 3 e 4: √(9 + 16) = 5."
+
+  - id: mat14-distancia-entre-dois-pontos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-distancia-entre-dois-pontos]
+    statement: "A distância entre a origem e o ponto (a, b) é:"
+    options:
+      - { id: c, text: "a + b" }
+      - { id: a, text: "√(a + b)" }
+      - { id: d, text: "√(a² + b²)" }
+      - { id: b, text: "|a − b|" }
+    answer: d
+    explanation: "Pitágoras com os catetos a e b: a hipotenusa é √(a² + b²)."
+
+  - id: mat14-distancia-entre-dois-pontos-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat14-distancia-entre-dois-pontos]
+    statement: "Qual é a distância entre os pontos (0, −1) e (0, −6)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Mesma abscissa: distância = |−1 − (−6)| = 5 (segmento vertical)."
+
+  - id: mat14-ponto-medio-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat14-ponto-medio]
+    statement: "Qual é a abscissa do ponto médio do segmento de (0, 0) a (4, 6)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Média das abscissas: (0 + 4) ÷ 2 = 2."
+
+  - id: mat14-ponto-medio-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat14-ponto-medio]
+    statement: "Qual é a abscissa do ponto médio do segmento de (1, 2) a (5, 8)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Média das abscissas: (1 + 5) ÷ 2 = 3 (a ordenada do ponto médio seria 5)."
+
+  - id: mat14-ponto-medio-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat14-ponto-medio]
+    statement: "Qual é a ordenada do ponto médio do segmento de (−2, 3) a (4, 7)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Média das ordenadas: (3 + 7) ÷ 2 = 5."
+
+  - id: mat14-ponto-medio-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat14-ponto-medio]
+    statement: "O ponto médio de um segmento tem coordenadas dadas por:"
+    options:
+      - { id: c, text: "soma das abscissas e soma das ordenadas" }
+      - { id: a, text: "produto das coordenadas" }
+      - { id: d, text: "média das abscissas e média das ordenadas" }
+      - { id: b, text: "distância até a origem" }
+    answer: d
+    explanation: "Ponto médio = \"equidistante\": a média de cada coordenada."
+
+  - id: mat14-ponto-medio-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat14-ponto-medio]
+    statement: "Qual é a abscissa do ponto médio do segmento de (−1, −1) a (3, 5)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Média das abscissas: (−1 + 3) ÷ 2 = 2 ÷ 2 = 1."
+
+  - id: mat14-ponto-medio-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat14-ponto-medio]
+    statement: "O ponto médio é equidistante das duas extremidades do segmento."
+    answer: true
+    explanation: "Definição mesma: as duas metades do segmento têm o mesmo comprimento."
+
+  - id: mat14-ponto-medio-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat14-ponto-medio]
+    statement: "Qual é a ordenada do ponto médio do segmento de (0, 0) a (10, 14)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Média das ordenadas: (0 + 14) ÷ 2 = 7."
+
+  - id: mat14-ponto-medio-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-ponto-medio]
+    statement: "O ponto médio do segmento de (2, 3) a (2, 9) é:"
+    options:
+      - { id: d, text: "(2, 6)" }
+      - { id: a, text: "(2, 12)" }
+      - { id: b, text: "(4, 6)" }
+      - { id: c, text: "(2, 5)" }
+    answer: d
+    explanation: "Abscissa fixa 2; ordenada (3 + 9) ÷ 2 = 6."
+
+  - id: mat14-ponto-medio-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat14-ponto-medio]
+    statement: "Qual é a abscissa do ponto médio do segmento de (−3, 2) a (5, 2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Média das abscissas: (−3 + 5) ÷ 2 = 2 ÷ 2 = 1."
+
+  - id: mat14-ponto-medio-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat14-ponto-medio]
+    statement: "Se M é o ponto médio de AB, então o segmento AM mede o mesmo que MB."
+    answer: true
+    explanation: "É o que \"médio\" significa: as duas metades são congruentes."
+
+  - id: mat14-equacao-da-reta-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat14-equacao-da-reta]
+    statement: "Qual é o coeficiente angular da reta y = 3x − 4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Na forma reduzida y = mx + b, o coeficiente de x é o angular: m = 3."
+
+  - id: mat14-equacao-da-reta-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat14-equacao-da-reta]
+    statement: "Qual é a ordenada do ponto onde a reta y = 2x + 7 corta o eixo y? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Em x = 0: y = 7 (o termo independente b é o intercepto y)."
+
+  - id: mat14-equacao-da-reta-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat14-equacao-da-reta]
+    statement: "Onde a reta y = 2x − 6 corta o eixo x? Qual é o valor de x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "y = 0 ⇒ 2x = 6 ⇒ x = 3."
+
+  - id: mat14-equacao-da-reta-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat14-equacao-da-reta]
+    statement: "Qual é o coeficiente angular da reta que passa por (0, 0) e (2, 4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "m = (4 − 0) ÷ (2 − 0) = 2."
+
+  - id: mat14-equacao-da-reta-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat14-equacao-da-reta]
+    statement: "Na forma reduzida y = mx + b, m e b representam, respectivamente:"
+    options:
+      - { id: a, text: "dois pontos da reta" }
+      - { id: b, text: "coeficiente angular e intercepto com o eixo y" }
+      - { id: c, text: "intercepto x e angular" }
+      - { id: d, text: "a distância à origem" }
+    answer: b
+    explanation: "m é a inclinação (quanto y varia por unidade de x); b é onde a reta cruza o eixo y."
+
+  - id: mat14-equacao-da-reta-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat14-equacao-da-reta]
+    statement: "Onde a reta 3x + 2y = 12 corta o eixo x? Qual é o valor de x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "y = 0 ⇒ 3x = 12 ⇒ x = 4."
+
+  - id: mat14-equacao-da-reta-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat14-equacao-da-reta]
+    statement: "Onde a reta 4x − y = 8 corta o eixo y? Qual é o valor de y? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -8
+    explanation: "x = 0 ⇒ −y = 8 ⇒ y = −8."
+
+  - id: mat14-equacao-da-reta-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat14-equacao-da-reta]
+    statement: "A reta horizontal y = 5 tem coeficiente angular zero."
+    answer: true
+    explanation: "Reta \"deitada\" não sobe nem desce: m = 0 (y não varia com x)."
+
+  - id: mat14-equacao-da-reta-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat14-equacao-da-reta]
+    statement: "Qual é o coeficiente angular da reta y = −x + 1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -1
+    explanation: "O coeficiente de x é −1 (reta descente a 45°)."
+
+  - id: mat14-equacao-da-reta-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-equacao-da-reta]
+    statement: "A reta que passa por (0, 3) com coeficiente angular 2 tem equação:"
+    options:
+      - { id: a, text: "y = 2x − 3" }
+      - { id: b, text: "y = 3" }
+      - { id: c, text: "y = 3x + 2" }
+      - { id: d, text: "y = 2x + 3" }
+    answer: d
+    explanation: "Forma ponto-angular com b = 3 (já é o intercepto y): y = 2x + 3."
+
+  - id: mat14-inclinacao-de-retas-g01
+    type: true_false
+    difficulty: easy
+    skills: [mat14-inclinacao-de-retas]
+    statement: "Duas retas não verticais são paralelas quando têm o mesmo coeficiente angular."
+    answer: true
+    explanation: "Paralelas nunca se cruzam: mesma inclinação, interceptos diferentes."
+
+  - id: mat14-inclinacao-de-retas-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-inclinacao-de-retas]
+    statement: "Duas retas perpendiculares (não verticais) têm coeficientes angulares cujo produto é:"
+    options:
+      - { id: d, text: "1" }
+      - { id: b, text: "0" }
+      - { id: c, text: "−1" }
+      - { id: a, text: "2" }
+    answer: c
+    explanation: "m₁ · m₂ = −1: um é o inverso negativo do outro (ex.: 2 e −1/2)."
+
+  - id: mat14-inclinacao-de-retas-g03
+    type: numeric
+    difficulty: hard
+    skills: [mat14-inclinacao-de-retas]
+    statement: "A reta y = x forma com o eixo x um ângulo de quanto graus? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 45
+    explanation: "Coeficiente angular 1 = tan 45°: a bissetora do primeiro quadrante."
+
+  - id: mat14-inclinacao-de-retas-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat14-inclinacao-de-retas]
+    statement: "A reta vertical x = 3 não possui coeficiente angular definido."
+    answer: true
+    explanation: "Inclinação de 90°: tangente de 90° não existe (razão com denominador zero)."
+
+  - id: mat14-inclinacao-de-retas-g05
+    type: numeric
+    difficulty: hard
+    skills: [mat14-inclinacao-de-retas]
+    statement: "Qual é o coeficiente angular da reta perpendicular à de coeficiente 1/3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -3
+    explanation: "Perpendiculares: produto −1, logo m = −1 ÷ (1/3) = −3."
+
+  - id: mat14-inclinacao-de-retas-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-inclinacao-de-retas]
+    statement: "As retas de coeficientes angulares 2 e −1/2 são:"
+    options:
+      - { id: b, text: "concorrentes mas não perpendiculares" }
+      - { id: d, text: "perpendiculares" }
+      - { id: a, text: "coincidentes" }
+      - { id: c, text: "paralelas" }
+    answer: d
+    explanation: "2 × (−1/2) = −1: produto unitário negativo ⇒ perpendicularidade."
+
+  - id: mat14-inclinacao-de-retas-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat14-inclinacao-de-retas]
+    statement: "A reta horizontal y = −2 forma com o eixo x um ângulo de quantos graus? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Reta deitada: ângulo zero com o eixo x (coeficiente angular 0)."
+
+  - id: mat14-inclinacao-de-retas-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat14-inclinacao-de-retas]
+    statement: "O coeficiente angular de uma reta é a tangente do ângulo que ela forma com o eixo x."
+    answer: true
+    explanation: "m = tan θ: \"quanto se sobe por quanto se anda\" é a definição de tangente."
+
+  - id: mat14-inclinacao-de-retas-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat14-inclinacao-de-retas]
+    statement: "Qual é o coeficiente angular da reta que passa por (1, 1) e (3, 5)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "m = (5 − 1) ÷ (3 − 1) = 4 ÷ 2 = 2."
+
+  - id: mat14-inclinacao-de-retas-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat14-inclinacao-de-retas]
+    statement: "A reta perpendicular à vertical x = 3 é:"
+    options:
+      - { id: a, text: "a reta y = x" }
+      - { id: d, text: "uma reta horizontal" }
+      - { id: b, text: "indefinida" }
+      - { id: c, text: "outra vertical" }
+    answer: d
+    explanation: "Vertical tem inclinação 90°; perpendicular a ela tem inclinação 0°: horizontal."
+
+  - id: mat14-equacao-da-circunferencia-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat14-equacao-da-circunferencia]
+    statement: "A equação x² + y² = r² representa uma circunferência de centro na origem e raio:"
+    options:
+      - { id: a, text: "2r" }
+      - { id: d, text: "r²" }
+      - { id: c, text: "r/2" }
+      - { id: b, text: "r" }
+    answer: b
+    explanation: "Todo ponto a distância r da origem: equação padrão centrada em (0, 0)."
+
+  - id: mat14-equacao-da-circunferencia-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat14-equacao-da-circunferencia]
+    statement: "Qual é o raio da circunferência x² + y² = 49? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "r² = 49 ⇒ r = 7 (raiz positiva)."
+
+  - id: mat14-equacao-da-circunferencia-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat14-equacao-da-circunferencia]
+    statement: "Qual é a abscissa do centro da circunferência x² + y² = 25? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Centro na origem: abscissa 0 (e ordenada 0)."
+
+  - id: mat14-equacao-da-circunferencia-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat14-equacao-da-circunferencia]
+    statement: "Qual é o diâmetro da circunferência x² + y² = 16? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Raio 4 ⇒ diâmetro 2 × 4 = 8."
+
+  - id: mat14-equacao-da-circunferencia-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-equacao-da-circunferencia]
+    statement: "A equação da circunferência de centro (2, 1) e raio 3 é:"
+    options:
+      - { id: c, text: "(x − 2)² + (y − 1)² = 3" }
+      - { id: d, text: "(x − 2)² + (y − 1)² = 9" }
+      - { id: a, text: "(x − 1)² + (y − 2)² = 9" }
+      - { id: b, text: "(x + 2)² + (y + 1)² = 9" }
+    answer: d
+    explanation: "Centro (a, b) e raio r: (x − a)² + (y − b)² = r², com r² = 9."
+
+  - id: mat14-equacao-da-circunferencia-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat14-equacao-da-circunferencia]
+    statement: "Na equação (x − a)² + (y − b)² = r², o centro é o ponto (a, b)."
+    answer: true
+    explanation: "Os sinais dentro dos quadrados são os opostos do centro: (x − 2)² ⇒ centro em x = 2."
+
+  - id: mat14-equacao-da-circunferencia-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat14-equacao-da-circunferencia]
+    statement: "Qual é o raio quadrado (r²) da circunferência centrada na origem que passa por (3, 4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "r² = distância² até (3, 4) = 9 + 16 = 25 (raio 5)."
+
+  - id: mat14-equacao-da-circunferencia-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-equacao-da-circunferencia]
+    statement: "O ponto (0, 5) em relação à circunferência x² + y² = 25 está:"
+    options:
+      - { id: a, text: "no exterior" }
+      - { id: c, text: "no centro" }
+      - { id: b, text: "no interior" }
+      - { id: d, text: "sobre a circunferência" }
+    answer: d
+    explanation: "0² + 5² = 25: a igualdade exata characteriza pontos da circunferência."
+
+  - id: mat14-equacao-da-circunferencia-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat14-equacao-da-circunferencia]
+    statement: "A equação x² + y² = 0 representa um único ponto (a origem)."
+    answer: true
+    explanation: "Soma de quadrados só zera com ambos nulos: \"circunferência\" de raio 0 degenera no centro."
+
+  - id: mat14-equacao-da-circunferencia-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat14-equacao-da-circunferencia]
+    statement: "Qual é o raio da circunferência de centro (1, 2) que passa por (4, 6)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Raio = distância centro-ponto: diferenças 3 e 4 ⇒ raio 5."
+
+  - id: mat14-conicas-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat14-conicas]
+    statement: "O vértice da parábola y = x² está no ponto:"
+    options:
+      - { id: a, text: "(0, 1)" }
+      - { id: d, text: "(−1, 1)" }
+      - { id: b, text: "(1, 1)" }
+      - { id: c, text: "(0, 0)" }
+    answer: c
+    explanation: "Sem termos lineares, o mínimo de x² é 0 em x = 0: vértice na origem."
+
+  - id: mat14-conicas-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-conicas]
+    statement: "A equação x²/9 + y²/4 = 1 representa:"
+    options:
+      - { id: a, text: "uma parábola" }
+      - { id: d, text: "uma hipérbole" }
+      - { id: c, text: "uma elipse" }
+      - { id: b, text: "uma circunferência" }
+    answer: c
+    explanation: "Soma de quadrados divididos por constantes, igual a 1: elipse de eixos 3 e 2."
+
+  - id: mat14-conicas-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-conicas]
+    statement: "A equação x²/9 − y²/4 = 1 representa:"
+    options:
+      - { id: d, text: "uma hipérbole" }
+      - { id: c, text: "uma parábola" }
+      - { id: b, text: "uma circunferência" }
+      - { id: a, text: "uma elipse" }
+    answer: d
+    explanation: "Diferença de quadrados igual a 1: hipérbole (dois ramos, assíntotas)."
+
+  - id: mat14-conicas-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat14-conicas]
+    statement: "Uma circunferência é um caso particular de elipse (eixos iguais)."
+    answer: true
+    explanation: "Elipse com semi-eixos iguais vira círculo: caso degenerado da família."
+
+  - id: mat14-conicas-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-conicas]
+    statement: "A parábola y² = 4x abre-se para:"
+    options:
+      - { id: d, text: "para cima" }
+      - { id: c, text: "a esquerda" }
+      - { id: a, text: "para baixo" }
+      - { id: b, text: "a direita (eixo x positivo)" }
+    answer: b
+    explanation: "O termo ao quadrado é y: a parábola abre-se ao longo do eixo x, para o lado positivo."
+
+  - id: mat14-conicas-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat14-conicas]
+    statement: "Qual é o semi-eixo maior da elipse x²/25 + y²/9 = 1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Raízes dos denominadores: 5 no eixo x e 3 no eixo y; o maior é 5."
+
+  - id: mat14-conicas-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat14-conicas]
+    statement: "A parábola y = x² + 3 é simétrica em relação ao eixo y."
+    answer: true
+    explanation: "Trocar x por −x não muda x²: o gráfico espelha perfeitamente à esquerda e à direita."
+
+  - id: mat14-conicas-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat14-conicas]
+    statement: "Os focos de uma elipse estão:"
+    options:
+      - { id: c, text: "sobre o eixo menor, no exterior" }
+      - { id: d, text: "no centro" }
+      - { id: a, text: "sobre o eixo maior, no interior da curva" }
+      - { id: b, text: "sobre as assíntotas" }
+    answer: a
+    explanation: "Cada foco soma distâncias constantes às extremidades: pontos internos ao eixo maior."
+
+  - id: mat14-conicas-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat14-conicas]
+    statement: "Qual é a ordenada do vértice da parábola y = x² − 4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -4
+    explanation: "Vértice em x = 0: y = 0 − 4 = −4 (a parábola foi transladada 4 para baixo)."
+
+  - id: mat14-conicas-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat14-conicas]
+    statement: "As assíntotas da hipérbole x²/a² − y²/b² = 1 são as retas y = ±(b/a)x."
+    answer: true
+    explanation: "Para x grande, o 1 na equação vira desprezível: a curva encosta nessas retas."
+
+  - id: mat14-geometria-analitica-espacial-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat14-geometria-analitica-espacial]
+    statement: "No espaço tridimensional, um ponto é representado por:"
+    options:
+      - { id: d, text: "um vetor unitário" }
+      - { id: b, text: "um triplo ordenado (x, y, z)" }
+      - { id: a, text: "uma matriz 2×2" }
+      - { id: c, text: "um par ordenado (x, y)" }
+    answer: b
+    explanation: "Três coordenadas: deslocamentos nos três eixos perpendiculares."
+
+  - id: mat14-geometria-analitica-espacial-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat14-geometria-analitica-espacial]
+    statement: "Qual é a distância entre a origem (0, 0, 0) e o ponto (1, 2, 2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "√(1 + 4 + 4) = √9 = 3 (Pitágoras em 3D)."
+
+  - id: mat14-geometria-analitica-espacial-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat14-geometria-analitica-espacial]
+    statement: "Qual é a distância entre a origem e o ponto (2, 6, 3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "√(4 + 36 + 9) = √49 = 7."
+
+  - id: mat14-geometria-analitica-espacial-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat14-geometria-analitica-espacial]
+    statement: "Qual é a distância entre a origem e o ponto (4, 4, 7)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "√(16 + 16 + 49) = √81 = 9."
+
+  - id: mat14-geometria-analitica-espacial-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-geometria-analitica-espacial]
+    statement: "A distância entre dois pontos no espaço R³ generaliza:"
+    options:
+      - { id: b, text: "o teorema de Pitágoras, com três coordenadas" }
+      - { id: a, text: "apenas a soma das diferenças" }
+      - { id: c, text: "a média das diferenças" }
+      - { id: d, text: "a soma dos módulos" }
+    answer: b
+    explanation: "d = √((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²): Pitágoras aplicado duas vezes."
+
+  - id: mat14-geometria-analitica-espacial-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat14-geometria-analitica-espacial]
+    statement: "Um ponto que está no plano xy tem coordenada z igual a zero."
+    answer: true
+    explanation: "O plano xy é onde não há deslocamento vertical: z = 0."
+
+  - id: mat14-geometria-analitica-espacial-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat14-geometria-analitica-espacial]
+    statement: "Qual é a distância entre o ponto (1, 1, 1) e ele mesmo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Todo ponto coincide consigo mesmo: distância zero."
+
+  - id: mat14-geometria-analitica-espacial-g08
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat14-geometria-analitica-espacial]
+    statement: "No espaço, os três eixos coordenados são:"
+    options:
+      - { id: c, text: "apenas x e y" }
+      - { id: b, text: "a, b e c" }
+      - { id: d, text: "x, y e z" }
+      - { id: a, text: "r, s e t" }
+    answer: d
+    explanation: "O terceiro eixo (z, vertical) completa a referência do espaço."
+
+  - id: mat14-geometria-analitica-espacial-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat14-geometria-analitica-espacial]
+    statement: "O eixo z é formado pelos pontos (0, 0, z)."
+    answer: true
+    explanation: "Sem deslocamento em x e y: só a altura varia ao longo do eixo z."
+
+  - id: mat14-geometria-analitica-espacial-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat14-geometria-analitica-espacial]
+    statement: "Qual é a distância entre a origem e o ponto (0, 5, 12)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "√(0 + 25 + 144) = √169 = 13 (terno 5-12-13 no plano yz)."
+
+  - id: mat14-vetores-no-plano-e-no-espaco-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat14-vetores-no-plano-e-no-espaco]
+    statement: "No plano e no espaço, um vetor fica completamente determinado por:"
+    options:
+      - { id: b, text: "somente seu ponto de aplicação" }
+      - { id: c, text: "apenas direção" }
+      - { id: a, text: "módulo, direção e sentido" }
+      - { id: d, text: "apenas módulo" }
+    answer: a
+    explanation: "Vetor \"flutua\": pode ser transladado sem mudar de identidade."
+
+  - id: mat14-vetores-no-plano-e-no-espaco-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat14-vetores-no-plano-e-no-espaco]
+    statement: "Qual é o módulo do vetor (3, 4, 12)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "√(9 + 16 + 144) = √169 = 13."
+
+  - id: mat14-vetores-no-plano-e-no-espaco-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat14-vetores-no-plano-e-no-espaco]
+    statement: "Qual é o módulo do vetor (2, 3, 6)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "√(4 + 9 + 36) = √49 = 7."
+
+  - id: mat14-vetores-no-plano-e-no-espaco-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat14-vetores-no-plano-e-no-espaco]
+    statement: "Na soma (1, 2, 3) + (3, 2, 1), qual é a componente x do resultado? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Componente a componente: x = 1 + 3 = 4 (e y = 4, z = 4)."
+
+  - id: mat14-vetores-no-plano-e-no-espaco-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat14-vetores-no-plano-e-no-espaco]
+    statement: "Um vetor unitário tem módulo igual a 1."
+    answer: true
+    explanation: "\"Unitário\" = tamanho 1: serve de padrão de direção."
+
+  - id: mat14-vetores-no-plano-e-no-espaco-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat14-vetores-no-plano-e-no-espaco]
+    statement: "Qual é o módulo do vetor (0, −5, 0)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "√(0 + 25 + 0) = 5: só a componente y contribui (sinal some no quadrado)."
+
+  - id: mat14-vetores-no-plano-e-no-espaco-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-vetores-no-plano-e-no-espaco]
+    statement: "Multiplicar um vetor por 2 resulta em um vetor de:"
+    options:
+      - { id: d, text: "módulo dobrado e mesma direção e sentido" }
+      - { id: b, text: "módulo reduzido à metade" }
+      - { id: a, text: "módulo dobrado e sentido oposto" }
+      - { id: c, text: "direção perpendicular" }
+    answer: d
+    explanation: "Escalar positivo estica sem girar: sentido preservado, módulo × 2."
+
+  - id: mat14-vetores-no-plano-e-no-espaco-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat14-vetores-no-plano-e-no-espaco]
+    statement: "Vetores com as mesmas componentes são iguais entre si, ainda que desenhados em pontos diferentes do plano."
+    answer: true
+    explanation: "Igualdade de vetores é componente a componente: a posição no desenho não entra na conta."
+
+  - id: mat14-vetores-no-plano-e-no-espaco-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat14-vetores-no-plano-e-no-espaco]
+    statement: "Qual é o módulo do vetor (1, 0, 0)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "√1 = 1: é o vetor unitário do eixo x."
+
+  - id: mat14-vetores-no-plano-e-no-espaco-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat14-vetores-no-plano-e-no-espaco]
+    statement: "Geometricamente, a diferença a − b (vetores aplicados na mesma origem) é:"
+    options:
+      - { id: c, text: "o vetor da ponta de a até a ponta de b" }
+      - { id: d, text: "a soma das pontas" }
+      - { id: a, text: "o vetor da ponta de b até a ponta de a" }
+      - { id: b, text: "sempre o vetor nulo" }
+    answer: a
+    explanation: "a − b \"fecha\" o triângulo: sai de b e chega em a."
+
+  - id: mat14-produto-escalar-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat14-produto-escalar]
+    statement: "Qual é o produto escalar (2, 3) · (1, 4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 14
+    explanation: "2×1 + 3×4 = 2 + 12 = 14."
+
+  - id: mat14-produto-escalar-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat14-produto-escalar]
+    statement: "Qual é o produto escalar (1, 2, 3) · (3, 2, 1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Componente a componente: 1×3 + 2×2 + 3×1 = 3 + 4 + 3 = 10."
+
+  - id: mat14-produto-escalar-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat14-produto-escalar]
+    statement: "O produto escalar de dois vetores ortogonais é zero."
+    answer: true
+    explanation: "Ortogonalidade é definida por produto escalar nulo (cos 90° = 0)."
+
+  - id: mat14-produto-escalar-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat14-produto-escalar]
+    statement: "Qual é o produto escalar (1, 1) · (1, −1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "1 − 1 = 0: os vetores são perpendiculares."
+
+  - id: mat14-produto-escalar-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat14-produto-escalar]
+    statement: "O resultado do produto escalar de dois vetores é:"
+    options:
+      - { id: a, text: "um vetor" }
+      - { id: b, text: "um número (escalar)" }
+      - { id: d, text: "uma matriz" }
+      - { id: c, text: "uma equação" }
+    answer: b
+    explanation: "Soma de produtos de componentes: \"escalar\" está no nome."
+
+  - id: mat14-produto-escalar-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat14-produto-escalar]
+    statement: "Qual é o produto escalar (5, 0) · (0, 7)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "5×0 + 0×7 = 0: vetores dos eixos são ortogonais."
+
+  - id: mat14-produto-escalar-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat14-produto-escalar]
+    statement: "O produto escalar é comutativo: u · v = v · u."
+    answer: true
+    explanation: "Multiplicar componente a componente na ordem trocada dá o mesmo resultado."
+
+  - id: mat14-produto-escalar-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-produto-escalar]
+    statement: "O ângulo entre dois vetores é determinado por:"
+    options:
+      - { id: a, text: "pelo produto escalar dividido pelos módulos" }
+      - { id: d, text: "pela soma dos módulos" }
+      - { id: b, text: "pelo produto dos módulos" }
+      - { id: c, text: "pela diferença das componentes" }
+    answer: a
+    explanation: "cos θ = (u · v)/(|u| |v|): o produto escalar \"vê\" o ângulo entre eles."
+
+  - id: mat14-produto-escalar-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat14-produto-escalar]
+    statement: "Qual é o produto escalar (2, 0) · (3, 0)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "6 + 0 = 6: vetores paralelos ao mesmo eixo."
+
+  - id: mat14-produto-escalar-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat14-produto-escalar]
+    statement: "O produto escalar de um vetor com ele mesmo é o quadrado do seu módulo."
+    answer: true
+    explanation: "u · u = |u|²: é a base do cálculo de normas."
+
+  - id: mat14-produto-vetorial-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-produto-vetorial]
+    statement: "O produto vetorial i × j (vetores unitários dos eixos) resulta em:"
+    options:
+      - { id: d, text: "−k" }
+      - { id: a, text: "i" }
+      - { id: c, text: "k" }
+      - { id: b, text: "0" }
+    answer: c
+    explanation: "Ciclo direito: i × j = k, j × k = i, k × i = j."
+
+  - id: mat14-produto-vetorial-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-produto-vetorial]
+    statement: "O produto vetorial j × k resulta em:"
+    options:
+      - { id: c, text: "k" }
+      - { id: d, text: "i" }
+      - { id: a, text: "j" }
+      - { id: b, text: "−i" }
+    answer: d
+    explanation: "Ciclo direito das bases: j × k = i."
+
+  - id: mat14-produto-vetorial-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat14-produto-vetorial]
+    statement: "O produto vetorial de um vetor por ele mesmo é o vetor nulo."
+    answer: true
+    explanation: "Vetores paralelos (ângulo 0) têm produto vetorial zero: sen 0 = 0."
+
+  - id: mat14-produto-vetorial-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat14-produto-vetorial]
+    statement: "Qual é a área do paralelogramo gerado pelos vetores (2, 0) e (0, 5)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Área = |2×5 − 0×0| = 10: produto das extremidades (vetores ortogonais)."
+
+  - id: mat14-produto-vetorial-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-produto-vetorial]
+    statement: "O produto vetorial k × i resulta em:"
+    options:
+      - { id: c, text: "i" }
+      - { id: d, text: "k" }
+      - { id: b, text: "j" }
+      - { id: a, text: "−j" }
+    answer: b
+    explanation: "Fechando o ciclo direito: k × i = j."
+
+  - id: mat14-produto-vetorial-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat14-produto-vetorial]
+    statement: "O produto vetorial é anticomutativo: u × v = −(v × u)."
+    answer: true
+    explanation: "Trocar a ordem inverte o sentido (regra da mão direita)."
+
+  - id: mat14-produto-vetorial-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat14-produto-vetorial]
+    statement: "Qual é o módulo do produto vetorial de dois vetores ortogonais de módulos 3 e 4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "|u × v| = |u| |v| sen 90° = 3 × 4 × 1 = 12."
+
+  - id: mat14-produto-vetorial-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-produto-vetorial]
+    statement: "O resultado do produto vetorial de dois vetores do espaço é:"
+    options:
+      - { id: c, text: "um vetor perpendicular aos dois" }
+      - { id: a, text: "um escalar" }
+      - { id: d, text: "um vetor paralelo ao primeiro" }
+      - { id: b, text: "uma área" }
+    answer: c
+    explanation: "Produto vetorial gera normal ao plano dos dois vetores (sentido pela mão direita)."
+
+  - id: mat14-produto-vetorial-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat14-produto-vetorial]
+    statement: "O produto vetorial de vetores paralelos é o vetor nulo."
+    answer: true
+    explanation: "sen 0° = 0: sem \"abertura\" entre eles, não há área nem normal definida."
+
+  - id: mat14-produto-vetorial-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat14-produto-vetorial]
+    statement: "Qual é a área do paralelogramo gerado pelos vetores (1, 0) e (0, 3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "|1×3 − 0×0| = 3: base 1 vezes altura 3."
+
+  - id: mat14-produto-misto-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat14-produto-misto]
+    statement: "O produto misto (escalar triplo) de três vetores fornece, em módulo:"
+    options:
+      - { id: b, text: "o volume do paralelepípedo que eles geram" }
+      - { id: c, text: "a área do triângulo" }
+      - { id: a, text: "a soma dos módulos" }
+      - { id: d, text: "o comprimento da diagonal" }
+    answer: b
+    explanation: "Base × altura em 3D: |a · (b × c)| mede o volume do paralelepípedo."
+
+  - id: mat14-produto-misto-g02
+    type: numeric
+    difficulty: hard
+    skills: [mat14-produto-misto]
+    statement: "Qual é o valor de (1, 0, 0) · [(0, 1, 0) × (0, 0, 1)]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "(0,1,0) × (0,0,1) = (1,0,0); produto com (1,0,0) dá 1 (volume da caixa unitária)."
+
+  - id: mat14-produto-misto-g03
+    type: true_false
+    difficulty: hard
+    skills: [mat14-produto-misto]
+    statement: "Três vetores são coplanares quando o produto misto deles é zero."
+    answer: true
+    explanation: "Volume zero = os três vivem no mesmo plano: não geram paralelepípedo."
+
+  - id: mat14-produto-misto-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat14-produto-misto]
+    statement: "Qual é o volume do paralelepípedo gerado por (2, 0, 0), (0, 3, 0) e (0, 0, 4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "Vetores sobre os eixos: volume = 2 × 3 × 4 = 24."
+
+  - id: mat14-produto-misto-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat14-produto-misto]
+    statement: "O produto misto de três vetores é invariante sob:"
+    options:
+      - { id: d, text: "troca de dois vetores (preserva o valor)" }
+      - { id: c, text: "nenhuma (varia sempre)" }
+      - { id: a, text: "qualquer permuta (preserva o sinal)" }
+      - { id: b, text: "permuta cíclica dos vetores" }
+    answer: b
+    explanation: "Permuta cíclica mantém; transposição simples troca o sinal."
+
+  - id: mat14-produto-misto-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat14-produto-misto]
+    statement: "Trocar dois dos três vetores do produto misto inverte o sinal do resultado."
+    answer: true
+    explanation: "Antissimetria: cada transposição inverte (como no determinante)."
+
+  - id: mat14-produto-misto-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat14-produto-misto]
+    statement: "Qual é o valor de (1, 2, 3) · [(2, 0, 1) × (0, 1, 0)]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "(2,0,1) × (0,1,0) = (−1, 0, 2); produto com (1,2,3): −1 + 0 + 6 = 5."
+
+  - id: mat14-produto-misto-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-produto-misto]
+    statement: "Geometricamente, produto misto igual a zero significa que os vetores são:"
+    options:
+      - { id: d, text: "coplanares" }
+      - { id: b, text: "paralelos dois a dois" }
+      - { id: a, text: "ortogonais dois a dois" }
+      - { id: c, text: "unitários" }
+    answer: d
+    explanation: "Volume nulo: os três vetores \"achatam\" num único plano."
+
+  - id: mat14-produto-misto-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat14-produto-misto]
+    statement: "O volume do paralelepípedo é o valor absoluto do produto misto."
+    answer: true
+    explanation: "O sinal só indica orientação (mão direita); volume é sempre positivo."
+
+  - id: mat14-produto-misto-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat14-produto-misto]
+    statement: "Qual é o volume do paralelepípedo gerado pelos vetores unitários (1, 0, 0), (0, 1, 0) e (0, 0, 1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Caixa unitária: 1 × 1 × 1 = 1."
+
+  - id: mat14-retas-e-planos-no-espaco-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-retas-e-planos-no-espaco]
+    statement: "No plano ax + by + cz = d, o vetor normal (perpendicular) ao plano é:"
+    options:
+      - { id: c, text: "(a, b, c)" }
+      - { id: b, text: "(x, y, z)" }
+      - { id: d, text: "(d, d, d)" }
+      - { id: a, text: "(a, b)" }
+    answer: c
+    explanation: "Os coeficientes de x, y e z formam diretamente o vetor normal."
+
+  - id: mat14-retas-e-planos-no-espaco-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat14-retas-e-planos-no-espaco]
+    statement: "O plano z = 0 corresponde ao plano cartesiano xy."
+    answer: true
+    explanation: "Altura zero em todo ponto: é o \"chão\" onde vivem os eixos x e y."
+
+  - id: mat14-retas-e-planos-no-espaco-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-retas-e-planos-no-espaco]
+    statement: "O ponto (1, 2, 3) pertence ao plano x + y + z = 6?"
+    options:
+      - { id: b, text: "Não: o plano é vertical" }
+      - { id: c, text: "Só se x = y = z" }
+      - { id: a, text: "Sim: 1 + 2 + 3 = 6" }
+      - { id: d, text: "Não: a soma dá 5" }
+    answer: a
+    explanation: "Basta substituir: 1 + 2 + 3 = 6, a igualdade se verifica."
+
+  - id: mat14-retas-e-planos-no-espaco-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat14-retas-e-planos-no-espaco]
+    statement: "O plano y = 0 corresponde ao plano:"
+    options:
+      - { id: b, text: "xz" }
+      - { id: a, text: "yz" }
+      - { id: d, text: "xy" }
+      - { id: c, text: "a origem" }
+    answer: b
+    explanation: "y travado em zero, com x e z livres: o plano contém os eixos x e z."
+
+  - id: mat14-retas-e-planos-no-espaco-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat14-retas-e-planos-no-espaco]
+    statement: "A reta paramétrica (x, y, z) = (1, 2, 3) + t(1, 0, 0) tem z igual a quanto em t = 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "A direção (1,0,0) só move x: z fica travado em 3 para todo t."
+
+  - id: mat14-retas-e-planos-no-espaco-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat14-retas-e-planos-no-espaco]
+    statement: "Dois planos não paralelos se intersectam segundo uma reta."
+    answer: true
+    explanation: "Dois \"chãos\" inclinados um em relação ao outro cruzam-se numa linha de encontro."
+
+  - id: mat14-retas-e-planos-no-espaco-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat14-retas-e-planos-no-espaco]
+    statement: "As equações simétricas de uma reta usam, nos denominadores:"
+    options:
+      - { id: c, text: "as coordenadas de um ponto" }
+      - { id: a, text: "as distâncias à origem" }
+      - { id: d, text: "as componentes do vetor diretor" }
+      - { id: b, text: "os coeficientes de um plano" }
+    answer: d
+    explanation: "Cada denominador é o \"quanto se anda\" por unidade do parâmetro em cada eixo."
+
+  - id: mat14-retas-e-planos-no-espaco-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat14-retas-e-planos-no-espaco]
+    statement: "Qual é a componente z do vetor normal do plano 2x + 3y + 6z = 12? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Normal = coeficientes de x, y e z: (2, 3, 6); a componente z é 6."
+
+  - id: mat14-retas-e-planos-no-espaco-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat14-retas-e-planos-no-espaco]
+    statement: "Dois planos são paralelos quando seus vetores normais são paralelos."
+    answer: true
+    explanation: "Mesma direção normal ⇒ mesmos \"declives\": os planos nunca se cruzam (ou coincidem)."
+
+  - id: mat14-retas-e-planos-no-espaco-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat14-retas-e-planos-no-espaco]
+    statement: "O plano x/2 + y/3 + z/4 = 1 corta o eixo x em qual valor? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Forma segmentária: y = z = 0 dá x/2 = 1 ⇒ x = 2 (intercepto x)."
