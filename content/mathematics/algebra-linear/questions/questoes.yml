@@ -1,0 +1,1376 @@
+questions:
+  - id: mat28-vetores-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat28-vetores]
+    statement: "Qual é a norma (módulo) do vetor (3, 4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Pitágoras: √(3² + 4²) = √25 = 5 (o terno 3-4-5)."
+
+  - id: mat28-vetores-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat28-vetores]
+    statement: "Na soma dos vetores (1, 2) + (3, 5), qual é a componente x do resultado? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Soma componente a componente: x = 1 + 3 = 4 (e y = 2 + 5 = 7)."
+
+  - id: mat28-vetores-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat28-vetores]
+    statement: "Um vetor é caracterizado por:"
+    options:
+      - { id: d, text: "suas coordenadas apenas no plano" }
+      - { id: a, text: "apenas pelo módulo" }
+      - { id: c, text: "apenas pela direção" }
+      - { id: b, text: "módulo e direção (e sentido)" }
+    answer: b
+    explanation: "Vetor = \"quanto\" (módulo) \"para onde\" (direção e sentido): independentemente de onde está desenhado."
+
+  - id: mat28-vetores-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat28-vetores]
+    statement: "Na multiplicação escalar 2·(1, 3), qual é a componente y do resultado? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Cada componente multiplica pelo escalar: y = 2 × 3 = 6 (resultado: (2, 6))."
+
+  - id: mat28-vetores-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat28-vetores]
+    statement: "Dois vetores são iguais quando têm as mesmas componentes."
+    answer: true
+    explanation: "Igualdade de vetores é componente a componente (posição no plano não importa: vetores \"flutuam\")."
+
+  - id: mat28-vetores-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat28-vetores]
+    statement: "Na diferença (8, 5) − (3, 2), qual é a componente x? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "x = 8 − 3 = 5 (e y = 5 − 2 = 3: resultado (5, 3))."
+
+  - id: mat28-vetores-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-vetores]
+    statement: "Geometricamente, a soma de dois vetores aplicados na mesma origem é representada pela:"
+    options:
+      - { id: a, text: "diagonal do paralelogramo formado por eles" }
+      - { id: c, text: "diferença entre os módulos" }
+      - { id: d, text: "mediatriz dos dois vetores" }
+      - { id: b, text: "soma dos módulos" }
+    answer: a
+    explanation: "Regra do paralelogramo: a soma \"fecha\" o paralelogramo construído sobre os dois vetores."
+
+  - id: mat28-vetores-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat28-vetores]
+    statement: "Qual é a norma do vetor (0, 7)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "√(0² + 7²) = √49 = 7 (vetor vertical: norma é o próprio módulo)."
+
+  - id: mat28-vetores-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat28-vetores]
+    statement: "O vetor nulo (0, 0) tem:"
+    options:
+      - { id: c, text: "sentido positivo" }
+      - { id: a, text: "direção indefinida e norma 1" }
+      - { id: d, text: "norma zero" }
+      - { id: b, text: "norma infinita" }
+    answer: d
+    explanation: "Sem comprimento, o vetor nulo é o único sem direção/sentido definidos — e tem norma 0."
+
+  - id: mat28-vetores-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat28-vetores]
+    statement: "Qual é a norma do vetor (6, 8)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "√(36 + 64) = √100 = 10 (terno 6-8-10)."
+
+  - id: mat28-espacos-vetoriais-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-espacos-vetoriais]
+    statement: "Um espaço vetorial exige duas operações: adição de vetores e:"
+    options:
+      - { id: c, text: "subtração de escalares" }
+      - { id: d, text: "multiplicação de vetores" }
+      - { id: a, text: "multiplicação por escalares" }
+      - { id: b, text: "divisão de vetores" }
+    answer: a
+    explanation: "Os axiomas envolvem + e o produto do vetor por um escalar (número do corpo)."
+
+  - id: mat28-espacos-vetoriais-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat28-espacos-vetoriais]
+    statement: "O plano R² com as operações usuais é um espaço vetorial."
+    answer: true
+    explanation: "Somado componente a componente e escalares multiplicam cada componente: todos os axiomas valem."
+
+  - id: mat28-espacos-vetoriais-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-espacos-vetoriais]
+    statement: "O conjunto dos naturais N com as operações usuais NÃO é espaço vetorial porque:"
+    options:
+      - { id: d, text: "a adição não é associativa" }
+      - { id: c, text: "não tem elemento neutro" }
+      - { id: b, text: "não tem vetor nulo" }
+      - { id: a, text: "não tem inversos aditivos (não há −n em N)" }
+    answer: a
+    explanation: "Falta o axioma do inverso: em N, 3 + x = 0 não tem solução."
+
+  - id: mat28-espacos-vetoriais-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat28-espacos-vetoriais]
+    statement: "Todo espaço vetorial contém o vetor nulo."
+    answer: true
+    explanation: "0·v = nulo para todo v: o elemento neutro da adição está sempre presente."
+
+  - id: mat28-espacos-vetoriais-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat28-espacos-vetoriais]
+    statement: "A multiplicação por escalar em Rⁿ é feita:"
+    options:
+      - { id: c, text: "multiplicando apenas a primeira componente" }
+      - { id: a, text: "somando o escalar a cada componente" }
+      - { id: d, text: "multiplicando o escalar por cada componente do vetor" }
+      - { id: b, text: "elevando o escalar às componentes" }
+    answer: d
+    explanation: "α·(x₁, ..., xₙ) = (αx₁, ..., αxₙ): o escalar \"estic\" o vetor componente a componente."
+
+  - id: mat28-espacos-vetoriais-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat28-espacos-vetoriais]
+    statement: "O vetor nulo de um espaço vetorial é único."
+    answer: true
+    explanation: "Se 0₁ e 0₂ fossem nulos: 0₁ = 0₁ + 0₂ = 0₂ — unicidade garantida pelos axiomas."
+
+  - id: mat28-espacos-vetoriais-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-espacos-vetoriais]
+    statement: "Qual dos conjuntos abaixo, com as operações usuais, É um espaço vetorial?"
+    options:
+      - { id: c, text: "N² (pares de naturais)" }
+      - { id: a, text: "os inteiros positivos" }
+      - { id: d, text: "R² (pares de reais)" }
+      - { id: b, text: "vetores de componentes inteiras com escalares reais" }
+    answer: d
+    explanation: "R² fecha sob + e sob escalares reais; os outros falham em inversos ou fechamento escalar."
+
+  - id: mat28-espacos-vetoriais-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat28-espacos-vetoriais]
+    statement: "Para todo vetor v, vale 0·v = vetor nulo (onde 0 é o escalar zero)."
+    answer: true
+    explanation: "Axioma (consequência): escalar zero colapsa qualquer vetor ao nulo."
+
+  - id: mat28-espacos-vetoriais-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat28-espacos-vetoriais]
+    statement: "A dimensão de R³ é:"
+    options:
+      - { id: d, text: "$3$" }
+      - { id: a, text: "$1$" }
+      - { id: b, text: "$2$" }
+      - { id: c, text: "infinita" }
+    answer: d
+    explanation: "Uma base canônica tem 3 vetores: (1,0,0), (0,1,0), (0,0,1)."
+
+  - id: mat28-espacos-vetoriais-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat28-espacos-vetoriais]
+    statement: "Qual é a dimensão de R⁵? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Rⁿ tem dimensão n: a base canônica {(1,0,...), ..., (0,...,1)} tem n vetores."
+
+  - id: mat28-subespacos-vetoriais-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-subespacos-vetoriais]
+    statement: "Todo subespaço vetorial deve conter obrigatoriamente:"
+    options:
+      - { id: a, text: "apenas o vetor unitário" }
+      - { id: b, text: "o vetor nulo" }
+      - { id: c, text: "todos os vetores do espaço" }
+      - { id: d, text: "nenhum vetor" }
+    answer: b
+    explanation: "Contendo o nulo e fechado sob as operações, o subespaço \"herda\" toda a estrutura."
+
+  - id: mat28-subespacos-vetoriais-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat28-subespacos-vetoriais]
+    statement: "Uma reta que passa pela origem é um subespaço de R²."
+    answer: true
+    explanation: "Retas pela origem fecham sob soma e escala: são subespaços de dimensão 1."
+
+  - id: mat28-subespacos-vetoriais-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat28-subespacos-vetoriais]
+    statement: "Uma reta que NÃO passa pela origem é um subespaço de R²."
+    answer: false
+    explanation: "Sem passar pela origem, o vetor nulo não pertence ao conjunto: não pode ser subespaço."
+
+  - id: mat28-subespacos-vetoriais-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-subespacos-vetoriais]
+    statement: "Para um subconjunto ser subespaço, é preciso ser fechado sob:"
+    options:
+      - { id: a, text: "apenas multiplicação" }
+      - { id: b, text: "qualquer operação" }
+      - { id: c, text: "apenas adição" }
+      - { id: d, text: "adição e multiplicação por escalares" }
+    answer: d
+    explanation: "Os dois testes de fechamento (mais o nulo) caracterizam subespaço."
+
+  - id: mat28-subespacos-vetoriais-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat28-subespacos-vetoriais]
+    statement: "O conjunto solução de um sistema linear homogêneo é um subespaço."
+    answer: true
+    explanation: "Soluções de Ax = 0 fecham sob combinações: o núcleo de uma transformação linear."
+
+  - id: mat28-subespacos-vetoriais-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-subespacos-vetoriais]
+    statement: "Qual destes NÃO é subespaço de R²?"
+    options:
+      - { id: d, text: "os vetores da forma (x, 0)" }
+      - { id: b, text: "apenas o vetor nulo" }
+      - { id: c, text: "o conjunto dos vetores com primeira componente ≥ 0" }
+      - { id: a, text: "o R² inteiro" }
+    answer: c
+    explanation: "Sem fechamento por escalares negativos: (1,0) é do conjunto, mas −1·(1,0) = (−1,0) não é."
+
+  - id: mat28-subespacos-vetoriais-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat28-subespacos-vetoriais]
+    statement: "Qual é a dimensão do subespaço trivial {0}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Só o vetor nulo: a base vazia tem 0 elementos — dimensão zero."
+
+  - id: mat28-subespacos-vetoriais-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat28-subespacos-vetoriais]
+    statement: "Todo espaço vetorial é subespaço de si mesmo."
+    answer: true
+    explanation: "Fechamento total: V ⊆ V é o subespaço impróprio (além do trivial {0})."
+
+  - id: mat28-subespacos-vetoriais-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-subespacos-vetoriais]
+    statement: "A interseção de dois subespaços é:"
+    options:
+      - { id: b, text: "nunca um subespaço" }
+      - { id: d, text: "sempre um subespaço" }
+      - { id: a, text: "depende da dimensão" }
+      - { id: c, text: "nem sempre um subespaço" }
+    answer: d
+    explanation: "Um vetor que está nos dois subespaços está na interseção: fechamento garantido por definição."
+
+  - id: mat28-subespacos-vetoriais-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat28-subespacos-vetoriais]
+    statement: "Qual é a dimensão do subespaço {(x, 0) : x real} de R²? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Gerado por um vetor (1, 0): base com 1 elemento — dimensão 1 (uma reta)."
+
+  - id: mat28-dependencia-e-independencia-linear-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-dependencia-e-independencia-linear]
+    statement: "Vetores são linearmente dependentes quando:"
+    options:
+      - { id: a, text: "têm o mesmo módulo" }
+      - { id: d, text: "alguma combinação linear não trivial deles resulta no vetor nulo" }
+      - { id: b, text: "são paralelos ao eixo x" }
+      - { id: c, text: "todos são nulos" }
+    answer: d
+    explanation: "Dependência = redundância: um vetor \"sobra\" e pode ser escrito pelos outros."
+
+  - id: mat28-dependencia-e-independencia-linear-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat28-dependencia-e-independencia-linear]
+    statement: "Dois vetores em R² são dependentes se, e somente se, são colineares (paralelos)."
+    answer: true
+    explanation: "Um é múltiplo do outro: (2,4) = 2·(1,2). Não colineares ⇒ independentes."
+
+  - id: mat28-dependencia-e-independencia-linear-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat28-dependencia-e-independencia-linear]
+    statement: "Qual é o número máximo de vetores linearmente independentes em R³? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "A dimensão de R³ é 3: no máximo 3 independentes (4 ou mais são sempre dependentes)."
+
+  - id: mat28-dependencia-e-independencia-linear-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat28-dependencia-e-independencia-linear]
+    statement: "Os vetores (2, 4) e (1, 2) são:"
+    options:
+      - { id: a, text: "ortogonais" }
+      - { id: d, text: "linearmente independentes" }
+      - { id: c, text: "ambos nulos" }
+      - { id: b, text: "linearmente dependentes (um é o dobro do outro)" }
+    answer: b
+    explanation: "(2, 4) = 2·(1, 2): a combinação não trivial (2,4) − 2·(1,2) resulta no vetor nulo."
+
+  - id: mat28-dependencia-e-independencia-linear-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat28-dependencia-e-independencia-linear]
+    statement: "Qualquer conjunto que contenha o vetor nulo é linearmente dependente."
+    answer: true
+    explanation: "1·0 + 0·v₁ + ... = 0 com coeficiente 1 no nulo: combinação não trivial ✓."
+
+  - id: mat28-dependencia-e-independencia-linear-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-dependencia-e-independencia-linear]
+    statement: "Os vetores (1, 2) e (3, 1) em R² são:"
+    options:
+      - { id: c, text: "iguais" }
+      - { id: d, text: "linearmente independentes" }
+      - { id: a, text: "ortogonais" }
+      - { id: b, text: "linearmente dependentes" }
+    answer: d
+    explanation: "Determinante 1×1 − 2×3 = −5 ≠ 0: independentes (e nem são ortogonais: produto interno 5)."
+
+  - id: mat28-dependencia-e-independencia-linear-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat28-dependencia-e-independencia-linear]
+    statement: "O vetor (2, 2) é igual a c·(1, 1). Qual é o valor de c? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "c = 2: (2, 2) = 2·(1, 1) — dependência explícita por múltiplo escalar."
+
+  - id: mat28-dependencia-e-independencia-linear-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat28-dependencia-e-independencia-linear]
+    statement: "Em Rⁿ, qualquer conjunto com mais de n vetores é necessariamente dependente."
+    answer: true
+    explanation: "Dimensão n comporta no máximo n independentes: o (n+1)-ésimo é sempre combinação dos outros."
+
+  - id: mat28-dependencia-e-independencia-linear-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat28-dependencia-e-independencia-linear]
+    statement: "Um único vetor não nulo é:"
+    options:
+      - { id: a, text: "sempre o vetor nulo" }
+      - { id: c, text: "impossível de classificar" }
+      - { id: b, text: "linearmente dependente" }
+      - { id: d, text: "linearmente independente" }
+    answer: d
+    explanation: "c·v = 0 com v ≠ 0 força c = 0: só a combinação trivial dá o nulo."
+
+  - id: mat28-dependencia-e-independencia-linear-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat28-dependencia-e-independencia-linear]
+    statement: "Qual é o número máximo de vetores linearmente independentes em R⁴? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "dim(R⁴) = 4: exatamente o limite de independência."
+
+  - id: mat28-base-e-dimensao-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-base-e-dimensao]
+    statement: "Uma base de um espaço vetorial é um conjunto de vetores que:"
+    options:
+      - { id: a, text: "é ortogonal obrigatoriamente" }
+      - { id: d, text: "tem exatamente um vetor" }
+      - { id: b, text: "gera o espaço qualquer (com dependências)" }
+      - { id: c, text: "é linearmente independente e gera o espaço" }
+    answer: c
+    explanation: "Base = independente + gerador: coordenadas únicas para todo vetor do espaço."
+
+  - id: mat28-base-e-dimensao-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat28-base-e-dimensao]
+    statement: "Qual é a dimensão de R²? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Base canônica {(1,0), (0,1)}: dois vetores."
+
+  - id: mat28-base-e-dimensao-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat28-base-e-dimensao]
+    statement: "Qual é a dimensão do espaço dos polinômios de grau no máximo 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Base {1, x, x²}: três vetores (grau ≤ 2 inclui constantes)."
+
+  - id: mat28-base-e-dimensao-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat28-base-e-dimensao]
+    statement: "Num espaço de dimensão n, qualquer conjunto com n vetores independentes é uma base."
+    answer: true
+    explanation: "Em dimensão finita, independente + contagem certa ⇒ gerador automático: base."
+
+  - id: mat28-base-e-dimensao-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat28-base-e-dimensao]
+    statement: "A base canônica de R³ é formada por:"
+    options:
+      - { id: a, text: "(1,1,1), (2,2,2) e (3,3,3)" }
+      - { id: d, text: "(0,0,0), (1,1,1) e (2,2,2)" }
+      - { id: c, text: "(1,0,0), (0,1,0) e (0,0,1)" }
+      - { id: b, text: "(1,0), (0,1) e (0,0)" }
+    answer: c
+    explanation: "Um 1 em cada posição e 0 nas outras: a base \"padrão\" do espaço de coordenadas."
+
+  - id: mat28-base-e-dimensao-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat28-base-e-dimensao]
+    statement: "Qual é a dimensão do espaço dos polinômios de grau no máximo 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Base {1, x, x², x³}: quatro vetores."
+
+  - id: mat28-base-e-dimensao-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat28-base-e-dimensao]
+    statement: "Todas as bases de um espaço de dimensão finita têm o mesmo número de elementos."
+    answer: true
+    explanation: "É o que FAZ o número de elementos ser bem-definido: a dimensão."
+
+  - id: mat28-base-e-dimensao-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-base-e-dimensao]
+    statement: "O conjunto {(1,0), (2,0)} NÃO é base de R² porque:"
+    options:
+      - { id: d, text: "os vetores são dependentes (não geram R²)" }
+      - { id: c, text: "têm módulo 1" }
+      - { id: b, text: "falta um terceiro vetor" }
+      - { id: a, text: "não são ortogonais" }
+    answer: d
+    explanation: "(2,0) = 2·(1,0): dependência — geram só a reta dos (x, 0), não o plano todo."
+
+  - id: mat28-base-e-dimensao-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat28-base-e-dimensao]
+    statement: "Qual é a dimensão do espaço das matrizes 2×2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Base com as 4 matrizes \"unidade\" (1 em cada posição): dimensão 2×2 = 4."
+
+  - id: mat28-base-e-dimensao-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-base-e-dimensao]
+    statement: "O conjunto {(1,1), (1,−1)} é:"
+    options:
+      - { id: d, text: "gera só uma reta" }
+      - { id: c, text: "dependente (vetores paralelos)" }
+      - { id: a, text: "contém o vetor nulo" }
+      - { id: b, text: "uma base de R² (independente: determinante −2 ≠ 0)" }
+    answer: b
+    explanation: "Determinante 1×(−1) − 1×1 = −2 ≠ 0: dois independentes em R² ⇒ base."
+
+  - id: mat28-transformacoes-lineares-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-transformacoes-lineares]
+    statement: "Uma transformação linear T preserva:"
+    options:
+      - { id: c, text: "apenas a adição" }
+      - { id: d, text: "somente distâncias" }
+      - { id: a, text: "adição e multiplicação por escalares" }
+      - { id: b, text: "apenas ângulos" }
+    answer: a
+    explanation: "T(u+v) = T(u)+T(v) e T(αv) = αT(v): as duas operações do espaço vetorial."
+
+  - id: mat28-transformacoes-lineares-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat28-transformacoes-lineares]
+    statement: "Toda transformação linear envia o vetor nulo no vetor nulo."
+    answer: true
+    explanation: "T(0) = T(0·0) = 0·T(0) = 0: consequência direta da linearidade."
+
+  - id: mat28-transformacoes-lineares-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat28-transformacoes-lineares]
+    statement: "Se T(x, y) = (2x, 3y), qual é a componente y de T(1, 2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "T(1, 2) = (2×1, 3×2) = (2, 6): componente y = 6."
+
+  - id: mat28-transformacoes-lineares-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat28-transformacoes-lineares]
+    statement: "A aplicação T(x, y) = (x + 1, y) NÃO é linear porque:"
+    options:
+      - { id: d, text: "tem componentes misturadas" }
+      - { id: b, text: "T(0, 0) = (1, 0), que não é o vetor nulo" }
+      - { id: a, text: "não é injetora" }
+      - { id: c, text: "não preserva direções" }
+    answer: b
+    explanation: "Transformações lineares \"preservam a origem\": quem transla (x+1) quebra a linearidade."
+
+  - id: mat28-transformacoes-lineares-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat28-transformacoes-lineares]
+    statement: "Se T(x, y) = (x + y, 0), qual é a componente x de T(2, 3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "T(2, 3) = (2 + 3, 0) = (5, 0): componente x = 5."
+
+  - id: mat28-transformacoes-lineares-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat28-transformacoes-lineares]
+    statement: "Rotações do plano em torno da origem são transformações lineares."
+    answer: true
+    explanation: "Giram preservando soma e escala: a matriz de rotação age por multiplicação matricial."
+
+  - id: mat28-transformacoes-lineares-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat28-transformacoes-lineares]
+    statement: "Uma transformação linear entre espaços vetoriais de dimensão finita é completamente determinada por:"
+    options:
+      - { id: b, text: "as imagens dos vetores de uma base" }
+      - { id: a, text: "todas as imagens possíveis" }
+      - { id: c, text: "apenas a imagem do vetor nulo" }
+      - { id: d, text: "a sua norma" }
+    answer: b
+    explanation: "Qualquer vetor é combinação da base; a linearidade \"empurra\" T para dentro da combinação."
+
+  - id: mat28-transformacoes-lineares-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat28-transformacoes-lineares]
+    statement: "Se T(x) = 3x (de R em R), quanto vale T(5)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "T(5) = 3 × 5 = 15 (multiplicação por escalares: a função \"estica\" por 3)."
+
+  - id: mat28-transformacoes-lineares-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat28-transformacoes-lineares]
+    statement: "A aplicação T(x, y) = (x², y) não é linear (o termo x² quebra a multiplicação por escalares)."
+    answer: true
+    explanation: "T(2x, 2y) = (4x², 2y), mas 2·T(x,y) = (2x², 2y): escala não comuta."
+
+  - id: mat28-transformacoes-lineares-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-transformacoes-lineares]
+    statement: "O reflexo (espelhamento) em relação ao eixo x do plano é:"
+    options:
+      - { id: c, text: "uma translação" }
+      - { id: b, text: "uma transformação não linear" }
+      - { id: d, text: "uma transformação linear" }
+      - { id: a, text: "uma contração" }
+    answer: d
+    explanation: "(x, y) → (x, −y): matricial, preserva soma e escala — linear."
+
+  - id: mat28-nucleo-e-imagem-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-nucleo-e-imagem]
+    statement: "O núcleo (kernel) de uma transformação T é o conjunto dos vetores enviados para:"
+    options:
+      - { id: b, text: "outro vetor fixo" }
+      - { id: c, text: "infinito" }
+      - { id: a, text: "o vetor nulo" }
+      - { id: d, text: "si mesmos" }
+    answer: a
+    explanation: "ker(T) = {v : T(v) = 0}: o que \"desaparece\" na transformação."
+
+  - id: mat28-nucleo-e-imagem-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat28-nucleo-e-imagem]
+    statement: "O núcleo de uma transformação linear é um subespaço do domínio."
+    answer: true
+    explanation: "Contém o nulo e é fechado sob soma e escala: subespaço do espaço de partida."
+
+  - id: mat28-nucleo-e-imagem-g03
+    type: numeric
+    difficulty: hard
+    skills: [mat28-nucleo-e-imagem]
+    statement: "Seja T: R² → R com T(x, y) = x − y. Qual é a dimensão do núcleo de T? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Núcleo = reta x = y (gerada por (1,1)): dimensão 1."
+
+  - id: mat28-nucleo-e-imagem-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat28-nucleo-e-imagem]
+    statement: "O teorema posto-núcleo (núcleo e imagem) afirma:"
+    options:
+      - { id: d, text: "dim(núcleo) + dim(imagem) = dim(domínio)" }
+      - { id: b, text: "dim(domínio) = dim(codomínio)" }
+      - { id: a, text: "dim(núcleo) = dim(imagem)" }
+      - { id: c, text: "dim(imagem) = dim(domínio) + 1" }
+    answer: d
+    explanation: "A dimensão \"desperdiçada\" no núcleo aparece na imagem: a soma fecha com a dimensão do domínio."
+
+  - id: mat28-nucleo-e-imagem-g05
+    type: numeric
+    difficulty: hard
+    skills: [mat28-nucleo-e-imagem]
+    statement: "Uma transformação T: R³ → R² tem imagem de dimensão 2. Qual é a dimensão do núcleo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Teorema posto-núcleo: 3 = nulidade + 2 → nulidade = 1."
+
+  - id: mat28-nucleo-e-imagem-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat28-nucleo-e-imagem]
+    statement: "A imagem de uma transformação linear é um subespaço do codomínio."
+    answer: true
+    explanation: "Fechada sob soma e escala: é a \"cobertura efetiva\" de chegada."
+
+  - id: mat28-nucleo-e-imagem-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat28-nucleo-e-imagem]
+    statement: "Uma transformação injetora T: R⁴ → R⁴ tem núcleo de dimensão quanto? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Injetora ⇔ núcleo trivial {0}: dimensão 0 (nenhum vetor não nulo vai ao nulo)."
+
+  - id: mat28-nucleo-e-imagem-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-nucleo-e-imagem]
+    statement: "Uma transformação linear T é injetora se, e somente se:"
+    options:
+      - { id: c, text: "seu núcleo é todo o domínio" }
+      - { id: d, text: "sua imagem é zero" }
+      - { id: a, text: "seu núcleo contém apenas o vetor nulo" }
+      - { id: b, text: "sua matriz é quadrada" }
+    answer: a
+    explanation: "Núcleo trivial = nenhum \"colapso\" de dimensão = injeção."
+
+  - id: mat28-nucleo-e-imagem-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat28-nucleo-e-imagem]
+    statement: "T: R⁵ → R³ é sobrejetora (imagem de dimensão 3). Qual é a dimensão do núcleo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Teorema posto-núcleo: 5 = nulidade + 3 → nulidade = 2."
+
+  - id: mat28-nucleo-e-imagem-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat28-nucleo-e-imagem]
+    statement: "A imagem de uma transformação também é chamada de contradomínio efetivo (range)."
+    answer: true
+    explanation: "Imagem/range: os valores efetivamente atingidos; o contradomínio é o alvo teórico."
+
+  - id: mat28-autovalores-e-autovetores-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-autovalores-e-autovetores]
+    statement: "A equação Av = λv (com v não nulo) significa que:"
+    options:
+      - { id: a, text: "A é a matriz identidade" }
+      - { id: b, text: "v é autovetor de A e λ é o autovalor correspondente" }
+      - { id: d, text: "v é o vetor nulo" }
+      - { id: c, text: "λ é a dimensão de A" }
+    answer: b
+    explanation: "A só \"estic\" v (sem girar): λ escala, v mantém a direção."
+
+  - id: mat28-autovalores-e-autovetores-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat28-autovalores-e-autovetores]
+    statement: "Qual é o MAIOR autovalor da matriz diagonal [[2, 0], [0, 3]]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Em matrizes diagonais, os autovalores são os elementos da diagonal: 2 e 3 (maior = 3)."
+
+  - id: mat28-autovalores-e-autovetores-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat28-autovalores-e-autovetores]
+    statement: "Autovetores, por definição, são vetores não nulos."
+    answer: true
+    explanation: "0 satisfaz A0 = λ0 para todo λ: o nulo é excluído para que a noção tenha sentido."
+
+  - id: mat28-autovalores-e-autovetores-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat28-autovalores-e-autovetores]
+    statement: "Qual é a SOMA dos autovalores da matriz [[3, 1], [0, 2]] (igual ao traço)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Soma dos autovalores = traço = 3 + 2 = 5 (raizes de (3−λ)(2−λ) = 0: λ = 3 e 2)."
+
+  - id: mat28-autovalores-e-autovetores-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-autovalores-e-autovetores]
+    statement: "Os autovalores de uma matriz triangular (ou diagonal) são:"
+    options:
+      - { id: a, text: "os elementos da diagonal principal" }
+      - { id: d, text: "sempre iguais a 1" }
+      - { id: b, text: "os determinantes das colunas" }
+      - { id: c, text: "as somas das linhas" }
+    answer: a
+    explanation: "Polinômio característico = produto dos (diagonal − λ): raízes na diagonal."
+
+  - id: mat28-autovalores-e-autovetores-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat28-autovalores-e-autovetores]
+    statement: "Qual é o PRODUTO dos autovalores da matriz [[2, 0], [0, 5]] (igual ao determinante)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Produto dos autovalores = determinante = 2 × 5 = 10."
+
+  - id: mat28-autovalores-e-autovetores-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat28-autovalores-e-autovetores]
+    statement: "A soma dos autovalores de uma matriz é igual ao traço (soma da diagonal)."
+    answer: true
+    explanation: "Soma dos autovalores = traço: relação de Vieta aplicada ao polinômio característico."
+
+  - id: mat28-autovalores-e-autovetores-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat28-autovalores-e-autovetores]
+    statement: "Qual é a soma dos autovalores da matriz [[4, 0], [0, −1]]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Diagonal: 4 e −1; soma = 3 (= traço)."
+
+  - id: mat28-autovalores-e-autovetores-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat28-autovalores-e-autovetores]
+    statement: "Multiplicar um autovetor v pela sua matriz A resulta em:"
+    options:
+      - { id: d, text: "o vetor nulo" }
+      - { id: a, text: "um vetor ortogonal a v" }
+      - { id: c, text: "o próprio vetor escalado por λ (mesma direção)" }
+      - { id: b, text: "um vetor com o dobro do módulo sempre" }
+    answer: c
+    explanation: "Definição: Av = λv — A só \"alonga/encolhe\" v (ou inverte o sentido se λ < 0)."
+
+  - id: mat28-autovalores-e-autovetores-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat28-autovalores-e-autovetores]
+    statement: "Qual é a soma dos autovalores da matriz [[0, 1], [1, 0]] (igual ao traço)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Traço = 0 + 0 = 0 (autovalores ±1: 1 + (−1) = 0 ✓)."
+
+  - id: mat28-diagonalizacao-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat28-diagonalizacao]
+    statement: "Uma matriz n×n é diagonalizável quando:"
+    options:
+      - { id: c, text: "é triangular" }
+      - { id: d, text: "existe base de autovetores (n autovetores independentes)" }
+      - { id: a, text: "tem determinante não nulo" }
+      - { id: b, text: "é simétrica" }
+    answer: d
+    explanation: "Autovetores suficientes = mudança de base que transforma A em diagonal."
+
+  - id: mat28-diagonalizacao-g02
+    type: true_false
+    difficulty: hard
+    skills: [mat28-diagonalizacao]
+    statement: "Toda matriz com n autovalores distintos é diagonalizável."
+    answer: true
+    explanation: "Autovalores distintos ⇒ autovetores independentes ⇒ base de autovetores ✓."
+
+  - id: mat28-diagonalizacao-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat28-diagonalizacao]
+    statement: "Na diagonalização D = P⁻¹AP, os elementos da diagonal de D são:"
+    options:
+      - { id: c, text: "o determinante de A" }
+      - { id: d, text: "as entradas de A" }
+      - { id: b, text: "os autovalores de A" }
+      - { id: a, text: "os autovetores de A" }
+    answer: b
+    explanation: "P carrega os autovetores (colunas); D carrega os autovalores."
+
+  - id: mat28-diagonalizacao-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat28-diagonalizacao]
+    statement: "Toda matriz diagonal já é diagonalizável (ela própria é a forma diagonal)."
+    answer: true
+    explanation: "P = identidade: D já está na forma diagonal — caso trivial."
+
+  - id: mat28-diagonalizacao-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat28-diagonalizacao]
+    statement: "Matrizes reais simétricas são, pelo teorema espectral:"
+    options:
+      - { id: c, text: "sempre diagonalizáveis ortogonalmente (autovalores reais)" }
+      - { id: a, text: "diagonalizáveis apenas se positivas" }
+      - { id: d, text: "nunca diagonalizáveis" }
+      - { id: b, text: "ortogonais obrigatoriamente" }
+    answer: c
+    explanation: "Teorema espectral: simétrica ⇒ base ortonormal de autovetores reais."
+
+  - id: mat28-diagonalizacao-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat28-diagonalizacao]
+    statement: "Uma matriz 3×3 com 3 autovalores distintos tem quantos autovetores linearmente independentes, no mínimo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Autovalores distintos ⇒ um autovetor independente para cada: no mínimo 3."
+
+  - id: mat28-diagonalizacao-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat28-diagonalizacao]
+    statement: "Na diagonalização A = PDP⁻¹, as colunas de P são autovetores de A."
+    answer: true
+    explanation: "P \"traduz\" para a base de autovetores; em ela, A age só escalando (D)."
+
+  - id: mat28-diagonalizacao-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-diagonalizacao]
+    statement: "A diagonalização simplifica principalmente o cálculo de:"
+    options:
+      - { id: b, text: "potências Aⁿ (que viram P·Dⁿ·P⁻¹)" }
+      - { id: c, text: "determinantes de somas" }
+      - { id: a, text: "inversas de transpostas" }
+      - { id: d, text: "traços de produtos de matrizes" }
+    answer: b
+    explanation: "Dⁿ é trivial (eleva a diagonal): potências de A ficam fáceis."
+
+  - id: mat28-diagonalizacao-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat28-diagonalizacao]
+    statement: "Qual é o traço da matriz diagonal diag(2, 5)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Traço = 2 + 5 = 7 (soma da diagonal)."
+
+  - id: mat28-diagonalizacao-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat28-diagonalizacao]
+    statement: "Uma matriz com autovalor repetido SEM autovetores suficientes é:"
+    options:
+      - { id: d, text: "necessariamente simétrica" }
+      - { id: c, text: "de determinante zero" }
+      - { id: a, text: "sempre diagonalizável" }
+      - { id: b, text: "não diagonalizável (defeituosa)" }
+    answer: b
+    explanation: "Defeito na base de autovetores ⇒ forma de Jordan no lugar da diagonal."
+
+  - id: mat28-espacos-com-produto-interno-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat28-espacos-com-produto-interno]
+    statement: "Qual é o produto interno de (1, 2) com (3, 4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 11
+    explanation: "1×3 + 2×4 = 3 + 8 = 11."
+
+  - id: mat28-espacos-com-produto-interno-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat28-espacos-com-produto-interno]
+    statement: "Dois vetores são ortogonais quando o produto interno entre eles é zero."
+    answer: true
+    explanation: "O produto interno zero corresponde ao ângulo de 90°: ortogonalidade é a perpendicularidade em linguagem algébrica."
+
+  - id: mat28-espacos-com-produto-interno-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat28-espacos-com-produto-interno]
+    statement: "Qual é a norma do vetor (3, 4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Norma = √⟨v,v⟩ = √(9+16) = 5."
+
+  - id: mat28-espacos-com-produto-interno-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat28-espacos-com-produto-interno]
+    statement: "O produto interno de (1, 0) com (0, 5) é:"
+    options:
+      - { id: d, text: "$0$" }
+      - { id: b, text: "$-5$" }
+      - { id: a, text: "$5$" }
+      - { id: c, text: "$1$" }
+    answer: d
+    explanation: "1×0 + 0×5 = 0: vetores dos eixos são ortogonais."
+
+  - id: mat28-espacos-com-produto-interno-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat28-espacos-com-produto-interno]
+    statement: "Qual é o produto interno de (2, −1) com (3, 6)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "2×3 + (−1)×6 = 6 − 6 = 0: vetores ortogonais."
+
+  - id: mat28-espacos-com-produto-interno-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat28-espacos-com-produto-interno]
+    statement: "A norma é sempre não negativa, e vale zero somente para o vetor nulo."
+    answer: true
+    explanation: "A norma é sempre maior ou igual a zero, com igualdade só quando o produto interno de v com ele mesmo é zero."
+
+  - id: mat28-espacos-com-produto-interno-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat28-espacos-com-produto-interno]
+    statement: "O ângulo entre dois vetores ortogonais é:"
+    options:
+      - { id: c, text: "$90°$" }
+      - { id: b, text: "$45°$" }
+      - { id: d, text: "$0°$" }
+      - { id: a, text: "$180°$" }
+    answer: c
+    explanation: "Ortogonal = perpendicular: 90° entre eles."
+
+  - id: mat28-espacos-com-produto-interno-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat28-espacos-com-produto-interno]
+    statement: "Qual é o produto interno de (1, 1) com (1, 1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "1×1 + 1×1 = 2 (= ‖v‖² = 2)."
+
+  - id: mat28-espacos-com-produto-interno-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat28-espacos-com-produto-interno]
+    statement: "A desigualdade de Cauchy-Schwarz afirma que |⟨u, v⟩| ≤ ‖u‖ · ‖v‖."
+    answer: true
+    explanation: "O produto interno nunca \"estoura\" o produto das normas: igualdade só para vetores paralelos."
+
+  - id: mat28-espacos-com-produto-interno-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat28-espacos-com-produto-interno]
+    statement: "Qual é a norma do vetor (5, 12)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "√(25 + 144) = √169 = 13 (terno 5-12-13)."
+
+  - id: mat28-ortogonalizacao-de-gram-schmidt-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-ortogonalizacao-de-gram-schmidt]
+    statement: "O processo de Gram-Schmidt produz, a partir de qualquer base:"
+    options:
+      - { id: b, text: "vetores ortogonais sem relação com a base original" }
+      - { id: c, text: "uma base de autovetores" }
+      - { id: a, text: "uma base ortogonal (ou ortonormal) com o mesmo espaço gerado" }
+      - { id: d, text: "uma base canônica" }
+    answer: a
+    explanation: "Ortogonalização \"limpa\" ângulos sem mudar o subespaço gerado."
+
+  - id: mat28-ortogonalizacao-de-gram-schmidt-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat28-ortogonalizacao-de-gram-schmidt]
+    statement: "Numa base ortogonal, o produto interno de vetores distintos é zero."
+    answer: true
+    explanation: "Ortogonalidade ⇔ ⟨ui, uj⟩ = 0 para i ≠ j."
+
+  - id: mat28-ortogonalizacao-de-gram-schmidt-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat28-ortogonalizacao-de-gram-schmidt]
+    statement: "Uma base ortonormal é ortogonal e ainda:"
+    options:
+      - { id: b, text: "todos os vetores têm norma 1" }
+      - { id: a, text: "tem dimensão infinita" }
+      - { id: d, text: "todos os vetores são nulos" }
+      - { id: c, text: "contém o vetor nulo" }
+    answer: b
+    explanation: "Ortonormal = ortogonal + vetores unitários: o \"padrão-ouro\" para coordenadas fáceis."
+
+  - id: mat28-ortogonalizacao-de-gram-schmidt-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat28-ortogonalizacao-de-gram-schmidt]
+    statement: "Para normalizar o vetor (3, 4), divide-se pela sua norma. Qual é essa norma? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "√(9+16) = 5: (3/5, 4/5) fica com norma 1."
+
+  - id: mat28-ortogonalizacao-de-gram-schmidt-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat28-ortogonalizacao-de-gram-schmidt]
+    statement: "Todo espaço vetorial de dimensão finita com produto interno possui base ortonormal."
+    answer: true
+    explanation: "Gram-Schmidt aplicado a qualquer base produz a base ortonormal desejada."
+
+  - id: mat28-ortogonalizacao-de-gram-schmidt-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-ortogonalizacao-de-gram-schmidt]
+    statement: "A primeira etapa de Gram-Schmidt é:"
+    options:
+      - { id: c, text: "normalizar todos os vetores" }
+      - { id: a, text: "descartar vetores dependentes" }
+      - { id: d, text: "manter o primeiro vetor da base como está" }
+      - { id: b, text: "ortogonalizar o último vetor primeiro" }
+    answer: d
+    explanation: "u₁ = v₁; os seguintes perdem a \"sombra\" dos anteriores (projeções)."
+
+  - id: mat28-ortogonalizacao-de-gram-schmidt-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat28-ortogonalizacao-de-gram-schmidt]
+    statement: "Qual é a norma do vetor (7, 24)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "√(49 + 576) = √625 = 25 (terno 7-24-25)."
+
+  - id: mat28-ortogonalizacao-de-gram-schmidt-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat28-ortogonalizacao-de-gram-schmidt]
+    statement: "Uma matriz ortogonal tem colunas ortonormais (unitárias e duas a duas ortogonais)."
+    answer: true
+    explanation: "$Q^T Q = I$: as colunas de Q formam uma base ortonormal."
+
+  - id: mat28-ortogonalizacao-de-gram-schmidt-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat28-ortogonalizacao-de-gram-schmidt]
+    statement: "A decomposição QR fatora a matriz A como:"
+    options:
+      - { id: a, text: "duas matrizes diagonais" }
+      - { id: d, text: "matriz inversa vezes transposta" }
+      - { id: c, text: "matriz ortogonal vezes matriz triangular superior" }
+      - { id: b, text: "matriz simétrica vezes antisimétrica" }
+    answer: c
+    explanation: "A = QR: colunas de Q (ortonormais) geram o mesmo espaço das colunas de A."
+
+  - id: mat28-ortogonalizacao-de-gram-schmidt-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat28-ortogonalizacao-de-gram-schmidt]
+    statement: "Qual é a norma do vetor (8, 15)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 17
+    explanation: "√(64 + 225) = √289 = 17 (terno 8-15-17)."
+
+  - id: mat28-formas-quadraticas-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat28-formas-quadraticas]
+    statement: "Uma forma quadrática é:"
+    options:
+      - { id: b, text: "qualquer equação do segundo grau" }
+      - { id: d, text: "uma matriz simétrica" }
+      - { id: c, text: "um polinômio homogêneo de grau 2 nas variáveis (escrito como $x^T A x$)" }
+      - { id: a, text: "um vetor de normas" }
+    answer: c
+    explanation: "Só termos de grau 2 (x², xy, y²): homogênea — escrita como $x^T A x$ com A simétrica."
+
+  - id: mat28-formas-quadraticas-g02
+    type: true_false
+    difficulty: hard
+    skills: [mat28-formas-quadraticas]
+    statement: "O sinal de uma forma quadrática é determinado pelos sinais de seus autovalores."
+    answer: true
+    explanation: "Diagonalizando (base espectral), a forma vira soma ponderada pelos quadrados: os autovalores decidem tudo."
+
+  - id: mat28-formas-quadraticas-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat28-formas-quadraticas]
+    statement: "Uma forma quadrática é positiva definida quando:"
+    options:
+      - { id: d, text: "é sempre positiva em x = 0" }
+      - { id: a, text: "tem autovalor nulo" }
+      - { id: b, text: "$x^T A x > 0$ para todo x não nulo" }
+      - { id: c, text: "é igual a zero para alguns x" }
+    answer: b
+    explanation: "'Definida positiva': valor estritamente positivo em todo vetor não nulo (parábola \"sorrindo\")."
+
+  - id: mat28-formas-quadraticas-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat28-formas-quadraticas]
+    statement: "Qual o valor da forma quadrática x² + y² no ponto (3, 4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "9 + 16 = 25 (= ‖(3,4)‖²)."
+
+  - id: mat28-formas-quadraticas-g05
+    type: true_false
+    difficulty: hard
+    skills: [mat28-formas-quadraticas]
+    statement: "Uma matriz simétrica é positiva definida quando todos os seus autovalores são positivos."
+    answer: true
+    explanation: "Todos os autovalores positivos ⇒ a soma ponderada pelos quadrados é sempre positiva."
+
+  - id: mat28-formas-quadraticas-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat28-formas-quadraticas]
+    statement: "O critério de Sylvester para positiva definição verifica:"
+    options:
+      - { id: a, text: "apenas o determinante total" }
+      - { id: b, text: "os menores principais sucessivos (todos devem ser positivos)" }
+      - { id: d, text: "as entradas fora da diagonal" }
+      - { id: c, text: "os autovalores um por um graficamente" }
+    answer: b
+    explanation: "Determinantes das submatrizes 1×1, 2×2, ... > 0 ⇔ definida positiva."
+
+  - id: mat28-formas-quadraticas-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat28-formas-quadraticas]
+    statement: "Qual o valor da forma quadrática x² − y² no ponto (5, 3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "25 − 9 = 16 (cada termo avaliado no ponto (5, 3))."
+
+  - id: mat28-formas-quadraticas-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-formas-quadraticas]
+    statement: "Uma forma quadrática com autovalores de sinais mistos (positivo e negativo) é:"
+    options:
+      - { id: d, text: "semidefinida positiva" }
+      - { id: c, text: "indefinida" }
+      - { id: b, text: "definida positiva" }
+      - { id: a, text: "definida negativa" }
+    answer: c
+    explanation: "Alguns direções sobem, outras descem: o \"sela\" da forma quadrática."
+
+  - id: mat28-formas-quadraticas-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat28-formas-quadraticas]
+    statement: "A expressão x² + y² + 1 NÃO é uma forma quadrática (tem termo constante)."
+    answer: true
+    explanation: "Forma quadrática é homogênea (grau 2 puro): o \"+1\" a descaracteriza."
+
+  - id: mat28-formas-quadraticas-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat28-formas-quadraticas]
+    statement: "Qual o valor da forma 2x² no ponto x = 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 18
+    explanation: "2 × 3² = 2 × 9 = 18 (o expoente primeiro, depois o coeficiente)."
+
+  - id: mat28-decomposicao-em-valores-singulares-svd-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat28-decomposicao-em-valores-singulares-svd]
+    statement: "A SVD decompõe qualquer matriz A como:"
+    options:
+      - { id: d, text: "$A = PDP^{-1}$ com P diagonal" }
+      - { id: a, text: "$U \\Sigma V^T$ (ortogonal × diagonal × ortogonal)" }
+      - { id: b, text: "uma única matriz diagonal" }
+      - { id: c, text: "$A = L + U$ ( triangular + superior )" }
+    answer: a
+    explanation: "A decomposição em valores singulares gira e escala: rotações (U e V) com escala nos eixos (Σ)."
+
+  - id: mat28-decomposicao-em-valores-singulares-svd-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat28-decomposicao-em-valores-singulares-svd]
+    statement: "A SVD existe para qualquer matriz real (ou complexa), mesmo não quadrada."
+    answer: true
+    explanation: "É a generalização espectral: toda matriz \"gira-escala-rotaciona\"."
+
+  - id: mat28-decomposicao-em-valores-singulares-svd-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat28-decomposicao-em-valores-singulares-svd]
+    statement: "Os valores singulares de A são:"
+    options:
+      - { id: c, text: "os autovalores de A + A^T" }
+      - { id: a, text: "as raízes quadradas dos autovalores de A^T A (não negativos)" }
+      - { id: b, text: "as entradas de A" }
+      - { id: d, text: "sempre iguais a 1" }
+    answer: a
+    explanation: "Cada σ é raiz de um autovalor de A^T A: a \"energia\" ao longo de cada direção principal."
+
+  - id: mat28-decomposicao-em-valores-singulares-svd-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat28-decomposicao-em-valores-singulares-svd]
+    statement: "Valores singulares são sempre reais e não negativos."
+    answer: true
+    explanation: "Raízes de autovalores não negativos (A^T A é semidefinida positiva): σ ≥ 0."
+
+  - id: mat28-decomposicao-em-valores-singulares-svd-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-decomposicao-em-valores-singulares-svd]
+    statement: "A SVD é usada em aplicações como:"
+    options:
+      - { id: d, text: "resolver equações lineares quadradas apenas" }
+      - { id: b, text: "apenas cálculo de determinantes" }
+      - { id: c, text: "compressão de dados, mínimos quadrados e análise de componentes principais (PCA)" }
+      - { id: a, text: "classificar matrizes simétricas" }
+    answer: c
+    explanation: "Truncar σ pequenos comprime dados; σ grandes dominam a \"estrutura\" (PCA)."
+
+  - id: mat28-decomposicao-em-valores-singulares-svd-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat28-decomposicao-em-valores-singulares-svd]
+    statement: "Qual é o MAIOR valor singular da matriz [[3, 0], [0, 4]]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Matriz diagonal: valores singulares são os módulos da diagonal — 3 e 4 (maior = 4)."
+
+  - id: mat28-decomposicao-em-valores-singulares-svd-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat28-decomposicao-em-valores-singulares-svd]
+    statement: "O posto de uma matriz é igual ao número de valores singulares não nulos."
+    answer: true
+    explanation: "Σ com k valores não nulos ⇒ posto k: a SVD \"conta\" a dimensão da imagem."
+
+  - id: mat28-decomposicao-em-valores-singulares-svd-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat28-decomposicao-em-valores-singulares-svd]
+    statement: "Na decomposição A = UΣV^T, a matriz Σ é:"
+    options:
+      - { id: c, text: "ortogonal" }
+      - { id: a, text: "sempre a identidade" }
+      - { id: b, text: "de autovalores" }
+      - { id: d, text: "diagonal com entradas não negativas (os valores singulares)" }
+    answer: d
+    explanation: "U e V são ortogonais; Σ carrega os σ na diagonal."
+
+  - id: mat28-decomposicao-em-valores-singulares-svd-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat28-decomposicao-em-valores-singulares-svd]
+    statement: "Qual é a soma dos valores singulares da matriz diag(5, 2, 1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Diagonal: σ = 5, 2, 1; soma = 8 (norma nuclear da matriz)."
+
+  - id: mat28-decomposicao-em-valores-singulares-svd-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat28-decomposicao-em-valores-singulares-svd]
+    statement: "A melhor aproximação de baixa posto de A (na norma de Frobenius) é dada por:"
+    options:
+      - { id: b, text: "zerar a diagonal de A" }
+      - { id: c, text: "trocar A por sua transposta" }
+      - { id: d, text: "truncar a SVD mantendo os maiores valores singulares (teorema de Eckart-Young)" }
+      - { id: a, text: "somar as colunas de A" }
+    answer: d
+    explanation: "Descartar os menores σ é ótimo: o erro da aproximação é minimizado exatamente assim."
