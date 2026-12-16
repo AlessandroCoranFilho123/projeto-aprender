@@ -1,0 +1,1530 @@
+questions:
+  - id: mat34-matematica-fractal-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat34-matematica-fractal]
+    statement: "Na curva de Koch, cada iteração substitui o terço central de cada segmento por dois lados de um triângulo menor. Em cada iteração, cada segmento dá origem a quantos cópias autossimilares? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "O segmento vira 4 pedaços de 1/3 do tamanho: cada um é uma cópia autossimilar da figura."
+
+  - id: mat34-matematica-fractal-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat34-matematica-fractal]
+    statement: "Autossimilaridade em fractais significa que:"
+    options:
+      - { id: d, text: "a figura é periodicamente repetitiva" }
+      - { id: a, text: "a figura é sempre simétrica" }
+      - { id: c, text: "a figura tem dimensão inteira" }
+      - { id: b, text: "a figura contém cópias de si mesma em várias escalas" }
+    answer: b
+    explanation: "Zoom em qualquer parte do fractal e a estrutura global reaparece (em escala menor)."
+
+  - id: mat34-matematica-fractal-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat34-matematica-fractal]
+    statement: "Fractais tipicamente têm dimensão fractal maior que sua dimensão topológica."
+    answer: true
+    explanation: "A curva de Koch tem dimensão topológica 1 (é uma curva) mas dimensão fractal ≈ 1,26: \"mais que linha, menos que superfície\"."
+
+  - id: mat34-matematica-fractal-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat34-matematica-fractal]
+    statement: "O triângulo de Sierpinski começa com 1 triângulo; a cada iteração, cada triângulo vira 3 triângulos menores. Após 2 iterações, quantos triângulos há? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "3² = 9 triângulos (cada iteração triplica a contagem)."
+
+  - id: mat34-matematica-fractal-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-matematica-fractal]
+    statement: "O conjunto de Mandelbrot é definido no plano dos:"
+    options:
+      - { id: a, text: "números complexos" }
+      - { id: c, text: "números reais" }
+      - { id: d, text: "números primos" }
+      - { id: b, text: "números racionais" }
+    answer: a
+    explanation: "Itera-se z → z² + c com z e c complexos; o conjunto é o conjunto dos c para os quais a iteração não diverge."
+
+  - id: mat34-matematica-fractal-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-matematica-fractal]
+    statement: "A dimensão fractal da curva de Koch é aproximadamente:"
+    options:
+      - { id: c, text: "1" }
+      - { id: a, text: "1,5" }
+      - { id: d, text: "1,26" }
+      - { id: b, text: "2" }
+    answer: d
+    explanation: "log(4)/log(3) ≈ 1,26: entre a linha (1) e o plano (2), refletindo o \"enrolamento\" da curva."
+
+  - id: mat34-matematica-fractal-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat34-matematica-fractal]
+    statement: "No mesmo processo do triângulo de Sierpinski, após 3 iterações quantos triângulos há? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 27
+    explanation: "3³ = 27 triângulos (triplica a cada iteração)."
+
+  - id: mat34-matematica-fractal-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat34-matematica-fractal]
+    statement: "A costa da Grã-Bretanha é o exemplo clássico que motivou a geometria fractal (o \"paradoxo da costa\")."
+    answer: true
+    explanation: "Quanto mais fino o medidor, maior o comprimento medido: costas irregulares não têm comprimento bem-definido — só fractais capturam isso."
+
+  - id: mat34-matematica-fractal-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-matematica-fractal]
+    statement: "Benoît Mandelbrot, que cunhou o termo \"fractal\", estudou a fundo:"
+    options:
+      - { id: c, text: "equações diferenciais ordinárias" }
+      - { id: d, text: "números primos" }
+      - { id: a, text: "costas irregulares, nuvens, turbulências e outras formas naturais" }
+      - { id: b, text: "apenas curvas matemáticas abstratas" }
+    answer: a
+    explanation: "Sua obra \"A forma da natureza\" mostra fractais em costas, nuvens, montanhas e batimentos cardíacos."
+
+  - id: mat34-matematica-fractal-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat34-matematica-fractal]
+    statement: "O tapete de Sierpinski começa com um quadrado e remove o quadrado central (dividindo o quadrado em 9 partes iguais). Após 1 iteração, quantos quadrados permanecem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "9 partes, 1 removida: sobram 8 quadrados (e o processo se repete em cada um)."
+
+  - id: mat34-geometria-nao-euclidiana-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-geometria-nao-euclidiana]
+    statement: "As geometrias não euclidianas abandonam ou alteram o:"
+    options:
+      - { id: d, text: "conceito de distância" }
+      - { id: c, text: "postulado da existência de pontos" }
+      - { id: b, text: "teorema de Pitágoras em qualquer espaço" }
+      - { id: a, text: "postulado dos paralelos" }
+    answer: a
+    explanation: "Euclides aceitava \"uma única paralela\"; negá-la (ou impô-la em nenhum sentido) gera as geometrias não euclidianas."
+
+  - id: mat34-geometria-nao-euclidiana-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat34-geometria-nao-euclidiana]
+    statement: "Na geometria esférica (sobre a superfície de uma esfera), a soma dos ângulos internos de um triângulo excede 180°."
+    answer: true
+    explanation: "Triângulo com vértices no polo e equador tem dois ângulos retos + um no polo: soma > 180° (o excesso é proporcional à área)."
+
+  - id: mat34-geometria-nao-euclidiana-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-geometria-nao-euclidiana]
+    statement: "Na geometria hiperbólica, por um ponto fora de uma reta existem:"
+    options:
+      - { id: c, text: "exatamente uma paralela" }
+      - { id: a, text: "nenhuma paralela" }
+      - { id: d, text: "infinitas retas paralelas à reta dada" }
+      - { id: b, text: "duas paralelas" }
+    answer: d
+    explanation: "A negação do postulado de Euclides: infinitas \"paralelas\" (que divergem da reta) — geometria de Lobachevsky/Bolyai."
+
+  - id: mat34-geometria-nao-euclidiana-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat34-geometria-nao-euclidiana]
+    statement: "Na geometria hiperbólica, a soma dos ângulos internos de um triângulo é menor que 180°."
+    answer: true
+    explanation: "Espaço \"selado\" (curvatura negativa): triângulos \"murcham\" e a soma fica abaixo de 180° (defeito proporcional à área)."
+
+  - id: mat34-geometria-nao-euclidiana-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-geometria-nao-euclidiana]
+    statement: "Na geometria esférica, os papéis de \"retas\" são desempenhados por:"
+    options:
+      - { id: c, text: "retas espaciais" }
+      - { id: a, text: "hélices" }
+      - { id: d, text: "círculos máximos (maiores círculos da esfera)" }
+      - { id: b, text: "parábolas" }
+    answer: d
+    explanation: "Círculos máximos (equador, meridianos) são as \"geodésicas\" da esfera: distâncias mais curtas entre pontos."
+
+  - id: mat34-geometria-nao-euclidiana-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-geometria-nao-euclidiana]
+    statement: "A geometria hiperbólica foi desenvolvida independentemente no século XIX por:"
+    options:
+      - { id: d, text: "Lobachevsky e Bolyai" }
+      - { id: a, text: "Euclides e Arquimedes" }
+      - { id: b, text: "Newton e Leibniz" }
+      - { id: c, text: "Gauss e Euler apenas" }
+    answer: d
+    explanation: "Lobachevsky (1829) e Bolyai (1832) publicaram as geometrias imaginárias; Gauss dominava a ideia mas não publicou."
+
+  - id: mat34-geometria-nao-euclidiana-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat34-geometria-nao-euclidiana]
+    statement: "A geometria da superfície de uma esfera é um exemplo de geometria não euclidiana (elíptica)."
+    answer: true
+    explanation: "Na superfície esférica valem os axiomas exceto o dos paralelos: não há retas paralelas (círculos máximos sempre se cruzam)."
+
+  - id: mat34-geometria-nao-euclidiana-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-geometria-nao-euclidiana]
+    statement: "A relatividade geral de Einstein descreve a gravidade como:"
+    options:
+      - { id: a, text: "um efeito puramente newtoniano" }
+      - { id: b, text: "curvatura do espaço-tempo (geometria não euclidiana)" }
+      - { id: c, text: "uma força de alcance instantâneo" }
+      - { id: d, text: "uma ondulação da luz apenas" }
+    answer: b
+    explanation: "Massa e energia curvam o espaço-tempo (geometria pseudo-riemanniana); corpos seguem geodésicas dessa geometria."
+
+  - id: mat34-geometria-nao-euclidiana-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat34-geometria-nao-euclidiana]
+    statement: "Na esfera, um triângulo com os três ângulos retos (um vértice no polo norte e dois no equador, separados por 90°) tem soma de ângulos interna igual a quanto? (responda apenas com o número, em graus)"
+    answer:
+      type: exact_integer
+      value: 270
+    explanation: "Três ângulos de 90°: 270° — excesso de 90° sobre o plano (o \"defeito\" esférico mede a área do triângulo)."
+
+  - id: mat34-geometria-nao-euclidiana-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-geometria-nao-euclidiana]
+    statement: "Na geometria elíptica (esférica), sobre as \"paralelas\" vale que:"
+    options:
+      - { id: a, text: "existe exatamente uma paralela" }
+      - { id: b, text: "depende do ponto escolhido" }
+      - { id: c, text: "existem infinitas paralelas" }
+      - { id: d, text: "não existem retas paralelas (todas as geodésicas se cruzam)" }
+    answer: d
+    explanation: "Círculos máximos dois a dois se cruzam em dois pontos antipodais: paralelismo é impossível na esfera."
+
+  - id: mat34-geometria-diferencial-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-geometria-diferencial]
+    statement: "A curvatura de uma circunferência de raio r é:"
+    options:
+      - { id: d, text: "r" }
+      - { id: b, text: "r²" }
+      - { id: c, text: "1/r" }
+      - { id: a, text: "2πr" }
+    answer: c
+    explanation: "Quanto menor o raio, mais \"fechada\" a curva: curvatura = 1/r (reta tem curvatura zero, infinito raio)."
+
+  - id: mat34-geometria-diferencial-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat34-geometria-diferencial]
+    statement: "Uma reta tem curvatura zero."
+    answer: true
+    explanation: "Reta não desvia em nenhuma direção: curvatura nula em todos os pontos."
+
+  - id: mat34-geometria-diferencial-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-geometria-diferencial]
+    statement: "Uma geodésica em uma superfície é:"
+    options:
+      - { id: b, text: "sempre um círculo" }
+      - { id: d, text: "a curva \"mais reta possível\" sobre a superfície (caminho localmente mais curto)" }
+      - { id: a, text: "uma reta no espaço" }
+      - { id: c, text: "qualquer curva sobre a superfície" }
+    answer: d
+    explanation: "No plano, geodésicas são retas; na esfera, arcos de círculos máximos (voos de avião seguem geodésicas)."
+
+  - id: mat34-geometria-diferencial-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat34-geometria-diferencial]
+    statement: "Na esfera, as geodésicas são arcos de círculos máximos."
+    answer: true
+    explanation: "Equador e meridianos são círculos máximos: as \"retas\" da geometria esférica."
+
+  - id: mat34-geometria-diferencial-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-geometria-diferencial]
+    statement: "A curvatura gaussiana é o objeto de estudo clássico de Gauss conhecido como:"
+    options:
+      - { id: a, text: "Lema da curvatura" }
+      - { id: d, text: "Theorema Egregium" }
+      - { id: b, text: "Teorema da inertícia" }
+      - { id: c, text: "Teorema de Pitágoras generalizado" }
+    answer: d
+    explanation: "'Teorema excelente': a curvatura gaussiana é INTRÍNSECA — depende só de medidas feitas dentro da superfície."
+
+  - id: mat34-geometria-diferencial-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat34-geometria-diferencial]
+    statement: "Pelo Theorema Egregium, a curvatura gaussiana é intrínseca: pode ser medida apenas com ferramentas dentro da superfície."
+    answer: true
+    explanation: "Um habitante 2D mediria a curvatura sem nunca sair para o espaço: essa é a surpresa do teorema (habitantes de esfera e de cilindro notariam diferenças)."
+
+  - id: mat34-geometria-diferencial-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-geometria-diferencial]
+    statement: "É exemplo de superfície de curvatura positiva constante:"
+    options:
+      - { id: a, text: "o cilindro" }
+      - { id: d, text: "o plano" }
+      - { id: c, text: "a sela de cavalo" }
+      - { id: b, text: "a esfera" }
+    answer: b
+    explanation: "Esfera: curvatura positiva em todos os pontos; plano: zero; sela (seloide): negativa."
+
+  - id: mat34-geometria-diferencial-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-geometria-diferencial]
+    statement: "Uma superfície com formato de sela (como uma batata Pringles) tem curvatura:"
+    options:
+      - { id: c, text: "nula" }
+      - { id: d, text: "negativa" }
+      - { id: a, text: "indefinida" }
+      - { id: b, text: "positiva" }
+    answer: d
+    explanation: "Pontos \"sela\": curvas normais curvam-se em sentidos opostos — produto das curvaturas principal e secundária negativo."
+
+  - id: mat34-geometria-diferencial-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat34-geometria-diferencial]
+    statement: "O cilindro tem curvatura gaussiana zero (pode ser \"aberto\" no plano sem esticar)."
+    answer: true
+    explanation: "O cilindro é localmente isométrico ao plano: enrolar uma folha de papel produce um cilindro sem rasgar nem esticar."
+
+  - id: mat34-geometria-diferencial-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat34-geometria-diferencial]
+    statement: "A geometria diferencial estuda curvas e superfícies usando:"
+    options:
+      - { id: a, text: "álgebra linear apenas" }
+      - { id: c, text: "teoria dos números" }
+      - { id: b, text: "apenas régua e compasso" }
+      - { id: d, text: "cálculo (derivadas e integrais)" }
+    answer: d
+    explanation: "Derivadas medem curvatura/taxas de variação; integrais medem comprimento/área ao longo de curvas e superfícies."
+
+  - id: mat34-geometria-riemanniana-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-geometria-riemanniana]
+    statement: "Uma variedade riemanniana é um espaço equipado com:"
+    options:
+      - { id: a, text: "uma métrica constante em todo o espaço" }
+      - { id: d, text: "apenas uma topologia" }
+      - { id: b, text: "um sistema de coordenadas cartesiano fixo" }
+      - { id: c, text: "um tensor métrico (regra para medir distâncias e ângulos)" }
+    answer: c
+    explanation: "O tensor métrico varia de ponto a ponto: é ele que define \"distância\" em espaços curvos."
+
+  - id: mat34-geometria-riemanniana-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat34-geometria-riemanniana]
+    statement: "A geometria riemanniana generaliza a geometria euclidiana para espaços curvos com métrica."
+    answer: true
+    explanation: "No plano com métrica padrão recupera Euclides; métricas variáveis produzem as geometrias curvas de Riemann."
+
+  - id: mat34-geometria-riemanniana-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-geometria-riemanniana]
+    statement: "O tensor métrico permite calcular:"
+    options:
+      - { id: a, text: "apenas áreas de polígonos" }
+      - { id: d, text: "somente volumes" }
+      - { id: c, text: "comprimentos de curvas e ângulos entre vetores" }
+      - { id: b, text: "somente distâncias entre coordenadas" }
+    answer: c
+    explanation: "Ele é o produto interno variável em cada ponto: g(v,w) dá ângulos e normas, e √(g(dx,dx)) mede arco."
+
+  - id: mat34-geometria-riemanniana-g04
+    type: true_false
+    difficulty: hard
+    skills: [mat34-geometria-riemanniana]
+    statement: "Na geometria pseudo-riemanniana do espaço-tempo, o \"quadrado da distância\" pode ser zero ou negativo."
+    answer: true
+    explanation: "Métrica de Minkowski: intervalo entre eventos pode ser de luz (zero) ou espacial (negativo) — a causalidade usa essa assinatura."
+
+  - id: mat34-geometria-riemanniana-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-geometria-riemanniana]
+    statement: "Uma variedade com métrica que varia de ponto a ponto é o objeto de estudo da:"
+    options:
+      - { id: d, text: "geometria riemanniana" }
+      - { id: c, text: "topologia geral" }
+      - { id: b, text: "geometria algébrica" }
+      - { id: a, text: "geometria analítica" }
+    answer: d
+    explanation: "Variação da métrica = curvatura: é o que distingue o riemanniano do plano euclidiano."
+
+  - id: mat34-geometria-riemanniana-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat34-geometria-riemanniana]
+    statement: "O espaço euclidiano é um caso particular de variedade riemanniana (com métrica constante)."
+    answer: true
+    explanation: "Métrica padrão de Euclides é um tensor métrico válido: todo plano é (trivialmente) uma variedade riemanniana."
+
+  - id: mat34-geometria-riemanniana-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-geometria-riemanniana]
+    statement: "Na geometria riemanniana 2D, o invariante de curvatura completo é:"
+    options:
+      - { id: d, text: "a curvatura normal" }
+      - { id: c, text: "a curvatura média" }
+      - { id: a, text: "a curvatura geodésica" }
+      - { id: b, text: "a curvatura gaussiana" }
+    answer: b
+    explanation: "Em superfície 2D, a curvatura gaussiana captura toda a curvatura (é o que importa para habitantes 2D — Theorema Egregium)."
+
+  - id: mat34-geometria-riemanniana-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-geometria-riemanniana]
+    statement: "A conexão de Levi-Civita serve para:"
+    options:
+      - { id: c, text: "calcular integrais duplas" }
+      - { id: d, text: "definir coordenadas polares" }
+      - { id: a, text: "derivar campos vetoriais em variedades curvas (transporte paralelo)" }
+      - { id: b, text: "medir ângulos entre retas paralelas" }
+    answer: a
+    explanation: "Em espaço curvo não há \"derivada usual\": a conexão define como transportar vetores ao longo de curvas."
+
+  - id: mat34-geometria-riemanniana-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat34-geometria-riemanniana]
+    statement: "A geometria riemanniana é a base matemática da relatividade geral."
+    answer: true
+    explanation: "Espaço-tempo de 4 dimensões com métrica pseudo-riemanniana (Minkowski localmente, curva perto de massas): relatividade é geometria riemanniana aplicada."
+
+  - id: mat34-geometria-riemanniana-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-geometria-riemanniana]
+    statement: "O tensor de curvatura de Ricci e a curvatura escalar são obtidos a partir de:"
+    options:
+      - { id: d, text: "integrais de geodésicas" }
+      - { id: b, text: "contrações do tensor de curvatura de Riemann" }
+      - { id: a, text: "topologia fundamental do espaço" }
+      - { id: c, text: "derivadas parciais de segunda do métrica apenas" }
+    answer: b
+    explanation: "Contrair índices do tensor de Riemann gera Ricci; contrair de novo gera o escalar — o \"resumo\" da curvatura."
+
+  - id: mat34-teoria-dos-grupos-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat34-teoria-dos-grupos]
+    statement: "Qual é a ordem (número de elementos) do grupo simétrico S3, das permutações de 3 elementos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "3! = 6 permutações (cada posição escolhe um elemento diferente)."
+
+  - id: mat34-teoria-dos-grupos-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-dos-grupos]
+    statement: "Um grupo é um conjunto com uma operação que satisfaz os axiomas de:"
+    options:
+      - { id: b, text: "fechamento, associatividade, elemento neutro e inverso" }
+      - { id: a, text: "comutatividade e distributividade" }
+      - { id: c, text: "ordem e completude" }
+      - { id: d, text: "fechamento e comutatividade apenas" }
+    answer: b
+    explanation: "Os 4 axiomas; se a operação também comuta, o grupo é ABELIANO (comutatividade NÃO é exigida)."
+
+  - id: mat34-teoria-dos-grupos-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-grupos]
+    statement: "Os inteiros (Z) com a operação de ADIÇÃO formam um grupo."
+    answer: true
+    explanation: "Z com +: fechados, associativos, neutro 0, e cada n tem inverso −n: grupo (abeliano, de fato)."
+
+  - id: mat34-teoria-dos-grupos-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-grupos]
+    statement: "Os inteiros (Z) com a operação de MULTIPLICAÇÃO formam um grupo."
+    answer: false
+    explanation: "Falta inverso: o inverso de 2 seria 1/2, que não é inteiro. (Z, ×) é só um monóide."
+
+  - id: mat34-teoria-dos-grupos-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat34-teoria-dos-grupos]
+    statement: "O elemento neutro do grupo (Z, +) dos inteiros com adição é:"
+    options:
+      - { id: c, text: "1" }
+      - { id: b, text: "−1" }
+      - { id: d, text: "0" }
+      - { id: a, text: "não existe" }
+    answer: d
+    explanation: "n + 0 = n para todo n: o neutro da adição é 0 (na multiplicação, seria 1)."
+
+  - id: mat34-teoria-dos-grupos-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat34-teoria-dos-grupos]
+    statement: "Qual é a ordem do grupo (Z/5Z, +), os inteiros módulo 5 com adição? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Elementos: {0, 1, 2, 3, 4} — 5 elementos (resto da divisão por 5)."
+
+  - id: mat34-teoria-dos-grupos-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat34-teoria-dos-grupos]
+    statement: "Um grupo em que a operação é comutativa é chamado:"
+    options:
+      - { id: b, text: "grupo de Lie" }
+      - { id: c, text: "grupo simple" }
+      - { id: a, text: "grupo abeliano" }
+      - { id: d, text: "grupo cíclico" }
+    answer: a
+    explanation: "Grupos abelianos honram Niels Abel: a comutatividade é a propriedade que ele estudou primeiro."
+
+  - id: mat34-teoria-dos-grupos-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-grupos]
+    statement: "Em um grupo, o elemento neutro é único."
+    answer: true
+    explanation: "Se dois elementos fossem neutros, cada um seria o outro (e·e′ = e′ e e·e′ = e) — contradição: o neutro é único."
+
+  - id: mat34-teoria-dos-grupos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-dos-grupos]
+    statement: "O inverso de 3 no grupo (Z/7Z, +) é:"
+    options:
+      - { id: d, text: "4" }
+      - { id: b, text: "5" }
+      - { id: a, text: "3" }
+      - { id: c, text: "2" }
+    answer: d
+    explanation: "3 + 4 = 7 ≡ 0 (módulo 7): o neutro. Outros candidatos não zeram: 3+2=5, 3+5=8≡1."
+
+  - id: mat34-teoria-dos-grupos-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-dos-grupos]
+    statement: "A teoria dos grupos nasceu com Galois e Abel do estudo de:"
+    options:
+      - { id: c, text: "geometria das superfícies" }
+      - { id: d, text: "teoria dos números primos" }
+      - { id: a, text: "solvabilidade por radicais das equações polinomiais" }
+      - { id: b, text: "cálculo infinitesimal" }
+    answer: a
+    explanation: "Galois provou que as equações gerais de grau ≥ 5 não resolvem por radicais: o grupo de permutações das raízes é a chave."
+
+  - id: mat34-teoria-dos-aneis-e-corpos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-dos-aneis-e-corpos]
+    statement: "Um anel é um conjunto com duas operações (+ e ×) cujos axiomas imitam os dos:"
+    options:
+      - { id: a, text: "números naturais apenas" }
+      - { id: b, text: "números inteiros" }
+      - { id: d, text: "números complexos apenas" }
+      - { id: c, text: "vetores" }
+    answer: b
+    explanation: "Z é o anel-modelo: adição (grupo abeliano) + multiplicação (associativa, distributiva sobre +)."
+
+  - id: mat34-teoria-dos-aneis-e-corpos-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-aneis-e-corpos]
+    statement: "Todo corpo é um anel, mas nem todo anel é um corpo."
+    answer: true
+    explanation: "Corpo exige inverso multiplicativo para todo elemento não nulo — Z tem adição e multiplicação, mas 2 não tem inverso em Z."
+
+  - id: mat34-teoria-dos-aneis-e-corpos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-dos-aneis-e-corpos]
+    statement: "Em um corpo, todo elemento não nulo possui:"
+    options:
+      - { id: a, text: "inverso multiplicativo" }
+      - { id: d, text: "inverso aditivo apenas" }
+      - { id: b, text: "elemento nilpotente" }
+      - { id: c, text: "raiz quadrada" }
+    answer: a
+    explanation: "É a definição de corpo: além dos axiomas de anel, todo não nulo é invertível (dá para dividir)."
+
+  - id: mat34-teoria-dos-aneis-e-corpos-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-aneis-e-corpos]
+    statement: "Os inteiros Z formam um anel que não é corpo (a maioria dos elementos não tem inverso multiplicativo)."
+    answer: true
+    explanation: "1/2 não é inteiro: só 1 e −1 são invertíveis em Z — anel, não corpo."
+
+  - id: mat34-teoria-dos-aneis-e-corpos-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-dos-aneis-e-corpos]
+    statement: "Entre os conjuntos abaixo, qual é um CORPO?"
+    options:
+      - { id: d, text: "os inteiros Z" }
+      - { id: a, text: "os naturais N" }
+      - { id: c, text: "os números racionais Q" }
+      - { id: b, text: "os inteiros pares" }
+    answer: c
+    explanation: "Q: todo não nulo tem inverso (2 → 1/2). Z falha (1/2 ∉ Z); N nem tem inversos aditivos; pares não têm 1."
+
+  - id: mat34-teoria-dos-aneis-e-corpos-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-aneis-e-corpos]
+    statement: "Em todo anel, a multiplicação é comutativa."
+    answer: false
+    explanation: "Contraexemplo: matrizes 2×2 — AB ≠ BA em geral. Anéis NÃO comutativos existem (e são o caso mais rico)."
+
+  - id: mat34-teoria-dos-aneis-e-corpos-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat34-teoria-dos-aneis-e-corpos]
+    statement: "Os números reais R com + e × formam:"
+    options:
+      - { id: c, text: "um semianel" }
+      - { id: d, text: "um corpo" }
+      - { id: a, text: "apenas um grupo aditivo" }
+      - { id: b, text: "um anel não comutativo" }
+    answer: d
+    explanation: "R é o corpo-modelo da análise: soma, produto, ordem e completude — todo não nulo invertível."
+
+  - id: mat34-teoria-dos-aneis-e-corpos-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-aneis-e-corpos]
+    statement: "Um anel com elemento unidade (1) em que todo elemento não nulo é invertível é um corpo."
+    answer: true
+    explanation: "É a definição de corpo (na definição usual de anel comutativo com unidade; sem comutatividade, teríamos um anel de divisão)."
+
+  - id: mat34-teoria-dos-aneis-e-corpos-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-dos-aneis-e-corpos]
+    statement: "O conjunto das matrizes 2×2 reais com + e × forma:"
+    options:
+      - { id: c, text: "apenas um grupo aditivo" }
+      - { id: d, text: "um grupo multiplicativo" }
+      - { id: b, text: "um anel (não um corpo, pois matrizes singulares não têm inversa)" }
+      - { id: a, text: "um corpo" }
+    answer: b
+    explanation: "Matrizes com determinante zero não invertíveis: anel com unidade, mas não corpo."
+
+  - id: mat34-teoria-dos-aneis-e-corpos-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-dos-aneis-e-corpos]
+    statement: "A característica de um corpo é:"
+    options:
+      - { id: c, text: "o menor n com n·1 = 0 (ou 0, se não existir tal n)" }
+      - { id: a, text: "o número de elementos do corpo" }
+      - { id: d, text: "o posto da matriz de Cartan" }
+      - { id: b, text: "o grau do polinômio mínimo" }
+    answer: c
+    explanation: "Em corpos de característica p (primo), somar 1 p vezes dá 0 (ex.: Z/pZ); em Q, R, C nunca dá: característica 0."
+
+  - id: mat34-teoria-dos-modulos-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-dos-modulos]
+    statement: "Um módulo sobre um anel generaliza o conceito de:"
+    options:
+      - { id: b, text: "espaço vetorial" }
+      - { id: c, text: "grupo cíclico" }
+      - { id: a, text: "corpo ordenado" }
+      - { id: d, text: "anel comutado" }
+    answer: b
+    explanation: "Módulo = \"espaço vetorial\" trocando o corpo por um anel qualquer: escalares podem não ser invertíveis."
+
+  - id: mat34-teoria-dos-modulos-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-modulos]
+    statement: "Todo espaço vetorial é um módulo (sobre um corpo), mas há módulos sobre anéis que não são corpos."
+    answer: true
+    explanation: "Corpo é um anel especial: espaços vetoriais = módulos sobre corpos. Sobre Z, módulos são grupos abelianos."
+
+  - id: mat34-teoria-dos-modulos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-dos-modulos]
+    statement: "A diferença entre espaço vetorial e módulo está em:"
+    options:
+      - { id: d, text: "a existência de base" }
+      - { id: c, text: "a operação de soma" }
+      - { id: a, text: "o número de dimensões" }
+      - { id: b, text: "os escalares vêm de um corpo (vetorial) ou de um anel qualquer (módulo)" }
+    answer: b
+    explanation: "Sem inversos no anel, nem todo módulo tem base: a estrutura é mais \"frouxa\" que a vetorial."
+
+  - id: mat34-teoria-dos-modulos-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-modulos]
+    statement: "Um ideal de um anel é um exemplo de módulo sobre esse anel."
+    answer: true
+    explanation: "Ideal absorve multiplicação por elementos do anel — exatamente o axioma de módulo (com a soma do ideal)."
+
+  - id: mat34-teoria-dos-modulos-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-dos-modulos]
+    statement: "Grupos abelianos são a mesma coisa que módulos sobre:"
+    options:
+      - { id: d, text: "Z (os inteiros)" }
+      - { id: b, text: "qualquer corpo finito" }
+      - { id: a, text: "Q (os racionais)" }
+      - { id: c, text: "R (os reais)" }
+    answer: d
+    explanation: "Escalar inteiro n·g = soma repetida de g: a estrutura de Z captura todo grupo abeliano."
+
+  - id: mat34-teoria-dos-modulos-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat34-teoria-dos-modulos]
+    statement: "Em módulos sobre anéis que não são corpos, submódulos podem não ter complementar."
+    answer: true
+    explanation: "Em Z, o submódulo 2Z não tem complementar: Z não se decompõe como soma direta 2Z ⊕ algo. Estrutura mais rígida que sobre corpos."
+
+  - id: mat34-teoria-dos-modulos-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-dos-modulos]
+    statement: "Os módulos permitem estudar estruturas como:"
+    options:
+      - { id: c, text: "grupos abelianos finitamente gerados (teorema da estrutura)" }
+      - { id: b, text: "somente corps de característica p" }
+      - { id: d, text: "apenas espaços de dimensão finita" }
+      - { id: a, text: "superfícies riemannianas" }
+    answer: c
+    explanation: "O teorema da estrutura de módulos sobre Z classifica TODO grupo abeliano finitamente gerado: soma de cíclicos + cópias de Z."
+
+  - id: mat34-teoria-dos-modulos-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-modulos]
+    statement: "Módulos livres são os que possuem base (como espaços vetoriais)."
+    answer: true
+    explanation: "Livre = tem base: cada elemento = combinação linear única dos elementos da base."
+
+  - id: mat34-teoria-dos-modulos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-dos-modulos]
+    statement: "Nem todo módulo tem base. Os módulos que têm base são chamados:"
+    options:
+      - { id: b, text: "módulos de torsão" }
+      - { id: c, text: "módulos projetivos" }
+      - { id: a, text: "módulos livres" }
+      - { id: d, text: "módulos cíclicos" }
+    answer: a
+    explanation: "Projetivos são os \"quase livres\" (localmente se comportam como livres); só os LIVRES têm base no sentido estrito."
+
+  - id: mat34-teoria-dos-modulos-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-dos-modulos]
+    statement: "Sobre um domínio ideal principal (PID), todo módulo finitamente gerado decompõe-se em:"
+    options:
+      - { id: b, text: "soma direta de módulos cíclicos (teorema da estrutura)" }
+      - { id: a, text: "um único módulo livre" }
+      - { id: d, text: "apenas cópias do próprio anel" }
+      - { id: c, text: "módulos de torsão apenas" }
+    answer: b
+    explanation: "Versão profunda do teorema para Z: estrutura = partes livres + partes cíclicas de torsão."
+
+  - id: mat34-teoria-das-categorias-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-das-categorias]
+    statement: "A teoria das categorias estuda:"
+    options:
+      - { id: c, text: "apenas números reais" }
+      - { id: a, text: "equações diferenciais" }
+      - { id: d, text: "objetos e os morfismos (setas) entre eles, e a composição" }
+      - { id: b, text: "somente grupos finitos" }
+    answer: d
+    explanation: "'A matemática da matemática': o padrão é objeto + morfismo + composição associativa + identidades."
+
+  - id: mat34-teoria-das-categorias-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-das-categorias]
+    statement: "Uma categoria é composta de objetos, morfismos, composição associativa e morfismos identidade."
+    answer: true
+    explanation: "Os quatro ingredientes: cada objeto tem identidade; morfismos compõem de forma associativa."
+
+  - id: mat34-teoria-das-categorias-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-das-categorias]
+    statement: "Um funtor é um mapa entre categorias que:"
+    options:
+      - { id: a, text: "sempre destrói estruturas" }
+      - { id: d, text: "são invertíveis obrigatoriamente" }
+      - { id: c, text: "manda objetos em objetos e morfismos em morfismos, preservando composição e identidades" }
+      - { id: b, text: "liga apenas objetos" }
+    answer: c
+    explanation: "Funtores são as \"máquinas de tradução\" entre universos matemáticos (Grupos → Anéis, por exemplo)."
+
+  - id: mat34-teoria-das-categorias-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-das-categorias]
+    statement: "Funtores preservam identidades e composição de morfismos."
+    answer: true
+    explanation: "F(id) = id e F(g∘f) = F(g)∘F(f): a estrutura de categoria é respeitada na tradução."
+
+  - id: mat34-teoria-das-categorias-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-das-categorias]
+    statement: "Uma transformação natural é um mapa entre:"
+    options:
+      - { id: b, text: "dois objetos de uma mesma categoria" }
+      - { id: d, text: "duas categorias diferentes" }
+      - { id: c, text: "dois funtores com o mesmo domínio e codomínio" }
+      - { id: a, text: "dois morfismos quaisquer" }
+    answer: c
+    explanation: "Natural = independente de escolhas: cada objeto recebe um \"elo\" compatível com todos os morfismos."
+
+  - id: mat34-teoria-das-categorias-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat34-teoria-das-categorias]
+    statement: "A categoria cujos objetos são conjuntos e morfismos são funções é chamada:"
+    options:
+      - { id: d, text: "Grp" }
+      - { id: a, text: "Top" }
+      - { id: b, text: "Set (ou Conj)" }
+      - { id: c, text: "Vect" }
+    answer: b
+    explanation: "Set é a categoria \"casa\": objetos = conjuntos, setas = funções. Grp são grupos, Top espaços topológicos."
+
+  - id: mat34-teoria-das-categorias-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-das-categorias]
+    statement: "Um isomorfismo de categorias é um morfismo (functor) invertível."
+    answer: true
+    explanation: "Isomorfismo = functor com inverso (também functor): as categorias são \"a mesma\" estrutura."
+
+  - id: mat34-teoria-das-categorias-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-das-categorias]
+    statement: "A teoria das categorias é apelidada de \"a matemática da matemática\" porque:"
+    options:
+      - { id: a, text: "estuda apenas a matemática pura" }
+      - { id: b, text: "revela estruturas comuns entre áreas diferentes da matemática" }
+      - { id: d, text: "substitui todas as outras áreas" }
+      - { id: c, text: "foi a primeira teoria matemática" }
+    answer: b
+    explanation: "Produtos, limites e adjunções reaparecem em álgebra, topologia, lógica e computação com o mesmo esqueleto."
+
+  - id: mat34-teoria-das-categorias-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-das-categorias]
+    statement: "Um monomorfismo generaliza o conceito de:"
+    options:
+      - { id: d, text: "função identidade" }
+      - { id: c, text: "função injetora" }
+      - { id: b, text: "função sobrejetora" }
+      - { id: a, text: "função constante" }
+    answer: c
+    explanation: "Mono = \"cancelável à esquerda\": f∘g = f∘h implica g = h — o papel categorial da injetividade."
+
+  - id: mat34-teoria-das-categorias-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat34-teoria-das-categorias]
+    statement: "O lema de Yoneda relaciona cada objeto aos funtores que o representam."
+    answer: true
+    explanation: "'Um objeto é determinado por como outros objetos se mapeiam nele': o lema mais profundo da teoria."
+
+  - id: mat34-teoria-dos-numeros-algebricos-g01
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-numeros-algebricos]
+    statement: "A raiz quadrada de 2 é um número algébrico (raiz de x² − 2 = 0)."
+    answer: true
+    explanation: "Algébrico = raiz de algum polinômio de coeficientes racionais: x² − 2 tem √2 como raiz."
+
+  - id: mat34-teoria-dos-numeros-algebricos-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-dos-numeros-algebricos]
+    statement: "Um número transcendente é aquele que:"
+    options:
+      - { id: d, text: "não pertence aos complexos" }
+      - { id: a, text: "não é raiz de nenhum polinômio com coeficientes racionais" }
+      - { id: b, text: "é sempre negativo" }
+      - { id: c, text: "não pode ser escrito em decimal" }
+    answer: a
+    explanation: "Transcendente \"escapa\" de TODAS as equações polinomiais racionais: π e e são os exemplos famosos."
+
+  - id: mat34-teoria-dos-numeros-algebricos-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-numeros-algebricos]
+    statement: "Os números π e e são transcendentes."
+    answer: true
+    explanation: "π: Lindemann (1882); e: Hermite (1873). Ambos não são raízes de nenhum polinômio com coeficientes racionais."
+
+  - id: mat34-teoria-dos-numeros-algebricos-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-dos-numeros-algebricos]
+    statement: "O conjunto dos números algébricos forma:"
+    options:
+      - { id: c, text: "apenas um grupo aditivo" }
+      - { id: a, text: "um corpo (fechado sob +, −, ×, ÷)" }
+      - { id: b, text: "um anel sem unidade" }
+      - { id: d, text: "um conjunto finito" }
+    answer: a
+    explanation: "Soma, produto e quociente de algébricos são algébricos: os algébricos formam o menor corpo contendo Q."
+
+  - id: mat34-teoria-dos-numeros-algebricos-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat34-teoria-dos-numeros-algebricos]
+    statement: "Todo número racional é algébrico."
+    answer: true
+    explanation: "p/q é raiz de qx − p = 0: polinômio de grau 1 com coeficientes inteiros."
+
+  - id: mat34-teoria-dos-numeros-algebricos-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-dos-numeros-algebricos]
+    statement: "A razão áurea (1+√5)/2 é:"
+    options:
+      - { id: d, text: "um número racional" }
+      - { id: b, text: "um número transcendente" }
+      - { id: c, text: "um número algébrico (raiz de x² − x − 1 = 0)" }
+      - { id: a, text: "um número inteiro" }
+    answer: c
+    explanation: "A razão áurea φ satisfaz φ² = φ + 1: raiz de x² − x − 1 — algébrica de grau 2 (mas irracional)."
+
+  - id: mat34-teoria-dos-numeros-algebricos-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-dos-numeros-algebricos]
+    statement: "A transcendência de π foi provada em 1882 por:"
+    options:
+      - { id: c, text: "Gauss" }
+      - { id: a, text: "Cantor" }
+      - { id: b, text: "Riemann" }
+      - { id: d, text: "Lindemann" }
+    answer: d
+    explanation: "Lindemann fechou a quadratura do círculo: π transcendente ⇒ impossível construir √area com régua e compasso."
+
+  - id: mat34-teoria-dos-numeros-algebricos-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-numeros-algebricos]
+    statement: "A irracionalidade de √2 foi demonstrada por meio de um argumento de contradição atribuído aos pitagóricos."
+    answer: true
+    explanation: "Se √2 = p/q irredutível, então p² = 2q² força p e q ambos pares: contradição — um dos argumentos mais antigos da matemática."
+
+  - id: mat34-teoria-dos-numeros-algebricos-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-dos-numeros-algebricos]
+    statement: "O grau de um número algébrico é:"
+    options:
+      - { id: b, text: "o número de dígitos decimais" }
+      - { id: c, text: "o grau do polinômio nulo" }
+      - { id: d, text: "o grau do menor polinômio irredutível com ele como raiz (e coeficientes racionais)" }
+      - { id: a, text: "sua posição na reta real" }
+    answer: d
+    explanation: "√2 tem grau 2 (x²−2); números racionais têm grau 1; a razão áurea também grau 2."
+
+  - id: mat34-teoria-dos-numeros-algebricos-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-dos-numeros-algebricos]
+    statement: "O corpo Q(√2) é formado por:"
+    options:
+      - { id: d, text: "todos os reais" }
+      - { id: c, text: "apenas os racionais" }
+      - { id: b, text: "todos os números da forma √n" }
+      - { id: a, text: "números da forma a + b√2, com a e b racionais" }
+    answer: a
+    explanation: "Extensão de grau 2 sobre Q: cada elemento = combinação racional de 1 e √2 (fechada sob as operações)."
+
+  - id: mat34-teoria-da-medida-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat34-teoria-da-medida]
+    statement: "Qual é a medida de Lebesgue (comprimento) do intervalo [0, 3]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "A medida de Lebesgue generaliza o comprimento: [0,3] mede 3 − 0 = 3."
+
+  - id: mat34-teoria-da-medida-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat34-teoria-da-medida]
+    statement: "Qual é a medida de Lebesgue de um único ponto, como {2}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Pontos não têm comprimento: medida zero (e por isso a probabilidade de acertar um ponto exato é 0)."
+
+  - id: mat34-teoria-da-medida-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-da-medida]
+    statement: "A medida de Lebesgue generaliza noções de:"
+    options:
+      - { id: c, text: "apenas área de polígonos" }
+      - { id: b, text: "somente volume de esferas" }
+      - { id: a, text: "apenas comprimento de retas" }
+      - { id: d, text: "comprimento, área e volume em espaços mais gerais" }
+    answer: d
+    explanation: "Em Rⁿ mede comprimento (n=1), área (n=2), volume (n=3) — e muito mais (medida de conjuntos \"estranhos\")."
+
+  - id: mat34-teoria-da-medida-g04
+    type: true_false
+    difficulty: hard
+    skills: [mat34-teoria-da-medida]
+    statement: "A medida de Lebesgue é σ-aditiva (soma infinita enumerável é permitida)."
+    answer: true
+    explanation: "Medida de união contável de conjuntos disjuntos = soma das medidas: a propriedade que a torna \"boa\" para integrais."
+
+  - id: mat34-teoria-da-medida-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-da-medida]
+    statement: "A integral de Lebesgue é mais geral que a de Riemann porque trata bem:"
+    options:
+      - { id: b, text: "somente funções limitadas" }
+      - { id: c, text: "funções polinomiais" }
+      - { id: d, text: "mais funções (como a de Dirichlet) e possui teoremas de convergência melhores" }
+      - { id: a, text: "apenas funções contínuas" }
+    answer: d
+    explanation: "A função indicadora dos racionais é Lebesgue-integrável (integral 0) mas NÃO Riemann-integrável."
+
+  - id: mat34-teoria-da-medida-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat34-teoria-da-medida]
+    statement: "Um conjunto de medida zero pode ser denso na reta (como os racionais em R)."
+    answer: true
+    explanation: "Q é infinito e denso, mas enumerável — e todo conjunto enumerável tem medida zero."
+
+  - id: mat34-teoria-da-medida-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-da-medida]
+    statement: "O conjunto de Cantor tem medida:"
+    options:
+      - { id: a, text: "1/2" }
+      - { id: d, text: "1" }
+      - { id: b, text: "zero (embora seja incontável)" }
+      - { id: c, text: "infinita" }
+    answer: b
+    explanation: "Removendo-se sempre o terço central, a \"sobra\" tem medida 0 mas ainda tem tantos pontos quanto [0,1] — um paradoxo delicioso."
+
+  - id: mat34-teoria-da-medida-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-da-medida]
+    statement: "Conjuntos mensuráveis permitem definir \"tamanho\" de forma consistente com a adição enumerável."
+    answer: true
+    explanation: "A σ-álgebra dos mensuráveis é o domínio onde a medida é bem-comportada; o conjunto de Vitali (fora dela) mostra que nem todo subconjunto é mensurável."
+
+  - id: mat34-teoria-da-medida-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-da-medida]
+    statement: "A teoria da medida é a base moderna da:"
+    options:
+      - { id: c, text: "probabilidade (axiomas de Kolmogorov)" }
+      - { id: a, text: "teoria dos grupos" }
+      - { id: b, text: "geometria euclidiana" }
+      - { id: d, text: "lógica proposicional" }
+    answer: c
+    explanation: "Probabilidade = medida de massa total 1: eventos mensuráveis, adição enumerável, continuidade."
+
+  - id: mat34-teoria-da-medida-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat34-teoria-da-medida]
+    statement: "Qual é a medida de Lebesgue do intervalo [−2, 5]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Comprimento = 5 − (−2) = 7."
+
+  - id: mat34-teoria-ergodica-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-ergodica]
+    statement: "A teoria ergódica estuda:"
+    options:
+      - { id: a, text: "o comportamento estatístico de longo prazo de sistemas dinâmicos" }
+      - { id: d, text: "apenas sequências finitas" }
+      - { id: b, text: "equações algébricas lineares" }
+      - { id: c, text: "geometria de poliedros" }
+    answer: a
+    explanation: "'Ergon' (trabalho) + 'hodos' (caminho): o que a trajetória longuíssima revela sobre a média do sistema."
+
+  - id: mat34-teoria-ergodica-g02
+    type: true_false
+    difficulty: hard
+    skills: [mat34-teoria-ergodica]
+    statement: "Em um sistema ergódico, as médias temporais igualam as médias espaciais (teorema de Birkhoff)."
+    answer: true
+    explanation: "Observar UMA trajetória por tempo infinito = percorrer todo o espaço: a média no tempo converge para a média no espaço."
+
+  - id: mat34-teoria-ergodica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-ergodica]
+    statement: "Um sistema dinâmico é ergódico quando, intuitivamente:"
+    options:
+      - { id: b, text: "o sistema tem pontos fixos" }
+      - { id: c, text: "a dinâmica é linear" }
+      - { id: d, text: "todas as trajetórias são periódicas" }
+      - { id: a, text: "as trajetórias típicas visitam o espaço inteiro com a frequência prevista pela medida" }
+    answer: a
+    explanation: "Sem subconjuntos invariantes de medida positiva além do todo: o sistema \"mistura\" tudo em um só bloco."
+
+  - id: mat34-teoria-ergodica-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-ergodica]
+    statement: "A teoria ergódica conecta sistemas dinâmicos à teoria da probabilidade."
+    answer: true
+    explanation: "Medida invariante + média temporal = ponte entre dinâmica e estatística (ergodicidade é a \"lei dos grandes números\" do dinamismo)."
+
+  - id: mat34-teoria-ergodica-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-ergodica]
+    statement: "Gases de esferas rígidas e billards caóticos são exemplos clássicos estudados na:"
+    options:
+      - { id: b, text: "análise complexa" }
+      - { id: a, text: "teoria ergódica" }
+      - { id: d, text: "teoria dos grupos" }
+      - { id: c, text: "topologia algébrica" }
+    answer: a
+    explanation: "Sinai e Bunimovich provaram ergodicidade em billares: partículas batendo \"espalham\" pelo recipiente."
+
+  - id: mat34-teoria-ergodica-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-ergodica]
+    statement: "O teorema ergódico de Birkhoff generaliza, para sistemas dinâmicos, a ideia de:"
+    options:
+      - { id: b, text: "regra da cadeia" }
+      - { id: d, text: "teorema do valor médio" }
+      - { id: c, text: "teorema de Taylor" }
+      - { id: a, text: "lei dos grandes números (média temporal converge para a espacial)" }
+    answer: a
+    explanation: "Médias temporais de funções integráveis convergem (quase sempre) para a média espacial do sistema."
+
+  - id: mat34-teoria-ergodica-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat34-teoria-ergodica]
+    statement: "Mistura (mixing) é uma propriedade mais forte que ergodicidade."
+    answer: true
+    explanation: "Mixing ⇒ ergodicidade, mas não vice-versa: misturar exige que sub-regiões se \"embaralhem\" uniformemente, não só visitem tudo."
+
+  - id: mat34-teoria-ergodica-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-ergodica]
+    statement: "Uma medida invariante para uma dinâmica é aquela que é:"
+    options:
+      - { id: c, text: "preservada pela evolução do sistema" }
+      - { id: a, text: "proporcional ao tempo" }
+      - { id: b, text: "unicamente o ponto fixo" }
+      - { id: d, text: "sempre finita" }
+    answer: c
+    explanation: "μ(A) = μ(T⁻¹A): a \"fotografia\" do espaço não muda quando o sistema evolui."
+
+  - id: mat34-teoria-ergodica-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-ergodica]
+    statement: "Um sistema pode ter medidas invariantes sem ser ergódico."
+    answer: true
+    explanation: "Sim: sistemas integráveis (planetário, por exemplo) têm muitas medidas invariantes — cada órbita vive num toro próprio."
+
+  - id: mat34-teoria-ergodica-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-teoria-ergodica]
+    statement: "Shannon usou ideias ergódicas para estabelecer o teorema da codificação de fontes para:"
+    options:
+      - { id: b, text: "canais com ruído apenas" }
+      - { id: c, text: "fontes estacionárias ergódicas" }
+      - { id: d, text: "fontes determinísticas apenas" }
+      - { id: a, text: "sinais periódicos" }
+    answer: c
+    explanation: "Para fontes estacionárias ergódicas, a taxa ótima de compressão = entropia: a frequência empírica converge para a estatística da fonte."
+
+  - id: mat34-teoria-dos-jogos-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat34-teoria-dos-jogos]
+    statement: "Num jogo de soma zero, se o payoff do jogador A é +5, qual é o payoff do jogador B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -5
+    explanation: "Soma zero: o ganho de um é exatamente a perda do outro (+5 e −5 somam 0)."
+
+  - id: mat34-teoria-dos-jogos-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-dos-jogos]
+    statement: "Um equilíbrio de Nash é um perfil de estratégias em que:"
+    options:
+      - { id: d, text: "os payoffs são todos iguais" }
+      - { id: a, text: "nenhum jogador joga" }
+      - { id: b, text: "nenhum jogador se beneficia mudando sozinho a sua estratégia" }
+      - { id: c, text: "todos os jogadores ganham o máximo" }
+    answer: b
+    explanation: "Estabilidade estratégica: dado o que o outro faz, desviar sozinho só piora."
+
+  - id: mat34-teoria-dos-jogos-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-jogos]
+    statement: "O dilema do prisioneiro mostra que decisões individuais racionais podem levar a um resultado coletivo pior."
+    answer: true
+    explanation: "Cada condenado confessa (estratégia dominante), mas ambos acabam confessando com pena maior — enquanto o silêncio mútuo seria melhor para a dupla."
+
+  - id: mat34-teoria-dos-jogos-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat34-teoria-dos-jogos]
+    statement: "Num jogo de soma zero, o ganho de um jogador é igual a:"
+    options:
+      - { id: a, text: "ganho do outro também" }
+      - { id: b, text: "metade do jogo" }
+      - { id: d, text: "zero sempre para ambos" }
+      - { id: c, text: "perda do outro jogador" }
+    answer: c
+    explanation: "Interesse puramente antagônico: o \"bolo\" é fixo — quanto um tira, o outro perde."
+
+  - id: mat34-teoria-dos-jogos-g05
+    type: true_false
+    difficulty: hard
+    skills: [mat34-teoria-dos-jogos]
+    statement: "Todo jogo finito de soma zero para dois jogadores tem valor (teorema minimax, de von Neumann)."
+    answer: true
+    explanation: "1928: existe estratégia ótima e um valor V tal que A garante ao menos V e B garante no máximo V."
+
+  - id: mat34-teoria-dos-jogos-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat34-teoria-dos-jogos]
+    statement: "O teorema minimax (base da teoria dos jogos) é de:"
+    options:
+      - { id: a, text: "Pareto" }
+      - { id: d, text: "von Neumann" }
+      - { id: c, text: "Nash apenas" }
+      - { id: b, text: "Babbage" }
+    answer: d
+    explanation: "Von Neumann (1928) provou o minimax; Nash (1950) generalizou para jogos não cooperativos."
+
+  - id: mat34-teoria-dos-jogos-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-dos-jogos]
+    statement: "No dilema do prisioneiro, a estratégia dominante de cada jogador é:"
+    options:
+      - { id: c, text: "confessar apenas se o outro confessar" }
+      - { id: a, text: "confessar (trair o parceiro)" }
+      - { id: b, text: "manter silêncio sempre" }
+      - { id: d, text: "alternar estratégias" }
+    answer: a
+    explanation: "Confessar é melhor SEJA O QUE O OUTRO FIZER: por isso ambos confessam — e ambos perdem em relação ao silêncio mútuo."
+
+  - id: mat34-teoria-dos-jogos-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat34-teoria-dos-jogos]
+    statement: "Em jogos repetidos (infinitos), estratégias de cooperação como \"olho por olho\" podem emergir."
+    answer: true
+    explanation: "Tit-for-tat de Axelrod: reciprocidade sustentada pela sombra do futuro transforma o dilema em cooperação estável."
+
+  - id: mat34-teoria-dos-jogos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-teoria-dos-jogos]
+    statement: "A teoria dos jogos foi fundada como campo pelo livro \"Theory of Games and Economic Behavior\" (1944) de von Neumann e:"
+    options:
+      - { id: d, text: "Oskar Morgenstern" }
+      - { id: c, text: "John Nash" }
+      - { id: a, text: "Warren Buffett" }
+      - { id: b, text: "Claude Shannon" }
+    answer: d
+    explanation: "Morgenstern (economista) e von Neumann criaram o campo juntos; Nash veio depois com os equilíbrios."
+
+  - id: mat34-teoria-dos-jogos-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat34-teoria-dos-jogos]
+    statement: "Qual é o valor de um jogo simétrico de soma zero para dois jogadores? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Simetria + soma zero: o valor V satisfaz V = −V, logo V = 0 (jogo \"justo\" por simetria)."
+
+  - id: mat34-matematica-financeira-estocastica-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-matematica-financeira-estocastica]
+    statement: "O movimento browniano geométrico é o modelo padrão para:"
+    options:
+      - { id: a, text: "preços de ações no tempo" }
+      - { id: b, text: "taxas de juros fixas" }
+      - { id: d, text: "inflação medida" }
+      - { id: c, text: "câmbio garantido" }
+    answer: a
+    explanation: "S(t) = S(0)·exp((μ − σ²/2)t + σW(t)): log-retornos normais — base do Black-Scholes."
+
+  - id: mat34-matematica-financeira-estocastica-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat34-matematica-financeira-estocastica]
+    statement: "No modelo de Black-Scholes, a volatilidade mede a dispersão (risco) dos retornos do ativo."
+    answer: true
+    explanation: "σ = tamanho típico das oscilações: mais volátil, mais cara a opção (mais incerteza para precificar)."
+
+  - id: mat34-matematica-financeira-estocastica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-matematica-financeira-estocastica]
+    statement: "A equação de Black-Scholes fornece o preço teórico de:"
+    options:
+      - { id: b, text: "ações preferenciais" }
+      - { id: a, text: "opções europeias sobre ativos" }
+      - { id: d, text: "qualquer ativo de qualquer tipo" }
+      - { id: c, text: "títulos públicos" }
+    answer: a
+    explanation: "1973: EDP para o valor justo da opção de compra/venda europeia (com premissas fortes)."
+
+  - id: mat34-matematica-financeira-estocastica-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat34-matematica-financeira-estocastica]
+    statement: "A finança estocástica modela preços de ativos como processos aleatórios (estocásticos)."
+    answer: true
+    explanation: "'Estocástico' = probabilístico: o preço futuro é uma variável aleatória, não um número fixo."
+
+  - id: mat34-matematica-financeira-estocastica-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-matematica-financeira-estocastica]
+    statement: "Uma opção financeira dá ao titular:"
+    options:
+      - { id: c, text: "propriedade imediata do ativo" }
+      - { id: b, text: "a obrigação de comprar o ativo" }
+      - { id: a, text: "o direito (não a obrigação) de comprar ou vender um ativo a um preço combinado" }
+      - { id: d, text: "garantia de lucro" }
+    answer: a
+    explanation: "Direito, não dever: se não valer a pena, o titular simplesmente não exerce (perdendo só o prêmio)."
+
+  - id: mat34-matematica-financeira-estocastica-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat34-matematica-financeira-estocastica]
+    statement: "Uma opção de COMPRA (call) dá direito a:"
+    options:
+      - { id: c, text: "comprar o ativo subjacente a um preço fixo" }
+      - { id: b, text: "vender o ativo a um preço fixo" }
+      - { id: a, text: "receber dividendos" }
+      - { id: d, text: "comprar qualquer ativo do mercado" }
+    answer: c
+    explanation: "Call é a opção de COMPRAR; put é a opção de VENDER (proteção contra queda)."
+
+  - id: mat34-matematica-financeira-estocastica-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat34-matematica-financeira-estocastica]
+    statement: "A probabilidade risco-neutra é uma ferramenta matemática de precificação, não a probabilidade real de mercado."
+    answer: true
+    explanation: "Sob a medida risco-neutra, todo ativo rende a taxa livre de risco: é o \"mundo precificado\" de Black-Scholes."
+
+  - id: mat34-matematica-financeira-estocastica-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-matematica-financeira-estocastica]
+    statement: "O movimento browniano (processo de Wiener) tem incrementos:"
+    options:
+      - { id: b, text: "independentes, estacionários e normais" }
+      - { id: a, text: "sempre positivos" }
+      - { id: c, text: "determinísticos" }
+      - { id: d, text: "uniformes" }
+    answer: b
+    explanation: "W(t) é a base do cálculo estocástico: passos independentes gaussianos de variância proporcional ao tempo."
+
+  - id: mat34-matematica-financeira-estocastica-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat34-matematica-financeira-estocastica]
+    statement: "O lema de Itô é o análogo estocástico de:"
+    options:
+      - { id: a, text: "regra da soma" }
+      - { id: d, text: "regra de três" }
+      - { id: c, text: "teorema do valor médio" }
+      - { id: b, text: "regra da cadeia (cálculo diferencial comum)" }
+    answer: b
+    explanation: "O termo extra ½σ²S²·(∂²V/∂S²) corrige a regra da cadeia para o ruído browniano."
+
+  - id: mat34-matematica-financeira-estocastica-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat34-matematica-financeira-estocastica]
+    statement: "O modelo Black-Scholes-Merton (1973) revolucionou a precificação de opções e de derivativos."
+    answer: true
+    explanation: "Merton completou a teoria (hedging dinâmico); o prêmio Nobel de 1997 foi para Merton e Scholes (Black já falecera)."
+
+  - id: mat34-matematica-da-informacao-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat34-matematica-da-informacao]
+    statement: "Em ASCII, cada caractere ocupa 8 bits. Quantos bits ocupa uma palavra de 5 caracteres? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 40
+    explanation: "5 × 8 = 40 bits (cada caractere é uma sequência fixa de 8 bits)."
+
+  - id: mat34-matematica-da-informacao-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat34-matematica-da-informacao]
+    statement: "Qual é a entropia de uma moeda honesta (dois resultados equiprováveis), em bits? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "H = −(1/2)log₂(1/2) × 2 = 1 bit: a incerteza média de UM resultado binário equiprovável."
+
+  - id: mat34-matematica-da-informacao-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat34-matematica-da-informacao]
+    statement: "O bit é a unidade de informação associada à:"
+    options:
+      - { id: c, text: "quantidade de caracteres" }
+      - { id: a, text: "medida de comprimento de texto" }
+      - { id: b, text: "resposta de uma pergunta com duas opções equiprováveis" }
+      - { id: d, text: "velocidade de transmissão" }
+    answer: b
+    explanation: "1 bit = a incerteza resolvida por \"cara ou coroa\": a menor unidade de informação."
+
+  - id: mat34-matematica-da-informacao-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat34-matematica-da-informacao]
+    statement: "A entropia de Shannon mede a incerteza média de uma fonte de informação."
+    answer: true
+    explanation: "H = −Σ p·log₂ p: quanto maior a incerteza da fonte, mais bits por símbolo."
+
+  - id: mat34-matematica-da-informacao-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-matematica-da-informacao]
+    statement: "A entropia de uma fonte determinística (sem incerteza, ex.: sempre emite \"A\") é:"
+    options:
+      - { id: a, text: "infinita" }
+      - { id: c, text: "1" }
+      - { id: b, text: "negativa" }
+      - { id: d, text: "zero" }
+    answer: d
+    explanation: "p = 1 ⇒ −1·log₂1 = 0: sem surpresa não há informação (log₂ 1 = 0)."
+
+  - id: mat34-matematica-da-informacao-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat34-matematica-da-informacao]
+    statement: "Pelo teorema da codificação de fontes, não se pode comprimir uma fonte além da sua entropia."
+    answer: true
+    explanation: "H é o \"piso\" teórico: compressões além de H bits/símbolo são impossíveis (perderiam informação)."
+
+  - id: mat34-matematica-da-informacao-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat34-matematica-da-informacao]
+    statement: "O artigo \"A Mathematical Theory of Communication\" (1948), que fundou a teoria da informação, é de:"
+    options:
+      - { id: c, text: "Norbert Wiener" }
+      - { id: b, text: "John von Neumann" }
+      - { id: a, text: "Alan Turing" }
+      - { id: d, text: "Claude Shannon" }
+    answer: d
+    explanation: "Shannon criou bit, entropia e capacidade de canal — a pedra fundamental das comunicações digitais."
+
+  - id: mat34-matematica-da-informacao-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat34-matematica-da-informacao]
+    statement: "Quantas mensagens distintas podem ser codificadas com 3 bits? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "2³ = 8 (cada bit duplica as possibilidades: 000 até 111)."
+
+  - id: mat34-matematica-da-informacao-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat34-matematica-da-informacao]
+    statement: "A entropia binária H(p) = −p·log₂p − (1−p)·log₂(1−p) é máxima quando:"
+    options:
+      - { id: c, text: "p = 1/4" }
+      - { id: d, text: "p = 1/2 (máxima incerteza)" }
+      - { id: a, text: "p = 0" }
+      - { id: b, text: "p = 1" }
+    answer: d
+    explanation: "Moeda honesta = imprevisível = 1 bit; moeda viciada (p=0 ou 1) = previsível = 0 bits."
+
+  - id: mat34-matematica-da-informacao-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat34-matematica-da-informacao]
+    statement: "A redundância natural das línguas (como o português) permite detectar e corrigir erros de transmissão."
+    answer: true
+    explanation: "Sequências de letras raramente fazem sentido fora do padrão: a redundância do idioma permite reconstruir mensagens corrompidas."

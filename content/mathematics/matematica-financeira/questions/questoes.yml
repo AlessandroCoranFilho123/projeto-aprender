@@ -1,0 +1,1436 @@
+questions:
+  - id: mat17-sistema-monetario-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat17-sistema-monetario]
+    statement: "Quantos centavos há em 5 reais? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 500
+    explanation: "1 real = 100 centavos: 5 × 100 = 500 centavos."
+
+  - id: mat17-sistema-monetario-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat17-sistema-monetario]
+    statement: "Moeda de \"curso legal\" é aquela que:"
+    options:
+      - { id: d, text: "circula apenas em máquinas automáticas" }
+      - { id: a, text: "só vale em bancos" }
+      - { id: c, text: "tem valor coletável entre colecionadores" }
+      - { id: b, text: "deve ser aceita como pagamento de dívidas e tributos em todo o território" }
+    answer: b
+    explanation: "O real é a unidade monetária de curso legal: nenhum credor é obrigado a recusá-lo."
+
+  - id: mat17-sistema-monetario-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat17-sistema-monetario]
+    statement: "Quantos centavos correspondem a 1 real e 35 centavos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 135
+    explanation: "1 real = 100 centavos; mais 35: total 135 centavos."
+
+  - id: mat17-sistema-monetario-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat17-sistema-monetario]
+    statement: "100 centavos equivalem a 1 real."
+    answer: true
+    explanation: "A relação oficial: 1 real = 100 centavos (o centavo é a centésima parte)."
+
+  - id: mat17-sistema-monetario-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat17-sistema-monetario]
+    statement: "Quanto vale 3/4 de 200 reais? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 150
+    explanation: "200 × 3/4 = 600/4 = 150 reais."
+
+  - id: mat17-sistema-monetario-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat17-sistema-monetario]
+    statement: "O valor \"12,50 reais\" é o mesmo que:"
+    options:
+      - { id: a, text: "12 reais e 50 centavos" }
+      - { id: c, text: "125 reais" }
+      - { id: d, text: "12 reais e 5 centavos" }
+      - { id: b, text: "1 real e 25 centavos" }
+    answer: a
+    explanation: "A vírgula separa reais de centavos: 2 decimais = 50 centavos."
+
+  - id: mat17-sistema-monetario-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat17-sistema-monetario]
+    statement: "Quantos centavos há em 12 reais e 8 centavos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1208
+    explanation: "12 × 100 + 8 = 1.208 centavos."
+
+  - id: mat17-sistema-monetario-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat17-sistema-monetario]
+    statement: "Duas notas de 50 reais somam 100 reais."
+    answer: true
+    explanation: "50 + 50 = 100: a soma de valores nominais é aritmética simples."
+
+  - id: mat17-sistema-monetario-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat17-sistema-monetario]
+    statement: "A unidade monetária do Brasil é:"
+    options:
+      - { id: c, text: "o dólar" }
+      - { id: a, text: "o centavo" }
+      - { id: d, text: "o real" }
+      - { id: b, text: "o cruzado" }
+    answer: d
+    explanation: "Real (código BRL, símbolo R\\$) desde 1994 (Plano Real); centavo é a subdivisão."
+
+  - id: mat17-sistema-monetario-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat17-sistema-monetario]
+    statement: "Quanto é o dobro de 45 reais? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 90
+    explanation: "45 × 2 = 90: o dobro soma o valor a si mesmo."
+
+  - id: mat17-descontos-e-acrescimos-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat17-descontos-e-acrescimos]
+    statement: "Um produto de 150 reais recebe 20% de desconto. Qual o preço final? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "150 × 80/100 = 120 reais (pagar 80% do preço)."
+
+  - id: mat17-descontos-e-acrescimos-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat17-descontos-e-acrescimos]
+    statement: "Um salário de 250 reais recebe acréscimo de 10%. Qual o novo valor? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 275
+    explanation: "250 × 110/100 = 275 reais."
+
+  - id: mat17-descontos-e-acrescimos-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat17-descontos-e-acrescimos]
+    statement: "Um aumento de 20% seguido de um desconto de 20% retorna ao preço original."
+    answer: false
+    explanation: "De 100 para 120 e depois 120 × 80/100 = 96: sobra 96, não 100 (o segundo percentual incide sobre 120, não sobre 100)."
+
+  - id: mat17-descontos-e-acrescimos-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat17-descontos-e-acrescimos]
+    statement: "Um produto de 200 reais sofre descontos sucessivos de 10% e 20%. Qual o preço final? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 144
+    explanation: "200 → 180 (−10%) → 144 (−20%): 144 reais."
+
+  - id: mat17-descontos-e-acrescimos-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat17-descontos-e-acrescimos]
+    statement: "Um desconto de 25% significa que o comprador paga:"
+    options:
+      - { id: c, text: "o preço em 4 vezes" }
+      - { id: d, text: "75% a mais" }
+      - { id: a, text: "75% do preço original" }
+      - { id: b, text: "25% do preço" }
+    answer: a
+    explanation: "Descontar 25% = pagar os 75% restantes."
+
+  - id: mat17-descontos-e-acrescimos-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat17-descontos-e-acrescimos]
+    statement: "Qual é o valor do desconto de 15% sobre um produto de 80 reais? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "80 × 15/100 = 12 reais de desconto (preço final: 68)."
+
+  - id: mat17-descontos-e-acrescimos-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat17-descontos-e-acrescimos]
+    statement: "Aplicar acréscimo de 5% é o mesmo que multiplicar o preço por 1,05."
+    answer: true
+    explanation: "100% + 5% = 105% = fator 1,05 (e desconto de 5% seria fator 0,95)."
+
+  - id: mat17-descontos-e-acrescimos-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat17-descontos-e-acrescimos]
+    statement: "Um preço saiu de 300 para 360 reais. Qual foi o percentual de acréscimo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "Aumento de 60 sobre base 300: 60/300 = 20%."
+
+  - id: mat17-descontos-e-acrescimos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-descontos-e-acrescimos]
+    statement: "Um preço caiu de 200 para 150 reais. O desconto percentual foi de:"
+    options:
+      - { id: d, text: "20%" }
+      - { id: c, text: "33%" }
+      - { id: b, text: "50%" }
+      - { id: a, text: "25%" }
+    answer: a
+    explanation: "Queda de 50 sobre base 200: 50/200 = 25% (a base é o preço ORIGINAL)."
+
+  - id: mat17-descontos-e-acrescimos-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat17-descontos-e-acrescimos]
+    statement: "Um produto de 100 reais recebe dois descontos sucessivos de 50%. Qual o preço final? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "100 → 50 → 25: dois \"metades\" seguidos dão um quarto (25), não zero."
+
+  - id: mat17-lucro-e-prejuizo-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat17-lucro-e-prejuizo]
+    statement: "Uma mercadoria foi comprada por 80 reais e vendida por 100 reais. Qual foi o lucro? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "Lucro = venda − custo = 100 − 80 = 20 reais."
+
+  - id: mat17-lucro-e-prejuizo-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat17-lucro-e-prejuizo]
+    statement: "Lucro é a diferença entre a receita (vendas) e o custo."
+    answer: true
+    explanation: "Receita − custos = lucro (se negativa, vira prejuízo)."
+
+  - id: mat17-lucro-e-prejuizo-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat17-lucro-e-prejuizo]
+    statement: "Um produto custa 200 reais e é vendido com margem de lucro de 25% sobre o custo. Qual o preço de venda? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 250
+    explanation: "200 × 125/100 = 250 reais (lucro de 50 em cima do custo)."
+
+  - id: mat17-lucro-e-prejuizo-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat17-lucro-e-prejuizo]
+    statement: "Uma mercadoria custa 150 reais e é vendida por 120 reais. Qual foi o prejuízo? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "Custo − venda = 150 − 120 = 30 reais de prejuízo."
+
+  - id: mat17-lucro-e-prejuizo-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat17-lucro-e-prejuizo]
+    statement: "Custo de 120 reais, venda por 150 reais. Qual o percentual de lucro sobre o custo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "Lucro 30 sobre custo 120: 30/120 = 25%."
+
+  - id: mat17-lucro-e-prejuizo-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat17-lucro-e-prejuizo]
+    statement: "Há prejuízo quando:"
+    options:
+      - { id: c, text: "a receita supera o custo" }
+      - { id: a, text: "o lucro é zero" }
+      - { id: d, text: "o custo (ou despesa) supera a receita" }
+      - { id: b, text: "as vendas são altas" }
+    answer: d
+    explanation: "Receita menor que os custos: o resultado é negativo — prejuízo."
+
+  - id: mat17-lucro-e-prejuizo-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat17-lucro-e-prejuizo]
+    statement: "Uma loja teve vendas de 500 reais e custos de 320 reais no mês. Qual o lucro? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 180
+    explanation: "500 − 320 = 180 reais."
+
+  - id: mat17-lucro-e-prejuizo-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat17-lucro-e-prejuizo]
+    statement: "Margem de 30% sobre o preço de venda significa que o lucro equivale a 30% da receita."
+    answer: true
+    explanation: "Sobre a VENDA: lucro = 0,3 × receita. (Sobre o CUSTO, a mesma grana daria percentual maior.)"
+
+  - id: mat17-lucro-e-prejuizo-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat17-lucro-e-prejuizo]
+    statement: "Receita de 400 reais com lucro de 25% da receita. Qual foi o custo? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 300
+    explanation: "Lucro = 100 (25% de 400); custo = 400 − 100 = 300 reais."
+
+  - id: mat17-lucro-e-prejuizo-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-lucro-e-prejuizo]
+    statement: "Lucro de 50% sobre o custo significa vender por:"
+    options:
+      - { id: c, text: "50% do custo" }
+      - { id: a, text: "100% do custo" }
+      - { id: d, text: "150% do custo" }
+      - { id: b, text: "200% do custo" }
+    answer: d
+    explanation: "Custo × 1,5: em cima dos 100% do custo, mais 50% de lucro."
+
+  - id: mat17-juros-simples-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat17-juros-simples]
+    statement: "Um capital de 1.000 reais a 2% ao mês rende juros simples em 5 meses. Qual o valor dos juros? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "J = C·i·n = 1.000 × 2 × 5 / 100 = 100 reais."
+
+  - id: mat17-juros-simples-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat17-juros-simples]
+    statement: "No regime de juros simples, os juros são proporcionais ao tempo."
+    answer: true
+    explanation: "J = C·i·n: dobrar o prazo dobra os juros (rendimento fixo sobre o capital inicial)."
+
+  - id: mat17-juros-simples-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat17-juros-simples]
+    statement: "Capital de 500 reais a 3% ao mês em juros simples por 4 meses. Qual o MONTANTE? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 560
+    explanation: "J = 500 × 3 × 4/100 = 60; M = 500 + 60 = 560 reais."
+
+  - id: mat17-juros-simples-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat17-juros-simples]
+    statement: "Capital de 2.000 reais a 1,5% ao mês em juros simples por 10 meses. Qual o valor dos juros? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 300
+    explanation: "J = 2.000 × 1,5 × 10 / 100 = 300 reais."
+
+  - id: mat17-juros-simples-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat17-juros-simples]
+    statement: "Na fórmula dos juros simples J = C·i·n, a letra \"n\" representa:"
+    options:
+      - { id: d, text: "o número de períodos" }
+      - { id: a, text: "o capital inicial" }
+      - { id: b, text: "a taxa" }
+      - { id: c, text: "o montante" }
+    answer: d
+    explanation: "C = capital, i = taxa por período, n = número de períodos, J = juros."
+
+  - id: mat17-juros-simples-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat17-juros-simples]
+    statement: "Um capital de 800 reais rendeu 96 reais de juros simples em 4 meses. Qual foi a taxa mensal? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "i = J/(C·n) = 96/(800×4) = 96/3.200 = 3% ao mês."
+
+  - id: mat17-juros-simples-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat17-juros-simples]
+    statement: "No regime simples, o valor dos juros é o mesmo em cada período."
+    answer: true
+    explanation: "J fixo por período (C·i): diferente do composto, que cresce sobre o capital acumulado a cada período."
+
+  - id: mat17-juros-simples-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat17-juros-simples]
+    statement: "Capital de 1.000 reais a 1% ao mês em juros simples por 12 meses. Qual o montante? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 1120
+    explanation: "J = 120; M = 1.120 reais."
+
+  - id: mat17-juros-simples-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-juros-simples]
+    statement: "A diferença entre juros simples e compostos é que:"
+    options:
+      - { id: a, text: "no composto não há juros" }
+      - { id: b, text: "no simples o rendimento incide só sobre o capital inicial; no composto, sobre o capital acumulado" }
+      - { id: c, text: "no simples a taxa é maior" }
+      - { id: d, text: "não há diferença prática" }
+    answer: b
+    explanation: "'Juros sobre juros': o composto reinveste o rendimento e acelera o crescimento."
+
+  - id: mat17-juros-simples-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat17-juros-simples]
+    statement: "Capital de 1.500 reais a 2% ao mês em juros simples por 6 meses. Qual o valor dos juros? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 180
+    explanation: "J = 1.500 × 2 × 6/100 = 180 reais."
+
+  - id: mat17-juros-compostos-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat17-juros-compostos]
+    statement: "Capital de 1.000 reais a 10% ao ano em juros compostos por 2 anos. Qual o montante? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 1210
+    explanation: "M = 1.000 × 1,1² = 1.000 × 1,21 = 1.210 reais."
+
+  - id: mat17-juros-compostos-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat17-juros-compostos]
+    statement: "No regime composto, os juros de cada período incorporam-se ao capital e rendem nos períodos seguintes."
+    answer: true
+    explanation: "É o \"juros sobre juros\": a base cresce a cada capitalização."
+
+  - id: mat17-juros-compostos-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat17-juros-compostos]
+    statement: "Capital de 400 reais a 10% ao ano em juros compostos por 2 anos. Qual o montante? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 484
+    explanation: "400 × 1,21 = 484 reais."
+
+  - id: mat17-juros-compostos-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat17-juros-compostos]
+    statement: "Capital de 1.000 reais a 10% ao ano em juros compostos por 3 anos. Qual o montante? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 1331
+    explanation: "1.000 × 1,1³ = 1.000 × 1,331 = 1.331 reais."
+
+  - id: mat17-juros-compostos-g05
+    type: numeric
+    difficulty: hard
+    skills: [mat17-juros-compostos]
+    statement: "Capital de 2.000 reais a 5% ao ano em juros compostos por 2 anos. Qual o montante? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 2205
+    explanation: "2.000 × 1,05² = 2.000 × 1,1025 = 2.205 reais."
+
+  - id: mat17-juros-compostos-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat17-juros-compostos]
+    statement: "Com taxa positiva, juros compostos rendem mais que juros simples no mesmo prazo."
+    answer: true
+    explanation: "(1+i)ⁿ > 1 + i·n para n ≥ 2: o efeito da bola de neve cresce a cada período."
+
+  - id: mat17-juros-compostos-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat17-juros-compostos]
+    statement: "Capital de 800 reais a 10% ao ano em juros compostos por 2 anos. Quanto VALEM os juros (só os juros)? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 168
+    explanation: "M = 800 × 1,21 = 968; juros = 968 − 800 = 168 reais."
+
+  - id: mat17-juros-compostos-g08
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat17-juros-compostos]
+    statement: "Capitalização é:"
+    options:
+      - { id: a, text: "descontar juros de um título" }
+      - { id: b, text: "corrigir moedas" }
+      - { id: c, text: "dividir um valor em parcelas" }
+      - { id: d, text: "o processo de transformar juros em capital (juros sobre juros)" }
+    answer: d
+    explanation: "A cada período o juros \"vira principal\" e passa a render também."
+
+  - id: mat17-juros-compostos-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat17-juros-compostos]
+    statement: "Capital de 5.000 reais a 2% ao mês em juros compostos por 2 meses. Qual o montante? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 5202
+    explanation: "5.000 × 1,02² = 5.000 × 1,0404 = 5.202 reais."
+
+  - id: mat17-juros-compostos-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat17-juros-compostos]
+    statement: "A fórmula do montante em juros compostos é M = C·(1+i)ⁿ."
+    answer: true
+    explanation: "C = capital, i = taxa por período, n = nº de períodos: fator (1+i) elevado a n."
+
+  - id: mat17-capital-taxa-tempo-e-montante-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat17-capital-taxa-tempo-e-montante]
+    statement: "Na fórmula M = C·(1+i)ⁿ, a letra C representa:"
+    options:
+      - { id: d, text: "o montante final" }
+      - { id: b, text: "a taxa" }
+      - { id: c, text: "o capital inicial" }
+      - { id: a, text: "o tempo" }
+    answer: c
+    explanation: "C é o \"bolo de partida\": o valor aplicado/empréstimo no instante zero."
+
+  - id: mat17-capital-taxa-tempo-e-montante-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat17-capital-taxa-tempo-e-montante]
+    statement: "Um capital de 1.000 reais rendeu 1.100 reais em 1 ano. Qual foi a taxa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Rendimento de 100 sobre 1.000: 10% ao ano."
+
+  - id: mat17-capital-taxa-tempo-e-montante-g03
+    type: numeric
+    difficulty: hard
+    skills: [mat17-capital-taxa-tempo-e-montante]
+    statement: "Capital de 100 reais a 10% ao ano (compostos) chega a 121 reais. Em quantos anos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "1,1² = 1,21: em 2 anos (100 × 1,21 = 121)."
+
+  - id: mat17-capital-taxa-tempo-e-montante-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat17-capital-taxa-tempo-e-montante]
+    statement: "Em uma operação financeira, a \"taxa\" é:"
+    options:
+      - { id: b, text: "o prazo do contrato" }
+      - { id: d, text: "o percentual aplicado ao capital em cada período" }
+      - { id: a, text: "o imposto cobrado" }
+      - { id: c, text: "o valor total devolvido" }
+    answer: d
+    explanation: "i (ex.: 2% ao mês): quanto o capital rende/custa por período."
+
+  - id: mat17-capital-taxa-tempo-e-montante-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat17-capital-taxa-tempo-e-montante]
+    statement: "Um capital de 500 reais virou 550 reais em 1 ano. Qual foi a taxa do período? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Rendimento de 50 sobre capital de 500: 50/500 = 10% ao ano."
+
+  - id: mat17-capital-taxa-tempo-e-montante-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat17-capital-taxa-tempo-e-montante]
+    statement: "O montante é a soma do capital com os juros acumulados."
+    answer: true
+    explanation: "M = C + J: o \"total\" que o capital virou ao final."
+
+  - id: mat17-capital-taxa-tempo-e-montante-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat17-capital-taxa-tempo-e-montante]
+    statement: "Um capital de 2.000 reais a 10% ao ano (compostos) por 2 anos rende montante de 2.420 reais."
+    answer: true
+    explanation: "2.000 × 1,1² = 2.000 × 1,21 = 2.420 reais: a afirmação confere."
+
+  - id: mat17-capital-taxa-tempo-e-montante-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat17-capital-taxa-tempo-e-montante]
+    statement: "Capital de 1.000 reais a 2% ao mês (compostos) por 3 meses resulta em montante de aproximadamente:"
+    options:
+      - { id: a, text: "1.082,43 reais" }
+      - { id: d, text: "1.061,21 reais" }
+      - { id: b, text: "1.020,00 reais" }
+      - { id: c, text: "1.060,00 reais" }
+    answer: d
+    explanation: "1.000 × 1,02³ = 1.061,208 ≈ 1.061,21 (arredondado ao centavo)."
+
+  - id: mat17-capital-taxa-tempo-e-montante-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat17-capital-taxa-tempo-e-montante]
+    statement: "Qual o montante após 1 ano de capital de 1.000 reais a 5% ao ano? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 1050
+    explanation: "1.000 × 1,05 = 1.050 reais."
+
+  - id: mat17-capital-taxa-tempo-e-montante-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat17-capital-taxa-tempo-e-montante]
+    statement: "Em um empréstimo, o \"tempo\" da operação é:"
+    options:
+      - { id: a, text: "sempre 12 meses" }
+      - { id: d, text: "a data de nascimento do devedor" }
+      - { id: c, text: "o horário da assinatura" }
+      - { id: b, text: "o período entre a contratação e a quitação" }
+    answer: b
+    explanation: "Do início ao fim do contrato: é o \"n\" que multiplica os períodos de capitalização."
+
+  - id: mat17-taxas-proporcionais-e-equivalentes-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat17-taxas-proporcionais-e-equivalentes]
+    statement: "Qual é a taxa PROPORCIONAL de 10% ao ano para 1 semestre? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Proporcional = dividir: 10% ÷ 2 = 5% ao semestre (sem efeito composto)."
+
+  - id: mat17-taxas-proporcionais-e-equivalentes-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat17-taxas-proporcionais-e-equivalentes]
+    statement: "Taxas equivalentes entre períodos diferentes não são obtidas por simples divisão."
+    answer: true
+    explanation: "Equivalência exige capitalização: (1+i_anual) = (1+i_mensal)¹² — não é 12% ÷ 12."
+
+  - id: mat17-taxas-proporcionais-e-equivalentes-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-taxas-proporcionais-e-equivalentes]
+    statement: "A taxa de 2% ao mês, em taxa PROPORCIONAL, equivale a quanto ao ano?"
+    options:
+      - { id: c, text: "2%" }
+      - { id: d, text: "24%" }
+      - { id: a, text: "12%" }
+      - { id: b, text: "26,8%" }
+    answer: d
+    explanation: "Proporcional: 2% × 12 = 24% (a equivalente, com juros compostos, seria ≈ 26,8%)."
+
+  - id: mat17-taxas-proporcionais-e-equivalentes-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat17-taxas-proporcionais-e-equivalentes]
+    statement: "A taxa mensal EQUIVALENTE a 12% ao ano (juros compostos) é de aproximadamente:"
+    options:
+      - { id: a, text: "12% ao mês" }
+      - { id: c, text: "0,5% ao mês" }
+      - { id: b, text: "1% ao mês" }
+      - { id: d, text: "0,95% ao mês" }
+    answer: d
+    explanation: "(1,12)^(1/12) − 1 ≈ 0,95% ao mês: menos que 1% simples, pois o efeito composto já está embutido no ano."
+
+  - id: mat17-taxas-proporcionais-e-equivalentes-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat17-taxas-proporcionais-e-equivalentes]
+    statement: "Qual é a taxa PROPORCIONAL de 6% ao trimestre para 1 mês? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Trimestre = 3 meses: 6% ÷ 3 = 2% ao mês."
+
+  - id: mat17-taxas-proporcionais-e-equivalentes-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat17-taxas-proporcionais-e-equivalentes]
+    statement: "Para taxas pequenas, a taxa proporcional aproxima bem a taxa equivalente."
+    answer: true
+    explanation: "Taxas pequenas minimizam o efeito composto: proporcional e equivalente \"quase coincidem\" (a diferença cresce com a taxa)."
+
+  - id: mat17-taxas-proporcionais-e-equivalentes-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-taxas-proporcionais-e-equivalentes]
+    statement: "O cálculo de taxa equivalente entre períodos usa a fórmula:"
+    options:
+      - { id: a, text: "soma das taxas" }
+      - { id: d, text: "multiplicação das taxas por 2" }
+      - { id: b, text: "simples divisão da taxa" }
+      - { id: c, text: "(1+i) elevada ao nº de períodos" }
+    answer: c
+    explanation: "Equivalência é exponencial: igualam-se montantes, não taxas."
+
+  - id: mat17-taxas-proporcionais-e-equivalentes-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat17-taxas-proporcionais-e-equivalentes]
+    statement: "Em taxa PROPORCIONAL, 3% ao mês equivalem a quanto ao ano? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 36
+    explanation: "3% × 12 = 36% ao ano (proporcional)."
+
+  - id: mat17-taxas-proporcionais-e-equivalentes-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat17-taxas-proporcionais-e-equivalentes]
+    statement: "Uma taxa proporcional de 5% ao mês equivale a 60% ao ano."
+    answer: true
+    explanation: "Proporcional: 5 × 12 = 60% (a equivalente composta seria ≈ 79,6%, maior, pois os juros rendem sobre juros)."
+
+  - id: mat17-taxas-proporcionais-e-equivalentes-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-taxas-proporcionais-e-equivalentes]
+    statement: "Em taxa PROPORCIONAL, 1,5% ao mês equivalem a quanto em 10 meses?"
+    options:
+      - { id: a, text: "16,5%" }
+      - { id: d, text: "1,5%" }
+      - { id: c, text: "15%" }
+      - { id: b, text: "150%" }
+    answer: c
+    explanation: "1,5% × 10 = 15% (proporcional ao prazo)."
+
+  - id: mat17-inflacao-e-poder-de-compra-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat17-inflacao-e-poder-de-compra]
+    statement: "Um produto custa 100 reais e sofreu inflação de 20%. Qual o novo preço? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "100 × 1,20 = 120 reais."
+
+  - id: mat17-inflacao-e-poder-de-compra-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat17-inflacao-e-poder-de-compra]
+    statement: "A inflação corrói o poder de compra do dinheiro que fica parado."
+    answer: true
+    explanation: "Preços sobem; a mesma nota compra menos: renda fixa abaixo da inflação perde poder de compra."
+
+  - id: mat17-inflacao-e-poder-de-compra-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat17-inflacao-e-poder-de-compra]
+    statement: "Com inflação de 25%, o mesmo dinheiro compra que porcento do que comprava antes? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 80
+    explanation: "Preço × 1,25: o dinheiro vale 1/1,25 = 80% do anterior."
+
+  - id: mat17-inflacao-e-poder-de-compra-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat17-inflacao-e-poder-de-compra]
+    statement: "Juros nominais de 10% ao ano com inflação de 4% dão juros reais aproximados de:"
+    options:
+      - { id: d, text: "6%" }
+      - { id: c, text: "10%" }
+      - { id: b, text: "4%" }
+      - { id: a, text: "14%" }
+    answer: d
+    explanation: "Aproximação de Fisher: real ≈ nominal − inflação = 6% (exato: 1,10/1,04 − 1 ≈ 5,8%)."
+
+  - id: mat17-inflacao-e-poder-de-compra-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat17-inflacao-e-poder-de-compra]
+    statement: "Um salário de 2.000 reais recebe reajuste de 8%. Qual o novo salário? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 2160
+    explanation: "2.000 × 1,08 = 2.160 reais."
+
+  - id: mat17-inflacao-e-poder-de-compra-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat17-inflacao-e-poder-de-compra]
+    statement: "Se o salário cresce menos que a inflação, o poder de compra do salário cai."
+    answer: true
+    explanation: "Reajuste de 5% com inflação de 9%: na prática, o salário \"encolhe\" 4% em poder de compra."
+
+  - id: mat17-inflacao-e-poder-de-compra-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat17-inflacao-e-poder-de-compra]
+    statement: "Um índice de preços saiu de 100 para 115. Qual foi a inflação do período, em porcento? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "Variação do índice: (115 − 100)/100 = 15%."
+
+  - id: mat17-inflacao-e-poder-de-compra-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-inflacao-e-poder-de-compra]
+    statement: "O IPCA (índice oficial de inflação) mede:"
+    options:
+      - { id: d, text: "a taxa de juros básica" }
+      - { id: c, text: "o câmbio do dólar" }
+      - { id: a, text: "o salário mínimo" }
+      - { id: b, text: "a variação dos preços ao consumidor nas famílias" }
+    answer: b
+    explanation: "IPCA = Índice Nacional de Preço ao Consumidor Amplo: a inflação das famílias, alvo de metas do Banco Central."
+
+  - id: mat17-inflacao-e-poder-de-compra-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat17-inflacao-e-poder-de-compra]
+    statement: "Um produto de 100 reais sofre aumento de 20% e depois desconto de 20%. Qual o preço final? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 96
+    explanation: "100 → 120 → 96: os percentuais incidem sobre bases diferentes (96 ≠ 100)."
+
+  - id: mat17-inflacao-e-poder-de-compra-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat17-inflacao-e-poder-de-compra]
+    statement: "Dinheiro guardado \"debaixo do colchão\" perde valor com a inflação."
+    answer: true
+    explanation: "Sem rendimentos, o montante nominal fica fixo enquanto os preços sobem: poder de compra cai."
+
+  - id: mat17-series-de-pagamentos-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat17-series-de-pagamentos]
+    statement: "Depósitos de 100 reais no fim de cada mês durante 3 meses, sem juros. Qual o total depositado? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 300
+    explanation: "Sem juros, é só somar: 100 + 100 + 100 = 300 reais."
+
+  - id: mat17-series-de-pagamentos-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-series-de-pagamentos]
+    statement: "Uma série de pagamentos é:"
+    options:
+      - { id: c, text: "um pagamento único" }
+      - { id: d, text: "qualquer dívida" }
+      - { id: a, text: "um conjunto de parcelas de valores iguais (ou fixos) em intervalos regulares" }
+      - { id: b, text: "um depósito sem prazo" }
+    answer: a
+    explanation: "Financiamentos, aluguéis e empréstimos usam séries: n parcelas equidistantes."
+
+  - id: mat17-series-de-pagamentos-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat17-series-de-pagamentos]
+    statement: "Uma série de 200 reais por ano durante 2 anos, sem juros. Qual o total? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 400
+    explanation: "200 × 2 = 400 reais (sem capitalização)."
+
+  - id: mat17-series-de-pagamentos-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat17-series-de-pagamentos]
+    statement: "Depósitos de 100 reais no fim de cada período a 10% de juros por 2 períodos. Qual o montante da série? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 210
+    explanation: "FV = 100 × [(1,1² − 1)/0,1] = 100 × 2,1 = 210 reais."
+
+  - id: mat17-series-de-pagamentos-g05
+    type: true_false
+    difficulty: hard
+    skills: [mat17-series-de-pagamentos]
+    statement: "No valor futuro de uma anuidade, o primeiro pagamento rende juros por menos tempo que o último."
+    answer: false
+    explanation: "O contrário: pago no fim do 1º período, o primeiro rende por (n−1) períodos; o último, por 0 — o primeiro rende MAIS."
+
+  - id: mat17-series-de-pagamentos-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat17-series-de-pagamentos]
+    statement: "Qual o valor presente de 121 reais a receber em 2 anos, a taxa de 10%? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "121 / 1,1² = 121/1,21 = 100 reais."
+
+  - id: mat17-series-de-pagamentos-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-series-de-pagamentos]
+    statement: "O valor presente de uma série de pagamentos é:"
+    options:
+      - { id: d, text: "a primeira parcela" }
+      - { id: b, text: "a soma dos valores presentes de cada parcela" }
+      - { id: a, text: "a média das parcelas" }
+      - { id: c, text: "a soma nominal das parcelas" }
+    answer: b
+    explanation: "Cada parcela volta no tempo pela taxa: PV = soma de PMT dividida por (1+i) elevado ao período."
+
+  - id: mat17-series-de-pagamentos-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat17-series-de-pagamentos]
+    statement: "Três parcelas de 150 reais cada, sem juros. Qual o total? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 450
+    explanation: "150 × 3 = 450 reais."
+
+  - id: mat17-series-de-pagamentos-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat17-series-de-pagamentos]
+    statement: "Quanto maior a taxa de desconto, menor o valor presente de um recebimento futuro."
+    answer: true
+    explanation: "Divisor (1+i)ⁿ maior ⇒ presente menor: taxa alta \"penaliza\" mais o dinheiro no tempo."
+
+  - id: mat17-series-de-pagamentos-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat17-series-de-pagamentos]
+    statement: "Depósitos de 50 reais por 4 meses, sem juros. Qual o total? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 200
+    explanation: "50 × 4 = 200 reais (sem capitalização, é só somar quatro vezes)."
+
+  - id: mat17-amortizacao-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat17-amortizacao]
+    statement: "Um financiamento de 12.000 reais será pago em 12 parcelas mensais de amortização constante (SAC). Qual o valor amortizado em cada parcela? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 1000
+    explanation: "SAC: amortização = principal ÷ nº de parcelas = 12.000/12 = 1.000."
+
+  - id: mat17-amortizacao-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-amortizacao]
+    statement: "No sistema SAC, a amortização (parte que devolve o principal) é:"
+    options:
+      - { id: b, text: "constante em todas as parcelas" }
+      - { id: a, text: "crescente" }
+      - { id: c, text: "decrescente" }
+      - { id: d, text: "nula nas primeiras parcelas" }
+    answer: b
+    explanation: "SAC = Sistema de Amortização Constante: o principal cai em degraus fixos."
+
+  - id: mat17-amortizacao-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat17-amortizacao]
+    statement: "No sistema Price, as parcelas totais são constantes do início ao fim."
+    answer: true
+    explanation: "Price (Tabela Price): prestação fixa — mas a composição muda (juros declinam, amortização sobe)."
+
+  - id: mat17-amortizacao-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-amortizacao]
+    statement: "No sistema Price, as primeiras parcelas têm maior participação de:"
+    options:
+      - { id: c, text: "amortização" }
+      - { id: b, text: "impostos" }
+      - { id: d, text: "juros" }
+      - { id: a, text: "seguro" }
+    answer: d
+    explanation: "Saldo devedor no início é grande ⇒ juros altos; depois a amortização assume."
+
+  - id: mat17-amortizacao-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat17-amortizacao]
+    statement: "Financiamento de 6.000 reais amortizado em 10 parcelas iguais pelo SAC. Qual a amortização de cada parcela? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 600
+    explanation: "6.000 ÷ 10 = 600 reais por parcela (mais os juros do mês sobre o saldo)."
+
+  - id: mat17-amortizacao-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat17-amortizacao]
+    statement: "No SAC, as parcelas TOTAIS são decrescentes (amortização fixa + juros sobre saldo que diminui)."
+    answer: true
+    explanation: "Amortização igual + juros cada vez menores = prestação declinante."
+
+  - id: mat17-amortizacao-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat17-amortizacao]
+    statement: "SAC é a sigla de:"
+    options:
+      - { id: b, text: "Sistema Anual de Capitalização" }
+      - { id: c, text: "Sociedade de Amparo ao Consumidor" }
+      - { id: a, text: "Sistema de Amortização Constante" }
+      - { id: d, text: "Sistema de Amortização Crescente" }
+    answer: a
+    explanation: "SAC: amortização constante + juros decrescentes sobre o saldo devedor."
+
+  - id: mat17-amortizacao-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-amortizacao]
+    statement: "O sistema Price também é conhecido como:"
+    options:
+      - { id: d, text: "Tabela Price (Sistema Francês de Amortização)" }
+      - { id: b, text: "Sistema de Juros Simples" }
+      - { id: a, text: "Tabela SAC" }
+      - { id: c, text: "Método Gauss" }
+    answer: d
+    explanation: "Price: parcelas constantes (uso comum em financiamentos de veículos e imóveis)."
+
+  - id: mat17-amortizacao-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat17-amortizacao]
+    statement: "Saldo devedor de 5.000 reais recebe amortização de 500 reais. Qual o novo saldo? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 4500
+    explanation: "5.000 − 500 = 4.500 reais."
+
+  - id: mat17-amortizacao-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat17-amortizacao]
+    statement: "No Price, a parte de juros das parcelas vai diminuindo ao longo do tempo."
+    answer: true
+    explanation: "Juros = taxa × saldo devedor; o saldo cai a cada pagamento ⇒ juros decrescentes."
+
+  - id: mat17-valor-presente-e-valor-futuro-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat17-valor-presente-e-valor-futuro]
+    statement: "Qual o valor presente de 110 reais a receber em 1 ano, a taxa de desconto de 10%? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "110 / 1,1 = 100 reais."
+
+  - id: mat17-valor-presente-e-valor-futuro-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat17-valor-presente-e-valor-futuro]
+    statement: "Dinheiro hoje vale mais que a mesma quantia no futuro (com taxa positiva)."
+    answer: true
+    explanation: "Hoje ele pode ser investido e render: 100 hoje > 100 amanhã (princípio da equivalência financeira)."
+
+  - id: mat17-valor-presente-e-valor-futuro-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat17-valor-presente-e-valor-futuro]
+    statement: "Qual o valor futuro de 100 reais investidos a 10% ao ano por 2 anos? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 121
+    explanation: "100 × 1,1² = 121 reais."
+
+  - id: mat17-valor-presente-e-valor-futuro-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-valor-presente-e-valor-futuro]
+    statement: "Descontar (trazer ao presente) é:"
+    options:
+      - { id: c, text: "aplicar juros simples" }
+      - { id: d, text: "calcular a inflação" }
+      - { id: a, text: "o processo inverso de capitalizar (trazer do futuro para o presente)" }
+      - { id: b, text: "dividir o valor pelo tempo" }
+    answer: a
+    explanation: "Capitalizar vai presente→futuro (×(1+i)); descontar volta futuro→presente (÷(1+i))."
+
+  - id: mat17-valor-presente-e-valor-futuro-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat17-valor-presente-e-valor-futuro]
+    statement: "Qual o valor presente de 121 reais dentro de 2 anos, a taxa de 10%? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "121 / 1,21 = 100 reais."
+
+  - id: mat17-valor-presente-e-valor-futuro-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat17-valor-presente-e-valor-futuro]
+    statement: "Valores trazidos ao presente podem ser somados entre si (são grandezas comparáveis na mesma data)."
+    answer: true
+    explanation: "Valores em datas diferentes só podem ser somados depois de atualizados para uma data comum."
+
+  - id: mat17-valor-presente-e-valor-futuro-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat17-valor-presente-e-valor-futuro]
+    statement: "Qual o valor presente de 200 reais a receber em 1 ano, a taxa de 25%? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 160
+    explanation: "200 / 1,25 = 160 reais."
+
+  - id: mat17-valor-presente-e-valor-futuro-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-valor-presente-e-valor-futuro]
+    statement: "A equivalência financeira entre dois valores depende de:"
+    options:
+      - { id: a, text: "apenas do valor nominal" }
+      - { id: b, text: "da taxa de juros e do período entre eles" }
+      - { id: d, text: "apenas da data" }
+      - { id: c, text: "do tipo de moeda" }
+    answer: b
+    explanation: "100 hoje ≡ 110 em 1 ano SÓ a 10%: mude taxa ou prazo, muda a equivalência."
+
+  - id: mat17-valor-presente-e-valor-futuro-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat17-valor-presente-e-valor-futuro]
+    statement: "Qual o valor futuro de 1.000 reais a 5% ao ano por 1 ano? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 1050
+    explanation: "1.000 × 1,05 = 1.050 reais."
+
+  - id: mat17-valor-presente-e-valor-futuro-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat17-valor-presente-e-valor-futuro]
+    statement: "Trazer um valor futuro para o presente chama-se desconto (ou atualização)."
+    answer: true
+    explanation: "Atualização monetária é o mesmo princípio: corrigir valores pelo tempo (aqui, pela taxa)."
+
+  - id: mat17-fluxo-de-caixa-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat17-fluxo-de-caixa]
+    statement: "Em um mês, entradas de 500 reais e saídas de 300 reais. Qual o saldo líquido? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 200
+    explanation: "500 − 300 = 200 reais (entradas − saídas)."
+
+  - id: mat17-fluxo-de-caixa-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat17-fluxo-de-caixa]
+    statement: "Fluxo de caixa negativo indica que as saídas superaram as entradas no período."
+    answer: true
+    explanation: "Saldo < 0: a empresa \"queimou\" caixa — precisa de reserva ou crédito."
+
+  - id: mat17-fluxo-de-caixa-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat17-fluxo-de-caixa]
+    statement: "Fluxo em 3 meses: +200, −50, +100 reais. Qual o saldo acumulado? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 250
+    explanation: "200 − 50 + 100 = 250 reais."
+
+  - id: mat17-fluxo-de-caixa-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat17-fluxo-de-caixa]
+    statement: "O fluxo de caixa é:"
+    options:
+      - { id: a, text: "o registro das entradas e saídas de dinheiro ao longo do tempo" }
+      - { id: d, text: "o lucro contábil do ano" }
+      - { id: b, text: "a folha de pagamento" }
+      - { id: c, text: "o saldo bancário médio" }
+    answer: a
+    explanation: "Caixa real (entradas/saídas), não competência contábil: o \"termômetro\" da liquidez."
+
+  - id: mat17-fluxo-de-caixa-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat17-fluxo-de-caixa]
+    statement: "Receita mensal de 1.200 reais e custos de 950 reais. Qual o saldo do mês? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 250
+    explanation: "1.200 − 950 = 250 reais."
+
+  - id: mat17-fluxo-de-caixa-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat17-fluxo-de-caixa]
+    statement: "Somar fluxos de meses diferentes exige trazê-los a uma data comum (equivalência financeira)."
+    answer: true
+    explanation: "Dinheiro de março ≠ dinheiro de junho: para agregar, atualiza-se tudo para uma data única."
+
+  - id: mat17-fluxo-de-caixa-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-fluxo-de-caixa]
+    statement: "O ponto de equilíbrio do fluxo de caixa ocorre quando:"
+    options:
+      - { id: d, text: "as entradas dobram as saídas" }
+      - { id: a, text: "as saídas são zero" }
+      - { id: c, text: "as entradas igualam as saídas (resultado líquido zero)" }
+      - { id: b, text: "o caixa fica negativo" }
+    answer: c
+    explanation: "Equilíbrio: receita = custo; abaixo disso, queima de caixa; acima, geração de caixa."
+
+  - id: mat17-fluxo-de-caixa-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat17-fluxo-de-caixa]
+    statement: "Saídas de 800 reais e entradas de 1.150 reais no mês. Qual o resultado? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 350
+    explanation: "1.150 − 800 = 350 reais positivos."
+
+  - id: mat17-fluxo-de-caixa-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat17-fluxo-de-caixa]
+    statement: "Um fluxo de caixa pode ser representado por uma tabela de entradas e saídas por período."
+    answer: true
+    explanation: "Colunas = períodos; linhas = entradas (+), saídas (−) e saldo acumulado."
+
+  - id: mat17-fluxo-de-caixa-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat17-fluxo-de-caixa]
+    statement: "Fluxo em 4 meses: +100, +100, −250, +50 reais. Qual o saldo final? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "100 + 100 − 250 + 50 = 0: o saldo zera (caixa justo)."
+
+  - id: mat17-valor-presente-liquido-vpl-g01
+    type: numeric
+    difficulty: hard
+    skills: [mat17-valor-presente-liquido-vpl]
+    statement: "Investimento de 1.000 reais que devolve 1.210 reais em 1 ano, a taxa de 10%. Qual o VPL? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "1.210/1,1 = 1.100; VPL = 1.100 − 1.000 = 100 reais."
+
+  - id: mat17-valor-presente-liquido-vpl-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-valor-presente-liquido-vpl]
+    statement: "Um VPL positivo indica que o projeto:"
+    options:
+      - { id: c, text: "não pode ser avaliado" }
+      - { id: d, text: "rendera acima da taxa de desconto exigida (é viável)" }
+      - { id: a, text: "rende exatamente a taxa exigida" }
+      - { id: b, text: "dá prejuízo garantido" }
+    answer: d
+    explanation: "Valor acima do \"custo de oportunidade\": o projeto cria riqueza além do mínimo."
+
+  - id: mat17-valor-presente-liquido-vpl-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat17-valor-presente-liquido-vpl]
+    statement: "VPL igual a zero significa que o retorno iguala exatamente a taxa de desconto exigida."
+    answer: true
+    explanation: "NPV = 0: o projeto \"empata\" com o mínimo — é marginalmente aceitável (TIR = taxa)."
+
+  - id: mat17-valor-presente-liquido-vpl-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat17-valor-presente-liquido-vpl]
+    statement: "Investimento de 500 reais que devolve 605 reais em 1 ano, a taxa de 10%. Qual o VPL? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "605/1,1 = 550; VPL = 550 − 500 = 50 reais."
+
+  - id: mat17-valor-presente-liquido-vpl-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-valor-presente-liquido-vpl]
+    statement: "Um VPL negativo significa que o projeto:"
+    options:
+      - { id: c, text: "tem retorno garantido" }
+      - { id: d, text: "dá exatamente lucro zero" }
+      - { id: b, text: "não atinge a taxa de desconto exigida (destrói valor)" }
+      - { id: a, text: "é o melhor possível" }
+    answer: b
+    explanation: "Abaixo do mínimo: rejeitar em favor de alternativas que paguem a taxa exigida."
+
+  - id: mat17-valor-presente-liquido-vpl-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat17-valor-presente-liquido-vpl]
+    statement: "Entre projetos mutuamente exclusivos, prefere-se o de maior VPL."
+    answer: true
+    explanation: "VPL mede riqueza criada em valores absolutos: o maior gana mais (cuidado com portes muito diferentes)."
+
+  - id: mat17-valor-presente-liquido-vpl-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat17-valor-presente-liquido-vpl]
+    statement: "Investimento de 400 reais hoje com retorno de 484 reais em 2 anos, a taxa de 10%. Qual o VPL? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "484/1,21 = 400; VPL = 400 − 400 = 0 (o projeto rende exatamente 10% ao ano)."
+
+  - id: mat17-valor-presente-liquido-vpl-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-valor-presente-liquido-vpl]
+    statement: "A taxa usada para descontar os fluxos no VPL representa:"
+    options:
+      - { id: c, text: "a taxa mínima de atratividade (custo de capital)" }
+      - { id: a, text: "a taxa Selic sempre" }
+      - { id: d, text: "a inflação do ano" }
+      - { id: b, text: "a taxa de juros do cartão" }
+    answer: c
+    explanation: "É o \"piso\" de rentabilidade: abaixo dele, o projeto destrói valor em vez de criar."
+
+  - id: mat17-valor-presente-liquido-vpl-g09
+    type: numeric
+    difficulty: hard
+    skills: [mat17-valor-presente-liquido-vpl]
+    statement: "Investimento de 2.000 reais que devolve 2.662 reais em 2 anos, a taxa de 10%. Qual o VPL? (responda apenas com o número, em reais)"
+    answer:
+      type: exact_integer
+      value: 200
+    explanation: "2.662/1,21 = 2.200; VPL = 2.200 − 2.000 = 200 reais."
+
+  - id: mat17-valor-presente-liquido-vpl-g10
+    type: true_false
+    difficulty: medium
+    skills: [mat17-valor-presente-liquido-vpl]
+    statement: "O VPL leva em conta o valor do dinheiro no tempo (diferente da simples soma dos fluxos)."
+    answer: true
+    explanation: "Cada fluxo é atualizado pela taxa: 100 daqui a 2 anos ≠ 100 hoje — o VPL corrige isso."
+
+  - id: mat17-taxa-interna-de-retorno-tir-g01
+    type: numeric
+    difficulty: hard
+    skills: [mat17-taxa-interna-de-retorno-tir]
+    statement: "Um investimento de 100 reais devolve 121 reais em 2 anos. Qual é a TIR? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "121/100 = 1,21 = 1,1²: a taxa que iguala entrada e saída é 10% ao ano."
+
+  - id: mat17-taxa-interna-de-retorno-tir-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-taxa-interna-de-retorno-tir]
+    statement: "A TIR é a taxa que torna o VPL do projeto:"
+    options:
+      - { id: b, text: "igual a zero" }
+      - { id: c, text: "máximo" }
+      - { id: a, text: "infinito" }
+      - { id: d, text: "negativo" }
+    answer: b
+    explanation: "Definição: i tal que Σ fluxos atualizados = 0 — o \"retorno interno\" do projeto."
+
+  - id: mat17-taxa-interna-de-retorno-tir-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat17-taxa-interna-de-retorno-tir]
+    statement: "Se a TIR supera a taxa mínima de atratividade, o projeto é viável."
+    answer: true
+    explanation: "TIR > taxa exigida ⇒ VPL > 0: o projeto rende acima do piso — vale aplicar."
+
+  - id: mat17-taxa-interna-de-retorno-tir-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat17-taxa-interna-de-retorno-tir]
+    statement: "Um investimento de 100 reais devolve 144 reais em 2 anos. Qual é a TIR? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "144/100 = 1,44 = 1,2²: TIR de 20% ao ano."
+
+  - id: mat17-taxa-interna-de-retorno-tir-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-taxa-interna-de-retorno-tir]
+    statement: "A taxa interna de retorno (TIR) mede:"
+    options:
+      - { id: d, text: "a inflação do período" }
+      - { id: c, text: "o risco total do projeto" }
+      - { id: a, text: "o lucro absoluto do projeto" }
+      - { id: b, text: "a taxa média de retorno do projeto sobre o capital aplicado" }
+    answer: b
+    explanation: "Percentual de rentabilidade interna: compara direto com a taxa mínima de atratividade."
+
+  - id: mat17-taxa-interna-de-retorno-tir-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat17-taxa-interna-de-retorno-tir]
+    statement: "Uma TIR igual a zero significa que o projeto apenas devolve o valor investido, sem lucro."
+    answer: true
+    explanation: "Entrada = saída sem atualização: dinheiro \"parado\" — rende nada (VPL = 0 a taxa zero)."
+
+  - id: mat17-taxa-interna-de-retorno-tir-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat17-taxa-interna-de-retorno-tir]
+    statement: "Um investimento de 200 reais devolve 242 reais em 2 anos. Qual é a TIR? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "242/200 = 1,21 = 1,1²: TIR de 10% ao ano."
+
+  - id: mat17-taxa-interna-de-retorno-tir-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat17-taxa-interna-de-retorno-tir]
+    statement: "O projeto A tem TIR 15% e o B tem TIR 12%; a taxa exigida é 10%. Pela TIR, ambos são:"
+    options:
+      - { id: d, text: "viáveis (TIR acima da taxa mínima)" }
+      - { id: b, text: "impossíveis de comparar" }
+      - { id: a, text: "viáveis apenas A" }
+      - { id: c, text: "inviáveis" }
+    answer: d
+    explanation: "15% > 10% e 12% > 10%: os dois superam o piso (para ESCOLHER entre eles, o VPL é o critério mais seguro)."
+
+  - id: mat17-taxa-interna-de-retorno-tir-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat17-taxa-interna-de-retorno-tir]
+    statement: "Projetos de portes muito diferentes podem ter TIRs enganosas; o VPL é mais confiável para decidir."
+    answer: true
+    explanation: "TIR é percentual: 100% sobre 1 real vale menos que 15% sobre 1 milhão — o VPL (absoluto) resolve o conflito."
+
+  - id: mat17-taxa-interna-de-retorno-tir-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat17-taxa-interna-de-retorno-tir]
+    statement: "Um investimento de 400 reais devolve 484 reais em 2 anos. Qual é a TIR? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "484/400 = 1,21 = 1,1²: TIR de 10% ao ano."
