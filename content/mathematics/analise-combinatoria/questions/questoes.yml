@@ -1,0 +1,1234 @@
+questions:
+  - id: mat20-principio-aditivo-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat20-principio-aditivo]
+    statement: "O princípio aditivo (da soma) aplica-se quando as opções são:"
+    options:
+      - { id: d, text: "impossíveis" }
+      - { id: a, text: "etapas em sequência" }
+      - { id: c, text: "sempre iguais" }
+      - { id: b, text: "casos mutuamente exclusivos (escolhe-se UM deles)" }
+    answer: b
+    explanation: "\"Ou isto ou aquilo\": casos que se excluem somam."
+
+  - id: mat20-principio-aditivo-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat20-principio-aditivo]
+    statement: "Uma jornada pode ser feita por 3 rotas de carro ou 2 de ônibus. De quantas maneiras? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Casos exclusivos: 3 + 2 = 5 caminhos."
+
+  - id: mat20-principio-aditivo-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat20-principio-aditivo]
+    statement: "Escolher UM livro entre 4 de matemática e 5 de física: de quantas maneiras? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "4 + 5 = 9 escolhas (um livro só)."
+
+  - id: mat20-principio-aditivo-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat20-principio-aditivo]
+    statement: "O princípio aditivo exige que os casos sejam disjuntos (sem sobreposição)."
+    answer: true
+    explanation: "Com casos sobrepostos, a interseção seria contada duas vezes."
+
+  - id: mat20-principio-aditivo-g05
+    type: numeric
+    difficulty: easy
+    skills: [mat20-principio-aditivo]
+    statement: "Um lanche vem com 3 opções de sopa OU 4 de salada. De quantas combinações? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Ou... ou...: 3 + 4 = 7 opções."
+
+  - id: mat20-principio-aditivo-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat20-principio-aditivo]
+    statement: "Em contagem, o \"ou\" exclusivo entre casos indica:"
+    options:
+      - { id: a, text: "somar as possibilidades" }
+      - { id: c, text: "multiplicar as possibilidades" }
+      - { id: d, text: "subtrair os casos" }
+      - { id: b, text: "ignorar um caso" }
+    answer: a
+    explanation: "Casos alternativos somam: cada um é uma \"porta\" diferente."
+
+  - id: mat20-principio-aditivo-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat20-principio-aditivo]
+    statement: "Escolher um dígito de 0 a 9 OU uma vogal entre a, e, i, o, u: de quantas maneiras? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "Os grupos não se misturam: 10 + 5 = 15 escolhas."
+
+  - id: mat20-principio-aditivo-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat20-principio-aditivo]
+    statement: "Se os casos se sobrepõem, é preciso subtrair a interseção para não contar duas vezes."
+    answer: true
+    explanation: "A sobreposição seria dupla contagem: entra a inclusão-exclusão."
+
+  - id: mat20-principio-aditivo-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat20-principio-aditivo]
+    statement: "Numa caixa há 5 bolas vermelhas ou 3 azuis. De quantas maneiras retirar uma bola? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Uma bola só: 5 + 3 = 8 possibilidades."
+
+  - id: mat20-principio-aditivo-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat20-principio-aditivo]
+    statement: "O princípio da soma também é chamado de:"
+    options:
+      - { id: c, text: "princípio da inclusão" }
+      - { id: a, text: "princípio multiplicativo" }
+      - { id: d, text: "princípio aditivo" }
+      - { id: b, text: "princípio das gavetas" }
+    answer: d
+    explanation: "Aditivo = soma; multiplicativo = produto; gavetas = Dirichlet."
+
+  - id: mat20-principio-multiplicativo-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat20-principio-multiplicativo]
+    statement: "O princípio multiplicativo aplica-se quando a escolha se divide em:"
+    options:
+      - { id: c, text: "casos sobrepostos" }
+      - { id: d, text: "apenas um passo" }
+      - { id: a, text: "etapas sequenciais e independentes" }
+      - { id: b, text: "casos exclusivos" }
+    answer: a
+    explanation: "\"E depois\": cada etapa abre todas as opções da seguinte."
+
+  - id: mat20-principio-multiplicativo-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat20-principio-multiplicativo]
+    statement: "Uma loja tem 3 tipos de chapéu e 4 de casaco. De quantos trajes (um de cada) se dispõe? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "3 × 4 = 12 trajes: cada chapéu combina com cada casaco."
+
+  - id: mat20-principio-multiplicativo-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat20-principio-multiplicativo]
+    statement: "De A até B há 2 estradas e de B até C há 3. De quantas viagens completas A→B→C dispomos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "2 × 3 = 6 trajetos completos."
+
+  - id: mat20-principio-multiplicativo-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat20-principio-multiplicativo]
+    statement: "Etapas em série multiplicam suas opções; casos alternativos somam."
+    answer: true
+    explanation: "Multiplicativo para \"e\"; aditivo para \"ou\": os dois regimes da contagem."
+
+  - id: mat20-principio-multiplicativo-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat20-principio-multiplicativo]
+    statement: "Quantos cadeados de 4 dígitos existem com repetição permitida (dígitos de 0 a 9)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10000
+    explanation: "10⁴ = 10000: cada posição tem 10 opções livres."
+
+  - id: mat20-principio-multiplicativo-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat20-principio-multiplicativo]
+    statement: "De quantas maneiras se escolhe uma camisa entre 5 e uma calça entre 6? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "5 × 6 = 30 conjuntos."
+
+  - id: mat20-principio-multiplicativo-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat20-principio-multiplicativo]
+    statement: "Em contagem, o \"e\" (exigir tudo em sequência) indica:"
+    options:
+      - { id: d, text: "subtrair" }
+      - { id: c, text: "somar as possibilidades" }
+      - { id: b, text: "dividir" }
+      - { id: a, text: "multiplicar as possibilidades" }
+    answer: a
+    explanation: "Etapas encadeadas multiplicam: cada uma \"multiplica\" as anteriores."
+
+  - id: mat20-principio-multiplicativo-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat20-principio-multiplicativo]
+    statement: "Quantos códigos de 2 dígitos (0 a 9) com repetição existem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "10 × 10 = 100 códigos."
+
+  - id: mat20-principio-multiplicativo-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat20-principio-multiplicativo]
+    statement: "Um menu tem 3 entradas, 4 pratos principais e 2 sobremesas. De quantas refeições completas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "3 × 4 × 2 = 24 combinações em três etapas."
+
+  - id: mat20-principio-multiplicativo-g10
+    type: true_false
+    difficulty: easy
+    skills: [mat20-principio-multiplicativo]
+    statement: "Na multiplicação de contagens, a ordem dos fatores não altera o resultado."
+    answer: true
+    explanation: "Comutatividade: 3 × 4 = 4 × 3 (o produto é o mesmo)."
+
+  - id: mat20-fatorial-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat20-fatorial]
+    statement: "Quanto vale 5!? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "5 × 4 × 3 × 2 × 1 = 120."
+
+  - id: mat20-fatorial-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat20-fatorial]
+    statement: "Quanto vale 6!? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 720
+    explanation: "6 × 5 × 4 × 3 × 2 × 1 = 720 (ou 6 × 5!)."
+
+  - id: mat20-fatorial-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-fatorial]
+    statement: "Por definição, 0! vale:"
+    options:
+      - { id: c, text: "0" }
+      - { id: a, text: "infinito" }
+      - { id: d, text: "1" }
+      - { id: b, text: "indefinido" }
+    answer: d
+    explanation: "Convenção que mantém as fórmulas coerentes: há \"um\" jeito de não escolher nada."
+
+  - id: mat20-fatorial-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat20-fatorial]
+    statement: "Quanto vale 4!? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "4 × 3 × 2 × 1 = 24: quatro posições em cadeia."
+
+  - id: mat20-fatorial-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat20-fatorial]
+    statement: "Para n ≥ 1, vale a recorrência n! = n × (n − 1)!."
+    answer: true
+    explanation: "O fatorial \"desenha\" até 1: puxar o último fator fora."
+
+  - id: mat20-fatorial-g06
+    type: numeric
+    difficulty: easy
+    skills: [mat20-fatorial]
+    statement: "Quanto vale 3!? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "3 × 2 × 1 = 6: três elementos, seis ordens."
+
+  - id: mat20-fatorial-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat20-fatorial]
+    statement: "Quanto vale 1!?"
+    options:
+      - { id: c, text: "0" }
+      - { id: a, text: "2" }
+      - { id: d, text: "1" }
+      - { id: b, text: "indefinido" }
+    answer: d
+    explanation: "Um elemento só: existe exatamente uma ordem (ele mesmo)."
+
+  - id: mat20-fatorial-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat20-fatorial]
+    statement: "O fatorial cresce mais rápido que qualquer exponencial, para n suficientemente grande."
+    answer: true
+    explanation: "n! acumula fatores crescentes: em algum ponto ele \"detona\" além de 2ⁿ."
+
+  - id: mat20-fatorial-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat20-fatorial]
+    statement: "Quanto vale 6!/4!? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "6!/4! = 6 × 5 = 30 (os fatores até 4 cancelam)."
+
+  - id: mat20-fatorial-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat20-fatorial]
+    statement: "Quanto vale 2!? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "2 × 1 = 2: dois elementos, duas ordens possíveis."
+
+  - id: mat20-permutacao-simples-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat20-permutacao-simples]
+    statement: "De quantas maneiras 5 livros distintos podem ser ordenados numa prateleira? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "Permutação de 5 elementos: 5! = 120 ordens."
+
+  - id: mat20-permutacao-simples-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat20-permutacao-simples]
+    statement: "O número de permutações de n elementos distintos é:"
+    options:
+      - { id: d, text: "n!" }
+      - { id: a, text: "n²" }
+      - { id: b, text: "2ⁿ" }
+      - { id: c, text: "n(n+1)/2" }
+    answer: d
+    explanation: "Todas as posições preenchem-se em cadeia: n × (n−1) × ... × 1."
+
+  - id: mat20-permutacao-simples-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat20-permutacao-simples]
+    statement: "Quantos anagramas tem a palavra AMOR (4 letras distintas)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "4 letras distintas: 4! = 24 rearranjos."
+
+  - id: mat20-permutacao-simples-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat20-permutacao-simples]
+    statement: "Em uma permutação, todos os elementos são usados exatamente uma vez."
+    answer: true
+    explanation: "Permutação é reordenação completa: ninguém fica de fora."
+
+  - id: mat20-permutacao-simples-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat20-permutacao-simples]
+    statement: "Quantos anagramas tem a palavra VIDA (4 letras distintas)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "4! = 24 palavras com as mesmas letras."
+
+  - id: mat20-permutacao-simples-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat20-permutacao-simples]
+    statement: "O número de permutações CIRCULARES de n elementos é:"
+    options:
+      - { id: a, text: "n²" }
+      - { id: b, text: "(n − 1)!" }
+      - { id: c, text: "n!" }
+      - { id: d, text: "2ⁿ" }
+    answer: b
+    explanation: "Numa roda, rotações equivalem: fixa-se um e ordenam os demais."
+
+  - id: mat20-permutacao-simples-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat20-permutacao-simples]
+    statement: "De quantas maneiras 5 pessoas podem se sentar ao redor de uma mesa redonda? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "Permutação circular: (5 − 1)! = 24."
+
+  - id: mat20-permutacao-simples-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat20-permutacao-simples]
+    statement: "Na permutação, a ordem dos elementos importa."
+    answer: true
+    explanation: "Ordens diferentes contam como arranjos diferentes."
+
+  - id: mat20-permutacao-simples-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat20-permutacao-simples]
+    statement: "De quantas maneiras 3 livros e 2 CDs podem ocupar 5 posições distintas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "5 objetos distintos em 5 lugares: 5! = 120."
+
+  - id: mat20-permutacao-simples-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-permutacao-simples]
+    statement: "P₇ (permutação de 7 elementos) vale:"
+    options:
+      - { id: a, text: "240" }
+      - { id: b, text: "7" }
+      - { id: c, text: "720" }
+      - { id: d, text: "5040" }
+    answer: d
+    explanation: "7! = 5040: a cadeia 7 × 6 × 5 × 4 × 3 × 2 × 1."
+
+  - id: mat20-permutacao-com-repeticao-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat20-permutacao-com-repeticao]
+    statement: "Quantos anagramas distintos tem a palavra BANANA (6 letras, com A repetido 3 vezes)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "6!/(3!·2!) = 720/12 = 60: as repetições \"colam\" cópias idênticas."
+
+  - id: mat20-permutacao-com-repeticao-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat20-permutacao-com-repeticao]
+    statement: "Quantos anagramas distintos tem a palavra ARARA (5 letras, A três vezes e R duas)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "5!/(3!·2!) = 120/12 = 10: cada grupo de letras repetidas colapsa as ordens."
+
+  - id: mat20-permutacao-com-repeticao-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-permutacao-com-repeticao]
+    statement: "A fórmula da permutação com repetição de n objetos, com grupos de tamanhos n₁, n₂, ..., é:"
+    options:
+      - { id: d, text: "n!" }
+      - { id: b, text: "n!·n₁!" }
+      - { id: c, text: "n!/(n₁!·n₂!·...)" }
+      - { id: a, text: "(n₁+n₂)!" }
+    answer: c
+    explanation: "Divide-se pelo fatorial de cada grupo: cópias idênticas não geram novas ordens."
+
+  - id: mat20-permutacao-com-repeticao-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat20-permutacao-com-repeticao]
+    statement: "O número de anagramas distintos de OBO é 3."
+    answer: true
+    explanation: "3!/2! = 3: OBO, OOB e BOO — apenas três ordens distintas."
+
+  - id: mat20-permutacao-com-repeticao-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat20-permutacao-com-repeticao]
+    statement: "Quantos anagramas distintos tem a palavra OSSO (4 letras, O duas vezes e S duas)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "4!/(2!·2!) = 24/4 = 6: as seis ordens distintas de duas O e duas S."
+
+  - id: mat20-permutacao-com-repeticao-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat20-permutacao-com-repeticao]
+    statement: "Quantos anagramas distintos tem a palavra NINO (4 letras, N duas vezes)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "4!/2! = 12: metade das 24 permutações colapsa pelo N duplo."
+
+  - id: mat20-permutacao-com-repeticao-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-permutacao-com-repeticao]
+    statement: "O número de arranjos distintos das letras de PIPA é:"
+    options:
+      - { id: b, text: "6" }
+      - { id: d, text: "12" }
+      - { id: a, text: "4" }
+      - { id: c, text: "24" }
+    answer: d
+    explanation: "4!/2! = 12: o P duplo divide as 24 permutações ao meio."
+
+  - id: mat20-permutacao-com-repeticao-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat20-permutacao-com-repeticao]
+    statement: "Sem repetições, a fórmula com repetição reduz-se à permutação simples n!."
+    answer: true
+    explanation: "Todos os grupos têm tamanho 1: 1! = 1 e a fórmula vira n!."
+
+  - id: mat20-permutacao-com-repeticao-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat20-permutacao-com-repeticao]
+    statement: "Quantos anagramas distintos tem a palavra AAAA (4 letras todas iguais)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "4!/4! = 1: trocando as letras, nada muda."
+
+  - id: mat20-permutacao-com-repeticao-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat20-permutacao-com-repeticao]
+    statement: "Quantos anagramas distintos tem a palavra MAMA (4 letras, M duas e A duas)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "4!/(2!·2!) = 6: MMAA, MAMA, MAAM, AMMA, AMAM e AAMM."
+
+  - id: mat20-arranjo-simples-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat20-arranjo-simples]
+    statement: "Quanto vale A(5, 2), o número de arranjos de 5 elementos tomados 2 a 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "5 × 4 = 20: ordem importa e não há reposição."
+
+  - id: mat20-arranjo-simples-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-arranjo-simples]
+    statement: "Arranjos diferem de combinações porque nos arranjos:"
+    options:
+      - { id: a, text: "há sempre reposição" }
+      - { id: d, text: "a ordem dos elementos importa" }
+      - { id: b, text: "não há fórmula" }
+      - { id: c, text: "a ordem não importa" }
+    answer: d
+    explanation: "Pódio com ordem (ouro/prata) é arranjo; comissão sem ordem é combinação."
+
+  - id: mat20-arranjo-simples-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat20-arranjo-simples]
+    statement: "Quanto vale A(6, 3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "6 × 5 × 4 = 120: três posições em cadeia."
+
+  - id: mat20-arranjo-simples-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat20-arranjo-simples]
+    statement: "Quanto vale A(4, 4)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "4! = 24: usar todos os elementos é permutação."
+
+  - id: mat20-arranjo-simples-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat20-arranjo-simples]
+    statement: "Para todo n, A(n, n) = n!."
+    answer: true
+    explanation: "Preencher todas as posições sem reposição é a própria permutação."
+
+  - id: mat20-arranjo-simples-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat20-arranjo-simples]
+    statement: "De quantas maneiras 8 atletas podem disputar ouro, prata e bronze? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 336
+    explanation: "A(8,3) = 8 × 7 × 6 = 336: pódios ordenados."
+
+  - id: mat20-arranjo-simples-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-arranjo-simples]
+    statement: "A fórmula dos arranjos simples A(n, p) é:"
+    options:
+      - { id: a, text: "n!·p!" }
+      - { id: d, text: "n!/(p!·(n−p)!)" }
+      - { id: c, text: "n^p" }
+      - { id: b, text: "n!/(n − p)!" }
+    answer: b
+    explanation: "Cancela-se o fatorial \"de menos\": restam p fatores em cadeia."
+
+  - id: mat20-arranjo-simples-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat20-arranjo-simples]
+    statement: "Quanto vale A(7, 2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 42
+    explanation: "7 × 6 = 42: duas vagas ordenadas."
+
+  - id: mat20-arranjo-simples-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat20-arranjo-simples]
+    statement: "Nos arranjos simples, cada elemento pode aparecer no máximo uma vez."
+    answer: true
+    explanation: "Sem reposição: o elemento \"usado\" sai do pool."
+
+  - id: mat20-arranjo-simples-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat20-arranjo-simples]
+    statement: "De quantas formas 10 pessoas podem eleger presidente, vice e secretário? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 720
+    explanation: "A(10,3) = 10 × 9 × 8 = 720 chapas ordenadas."
+
+  - id: mat20-combinacao-simples-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat20-combinacao-simples]
+    statement: "Quanto vale C(7, 3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 35
+    explanation: "(7 × 6 × 5)/(3 × 2 × 1) = 210/6 = 35."
+
+  - id: mat20-combinacao-simples-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-combinacao-simples]
+    statement: "Nas combinações, diferentemente dos arranjos:"
+    options:
+      - { id: c, text: "usa reposição" }
+      - { id: d, text: "a ordem dos elementos não importa" }
+      - { id: a, text: "não existe fórmula" }
+      - { id: b, text: "a ordem importa" }
+    answer: d
+    explanation: "Grupo é grupo: {A, B} e {B, A} são a mesma comissão."
+
+  - id: mat20-combinacao-simples-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat20-combinacao-simples]
+    statement: "Quanto vale C(8, 2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 28
+    explanation: "(8 × 7)/2 = 28: pares sem ordem."
+
+  - id: mat20-combinacao-simples-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat20-combinacao-simples]
+    statement: "Vale a simetria C(n, p) = C(n, n − p)."
+    answer: true
+    explanation: "Escolher quem entra é escolher quem sai: os dois lados medem o mesmo."
+
+  - id: mat20-combinacao-simples-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat20-combinacao-simples]
+    statement: "De quantas maneiras se forma uma comissão de 3 pessoas entre 6? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "C(6,3) = 20 grupos (a ordem dentro da comissão não conta)."
+
+  - id: mat20-combinacao-simples-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-combinacao-simples]
+    statement: "A fórmula das combinações simples C(n, p) é:"
+    options:
+      - { id: a, text: "n!·p!" }
+      - { id: c, text: "n^p/p" }
+      - { id: b, text: "n!/(n − p)!" }
+      - { id: d, text: "n!/(p!·(n − p)!)" }
+    answer: d
+    explanation: "Arranjo dividido por p!: as ordens do MESMO grupo colapsam."
+
+  - id: mat20-combinacao-simples-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat20-combinacao-simples]
+    statement: "Quanto vale C(10, 2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 45
+    explanation: "(10 × 9)/2 = 45 pares."
+
+  - id: mat20-combinacao-simples-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat20-combinacao-simples]
+    statement: "Uma mão de pôquer (5 cartas) é uma combinação: a ordem das cartas não importa."
+    answer: true
+    explanation: "Mesmas cinco cartas em outra ordem: mesma mão."
+
+  - id: mat20-combinacao-simples-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat20-combinacao-simples]
+    statement: "Quanto vale C(5, 5)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Só um grupo usa todos: 1."
+
+  - id: mat20-combinacao-simples-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat20-combinacao-simples]
+    statement: "De quantas maneiras se escolhem 2 capitães entre 9 pessoas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 36
+    explanation: "C(9,2) = 36 duplas (capitães sem ordem entre si)."
+
+  - id: mat20-combinacoes-com-repeticao-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-combinacoes-com-repeticao]
+    statement: "Nas combinações COM repetição:"
+    options:
+      - { id: a, text: "a ordem importa" }
+      - { id: d, text: "só há uma escolha" }
+      - { id: b, text: "nenhum elemento se repete" }
+      - { id: c, text: "o mesmo elemento pode ser escolhido várias vezes" }
+    answer: c
+    explanation: "Pedir \"2 scoops de baunilha\" é permitido: repetição liberada."
+
+  - id: mat20-combinacoes-com-repeticao-g02
+    type: numeric
+    difficulty: hard
+    skills: [mat20-combinacoes-com-repeticao]
+    statement: "De quantas maneiras se escolhem 3 bolas de sorvete entre 10 sabores (pode repetir, sem ordem)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 220
+    explanation: "C(10+3−1, 3) = C(12,3) = 220 combinações com repetição."
+
+  - id: mat20-combinacoes-com-repeticao-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat20-combinacoes-com-repeticao]
+    statement: "De quantas maneiras se escolhem 2 lanches entre 4 tipos (podendo repetir o tipo)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "C(4+2−1, 2) = C(5,2) = 10: estrelas e barras."
+
+  - id: mat20-combinacoes-com-repeticao-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat20-combinacoes-com-repeticao]
+    statement: "O número de escolhas de 2 itens entre 3 tipos (com repetição) é 6."
+    answer: true
+    explanation: "C(3+2−1, 2) = C(4,2) = 6: conferível listando os pares."
+
+  - id: mat20-combinacoes-com-repeticao-g05
+    type: numeric
+    difficulty: hard
+    skills: [mat20-combinacoes-com-repeticao]
+    statement: "De quantas maneiras se compram 5 donuts entre 4 variedades (com repetição)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 56
+    explanation: "C(4+5−1, 5) = C(8,5) = 56: barras e estrelas."
+
+  - id: mat20-combinacoes-com-repeticao-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-combinacoes-com-repeticao]
+    statement: "A fórmula das combinações com repetição de p itens entre n tipos é:"
+    options:
+      - { id: a, text: "C(n, p)" }
+      - { id: d, text: "n^p" }
+      - { id: c, text: "C(n + p − 1, p)" }
+      - { id: b, text: "p^n" }
+    answer: c
+    explanation: "p estrelas (itens) e n − 1 barras (divisórias): o arranjo clássico."
+
+  - id: mat20-combinacoes-com-repeticao-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat20-combinacoes-com-repeticao]
+    statement: "O método das \"estrelas e barras\" conta escolhas com repetição."
+    answer: true
+    explanation: "Estrelas = itens; barras = divisórias entre tipos: bijeção direta."
+
+  - id: mat20-combinacoes-com-repeticao-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat20-combinacoes-com-repeticao]
+    statement: "De quantas maneiras se escolhem 2 frutas entre 5 tipos (com repetição)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "C(5+2−1, 2) = C(6,2) = 15."
+
+  - id: mat20-combinacoes-com-repeticao-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat20-combinacoes-com-repeticao]
+    statement: "No método das estrelas e barras, para escolher p itens entre n tipos usam-se:"
+    options:
+      - { id: d, text: "p estrelas e n − 1 barras" }
+      - { id: c, text: "p barras e n estrelas" }
+      - { id: b, text: "n + p estrelas" }
+      - { id: a, text: "n estrelas e p − 1 barras" }
+    answer: d
+    explanation: "As n−1 divisórias separam as p estrelas nos n \"potes\"."
+
+  - id: mat20-combinacoes-com-repeticao-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat20-combinacoes-com-repeticao]
+    statement: "De quantas maneiras se escolhem 4 itens entre 3 tipos (com repetição)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "C(3+4−1, 4) = C(6,4) = 15."
+
+  - id: mat20-principio-da-inclusao-e-exclusao-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-principio-da-inclusao-e-exclusao]
+    statement: "Para dois conjuntos, |A ∪ B| é dado por:"
+    options:
+      - { id: d, text: "|A| + |B| + |A ∩ B|" }
+      - { id: c, text: "|A| + |B|" }
+      - { id: a, text: "|A| − |B|" }
+      - { id: b, text: "|A| + |B| − |A ∩ B|" }
+    answer: b
+    explanation: "A interseção foi contada duas vezes: subtrai-se uma vez."
+
+  - id: mat20-principio-da-inclusao-e-exclusao-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat20-principio-da-inclusao-e-exclusao]
+    statement: "Numa turma, 30 estudam inglês, 25 estudam espanhol e 10 estudam ambos. Quantos alunos ao todo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 45
+    explanation: "30 + 25 − 10 = 45: os bilíngues contam uma vez."
+
+  - id: mat20-principio-da-inclusao-e-exclusao-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat20-principio-da-inclusao-e-exclusao]
+    statement: "De 100 pessoas, 60 gostam de café, 50 de chá e 20 de ambos. Quantas não gostam de nenhum? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Gostam de pelo menos um: 60 + 50 − 20 = 90; ninguém: 100 − 90 = 10."
+
+  - id: mat20-principio-da-inclusao-e-exclusao-g04
+    type: true_false
+    difficulty: hard
+    skills: [mat20-principio-da-inclusao-e-exclusao]
+    statement: "Para três conjuntos, a fórmula soma os termos individuais, subtrai as interseções duplas e soma a interseção tripla."
+    answer: true
+    explanation: "Individuais − duplas + tripla: cada região é contada exatamente uma vez."
+
+  - id: mat20-principio-da-inclusao-e-exclusao-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat20-principio-da-inclusao-e-exclusao]
+    statement: "De 50 turistas, 30 falam inglês, 25 falam francês e 10 falam ambos. Quantos falam SÓ francês? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "25 − 10 = 15: tira-se quem também fala inglês."
+
+  - id: mat20-principio-da-inclusao-e-exclusao-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-principio-da-inclusao-e-exclusao]
+    statement: "O princípio da inclusão e exclusão evita:"
+    options:
+      - { id: c, text: "elementos repetidos no alfabeto" }
+      - { id: d, text: "conjuntos vazios" }
+      - { id: a, text: "a contagem dupla de elementos em interseções" }
+      - { id: b, text: "números negativos" }
+    answer: a
+    explanation: "Quem está em dois grupos não pode ser somado duas vezes."
+
+  - id: mat20-principio-da-inclusao-e-exclusao-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat20-principio-da-inclusao-e-exclusao]
+    statement: "Em 40 pessoas, 22 gostam de futebol, 18 de basquete e 8 de ambos. Quantas não gostam de nenhum? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Pelo menos um: 22 + 18 − 8 = 32; nenhum: 40 − 32 = 8."
+
+  - id: mat20-principio-da-inclusao-e-exclusao-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat20-principio-da-inclusao-e-exclusao]
+    statement: "|A∪B∪C| = |A|+|B|+|C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|."
+    answer: true
+    explanation: "A fórmula de três conjuntos: individuais, menos duplas, mais a tripla."
+
+  - id: mat20-principio-da-inclusao-e-exclusao-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat20-principio-da-inclusao-e-exclusao]
+    statement: "Em 25 alunos, 15 tocam flauta, 12 tocam violino e 6 tocam ambos. Quantos tocam pelo menos um? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 21
+    explanation: "15 + 12 − 6 = 21 músicos."
+
+  - id: mat20-principio-da-inclusao-e-exclusao-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat20-principio-da-inclusao-e-exclusao]
+    statement: "De 1 a 100, quantos números são divisíveis por 2 ou por 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "50 múltiplos de 2, 20 de 5, 10 de 10 (ambos): 50 + 20 − 10 = 60."
+
+  - id: mat20-principio-das-gavetas-de-dirichlet-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-principio-das-gavetas-de-dirichlet]
+    statement: "O princípio das gavetas (Dirichlet) afirma que, se n + 1 objetos são colocados em n gavetas:"
+    options:
+      - { id: d, text: "nenhuma gaveta é usada" }
+      - { id: b, text: "pelo menos uma gaveta contém dois ou mais objetos" }
+      - { id: a, text: "as gavetas se equivalem" }
+      - { id: c, text: "todas as gavetas ficam cheias" }
+    answer: b
+    explanation: "Mais objetos que gavetas: sobra inevitavelmente uma \"superlotada\"."
+
+  - id: mat20-principio-das-gavetas-de-dirichlet-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat20-principio-das-gavetas-de-dirichlet]
+    statement: "Em um grupo de 13 pessoas, qual é o número GARANTIDO de pessoas que fazem aniversário no mesmo mês? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "13 pessoas em 12 meses: alguém repete o mês, garantido."
+
+  - id: mat20-principio-das-gavetas-de-dirichlet-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat20-principio-das-gavetas-de-dirichlet]
+    statement: "Entre 367 pessoas, há pelo menos duas nascidas no mesmo dia do ano."
+    answer: true
+    explanation: "O ano tem no máximo 366 dias: a 367ª pessoa inevitavelmente repete um dia."
+
+  - id: mat20-principio-das-gavetas-de-dirichlet-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat20-principio-das-gavetas-de-dirichlet]
+    statement: "Uma gaveta tem meias pretas e azuis (3 cores no total). Para GARANTIR um par da mesma cor, quantas meias retirar? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "3 cores = 3 gavetas: a 4ª meia sempre casa com alguma."
+
+  - id: mat20-principio-das-gavetas-de-dirichlet-g05
+    type: numeric
+    difficulty: hard
+    skills: [mat20-principio-das-gavetas-de-dirichlet]
+    statement: "Quantas pessoas são necessárias para GARANTIR que 3 façam aniversário no mesmo mês? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "2 por mês enchem 24 gavetas; a 25ª completa um terceiro: 25."
+
+  - id: mat20-principio-das-gavetas-de-dirichlet-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat20-principio-das-gavetas-de-dirichlet]
+    statement: "Em qualquer grupo de 13 pessoas, pelo menos duas fazem aniversário no mesmo mês."
+    answer: true
+    explanation: "12 meses = 12 gavetas: a 13ª pessoa inevitavelmente repete."
+
+  - id: mat20-principio-das-gavetas-de-dirichlet-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat20-principio-das-gavetas-de-dirichlet]
+    statement: "De um baralho de 52 cartas (4 naipes), quantas cartas retirar no mínimo para GARANTIR 4 do mesmo naipe? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "3 por naipe = 12 cartas sem completar nenhum quarto; a 13ª completa um."
+
+  - id: mat20-principio-das-gavetas-de-dirichlet-g08
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat20-principio-das-gavetas-de-dirichlet]
+    statement: "O princípio das gavetas também é conhecido como:"
+    options:
+      - { id: b, text: "princípio da casa dos pombos" }
+      - { id: a, text: "princípio da bombonière" }
+      - { id: c, text: "princípio de Dirichlet apenas" }
+      - { id: d, text: "princípio da gaveta única" }
+    answer: b
+    explanation: "Pombos nas gavetas: a metáfora que batizou o resultado."
+
+  - id: mat20-principio-das-gavetas-de-dirichlet-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat20-principio-das-gavetas-de-dirichlet]
+    statement: "Retirando números de 1 a 10, quantos no mínimo para GARANTIR dois com o mesmo resto na divisão por 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Restos 0, 1, 2 = 3 gavetas: o 4º número sempre repete resto."
+
+  - id: mat20-principio-das-gavetas-de-dirichlet-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat20-principio-das-gavetas-de-dirichlet]
+    statement: "O princípio das gavetas garante a EXISTÊNCIA de configurações, mas não indica qual é."
+    answer: true
+    explanation: "É um argumento de existência: prova que algo acontece sem construir."
+
+  - id: mat20-coeficientes-binomiais-g01
+    type: numeric
+    difficulty: easy
+    skills: [mat20-coeficientes-binomiais]
+    statement: "Quanto vale C(4, 2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "(4 × 3)/(2 × 1) = 6."
+
+  - id: mat20-coeficientes-binomiais-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-coeficientes-binomiais]
+    statement: "O coeficiente binomial C(n, k) conta:"
+    options:
+      - { id: c, text: "as ordenações de n elementos" }
+      - { id: b, text: "as somas de k entre n" }
+      - { id: d, text: "as escolhas de k elementos entre n, sem ordem" }
+      - { id: a, text: "os fatores de n" }
+    answer: d
+    explanation: "É o \"por quê\" das combinações: quantos grupos de k existem."
+
+  - id: mat20-coeficientes-binomiais-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat20-coeficientes-binomiais]
+    statement: "Quanto vale C(6, 2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "(6 × 5)/(2 × 1) = 30/2 = 15: pares sem ordem."
+
+  - id: mat20-coeficientes-binomiais-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat20-coeficientes-binomiais]
+    statement: "C(n, 0) = 1 para todo n."
+    answer: true
+    explanation: "Um só grupo não escolhe nada: o vazio."
+
+  - id: mat20-coeficientes-binomiais-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat20-coeficientes-binomiais]
+    statement: "Quanto vale C(7, 2)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 21
+    explanation: "(7 × 6)/(2 × 1) = 42/2 = 21: pares sem ordem."
+
+  - id: mat20-coeficientes-binomiais-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat20-coeficientes-binomiais]
+    statement: "A propriedade de simetria dos coeficientes binomiais afirma:"
+    options:
+      - { id: b, text: "C(n, k) = C(k, n)" }
+      - { id: c, text: "C(n, k) = k·C(n, k−1)" }
+      - { id: a, text: "C(n, k) = C(n, n − k)" }
+      - { id: d, text: "C(n, k) = C(n+1, k)" }
+    answer: a
+    explanation: "Escolher k é escolher quem FICA de fora (n − k): mesmo número."
+
+  - id: mat20-coeficientes-binomiais-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat20-coeficientes-binomiais]
+    statement: "Quanto vale C(8, 3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 56
+    explanation: "(8 × 7 × 6)/(3 × 2 × 1) = 56."
+
+  - id: mat20-coeficientes-binomiais-g08
+    type: true_false
+    difficulty: hard
+    skills: [mat20-coeficientes-binomiais]
+    statement: "A soma dos coeficientes da linha n do triângulo de Pascal é 2ⁿ."
+    answer: true
+    explanation: "C(n,0) + ... + C(n,n) = 2ⁿ: cada elemento tem \"dentro ou fora\"."
+
+  - id: mat20-coeficientes-binomiais-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat20-coeficientes-binomiais]
+    statement: "Quanto vale C(10, 3)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "(10 × 9 × 8)/(3 × 2 × 1) = 120."
+
+  - id: mat20-coeficientes-binomiais-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat20-coeficientes-binomiais]
+    statement: "A regra de Pascal (recorrência dos coeficientes) é:"
+    options:
+      - { id: d, text: "C(n, k) = C(n−1, k−1) + C(n−1, k)" }
+      - { id: b, text: "C(n, k) = k·C(n−1, k)" }
+      - { id: a, text: "C(n, k) = C(n−1, k−1) − C(n−1, k)" }
+      - { id: c, text: "C(n, k) = n·C(n−1, k)" }
+    answer: d
+    explanation: "Cada coeficiente é a soma dos dois acima: o triângulo se constrói."
+
+  - id: mat20-teorema-binomial-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat20-teorema-binomial]
+    statement: "Na expansão de (a + b)⁴, qual é o coeficiente do termo do meio? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Coeficientes 1, 4, 6, 4, 1: o do meio é C(4,2) = 6."
+
+  - id: mat20-teorema-binomial-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat20-teorema-binomial]
+    statement: "O desenvolvimento de (a + b)² é:"
+    options:
+      - { id: c, text: "a² + b²" }
+      - { id: d, text: "a² + ab + b²" }
+      - { id: a, text: "a² + 2ab + b²" }
+      - { id: b, text: "2a + 2b" }
+    answer: a
+    explanation: "Coeficientes 1, 2, 1: o termo do meio dobra."
+
+  - id: mat20-teorema-binomial-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat20-teorema-binomial]
+    statement: "Quantos termos tem a expansão de (a + b)⁵? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Grau n gera n + 1 termos: 5 + 1 = 6."
+
+  - id: mat20-teorema-binomial-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat20-teorema-binomial]
+    statement: "Qual é o coeficiente de a³b² na expansão de (a + b)⁵? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "C(5,2) = 10: escolhem-se as 2 posições do b."
+
+  - id: mat20-teorema-binomial-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat20-teorema-binomial]
+    statement: "A expansão de (a + b)ⁿ tem n + 1 termos."
+    answer: true
+    explanation: "Os expoentes de b vão de 0 a n: são n + 1 valores possíveis."
+
+  - id: mat20-teorema-binomial-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat20-teorema-binomial]
+    statement: "Qual é a soma dos coeficientes da expansão de (a + b)⁴ (fazendo a = b = 1)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "Substituindo a = b = 1: (1+1)⁴ = 2⁴ = 16."
+
+  - id: mat20-teorema-binomial-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat20-teorema-binomial]
+    statement: "O termo geral da expansão de (a + b)ⁿ é:"
+    options:
+      - { id: a, text: "C(n, k)·a^k·b^n" }
+      - { id: b, text: "C(n, k)·a^(n−k)·b^k" }
+      - { id: d, text: "n·a^(n−k)·b^k" }
+      - { id: c, text: "a^n + b^n" }
+    answer: b
+    explanation: "Escolhe-se k posições para o b: o coeficiente binomial pesa."
+
+  - id: mat20-teorema-binomial-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat20-teorema-binomial]
+    statement: "Qual é o coeficiente de x³ na expansão de (1 + x)⁶? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "C(6,3) = 20: três posições para o x."
+
+  - id: mat20-teorema-binomial-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat20-teorema-binomial]
+    statement: "Na expansão de (a − b)ⁿ, os sinais dos termos se alternam."
+    answer: true
+    explanation: "O sinal menos elevado a potências pares/ímpares alterna + − + − ..."
+
+  - id: mat20-teorema-binomial-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat20-teorema-binomial]
+    statement: "Qual é o coeficiente de a²b⁴ na expansão de (a + b)⁶? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "C(6,4) = 15: escolhem-se 4 posições para o b (as outras 2 são a)."

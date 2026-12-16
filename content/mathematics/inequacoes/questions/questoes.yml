@@ -1,0 +1,859 @@
+questions:
+  - id: mat09-inequacoes-de-primeiro-grau-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-inequacoes-de-primeiro-grau]
+    statement: "Ao multiplicar (ou dividir) uma inequação por um número NEGATIVO:"
+    options:
+      - { id: d, text: "ela perde solução" }
+      - { id: a, text: "o sentido se mantém" }
+      - { id: c, text: "a inequação vira igualdade" }
+      - { id: b, text: "o sentido da desigualdade se inverte" }
+    answer: b
+    explanation: "Ex.: 2 < 5 vira −2 > −5: o \"sinal\" troca de lado."
+
+  - id: mat09-inequacoes-de-primeiro-grau-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat09-inequacoes-de-primeiro-grau]
+    statement: "A solução de 2x > 6 é x > 3. Qual é o MENOR inteiro solução? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Inteiros maiores que 3: o primeiro é 4."
+
+  - id: mat09-inequacoes-de-primeiro-grau-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat09-inequacoes-de-primeiro-grau]
+    statement: "Qual é o MAIOR inteiro solução de x + 2 < 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "x < 3: os inteiros abaixo de 3 terminam em 2."
+
+  - id: mat09-inequacoes-de-primeiro-grau-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat09-inequacoes-de-primeiro-grau]
+    statement: "Somar o mesmo número aos dois lados de uma inequação preserva o sentido."
+    answer: true
+    explanation: "Deslocar os dois lados por igual mantém a comparação."
+
+  - id: mat09-inequacoes-de-primeiro-grau-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat09-inequacoes-de-primeiro-grau]
+    statement: "A solução de −x ≤ 4 é x ≥ −4. Qual é o MENOR inteiro solução? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -4
+    explanation: "Inteiros maiores ou iguais a −4: o primeiro é o próprio −4."
+
+  - id: mat09-inequacoes-de-primeiro-grau-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat09-inequacoes-de-primeiro-grau]
+    statement: "A solução de 3x − 6 < 0 é:"
+    options:
+      - { id: a, text: "x < 2" }
+      - { id: c, text: "x > 2" }
+      - { id: d, text: "x < −2" }
+      - { id: b, text: "x > −2" }
+    answer: a
+    explanation: "3x < 6 divide por 3 (positivo): x < 2."
+
+  - id: mat09-inequacoes-de-primeiro-grau-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat09-inequacoes-de-primeiro-grau]
+    statement: "Qual é o MENOR inteiro solução de 5x + 10 > 0? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -1
+    explanation: "x > −2: o menor inteiro acima de −2 é −1."
+
+  - id: mat09-inequacoes-de-primeiro-grau-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat09-inequacoes-de-primeiro-grau]
+    statement: "Uma inequação de primeiro grau em R tem infinitas soluções."
+    answer: true
+    explanation: "Soluções formam um semieixo: infinitos reais satisfazem."
+
+  - id: mat09-inequacoes-de-primeiro-grau-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat09-inequacoes-de-primeiro-grau]
+    statement: "Qual é o MAIOR inteiro solução de 2x − 1 ≤ 7? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "2x ≤ 8 → x ≤ 4: o maior inteiro é 4."
+
+  - id: mat09-inequacoes-de-primeiro-grau-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat09-inequacoes-de-primeiro-grau]
+    statement: "A solução de x/2 > 3 é:"
+    options:
+      - { id: c, text: "x < 3" }
+      - { id: a, text: "x < 6" }
+      - { id: d, text: "x > 6" }
+      - { id: b, text: "x > 3" }
+    answer: d
+    explanation: "Multiplicando por 2 (positivo, sem inverter): x > 6."
+
+  - id: mat09-representacao-na-reta-numerica-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat09-representacao-na-reta-numerica]
+    statement: "A solução x > 3 representada na reta numérica é:"
+    options:
+      - { id: c, text: "um segmento até 3" }
+      - { id: d, text: "círculo aberto em 3 e seta para a esquerda" }
+      - { id: a, text: "círculo aberto em 3 e seta para a direita" }
+      - { id: b, text: "círculo fechado em 3 e seta para a direita" }
+    answer: a
+    explanation: "Aberto (não inclui o 3) e crescente: tudo à direita."
+
+  - id: mat09-representacao-na-reta-numerica-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat09-representacao-na-reta-numerica]
+    statement: "A solução x ≥ 3 representada na reta numérica usa em 3:"
+    options:
+      - { id: d, text: "nenhum círculo" }
+      - { id: c, text: "círculo aberto" }
+      - { id: b, text: "uma seta dupla" }
+      - { id: a, text: "círculo fechado (cheio)" }
+    answer: a
+    explanation: "Fechado = \"inclui o extremo\": o 3 pertence à solução."
+
+  - id: mat09-representacao-na-reta-numerica-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat09-representacao-na-reta-numerica]
+    statement: "O círculo aberto indica que o ponto NÃO pertence à solução."
+    answer: true
+    explanation: "Buraquinho = fora do intervalo: o extremo fica de fora."
+
+  - id: mat09-representacao-na-reta-numerica-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-representacao-na-reta-numerica]
+    statement: "O círculo fechado (cheio) indica que:"
+    options:
+      - { id: c, text: "o ponto não pertence" }
+      - { id: a, text: "a solução é vazia" }
+      - { id: d, text: "o ponto pertence à solução" }
+      - { id: b, text: "o ponto é o único" }
+    answer: d
+    explanation: "Cheio = \"dentro\": o extremo é incluído."
+
+  - id: mat09-representacao-na-reta-numerica-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-representacao-na-reta-numerica]
+    statement: "A solução −1 ≤ x < 4 na reta é representada por:"
+    options:
+      - { id: c, text: "segmento de −1 (aberto) até 4 (fechado)" }
+      - { id: a, text: "dois raios em sentidos opostos" }
+      - { id: d, text: "segmento de −1 (fechado) até 4 (aberto)" }
+      - { id: b, text: "apenas o ponto médio" }
+    answer: d
+    explanation: "Fecha quem entra (−1), abre quem fica de fora (4)."
+
+  - id: mat09-representacao-na-reta-numerica-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat09-representacao-na-reta-numerica]
+    statement: "A solução de |x| < 2 é o segmento aberto entre −2 e 2."
+    answer: true
+    explanation: "Distância menor que 2: dentro de −2 e 2, sem incluí-los."
+
+  - id: mat09-representacao-na-reta-numerica-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat09-representacao-na-reta-numerica]
+    statement: "A solução x < −2 na reta é:"
+    options:
+      - { id: d, text: "círculo aberto em −2 com seta para a esquerda" }
+      - { id: a, text: "círculo fechado em −2 com seta para a direita" }
+      - { id: b, text: "círculo aberto em −2 com seta para a direita" }
+      - { id: c, text: "um ponto único" }
+    answer: d
+    explanation: "Estritamente menor: tudo à esquerda de −2, sem incluí-lo."
+
+  - id: mat09-representacao-na-reta-numerica-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat09-representacao-na-reta-numerica]
+    statement: "O intervalo aberto (a, b) não inclui os extremos a e b."
+    answer: true
+    explanation: "Parênteses \"abrem\": os limites ficam de fora da solução."
+
+  - id: mat09-representacao-na-reta-numerica-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-representacao-na-reta-numerica]
+    statement: "O complementar de \"x > 3\" no conjunto dos reais é:"
+    options:
+      - { id: a, text: "x ≥ 3" }
+      - { id: b, text: "x ≤ 3" }
+      - { id: c, text: "x < 3" }
+      - { id: d, text: "x > 3" }
+    answer: b
+    explanation: "Quem não é maior que 3 é menor ou igual: o outro semieixo."
+
+  - id: mat09-representacao-na-reta-numerica-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat09-representacao-na-reta-numerica]
+    statement: "A solução 2 ≤ x ≤ 5 na reta é representada por:"
+    options:
+      - { id: a, text: "dois raios" }
+      - { id: b, text: "um único ponto" }
+      - { id: c, text: "segmento com extremos abertos" }
+      - { id: d, text: "segmento com extremos fechados em 2 e 5" }
+    answer: d
+    explanation: "Fechado nos dois lados: o intervalo fechado [2, 5]."
+
+  - id: mat09-inequacoes-de-segundo-grau-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-inequacoes-de-segundo-grau]
+    statement: "A solução de x² < 9 é:"
+    options:
+      - { id: d, text: "x < 3 apenas" }
+      - { id: b, text: "x > 3 ou x < −3" }
+      - { id: c, text: "−3 < x < 3" }
+      - { id: a, text: "x > 3 apenas" }
+    answer: c
+    explanation: "Distância até zero menor que 3: entre as raízes −3 e 3."
+
+  - id: mat09-inequacoes-de-segundo-grau-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat09-inequacoes-de-segundo-grau]
+    statement: "Qual é o MAIOR inteiro solução de x² < 16? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "−4 < x < 4: o maior inteiro é 3 (o 4 ficaria de fora)."
+
+  - id: mat09-inequacoes-de-segundo-grau-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat09-inequacoes-de-segundo-grau]
+    statement: "A solução de x² − x − 6 < 0 é:"
+    options:
+      - { id: b, text: "−3 < x < 2" }
+      - { id: d, text: "−2 < x < 3" }
+      - { id: a, text: "x > 3" }
+      - { id: c, text: "x < −2 ou x > 3" }
+    answer: d
+    explanation: "Raízes −2 e 3; com concavidade para cima, o valor é negativo ENTRE as raízes."
+
+  - id: mat09-inequacoes-de-segundo-grau-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat09-inequacoes-de-segundo-grau]
+    statement: "A solução de x² − 4 ≥ 0 é x ≤ −2 ou x ≥ 2. Qual é o MENOR inteiro não negativo solução? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Inteiros não negativos na solução: 2, 3, 4... o primeiro é 2."
+
+  - id: mat09-inequacoes-de-segundo-grau-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat09-inequacoes-de-segundo-grau]
+    statement: "Com coeficiente líder positivo, a parábola é negativa entre as suas raízes."
+    answer: true
+    explanation: "Concavidade para cima: o \"vale\" fica abaixo do eixo entre as raízes."
+
+  - id: mat09-inequacoes-de-segundo-grau-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat09-inequacoes-de-segundo-grau]
+    statement: "A inequação x² + 1 > 0 tem solução:"
+    options:
+      - { id: a, text: "apenas x > 0" }
+      - { id: d, text: "todos os reais" }
+      - { id: b, text: "apenas x < 0" }
+      - { id: c, text: "nenhum real" }
+    answer: d
+    explanation: "x² ≥ 0 sempre: somar 1 mantém positivo em todo lugar."
+
+  - id: mat09-inequacoes-de-segundo-grau-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat09-inequacoes-de-segundo-grau]
+    statement: "Qual é o MAIOR inteiro solução de x² ≤ 25? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "−5 ≤ x ≤ 5: o maior inteiro é o próprio 5 (incluso)."
+
+  - id: mat09-inequacoes-de-segundo-grau-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat09-inequacoes-de-segundo-grau]
+    statement: "A inequação x² + 4 < 0 não tem solução real."
+    answer: true
+    explanation: "x² + 4 é sempre positivo: nunca fica abaixo de zero."
+
+  - id: mat09-inequacoes-de-segundo-grau-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-inequacoes-de-segundo-grau]
+    statement: "O sinal da expressão x² − 5x + 6 é negativo no intervalo:"
+    options:
+      - { id: a, text: "(3, +∞)" }
+      - { id: d, text: "(−∞, 2)" }
+      - { id: c, text: "todo R" }
+      - { id: b, text: "(2, 3)" }
+    answer: b
+    explanation: "Raízes 2 e 3; entre elas a parábola \"mergulha\" abaixo do eixo."
+
+  - id: mat09-inequacoes-de-segundo-grau-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat09-inequacoes-de-segundo-grau]
+    statement: "Qual é o MENOR inteiro POSITIVO solução de x² > 49? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "x > 7 ou x < −7: o menor positivo acima de 7 é 8."
+
+  - id: mat09-sistemas-de-inequacoes-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat09-sistemas-de-inequacoes]
+    statement: "Quantos inteiros satisfazem o sistema x > 1 e x < 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Inteiros entre 1 e 5 (exclusos): 2, 3 e 4."
+
+  - id: mat09-sistemas-de-inequacoes-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-sistemas-de-inequacoes]
+    statement: "O sistema x ≥ −2 e x < 3 tem solução:"
+    options:
+      - { id: c, text: "(−2, 3]" }
+      - { id: d, text: "o intervalo [−2, 3)" }
+      - { id: a, text: "vazio" }
+      - { id: b, text: "(−2, 3)" }
+    answer: d
+    explanation: "Fecha em −2, abre em 3: meio aberto meio fechado."
+
+  - id: mat09-sistemas-de-inequacoes-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat09-sistemas-de-inequacoes]
+    statement: "A solução de um sistema de inequações é a INTERSEÇÃO das soluções de cada uma."
+    answer: true
+    explanation: "\"E\" entre condições: só vale quem satisfaz todas ao mesmo tempo."
+
+  - id: mat09-sistemas-de-inequacoes-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat09-sistemas-de-inequacoes]
+    statement: "Quantos inteiros satisfazem x > −1 e x ≤ 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "De −1 (fora) a 3 (dentro): 0, 1, 2, 3 — quatro inteiros."
+
+  - id: mat09-sistemas-de-inequacoes-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-sistemas-de-inequacoes]
+    statement: "O sistema x < 2 e x > 5 tem solução:"
+    options:
+      - { id: a, text: "todo R" }
+      - { id: c, text: "apenas x = 3" }
+      - { id: b, text: "o intervalo (2, 5)" }
+      - { id: d, text: "o conjunto vazio" }
+    answer: d
+    explanation: "Nenhum número é menor que 2 E maior que 5 ao mesmo tempo."
+
+  - id: mat09-sistemas-de-inequacoes-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat09-sistemas-de-inequacoes]
+    statement: "Quantos inteiros satisfazem 2x > 4 e x < 6? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "x > 2 e x < 6: inteiros 3, 4 e 5."
+
+  - id: mat09-sistemas-de-inequacoes-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat09-sistemas-de-inequacoes]
+    statement: "A interseção de dois intervalos da reta real é sempre um intervalo (possivelmente vazio)."
+    answer: true
+    explanation: "Interseção de conjuntos convexos é convexa: na reta, isso é um intervalo."
+
+  - id: mat09-sistemas-de-inequacoes-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat09-sistemas-de-inequacoes]
+    statement: "Quantos inteiros satisfazem x ≥ 1 e x ≤ 4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "De 1 a 4 inclusive: 1, 2, 3, 4."
+
+  - id: mat09-sistemas-de-inequacoes-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-sistemas-de-inequacoes]
+    statement: "O sistema x − 1 > 0 e x + 2 < 6 tem solução:"
+    options:
+      - { id: a, text: "x > 4" }
+      - { id: d, text: "x < 1 ou x > 4" }
+      - { id: b, text: "x < 1" }
+      - { id: c, text: "1 < x < 4" }
+    answer: c
+    explanation: "x > 1 com x < 4: a sobreposição dos dois semieixos."
+
+  - id: mat09-sistemas-de-inequacoes-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat09-sistemas-de-inequacoes]
+    statement: "Quantas soluções REAIS tem o sistema x > 2 e x < 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Nenhum número é estritamente maior e estritamente menor que 2 ao mesmo tempo."
+
+  - id: mat09-inequacoes-fracionarias-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-inequacoes-fracionarias]
+    statement: "Para resolver uma inequação fracionária como (x−1)/(x−2) > 0, o caminho é:"
+    options:
+      - { id: a, text: "multiplicar cruzado sempre" }
+      - { id: d, text: "elevar ao quadrado" }
+      - { id: c, text: "estudar o sinal do numerador e do denominador (teorema do sinal)" }
+      - { id: b, text: "aplicar logaritmo" }
+    answer: c
+    explanation: "Cada fador troca de sinal na sua raiz: a tabela de sinais resolve."
+
+  - id: mat09-inequacoes-fracionarias-g02
+    type: numeric
+    difficulty: hard
+    skills: [mat09-inequacoes-fracionarias]
+    statement: "Quantos inteiros satisfazem x/(x−3) < 0? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Solução 0 < x < 3: os inteiros 1 e 2."
+
+  - id: mat09-inequacoes-fracionarias-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat09-inequacoes-fracionarias]
+    statement: "Valores que anulam o denominador devem ser excluídos da solução."
+    answer: true
+    explanation: "Divisão por zero não existe: o ponto fica sempre de fora."
+
+  - id: mat09-inequacoes-fracionarias-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-inequacoes-fracionarias]
+    statement: "Os pontos críticos da expressão (x+2)/(x−1) são:"
+    options:
+      - { id: d, text: "−2 e 1" }
+      - { id: c, text: "0 e 1" }
+      - { id: b, text: "apenas 1" }
+      - { id: a, text: "2 e −1" }
+    answer: d
+    explanation: "Raízes do numerador (−2) e do denominador (1): ali o sinal pode trocar."
+
+  - id: mat09-inequacoes-fracionarias-g05
+    type: numeric
+    difficulty: hard
+    skills: [mat09-inequacoes-fracionarias]
+    statement: "A solução de (x−3)/(x+1) > 0 é x < −1 ou x > 3. Qual é o MENOR inteiro solução maior que 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Inteiros acima de 3: o primeiro é 4."
+
+  - id: mat09-inequacoes-fracionarias-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat09-inequacoes-fracionarias]
+    statement: "Não se pode \"multiplicar cruzado\" em inequação fracionária sem conhecer o sinal do denominador."
+    answer: true
+    explanation: "Multiplicar por negativo inverte o sinal: o denominador pode ser qualquer um."
+
+  - id: mat09-inequacoes-fracionarias-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-inequacoes-fracionarias]
+    statement: "O método da tabela de sinais usa como fronteiras:"
+    options:
+      - { id: d, text: "apenas o denominador" }
+      - { id: c, text: "apenas o numerador" }
+      - { id: a, text: "os coeficientes" }
+      - { id: b, text: "as raízes do numerador e do denominador" }
+    answer: b
+    explanation: "Em cada raiz a expressão pode trocar de sinal: as fronteiras são ambas."
+
+  - id: mat09-inequacoes-fracionarias-g08
+    type: numeric
+    difficulty: hard
+    skills: [mat09-inequacoes-fracionarias]
+    statement: "Quantos inteiros satisfazem (x−1)/(x−5) ≤ 0? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Solução 1 ≤ x < 5: inteiros 1, 2, 3 e 4."
+
+  - id: mat09-inequacoes-fracionarias-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat09-inequacoes-fracionarias]
+    statement: "A solução de uma inequação fracionária nunca inclui pontos onde o denominador se anula."
+    answer: true
+    explanation: "Fora do domínio: a expressão nem existe nesses pontos."
+
+  - id: mat09-inequacoes-fracionarias-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat09-inequacoes-fracionarias]
+    statement: "A solução de 1/x > 0 é:"
+    options:
+      - { id: c, text: "x < 0" }
+      - { id: d, text: "todo x ≠ 0" }
+      - { id: a, text: "x > 0" }
+      - { id: b, text: "x > 1" }
+    answer: a
+    explanation: "Quociente positivo com numerador 1: o denominador precisa ser positivo."
+
+  - id: mat09-inequacoes-modulares-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-inequacoes-modulares]
+    statement: "Para a > 0, a inequação |x| < a tem solução:"
+    options:
+      - { id: d, text: "x > a ou x < −a" }
+      - { id: b, text: "−a < x < a" }
+      - { id: a, text: "x > a" }
+      - { id: c, text: "x < a apenas" }
+    answer: b
+    explanation: "Distância menor que a: dentro de −a e a (o \"meio\")."
+
+  - id: mat09-inequacoes-modulares-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-inequacoes-modulares]
+    statement: "Para a > 0, a inequação |x| > a tem solução:"
+    options:
+      - { id: b, text: "x < −a ou x > a" }
+      - { id: a, text: "−a < x < a" }
+      - { id: c, text: "x > a apenas" }
+      - { id: d, text: "nenhuma solução" }
+    answer: b
+    explanation: "Distância maior que a: para os \"extremos\" da reta."
+
+  - id: mat09-inequacoes-modulares-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat09-inequacoes-modulares]
+    statement: "Qual é o MAIOR inteiro solução de |x| ≤ 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "−5 ≤ x ≤ 5: o maior inteiro é o próprio 5 (incluso)."
+
+  - id: mat09-inequacoes-modulares-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat09-inequacoes-modulares]
+    statement: "Quantos inteiros satisfazem |x| < 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "−2, −1, 0, 1, 2: cinco inteiros entre −3 e 3 (exclusos)."
+
+  - id: mat09-inequacoes-modulares-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat09-inequacoes-modulares]
+    statement: "A solução de |x − 2| ≤ 1 é o intervalo de 1 até 3, inclusive."
+    answer: true
+    explanation: "Distância até 2 no máximo 1: de 1 a 3, extremos incluídos."
+
+  - id: mat09-inequacoes-modulares-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat09-inequacoes-modulares]
+    statement: "A solução de |x + 1| > 2 é:"
+    options:
+      - { id: c, text: "−3 < x < 1" }
+      - { id: b, text: "x > 1 apenas" }
+      - { id: d, text: "x > 1 ou x < −3" }
+      - { id: a, text: "x < −3 apenas" }
+    answer: d
+    explanation: "x + 1 > 2 ou x + 1 < −2: os dois ramos para fora."
+
+  - id: mat09-inequacoes-modulares-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat09-inequacoes-modulares]
+    statement: "Qual é o MAIOR inteiro solução de |2x| < 8? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "|x| < 4: inteiros de −3 a 3; o maior é 3."
+
+  - id: mat09-inequacoes-modulares-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat09-inequacoes-modulares]
+    statement: "O módulo de qualquer expressão real é sempre maior ou igual a zero."
+    answer: true
+    explanation: "Distância nunca é negativa: |A| ≥ 0 em todo ponto."
+
+  - id: mat09-inequacoes-modulares-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat09-inequacoes-modulares]
+    statement: "Qual é o MENOR inteiro POSITIVO solução de |x| ≥ 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Positivos com módulo ≥ 2: 2, 3, 4... o primeiro é 2."
+
+  - id: mat09-inequacoes-modulares-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat09-inequacoes-modulares]
+    statement: "A solução de |x − 1| < 3 é:"
+    options:
+      - { id: b, text: "x < −2 ou x > 4" }
+      - { id: c, text: "x > −2 apenas" }
+      - { id: a, text: "−2 < x < 4" }
+      - { id: d, text: "x < 4 apenas" }
+    answer: a
+    explanation: "−3 < x − 1 < 3: somando 1 em toda a cadeia."
+
+  - id: mat09-inequacoes-exponenciais-e-logaritmicas-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-inequacoes-exponenciais-e-logaritmicas]
+    statement: "A solução de 2^x > 8 é:"
+    options:
+      - { id: d, text: "x > 3" }
+      - { id: b, text: "x > 8" }
+      - { id: a, text: "x < 3" }
+      - { id: c, text: "x < 8" }
+    answer: d
+    explanation: "Base 2 > 1 mantém o sentido: 8 = 2³ ⇒ x > 3."
+
+  - id: mat09-inequacoes-exponenciais-e-logaritmicas-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat09-inequacoes-exponenciais-e-logaritmicas]
+    statement: "Qual é o MENOR inteiro solução de 2^x ≥ 16? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "16 = 2⁴: x ≥ 4; o menor inteiro é 4."
+
+  - id: mat09-inequacoes-exponenciais-e-logaritmicas-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat09-inequacoes-exponenciais-e-logaritmicas]
+    statement: "A solução de (1/2)^x < 4 é:"
+    options:
+      - { id: c, text: "x < −2" }
+      - { id: d, text: "x > 2" }
+      - { id: a, text: "x > −2" }
+      - { id: b, text: "x < 2" }
+    answer: a
+    explanation: "Base entre 0 e 1 INVERTE: (1/2)^x = 2^(−x) < 2² ⇒ −x < 2 ⇒ x > −2."
+
+  - id: mat09-inequacoes-exponenciais-e-logaritmicas-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat09-inequacoes-exponenciais-e-logaritmicas]
+    statement: "Com base maior que 1, inequações exponenciais preservam o sentido da desigualdade."
+    answer: true
+    explanation: "Exponencial crescente: comparar expoentes compara os valores."
+
+  - id: mat09-inequacoes-exponenciais-e-logaritmicas-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat09-inequacoes-exponenciais-e-logaritmicas]
+    statement: "Com base entre 0 e 1, inequações exponenciais invertem o sentido da desigualdade."
+    answer: true
+    explanation: "Exponencial decrescente: o maior valor tem o MENOR expoente."
+
+  - id: mat09-inequacoes-exponenciais-e-logaritmicas-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat09-inequacoes-exponenciais-e-logaritmicas]
+    statement: "Qual é o MENOR inteiro solução de log₂ x > 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "x > 2³ = 8: o menor inteiro acima de 8 é 9."
+
+  - id: mat09-inequacoes-exponenciais-e-logaritmicas-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-inequacoes-exponenciais-e-logaritmicas]
+    statement: "A solução de log x < 2 (base 10) é:"
+    options:
+      - { id: a, text: "x < 100" }
+      - { id: b, text: "0 < x < 100" }
+      - { id: d, text: "x > 100" }
+      - { id: c, text: "x < 0" }
+    answer: b
+    explanation: "Domínio exige x > 0; log crescente dá x < 10²."
+
+  - id: mat09-inequacoes-exponenciais-e-logaritmicas-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat09-inequacoes-exponenciais-e-logaritmicas]
+    statement: "Em inequações logarítmicas, o argumento deve ser positivo (imposição de domínio)."
+    answer: true
+    explanation: "Log de não positivo não existe: o domínio filtra soluções."
+
+  - id: mat09-inequacoes-exponenciais-e-logaritmicas-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat09-inequacoes-exponenciais-e-logaritmicas]
+    statement: "Qual é o MENOR inteiro solução de 3^x > 1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "1 = 3⁰: x > 0; o menor inteiro é 1."
+
+  - id: mat09-inequacoes-exponenciais-e-logaritmicas-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat09-inequacoes-exponenciais-e-logaritmicas]
+    statement: "A solução de 5^x ≤ 1 é:"
+    options:
+      - { id: a, text: "x ≤ 0" }
+      - { id: d, text: "x ≥ 0" }
+      - { id: b, text: "x ≥ 1" }
+      - { id: c, text: "x ≤ 1" }
+    answer: a
+    explanation: "1 = 5⁰: base > 1 mantém o sentido, x ≤ 0."
+
+  - id: mat09-inequacoes-com-multiplas-variaveis-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-inequacoes-com-multiplas-variaveis]
+    statement: "A solução de uma inequação com duas variáveis (como x + y < 5) é:"
+    options:
+      - { id: d, text: "um único par (x, y)" }
+      - { id: a, text: "uma reta" }
+      - { id: c, text: "uma região do plano (como x + y < 5, um semiplano)" }
+      - { id: b, text: "um número" }
+    answer: c
+    explanation: "Cada par que satisfaz a inequação vira ponto: a solução é uma \"área\" do plano."
+
+  - id: mat09-inequacoes-com-multiplas-variaveis-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat09-inequacoes-com-multiplas-variaveis]
+    statement: "Com x = 3, qual é o MENOR inteiro y que satisfaz x + y > 10? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "3 + y > 10 ⇒ y > 7: o menor inteiro é 8."
+
+  - id: mat09-inequacoes-com-multiplas-variaveis-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat09-inequacoes-com-multiplas-variaveis]
+    statement: "O par (2, 2) satisfaz a inequação x + y ≤ 5."
+    answer: true
+    explanation: "2 + 2 = 4, e 4 ≤ 5: o par está dentro da região."
+
+  - id: mat09-inequacoes-com-multiplas-variaveis-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-inequacoes-com-multiplas-variaveis]
+    statement: "A inequação y > x representa no plano:"
+    options:
+      - { id: c, text: "apenas a origem" }
+      - { id: d, text: "a região acima da reta y = x" }
+      - { id: a, text: "a própria reta y = x" }
+      - { id: b, text: "a região abaixo da reta y = x" }
+    answer: d
+    explanation: "y maior = ponto mais alto: metade superior do plano em torno da reta."
+
+  - id: mat09-inequacoes-com-multiplas-variaveis-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat09-inequacoes-com-multiplas-variaveis]
+    statement: "O par (0, 0) satisfaz a inequação x + y < 1."
+    answer: true
+    explanation: "0 + 0 = 0 < 1: a origem está dentro."
+
+  - id: mat09-inequacoes-com-multiplas-variaveis-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat09-inequacoes-com-multiplas-variaveis]
+    statement: "Com x = 1, qual é o MAIOR inteiro y que satisfaz 2x + y ≤ 6? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "2 + y ≤ 6 ⇒ y ≤ 4: o maior inteiro é 4."
+
+  - id: mat09-inequacoes-com-multiplas-variaveis-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat09-inequacoes-com-multiplas-variaveis]
+    statement: "O sistema x ≥ 0 e y ≥ 0 descreve:"
+    options:
+      - { id: c, text: "apenas a origem" }
+      - { id: d, text: "toda a reta x" }
+      - { id: b, text: "o primeiro quadrante do plano" }
+      - { id: a, text: "o segundo quadrante" }
+    answer: b
+    explanation: "Coordenadas não negativas: a região \"nordeste\" limitada pelos eixos."
+
+  - id: mat09-inequacoes-com-multiplas-variaveis-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat09-inequacoes-com-multiplas-variaveis]
+    statement: "Em inequações estritas (/<), a reta fronteira não pertence à solução."
+    answer: true
+    explanation: "Sem \"igual\": a fronteira fica de fora (traço de linha tracejada)."
+
+  - id: mat09-inequacoes-com-multiplas-variaveis-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat09-inequacoes-com-multiplas-variaveis]
+    statement: "Com x = 2, qual é o MAIOR inteiro y que satisfaz x + 2y ≤ 10? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "2 + 2y ≤ 10 ⇒ y ≤ 4: o maior inteiro é 4."
+
+  - id: mat09-inequacoes-com-multiplas-variaveis-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat09-inequacoes-com-multiplas-variaveis]
+    statement: "O sistema x + y ≤ 6, com x ≥ 0 e y ≥ 0, define uma região:"
+    options:
+      - { id: c, text: "triangular no primeiro quadrante" }
+      - { id: a, text: "circular" }
+      - { id: d, text: "ilimitada" }
+      - { id: b, text: "vazia" }
+    answer: c
+    explanation: "A reta x + y = 6 fecha o triângulo com os dois eixos."

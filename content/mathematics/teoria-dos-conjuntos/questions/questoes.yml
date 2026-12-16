@@ -1,0 +1,1361 @@
+questions:
+  - id: mat22-conceito-de-conjuntos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-conceito-de-conjuntos]
+    statement: "No contexto da teoria dos conjuntos, um conjunto é:"
+    options:
+      - { id: d, text: "uma função especial" }
+      - { id: a, text: "uma coleção de ideias subjetivas" }
+      - { id: c, text: "um número qualquer" }
+      - { id: b, text: "uma coleção bem definida de objetos" }
+    answer: b
+    explanation: "Bem definido: para qualquer objeto, dá para dizer se ele pertence ou não."
+
+  - id: mat22-conceito-de-conjuntos-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat22-conceito-de-conjuntos]
+    statement: "A frase \"o conjunto das garotas bonitas\" NÃO define um conjunto válido, porque \"bonito\" não é critério bem definido."
+    answer: true
+    explanation: "Sem critério objetivo, não há como decidir pertencimento: a coleção não é bem definida."
+
+  - id: mat22-conceito-de-conjuntos-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat22-conceito-de-conjuntos]
+    statement: "Quantos elementos tem o conjunto {a, b, c}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Contagem direta: três elementos listados entre as chaves."
+
+  - id: mat22-conceito-de-conjuntos-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-conceito-de-conjuntos]
+    statement: "A notação x ∈ A significa que:"
+    options:
+      - { id: a, text: "x é elemento de A" }
+      - { id: c, text: "x contém A" }
+      - { id: d, text: "x é subconjunto de A" }
+      - { id: b, text: "x não existe" }
+    answer: a
+    explanation: "\"Pertence\": o elemento x está dentro do conjunto A."
+
+  - id: mat22-conceito-de-conjuntos-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat22-conceito-de-conjuntos]
+    statement: "O conjunto {1, 2, 2, 3} é igual ao conjunto {1, 2, 3}."
+    answer: true
+    explanation: "Repetição não muda conjunto: cada elemento aparece uma única vez na listagem."
+
+  - id: mat22-conceito-de-conjuntos-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat22-conceito-de-conjuntos]
+    statement: "Os conjuntos {1, 2} e {2, 1} são iguais, pois a ordem dos elementos não importa."
+    answer: true
+    explanation: "Conjunto é determinado pelos elementos, não pela ordem em que são escritos."
+
+  - id: mat22-conceito-de-conjuntos-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-conceito-de-conjuntos]
+    statement: "Os símbolos ∈ e ∉ representam, respectivamente:"
+    options:
+      - { id: c, text: "vazio e universal" }
+      - { id: a, text: "contém e não contém" }
+      - { id: d, text: "pertence e não pertence" }
+      - { id: b, text: "união e interseção" }
+    answer: d
+    explanation: "Seta apontando para o elemento: pertença; riscada: negação da pertença."
+
+  - id: mat22-conceito-de-conjuntos-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat22-conceito-de-conjuntos]
+    statement: "Um conjunto é determinado completamente pelos seus elementos, independentemente de ordem e repetição."
+    answer: true
+    explanation: "Princípio da extensionalidade: mesmos elementos, mesmo conjunto."
+
+  - id: mat22-conceito-de-conjuntos-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat22-conceito-de-conjuntos]
+    statement: "Quantas vogais tem o conjunto {a, e, i, o, u}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Cinco elementos: a, e, i, o, u."
+
+  - id: mat22-conceito-de-conjuntos-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-conceito-de-conjuntos]
+    statement: "Dentre as coleções abaixo, qual PODE ser considerada um conjunto matemático?"
+    options:
+      - { id: c, text: "os dias felizes" }
+      - { id: d, text: "os países bonitos" }
+      - { id: a, text: "o conjunto dos vetores do plano" }
+      - { id: b, text: "os filmes legais" }
+    answer: a
+    explanation: "Só a primeira tem critério objetivo de pertencimento: todo vetor do plano é determinável."
+
+  - id: mat22-representacao-de-conjuntos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-representacao-de-conjuntos]
+    statement: "A representação por extensão (enumeração) de um conjunto consiste em:"
+    options:
+      - { id: d, text: "desenhar um gráfico" }
+      - { id: c, text: "descrever uma propriedade" }
+      - { id: b, text: "usar apenas símbolos" }
+      - { id: a, text: "listar todos os elementos entre chaves" }
+    answer: a
+    explanation: "Enumeração: {1, 2, 3} — os elementos \"estendidos\" um a um."
+
+  - id: mat22-representacao-de-conjuntos-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-representacao-de-conjuntos]
+    statement: "A representação por compreensão descreve:"
+    options:
+      - { id: c, text: "todos os elementos um a um" }
+      - { id: a, text: "apenas o primeiro elemento" }
+      - { id: d, text: "a propriedade comum aos elementos, sem listá-los" }
+      - { id: b, text: "o número de elementos" }
+    answer: d
+    explanation: "Ex.: {x : x é par e x < 10} — a condição define o clube."
+
+  - id: mat22-representacao-de-conjuntos-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat22-representacao-de-conjuntos]
+    statement: "Diagramas de Venn representam conjuntos como regiões de um plano."
+    answer: true
+    explanation: "Círculos e retângulos desenham uniões, interseções e complementariedades."
+
+  - id: mat22-representacao-de-conjuntos-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat22-representacao-de-conjuntos]
+    statement: "Quantos elementos tem o conjunto {x ∈ Z : 1 ≤ x ≤ 5}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Os inteiros de 1 a 5 inclusive: 1, 2, 3, 4, 5."
+
+  - id: mat22-representacao-de-conjuntos-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-representacao-de-conjuntos]
+    statement: "O conjunto dos números pares pode ser representado por:"
+    options:
+      - { id: c, text: "apenas por extensão completa" }
+      - { id: a, text: "somente por diagrama" }
+      - { id: d, text: "{2, 4, 6, 8, ...} ou por compreensão" }
+      - { id: b, text: "nenhuma das anteriores" }
+    answer: d
+    explanation: "Pares são infinitos: a enumeração usa reticências ou se passa para compreensão."
+
+  - id: mat22-representacao-de-conjuntos-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat22-representacao-de-conjuntos]
+    statement: "O conjunto {a, b} pode ser escrito por compreensão como {x : x ∈ {a, b}}."
+    answer: true
+    explanation: "Toda representação admite tradução: extensão e compreensão coexistem."
+
+  - id: mat22-representacao-de-conjuntos-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat22-representacao-de-conjuntos]
+    statement: "Quantos elementos tem {x ∈ N : 2 < x ≤ 6}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Inteiros de 3 a 6: 3, 4, 5 e 6 — quatro elementos."
+
+  - id: mat22-representacao-de-conjuntos-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-representacao-de-conjuntos]
+    statement: "Num diagrama de Venn, a região onde dois círculos se sobrepõem representa:"
+    options:
+      - { id: d, text: "a interseção A ∩ B" }
+      - { id: a, text: "a união A ∪ B" }
+      - { id: b, text: "a diferença A − B" }
+      - { id: c, text: "o complemento de A" }
+    answer: d
+    explanation: "Sobreposição = elementos que estão nos dois: interseção."
+
+  - id: mat22-representacao-de-conjuntos-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat22-representacao-de-conjuntos]
+    statement: "Um mesmo conjunto pode ser representado de várias formas (extensão, compreensão, diagrama)."
+    answer: true
+    explanation: "A representação é escolha do autor; o conjunto é o mesmo objeto."
+
+  - id: mat22-representacao-de-conjuntos-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat22-representacao-de-conjuntos]
+    statement: "Quantos elementos tem o conjunto {1, 3, 5, 7, 9}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Cinco ímpares listados: contagem direta."
+
+  - id: mat22-subconjuntos-g01
+    type: true_false
+    difficulty: easy
+    skills: [mat22-subconjuntos]
+    statement: "Todo conjunto é subconjunto de si mesmo."
+    answer: true
+    explanation: "Reflexividade da inclusão: A ⊆ A sempre vale."
+
+  - id: mat22-subconjuntos-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat22-subconjuntos]
+    statement: "O conjunto vazio é subconjunto de qualquer conjunto."
+    answer: true
+    explanation: "Sem elementos para \"violar\" a inclusão, ∅ ⊆ A vale para todo A."
+
+  - id: mat22-subconjuntos-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat22-subconjuntos]
+    statement: "Quantos subsets PRÓPRIOS um conjunto com 3 elementos possui? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "2³ = 8 subsets no total; o único que não é próprio é o conjunto inteiro: 8 − 1 = 7."
+
+  - id: mat22-subconjuntos-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-subconjuntos]
+    statement: "A ⊆ B significa que:"
+    options:
+      - { id: a, text: "A e B são disjuntos" }
+      - { id: b, text: "todo elemento de A também é elemento de B" }
+      - { id: c, text: "todo elemento de B é de A" }
+      - { id: d, text: "A é maior que B" }
+    answer: b
+    explanation: "Inclusão: A \"cabe\" dentro de B, elemento por elemento."
+
+  - id: mat22-subconjuntos-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat22-subconjuntos]
+    statement: "Quantos subsets próprios tem um conjunto com 4 elementos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "2⁴ = 16 no total; subtrai-se apenas o conjunto inteiro: 15 (o vazio É subset próprio)."
+
+  - id: mat22-subconjuntos-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat22-subconjuntos]
+    statement: "Se A ⊆ B e B ⊆ A, então A = B."
+    answer: true
+    explanation: "Inclusão mútua é definição de igualdade entre conjuntos."
+
+  - id: mat22-subconjuntos-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-subconjuntos]
+    statement: "O símbolo ⊂ (inclusão estrita) entre conjuntos indica que:"
+    options:
+      - { id: a, text: "A e B são iguais" }
+      - { id: b, text: "A é vazio" }
+      - { id: c, text: "A contém B" }
+      - { id: d, text: "A está contido em B e A ≠ B" }
+    answer: d
+    explanation: "Estrita = subconjunto que não é o conjunto todo."
+
+  - id: mat22-subconjuntos-g08
+    type: numeric
+    difficulty: hard
+    skills: [mat22-subconjuntos]
+    statement: "Quantos subsets tem o conjunto vazio? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "P(∅) = {∅}: o único subset do vazio é ele próprio."
+
+  - id: mat22-subconjuntos-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat22-subconjuntos]
+    statement: "{1, 2} é subconjunto de {1, 2, 3}."
+    answer: true
+    explanation: "Os dois elementos de {1, 2} aparecem no maior: inclusão válida."
+
+  - id: mat22-subconjuntos-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat22-subconjuntos]
+    statement: "Quantos subsets tem um conjunto com 5 elementos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 32
+    explanation: "2⁵ = 32: cada elemento entra ou não na escolha."
+
+  - id: mat22-uniao-e-intersecao-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-uniao-e-intersecao]
+    statement: "A união A ∪ B é o conjunto dos elementos que:"
+    options:
+      - { id: d, text: "estão somente em A" }
+      - { id: b, text: "estão em A e em B ao mesmo tempo" }
+      - { id: c, text: "estão em A ou em B (ou em ambos)" }
+      - { id: a, text: "não estão em nenhum dos dois" }
+    answer: c
+    explanation: "\"Ou\" inclusivo: reúne tudo dos dois lados."
+
+  - id: mat22-uniao-e-intersecao-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-uniao-e-intersecao]
+    statement: "A interseção A ∩ B é o conjunto dos elementos que:"
+    options:
+      - { id: b, text: "estão só em A" }
+      - { id: d, text: "estão em A e em B ao mesmo tempo" }
+      - { id: a, text: "estão fora de ambos" }
+      - { id: c, text: "estão em A ou em B" }
+    answer: d
+    explanation: "\"E\" restritivo: só sobrevive quem está nos dois."
+
+  - id: mat22-uniao-e-intersecao-g03
+    type: numeric
+    difficulty: easy
+    skills: [mat22-uniao-e-intersecao]
+    statement: "Com A = {1, 2, 3} e B = {3, 4}, quantos elementos tem A ∩ B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Só o 3 aparece nos dois: interseção {3}, um elemento."
+
+  - id: mat22-uniao-e-intersecao-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat22-uniao-e-intersecao]
+    statement: "Com A = {1, 2, 3} e B = {3, 4}, quantos elementos tem A ∪ B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Juntando sem repetir: {1, 2, 3, 4} — quatro elementos."
+
+  - id: mat22-uniao-e-intersecao-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat22-uniao-e-intersecao]
+    statement: "Se A ∩ B = ∅, então A e B são disjuntos."
+    answer: true
+    explanation: "Disjuntos = sem elementos em comum: a interseção é vazia."
+
+  - id: mat22-uniao-e-intersecao-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat22-uniao-e-intersecao]
+    statement: "Com A = {2, 4, 6} e B = {4, 6, 8}, quantos elementos tem A ∪ B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "{2, 4, 6, 8}: os comuns (4 e 6) contam uma só vez."
+
+  - id: mat22-uniao-e-intersecao-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-uniao-e-intersecao]
+    statement: "Dois conjuntos disjuntos têm interseção igual a:"
+    options:
+      - { id: a, text: "um dos dois" }
+      - { id: d, text: "o conjunto vazio" }
+      - { id: b, text: "infinito" }
+      - { id: c, text: "o conjunto universal" }
+    answer: d
+    explanation: "Sem sobreposição, não sobra elemento algum na interseção."
+
+  - id: mat22-uniao-e-intersecao-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat22-uniao-e-intersecao]
+    statement: "Todo conjunto A está contido em A ∪ B."
+    answer: true
+    explanation: "A união \"absorve\": tudo que está em A está em A ∪ B."
+
+  - id: mat22-uniao-e-intersecao-g09
+    type: numeric
+    difficulty: medium
+    skills: [mat22-uniao-e-intersecao]
+    statement: "Com |A| = 4, |B| = 3 e |A ∩ B| = 1, quantos elementos tem A ∪ B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "4 + 3 − 1 = 6: a interseção contada duas vezes desce uma."
+
+  - id: mat22-uniao-e-intersecao-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-uniao-e-intersecao]
+    statement: "Com U = {1, 2, 3, 4, 5}, A = {1, 2} e B = {2, 3}, o conjunto A ∪ B é:"
+    options:
+      - { id: a, text: "{1, 2, 2, 3}" }
+      - { id: d, text: "{2}" }
+      - { id: c, text: "{4, 5}" }
+      - { id: b, text: "{1, 2, 3}" }
+    answer: b
+    explanation: "Unindo {1, 2} com {2, 3}: {1, 2, 3} (o 2 não se repete)."
+
+  - id: mat22-diferenca-de-conjuntos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-diferenca-de-conjuntos]
+    statement: "A diferença A − B é o conjunto dos elementos que:"
+    options:
+      - { id: c, text: "estão em A e em B" }
+      - { id: d, text: "estão em A e não estão em B" }
+      - { id: a, text: "não estão em A nem em B" }
+      - { id: b, text: "estão em B e não estão em A" }
+    answer: d
+    explanation: "\"Tira de A o que B tiver\": sobra o que é exclusivo de A."
+
+  - id: mat22-diferenca-de-conjuntos-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat22-diferenca-de-conjuntos]
+    statement: "Com A = {1, 2, 3, 4} e B = {3, 4, 5}, quantos elementos tem A − B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Removendo 3 e 4 de A: sobra {1, 2} — dois elementos."
+
+  - id: mat22-diferenca-de-conjuntos-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat22-diferenca-de-conjuntos]
+    statement: "A − B é igual a A ∩ Bᶜ (A interseção com o complementar de B)."
+    answer: true
+    explanation: "Tirar B de A é ficar com quem está fora de B: as duas operações coincidem."
+
+  - id: mat22-diferenca-de-conjuntos-g04
+    type: numeric
+    difficulty: easy
+    skills: [mat22-diferenca-de-conjuntos]
+    statement: "Com A = {a, b, c} e B = {b}, quantos elementos tem A − B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Removendo o b: {a, c} — dois elementos."
+
+  - id: mat22-diferenca-de-conjuntos-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-diferenca-de-conjuntos]
+    statement: "B − A é o conjunto dos elementos que:"
+    options:
+      - { id: a, text: "estão em ambos" }
+      - { id: c, text: "estão em nenhum" }
+      - { id: b, text: "estão em A e não estão em B" }
+      - { id: d, text: "estão em B e não estão em A" }
+    answer: d
+    explanation: "A ordem define quem é \"filtrado\": B − A remove de B o que está em A."
+
+  - id: mat22-diferenca-de-conjuntos-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat22-diferenca-de-conjuntos]
+    statement: "A − A é igual ao conjunto vazio."
+    answer: true
+    explanation: "Tirar tudo de si mesmo não deixa nada: diferença nula."
+
+  - id: mat22-diferenca-de-conjuntos-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat22-diferenca-de-conjuntos]
+    statement: "Com U = {1, 2, 3, 4, 5, 6} e A = {1, 2, 3, 4}, quantos elementos tem A − {2, 4}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Removendo 2 e 4 de A: {1, 3} — dois elementos."
+
+  - id: mat22-diferenca-de-conjuntos-g08
+    type: true_false
+    difficulty: medium
+    skills: [mat22-diferenca-de-conjuntos]
+    statement: "A diferença entre conjuntos, em geral, NÃO é comutativa: A − B ≠ B − A."
+    answer: true
+    explanation: "A − B guarda os exclusivos de A; B − A, os de B: papéis trocados, resultados diferentes."
+
+  - id: mat22-diferenca-de-conjuntos-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat22-diferenca-de-conjuntos]
+    statement: "A diferença simétrica A Δ B é o conjunto dos elementos que:"
+    options:
+      - { id: a, text: "estão em A ou em B" }
+      - { id: d, text: "não estão em nenhum" }
+      - { id: b, text: "estão em ambos os conjuntos" }
+      - { id: c, text: "estão em exatamente um dos dois conjuntos" }
+    answer: c
+    explanation: "Exclusividade: sai o que se repete (a interseção), fica o resto."
+
+  - id: mat22-diferenca-de-conjuntos-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat22-diferenca-de-conjuntos]
+    statement: "Com A = {1, 2, 3, 4, 5} e B = {4, 5, 6, 7}, quantos elementos tem A − B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Removendo 4 e 5 de A: {1, 2, 3} — três elementos."
+
+  - id: mat22-complementar-de-conjuntos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-complementar-de-conjuntos]
+    statement: "O complementar de A (em relação ao universal U) é o conjunto dos elementos de U que:"
+    options:
+      - { id: a, text: "pertencem a A" }
+      - { id: d, text: "pertencem a todos os conjuntos" }
+      - { id: c, text: "não pertencem a A" }
+      - { id: b, text: "não existem" }
+    answer: c
+    explanation: "\"O que sobra de U\": tudo fora de A, dentro do universo."
+
+  - id: mat22-complementar-de-conjuntos-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat22-complementar-de-conjuntos]
+    statement: "Com U = {1, 2, 3, 4, 5} e A = {1, 3}, quantos elementos tem o complementar de A? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Fora de A, dentro de U: {2, 4, 5} — três elementos."
+
+  - id: mat22-complementar-de-conjuntos-g03
+    type: true_false
+    difficulty: easy
+    skills: [mat22-complementar-de-conjuntos]
+    statement: "A união de A com o seu complementar é o conjunto universal U."
+    answer: true
+    explanation: "Dentro e fora cobrem tudo: A ∪ Aᶜ = U."
+
+  - id: mat22-complementar-de-conjuntos-g04
+    type: true_false
+    difficulty: easy
+    skills: [mat22-complementar-de-conjuntos]
+    statement: "A interseção de A com o seu complementar é o conjunto vazio."
+    answer: true
+    explanation: "Nenhum elemento está dentro e fora ao mesmo tempo: A ∩ Aᶜ = ∅."
+
+  - id: mat22-complementar-de-conjuntos-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat22-complementar-de-conjuntos]
+    statement: "Com U = {1, ..., 10} e A = os números pares de U, quantos elementos tem o complementar de A? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Os ímpares 1, 3, 5, 7, 9: cinco elementos."
+
+  - id: mat22-complementar-de-conjuntos-g06
+    type: true_false
+    difficulty: easy
+    skills: [mat22-complementar-de-conjuntos]
+    statement: "O complementar do complementar de A é o próprio A."
+    answer: true
+    explanation: "Sair e voltar: (Aᶜ)ᶜ = A (involução)."
+
+  - id: mat22-complementar-de-conjuntos-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-complementar-de-conjuntos]
+    statement: "Pela De Morgan para conjuntos, o complementar de (A ∪ B) é:"
+    options:
+      - { id: d, text: "Aᶜ ∩ Bᶜ" }
+      - { id: c, text: "A ∩ B" }
+      - { id: b, text: "A ∪ B" }
+      - { id: a, text: "Aᶜ ∪ Bᶜ" }
+    answer: d
+    explanation: "Fora da união = fora de A e fora de B: complementares se intersectam."
+
+  - id: mat22-complementar-de-conjuntos-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat22-complementar-de-conjuntos]
+    statement: "Com U = {1, 2, 3, 4, 5, 6} e A = {1, 2, 3, 4, 5}, quantos elementos tem o complementar de A? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Só o 6 fica fora de A: um elemento."
+
+  - id: mat22-complementar-de-conjuntos-g09
+    type: true_false
+    difficulty: medium
+    skills: [mat22-complementar-de-conjuntos]
+    statement: "O complementar do vazio é o universal, e o complementar do universal é o vazio."
+    answer: true
+    explanation: "Extremos simétricos: ∅ᶜ = U e Uᶜ = ∅."
+
+  - id: mat22-complementar-de-conjuntos-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-complementar-de-conjuntos]
+    statement: "Se |U| = 8 e |A| = 3, então o complementar de A tem:"
+    options:
+      - { id: d, text: "8 elementos" }
+      - { id: c, text: "3 elementos" }
+      - { id: a, text: "11 elementos" }
+      - { id: b, text: "5 elementos" }
+    answer: b
+    explanation: "8 − 3 = 5: o complemento \"consome\" o que falta para o universo."
+
+  - id: mat22-conjuntos-numericos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-conjuntos-numericos]
+    statement: "A cadeia de inclusão entre os números clássicos é:"
+    options:
+      - { id: c, text: "R ⊂ Q ⊂ Z ⊂ N" }
+      - { id: d, text: "Z ⊂ N ⊂ Q ⊂ R" }
+      - { id: a, text: "N ⊂ Z ⊂ Q ⊂ R" }
+      - { id: b, text: "Q ⊂ Z ⊂ N ⊂ R" }
+    answer: a
+    explanation: "Cada extensão adiciona novos números: naturais, inteiros, racionais, reais."
+
+  - id: mat22-conjuntos-numericos-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat22-conjuntos-numericos]
+    statement: "Quantos elementos tem o conjunto {x ∈ Z : −2 ≤ x ≤ 2}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "−2, −1, 0, 1, 2: cinco inteiros no intervalo fechado."
+
+  - id: mat22-conjuntos-numericos-g03
+    type: numeric
+    difficulty: medium
+    skills: [mat22-conjuntos-numericos]
+    statement: "Quantos inteiros estritamente estão entre −3 e 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "−2, −1, 0, 1, 2: cinco (os extremos ficam de fora)."
+
+  - id: mat22-conjuntos-numericos-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-conjuntos-numericos]
+    statement: "O intervalo fechado [2, 5] é o conjunto dos reais x tais que:"
+    options:
+      - { id: d, text: "x ≤ 2 ou x ≥ 5" }
+      - { id: b, text: "2 ≤ x ≤ 5" }
+      - { id: a, text: "2 ≤ x < 5" }
+      - { id: c, text: "2 < x < 5" }
+    answer: b
+    explanation: "Fechado inclui os dois extremos: colchetes \"trancam\" as pontas."
+
+  - id: mat22-conjuntos-numericos-g05
+    type: true_false
+    difficulty: medium
+    skills: [mat22-conjuntos-numericos]
+    statement: "O intervalo aberto (2, 5) não contém os números 2 e 5."
+    answer: true
+    explanation: "Parênteses \"abrem\" as pontas: os extremos ficam de fora."
+
+  - id: mat22-conjuntos-numericos-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat22-conjuntos-numericos]
+    statement: "Quantos elementos racionais satisfazem x² = 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "A solução é √2, que é irracional: em Q não há nenhum elemento com essa propriedade."
+
+  - id: mat22-conjuntos-numericos-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-conjuntos-numericos]
+    statement: "O número 0,333... (dízima periódica) pertence ao conjunto:"
+    options:
+      - { id: b, text: "dos racionais (Q)" }
+      - { id: a, text: "dos irracionais" }
+      - { id: c, text: "dos inteiros" }
+      - { id: d, text: "dos naturais" }
+    answer: b
+    explanation: "Dízima periódica é sempre razão de inteiros: 1/3 está em Q."
+
+  - id: mat22-conjuntos-numericos-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat22-conjuntos-numericos]
+    statement: "Quantos inteiros existem no intervalo [−1, 7]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "De −1 a 7 inclusive: são 9 inteiros (7 − (−1) + 1)."
+
+  - id: mat22-conjuntos-numericos-g09
+    type: true_false
+    difficulty: easy
+    skills: [mat22-conjuntos-numericos]
+    statement: "O número √9 é racional, pois vale exatamente 3."
+    answer: true
+    explanation: "Raiz exata é inteira: 3 = 3/1, logo racional."
+
+  - id: mat22-conjuntos-numericos-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-conjuntos-numericos]
+    statement: "Qual afirmação sobre os conjuntos numéricos é VERDADEIRA?"
+    options:
+      - { id: c, text: "Todo racional é também inteiro" }
+      - { id: b, text: "Todo irracional é também racional" }
+      - { id: d, text: "Todo inteiro pode ser escrito como fração de inteiros" }
+      - { id: a, text: "Todo natural é negativo" }
+    answer: d
+    explanation: "Inteiros são racionais de denominador 1 (n = n/1): a afirmação vira verdadeira."
+
+  - id: mat22-conjunto-das-partes-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-conjunto-das-partes]
+    statement: "O conjunto das partes de A é o conjunto:"
+    options:
+      - { id: b, text: "dos subconjuntos próprios apenas" }
+      - { id: c, text: "dos pares de A" }
+      - { id: a, text: "de todos os subsets de A" }
+      - { id: d, text: "dos elementos de A" }
+    answer: a
+    explanation: "\"Partes\" = pedaços: cada subset é uma parte de A."
+
+  - id: mat22-conjunto-das-partes-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat22-conjunto-das-partes]
+    statement: "Quantos elementos tem o conjunto das partes de {1, 2}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "2² = 4: ∅, {1}, {2} e {1, 2}."
+
+  - id: mat22-conjunto-das-partes-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat22-conjunto-das-partes]
+    statement: "O conjunto das partes de A sempre contém o conjunto vazio e o próprio A."
+    answer: true
+    explanation: "Os dois \"extremos\" da família: ∅ e A são sempre subsets."
+
+  - id: mat22-conjunto-das-partes-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-conjunto-das-partes]
+    statement: "Se um conjunto A tem n elementos, o conjunto das partes de A tem:"
+    options:
+      - { id: d, text: "2ⁿ elementos" }
+      - { id: b, text: "n² elementos" }
+      - { id: a, text: "n elementos" }
+      - { id: c, text: "n! elementos" }
+    answer: d
+    explanation: "Cada elemento entra ou não em cada subset: dobrar n vezes."
+
+  - id: mat22-conjunto-das-partes-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-conjunto-das-partes]
+    statement: "Os elementos do conjunto das partes P(A) são:"
+    options:
+      - { id: c, text: "elementos de A" }
+      - { id: d, text: "pares ordenados" }
+      - { id: a, text: "subconjuntos de A" }
+      - { id: b, text: "números reais" }
+    answer: a
+    explanation: "P(A) vive no mundo dos subsets: cada elemento é um conjunto."
+
+  - id: mat22-conjunto-das-partes-g06
+    type: numeric
+    difficulty: hard
+    skills: [mat22-conjunto-das-partes]
+    statement: "Quantos elementos tem o conjunto das partes do conjunto vazio? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "P(∅) = {∅}: o único subset de ∅ é ele próprio."
+
+  - id: mat22-conjunto-das-partes-g07
+    type: true_false
+    difficulty: medium
+    skills: [mat22-conjunto-das-partes]
+    statement: "Todo elemento de A também é elemento do conjunto das partes de A."
+    answer: false
+    explanation: "Cuidado com os tipos: os elementos de P(A) são SUBconjuntos, não os elementos de A (salvo coincuições)."
+
+  - id: mat22-conjunto-das-partes-g08
+    type: numeric
+    difficulty: medium
+    skills: [mat22-conjunto-das-partes]
+    statement: "Quantos elementos tem o conjunto das partes de {2, 4}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "2² = 4: ∅, {2}, {4}, {2, 4}."
+
+  - id: mat22-conjunto-das-partes-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-conjunto-das-partes]
+    statement: "A notação P(A) (ou ℘(A)) representa:"
+    options:
+      - { id: a, text: "a potência de A" }
+      - { id: b, text: "o conjunto das partes de A" }
+      - { id: d, text: "o produto de A" }
+      - { id: c, text: "o par ordenado de A" }
+    answer: b
+    explanation: "\"Partes\" (power set): a família de todos os subsets."
+
+  - id: mat22-conjunto-das-partes-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat22-conjunto-das-partes]
+    statement: "Um conjunto cujo conjunto das partes tem 16 elementos possui quantos elementos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "2ⁿ = 16 ⇒ n = 4: quatro elementos geram dezesseis partes."
+
+  - id: mat22-produto-cartesiano-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-produto-cartesiano]
+    statement: "O produto cartesiano A × B é o conjunto dos:"
+    options:
+      - { id: a, text: "pares ordenados (a, b) com a em A e b em B" }
+      - { id: d, text: "pares não ordenados" }
+      - { id: b, text: "elementos de A e B juntos" }
+      - { id: c, text: "subconjuntos de A" }
+    answer: a
+    explanation: "Ordem importa: (a, b) com a \"primeiro\" tem papel diferente de (b, a)."
+
+  - id: mat22-produto-cartesiano-g02
+    type: numeric
+    difficulty: medium
+    skills: [mat22-produto-cartesiano]
+    statement: "Se |A| = 2 e |B| = 4, quantos elementos tem A × B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Cada um dos 2 elementos de A combina com 4 de B: 8 pares."
+
+  - id: mat22-produto-cartesiano-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat22-produto-cartesiano]
+    statement: "Em geral, A × B e B × A são conjuntos diferentes."
+    answer: true
+    explanation: "Pares ordenados trocam de posição: (1, 2) ≠ (2, 1) quando A ≠ B."
+
+  - id: mat22-produto-cartesiano-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat22-produto-cartesiano]
+    statement: "Com A = {1, 2} e B = {3, 4}, quantos pares de A × B têm primeira coordenada igual a 1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "(1, 3) e (1, 4): um par para cada elemento de B."
+
+  - id: mat22-produto-cartesiano-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-produto-cartesiano]
+    statement: "No par ordenado (a, b), a primeira coordenada é:"
+    options:
+      - { id: d, text: "b" }
+      - { id: a, text: "a + b" }
+      - { id: c, text: "a" }
+      - { id: b, text: "indeterminada" }
+    answer: c
+    explanation: "Convenção fixa: quem vem primeiro no par é a primeira coordenada."
+
+  - id: mat22-produto-cartesiano-g06
+    type: numeric
+    difficulty: medium
+    skills: [mat22-produto-cartesiano]
+    statement: "Se |A| = 3, quantos elementos tem A × A? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "3 × 3 = 9 pares: cada elemento combina consigo mesmo e com os outros."
+
+  - id: mat22-produto-cartesiano-g07
+    type: true_false
+    difficulty: easy
+    skills: [mat22-produto-cartesiano]
+    statement: "O produto de dois conjuntos finitos é sempre finito."
+    answer: true
+    explanation: "Multiplicar contagens finitas dá contagem finita."
+
+  - id: mat22-produto-cartesiano-g08
+    type: numeric
+    difficulty: easy
+    skills: [mat22-produto-cartesiano]
+    statement: "Com A = {0, 1} e B = {0, 1}, quantos elementos tem A × B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "2 × 2 = 4 pares: (0,0), (0,1), (1,0), (1,1)."
+
+  - id: mat22-produto-cartesiano-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-produto-cartesiano]
+    statement: "O produto R × R (reais por reais) representa geometricamente:"
+    options:
+      - { id: c, text: "a reta racional" }
+      - { id: d, text: "o plano cartesiano" }
+      - { id: a, text: "o espaço 3D" }
+      - { id: b, text: "a reta real" }
+    answer: d
+    explanation: "Cada par (x, y) é um ponto do plano: os eixos são cópias de R."
+
+  - id: mat22-produto-cartesiano-g10
+    type: numeric
+    difficulty: easy
+    skills: [mat22-produto-cartesiano]
+    statement: "Se |A| = 5 e |B| = 1, quantos elementos tem A × B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "5 × 1 = 5: um único parceiro para cada elemento de A."
+
+  - id: mat22-relacoes-matematicas-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-relacoes-matematicas]
+    statement: "Dois conjuntos são IGUAIS quando:"
+    options:
+      - { id: c, text: "são disjuntos" }
+      - { id: d, text: "um está contido no outro" }
+      - { id: b, text: "têm exatamente os mesmos elementos" }
+      - { id: a, text: "têm o mesmo número de elementos" }
+    answer: b
+    explanation: "Extensionalidade: mesma \"lista\" de elementos, mesmo conjunto."
+
+  - id: mat22-relacoes-matematicas-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat22-relacoes-matematicas]
+    statement: "{1, 2} = {2, 1} como conjuntos."
+    answer: true
+    explanation: "Ordem não importa na igualdade: os elementos são os mesmos."
+
+  - id: mat22-relacoes-matematicas-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-relacoes-matematicas]
+    statement: "A relação A ⊆ B entre conjuntos expressa:"
+    options:
+      - { id: c, text: "inclusão (todo elemento de A está em B)" }
+      - { id: a, text: "igualdade" }
+      - { id: d, text: "disjunção" }
+      - { id: b, text: "pertença de um número a um conjunto" }
+    answer: c
+    explanation: "Inclusão compara conjuntos; pertença conecta elemento a conjunto."
+
+  - id: mat22-relacoes-matematicas-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat22-relacoes-matematicas]
+    statement: "Quantos elementos tem o conjunto das soluções de x² = 4 nos inteiros? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Soluções −2 e 2: dois inteiros (o conjunto tem dois elementos)."
+
+  - id: mat22-relacoes-matematicas-g05
+    type: true_false
+    difficulty: easy
+    skills: [mat22-relacoes-matematicas]
+    statement: "∅ ⊆ {1, 2} é verdadeiro."
+    answer: true
+    explanation: "O vazio é subset de tudo: não há elemento fora de {1, 2} em ∅."
+
+  - id: mat22-relacoes-matematicas-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-relacoes-matematicas]
+    statement: "A relação entre um número e um conjunto (como 3 e {1, 2, 3}) expressa-se com:"
+    options:
+      - { id: b, text: "o símbolo de pertença ∈" }
+      - { id: c, text: "o símbolo de inclusão ⊆" }
+      - { id: a, text: "o símbolo de igualdade =" }
+      - { id: d, text: "o símbolo de união ∪" }
+    answer: b
+    explanation: "Elemento PARA conjunto: ∈; conjunto PARA conjunto: ⊆."
+
+  - id: mat22-relacoes-matematicas-g07
+    type: numeric
+    difficulty: medium
+    skills: [mat22-relacoes-matematicas]
+    statement: "Quantos elementos tem {x ∈ Z : x² = 9}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "−3 e 3: dois inteiros (raízes positivas e negativas)."
+
+  - id: mat22-relacoes-matematicas-g08
+    type: true_false
+    difficulty: easy
+    skills: [mat22-relacoes-matematicas]
+    statement: "{a} ⊆ {a, b} é verdadeiro."
+    answer: true
+    explanation: "O singleton {a} tem seu único elemento dentro do maior: inclusão válida."
+
+  - id: mat22-relacoes-matematicas-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-relacoes-matematicas]
+    statement: "Dois conjuntos são disjuntos quando:"
+    options:
+      - { id: d, text: "têm o mesmo tamanho" }
+      - { id: c, text: "um é subset do outro" }
+      - { id: a, text: "sua união é vazia" }
+      - { id: b, text: "sua interseção é vazia" }
+    answer: b
+    explanation: "Disjuntos = sem elementos em comum: A ∩ B = ∅."
+
+  - id: mat22-relacoes-matematicas-g10
+    type: numeric
+    difficulty: medium
+    skills: [mat22-relacoes-matematicas]
+    statement: "Com A = {1, 2, 3} e B = {1, 2, 3}, quantos elementos tem A ∩ B? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Conjuntos iguais: a interseção é o próprio conjunto, 3 elementos."
+
+  - id: mat22-relacoes-de-equivalencia-g01
+    type: numeric
+    difficulty: medium
+    skills: [mat22-relacoes-de-equivalencia]
+    statement: "A relação \"ter o mesmo resto que\" ao dividir por 3 particiona os inteiros em quantas classes? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Restos possíveis: 0, 1 e 2 — três classes de equivalência."
+
+  - id: mat22-relacoes-de-equivalencia-g02
+    type: true_false
+    difficulty: medium
+    skills: [mat22-relacoes-de-equivalencia]
+    statement: "A congruência módulo n é uma relação de equivalência nos inteiros."
+    answer: true
+    explanation: "Reflexiva (mesmo resto), simétrica e transitiva: os três axiomas valem."
+
+  - id: mat22-relacoes-de-equivalencia-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-relacoes-de-equivalencia]
+    statement: "A classe de equivalência de um elemento x é:"
+    options:
+      - { id: d, text: "o conjunto de todos os elementos relacionados a x" }
+      - { id: b, text: "o conjunto universal" }
+      - { id: a, text: "apenas o próprio x" }
+      - { id: c, text: "o conjunto vazio" }
+    answer: d
+    explanation: "A \"turma\" de x: quem se comporta como x na relação."
+
+  - id: mat22-relacoes-de-equivalencia-g04
+    type: true_false
+    difficulty: medium
+    skills: [mat22-relacoes-de-equivalencia]
+    statement: "Toda relação de equivalência induz uma partição do conjunto."
+    answer: true
+    explanation: "As classes são disjuntas ou iguais e cobrem tudo: partição garantida."
+
+  - id: mat22-relacoes-de-equivalencia-g05
+    type: numeric
+    difficulty: medium
+    skills: [mat22-relacoes-de-equivalencia]
+    statement: "Quantas classes de equivalência existem na relação \"mesmo resto\" módulo 4? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Restos 0, 1, 2, 3: quatro classes."
+
+  - id: mat22-relacoes-de-equivalencia-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-relacoes-de-equivalencia]
+    statement: "A classe do número 7 na congruência módulo 5 é o conjunto dos inteiros cujo resto na divisão por 5 é:"
+    options:
+      - { id: c, text: "2" }
+      - { id: b, text: "3" }
+      - { id: d, text: "0" }
+      - { id: a, text: "7" }
+    answer: c
+    explanation: "7 = 1×5 + 2: resto 2; a classe reúne 2, 7, 12, −3..."
+
+  - id: mat22-relacoes-de-equivalencia-g07
+    type: true_false
+    difficulty: hard
+    skills: [mat22-relacoes-de-equivalencia]
+    statement: "Duas classes de equivalência de uma mesma relação são ou disjuntas ou idênticas."
+    answer: true
+    explanation: "Elemento compartilhado funde as classes: ou não há sobreposição, ou é a mesma."
+
+  - id: mat22-relacoes-de-equivalencia-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-relacoes-de-equivalencia]
+    statement: "A relação geométrica \"ter a mesma forma\" (semelhança) entre figuras é:"
+    options:
+      - { id: b, text: "uma ordem" }
+      - { id: c, text: "uma função" }
+      - { id: a, text: "uma relação de equivalência" }
+      - { id: d, text: "apenas reflexiva" }
+    answer: a
+    explanation: "Reflexiva, simétrica e transitiva: a equivalência \"desenhável\"."
+
+  - id: mat22-relacoes-de-equivalencia-g09
+    type: numeric
+    difficulty: easy
+    skills: [mat22-relacoes-de-equivalencia]
+    statement: "Quantos resíduos distintos existem módulo 7? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Restos de 0 a 6: sete classes possíveis."
+
+  - id: mat22-relacoes-de-equivalencia-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat22-relacoes-de-equivalencia]
+    statement: "A relação \"ser paralelo a\" (entre retas, incluindo cada reta a si mesma) é uma equivalência."
+    answer: true
+    explanation: "Reflexiva com a convenção, simétrica e transitiva: as direções se agrupam."
+
+  - id: mat22-cardinalidade-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-cardinalidade]
+    statement: "A cardinalidade de um conjunto A é denotada comumente por:"
+    options:
+      - { id: b, text: "|A|" }
+      - { id: a, text: "P(A)" }
+      - { id: d, text: "A²" }
+      - { id: c, text: "Aᶜ" }
+    answer: b
+    explanation: "Barras em volta do nome: o \"tamanho em elementos\" de A."
+
+  - id: mat22-cardinalidade-g02
+    type: numeric
+    difficulty: easy
+    skills: [mat22-cardinalidade]
+    statement: "Quantos elementos tem o conjunto {2, 4, 6, 8}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Quatro elementos listados: contagem direta."
+
+  - id: mat22-cardinalidade-g03
+    type: true_false
+    difficulty: hard
+    skills: [mat22-cardinalidade]
+    statement: "Dois conjuntos têm a mesma cardinalidade quando existe uma bijeção entre eles."
+    answer: true
+    explanation: "Emparelhamento perfeito: sem sobras de nenhum lado."
+
+  - id: mat22-cardinalidade-g04
+    type: numeric
+    difficulty: medium
+    skills: [mat22-cardinalidade]
+    statement: "Quantos elementos tem {x ∈ N : x ímpar e x < 10}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "1, 3, 5, 7 e 9: cinco ímpares abaixo de 10."
+
+  - id: mat22-cardinalidade-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-cardinalidade]
+    statement: "A cardinalidade do conjunto dos números naturais N é:"
+    options:
+      - { id: c, text: "finita" }
+      - { id: a, text: "indefinida" }
+      - { id: d, text: "infinita (enumerável)" }
+      - { id: b, text: "igual à dos reais" }
+    answer: d
+    explanation: "N não tem fim, mas dá para \"listar\" os elementos em sequência."
+
+  - id: mat22-cardinalidade-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat22-cardinalidade]
+    statement: "O conjunto dos naturais pares tem a mesma cardinalidade de N."
+    answer: true
+    explanation: "A aplicação n ↦ 2n emparelha cada natural com um par: bijeção explícita."
+
+  - id: mat22-cardinalidade-g07
+    type: numeric
+    difficulty: easy
+    skills: [mat22-cardinalidade]
+    statement: "Qual é a cardinalidade do conjunto vazio? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Nenhum elemento: cardinalidade zero."
+
+  - id: mat22-cardinalidade-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat22-cardinalidade]
+    statement: "Um conjunto é numerável (contável) quando:"
+    options:
+      - { id: a, text: "é infinito como R" }
+      - { id: d, text: "não pode ser listado" }
+      - { id: c, text: "é finito ou pode ser posto em bijeção com N" }
+      - { id: b, text: "tem cardinalidade 0" }
+    answer: c
+    explanation: "Contável = \"dá para enumerar\": finito ou em correspondência com os naturais."
+
+  - id: mat22-cardinalidade-g09
+    type: true_false
+    difficulty: hard
+    skills: [mat22-cardinalidade]
+    statement: "O conjunto dos números reais NÃO é numerável (é não contável)."
+    answer: true
+    explanation: "Diagonal de Cantor: entre 0 e 1 há \"mais\" reais que naturais — não há enumeração."
+
+  - id: mat22-cardinalidade-g10
+    type: numeric
+    difficulty: hard
+    skills: [mat22-cardinalidade]
+    statement: "Quantos elementos tem o conjunto {1, {2}, 3}? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Três elementos: o número 1, o CONJUNTO {2} (um só elemento!) e o número 3."
+
+  - id: mat22-conjuntos-infinitos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-conjuntos-infinitos]
+    statement: "Um conjunto infinito é:"
+    options:
+      - { id: b, text: "aquele com muito elementos" }
+      - { id: d, text: "aquele vazio" }
+      - { id: c, text: "aquele que não é finito (tem infinitos elementos)" }
+      - { id: a, text: "aquele com elementos repetidos" }
+    answer: c
+    explanation: "Sem fim de contagem: a enumeração nunca termina."
+
+  - id: mat22-conjuntos-infinitos-g02
+    type: true_false
+    difficulty: easy
+    skills: [mat22-conjuntos-infinitos]
+    statement: "O conjunto dos números naturais N é infinito e numerável."
+    answer: true
+    explanation: "Enumerável por definição: 0, 1, 2, 3... a lista nunca acaba, mas é sequenciável."
+
+  - id: mat22-conjuntos-infinitos-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-conjuntos-infinitos]
+    statement: "Dentre os conjuntos abaixo, qual é INFINITO?"
+    options:
+      - { id: d, text: "o conjunto {1, 2, 3}" }
+      - { id: a, text: "o conjunto dos meses do ano" }
+      - { id: b, text: "o conjunto dos números pares" }
+      - { id: c, text: "o conjunto vazio" }
+    answer: b
+    explanation: "Pares não têm último elemento: infinito sem fim."
+
+  - id: mat22-conjuntos-infinitos-g04
+    type: true_false
+    difficulty: hard
+    skills: [mat22-conjuntos-infinitos]
+    statement: "O conjunto dos números inteiros Z é numerável."
+    answer: true
+    explanation: "Sequência 0, 1, −1, 2, −2, ... varre todos os inteiros: enumeração possível."
+
+  - id: mat22-conjuntos-infinitos-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-conjuntos-infinitos]
+    statement: "O conjunto dos números reais R é:"
+    options:
+      - { id: a, text: "numerável" }
+      - { id: b, text: "não contável (maior que N em cardinalidade)" }
+      - { id: d, text: "vazio" }
+      - { id: c, text: "finito" }
+    answer: b
+    explanation: "Entre dois reais há infinitos reais: \"mais\" reais que naturais."
+
+  - id: mat22-conjuntos-infinitos-g06
+    type: true_false
+    difficulty: medium
+    skills: [mat22-conjuntos-infinitos]
+    statement: "Um subset próprio de um conjunto infinito pode ser finito."
+    answer: true
+    explanation: "{1} é subset próprio de N e tem um elemento só: finito dentro do infinito."
+
+  - id: mat22-conjuntos-infinitos-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat22-conjuntos-infinitos]
+    statement: "O argumento da diagonal de Cantor prova que:"
+    options:
+      - { id: d, text: "R = Q" }
+      - { id: c, text: "não existe enumeração de todos os reais entre 0 e 1" }
+      - { id: b, text: "N é finito" }
+      - { id: a, text: "todo conjunto infinito é contável" }
+    answer: c
+    explanation: "Diagonalizar qualquer lista sempre constrói um real de fora: não há enumeração completa."
+
+  - id: mat22-conjuntos-infinitos-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [mat22-conjuntos-infinitos]
+    statement: "A aplicação f(n) = 2n estabelece bijeção entre:"
+    options:
+      - { id: d, text: "Q e N" }
+      - { id: a, text: "N e o conjunto dos naturais pares" }
+      - { id: b, text: "Z e N" }
+      - { id: c, text: "N e R" }
+    answer: a
+    explanation: "Cada natural vira um par único: emparelhamento perfeito dos pares com N."
+
+  - id: mat22-conjuntos-infinitos-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [mat22-conjuntos-infinitos]
+    statement: "O conjunto {x ∈ N : x > 100} é:"
+    options:
+      - { id: c, text: "finito com 100 elementos" }
+      - { id: a, text: "infinito" }
+      - { id: b, text: "finito com 101 elementos" }
+      - { id: d, text: "vazio" }
+    answer: a
+    explanation: "Depois de 100, os naturais continuam sem fim: infinitos elementos."
+
+  - id: mat22-conjuntos-infinitos-g10
+    type: true_false
+    difficulty: hard
+    skills: [mat22-conjuntos-infinitos]
+    statement: "A união de dois conjuntos numeráveis é numerável."
+    answer: true
+    explanation: "Intercalando as duas enumerações (a₁, b₁, a₂, b₂, ...) fica uma lista única."
