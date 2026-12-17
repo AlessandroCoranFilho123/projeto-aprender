@@ -1,0 +1,59 @@
+discipline: chemistry
+subject: cinetica-quimica
+order_index: 5
+title: "Cinética química — velocidade das reações"
+description: "Trilha de Cinética Química: velocidade de reação, fatores cinéticos, teoria das colisões, energia de ativação, catalisadores, perfis energéticos e aplicações."
+
+resources:
+  - title: "Toda Matéria — Cinética Química"
+    url: "https://www.todamateria.com.br/cinetica-quimica/"
+    kind: article
+  - title: "Toda Matéria — Química"
+    url: "https://www.todamateria.com.br/quimica/"
+    kind: article
+  - title: "Khan Academy — Química"
+    url: "https://pt.khanacademy.org/science/chemistry"
+    kind: article
+
+skills:
+  - id: qui-conceito-cinetica
+    name: "Cinética química: conceitos"
+    description: "Definir velocidade de reação e distinguir média e instantânea."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-fatores-cineticos
+    name: "Fatores que afetam a velocidade"
+    description: "Relacionar concentração, temperatura, superfície de contato e catalisador à velocidade."
+    order_index: 102
+    prerequisites: [qui-conceito-cinetica]
+
+  - id: qui-teoria-das-colisoes
+    name: "Teoria das colisões"
+    description: "Explicar colisões efetivas e o papel da orientação das moléculas."
+    order_index: 103
+    prerequisites: [qui-fatores-cineticos]
+
+  - id: qui-energia-ativacao
+    name: "Energia de ativação"
+    description: "Interpretar a barreira energética e sua relação com a velocidade."
+    order_index: 201
+    prerequisites: [qui-teoria-das-colisoes]
+
+  - id: qui-catalisadores
+    name: "Catalisadores"
+    description: "Explicar como catalisadores e enzimas aceleram reações sem serem consumidos."
+    order_index: 202
+    prerequisites: [qui-energia-ativacao]
+
+  - id: qui-perfil-energetico
+    name: "Perfis de energia de reação"
+    description: "Ler diagramas de energia e identificar energias de ativação e entalpia."
+    order_index: 203
+    prerequisites: [qui-catalisadores]
+
+  - id: qui-aplicacoes-cineticas
+    name: "Cinética no cotidiano"
+    description: "Aplicar os princípios cinéticos à conservação, corrosão, combustão e indústria."
+    order_index: 301
+    prerequisites: [qui-fatores-cineticos]
