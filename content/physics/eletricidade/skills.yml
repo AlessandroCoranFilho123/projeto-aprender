@@ -1,0 +1,77 @@
+discipline: physics
+subject: eletricidade
+order_index: 7
+title: "Eletricidade — cargas, corrente, resistência e circuitos"
+description: "Trilha de Eletricidade: cargas elétricas, lei de Coulomb, corrente, tensão e resistência, lei de Ohm, associação de resistores, potência e energia, efeito Joule, instalações residenciais e aplicações da eletrostática."
+
+resources:
+  - title: "Toda Matéria — Corrente Elétrica"
+    url: "https://www.todamateria.com.br/corrente-eletrica/"
+    kind: article
+  - title: "Toda Matéria — Eletrostática"
+    url: "https://www.todamateria.com.br/eletrostatica/"
+    kind: article
+  - title: "Khan Academy — Física"
+    url: "https://pt.khanacademy.org/science/physics"
+    kind: article
+
+skills:
+  - id: fis-cargas-eletricas
+    name: "Cargas elétricas"
+    description: "Reconhecer cargas elétricas, condutores, isolantes e os processos de eletrização."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-lei-coulomb
+    name: "Lei de Coulomb"
+    description: "Calcular a força elétrica entre cargas pontuais pela lei de Coulomb."
+    order_index: 102
+    prerequisites: [fis-cargas-eletricas]
+
+  - id: fis-corrente-eletrica
+    name: "Corrente elétrica"
+    description: "Definir corrente elétrica, unidade, sentido e diferença entre corrente contínua e alternada."
+    order_index: 103
+    prerequisites: [fis-cargas-eletricas]
+
+  - id: fis-tensao-e-resistencia
+    name: "Tensão e resistência elétrica"
+    description: "Relacionar tensão, resistência e resistividade dos materiais."
+    order_index: 201
+    prerequisites: [fis-corrente-eletrica]
+
+  - id: fis-lei-ohm
+    name: "Lei de Ohm"
+    description: "Aplicar a lei de Ohm e interpretar gráficos de componentes ôhmicos."
+    order_index: 202
+    prerequisites: [fis-tensao-e-resistencia]
+
+  - id: fis-associacao-resistores
+    name: "Associação de resistores"
+    description: "Calcular resistência equivalente em associações em série e em paralelo."
+    order_index: 203
+    prerequisites: [fis-lei-ohm]
+
+  - id: fis-potencia-e-energia-eletricas
+    name: "Potência e energia elétricas"
+    description: "Calcular potência elétrica e consumo de energia em quilowatt-hora."
+    order_index: 204
+    prerequisites: [fis-lei-ohm]
+
+  - id: fis-efeito-joule
+    name: "Efeito Joule e segurança elétrica"
+    description: "Explicar o efeito Joule e os dispositivos de proteção elétrica."
+    order_index: 301
+    prerequisites: [fis-potencia-e-energia-eletricas]
+
+  - id: fis-circuitos-residenciais
+    name: "Instalações elétricas residenciais"
+    description: "Reconhecer fase, neutro, terra e a organização dos circuitos residenciais."
+    order_index: 302
+    prerequisites: [fis-associacao-resistores]
+
+  - id: fis-aplicacoes-eletrostatica
+    name: "Aplicações da eletrostática"
+    description: "Reconhecer aplicações da eletrostática, como raios, cópias e pintura eletrostática."
+    order_index: 303
+    prerequisites: [fis-lei-coulomb]
