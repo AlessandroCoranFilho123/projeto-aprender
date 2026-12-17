@@ -1,0 +1,68 @@
+discipline: physics
+subject: oscilacoes
+order_index: 4
+title: "Oscilações — movimento periódico, MHS e ressonância"
+description: "Trilha de Oscilações: movimento periódico e amplitude, movimento harmônico simples, mola e pêndulo, gráficos, energia, oscilação amortecida e ressonância."
+
+resources:
+  - title: "Toda Matéria — Física"
+    url: "https://www.todamateria.com.br/fisica/"
+    kind: article
+  - title: "Khan Academy — Física"
+    url: "https://pt.khanacademy.org/science/physics"
+    kind: article
+
+skills:
+  - id: fis-movimento-periodico
+    name: "Movimento periódico e oscilação"
+    description: "Reconhecer o movimento periódico e a oscilação em torno do ponto de equilíbrio."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-grandezas-oscilatorias
+    name: "Amplitude, período e frequência"
+    description: "Utilizar amplitude, período, frequência e frequência angular no estudo das oscilações."
+    order_index: 102
+    prerequisites: [fis-movimento-periodico]
+
+  - id: fis-mhs-conceito
+    name: "Movimento harmônico simples"
+    description: "Compreender a força restauradora proporcional ao deslocamento e o caráter senoidal do MHS."
+    order_index: 103
+    prerequisites: [fis-grandezas-oscilatorias]
+
+  - id: fis-oscilador-mola
+    name: "Oscilador massa-mola"
+    description: "Aplicar a lei de Hooke e calcular o período do oscilador massa-mola."
+    order_index: 201
+    prerequisites: [fis-mhs-conceito]
+
+  - id: fis-pendulo-simples
+    name: "Pêndulo simples"
+    description: "Calcular o período do pêndulo simples e reconhecer sua independência de massa e amplitude."
+    order_index: 202
+    prerequisites: [fis-mhs-conceito]
+
+  - id: fis-graficos-mhs
+    name: "Gráficos do MHS"
+    description: "Interpretar os gráficos posição × tempo, velocidade × tempo e aceleração × tempo do MHS."
+    order_index: 203
+    prerequisites: [fis-mhs-conceito]
+
+  - id: fis-energia-mhs
+    name: "Energia no MHS"
+    description: "Aplicar a conservação da energia mecânica nas trocas entre cinética e potencial no MHS."
+    order_index: 204
+    prerequisites: [fis-graficos-mhs]
+
+  - id: fis-oscilacao-amortecida
+    name: "Oscilação amortecida"
+    description: "Reconhecer o amortecimento e seus efeitos no decaimento da amplitude."
+    order_index: 301
+    prerequisites: [fis-energia-mhs]
+
+  - id: fis-ressonancia
+    name: "Oscilação forçada e ressonância"
+    description: "Relacionar frequência natural e frequência forçada e explicar o fenômeno da ressonância."
+    order_index: 302
+    prerequisites: [fis-oscilacao-amortecida]
