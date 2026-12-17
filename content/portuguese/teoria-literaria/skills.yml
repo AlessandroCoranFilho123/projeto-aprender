@@ -1,0 +1,59 @@
+discipline: portuguese
+subject: teoria-literaria
+order_index: 5
+title: "Teoria Literária — conceitos da literatura"
+description: "Trilha de Teoria Literária: gêneros literários, narrador e focalização, elementos narrativos, intertextualidade, escolas e movimentos, leitura literária e análise de obra."
+
+resources:
+  - title: "Toda Matéria — Gêneros Literários"
+    url: "https://www.todamateria.com.br/generos-literarios/"
+    kind: article
+  - title: "Toda Matéria — Língua Portuguesa"
+    url: "https://www.todamateria.com.br/lingua-portuguesa/"
+    kind: article
+  - title: "Khan Academy — Humanidades"
+    url: "https://pt.khanacademy.org/humanities"
+    kind: article
+
+skills:
+  - id: por-generos-literarios
+    name: "Gêneros literários"
+    description: "Reconhecer as três grandes famílias: lírica, narrativa e dramática."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-narrador-focalizacao
+    name: "Narrador e focalização"
+    description: "Identificar tipos de narrador e os pontos de vista da narrativa."
+    order_index: 102
+    prerequisites: [por-generos-literarios]
+
+  - id: por-elementos-narrativos
+    name: "Elementos narrativos"
+    description: "Reconhecer enredo, tempo, espaço, personagem e ambientação."
+    order_index: 103
+    prerequisites: [por-narrador-focalizacao]
+
+  - id: por-intertextualidade
+    name: "Intertextualidade"
+    description: "Reconhecer relações de referência entre textos."
+    order_index: 201
+    prerequisites: [por-elementos-narrativos]
+
+  - id: por-escolas-movimentos-geracoes
+    name: "Escolas, movimentos e gerações"
+    description: "Distinguir escola, movimento literário e geração."
+    order_index: 202
+    prerequisites: [por-intertextualidade]
+
+  - id: por-leitura-literaria
+    name: "Leitura literária"
+    description: "Praticar a leitura ativa e interpretação de obras literárias."
+    order_index: 301
+    prerequisites: [por-escolas-movimentos-geracoes]
+
+  - id: por-analise-de-obra
+    name: "Análise de obra literária"
+    description: "Analisar tema, forma, linguagem e contexto de uma obra."
+    order_index: 302
+    prerequisites: [por-leitura-literaria]
