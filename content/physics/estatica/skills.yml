@@ -1,0 +1,74 @@
+discipline: physics
+subject: estatica
+order_index: 3
+title: "Estática — equilíbrio de corpos, alavancas e máquinas simples"
+description: "Trilha de Estática: condições de equilíbrio, momento de força, alavancas, centro de gravidade, estabilidade, polias, planos inclinados, aplicações e engrenagens."
+
+resources:
+  - title: "Toda Matéria — Alavanca"
+    url: "https://www.todamateria.com.br/alavanca/"
+    kind: article
+  - title: "Khan Academy — Física"
+    url: "https://pt.khanacademy.org/science/physics"
+    kind: article
+
+skills:
+  - id: fis-conceito-estatica
+    name: "Estática: condições de equilíbrio"
+    description: "Compreender o equilíbrio de corpos rigídos e as condições de equilíbrio translacional e rotacional."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-momento-de-forca
+    name: "Momento de força (torque)"
+    description: "Calcular o torque de uma força em relação a um eixo e reconhecer o papel do braço de alavanca."
+    order_index: 102
+    prerequisites: [fis-conceito-estatica]
+
+  - id: fis-alavancas
+    name: "Alavancas"
+    description: "Classificar alavancas quanto às três classes e aplicar a condição de equilíbrio dos torques."
+    order_index: 103
+    prerequisites: [fis-momento-de-forca]
+
+  - id: fis-centro-de-gravidade
+    name: "Centro de gravidade"
+    description: "Localizar o centro de gravidade de corpos simétricos e irregulares e reconhecer sua importância."
+    order_index: 201
+    prerequisites: [fis-alavancas]
+
+  - id: fis-estabilidade
+    name: "Estabilidade e tombamento"
+    description: "Relacionar estabilidade, base de sustentação e linha de gravidade; classificar tipos de equilíbrio."
+    order_index: 202
+    prerequisites: [fis-centro-de-gravidade]
+
+  - id: fis-polias
+    name: "Polias"
+    description: "Distinguir polias fixas e móveis e calcular a vantagem mecânica de sistemas de polias."
+    order_index: 203
+    prerequisites: [fis-alavancas]
+
+  - id: fis-maquinas-simples
+    name: "Planos inclinados, cunhas e parafusos"
+    description: "Aplicar o princípio das máquinas simples: vantagem mecânica à custa de distância."
+    order_index: 204
+    prerequisites: [fis-polias]
+
+  - id: fis-aplicacoes-equilibrio
+    name: "Aplicações do equilíbrio: vigas, cabos e escadas"
+    description: "Resolver problemas de equilíbrio usando as duas condições em conjunto."
+    order_index: 301
+    prerequisites: [fis-centro-de-gravidade, fis-momento-de-forca]
+
+  - id: fis-engrenagens
+    name: "Engrenagens e sistemas de transmissão"
+    description: "Calcular a relação de transmissão de engrenagens e o compromisso torque × rotação."
+    order_index: 302
+    prerequisites: [fis-momento-de-forca]
+
+  - id: fis-estatica-corpo-humano
+    name: "Estática do corpo humano"
+    description: "Reconhecer o corpo como sistema de alavancas e aplicar os princípios do equilíbrio à postura."
+    order_index: 303
+    prerequisites: [fis-alavancas, fis-centro-de-gravidade]
