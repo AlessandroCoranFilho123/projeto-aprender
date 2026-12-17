@@ -1,0 +1,68 @@
+discipline: chemistry
+subject: eletroquimica
+order_index: 8
+title: "Eletroquímica — pilhas, eletrólise e corrosão"
+description: "Trilha de Eletroquímica: oxirredução, pilhas galvânicas, séries de redução, baterias e acumuladores, eletrólise, leis de Faraday, corrosão e energia."
+
+resources:
+  - title: "Toda Matéria — Eletroquímica"
+    url: "https://www.todamateria.com.br/eletroquimica/"
+    kind: article
+  - title: "Toda Matéria — Eletrolise"
+    url: "https://www.todamateria.com.br/eletrolise/"
+    kind: article
+  - title: "Toda Matéria — Química"
+    url: "https://www.todamateria.com.br/quimica/"
+    kind: article
+  - title: "Khan Academy — Química"
+    url: "https://pt.khanacademy.org/science/chemistry"
+    kind: article
+
+skills:
+  - id: qui-oxirreducao
+    name: "Oxirredução"
+    description: "Identificar oxidação, redução, agente oxidante e agente redutor."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-pilhas-galvanicas
+    name: "Pilhas galvânicas"
+    description: "Descrever o funcionamento de uma pilha e seus eletrodos."
+    order_index: 102
+    prerequisites: [qui-oxirreducao]
+
+  - id: qui-series-de-reducao
+    name: "Séries de redução"
+    description: "Usar a série de redução para prever o sentido das reações e a força de eletrolisitos."
+    order_index: 201
+    prerequisites: [qui-pilhas-galvanicas]
+
+  - id: qui-baterias-e-acumuladores
+    name: "Baterias e acumuladores"
+    description: "Reconhecer baterias primárias e secundárias e suas aplicações."
+    order_index: 202
+    prerequisites: [qui-pilhas-galvanicas]
+
+  - id: qui-eletrolise
+    name: "Eletrólise"
+    description: "Descrever a eletrólise de fundidos e de soluções aquosas."
+    order_index: 203
+    prerequisites: [qui-oxirreducao]
+
+  - id: qui-leis-de-faraday
+    name: "Leis de Faraday"
+    description: "Aplicar as leis de Faraday para relacionar carga elétrica e massa depositada."
+    order_index: 204
+    prerequisites: [qui-eletrolise]
+
+  - id: qui-corrosao
+    name: "Corrosão"
+    description: "Explicar a corrosão do ferro e seus métodos de proteção."
+    order_index: 301
+    prerequisites: [qui-pilhas-galvanicas]
+
+  - id: qui-eletroquimica-e-energia
+    name: "Eletroquímica e energia"
+    description: "Relacionar pilhas, células de combustível e sustentabilidade energética."
+    order_index: 302
+    prerequisites: [qui-baterias-e-acumuladores]
