@@ -1,0 +1,62 @@
+discipline: chemistry
+subject: solucoes
+order_index: 3
+title: "Soluções — dissolução, solubilidade e concentração"
+description: "Trilha de Soluções: conceito de solução, solubilidade, concentrações comuns e molar, diluição, mistura de soluções, propriedades coligativas e problemas integrados."
+
+resources:
+  - title: "Toda Matéria — Química"
+    url: "https://www.todamateria.com.br/quimica/"
+    kind: article
+  - title: "Khan Academy — Química"
+    url: "https://pt.khanacademy.org/science/chemistry"
+    kind: article
+
+skills:
+  - id: qui-conceito-solucao
+    name: "Soluções: conceito"
+    description: "Reconhecer soluções, solutos, solventes e os processos de dissolução."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-solubilidade
+    name: "Solubilidade"
+    description: "Relacionar solubilidade, polaridade, temperatura e pressão nas soluções."
+    order_index: 102
+    prerequisites: [qui-conceito-solucao]
+
+  - id: qui-concentracao-comum
+    name: "Concentração comum"
+    description: "Calcular concentração em porcentagem massal, g/L, ppm e ppb."
+    order_index: 103
+    prerequisites: [qui-conceito-solucao]
+
+  - id: qui-concentracao-molar
+    name: "Concentração molar"
+    description: "Calcular molaridade e relacionar massa, mol e volume de solução."
+    order_index: 201
+    prerequisites: [qui-concentracao-comum]
+
+  - id: qui-diluicao
+    name: "Diluição"
+    description: "Preparar soluções diluídas pela equação de diluição."
+    order_index: 202
+    prerequisites: [qui-concentracao-molar]
+
+  - id: qui-mistura-de-solucoes
+    name: "Mistura de soluções"
+    description: "Calcular a concentração da mistura de soluções do mesmo soluto."
+    order_index: 203
+    prerequisites: [qui-diluicao]
+
+  - id: qui-coligativas
+    name: "Propriedades coligativas"
+    description: "Explicar elevação e descida térmica, osmose e pressão osmótica."
+    order_index: 204
+    prerequisites: [qui-concentracao-molar]
+
+  - id: qui-problemas-concentracao
+    name: "Problemas integrados de concentração"
+    description: "Converter entre expressões de concentração e resolver problemas combinados."
+    order_index: 301
+    prerequisites: [qui-mistura-de-solucoes, qui-coligativas]
