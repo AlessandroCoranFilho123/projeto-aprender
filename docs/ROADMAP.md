@@ -23,6 +23,7 @@ O **MVP de estudo e prática** está entregue e a **remediação das auditorias 
 O que o produto faz hoje:
 
 - trilha completa de Matemática (34 temas, 434 habilidades, 434 lições);
+- três novas disciplinas iniciadas — **Língua Portuguesa, Química e Física** — com o tema Fundamentos cadastrado (36 habilidades e 36 lições de teoria; o banco de questões dessas skills segue o fluxo contínuo de conteúdo, como o FUN-01);
 - lições em Markdown/LaTeX renderizadas com KaTeX;
 - prática com correção no servidor para múltipla escolha, verdadeiro/falso e resposta numérica;
 - progresso local por skill (domínio, em andamento, revisar, pré-requisito fraco);
