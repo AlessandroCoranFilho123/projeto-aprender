@@ -1,0 +1,68 @@
+discipline: portuguese
+subject: semantica
+order_index: 3
+title: "Semântica — sentido e interpretação"
+description: "Trilha de Semântica: denotação e conotação, sinônimos e antônimos, homônimos e parônimos, polissemia, ambiguidade, campos semânticos, pressuposto e inferência, semântica e texto."
+
+resources:
+  - title: "Toda Matéria — Funções da Linguagem"
+    url: "https://www.todamateria.com.br/funcoes-da-linguagem/"
+    kind: article
+  - title: "Toda Matéria — Sinônimos e Antônimos"
+    url: "https://www.todamateria.com.br/sinonimos-e-antonimos/"
+    kind: article
+  - title: "Toda Matéria — Língua Portuguesa"
+    url: "https://www.todamateria.com.br/lingua-portuguesa/"
+    kind: article
+  - title: "Khan Academy — Humanidades"
+    url: "https://pt.khanacademy.org/humanities"
+    kind: article
+
+skills:
+  - id: por-denotacao-conotacao
+    name: "Denotação e conotação"
+    description: "Distinguir o sentido literal e o sentido figurado da linguagem."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-sinonimos-antonimos
+    name: "Sinônimos e antônimos"
+    description: "Reconhecer palavras de sentido igual, semelhante ou oposto."
+    order_index: 102
+    prerequisites: [por-denotacao-conotacao]
+
+  - id: por-homonimos-paronimos
+    name: "Homônimos e parônimos"
+    description: "Distinguir homônimos e parônimos e evitar confusões."
+    order_index: 103
+    prerequisites: [por-sinonimos-antonimos]
+
+  - id: por-polissemia
+    name: "Polissemia"
+    description: "Compreender uma mesma palavra com múltiplos sentidos."
+    order_index: 201
+    prerequisites: [por-homonimos-paronimos]
+
+  - id: por-ambiguidade
+    name: "Ambiguidade"
+    description: "Identificar a dupla interpretação e como evitá-la."
+    order_index: 202
+    prerequisites: [por-polissemia]
+
+  - id: por-campos-semanticos
+    name: "Campos semânticos"
+    description: "Reconhecer grupos de palavras que compartilham um tema."
+    order_index: 203
+    prerequisites: [por-ambiguidade]
+
+  - id: por-pressuposto-inferencia
+    name: "Pressuposto e inferência"
+    description: "Distinguir o que o texto dá como certo e o que se conclui."
+    order_index: 301
+    prerequisites: [por-campos-semanticos]
+
+  - id: por-semantica-texto
+    name: "Semântica e texto"
+    description: "Relacionar sentido, coesão e coerência na compreensão textual."
+    order_index: 302
+    prerequisites: [por-pressuposto-inferencia]
