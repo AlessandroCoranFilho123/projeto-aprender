@@ -1,0 +1,53 @@
+discipline: chemistry
+subject: radioatividade
+order_index: 10
+title: "Radioatividade — núcleos instáveis e suas aplicações"
+description: "Trilha de Radioatividade: núcleos instáveis, tipos de radiação, meia-vida, datação por carbono-14, usos e proteção radiológica."
+
+resources:
+  - title: "Toda Matéria — Radioatividade"
+    url: "https://www.todamateria.com.br/radioatividade/"
+    kind: article
+  - title: "Toda Matéria — Química"
+    url: "https://www.todamateria.com.br/quimica/"
+    kind: article
+  - title: "Khan Academy — Química"
+    url: "https://pt.khanacademy.org/science/chemistry"
+    kind: article
+
+skills:
+  - id: qui-nucleos-radioativos
+    name: "Núcleos instáveis e radioatividade"
+    description: "Reconhecer núcleos instáveis e o fenômeno do decaimento radioativo."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-tipos-de-radiacao
+    name: "Tipos de radiação"
+    description: "Distinguir as radiações alfa, beta e gama quanto à natureza e ao poder de penetração."
+    order_index: 102
+    prerequisites: [qui-nucleos-radioativos]
+
+  - id: qui-meia-vida
+    name: "Meia-vida e decaimento"
+    description: "Interpretar o conceito de meia-vida e calcular o tempo de decaimento."
+    order_index: 201
+    prerequisites: [qui-tipos-de-radiacao]
+
+  - id: qui-datacao-por-carbono-14
+    name: "Datação por carbono-14"
+    description: "Entender como o carbono-14 permite datar materiais orgânicos."
+    order_index: 202
+    prerequisites: [qui-meia-vida]
+
+  - id: qui-usos-da-radioatividade
+    name: "Usos da radioatividade"
+    description: "Reconhecer aplicações da radioatividade na medicina, energia e indústria."
+    order_index: 301
+    prerequisites: [qui-tipos-de-radiacao]
+
+  - id: qui-protecao-radiologica
+    name: "Proteção radiológica"
+    description: "Reconhecer os riscos da radiação e as medidas de proteção."
+    order_index: 302
+    prerequisites: [qui-usos-da-radioatividade]
