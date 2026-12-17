@@ -1,0 +1,89 @@
+discipline: portuguese
+subject: fundamentos
+order_index: 1
+title: "Fundamentos — linguagem, leitura e gramática essencial"
+description: "Trilha completa de Fundamentos de Língua Portuguesa, da comunicação e interpretação de texto à norma-padrão, com teoria e exemplos."
+
+resources:
+  - title: "Toda Matéria — Língua Portuguesa"
+    url: "https://www.todamateria.com.br/lingua-portuguesa/"
+    kind: article
+  - title: "Toda Matéria — Gramática"
+    url: "https://www.todamateria.com.br/gramatica/"
+    kind: article
+  - title: "Khan Academy — Humanidades"
+    url: "https://pt.khanacademy.org/humanities"
+    kind: article
+
+skills:
+  - id: por-sistema-escrita
+    name: "Sistema de escrita e sílabas"
+    description: "Conhecer o alfabeto, dividir palavras em sílabas e identificar a sílaba tônica."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-ortografia-acentuacao
+    name: "Ortografia e acentuação gráfica"
+    description: "Aplicar as regras de acentuação de oxítonas, paroxítonas e proparoxítonas e empregar a grafia correta das palavras."
+    order_index: 102
+    prerequisites: [por-sistema-escrita]
+
+  - id: por-classes-gramaticais
+    name: "Classes gramaticais"
+    description: "Classificar as palavras nas dez classes gramaticais e reconhecer sua função na frase."
+    order_index: 103
+    prerequisites: [por-ortografia-acentuacao]
+
+  - id: por-verbos
+    name: "Verbos: tempo, modo e pessoa"
+    description: "Conjugrar verbos nos tempos e modos básicos e identificar sujeito e concordância verbal."
+    order_index: 104
+    prerequisites: [por-classes-gramaticais]
+
+  - id: por-interpretacao-texto
+    name: "Interpretação de textos"
+    description: "Extrair informações explícitas e implícitas, localizar a ideia central e respeitar o contexto do texto."
+    order_index: 105
+    prerequisites: [por-classes-gramaticais]
+
+  - id: por-sintaxe-sujeito-predicado
+    name: "Sintaxe do período simples"
+    description: "Identificar sujeito e predicado e os complementos e circunstâncias da oração."
+    order_index: 201
+    prerequisites: [por-verbos]
+
+  - id: por-concordancia
+    name: "Concordância nominal e verbal"
+    description: "Fazer artigo, adjetivo e verbo concordarem corretamente com o substantivo e com o sujeito."
+    order_index: 202
+    prerequisites: [por-sintaxe-sujeito-predicado]
+
+  - id: por-regencia-crase
+    name: "Regência e crase"
+    description: "Relacionar verbos e nomes a seus complementos e aplicar o acento grave indicador de crase."
+    order_index: 203
+    prerequisites: [por-concordancia]
+
+  - id: por-pontuacao
+    name: "Pontuação"
+    description: "Usar vírgula, ponto e outros sinais de pontuação com clareza, sem separar termos essenciais."
+    order_index: 204
+    prerequisites: [por-sintaxe-sujeito-predicado]
+
+  - id: por-coesao-coerencia
+    name: "Coesão e coerência textuais"
+    description: "Articular as partes do texto com conectivos e retomadas, garantindo progressão e não contradição."
+    order_index: 301
+    prerequisites: [por-interpretacao-texto, por-pontuacao]
+
+  - id: por-figuras-linguagem
+    name: "Figuras de linguagem"
+    description: "Reconhecer metáforas, comparações e outros recursos que constroem sentidos figurados."
+    order_index: 302
+    prerequisites: [por-interpretacao-texto]
+
+  - id: por-texto-argumentativo
+    name: "Texto dissertativo-argumentativo"
+    description: "Organizar tese, argumentos e conclusão na estrutura do texto dissertativo-argumentativo."
+    order_index: 303
+    prerequisites: [por-coesao-coerencia]

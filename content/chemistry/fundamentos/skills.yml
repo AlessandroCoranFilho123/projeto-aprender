@@ -1,0 +1,86 @@
+discipline: chemistry
+subject: fundamentos
+order_index: 1
+title: "Fundamentos — matéria, átomos e ligações"
+description: "Trilha completa de Fundamentos de Química, da classificação da matéria à estrutura atômica, tabela periódica, ligações e reações."
+
+resources:
+  - title: "Toda Matéria — Química"
+    url: "https://www.todamateria.com.br/quimica/"
+    kind: article
+  - title: "Brasil Escola — Química"
+    url: "https://brasilescola.uol.com.br/quimica/"
+    kind: article
+
+skills:
+  - id: qui-materia-estados
+    name: "Matéria e estados físicos"
+    description: "Reconhecer matéria, suas propriedades gerais e os estados sólido, líquido e gasoso, com as mudanças de estado."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-propriedades-materia
+    name: "Propriedades da matéria"
+    description: "Distinguir propriedades gerais e específicas, extensivas e intensivas, físicas e químicas."
+    order_index: 102
+    prerequisites: [qui-materia-estados]
+
+  - id: qui-substancias-misturas
+    name: "Substâncias puras e misturas"
+    description: "Classificar a matéria em substâncias puras (elementos e compostos) e misturas homogêneas ou heterogêneas."
+    order_index: 103
+    prerequisites: [qui-propriedades-materia]
+
+  - id: qui-separacao-misturas
+    name: "Separação de misturas"
+    description: "Escolher métodos de separação conforme as propriedades das misturas: filtração, decantação, destilação e outros."
+    order_index: 104
+    prerequisites: [qui-substancias-misturas]
+
+  - id: qui-modelos-atomicos
+    name: "Modelos atômicos"
+    description: "Compreender a evolução dos modelos atômicos, de Dalton ao modelo quântico, e as experiências que os propuseram."
+    order_index: 105
+    prerequisites: [qui-substancias-misturas]
+
+  - id: qui-estrutura-atomica
+    name: "Estrutura atômica"
+    description: "Identificar prótons, nêutrons e elétrons; número atômico, número de massa, íons e isótopos."
+    order_index: 201
+    prerequisites: [qui-modelos-atomicos]
+
+  - id: qui-distribuicao-eletronica
+    name: "Distribuição eletrônica"
+    description: "Distribuir elétrons nos níveis e subníveis energéticos e identificar a camada de valência."
+    order_index: 202
+    prerequisites: [qui-estrutura-atomica]
+
+  - id: qui-tabela-periodica
+    name: "Tabela periódica"
+    description: "Localizar elementos por períodos e grupos e reconhecer as famílias e a classificação quanto às propriedades."
+    order_index: 203
+    prerequisites: [qui-distribuicao-eletronica]
+
+  - id: qui-ligacoes-quimicas
+    name: "Ligações químicas"
+    description: "Reconhecer ligações iônicas, covalentes e metálicas a partir da tendência dos átomos em atingir estabilidade."
+    order_index: 204
+    prerequisites: [qui-distribuicao-eletronica, qui-tabela-periodica]
+
+  - id: qui-propriedades-periodicas
+    name: "Propriedades periódicas"
+    description: "Interpretar as variações de raio atômico, energia de ionização e eletronegatividade."
+    order_index: 301
+    prerequisites: [qui-tabela-periodica]
+
+  - id: qui-nomenclatura-inorganica
+    name: "Nomenclatura inorgânica"
+    description: "Nomear e escrever fórmulas de óxidos, hidróxidos, ácidos e sais, incluindo números de oxidação."
+    order_index: 302
+    prerequisites: [qui-ligacoes-quimicas]
+
+  - id: qui-reacoes-quimicas
+    name: "Reações químicas"
+    description: "Interpretar equações químicas, balanceá-las pela conservação de átomos e classificar tipos de reação."
+    order_index: 303
+    prerequisites: [qui-nomenclatura-inorganica]

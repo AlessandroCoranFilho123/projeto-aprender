@@ -1,0 +1,86 @@
+discipline: physics
+subject: fundamentos
+order_index: 1
+title: "Fundamentos — grandezas, movimento e forças"
+description: "Trilha completa de Fundamentos de Física, de grandezas e unidades à cinemática, leis de Newton, energia, hidrostática, termologia e ondas."
+
+resources:
+  - title: "Toda Matéria — Física"
+    url: "https://www.todamateria.com.br/fisica/"
+    kind: article
+  - title: "Brasil Escola — Física"
+    url: "https://brasilescola.uol.com.br/fisica/"
+    kind: article
+
+skills:
+  - id: fis-grandezas-unidades
+    name: "Grandezas e unidades no SI"
+    description: "Distinguir grandezas fundamentais e derivadas, usar o Sistema Internacional e converter unidades."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-vetores
+    name: "Grandezas escalares e vetoriais"
+    description: "Diferenciar grandezas escalares e vetoriais e somar vetores colineares e perpendiculares."
+    order_index: 102
+    prerequisites: [fis-grandezas-unidades]
+
+  - id: fis-cinematica-conceitos
+    name: "Cinemática: conceitos fundamentais"
+    description: "Usar referencial, trajetória, distância, deslocamento e velocidade média."
+    order_index: 103
+    prerequisites: [fis-vetores]
+
+  - id: fis-mru
+    name: "Movimento uniforme (MRU)"
+    description: "Analisar o movimento retilíneo uniforme pela equação horária do espaço e pelos gráficos."
+    order_index: 104
+    prerequisites: [fis-cinematica-conceitos]
+
+  - id: fis-muv
+    name: "Movimento uniformemente variado (MUV)"
+    description: "Aplicar aceleração, equações horárias e a equação de Torricelli no movimento retilíneo uniformemente variado."
+    order_index: 105
+    prerequisites: [fis-mru]
+
+  - id: fis-queda-livre
+    name: "Queda livre e lançamento vertical"
+    description: "Estudar a queda livre e o lançamento vertical como MUV com aceleração da gravidade."
+    order_index: 201
+    prerequisites: [fis-muv]
+
+  - id: fis-leis-newton
+    name: "Leis de Newton"
+    description: "Aplicar as três leis de Newton, diferenciar massa e peso e analisar o equilíbrio de forças."
+    order_index: 202
+    prerequisites: [fis-vetores, fis-muv]
+
+  - id: fis-trabalho-energia
+    name: "Trabalho e energia"
+    description: "Calcular trabalho, energia cinética e energia potencial e aplicar a conservação da energia mecânica."
+    order_index: 203
+    prerequisites: [fis-leis-newton]
+
+  - id: fis-quantidade-movimento
+    name: "Quantidade de movimento e impulsos"
+    description: "Calcular quantidade de movimento e impulso e aplicar a conservação em colisões."
+    order_index: 204
+    prerequisites: [fis-leis-newton]
+
+  - id: fis-hidrostatica
+    name: "Hidrostática"
+    description: "Calcular pressão hidrostática e aplicar os princípios de Pascal e de Arquimedes."
+    order_index: 301
+    prerequisites: [fis-leis-newton]
+
+  - id: fis-termologia
+    name: "Termologia e calorimetria"
+    description: "Distinguir temperatura e calor, converter escalas termométricas e calcular calor sensível e latente."
+    order_index: 302
+    prerequisites: [fis-trabalho-energia]
+
+  - id: fis-ondulatoria
+    name: "Introdução às ondas"
+    description: "Reconhecer elementos das ondas periódicas e aplicar a equação fundamental da ondulatória."
+    order_index: 303
+    prerequisites: [fis-mru]
