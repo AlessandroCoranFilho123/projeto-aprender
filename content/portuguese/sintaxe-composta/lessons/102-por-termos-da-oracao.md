@@ -45,7 +45,7 @@ Resolução: adjunto adnominal — "Os" e "do terceiro ano" (acompanham "alunos"
 
 ### Exemplo 2
 
-Aposte? Diferencie aposto de adjunto adnominal nas frases: (a) "Brasília, capital do Brasil, é planejada."; (b) "a grande capital brasileira".
+Diferencie aposto de adjunto adnominal nas frases: (a) "Brasília, capital do Brasil, é planejada."; (b) "a grande capital brasileira".
 
 Resolução: em (a), "capital do Brasil" **explica** Brasília — é aposto (entre vírgulas); em (b), "grande" e "brasileira" **caracterizam** "capital" — são adjuntos adnominais.
 
