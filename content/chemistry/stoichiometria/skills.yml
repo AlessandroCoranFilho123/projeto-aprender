@@ -1,0 +1,80 @@
+discipline: chemistry
+subject: stoichiometria
+order_index: 2
+title: "Estequiometria — o mol e as proporções das reações"
+description: "Trilha de Estequiometria: quantidade de matéria, massa molar, volume molar, cálculos estequiométricos, reagente limitante, pureza, rendimento, composição percentual e fórmulas."
+
+resources:
+  - title: "Toda Matéria — Estequiometria"
+    url: "https://www.todamateria.com.br/estequiometria/"
+    kind: article
+  - title: "Khan Academy — Química"
+    url: "https://pt.khanacademy.org/science/chemistry"
+    kind: article
+
+skills:
+  - id: qui-quantidade-de-substancia
+    name: "Quantidade de matéria e o mol"
+    description: "Compreender o mol como unidade de contagem e usar o número de Avogadro."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-massa-molar
+    name: "Massa molar"
+    description: "Calcular a massa molar de elementos e compostos e converter massa em mols."
+    order_index: 102
+    prerequisites: [qui-quantidade-de-substancia]
+
+  - id: qui-volume-molar
+    name: "Volume molar dos gases"
+    description: "Usar o volume molar (22,4 L no CNTP) para converter volume de gás em mols."
+    order_index: 103
+    prerequisites: [qui-massa-molar]
+
+  - id: qui-estequiometria
+    name: "Estequiometria: a equação como receita"
+    description: "Interpretar as proporções molares da equação balanceada."
+    order_index: 104
+    prerequisites: [qui-volume-molar]
+
+  - id: qui-calculos-estequimetricos
+    name: "Cálculos estequiométricos"
+    description: "Resolver problemas completos massa–mol–massa a partir da equação balanceada."
+    order_index: 201
+    prerequisites: [qui-estequiometria]
+
+  - id: qui-reactivo-limitante
+    name: "Reagente limitante"
+    description: "Identificar o reagente limitante e o reagente em excesso em uma reação."
+    order_index: 202
+    prerequisites: [qui-calculos-estequimetricos]
+
+  - id: qui-pureza
+    name: "Pureza e teor de amostras"
+    description: "Considerar a pureza da amostra nos cálculos estequiométricos."
+    order_index: 203
+    prerequisites: [qui-calculos-estequimetricos]
+
+  - id: qui-rendimento
+    name: "Rendimento de reações"
+    description: "Comparar o rendimento teórico com o experimental e calcular o percentual de rendimento."
+    order_index: 204
+    prerequisites: [qui-calculos-estequimetricos]
+
+  - id: qui-estequiometria-de-gases
+    name: "Estequiometria de gases"
+    description: "Aplicar a lei de Avogadro: proporções de volume iguais às proporções molares."
+    order_index: 205
+    prerequisites: [qui-estequiometria, qui-volume-molar]
+
+  - id: qui-composicao-percentual
+    name: "Composição percentual"
+    description: "Calcular o percentual de cada elemento na fórmula de um composto."
+    order_index: 301
+    prerequisites: [qui-massa-molar]
+
+  - id: qui-formula-minima
+    name: "Fórmula mínima e molecular"
+    description: "Determinar a fórmula mínima a partir da composição e escalá-la para a fórmula molecular."
+    order_index: 302
+    prerequisites: [qui-composicao-percentual]
