@@ -1,0 +1,77 @@
+discipline: physics
+subject: ondas-e-som
+order_index: 5
+title: "Ondas e som — propagação, interferência e acústica"
+description: "Trilha de Ondas e Som: classificação das ondas, grandezas periódicas, perfil e gráficos, reflexão e refração, difração e interferência, ondas estacionárias, propagação do som, intensidade, efeito Doppler e som musical."
+
+resources:
+  - title: "Toda Matéria — Ondas"
+    url: "https://www.todamateria.com.br/ondas/"
+    kind: article
+  - title: "Toda Matéria — Efeito Doppler"
+    url: "https://www.todamateria.com.br/efeito-doppler/"
+    kind: article
+  - title: "Khan Academy — Física"
+    url: "https://pt.khanacademy.org/science/physics"
+    kind: article
+
+skills:
+  - id: fis-ondas-classificacao
+    name: "Classificação das ondas"
+    description: "Classificar ondas quanto ao meio de propagação e à direção de vibração."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-ondas-periodicas
+    name: "Ondas periódicas: λ, T, f e v"
+    description: "Aplicar a relação fundamental v = λ·f e compreender a dependência da velocidade do meio."
+    order_index: 102
+    prerequisites: [fis-ondas-classificacao]
+
+  - id: fis-perfil-e-graficos
+    name: "Perfil da onda e gráficos"
+    description: "Distinguir o gráfico de perfil (y × x) do gráfico de oscilação (y × t) e ler amplitude, comprimento de onda e período."
+    order_index: 103
+    prerequisites: [fis-ondas-periodicas]
+
+  - id: fis-reflexao-refracao
+    name: "Reflexão e refração das ondas"
+    description: "Aplicar a lei da reflexão e compreender a refração pela mudança de velocidade da onda."
+    order_index: 201
+    prerequisites: [fis-perfil-e-graficos]
+
+  - id: fis-difração-interferencia
+    name: "Difração e interferência"
+    description: "Reconhecer a difração e explicar a interferência construtiva e destrutiva pela superposição."
+    order_index: 202
+    prerequisites: [fis-reflexao-refracao]
+
+  - id: fis-ondas-estacionarias
+    name: "Ondas estacionárias"
+    description: "Identificar nós e ventres e calcular as frequências naturais de uma corda vibrante."
+    order_index: 203
+    prerequisites: [fis-difração-interferencia]
+
+  - id: fis-som-propagacao
+    name: "Som: produção e propagação"
+    description: "Compreender a produção do som, sua propagação longitudinal e a dependência da velocidade do meio."
+    order_index: 204
+    prerequisites: [fis-ondas-classificacao]
+
+  - id: fis-intensidade-sonora
+    name: "Intensidade sonora e decibéis"
+    description: "Relacionar intensidade e sonoridade e trabalhar com a escala de decibéis."
+    order_index: 301
+    prerequisites: [fis-som-propagacao]
+
+  - id: fis-efeito-doppler
+    name: "Efeito Doppler"
+    description: "Explicar a variação aparente de frequência pelo movimento relativo entre fonte e observador."
+    order_index: 302
+    prerequisites: [fis-ondas-periodicas]
+
+  - id: fis-som-musical
+    name: "Som musical: timbre e harmônicos"
+    description: "Relacionar timbre, altura e harmônicos e compreender as oitavas musicais."
+    order_index: 303
+    prerequisites: [fis-ondas-estacionarias]
