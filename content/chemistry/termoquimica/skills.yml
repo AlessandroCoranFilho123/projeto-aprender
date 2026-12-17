@@ -1,0 +1,62 @@
+discipline: chemistry
+subject: termoquimica
+order_index: 4
+title: "Termoquímica — energia nas reações químicas"
+description: "Trilha de Termoquímica: conceitos de entalpia, energia das ligações, entalpias de formação e de combustão, lei de Hess, calorimetria e aplicações energéticas."
+
+resources:
+  - title: "Toda Matéria — Termoquímica"
+    url: "https://www.todamateria.com.br/termoquimica/"
+    kind: article
+  - title: "Toda Matéria — Lei de Hess"
+    url: "https://www.todamateria.com.br/lei-de-hess/"
+    kind: article
+  - title: "Toda Matéria — Calorimetria"
+    url: "https://www.todamateria.com.br/calorimetria/"
+    kind: article
+  - title: "Khan Academy — Química"
+    url: "https://pt.khanacademy.org/science/chemistry"
+    kind: article
+
+skills:
+  - id: qui-termoquimica-conceitos
+    name: "Termoquímica: conceitos"
+    description: "Distinguir processos endotérmicos e exotérmicos e reconhecer a entalpia de reação."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-energia-das-ligacoes
+    name: "Energia das ligações químicas"
+    description: "Relacionar quebra e formação de ligações com a entalpia da reação."
+    order_index: 102
+    prerequisites: [qui-termoquimica-conceitos]
+
+  - id: qui-entalpia-de-formacao
+    name: "Entalpia padrão de formação"
+    description: "Interpretar tabelas de entalpia de formação e o estado padrão dos elementos."
+    order_index: 103
+    prerequisites: [qui-energia-das-ligacoes]
+
+  - id: qui-entalpia-de-combustao
+    name: "Entalpia padrão de combustão"
+    description: "Calcular o calor liberado pela combustão de combustíveis e alimentos."
+    order_index: 201
+    prerequisites: [qui-entalpia-de-formacao]
+
+  - id: qui-lei-de-hess
+    name: "Lei de Hess"
+    description: "Combinar reações conhecidas para calcular entalpias inmedíveis diretamente."
+    order_index: 202
+    prerequisites: [qui-entalpia-de-combustao]
+
+  - id: qui-calorimetria
+    name: "Calorimetria química"
+    description: "Medir calor de reação pela variação de temperatura da água."
+    order_index: 203
+    prerequisites: [qui-termoquimica-conceitos]
+
+  - id: qui-aplicacoes-energeticas
+    name: "Aplicações energéticas da termoquímica"
+    description: "Reconhecer aplicações de processos endotérmicos e exotérmicos no cotidiano."
+    order_index: 301
+    prerequisites: [qui-lei-de-hess, qui-calorimetria]
