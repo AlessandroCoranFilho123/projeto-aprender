@@ -1,0 +1,56 @@
+discipline: portuguese
+subject: metrica-e-versificacao
+order_index: 8
+title: "Métrica e Versificação — a música do verso"
+description: "Trilha de Métrica e Versificação: verso, estrofe e rima, contagem métrica, figuras de som e ritmo, formas fixas e soneto, leitura de poemas, verso livre e concretismo."
+
+resources:
+  - title: "Toda Matéria — Figuras de Linguagem"
+    url: "https://www.todamateria.com.br/figuras-de-linguagem/"
+    kind: article
+  - title: "Toda Matéria — Soneto"
+    url: "https://www.todamateria.com.br/soneto/"
+    kind: article
+  - title: "Toda Matéria — Língua Portuguesa"
+    url: "https://www.todamateria.com.br/lingua-portuguesa/"
+    kind: article
+  - title: "Khan Academy — Humanidades"
+    url: "https://pt.khanacademy.org/humanities"
+    kind: article
+
+skills:
+  - id: por-verso-estrofe-rima
+    name: "Verso, estrofe e rima"
+    description: "Reconhecer verso, estrofe e os tipos de rima."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-metrica
+    name: "Métrica"
+    description: "Contar sílabas métricas até a última tônica de cada verso."
+    order_index: 102
+    prerequisites: [por-verso-estrofe-rima]
+
+  - id: por-figuras-de-som
+    name: "Figuras de som e ritmo"
+    description: "Reconhecer aliteração, assonância, onomatopeia e ritmo."
+    order_index: 201
+    prerequisites: [por-metrica]
+
+  - id: por-formas-fixas-e-soneto
+    name: "Formas fixas e soneto"
+    description: "Reconhecer soneto e outras formas fixas da poesia."
+    order_index: 202
+    prerequisites: [por-figuras-de-som]
+
+  - id: por-leitura-de-poemas
+    name: "Leitura de poemas"
+    description: "Interpretar poemas unindo forma e sentido."
+    order_index: 301
+    prerequisites: [por-formas-fixas-e-soneto]
+
+  - id: por-verso-livre-e-concretismo
+    name: "Verso livre e concretismo"
+    description: "Reconhecer a poesia sem métrica e o verso livre."
+    order_index: 302
+    prerequisites: [por-leitura-de-poemas]
