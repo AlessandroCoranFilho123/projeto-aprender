@@ -1,0 +1,77 @@
+discipline: physics
+subject: optica
+order_index: 6
+title: "Óptica — luz, imagens, cores e instrumentos"
+description: "Trilha de Óptica: propagação retilínea, reflexão, refração, lentes, cores, olho e correções visuais, instrumentos ópticos, espectro eletromagnético e fenômenos atmosféricos."
+
+resources:
+  - title: "Toda Matéria — Refração da Luz"
+    url: "https://www.todamateria.com.br/refracao-da-luz/"
+    kind: article
+  - title: "Toda Matéria — Física"
+    url: "https://www.todamateria.com.br/fisica/"
+    kind: article
+  - title: "Khan Academy — Física"
+    url: "https://pt.khanacademy.org/science/physics"
+    kind: article
+
+skills:
+  - id: fis-propagacao-luz
+    name: "Propagação retilínea da luz"
+    description: "Compreender a propagação retilínea da luz e explicar sombras, câmeras escuras e eclipses."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-reflexao-luz
+    name: "Reflexão da luz"
+    description: "Aplicar a lei da reflexão e distinguir reflexão especular e difusa."
+    order_index: 102
+    prerequisites: [fis-propagacao-luz]
+
+  - id: fis-refracao-luz
+    name: "Refração da luz"
+    description: "Relacionar refração, índice de refração e reflexão total interna."
+    order_index: 103
+    prerequisites: [fis-reflexao-luz]
+
+  - id: fis-lentes-esfericas
+    name: "Lentes esféricas"
+    description: "Identificar lentes convergentes e divergentes e traçar raios para formar imagens."
+    order_index: 201
+    prerequisites: [fis-refracao-luz]
+
+  - id: fis-equacao-das-lentes
+    name: "Equação das lentes e ampliação"
+    description: "Calcular posição da imagem pela equação das lentes e a ampliação."
+    order_index: 202
+    prerequisites: [fis-lentes-esfericas]
+
+  - id: fis-cores-e-dispersao
+    name: "Cores e dispersão"
+    description: "Explicar a cor da luz e dos objetos, a dispersão e as misturas aditiva e subtrativa."
+    order_index: 203
+    prerequisites: [fis-refracao-luz]
+
+  - id: fis-olho-e-correcoes
+    name: "O olho e as correções visuais"
+    description: "Relacionar miopia, hipermetropia e presbiopia às lentes corretoras."
+    order_index: 204
+    prerequisites: [fis-lentes-esfericas]
+
+  - id: fis-instrumentos-opticos
+    name: "Instrumentos ópticos"
+    description: "Descrever o funcionamento de lupas, microscópios, telescópios e câmeras fotográficas."
+    order_index: 301
+    prerequisites: [fis-equacao-das-lentes]
+
+  - id: fis-espectro-eletromagnetico
+    name: "Espectro eletromagnético"
+    description: "Localizar a luz visível no espectro eletromagnético e relacionar tipos de onda a aplicações."
+    order_index: 302
+    prerequisites: [fis-cores-e-dispersao]
+
+  - id: fis-fenomenos-atmosfericos
+    name: "Óptica atmosférica"
+    description: "Explicar arco-íris, miragem, céu azul e pôr do sol vermelho."
+    order_index: 303
+    prerequisites: [fis-cores-e-dispersao]
