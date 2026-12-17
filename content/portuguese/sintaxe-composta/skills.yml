@@ -1,0 +1,77 @@
+discipline: portuguese
+subject: sintaxe-composta
+order_index: 2
+title: "Sintaxe do período composto — orações coordenadas e subordinadas"
+description: "Trilha de Sintaxe do Período Composto: transitividade, termos da oração, orações coordenadas, subordinadas substantivas, adjetivas e adverbiais, voz passiva, colocação pronominal e locuções verbais."
+
+resources:
+  - title: "Toda Matéria — Orações Coordenadas"
+    url: "https://www.todamateria.com.br/oracoes-coordenadas/"
+    kind: article
+  - title: "Toda Matéria — Colocação Pronominal"
+    url: "https://www.todamateria.com.br/colocacao-pronominal/"
+    kind: article
+  - title: "Khan Academy — Humanidades"
+    url: "https://pt.khanacademy.org/humanities"
+    kind: article
+
+skills:
+  - id: por-transitividade
+    name: "Transitividade verbal"
+    description: "Classificar verbos quanto à transitividade e reconhecer objetos diretos e indiretos."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-termos-da-oracao
+    name: "Termos da oração"
+    description: "Identificar adjunto adnominal, adjunto adverbial, predicativo, aposto e vocativo na oração."
+    order_index: 102
+    prerequisites: [por-transitividade]
+
+  - id: por-periodo-composto
+    name: "Período composto: visão geral"
+    description: "Reconhecer orações coordenadas e subordinadas e o papel dos conectivos."
+    order_index: 103
+    prerequisites: [por-termos-da-oracao]
+
+  - id: por-oracoes-coordenadas
+    name: "Orações coordenadas"
+    description: "Classificar orações coordenadas sindéticas — aditivas, adversativas, alternativas, explicativas e conclusivas — e as orações asindéticas."
+    order_index: 104
+    prerequisites: [por-periodo-composto]
+
+  - id: por-subordinadas-substantivas
+    name: "Orações subordinadas substantivas"
+    description: "Reconhecer orações subordinadas substantivas: subjetiva, objetiva direta, objetiva indireta, completiva nominal, predicativa e apositiva."
+    order_index: 201
+    prerequisites: [por-periodo-composto]
+
+  - id: por-subordinadas-adjetivas
+    name: "Orações subordinadas adjetivas"
+    description: "Reconhecer orações subordinadas adjetivas restritivas e explicativas e o papel dos pronomes relativos."
+    order_index: 202
+    prerequisites: [por-periodo-composto]
+
+  - id: por-subordinadas-adverbiais
+    name: "Orações subordinadas adverbiais"
+    description: "Identificar orações subordinadas adverbiais causais, comparativas, concessivas, condicionais, conformativas, finais, proporcionais e temporais."
+    order_index: 203
+    prerequisites: [por-periodo-composto]
+
+  - id: por-voz-passiva
+    name: "Voz passiva"
+    description: "Converter frases da voz ativa para a passiva e reconhecer a voz passiva analítica e a sintética (voz pronominal)."
+    order_index: 204
+    prerequisites: [por-transitividade]
+
+  - id: por-colocacao-pronominal
+    name: "Colocação pronominal"
+    description: "Aplicar as regras de próclise, ênclise e mesóclise e reconhecer as palavras que atraem o pronome oblíquo."
+    order_index: 301
+    prerequisites: [por-subordinadas-adjetivas]
+
+  - id: por-locucoes-verbais
+    name: "Locuções e perífrases verbais"
+    description: "Reconhecer locuções e perífrases verbais e o valor modal que expressam."
+    order_index: 302
+    prerequisites: [por-transitividade]
