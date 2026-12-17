@@ -1,0 +1,62 @@
+discipline: portuguese
+subject: literatura-moderna
+order_index: 7
+title: "Literatura Moderna — do Modernismo à contemporaneidade"
+description: "Trilha de Literatura Moderna: Semana de 22, as três gerações do Modernismo, literatura contemporânea, Drummond e literatura infantojuvenil."
+
+resources:
+  - title: "Toda Matéria — Modernismo"
+    url: "https://www.todamateria.com.br/modernismo/"
+    kind: article
+  - title: "Toda Matéria — Carlos Drummond de Andrade"
+    url: "https://www.todamateria.com.br/carlos-drummond-de-andrade/"
+    kind: article
+  - title: "Toda Matéria — Língua Portuguesa"
+    url: "https://www.todamateria.com.br/lingua-portuguesa/"
+    kind: article
+  - title: "Khan Academy — Humanidades"
+    url: "https://pt.khanacademy.org/humanities"
+    kind: article
+
+skills:
+  - id: por-semana-de-22
+    name: "Semana de Arte Moderna de 1922"
+    description: "Reconhecer o marco inicial do Modernismo brasileiro."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-modernismo-1-geracao
+    name: "Modernismo: 1ª geração"
+    description: "Reconhecer a fase heroica, de 1922 a 1930."
+    order_index: 102
+    prerequisites: [por-semana-de-22]
+
+  - id: por-modernismo-2-geracao
+    name: "Modernismo: 2ª geração"
+    description: "Reconhecer a fase de consolidação e engajamento social."
+    order_index: 103
+    prerequisites: [por-modernismo-1-geracao]
+
+  - id: por-modernismo-3-geracao
+    name: "Modernismo: 3ª geração"
+    description: "Reconhecer a geração de 1945 em diante."
+    order_index: 201
+    prerequisites: [por-modernismo-2-geracao]
+
+  - id: por-literatura-contemporanea
+    name: "Literatura contemporânea"
+    description: "Reconhecer traços da produção literária recente."
+    order_index: 202
+    prerequisites: [por-modernismo-3-geracao]
+
+  - id: por-drummond
+    name: "Carlos Drummond de Andrade"
+    description: "Aprofundar a poesia de Drummond."
+    order_index: 301
+    prerequisites: [por-modernismo-2-geracao]
+
+  - id: por-literatura-infantojuvenil
+    name: "Literatura infantojuvenil"
+    description: "Reconhecer a literatura para crianças e jovens."
+    order_index: 302
+    prerequisites: [por-literatura-contemporanea]
