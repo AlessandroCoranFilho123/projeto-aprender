@@ -1,0 +1,77 @@
+discipline: portuguese
+subject: literatura-classica
+order_index: 6
+title: "Literatura Clássica — do colonial a Machado de Assis"
+description: "Trilha de Literatura Clássica: literatura colonial e jesuítica, barroco, arcadismo, romantismo em gerações, realismo e naturalismo, parnasianismo e simbolismo, literatura universal e Machado de Assis."
+
+resources:
+  - title: "Toda Matéria — Barroco no Brasil"
+    url: "https://www.todamateria.com.br/barroco-no-brasil/"
+    kind: article
+  - title: "Toda Matéria — Romantismo no Brasil"
+    url: "https://www.todamateria.com.br/romantismo-no-brasil/"
+    kind: article
+  - title: "Toda Matéria — Machado de Assis"
+    url: "https://www.todamateria.com.br/machado-de-assis/"
+    kind: article
+  - title: "Toda Matéria — Língua Portuguesa"
+    url: "https://www.todamateria.com.br/lingua-portuguesa/"
+    kind: article
+  - title: "Khan Academy — Humanidades"
+    url: "https://pt.khanacademy.org/humanities"
+    kind: article
+
+skills:
+  - id: por-literatura-colonial
+    name: "Literatura colonial e jesuítica"
+    description: "Reconhecer as primeiras manifestações literárias no Brasil."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-barroco
+    name: "Barroco"
+    description: "Reconhecer as características do Barroco e Gregório de Matos."
+    order_index: 102
+    prerequisites: [por-literatura-colonial]
+
+  - id: por-arcadismo
+    name: "Arcadismo"
+    description: "Reconhecer a estética árcade e a poesia de Tomás Antônio Gonzaga."
+    order_index: 103
+    prerequisites: [por-barroco]
+
+  - id: por-romantismo-1-geracao
+    name: "Romantismo: 1ª geração"
+    description: "Reconhecer o nacionalismo romântico de José de Alencar e Gonçalves Dias."
+    order_index: 201
+    prerequisites: [por-arcadismo]
+
+  - id: por-romantismo-2-e-3-geracoes
+    name: "Romantismo: 2ª e 3ª gerações"
+    description: "Reconhecer o mal do século e a poesia social do Romantismo tardio."
+    order_index: 202
+    prerequisites: [por-romantismo-1-geracao]
+
+  - id: por-realismo-naturalismo
+    name: "Realismo e Naturalismo"
+    description: "Reconhecer a análise crítica e o determinismo de Machado e Aluísio."
+    order_index: 203
+    prerequisites: [por-romantismo-2-e-3-geracoes]
+
+  - id: por-parnasianismo-simbolismo
+    name: "Parnasianismo e Simbolismo"
+    description: "Reconhecer o formalismo parnasiano e o misticismo simbolista."
+    order_index: 301
+    prerequisites: [por-realismo-naturalismo]
+
+  - id: por-literatura-universal
+    name: "Literatura universal"
+    description: "Reconhecer obras e correntes marcantes da literatura mundial."
+    order_index: 302
+    prerequisites: [por-parnasianismo-simbolismo]
+
+  - id: por-machado-de-assis
+    name: "Machado de Assis"
+    description: "Aprofundar a obra de Machado de Assis e seu realismo."
+    order_index: 303
+    prerequisites: [por-literatura-universal]
