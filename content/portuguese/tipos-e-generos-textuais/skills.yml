@@ -1,0 +1,74 @@
+discipline: portuguese
+subject: tipos-e-generos-textuais
+order_index: 4
+title: "Tipos e gêneros textuais — formas de escrever"
+description: "Trilha de Tipos e Gêneros Textuais: narração, descrição, exposição, texto instrucional, gêneros jornalísticos, multimodalidade, gêneros digitais, correspondência e hibridismo."
+
+resources:
+  - title: "Toda Matéria — Gêneros Textuais"
+    url: "https://www.todamateria.com.br/generos-textuais/"
+    kind: article
+  - title: "Toda Matéria — Texto Narrativo"
+    url: "https://www.todamateria.com.br/texto-narrativo/"
+    kind: article
+  - title: "Toda Matéria — Língua Portuguesa"
+    url: "https://www.todamateria.com.br/lingua-portuguesa/"
+    kind: article
+  - title: "Khan Academy — Humanidades"
+    url: "https://pt.khanacademy.org/humanities"
+    kind: article
+
+skills:
+  - id: por-narracao
+    name: "Narração"
+    description: "Reconhecer a estrutura e os elementos do texto narrativo."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-descricao
+    name: "Descrição"
+    description: "Reconhecer o texto que caracteriza seres, objetos e espaços."
+    order_index: 102
+    prerequisites: [por-narracao]
+
+  - id: por-exposicao
+    name: "Exposição e argumentação"
+    description: "Reconhecer o texto que expõe e defende ideias."
+    order_index: 103
+    prerequisites: [por-descricao]
+
+  - id: por-texto-instrucional
+    name: "Texto instrucional"
+    description: "Reconhecer textos que orientam a execução de ações."
+    order_index: 201
+    prerequisites: [por-narracao]
+
+  - id: por-generos-jornalisticos
+    name: "Gêneros jornalísticos"
+    description: "Reconhecer notícia, reportagem, artigo e editorial."
+    order_index: 202
+    prerequisites: [por-exposicao]
+
+  - id: por-multimodalidade
+    name: "Multimodalidade"
+    description: "Reconhecer textos que combinam várias linguagens."
+    order_index: 203
+    prerequisites: [por-generos-jornalisticos]
+
+  - id: por-generos-digitais
+    name: "Gêneros digitais"
+    description: "Reconhecer gêneros próprios do meio digital."
+    order_index: 301
+    prerequisites: [por-multimodalidade]
+
+  - id: por-correspondencia
+    name: "Correspondência"
+    description: "Reconhecer cartas, e-mails e outras formas de correspondência."
+    order_index: 302
+    prerequisites: [por-generos-digitais]
+
+  - id: por-hibridismo
+    name: "Hibridismo textual"
+    description: "Reconhecer a mistura de gêneros e linguagens nos textos."
+    order_index: 303
+    prerequisites: [por-correspondencia]
