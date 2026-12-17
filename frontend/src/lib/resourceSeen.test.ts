@@ -48,4 +48,27 @@ describe('resourceSeen', () => {
 
     expect([...readSeenResourceUrls()]).toEqual([]);
   });
+
+  it('descarta quando o conteudo salvo nao é uma lista', () => {
+    window.localStorage.setItem(
+      'projeto-aprender:resources:v1',
+      JSON.stringify({ url: 'https://exemplo.com' })
+    );
+
+    expect([...readSeenResourceUrls()]).toEqual([]);
+    expect(isResourceSeen('https://exemplo.com')).toBe(false);
+  });
+
+  it('ignora uma URL vazia ao marcar ou desmarcar', () => {
+    setResourceSeen('', true);
+    expect([...readSeenResourceUrls()]).toEqual([]);
+
+    setResourceSeen('https://exemplo.com/ok', true);
+    setResourceSeen('', false);
+    expect([...readSeenResourceUrls()]).toEqual(['https://exemplo.com/ok']);
+  });
+
+  it('usa um nome de evento estavel para avisar a interface', () => {
+    expect(RESOURCE_SEEN_EVENT).toBe('projeto-aprender:resource-seen');
+  });
 });

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stryker-mutator/stryker-js/master/packages/api/schema/stryker-core.json",
+  "packageManager": "npm",
+  "testRunner": "vitest",
+  "mutate": [
+    "src/lib/progress.ts",
+    "src/lib/simulations.ts",
+    "src/lib/resourceSeen.ts",
+    "src/services/api-error.ts"
+  ],
+  "coverageAnalysis": "perTest",
+  "tempDirName": ".stryker-tmp",
+  "reporters": ["clear-text", "html"],
+  "thresholds": { "high": 90, "low": 80, "break": 80 }
+}
