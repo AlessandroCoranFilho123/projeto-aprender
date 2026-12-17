@@ -1,0 +1,62 @@
+discipline: physics
+subject: fisica-moderna
+order_index: 10
+title: "Física moderna — relatividade, quanta e universo"
+description: "Trilha de Física Moderna: relatividade especial, equivalência massa-energia, quantização e efeito fotoelétrico, dualidade onda-partícula, energia nuclear, lasers, cosmologia e tecnologias quânticas."
+
+resources:
+  - title: "Toda Matéria — Física"
+    url: "https://www.todamateria.com.br/fisica/"
+    kind: article
+  - title: "Khan Academy — Física"
+    url: "https://pt.khanacademy.org/science/physics"
+    kind: article
+
+skills:
+  - id: fis-relatividade-especial
+    name: "Relatividade especial"
+    description: "Enunciar os postulados de Einstein e as consequências qualitativas da relatividade especial."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-equivalencia-massa-energia
+    name: "Equivalência entre massa e energia"
+    description: "Aplicar E = mc² e reconhecer as fontes de energia nuclear e solar."
+    order_index: 102
+    prerequisites: [fis-relatividade-especial]
+
+  - id: fis-quantizacao-e-fotoeletrico
+    name: "Quantização da energia e efeito fotoelétrico"
+    description: "Relacionar fótons, quanta de energia e o efeito fotoelétrico."
+    order_index: 201
+    prerequisites: [fis-relatividade-especial]
+
+  - id: fis-dualidade-onda-particula
+    name: "Dualidade onda-partícula"
+    description: "Explicar a dualidade onda-partícula, a relação de de Broglie e o princípio da incerteza."
+    order_index: 202
+    prerequisites: [fis-quantizacao-e-fotoeletrico]
+
+  - id: fis-fissao-e-fusao
+    name: "Energia nuclear: fissão e fusão"
+    description: "Distinguir fissão e fusão nuclear e as tecnologias que as empregam."
+    order_index: 203
+    prerequisites: [fis-equivalencia-massa-energia]
+
+  - id: fis-laser
+    name: "Lasers"
+    description: "Explicar a emissão estimulada e as propriedades e aplicações dos lasers."
+    order_index: 204
+    prerequisites: [fis-quantizacao-e-fotoeletrico]
+
+  - id: fis-cosmologia
+    name: "Cosmologia moderna"
+    description: "Reconhecer as evidências do Big Bang e a composição do universo."
+    order_index: 301
+    prerequisites: [fis-relatividade-especial]
+
+  - id: fis-tecnologia-quantica
+    name: "Tecnologias quânticas"
+    description: "Conhecer computação quântica, criptografia quântica e os princípios que as sustentam."
+    order_index: 302
+    prerequisites: [fis-dualidade-onda-particula]
