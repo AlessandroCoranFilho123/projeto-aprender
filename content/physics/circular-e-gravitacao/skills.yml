@@ -1,0 +1,77 @@
+discipline: physics
+subject: circular-e-gravitacao
+order_index: 2
+title: "Movimento circular e gravitação — órbitas e forças centrípetas"
+description: "Trilha de Movimento Circular e Gravitação: do MCU e da força centrípeta às leis de Kepler, satélites, marés e velocidade de fuga."
+
+resources:
+  - title: "Toda Matéria — Gravitação"
+    url: "https://www.todamateria.com.br/gravidade/"
+    kind: article
+  - title: "Toda Matéria — Leis de Kepler"
+    url: "https://www.todamateria.com.br/leis-de-kepler/"
+    kind: article
+  - title: "Khan Academy — Física"
+    url: "https://pt.khanacademy.org/science/physics"
+    kind: article
+
+skills:
+  - id: fis-movimento-circular
+    name: "Movimento circular (MCU)"
+    description: "Compreender trajetória circular, período, frequência e velocidade linear no movimento circular uniforme."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-aceleracao-centripeta
+    name: "Aceleração e força centrípeta"
+    description: "Calcular a aceleração centrípeta e reconhecer qual força mantém um corpo na trajetória circular."
+    order_index: 102
+    prerequisites: [fis-movimento-circular]
+
+  - id: fis-gravitacao-universal
+    name: "Lei da gravitação universal"
+    description: "Compreender a atração gravitacional entre massas e aplicar a proporcionalidade ao quadrado da distância."
+    order_index: 103
+    prerequisites: [fis-aceleracao-centripeta]
+
+  - id: fis-leis-kepler
+    name: "Leis de Kepler"
+    description: "Aplicar as três leis planetárias e relacioná-las à gravitação universal."
+    order_index: 201
+    prerequisites: [fis-gravitacao-universal]
+
+  - id: fis-satelites-e-orbitas
+    name: "Satélites e órbitas"
+    description: "Descrever o movimento orbital de satélites naturais e artificiais, incluindo a órbita geoestacionária."
+    order_index: 202
+    prerequisites: [fis-leis-kepler]
+
+  - id: fis-variacoes-da-gravidade
+    name: "Variações da gravidade"
+    description: "Relacionar a intensidade de g com a distância do centro da Terra e explicar a ausência de peso em órbita."
+    order_index: 203
+    prerequisites: [fis-gravitacao-universal]
+
+  - id: fis-experimento-de-cavendish
+    name: "O experimento de Cavendish"
+    description: "Compreender a medição da constante gravitacional e a determinação da massa da Terra."
+    order_index: 204
+    prerequisites: [fis-gravitacao-universal]
+
+  - id: fis-velocidade-de-fuga
+    name: "Velocidade de fuga"
+    description: "Calcular a velocidade mínima para escapar do campo gravitacional de um astro."
+    order_index: 301
+    prerequisites: [fis-satelites-e-orbitas]
+
+  - id: fis-mares
+    name: "Marés"
+    description: "Explicar as marés oceânicas pela atração diferencial da Lua e do Sol sobre os oceanos."
+    order_index: 302
+    prerequisites: [fis-gravitacao-universal]
+
+  - id: fis-aplicacoes-centripetas
+    name: "Aplicações do movimento circular"
+    description: "Aplicar a força centrípeta em centrifugadoras, cicladoras, loops e curvas peraltadas."
+    order_index: 303
+    prerequisites: [fis-aceleracao-centripeta]
