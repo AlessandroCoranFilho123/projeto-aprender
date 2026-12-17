@@ -135,9 +135,7 @@ describe('PracticeRunner', () => {
     submit();
 
     expect(await screen.findByText('Correto.')).toBeTruthy();
-    fireEvent.click(
-      screen.getByRole('button', { name: 'Finalizar sessão' })
-    );
+    fireEvent.click(screen.getByRole('button', { name: 'Finalizar sessão' }));
 
     const backLink = screen.getByRole('link', { name: 'Voltar ao tema' });
     expect(backLink.getAttribute('href')).toBe('/subjects/fundamentos-mat');
@@ -158,13 +156,9 @@ describe('PracticeRunner', () => {
     submit();
 
     expect(await screen.findByText('Correto.')).toBeTruthy();
-    fireEvent.click(
-      screen.getByRole('button', { name: 'Finalizar sessão' })
-    );
+    fireEvent.click(screen.getByRole('button', { name: 'Finalizar sessão' }));
 
-    expect(
-      screen.queryByRole('link', { name: 'Voltar ao tema' })
-    ).toBeNull();
+    expect(screen.queryByRole('link', { name: 'Voltar ao tema' })).toBeNull();
   });
 
   it('corrige resposta numérica com vírgula e mostra o gabarito quando erra', async () => {

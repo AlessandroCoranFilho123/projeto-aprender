@@ -39,4 +39,58 @@ describe('catálogo de simulados', () => {
     );
     expect(ufsc?.archive?.url).toContain('provas-anteriores');
   });
+
+  it('monta o link da Unicamp com o tratamento especial de 2020 e 2021', () => {
+    const unicamp = SIMULATION_INSTITUTIONS.find(
+      (institution) => institution.id === 'unicamp'
+    );
+    const urlPorAno = (year: number) =>
+      unicamp?.years.find((item) => item.year === year)?.links[0]?.url;
+
+    expect(urlPorAno(2020)).toBe(
+      'https://www.comvest.unicamp.br/vestibulares-anteriores/ingresso-2020/'
+    );
+    expect(urlPorAno(2021)).toBe(
+      'https://www.comvest.unicamp.br/ingresso-2021-comvest/'
+    );
+    expect(urlPorAno(2022)).toBe(
+      'https://www.comvest.unicamp.br/ingresso-2022/'
+    );
+  });
+
+  it('monta o link da Fuvest a partir do ano', () => {
+    const fuvest = SIMULATION_INSTITUTIONS.find(
+      (institution) => institution.id === 'fuvest'
+    );
+    expect(fuvest?.years[0].links[0].url).toBe(
+      'https://www.fuvest.br/acervo-vestibular/2020/'
+    );
+    expect(fuvest?.years[6].links[0].url).toBe(
+      'https://www.fuvest.br/acervo-vestibular/2026/'
+    );
+  });
+
+  it('rotula os links do ENEM e identifica cada instituição', () => {
+    const enem = SIMULATION_INSTITUTIONS.find(
+      (institution) => institution.id === 'enem'
+    );
+    expect(enem?.years[0].links.map((link) => link.label)).toEqual([
+      'Prova · Dia 1',
+      'Gabarito · Dia 1',
+      'Prova · Dia 2',
+      'Gabarito · Dia 2',
+    ]);
+    expect(SIMULATION_INSTITUTIONS.map((item) => item.id)).toEqual([
+      'enem',
+      'fuvest',
+      'unicamp',
+      'ufsc',
+    ]);
+    expect(SIMULATION_INSTITUTIONS.map((item) => item.name)).toEqual([
+      'ENEM',
+      'Fuvest',
+      'Unicamp',
+      'UFSC',
+    ]);
+  });
 });

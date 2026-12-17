@@ -344,4 +344,210 @@ describe('progress', () => {
     window.localStorage.setItem('projeto-aprender:sessions:v1', '"texto"');
     expect(readSessions()).toEqual([]);
   });
+
+  it('usa nomes de chave e de evento estáveis', () => {
+    expect(PROGRESS_EVENT).toBe('projeto-aprender:progress');
+  });
+
+  it('rejeita tentativas cujas entradas não são registros ou faltam campos', () => {
+    const base = {
+      id: 'a1',
+      skillId: 'sk',
+      skillName: 'Habilidade',
+      questionId: 'q1',
+      correct: true,
+      at: new Date().toISOString(),
+      questionVersionId: 'v1',
+      versionNumber: 1,
+    };
+    const invalidas = [
+      null,
+      'texto',
+      42,
+      [],
+      { ...base, id: '' },
+      { ...base, skillId: '' },
+      { ...base, questionId: '' },
+      { ...base, correct: 'sim' },
+      { ...base, at: 'não-é-data' },
+    ];
+    window.localStorage.setItem(
+      'projeto-aprender:attempts:v2',
+      JSON.stringify(invalidas)
+    );
+
+    expect(readAttempts()).toEqual([]);
+  });
+
+  it('normaliza versão e nome da tentativa quando vierem vazios ou inválidos', () => {
+    const base = {
+      id: 'a1',
+      skillId: 'sk',
+      questionId: 'q1',
+      correct: true,
+      at: new Date().toISOString(),
+    };
+    window.localStorage.setItem(
+      'projeto-aprender:attempts:v2',
+      JSON.stringify([
+        { ...base, skillName: '', questionVersionId: '', versionNumber: 0 },
+        {
+          ...base,
+          skillName: 'Ok',
+          questionVersionId: 'v9',
+          versionNumber: 2.5,
+        },
+      ])
+    );
+
+    const attempts = readAttempts();
+    expect(attempts).toHaveLength(2);
+    expect(attempts[0]).toMatchObject({
+      skillName: null,
+      questionVersionId: null,
+      versionNumber: null,
+    });
+    expect(attempts[1]).toMatchObject({
+      skillName: 'Ok',
+      questionVersionId: 'v9',
+      versionNumber: null,
+    });
+  });
+
+  it('descarta sessões com qualquer campo inválido', () => {
+    const valid = {
+      id: 's1',
+      at: new Date().toISOString(),
+      subjectTitle: 'Fundamentos',
+      skillNames: ['Adição'],
+      total: 3,
+      correct: 2,
+    };
+    const invalidas = [
+      null,
+      { ...valid, id: '' },
+      { ...valid, at: 'x' },
+      { ...valid, subjectTitle: 42 },
+      { ...valid, skillNames: 'Adição' },
+      { ...valid, skillNames: [1] },
+      { ...valid, total: -1 },
+      { ...valid, total: 1.5 },
+      { ...valid, correct: -1 },
+      { ...valid, correct: 4 },
+    ];
+    window.localStorage.setItem(
+      'projeto-aprender:sessions:v1',
+      JSON.stringify([valid, ...invalidas])
+    );
+
+    const sessions = readSessions();
+    expect(sessions).toHaveLength(1);
+    expect(sessions[0].id).toBe('s1');
+  });
+
+  it('classifica a acurácia nos limiares exatos da barra e do chip', () => {
+    expect(accuracyChipClassName(44)).toBe('a');
+    expect(accuracyChipClassName(45)).toBe('');
+    expect(accuracyChipClassName(60)).toBe('');
+    expect(accuracyChipClassName(74)).toBe('');
+    expect(accuracyChipClassName(75)).toBe('g');
+    expect(accuracyClassName(44)).toBe('low');
+    expect(accuracyClassName(45)).toBe('');
+    expect(accuracyClassName(74)).toBe('');
+    expect(accuracyClassName(75)).toBe('hi');
+  });
+
+  it('resolve empates de timestamp mantendo a tentativa mais recente', () => {
+    const same = new Date().toISOString();
+    const first: Attempt = {
+      ...attempts[0],
+      id: 'first',
+      questionId: 'q1',
+      at: same,
+      correct: false,
+    };
+    const second: Attempt = {
+      ...attempts[0],
+      id: 'second',
+      questionId: 'q1',
+      at: same,
+      correct: true,
+    };
+
+    const grouped = latestAttemptsByQuestion([first, second]);
+    expect(grouped).toHaveLength(1);
+    expect(grouped[0].id).toBe('second');
+  });
+
+  it('ordena o agrupamento da mais recente para a mais antiga', () => {
+    const now = Date.now();
+    const older: Attempt = {
+      ...attempts[0],
+      id: 'older',
+      questionId: 'qa',
+      at: new Date(now - 2000).toISOString(),
+    };
+    const newer: Attempt = {
+      ...attempts[0],
+      id: 'newer',
+      questionId: 'qb',
+      at: new Date(now).toISOString(),
+    };
+
+    expect(
+      latestAttemptsByQuestion([older, newer]).map((item) => item.id)
+    ).toEqual(['newer', 'older']);
+  });
+
+  it('só marca domínio com duas questões distintas acima da meta na janela', () => {
+    const now = new Date().toISOString();
+    const mk = (id: string, questionId: string, correct: boolean): Attempt => ({
+      ...attempts[0],
+      id,
+      questionId,
+      correct,
+      at: now,
+    });
+
+    expect([
+      ...masteredSkillIds([mk('d1', 'q1', true), mk('d2', 'q2', true)]),
+    ]).toEqual(['a']);
+    expect([...masteredSkillIds([mk('u1', 'q1', true)])]).toEqual([]);
+    expect([
+      ...masteredSkillIds([mk('m1', 'q1', true), mk('m2', 'q2', false)]),
+    ]).toEqual([]);
+  });
+
+  it('recusa tentativa com versão ausente, zero ou não inteira', () => {
+    expect(() =>
+      recordAttempt({
+        skillId: 'a',
+        questionId: 'q1',
+        correct: true,
+        questionVersionId: 'v1',
+        versionNumber: 1.5,
+      })
+    ).toThrow(/versao da questao/);
+
+    expect(() =>
+      recordAttempt({
+        skillId: 'a',
+        questionId: 'q1',
+        correct: true,
+        questionVersionId: '',
+        versionNumber: 1,
+      })
+    ).toThrow(/versao da questao/);
+  });
+
+  it('monta o calendário diário com rótulos de três letras e datas ordenadas', () => {
+    const days = attemptsByDay(attempts, 7);
+
+    expect(days).toHaveLength(7);
+    for (const day of days) {
+      expect(day.label).toHaveLength(3);
+      expect(day.date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    }
+    expect(days[6].date >= days[0].date).toBe(true);
+  });
 });

@@ -56,6 +56,7 @@ npm --prefix frontend run check:api
 npm --prefix frontend run lint
 npm --prefix frontend run typecheck
 npm --prefix frontend run test:coverage
+npm --prefix frontend run test:mutation
 npm --prefix frontend run build
 npm --prefix frontend audit
 ```
@@ -91,6 +92,20 @@ Variáveis úteis:
 | `E2E_API_URL` | `http://127.0.0.1:8080` | URL do backend |
 | `E2E_PG_PORT` | `5435` | Porta do PostgreSQL embutido exclusivo do E2E |
 | `CI` | — | Ativa retry, reporter e desativa reutilização de servidor |
+
+### 2.5 Teste de mutação (Stryker)
+
+Cobertura mede se o código foi executado; **mutação mede se os testes falham quando o código quebra**. O Stryker injeta mutantes (troca `>` por `>=`, string por `""`, condição por `true` etc.) na lógica central e roda a suíte contra cada um. Mutante **morto** = algum teste pegou a mudança; **sobrevivente** = nenhum teste percebeu (lacuna real ou mutante equivalente).
+
+```sh
+npm --prefix frontend run test:mutation
+```
+
+- **Escopo**: módulos de lógica pura com teste dedicado — `src/lib/progress.ts`, `src/lib/simulations.ts`, `src/lib/resourceSeen.ts` e `src/services/api-error.ts`. UI e E2E ficam cobertos por Vitest/Testing Library/Playwright; a mutação foca onde regra de negócio e integridade de dados moram.
+- **Análise por teste** (`coverageAnalysis: perTest`): cada mutante roda apenas os testes relacionados, mantendo o gate viável no CI.
+- **Gate**: `frontend/stryker.config.json` define `thresholds.break`. Abaixo do limite o Stryker sai com código de falha e o job `mutation` do CI quebra.
+- **Mutantes sobreviventes legítimos**: ramos defensivos inalcançáveis em jsdom (`canUseStorage`, fallback de `crypto.randomUUID`, `catch` de storage cheio) e mutantes equivalentes (a mudança não altera o comportamento observável). Fortalecer os testes é sempre preferível a enfraquecer asserts ou elevar o limiar só para passar.
+- Relatório HTML em `frontend/reports/mutation/` (gerado localmente e ignorado pelo Git); o CI publica o diretório como artefato quando o job falha.
 
 ---
 
@@ -157,6 +172,7 @@ O workflow `.github/workflows/ci.yml` executa em push e pull request:
 | `backend` | `mvn verify` + drift do OpenAPI |
 | `importer` | `mvn verify` + `--validate-only` |
 | `frontend` | `format:check`, `check:api`, `lint`, `typecheck`, `test:coverage`, `build`, `audit --audit-level=high` |
+| `mutation` | `test:mutation` (Stryker, gate de score sobre a lógica central); artefato do relatório HTML em falha |
 | `e2e` | build + Playwright/Chromium; artefatos de falha por 7 dias |
 | `docker` | build das 3 imagens + `docker compose config` |
 | `secrets` | Gitleaks com histórico completo |
