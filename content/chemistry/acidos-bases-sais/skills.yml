@@ -1,0 +1,65 @@
+discipline: chemistry
+subject: acidos-bases-sais
+order_index: 7
+title: "Ácidos, bases e sais — do pH às titulações"
+description: "Trilha de Ácidos, Bases e Sais: classificações, força, escala de pH, cálculos, indicadores, neutralização, hidrólise de sais e titulação ácido-base."
+
+resources:
+  - title: "Toda Matéria — Ácidos e Bases"
+    url: "https://www.todamateria.com.br/acidos-e-bases/"
+    kind: article
+  - title: "Toda Matéria — Indicadores Ácido-Base"
+    url: "https://www.todamateria.com.br/indicadores-acido-base/"
+    kind: article
+  - title: "Khan Academy — Química"
+    url: "https://pt.khanacademy.org/science/chemistry"
+    kind: article
+
+skills:
+  - id: qui-acidos-bases-classificacao
+    name: "Ácidos e bases: classificações"
+    description: "Classificar ácidos e bases segundo Arrhenius e Brønsted-Lowry."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-forca-acidos-bases
+    name: "Força de ácidos e bases"
+    description: "Distinguir ácidos e bases fortes e fracos pelo grau de ionização."
+    order_index: 102
+    prerequisites: [qui-acidos-bases-classificacao]
+
+  - id: qui-escala-ph
+    name: "Escala de pH"
+    description: "Interpretar a escala de pH e os conceitos de solução ácida, básica e neutra."
+    order_index: 103
+    prerequisites: [qui-forca-acidos-bases]
+
+  - id: qui-calculos-ph
+    name: "Cálculos de pH"
+    description: "Calcular pH e pOH a partir das concentrações de íons hidrogênio e hidroxila."
+    order_index: 201
+    prerequisites: [qui-escala-ph]
+
+  - id: qui-indicadores
+    name: "Indicadores ácido-base"
+    description: "Reconhecer indicadores artificiais e naturais e seu uso em titulações."
+    order_index: 202
+    prerequisites: [qui-escala-ph]
+
+  - id: qui-neutralizacao
+    name: "Neutralização"
+    description: "Reconhecer reações de neutralização e suas aplicações no cotidiano."
+    order_index: 203
+    prerequisites: [qui-acidos-bases-classificacao]
+
+  - id: qui-hidrolise-de-sais
+    name: "Hidrólise de sais"
+    description: "Determinar o caráter ácido, básico ou neutro das soluções de sais."
+    order_index: 204
+    prerequisites: [qui-neutralizacao]
+
+  - id: qui-titulacao
+    name: "Titulação ácido-base"
+    description: "Calcular concentrações desconhecidas em titulações ácido-base."
+    order_index: 301
+    prerequisites: [qui-hidrolise-de-sais, qui-calculos-ph]
