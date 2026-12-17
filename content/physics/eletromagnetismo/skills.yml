@@ -1,0 +1,65 @@
+discipline: physics
+subject: eletromagnetismo
+order_index: 8
+title: "Eletromagnetismo — ímãs, indução e energia elétrica"
+description: "Trilha de Eletromagnetismo: ímãs e campos magnéticos, eletroímãs, indução eletromagnética, geradores e motores, transformadores, distribuição de energia, aplicações magnéticas e ondas eletromagnéticas."
+
+resources:
+  - title: "Toda Matéria — Eletromagnetismo"
+    url: "https://www.todamateria.com.br/eletromagnetismo/"
+    kind: article
+  - title: "Toda Matéria — Indução Eletromagnética"
+    url: "https://www.todamateria.com.br/inducao-eletromagnetica/"
+    kind: article
+  - title: "Khan Academy — Física"
+    url: "https://pt.khanacademy.org/science/physics"
+    kind: article
+
+skills:
+  - id: fis-ima-e-campos-magneticos
+    name: "Ímãs e campos magnéticos"
+    description: "Reconhecer polos magnéticos, linhas de campo e materiais ferromagnéticos."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-eletromagnetismo
+    name: "Eletricidade produz magnetismo"
+    description: "Explicar o campo magnético da corrente e o funcionamento do eletroímã."
+    order_index: 102
+    prerequisites: [fis-ima-e-campos-magneticos]
+
+  - id: fis-inducao-eletromagnetica
+    name: "Indução eletromagnética"
+    description: "Relacionar variação do fluxo magnético com corrente induzida."
+    order_index: 201
+    prerequisites: [fis-eletromagnetismo]
+
+  - id: fis-geradores-e-motores
+    name: "Geradores e motores elétricos"
+    description: "Distinguir a conversão de energia em geradores e em motores."
+    order_index: 202
+    prerequisites: [fis-inducao-eletromagnetica]
+
+  - id: fis-transformadores
+    name: "Transformadores"
+    description: "Calcular a tensão secundária e explicar a transmissão em alta tensão."
+    order_index: 203
+    prerequisites: [fis-inducao-eletromagnetica]
+
+  - id: fis-distribuicao-eletrica
+    name: "Geração e distribuição de energia elétrica"
+    description: "Reconhecer as etapas do sistema elétrico brasileiro e as matrizes de geração."
+    order_index: 204
+    prerequisites: [fis-transformadores]
+
+  - id: fis-aplicacoes-magneticas
+    name: "Aplicações do magnetismo"
+    description: "Reconhecer aplicações magnéticas como RM, trens magnéticos e armazenamento de dados."
+    order_index: 301
+    prerequisites: [fis-ima-e-campos-magneticos]
+
+  - id: fis-ondas-eletromagneticas
+    name: "Ondas eletromagnéticas"
+    description: "Explicar a produção e as propriedades das ondas eletromagnéticas."
+    order_index: 302
+    prerequisites: [fis-eletromagnetismo]
