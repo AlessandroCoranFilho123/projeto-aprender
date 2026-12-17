@@ -1,0 +1,53 @@
+discipline: chemistry
+subject: equilibrio-quimico
+order_index: 6
+title: "Equilíbrio químico — reações reversíveis e deslocamentos"
+description: "Trilha de Equilíbrio Químico: reações reversíveis e equilíbrio dinâmico, constante de equilíbrio, quociente de reação, princípio de Le Chatelier e aplicações industriais."
+
+resources:
+  - title: "Toda Matéria — Princípio de Le Chatelier"
+    url: "https://www.todamateria.com.br/principio-de-le-chatelier/"
+    kind: article
+  - title: "Toda Matéria — Química"
+    url: "https://www.todamateria.com.br/quimica/"
+    kind: article
+  - title: "Khan Academy — Química"
+    url: "https://pt.khanacademy.org/science/chemistry"
+    kind: article
+
+skills:
+  - id: qui-reacoes-reversiveis
+    name: "Reações reversíveis e equilíbrio dinâmico"
+    description: "Reconhecer reações reversíveis e o estado de equilíbrio dinâmico."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-constante-de-equilibrio
+    name: "Constante de equilíbrio"
+    description: "Escrever e interpretar a constante de equilíbrio Kc."
+    order_index: 102
+    prerequisites: [qui-reacoes-reversiveis]
+
+  - id: qui-quociente-de-reacao
+    name: "Quociente da reação"
+    description: "Comparar quociente e constante de equilíbrio para prever o sentido do deslocamento."
+    order_index: 103
+    prerequisites: [qui-constante-de-equilibrio]
+
+  - id: qui-le-chatelier-concentracao-pressao
+    name: "Le Chatelier: concentração e pressão"
+    description: "Prever deslocamentos do equilíbrio por variação de concentração e pressão."
+    order_index: 201
+    prerequisites: [qui-constante-de-equilibrio]
+
+  - id: qui-le-chatelier-temperatura
+    name: "Le Chatelier: temperatura e catalisador"
+    description: "Prever deslocamentos por variação de temperatura e reconhecer o papel do catalisador."
+    order_index: 202
+    prerequisites: [qui-le-chatelier-concentracao-pressao]
+
+  - id: qui-aplicacoes-equilibrio
+    name: "Aplicações do equilíbrio"
+    description: "Reconhecer aplicações do equilíbrio na indústria, nos alimentos e nos seres vivos."
+    order_index: 203
+    prerequisites: [qui-le-chatelier-temperatura]
