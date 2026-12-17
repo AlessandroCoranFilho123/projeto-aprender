@@ -1,0 +1,74 @@
+discipline: chemistry
+subject: quimica-organica
+order_index: 9
+title: "Química Orgânica — o carbono e suas funções"
+description: "Trilha de Química Orgânica: conceito e carbono, hidrocarbonetos, nomenclatura, funções oxigenadas, funções nitrogenadas, isomeria, reações orgânicas, polímeros e petróleo."
+
+resources:
+  - title: "Toda Matéria — Hidrocarbonetos"
+    url: "https://www.todamateria.com.br/hidrocarbonetos/"
+    kind: article
+  - title: "Toda Matéria — Funções Orgânicas"
+    url: "https://www.todamateria.com.br/funcoes-organicas/"
+    kind: article
+  - title: "Toda Matéria — Química"
+    url: "https://www.todamateria.com.br/quimica/"
+    kind: article
+  - title: "Khan Academy — Química"
+    url: "https://pt.khanacademy.org/science/chemistry"
+    kind: article
+
+skills:
+  - id: qui-conceito-organica
+    name: "Conceito de química orgânica"
+    description: "Reconhecer a química do carbono e as características dos compostos orgânicos."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-hidrocarbonetos
+    name: "Hidrocarbonetos"
+    description: "Classificar alcanos, alcenos, alcinos e aromáticos."
+    order_index: 102
+    prerequisites: [qui-conceito-organica]
+
+  - id: qui-nomenclatura-organica
+    name: "Nomenclatura orgânica"
+    description: "Nomear compostos orgânicos pela sistemática IUPAC."
+    order_index: 103
+    prerequisites: [qui-hidrocarbonetos]
+
+  - id: qui-funcoes-oxigenadas
+    name: "Funções oxigenadas"
+    description: "Reconhecer álcoois, aldeídos, cetonas, ácidos carboxílicos, éteres e ésteres."
+    order_index: 201
+    prerequisites: [qui-nomenclatura-organica]
+
+  - id: qui-funcoes-nitrogenadas
+    name: "Funções nitrogenadas"
+    description: "Reconhecer aminas, amidas e nitrilas."
+    order_index: 202
+    prerequisites: [qui-funcoes-oxigenadas]
+
+  - id: qui-isomeria
+    name: "Isomeria"
+    description: "Identificar isomeria plana e espacial em compostos orgânicos."
+    order_index: 203
+    prerequisites: [qui-funcoes-nitrogenadas]
+
+  - id: qui-reacoes-organicas
+    name: "Reações orgânicas"
+    description: "Reconhecer substituição, adição, eliminação e as transformações entre funções."
+    order_index: 301
+    prerequisites: [qui-isomeria]
+
+  - id: qui-polimeros
+    name: "Polímeros"
+    description: "Entender polimerização, polímeros naturais e sintéticos e seus usos."
+    order_index: 302
+    prerequisites: [qui-reacoes-organicas]
+
+  - id: qui-petroleo-e-derivados
+    name: "Petróleo e derivados"
+    description: "Reconhecer a origem, o refino e os derivados do petróleo."
+    order_index: 303
+    prerequisites: [qui-polimeros]
