@@ -80,6 +80,7 @@ export default async function QuestionsPage({ params }: Props) {
         skillId={skillId}
         skillName={context.skill.name}
         subjectTitle={context.subjectTitle}
+        subjectId={context.subjectId}
       />
     </div>
   );

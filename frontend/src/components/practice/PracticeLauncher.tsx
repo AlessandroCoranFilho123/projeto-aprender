@@ -21,6 +21,7 @@ type ActiveSession = {
   questions: Question[];
   skillId: string;
   skillName: string;
+  subjectId: string;
   subjectTitle: string;
   difficulty: string;
 };
@@ -155,6 +156,7 @@ export default function PracticeLauncher({
         questions: session.items,
         skillId: skill.id,
         skillName: skill.name,
+        subjectId: subject.id,
         subjectTitle: subject.title,
         difficulty,
       });
@@ -186,6 +188,7 @@ export default function PracticeLauncher({
           skillId={active.skillId}
           skillName={active.skillName}
           subjectTitle={active.subjectTitle}
+          subjectId={active.subjectId}
           onExit={() => setActive(null)}
         />
       </div>

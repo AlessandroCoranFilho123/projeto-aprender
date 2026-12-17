@@ -19,6 +19,8 @@ type PracticeRunnerProps = {
   skillId: string;
   skillName: string;
   subjectTitle: string;
+  /** Tema de origem; quando presente, a tela de conclusao oferece "Voltar ao tema". */
+  subjectId?: string;
   onRestart?: () => void;
   onExit?: () => void;
 };
@@ -33,6 +35,7 @@ export default function PracticeRunner({
   skillId,
   skillName,
   subjectTitle,
+  subjectId,
   onRestart,
   onExit,
 }: PracticeRunnerProps) {
@@ -117,14 +120,19 @@ export default function PracticeRunner({
           também alimentam o seu painel.
         </p>
         <div className="row" style={{ marginTop: 16 }}>
-          <Link href="/historico" className="btn">
-            Ver no histórico
-          </Link>
+          {subjectId ? (
+            <Link href={`/subjects/${subjectId}`} className="btn">
+              Voltar ao tema
+            </Link>
+          ) : null}
           <button type="button" className="btn o" onClick={restart}>
             Refazer sessão
           </button>
           <Link href={`/skills/${skillId}/lesson`} className="btn o">
             Rever teoria
+          </Link>
+          <Link href="/historico" className="btn o">
+            Ver no histórico
           </Link>
         </div>
       </div>
