@@ -112,6 +112,61 @@ describe('PracticeRunner', () => {
     expect(screen.getByText('Quanto é 2 + 3?')).toBeTruthy();
   });
 
+  it('oferece Voltar ao tema na sessao concluida quando ha subjectId', async () => {
+    vi.mocked(api.submitAttempt).mockResolvedValue({
+      correct: true,
+      explanation: '**Muito bem.**',
+      correctAnswer: 'b',
+      questionVersionId: 'version-mc',
+      versionNumber: 3,
+    });
+
+    render(
+      <PracticeRunner
+        questions={[multipleChoice]}
+        skillId="skill-1"
+        skillName="Adição"
+        subjectTitle="Fundamentos"
+        subjectId="fundamentos-mat"
+      />
+    );
+
+    fireEvent.click(screen.getByRole('button', { name: /B\s*5/ }));
+    submit();
+
+    expect(await screen.findByText('Correto.')).toBeTruthy();
+    fireEvent.click(
+      screen.getByRole('button', { name: 'Finalizar sessão' })
+    );
+
+    const backLink = screen.getByRole('link', { name: 'Voltar ao tema' });
+    expect(backLink.getAttribute('href')).toBe('/subjects/fundamentos-mat');
+  });
+
+  it('nao mostra Voltar ao tema quando subjectId esta ausente', async () => {
+    vi.mocked(api.submitAttempt).mockResolvedValue({
+      correct: true,
+      explanation: '**Muito bem.**',
+      correctAnswer: 'b',
+      questionVersionId: 'version-mc',
+      versionNumber: 3,
+    });
+
+    renderRunner([multipleChoice]);
+
+    fireEvent.click(screen.getByRole('button', { name: /B\s*5/ }));
+    submit();
+
+    expect(await screen.findByText('Correto.')).toBeTruthy();
+    fireEvent.click(
+      screen.getByRole('button', { name: 'Finalizar sessão' })
+    );
+
+    expect(
+      screen.queryByRole('link', { name: 'Voltar ao tema' })
+    ).toBeNull();
+  });
+
   it('corrige resposta numérica com vírgula e mostra o gabarito quando erra', async () => {
     vi.mocked(api.submitAttempt).mockResolvedValue({
       correct: false,
