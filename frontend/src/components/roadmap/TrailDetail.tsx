@@ -6,6 +6,7 @@ import { disciplineLabel, SubjectOverview } from '@/lib/content';
 import {
   ACCURACY_LOW,
   MIN_ATTEMPTS_FOR_DIAGNOSIS,
+  currentAccuracyBySkill,
   distinctAttemptedQuestions,
   masteredSkillIds,
   progressPercent,
@@ -44,6 +45,12 @@ export default function TrailDetail({
     () => summarizeAttemptsBySkill(attempts),
     [attempts]
   );
+  // Rótulos de desempenho usam a acurácia atual (última tentativa por questão);
+  // o histórico completo fica só como gate de volume no aviso de base fraca.
+  const currentAccuracies = useMemo(
+    () => currentAccuracyBySkill(attempts),
+    [attempts]
+  );
   const sorted = useMemo(
     () => [...subject.skills].sort((a, b) => a.orderIndex - b.orderIndex),
     [subject.skills]
@@ -80,10 +87,7 @@ export default function TrailDetail({
           <h2>{level.name}</h2>
           <div className="steps">
             {level.skills.map((skill) => {
-              const summary = summaries.get(skill.id);
-              const accuracy = summary
-                ? Math.round((summary.correct / summary.count) * 100)
-                : null;
+              const accuracy = currentAccuracies.get(skill.id) ?? null;
               const isMastered = mastered.has(skill.id);
               const status =
                 accuracy === null
@@ -118,20 +122,11 @@ export default function TrailDetail({
                   ): prerequisite is NonNullable<typeof prerequisite> =>
                     Boolean(prerequisite)
                 )
-                .map((prerequisite) => {
-                  const prerequisiteSummary = summaries.get(prerequisite.id);
-                  return {
-                    name: prerequisite.name,
-                    accuracy: prerequisiteSummary
-                      ? Math.round(
-                          (prerequisiteSummary.correct /
-                            prerequisiteSummary.count) *
-                            100
-                        )
-                      : null,
-                    attempts: prerequisiteSummary?.count ?? 0,
-                  };
-                })
+                .map((prerequisite) => ({
+                  name: prerequisite.name,
+                  accuracy: currentAccuracies.get(prerequisite.id) ?? null,
+                  attempts: summaries.get(prerequisite.id)?.count ?? 0,
+                }))
                 .filter(
                   (prerequisite) =>
                     prerequisite.attempts >= MIN_ATTEMPTS_FOR_DIAGNOSIS &&

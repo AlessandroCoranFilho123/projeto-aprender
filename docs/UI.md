@@ -54,6 +54,8 @@ O painel e a trilha derivam tudo a partir das tentativas locais. Uma habilidade 
 
 > Nota sobre a mudança de 14/12/2026: "Dominado" passou a exigir 2 **questões distintas** na janela de 30 dias com ≥75% de acerto; antes, bastavam 2 tentativas (a mesma questão repetida contava duas vezes). Quem já tinha progresso salvo pode ver uma habilidade "dominada" voltar para "em andamento" — não é perda de dados, é a regra nova sendo aplicada sobre o mesmo histórico. Tentativas migradas de `attempts:v1` não têm `questionVersionId`, mas contam normalmente pela `questionId` na contagem de questões distintas.
 
+> Nota sobre a mudança de 18/12/2026: os rótulos de desempenho da trilha ("Dominado/Em andamento/Revisar X%") e os "Pontos fracos agora" do painel passaram a exibir a **acurácia atual** — a tentativa mais recente de cada questão distinta (`currentAccuracyBySkill`) — em vez do histórico completo. Refazer uma questão com acerto passa a contar para a porcentagem exibida: quem erra uma e refaz acertando tudo vê "Dominado 100%", e não um histórico que nunca chegaria a 100% de novo. O histórico completo continua salvo em `localStorage` e segue como gate de volume no aviso de "base fraca" (mínimo de tentativas registradas).
+
 ## Correção
 
 A API nunca devolve o gabarito antes da tentativa. `POST /api/v1/skills/{skillId}/questions/{questionId}/attempt` recebe `answer` e o `questionVersionId` exibido na sessão, e devolve `correct`, `explanation`, `correctAnswer` e a versão corrigida. A UI só revela a resposta correta nesse momento; `correctAnswer` nulo é tratado sem quebrar a tela.

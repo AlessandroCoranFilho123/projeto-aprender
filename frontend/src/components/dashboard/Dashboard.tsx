@@ -9,6 +9,7 @@ import {
   accuracyOf,
   attemptsByDay,
   attemptsInLastDays,
+  currentAccuracyBySkill,
   distinctAttemptedQuestions,
   progressPercent,
   summarizeAttemptsBySkill,
@@ -31,6 +32,12 @@ export default function Dashboard({ subjects }: DashboardProps) {
   const maxDay = Math.max(1, ...days.map((day) => day.count));
   const summaries = useMemo(
     () => summarizeAttemptsBySkill(attempts),
+    [attempts]
+  );
+  // "Pontos fracos" usa a acurácia atual (última tentativa por questão):
+  // refazer uma questão com acerto a remove da lista de pontos fracos.
+  const currentAccuracies = useMemo(
+    () => currentAccuracyBySkill(attempts),
     [attempts]
   );
 
@@ -80,20 +87,12 @@ export default function Dashboard({ subjects }: DashboardProps) {
     () =>
       subjects
         .flatMap((subject) =>
-          subject.skills.map((skill) => {
-            const summary = summaries.get(skill.id);
-            const answerCount = summary?.count ?? 0;
-            const accuracy =
-              !summary || answerCount === 0
-                ? null
-                : Math.round((summary.correct / answerCount) * 100);
-            return {
-              ...skill,
-              subjectTitle: subject.title,
-              answerCount,
-              accuracy,
-            };
-          })
+          subject.skills.map((skill) => ({
+            ...skill,
+            subjectTitle: subject.title,
+            answerCount: summaries.get(skill.id)?.count ?? 0,
+            accuracy: currentAccuracies.get(skill.id) ?? null,
+          }))
         )
         .filter(
           (skill) =>
@@ -103,7 +102,7 @@ export default function Dashboard({ subjects }: DashboardProps) {
         )
         .sort((a, b) => (a.accuracy ?? 0) - (b.accuracy ?? 0))
         .slice(0, 3),
-    [subjects, summaries]
+    [subjects, summaries, currentAccuracies]
   );
 
   return (
