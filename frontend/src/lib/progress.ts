@@ -358,6 +358,26 @@ export function accuracyFromSummaries(
   return count === 0 ? null : Math.round((correct / count) * 100);
 }
 
+/**
+ * Acurácia atual (%) por skill: considera apenas a tentativa mais recente de
+ * cada questão distinta. Refazer uma questão com acerto substitui o resultado
+ * anterior na porcentagem exibida — o estado "dominado/andamento/revisar"
+ * acompanha o desempenho presente, não o histórico completo (que permanece
+ * disponível em summarizeAttemptsBySkill, usado só como gate de volume).
+ */
+export function currentAccuracyBySkill(
+  attempts: Attempt[]
+): Map<string, number> {
+  const summaries = summarizeAttemptsBySkill(
+    latestAttemptsByQuestion(attempts)
+  );
+  const result = new Map<string, number>();
+  summaries.forEach((summary, skillId) => {
+    result.set(skillId, Math.round((summary.correct / summary.count) * 100));
+  });
+  return result;
+}
+
 export function attemptsForSkill(
   attempts: Attempt[],
   skillId: string

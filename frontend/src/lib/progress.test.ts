@@ -9,6 +9,7 @@ import {
   attemptsForSkill,
   attemptsForSkills,
   attemptsInLastDays,
+  currentAccuracyBySkill,
   distinctAttemptedQuestions,
   latestAttemptsByQuestion,
   MASTERY_WINDOW_DAYS,
@@ -284,6 +285,66 @@ describe('progress', () => {
     expect(accuracyFromSummaries(summaries, ['a', 'b'])).toBe(67);
     expect(accuracyFromSummaries(summaries, ['inexistente'])).toBeNull();
     expect(accuracyFromSummaries(summaries, [])).toBeNull();
+  });
+
+  it('currentAccuracyBySkill substitui o erro antigo pela tentativa mais recente', () => {
+    // Cenário do usuário: errou uma na primeira sessão e refez acertando tudo.
+    const refacao: Attempt[] = [
+      { ...attempts[0], id: 'r1', questionId: 'q1', correct: false },
+      { ...attempts[0], id: 'r2', questionId: 'q1', correct: true },
+      { ...attempts[0], id: 'r3', questionId: 'q2', correct: true },
+    ];
+
+    // Histórico completo daria 67% (2/3); o estado atual é 100%.
+    expect(currentAccuracyBySkill(refacao).get('a')).toBe(100);
+  });
+
+  it('currentAccuracyBySkill isola skills e arredonda como accuracyFromSummaries', () => {
+    const multi: Attempt[] = [
+      {
+        ...attempts[0],
+        id: 'm1',
+        skillId: 'x',
+        questionId: 'qx',
+        correct: true,
+      },
+      {
+        ...attempts[2],
+        id: 'm2',
+        skillId: 'y',
+        questionId: 'qy',
+        correct: false,
+      },
+    ];
+    const rounding: Attempt[] = [
+      {
+        ...attempts[0],
+        id: 'n1',
+        skillId: 'r',
+        questionId: 'n1',
+        correct: true,
+      },
+      {
+        ...attempts[0],
+        id: 'n2',
+        skillId: 'r',
+        questionId: 'n2',
+        correct: true,
+      },
+      {
+        ...attempts[2],
+        id: 'n3',
+        skillId: 'r',
+        questionId: 'n3',
+        correct: false,
+      },
+    ];
+
+    const current = currentAccuracyBySkill([...multi, ...rounding]);
+    expect(current.get('x')).toBe(100);
+    expect(current.get('y')).toBe(0);
+    expect(current.get('r')).toBe(67); // 2/3 = 66,67 -> 67
+    expect(currentAccuracyBySkill([]).size).toBe(0);
   });
 
   it('classifica acurácia com os mesmos limiares em toda a interface', () => {
