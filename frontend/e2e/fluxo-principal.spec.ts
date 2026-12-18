@@ -147,6 +147,9 @@ test.describe('Fluxo principal', () => {
     page,
   }) => {
     await page.goto('/praticar');
+    // Fixa a disciplina: o catálogo tem "Fundamentos" em várias disciplinas e a
+    // habilidade "Adição de um dígito" só existe em Matemática.
+    await selectByText(page, 'Disciplina', /Matemática/);
     await selectByText(page, 'Tema', /Fundamentos/);
     await selectByText(page, 'Habilidade', /Adição de um dígito/);
     await selectByText(page, 'Dificuldade', /Média/);
