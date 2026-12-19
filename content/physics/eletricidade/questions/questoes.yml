@@ -1,0 +1,1066 @@
+questions:
+  - id: fis-cargas-eletricas-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-cargas-eletricas]
+    statement: "A carga elétrica elementar (magnitude da carga do elétron) vale aproximadamente:"
+    options:
+      - { id: c, text: "1,6 × 10⁻¹⁹ C" }
+      - { id: b, text: "1,6 × 10⁻¹⁹ N" }
+      - { id: d, text: "9,0 × 10⁹ C" }
+      - { id: a, text: "6,02 × 10²³ C" }
+    answer: c
+    explanation: "e ≈ 1,6 × 10⁻¹⁹ C; toda carga macroscópica é múltiplo inteiro dessa carga (quantização)."
+
+  - id: fis-cargas-eletricas-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-cargas-eletricas]
+    statement: "Cargas de mesmo sinal se repelem e cargas de sinais opostos se atraem."
+    answer: true
+    explanation: "É a qualificação elétrica básica: + repele +, − repele −, + atrai −."
+
+  - id: fis-cargas-eletricas-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-cargas-eletricas]
+    statement: "Quantos elétrons correspondem a uma carga de módulo 4,800000000000001 × 10⁻¹⁹ C? Dado: e = 1,6 × 10⁻¹⁹ C. (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "n = carga ÷ e = 4,800000000000001 ÷ 1,6 = 3 elétrons."
+
+  - id: fis-cargas-eletricas-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-cargas-eletricas]
+    statement: "A unidade de carga elétrica no SI é:"
+    options:
+      - { id: a, text: "o volt (V)" }
+      - { id: b, text: "o coulomb (C)" }
+      - { id: d, text: "o ampère (A)" }
+      - { id: c, text: "o ohm (Ω)" }
+    answer: b
+    explanation: "Coulomb (C); o ampère mede corrente (C/s), o volt mede tensão e o ohm mede resistência."
+
+  - id: fis-cargas-eletricas-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-cargas-eletricas]
+    statement: "Um corpo tem um excesso de 3 elétrons. Qual é o módulo da sua carga, em unidades de 10⁻¹⁹ C? (ex.: 3,2)"
+    answer:
+      type: exact_integer
+      value: [object Object]
+    explanation: "Q = n × e = 3 × 1,6 = 4,8 × 10⁻¹⁹ C."
+
+  - id: fis-cargas-eletricas-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-cargas-eletricas]
+    statement: "Um corpo eletricamente neutro possui:"
+    options:
+      - { id: c, text: "apenas prótons" }
+      - { id: d, text: "carga total positiva" }
+      - { id: b, text: "igual número de prótons e elétrons" }
+      - { id: a, text: "apenas elétrons" }
+    answer: b
+    explanation: "Neutro: as cargas positiva (prótons) e negativa (elétrons) se cancelam em módulo."
+
+  - id: fis-cargas-eletricas-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-cargas-eletricas]
+    statement: "Ao atritar dois corpos neutros, um deles fica positivo por ter perdido elétrons."
+    answer: true
+    explanation: "A fricção transfere elétrons; quem perde elétrons fica com déficit de carga negativa (positivo)."
+
+  - id: fis-cargas-eletricas-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-cargas-eletricas]
+    statement: "O instrumento que serve para detectar a presença de carga elétrica é:"
+    options:
+      - { id: c, text: "o voltímetro" }
+      - { id: a, text: "o dinamômetro" }
+      - { id: b, text: "o eletroscópio" }
+      - { id: d, text: "o amperímetro" }
+    answer: b
+    explanation: "O eletroscópio tem folhas que se abrem quando um corpo carregado se aproxima da esfera."
+
+  - id: fis-cargas-eletricas-g09
+    type: numeric
+    difficulty: medium
+    skills: [fis-cargas-eletricas]
+    statement: "Um corpo perde 3 elétrons. Qual é o módulo da carga que ele adquire, em unidades de 10⁻¹⁹ C? (ex.: 4,8)"
+    answer:
+      type: exact_integer
+      value: [object Object]
+    explanation: "Perder cargas negativas deixa o corpo com carga positiva de módulo 4,8 × 10⁻¹⁹ C."
+
+  - id: fis-cargas-eletricas-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-cargas-eletricas]
+    statement: "Um condutor com carga +14 × 10⁻¹⁹ C entra em contato com um condutor idêntico e neutro. Após o contato, qual é a carga de cada um, em unidades de 10⁻¹⁹ C? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Cargas idênticas se dividem igualmente: +14 ÷ 2 = +7 × 10⁻¹⁹ C em cada."
+
+  - id: fis-lei-coulomb-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-lei-coulomb]
+    statement: "Pela lei de Coulomb, a força elétrica entre duas cargas pontuais é:"
+    options:
+      - { id: c, text: "inversamente proporcional à distância" }
+      - { id: b, text: "proporcional ao produto das cargas e inversamente proporcional ao quadrado da distância" }
+      - { id: d, text: "constante para qualquer distância" }
+      - { id: a, text: "proporcional à soma das cargas" }
+    answer: b
+    explanation: "F = k·|q1·q2|/d²: dobrar a distância reduz a força a um quarto."
+
+  - id: fis-lei-coulomb-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-lei-coulomb]
+    statement: "A força que q1 exerce sobre q2 e a força que q2 exerce sobre q1 têm o mesmo módulo e sentidos opostos."
+    answer: true
+    explanation: "É a 3ª lei de Newton aplicada à eletrostática: par ação e reação eletrostático."
+
+  - id: fis-lei-coulomb-g03
+    type: numeric
+    difficulty: medium
+    skills: [fis-lei-coulomb]
+    statement: "Duas cargas pontuais se atraem com força de 32 N. Se a distância entre elas for reduzida à metade, qual passa a ser a força, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 128
+    explanation: "F é inversamente proporcional a d²: distância à metade => força × 4 = 128 N."
+
+  - id: fis-lei-coulomb-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-lei-coulomb]
+    statement: "Duas cargas imersas em água (em vez de no vácuo) experimentam entre si uma força:"
+    options:
+      - { id: b, text: "igual à do vácuo" }
+      - { id: c, text: "menor que no vácuo, à mesma distância" }
+      - { id: a, text: "nula" }
+      - { id: d, text: "maior que no vácuo" }
+    answer: c
+    explanation: "A constante k depende do meio: a permitividade da água reduz a força (mesma distância e cargas)."
+
+  - id: fis-lei-coulomb-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-lei-coulomb]
+    statement: "Duas cargas se repelem com força de 32 N. Se uma carga for triplicada e a outra, reduzida à metade, qual passa a ser a nova força, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 48
+    explanation: "F nova = F × 3 × ½ = 32 × 1,5 = 48 N."
+
+  - id: fis-lei-coulomb-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-lei-coulomb]
+    statement: "A força elétrica entre duas cargas pontuais atua na reta que liga as duas cargas."
+    answer: true
+    explanation: "Força central: atua ao longo da reta que une as duas cargas."
+
+  - id: fis-lei-coulomb-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-lei-coulomb]
+    statement: "Se a distância entre duas cargas dobrar, a força elétrica passa a ser:"
+    options:
+      - { id: b, text: "a mesma da original" }
+      - { id: c, text: "um quarto da original" }
+      - { id: a, text: "a metade da original" }
+      - { id: d, text: "o dobro da original" }
+    answer: c
+    explanation: "F é proporcional a 1/d²: com (2)² = 4, a força cai quatro vezes."
+
+  - id: fis-lei-coulomb-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-lei-coulomb]
+    statement: "Duas cargas se repelem com força de 32 N a uma distância d. E se a distância passar a 2d, qual é a nova força, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "F ∝ 1/d²: distância dobrada => força ÷ 4 = 8 N."
+
+  - id: fis-lei-coulomb-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-lei-coulomb]
+    statement: "Duas cargas positivas pontuais, fixas e livres para se mover, tendem a:"
+    options:
+      - { id: a, text: "afastar-se uma da outra" }
+      - { id: b, text: "aproximar-se uma da outra" }
+      - { id: c, text: "permanecer em repouso" }
+      - { id: d, text: "neutralizar suas cargas" }
+    answer: a
+    explanation: "Cargas de mesmo sinal se repelem: o par se afasta."
+
+  - id: fis-lei-coulomb-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-lei-coulomb]
+    statement: "Duas cargas se atraem com força de 32 N. Se a distância entre elas for reduzida a um terço, qual passa a ser a nova força, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 288
+    explanation: "F ∝ 1/d²: distância ÷ 3 => força × 9 = 288 N."
+
+  - id: fis-corrente-eletrica-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-corrente-eletrica]
+    statement: "Em um fio metálico, a corrente elétrica é o fluxo ordenado de:"
+    options:
+      - { id: c, text: "prótons" }
+      - { id: b, text: "elétrons livres" }
+      - { id: d, text: "fótons" }
+      - { id: a, text: "átomos neutros" }
+    answer: b
+    explanation: "No metal, os elétrons da camada de valência vagam livremente; sob campo elétrico, eles formam um fluxo ordenado."
+
+  - id: fis-corrente-eletrica-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-corrente-eletrica]
+    statement: "No fio metálico, o sentido da corrente convencional é oposto ao sentido do movimento dos elétrons."
+    answer: true
+    explanation: "A corrente convencional foi definida no sentido do fluxo de cargas positivas; os elétrons (negativos) movem-se no sentido contrário."
+
+  - id: fis-corrente-eletrica-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-corrente-eletrica]
+    statement: "Uma corrente de 8 A permanece fechada por 5 s. Qual é a carga total que atravessa a seção do fio, em coulombs? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 40
+    explanation: "Q = i × t = 8 × 5 = 40 C."
+
+  - id: fis-corrente-eletrica-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-corrente-eletrica]
+    statement: "Uma carga de 50 C atravessa a seção de um fio em 5 s. Qual é a corrente média, em ampères? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "i = Q ÷ t = 50 ÷ 5 = 10 A."
+
+  - id: fis-corrente-eletrica-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-corrente-eletrica]
+    statement: "Quantos segundos uma corrente de 9 A leva para transportar 72 C? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "t = Q ÷ i = 72 ÷ 9 = 8 s."
+
+  - id: fis-corrente-eletrica-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-corrente-eletrica]
+    statement: "O amperímetro é ligado ao circuito em:"
+    options:
+      - { id: b, text: "série com o componente medido" }
+      - { id: d, text: "qualquer ligação" }
+      - { id: c, text: "em série" }
+      - { id: a, text: "paralelo com o componente medido" }
+    answer: b
+    explanation: "O amperímetro mede a corrente que passa pelo ramo: toda a corrente deve atravessá-lo (ligação em série), e sua resistência é muito baixa."
+
+  - id: fis-corrente-eletrica-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-corrente-eletrica]
+    statement: "1 ampère corresponde a 1 coulomb de carga por segundo."
+    answer: true
+    explanation: "i = Q/t: 1 A = 1 C/s é a definição operacional da unidade."
+
+  - id: fis-corrente-eletrica-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-corrente-eletrica]
+    statement: "No circuito externo (fora da fonte), a corrente convencional flui:"
+    options:
+      - { id: a, text: "do terminal positivo para o terminal negativo" }
+      - { id: c, text: "em ambos os sentidos ao mesmo tempo" }
+      - { id: d, text: "do terminal negativo para o terminal positivo" }
+      - { id: b, text: "só dentro da fonte" }
+    answer: a
+    explanation: "Convencional: do + ao − no externo; dentro da fonte o processo não eletrostático é quem sustenta a corrente."
+
+  - id: fis-corrente-eletrica-g09
+    type: numeric
+    difficulty: hard
+    skills: [fis-corrente-eletrica]
+    statement: "Um aparelho opera com corrente de 1 A durante 6 minutos. Qual é a carga total consumida, em coulombs? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 360
+    explanation: "6 min = 360 s; Q = 1 × 360 = 360 C."
+
+  - id: fis-corrente-eletrica-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-corrente-eletrica]
+    statement: "Dois condutores em série, com seções diferentes, têm correntes:"
+    options:
+      - { id: a, text: "maior no de seção maior" }
+      - { id: c, text: "nulas" }
+      - { id: d, text: "iguais, pois a mesma carga atravessa os dois em cada instante" }
+      - { id: b, text: "maior no de seção menor" }
+    answer: d
+    explanation: "Conservação da carga: em série não há bifurcação, logo a corrente é a mesma em todo o laço."
+
+  - id: fis-tensao-e-resistencia-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-tensao-e-resistencia]
+    statement: "A tensão elétrica (diferença de potencial) entre os extremos de um condutor é a causa direta de:"
+    options:
+      - { id: c, text: "aumento da massa do condutor" }
+      - { id: d, text: "corrente elétrica nesse condutor" }
+      - { id: a, text: "cancelamento da carga" }
+      - { id: b, text: "diminuição da resistividade" }
+    answer: d
+    explanation: "Sem diferença de potencial não há campo elétrico que impulse as cargas livres; sem tensão, sem corrente."
+
+  - id: fis-tensao-e-resistencia-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-tensao-e-resistencia]
+    statement: "A resistência de um fio aumenta com o comprimento e diminui com a seção."
+    answer: true
+    explanation: "R = ρ·L/A: fio mais longo encadeia mais colisões; seção maior facilita o fluxo."
+
+  - id: fis-tensao-e-resistencia-g03
+    type: numeric
+    difficulty: medium
+    skills: [fis-tensao-e-resistencia]
+    statement: "Um fio tem comprimento de 4 m, seção de 2 mm² e resistividade 4 Ω·mm²/m. Qual é a sua resistência, em ohms? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "R = ρ·L/A = 4 × 4 ÷ 2 = 8 Ω."
+
+  - id: fis-tensao-e-resistencia-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-tensao-e-resistencia]
+    statement: "São materiais de alta resistividade (bons isolantes):"
+    options:
+      - { id: d, text: "ferro e grafite" }
+      - { id: b, text: "borracha e vidro" }
+      - { id: a, text: "alumínio e ouro" }
+      - { id: c, text: "cobre e prata" }
+    answer: b
+    explanation: "Isolantes têm resistências altíssimas; metais como cobre e prata são bons condutores (baixa resistividade)."
+
+  - id: fis-tensao-e-resistencia-g05
+    type: true_false
+    difficulty: medium
+    skills: [fis-tensao-e-resistencia]
+    statement: "Em metais, o aumento da temperatura aumenta a resistência."
+    answer: true
+    explanation: "Mais agitação térmica => mais colisões elétrons-átomos => resistividade maior."
+
+  - id: fis-tensao-e-resistencia-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-tensao-e-resistencia]
+    statement: "Um fio tem resistência de 9 Ω. Se ele for esticado até dobrar o comprimento (mantendo o volume), qual passa a ser a resistência, em ohms? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 36
+    explanation: "L dobrado e seção reduzida à metade: R = ρ·(2L)/(A/2) = 4R."
+
+  - id: fis-tensao-e-resistencia-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-tensao-e-resistencia]
+    statement: "O voltímetro é ligado no circuito em:"
+    options:
+      - { id: d, text: "paralelo com o componente medido" }
+      - { id: c, text: "série com o componente medido" }
+      - { id: a, text: "em série" }
+      - { id: b, text: "qualquer ligação" }
+    answer: d
+    explanation: "O voltímetro mede a diferença de potencial entre dois pontos: liga-se em paralelo, com resistência muito alta."
+
+  - id: fis-tensao-e-resistencia-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-tensao-e-resistencia]
+    statement: "A resistividade depende do material e da temperatura, não das dimensões do fio."
+    answer: true
+    explanation: "Resistividade é propriedade do material; as dimensões (L e A) afetam a resistência, não ρ."
+
+  - id: fis-tensao-e-resistencia-g09
+    type: numeric
+    difficulty: medium
+    skills: [fis-tensao-e-resistencia]
+    statement: "Um fio tem resistência de 4 Ω. Se a sua seção for reduzida à metade, mantendo o comprimento e o material, qual passa a ser a resistência, em ohms? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "R = ρ·L/A: seção pela metade dobra a resistência."
+
+  - id: fis-tensao-e-resistencia-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-tensao-e-resistencia]
+    statement: "A resistência de um fio metálico depende de:"
+    options:
+      - { id: d, text: "apenas do comprimento" }
+      - { id: c, text: "material, comprimento, seção e temperatura" }
+      - { id: a, text: "apenas da tensão aplicada" }
+      - { id: b, text: "apenas do material" }
+    answer: c
+    explanation: "R = ρ·L/A e ρ varia com a temperatura; a tensão não entra na definição de R."
+
+  - id: fis-lei-ohm-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-lei-ohm]
+    statement: "Para um condutor ôhmico, a lei de Ohm estabelece:"
+    options:
+      - { id: b, text: "i = U × R" }
+      - { id: d, text: "U = R ÷ i" }
+      - { id: c, text: "R = U × i" }
+      - { id: a, text: "U = R × i" }
+    answer: a
+    explanation: "Tensão = resistência × corrente (temperatura constante); as outras formas são algebraicamente erradas."
+
+  - id: fis-lei-ohm-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-lei-ohm]
+    statement: "Num condutor ôhmico, o gráfico U × i é uma reta que passa pela origem."
+    answer: true
+    explanation: "U é proporcional a i: a reta passa pela origem e o coeficiente angular é a resistência."
+
+  - id: fis-lei-ohm-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-lei-ohm]
+    statement: "Uma resistência de 7 Ω é percorrida por uma corrente de 7 A. Qual é a tensão sobre ela, em volts? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 49
+    explanation: "U = R × i = 7 × 7 = 49 V."
+
+  - id: fis-lei-ohm-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-lei-ohm]
+    statement: "Sobre uma resistência de 7 Ω são aplicados 21 V. Qual é a corrente que a percorre, em ampères? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "i = U ÷ R = 21 ÷ 7 = 3 A."
+
+  - id: fis-lei-ohm-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-lei-ohm]
+    statement: "Uma corrente de 2 A percorre uma resistência sob tensão de 10 V. Qual é o valor dessa resistência, em ohms? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "R = U ÷ i = 10 ÷ 2 = 5 Ω."
+
+  - id: fis-lei-ohm-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-lei-ohm]
+    statement: "No gráfico tensão × corrente de um resistor ôhmico, a resistência é dada por:"
+    options:
+      - { id: d, text: "o ponto onde a reta corta o eixo" }
+      - { id: c, text: "a curvatura da reta" }
+      - { id: b, text: "a área sob a reta" }
+      - { id: a, text: "o coeficiente angular da reta" }
+    answer: a
+    explanation: "U = R·i é uma reta por origem; coeficiente angular = R."
+
+  - id: fis-lei-ohm-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-lei-ohm]
+    statement: "A resistência de uma lâmpada incandescente varia com a temperatura, então seu gráfico U × i não é uma reta."
+    answer: true
+    explanation: "Filamento quente tem resistividade muito maior: a curva se satura, com o crescimento da corrente cada vez menor."
+
+  - id: fis-lei-ohm-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-lei-ohm]
+    statement: "Qual é a tensão, em volts, necessária para fazer circular uma corrente de 3 A numa resistência de 7 Ω? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 21
+    explanation: "U = R × i = 7 × 3 = 21 V."
+
+  - id: fis-lei-ohm-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-lei-ohm]
+    statement: "Num curto-circuito, a resistência do caminho alternativo é muito baixa; logo, a corrente:"
+    options:
+      - { id: c, text: "torna-se muito alta e pode aquecer os fios" }
+      - { id: d, text: "permanece igual à nominal" }
+      - { id: a, text: "torna-se nula" }
+      - { id: b, text: "diminui gradualmente" }
+    answer: c
+    explanation: "i = U/R com R ≈ 0 => i muito grande; é para isso que existe o disjuntor."
+
+  - id: fis-lei-ohm-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-lei-ohm]
+    statement: "Uma corrente de 2 A percorre uma resistência sob tensão de 10 V. Se a tensão for triplicada, mantida a resistência, qual passa a ser a corrente, em ampères? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "i = U/R: tensão triplicada com R constante => corrente triplica."
+
+  - id: fis-associacao-resistores-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-associacao-resistores]
+    statement: "Resitores em série têm:"
+    options:
+      - { id: b, text: "resistência equivalente menor que qualquer um deles" }
+      - { id: c, text: "a mesma tensão e correntes diferentes" }
+      - { id: d, text: "resistência equivalente nula" }
+      - { id: a, text: "a mesma corrente e resistências equivalentes que somam" }
+    answer: a
+    explanation: "Em série a corrente é única e a tensão se divide: Req = R1 + R2 + ..."
+
+  - id: fis-associacao-resistores-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-associacao-resistores]
+    statement: "Resitores em paralelo têm a mesma tensão sobre cada um deles."
+    answer: true
+    explanation: "Ligados aos mesmos dois nós, todos recebem a mesma diferença de potencial."
+
+  - id: fis-associacao-resistores-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-associacao-resistores]
+    statement: "Dois resistores de 19 Ω e 14 Ω são ligados em série. Qual é a resistência equivalente, em ohms? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 33
+    explanation: "Série: Req = 19 + 14 = 33 Ω."
+
+  - id: fis-associacao-resistores-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-associacao-resistores]
+    statement: "Resitores idênticos de 4 Ω, 2 ao todo, são ligados em paralelo. Qual é a resistência equivalente, em ohms? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Paralelo de iguais: Req = R ÷ n = 4 ÷ 2 = 2 Ω."
+
+  - id: fis-associacao-resistores-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-associacao-resistores]
+    statement: "Resitores de 6 Ω e 3 Ω são ligados em paralelo. Qual é a resistência equivalente, em ohms? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "1/Req = 1/6 + 1/3: Req = 6 × 3 ÷ 9 = 2 Ω."
+
+  - id: fis-associacao-resistores-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-associacao-resistores]
+    statement: "Acrescentar resistores em série a um circuito:"
+    options:
+      - { id: d, text: "não altera nada" }
+      - { id: c, text: "aumenta a resistência equivalente e diminui a corrente" }
+      - { id: b, text: "aumenta a corrente para a mesma tensão" }
+      - { id: a, text: "diminui a resistência equivalente" }
+    answer: c
+    explanation: "Req soma: mais resistência, logo menos corrente (i = U/Req)."
+
+  - id: fis-associacao-resistores-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-associacao-resistores]
+    statement: "Na associação em paralelo, a resistência equivalente é menor que a do menor resistor."
+    answer: true
+    explanation: "Abrir caminho alternativo facilita a corrente: Req = (R1×R2)/(R1+R2) < min(R1, R2)."
+
+  - id: fis-associacao-resistores-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-associacao-resistores]
+    statement: "Três resistores de 9 Ω, 2 Ω e 4 Ω são ligados em série. Qual é a resistência equivalente, em ohms? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "Req = 9 + 2 + 4 = 15 Ω."
+
+  - id: fis-associacao-resistores-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-associacao-resistores]
+    statement: "As tomadas de uma instalação residencial são ligadas entre si em:"
+    options:
+      - { id: d, text: "paralelo, mas com tensões diferentes" }
+      - { id: c, text: "série, para multiplicar a corrente" }
+      - { id: b, text: "série, para dividir a tensão" }
+      - { id: a, text: "paralelo, para que todas recebam a mesma tensão" }
+    answer: a
+    explanation: "Em paralelo, cada tomada recebe os 127 V ou 220 V da rede, independentemente das demais."
+
+  - id: fis-associacao-resistores-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-associacao-resistores]
+    statement: "Dois resistores de 6 Ω e 3 Ω são ligados em paralelo; o conjunto é ligado em série com um resistor de 4 Ω. Qual é a resistência equivalente total, em ohms? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Paralelo: 2 Ω; em série com 4 Ω: total = 2 + 4 = 6 Ω."
+
+  - id: fis-potencia-e-energia-eletricas-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-potencia-e-energia-eletricas]
+    statement: "A potência elétrica é dada por:"
+    options:
+      - { id: a, text: "P = U ÷ i" }
+      - { id: d, text: "P = i ÷ U" }
+      - { id: b, text: "P = U × i²" }
+      - { id: c, text: "P = U × i" }
+    answer: c
+    explanation: "Potência = tensão × corrente, medida em watts (W); 1 W = 1 V·A = 1 J/s."
+
+  - id: fis-potencia-e-energia-eletricas-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-potencia-e-energia-eletricas]
+    statement: "A energia consumida por um aparelho é o produto da potência pelo tempo de uso."
+    answer: true
+    explanation: "E = P × t; na conta de luz usa-se o quilowatt-hora (kWh)."
+
+  - id: fis-potencia-e-energia-eletricas-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-potencia-e-energia-eletricas]
+    statement: "Um aparelho opera sob tensão de 24 V com corrente de 6 A. Qual é a sua potência, em watts? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 144
+    explanation: "P = U × i = 24 × 6 = 144 W."
+
+  - id: fis-potencia-e-energia-eletricas-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-potencia-e-energia-eletricas]
+    statement: "Um chuveiro de 180 W funciona durante 8 h por dia. Quanta energia ele consome em um dia, em watt-hora? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 1440
+    explanation: "E = P × t = 180 × 8 = 1440 Wh."
+
+  - id: fis-potencia-e-energia-eletricas-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-potencia-e-energia-eletricas]
+    statement: "Um aparelho de 98 W opera sob tensão de 14 V. Qual é a corrente que o percorre, em ampères? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "i = P ÷ U = 98 ÷ 14 = 7 A."
+
+  - id: fis-potencia-e-energia-eletricas-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-potencia-e-energia-eletricas]
+    statement: "Uma corrente de 3 A percorre uma resistência de 4 Ω. Qual é a potência dissipada, em watts? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 36
+    explanation: "P = R × i² = 4 × 3² = 36 W."
+
+  - id: fis-potencia-e-energia-eletricas-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-potencia-e-energia-eletricas]
+    statement: "O quilowatt-hora (kWh) é unidade de:"
+    options:
+      - { id: c, text: "energia" }
+      - { id: a, text: "corrente" }
+      - { id: d, text: "potência" }
+      - { id: b, text: "tensão" }
+    answer: c
+    explanation: "kWh = potência (kW) × tempo (h): energia; o faturamento da concessionária é por kWh."
+
+  - id: fis-potencia-e-energia-eletricas-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-potencia-e-energia-eletricas]
+    statement: "Em igual tempo de uso, um aparelho de 100 W consome mais energia que um de 60 W."
+    answer: true
+    explanation: "E = P·t: com t igual, a maior potência consome mais energia."
+
+  - id: fis-potencia-e-energia-eletricas-g09
+    type: numeric
+    difficulty: hard
+    skills: [fis-potencia-e-energia-eletricas]
+    statement: "Um ferro de passar de 70 W fica ligado 8 s sem desligar. Quanta energia ele consome nesse período, em joules? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 560
+    explanation: "E = P × t = 70 × 8 = 560 J (1 W = 1 J/s)."
+
+  - id: fis-potencia-e-energia-eletricas-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-potencia-e-energia-eletricas]
+    statement: "Para transmitir a mesma potência, uma linha de transmissão em alta tensão permite:"
+    options:
+      - { id: c, text: "corrente maior, com mais perdas" }
+      - { id: d, text: "tensão menor" }
+      - { id: a, text: "resistência nula" }
+      - { id: b, text: "corrente menor, com menos perdas por aquecimento nos fios" }
+    answer: b
+    explanation: "P = U·i com P fixo: U grande implica i pequeno; as perdas (R·i²) caem com o quadrado da corrente."
+
+  - id: fis-efeito-joule-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-efeito-joule]
+    statement: "O efeito Joule é o fenômeno pelo qual:"
+    options:
+      - { id: a, text: "a corrente produz luz sempre" }
+      - { id: b, text: "o condutor esfria ao conduzir corrente" }
+      - { id: c, text: "a corrente elétrica ao atravessar um condutor produz calor" }
+      - { id: d, text: "a tensão se anula no condutor" }
+    answer: c
+    explanation: "Colisões entre elétrons e átomos convertem energia elétrica em energia térmica: é o princípio de chuveiros, torradeiras e ferros."
+
+  - id: fis-efeito-joule-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-efeito-joule]
+    statement: "O calor gerado por uma corrente é proporcional a R, i² e ao tempo."
+    answer: true
+    explanation: "Q = R·i²·t (lei de Joule): dobro da corrente quadruplica o calor."
+
+  - id: fis-efeito-joule-g03
+    type: numeric
+    difficulty: medium
+    skills: [fis-efeito-joule]
+    statement: "Uma corrente de 3 A percorre por 5 s uma resistência de 5 Ω. Qual é o calor gerado, em joules? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 225
+    explanation: "Q = R·i²·t = 5 × 3² × 5 = 225 J."
+
+  - id: fis-efeito-joule-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-efeito-joule]
+    statement: "O fusível de um circuito serve para:"
+    options:
+      - { id: a, text: "reduzir a resistência do circuito" }
+      - { id: b, text: "medir a corrente" }
+      - { id: d, text: "interromper o circuito quando a corrente excede o limite" }
+      - { id: c, text: "aumentar a tensão do circuito" }
+    answer: d
+    explanation: "O fio do fusível derrete com corrente excessiva e abre o circuito, protegendo fiação e aparelhos."
+
+  - id: fis-efeito-joule-g05
+    type: true_false
+    difficulty: medium
+    skills: [fis-efeito-joule]
+    statement: "O fusível deve ser ligado no fio da fase."
+    answer: true
+    explanation: "Assim, ao fundir, a fase é interrompida e o aparelho fica desenergizado."
+
+  - id: fis-efeito-joule-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-efeito-joule]
+    statement: "São aparelhos que usam o efeito Joule:"
+    options:
+      - { id: c, text: "lâmpada fluorescente e DVD" }
+      - { id: d, text: "geladeira e freezers" }
+      - { id: b, text: "chuveiro elétrico e torradeira" }
+      - { id: a, text: "televisor e rádio" }
+    answer: b
+    explanation: "Resistências aquecidas convertem eletricidade em calor: chuveiro, torradeira, ferro e secador."
+
+  - id: fis-efeito-joule-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-efeito-joule]
+    statement: "O aterramento da carcaça metálica dos aparelhos protege contra choques elétricos."
+    answer: true
+    explanation: "Em caso de fuga de corrente para a carcaça, o aterramento desvia a corrente e aciona a proteção."
+
+  - id: fis-efeito-joule-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-efeito-joule]
+    statement: "Um resistor de 5 Ω é submetido a uma tensão de 10 V. Qual é a potência dissipada nele, em watts? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "P = U² ÷ R = 10² ÷ 5 = 20 W."
+
+  - id: fis-efeito-joule-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-efeito-joule]
+    statement: "Em circuitos em série, o trecho que mais aquece é o de:"
+    options:
+      - { id: a, text: "tensão menor" }
+      - { id: d, text: "menor resistência" }
+      - { id: b, text: "seção maior dos fios" }
+      - { id: c, text: "maior resistência, pois a corrente é a mesma em todos" }
+    answer: c
+    explanation: "Com i igual em toda a série, Q = R·i²·t: a maior resistência dissipa mais potência (P = R·i²)."
+
+  - id: fis-efeito-joule-g10
+    type: true_false
+    difficulty: hard
+    skills: [fis-efeito-joule]
+    statement: "Num mesmo filamento, dobrar a corrente multiplica por quatro o calor gerado."
+    answer: true
+    explanation: "Q ∝ i²: 2² = 4 vezes mais calor; é o princípio do curto-circuito perigoso."
+
+  - id: fis-circuitos-residenciais-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-circuitos-residenciais]
+    statement: "A instalação elétrica residencial traz os fios de fase, neutro e:"
+    options:
+      - { id: b, text: "retorno" }
+      - { id: a, text: "terra (aterramento)" }
+      - { id: c, text: "neutro extra" }
+      - { id: d, text: "sinal" }
+    answer: a
+    explanation: "Fase (tensão), neutro (retorno) e terra (proteção): o padrão de entrada leva os três."
+
+  - id: fis-circuitos-residenciais-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-circuitos-residenciais]
+    statement: "As tomadas de uma casa são ligadas em paralelo entre si."
+    answer: true
+    explanation: "Em paralelo, cada tomada recebe a tensão plena da rede e os aparelhos funcionam independentemente."
+
+  - id: fis-circuitos-residenciais-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-circuitos-residenciais]
+    statement: "O disjuntor do quadro elétrico desarma quando:"
+    options:
+      - { id: a, text: "a frequência cai" }
+      - { id: d, text: "a corrente excede o valor nominal (sobrecarga ou curto)" }
+      - { id: b, text: "a resistência diminui" }
+      - { id: c, text: "a tensão aumenta" }
+    answer: d
+    explanation: "Contato térmico/magnético interno detecta corrente alta e abre o circuito."
+
+  - id: fis-circuitos-residenciais-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-circuitos-residenciais]
+    statement: "O fio terra não deve ser usado como condutor de corrente normal de trabalho."
+    answer: true
+    explanation: "Ele serve só para proteção: desviar correntes de fuga e levar a carcaça a potencial de terra."
+
+  - id: fis-circuitos-residenciais-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-circuitos-residenciais]
+    statement: "A potência máxima que uma tomada suporta é limitada por:"
+    options:
+      - { id: c, text: "a cor dos fios" }
+      - { id: a, text: "a altura do prédio" }
+      - { id: b, text: "a marca dos aparelhos" }
+      - { id: d, text: "a corrente nominal do disjuntor e da fiação" }
+    answer: d
+    explanation: "P máx = U × i máx: além disso, o disjuntor desarma e a fiação aquece."
+
+  - id: fis-circuitos-residenciais-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-circuitos-residenciais]
+    statement: "Ligar dois aparelhos de alta potência em um mesmo circuito (por benjamins) pode sobrecarregá-lo."
+    answer: true
+    explanation: "As potências somam: corrente total pode exceder o limite da fiação e do disjuntor."
+
+  - id: fis-circuitos-residenciais-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-circuitos-residenciais]
+    statement: "O curto-circuito entre fase e neutro provoca:"
+    options:
+      - { id: c, text: "aumento da resistência" }
+      - { id: b, text: "corrente muito alta, que desarma o disjuntor ou aquece a fiação" }
+      - { id: d, text: "corrente nula" }
+      - { id: a, text: "queda da tensão para zero sem corrente" }
+    answer: b
+    explanation: "R do caminho ≈ 0: i = U/R enorme; por isso disjuntores e fusíveis existem."
+
+  - id: fis-circuitos-residenciais-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-circuitos-residenciais]
+    statement: "Um circuito de 220 V é protegido por disjuntor de 20 A. Qual é a potência máxima desse circuito, em watts? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 4400
+    explanation: "P máx = U × i = 220 × 20 = 4400 W."
+
+  - id: fis-circuitos-residenciais-g09
+    type: true_false
+    difficulty: medium
+    skills: [fis-circuitos-residenciais]
+    statement: "O disjuntor deve ser dimensionado conforme a capacidade da fiação, não conforme a soma dos aparelhos."
+    answer: true
+    explanation: "A fiação é o componente protegido: um disjuntor muito forte deixa os fios aquecerem sem desarmar."
+
+  - id: fis-circuitos-residenciais-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-circuitos-residenciais]
+    statement: "No Brasil, a tensão residencial adotada é:"
+    options:
+      - { id: c, text: "sempre 110 V" }
+      - { id: b, text: "sempre 24 V" }
+      - { id: d, text: "sempre 380 V monofásica" }
+      - { id: a, text: "127 V ou 220 V, conforme a região" }
+    answer: a
+    explanation: "Cada concessionária define a tensão padrão da sua área; 380 V é típico de motores trifásicos."
+
+  - id: fis-aplicacoes-eletrostatica-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-aplicacoes-eletrostatica]
+    statement: "O para-raios protege edifícios porque:"
+    options:
+      - { id: d, text: "repele os raios com carga positiva" }
+      - { id: a, text: "aumenta a resistência do edifício" }
+      - { id: c, text: "absorve a energia do relâmpago como bateria" }
+      - { id: b, text: "ioniza o ar e conduz a carga da descarga diretamente à terra" }
+    answer: b
+    explanation: "A ponta do para-raios concentra o campo e estabelece um caminho de baixa resistência até o aterramento."
+
+  - id: fis-aplicacoes-eletrostatica-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-aplicacoes-eletrostatica]
+    statement: "Na pintura eletrostática, as gotas de tinta carregadas são atraídas pela peça aterrada."
+    answer: true
+    explanation: "A diferença de potencial faz a tinta aderir até às faces internas da peça, com pouco desperdício."
+
+  - id: fis-aplicacoes-eletrostatica-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-aplicacoes-eletrostatica]
+    statement: "Impressoras laser e fotocopiadoras usam a eletrostática para:"
+    options:
+      - { id: a, text: "fixar o toner (pó carregado) no papel" }
+      - { id: d, text: "derreter o papel" }
+      - { id: c, text: "digitalizar a imagem apenas com lasers" }
+      - { id: b, text: "resfriar o fusível" }
+    answer: a
+    explanation: "Um tambor carregado atrai o toner carregado negativamente e depois o fixa no papel."
+
+  - id: fis-aplicacoes-eletrostatica-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-aplicacoes-eletrostatica]
+    statement: "Filtros eletrostáticos de usinas e indústrias atraem as partículas de fuligem cargueiras para placas."
+    answer: true
+    explanation: "As cinzas carregadas são atraídas e retidas em placas polarizadas, limpando a atmosfera."
+
+  - id: fis-aplicacoes-eletrostatica-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-aplicacoes-eletrostatica]
+    statement: "Caminhões-tanque que transportam combustíveis arrastam correntes de metal encostadas no solo para:"
+    options:
+      - { id: c, text: "aumentar a fricção com o solo" }
+      - { id: b, text: "dissipar a carga estática gerada pelo movimento do líquido" }
+      - { id: d, text: "reduzir o peso do veículo" }
+      - { id: a, text: "evitar ferrugem" }
+    answer: b
+    explanation: "O líquido em movimento gera carga por atrito; a corrente aterrada evita o acúmulo e a faísca."
+
+  - id: fis-aplicacoes-eletrostatica-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-aplicacoes-eletrostatica]
+    statement: "Em dias muito secos, encostar em uma maçaneta pode causar um choque por descarga eletrostática."
+    answer: true
+    explanation: "O ar seco não dissipe a carga do corpo; ao tocar um condutor, a carga salta (faísca)."
+
+  - id: fis-aplicacoes-eletrostatica-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-aplicacoes-eletrostatica]
+    statement: "Durante uma tempestade, estar dentro de um carro fechado oferece proteção porque:"
+    options:
+      - { id: d, text: "o motor fica desligado" }
+      - { id: c, text: "o vidro reflete os raios" }
+      - { id: b, text: "os pneus de borracha isolam completamente o carro" }
+      - { id: a, text: "a carroceria atua como gaiola de Faraday, conduzindo a corrente por fora dos ocupantes" }
+    answer: a
+    explanation: "A corrente da descarga circula pela carcaça metálica (gaiola de Faraday), ficando os ocupantes protegidos."
+
+  - id: fis-aplicacoes-eletrostatica-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-aplicacoes-eletrostatica]
+    statement: "Após pentear o cabelo com pente plástico, os fios se repelem entre si."
+    answer: true
+    explanation: "Atrito carrega cada fio com o mesmo sinal: cargas iguais se repelem e os fios se afastam."
+
+  - id: fis-aplicacoes-eletrostatica-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-aplicacoes-eletrostatica]
+    statement: "No eletroscópio, as folhas se abrem porque elas:"
+    options:
+      - { id: d, text: "adquirem cargas de sinais opostos" }
+      - { id: b, text: "perdem massa" }
+      - { id: c, text: "são aquecidas pela carga" }
+      - { id: a, text: "adquirem cargas de mesmo sinal e se repelem" }
+    answer: a
+    explanation: "Cargas iguais nas duas folhas: a repulsão eletrostática abre as folhas."
+
+  - id: fis-aplicacoes-eletrostatica-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-aplicacoes-eletrostatica]
+    statement: "A descarga eletrostática é preocupante na indústria de eletrônica porque:"
+    options:
+      - { id: c, text: "aumenta a resistência dos chips" }
+      - { id: d, text: "pode danificar componentes sensíveis ao tocar as conexões" }
+      - { id: a, text: "atrai poeira magnética" }
+      - { id: b, text: "esfria os circuitos" }
+    answer: d
+    explanation: "Centenas de volts estáticos do corpo humano já perfuram isolamentos finos de semicondutores; usa-se pulseira antiestática."
