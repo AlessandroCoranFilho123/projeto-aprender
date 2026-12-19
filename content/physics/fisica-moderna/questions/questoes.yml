@@ -1,0 +1,853 @@
+questions:
+  - id: fis-relatividade-especial-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-relatividade-especial]
+    statement: "Um dos pilares da relatividade especial de Einstein (1905) é que:"
+    options:
+      - { id: d, text: "a gravidade anula-se em movimento" }
+      - { id: a, text: "a luz só existe no vácuo" }
+      - { id: c, text: "o tempo é absoluto" }
+      - { id: b, text: "a velocidade da luz no vácuo é a mesma para todos os observadores inerciais" }
+    answer: b
+    explanation: "Além da invariância das leis da física, c é constante: base de toda a relatividade."
+
+  - id: fis-relatividade-especial-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-relatividade-especial]
+    statement: "No cotidiano (velocidades muito menores que c), os efeitos relativísticos são desprezíveis."
+    answer: true
+    explanation: "Dilatação e contração só se tornam notáveis perto da velocidade da luz."
+
+  - id: fis-relatividade-especial-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-relatividade-especial]
+    statement: "A dilatação temporal afirma que um relógio em movimento rápido em relação ao observador:"
+    options:
+      - { id: a, text: "marcha mais devagar que um relógio parado no referencial do observador" }
+      - { id: c, text: "marca o mesmo tempo" }
+      - { id: d, text: "marca mais rápido" }
+      - { id: b, text: "para" }
+    answer: a
+    explanation: "Tempo do movimento é maior: t = γ·t₀, com γ ≥ 1."
+
+  - id: fis-relatividade-especial-g04
+    type: true_false
+    difficulty: easy
+    skills: [fis-relatividade-especial]
+    statement: "Nenhum corpo de massa pode atingir ou ultrapassar a velocidade da luz."
+    answer: true
+    explanation: "A energia cinética relativística tende a infinito quando v tende a c."
+
+  - id: fis-relatividade-especial-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-relatividade-especial]
+    statement: "A contração relativística de comprimento ocorre:"
+    options:
+      - { id: c, text: "apenas em campos gravitacionais" }
+      - { id: a, text: "em todas as direções" }
+      - { id: d, text: "na direção do movimento, medida por observador em movimento relativo" }
+      - { id: b, text: "na direção perpendicular ao movimento" }
+    answer: d
+    explanation: "L = L₀/γ: o corpo parece encurtado apenas ao longo do eixo do movimento."
+
+  - id: fis-relatividade-especial-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-relatividade-especial]
+    statement: "No paradoxo dos gêmeos, o gêmeo que viaja em alta velocidade retorna mais jovem."
+    answer: true
+    explanation: "A jornada do viajante envolve aceleração (quebra de simetria): seu tempo próprio é menor."
+
+  - id: fis-relatividade-especial-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-relatividade-especial]
+    statement: "A relatividade especial se aplica a:"
+    options:
+      - { id: c, text: "apenas a massas" }
+      - { id: d, text: "apenas à luz" }
+      - { id: a, text: "referenciais inerciais (movimento retilíneo uniforme)" }
+      - { id: b, text: "qualquer referencial acelerado" }
+    answer: a
+    explanation: "Gravitação e aceleração exigem a relatividade geral (1915)."
+
+  - id: fis-relatividade-especial-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-relatividade-especial]
+    statement: "Massa e energia são grandezas equivalentes na relatividade (E = mc²)."
+    answer: true
+    explanation: "A massa é uma forma de energia: o elo entre elas é c²."
+
+  - id: fis-relatividade-especial-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-relatividade-especial]
+    statement: "O fator de Lorentz γ vale:"
+    options:
+      - { id: d, text: "1 − v²/c²" }
+      - { id: c, text: "raiz de (1 − v²/c²)" }
+      - { id: b, text: "v/c" }
+      - { id: a, text: "1 raiz de (1 − v²/c²), ao inverso" }
+    answer: a
+    explanation: "γ = 1/raiz de (1 − v²/c²): vale 1 em repouso e cresce sem limite com v → c."
+
+  - id: fis-relatividade-especial-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-relatividade-especial]
+    statement: "Uma nave viaja a 0,6c, com fator de Lorentz γ = 1,25. Para cada 1 hora de tempo próprio da nave, quanto tempo decorre na Terra, em horas? (ex.: 1,25)"
+    answer:
+      type: exact_value
+      value: 1,25
+    explanation: "Δt = γ × Δt₀ = 1,25 × 1 h = 1,25 h."
+
+  - id: fis-equivalencia-massa-energia-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-equivalencia-massa-energia]
+    statement: "A equação que expressa a equivalência entre massa e energia é:"
+    options:
+      - { id: a, text: "E = mc" }
+      - { id: d, text: "E = m/c²" }
+      - { id: b, text: "E = 2mc²" }
+      - { id: c, text: "E = mc²" }
+    answer: c
+    explanation: "c² é o fator de conversão: pequena massa corresponde a enorme energia."
+
+  - id: fis-equivalencia-massa-energia-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-equivalencia-massa-energia]
+    statement: "A energia liberada nas reações nucleares vem de uma pequena diferença de massa (defeito de massa)."
+    answer: true
+    explanation: "A massa dos produtos é menor que a dos reagentes; essa diferença sai como energia (E = Δm·c²)."
+
+  - id: fis-equivalencia-massa-energia-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-equivalencia-massa-energia]
+    statement: "A aniquilação elétron-pósitron produz:"
+    options:
+      - { id: a, text: "matéria escura" }
+      - { id: d, text: "neutrinos apenas" }
+      - { id: b, text: "novos elétrons" }
+      - { id: c, text: "fótons (energia pura)" }
+    answer: c
+    explanation: "Massa 100% convertida em radiação: E = 2mₑc² ≈ 1,02 MeV."
+
+  - id: fis-equivalencia-massa-energia-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-equivalencia-massa-energia]
+    statement: "O Sol converte cerca de 4 milhões de toneladas de massa em energia por segundo."
+    answer: true
+    explanation: "Na fusão de hidrogênio em hélio, uma parcela da massa vira energia a cada segundo."
+
+  - id: fis-equivalencia-massa-energia-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-equivalencia-massa-energia]
+    statement: "Com c = 3 × 10⁸ m/s, a conversão completa de 2 kg de massa libera energia em unidades de 10¹⁶ J. Quantas unidades? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 18
+    explanation: "E = m·c² = 2 × 9 × 10¹⁶ = 18 × 10¹⁶ J."
+
+  - id: fis-equivalencia-massa-energia-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-equivalencia-massa-energia]
+    statement: "1 unidade de massa atômica (u) equivale a cerca de:"
+    options:
+      - { id: c, text: "931 MeV" }
+      - { id: d, text: "931 eV" }
+      - { id: a, text: "931 GeV" }
+      - { id: b, text: "9,31 MeV" }
+    answer: c
+    explanation: "E = u·c²: 1 u ≈ 931 MeV/c², escala usada em física nuclear."
+
+  - id: fis-equivalencia-massa-energia-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-equivalencia-massa-energia]
+    statement: "Em processos nucleares, massas minúsculas geram quantidades enormes de energia."
+    answer: true
+    explanation: "c² ≈ 9 × 10¹⁶ m²/s²: 1 g de matéria equivale a ~9 × 10¹³ J."
+
+  - id: fis-equivalencia-massa-energia-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-equivalencia-massa-energia]
+    statement: "O pico da curva de energia de ligação por nucleon está no elemento:"
+    options:
+      - { id: a, text: "ferro" }
+      - { id: c, text: "hidrogênio" }
+      - { id: b, text: "carbono" }
+      - { id: d, text: "urânio" }
+    answer: a
+    explanation: "Até o ferro, a fusão libera energia; além dele, a fissão libera: o ferro é o ponto estável."
+
+  - id: fis-equivalencia-massa-energia-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-equivalencia-massa-energia]
+    statement: "Na relatividade restrita, a energia total de uma partícula inclui a energia de repouso mc²."
+    answer: true
+    explanation: "E total = γmc²: em repouso, E = mc² (energia de repouso)."
+
+  - id: fis-equivalencia-massa-energia-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-equivalencia-massa-energia]
+    statement: "A equivalência massa-energia foi confirmada experimentalmente por:"
+    options:
+      - { id: b, text: "queda livre" }
+      - { id: a, text: "óptica geométrica" }
+      - { id: c, text: "reações nucleares (fissão e fusão) e aceleração de partículas" }
+      - { id: d, text: "eletricidade estática" }
+    answer: c
+    explanation: "Todo processo nuclear respeita E = Δm·c² com precisão experimental."
+
+  - id: fis-quantizacao-e-fotoeletrico-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-quantizacao-e-fotoeletrico]
+    statement: "Para Planck, a energia da radiação eletromagnética é emitida e absorvida em:"
+    options:
+      - { id: b, text: "quantidades contínuas" }
+      - { id: a, text: "ondas apenas" }
+      - { id: d, text: "pacotes de massa fixa" }
+      - { id: c, text: "pacotes discretos (quanta), com E = h·f" }
+    answer: c
+    explanation: "h = 6,63 × 10⁻³⁴ J·s: a constante de Planck quantiza a energia."
+
+  - id: fis-quantizacao-e-fotoeletrico-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-quantizacao-e-fotoeletrico]
+    statement: "No efeito fotoelétrico, a luz incidente ejeta elétrons da superfície de um metal."
+    answer: true
+    explanation: "Fótons transferem energia para elétrons do metal, ejetando-os (fotoelétrons)."
+
+  - id: fis-quantizacao-e-fotoeletrico-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-quantizacao-e-fotoeletrico]
+    statement: "Abaixo da frequência de limiar do metal:"
+    options:
+      - { id: a, text: "não há emissão de elétrons, por maior que seja a intensidade" }
+      - { id: c, text: "há emissão imediata" }
+      - { id: d, text: "o metal derrete" }
+      - { id: b, text: "há emissão com elétrons mais lentos" }
+    answer: a
+    explanation: "Cada fóton precisa de energia h·f ≥ trabalho de saída: sem isso, nenhum elétron escapa."
+
+  - id: fis-quantizacao-e-fotoeletrico-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-quantizacao-e-fotoeletrico]
+    statement: "A energia cinética máxima dos fotoelétrons depende da frequência da luz, não da intensidade."
+    answer: true
+    explanation: "Ec máx = h·f − trabalho de saída: só a f muda a energia de cada fóton."
+
+  - id: fis-quantizacao-e-fotoeletrico-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-quantizacao-e-fotoeletrico]
+    statement: "Aumentar a intensidade da luz incidente (mesma frequência) aumenta:"
+    options:
+      - { id: a, text: "o número de fotoelétrons emitidos" }
+      - { id: c, text: "a frequência de limiar" }
+      - { id: b, text: "o trabalho de saída" }
+      - { id: d, text: "a energia cinética de cada elétron" }
+    answer: a
+    explanation: "Mais fótons por segundo produzem mais ejeções, cada uma com a mesma energia."
+
+  - id: fis-quantizacao-e-fotoeletrico-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-quantizacao-e-fotoeletrico]
+    statement: "Um fóton de frequência 20 × 10¹⁴ Hz tem energia h·f. Com h = 6,6 × 10⁻³⁴ J·s, quantas vezes 10⁻¹⁹ J vale essa energia? (ex.: 6,6)"
+    answer:
+      type: exact_value
+      value: 13,2
+    explanation: "E = h·f = 6,6 × 10⁻³⁴ × 20 × 10¹⁴ = 13,2 × 10⁻¹⁹ J."
+
+  - id: fis-quantizacao-e-fotoeletrico-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-quantizacao-e-fotoeletrico]
+    statement: "O trabalho de saída é a energia mínima para arrancar um elétron do metal."
+    answer: true
+    explanation: "Φ (função): cada metal tem seu valor; abaixo dele, não há efeito fotoelétrico."
+
+  - id: fis-quantizacao-e-fotoeletrico-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-quantizacao-e-fotoeletrico]
+    statement: "A explicação do efeito fotoelétrico por Einstein (1905) baseou-se na ideia de:"
+    options:
+      - { id: b, text: "luz como onda clássica" }
+      - { id: d, text: "elétrons como ondas" }
+      - { id: a, text: "luz como fluxo de fótons (quanta de energia)" }
+      - { id: c, text: "radiação térmica" }
+    answer: a
+    explanation: "A onda clássica não explica o limiar de frequência; os fótons, sim."
+
+  - id: fis-quantizacao-e-fotoeletrico-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-quantizacao-e-fotoeletrico]
+    statement: "A radiação do corpo negro só pôde ser explicada assumindo energia quantizada."
+    answer: true
+    explanation: "Planck (1900) quantizou osciladores do corpo negro e evitou a catástrofe do ultravioleta."
+
+  - id: fis-quantizacao-e-fotoeletrico-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-quantizacao-e-fotoeletrico]
+    statement: "O experimento do efeito fotoelétrico contribuiu para a física quântica porque mostrou:"
+    options:
+      - { id: b, text: "que a energia é contínua" }
+      - { id: c, text: "que a luz é apenas partícula" }
+      - { id: a, text: "que elétrons não existem" }
+      - { id: d, text: "que a luz, embora onda, transporta energia em pacotes partículas" }
+    answer: d
+    explanation: "Dualidade onda-partícula da luz consolidada: fótons com E = h·f e p = h/λ."
+
+  - id: fis-dualidade-onda-particula-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-dualidade-onda-particula]
+    statement: "Para de Broglie, toda partícula em movimento tem associada uma onda de comprimento:"
+    options:
+      - { id: d, text: "λ = h×p" }
+      - { id: b, text: "λ = h/p (h sobre o momento)" }
+      - { id: a, text: "λ = h/v" }
+      - { id: c, text: "λ = p/h" }
+    answer: b
+    explanation: "λ = h/(m·v): objetos macroscópicos têm λ minúsculo, imperceptível."
+
+  - id: fis-dualidade-onda-particula-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-dualidade-onda-particula]
+    statement: "Elétrons são difratados por cristais, como ondas (Davisson e Germer)."
+    answer: true
+    explanation: "Padrões de interferência de elétrons confirmaram a onda de de Broglie."
+
+  - id: fis-dualidade-onda-particula-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-dualidade-onda-particula]
+    statement: "O comprimento de onda de de Broglie de um objeto macroscópico (como uma bola) é:"
+    options:
+      - { id: b, text: "infinidade" }
+      - { id: d, text: "igual ao da luz" }
+      - { id: a, text: "maior que o da bola" }
+      - { id: c, text: "tão pequeno que nunca é observado" }
+    answer: c
+    explanation: "p grande (massa alta) implica λ = h/p minúsculo: a onda só aparece no mundo microscópico."
+
+  - id: fis-dualidade-onda-particula-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-dualidade-onda-particula]
+    statement: "O princípio da complementaridade afirma que aspectos onda e partícula se completam sem se excluir."
+    answer: true
+    explanation: "Bohr: cada experiência revela um aspecto; nenhuma mede os dois ao mesmo tempo."
+
+  - id: fis-dualidade-onda-particula-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-dualidade-onda-particula]
+    statement: "Microscópios eletrônicos têm resolução melhor que óticos porque:"
+    options:
+      - { id: b, text: "usam lentes de quartzo" }
+      - { id: a, text: "a luz é mais lenta neles" }
+      - { id: c, text: "as imagens são ampliadas digitalmente" }
+      - { id: d, text: "elétrons acelerados têm comprimento de onda muito menor que o da luz visível" }
+    answer: d
+    explanation: "λ menor permite detalhar estruturas menores: microscopia eletrônica atinge escala atômica."
+
+  - id: fis-dualidade-onda-particula-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-dualidade-onda-particula]
+    statement: "No experimento da fenda dupla com elétrons, um elétron por vez ainda constrói padrão de interferência."
+    answer: true
+    explanation: "Cada elétron interfere consigo mesmo (função de onda); o padrão é estatístico."
+
+  - id: fis-dualidade-onda-particula-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-dualidade-onda-particula]
+    statement: "O princípio da incerteza de Heisenberg afirma que:"
+    options:
+      - { id: b, text: "a energia é sempre conservada" }
+      - { id: d, text: "não se pode conhecer simultaneamente posição e momento com precisão arbitrária" }
+      - { id: a, text: "a posição é sempre exata" }
+      - { id: c, text: "o momento é sempre nulo" }
+    answer: d
+    explanation: "Δx·Δp ≥ h/4π: limite fundamental, não defeito de aparelhos."
+
+  - id: fis-dualidade-onda-particula-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-dualidade-onda-particula]
+    statement: "Na mecânica quântica, o resultado de uma medida é probabilístico, dado pelo quadrado do módulo da função de onda."
+    answer: true
+    explanation: "Born: |ψ|² dá a densidade de probabilidade de encontrar a partícula."
+
+  - id: fis-dualidade-onda-particula-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-dualidade-onda-particula]
+    statement: "A dualidade onda-partícula vale para:"
+    options:
+      - { id: d, text: "apenas elétrons" }
+      - { id: c, text: "luz e matéria (elétrons, prótons, átomos...)" }
+      - { id: a, text: "apenas a luz" }
+      - { id: b, text: "apenas corpos macroscópicos" }
+    answer: c
+    explanation: "de Broglie generalizou: toda matéria tem caráter ondulatório (observável em microescala)."
+
+  - id: fis-dualidade-onda-particula-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-dualidade-onda-particula]
+    statement: "A natureza ondulatória da matéria foi confirmada por experimentos de:"
+    options:
+      - { id: b, text: "efeito fotoelétrico" }
+      - { id: a, text: "difração de elétrons por cristais" }
+      - { id: c, text: "emissão térmica" }
+      - { id: d, text: "queda livre de elétrons" }
+    answer: a
+    explanation: "Davisson-Germer (cristal de níquel) observou interferência de elétrons: λ = h/p validado."
+
+  - id: fis-fissao-e-fusao-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-fissao-e-fusao]
+    statement: "A fissão nuclear é:"
+    options:
+      - { id: c, text: "a junção de núcleos leves" }
+      - { id: a, text: "a divisão de um núcleo pesado em dois núcleos menores, com liberação de energia" }
+      - { id: d, text: "a desintegração de elétrons" }
+      - { id: b, text: "a captura de fótons" }
+    answer: a
+    explanation: "Em usinas, nêutrons dividem núcleos de urânio-235 em fragmentos mais leves, com nêutrons e energia."
+
+  - id: fis-fissao-e-fusao-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-fissao-e-fusao]
+    statement: "A fusão nuclear é a junção de núcleos leves e é o processo que energiza o Sol."
+    answer: true
+    explanation: "Hidrogênio se funde em hélio em temperaturas de milhões de graus."
+
+  - id: fis-fissao-e-fusao-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-fissao-e-fusao]
+    statement: "A reação em cadeia em um reator nuclear ocorre porque:"
+    options:
+      - { id: a, text: "os fótons dividem os núcleos" }
+      - { id: b, text: "o urânio se autodestrói" }
+      - { id: c, text: "o calor funde o combustível" }
+      - { id: d, text: "os nêutrons liberados na fissão podem provocar novas fissões" }
+    answer: d
+    explanation: "Cada fissão do U-235 emite em média 2 a 3 nêutrons: basta controlá-los."
+
+  - id: fis-fissao-e-fusao-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-fissao-e-fusao]
+    statement: "As barras de controle de um reator absorvem nêutrons e regulam a reação."
+    answer: true
+    explanation: "Boro e cádmio capturam nêutrons: mais barras, reação mais lenta."
+
+  - id: fis-fissao-e-fusao-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-fissao-e-fusao]
+    statement: "Cada fissão do urânio-235 libera cerca de 200 MeV. Quantos MeV são liberados em 6 fissões completas? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 1200
+    explanation: "E = 200 × 6 = 1200 MeV."
+
+  - id: fis-fissao-e-fusao-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fissao-e-fusao]
+    statement: "A energia liberada nas reações nucleares é calculada por:"
+    options:
+      - { id: b, text: "E = m·g·h" }
+      - { id: c, text: "E = h·f" }
+      - { id: a, text: "E = Δm·c², com Δm o defeito de massa" }
+      - { id: d, text: "E = P·t" }
+    answer: a
+    explanation: "A massa dos produtos é menor que a dos reagentes; a diferença aparece como energia."
+
+  - id: fis-fissao-e-fusao-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-fissao-e-fusao]
+    statement: "A fusão exige temperaturas altíssimas, pois os núcleos precisam vencer a repulsão elétrica."
+    answer: true
+    explanation: "Milhões de graus: o plasma fica confinado magneticamente."
+
+  - id: fis-fissao-e-fusao-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fissao-e-fusao]
+    statement: "O principal desafio dos reatores nucleares é:"
+    options:
+      - { id: d, text: "a luz emitida" }
+      - { id: c, text: "a falta de combustível" }
+      - { id: a, text: "o gerenciamento dos resíduos radioativos e da segurança" }
+      - { id: b, text: "o excesso de nêutrons" }
+    answer: a
+    explanation: "Resíduos de longa meia-vida exigem armazenamento seguro por séculos."
+
+  - id: fis-fissao-e-fusao-g09
+    type: true_false
+    difficulty: medium
+    skills: [fis-fissao-e-fusao]
+    statement: "O projeto ITER busca gerar energia limpa por fusão controlada."
+    answer: true
+    explanation: "Os tokamaks confinam o plasma em campos magnéticos toroidais."
+
+  - id: fis-fissao-e-fusao-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fissao-e-fusao]
+    statement: "A massa crítica de um material físsil é:"
+    options:
+      - { id: a, text: "a temperatura de fusão" }
+      - { id: c, text: "a energia de ligação" }
+      - { id: b, text: "a quantidade mínima para sustentar a reação em cadeia" }
+      - { id: d, text: "a massa máxima do reator" }
+    answer: b
+    explanation: "Abaixo dela, os nêutrons escapam sem provocar novas fissões."
+
+  - id: fis-laser-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-laser]
+    statement: "A sigla LASER significa:"
+    options:
+      - { id: b, text: "amplificação de luz por emissão estimulada de radiação" }
+      - { id: c, text: "luz de alta energia" }
+      - { id: a, text: "linhas de energia" }
+      - { id: d, text: "radar de luz" }
+    answer: b
+    explanation: "O laser amplifica a luz por emissão estimulada."
+
+  - id: fis-laser-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-laser]
+    statement: "Na emissão estimulada, um fóton incidente faz um átomo excitado emitir um fóton idêntico."
+    answer: true
+    explanation: "Mesma frequência, fase, direção e polarização: é a base da amplificação."
+
+  - id: fis-laser-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-laser]
+    statement: "Para um laser funcionar é preciso:"
+    options:
+      - { id: b, text: "inversão de população: mais átomos no estado excitado do que no fundamental" }
+      - { id: a, text: "lente convergente" }
+      - { id: c, text: "temperatura ambiente" }
+      - { id: d, text: "vácuo total" }
+    answer: b
+    explanation: "Sem inversão, a absorção vence a emissão."
+
+  - id: fis-laser-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-laser]
+    statement: "A luz laser é coerente, monocromática e direcional."
+    answer: true
+    explanation: "Comprimentos de onda únicos, fases alinhadas e feixe pouco divergente."
+
+  - id: fis-laser-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-laser]
+    statement: "São aplicações do laser:"
+    options:
+      - { id: a, text: "impressão 3D" }
+      - { id: b, text: "comunicação por fibra óptica, cortes industriais e cirurgias" }
+      - { id: d, text: "iluminação pública" }
+      - { id: c, text: "aquecimento de alimentos" }
+    answer: b
+    explanation: "Feixe fino e intenso: precisão em comunicação, indústria e medicina."
+
+  - id: fis-laser-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-laser]
+    statement: "A luz de uma lâmpada comum provém de emissão espontânea."
+    answer: true
+    explanation: "Átomos excitados emitem sozinhos, em fases aleatórias."
+
+  - id: fis-laser-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-laser]
+    statement: "Leitores de CD e DVD usam:"
+    options:
+      - { id: b, text: "lâmpadas incandescentes" }
+      - { id: c, text: "pilhas" }
+      - { id: a, text: "diodos laser de semicondutor" }
+      - { id: d, text: "tubos de gás" }
+    answer: a
+    explanation: "O feixe focado lê os surcos do disco."
+
+  - id: fis-laser-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-laser]
+    statement: "A baixa divergência do feixe laser permite medições de grande alcance, como a distância Terra-Lua."
+    answer: true
+    explanation: "O feixe permanece estreito por quilômetros e retorna aos refletores deixados na Lua pelas missões Apollo."
+
+  - id: fis-laser-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-laser]
+    statement: "A cavidade óptica de um laser é formada por:"
+    options:
+      - { id: d, text: "um prisma" }
+      - { id: a, text: "um filtro de cor" }
+      - { id: c, text: "uma lente única" }
+      - { id: b, text: "dois espelhos, um deles parcial" }
+    answer: b
+    explanation: "A luz quica entre os espelhos e é amplificada a cada passada."
+
+  - id: fis-laser-g10
+    type: true_false
+    difficulty: hard
+    skills: [fis-laser]
+    statement: "A holografia usa a coerência do laser para gravar imagens em três dimensões."
+    answer: true
+    explanation: "A interferência entre o feixe de referência e o disperso pelo objeto forma o holograma."
+
+  - id: fis-cosmologia-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-cosmologia]
+    statement: "O modelo do Big Bang descreve o universo como:"
+    options:
+      - { id: d, text: "contraído e frio" }
+      - { id: c, text: "em expansão a partir de um estado muito quente e denso" }
+      - { id: a, text: "gerado por estrelas" }
+      - { id: b, text: "estático e eterno" }
+    answer: c
+    explanation: "Há cerca de 13,8 bilhões de anos o universo começou num estado denso."
+
+  - id: fis-cosmologia-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-cosmologia]
+    statement: "O universo está em expansão até hoje, conforme observações de galáxias distantes."
+    answer: true
+    explanation: "A luz das galáxias distantes chega deslocada para o vermelho."
+
+  - id: fis-cosmologia-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-cosmologia]
+    statement: "A lei de Hubble estabelece que:"
+    options:
+      - { id: a, text: "as galáxias se aproximam" }
+      - { id: b, text: "a distância é constante" }
+      - { id: c, text: "a velocidade de recessão das galáxias é proporcional à distância" }
+      - { id: d, text: "a massa das galáxias é fixa" }
+    answer: c
+    explanation: "Quanto mais distante a galáxia, mais rápido ela se afasta."
+
+  - id: fis-cosmologia-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-cosmologia]
+    statement: "O desvio para o vermelho das galáxias é evidência da expansão do universo."
+    answer: true
+    explanation: "Efeito Doppler cosmológico: a luz de galáxias que se afastam aumenta de comprimento de onda."
+
+  - id: fis-cosmologia-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-cosmologia]
+    statement: "A radiação cósmica de fundo de micro-ondas é:"
+    options:
+      - { id: a, text: "raios X de buracos negros" }
+      - { id: b, text: "luz visível de estrelas" }
+      - { id: d, text: "o eco térmico do Big Bang, a luz mais antiga do universo" }
+      - { id: c, text: "ruído de rádio local" }
+    answer: d
+    explanation: "Penzias e Wilson detectaram esse eco em 1965, confirmando o modelo."
+
+  - id: fis-cosmologia-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-cosmologia]
+    statement: "A idade estimada do universo é de aproximadamente 13,8 bilhões de anos."
+    answer: true
+    explanation: "Medidas pelo satélite Planck, a partir do eco cósmico."
+
+  - id: fis-cosmologia-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-cosmologia]
+    statement: "A matéria escura foi proposta para explicar:"
+    options:
+      - { id: c, text: "as marés" }
+      - { id: d, text: "o desvio para o vermelho" }
+      - { id: b, text: "a rotação das galáxias, com estrelas periféricas girando rápido demais" }
+      - { id: a, text: "a idade do universo" }
+    answer: b
+    explanation: "Ela não emite luz, mas sua gravidade sustenta as galáxias."
+
+  - id: fis-cosmologia-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-cosmologia]
+    statement: "A energia escura está associada à aceleração da expansão do universo."
+    answer: true
+    explanation: "Descoberta em 1998 por medidas com supernovas distantes."
+
+  - id: fis-cosmologia-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-cosmologia]
+    statement: "A nucleossíntese do Big Bang produziu principalmente:"
+    options:
+      - { id: a, text: "ferro e níquel" }
+      - { id: d, text: "carbono e oxigênio" }
+      - { id: b, text: "urânio e tório" }
+      - { id: c, text: "hidrogênio, hélio e traços de lítio" }
+    answer: c
+    explanation: "Elementos mais pesados nascem em estrelas."
+
+  - id: fis-cosmologia-g10
+    type: true_false
+    difficulty: hard
+    skills: [fis-cosmologia]
+    statement: "Pelo princípio cosmológico, o universo é homogêneo e isotrópico em larga escala."
+    answer: true
+    explanation: "Não há posição nem direção preferidas no universo em escala grande."
+
+  - id: fis-tecnologia-quantica-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-tecnologia-quantica]
+    statement: "Computadores quânticos usam:"
+    options:
+      - { id: a, text: "bits clássicos apenas" }
+      - { id: c, text: "tubos de vácuo" }
+      - { id: b, text: "qubits com superposição e entrelaçamento" }
+      - { id: d, text: "relés eletromecânicos" }
+    answer: b
+    explanation: "Qubits exploram superposição e entrelaçamento em certos problemas."
+
+  - id: fis-tecnologia-quantica-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-tecnologia-quantica]
+    statement: "Um qubit pode estar no estado 0, no estado 1, ou em superposição de ambos."
+    answer: true
+    explanation: "A medida colapsa o estado para 0 ou para 1."
+
+  - id: fis-tecnologia-quantica-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-tecnologia-quantica]
+    statement: "Na criptografia quântica, a interceptação da chave é detectada porque:"
+    options:
+      - { id: c, text: "a chave é sempre idêntica" }
+      - { id: d, text: "medir os fótons altera os estados quânticos" }
+      - { id: a, text: "o receptor copia a chave" }
+      - { id: b, text: "o canal é criptografado" }
+    answer: d
+    explanation: "Toda medição altera o estado quântico e denuncia a espionagem."
+
+  - id: fis-tecnologia-quantica-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-tecnologia-quantica]
+    statement: "Partículas entrelaçadas compartilham um estado quântico correlacionado."
+    answer: true
+    explanation: "A medida de uma define instantaneamente a correlação com a outra."
+
+  - id: fis-tecnologia-quantica-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-tecnologia-quantica]
+    statement: "O segundo do SI é definido a partir de:"
+    options:
+      - { id: a, text: "pêndulos de ouro" }
+      - { id: c, text: "radiações atômicas do césio-133" }
+      - { id: b, text: "ampulhetas" }
+      - { id: d, text: "rotação da Terra" }
+    answer: c
+    explanation: "A transição do césio-133 define o padrão de tempo."
+
+  - id: fis-tecnologia-quantica-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-tecnologia-quantica]
+    statement: "O microscópio de tunelamento usa o efeito tunelamento quântico."
+    answer: true
+    explanation: "Elétrons atravessam a barreira de potencial; a corrente mapeia os átomos da superfície."
+
+  - id: fis-tecnologia-quantica-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-tecnologia-quantica]
+    statement: "O microscópio de tunelamento (STM) permite:"
+    options:
+      - { id: b, text: "imagear superfícies em escala atômica" }
+      - { id: d, text: "aquecer amostras" }
+      - { id: a, text: "medir a temperatura" }
+      - { id: c, text: "ver células vivas" }
+    answer: b
+    explanation: "A ponta percorre a superfície e a corrente de tunelamento forma a imagem."
+
+  - id: fis-tecnologia-quantica-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-tecnologia-quantica]
+    statement: "O sistema GPS precisa de correções relativísticas."
+    answer: true
+    explanation: "Relógios dos satélites marcam tempo diferente do solo por efeitos de gravidade e velocidade."
+
+  - id: fis-tecnologia-quantica-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-tecnologia-quantica]
+    statement: "Os LEDs emitem luz por:"
+    options:
+      - { id: b, text: "filamentos aquecidos" }
+      - { id: d, text: "raios X" }
+      - { id: a, text: "gases nobres" }
+      - { id: c, text: "recombinação de elétrons e lacunas em semicondutores" }
+    answer: c
+    explanation: "Na recombinação elétron-lacuna, a energia sai como fóton."
+
+  - id: fis-tecnologia-quantica-g10
+    type: true_false
+    difficulty: hard
+    skills: [fis-tecnologia-quantica]
+    statement: "Supercondutores, abaixo de uma temperatura crítica, têm resistência elétrica nula."
+    answer: true
+    explanation: "Correntes circulam sem dissipação de energia."
