@@ -8,7 +8,6 @@ type NavItem = {
   href: string;
   label: string;
   match: (pathname: string) => boolean;
-  badge?: string;
 };
 
 const items: NavItem[] = [
@@ -40,12 +39,6 @@ const items: NavItem[] = [
     label: 'Histórico',
     match: (pathname) => pathname.startsWith('/historico'),
   },
-  {
-    href: '/revisao',
-    label: 'Revisão',
-    match: (pathname) => pathname.startsWith('/revisao'),
-    badge: 'em breve',
-  },
 ];
 
 export default function Sidebar() {
@@ -68,9 +61,6 @@ export default function Sidebar() {
               aria-current={active ? 'page' : undefined}
             >
               <span className="nav-label">{item.label}</span>
-              {item.badge ? (
-                <span className="nav-badge">{item.badge}</span>
-              ) : null}
             </Link>
           );
         })}

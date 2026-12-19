@@ -1,12 +1,11 @@
 'use client';
 
 import Link from 'next/link';
-import { useMemo } from 'react';
-import {
-  accuracyChipClassName,
-  latestAttemptsByQuestion,
-} from '@/lib/progress';
+import { useState } from 'react';
+import { accuracyChipClassName } from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
+
+const SESSIONS_PER_PAGE = 10;
 
 function formatDate(value: string): string {
   return new Date(value).toLocaleString('pt-BR', {
@@ -18,7 +17,8 @@ function formatDate(value: string): string {
 }
 
 export default function SessionHistory() {
-  const { attempts, sessions, ready } = useProgress();
+  const { sessions, ready } = useProgress();
+  const [page, setPage] = useState(0);
 
   const totalQuestions = sessions.reduce(
     (total, session) => total + session.total,
@@ -33,23 +33,31 @@ export default function SessionHistory() {
       ? Math.round((totalCorrect / totalQuestions) * 100)
       : null;
 
-  // Uma linha por questão, com a versão corrigida quando o registro a possui
-  // (ADR-0012). Tentativas migradas de v1 aparecem sem versão inventada.
-  const latestAttempts = useMemo(
-    () => latestAttemptsByQuestion(attempts).slice(0, 20),
-    [attempts]
+  // Paginação estilo commits do GitHub: páginas de 10 sessões, da mais
+  // recente para a mais antiga. O número "Sessão N" continua global.
+  const pageCount = Math.max(1, Math.ceil(sessions.length / SESSIONS_PER_PAGE));
+  const currentPage = Math.min(page, pageCount - 1);
+  const pageStart = currentPage * SESSIONS_PER_PAGE;
+  const visibleSessions = sessions.slice(
+    pageStart,
+    pageStart + SESSIONS_PER_PAGE
   );
-  const hasHistory = sessions.length > 0 || latestAttempts.length > 0;
 
-  return (
-    <div>
-      <h1>Histórico</h1>
-
-      {!ready ? (
+  if (!ready) {
+    return (
+      <div>
+        <h1>Histórico</h1>
         <div className="card empty">
           <p>Carregando histórico…</p>
         </div>
-      ) : !hasHistory ? (
+      </div>
+    );
+  }
+
+  if (sessions.length === 0) {
+    return (
+      <div>
+        <h1>Histórico</h1>
         <div className="card empty">
           <h2>Nenhuma sessão ainda</h2>
           <p>
@@ -60,129 +68,101 @@ export default function SessionHistory() {
             Iniciar uma sessão
           </Link>
         </div>
-      ) : (
-        <div className="stack">
-          {sessions.length > 0 ? (
-            <>
-              <div className="grid g3">
-                <div className="card stat">
-                  <b>{sessions.length}</b>
-                  <span>sessões concluídas</span>
-                </div>
-                <div className="card stat">
-                  <b>{totalQuestions}</b>
-                  <span>questões respondidas</span>
-                </div>
-                <div className="card stat">
-                  <b>{average === null ? '—' : `${average}%`}</b>
-                  <span>de acerto nas sessões</span>
-                </div>
-              </div>
+      </div>
+    );
+  }
 
-              <div className="card">
-                <div className="table-wrap">
-                  <table className="tbl">
-                    <caption className="sr-only">
-                      Sessões de prática concluídas neste navegador
-                    </caption>
-                    <thead>
-                      <tr>
-                        <th scope="col">Sessão</th>
-                        <th scope="col">Data</th>
-                        <th scope="col">Tema</th>
-                        <th scope="col">Questões</th>
-                        <th scope="col">Acertos</th>
-                        <th scope="col">%</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {sessions.map((session, index) => {
-                        const percent =
-                          session.total > 0
-                            ? Math.round(
-                                (session.correct / session.total) * 100
-                              )
-                            : 0;
-                        const chipClass = accuracyChipClassName(percent);
+  return (
+    <div>
+      <h1>Histórico</h1>
 
-                        return (
-                          <tr key={session.id}>
-                            <td>Sessão {sessions.length - index}</td>
-                            <td>{formatDate(session.at)}</td>
-                            <td>{session.skillNames.join(', ')}</td>
-                            <td>{session.total}</td>
-                            <td>{session.correct}</td>
-                            <td>
-                              <span className={`chip ${chipClass}`}>
-                                {percent}%
-                              </span>
-                            </td>
-                          </tr>
-                        );
-                      })}
-                    </tbody>
-                  </table>
-                </div>
-              </div>
-            </>
-          ) : null}
-
-          {latestAttempts.length > 0 ? (
-            <div className="card">
-              <h2>Tentativas por questão</h2>
-              <p className="small muted">
-                Última resposta de cada questão. A versão aparece quando o
-                registro a possui; tentativas antigas mostram a versão como não
-                registrada.
-              </p>
-              <div className="table-wrap">
-                <table className="tbl">
-                  <caption className="sr-only">
-                    Última tentativa registrada por questão, com a versão
-                    corrigida quando disponível
-                  </caption>
-                  <thead>
-                    <tr>
-                      <th scope="col">Data</th>
-                      <th scope="col">Habilidade</th>
-                      <th scope="col">Resultado</th>
-                      <th scope="col">Versão</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {latestAttempts.map((attempt) => (
-                      <tr key={attempt.id}>
-                        <td>{formatDate(attempt.at)}</td>
-                        <td title={attempt.questionId}>
-                          {attempt.skillName ?? 'Habilidade não registrada'}
-                        </td>
-                        <td>
-                          <span
-                            className={`chip ${attempt.correct ? 'g' : 'a'}`}
-                          >
-                            {attempt.correct ? 'Acertou' : 'Errou'}
-                          </span>
-                        </td>
-                        <td>
-                          {attempt.versionNumber === null
-                            ? 'versão não registrada'
-                            : `versão ${attempt.versionNumber}`}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          ) : null}
-
-          <p className="small muted">
-            O histórico fica no <code>localStorage</code> deste navegador.
-            Limpar os dados do site apaga as sessões. Ainda não há conta nem
-            sincronização entre dispositivos.
-          </p>
+      <div className="stack">
+        <div className="grid g3">
+          <div className="card stat">
+            <b>{sessions.length}</b>
+            <span>sessões concluídas</span>
+          </div>
+          <div className="card stat">
+            <b>{totalQuestions}</b>
+            <span>questões respondidas</span>
+          </div>
+          <div className="card stat">
+            <b>{average === null ? '—' : `${average}%`}</b>
+            <span>de acerto nas sessões</span>
+          </div>
         </div>
-      )}
+
+        <div className="card">
+          <div className="table-wrap">
+            <table className="tbl">
+              <caption className="sr-only">
+                Sessões de prática concluídas neste navegador
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Sessão</th>
+                  <th scope="col">Data</th>
+                  <th scope="col">Tema</th>
+                  <th scope="col">Questões</th>
+                  <th scope="col">Acertos</th>
+                  <th scope="col">%</th>
+                </tr>
+              </thead>
+              <tbody>
+                {visibleSessions.map((session, index) => {
+                  const percent =
+                    session.total > 0
+                      ? Math.round((session.correct / session.total) * 100)
+                      : 0;
+                  const chipClass = accuracyChipClassName(percent);
+                  const position = sessions.length - (pageStart + index);
+
+                  return (
+                    <tr key={session.id}>
+                      <td>Sessão {position}</td>
+                      <td>{formatDate(session.at)}</td>
+                      <td>{session.skillNames.join(', ')}</td>
+                      <td>{session.total}</td>
+                      <td>{session.correct}</td>
+                      <td>
+                        <span className={`chip ${chipClass}`}>{percent}%</span>
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+
+          {pageCount > 1 ? (
+            <nav
+              className="row sp"
+              aria-label="Paginação do histórico"
+              style={{ marginTop: 14 }}
+            >
+              <button
+                type="button"
+                className="btn o sm"
+                onClick={() => setPage(currentPage - 1)}
+                disabled={currentPage === 0}
+              >
+                ← Mais recentes
+              </button>
+              <span className="small muted">
+                Página {currentPage + 1} de {pageCount}
+              </span>
+              <button
+                type="button"
+                className="btn o sm"
+                onClick={() => setPage(currentPage + 1)}
+                disabled={currentPage === pageCount - 1}
+              >
+                Mais antigas →
+              </button>
+            </nav>
+          ) : null}
+        </div>
+      </div>
     </div>
   );
 }
