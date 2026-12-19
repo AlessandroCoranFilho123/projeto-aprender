@@ -1,0 +1,108 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: quimica-inorganica-avancada
+order_index: 25
+title: "Química inorgânica avançada — coordenação, sólidos e bioinorgânica"
+description: "Trilha completa de química inorgânica universitária: periodicidade, ligação, simetria, complexos, campo cristalino, sólidos e bioinorgânica."
+
+resources:
+  - title: "Wikipédia — Química inorgânica"
+    url: "https://pt.wikipedia.org/wiki/Qu%C3%ADmica_inorg%C3%A2nica"
+    kind: article
+
+skills:
+  - id: qui-quimica-inorganica-avancada-periodicidade
+    name: "Estrutura atômica e periodicidade"
+    description: "Explicar tendências periódicas a partir da carga nuclear efetiva e da blindagem."
+    order_index: 201
+    prerequisites: []
+
+  - id: qui-quimica-inorganica-avancada-ligacao-covalente
+    name: "Ligação covalente e teoria de orbitais"
+    description: "Aplicar TOM e VSEPR à forma e à ordem de ligação."
+    order_index: 211
+    prerequisites: [qui-quimica-inorganica-avancada-periodicidade]
+
+  - id: qui-quimica-inorganica-avancada-simetria
+    name: "Simetria molecular e teoria de grupos"
+    description: "Identificar elementos de simetria e grupos pontuais."
+    order_index: 301
+    prerequisites: [qui-quimica-inorganica-avancada-ligacao-covalente]
+
+  - id: qui-quimica-inorganica-avancada-coordenacao
+    name: "Compostos de coordenação"
+    description: "Descrever a esfera de coordenação, a nomenclatura e a isomeria de complexos."
+    order_index: 311
+    prerequisites: [qui-quimica-inorganica-avancada-simetria]
+
+  - id: qui-quimica-inorganica-avancada-campo-cristalino
+    name: "Teoria do campo cristalino"
+    description: "Prever desdobramentos e configurações eletrônicas em complexos."
+    order_index: 321
+    prerequisites: [qui-quimica-inorganica-avancada-coordenacao]
+
+  - id: qui-quimica-inorganica-avancada-campo-ligante
+    name: "Teoria do campo ligante e espectros"
+    description: "Interpretar cores e transições eletrônicas de complexos."
+    order_index: 331
+    prerequisites: [qui-quimica-inorganica-avancada-campo-cristalino]
+
+  - id: qui-quimica-inorganica-avancada-estabilidade-quelatos
+    name: "Estabilidade e efeito quelato"
+    description: "Comparar constantes de estabilidade e a influência do pH."
+    order_index: 341
+    prerequisites: [qui-quimica-inorganica-avancada-campo-ligante]
+
+  - id: qui-quimica-inorganica-avancada-reacoes-complexos
+    name: "Reações e mecanismos de complexos"
+    description: "Distinguir labilidade, mecanismos de troca e catálise por metais."
+    order_index: 351
+    prerequisites: [qui-quimica-inorganica-avancada-estabilidade-quelatos]
+
+  - id: qui-quimica-inorganica-avancada-solidos-cristalinos
+    name: "Sólidos cristalinos"
+    description: "Descrever redes, células unitárias e empacotamentos."
+    order_index: 361
+    prerequisites: [qui-quimica-inorganica-avancada-reacoes-complexos]
+
+  - id: qui-quimica-inorganica-avancada-defeitos
+    name: "Defeitos e não estequiometria"
+    description: "Classificar defeitos pontuais e suas consequências."
+    order_index: 371
+    prerequisites: [qui-quimica-inorganica-avancada-solidos-cristalinos]
+
+  - id: qui-quimica-inorganica-avancada-estado-solido
+    name: "Química do estado sólido e bandas"
+    description: "Relacionar estrutura de bandas às propriedades elétricas."
+    order_index: 381
+    prerequisites: [qui-quimica-inorganica-avancada-defeitos]
+
+  - id: qui-quimica-inorganica-avancada-organometalicos
+    name: "Organometálicos de transição"
+    description: "Aplicar contagem de elétrons e etapas elementares a complexos organometálicos."
+    order_index: 391
+    prerequisites: [qui-quimica-inorganica-avancada-estado-solido]
+
+  - id: qui-quimica-inorganica-avancada-catalise-homogenea
+    name: "Catálise homogênea"
+    description: "Descrever ciclos catalíticos de metais de transição em solução."
+    order_index: 401
+    prerequisites: [qui-quimica-inorganica-avancada-organometalicos]
+
+  - id: qui-quimica-inorganica-avancada-bioinorganica
+    name: "Bioinorgânica"
+    description: "Explicar o papel de metais em sistemas biológicos."
+    order_index: 411
+    prerequisites: [qui-quimica-inorganica-avancada-catalise-homogenea]
+
+  - id: qui-quimica-inorganica-avancada-metais-medicina
+    name: "Metais em medicina"
+    description: "Relacionar química de coordenação a fármacos e diagnóstico."
+    order_index: 421
+    prerequisites: [qui-quimica-inorganica-avancada-bioinorganica]
+
+  - id: qui-quimica-inorganica-avancada-materiais-transicao
+    name: "Materiais funcionais com metais de transição"
+    description: "Conectar estrutura eletrônica a propriedades ópticas, magnéticas e catalíticas."
+    order_index: 431
+    prerequisites: [qui-quimica-inorganica-avancada-metais-medicina]

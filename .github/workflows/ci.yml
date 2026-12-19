@@ -75,6 +75,10 @@ jobs:
         run: npm run test:coverage
       - name: Analise de qualidade editorial das questoes
         run: node tools/quality/analyze-questions.mjs
+      - name: Conferir conteudo em dia com os specs de profundidade
+        run: node tools/content-generator/depth-build.mjs --check
+      - name: Politica de profundidade do catalogo
+        run: node tools/quality/check-depth.mjs
       - name: Build do frontend
         working-directory: frontend
         run: npm run build

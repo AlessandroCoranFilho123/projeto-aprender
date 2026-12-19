@@ -1,0 +1,20 @@
+---
+skill: por-socio-mudanca-linguistica
+title: "Mudança linguística"
+---
+
+Este tema relaciona a variação e a mudança linguística à estrutura social e às políticas de língua.
+
+**Neste tópico:** Distinguir tempo aparente e tempo real. Este tópico pertence ao tema **Sociolinguística e variação — língua, sociedade e mudança** e está no nível **avançado**.
+
+### Conceitos essenciais
+
+- **Mudança em progresso** — processo observável na distribuição de variantes por idade e estilo.
+- **Tempo aparente** — uso da variação por faixa etária como indício de mudança no tempo real.
+- **Tempo real** — comparação de dados de uma comunidade entre épocas distintas.
+
+### Exemplo
+
+**Pergunta:** Em relação a Mudança em progresso, qual afirmação está correta?
+
+**Resolução:** Mudança em progresso: processo observável na distribuição de variantes por idade e estilo.

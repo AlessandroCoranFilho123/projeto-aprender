@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: mecanica-quantica
+order_index: 31
+title: "Mecânica quântica"
+description: "Trilha universitária de mecânica quântica: postulados, função de onda, operadores, equação de Schrödinger, poço e partícula na caixa, oscilador harmônico, tunelamento, momento angular, spin, átomo de hidrogênio, perturbação, método variacional, WKB, matriz densidade, simetrias e espalhamento."
+
+resources:
+  - title: "Wikipédia — Mecânica quântica"
+    url: "https://pt.wikipedia.org/wiki/Mec%C3%A2nica_qu%C3%A2ntica"
+    kind: article
+
+skills:
+  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda
+    name: "Postulados e função de onda"
+    description: "Interpretar a função de onda, normalização e o postulado da medida."
+    order_index: 201
+    prerequisites: []
+
+  - id: fis-mecanica-quantica-operadores-e-observaveis
+    name: "Operadores e observáveis"
+    description: "Relacionar operadores hermitianos, autovalores e comutadores a medidas quânticas."
+    order_index: 202
+    prerequisites: [fis-mecanica-quantica-postulados-e-funcao-de-onda]
+
+  - id: fis-mecanica-quantica-equacao-de-schrodinger
+    name: "Equação de Schrödinger"
+    description: "Escrever e resolver a equação de Schrödinger dependente do tempo e estacionária."
+    order_index: 203
+    prerequisites: [fis-mecanica-quantica-operadores-e-observaveis]
+
+  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa
+    name: "Partícula na caixa"
+    description: "Resolver o poço infinito e interpretar níveis, nós e energia de ponto zero."
+    order_index: 301
+    prerequisites: [fis-mecanica-quantica-equacao-de-schrodinger]
+
+  - id: fis-mecanica-quantica-oscilador-harmonico-quantico
+    name: "Oscilador harmônico quântico"
+    description: "Usar níveis de energia, operadores de criação e destruição e energia de ponto zero."
+    order_index: 302
+    prerequisites: [fis-mecanica-quantica-poco-potencial-e-particula-na-caixa]
+
+  - id: fis-mecanica-quantica-efeito-tunel
+    name: "Efeito túnel"
+    description: "Interpretar transmissão por barreira e decaimento exponencial da amplitude."
+    order_index: 303
+    prerequisites: [fis-mecanica-quantica-oscilador-harmonico-quantico]
+
+  - id: fis-mecanica-quantica-momento-angular-quantico
+    name: "Momento angular quântico"
+    description: "Quantizar momento angular, número magnético e contagem de estados."
+    order_index: 304
+    prerequisites: [fis-mecanica-quantica-efeito-tunel]
+
+  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio
+    name: "Spin e partículas de spin 1/2"
+    description: "Descrever spin, matrizes de Pauli e estatística de férmions e bósons."
+    order_index: 305
+    prerequisites: [fis-mecanica-quantica-momento-angular-quantico]
+
+  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico
+    name: "Átomo de hidrogênio quântico"
+    description: "Interpretar níveis do hidrogênio, número principal e degenerescência."
+    order_index: 306
+    prerequisites: [fis-mecanica-quantica-spin-e-particulas-de-spin-meio]
+
+  - id: fis-mecanica-quantica-teoria-de-perturbacao
+    name: "Teoria de perturbação"
+    description: "Calcular correções perturbativas de primeira ordem em energia."
+    order_index: 307
+    prerequisites: [fis-mecanica-quantica-atomo-de-hidrogenio-quantico]
+
+  - id: fis-mecanica-quantica-metodo-variacional
+    name: "Método variacional"
+    description: "Obter limites superiores para a energia do estado fundamental."
+    order_index: 308
+    prerequisites: [fis-mecanica-quantica-teoria-de-perturbacao]
+
+  - id: fis-mecanica-quantica-aproximacao-wkb
+    name: "Aproximação WKB"
+    description: "Aplicar a aproximação semiclássica e identificar pontos de retorno."
+    order_index: 309
+    prerequisites: [fis-mecanica-quantica-metodo-variacional]
+
+  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura
+    name: "Matriz densidade e misturas"
+    description: "Descrever estados puros e misturas estatísticas com o operador densidade."
+    order_index: 310
+    prerequisites: [fis-mecanica-quantica-aproximacao-wkb]
+
+  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados
+    name: "Simetrias e momentos conservados"
+    description: "Relacionar simetrias, comutadores, paridade e regras de seleção."
+    order_index: 311
+    prerequisites: [fis-mecanica-quantica-matrizes-de-densidade-e-mistura]
+
+  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico
+    name: "Teoria de espalhamento quântico"
+    description: "Interpretar seção de choque, matriz S e ondas parciais."
+    order_index: 312
+    prerequisites: [fis-mecanica-quantica-simetrias-e-momentos-conservados]

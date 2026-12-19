@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: quimica-experimental
+order_index: 22
+title: "Química experimental e cotidiana"
+description: "Segurança no laboratório, vidrarias, medidas e algarismos significativos, método científico, preparo de soluções, técnicas de separação, titulação prática, teste de chama, identificação de gases, pH, cromatografia, resíduos, química do dia a dia e relatórios."
+
+resources:
+  - title: "Wikipédia — Química analítica"
+    url: "https://pt.wikipedia.org/wiki/Qu%C3%ADmica_anal%C3%ADtica"
+    kind: article
+  - title: "Wikipédia — Método científico"
+    url: "https://pt.wikipedia.org/wiki/M%C3%A9todo_cient%C3%ADfico"
+    kind: article
+
+skills:
+  - id: qui-quimica-experimental-seguranca
+    name: "Segurança no laboratório"
+    description: "Aplicar EPIs, cuidados com ácidos e bases, inalação e descarte."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-quimica-experimental-vidrarias
+    name: "Vidrarias e equipamentos"
+    description: "Distinguir vidrarias de medição precisa e aproximada e seus usos."
+    order_index: 102
+    prerequisites: [qui-quimica-experimental-seguranca]
+
+  - id: qui-quimica-experimental-medidas-unidades
+    name: "Medidas e unidades"
+    description: "Usar unidades do SI e converter massa, volume e temperatura."
+    order_index: 103
+    prerequisites: [qui-quimica-experimental-vidrarias]
+
+  - id: qui-quimica-experimental-metodo-cientifico
+    name: "Método científico"
+    description: "Identificar hipótese, variáveis, grupo de controle e conclusão."
+    order_index: 104
+    prerequisites: [qui-quimica-experimental-medidas-unidades]
+
+  - id: qui-quimica-experimental-algarismos-significativos
+    name: "Algarismos significativos"
+    description: "Contar algarismos significativos e aplicar regras de arredondamento."
+    order_index: 105
+    prerequisites: [qui-quimica-experimental-metodo-cientifico]
+
+  - id: qui-quimica-experimental-preparo-solucoes
+    name: "Preparo de soluções"
+    description: "Calcular massa de soluto, usar balão volumétrico e diluir soluções."
+    order_index: 106
+    prerequisites: [qui-quimica-experimental-algarismos-significativos]
+
+  - id: qui-quimica-experimental-tecnicas-separacao
+    name: "Técnicas de separação"
+    description: "Escolher filtração, decantação, destilação, extração ou cromatografia."
+    order_index: 201
+    prerequisites: [qui-quimica-experimental-preparo-solucoes]
+
+  - id: qui-quimica-experimental-titulacao-pratica
+    name: "Titulação na prática"
+    description: "Montar a titulação, ler a bureta e calcular com o volume gasto."
+    order_index: 202
+    prerequisites: [qui-quimica-experimental-tecnicas-separacao]
+
+  - id: qui-quimica-experimental-teste-chama
+    name: "Teste de chama"
+    description: "Relacionar cátions metálicos às cores observadas no teste de chama."
+    order_index: 203
+    prerequisites: [qui-quimica-experimental-titulacao-pratica]
+
+  - id: qui-quimica-experimental-identificacao-gases
+    name: "Identificação de gases"
+    description: "Usar testes como água de cal, chama e brasa para identificar CO2, H2, O2 e NH3."
+    order_index: 204
+    prerequisites: [qui-quimica-experimental-teste-chama]
+
+  - id: qui-quimica-experimental-medida-ph
+    name: "Medida de pH na prática"
+    description: "Comparar tornassol, indicador universal, pHmetro e fenolftaleína."
+    order_index: 205
+    prerequisites: [qui-quimica-experimental-identificacao-gases]
+
+  - id: qui-quimica-experimental-cromatografia
+    name: "Cromatografia"
+    description: "Interpretar fases, fator de retenção e separação por afinidade."
+    order_index: 206
+    prerequisites: [qui-quimica-experimental-medida-ph]
+
+  - id: qui-quimica-experimental-residuos
+    name: "Resíduos de laboratório"
+    description: "Segregar, tratar e descartar resíduos químicos com segurança."
+    order_index: 207
+    prerequisites: [qui-quimica-experimental-cromatografia]
+
+  - id: qui-quimica-experimental-cotidiano
+    name: "Química no cotidiano"
+    description: "Explicar fermentação, vinagre com bicarbonato, limpeza e panela de pressão."
+    order_index: 208
+    prerequisites: [qui-quimica-experimental-residuos]
+
+  - id: qui-quimica-experimental-relatorio
+    name: "Relatório de experimento"
+    description: "Estruturar objetivo, métodos, resultados e conclusão de um relatório."
+    order_index: 209
+    prerequisites: [qui-quimica-experimental-cotidiano]

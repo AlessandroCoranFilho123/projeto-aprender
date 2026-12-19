@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: sociolinguistica-variacao
+order_index: 29
+title: "Sociolinguística e variação — língua, sociedade e mudança"
+description: "Trilha universitária de sociolinguística: variáveis e estilos, metodologia laboviana, mudança linguística, contato, identidade, dialetologia, preconceito linguístico e revitalização."
+
+resources:
+  - title: "Wikipédia — Sociolinguística"
+    url: "https://pt.wikipedia.org/wiki/Sociolingu%C3%ADstica"
+    kind: article
+  - title: "Wikipédia — Diglossia"
+    url: "https://pt.wikipedia.org/wiki/Diglossia"
+    kind: article
+
+skills:
+  - id: por-socio-variavel-linguistica
+    name: "Variável e variante"
+    description: "Definir variáveis, variantes e fatores condicionantes."
+    order_index: 201
+    prerequisites: []
+
+  - id: por-socio-registro-estilo
+    name: "Registro e estilo"
+    description: "Diferenciar adequação situacional e grau de atenção."
+    order_index: 203
+    prerequisites: [por-socio-variavel-linguistica]
+
+  - id: por-socio-labov-metodologia
+    name: "Metodologia variacionista"
+    description: "Planejar amostra, entrevista e análise multivariada."
+    order_index: 301
+    prerequisites: [por-socio-registro-estilo]
+
+  - id: por-socio-mudanca-linguistica
+    name: "Mudança linguística"
+    description: "Distinguir tempo aparente e tempo real."
+    order_index: 302
+    prerequisites: [por-socio-labov-metodologia]
+
+  - id: por-socio-pidgin-crioulo
+    name: "Pidgins e crioulos"
+    description: "Diferenciar contato reduzido e nativização."
+    order_index: 303
+    prerequisites: [por-socio-mudanca-linguistica]
+
+  - id: por-socio-contato-linguistico
+    name: "Contato linguístico"
+    description: "Analisar empréstimos e alternância em situações de contato."
+    order_index: 304
+    prerequisites: [por-socio-pidgin-crioulo]
+
+  - id: por-socio-bilinguismo-social
+    name: "Bilinguismo social e diglossia"
+    description: "Relacionar distribuição funcional e políticas linguísticas."
+    order_index: 305
+    prerequisites: [por-socio-contato-linguistico]
+
+  - id: por-socio-identidade-linguistica
+    name: "Identidade e língua"
+    description: "Explicar pertencimento, marcadores e comodidade estilística."
+    order_index: 306
+    prerequisites: [por-socio-bilinguismo-social]
+
+  - id: por-socio-dialetologia
+    name: "Dialetologia"
+    description: "Mapear variedades regionais e isoglossas."
+    order_index: 307
+    prerequisites: [por-socio-identidade-linguistica]
+
+  - id: por-socio-educacional
+    name: "Sociolinguística educacional"
+    description: "Discutir preconceito linguístico e pedagogia da variação."
+    order_index: 308
+    prerequisites: [por-socio-dialetologia]
+
+  - id: por-socio-variacao-brasil
+    name: "Variação no português brasileiro"
+    description: "Exemplificar variáveis do português do Brasil."
+    order_index: 309
+    prerequisites: [por-socio-educacional]
+
+  - id: por-socio-ideologia-linguistica
+    name: "Ideologia linguística"
+    description: "Criticar crenças que sustentam hierarquias de línguas."
+    order_index: 310
+    prerequisites: [por-socio-variacao-brasil]
+
+  - id: por-socio-etnografia-comunicacao
+    name: "Etnografia da comunicação"
+    description: "Descrever eventos de fala, repertórios e competência comunicativa."
+    order_index: 311
+    prerequisites: [por-socio-ideologia-linguistica]
+
+  - id: por-socio-linguistica-aplicada
+    name: "Política e planejamento linguístico"
+    description: "Relacionar língua oficial, direitos e planejamento."
+    order_index: 312
+    prerequisites: [por-socio-etnografia-comunicacao]
+
+  - id: por-socio-revitalizacao
+    name: "Línguas em risco e revitalização"
+    description: "Avaliar ameaça, dormência e ações de retomada."
+    order_index: 313
+    prerequisites: [por-socio-linguistica-aplicada]

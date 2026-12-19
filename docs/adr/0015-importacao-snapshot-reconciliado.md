@@ -38,7 +38,7 @@ A importação falha antes de abrir a transação de escrita se encontrar:
 - gabarito incoerente com o tipo da questão;
 - `type` ou `difficulty` fora dos valores fechados;
 - questão sem `primary_skill` explícita quando tem mais de uma skill;
-- limite de segurança do catálogo excedido: 100 subjects, 5.000 skills ou 50.000 questões.
+- limite de segurança do catálogo excedido: 400 subjects (ampliado de 100 em dezembro de 2026, com a expansão do catálogo), 5.000 skills ou 50.000 questões.
 
 Os erros são agregados, não interrompidos no primeiro, e incluem caminho de arquivo e identificador. Nenhuma linha é gravada se a validação falhar.
 

@@ -1,0 +1,99 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: leitura-e-interpretacao
+order_index: 17
+title: "Leitura e interpretação de textos"
+description: "Trilha completa de leitura e interpretação de textos, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Leitura"
+    url: "https://pt.wikipedia.org/wiki/Leitura"
+    kind: article
+  - title: "Wikipédia — Texto"
+    url: "https://pt.wikipedia.org/wiki/Texto"
+    kind: article
+
+skills:
+  - id: por-leit-tema
+    name: "Tema e ideia central"
+    description: "Distinguir tema, assunto e ideia central de um texto."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-leit-informacao-explicita
+    name: "Informação explícita"
+    description: "Localizar informações diretamente ditas no texto."
+    order_index: 102
+    prerequisites: [por-leit-tema]
+
+  - id: por-leit-inferencia
+    name: "Inferência"
+    description: "Deduzir informações implícitas a partir de pistas textuais."
+    order_index: 103
+    prerequisites: [por-leit-informacao-explicita]
+
+  - id: por-leit-finalidade
+    name: "Finalidade do texto"
+    description: "Reconhecer a intenção comunicativa predominante."
+    order_index: 104
+    prerequisites: [por-leit-inferencia]
+
+  - id: por-leit-genero
+    name: "Gênero discursivo"
+    description: "Relacionar características do texto a seu gênero e suporte."
+    order_index: 105
+    prerequisites: [por-leit-finalidade]
+
+  - id: por-leit-estrutura
+    name: "Estrutura do texto"
+    description: "Analisar organização em parágrafos e marcadores gráficos."
+    order_index: 106
+    prerequisites: [por-leit-genero]
+
+  - id: por-leit-argumentacao
+    name: "Argumentação no texto"
+    description: "Distinguir tese, argumento e evidência em textos opinativos."
+    order_index: 201
+    prerequisites: [por-leit-estrutura]
+
+  - id: por-leit-ironia-efeito
+    name: "Ironia e efeito de sentido"
+    description: "Interpretar ironia e outros efeitos contextuais."
+    order_index: 202
+    prerequisites: [por-leit-argumentacao]
+
+  - id: por-leit-coesao-lacunas
+    name: "Coesão e lacunas"
+    description: "Reconhecer retomadas e conectivos em textos com lacunas."
+    order_index: 203
+    prerequisites: [por-leit-ironia-efeito]
+
+  - id: por-leit-intertexto
+    name: "Intertextualidade"
+    description: "Reconhecer diálogos entre textos, paródia e paráfrase."
+    order_index: 204
+    prerequisites: [por-leit-coesao-lacunas]
+
+  - id: por-leit-grafico-tabela
+    name: "Gráficos e tabelas"
+    description: "Extrair dados de gráficos, tabelas e legendas."
+    order_index: 205
+    prerequisites: [por-leit-intertexto]
+
+  - id: por-leit-comando
+    name: "Comando da questão"
+    description: "Ler o enunciado e eliminar alternativas que fogem ao pedido."
+    order_index: 206
+    prerequisites: [por-leit-grafico-tabela]
+
+  - id: por-leit-pressuposicao
+    name: "Pressuposto e subentendido"
+    description: "Diferenciar o que o texto pressupõe do que apenas sugere."
+    order_index: 207
+    prerequisites: [por-leit-comando]
+
+  - id: por-leit-eliminacao
+    name: "Estratégia de eliminação"
+    description: "Eliminar alternativas por extrapolação, redução ou contradição."
+    order_index: 208
+    prerequisites: [por-leit-pressuposicao]

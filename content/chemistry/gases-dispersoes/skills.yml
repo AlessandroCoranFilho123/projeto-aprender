@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: gases-dispersoes
+order_index: 16
+title: "Gases, dispersões e coloides"
+description: "Leis dos gases (Boyle, Charles, Gay-Lussac e gás ideal), misturas gasosas, difusão, gases reais e a classificação de soluções, coloides e suspensões com suas propriedades."
+
+resources:
+  - title: "Wikipédia — Gás"
+    url: "https://pt.wikipedia.org/wiki/G%C3%A1s"
+    kind: article
+  - title: "Wikipédia — Coloide"
+    url: "https://pt.wikipedia.org/wiki/Coloide"
+    kind: article
+
+skills:
+  - id: qui-gases-dispersoes-conceito-gas
+    name: "Gás e vapor"
+    description: "Distinguir gás de vapor e reconhecer pressão e temperatura absoluta."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-gases-dispersoes-lei-boyle
+    name: "Lei de Boyle"
+    description: "Aplicar a relação inversa entre pressão e volume a temperatura constante."
+    order_index: 102
+    prerequisites: [qui-gases-dispersoes-conceito-gas]
+
+  - id: qui-gases-dispersoes-lei-charles
+    name: "Lei de Charles e Gay-Lussac"
+    description: "Relacionar volume, pressão e temperatura absoluta em transformações isobáricas e isocóricas."
+    order_index: 103
+    prerequisites: [qui-gases-dispersoes-lei-boyle]
+
+  - id: qui-gases-dispersoes-equacao-geral
+    name: "Equação geral dos gases"
+    description: "Combinar as leis dos gases em uma mesma massa de gás."
+    order_index: 104
+    prerequisites: [qui-gases-dispersoes-lei-charles]
+
+  - id: qui-gases-dispersoes-gases-ideais
+    name: "Lei dos gases ideais"
+    description: "Usar PV = nRT e o volume molar nas CNTP."
+    order_index: 105
+    prerequisites: [qui-gases-dispersoes-equacao-geral]
+
+  - id: qui-gases-dispersoes-misturas-gasosas
+    name: "Misturas gasosas"
+    description: "Aplicar pressões parciais de Dalton e fração em mol."
+    order_index: 106
+    prerequisites: [qui-gases-dispersoes-gases-ideais]
+
+  - id: qui-gases-dispersoes-densidade-gases
+    name: "Densidade dos gases"
+    description: "Calcular e interpretar densidade de gases e sua dependência de P e T."
+    order_index: 201
+    prerequisites: [qui-gases-dispersoes-misturas-gasosas]
+
+  - id: qui-gases-dispersoes-difusao-efusao
+    name: "Difusão e efusão"
+    description: "Distinguir difusão de efusão e aplicar a lei de Graham."
+    order_index: 202
+    prerequisites: [qui-gases-dispersoes-densidade-gases]
+
+  - id: qui-gases-dispersoes-gases-reais
+    name: "Gases reais"
+    description: "Explicar desvios da idealidade e o fator de compressibilidade."
+    order_index: 203
+    prerequisites: [qui-gases-dispersoes-difusao-efusao]
+
+  - id: qui-gases-dispersoes-classificacao-dispersoes
+    name: "Classificação das dispersões"
+    description: "Diferenciar soluções, coloides e suspensões pelo tamanho das partículas."
+    order_index: 204
+    prerequisites: [qui-gases-dispersoes-gases-reais]
+
+  - id: qui-gases-dispersoes-coloides-propriedades
+    name: "Propriedades dos coloides"
+    description: "Reconhecer efeito Tyndall, movimento browniano, diálise e coagulação."
+    order_index: 205
+    prerequisites: [qui-gases-dispersoes-classificacao-dispersoes]
+
+  - id: qui-gases-dispersoes-tipos-coloides
+    name: "Tipos de coloides"
+    description: "Classificar aerossóis, emulsões, espumas e sóis pela fase dispersa e dispersante."
+    order_index: 206
+    prerequisites: [qui-gases-dispersoes-coloides-propriedades]
+
+  - id: qui-gases-dispersoes-solubilidade-gases
+    name: "Solubilidade de gases"
+    description: "Aplicar a lei de Henry e explicar refrigerantes e água quente."
+    order_index: 207
+    prerequisites: [qui-gases-dispersoes-tipos-coloides]
+
+  - id: qui-gases-dispersoes-transformacoes
+    name: "Transformações gasosas"
+    description: "Identificar transformações isotérmica, isobárica e isocórica em tabelas e gráficos."
+    order_index: 208
+    prerequisites: [qui-gases-dispersoes-solubilidade-gases]
+
+  - id: qui-gases-dispersoes-aplicacoes
+    name: "Aplicações dos gases"
+    description: "Relacionar gases a mergulho, pneus, respiração e outras situações do cotidiano."
+    order_index: 209
+    prerequisites: [qui-gases-dispersoes-transformacoes]

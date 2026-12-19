@@ -207,7 +207,7 @@ O `primary_skill` define a skill dona da questão (contagens e navegação); as 
 
 ### 4.5 Meta de 10 questões por skill
 
-A meta editorial é ter **10 questões por skill** em todos os temas. O validador emite um **aviso** (não bloqueia a validação) listando quantas skills estão fora da meta; o catálogo continua válido e o importador prossegue. Hoje estão completos Fundamentos (160 questões, 16 skills), Frações (110, 11) e Porcentagem (100, 10) — 37 das 434 skills.
+A meta editorial é ter **10 questões por skill** em todos os temas, e o catálogo atual cumpre a meta inteira: **1.767 skills e 17.670 questões**, 10 por habilidade. O validador continua emitindo um **aviso** (não bloqueia a validação) se alguma skill ficar fora da meta; hoje o aviso não dispara.
 
 Para gerar as questões de um tema sem digitar gabaritos à mão, use `tools/content-generator/`:
 
@@ -223,13 +223,21 @@ node tools/content-generator/run.mjs tools/content-generator/fundamentos.mjs con
 - Cada tema tem seu gerador (`fundamentos.mjs`, `fracoes.mjs`, `porcentagem.mjs`) importando os utilitários de `lib.mjs` (`numeric` só aceita inteiro; `multipleChoice`/`mc4` para 4 alternativas distintas; `trueFalse`).
 - Todo distrator deve ter valor diferente do correto (inclusive frações equivalentes, como `4/10` = `2/5`), e o enunciado precisa deixar claro o que é pedido (ex.: "em reais", "só o número").
 
+### 4.6 Política de profundidade das disciplinas
+
+Toda disciplina do catálogo deve cobrir do básico ao avançado, com profundidade comparável à de Matemática (a disciplina de referência). A política é verificada estruturalmente, não só documentada:
+
+- `tools/quality/check-depth.mjs` exige, por disciplina: **30 subjects**, **400 skills**, **90 básicas** (`order_index` 101–199), **140 intermediárias** (201–299) e **150 avançadas** (301+). O catálogo atual tem 34 subjects e 434–445 skills por disciplina, com 180+ avançadas em cada uma.
+- `node tools/content-generator/depth-build.mjs --check` confere que todo o conteúdo gerado está em dia com os specs determinísticos de `tools/content-generator/depth-specs/` (o contrato do spec está em [`depth-specs/README.md`](../tools/content-generator/depth-specs/README.md)).
+- Os dois comandos rodam no CI; uma disciplina nova só é aceita quando atinge os pisos e é reproduzível a partir dos specs.
+
 ---
 
 ## 5. Validações globais
 
 O importador valida o catálogo inteiro antes de gravar. Principais regras:
 
-- Limites: até **100 subjects**, **5.000 skills** e **50.000 questões**.
+- Limites: até **400 subjects**, **5.000 skills** e **50.000 questões**.
 - `skills.yml` obrigatório e coerente com os diretórios; subject sem skills é erro.
 - Códigos de subject, skill e questão únicos globalmente.
 - Pré-requisitos existentes, sem duplicatas e sem ciclos no grafo global.

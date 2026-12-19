@@ -1,0 +1,99 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: morfologia-classes-variaveis
+order_index: 10
+title: "Morfologia — classes variáveis"
+description: "Trilha completa das classes de palavras variáveis do português, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Morfologia (linguística)"
+    url: "https://pt.wikipedia.org/wiki/Morfologia_(lingu%C3%ADstica)"
+    kind: article
+  - title: "Wikipédia — Substantivo"
+    url: "https://pt.wikipedia.org/wiki/Substantivo"
+    kind: article
+
+skills:
+  - id: por-morf-morfema
+    name: "Morfema, radical e desinência"
+    description: "Decompor palavras em unidades mínimas com significado ou função gramatical."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-morf-substantivo
+    name: "Substantivo"
+    description: "Reconhecer o substantivo e suas principais subclasses em textos."
+    order_index: 102
+    prerequisites: [por-morf-morfema]
+
+  - id: por-morf-adjetivo
+    name: "Adjetivo"
+    description: "Identificar adjetivos, locuções adjetivas e adjetivos pátrios."
+    order_index: 103
+    prerequisites: [por-morf-substantivo]
+
+  - id: por-morf-artigo
+    name: "Artigo"
+    description: "Distinguir artigo definido, indefinido e seus efeitos de sentido."
+    order_index: 104
+    prerequisites: [por-morf-adjetivo]
+
+  - id: por-morf-pronome
+    name: "Pronome"
+    description: "Reconhecer pronomes pessoais, de tratamento e seu papel no discurso."
+    order_index: 105
+    prerequisites: [por-morf-artigo]
+
+  - id: por-morf-numeral
+    name: "Numeral"
+    description: "Classificar numerais em cardinais, ordinais, multiplicativos e fracionários."
+    order_index: 106
+    prerequisites: [por-morf-pronome]
+
+  - id: por-morf-pronomes-pessoais
+    name: "Pronomes pessoais e reflexivos"
+    description: "Diferenciar pronomes retos, oblíquos e reflexivos no uso da frase."
+    order_index: 201
+    prerequisites: [por-morf-numeral]
+
+  - id: por-morf-possessivos-demonstrativos
+    name: "Possessivos e demonstrativos"
+    description: "Interpretar pronomes possessivos e demonstrativos e sua função referencial."
+    order_index: 202
+    prerequisites: [por-morf-pronomes-pessoais]
+
+  - id: por-morf-pronomes-relativos
+    name: "Pronomes relativos"
+    description: "Usar que, cujo e o qual na conexão entre antecedente e oração adjetiva."
+    order_index: 203
+    prerequisites: [por-morf-possessivos-demonstrativos]
+
+  - id: por-morf-indefinidos-interrogativos
+    name: "Indefinidos e interrogativos"
+    description: "Identificar pronomes indefinidos, interrogativos e locuções pronominais."
+    order_index: 204
+    prerequisites: [por-morf-pronomes-relativos]
+
+  - id: por-morf-flexao-nominal
+    name: "Flexão nominal"
+    description: "Analisar gênero, número e grau nos nomes e adjetivos."
+    order_index: 205
+    prerequisites: [por-morf-indefinidos-interrogativos]
+
+  - id: por-morf-substantivo-classificacao
+    name: "Classificação do substantivo"
+    description: "Diferenciar concreto, coletivo e composto com exemplos claros."
+    order_index: 206
+    prerequisites: [por-morf-flexao-nominal]
+
+  - id: por-morf-adjetivo-grau
+    name: "Grau do adjetivo"
+    description: "Formar e reconhecer comparativos e superlativos do adjetivo."
+    order_index: 207
+    prerequisites: [por-morf-substantivo-classificacao]
+
+  - id: por-morf-palavra-mudanca-classe
+    name: "Mudança de classe da palavra"
+    description: "Reconhecer substantivação e derivação imprópria em usos correntes."
+    order_index: 208
+    prerequisites: [por-morf-adjetivo-grau]

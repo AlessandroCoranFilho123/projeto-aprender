@@ -1,0 +1,108 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: quimica-eletroanalitica
+order_index: 29
+title: "Química eletroanalítica — sensores, voltametria e impedância"
+description: "Trilha completa de eletroanalítica: células, Nernst, potenciometria, voltametrias, sensores, coulometria, impedância, eletrodos modificados e corrosão."
+
+resources:
+  - title: "Wikipédia — Eletroquímica"
+    url: "https://pt.wikipedia.org/wiki/Eletroqu%C3%ADmica"
+    kind: article
+
+skills:
+  - id: qui-quimica-eletroanalitica-potenciais-celulas
+    name: "Potenciais de eletrodo e células"
+    description: "Montar células galvânicas e calcular potenciais."
+    order_index: 201
+    prerequisites: []
+
+  - id: qui-quimica-eletroanalitica-nernst
+    name: "Equação de Nernst"
+    description: "Calcular potenciais fora das condições padrão."
+    order_index: 211
+    prerequisites: [qui-quimica-eletroanalitica-potenciais-celulas]
+
+  - id: qui-quimica-eletroanalitica-condutometria
+    name: "Condutometria"
+    description: "Relacionar condutância, condutividade molar e titulações condutométricas."
+    order_index: 301
+    prerequisites: [qui-quimica-eletroanalitica-nernst]
+
+  - id: qui-quimica-eletroanalitica-potenciometria
+    name: "Potenciometria e eletrodos"
+    description: "Compor células potenciométricas com indicador e referência."
+    order_index: 311
+    prerequisites: [qui-quimica-eletroanalitica-condutometria]
+
+  - id: qui-quimica-eletroanalitica-eletrodos-membrana
+    name: "Eletrodos de membrana"
+    description: "Interpretar eletrodos de vidro e íon-seletivos."
+    order_index: 321
+    prerequisites: [qui-quimica-eletroanalitica-potenciometria]
+
+  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas
+    name: "Titulações potenciométricas"
+    description: "Localizar equivalências por curvas e derivadas."
+    order_index: 331
+    prerequisites: [qui-quimica-eletroanalitica-eletrodos-membrana]
+
+  - id: qui-quimica-eletroanalitica-voltametria
+    name: "Fundamentos de voltametria"
+    description: "Identificar componentes da célula e tipos de corrente."
+    order_index: 341
+    prerequisites: [qui-quimica-eletroanalitica-titulacoes-potenciometricas]
+
+  - id: qui-quimica-eletroanalitica-voltametria-ciclica
+    name: "Voltametria cíclica"
+    description: "Interpretar picos, reversibilidade e dependência com a velocidade."
+    order_index: 351
+    prerequisites: [qui-quimica-eletroanalitica-voltametria]
+
+  - id: qui-quimica-eletroanalitica-voltametria-pulso
+    name: "Voltametria de pulso"
+    description: "Comparar técnicas pulsadas e sua sensibilidade."
+    order_index: 361
+    prerequisites: [qui-quimica-eletroanalitica-voltametria-ciclica]
+
+  - id: qui-quimica-eletroanalitica-amperometria-sensores
+    name: "Amperometria e sensores"
+    description: "Medir corrente em potencial fixo com transporte controlado."
+    order_index: 371
+    prerequisites: [qui-quimica-eletroanalitica-voltametria-pulso]
+
+  - id: qui-quimica-eletroanalitica-coulometria
+    name: "Coulometria e leis de Faraday"
+    description: "Relacionar carga, corrente e quantidade de matéria."
+    order_index: 381
+    prerequisites: [qui-quimica-eletroanalitica-amperometria-sensores]
+
+  - id: qui-quimica-eletroanalitica-eletrolise-transporte
+    name: "Eletrólise e transporte de massa"
+    description: "Distinguir migração, difusão e convecção na eletrólise."
+    order_index: 391
+    prerequisites: [qui-quimica-eletroanalitica-coulometria]
+
+  - id: qui-quimica-eletroanalitica-impedancia
+    name: "Espectroscopia de impedância eletroquímica"
+    description: "Interpretar diagramas de Nyquist e elementos de circuito."
+    order_index: 401
+    prerequisites: [qui-quimica-eletroanalitica-eletrolise-transporte]
+
+  - id: qui-quimica-eletroanalitica-eletrodos-modificados
+    name: "Eletrodos modificados"
+    description: "Reconhecer estratégias de modificação de superfícies."
+    order_index: 411
+    prerequisites: [qui-quimica-eletroanalitica-impedancia]
+
+  - id: qui-quimica-eletroanalitica-biossensores
+    name: "Biossensores"
+    description: "Combinar reconhecimento biológico e transdução."
+    order_index: 421
+    prerequisites: [qui-quimica-eletroanalitica-eletrodos-modificados]
+
+  - id: qui-quimica-eletroanalitica-corrosao
+    name: "Corrosão eletroquímica"
+    description: "Explicar potenciais mistos, passivação e proteção."
+    order_index: 431
+    prerequisites: [qui-quimica-eletroanalitica-biossensores]

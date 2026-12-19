@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: semantica-formal-cognitiva
+order_index: 26
+title: "Semântica formal e cognitiva — sentido, referência e significado"
+description: "Trilha universitária de semântica: sentido e referência, lógica de predicados, composicionalidade, intensão e mundos possíveis, semântica cognitiva, frames, metáfora e aspecto."
+
+resources:
+  - title: "Wikipédia — Semântica"
+    url: "https://pt.wikipedia.org/wiki/Sem%C3%A2ntica"
+    kind: article
+  - title: "Wikipédia — Linguística cognitiva"
+    url: "https://pt.wikipedia.org/wiki/Lingu%C3%ADstica_cognitiva"
+    kind: article
+
+skills:
+  - id: por-sem-sentido-referencia
+    name: "Sentido e referência"
+    description: "Distinguir modos de apresentação de referentes."
+    order_index: 201
+    prerequisites: []
+
+  - id: por-sem-proposicao-verdade
+    name: "Proposição e valor de verdade"
+    description: "Relacionar proposição, valor de verdade e condições de verdade."
+    order_index: 203
+    prerequisites: [por-sem-sentido-referencia]
+
+  - id: por-sem-logica-predicados
+    name: "Lógica de predicados"
+    description: "Formalizar predicados, quantificadores e variáveis."
+    order_index: 301
+    prerequisites: [por-sem-proposicao-verdade]
+
+  - id: por-sem-composicionalidade
+    name: "Composicionalidade"
+    description: "Explicar composição de sentido e contextos opacos."
+    order_index: 302
+    prerequisites: [por-sem-logica-predicados]
+
+  - id: por-sem-intensao-extensao
+    name: "Intensão e extensão"
+    description: "Diferenciar extensão, intensão e necessidade."
+    order_index: 303
+    prerequisites: [por-sem-composicionalidade]
+
+  - id: por-sem-mundos-possiveis
+    name: "Mundos possíveis"
+    description: "Aplicar mundos possíveis a modalidade e contrafactuais."
+    order_index: 304
+    prerequisites: [por-sem-intensao-extensao]
+
+  - id: por-sem-semantica-cognitiva
+    name: "Semântica cognitiva"
+    description: "Explicar significado como conceptualização."
+    order_index: 305
+    prerequisites: [por-sem-mundos-possiveis]
+
+  - id: por-sem-frames-prototipos
+    name: "Frames e protótipos"
+    description: "Analisar categorização por frames e tipicalidade."
+    order_index: 306
+    prerequisites: [por-sem-semantica-cognitiva]
+
+  - id: por-sem-metafora-conceptual
+    name: "Metáfora conceptual"
+    description: "Reconhecer mapeamentos entre domínios."
+    order_index: 307
+    prerequisites: [por-sem-frames-prototipos]
+
+  - id: por-sem-implicacao-pressuposicao
+    name: "Implicação e pressuposição"
+    description: "Distinguir acarretamento, pressuposição e relações lexicais."
+    order_index: 308
+    prerequisites: [por-sem-metafora-conceptual]
+
+  - id: por-sem-aspecto-eventos
+    name: "Aspecto e estrutura do evento"
+    description: "Diferenciar aspecto lexical, telicidade e perfectividade."
+    order_index: 309
+    prerequisites: [por-sem-implicacao-pressuposicao]
+
+  - id: por-sem-quantificadores-generalizados
+    name: "Quantificadores generalizados"
+    description: "Tratar determinantes como funções de conjuntos."
+    order_index: 310
+    prerequisites: [por-sem-aspecto-eventos]
+
+  - id: por-sem-escalas-graduaveis
+    name: "Escalas e termos graduáveis"
+    description: "Analisar adjetivos graduáveis e limiares."
+    order_index: 311
+    prerequisites: [por-sem-quantificadores-generalizados]
+
+  - id: por-sem-dinamica-discurso
+    name: "Semântica dinâmica do discurso"
+    description: "Modelar atualização de informação e anáfora."
+    order_index: 312
+    prerequisites: [por-sem-escalas-graduaveis]
+
+  - id: por-sem-experimental
+    name: "Semântica experimental"
+    description: "Testar hipóteses semânticas com julgamentos e medidas on-line."
+    order_index: 313
+    prerequisites: [por-sem-dinamica-discurso]

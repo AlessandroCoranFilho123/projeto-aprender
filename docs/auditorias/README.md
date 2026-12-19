@@ -2,6 +2,8 @@
 
 Auditoria executada em 12 etapas sobre o repositório e os anexos `ingest.txt` e `mermaid.txt`. O checkout local foi usado como fonte primária; anexos serviram de referência.
 
+> **Estado atual (19/12/2026):** os documentos abaixo são registros históricos do momento em que cada auditoria foi executada. O catálogo hoje tem 136 subjects, 1.767 skills, 1.767 lições e 17.670 questões em 4 disciplinas (10 questões por skill) — a lacuna de prática (FUN-01) foi fechada. A profundidade de cada disciplina é verificada por `tools/quality/check-depth.mjs` e `depth-build.mjs --check` no CI.
+
 ## Sumário
 
 | # | Auditoria | Resultado executivo | Documento |

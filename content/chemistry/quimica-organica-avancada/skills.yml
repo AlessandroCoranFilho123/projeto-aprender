@@ -1,0 +1,108 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: quimica-organica-avancada
+order_index: 24
+title: "Química orgânica avançada — mecanismos, síntese e retrossíntese"
+description: "Trilha completa de química orgânica universitária: estrutura, mecanismos, reações por classe funcional, síntese, retrossíntese e determinação estrutural."
+
+resources:
+  - title: "Wikipédia — Química orgânica"
+    url: "https://pt.wikipedia.org/wiki/Qu%C3%ADmica_org%C3%A2nica"
+    kind: article
+
+skills:
+  - id: qui-quimica-organica-avancada-estrutura-e-ligacao
+    name: "Estrutura e ligação em compostos orgânicos"
+    description: "Relacionar hibridização, ressonância e polaridade à estrutura das moléculas."
+    order_index: 201
+    prerequisites: []
+
+  - id: qui-quimica-organica-avancada-acidez-basicidade
+    name: "Acidez e basicidade orgânica"
+    description: "Comparar forças de ácidos e bases orgânicos por efeitos estruturais."
+    order_index: 211
+    prerequisites: [qui-quimica-organica-avancada-estrutura-e-ligacao]
+
+  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2
+    name: "Mecanismos SN1 e SN2"
+    description: "Diferenciar substituições nucleofílicas por mecanismo, cinética e estereoquímica."
+    order_index: 301
+    prerequisites: [qui-quimica-organica-avancada-acidez-basicidade]
+
+  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2
+    name: "Eliminações E1 e E2"
+    description: "Distinguir eliminações concertadas e por carbocátion e prever o alceno majoritário."
+    order_index: 311
+    prerequisites: [qui-quimica-organica-avancada-mecanismos-sn1-sn2]
+
+  - id: qui-quimica-organica-avancada-adicao-eletrofilica
+    name: "Adição eletrofílica a alcenos"
+    description: "Prever produtos e estereoquímica da adição a duplas ligações."
+    order_index: 321
+    prerequisites: [qui-quimica-organica-avancada-eliminacoes-e1-e2]
+
+  - id: qui-quimica-organica-avancada-substituicao-aromatica
+    name: "Substituição eletrofílica aromática"
+    description: "Aplicar efeitos de grupos ativantes e desativantes ao anel aromático."
+    order_index: 331
+    prerequisites: [qui-quimica-organica-avancada-adicao-eletrofilica]
+
+  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo
+    name: "Adição nucleofílica a carbonilados"
+    description: "Prever produtos da adição de nucleófilos a aldeídos e cetonas."
+    order_index: 341
+    prerequisites: [qui-quimica-organica-avancada-substituicao-aromatica]
+
+  - id: qui-quimica-organica-avancada-substituicao-acila
+    name: "Substituição nucleofílica acila"
+    description: "Ordenar a reatividade dos derivados de ácido carboxílico."
+    order_index: 351
+    prerequisites: [qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo]
+
+  - id: qui-quimica-organica-avancada-enois-e-aldol
+    name: "Enois, enolatos e reações de aldol"
+    description: "Usar enolatos como nucleófilos em condensações carbonílicas."
+    order_index: 361
+    prerequisites: [qui-quimica-organica-avancada-substituicao-acila]
+
+  - id: qui-quimica-organica-avancada-oxidacao-reducao
+    name: "Oxidação e redução orgânica"
+    description: "Selecionar oxidantes e redutores para transformar funções orgânicas."
+    order_index: 371
+    prerequisites: [qui-quimica-organica-avancada-enois-e-aldol]
+
+  - id: qui-quimica-organica-avancada-retrossintese
+    name: "Retrossíntese e planejamento de síntese"
+    description: "Desmontar moléculas-alvo em precursores por desconexões lógicas."
+    order_index: 381
+    prerequisites: [qui-quimica-organica-avancada-oxidacao-reducao]
+
+  - id: qui-quimica-organica-avancada-protecao-de-grupos
+    name: "Proteção de grupos funcionais"
+    description: "Mascarar funções reativas durante uma sequência sintética."
+    order_index: 391
+    prerequisites: [qui-quimica-organica-avancada-retrossintese]
+
+  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos
+    name: "Organometálicos e acoplamentos"
+    description: "Aplicar reagentes organometálicos e acoplamentos catalisados."
+    order_index: 401
+    prerequisites: [qui-quimica-organica-avancada-protecao-de-grupos]
+
+  - id: qui-quimica-organica-avancada-periciclicas
+    name: "Reações pericíclicas"
+    description: "Aplicar regras de simetria orbital a cicloadições e rearranjos."
+    order_index: 411
+    prerequisites: [qui-quimica-organica-avancada-organometalicos-acoplamentos]
+
+  - id: qui-quimica-organica-avancada-radicais-fotocatalise
+    name: "Radicais e fotocatálise"
+    description: "Descrever reações radicalares e processos fotoinduzidos."
+    order_index: 421
+    prerequisites: [qui-quimica-organica-avancada-periciclicas]
+
+  - id: qui-quimica-organica-avancada-determinacao-estrutural
+    name: "Determinação estrutural de orgânicos"
+    description: "Combinar espectroscopias para propor estruturas."
+    order_index: 431
+    prerequisites: [qui-quimica-organica-avancada-radicais-fotocatalise]

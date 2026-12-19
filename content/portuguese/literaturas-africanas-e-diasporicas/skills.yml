@@ -1,0 +1,99 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: literaturas-africanas-e-diasporicas
+order_index: 19
+title: "Literaturas africanas e diaspóricas em língua portuguesa"
+description: "Trilha completa das literaturas africanas de língua portuguesa e das diásporas, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Literatura africana"
+    url: "https://pt.wikipedia.org/wiki/Literatura_africana"
+    kind: article
+  - title: "Wikipédia — Mia Couto"
+    url: "https://pt.wikipedia.org/wiki/Mia_Couto"
+    kind: article
+
+skills:
+  - id: por-litafr-paises
+    name: "Países africanos de língua portuguesa"
+    description: "Situar os países africanos lusófonos e suas literaturas."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-litafr-oratura
+    name: "Oralidade e oralitura"
+    description: "Reconhecer a tradição oral africana e seu papel na literatura escrita."
+    order_index: 102
+    prerequisites: [por-litafr-paises]
+
+  - id: por-litafr-mocambique
+    name: "Literatura moçambicana"
+    description: "Reconhecer nomes e temas da literatura de Moçambique."
+    order_index: 103
+    prerequisites: [por-litafr-oratura]
+
+  - id: por-litafr-angola
+    name: "Literatura angolana"
+    description: "Reconhecer nomes e temas da literatura de Angola."
+    order_index: 104
+    prerequisites: [por-litafr-mocambique]
+
+  - id: por-litafr-cabo-verde
+    name: "Literatura cabo-verdiana"
+    description: "Reconhecer a geração Claridade e temas de Cabo Verde."
+    order_index: 105
+    prerequisites: [por-litafr-angola]
+
+  - id: por-litafr-negritude
+    name: "Negritude"
+    description: "Situar o movimento da negritude e seus principais nomes."
+    order_index: 201
+    prerequisites: [por-litafr-cabo-verde]
+
+  - id: por-litafr-pan-africanismo
+    name: "Pan-africanismo e independências"
+    description: "Relacionar literatura africana e processos de independência."
+    order_index: 202
+    prerequisites: [por-litafr-negritude]
+
+  - id: por-litafr-mia-couto
+    name: "Mia Couto"
+    description: "Interpretar traços da obra de Mia Couto."
+    order_index: 203
+    prerequisites: [por-litafr-pan-africanismo]
+
+  - id: por-litafr-pepetela
+    name: "Pepetela"
+    description: "Interpretar temas da obra de Pepetela."
+    order_index: 204
+    prerequisites: [por-litafr-mia-couto]
+
+  - id: por-litafr-evaristo
+    name: "Conceição Evaristo"
+    description: "Reconhecer a escrevivência e a literatura afro-brasileira."
+    order_index: 205
+    prerequisites: [por-litafr-pepetela]
+
+  - id: por-litafr-carolina
+    name: "Carolina Maria de Jesus"
+    description: "Reconhecer a literatura de testemunho de Carolina Maria de Jesus."
+    order_index: 206
+    prerequisites: [por-litafr-evaristo]
+
+  - id: por-litafr-sao-tome
+    name: "São Tomé e Guiné-Bissau"
+    description: "Reconhecer autores e temas das literaturas são-tomense e guineense."
+    order_index: 207
+    prerequisites: [por-litafr-carolina]
+
+  - id: por-litafr-guerra-colonial
+    name: "Guerra colonial e pós-independência"
+    description: "Interpretar temas de guerra e construção nacional na literatura."
+    order_index: 208
+    prerequisites: [por-litafr-sao-tome]
+
+  - id: por-litafr-temas
+    name: "Temas recorrentes"
+    description: "Reconhecer resistência, identidade e memória nas obras estudadas."
+    order_index: 209
+    prerequisites: [por-litafr-guerra-colonial]

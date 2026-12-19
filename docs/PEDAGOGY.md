@@ -61,7 +61,7 @@ Regras editoriais:
 - A correção é sempre no servidor; o gabarito nunca é enviado antes da tentativa.
 - Respostas numéricas aceitam fração não simplificada (`2/4` = `1/2`), vírgula decimal brasileira e tolerância de `1e-9`.
 
-A lacuna atual é de **quantidade de questões**, não de formato: 370 questões em 37 das 434 habilidades — Fundamentos (160), Frações (110) e Porcentagem (100), com 10 questões por habilidade nesses temas; os demais temas ainda não têm questões (meta de 10 por habilidade; o validador emite aviso, FUN-01).
+O formato está completo em todo o catálogo: **1.767 habilidades com 10 questões cada** (17.670 questões) nas quatro disciplinas. A lacuna deixou de ser de quantidade; o que resta é curadoria: revisão humana de gabaritos e explicações antes de publicar.
 
 ---
 

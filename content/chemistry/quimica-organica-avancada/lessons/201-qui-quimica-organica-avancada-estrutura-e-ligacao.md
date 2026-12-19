@@ -1,0 +1,21 @@
+---
+skill: qui-quimica-organica-avancada-estrutura-e-ligacao
+title: "Estrutura e ligação em compostos orgânicos"
+---
+
+Este tema aprofunda a química orgânica mecanística, conectando estrutura e reatividade à síntese planejada e à identificação de moléculas.
+
+**Neste tópico:** Relacionar hibridização, ressonância e polaridade à estrutura das moléculas. Este tópico pertence ao tema **Química orgânica avançada — mecanismos, síntese e retrossíntese** e está no nível **intermediário**.
+
+### Conceitos essenciais
+
+- **Hibridização** — mistura de orbitais atômicos que gera orbitais equivalentes com geometria definida, como sp3 tetraédrica.
+- **Ressonância** — delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes.
+- **Eletronegatividade** — tendência de um átomo em atrair elétrons de uma ligação.
+- **Polarizabilidade** — facilidade com que a nuvem eletrônica se distorce sob um campo elétrico externo.
+
+### Exemplo
+
+**Pergunta:** Em relação a Hibridização, qual afirmação está correta?
+
+**Resolução:** Hibridização: mistura de orbitais atômicos que gera orbitais equivalentes com geometria definida, como sp3 tetraédrica.

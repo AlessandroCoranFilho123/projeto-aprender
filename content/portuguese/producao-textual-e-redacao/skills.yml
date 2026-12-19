@@ -1,0 +1,99 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: producao-textual-e-redacao
+order_index: 16
+title: "Produção textual e redação"
+description: "Trilha completa de produção textual, gêneros escolares e redação do ENEM, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Redação"
+    url: "https://pt.wikipedia.org/wiki/Reda%C3%A7%C3%A3o"
+    kind: article
+  - title: "Wikipédia — Exame Nacional do Ensino Médio"
+    url: "https://pt.wikipedia.org/wiki/Exame_Nacional_do_Ensino_M%C3%A9dio"
+    kind: article
+
+skills:
+  - id: por-red-plano-texto
+    name: "Estrutura do texto"
+    description: "Organizar um texto em introdução, desenvolvimento e conclusão."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-red-paragrafo
+    name: "Parágrafo"
+    description: "Construir parágrafos com tópico frasal e progressão."
+    order_index: 102
+    prerequisites: [por-red-plano-texto]
+
+  - id: por-red-tese
+    name: "Tese e argumento"
+    description: "Distinguir tese, argumento e conclusão em textos argumentativos."
+    order_index: 103
+    prerequisites: [por-red-paragrafo]
+
+  - id: por-red-resumo
+    name: "Resumo"
+    description: "Redigir resumos informativos fiéis ao texto-fonte."
+    order_index: 104
+    prerequisites: [por-red-tese]
+
+  - id: por-red-carta
+    name: "Carta"
+    description: "Diferenciar carta pessoal, carta formal e seus elementos."
+    order_index: 105
+    prerequisites: [por-red-resumo]
+
+  - id: por-red-resenha
+    name: "Resenha"
+    description: "Escrever resenhas que descrevem e avaliam uma obra."
+    order_index: 201
+    prerequisites: [por-red-carta]
+
+  - id: por-red-dissertativo-argumentativo
+    name: "Dissertação argumentativa"
+    description: "Estruturar uma dissertação argumentativa com tese e defesa."
+    order_index: 202
+    prerequisites: [por-red-resenha]
+
+  - id: por-red-enem-estrutura
+    name: "Redação do ENEM"
+    description: "Aplicar as competências e a proposta de intervenção da redação do ENEM."
+    order_index: 203
+    prerequisites: [por-red-dissertativo-argumentativo]
+
+  - id: por-red-argumentacao
+    name: "Tipos de argumentação"
+    description: "Escolher estratégias de argumentação conforme o objetivo."
+    order_index: 204
+    prerequisites: [por-red-enem-estrutura]
+
+  - id: por-red-repertorio
+    name: "Repertório sociocultural"
+    description: "Selecionar e usar repertório legitimado de forma produtiva."
+    order_index: 205
+    prerequisites: [por-red-argumentacao]
+
+  - id: por-red-conectivos
+    name: "Coesão e conectivos"
+    description: "Ligar parágrafos e ideias com conectivos adequados."
+    order_index: 206
+    prerequisites: [por-red-repertorio]
+
+  - id: por-red-relatorio
+    name: "Relatório"
+    description: "Escrever relatórios objetivos sobre atividades realizadas."
+    order_index: 207
+    prerequisites: [por-red-conectivos]
+
+  - id: por-red-revisao
+    name: "Revisão textual"
+    description: "Revisar e editar textos em busca de clareza e adequação."
+    order_index: 208
+    prerequisites: [por-red-relatorio]
+
+  - id: por-red-citacao
+    name: "Citação e referência"
+    description: "Integrar citações diretas e indiretas com referência adequada."
+    order_index: 209
+    prerequisites: [por-red-revisao]

@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: fisica-termica-cotidiano
+order_index: 21
+title: "Física térmica no cotidiano"
+description: "Trilha completa de física térmica no cotidiano, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Termodinâmica"
+    url: "https://pt.wikipedia.org/wiki/Termodin%C3%A2mica"
+    kind: article
+  - title: "Wikipédia — Máquina térmica"
+    url: "https://pt.wikipedia.org/wiki/M%C3%A1quina_t%C3%A9rmica"
+    kind: article
+  - title: "Wikipédia — Efeito estufa"
+    url: "https://pt.wikipedia.org/wiki/Efeito_estufa"
+    kind: article
+
+skills:
+  - id: fis-tcot-mudancas-estado
+    name: "Mudanças de estado"
+    description: "Identificar fusão, vaporização, solidificação e sublimação."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-tcot-pressao-vapor
+    name: "Pressão de vapor"
+    description: "Relacionar pressão de vapor, temperatura e volatilidade."
+    order_index: 102
+    prerequisites: [fis-tcot-mudancas-estado]
+
+  - id: fis-tcot-ebulicao
+    name: "Ebulição e influência da pressão"
+    description: "Explicar o ponto de ebulição e o efeito da altitude no cozimento."
+    order_index: 103
+    prerequisites: [fis-tcot-pressao-vapor]
+
+  - id: fis-tcot-umidade
+    name: "Umidade e ponto de orvalho"
+    description: "Distinguir umidade absoluta e relativa e prever condensação."
+    order_index: 104
+    prerequisites: [fis-tcot-ebulicao]
+
+  - id: fis-tcot-geladeira
+    name: "Geladeira e ar-condicionado"
+    description: "Explicar a refrigeração doméstica por ciclos de evaporação e compressão."
+    order_index: 105
+    prerequisites: [fis-tcot-umidade]
+
+  - id: fis-tcot-maquina-termica
+    name: "Máquinas térmicas e rendimento"
+    description: "Calcular rendimento e aplicar a segunda lei a máquinas reais."
+    order_index: 106
+    prerequisites: [fis-tcot-geladeira]
+
+  - id: fis-tcot-ciclo-carnot
+    name: "Ciclo de Carnot"
+    description: "Calcular o rendimento máximo entre duas temperaturas."
+    order_index: 201
+    prerequisites: [fis-tcot-maquina-termica]
+
+  - id: fis-tcot-entropia
+    name: "Entropia e segunda lei"
+    description: "Interpretar entropia, irreversibilidade e equilíbrio térmico."
+    order_index: 202
+    prerequisites: [fis-tcot-ciclo-carnot]
+
+  - id: fis-tcot-conducao-casa
+    name: "Condução térmica em paredes e roupas"
+    description: "Aplicar Fourier ao isolamento doméstico e ao vestuário."
+    order_index: 203
+    prerequisites: [fis-tcot-entropia]
+
+  - id: fis-tcot-efeito-estufa
+    name: "Efeito estufa e balanço radiativo"
+    description: "Explicar o efeito estufa natural e sua intensificação antrópica."
+    order_index: 204
+    prerequisites: [fis-tcot-conducao-casa]
+
+  - id: fis-tcot-vapor-agua
+    name: "Vapor de água e panelas"
+    description: "Analisar condensação, calor latente e panelas tampadas."
+    order_index: 205
+    prerequisites: [fis-tcot-efeito-estufa]
+
+  - id: fis-tcot-motores
+    name: "Motores a combustão reais"
+    description: "Entender ciclos Otto, rendimento real e poluentes."
+    order_index: 206
+    prerequisites: [fis-tcot-vapor-agua]
+
+  - id: fis-tcot-refrigeracao
+    name: "Refrigeração e coeficiente de desempenho"
+    description: "Calcular COP e comparar bomba de calor e refrigerador."
+    order_index: 207
+    prerequisites: [fis-tcot-motores]
+
+  - id: fis-tcot-aplicacoes
+    name: "Aplicações: cozimento, clima e energia"
+    description: "Integrar os conceitos térmicos em situações do dia a dia."
+    order_index: 208
+    prerequisites: [fis-tcot-refrigeracao]

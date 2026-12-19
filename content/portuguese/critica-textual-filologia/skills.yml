@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: critica-textual-filologia
+order_index: 34
+title: "Crítica textual, filologia e história do livro"
+description: "Trilha universitária de crítica textual: testemunhos, recensio e emendatio, stemática, paleografia, codicologia, diplomática, história do livro, crítica genética, edição digital e bibliografia material."
+
+resources:
+  - title: "Wikipédia — Crítica textual"
+    url: "https://pt.wikipedia.org/wiki/Cr%C3%ADtica_textual"
+    kind: article
+  - title: "Wikipédia — Filologia"
+    url: "https://pt.wikipedia.org/wiki/Filologia"
+    kind: article
+
+skills:
+  - id: por-ct-filologia
+    name: "Filologia e crítica textual"
+    description: "Distinguir filologia, crítica textual e tradição."
+    order_index: 201
+    prerequisites: []
+
+  - id: por-ct-testemunho-fonte
+    name: "Testemunho e fonte"
+    description: "Identificar documentos que transmitem um texto."
+    order_index: 203
+    prerequisites: [por-ct-filologia]
+
+  - id: por-ct-ecdotica
+    name: "Ecdótica"
+    description: "Diferenciar edição crítica e texto crítico."
+    order_index: 301
+    prerequisites: [por-ct-testemunho-fonte]
+
+  - id: por-ct-recensio-emendatio
+    name: "Recensio e emendatio"
+    description: "Classificar testemunhos e corrigir erros com método."
+    order_index: 302
+    prerequisites: [por-ct-ecdotica]
+
+  - id: por-ct-stematica
+    name: "Stemática"
+    description: "Construir stemas com erros separativos e conjuntivos."
+    order_index: 303
+    prerequisites: [por-ct-recensio-emendatio]
+
+  - id: por-ct-paleografia
+    name: "Paleografia"
+    description: "Ler escritas antigas e sistemas gráficos."
+    order_index: 304
+    prerequisites: [por-ct-stematica]
+
+  - id: por-ct-codicologia
+    name: "Codicologia"
+    description: "Estudar o códice como objeto material."
+    order_index: 305
+    prerequisites: [por-ct-paleografia]
+
+  - id: por-ct-diplomatica
+    name: "Diplomática"
+    description: "Analisar a forma e a autenticidade de documentos."
+    order_index: 306
+    prerequisites: [por-ct-codicologia]
+
+  - id: por-ct-historia-livro
+    name: "História do livro"
+    description: "Situar incunábulos e tipografia na circulação impressa."
+    order_index: 307
+    prerequisites: [por-ct-diplomatica]
+
+  - id: por-ct-critica-genetica
+    name: "Crítica genética"
+    description: "Estudar dossiês e fases redacionais."
+    order_index: 308
+    prerequisites: [por-ct-historia-livro]
+
+  - id: por-ct-edicao-digital
+    name: "Edição digital"
+    description: "Codificar textos e publicar aparatos navegáveis."
+    order_index: 309
+    prerequisites: [por-ct-critica-genetica]
+
+  - id: por-ct-historia-leitura
+    name: "História da leitura"
+    description: "Relacionar práticas de leitura e letramento."
+    order_index: 310
+    prerequisites: [por-ct-edicao-digital]
+
+  - id: por-ct-censura-livro
+    name: "Censura e circulação"
+    description: "Analisar controle institucional e clandestinidade."
+    order_index: 311
+    prerequisites: [por-ct-historia-leitura]
+
+  - id: por-ct-bibliografia-material
+    name: "Bibliografia material"
+    description: "Descrever a fabricação física dos livros."
+    order_index: 312
+    prerequisites: [por-ct-censura-livro]
+
+  - id: por-ct-critica-digital-textual
+    name: "Crítica textual digital"
+    description: "Usar ferramentas computacionais em corpora diacrônicos."
+    order_index: 313
+    prerequisites: [por-ct-bibliografia-material]

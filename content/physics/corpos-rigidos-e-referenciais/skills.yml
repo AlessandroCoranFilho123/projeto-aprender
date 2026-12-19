@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: corpos-rigidos-e-referenciais
+order_index: 24
+title: "Dinâmica de corpos rígidos e referenciais não inerciais"
+description: "Trilha universitária sobre rotação de corpos rígidos, tensor de inércia, ângulos de Euler, equações de Euler, precessão giroscópica, referenciais não inerciais, forças fictícias, Coriolis, pêndulo de Foucault e estabilidade de atitude."
+
+resources:
+  - title: "Wikipédia — Corpo rígido"
+    url: "https://pt.wikipedia.org/wiki/Corpo_r%C3%ADgido"
+    kind: article
+
+skills:
+  - id: fis-corpos-rigidos-e-referenciais-cinematica-da-rotacao
+    name: "Cinemática da rotação"
+    description: "Relacionar velocidade angular, aceleração angular e a velocidade de pontos de um corpo rígido."
+    order_index: 201
+    prerequisites: []
+
+  - id: fis-corpos-rigidos-e-referenciais-tensor-de-inercia
+    name: "Tensor de inércia"
+    description: "Calcular momentos de inércia, produtos de inércia e eixos principais de um corpo."
+    order_index: 202
+    prerequisites: [fis-corpos-rigidos-e-referenciais-cinematica-da-rotacao]
+
+  - id: fis-corpos-rigidos-e-referenciais-angulos-de-euler
+    name: "Ângulos de Euler"
+    description: "Parametrizar a orientação de um corpo rígido com precessão, nutação e rotação própria."
+    order_index: 301
+    prerequisites: [fis-corpos-rigidos-e-referenciais-tensor-de-inercia]
+
+  - id: fis-corpos-rigidos-e-referenciais-equacoes-de-euler
+    name: "Equações de Euler"
+    description: "Aplicar as equações de movimento da rotação nos eixos principais do corpo."
+    order_index: 302
+    prerequisites: [fis-corpos-rigidos-e-referenciais-angulos-de-euler]
+
+  - id: fis-corpos-rigidos-e-referenciais-precessao-giroscopica
+    name: "Precessão giroscópica"
+    description: "Relacionar torque, momento angular e taxa de precessão de um giroscópio."
+    order_index: 303
+    prerequisites: [fis-corpos-rigidos-e-referenciais-equacoes-de-euler]
+
+  - id: fis-corpos-rigidos-e-referenciais-trompo-simetrico
+    name: "Trompo simétrico"
+    description: "Analisar o movimento de um corpo com simetria axial sob gravidade."
+    order_index: 304
+    prerequisites: [fis-corpos-rigidos-e-referenciais-precessao-giroscopica]
+
+  - id: fis-corpos-rigidos-e-referenciais-referenciais-nao-inerciais
+    name: "Referenciais não inerciais"
+    description: "Transformar acelerações entre referenciais inerciais e acelerados."
+    order_index: 305
+    prerequisites: [fis-corpos-rigidos-e-referenciais-trompo-simetrico]
+
+  - id: fis-corpos-rigidos-e-referenciais-forcas-ficticias
+    name: "Forças fictícias"
+    description: "Identificar e calcular forças centrífuga, de Coriolis e de Euler."
+    order_index: 306
+    prerequisites: [fis-corpos-rigidos-e-referenciais-referenciais-nao-inerciais]
+
+  - id: fis-corpos-rigidos-e-referenciais-efeito-coriolis
+    name: "Efeito Coriolis"
+    description: "Calcular a força de Coriolis e interpretar deflexões em referenciais em rotação."
+    order_index: 307
+    prerequisites: [fis-corpos-rigidos-e-referenciais-forcas-ficticias]
+
+  - id: fis-corpos-rigidos-e-referenciais-pendulo-de-foucault
+    name: "Pêndulo de Foucault"
+    description: "Explicar a precessão do plano de oscilação de um pêndulo pela rotação da Terra."
+    order_index: 308
+    prerequisites: [fis-corpos-rigidos-e-referenciais-efeito-coriolis]
+
+  - id: fis-corpos-rigidos-e-referenciais-centro-de-massa-e-momentos
+    name: "Centro de massa e momentos"
+    description: "Localizar centros de massa e usar o teorema do centro de massa."
+    order_index: 309
+    prerequisites: [fis-corpos-rigidos-e-referenciais-pendulo-de-foucault]
+
+  - id: fis-corpos-rigidos-e-referenciais-estatica-do-corpo-rigido
+    name: "Estática do corpo rígido"
+    description: "Aplicar condições de equilíbrio de força e torque a corpos extensos."
+    order_index: 310
+    prerequisites: [fis-corpos-rigidos-e-referenciais-centro-de-massa-e-momentos]
+
+  - id: fis-corpos-rigidos-e-referenciais-lagrangiana-do-corpo-rigido
+    name: "Lagrangiana do corpo rígido"
+    description: "Escrever a energia cinética de rotação e obter a lagrangiana em termos dos ângulos de Euler."
+    order_index: 311
+    prerequisites: [fis-corpos-rigidos-e-referenciais-estatica-do-corpo-rigido]
+
+  - id: fis-corpos-rigidos-e-referenciais-aplicacoes-giroscopicas
+    name: "Aplicações giroscópicas"
+    description: "Interpretar giroscópios em estabilização, girobússola e navegação inercial."
+    order_index: 312
+    prerequisites: [fis-corpos-rigidos-e-referenciais-lagrangiana-do-corpo-rigido]
+
+  - id: fis-corpos-rigidos-e-referenciais-atitude-e-estabilidade-de-satelites
+    name: "Atitude e estabilidade de satélites"
+    description: "Analisar rotações estáveis de corpos com três momentos de inércia distintos."
+    order_index: 313
+    prerequisites: [fis-corpos-rigidos-e-referenciais-aplicacoes-giroscopicas]

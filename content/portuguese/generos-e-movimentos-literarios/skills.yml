@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: generos-e-movimentos-literarios
+order_index: 21
+title: "Gêneros e movimentos literários"
+description: "Trilha completa dos gêneros literários e das noções de movimento e escola literária, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Gênero literário"
+    url: "https://pt.wikipedia.org/wiki/G%C3%AAnero_liter%C3%A1rio"
+    kind: article
+  - title: "Wikipédia — Poesia"
+    url: "https://pt.wikipedia.org/wiki/Poesia"
+    kind: article
+  - title: "Wikipédia — Romance"
+    url: "https://pt.wikipedia.org/wiki/Romance"
+    kind: article
+
+skills:
+  - id: por-gen-epico
+    name: "Gênero épico"
+    description: "Reconhecer o gênero épico e seu narrador."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-gen-lirico
+    name: "Gênero lírico"
+    description: "Reconhecer o gênero lírico e o eu lírico."
+    order_index: 102
+    prerequisites: [por-gen-epico]
+
+  - id: por-gen-dramatico
+    name: "Gênero dramático"
+    description: "Reconhecer o gênero dramático e seus elementos."
+    order_index: 103
+    prerequisites: [por-gen-lirico]
+
+  - id: por-gen-narrativo
+    name: "Gênero narrativo"
+    description: "Reconhecer os elementos básicos da narrativa."
+    order_index: 104
+    prerequisites: [por-gen-dramatico]
+
+  - id: por-gen-conto
+    name: "Conto, crônica e novela"
+    description: "Diferenciar formas narrativas breves."
+    order_index: 105
+    prerequisites: [por-gen-narrativo]
+
+  - id: por-gen-fabula
+    name: "Fábula e apólogo"
+    description: "Reconhecer fábulas e a moralidade que transmitem."
+    order_index: 106
+    prerequisites: [por-gen-conto]
+
+  - id: por-gen-tragedia-comedia
+    name: "Tragédia e comédia"
+    description: "Diferenciar tragédia e comédia e o conceito de catarse."
+    order_index: 201
+    prerequisites: [por-gen-fabula]
+
+  - id: por-gen-poema-epico
+    name: "Poema épico"
+    description: "Reconhecer convenções do poema épico."
+    order_index: 202
+    prerequisites: [por-gen-tragedia-comedia]
+
+  - id: por-gen-romance
+    name: "Romance"
+    description: "Reconhecer tipos de romance literário."
+    order_index: 203
+    prerequisites: [por-gen-poema-epico]
+
+  - id: por-gen-cronica
+    name: "Crônica literária e jornalística"
+    description: "Diferenciar a crônica literária da jornalística."
+    order_index: 204
+    prerequisites: [por-gen-romance]
+
+  - id: por-gen-ensaio
+    name: "Ensaio"
+    description: "Reconhecer o ensaio como forma argumentativa e subjetiva."
+    order_index: 205
+    prerequisites: [por-gen-cronica]
+
+  - id: por-gen-autobiografia
+    name: "Autobiografia e memórias"
+    description: "Diferenciar autobiografia, memória e diário."
+    order_index: 206
+    prerequisites: [por-gen-ensaio]
+
+  - id: por-gen-drama-moderno
+    name: "Drama moderno"
+    description: "Reconhecer transformações do teatro moderno."
+    order_index: 207
+    prerequisites: [por-gen-autobiografia]
+
+  - id: por-gen-movimento
+    name: "Movimento, escola e geração"
+    description: "Diferenciar movimento literário, escola literária e geração."
+    order_index: 208
+    prerequisites: [por-gen-drama-moderno]

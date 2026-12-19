@@ -18,7 +18,7 @@ O catálogo atual é pequeno, mas o modelo precisa crescer para centenas de skil
 - `GET /api/v1/subjects` devolve todos os subjects, ordenados por disciplina e `orderIndex`.
 - `GET /api/v1/subjects/{slug}/skills` devolve todas as skills do subject, com `questionCount` e `difficultyCounts` agregados.
 - `GET /api/v1/skills/{skillId}/lesson` devolve uma única lição.
-- Essas listas são completas e limitadas pelo desenho do currículo: não há paginação na v1 para navegação. O limite de segurança do catálogo é o de ADR-0015 (100 subjects, 5.000 skills); ao ultrapassar, a paginação/segmentação vira uma nova decisão arquitetural.
+- Essas listas são completas e limitadas pelo desenho do currículo: não há paginação na v1 para navegação. O limite de segurança do catálogo é o de ADR-0015 (400 subjects desde a expansão de dezembro de 2026, 5.000 skills); ao ultrapassar, a paginação/segmentação vira uma nova decisão arquitetural.
 - Nenhuma tela descobre contexto varrendo subjects. O contexto da skill vem do endpoint direto ou do DTO de skill.
 
 ### 2. Sessão de prática

@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: fisico-quimica-cinetica
+order_index: 27
+title: "Físico-química II — cinética química, catálise e dinâmica"
+description: "Trilha completa de cinética avançada: leis de velocidade, mecanismos, teorias de colisão e do estado de transição, catálise e dinâmica molecular."
+
+resources:
+  - title: "Wikipédia — Cinética química"
+    url: "https://pt.wikipedia.org/wiki/Cin%C3%A9tica_qu%C3%ADmica"
+    kind: article
+
+skills:
+  - id: qui-fisico-quimica-cinetica-lei-de-velocidade
+    name: "Lei de velocidade e ordens"
+    description: "Distinguir lei experimental, ordem, molecularidade e constante de velocidade."
+    order_index: 201
+    prerequisites: []
+
+  - id: qui-fisico-quimica-cinetica-ordem-meia-vida
+    name: "Ordem e meia-vida"
+    description: "Identificar ordens pelas dependências temporais e pela meia-vida."
+    order_index: 211
+    prerequisites: [qui-fisico-quimica-cinetica-lei-de-velocidade]
+
+  - id: qui-fisico-quimica-cinetica-metodos-experimentais
+    name: "Métodos experimentais de cinética"
+    description: "Determinar ordens por métodos diferenciais, integrais e de isolamento."
+    order_index: 301
+    prerequisites: [qui-fisico-quimica-cinetica-ordem-meia-vida]
+
+  - id: qui-fisico-quimica-cinetica-arrhenius
+    name: "Equação de Arrhenius"
+    description: "Relacionar constante de velocidade, energia de ativação e temperatura."
+    order_index: 311
+    prerequisites: [qui-fisico-quimica-cinetica-metodos-experimentais]
+
+  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes
+    name: "Teoria de colisões"
+    description: "Interpretar o fator estérico e a distribuição de energias."
+    order_index: 321
+    prerequisites: [qui-fisico-quimica-cinetica-arrhenius]
+
+  - id: qui-fisico-quimica-cinetica-estado-de-transicao
+    name: "Teoria do estado de transição"
+    description: "Aplicar a equação de Eyring e a entropia de ativação."
+    order_index: 331
+    prerequisites: [qui-fisico-quimica-cinetica-teoria-de-colisoes]
+
+  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta
+    name: "Mecanismos e etapa determinante"
+    description: "Deduzir leis de velocidade de mecanismos em etapas."
+    order_index: 341
+    prerequisites: [qui-fisico-quimica-cinetica-estado-de-transicao]
+
+  - id: qui-fisico-quimica-cinetica-estado-estacionario
+    name: "Aproximação do estado estacionário"
+    description: "Eliminar intermediários das expressões de velocidade."
+    order_index: 351
+    prerequisites: [qui-fisico-quimica-cinetica-mecanismos-etapa-lenta]
+
+  - id: qui-fisico-quimica-cinetica-catalise-homogenea
+    name: "Catálise homogênea"
+    description: "Descrever catálise ácido-base geral e o efeito no equilíbrio."
+    order_index: 361
+    prerequisites: [qui-fisico-quimica-cinetica-estado-estacionario]
+
+  - id: qui-fisico-quimica-cinetica-catalise-heterogenea
+    name: "Catálise heterogênea"
+    description: "Explicar adsorção, sítios ativos e desativação de catalisadores."
+    order_index: 371
+    prerequisites: [qui-fisico-quimica-cinetica-catalise-homogenea]
+
+  - id: qui-fisico-quimica-cinetica-catalise-enzimatica
+    name: "Catálise enzimática"
+    description: "Interpretar Michaelis-Menten e inibição enzimática."
+    order_index: 381
+    prerequisites: [qui-fisico-quimica-cinetica-catalise-heterogenea]
+
+  - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia
+    name: "Reações em cadeia"
+    description: "Descrever iniciação, propagação e terminação de radicais."
+    order_index: 391
+    prerequisites: [qui-fisico-quimica-cinetica-catalise-enzimatica]
+
+  - id: qui-fisico-quimica-cinetica-polimerizacao
+    name: "Cinética de polimerização"
+    description: "Comparar polimerização em cadeia e por etapas."
+    order_index: 401
+    prerequisites: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
+
+  - id: qui-fisico-quimica-cinetica-dinamica-molecular
+    name: "Dinâmica molecular"
+    description: "Interpretar simulações de trajetórias e ensembles."
+    order_index: 411
+    prerequisites: [qui-fisico-quimica-cinetica-polimerizacao]
+
+  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica
+    name: "Cinética eletroquímica"
+    description: "Aplicar sobrepotencial, Butler-Volmer e Tafel."
+    order_index: 421
+    prerequisites: [qui-fisico-quimica-cinetica-dinamica-molecular]

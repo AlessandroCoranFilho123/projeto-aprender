@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: materia-condensada-e-topicos-modernos
+order_index: 34
+title: "Matéria condensada e tópicos modernos"
+description: "Trilha universitária de matéria condensada: estrutura cristalina, gás de elétrons, bandas, semicondutores e junções p-n, supercondutividade, magnetismo, fônons, BCS, grafeno, nanociência, qubits, algoritmos quânticos, materiais correlacionados, efeito Hall quântico e isolantes topológicos."
+
+resources:
+  - title: "Wikipédia — Física da matéria condensada"
+    url: "https://pt.wikipedia.org/wiki/F%C3%ADsica_da_mat%C3%A9ria_condensada"
+    kind: article
+
+skills:
+  - id: fis-materia-condensada-e-topicos-modernos-estrutura-cristalina
+    name: "Estrutura cristalina"
+    description: "Descrever redes, bases, células unitárias e planos cristalinos."
+    order_index: 201
+    prerequisites: []
+
+  - id: fis-materia-condensada-e-topicos-modernos-gas-de-eletrons
+    name: "Gás de elétrons"
+    description: "Caracterizar o gás de Fermi de elétrons livres e sua densidade de estados."
+    order_index: 202
+    prerequisites: [fis-materia-condensada-e-topicos-modernos-estrutura-cristalina]
+
+  - id: fis-materia-condensada-e-topicos-modernos-bandas-de-energia
+    name: "Bandas de energia"
+    description: "Interpretar estrutura de bandas, gaps e bandas de valência e condução."
+    order_index: 301
+    prerequisites: [fis-materia-condensada-e-topicos-modernos-gas-de-eletrons]
+
+  - id: fis-materia-condensada-e-topicos-modernos-semicondutores-e-juncoes-pn
+    name: "Semicondutores e junções p-n"
+    description: "Analisar dopagem, portadores e a barreira de potencial de junções p-n."
+    order_index: 302
+    prerequisites: [fis-materia-condensada-e-topicos-modernos-bandas-de-energia]
+
+  - id: fis-materia-condensada-e-topicos-modernos-supercondutividade
+    name: "Supercondutividade"
+    description: "Descrever resistência nula, efeito Meissner e temperatura crítica."
+    order_index: 303
+    prerequisites: [fis-materia-condensada-e-topicos-modernos-semicondutores-e-juncoes-pn]
+
+  - id: fis-materia-condensada-e-topicos-modernos-magnetismo-em-solidos
+    name: "Magnetismo em sólidos"
+    description: "Distinguir ferromagnetismo, antiferromagnetismo e domínios."
+    order_index: 304
+    prerequisites: [fis-materia-condensada-e-topicos-modernos-supercondutividade]
+
+  - id: fis-materia-condensada-e-topicos-modernos-fonons-e-capacidade-termica
+    name: "Fônons e capacidade térmica"
+    description: "Relacionar vibrações da rede, Debye e Dulong–Petit."
+    order_index: 305
+    prerequisites: [fis-materia-condensada-e-topicos-modernos-magnetismo-em-solidos]
+
+  - id: fis-materia-condensada-e-topicos-modernos-pares-de-cooper-e-teoria-bcs
+    name: "Pares de Cooper e teoria BCS"
+    description: "Explicar o pareamento por fônons e o gap supercondutor."
+    order_index: 306
+    prerequisites: [fis-materia-condensada-e-topicos-modernos-fonons-e-capacidade-termica]
+
+  - id: fis-materia-condensada-e-topicos-modernos-grafeno-e-materiais-bidimensionais
+    name: "Grafeno e materiais bidimensionais"
+    description: "Caracterizar grafeno, dicalcogenetos e heteroestruturas de van der Waals."
+    order_index: 307
+    prerequisites: [fis-materia-condensada-e-topicos-modernos-pares-de-cooper-e-teoria-bcs]
+
+  - id: fis-materia-condensada-e-topicos-modernos-nanomateriais-e-nanociencia
+    name: "Nanomateriais e nanociência"
+    description: "Interpretar confinamento quântico, nanotubos e razão superfície-volume."
+    order_index: 308
+    prerequisites: [fis-materia-condensada-e-topicos-modernos-grafeno-e-materiais-bidimensionais]
+
+  - id: fis-materia-condensada-e-topicos-modernos-informacao-quantica-e-qubits
+    name: "Informação quântica e qubits"
+    description: "Descrever qubits, superposição, portas e a esfera de Bloch."
+    order_index: 309
+    prerequisites: [fis-materia-condensada-e-topicos-modernos-nanomateriais-e-nanociencia]
+
+  - id: fis-materia-condensada-e-topicos-modernos-emaranhamento-e-algoritmos-quanticos
+    name: "Emaranhamento e algoritmos quânticos"
+    description: "Reconhecer estados emaranhados, Bell e algoritmos quânticos."
+    order_index: 310
+    prerequisites: [fis-materia-condensada-e-topicos-modernos-informacao-quantica-e-qubits]
+
+  - id: fis-materia-condensada-e-topicos-modernos-materiais-quanticos-e-correlacoes
+    name: "Materiais quânticos e correlações"
+    description: "Descrever correlações fortes, líquidos de spin e transição de Mott."
+    order_index: 311
+    prerequisites: [fis-materia-condensada-e-topicos-modernos-emaranhamento-e-algoritmos-quanticos]
+
+  - id: fis-materia-condensada-e-topicos-modernos-efeito-hall-quantico
+    name: "Efeito Hall quântico"
+    description: "Interpretar o efeito Hall clássico, sua quantização e níveis de Landau."
+    order_index: 312
+    prerequisites: [fis-materia-condensada-e-topicos-modernos-materiais-quanticos-e-correlacoes]
+
+  - id: fis-materia-condensada-e-topicos-modernos-isolantes-topologicos
+    name: "Isolantes topológicos"
+    description: "Explicar estados de superfície protegidos e invariantes topológicos."
+    order_index: 313
+    prerequisites: [fis-materia-condensada-e-topicos-modernos-efeito-hall-quantico]

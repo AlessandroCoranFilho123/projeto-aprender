@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: pragmatica-discurso
+order_index: 27
+title: "Pragmática e análise do discurso — uso, contexto e interação"
+description: "Trilha universitária de pragmática: atos de fala, implicaturas, relevância, pressuposição, dêixis, polidez, análise do discurso, conversação e pragmática digital e experimental."
+
+resources:
+  - title: "Wikipédia — Pragmática"
+    url: "https://pt.wikipedia.org/wiki/Pragm%C3%A1tica"
+    kind: article
+  - title: "Wikipédia — Análise do discurso"
+    url: "https://pt.wikipedia.org/wiki/An%C3%A1lise_do_discurso"
+    kind: article
+
+skills:
+  - id: por-prag-ato-fala
+    name: "Atos de fala"
+    description: "Distinguir níveis locucionário, ilocucionário e perlocucionário."
+    order_index: 201
+    prerequisites: []
+
+  - id: por-prag-implicatura-grice
+    name: "Implicatura e máximas"
+    description: "Inferir conteúdos não literais pelo princípio de cooperação."
+    order_index: 203
+    prerequisites: [por-prag-ato-fala]
+
+  - id: por-prag-relevancia
+    name: "Teoria da relevância"
+    description: "Explicar interpretação como busca de efeitos com esforço mínimo."
+    order_index: 301
+    prerequisites: [por-prag-implicatura-grice]
+
+  - id: por-prag-pressuposicao
+    name: "Pressuposição pragmática"
+    description: "Identificar gatilhos, projeção e pressuposições existenciais."
+    order_index: 302
+    prerequisites: [por-prag-relevancia]
+
+  - id: por-prag-deixis
+    name: "Dêixis"
+    description: "Localizar pessoas, lugares e tempos na situação de fala."
+    order_index: 303
+    prerequisites: [por-prag-pressuposicao]
+
+  - id: por-prag-politidez
+    name: "Polidez linguística"
+    description: "Analisar face e estratégias de mitigação."
+    order_index: 304
+    prerequisites: [por-prag-deixis]
+
+  - id: por-prag-analise-discurso
+    name: "Análise do discurso"
+    description: "Situar o discurso em condições históricas e sociais."
+    order_index: 305
+    prerequisites: [por-prag-politidez]
+
+  - id: por-prag-analise-critica-discurso
+    name: "Análise crítica do discurso"
+    description: "Relacionar linguagem, poder e ideologia."
+    order_index: 306
+    prerequisites: [por-prag-analise-discurso]
+
+  - id: por-prag-conversacao-turnos
+    name: "Turnos e sequências"
+    description: "Descrever sobreposições, sequências e marcadores."
+    order_index: 307
+    prerequisites: [por-prag-analise-critica-discurso]
+
+  - id: por-prag-argumentacao
+    name: "Argumentação"
+    description: "Estruturar premissas, conclusões e falácias."
+    order_index: 308
+    prerequisites: [por-prag-conversacao-turnos]
+
+  - id: por-prag-multimodalidade
+    name: "Multimodalidade"
+    description: "Combinar recursos semióticos na produção de sentido."
+    order_index: 309
+    prerequisites: [por-prag-argumentacao]
+
+  - id: por-prag-discurso-digital
+    name: "Discurso digital"
+    description: "Analisar gêneros digitais, hipertexto e participação."
+    order_index: 310
+    prerequisites: [por-prag-multimodalidade]
+
+  - id: por-prag-interface-gramatica
+    name: "Interface pragmática-gramática"
+    description: "Estudar marcadores discursivos e subjetividade."
+    order_index: 311
+    prerequisites: [por-prag-discurso-digital]
+
+  - id: por-prag-corpus-pragmatica
+    name: "Pragmática baseada em corpus"
+    description: "Anotar e medir funções comunicativas em dados reais."
+    order_index: 312
+    prerequisites: [por-prag-interface-gramatica]
+
+  - id: por-prag-pragmatica-experimental
+    name: "Pragmática experimental"
+    description: "Medir compreensão e inferência em tarefas controladas."
+    order_index: 313
+    prerequisites: [por-prag-corpus-pragmatica]

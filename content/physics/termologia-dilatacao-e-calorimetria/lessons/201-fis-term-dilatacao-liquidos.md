@@ -1,0 +1,25 @@
+---
+skill: fis-term-dilatacao-liquidos
+title: "Dilatação de líquidos"
+---
+
+Temperatura mede a agitação térmica; dilatação e trocas de calor explicam desde trilhos até o equilíbrio térmico em um copo de água misturada.
+
+**Neste tópico:** Distinguir dilatação aparente e real de líquidos em recipientes. Este tópico pertence ao tema **Termologia, dilatação e calorimetria** e está no nível **intermediário**.
+
+### Conceitos essenciais
+
+- **Dilatação aparente** — dilatação do líquido menos a do recipiente: $\gamma_{ap} = \gamma_L - \gamma_R$.
+- **Dilatação real do líquido** — considera o recipiente dilatado: $\Delta V_{real} = \Delta V_{ap} + \Delta V_{recipiente}$.
+- **Coeficiente de dilatação de líquidos** — em geral maior que o dos sólidos, da ordem de $10^{-3}$ °C⁻¹ para líquidos.
+- **Transbordamento** — ocorre quando a dilatação do líquido supera a do recipiente.
+
+### Fórmulas e propriedades
+
+- $\gamma_{ap} = \gamma_L - \gamma_R$.
+
+### Exemplo
+
+**Pergunta:** Ao aquecer um frasco cheio de líquido, ele pode transbordar porque o líquido dilata mais que o vidro.
+
+**Resolução:** O líquido tem coeficiente de dilatação maior que o do recipiente; o excesso aparece como dilatação aparente e transborda.

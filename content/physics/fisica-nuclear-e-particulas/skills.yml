@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: fisica-nuclear-e-particulas
+order_index: 33
+title: "Física nuclear e de partículas"
+description: "Trilha universitária de física nuclear e de partículas: propriedades do núcleo, radioatividade, modelos nucleares, reações, fissão e fusão, seções de choque, quarks e hádrons, Modelo Padrão, interações fundamentais, simetrias, detectores, aceleradores, neutrinos, Higgs e física além do Modelo Padrão."
+
+resources:
+  - title: "Wikipédia — Física nuclear"
+    url: "https://pt.wikipedia.org/wiki/F%C3%ADsica_nuclear"
+    kind: article
+  - title: "Wikipédia — Física de partículas"
+    url: "https://pt.wikipedia.org/wiki/F%C3%ADsica_de_part%C3%ADculas"
+    kind: article
+
+skills:
+  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo
+    name: "Propriedades do núcleo"
+    description: "Relacionar número atômico, número de massa, isótopos e energia de ligação."
+    order_index: 201
+    prerequisites: []
+
+  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo
+    name: "Decaimento radioativo"
+    description: "Aplicar as leis de decaimento alfa, beta e a meia-vida."
+    order_index: 202
+    prerequisites: [fis-fisica-nuclear-e-particulas-propriedades-do-nucleo]
+
+  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares
+    name: "Modelos nucleares"
+    description: "Comparar o modelo da gota líquida e o modelo de camadas."
+    order_index: 301
+    prerequisites: [fis-fisica-nuclear-e-particulas-decaimento-radioativo]
+
+  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares
+    name: "Reações nucleares"
+    description: "Aplicar conservações e calcular o valor Q de uma reação."
+    order_index: 302
+    prerequisites: [fis-fisica-nuclear-e-particulas-modelos-nucleares]
+
+  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear
+    name: "Fissão e fusão nuclear"
+    description: "Interpretar fissão, fusão, reação em cadeia e massa crítica."
+    order_index: 303
+    prerequisites: [fis-fisica-nuclear-e-particulas-reacoes-nucleares]
+
+  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear
+    name: "Seção de choque e espalhamento nuclear"
+    description: "Interpretar seção de choque, livre caminho médio e espalhamento Rutherford."
+    order_index: 304
+    prerequisites: [fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear]
+
+  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons
+    name: "Quarks e hádrons"
+    description: "Classificar quarks, hádrons, bárions e mésons."
+    order_index: 305
+    prerequisites: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
+
+  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas
+    name: "Modelo Padrão das partículas"
+    description: "Organizar quarks, léptons e o conteúdo do Modelo Padrão."
+    order_index: 306
+    prerequisites: [fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons]
+
+  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais
+    name: "Interações fundamentais"
+    description: "Distinguir alcance e papel das interações forte, eletrofraca e gravitacional."
+    order_index: 307
+    prerequisites: [fis-fisica-nuclear-e-particulas-modelo-padrao-particulas]
+
+  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos
+    name: "Simetrias e números quânticos"
+    description: "Usar números bariônico e leptônico e carga de cor."
+    order_index: 308
+    prerequisites: [fis-fisica-nuclear-e-particulas-interacoes-fundamentais]
+
+  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas
+    name: "Detecção de partículas"
+    description: "Distinguir detectores de traços, calorímetros e câmaras."
+    order_index: 309
+    prerequisites: [fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos]
+
+  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes
+    name: "Aceleradores e colisões"
+    description: "Interpretar aceleradores, colisores e energia de centro de massa."
+    order_index: 310
+    prerequisites: [fis-fisica-nuclear-e-particulas-deteccao-de-particulas]
+
+  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos
+    name: "Oscilação de neutrinos"
+    description: "Explicar mistura e oscilação de sabor de neutrinos."
+    order_index: 311
+    prerequisites: [fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes]
+
+  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa
+    name: "Quebra de simetria e massa"
+    description: "Explicar o mecanismo de Higgs e a quebra espontânea de simetria."
+    order_index: 312
+    prerequisites: [fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos]
+
+  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao
+    name: "Física além do Modelo Padrão"
+    description: "Discutir matéria escura, supersimetria e grande unificação."
+    order_index: 313
+    prerequisites: [fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa]

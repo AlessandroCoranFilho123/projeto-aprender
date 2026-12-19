@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: cinematica-vetorial-e-lancamentos
+order_index: 11
+title: "Cinemática vetorial e lançamentos"
+description: "Trilha completa de cinemática vetorial e lançamentos, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Cinemática"
+    url: "https://pt.wikipedia.org/wiki/Cinem%C3%A1tica"
+    kind: article
+  - title: "Wikipédia — Movimento de projétil"
+    url: "https://pt.wikipedia.org/wiki/Movimento_de_proj%C3%A9til"
+    kind: article
+  - title: "Wikipédia — Velocidade relativa"
+    url: "https://pt.wikipedia.org/wiki/Velocidade_relativa"
+    kind: article
+
+skills:
+  - id: fis-cin-vetorial-posicao
+    name: "Posição, deslocamento e velocidade vetoriais"
+    description: "Distinguir vetor posição, deslocamento vetorial e velocidade vetorial média em trajetórias retas e curvas."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-cin-vetorial-aceleracao
+    name: "Aceleração vetorial e componentes"
+    description: "Decompor a aceleração em tangencial e centrípeta e calcular seu módulo em trajetórias curvas."
+    order_index: 102
+    prerequisites: [fis-cin-vetorial-posicao]
+
+  - id: fis-cin-mru-vetorial
+    name: "MRU vetorial e equação horária"
+    description: "Aplicar a equação vetorial do movimento uniforme e reconhecer velocidade constante."
+    order_index: 103
+    prerequisites: [fis-cin-vetorial-aceleracao]
+
+  - id: fis-cin-muv-vetorial
+    name: "MUV vetorial e equações do movimento"
+    description: "Usar as equações da velocidade, do espaço e de Torricelli em movimentos acelerados."
+    order_index: 104
+    prerequisites: [fis-cin-mru-vetorial]
+
+  - id: fis-cin-queda-livre
+    name: "Queda livre e lançamento vertical"
+    description: "Analisar corpos em queda livre e lançados verticalmente com aceleração g."
+    order_index: 105
+    prerequisites: [fis-cin-muv-vetorial]
+
+  - id: fis-cin-lancamento-horizontal
+    name: "Lançamento horizontal"
+    description: "Separar o movimento horizontal uniforme da queda vertical e calcular tempo de queda e alcance."
+    order_index: 106
+    prerequisites: [fis-cin-queda-livre]
+
+  - id: fis-cin-lancamento-obliquo
+    name: "Lançamento oblíquo"
+    description: "Decompor a velocidade inicial e calcular tempo de voo e alcance de um projétil."
+    order_index: 201
+    prerequisites: [fis-cin-lancamento-horizontal]
+
+  - id: fis-cin-movimento-relativo
+    name: "Movimento relativo e referenciais"
+    description: "Compor velocidades medidas em referenciais diferentes e reconhecer referenciais inerciais."
+    order_index: 202
+    prerequisites: [fis-cin-lancamento-obliquo]
+
+  - id: fis-cin-mcu-vetorial
+    name: "MCU vetorial"
+    description: "Relacionar velocidade linear, angular, período e aceleração centrípeta no movimento circular uniforme."
+    order_index: 203
+    prerequisites: [fis-cin-movimento-relativo]
+
+  - id: fis-cin-graficos-movimento
+    name: "Gráficos do movimento"
+    description: "Interpretar gráficos s × t, v × t e a × t usando inclinação e área."
+    order_index: 204
+    prerequisites: [fis-cin-mcu-vetorial]
+
+  - id: fis-cin-equacao-trajetoria
+    name: "Equação da trajetória"
+    description: "Obter a equação da trajetória eliminando o tempo e reconhecer sua forma parabólica."
+    order_index: 205
+    prerequisites: [fis-cin-graficos-movimento]
+
+  - id: fis-cin-altura-maxima
+    name: "Altura máxima e tempo de subida"
+    description: "Calcular a altura máxima e o tempo de subida de um lançamento oblíquo."
+    order_index: 206
+    prerequisites: [fis-cin-equacao-trajetoria]
+
+  - id: fis-cin-alcance
+    name: "Alcance horizontal"
+    description: "Aplicar a fórmula do alcance e comparar ângulos complementares."
+    order_index: 207
+    prerequisites: [fis-cin-altura-maxima]
+
+  - id: fis-cin-aplicacoes-esporte
+    name: "Aplicações em esportes"
+    description: "Relacionar lançamentos a esportes e reconhecer efeitos como o Magnus."
+    order_index: 208
+    prerequisites: [fis-cin-alcance]

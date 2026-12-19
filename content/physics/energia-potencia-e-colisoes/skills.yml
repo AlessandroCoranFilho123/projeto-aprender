@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: energia-potencia-e-colisoes
+order_index: 13
+title: "Energia, potência e colisões"
+description: "Trilha completa de energia, potência e colisões, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia - Energia mecânica"
+    url: "https://pt.wikipedia.org/wiki/Energia_mec%C3%A2nica"
+    kind: article
+  - title: "Wikipédia - Colisão"
+    url: "https://pt.wikipedia.org/wiki/Colis%C3%A3o"
+    kind: article
+  - title: "Wikipédia - Momento linear"
+    url: "https://pt.wikipedia.org/wiki/Momento_linear"
+    kind: article
+
+skills:
+  - id: fis-en-trabalho
+    name: "Trabalho de uma força"
+    description: "Calcular trabalho motor, resistente e nulo a partir de força, deslocamento e ângulo."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-en-energia-cinetica
+    name: "Energia cinética e teorema trabalho-energia"
+    description: "Calcular energia cinética e aplicar o teorema trabalho-energia."
+    order_index: 102
+    prerequisites: [fis-en-trabalho]
+
+  - id: fis-en-energia-potencial
+    name: "Energias potenciais"
+    description: "Calcular energia potencial gravitacional e elástica e compor a energia mecânica."
+    order_index: 103
+    prerequisites: [fis-en-energia-cinetica]
+
+  - id: fis-en-conservacao
+    name: "Conservação da energia mecânica"
+    description: "Aplicar a conservação da energia em sistemas sem dissipação."
+    order_index: 104
+    prerequisites: [fis-en-energia-potencial]
+
+  - id: fis-en-potencia
+    name: "Potência e rendimento"
+    description: "Calcular potência média e instantânea, rendimento e consumo em kWh."
+    order_index: 105
+    prerequisites: [fis-en-conservacao]
+
+  - id: fis-en-impulso
+    name: "Impulso e quantidade de movimento"
+    description: "Calcular impulso, quantidade de movimento e aplicar o teorema impulso-momento."
+    order_index: 106
+    prerequisites: [fis-en-potencia]
+
+  - id: fis-en-dissipacao
+    name: "Forças dissipativas e energia térmica"
+    description: "Analisar a perda de energia mecânica por atrito e resistência do ar."
+    order_index: 201
+    prerequisites: [fis-en-impulso]
+
+  - id: fis-en-colisoes-conceitos
+    name: "Tipos de colisões"
+    description: "Classificar colisões em elásticas, inelásticas e perfeitamente inelásticas."
+    order_index: 202
+    prerequisites: [fis-en-dissipacao]
+
+  - id: fis-en-conservacao-momento
+    name: "Conservação da quantidade de movimento"
+    description: "Aplicar conservação do momento em colisões, recuos e explosões."
+    order_index: 203
+    prerequisites: [fis-en-colisoes-conceitos]
+
+  - id: fis-en-coeficiente-restituicao
+    name: "Coeficiente de restituição"
+    description: "Relacionar o coeficiente de restituição ao tipo de colisão."
+    order_index: 204
+    prerequisites: [fis-en-conservacao-momento]
+
+  - id: fis-en-trabalho-variavel
+    name: "Trabalho de força variável"
+    description: "Calcular trabalho pela área do gráfico F · d, incluindo a força elástica."
+    order_index: 205
+    prerequisites: [fis-en-coeficiente-restituicao]
+
+  - id: fis-en-maquinas-simples
+    name: "Máquinas simples"
+    description: "Analisar alavancas e planos inclinados e o conceito de vantagem mecânica."
+    order_index: 206
+    prerequisites: [fis-en-trabalho-variavel]
+
+  - id: fis-en-centro-massa
+    name: "Centro de massa"
+    description: "Calcular o centro de massa e relacioná-lo ao movimento do sistema."
+    order_index: 207
+    prerequisites: [fis-en-maquinas-simples]
+
+  - id: fis-en-aplicacoes-colisoes
+    name: "Aplicações: pêndulo balístico e segurança"
+    description: "Aplicar momento e energia a pêndulos balísticos, airbags e cintos."
+    order_index: 208
+    prerequisites: [fis-en-centro-massa]

@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: astronomia-e-ceu
+order_index: 22
+title: "Astronomia e fenômenos do céu"
+description: "Trilha completa de astronomia e fenômenos do céu, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Astronomia"
+    url: "https://pt.wikipedia.org/wiki/Astronomia"
+    kind: article
+  - title: "Wikipédia — Esfera celeste"
+    url: "https://pt.wikipedia.org/wiki/Esfera_celeste"
+    kind: article
+  - title: "Wikipédia — Sistema Solar"
+    url: "https://pt.wikipedia.org/wiki/Sistema_Solar"
+    kind: article
+
+skills:
+  - id: fis-ast-esfera-celeste
+    name: "Esfera celeste e coordenadas"
+    description: "Localizar astros usando horizonte, zênite e coordenadas celestes."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-ast-movimento-aparente-sol
+    name: "Movimento aparente do Sol"
+    description: "Explicar nascer e pôr do Sol, meio-dia solar e variações anuais."
+    order_index: 102
+    prerequisites: [fis-ast-esfera-celeste]
+
+  - id: fis-ast-estacoes
+    name: "Estações do ano"
+    description: "Relacionar inclinação do eixo, solstícios e equinócios às estações."
+    order_index: 103
+    prerequisites: [fis-ast-movimento-aparente-sol]
+
+  - id: fis-ast-lua-fases
+    name: "Lua: fases e eclipses"
+    description: "Distinguir fases de eclipses e prever alinhamentos."
+    order_index: 104
+    prerequisites: [fis-ast-estacoes]
+
+  - id: fis-ast-sistema-solar
+    name: "Sistema solar e escalas"
+    description: "Reconhecer componentes do sistema solar e usar a unidade astronômica."
+    order_index: 105
+    prerequisites: [fis-ast-lua-fases]
+
+  - id: fis-ast-estrelas-brilho
+    name: "Brilho e magnitude das estrelas"
+    description: "Distinguir magnitude aparente, absoluta e luminosidade."
+    order_index: 106
+    prerequisites: [fis-ast-sistema-solar]
+
+  - id: fis-ast-kepler-aplicado
+    name: "Leis de Kepler aplicadas"
+    description: "Usar T² ∝ a³ e as leis das órbitas elípticas e das áreas."
+    order_index: 201
+    prerequisites: [fis-ast-estrelas-brilho]
+
+  - id: fis-ast-gravitacao-orbital
+    name: "Gravitação e velocidade orbital"
+    description: "Relacionar gravitação, velocidade orbital, escape e órbitas especiais."
+    order_index: 202
+    prerequisites: [fis-ast-kepler-aplicado]
+
+  - id: fis-ast-distancias
+    name: "Distâncias astronômicas"
+    description: "Usar ano-luz, UA e parsec e interpretar o passado da luz."
+    order_index: 203
+    prerequisites: [fis-ast-gravitacao-orbital]
+
+  - id: fis-ast-radiacao-estelar
+    name: "Radiação e corpo negro"
+    description: "Relacionar temperatura, cor e potência emitida por estrelas."
+    order_index: 204
+    prerequisites: [fis-ast-distancias]
+
+  - id: fis-ast-expansao-universo
+    name: "Expansão do universo"
+    description: "Aplicar Hubble, desvio para o vermelho e o modelo do Big Bang."
+    order_index: 205
+    prerequisites: [fis-ast-radiacao-estelar]
+
+  - id: fis-ast-observacao
+    name: "Observação do céu e telescópios"
+    description: "Comparar refratores e refletores e avaliar aumento e resolução."
+    order_index: 206
+    prerequisites: [fis-ast-expansao-universo]
+
+  - id: fis-ast-mares-navegacao
+    name: "Marés e navegação"
+    description: "Explicar marés pela gravitação da Lua e do Sol e a orientação por estrelas."
+    order_index: 207
+    prerequisites: [fis-ast-observacao]
+
+  - id: fis-ast-calendario-gps
+    name: "Calendário, GPS e tempo"
+    description: "Relacionar ano solar, ano bissexto, relógios atômicos e relatividade."
+    order_index: 208
+    prerequisites: [fis-ast-mares-navegacao]

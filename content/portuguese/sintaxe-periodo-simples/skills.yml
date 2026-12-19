@@ -1,0 +1,99 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: sintaxe-periodo-simples
+order_index: 14
+title: "Sintaxe do período simples"
+description: "Trilha completa dos termos da oração e da estrutura do período simples, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Sintaxe"
+    url: "https://pt.wikipedia.org/wiki/Sintaxe"
+    kind: article
+  - title: "Wikipédia — Gramática"
+    url: "https://pt.wikipedia.org/wiki/Gram%C3%A1tica"
+    kind: article
+
+skills:
+  - id: por-ps-frase-oracao-periodo
+    name: "Frase, oração e período"
+    description: "Distinguir frase, oração e período em enunciados."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-ps-sujeito
+    name: "Sujeito"
+    description: "Classificar sujeito simples, composto e oculto."
+    order_index: 102
+    prerequisites: [por-ps-frase-oracao-periodo]
+
+  - id: por-ps-predicado
+    name: "Predicado"
+    description: "Diferenciar predicado verbal, nominal e verbo-nominal."
+    order_index: 103
+    prerequisites: [por-ps-sujeito]
+
+  - id: por-ps-complementos-verbais
+    name: "Complementos verbais"
+    description: "Reconhecer objeto direto e objeto indireto."
+    order_index: 104
+    prerequisites: [por-ps-predicado]
+
+  - id: por-ps-adjunto-adverbial
+    name: "Adjunto adverbial"
+    description: "Identificar circunstâncias expressas por adjuntos adverbiais."
+    order_index: 105
+    prerequisites: [por-ps-complementos-verbais]
+
+  - id: por-ps-verbo-intransitivo
+    name: "Intransitivo, transitivo e de ligação"
+    description: "Classificar verbos quanto à necessidade de complemento."
+    order_index: 106
+    prerequisites: [por-ps-adjunto-adverbial]
+
+  - id: por-ps-predicativo
+    name: "Predicativo"
+    description: "Diferenciar predicativo do sujeito e do objeto."
+    order_index: 201
+    prerequisites: [por-ps-verbo-intransitivo]
+
+  - id: por-ps-aposto
+    name: "Aposto e vocativo"
+    description: "Reconhecer aposto e vocativo e não confundi-los com outros termos."
+    order_index: 202
+    prerequisites: [por-ps-predicativo]
+
+  - id: por-ps-agente-passiva
+    name: "Agente da passiva"
+    description: "Identificar o agente da passiva e converter vozes."
+    order_index: 203
+    prerequisites: [por-ps-aposto]
+
+  - id: por-ps-complemento-nominal
+    name: "Complemento nominal"
+    description: "Distinguir complemento nominal de objeto indireto."
+    order_index: 204
+    prerequisites: [por-ps-agente-passiva]
+
+  - id: por-ps-adjunto-adnominal
+    name: "Adjunto adnominal"
+    description: "Delimitar o adjunto adnominal dentro do grupo nominal."
+    order_index: 205
+    prerequisites: [por-ps-complemento-nominal]
+
+  - id: por-ps-oracao-sem-sujeito
+    name: "Oração sem sujeito"
+    description: "Reconhecer orações sem sujeito com verbos impessoais."
+    order_index: 206
+    prerequisites: [por-ps-adjunto-adnominal]
+
+  - id: por-ps-ordem-termos
+    name: "Ordem dos termos"
+    description: "Reconhecer ordem direta, inversa e efeitos do deslocamento."
+    order_index: 207
+    prerequisites: [por-ps-oracao-sem-sujeito]
+
+  - id: por-ps-objeto-preposicionado
+    name: "Objeto preposicionado e pleonástico"
+    description: "Reconhecer objeto direto preposicionado e objeto pleonástico."
+    order_index: 208
+    prerequisites: [por-ps-ordem-termos]

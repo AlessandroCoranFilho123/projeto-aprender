@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: fonologia-avancada
+order_index: 23
+title: "Fonologia avançada — fonemas, traços, sílaba e modelos teóricos"
+description: "Trilha universitária de fonologia: do fonema e dos traços distintivos à fonologia gerativa, autossegmental, teoria da otimalidade, prosódia e fonologia experimental."
+
+resources:
+  - title: "Wikipédia — Fonologia"
+    url: "https://pt.wikipedia.org/wiki/Fonologia"
+    kind: article
+  - title: "Wikipédia — Fonema"
+    url: "https://pt.wikipedia.org/wiki/Fonema"
+    kind: article
+
+skills:
+  - id: por-fono-fonema-alofone
+    name: "Fonema e alofone"
+    description: "Distinguir unidades abstratas de suas realizações fonéticas."
+    order_index: 201
+    prerequisites: []
+
+  - id: por-fono-tracos-distintivos
+    name: "Traços distintivos"
+    description: "Descrever fonemas por traços e classes naturais."
+    order_index: 203
+    prerequisites: [por-fono-fonema-alofone]
+
+  - id: por-fono-fonologia-gerativa
+    name: "Fonologia gerativa"
+    description: "Relacionar representação subjacente, regras e forma de superfície."
+    order_index: 301
+    prerequisites: [por-fono-tracos-distintivos]
+
+  - id: por-fono-fonologia-autossegmental
+    name: "Fonologia autossegmental"
+    description: "Analisar traços como camadas associadas a unidades de tempo."
+    order_index: 302
+    prerequisites: [por-fono-fonologia-gerativa]
+
+  - id: por-fono-silaba-mora
+    name: "Sílaba e mora"
+    description: "Estruturar a sílaba e medir peso prosódico."
+    order_index: 303
+    prerequisites: [por-fono-fonologia-autossegmental]
+
+  - id: por-fono-teoria-otimalidade
+    name: "Teoria da otimalidade"
+    description: "Explicar restrições violáveis e hierarquias."
+    order_index: 304
+    prerequisites: [por-fono-silaba-mora]
+
+  - id: por-fono-processos-fonologicos
+    name: "Processos fonológicos"
+    description: "Identificar assimilação, elisão e epêntese."
+    order_index: 305
+    prerequisites: [por-fono-teoria-otimalidade]
+
+  - id: por-fono-acento-tonicidade
+    name: "Acento e tonicidade"
+    description: "Diferenciar acento lexical, pé métrico e proeminência."
+    order_index: 306
+    prerequisites: [por-fono-processos-fonologicos]
+
+  - id: por-fono-tonologia
+    name: "Tonologia"
+    description: "Descrever tons e línguas tonais."
+    order_index: 307
+    prerequisites: [por-fono-acento-tonicidade]
+
+  - id: por-fono-harmonia-vocalica
+    name: "Harmonia vocálica"
+    description: "Analisar assimilação vocálica à distância."
+    order_index: 308
+    prerequisites: [por-fono-tonologia]
+
+  - id: por-fono-prosodia-entonacao
+    name: "Prosódia e entoação"
+    description: "Relacionar melodia, frase fonológica e grupo tonal."
+    order_index: 309
+    prerequisites: [por-fono-harmonia-vocalica]
+
+  - id: por-fono-fonologia-lexical
+    name: "Fonologia lexical"
+    description: "Explicar ciclos e regras lexicais e pós-lexicais."
+    order_index: 310
+    prerequisites: [por-fono-prosodia-entonacao]
+
+  - id: por-fono-geometria-tracos
+    name: "Geometria de traços"
+    description: "Entender a organização hierárquica dos traços."
+    order_index: 311
+    prerequisites: [por-fono-fonologia-lexical]
+
+  - id: por-fono-fonologia-portuguesa
+    name: "Aspectos da fonologia do português"
+    description: "Aplicar modelos a fenômenos do português."
+    order_index: 312
+    prerequisites: [por-fono-geometria-tracos]
+
+  - id: por-fono-fonologia-experimental
+    name: "Fonologia experimental"
+    description: "Testar hipóteses fonológicas com dados acústicos e perceptuais."
+    order_index: 313
+    prerequisites: [por-fono-fonologia-portuguesa]

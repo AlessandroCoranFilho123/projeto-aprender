@@ -1,0 +1,99 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: concordancia-e-regencia
+order_index: 13
+title: "Concordância e regência"
+description: "Trilha completa de concordância nominal e verbal e de regência nominal e verbal, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Concordância (gramática)"
+    url: "https://pt.wikipedia.org/wiki/Concord%C3%A2ncia_(gram%C3%A1tica)"
+    kind: article
+  - title: "Wikipédia — Crase"
+    url: "https://pt.wikipedia.org/wiki/Crase"
+    kind: article
+
+skills:
+  - id: por-conc-nominal
+    name: "Concordância nominal"
+    description: "Ajustar adjetivos, artigos e numerais ao substantivo em gênero e número."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-conc-verbal-sujeito
+    name: "Concordância verbal"
+    description: "Ajustar o verbo ao sujeito em pessoa e número."
+    order_index: 102
+    prerequisites: [por-conc-nominal]
+
+  - id: por-reg-verbal
+    name: "Regência verbal"
+    description: "Reconhecer a preposição exigida por cada verbo no contexto."
+    order_index: 103
+    prerequisites: [por-conc-verbal-sujeito]
+
+  - id: por-reg-nominal
+    name: "Regência nominal"
+    description: "Identificar a preposição que acompanha nomes e adjetivos."
+    order_index: 104
+    prerequisites: [por-reg-verbal]
+
+  - id: por-crase
+    name: "Crase"
+    description: "Aplicar o teste da crase antes de palavras femininas."
+    order_index: 105
+    prerequisites: [por-reg-nominal]
+
+  - id: por-conc-casos-especiais
+    name: "Casos especiais de concordância"
+    description: "Diferenciar haver, fazer e existir em relação ao sujeito."
+    order_index: 201
+    prerequisites: [por-crase]
+
+  - id: por-conc-expressoes-partitivas
+    name: "Expressões partitivas"
+    description: "Resolver concordância com expressões como a maioria de."
+    order_index: 202
+    prerequisites: [por-conc-casos-especiais]
+
+  - id: por-conc-pronome-se
+    name: "Usos do pronome se"
+    description: "Distinguir se reflexivo, apassivador e índice de indeterminação."
+    order_index: 203
+    prerequisites: [por-conc-expressoes-partitivas]
+
+  - id: por-reg-preposicoes
+    name: "Preposições e mudança de sentido"
+    description: "Perceber como a preposição altera o sentido do complemento."
+    order_index: 204
+    prerequisites: [por-conc-pronome-se]
+
+  - id: por-reg-verbos-sentido
+    name: "Verbos de regência variável"
+    description: "Aplicar a regência de aspirar, visar e assistir conforme o sentido."
+    order_index: 205
+    prerequisites: [por-reg-preposicoes]
+
+  - id: por-reg-relativos
+    name: "Regência dos relativos"
+    description: "Escolher preposição e pronome relativo em orações adjetivas."
+    order_index: 206
+    prerequisites: [por-reg-verbos-sentido]
+
+  - id: por-reg-crase-casos
+    name: "Casos especiais de crase"
+    description: "Decidir quando a crase é obrigatória, facultativa ou proibida."
+    order_index: 207
+    prerequisites: [por-reg-relativos]
+
+  - id: por-conc-silepse
+    name: "Silepse"
+    description: "Reconhecer concordâncias por ideia em vez de por forma."
+    order_index: 208
+    prerequisites: [por-reg-crase-casos]
+
+  - id: por-conc-participio
+    name: "Concordância do particípio"
+    description: "Aplicar regras do particípio com os auxiliares ter, haver e ser."
+    order_index: 209
+    prerequisites: [por-conc-silepse]

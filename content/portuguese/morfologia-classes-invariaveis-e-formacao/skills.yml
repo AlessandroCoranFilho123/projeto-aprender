@@ -1,0 +1,99 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: morfologia-classes-invariaveis-e-formacao
+order_index: 11
+title: "Morfologia — classes invariáveis e formação de palavras"
+description: "Trilha completa das classes invariáveis e dos processos de formação de palavras, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Advérbio"
+    url: "https://pt.wikipedia.org/wiki/Adv%C3%A9rbio"
+    kind: article
+  - title: "Wikipédia — Preposição"
+    url: "https://pt.wikipedia.org/wiki/Preposi%C3%A7%C3%A3o"
+    kind: article
+
+skills:
+  - id: por-morf-adv
+    name: "Advérbio"
+    description: "Reconhecer advérbios e locuções adverbiais por seus valores de circunstância."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-morf-preposicao
+    name: "Preposição"
+    description: "Identificar preposições essenciais, acidentais e locuções prepositivas."
+    order_index: 102
+    prerequisites: [por-morf-adv]
+
+  - id: por-morf-conjuncao
+    name: "Conjunção"
+    description: "Diferenciar conjunções coordenativas e subordinativas e suas locuções."
+    order_index: 103
+    prerequisites: [por-morf-preposicao]
+
+  - id: por-morf-interjeicao
+    name: "Interjeição"
+    description: "Interpretar interjeições, locuções interjetivas e onomatopeias."
+    order_index: 104
+    prerequisites: [por-morf-conjuncao]
+
+  - id: por-morf-radical-afixos
+    name: "Radical, prefixo e sufixo"
+    description: "Separar os elementos mórficos que compõem palavras derivadas."
+    order_index: 105
+    prerequisites: [por-morf-interjeicao]
+
+  - id: por-morf-derivacao-prefixal-sufixal
+    name: "Derivação prefixal e sufixal"
+    description: "Reconhecer a criação de palavras por acréscimo de prefixos ou sufixos."
+    order_index: 201
+    prerequisites: [por-morf-radical-afixos]
+
+  - id: por-morf-derivacao-regressiva
+    name: "Derivação regressiva"
+    description: "Identificar palavras formadas por redução do radical de outras."
+    order_index: 202
+    prerequisites: [por-morf-derivacao-prefixal-sufixal]
+
+  - id: por-morf-parassintese
+    name: "Parassíntese"
+    description: "Distinguir derivação simultânea de prefixo e sufixo da soma simples deles."
+    order_index: 203
+    prerequisites: [por-morf-derivacao-regressiva]
+
+  - id: por-morf-composicao
+    name: "Composição por justaposição e aglutinação"
+    description: "Diferenciar os dois modos de composição de palavras."
+    order_index: 204
+    prerequisites: [por-morf-parassintese]
+
+  - id: por-morf-hibridismo
+    name: "Hibridismo, onomatopeia e sigla"
+    description: "Reconhecer formações especiais como hibridismos, onomatopeias e siglas."
+    order_index: 205
+    prerequisites: [por-morf-composicao]
+
+  - id: por-morf-afixos-valores
+    name: "Valores dos afixos"
+    description: "Interpretar o valor de sufixos nominais, verbais e prefixos de negação."
+    order_index: 206
+    prerequisites: [por-morf-hibridismo]
+
+  - id: por-morf-familia-palavras
+    name: "Família de palavras"
+    description: "Agrupar palavras cognatas em torno de uma palavra primitiva."
+    order_index: 207
+    prerequisites: [por-morf-afixos-valores]
+
+  - id: por-morf-abreviacao-sigla
+    name: "Abreviação e siglas"
+    description: "Diferenciar redução, sigla e acrônimo na formação de palavras."
+    order_index: 208
+    prerequisites: [por-morf-familia-palavras]
+
+  - id: por-morf-neologismo
+    name: "Neologismo"
+    description: "Reconhecer neologismos, empréstimos linguísticos e gírias."
+    order_index: 209
+    prerequisites: [por-morf-abreviacao-sigla]

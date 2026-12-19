@@ -1,0 +1,108 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: fisico-quimica-termodinamica
+order_index: 26
+title: "Físico-química I — termodinâmica química e equilíbrio"
+description: "Trilha completa de termodinâmica química: gases, primeira e segunda leis, energia de Gibbs, potenciais químicos, equilíbrio de fases e termodinâmica estatística."
+
+resources:
+  - title: "Wikipédia — Termodinâmica química"
+    url: "https://pt.wikipedia.org/wiki/Termodin%C3%A2mica_qu%C3%ADmica"
+    kind: article
+
+skills:
+  - id: qui-fisico-quimica-termodinamica-gases
+    name: "Gases e equações de estado"
+    description: "Aplicar o modelo ideal e correções de gás real."
+    order_index: 201
+    prerequisites: []
+
+  - id: qui-fisico-quimica-termodinamica-primeira-lei
+    name: "Primeira lei e entalpia"
+    description: "Distinguir energia interna, calor, trabalho e entalpia."
+    order_index: 211
+    prerequisites: [qui-fisico-quimica-termodinamica-gases]
+
+  - id: qui-fisico-quimica-termodinamica-hess
+    name: "Termoquímica e lei de Hess"
+    description: "Combinar entalpias de etapas e de formação."
+    order_index: 301
+    prerequisites: [qui-fisico-quimica-termodinamica-primeira-lei]
+
+  - id: qui-fisico-quimica-termodinamica-segunda-lei
+    name: "Segunda lei e entropia"
+    description: "Avaliar a espontaneidade pela entropia do universo."
+    order_index: 311
+    prerequisites: [qui-fisico-quimica-termodinamica-hess]
+
+  - id: qui-fisico-quimica-termodinamica-gibbs
+    name: "Energia de Gibbs e espontaneidade"
+    description: "Usar ΔG para prever espontaneidade e equilíbrio."
+    order_index: 321
+    prerequisites: [qui-fisico-quimica-termodinamica-segunda-lei]
+
+  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos
+    name: "Potenciais químicos"
+    description: "Relacionar potencial químico a equilíbrio e atividade."
+    order_index: 331
+    prerequisites: [qui-fisico-quimica-termodinamica-gibbs]
+
+  - id: qui-fisico-quimica-termodinamica-equilibrio-fases
+    name: "Equilíbrio de fases"
+    description: "Aplicar regra das fases e regra da alavanca."
+    order_index: 341
+    prerequisites: [qui-fisico-quimica-termodinamica-potenciais-quimicos]
+
+  - id: qui-fisico-quimica-termodinamica-solucoes
+    name: "Soluções e propriedades parciais molares"
+    description: "Descrever misturas ideais, leis de Raoult e Henry e propriedades coligativas."
+    order_index: 351
+    prerequisites: [qui-fisico-quimica-termodinamica-equilibrio-fases]
+
+  - id: qui-fisico-quimica-termodinamica-atividade
+    name: "Atividade e coeficientes de atividade"
+    description: "Corrigir concentrações para soluções não ideais."
+    order_index: 361
+    prerequisites: [qui-fisico-quimica-termodinamica-solucoes]
+
+  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico
+    name: "Equilíbrio químico termodinâmico"
+    description: "Relacionar quociente de reação, constante termodinâmica e energia de Gibbs."
+    order_index: 371
+    prerequisites: [qui-fisico-quimica-termodinamica-atividade]
+
+  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases
+    name: "Diagramas de fases"
+    description: "Interpretar pontos triplo e crítico e curvas de coexistência."
+    order_index: 381
+    prerequisites: [qui-fisico-quimica-termodinamica-equilibrio-quimico]
+
+  - id: qui-fisico-quimica-termodinamica-transicoes
+    name: "Transições de fase"
+    description: "Classificar transições e aplicar Clausius-Clapeyron."
+    order_index: 391
+    prerequisites: [qui-fisico-quimica-termodinamica-diagramas-de-fases]
+
+  - id: qui-fisico-quimica-termodinamica-estatistica
+    name: "Termodinâmica estatística"
+    description: "Conectar funções de partição a propriedades macroscópicas."
+    order_index: 401
+    prerequisites: [qui-fisico-quimica-termodinamica-transicoes]
+
+  - id: qui-fisico-quimica-termodinamica-superficies
+    name: "Termodinâmica de superfícies"
+    description: "Aplicar energia superficial, adsorção e isotermas."
+    order_index: 411
+    prerequisites: [qui-fisico-quimica-termodinamica-estatistica]
+
+  - id: qui-fisico-quimica-termodinamica-polimeros
+    name: "Termodinâmica de polímeros"
+    description: "Modelar conformações e misturas de macromoléculas."
+    order_index: 421
+    prerequisites: [qui-fisico-quimica-termodinamica-superficies]
+
+  - id: qui-fisico-quimica-termodinamica-maquinas-termicas
+    name: "Máquinas térmicas e trabalho químico"
+    description: "Relacionar ciclos, eficiência e trabalho elétrico máximo."
+    order_index: 431
+    prerequisites: [qui-fisico-quimica-termodinamica-polimeros]

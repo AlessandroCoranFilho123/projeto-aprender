@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: quimica-industrial-e-tecnologica
+order_index: 34
+title: "Química industrial e tecnológica"
+description: "Trilha completa de processos químicos industriais: balanços, reatores, Haber-Bosch, contato, petróleo, petroquímica, polímeros, fármacos, catálise, separação, segurança, risco, controle, economia e alimentos."
+
+resources:
+  - title: "Wikipédia — Engenharia química"
+    url: "https://pt.wikipedia.org/wiki/Engenharia_qu%C3%ADmica"
+    kind: article
+
+skills:
+  - id: qui-quimica-industrial-e-tecnologica-balancos
+    name: "Balanços de massa e energia"
+    description: "Calcular conversão, seletividade e rendimento de processos."
+    order_index: 201
+    prerequisites: []
+
+  - id: qui-quimica-industrial-e-tecnologica-reatores
+    name: "Reatores químicos"
+    description: "Comparar batelada, CSTR e PFR e calcular tempo de residência."
+    order_index: 211
+    prerequisites: [qui-quimica-industrial-e-tecnologica-balancos]
+
+  - id: qui-quimica-industrial-e-tecnologica-haber-bosch
+    name: "Processo Haber-Bosch"
+    description: "Analisar o compromisso cinética-equilíbrio na síntese de amônia."
+    order_index: 301
+    prerequisites: [qui-quimica-industrial-e-tecnologica-reatores]
+
+  - id: qui-quimica-industrial-e-tecnologica-contato
+    name: "Processo de contato"
+    description: "Produzir ácido sulfúrico a partir de SO2."
+    order_index: 311
+    prerequisites: [qui-quimica-industrial-e-tecnologica-haber-bosch]
+
+  - id: qui-quimica-industrial-e-tecnologica-petroleo
+    name: "Petróleo e refino"
+    description: "Distinguir destilação, craqueamento, reforma e hidrotratamento."
+    order_index: 321
+    prerequisites: [qui-quimica-industrial-e-tecnologica-contato]
+
+  - id: qui-quimica-industrial-e-tecnologica-petroquimica
+    name: "Petroquímica"
+    description: "Ligar nafta, eteno e gás de síntese aos derivados."
+    order_index: 331
+    prerequisites: [qui-quimica-industrial-e-tecnologica-petroleo]
+
+  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais
+    name: "Polímeros industriais"
+    description: "Comparar poliolefinas e seus processos de produção."
+    order_index: 341
+    prerequisites: [qui-quimica-industrial-e-tecnologica-petroquimica]
+
+  - id: qui-quimica-industrial-e-tecnologica-farmacos
+    name: "Síntese de fármacos"
+    description: "Aplicar quiralidade, GMP e química medicinal."
+    order_index: 351
+    prerequisites: [qui-quimica-industrial-e-tecnologica-polimeros-industriais]
+
+  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial
+    name: "Catálise industrial"
+    description: "Relacionar catalisador sólido, desativação e regeneração."
+    order_index: 361
+    prerequisites: [qui-quimica-industrial-e-tecnologica-farmacos]
+
+  - id: qui-quimica-industrial-e-tecnologica-separacao
+    name: "Separação e purificação"
+    description: "Escolher destilação, extração, cristalização e adsorção."
+    order_index: 371
+    prerequisites: [qui-quimica-industrial-e-tecnologica-catalise-industrial]
+
+  - id: qui-quimica-industrial-e-tecnologica-seguranca
+    name: "Segurança de processos"
+    description: "Usar matriz de risco, fichas de segurança e camadas de proteção."
+    order_index: 381
+    prerequisites: [qui-quimica-industrial-e-tecnologica-separacao]
+
+  - id: qui-quimica-industrial-e-tecnologica-hazop
+    name: "Análise de risco e HAZOP"
+    description: "Conduzir análises sistemáticas de desvios de processo."
+    order_index: 391
+    prerequisites: [qui-quimica-industrial-e-tecnologica-seguranca]
+
+  - id: qui-quimica-industrial-e-tecnologica-controle
+    name: "Controle de processos"
+    description: "Descrever malhas, PID e variáveis controladas."
+    order_index: 401
+    prerequisites: [qui-quimica-industrial-e-tecnologica-hazop]
+
+  - id: qui-quimica-industrial-e-tecnologica-economia
+    name: "Economia de processos e química verde"
+    description: "Avaliar utilidades, intensificação e métricas de resíduos."
+    order_index: 411
+    prerequisites: [qui-quimica-industrial-e-tecnologica-controle]
+
+  - id: qui-quimica-industrial-e-tecnologica-alimentos
+    name: "Química de alimentos industrial"
+    description: "Controlar atividade de água, aditivos e reações de deterioração."
+    order_index: 421
+    prerequisites: [qui-quimica-industrial-e-tecnologica-economia]
