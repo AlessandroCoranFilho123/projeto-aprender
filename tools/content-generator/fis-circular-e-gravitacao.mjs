@@ -559,7 +559,7 @@ const gen = [];
   for (const [tipo, gid, dif, enun, c1, c2, c3, c4, expl] of dados) {
     const id = `fis-aplicacoes-centripetas-${gid}`;
     if (tipo === 'tf') {
-      gen.push(trueFalse(id, dif, s, enun, c1, expl));
+      gen.push(trueFalse(id, dif, s, enun, c1, c2));
     } else if (tipo === 'num') {
       gen.push(numeric(id, dif, s,
         enun.replace('RQ', acp[1]).replace('RV', acp[0]).replace('RAC', String(acp[2])),
