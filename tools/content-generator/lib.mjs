@@ -39,12 +39,18 @@ const base = (id, difficulty, skill, statement, rest) => ({
   ...rest,
 });
 
-export const numeric = (id, difficulty, skill, statement, value, explanation) =>
-  base(id, difficulty, skill, statement, {
+export const numeric = (id, difficulty, skill, statement, value, explanation) => {
+  if (value !== null && typeof value === 'object') {
+    throw new TypeError(
+      `Questão ${id}: numeric espera um valor escalar; use numericValue para gabaritos tipados (decimal/fraction)`
+    );
+  }
+  return base(id, difficulty, skill, statement, {
     type: 'numeric',
     answer: { type: 'exact_integer', value },
     explanation,
   });
+};
 
 /** numeric com gabarito arbitrário: use integer()/decimal()/fraction(). */
 export const numericValue = (
@@ -179,10 +185,25 @@ export function multipleChoice(id, difficulty, skill, statement, correctText, di
   });
 }
 
-// Atalho: alternativa correta + 3 distrações simples (sem common_error)
+/** Explicação mínima e verificável derivada do enunciado e do gabarito. */
+export function explainChoice(statement, correct) {
+  const s = String(statement).trim();
+  const c = String(correct).trim().replace(/[.;]+$/, '');
+  if (s.endsWith(':')) return `${s} ${c}.`;
+  if (s.endsWith('?')) return `${s} Resposta: ${c}.`;
+  return `${s} A alternativa correta é: ${c}.`;
+}
+
+// Atalho: alternativa correta + 3 distrações simples (sem common_error).
+// Se a explicação não for informada, deriva do enunciado + alternativa correta,
+// em vez de serializar "undefined" no YAML.
 export function mc4(id, difficulty, skill, statement, correct, w1, w2, w3, explanation) {
+  const finalExplanation =
+    explanation == null || String(explanation).trim() === '' || explanation === 'undefined'
+      ? explainChoice(statement, correct)
+      : explanation;
   return multipleChoice(id, difficulty, skill, statement, correct,
-    [[w1, null], [w2, null], [w3, null]], explanation);
+    [[w1, null], [w2, null], [w3, null]], finalExplanation);
 }
 
 /** Converte inteiro para exibição em R$ com vírgula. */
@@ -214,6 +235,13 @@ export const brl = (n) => String(n).replace('.', ',');
 export function toYaml(questions) {
   const chunks = [];
   for (const question of questions) {
+    if (
+      typeof question.explanation !== 'string' ||
+      question.explanation.trim() === '' ||
+      question.explanation === 'undefined'
+    ) {
+      throw new Error(`Questão ${question.id}: explicação ausente ou inválida`);
+    }
     const out = [`  - id: ${question.id}`];
     out.push(`    type: ${question.type}`);
     out.push(`    difficulty: ${question.difficulty}`);
