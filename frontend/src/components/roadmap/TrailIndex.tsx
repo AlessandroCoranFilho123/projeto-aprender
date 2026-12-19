@@ -63,7 +63,10 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
                   <div>
                     <span className="chip n">Disciplina</span>
                     <h2 style={{ margin: '8px 0 4px' }}>
-                      {disciplineIcon(discipline.discipline)} {discipline.label}
+                      <span aria-hidden="true">
+                        {disciplineIcon(discipline.discipline)}
+                      </span>{' '}
+                      {discipline.label}
                     </h2>
                   </div>
                   <span className="chip n">
