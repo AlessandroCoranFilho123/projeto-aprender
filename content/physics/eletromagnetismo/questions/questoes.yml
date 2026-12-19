@@ -1,0 +1,868 @@
+questions:
+  - id: fis-ima-e-campos-magneticos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-ima-e-campos-magneticos]
+    statement: "Fora de um ímã, as linhas do campo magnético saem do polo:"
+    options:
+      - { id: d, text: "centro do ímã" }
+      - { id: a, text: "sul e chegam ao polo norte" }
+      - { id: c, text: "norte e sul ao mesmo tempo" }
+      - { id: b, text: "norte e chegam ao polo sul" }
+    answer: b
+    explanation: "Convenção: fora do ímã as linhas vão do N para o S; dentro, do S para o N, fechando o circuito."
+
+  - id: fis-ima-e-campos-magneticos-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-ima-e-campos-magneticos]
+    statement: "Polos de mesmo nome se repelem e polos de nomes opostos se atraem."
+    answer: true
+    explanation: "N repele N, S repele S, N atrai S: base do comportamento de ímãs."
+
+  - id: fis-ima-e-campos-magneticos-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-ima-e-campos-magneticos]
+    statement: "Ao quebrar um ímã ao meio, obtém-se:"
+    options:
+      - { id: a, text: "dois ímãs completos, cada um com polo norte e polo sul" }
+      - { id: c, text: "um ímã com só polo norte e outro só polo sul" }
+      - { id: d, text: "dois pedaços sem propriedade magnética" }
+      - { id: b, text: "um único polo norte" }
+    answer: a
+    explanation: "Não existe monopolo magnético isolado: cada fragmento reorganiza os domínios e volta a ter N e S."
+
+  - id: fis-ima-e-campos-magneticos-g04
+    type: true_false
+    difficulty: easy
+    skills: [fis-ima-e-campos-magneticos]
+    statement: "O campo magnético de um ímã de barra é mais intenso nas regiões dos polos."
+    answer: true
+    explanation: "As linhas do campo se concentram nas pontas: é onde a atração é mais forte."
+
+  - id: fis-ima-e-campos-magneticos-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-ima-e-campos-magneticos]
+    statement: "A agulha de uma bússola se alinha com:"
+    options:
+      - { id: c, text: "o vento local" }
+      - { id: a, text: "o campo elétrico local" }
+      - { id: d, text: "o campo magnético local (no caso da Terra, com o campo planetário)" }
+      - { id: b, text: "a gravidade local" }
+    answer: d
+    explanation: "A bússola responde ao campo magnético: é assim que os navegadores usam o campo da Terra."
+
+  - id: fis-ima-e-campos-magneticos-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-ima-e-campos-magneticos]
+    statement: "Materiais ferromagnéticos (ferro, níquel, cobalto) são atraídos por ímãs."
+    answer: true
+    explanation: "Nesses materiais os domínios magnéticos se alinham com o campo externo, produzindo atração forte."
+
+  - id: fis-ima-e-campos-magneticos-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-ima-e-campos-magneticos]
+    statement: "A unidade de intensidade de campo magnético no SI é:"
+    options:
+      - { id: c, text: " o henry (H)" }
+      - { id: d, text: "o weber (Wb)" }
+      - { id: a, text: "o tesla (T)" }
+      - { id: b, text: "o newton (N)" }
+    answer: a
+    explanation: "Tesla (T): 1 T = 1 Wb/m². O weber mede o fluxo e o henry mede a indutância."
+
+  - id: fis-ima-e-campos-magneticos-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-ima-e-campos-magneticos]
+    statement: "Os polos magnéticos existem sempre aos pares: não há monopolo magnético isolado."
+    answer: true
+    explanation: "Até hoje não se observou partícula com um só polo magnético; cortar um ímã gera sempre pares N-S."
+
+  - id: fis-ima-e-campos-magneticos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-ima-e-campos-magneticos]
+    statement: "A diferença entre um ímã permanente e o ferro macio é que:"
+    options:
+      - { id: d, text: "o ímã permanente não atrai ferro" }
+      - { id: c, text: "o ferro macio nunca se magnetiza" }
+      - { id: b, text: "não há diferença prática" }
+      - { id: a, text: "o ferro macio se magnetiza facilmente e perde o magnetismo logo; o ímã permanente mantém" }
+    answer: a
+    explanation: "Materiais duros (aço) mantêm a magnetização (ímãs permanentes); macios (ferro doce) perdem-na rápido (eletroímãs)."
+
+  - id: fis-ima-e-campos-magneticos-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ima-e-campos-magneticos]
+    statement: "Um clipe de metal é atraído por um ímã porque:"
+    options:
+      - { id: c, text: "o clipe sempre tem polo sul fixo" }
+      - { id: a, text: "o clipe é aquecido pelo ímã" }
+      - { id: d, text: "o campo do ímã induz no clipe uma magnetização temporária com polos atrativos" }
+      - { id: b, text: "o campo do ímã carrega o clipe eletricamente" }
+    answer: d
+    explanation: "Indução magnética: os domínios do clipe se alinham e ele passa a ter polos opostos aos do ímã na face mais próxima."
+
+  - id: fis-eletromagnetismo-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-eletromagnetismo]
+    statement: "A experiência de Oersted (1820) mostrou que:"
+    options:
+      - { id: c, text: "um ímã produz corrente elétrica" }
+      - { id: a, text: "a gravidade curva os elétrons" }
+      - { id: d, text: "uma corrente elétrica produce um campo magnético ao redor do condutor" }
+      - { id: b, text: "a luz é uma onda magnética" }
+    answer: d
+    explanation: "A bússola perto do fio desviou ao fechar o circuito: corrente gera magnetismo."
+
+  - id: fis-eletromagnetismo-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-eletromagnetismo]
+    statement: "Uma bobina percorrida por corrente se comporta como um ímã (solenoide)."
+    answer: true
+    explanation: "As linhas das espiras se somam no interior, criando polos N e S como num ímã de barra."
+
+  - id: fis-eletromagnetismo-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-eletromagnetismo]
+    statement: "Ao redor de um fio retilíneo percorrido por corrente, as linhas do campo magnético são:"
+    options:
+      - { id: d, text: "círculos concêntricos ao fio" }
+      - { id: a, text: "retas que saem do fio" }
+      - { id: b, text: "paralelas ao fio" }
+      - { id: c, text: "espirais ao longo do fio" }
+    answer: d
+    explanation: "Regra da mão direita: polegar no sentido da corrente, os dedos enrolam no sentido do campo."
+
+  - id: fis-eletromagnetismo-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-eletromagnetismo]
+    statement: "O campo magnético no interior de um solenoide longo é praticamente uniforme."
+    answer: true
+    explanation: "As linhas internas ficam paralelas e equidistantes: campo homogêneo no miolo da bobina."
+
+  - id: fis-eletromagnetismo-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-eletromagnetismo]
+    statement: "Para intensificar o campo de um eletroímã, pode-se:"
+    options:
+      - { id: a, text: "afastar o núcleo de ferro" }
+      - { id: b, text: "aumentar a corrente ou o número de espiras" }
+      - { id: c, text: "diminuir o número de espiras" }
+      - { id: d, text: "reduzir a corrente" }
+    answer: b
+    explanation: "B cresce com i e com o número de espiras por unidade de comprimento; núcleo de ferro amplifica."
+
+  - id: fis-eletromagnetismo-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-eletromagnetismo]
+    statement: "Inserir um núcleo de ferro no interior de uma bobina aumenta o campo magnético."
+    answer: true
+    explanation: "O ferro se magnetiza e soma o seu campo ao da bobina: campos podem ser milhares de vezes maiores."
+
+  - id: fis-eletromagnetismo-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-eletromagnetismo]
+    statement: "Inverter o sentido da corrente num solenoide provoca:"
+    options:
+      - { id: a, text: "a diminuição do campo à metade" }
+      - { id: b, text: "nenhuma mudança" }
+      - { id: c, text: "o fim do campo magnético" }
+      - { id: d, text: "a inversão dos polos magnéticos da bobina" }
+    answer: d
+    explanation: "O sentido do campo segue a corrente (mão direita): corrente ao contrário, polos trocados."
+
+  - id: fis-eletromagnetismo-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-eletromagnetismo]
+    statement: "Guindastes de ferro-velho usam eletroímãs grandes para levantar sucata."
+    answer: true
+    explanation: "Liga-se a corrente para atrair o ferro; desliga-se para soltar: controle simples da carga."
+
+  - id: fis-eletromagnetismo-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo]
+    statement: "Dois fios paralelos com correntes no mesmo sentido:"
+    options:
+      - { id: d, text: "se repelem" }
+      - { id: b, text: "não interagem" }
+      - { id: c, text: "se atraem magneticamente" }
+      - { id: a, text: "queimam um ao outro" }
+    answer: c
+    explanation: "O campo de um fio, no local do outro, dá força direcionada para dentro: correntes paralelas do mesmo sentido se atraem."
+
+  - id: fis-eletromagnetismo-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo]
+    statement: "Num eletroímã de porta elétrica (fechadura magnética), ao cortar a corrente:"
+    options:
+      - { id: b, text: "a porta se torna diamagnética" }
+      - { id: d, text: "o ímã solta a porta, pois o campo desaparece" }
+      - { id: a, text: "nada muda" }
+      - { id: c, text: "a porta fica presa com mais força" }
+    answer: d
+    explanation: "Sem corrente, o núcleo macio perde a magnetização e a fixação termina: segurança em falha de energia."
+
+  - id: fis-inducao-eletromagnetica-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-inducao-eletromagnetica]
+    statement: "A indução eletromagnética (Faraday) ocorre quando:"
+    options:
+      - { id: a, text: "o fluxo magnético através de um circuito varia no tempo" }
+      - { id: c, text: "a resistência do circuito aumenta" }
+      - { id: b, text: "a temperatura do fio sobe" }
+      - { id: d, text: "o circuito permanece parado num campo constante" }
+    answer: a
+    explanation: "Fluxo variável gera f.e.m. induzida: é o princípio de geradores e transformadores."
+
+  - id: fis-inducao-eletromagnetica-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-inducao-eletromagnetica]
+    statement: "Quanto mais rápida a variação do fluxo magnético, maior a f.e.m. induzida."
+    answer: true
+    explanation: "f.e.m. = ΔΦ/Δt: a mesma variação em menos tempo produz f.e.m. maior."
+
+  - id: fis-inducao-eletromagnetica-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-inducao-eletromagnetica]
+    statement: "A lei de Lenz afirma que a corrente induzida:"
+    options:
+      - { id: b, text: "se soma à variação de fluxo" }
+      - { id: d, text: "sempre cresce sem limite" }
+      - { id: a, text: "se opõe à variação de fluxo que a produziu" }
+      - { id: c, text: "anula o campo externo" }
+    answer: a
+    explanation: "Lenz é conservação de energia: a corrente induzida cria campo que contraria a mudança."
+
+  - id: fis-inducao-eletromagnetica-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-inducao-eletromagnetica]
+    statement: "Mover um ímã para dentro de uma bobina ligada a um galvanômetro produz corrente induzida."
+    answer: true
+    explanation: "O movimento varia o fluxo através da bobina; parado, o fluxo cessa e a corrente também."
+
+  - id: fis-inducao-eletromagnetica-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-inducao-eletromagnetica]
+    statement: "Movendo o ímã mais depressa através da mesma bobina, a f.e.m. induzida:"
+    options:
+      - { id: b, text: "fica nula" }
+      - { id: c, text: "diminui" }
+      - { id: a, text: "não muda" }
+      - { id: d, text: "aumenta" }
+    answer: d
+    explanation: "f.e.m. = ΔΦ/Δt: mesmo ΔΦ em Δt menor => f.e.m. maior."
+
+  - id: fis-inducao-eletromagnetica-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-inducao-eletromagnetica]
+    statement: "Um ímã parado ao lado de uma bobina fechada não induz corrente."
+    answer: true
+    explanation: "Sem variação de fluxo (campo constante e circuito parado), não há f.e.m. induzida."
+
+  - id: fis-inducao-eletromagnetica-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-inducao-eletromagnetica]
+    statement: "As correntes de Foucault são:"
+    options:
+      - { id: d, text: "ondas eletromagnéticas" }
+      - { id: b, text: "correntes induzidas em metais, que dissipam energia em calor" }
+      - { id: a, text: "correntes em supercondutores" }
+      - { id: c, text: "correntes produzidas por pilhas" }
+    answer: b
+    explanation: "Fluxo variável no metal induz anéis de corrente; a resistência do material os converte em calor."
+
+  - id: fis-inducao-eletromagnetica-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-inducao-eletromagnetica]
+    statement: "A corrente induzida existe somente enquanto o fluxo magnético estiver variando."
+    answer: true
+    explanation: "Sem variação, cessa a f.e.m. e a corrente induzida se anula."
+
+  - id: fis-inducao-eletromagnetica-g09
+    type: numeric
+    difficulty: hard
+    skills: [fis-inducao-eletromagnetica]
+    statement: "Um campo magnético uniforme de 2 T atravessa perpendicularmente uma área de 6 m². Qual é o fluxo magnético, em webers? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "Φ = B × A = 2 × 6 = 12 Wb."
+
+  - id: fis-inducao-eletromagnetica-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-inducao-eletromagnetica]
+    statement: "Freios magnéticos de trens usam a indução porque:"
+    options:
+      - { id: b, text: "a indução elimina o atrito estático" }
+      - { id: d, text: "o campo magnético reduz a gravidade" }
+      - { id: a, text: "os trens perdem massa com o calor" }
+      - { id: c, text: "correntes induzidas nos trilhos/metálico criam força que se opõe ao movimento" }
+    answer: c
+    explanation: "Lenz: a corrente induzida repele o ímã em movimento, freando sem contato nem desgaste."
+
+  - id: fis-geradores-e-motores-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-geradores-e-motores]
+    statement: "O motor elétrico converte energia:"
+    options:
+      - { id: b, text: "mecânica em elétrica" }
+      - { id: c, text: "luminosa em mecânica" }
+      - { id: d, text: "elétrica em mecânica" }
+      - { id: a, text: "térmica em elétrica" }
+    answer: d
+    explanation: "Motor: corrente em campo magnético gera força e movimento. Gerador faz o caminho inverso."
+
+  - id: fis-geradores-e-motores-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-geradores-e-motores]
+    statement: "O gerador elétrico funciona por indução eletromagnética."
+    answer: true
+    explanation: "Ao girar uma bobina num campo (ou um ímã numa bobina), o fluxo varia e produz f.e.m. induzida."
+
+  - id: fis-geradores-e-motores-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-geradores-e-motores]
+    statement: "No motor de corrente contínua, o comutador serve para:"
+    options:
+      - { id: d, text: "converter CA em CC" }
+      - { id: a, text: "reduzir o atrito" }
+      - { id: b, text: "inverter o sentido da corrente na bobina a cada meia volta" }
+      - { id: c, text: "aumentar a tensão de entrada" }
+    answer: b
+    explanation: "Sem a inversão, o torque se inverteria e a bobina travaria; o comutador mantém o giro contínuo."
+
+  - id: fis-geradores-e-motores-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-geradores-e-motores]
+    statement: "Geradores de corrente alternada usam anéis coletores em vez de comutador."
+    answer: true
+    explanation: "Anéis mantêm a conexão sem inversão: a f.e.m. senoidal alternada chega ao circuito externo."
+
+  - id: fis-geradores-e-motores-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-geradores-e-motores]
+    statement: "A força sobre um condutor retilíneo de comprimento L, com corrente i, num campo B perpendicular ao fio, vale:"
+    options:
+      - { id: c, text: "F = B ÷ (i × L)" }
+      - { id: a, text: "F = B × i × L" }
+      - { id: b, text: "F = B + i + L" }
+      - { id: d, text: "F = B² × L ÷ i" }
+    answer: a
+    explanation: "Para condutor perpendicular ao campo: F = B·i·L (direção dada pela mão direita / regra da mão esquerda para motores)."
+
+  - id: fis-geradores-e-motores-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-geradores-e-motores]
+    statement: "Um condutor de 3 m, percorrido por corrente de 9 A, está num campo magnético de 2 T, perpendicular a ele. Qual é a força sobre o condutor, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 54
+    explanation: "F = B × i × L = 2 × 9 × 3 = 54 N."
+
+  - id: fis-geradores-e-motores-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-geradores-e-motores]
+    statement: "Alto-falantes e fones usam o princípio do:"
+    options:
+      - { id: c, text: "indutor: a bobina fica fixa" }
+      - { id: a, text: "motor: bobina percorrida por corrente oscila num campo imã? imã e move o diafragma" }
+      - { id: d, text: "gerador: o diafragma gira uma turbina" }
+      - { id: b, text: "transformador: sobe a tensão do áudio" }
+    answer: a
+    explanation: "Corrente alternada de áudio na bobina móvel => força oscilante => diafragma vibra => som."
+
+  - id: fis-geradores-e-motores-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-geradores-e-motores]
+    statement: "Um ventilador de teto contém um motor elétrico."
+    answer: true
+    explanation: "O motor converte eletricidade na rotação das hélices, que move o ar."
+
+  - id: fis-geradores-e-motores-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-geradores-e-motores]
+    statement: "Dínamo de bicicleta funciona como:"
+    options:
+      - { id: a, text: "gerador: converte parte da energia mecânica do movimento em eletricidade" }
+      - { id: d, text: "reostato: controla a intensidade luminosa" }
+      - { id: c, text: "transformador: eleva a tensão dos faróis" }
+      - { id: b, text: "motor: usa eletricidade da bateria para girar a roda" }
+    answer: a
+    explanation: "O rolo encostado no pneu gira o ímã/bobina: indução produz a corrente dos faróis."
+
+  - id: fis-geradores-e-motores-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-geradores-e-motores]
+    statement: "No motor, quanto maior a corrente na bobina, maior o torque; isso ocorre porque:"
+    options:
+      - { id: b, text: "a resistência diminui com a corrente" }
+      - { id: d, text: "a força sobre cada lado da bobina é proporcional à corrente (F = B·i·L)" }
+      - { id: a, text: "o campo magnético desaparece" }
+      - { id: c, text: "a fricção aumenta" }
+    answer: d
+    explanation: "F ∝ i: mais corrente, mais força por espira e mais torque no eixo."
+
+  - id: fis-transformadores-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-transformadores]
+    statement: "Um transformador elevador (step-up) é aquele em que:"
+    options:
+      - { id: c, text: "não há núcleo de ferro" }
+      - { id: d, text: "a corrente é duplicada" }
+      - { id: b, text: "o secundário tem menos espiras" }
+      - { id: a, text: "o número de espiras do secundário é maior que o do primário" }
+    answer: a
+    explanation: "Mais espiras no secundário => tensão maior lá; é o que ocorre nas estações geradoras."
+
+  - id: fis-transformadores-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-transformadores]
+    statement: "Transformadores funcionam apenas com corrente alternada."
+    answer: true
+    explanation: "A indução exige fluxo variável: corrente contínua fixa não varia fluxo e não induz f.e.m."
+
+  - id: fis-transformadores-g03
+    type: numeric
+    difficulty: medium
+    skills: [fis-transformadores]
+    statement: "Um transformador ideal tem 2000 espiras no primário e 100 no secundário. Com 220 V no primário, qual é a tensão no secundário, em volts? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 11
+    explanation: "Us/Up = Ns/Np: Us = 220 × 100 ÷ 2000 = 11 V."
+
+  - id: fis-transformadores-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-transformadores]
+    statement: "Num transformador ideal, a potência no secundário em relação à do primário é:"
+    options:
+      - { id: b, text: "menor" }
+      - { id: a, text: "igual (transformador não cria energia)" }
+      - { id: d, text: "maior" }
+      - { id: c, text: "nula" }
+    answer: a
+    explanation: "Up·Ip = Us·Is: tensão sobe, corrente desce na mesma proporção."
+
+  - id: fis-transformadores-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-transformadores]
+    statement: "Num transformador, a corrente no primário é de 3 A, com 2000 espiras no primário e 500 no secundário. Qual é a corrente no secundário, em ampères? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "Is/Ip = Np/Ns: Is = 3 × 2000 ÷ 500 = 12 A."
+
+  - id: fis-transformadores-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-transformadores]
+    statement: "Num transformador real há perdas: aquecimento do fio e do núcleo (correntes de Foucault)."
+    answer: true
+    explanation: "Rendimento < 100%; núcleos laminados e material de baixa histérese reduzem as perdas."
+
+  - id: fis-transformadores-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-transformadores]
+    statement: "Num transformador ideal, o primário recebe 220 V com corrente de 2 A. Se a tensão secundária é 110 V, qual é a corrente no secundário, em ampères? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Potências iguais: Is = Up·Ip ÷ Us = 220 × 2 ÷ 110 = 4 A."
+
+  - id: fis-transformadores-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-transformadores]
+    statement: "Nas estações geradoras, usa-se transformador elevador para:"
+    options:
+      - { id: b, text: "aumentar a tensão e reduzir a corrente, diminuindo perdas na transmissão" }
+      - { id: a, text: "aumentar a corrente até os consumidores" }
+      - { id: d, text: "converter CC em CA" }
+      - { id: c, text: "reduzir a frequência da energia" }
+    answer: b
+    explanation: "Perdas = R·i²: com i menor (tensão maior), a perda cai com o quadrado da corrente."
+
+  - id: fis-transformadores-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-transformadores]
+    statement: "Perto dos consumidores, transformadores redutores baixam a tensão para os níveis de 127 V ou 220 V."
+    answer: true
+    explanation: "Alta tensão não é segura nem utilizável nas casas: subestações redutoras fazem esse papel."
+
+  - id: fis-transformadores-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-transformadores]
+    statement: "Um transformador com Np = 800 espiras e Us = 24 V recebe Up = 220 V. O número de espiras do secundário é mais próximo de:"
+    options:
+      - { id: a, text: "8000" }
+      - { id: b, text: "87" }
+      - { id: d, text: "80" }
+      - { id: c, text: "870" }
+    answer: b
+    explanation: "Ns = Np × Us ÷ Up = 800 × 24 ÷ 220 ≈ 87 espiras."
+
+  - id: fis-distribuicao-eletrica-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-distribuicao-eletrica]
+    statement: "A ordem correta do sistema elétrico é:"
+    options:
+      - { id: d, text: "distribuição, geração, consumo, transmissão" }
+      - { id: a, text: "consumo, geração, transmissão, distribuição" }
+      - { id: c, text: "geração, transmissão, distribuição, consumo" }
+      - { id: b, text: "transmissão, consumo, geração, distribuição" }
+    answer: c
+    explanation: "Gera-se em usinas, transmite-se em alta tensão, distribui-se em tensões menores até o consumidor."
+
+  - id: fis-distribuicao-eletrica-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-distribuicao-eletrica]
+    statement: "A transmissão em alta tensão reduz as perdas nos cabos."
+    answer: true
+    explanation: "Para a mesma potência, tensão maior => corrente menor => perdas R·i² menores."
+
+  - id: fis-distribuicao-eletrica-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-distribuicao-eletrica]
+    statement: "As perdas de energia nos cabos de transmissão ocorrem porque:"
+    options:
+      - { id: c, text: "o ar resfria os cabos" }
+      - { id: d, text: "os cabos têm resistência e aquecem (efeito Joule)" }
+      - { id: a, text: "a tensão é muito baixa" }
+      - { id: b, text: "os cabos são isolantes" }
+    answer: d
+    explanation: "A perda nos cabos vale R·i²: parte da energia vira calor nos condutores."
+
+  - id: fis-distribuicao-eletrica-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-distribuicao-eletrica]
+    statement: "Uma linha de transmissão tem resistência total de 6 Ω e transporta corrente de 4 A. Qual é a potência dissipada (perdida) na linha, em watts? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 96
+    explanation: "P = R × i² = 6 × 4² = 96 W."
+
+  - id: fis-distribuicao-eletrica-g05
+    type: true_false
+    difficulty: medium
+    skills: [fis-distribuicao-eletrica]
+    statement: "Subestações redutoras baixam a tensão da transmissão para os níveis usados por indústrias, comércios e residências."
+    answer: true
+    explanation: "Cada etapa reduz a tensão até o patamar seguro e utilizável do consumidor."
+
+  - id: fis-distribuicao-eletrica-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-distribuicao-eletrica]
+    statement: "O Sistema Interligado Nacional (SIN) do Brasil é:"
+    options:
+      - { id: c, text: "o sistema de iluminação pública" }
+      - { id: d, text: "o mercado de móveis e eletrodomésticos" }
+      - { id: b, text: "a rede que conecta usinas e centros consumidores de todo o país" }
+      - { id: a, text: "apenas as usinas hidrelétricas" }
+    answer: b
+    explanation: "Integrar o sistema permite transferir energia entre regiões conforme a demanda e os recursos de cada uma."
+
+  - id: fis-distribuicao-eletrica-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-distribuicao-eletrica]
+    statement: "São fontes de geração de eletricidade utilizadas no Brasil:"
+    options:
+      - { id: c, text: "hidrelétrica, termoeletrica, nuclear, eólica e solar" }
+      - { id: a, text: "somente a nuclear" }
+      - { id: d, text: "apenas a eólica" }
+      - { id: b, text: "somente a solar" }
+    answer: c
+    explanation: "A matriz elétrica brasileira é diversificada, com forte participação hídrica."
+
+  - id: fis-distribuicao-eletrica-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-distribuicao-eletrica]
+    statement: "Para transmitir 15000 W a uma tensão de 3000 V, qual é a corrente na linha, em ampères? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "i = P ÷ U = 15000 ÷ 3000 = 5 A."
+
+  - id: fis-distribuicao-eletrica-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-distribuicao-eletrica]
+    statement: "Em linhas de alta tensão é possível usar condutores mais finos, porque a corrente é menor."
+    answer: true
+    explanation: "Menos corrente exige menos seção de cobre/alumínio: economia significativa em milhares de km."
+
+  - id: fis-distribuicao-eletrica-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-distribuicao-eletrica]
+    statement: "Duplificar a tensão de transmissão, mantendo a mesma potência entregue, faz a corrente e a perda caírem para:"
+    options:
+      - { id: b, text: "corrente pela metade e perda de um quarto" }
+      - { id: c, text: "corrente dobrada e perda dobrada" }
+      - { id: a, text: "corrente pela metade e perda pela metade" }
+      - { id: d, text: "corrente igual e perda igual" }
+    answer: b
+    explanation: "i = P ÷ U cai à metade; a perda R·i² cai quatro vezes."
+
+  - id: fis-aplicacoes-magneticas-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-aplicacoes-magneticas]
+    statement: "Na ressonância magnética (RM), os aparelhos usam:"
+    options:
+      - { id: d, text: "ultrassom apenas" }
+      - { id: c, text: "radiação gamma" }
+      - { id: a, text: "raios X de alta energia" }
+      - { id: b, text: "campos magnéticos fortes e ondas de rádio para gerar imagens do corpo" }
+    answer: b
+    explanation: "Átomos de hidrogênio alinham num campo forte e respondem a pulsos de RF; o sinal vira imagem."
+
+  - id: fis-aplicacoes-magneticas-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-aplicacoes-magneticas]
+    statement: "Trens magnéticos (maglev) flutuam sobre a via graças à força magnética."
+    answer: true
+    explanation: "Sem contato com o trilho, cai o atrito: é possível atingir altas velocidades."
+
+  - id: fis-aplicacoes-magneticas-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-aplicacoes-magneticas]
+    statement: "Fitas magnéticas e cartões com tarja magnética registram dados por:"
+    options:
+      - { id: d, text: "padrões de magnetização de partículas ferromagnéticas" }
+      - { id: b, text: "Cada região da fita é magnetizada num sentido, codificando bits." }
+      - { id: a, text: "raios laser" }
+      - { id: c, text: "cargas elétricas estáticas" }
+    answer: d
+    explanation: "undefined"
+
+  - id: fis-aplicacoes-magneticas-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-aplicacoes-magneticas]
+    statement: "Campainhas elétricas tradicionais contêm um eletroímã."
+    answer: true
+    explanation: "A corrente atrai uma lâmina metálica contra o sino; o contato abre e o ciclo repete."
+
+  - id: fis-aplicacoes-magneticas-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-aplicacoes-magneticas]
+    statement: "A separação magnética na mineração serve para:"
+    options:
+      - { id: c, text: "retirar minerais ferromagnéticos (como a hematita) da ganga" }
+      - { id: b, text: "derreter o minério" }
+      - { id: d, text: "aumentar a massa do minério" }
+      - { id: a, text: "medir a radioatividade" }
+    answer: c
+    explanation: "Ímãs industriais puxam o mineral magnético e deixam os estéreis caírem à parte."
+
+  - id: fis-aplicacoes-magneticas-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-aplicacoes-magneticas]
+    statement: "Os discos rígidos de computadores gravam dados magneticamente."
+    answer: true
+    explanation: "Camadas magnéticas são magnetizadas em domínios microscópicos que codificam bits."
+
+  - id: fis-aplicacoes-magneticas-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-aplicacoes-magneticas]
+    statement: "A bússola de navegação funciona porque a Terra:"
+    options:
+      - { id: b, text: "gira rápido demais" }
+      - { id: c, text: "não tem atmosfera" }
+      - { id: a, text: "produz um campo magnético que alinha a agulha imantada" }
+      - { id: d, text: "tem campo elétrico forte nos polos" }
+    answer: a
+    explanation: "O campo magnético planetário orienta a agulha; o polo magnético não coincide exatamente com o geográfico."
+
+  - id: fis-aplicacoes-magneticas-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-aplicacoes-magneticas]
+    statement: "Motores elétricos estão presentes em geladeiras, máquinas de lavar e ferramentas elétricas."
+    answer: true
+    explanation: "Praticamente todo eletrodoméstico com movimento tem um motor de corrente alternada ou contínua."
+
+  - id: fis-aplicacoes-magneticas-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-aplicacoes-magneticas]
+    statement: "Cozinhas de indução aquecem as panelas porque:"
+    options:
+      - { id: b, text: "correntes induzidas no fundo metálico geram calor pelo efeito Joule" }
+      - { id: a, text: "as panelas são radioativas" }
+      - { id: d, text: "o vidro do cooktop esquenta primeiro" }
+      - { id: c, text: "o campo magnético queima o ar" }
+    answer: b
+    explanation: "Campo alternado induz correntes de Foucault no metal: o próprio fundo da panela aquece."
+
+  - id: fis-aplicacoes-magneticas-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-aplicacoes-magneticas]
+    statement: "Sensores magnetômetros em smartphones servem para:"
+    options:
+      - { id: c, text: "medir a distância até objetos" }
+      - { id: a, text: "filtrar radiação" }
+      - { id: d, text: "orientar mapas e jogos detectando o campo magnético da Terra" }
+      - { id: b, text: "aumentar a bateria" }
+    answer: d
+    explanation: "O magnetômetro lê a direção do campo planetário e alimenta a bússola eletrônica do aparelho."
+
+  - id: fis-ondas-eletromagneticas-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-ondas-eletromagneticas]
+    statement: "Ondas eletromagnéticas são formadas por:"
+    options:
+      - { id: c, text: "vibrações mecânicas do ar" }
+      - { id: a, text: "apenas campos magnéticos" }
+      - { id: b, text: "fluxo de partículas com massa" }
+      - { id: d, text: "campos elétricos e magnéticos oscilantes e perpendiculares entre si" }
+    answer: d
+    explanation: "E e B oscilam perpendiculares entre si e à direção de propagação: onda transversal de campo."
+
+  - id: fis-ondas-eletromagneticas-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-ondas-eletromagneticas]
+    statement: "No vácuo, todas as ondas eletromagnéticas se propagam à velocidade da luz (≈ 3 × 10⁸ m/s)."
+    answer: true
+    explanation: "c = 3 × 10⁸ m/s no vácuo; em matéria, a velocidade é menor."
+
+  - id: fis-ondas-eletromagneticas-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-ondas-eletromagneticas]
+    statement: "Uma onda eletromagnética tem comprimento de onda de 1 m e frequência de 3 × 10⁸ Hz. Qual é a sua velocidade no vácuo, em unidades de 10⁸ m/s? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "c = λ × f = 1 × 3 × 10⁸ = 3 × 10⁸ m/s."
+
+  - id: fis-ondas-eletromagneticas-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-ondas-eletromagneticas]
+    statement: "No espectro eletromagnético, em ordem crescente de frequência, as ondas visíveis vão da:"
+    options:
+      - { id: b, text: "azul ao laranja" }
+      - { id: d, text: "vermelha (maior λ) à violeta (menor λ)" }
+      - { id: c, text: "amarela à verde" }
+      - { id: a, text: "violeta (maior λ) à vermelha (menor λ)" }
+    answer: d
+    explanation: "Dentro do visível, o vermelho tem o maior comprimento de onda e o violeta, o menor."
+
+  - id: fis-ondas-eletromagneticas-g05
+    type: true_false
+    difficulty: medium
+    skills: [fis-ondas-eletromagneticas]
+    statement: "Rádio, micro-ondas, infravermelho, luz visível, ultravioleta, raios X e gama são a mesma natureza física, diferindo apenas em frequência e comprimento de onda."
+    answer: true
+    explanation: "Todas são ondas eletromagnéticas; a classificação segue o comprimento de onda decrescente."
+
+  - id: fis-ondas-eletromagneticas-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-ondas-eletromagneticas]
+    statement: "A relação entre velocidade, frequência e comprimento de onda de uma EM é:"
+    options:
+      - { id: b, text: "c = λ × f" }
+      - { id: d, text: "c = λ + f" }
+      - { id: c, text: "c = f ÷ λ" }
+      - { id: a, text: "c = λ ÷ f" }
+    answer: b
+    explanation: "Velocidade = comprimento de onda vezes frequência; no vácuo, c é constante."
+
+  - id: fis-ondas-eletromagneticas-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-ondas-eletromagneticas]
+    statement: "Raios X e raios gama são ionizantes e por isso exigem proteção no uso."
+    answer: true
+    explanation: "Radiações de alta energia arrancam elétrons dos átomos: podem danificar células vivas."
+
+  - id: fis-ondas-eletromagneticas-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-ondas-eletromagneticas]
+    statement: "Uma emissora de rádio transmite a 300 MHz. Considerando c = 3 × 10⁸ m/s, qual é o comprimento de onda, em metros? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "λ = c ÷ f = 3 × 10⁸ ÷ 300 × 10⁶ = 1 m."
+
+  - id: fis-ondas-eletromagneticas-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondas-eletromagneticas]
+    statement: "Micro-ondas de forno doméstico operam na frequência de aproximadamente:"
+    options:
+      - { id: a, text: "2,45 MHz" }
+      - { id: b, text: "60 Hz" }
+      - { id: d, text: "2450 GHz" }
+      - { id: c, text: "2,45 GHz" }
+    answer: c
+    explanation: "Frequência escolhida para excitar rotações moleculares de água: aquecimento eficiente dos alimentos."
+
+  - id: fis-ondas-eletromagneticas-g10
+    type: true_false
+    difficulty: hard
+    skills: [fis-ondas-eletromagneticas]
+    statement: "Ondas de rádio de longo comprimento de onda difundem-se com facilidade ao redor de obstáculos."
+    answer: true
+    explanation: "Difração é mais efetiva quando λ é comparável ou maior que o tamanho do obstáculo (prédios, morros)."
