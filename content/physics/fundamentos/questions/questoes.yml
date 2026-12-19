@@ -1,0 +1,1257 @@
+questions:
+  - id: fis-grandezas-unidades-g01
+    type: numeric
+    difficulty: easy
+    skills: [fis-grandezas-unidades]
+    statement: "Converta 90 km/h para m/s. (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "Divide-se por 3,6: 90 ÷ 3,6 = 25 m/s."
+
+  - id: fis-grandezas-unidades-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-grandezas-unidades]
+    statement: "Quantos segundos há em 8 h e 10 min? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 29400
+    explanation: "8 h = 28800 s; 10 min = 600 s; total 29400 s."
+
+  - id: fis-grandezas-unidades-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-grandezas-unidades]
+    statement: "Qual é a unidade fundamental de comprimento no SI?"
+    options:
+      - { id: d, text: "metro" }
+      - { id: b, text: "milímetro" }
+      - { id: c, text: "litro" }
+      - { id: a, text: "quilômetro" }
+    answer: d
+    explanation: "O metro (m) é a unidade fundamental de comprimento; quilômetro e milímetro são múltiplos/submúltiplos, e o litro mede volume."
+
+  - id: fis-grandezas-unidades-g04
+    type: true_false
+    difficulty: easy
+    skills: [fis-grandezas-unidades]
+    statement: "O quilograma é uma unidade fundamental do SI."
+    answer: true
+    explanation: "O quilograma (kg) é a unidade fundamental de massa do SI."
+
+  - id: fis-grandezas-unidades-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-grandezas-unidades]
+    statement: "Quantos quilogramas há em 650 g? (responda com decimal, ex.: 3,5)"
+    answer:
+      type: exact_value
+      value: 0,65
+    explanation: "Divide-se por 1000: 650 g = 0,65 kg."
+
+  - id: fis-grandezas-unidades-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-grandezas-unidades]
+    statement: "Qual alternativa apresenta uma unidade derivada?"
+    options:
+      - { id: a, text: "segundo (s)" }
+      - { id: b, text: "metro por segundo (m/s)" }
+      - { id: c, text: "kelvin (K)" }
+      - { id: d, text: "quilograma (kg)" }
+    answer: b
+    explanation: "m/s é derivada (comprimento sobre tempo); kg, s e K são fundamentais no SI."
+
+  - id: fis-grandezas-unidades-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-grandezas-unidades]
+    statement: "Um corredor mantém velocidade média de 25 m/s. Quantos km/h isso representa? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 90
+    explanation: "Multiplica-se por 3,6: 25 × 3,6 = 90 km/h."
+
+  - id: fis-grandezas-unidades-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-grandezas-unidades]
+    statement: "O prefixo \"quilo\", no SI, indica o fator 1000."
+    answer: true
+    explanation: "quilo (k) = 10³; mile (m) = 10⁻³."
+
+  - id: fis-grandezas-unidades-g09
+    type: numeric
+    difficulty: hard
+    skills: [fis-grandezas-unidades]
+    statement: "Um trem percorre 30 km em 2 h. Qual é a velocidade média em km/h? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "v = 30 km ÷ 2 h = 15 km/h."
+
+  - id: fis-grandezas-unidades-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-grandezas-unidades]
+    statement: "Um newton (N) corresponde a:"
+    options:
+      - { id: d, text: "kg/m/s²" }
+      - { id: b, text: "m/s²" }
+      - { id: a, text: "kg·m/s²" }
+      - { id: c, text: "kg·m/s" }
+    answer: a
+    explanation: "Da 2ª lei de Newton: 1 N acelera 1 kg a 1 m/s², logo N = kg·m/s²."
+
+  - id: fis-vetores-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-vetores]
+    statement: "Qual das grandezas a seguir é vetorial?"
+    options:
+      - { id: d, text: "temperatura" }
+      - { id: c, text: "massa" }
+      - { id: b, text: "tempo" }
+      - { id: a, text: "força" }
+    answer: a
+    explanation: "Vetor possui módulo, direção e sentido; força é vetor. Massa, temperatura e tempo são escalares."
+
+  - id: fis-vetores-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-vetores]
+    statement: "A massa é uma grandeza escalar."
+    answer: true
+    explanation: "Massa tem só módulo; não possui direção nem sentido."
+
+  - id: fis-vetores-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-vetores]
+    statement: "Um carro percorre 50 km em uma estrada. Esses 50 km representam:"
+    options:
+      - { id: c, text: "o deslocamento" }
+      - { id: a, text: "a velocidade média" }
+      - { id: d, text: "a distância percorrida" }
+      - { id: b, text: "a aceleração média" }
+    answer: d
+    explanation: "É o trajeto efetivamente seguido (escalar). O deslocamento ligaria apenas os pontos inicial e final."
+
+  - id: fis-vetores-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-vetores]
+    statement: "Duas forças de mesmo sentido, 13 N e 6 N, têm resultante de quantos newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 19
+    explanation: "Mesmo sentido: somam-se os módulos: 13 + 6 = 19 N."
+
+  - id: fis-vetores-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-vetores]
+    statement: "Duas forças de sentidos opostos, 13 N e 6 N, têm resultante de quantos newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Sentidos opostos: subtraem-se os módulos: 13 − 6 = 7 N, na direção da maior."
+
+  - id: fis-vetores-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-vetores]
+    statement: "Dois vetores perpendiculares têm módulos 6 e 8. Qual é o módulo da resultante? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Pitágoras: raiz quadrada de 6² + 8² = raiz quadrada de 100 = 10."
+
+  - id: fis-vetores-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-vetores]
+    statement: "O módulo do deslocamento pode ser maior que a distância percorrida."
+    answer: false
+    explanation: "O deslocamento é o menor trajeto entre os extremos; a distância é o trajeto efetivo. Logo, deslocamento é sempre menor ou igual à distância."
+
+  - id: fis-vetores-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-vetores]
+    statement: "A resultante de dois vetores é máxima quando eles são:"
+    options:
+      - { id: c, text: "paralelos e de sentidos opostos" }
+      - { id: a, text: "perpendiculares" }
+      - { id: d, text: "paralelos e de mesmo sentido" }
+      - { id: b, text: "inclinados de 45 graus" }
+    answer: d
+    explanation: "No mesmo sentido os módulos se somam por inteiro; em sentidos opostos se subtraem; em ângulos intermediários o valor é parcial."
+
+  - id: fis-vetores-g09
+    type: numeric
+    difficulty: hard
+    skills: [fis-vetores]
+    statement: "A resultante de dois vetores perpendiculares mede 20 e um deles mede 12. Qual é o módulo do outro? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "Pitágoras invertido: raiz quadrada de 20² − 12² = raiz quadrada de 256 = 16."
+
+  - id: fis-vetores-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-vetores]
+    statement: "Uma pessoa caminha 6 km para leste e 8 km para norte. Qual é o módulo do deslocamento, em km? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Trajetória perpendicular: raiz quadrada de 6² + 8² = 10 km."
+
+  - id: fis-cinematica-conceitos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-cinematica-conceitos]
+    statement: "A cinemática estuda:"
+    options:
+      - { id: d, text: "a descrição do movimento dos corpos" }
+      - { id: b, text: "as causas que produzem o movimento" }
+      - { id: c, text: "a estrutura da matéria" }
+      - { id: a, text: "as transformações de energia" }
+    answer: d
+    explanation: "A cinemática descreve posição, velocidade e aceleração sem tratar das causas; quem estuda as causas é a dinâmica."
+
+  - id: fis-cinematica-conceitos-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-cinematica-conceitos]
+    statement: "Para descrever o movimento de um corpo é necessário escolher um sistema de referência."
+    answer: true
+    explanation: "Repouso e movimento são relativos: o mesmo corpo pode estar em repouso para um observador e em movimento para outro."
+
+  - id: fis-cinematica-conceitos-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-cinematica-conceitos]
+    statement: "O deslocamento é definido como:"
+    options:
+      - { id: b, text: "o vetor que liga a posição inicial à posição final" }
+      - { id: a, text: "A distância é o trajeto percorrido (escalar); o deslocamento é o vetor entre os extremos do movimento." }
+      - { id: d, text: "uma grandeza que nunca é negativa" }
+      - { id: c, text: "o trajeto efetivamente percorrido" }
+    answer: b
+    explanation: "undefined"
+
+  - id: fis-cinematica-conceitos-g04
+    type: numeric
+    difficulty: easy
+    skills: [fis-cinematica-conceitos]
+    statement: "Um trem percorre 256 km em 4 h. Qual é a velocidade média em km/h? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 64
+    explanation: "vm = 256 ÷ 4 = 64 km/h."
+
+  - id: fis-cinematica-conceitos-g05
+    type: true_false
+    difficulty: medium
+    skills: [fis-cinematica-conceitos]
+    statement: "A velocidade média depende do deslocamento total e do intervalo de tempo, não dos detalhes do trajeto."
+    answer: true
+    explanation: "vm = deslocamento ÷ tempo total; o caminho detalhado não entra no cálculo."
+
+  - id: fis-cinematica-conceitos-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-cinematica-conceitos]
+    statement: "Um carro passa pelo km 40 às 10h e pelo km 100 às 11h. A velocidade média no trecho foi:"
+    options:
+      - { id: c, text: "100 km/h" }
+      - { id: b, text: "40 km/h" }
+      - { id: a, text: "70 km/h" }
+      - { id: d, text: "60 km/h" }
+    answer: d
+    explanation: "Deslocamento 100 − 40 = 60 km em 1 h: vm = 60 km/h."
+
+  - id: fis-cinematica-conceitos-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-cinematica-conceitos]
+    statement: "A velocidade instantânea difere da velocidade média porque:"
+    options:
+      - { id: b, text: "só existe em trajetórias curvas" }
+      - { id: a, text: "é uma grandeza escalar, enquanto a média é vetor" }
+      - { id: d, text: "é sempre maior que a média" }
+      - { id: c, text: "é a velocidade no instante observado" }
+    answer: c
+    explanation: "A instantânea é o limite da média quando o intervalo de tempo tende a zero, ou seja, a velocidade em um instante."
+
+  - id: fis-cinematica-conceitos-g08
+    type: numeric
+    difficulty: hard
+    skills: [fis-cinematica-conceitos]
+    statement: "Um carro percorre 24 km na primeira hora e 16 km na hora seguinte. Qual é a velocidade média do percurso, em km/h? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "Distância total 24 + 16 = 40 km em 2 h: vm = 40 ÷ 2 = 20 km/h."
+
+  - id: fis-cinematica-conceitos-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-cinematica-conceitos]
+    statement: "Um ônibus faz três trechos de 1 h cada, às velocidades 20, 40 e 60 km/h. A velocidade média do percurso é:"
+    options:
+      - { id: a, text: "40 km/h" }
+      - { id: c, text: "50 km/h" }
+      - { id: d, text: "60 km/h" }
+      - { id: b, text: "30 km/h" }
+    answer: a
+    explanation: "Distância total 20 + 40 + 60 = 120 km em 3 h: vm = 40 km/h. Não se faz a média simples das velocidades."
+
+  - id: fis-cinematica-conceitos-g10
+    type: true_false
+    difficulty: hard
+    skills: [fis-cinematica-conceitos]
+    statement: "Em um movimento de velocidade constante, a velocidade média coincide com a velocidade instantânea em qualquer instante."
+    answer: true
+    explanation: "Com v constante não há variação: média e instantânea são iguais em todo o movimento."
+
+  - id: fis-mru-g01
+    type: numeric
+    difficulty: easy
+    skills: [fis-mru]
+    statement: "Um carro move-se em MRU a 26 m/s. Que distância ele percorre em 9 s? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 234
+    explanation: "d = v × t = 26 × 9 = 234 m."
+
+  - id: fis-mru-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-mru]
+    statement: "No MRU a velocidade é constante e a aceleração é nula."
+    answer: true
+    explanation: "MRU (movimento retilíneo uniforme): trajetória reta, velocidade constante, aceleração nula."
+
+  - id: fis-mru-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mru]
+    statement: "No gráfico posição × tempo de um MRU, a velocidade é dada por:"
+    options:
+      - { id: b, text: "a inclinação da curva" }
+      - { id: c, text: "a área sob a reta" }
+      - { id: a, text: "o ponto onde a reta corta o eixo" }
+      - { id: d, text: "o coeficiente angular da reta" }
+    answer: d
+    explanation: "s = s0 + v·t é uma reta; seu coeficiente angular é a velocidade. A área sob s × t não tem interpretação em MRU."
+
+  - id: fis-mru-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-mru]
+    statement: "Um móvel percorre 174 m em 6 s, em MRU. Qual é a velocidade, em m/s? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 29
+    explanation: "v = d ÷ t = 174 ÷ 6 = 29 m/s."
+
+  - id: fis-mru-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mru]
+    statement: "Em MRU, a razão entre o deslocamento e o tempo transcorrido:"
+    options:
+      - { id: d, text: "diminui com o tempo" }
+      - { id: b, text: "é constante e igual à velocidade" }
+      - { id: a, text: "depende da aceleração" }
+      - { id: c, text: "aumenta com o tempo" }
+    answer: b
+    explanation: "Velocidade constante: d ÷ t vale o mesmo em qualquer intervalo e é exatamente a velocidade do movimento."
+
+  - id: fis-mru-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-mru]
+    statement: "No gráfico velocidade × tempo de um MRU, a área sob a reta representa o deslocamento."
+    answer: true
+    explanation: "Área = v × tempo = deslocamento no intervalo."
+
+  - id: fis-mru-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-mru]
+    statement: "Um trem viaja a 72 km/h durante 80 minutos. Qual é a distância percorrida, em metros? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 96000
+    explanation: "72 km/h equivalem a 20 m/s; 80 min = 4800 s; d = 20 × 4800 = 96000 m."
+
+  - id: fis-mru-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mru]
+    statement: "O gráfico velocidade × tempo de um MRU é:"
+    options:
+      - { id: b, text: "uma reta com coeficiente angular negativo" }
+      - { id: d, text: "uma parábola" }
+      - { id: a, text: "uma reta inclinada passando pela origem" }
+      - { id: c, text: "uma reta paralela ao eixo do tempo" }
+    answer: c
+    explanation: "Velocidade constante: linha horizontal no gráfico v × t. Reta inclinada no v × t indica MRUV."
+
+  - id: fis-mru-g09
+    type: numeric
+    difficulty: hard
+    skills: [fis-mru]
+    statement: "Duas pessoas partem do mesmo ponto em sentidos opostos: uma a 7 m/s e outra a 3 m/s. Após 4 s, qual é a distância entre elas, em metros? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 40
+    explanation: "Sentidos opostos somam as velocidades: 7 + 3 = 10 m/s; em 4 s: 40 m."
+
+  - id: fis-mru-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-mru]
+    statement: "Duas cidades distam 142 km. Dois carros partem simultaneamente uma da outra, em sentido um ao outro, um a 89 km/h e outro a 53 km/h. Em quantas horas se encontram? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Velocidade de aproximação: 89 + 53 = 142 km/h; tempo = 142 ÷ 142 = 1 h."
+
+  - id: fis-muv-g01
+    type: numeric
+    difficulty: easy
+    skills: [fis-muv]
+    statement: "Um móvel em MRUV parte com velocidade inicial de 20 m/s e aceleração constante de 6 m/s². Qual é a velocidade após 2 s? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 32
+    explanation: "v = v0 + a·t = 20 + 6 × 2 = 32 m/s."
+
+  - id: fis-muv-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-muv]
+    statement: "Em MRUV a aceleração é constante."
+    answer: true
+    explanation: "MRUV (movimento uniformemente variado): aceleração constante; a velocidade varia de forma linear com o tempo."
+
+  - id: fis-muv-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-muv]
+    statement: "No gráfico velocidade × tempo de um MRUV, o coeficiente angular da reta representa:"
+    options:
+      - { id: b, text: "a posição inicial" }
+      - { id: d, text: "a aceleração" }
+      - { id: a, text: "o deslocamento" }
+      - { id: c, text: "a velocidade" }
+    answer: d
+    explanation: "v = v0 + a·t é uma reta no gráfico v × t; o coeficiente angular é a aceleração. A área sob a reta é o deslocamento."
+
+  - id: fis-muv-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-muv]
+    statement: "Um móvel parte com 20 m/s e aceleração de 6 m/s². Que distância ele percorre em 2 s? (responda só o número, em metros)"
+    answer:
+      type: exact_integer
+      value: 52
+    explanation: "d = v0·t + (a·t²)/2 = 20 × 2 + (6 × 4) / 2 = 52 m."
+
+  - id: fis-muv-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-muv]
+    statement: "Um carro a 20 m/s freia com desaceleração constante de 4 m/s² até parar. Quanto tempo leva, em segundos? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "t = v ÷ a = 20 ÷ 4 = 5 s."
+
+  - id: fis-muv-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-muv]
+    statement: "Um corpo parte do repouso com aceleração de 5 m/s² e percorre 10 m. Qual é a velocidade final, em m/s? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Torricelli: v² = 2·a·d = 100, logo v = 10 m/s."
+
+  - id: fis-muv-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-muv]
+    statement: "Em MRUV, a velocidade média em um intervalo é a média aritmética entre as velocidades inicial e final."
+    answer: true
+    explanation: "Com aceleração constante, vm = (v0 + v) ÷ 2."
+
+  - id: fis-muv-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-muv]
+    statement: "A velocidade média de um MRUV em um intervalo é dada por:"
+    options:
+      - { id: d, text: "v − v0" }
+      - { id: c, text: "(v0 + v) ÷ 2" }
+      - { id: a, text: "v0 × v" }
+      - { id: b, text: "(v − v0) ÷ 2" }
+    answer: c
+    explanation: "A velocidade varia linearmente com o tempo; a média ocupa o ponto médio do intervalo."
+
+  - id: fis-muv-g09
+    type: numeric
+    difficulty: hard
+    skills: [fis-muv]
+    statement: "Um móvel em MRUV atinge 32 m/s após 2 s, com aceleração de 6 m/s². Qual era a velocidade inicial, em m/s? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "v0 = v − a·t = 32 − 6 × 2 = 20 m/s."
+
+  - id: fis-muv-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-muv]
+    statement: "Um carro a 30 m/s freia com desaceleração de 9 m/s². Qual é a distância de frenagem, em metros? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "Torricelli: d = v0² ÷ (2a) = 900 ÷ 18 = 50 m."
+
+  - id: fis-queda-livre-g01
+    type: numeric
+    difficulty: easy
+    skills: [fis-queda-livre]
+    statement: "Adote g = 10 m/s². Um corpo cai do repouso. Qual é a velocidade, em m/s, após 5 s de queda? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "v = g·t = 10 × 5 = 50 m/s."
+
+  - id: fis-queda-livre-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-queda-livre]
+    statement: "No vácuo, todos os corpos caem com a mesma aceleração, independentemente da massa."
+    answer: true
+    explanation: "Sem resistência do ar, a aceleração é g para todos os corpos; Galileo demonstrou isso empiricamente."
+
+  - id: fis-queda-livre-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-queda-livre]
+    statement: "Em queda livre, partindo do repouso, a velocidade:"
+    options:
+      - { id: d, text: "cresce de forma linear com o tempo" }
+      - { id: a, text: "é nula durante toda a queda" }
+      - { id: b, text: "decresce com o tempo" }
+      - { id: c, text: "permanece constante" }
+    answer: d
+    explanation: "v = g·t: a velocidade é proporcional ao tempo; a aceleração é constante."
+
+  - id: fis-queda-livre-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-queda-livre]
+    statement: "Adote g = 10 m/s². Um corpo cai do repouso durante 5 s. Que altura ele cai, em metros? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 125
+    explanation: "h = g·t² ÷ 2 = 10 × 5² ÷ 2 = 125 m."
+
+  - id: fis-queda-livre-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-queda-livre]
+    statement: "Adote g = 10 m/s². Um corpo cai do repouso e percorre 20 m. Quantos segundos durou a queda? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "t² = 2h ÷ g = 40 ÷ 10 = 4; t = 2 s."
+
+  - id: fis-queda-livre-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-queda-livre]
+    statement: "Adote g = 10 m/s². Um corpo cai do repouso de uma altura de 45 m. Qual é a velocidade ao chegar ao solo, em m/s? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "v² = 2·g·h = 900; v = 30 m/s."
+
+  - id: fis-queda-livre-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-queda-livre]
+    statement: "No ponto mais alto de uma bola lançada verticalmente, a velocidade é nula, mas a aceleração continua valendo g."
+    answer: true
+    explanation: "A velocidade inverte o sinal no topo; a gravidade atua o tempo todo, para baixo."
+
+  - id: fis-queda-livre-g08
+    type: numeric
+    difficulty: hard
+    skills: [fis-queda-livre]
+    statement: "Adote g = 10 m/s². Uma bola é lançada verticalmente para cima com 30 m/s. Qual é a altura máxima, em metros? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 45
+    explanation: "h = v0² ÷ (2g) = 900 ÷ 20 = 45 m."
+
+  - id: fis-queda-livre-g09
+    type: numeric
+    difficulty: hard
+    skills: [fis-queda-livre]
+    statement: "Adote g = 10 m/s². Uma bola é lançada verticalmente para cima com 20 m/s. Quantos segundos ela fica no ar? Despreze a resistência do ar. (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Subida: v0 ÷ g = 4 s; descida igual: tempo total = 8 s."
+
+  - id: fis-queda-livre-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-queda-livre]
+    statement: "No vácuo, uma esfera pesada e uma leve são soltas da mesma altura. Elas chegam ao solo:"
+    options:
+      - { id: a, text: "a pesada chega primeiro" }
+      - { id: d, text: "dependendo do formato" }
+      - { id: c, text: "ao mesmo tempo" }
+      - { id: b, text: "a leve chega primeiro" }
+    answer: c
+    explanation: "Sem resistência do ar, a aceleração é a mesma (g) para todos os corpos: chegam juntas."
+
+  - id: fis-leis-newton-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-leis-newton]
+    statement: "Pela 1ª lei de Newton (princípio da inércia), um corpo em repouso ou em movimento retilíneo uniforme só muda seu estado de movimento quando:"
+    options:
+      - { id: d, text: "sua massa aumenta" }
+      - { id: c, text: "qualquer força age sobre ele" }
+      - { id: a, text: "uma força resultante age sobre ele" }
+      - { id: b, text: "ele está no solo" }
+    answer: a
+    explanation: "Forças que se cancelam não alteram o estado de movimento; só uma força resultante não nula o altera."
+
+  - id: fis-leis-newton-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-leis-newton]
+    statement: "Na 3ª lei de Newton, ação e reação atuam em corpos diferentes."
+    answer: true
+    explanation: "A força de A em B e a de B em A têm mesmo módulo e sentidos opostos, mas agem em corpos distintos (não se cancelam)."
+
+  - id: fis-leis-newton-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-leis-newton]
+    statement: "Uma força resultante de 96 N atua sobre um corpo de 12 kg. Qual é a aceleração, em m/s²? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "a = F ÷ m = 96 ÷ 12 = 8 m/s²."
+
+  - id: fis-leis-newton-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-leis-newton]
+    statement: "Qual é o peso, em newtons, de um corpo de 15 kg? Adote g = 10 m/s². (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 150
+    explanation: "P = m × g = 15 × 10 = 150 N."
+
+  - id: fis-leis-newton-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-leis-newton]
+    statement: "Duas forças de mesmo sentido, 45 N e 43 N, atuam sobre um corpo. Qual é a resultante, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 88
+    explanation: "Mesmo sentido: somam-se os módulos: 45 + 43 = 88 N."
+
+  - id: fis-leis-newton-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-leis-newton]
+    statement: "Duas forças de sentidos opostos, 45 N e 43 N, atuam sobre um corpo. Qual é a resultante, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Sentidos opostos: subtraem-se os módulos: 45 − 43 = 2 N."
+
+  - id: fis-leis-newton-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-leis-newton]
+    statement: "Sobre a massa e o peso de um corpo, é correto dizer:"
+    options:
+      - { id: a, text: "o peso é medido em quilogramas" }
+      - { id: c, text: "a massa varia com a localização" }
+      - { id: b, text: "a massa é constante; o peso depende da gravidade local" }
+      - { id: d, text: "massa e peso são a mesma grandeza" }
+    answer: b
+    explanation: "Massa (kg) é quantidade de matéria e não muda; peso (N) = m·g e varia conforme o local."
+
+  - id: fis-leis-newton-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-leis-newton]
+    statement: "Sobre um corpo de 40 kg atua uma força resultante de 80 N. Qual é a aceleração, em m/s²? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "a = F ÷ m = 80 ÷ 40 = 2 m/s²."
+
+  - id: fis-leis-newton-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-leis-newton]
+    statement: "A força normal exercida por um suporte sobre um corpo é sempre igual ao peso do corpo."
+    answer: false
+    explanation: "Em planos inclinados, em ascensores acelerando ou com outras forças atuando, a normal difere do peso. Só no caso simples (repouso em plano horizontal) a normal equivale ao peso."
+
+  - id: fis-leis-newton-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-leis-newton]
+    statement: "Um corpo de massa 3 kg é puxado por uma força horizontal de 30 N, sem atrito. Qual é a aceleração, em m/s²? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "a = F ÷ m = 30 ÷ 3 = 10 m/s²."
+
+  - id: fis-trabalho-energia-g01
+    type: numeric
+    difficulty: easy
+    skills: [fis-trabalho-energia]
+    statement: "Uma força constante de 32 N move um corpo 3 m na mesma direção da força. Qual é o trabalho, em joules? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 96
+    explanation: "W = F × d = 32 × 3 = 96 J."
+
+  - id: fis-trabalho-energia-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-trabalho-energia]
+    statement: "No SI, trabalho e energia são medidos em joules (J)."
+    answer: true
+    explanation: "1 J = 1 N·m: trabalho é força vezes deslocamento na direção da força."
+
+  - id: fis-trabalho-energia-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-trabalho-energia]
+    statement: "O trabalho de uma força é nulo quando ela é:"
+    options:
+      - { id: a, text: "igual à força peso" }
+      - { id: b, text: "perpendicular ao deslocamento" }
+      - { id: d, text: "contrária ao deslocamento" }
+      - { id: c, text: "paralela ao deslocamento" }
+    answer: b
+    explanation: "W = F·d·cos θ: com θ = 90°, cos 90° = 0 e o trabalho é nulo (exemplo clássico: a força normal no movimento horizontal)."
+
+  - id: fis-trabalho-energia-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-trabalho-energia]
+    statement: "Qual é a energia cinética de um corpo de 10 kg movido a 6 m/s? (responda só o número, em joules)"
+    answer:
+      type: exact_integer
+      value: 180
+    explanation: "Ec = ½·m·v² = ½ × 10 × 6² = 180 J."
+
+  - id: fis-trabalho-energia-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-trabalho-energia]
+    statement: "Qual é a energia potencial gravitacional de um corpo de 21 kg na altura de 12 m? Adote g = 10 m/s². (responda só o número, em joules)"
+    answer:
+      type: exact_integer
+      value: 2520
+    explanation: "Ep = m·g·h = 21 × 10 × 12 = 2520 J."
+
+  - id: fis-trabalho-energia-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-trabalho-energia]
+    statement: "Uma máquina realiza 540 J de trabalho em 9 s. Qual é a potência, em watts? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "P = W ÷ t = 540 ÷ 9 = 60 W."
+
+  - id: fis-trabalho-energia-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-trabalho-energia]
+    statement: "Quando um corpo sobe, o trabalho da força peso é negativo."
+    answer: true
+    explanation: "Peso para baixo e deslocamento para cima formam ângulo de 180°: W = −m·g·h."
+
+  - id: fis-trabalho-energia-g08
+    type: numeric
+    difficulty: hard
+    skills: [fis-trabalho-energia]
+    statement: "Uma força resultante de 200 N atua sobre um corpo de 8 kg ao longo de 8 m, partindo do repouso. Qual é a velocidade final, em m/s? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "Teorema do trabalho e da energia: W = F·d = 1600 J = ½·8·v²; v = 20 m/s."
+
+  - id: fis-trabalho-energia-g09
+    type: numeric
+    difficulty: hard
+    skills: [fis-trabalho-energia]
+    statement: "Um guindaste eleva um corpo de 15 kg a 8 m em 2 s, com velocidade constante. Qual é a potência do guindaste, em watts? Adote g = 10 m/s². (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 600
+    explanation: "W = m·g·h = 1200 J; P = W ÷ t = 1200 ÷ 2 = 600 W."
+
+  - id: fis-trabalho-energia-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-trabalho-energia]
+    statement: "Na queda livre (sem atrito), a energia de um corpo se transforma de:"
+    options:
+      - { id: b, text: "energia térmica em cinética" }
+      - { id: c, text: "energia química em elétrica" }
+      - { id: a, text: "energia potencial gravitacional em cinética" }
+      - { id: d, text: "energia cinética em potencial" }
+    answer: a
+    explanation: "A altura diminui (Ep cai) e a velocidade cresce (Ec aumenta); a soma Ec + Ep permanece constante."
+
+  - id: fis-quantidade-movimento-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-quantidade-movimento]
+    statement: "A quantidade de movimento (momento linear) de um corpo é dada por:"
+    options:
+      - { id: c, text: "metade da massa vezes velocidade" }
+      - { id: d, text: "massa vezes aceleração" }
+      - { id: b, text: "massa vezes velocidade" }
+      - { id: a, text: "força vezes tempo" }
+    answer: b
+    explanation: "Q = m·v, uma grandeza vetorial com a mesma direção e sentido da velocidade."
+
+  - id: fis-quantidade-movimento-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-quantidade-movimento]
+    statement: "A quantidade de movimento é uma grandeza vetorial."
+    answer: true
+    explanation: "Como a velocidade é vetor e a massa é escalar, Q = m·v tem direção e sentido da velocidade."
+
+  - id: fis-quantidade-movimento-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-quantidade-movimento]
+    statement: "Um corpo de 6 kg move-se a 12 m/s. Qual é o módulo da sua quantidade de movimento? (responda só o número, em kg·m/s)"
+    answer:
+      type: exact_integer
+      value: 72
+    explanation: "Q = m·v = 6 × 12 = 72 kg·m/s."
+
+  - id: fis-quantidade-movimento-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-quantidade-movimento]
+    statement: "A lei da conservação da quantidade de movimento vale quando:"
+    options:
+      - { id: a, text: "há atrito presente" }
+      - { id: b, text: "o sistema está em repouso" }
+      - { id: d, text: "os corpos têm massas iguais" }
+      - { id: c, text: "as forças externas sobre o sistema são nulas" }
+    answer: c
+    explanation: "Se a resultante externa é nula, a quantidade de movimento total do sistema permanece constante."
+
+  - id: fis-quantidade-movimento-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-quantidade-movimento]
+    statement: "Qual é o módulo da quantidade de movimento de um corpo de 4 kg a 15 m/s? (responda só o número, em kg·m/s)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "Q = m·v = 4 × 15 = 60 kg·m/s."
+
+  - id: fis-quantidade-movimento-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-quantidade-movimento]
+    statement: "Numa colisão perfeitamente inelástica entre dois corpos, o que se conserva é:"
+    options:
+      - { id: b, text: "apenas a energia cinética" }
+      - { id: a, text: "a quantidade de movimento e a energia cinética" }
+      - { id: c, text: "nenhuma grandeza" }
+      - { id: d, text: "apenas a quantidade de movimento" }
+    answer: d
+    explanation: "Na colisão inelástica há perda de energia cinética (calor, deformação), mas Q total se conserva se não há forças externas."
+
+  - id: fis-quantidade-movimento-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-quantidade-movimento]
+    statement: "Um carrinho de 4 kg a 5 m/s colide e fica grudado num bloco de 6 kg em repouso. Qual é a velocidade do conjunto após a colisão, em m/s? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Conservação: 4 × 5 = (4 + 6) × v; v = 20 ÷ 10 = 2 m/s."
+
+  - id: fis-quantidade-movimento-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-quantidade-movimento]
+    statement: "Uma força constante de 36 N atua sobre um corpo durante 3 s. Qual é o módulo do impulso, em N·s? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 108
+    explanation: "Impulso = F × Δt = 36 × 3 = 108 N·s."
+
+  - id: fis-quantidade-movimento-g09
+    type: numeric
+    difficulty: hard
+    skills: [fis-quantidade-movimento]
+    statement: "Um canhão de brinquedo (90 kg) dispara um projétil de 2 kg a 45 m/s. Qual é o recuo do canhão, em m/s? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Conservação de Q: 2 × 45 = 90 × v; v = 90 ÷ 90 = 1 m/s."
+
+  - id: fis-quantidade-movimento-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-quantidade-movimento]
+    statement: "Um patinador empurra uma parede e acelera para o lado oposto. O princípio envolvido é:"
+    options:
+      - { id: d, text: "atrito estático" }
+      - { id: b, text: "conservação da energia potencial" }
+      - { id: a, text: "apenas a 1ª lei de Newton" }
+      - { id: c, text: "ação e reação (3ª lei) com conservação da quantidade de movimento" }
+    answer: c
+    explanation: "O patinador exerce força na parede e a parede reage sobre ele; o sistema (patinador + parede + Terra) conserva Q: ele ganha momento em um sentido, a Terra em outro."
+
+  - id: fis-hidrostatica-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-hidrostatica]
+    statement: "A pressão hidrostática em um líquido depende:"
+    options:
+      - { id: a, text: "da forma do recipiente" }
+      - { id: c, text: "da quantidade total de líquido" }
+      - { id: b, text: "apenas da profundidade e da densidade do líquido" }
+      - { id: d, text: "da área da superfície" }
+    answer: b
+    explanation: "P = ρ·g·h: só profundidade, densidade e gravidade importam; forma e volume total não entram."
+
+  - id: fis-hidrostatica-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-hidrostatica]
+    statement: "A pressão em um ponto de um líquido age em todas as direções."
+    answer: true
+    explanation: "Em um fluido em equilíbrio, a pressão em um ponto é a mesma em todas as direções (princípio de Pascal aplicado ao fluido)."
+
+  - id: fis-hidrostatica-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-hidrostatica]
+    statement: "Um mergulhador está a 8 m de profundidade na água (ρ = 1000 kg/m³; g = 10 m/s²). Qual é a pressão hidrostática nesse ponto, em pascals? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 80000
+    explanation: "P = ρ·g·h = 1000 × 10 × 8 = 80000 Pa."
+
+  - id: fis-hidrostatica-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-hidrostatica]
+    statement: "Em um líquido de densidade 1000 kg/m³, a 5 m de profundidade (g = 10 m/s²), qual é a pressão hidrostática, em pascals? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 50000
+    explanation: "P = ρ·g·h = 1000 × 10 × 5 = 50000 Pa."
+
+  - id: fis-hidrostatica-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-hidrostatica]
+    statement: "Uma prensa hidráulica tem um pistão de 5 cm² e outro de 8 cm². Aplica-se uma força de 20 N no pistão de 5 cm². Que força o pistão de 8 cm² exerce, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 32
+    explanation: "Pressões iguais: F1/A1 = F2/A2: F2 = 20 × 8 ÷ 5 = 32 N."
+
+  - id: fis-hidrostatica-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-hidrostatica]
+    statement: "O princípio de Pascal afirma que:"
+    options:
+      - { id: c, text: "a pressão diminui com a profundidade" }
+      - { id: d, text: "pressão aplicada a um fluido confinado se transmite igualmente em todas as direções" }
+      - { id: a, text: "a pressão depende da forma do recipiente" }
+      - { id: b, text: "líquidos não compressíveis não transmitem pressão" }
+    answer: d
+    explanation: "Em presas hidráulicas, uma força pequena numa área pequena gera força grande numa área grande, pois a pressão se transmite integralmente."
+
+  - id: fis-hidrostatica-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-hidrostatica]
+    statement: "Um corpo de volume 6 dm³ é totalmente submerso em água (ρ = 1000 kg/m³; g = 10 m/s²). Qual é o empuxo sobre ele, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "E = ρ·g·V = 1000 × 10 × 0.006 m³ = 60 N."
+
+  - id: fis-hidrostatica-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-hidrostatica]
+    statement: "Dois pontos à mesma profundidade em um mesmo líquido estão sob a mesma pressão."
+    answer: true
+    explanation: "P = ρ·g·h depende só da profundidade h (e de ρ e g); pontos equiprofundos têm a mesma pressão."
+
+  - id: fis-hidrostatica-g09
+    type: numeric
+    difficulty: hard
+    skills: [fis-hidrostatica]
+    statement: "Um recipiente de base 2733 cm² está cheio d'água até 8 m de altura (ρ = 1000 kg/m³; g = 10 m/s²). Qual é a força exercida pela água na base, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 21864
+    explanation: "P = ρ·g·h = 80000 Pa; A = 2733 cm² = 0.2733 m²; F = P·A = 21864 N."
+
+  - id: fis-hidrostatica-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-hidrostatica]
+    statement: "Um submarino flutua porque:"
+    options:
+      - { id: a, text: "não sofre pressão da água" }
+      - { id: c, text: "seu peso é igual ao empuxo quando suas calotas estão parcialmente cheias" }
+      - { id: b, text: "seu volume é infinito" }
+      - { id: d, text: "sua massa é menor que a água" }
+    answer: c
+    explanation: "Pelo princípio de Arquimedes, flutua quando o empuxo (peso do água deslocada) equilibra seu peso; ajustar as calotas ajusta o peso médio."
+
+  - id: fis-termologia-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-termologia]
+    statement: "Temperatura é uma medida de:"
+    options:
+      - { id: c, text: "quantidade total de calor de um corpo" }
+      - { id: b, text: "energia potencial dos átomos" }
+      - { id: d, text: "massa do corpo" }
+      - { id: a, text: "grau de agitação molecular média" }
+    answer: a
+    explanation: "Temperatura está ligada à energia cinética média das moléculas; calor é energia em trânsito."
+
+  - id: fis-termologia-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-termologia]
+    statement: "Calor é energia em trânsito entre corpos a temperaturas diferentes."
+    answer: true
+    explanation: "Calor flui do corpo mais quente para o mais frio até o equilíbrio térmico."
+
+  - id: fis-termologia-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-termologia]
+    statement: "Converta 45 °C para °F. (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 113
+    explanation: "F = C × 9/5 + 32 = 45 × 9/5 + 32 = 113 °F."
+
+  - id: fis-termologia-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-termologia]
+    statement: "Em escala Celsius, a ebulição da água ao nível do mar ocorre a:"
+    options:
+      - { id: d, text: "0 °C" }
+      - { id: a, text: "212 °C" }
+      - { id: c, text: "37 °C" }
+      - { id: b, text: "100 °C" }
+    answer: b
+    explanation: "0 °C é o ponto de fusão do gelo e 100 °C o de ebulição da água, ao nível do mar, a 1 atm."
+
+  - id: fis-termologia-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-termologia]
+    statement: "Quantas calorias são necessárias para aquecer 2 g de uma substância de calor específico 5 cal/(g·°C) em 100 °C? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 1000
+    explanation: "Q = m·c·ΔT = 2 × 5 × 100 = 1000 cal."
+
+  - id: fis-termologia-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-termologia]
+    statement: "Quantas calorias são necessárias para aquecer 200 g de água (c = 1 cal/(g·°C)) em 27 °C? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 5400
+    explanation: "Q = m·c·ΔT = 200 × 1 × 27 = 5400 cal."
+
+  - id: fis-termologia-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-termologia]
+    statement: "Dilatação térmica é o aumento das dimensões de um material com o aumento da temperatura."
+    answer: true
+    explanation: "Com mais agitação molecular, os átomos oscilam com maior amplitude e o material se expande."
+
+  - id: fis-termologia-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-termologia]
+    statement: "Converta 68 °F para °C. (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "C = (F − 32) × 5/9 = (68 − 32) × 5/9 = 20 °C."
+
+  - id: fis-termologia-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termologia]
+    statement: "0 °C em Kelvin corresponde a:"
+    options:
+      - { id: a, text: "273 K" }
+      - { id: d, text: "0 K" }
+      - { id: c, text: "373 K" }
+      - { id: b, text: "100 K" }
+    answer: a
+    explanation: "K = °C + 273; logo 0 °C = 273 K (e 100 °C = 373 K, ponto de ebulição)."
+
+  - id: fis-termologia-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-termologia]
+    statement: "Forneceu-se 8000 cal a 400 g de uma substância e sua temperatura subiu 20 °C. Qual é o calor específico da substância, em cal/(g·°C)? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "c = Q ÷ (m·ΔT) = 8000 ÷ (400 × 20) = 1 cal/(g·°C)."
+
+  - id: fis-ondulatoria-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-ondulatoria]
+    statement: "Ondas mecânicas exigem:"
+    options:
+      - { id: c, text: "temperatura constante" }
+      - { id: a, text: "somente fontes de luz" }
+      - { id: b, text: "vácuo para se propagarem" }
+      - { id: d, text: "um meio material para se propagarem" }
+    answer: d
+    explanation: "Ondas mecânicas (som, ondas em corda) precisam de meio material; eletromagnéticas propagam-se no vácuo."
+
+  - id: fis-ondulatoria-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-ondulatoria]
+    statement: "A frequência de uma onda é o número de oscilações por segundo."
+    answer: true
+    explanation: "Frequência (Hz) = número de ciclos por segundo; o período é o inverso: T = 1/f."
+
+  - id: fis-ondulatoria-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-ondulatoria]
+    statement: "Uma fonte oscila 13 vezes por segundo. Quantas oscilações ela completa em 1 minuto? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 780
+    explanation: "Em 1 minuto (60 s): 13 × 60 = 780 oscilações."
+
+  - id: fis-ondulatoria-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-ondulatoria]
+    statement: "O comprimento de onda é a distância entre:"
+    options:
+      - { id: d, text: "dois vales de ondas de frequências diferentes" }
+      - { id: c, text: "a crista e o vale seguintes" }
+      - { id: b, text: "a fonte e o observador" }
+      - { id: a, text: "dois pontos sucessivos em fase (por exemplo, duas cristas)" }
+    answer: a
+    explanation: "λ é a distância mínima entre pontos em fase: crista a crista ou vale a vale."
+
+  - id: fis-ondulatoria-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-ondulatoria]
+    statement: "Uma onda tem comprimento de onda de 1 m e frequência de 13 Hz. Qual é a sua velocidade de propagação, em m/s? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "v = λ × f = 1 × 13 = 13 m/s."
+
+  - id: fis-ondulatoria-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-ondulatoria]
+    statement: "Uma onda se propaga a 13 m/s com frequência de 13 Hz. Qual é o seu comprimento de onda, em metros? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "λ = v ÷ f = 13 ÷ 13 = 1 m."
+
+  - id: fis-ondulatoria-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-ondulatoria]
+    statement: "Quando uma onda passa de um meio para outro, sua frequência permanece a mesma."
+    answer: true
+    explanation: "A frequência é imposta pela fonte; velocidade e comprimento de onda mudam conforme o meio."
+
+  - id: fis-ondulatoria-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-ondulatoria]
+    statement: "Uma onda de comprimento de onda 1 m se propaga a 13 m/s. Qual é a sua frequência, em hertz? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 13
+    explanation: "f = v ÷ λ = 13 ÷ 1 = 13 Hz."
+
+  - id: fis-ondulatoria-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondulatoria]
+    statement: "O som NÃO pode propagar-se em:"
+    options:
+      - { id: d, text: "aço" }
+      - { id: b, text: "ar" }
+      - { id: c, text: "vácuo" }
+      - { id: a, text: "água" }
+    answer: c
+    explanation: "Som é onda mecânica: precisa de meio material. No vácuo não há o que vibrar; por isso o espaço é silencioso."
+
+  - id: fis-ondulatoria-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-ondulatoria]
+    statement: "O som se propaga a 10 m/s em um meio e seu período é de 500 ms. Qual é o comprimento de onda, em metros? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "λ = v × T = 10 × 0.5 s = 5 m."
