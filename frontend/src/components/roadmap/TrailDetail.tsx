@@ -140,7 +140,11 @@ export default function TrailDetail({
               };
 
               return (
-                <article className="step" key={skill.id}>
+                <article
+                  className="step"
+                  id={`skill-${skill.id}`}
+                  key={skill.id}
+                >
                   <i className="dot" style={dotStyle} aria-hidden="true" />
                   <div className="row sp" style={{ alignItems: 'flex-start' }}>
                     <div>
