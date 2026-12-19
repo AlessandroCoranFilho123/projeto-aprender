@@ -64,7 +64,7 @@ O currículo completo está em `content/mathematics/`; a ordem e os pré-requisi
 
 ### 3.1 Conteúdo (prioridade de produto)
 
-- Manter a política de profundidade em toda disciplina nova ou ampliada: básico, intermediário e avançado com os pisos de `tools/quality/check-depth.mjs`.
+- Manter a política de profundidade em toda disciplina nova ou ampliada: cada disciplina precisa cobrir básico, intermediário e avançado (`tools/quality/check-depth.mjs`), sem exigir um número fixo de temas.
 - Revisar gabaritos e explicações com revisão humana antes de publicar.
 
 ### 3.2 Revisão espaçada e recomendações

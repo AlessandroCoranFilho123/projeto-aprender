@@ -181,7 +181,7 @@ O projeto concluiu o **MVP de estudo e prática** e a **remediação das auditor
 
 ## Como contribuir
 
-Veja `docs/CONTRIBUTING.md` e `docs/CONTENT.md`. Toda nova disciplina deve ser **cadastrar conteúdo**, não reescrever a aplicação, e precisa seguir a política de profundidade de Matemática (cobertura básica, intermediária e avançada), construída a partir de `tools/content-generator/depth-specs/` e verificada no CI por `depth-build.mjs --check` e `tools/quality/check-depth.mjs`.
+Veja `docs/CONTRIBUTING.md` e `docs/CONTENT.md`. Toda nova disciplina deve ser **cadastrar conteúdo**, não reescrever a aplicação, e precisa cobrir do básico ao avançado (política verificada por `tools/quality/check-depth.mjs` no CI, sem número fixo de temas), construída a partir de `tools/content-generator/depth-specs/` e verificada por `depth-build.mjs --check`.
 
 ### Ferramentas para agentes
 

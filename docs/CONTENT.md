@@ -227,7 +227,7 @@ node tools/content-generator/run.mjs tools/content-generator/fundamentos.mjs con
 
 Toda disciplina do catálogo deve cobrir do básico ao avançado, com profundidade comparável à de Matemática (a disciplina de referência). A política é verificada estruturalmente, não só documentada:
 
-- `tools/quality/check-depth.mjs` exige, por disciplina: **30 subjects**, **400 skills**, **90 básicas** (`order_index` 101–199), **140 intermediárias** (201–299) e **150 avançadas** (301+). O catálogo atual tem 34 subjects e 434–445 skills por disciplina, com 180+ avançadas em cada uma.
+- `tools/quality/check-depth.mjs` exige, por disciplina, cobertura dos três níveis: pelo menos uma skill básica (`order_index` 101–199), uma intermediária (201–299) e uma avançada (301+). Não há piso de número de subjects ou de skills totais — a regra é sobre amplitude de níveis, não sobre tamanho. O catálogo atual tem 34 subjects por disciplina, com 434–445 skills e 180+ avançadas em cada uma.
 - `node tools/content-generator/depth-build.mjs --check` confere que todo o conteúdo gerado está em dia com os specs determinísticos de `tools/content-generator/depth-specs/` (o contrato do spec está em [`depth-specs/README.md`](../tools/content-generator/depth-specs/README.md)).
 - Os dois comandos rodam no CI; uma disciplina nova só é aceita quando atinge os pisos e é reproduzível a partir dos specs.
 
