@@ -26,7 +26,8 @@ export default function DisciplineTrail({
         ← Voltar para disciplinas
       </Link>
       <h1>
-        {disciplineIcon(discipline)} {disciplineLabel(discipline)}
+        <span aria-hidden="true">{disciplineIcon(discipline)}</span>{' '}
+        {disciplineLabel(discipline)}
       </h1>
 
       <div className="grid g2">
