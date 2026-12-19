@@ -85,6 +85,16 @@ function renderSearch(discipline?: string) {
 }
 
 describe('TrailSearch', () => {
+  it('não cita uma habilidade específica no placeholder', () => {
+    renderSearch();
+
+    expect(
+      screen
+        .getByRole('searchbox', { name: 'Pesquisar na trilha' })
+        .getAttribute('placeholder')
+    ).toBe('Disciplina, tema ou habilidade');
+  });
+
   it('mostra a listagem padrão enquanto não há consulta', () => {
     renderSearch();
 
