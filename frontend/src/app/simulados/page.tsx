@@ -1,32 +1,18 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import {
-  SIMULATION_INSTITUTIONS,
-  simulationYearCount,
-} from '@/lib/simulations';
+import { SIMULATION_INSTITUTIONS } from '@/lib/simulations';
 
 export const metadata: Metadata = {
   title: 'Simulados',
 };
 
 export default function SimuladosPage() {
-  const yearCount = simulationYearCount(SIMULATION_INSTITUTIONS);
-
   return (
     <div>
       <Link href="/" className="back">
         ← Voltar para o painel
       </Link>
       <h1>Simulados</h1>
-      <p className="muted" style={{ maxWidth: 760 }}>
-        Provas oficiais de vestibulares anteriores, organizadas por instituição
-        e por ano. Abra a prova, resolva no seu ritmo e confira o gabarito
-        oficial.
-      </p>
-      <p className="small muted">
-        {yearCount} anos catalogados no ENEM, na Fuvest e na Unicamp, além do
-        acervo completo da UFSC.
-      </p>
 
       {SIMULATION_INSTITUTIONS.map((institution) => (
         <section className="lvl sim-section" key={institution.id}>
@@ -49,28 +35,41 @@ export default function SimuladosPage() {
           ) : null}
 
           {institution.years.length > 0 ? (
-            <div className="grid g2">
-              {institution.years.map((item) => (
-                <article className="card sim" key={item.year}>
-                  <div className="row sp" style={{ alignItems: 'baseline' }}>
-                    <b>{item.year}</b>
-                    <span className="chip n">Prova oficial</span>
-                  </div>
-                  <div className="row" style={{ marginTop: 10 }}>
-                    {item.links.map((link) => (
-                      <a
-                        key={link.url}
-                        href={link.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn o sm"
-                      >
-                        {link.label} ↗
-                      </a>
+            <div className="stack">
+              {institution.years.map((item) => {
+                const docCount = item.groups.reduce(
+                  (total, group) => total + group.links.length,
+                  0
+                );
+                return (
+                  <details className="card sim" key={item.year}>
+                    <summary>
+                      <b>{item.year}</b>
+                      <span className="chip n">
+                        {docCount} {docCount === 1 ? 'documento' : 'documentos'}
+                      </span>
+                    </summary>
+                    {item.groups.map((group) => (
+                      <div className="sim-group" key={group.label}>
+                        <span className="sim-group-label">{group.label}</span>
+                        <div className="row">
+                          {group.links.map((link) => (
+                            <a
+                              key={link.url}
+                              href={link.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="btn o sm"
+                            >
+                              {link.label} ↗
+                            </a>
+                          ))}
+                        </div>
+                      </div>
                     ))}
-                  </div>
-                </article>
-              ))}
+                  </details>
+                );
+              })}
             </div>
           ) : null}
         </section>

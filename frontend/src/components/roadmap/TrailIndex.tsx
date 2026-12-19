@@ -1,7 +1,11 @@
 'use client';
 
 import Link from 'next/link';
-import { groupSubjectsByDiscipline, SubjectOverview } from '@/lib/content';
+import {
+  disciplineIcon,
+  groupSubjectsByDiscipline,
+  SubjectOverview,
+} from '@/lib/content';
 import { distinctAttemptedQuestions, progressPercent } from '@/lib/progress';
 import { useMemo } from 'react';
 import { useProgress } from '@/lib/useProgress';
@@ -58,7 +62,9 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
                 <div className="row sp" style={{ alignItems: 'flex-start' }}>
                   <div>
                     <span className="chip n">Disciplina</span>
-                    <h2 style={{ margin: '8px 0 4px' }}>{discipline.label}</h2>
+                    <h2 style={{ margin: '8px 0 4px' }}>
+                      {disciplineIcon(discipline.discipline)} {discipline.label}
+                    </h2>
                   </div>
                   <span className="chip n">
                     {discipline.progress}% progresso

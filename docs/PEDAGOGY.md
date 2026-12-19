@@ -11,7 +11,7 @@ Referência de partida: **Dunlosky, Rawson, Marsh, Nathan & Willingham (2013), "
 | Método | Papel no produto | Evidência | Estado na v1 |
 |---|---|---|---|
 | **Prática de recuperação (active recall)** | Responder questões após estudar, sem consultar a resposta. | Forte | **Implementado**: prática por skill, correção no servidor e explicação após a tentativa. |
-| **Repetição espaçada** | Revisar itens errados/vencidos em intervalos crescentes (SM-2; avaliar FSRS depois). | Forte | **Não implementado**: depende de login e de `review_state`; a rota `/revisao` é um placeholder. |
+| **Repetição espaçada** | Revisar itens errados/vencidos em intervalos crescentes (SM-2; avaliar FSRS depois). | Forte | **Não implementado**: depende de login e de `review_state`; a antiga rota placeholder `/revisao` foi removida em 18/12/2026. |
 | **Exemplos resolvidos** | Teoria e exemplos passo a passo antes dos exercícios. | Boa | **Implementado** no conteúdo das lições, com KaTeX. |
 | **Intercalação** | Misturar habilidades relacionadas nas sessões. | Razoável | **Parcial**: a sessão amostra questões da skill escolhida; não há fila intercalada entre skills. |
 | **Autoexplicação / Feynman** | Campo opcional "explique com suas palavras". | Pouca/específica | **Não implementado**. |

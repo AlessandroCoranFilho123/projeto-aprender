@@ -1,7 +1,11 @@
 'use client';
 
 import Link from 'next/link';
-import { disciplineLabel, SubjectOverview } from '@/lib/content';
+import {
+  disciplineIcon,
+  disciplineLabel,
+  SubjectOverview,
+} from '@/lib/content';
 import { distinctAttemptedQuestions, progressPercent } from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
 
@@ -21,7 +25,9 @@ export default function DisciplineTrail({
       <Link href="/subjects" className="back">
         ← Voltar para disciplinas
       </Link>
-      <h1>{disciplineLabel(discipline)}</h1>
+      <h1>
+        {disciplineIcon(discipline)} {disciplineLabel(discipline)}
+      </h1>
 
       <div className="grid g2">
         {subjects.map((subject, index) => {

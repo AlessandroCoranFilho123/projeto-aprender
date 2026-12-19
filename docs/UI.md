@@ -17,7 +17,7 @@ Stack: Next.js 16 (App Router), React 19, TypeScript, Tailwind e KaTeX. Páginas
 | `/skills/[skillId]/lesson` | Lição em Markdown + LaTeX (KaTeX) |
 | `/skills/[skillId]/questions` | Prática do tema, uma questão por vez, corrigida no servidor |
 | `/historico` | Sessões concluídas, salvas neste navegador |
-| `/revisao` | Placeholder da revisão espaçada; depende de login e de uma decisão de dados (ADR-0003/0004) |
+
 
 ### Decisões visuais
 
@@ -29,7 +29,7 @@ Stack: Next.js 16 (App Router), React 19, TypeScript, Tailwind e KaTeX. Páginas
 ## Recursos externos e simulados
 
 - Cada tema lista vídeos do YouTube e/ou leituras externas vindos do catálogo (`resources` em `skills.yml`). Nada é embutido: os links abrem em outra aba com `rel="noopener noreferrer"` e podem ser marcados como vistos no navegador.
-- `/simulados` é um catálogo de provas oficiais anteriores. O ENEM tem links diretos para prova e gabarito dos dois dias; Fuvest, Unicamp e UFSC usam as páginas oficiais de acervo por ano. Não há correção automática nem envio de respostas dessas provas.
+- `/simulados` é um catálogo de provas oficiais anteriores em subcards recolhíveis por ano. O ENEM tem links diretos para prova e gabarito dos dois dias; a Fuvest — vestibular em duas fases: 1ª fase objetiva (prova, com tipos/versões quando a edição tiver mais de uma, e gabarito único) e 2ª fase em dois dias de prova específica — também usa links diretos para os PDFs oficiais, com os nomes de arquivo explícitos por edição (o padrão de URL muda a cada ano); Unicamp e UFSC usam as páginas oficiais de acervo. Não há correção automática nem envio de respostas dessas provas.
 
 ## Progresso sem conta
 

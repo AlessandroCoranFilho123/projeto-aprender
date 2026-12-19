@@ -40,6 +40,25 @@ export function disciplineLabel(discipline: string): string {
   return DISCIPLINE_LABELS[discipline] ?? discipline;
 }
 
+const DISCIPLINE_ICONS: Record<string, string> = {
+  mathematics: '📐',
+  physics: '⚛️',
+  chemistry: '🧪',
+  portuguese: '📖',
+  biology: '🧬',
+  history: '🏛️',
+  geography: '🌎',
+  informatics: '💻',
+  logic: '🧩',
+};
+
+const DEFAULT_DISCIPLINE_ICON = '📘';
+
+/** Ícone (emoji) da disciplina, exibido antes do título nos cards e páginas. */
+export function disciplineIcon(discipline: string): string {
+  return DISCIPLINE_ICONS[discipline] ?? DEFAULT_DISCIPLINE_ICON;
+}
+
 export function difficultyLabel(difficulty: string | null | undefined): string {
   switch (difficulty) {
     case 'easy':

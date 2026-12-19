@@ -1,7 +1,7 @@
-import { act, render, screen } from '@testing-library/react';
+import { act, fireEvent, render, screen } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 import SessionHistory from './SessionHistory';
-import { recordAttempt, recordSession } from '@/lib/progress';
+import { recordSession } from '@/lib/progress';
 
 describe('SessionHistory', () => {
   beforeEach(() => {
@@ -60,52 +60,60 @@ describe('SessionHistory', () => {
     expect(screen.getAllByText('100%').length).toBeGreaterThan(0);
   });
 
-  it('mostra tentativas mesmo sem sessão concluída e exibe a versão', async () => {
-    recordAttempt({
-      skillId: 'skill-1',
-      skillName: 'Adição',
-      questionId: 'q1',
-      correct: true,
-      questionVersionId: 'version-2',
-      versionNumber: 2,
-    });
-    recordAttempt({
-      skillId: 'skill-1',
-      skillName: 'Adição',
-      questionId: 'q2',
-      correct: false,
-      questionVersionId: 'version-1',
-      versionNumber: 1,
-    });
+  it('pagina as sessões de 10 em 10, mantendo a numeração global', async () => {
+    for (let index = 0; index < 12; index += 1) {
+      recordSession({
+        subjectTitle: 'Fundamentos',
+        skillNames: ['Adição'],
+        total: 1,
+        correct: 1,
+      });
+    }
 
     render(<SessionHistory />);
 
-    expect(await screen.findByText('Tentativas por questão')).toBeTruthy();
-    expect(screen.getAllByText('Adição')).toHaveLength(2);
-    expect(screen.getByText('versão 2')).toBeTruthy();
-    expect(screen.getByText('versão 1')).toBeTruthy();
-    expect(screen.getByText('Acertou')).toBeTruthy();
-    expect(screen.getByText('Errou')).toBeTruthy();
-    expect(screen.queryByText('sessões concluídas')).toBeNull();
+    // Página 1: as 10 mais recentes (Sessão 12 a Sessão 3).
+    expect(await screen.findByText('Sessão 12')).toBeTruthy();
+    expect(screen.getByText('Sessão 3')).toBeTruthy();
+    expect(screen.queryByText('Sessão 2')).toBeNull();
+    expect(screen.getByText('Página 1 de 2')).toBeTruthy();
+    expect(
+      (
+        screen.getByRole('button', {
+          name: '← Mais recentes',
+        }) as HTMLButtonElement
+      ).disabled
+    ).toBe(true);
+
+    fireEvent.click(screen.getByRole('button', { name: 'Mais antigas →' }));
+
+    // Página 2: as duas mais antigas (Sessão 2 e Sessão 1).
+    expect(screen.getByText('Sessão 2')).toBeTruthy();
+    expect(screen.getByText('Sessão 1')).toBeTruthy();
+    expect(screen.getByText('Página 2 de 2')).toBeTruthy();
+    expect(
+      (
+        screen.getByRole('button', {
+          name: 'Mais antigas →',
+        }) as HTMLButtonElement
+      ).disabled
+    ).toBe(true);
+
+    fireEvent.click(screen.getByRole('button', { name: '← Mais recentes' }));
+    expect(screen.getByText('Sessão 12')).toBeTruthy();
   });
 
-  it('não inventa versão para tentativa migrada de v1', async () => {
-    window.localStorage.setItem(
-      'projeto-aprender:attempts:v1',
-      JSON.stringify([
-        {
-          id: 'legacy',
-          skillId: 'skill-1',
-          questionId: 'q1',
-          correct: true,
-          at: new Date().toISOString(),
-        },
-      ])
-    );
+  it('não mostra paginação quando cabem 10 sessões ou menos', async () => {
+    recordSession({
+      subjectTitle: 'Fundamentos',
+      skillNames: ['Adição'],
+      total: 1,
+      correct: 1,
+    });
 
     render(<SessionHistory />);
 
-    expect(await screen.findByText('versão não registrada')).toBeTruthy();
-    expect(screen.getByText('Habilidade não registrada')).toBeTruthy();
+    expect(await screen.findByText('Sessão 1')).toBeTruthy();
+    expect(screen.queryByText(/Página \d+ de \d+/)).toBeNull();
   });
 });
