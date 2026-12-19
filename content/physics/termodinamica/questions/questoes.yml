@@ -1,0 +1,850 @@
+questions:
+  - id: fis-sistemas-e-variaveis-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-sistemas-e-variaveis]
+    statement: "As variáveis de estado de um gás são:"
+    options:
+      - { id: c, text: "pressão, volume e temperatura" }
+      - { id: b, text: "força, trabalho e energia" }
+      - { id: d, text: "massa, peso e densidade apenas" }
+      - { id: a, text: "calor, entropia e trabalho" }
+    answer: c
+    explanation: "O estado de um gás simples é descrito por P, V e T; calor e trabalho não são variáveis de estado."
+
+  - id: fis-sistemas-e-variaveis-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-sistemas-e-variaveis]
+    statement: "A temperatura é medida da energia cinética média das moléculas."
+    answer: true
+    explanation: "Mais agitação molecular => temperatura maior; é a interpretação microscópica."
+
+  - id: fis-sistemas-e-variaveis-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-sistemas-e-variaveis]
+    statement: "Um sistema que não troca matéria nem energia com o ambiente é:"
+    options:
+      - { id: a, text: "fechado" }
+      - { id: b, text: "isolado" }
+      - { id: d, text: "aberto" }
+      - { id: c, text: "em equilíbrio" }
+    answer: b
+    explanation: "Isolado: nem massa nem energia cruzam a fronteira (ex.: garrafa térmica ideal)."
+
+  - id: fis-sistemas-e-variaveis-g04
+    type: true_false
+    difficulty: easy
+    skills: [fis-sistemas-e-variaveis]
+    statement: "Dois corpos em equilíbrio térmico um com o outro têm a mesma temperatura."
+    answer: true
+    explanation: "Lei zero da termodinâmica: em equilíbrio térmico mútuo, as temperaturas coincidem."
+
+  - id: fis-sistemas-e-variaveis-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-sistemas-e-variaveis]
+    statement: "No SI, a pressão é medida em:"
+    options:
+      - { id: c, text: "newtons (N)" }
+      - { id: d, text: "litros (L)" }
+      - { id: b, text: "pascals (Pa)" }
+      - { id: a, text: "joules (J)" }
+    answer: b
+    explanation: "1 Pa = 1 N/m²: pressão é força por unidade de área."
+
+  - id: fis-sistemas-e-variaveis-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-sistemas-e-variaveis]
+    statement: "0 °C corresponde a 273 K na escala termodinâmica."
+    answer: true
+    explanation: "K = °C + 273; o zero absoluto (0 K) equivale a −273 °C."
+
+  - id: fis-sistemas-e-variaveis-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-sistemas-e-variaveis]
+    statement: "Uma transformação a temperatura constante chama-se:"
+    options:
+      - { id: c, text: "isocórica" }
+      - { id: a, text: "adiabática" }
+      - { id: b, text: "isotérmica" }
+      - { id: d, text: "isobárica" }
+    answer: b
+    explanation: "Isotérmica: T constante; isobárica: P constante; isocórica: V constante; adiabática: sem troca de calor."
+
+  - id: fis-sistemas-e-variaveis-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-sistemas-e-variaveis]
+    statement: "Converta 77 °C para kelvin. (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 350
+    explanation: "K = °C + 273 = 77 + 273 = 350 K."
+
+  - id: fis-sistemas-e-variaveis-g09
+    type: true_false
+    difficulty: medium
+    skills: [fis-sistemas-e-variaveis]
+    statement: "O zero absoluto (0 K) é a temperatura na qual o movimento molecular cessaria (limite teórico)."
+    answer: true
+    explanation: "Nenhuma temperatura inferior é atingível; 0 K = −273,15 °C."
+
+  - id: fis-sistemas-e-variaveis-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-sistemas-e-variaveis]
+    statement: "Uma força de 500 N atua perpendicularmente sobre uma área de 10 m². Qual é a pressão exercida, em pascals? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "P = F ÷ A = 500 ÷ 10 = 50 Pa."
+
+  - id: fis-leis-dos-gases-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-leis-dos-gases]
+    statement: "A lei de Boyle (lei isotérmica) estabelece que, a temperatura constante:"
+    options:
+      - { id: a, text: "volume é nulo" }
+      - { id: c, text: "pressão e volume são inversamente proporcionais" }
+      - { id: b, text: "pressão é constante" }
+      - { id: d, text: "pressão e volume são diretamente proporcionais" }
+    answer: c
+    explanation: "P·V constante: comprimir o gás (V menor) aumenta P na mesma proporção."
+
+  - id: fis-leis-dos-gases-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-leis-dos-gases]
+    statement: "Na lei de Charles (pressão constante), o volume é proporcional à temperatura absoluta."
+    answer: true
+    explanation: "V1/T1 = V2/T2 com T em kelvin: aquecer o gás o expande."
+
+  - id: fis-leis-dos-gases-g03
+    type: numeric
+    difficulty: medium
+    skills: [fis-leis-dos-gases]
+    statement: "Um gás ocupa 5 litros sob pressão de 200 kPa, à temperatura constante. Comprimido para 10 litros, qual passa a ser a pressão, em kPa? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "P1·V1 = P2·V2: P2 = 200 × 5 ÷ 10 = 100 kPa."
+
+  - id: fis-leis-dos-gases-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-leis-dos-gases]
+    statement: "A lei de Gay-Lussac (volume constante) relaciona:"
+    options:
+      - { id: d, text: "massa e pressão" }
+      - { id: c, text: "pressão e temperatura absoluta (diretamente proporcionais)" }
+      - { id: b, text: "volume e temperatura" }
+      - { id: a, text: "pressão e volume" }
+    answer: c
+    explanation: "P1/T1 = P2/T2: aquecendo num recipiente fechado, a pressão sobe (ex.: aerossóis não podem ser aquecidos)."
+
+  - id: fis-leis-dos-gases-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-leis-dos-gases]
+    statement: "Um gás a 300 K ocupa 10 litros, a pressão constante. Aquecido a 600 K, que volume ele passa a ocupar, em litros? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "V1/T1 = V2/T2: V2 = 10 × 600 ÷ 300 = 20 L."
+
+  - id: fis-leis-dos-gases-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-leis-dos-gases]
+    statement: "Nas leis dos gases, a temperatura deve estar sempre em kelvin."
+    answer: true
+    explanation: "Proporcionalidades valem com T absoluta; em °C as relações quebram (divisão por zero a −273 °C)."
+
+  - id: fis-leis-dos-gases-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-leis-dos-gases]
+    statement: "Um gás a volume constante tem pressão de 100 kPa a 300 K. Aquecido a 600 K, qual passa a ser a pressão, em kPa? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 200
+    explanation: "P1/T1 = P2/T2: P2 = 100 × 600 ÷ 300 = 200 kPa."
+
+  - id: fis-leis-dos-gases-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-leis-dos-gases]
+    statement: "A lei de Avogadro afirma que volumes iguais de gases, às mesmas pressão e temperatura, contêm:"
+    options:
+      - { id: d, text: "densidades iguais" }
+      - { id: a, text: "o mesmo número de átomos" }
+      - { id: c, text: "massas iguais" }
+      - { id: b, text: "o mesmo número de moléculas" }
+    answer: b
+    explanation: "moléculas de gases diferentes têm massas diferentes: o que se iguala é a quantidade de matéria."
+
+  - id: fis-leis-dos-gases-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-leis-dos-gases]
+    statement: "As leis de Boyle, Charles e Gay-Lussac são casos particulares da equação dos gases ideais."
+    answer: true
+    explanation: "Com PV = nRT e n fixo, cada lei isola uma constante (T, P ou V)."
+
+  - id: fis-leis-dos-gases-g10
+    type: true_false
+    difficulty: hard
+    skills: [fis-leis-dos-gases]
+    statement: "O ar aquecido dentro de um balão fica menos denso que o ar de fora, e por isso o balão sobe."
+    answer: true
+    explanation: "Ar aquecido expande: a mesma massa ocupa mais volume, a densidade cai e o empuxo supera o peso."
+
+  - id: fis-gases-ideais-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-gases-ideais]
+    statement: "A equação dos gases ideais é:"
+    options:
+      - { id: a, text: "P·V = n·R·T" }
+      - { id: c, text: "P ÷ V = n·R·T" }
+      - { id: b, text: "P + V = n·R·T" }
+      - { id: d, text: "P·V = n·R ÷ T" }
+    answer: a
+    explanation: "Relaciona as variáveis de estado: pressão, volume, número de mols e temperatura absoluta."
+
+  - id: fis-gases-ideais-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-gases-ideais]
+    statement: "Um gás ideal é um modelo: moléculas pontuais, sem interações e com colisões perfeitamente elásticas."
+    answer: true
+    explanation: "Gases reais se aproximam desse comportamento em baixa pressão e alta temperatura."
+
+  - id: fis-gases-ideais-g03
+    type: numeric
+    difficulty: medium
+    skills: [fis-gases-ideais]
+    statement: "2 mol de gás ideal (R = 8 J/(mol·K)) está a 400 K. Qual é o produto P·V, em joules? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 6400
+    explanation: "P·V = n·R·T = 2 × 8 × 400 = 6400 J."
+
+  - id: fis-gases-ideais-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-gases-ideais]
+    statement: "A constante universal dos gases no SI vale aproximadamente:"
+    options:
+      - { id: b, text: "273 J/(mol·K)" }
+      - { id: a, text: "9,8 J/(mol·K)" }
+      - { id: c, text: "8,31 J/(mol·K)" }
+      - { id: d, text: "1 J/(mol·K)" }
+    answer: c
+    explanation: "R = 8,31 J/(mol·K); nos problemas usa-se 8 para simplificar."
+
+  - id: fis-gases-ideais-g05
+    type: true_false
+    difficulty: medium
+    skills: [fis-gases-ideais]
+    statement: "Extrapolando as leis dos gases, o volume de um gás ideal seria nulo a 0 K."
+    answer: true
+    explanation: "Na extrapolação teórica o volume se anularia; na prática, gases reais liquefazem antes de chegar lá."
+
+  - id: fis-gases-ideais-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-gases-ideais]
+    statement: "A 1 mol de qualquer substância há:"
+    options:
+      - { id: a, text: "22,4 litros sempre" }
+      - { id: c, text: "exatamente 1 grama" }
+      - { id: b, text: "6,02 × 10²³ átomos de carbono" }
+      - { id: d, text: "6,02 × 10²³ entidades (número de Avogadro)" }
+    answer: d
+    explanation: "O número de Avogadro conta entidades; 22,4 L vale só para gás ideal nas CNTP."
+
+  - id: fis-gases-ideais-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-gases-ideais]
+    statement: "Um gás ideal de 2 mol (R = 8 J/(mol·K)) tem produto P·V igual a 6400 J. Qual é a sua temperatura, em kelvin? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 400
+    explanation: "T = P·V ÷ (n·R) = 6400 ÷ 16 = 400 K."
+
+  - id: fis-gases-ideais-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-gases-ideais]
+    statement: "A temperatura que aparece na equação dos gases ideais é sempre a temperatura absoluta (kelvin)."
+    answer: true
+    explanation: "Usar °C quebra a proporcionalidade: a escala precisa começar no zero absoluto."
+
+  - id: fis-gases-ideais-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-gases-ideais]
+    statement: "Aquecendo-se um gás a pressão constante, seu volume:"
+    options:
+      - { id: c, text: "dobra sempre" }
+      - { id: d, text: "diminui" }
+      - { id: b, text: "aumenta, e a densidade diminui" }
+      - { id: a, text: "não muda" }
+    answer: b
+    explanation: "V é proporcional a T (Charles): mais volume com a mesma massa implica densidade menor."
+
+  - id: fis-gases-ideais-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-gases-ideais]
+    statement: "Dois gases ideais às mesmas P, V e T têm:"
+    options:
+      - { id: b, text: "a mesma massa" }
+      - { id: a, text: "as mesmas moléculas" }
+      - { id: d, text: "o mesmo número de mols" }
+      - { id: c, text: "a mesma densidade" }
+    answer: d
+    explanation: "PV = nRT: mesmas P, V, T implicam mesmo n; massas e densidades diferem conforme a substância."
+
+  - id: fis-trabalho-gases-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-trabalho-gases]
+    statement: "O trabalho realizado por um gás a pressão constante na expansão é:"
+    options:
+      - { id: b, text: "W = P ÷ ΔV" }
+      - { id: d, text: "W = P + ΔV" }
+      - { id: a, text: "W = P × ΔV" }
+      - { id: c, text: "W = ΔV ÷ P" }
+    answer: a
+    explanation: "Força (P·A) vezes deslocamento: W = P·ΔV (isobárica)."
+
+  - id: fis-trabalho-gases-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-trabalho-gases]
+    statement: "Numa transformação isocórica (volume constante), o trabalho realizado pelo gás é nulo."
+    answer: true
+    explanation: "Sem variação de volume não há deslocamento: W = P·0 = 0."
+
+  - id: fis-trabalho-gases-g03
+    type: numeric
+    difficulty: medium
+    skills: [fis-trabalho-gases]
+    statement: "Um gás a pressão constante de 250000 Pa expande 0,02 m³. Qual é o trabalho realizado pelo gás, em joules? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 5000
+    explanation: "W = P × ΔV = 250000 × 0,02 = 5000 J."
+
+  - id: fis-trabalho-gases-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-trabalho-gases]
+    statement: "Na compressão de um gás, o trabalho é:"
+    options:
+      - { id: b, text: "igual ao calor trocado" }
+      - { id: c, text: "realizado pelo gás" }
+      - { id: a, text: "nulo sempre" }
+      - { id: d, text: "realizado sobre o gás (gás recebe energia)" }
+    answer: d
+    explanation: "O pistão empurra o gás: energia entra no sistema por trabalho."
+
+  - id: fis-trabalho-gases-g05
+    type: true_false
+    difficulty: medium
+    skills: [fis-trabalho-gases]
+    statement: "No plano P-V, o trabalho de uma transformação é a área sob a curva."
+    answer: true
+    explanation: "W = ∫P dV: área do gráfico pressão × volume."
+
+  - id: fis-trabalho-gases-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-trabalho-gases]
+    statement: "Numa expansão isotérmica de gás ideal, a energia interna:"
+    options:
+      - { id: d, text: "diminui" }
+      - { id: b, text: "não muda (depende só da temperatura)" }
+      - { id: a, text: "dobra" }
+      - { id: c, text: "aumenta" }
+    answer: b
+    explanation: "Gás ideal: U = U(T); T constante => ΔU = 0 e todo calor vira trabalho (Q = W)."
+
+  - id: fis-trabalho-gases-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-trabalho-gases]
+    statement: "Um gás realiza 5000 J de trabalho ao expandir 0,02 m³ a pressão constante. Qual é a pressão, em pascals? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 250000
+    explanation: "P = W ÷ ΔV = 5000 ÷ 0,02 = 250000 Pa."
+
+  - id: fis-trabalho-gases-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-trabalho-gases]
+    statement: "O trabalho é medido em joules no SI."
+    answer: true
+    explanation: "Mesma unidade de energia e calor: 1 J = 1 N·m = 1 Pa·m³."
+
+  - id: fis-trabalho-gases-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-trabalho-gases]
+    statement: "Num ciclo termodinâmico completo (estado final = inicial), o trabalho líquido é:"
+    options:
+      - { id: b, text: "igual à pressão atmosférica" }
+      - { id: d, text: "igual ao calor absorvido em cada passo" }
+      - { id: a, text: "sempre nulo" }
+      - { id: c, text: "a área fechada do ciclo no plano P-V" }
+    answer: c
+    explanation: "ΔU do ciclo é nulo: W líquido = Q líquido = área interna do ciclo (máquinas)."
+
+  - id: fis-trabalho-gases-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-trabalho-gases]
+    statement: "A expansão livre de um gás num vácuo (contra pressão externa nula) tem trabalho:"
+    options:
+      - { id: b, text: "máximo" }
+      - { id: a, text: "igual a P·V" }
+      - { id: c, text: "negativo" }
+      - { id: d, text: "nulo, pois não há pressão externa a vencer" }
+    answer: d
+    explanation: "W contra o externo: sem pressão externa, W = 0 ainda que o gás se expanda."
+
+  - id: fis-primeira-lei-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-primeira-lei]
+    statement: "A primeira lei da termodinâmica afirma que:"
+    options:
+      - { id: a, text: "T é constante em todo processo" }
+      - { id: c, text: "ΔU = Q + W com W o calor" }
+      - { id: d, text: "ΔU = Q − W (energia não se cria nem se destrói)" }
+      - { id: b, text: "Q = W sempre" }
+    answer: d
+    explanation: "É a conservação de energia incluído o calor: o calor fornecido vira trabalho e/ou aumento de energia interna."
+
+  - id: fis-primeira-lei-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-primeira-lei]
+    statement: "Num gás ideal, a energia interna depende apenas da temperatura."
+    answer: true
+    explanation: "U = U(T): mudar T muda U; pressão e volume isolados não definem ΔU."
+
+  - id: fis-primeira-lei-g03
+    type: numeric
+    difficulty: medium
+    skills: [fis-primeira-lei]
+    statement: "Um gás absorve 400 J de calor e realiza 100 J de trabalho. Em quanto aumenta sua energia interna, em joules? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 300
+    explanation: "ΔU = Q − W = 400 − 100 = 300 J."
+
+  - id: fis-primeira-lei-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-primeira-lei]
+    statement: "Numa transformação adiabática:"
+    options:
+      - { id: c, text: "T é constante" }
+      - { id: b, text: "ΔU = 0" }
+      - { id: d, text: "Q = 0, logo ΔU = −W" }
+      - { id: a, text: "W = 0" }
+    answer: d
+    explanation: "Sem troca de calor, todo o trabalho sai (ou entra) à custa da energia interna."
+
+  - id: fis-primeira-lei-g05
+    type: true_false
+    difficulty: medium
+    skills: [fis-primeira-lei]
+    statement: "Numa transformação isotérmica de gás ideal, Q = W."
+    answer: true
+    explanation: "ΔU = 0 (T constante): o calor absorvido vira trabalho integralmente."
+
+  - id: fis-primeira-lei-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-primeira-lei]
+    statement: "Num sistema isolado (Q = 0 e W = 0), a energia interna:"
+    options:
+      - { id: b, text: "se anula" }
+      - { id: c, text: "aumenta sempre" }
+      - { id: a, text: "não se altera" }
+      - { id: d, text: "diminui sempre" }
+    answer: a
+    explanation: "ΔU = Q − W = 0: a energia total do sistema isolado é constante."
+
+  - id: fis-primeira-lei-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-primeira-lei]
+    statement: "Durante uma expansão, um gás realiza 150 J de trabalho e sua energia interna aumenta 450 J. Qual foi o calor absorvido pelo gás, em joules? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 600
+    explanation: "Q = ΔU + W = 450 + 150 = 600 J."
+
+  - id: fis-primeira-lei-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-primeira-lei]
+    statement: "Aquecer um gás em recipiente fechado (volume constante) eleva sua temperatura."
+    answer: true
+    explanation: "W = 0: todo o calor vai para a energia interna, que sobe com T."
+
+  - id: fis-primeira-lei-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-primeira-lei]
+    statement: "É impossível uma máquina térmica converter todo o calor recebido em trabalho (segunda lei). A primeira lei, por si só:"
+    options:
+      - { id: c, text: "também proíbe totalmente" }
+      - { id: a, text: "não proíbe isso; é a segunda lei que impõe o limite" }
+      - { id: d, text: "autoriza qualquer máquina" }
+      - { id: b, text: "exige resfriamento" }
+    answer: a
+    explanation: "A conservação de energia permitiria W = Q; a restrição vem da conversão irreversível (entropia)."
+
+  - id: fis-primeira-lei-g10
+    type: true_false
+    difficulty: hard
+    skills: [fis-primeira-lei]
+    statement: "Movimento perpétuo de primeira espécie (energia criada do nada) viola a primeira lei da termodinâmica."
+    answer: true
+    explanation: "Primeira espécie: produz energia; viola a conservação. Segunda espécie: viola a segunda lei."
+
+  - id: fis-maquinas-termicas-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-maquinas-termicas]
+    statement: "Uma máquina térmica opera recebendo calor Qh da fonte quente e:"
+    options:
+      - { id: b, text: "todo vira trabalho" }
+      - { id: d, text: "parte vira trabalho e o restante é cedido à fonte fria (Qc)" }
+      - { id: a, text: "nada vira trabalho" }
+      - { id: c, text: "parte vira luz" }
+    answer: d
+    explanation: "Balanço: Qh = W + Qc; nenhum ciclo converte 100% do calor."
+
+  - id: fis-maquinas-termicas-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-maquinas-termicas]
+    statement: "O rendimento de uma máquina térmica real é sempre menor que 1 (100%)."
+    answer: true
+    explanation: "Sempre há Qc rejeitada; a segunda lei proíbe conversão total em ciclo."
+
+  - id: fis-maquinas-termicas-g03
+    type: numeric
+    difficulty: medium
+    skills: [fis-maquinas-termicas]
+    statement: "Uma máquina recebe 1600 J de calor e produz 400 J de trabalho. Qual é o seu rendimento, em porcento? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "η = W ÷ Qh = 400 ÷ 1600 = 25%."
+
+  - id: fis-maquinas-termicas-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-maquinas-termicas]
+    statement: "O rendimento também se calcula por:"
+    options:
+      - { id: d, text: "η = Qh/Qc" }
+      - { id: a, text: "η = W × Qh" }
+      - { id: c, text: "η = Qc/Qh" }
+      - { id: b, text: "η = 1 − Qc/Qh" }
+    answer: b
+    explanation: "Como Qc = Qh − W: η = 1 − Qc/Qh."
+
+  - id: fis-maquinas-termicas-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-maquinas-termicas]
+    statement: "Uma máquina recebe 900 J de calor e rejeita 450 J para a fonte fria. Qual é o rendimento, em porcento? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "η = 1 − Qc/Qh = 1 − 450/900 = 50%."
+
+  - id: fis-maquinas-termicas-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-maquinas-termicas]
+    statement: "O ciclo de Carnot representa:"
+    options:
+      - { id: c, text: "o ciclo real de um motor a gasolina" }
+      - { id: d, text: "o rendimento máximo teórico entre duas temperaturas" }
+      - { id: b, text: "um ciclo irreversível" }
+      - { id: a, text: "um ciclo de refrigeração apenas" }
+    answer: d
+    explanation: "η Carnot = 1 − Tc/Th: limite superior para qualquer máquina real entre as mesmas temperaturas."
+
+  - id: fis-maquinas-termicas-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-maquinas-termicas]
+    statement: "No ciclo de Carnot, o rendimento é 1 − Tc/Th, com temperaturas em kelvin."
+    answer: true
+    explanation: "Só o ciclo reversível atinge esse limite; processos reais são irreversíveis."
+
+  - id: fis-maquinas-termicas-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-maquinas-termicas]
+    statement: "Uma máquina de Carnot opera entre 900 K (quente) e 450 K (frio). Qual é o rendimento máximo, em porcento? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "η = 1 − Tc/Th = 1 − 450/900 = 50%."
+
+  - id: fis-maquinas-termicas-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-maquinas-termicas]
+    statement: "Em um motor real, o rendimento fica abaixo do limite de Carnot por causa de:"
+    options:
+      - { id: c, text: "da segunda lei apenas" }
+      - { id: a, text: "atrito, turbulência e perdas de calor irreversíveis" }
+      - { id: b, text: "da fonte fria inexistente" }
+      - { id: d, text: "do excesso de trabalho útil" }
+    answer: a
+    explanation: "Irreversibilidades reais consomem energia disponível: o trabalho real é menor que o de Carnot."
+
+  - id: fis-maquinas-termicas-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-maquinas-termicas]
+    statement: "Uma geladeira é uma máquina térmica que funciona:"
+    options:
+      - { id: a, text: "ao contrário: usa trabalho para bombeiar calor da parte fria para a quente" }
+      - { id: c, text: "no mesmo sentido das máquinas térmicas" }
+      - { id: d, text: "apenas por condução natural" }
+      - { id: b, text: "sem consumo de energia" }
+    answer: a
+    explanation: "O compressor fornece trabalho (W) para mover Q da câmara (fria) para a cozinha (quenta): ciclo invertido."
+
+  - id: fis-segunda-lei-e-entropia-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-segunda-lei-e-entropia]
+    statement: "A afirmação de Clausius para a segunda lei diz que:"
+    options:
+      - { id: d, text: "o calor não flui espontaneamente do corpo frio para o quente" }
+      - { id: a, text: "o calor flui do frio para o quente com trabalho" }
+      - { id: c, text: "a entropia sempre diminui" }
+      - { id: b, text: "a energia se destrói" }
+    answer: d
+    explanation: "Sem trabalho externo (como na geladeira), o fluxo natural é do quente para o frio."
+
+  - id: fis-segunda-lei-e-entropia-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-segunda-lei-e-entropia]
+    statement: "Em um sistema isolado, a entropia tende a aumentar."
+    answer: true
+    explanation: "Processos naturais são irreversíveis: a desordem (número de microestados) cresce."
+
+  - id: fis-segunda-lei-e-entropia-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-segunda-lei-e-entropia]
+    statement: "Entropia está associada a:"
+    options:
+      - { id: a, text: "à temperatura absoluta apenas" }
+      - { id: d, text: "à pressão do gás" }
+      - { id: b, text: "ao trabalho útil" }
+      - { id: c, text: "ao número de microestados compatibles com o macroestado (desordem)" }
+    answer: c
+    explanation: "Boltzmann: S = k·ln W; mais configurações moleculares => maior entropia."
+
+  - id: fis-segunda-lei-e-entropia-g04
+    type: true_false
+    difficulty: easy
+    skills: [fis-segunda-lei-e-entropia]
+    statement: "O calor flui espontaneamente de corpo de temperatura maior para corpo de menor temperatura."
+    answer: true
+    explanation: "Condução natural: do quente ao frio até o equilíbrio térmico."
+
+  - id: fis-segunda-lei-e-entropia-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-segunda-lei-e-entropia]
+    statement: "É impossível construir uma máquina térmica com rendimento de 100% porque:"
+    options:
+      - { id: c, text: "sempre é necessário rejeitar calor para a fonte fria (segunda lei)" }
+      - { id: a, text: "a fonte fria não existe" }
+      - { id: d, text: "o atrito é grande demais" }
+      - { id: b, text: "a primeira lei proíbe" }
+    answer: c
+    explanation: "Mesmo sem atrito, o ciclo exige Qc: conversão total violaria a segunda lei."
+
+  - id: fis-segunda-lei-e-entropia-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-segunda-lei-e-entropia]
+    statement: "Movimento perpétuo de segunda espécie (converter calor em trabalho sem rejeição) viola a segunda lei."
+    answer: true
+    explanation: "Não viola a conservação, mas fere o aumento da entropia: é impossível."
+
+  - id: fis-segunda-lei-e-entropia-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-segunda-lei-e-entropia]
+    statement: "A qualidade da energia tende a degradar porque:"
+    options:
+      - { id: c, text: "a energia total diminui" }
+      - { id: d, text: "a entropia diminui nos sistemas isolados" }
+      - { id: a, text: "as máquinas são perfeitas" }
+      - { id: b, text: "energia ordenada (mecânica) vira energia desordenada (calor) espontaneamente" }
+    answer: b
+    explanation: "O inverso não ocorre sem custo: calor concentrado não volta a trabalho integralmente."
+
+  - id: fis-segunda-lei-e-entropia-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-segunda-lei-e-entropia]
+    statement: "Num processo reversível ideal, a entropia total do universo permanece constante."
+    answer: true
+    explanation: "Reversível é o limite teórico: ΔS total = 0; processos reais geram ΔS > 0."
+
+  - id: fis-segunda-lei-e-entropia-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-segunda-lei-e-entropia]
+    statement: "Quando o gelo derrete a 0 °C, a entropia da água:"
+    options:
+      - { id: c, text: "se anula" }
+      - { id: a, text: "diminui" }
+      - { id: d, text: "não muda" }
+      - { id: b, text: "aumenta (estado mais desordenado que o sólido)" }
+    answer: b
+    explanation: "Líquido tem mais microestados que o cristal sólido: ΔS > 0 na fusão."
+
+  - id: fis-segunda-lei-e-entropia-g10
+    type: true_false
+    difficulty: hard
+    skills: [fis-segunda-lei-e-entropia]
+    statement: "O aumento da entropia do universo fornece a seta do tempo (direção dos processos naturais)."
+    answer: true
+    explanation: "Processos espontâneos sempre aumentam a entropia total: é o que distingue passado de futuro."
+
+  - id: fis-motores-de-combustao-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-motores-de-combustao]
+    statement: "O ciclo de quatro tempos de um motor a gasolina compreende:"
+    options:
+      - { id: b, text: "admissão, compressão, explosão (tração) e escape" }
+      - { id: c, text: "aspiração, frenagem, aceleração e ré" }
+      - { id: a, text: "apenas explosão e escape" }
+      - { id: d, text: "compressão, escape, admissão e explosão" }
+    answer: b
+    explanation: "Duas voltas do virabrequim: o 3º tempo (combustão) é o único que gera trabalho."
+
+  - id: fis-motores-de-combustao-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-motores-de-combustao]
+    statement: "No tempo de explosão, a energia interna dos gases queimados vira trabalho mecânico."
+    answer: true
+    explanation: "A combustão eleva P e T; os gases empurram o pistão: energia térmica em mecânica."
+
+  - id: fis-motores-de-combustao-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-motores-de-combustao]
+    statement: "No motor Diesel, a ignição do combustível ocorre por:"
+    options:
+      - { id: d, text: "raio laser" }
+      - { id: c, text: "resfriamento" }
+      - { id: a, text: "faisca da vela" }
+      - { id: b, text: "compressão do ar (aquecimento) seguida de injeção" }
+    answer: b
+    explanation: "Ar comprimido atinge alta temperatura; o diesel injetado inflama ao contato."
+
+  - id: fis-motores-de-combustao-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-motores-de-combustao]
+    statement: "No motor a gasolina, a faísca da vela ignora a mistura ar-combustível."
+    answer: true
+    explanation: "A mistura pré-homogênea é comprimida; a faísca dispara a combustão."
+
+  - id: fis-motores-de-combustao-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-motores-de-combustao]
+    statement: "A combustão de combustível libera 2400 J; o motor produz 600 J de trabalho útil. Qual é o rendimento, em porcento? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "η = W ÷ Qh = 600 ÷ 2400 = 25%."
+
+  - id: fis-motores-de-combustao-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-motores-de-combustao]
+    statement: "Grande parte da energia do combustível é perdida como calor (escape e refrigeração)."
+    answer: true
+    explanation: "Rendimentos reais de motores a combustão ficam na casa de 25-40%."
+
+  - id: fis-motores-de-combustao-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-motores-de-combustao]
+    statement: "O conversor catalítico no escapamento serve para:"
+    options:
+      - { id: d, text: "reduzir a emissão de gases poluentes" }
+      - { id: b, text: "filtrar o óleo" }
+      - { id: a, text: "aumentar a potência" }
+      - { id: c, text: "resfriar os gases" }
+    answer: d
+    explanation: "Reações no catalisador transformam CO e hidrocarbonetos em CO₂ e água."
+
+  - id: fis-motores-de-combustao-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-motores-de-combustao]
+    statement: "Motores elétricos, em geral, alcançam rendimentos maiores que motores a combustão."
+    answer: true
+    explanation: "Eletromotores convertem eletricidade em movimento com perdas muito menores."
+
+  - id: fis-motores-de-combustao-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-motores-de-combustao]
+    statement: "A detonação (batida de pino) no motor a gasolina ocorre quando:"
+    options:
+      - { id: c, text: "a mistura se inflama de forma explosiva e descontrolada antes da hora" }
+      - { id: b, text: "o óleo esquenta" }
+      - { id: d, text: "a vela falha sempre" }
+      - { id: a, text: "o escape entope" }
+    answer: c
+    explanation: "Compressão excessiva inflama a mistura antes da faísca: ondas de choque danificam o motor."
+
+  - id: fis-motores-de-combustao-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-motores-de-combustao]
+    statement: "Compressão maior no ciclo Otto eleva o rendimento porque:"
+    options:
+      - { id: b, text: "anula o atrito" }
+      - { id: c, text: "diminui o calor específico" }
+      - { id: a, text: "a razão de compressão maior amplia a diferença de temperaturas do ciclo" }
+      - { id: d, text: "reduz a massa de ar admitida" }
+    answer: a
+    explanation: "O rendimento depende das temperaturas extremas: quanto maior a compressão, maior o rendimento teórico."
