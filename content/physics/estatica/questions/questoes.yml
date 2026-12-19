@@ -1,0 +1,1060 @@
+questions:
+  - id: fis-conceito-estatica-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-conceito-estatica]
+    statement: "Para um corpo rígido estar em equilíbrio, é necessário que:"
+    options:
+      - { id: a, text: "apenas a força resultante seja nula" }
+      - { id: d, text: "a força resultante e o momento resultante sejam nulos" }
+      - { id: b, text: "apenas o momento resultante seja nulo" }
+      - { id: c, text: "o corpo esteja em repouso absoluto" }
+    answer: d
+    explanation: "Equilíbrio completo exige as duas condições: translação (soma das forças = 0) e rotação (soma dos momentos = 0)."
+
+  - id: fis-conceito-estatica-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-conceito-estatica]
+    statement: "Um corpo em equilíbrio translacionário pode ainda estar girando com velocidade angular constante."
+    answer: true
+    explanation: "Sem momento resultante, o giro com velocidade constante não muda; o equilíbrio de rotação exige soma dos momentos nula, não corpo parado."
+
+  - id: fis-conceito-estatica-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-conceito-estatica]
+    statement: "Duas forças de 33 N e 28 N, de sentidos opostos, atuam sobre um corpo. Que módulo deve ter uma terceira força, em newtons, para o corpo ficar em equilíbrio? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "Para soma nula: F3 = 33 − 28 = 5 N, no sentido da menor."
+
+  - id: fis-conceito-estatica-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-conceito-estatica]
+    statement: "Um livro parado sobre uma mesa está em equilíbrio porque:"
+    options:
+      - { id: c, text: "a gravidade deixa de agir sobre ele" }
+      - { id: d, text: "a força normal da mesa equilibra seu peso" }
+      - { id: a, text: "ele não tem massa" }
+      - { id: b, text: "não sofre nenhuma força" }
+    answer: d
+    explanation: "Normal para cima e peso para baixo têm o mesmo módulo: força resultante nula."
+
+  - id: fis-conceito-estatica-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-conceito-estatica]
+    statement: "Um corpo de peso 220 N está suspenso em equilíbrio por dois cabos verticais. Um deles suporta 60 N. Que força, em newtons, suporta o outro? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 160
+    explanation: "Soma das tensões = peso: 220 − 60 = 160 N."
+
+  - id: fis-conceito-estatica-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-conceito-estatica]
+    statement: "A estática é o ramo da física que estuda corpos em equilíbrio."
+    answer: true
+    explanation: "Estática analisa corpos com força e momento resultantes nulos (repouso ou MRU)."
+
+  - id: fis-conceito-estatica-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-conceito-estatica]
+    statement: "A condição de equilíbrio de rotação afirma que a soma dos momentos de força:"
+    options:
+      - { id: d, text: "deve ser igual ao peso" }
+      - { id: a, text: "deve ser positiva" }
+      - { id: c, text: "deve ser máxima" }
+      - { id: b, text: "deve ser nula" }
+    answer: b
+    explanation: "Momentos no mesmo sentido somam, em sentido oposto subtraem; equilíbrio exige soma nula."
+
+  - id: fis-conceito-estatica-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-conceito-estatica]
+    statement: "Qual é o peso, em newtons, de um corpo de 71 kg parado sobre uma mesa? Adote g = 10 m/s². (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 710
+    explanation: "P = m × g = 71 × 10 = 710 N."
+
+  - id: fis-conceito-estatica-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-conceito-estatica]
+    statement: "Um corpo que se move em linha reta com velocidade constante está em equilíbrio porque:"
+    options:
+      - { id: b, text: "ele não sofre gravidade" }
+      - { id: a, text: "ele está no vácuo" }
+      - { id: d, text: "sua aceleração é máxima" }
+      - { id: c, text: "a força resultante sobre ele é nula" }
+    answer: c
+    explanation: "Velocidade constante (MRU) implica aceleração nula e, pela 2ª lei, força resultante nula."
+
+  - id: fis-conceito-estatica-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-conceito-estatica]
+    statement: "Duas forças verticais para cima, de 60 N e 40 N, sustentam um corpo em equilíbrio. Que módulo deve ter uma terceira força, em newtons, para o equilíbrio? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "A terceira força equilibra as duas: 60 + 40 = 100 N, para baixo."
+
+  - id: fis-momento-de-forca-g01
+    type: numeric
+    difficulty: easy
+    skills: [fis-momento-de-forca]
+    statement: "Uma força de 23 N é aplicada perpendicularmente a 5 m de um eixo. Qual é o momento dessa força, em N·m? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 115
+    explanation: "M = F × d = 23 × 5 = 115 N·m."
+
+  - id: fis-momento-de-forca-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-momento-de-forca]
+    statement: "No SI, o momento de uma força é medido em newton·metro (N·m)."
+    answer: true
+    explanation: "Momento = força × braço; a unidade é N·m."
+
+  - id: fis-momento-de-forca-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-momento-de-forca]
+    statement: "O momento de uma força em relação a um ponto é máximo quando:"
+    options:
+      - { id: d, text: "o braço de alavanca é nulo" }
+      - { id: a, text: "a força é perpendicular ao braço de alavanca" }
+      - { id: c, text: "a força é nula" }
+      - { id: b, text: "a força é paralela ao braço de alavanca" }
+    answer: a
+    explanation: "M = F·d·sen θ: com θ = 90°, sen 90° = 1 e o momento atinge o máximo F·d."
+
+  - id: fis-momento-de-forca-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-momento-de-forca]
+    statement: "Numa alavanca, aplica-se uma força de 25 N a 4 m do fulcro. A que distância do fulcro deve agir uma força de 20 N para o equilíbrio? (responda só o número, em metros)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "F1·d1 = F2·d2: 25 × 4 = 20 × d2; d2 = 5 m."
+
+  - id: fis-momento-de-forca-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-momento-de-forca]
+    statement: "O momento de força depende:"
+    options:
+      - { id: d, text: "da intensidade da força e da distância ao eixo" }
+      - { id: b, text: "apenas da força" }
+      - { id: c, text: "da velocidade do corpo" }
+      - { id: a, text: "apenas da distância" }
+    answer: d
+    explanation: "M = F·d: tanto a força quanto a distância ao eixo de rotação importam."
+
+  - id: fis-momento-de-forca-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-momento-de-forca]
+    statement: "Uma força de 20 N, perpendicular à alavanca, produz um momento de 60 N·m. Qual é o braço de alavanca, em metros? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "d = M ÷ F = 60 ÷ 20 = 3 m."
+
+  - id: fis-momento-de-forca-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-momento-de-forca]
+    statement: " Dobrar o braço de alavanca, mantendo a força, dobra o momento."
+    answer: true
+    explanation: "M = F·d é proporcional a d: dobro do braço, dobro do momento."
+
+  - id: fis-momento-de-forca-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-momento-de-forca]
+    statement: "Dois momentos de forças opostos, de 50 N·m e 20 N·m, atuam no mesmo corpo. Qual é o módulo do momento resultante, em N·m? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "Sentidos opostos subtraem: 50 − 20 = 30 N·m."
+
+  - id: fis-momento-de-forca-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-momento-de-forca]
+    statement: "Uma gangorra está em equilíbrio quando:"
+    options:
+      - { id: b, text: "os momentos das pesas em relação ao apoio são iguais e de sentidos opostos" }
+      - { id: a, text: "o apoio está no centro geométrico" }
+      - { id: d, text: "as distâncias ao apoio são iguais" }
+      - { id: c, text: "as pesas têm a mesma massa" }
+    answer: b
+    explanation: "Equilíbrio de rotação: F1·d1 = F2·d2 (momentos iguais e opostos)."
+
+  - id: fis-momento-de-forca-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-momento-de-forca]
+    statement: "Numa gangorra, uma criança de 800 N senta-se a 3 m do apoio. A que distância do apoio deve sentar-se uma criança de 600 N para o equilíbrio? (responda só o número, em metros)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "800 × 3 = 600 × d: d = 2400 ÷ 600 = 4 m."
+
+  - id: fis-alavancas-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-alavancas]
+    statement: "A lei das alavancas afirma que, em equilíbrio:"
+    options:
+      - { id: c, text: "as duas forças são sempre iguais" }
+      - { id: b, text: "a força multiplicada pelo braço da força é igual à resistência multiplicada pelo braço da resistência" }
+      - { id: d, text: "a soma das forças é nula" }
+      - { id: a, text: "os dois braços são sempre iguais" }
+    answer: b
+    explanation: "F·dF = R·dR: momentos iguais em torno do fulcro."
+
+  - id: fis-alavancas-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-alavancas]
+    statement: "Na alavanca de 1ª classe, o fulcro está entre a força e a resistência."
+    answer: true
+    explanation: "Exemplo: gangorra e tesoura; na 2ª classe a resistência fica entre fulcro e força (carretela); na 3ª, a força entre fulcro e resistência (pinça)."
+
+  - id: fis-alavancas-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-alavancas]
+    statement: "Numa alavanca, uma força de 40 N é aplicada a 5 m do fulcro. Que resistência, em newtons, fica equilibrada a 2 m do fulcro? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "F·dF = R·dR: 40 × 5 = R × 2; R = 100 N."
+
+  - id: fis-alavancas-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-alavancas]
+    statement: "São, respectivamente, exemplos de alavanca de 2ª e de 3ª classe:"
+    options:
+      - { id: b, text: "carretela e pinça" }
+      - { id: d, text: "gangorra e carretela" }
+      - { id: c, text: "martelo e tesoura" }
+      - { id: a, text: "gangorra e alicate de corte" }
+    answer: b
+    explanation: "Carretela: resistência no meio (2ª classe). Pinça: força aplicada no meio (3ª classe). Gangorra e tesoura são de 1ª classe."
+
+  - id: fis-alavancas-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-alavancas]
+    statement: "Uma alavanca tem braço da força de 60 cm e braço da resistência de 10 cm. Qual é a vantagem mecânica? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "VM = braço da força ÷ braço da resistência = 60 ÷ 10 = 6."
+
+  - id: fis-alavancas-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-alavancas]
+    statement: "Quanto maior o braço da força em relação ao braço da resistência, menor a força necessária."
+    answer: true
+    explanation: "F = R·dR/dF: aumentar dF reduz F proporcionalmente."
+
+  - id: fis-alavancas-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-alavancas]
+    statement: "Alavancas de 3ª classe (como a pinça e o antebraço):"
+    options:
+      - { id: a, text: "têm vantagem de velocidade e amplitude, não de força" }
+      - { id: c, text: "têm o fulcro entre força e resistência" }
+      - { id: d, text: "multiplicam sempre a força" }
+      - { id: b, text: "não obedece à lei das alavancas" }
+    answer: a
+    explanation: "Na 3ª classe a força aplica-se entre fulcro e resistência: F > R, mas o movimento na resistência é maior e mais rápido."
+
+  - id: fis-alavancas-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-alavancas]
+    statement: "Numa alavanca, uma força de 60 N é aplicada a 1 m do fulcro. Que resistência, em newtons, ela equilibra a 6 m do fulcro? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "F·dF = R·dR: R = 60 × 1 ÷ 6 = 10 N."
+
+  - id: fis-alavancas-g09
+    type: true_false
+    difficulty: medium
+    skills: [fis-alavancas]
+    statement: "Numa alavanca ideal (sem peso e atrito), o trabalho é conservado."
+    answer: true
+    explanation: "Ganho de força é compensado por perda de distância: F·dF = R·dR."
+
+  - id: fis-alavancas-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-alavancas]
+    statement: "Um pé de cabra é usado para arrancar pregos. Ele multiplica a força porque:"
+    options:
+      - { id: a, text: "o fulcro está na ponta" }
+      - { id: c, text: "ele não tem braço de alavanca" }
+      - { id: d, text: "o braço da força é muito maior que o braço da resistência" }
+      - { id: b, text: "a resistência é nula" }
+    answer: d
+    explanation: "F·dF = R·dR com dF >> dR implica F << R: força pequena no cabo gera força grande na ponta."
+
+  - id: fis-centro-de-gravidade-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-centro-de-gravidade]
+    statement: "Em um corpo homogêneo e de forma regular (como uma esfera), o centro de gravidade está:"
+    options:
+      - { id: b, text: "na superfície" }
+      - { id: d, text: "fora do corpo" }
+      - { id: c, text: "no centro geométrico" }
+      - { id: a, text: "sempre na base" }
+    answer: c
+    explanation: "Homogêneo + simétrico => centro de gravidade coincide com o centro geométrico."
+
+  - id: fis-centro-de-gravidade-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-centro-de-gravidade]
+    statement: "O centro de gravidade de um corpo pode estar fora da matéria dele (ex.: argola)."
+    answer: true
+    explanation: "Num argola ou biscoito, todo o material está na borda, mas o centro de gravidade fica no vazio central."
+
+  - id: fis-centro-de-gravidade-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-centro-de-gravidade]
+    statement: "O método do fio de prumo para localizar o centro de gravidade de uma chapa consiste em:"
+    options:
+      - { id: b, text: "aquecer a chapa até deformar" }
+      - { id: a, text: "pesar a chapa em uma balança" }
+      - { id: d, text: "suspender a chapa por dois pontos diferentes e traçar as verticais; a interseção marca o centro" }
+      - { id: c, text: "medir a espessura da chapa" }
+    answer: d
+    explanation: "Em suspensão, o centro de gravidade fica sempre na vertical da suspensão; duas verticais bastam para achar o ponto."
+
+  - id: fis-centro-de-gravidade-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-centro-de-gravidade]
+    statement: "Uma barra homogênea de 18 m de comprimento está apoiada por suas extremidades. A que distância de uma extremidade está o centro de gravidade? (responda só o número, em metros)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "Corpo homogêneo: centro de gravidade no ponto médio: 18 ÷ 2 = 9 m."
+
+  - id: fis-centro-de-gravidade-g05
+    type: true_false
+    difficulty: medium
+    skills: [fis-centro-de-gravidade]
+    statement: "Num corpo rígido, o centro de gravidade tem posição fixa em relação ao corpo."
+    answer: true
+    explanation: "Rígido = não deforma; a posição relativa do centro de gravidade não muda com orientação ou transporte."
+
+  - id: fis-centro-de-gravidade-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-centro-de-gravidade]
+    statement: "Numa barra não homogênea (mais densa de um lado), o centro de gravidade:"
+    options:
+      - { id: d, text: "vai para a extremidade leve" }
+      - { id: a, text: "desaparece" }
+      - { id: c, text: "desloca-se para o lado mais pesado" }
+      - { id: b, text: "fica sempre no meio geométrico" }
+    answer: c
+    explanation: "O centro de gravidade é a média ponderada das posições: o lado mais pesado puxa o ponto de equilíbrio para perto dele."
+
+  - id: fis-centro-de-gravidade-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-centro-de-gravidade]
+    statement: "Uma barra NÃO homogênea de 1 m (100 cm) de comprimento fica em equilíbrio horizontal apoiada a 36 cm de uma das extremidades. A que distância dessa extremidade está o centro de gravidade? (responda só o número, em cm)"
+    answer:
+      type: exact_integer
+      value: 36
+    explanation: "Em equilíbrio, o apoio está exatamente sob o centro de gravidade: a distância é a do ponto de apoio."
+
+  - id: fis-centro-de-gravidade-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-centro-de-gravidade]
+    statement: "A linha de ação do peso de um corpo sempre passa pelo centro de gravidade."
+    answer: true
+    explanation: "Em diagramas, o peso do corpo pode ser representado como aplicado no centro de gravidade."
+
+  - id: fis-centro-de-gravidade-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-centro-de-gravidade]
+    statement: "Carros esportivos são baixos para:"
+    options:
+      - { id: a, text: "Centro de gravidade baixo + base larga = maior estabilidade em curvas." }
+      - { id: b, text: "aumentar o centro de gravidade" }
+      - { id: d, text: "baixar o centro de gravidade e aumentar a estabilidade" }
+      - { id: c, text: "reduzir a massa" }
+    answer: d
+    explanation: "undefined"
+
+  - id: fis-centro-de-gravidade-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-centro-de-gravidade]
+    statement: "Um corpo suspenso por um fio, em equilíbrio, tem o ponto de suspensão:"
+    options:
+      - { id: c, text: "na horizontal com o centro de gravidade" }
+      - { id: a, text: "na vertical acima do centro de gravidade" }
+      - { id: d, text: "a qualquer posição" }
+      - { id: b, text: "abaixo do centro de gravidade" }
+    answer: a
+    explanation: "Na suspensão, o momento do peso em relação ao ponto de suspensão é nulo só quando este está na mesma vertical do centro de gravidade."
+
+  - id: fis-estabilidade-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-estabilidade]
+    statement: "A estabilidade de um corpo aumenta quando:"
+    options:
+      - { id: d, text: "a base é menor e o centro de gravidade é mais alto" }
+      - { id: c, text: "o corpo é mais leve" }
+      - { id: a, text: "o corpo é mais alto" }
+      - { id: b, text: "a base de apoio é maior e o centro de gravidade é mais baixo" }
+    answer: b
+    explanation: "Base larga + centro de gravidade baixo = corpo mais difícil de tombar."
+
+  - id: fis-estabilidade-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-estabilidade]
+    statement: "Um corpo tomba quando a vertical pelo centro de gravidade sai da base de apoio."
+    answer: true
+    explanation: "Com a linha do peso fora da base, o momento da gravidade gira o corpo contra o solo."
+
+  - id: fis-estabilidade-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-estabilidade]
+    statement: "Carros de corrida são projetados muito baixos para:"
+    options:
+      - { id: d, text: "Centro de gravidade baixo aumenta a estabilidade em curvas e frenagens." }
+      - { id: b, text: "aumentar a altura" }
+      - { id: c, text: "ficar mais leves" }
+      - { id: a, text: "reduzir o centro de gravidade e evitar capotagens" }
+    answer: a
+    explanation: "undefined"
+
+  - id: fis-estabilidade-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-estabilidade]
+    statement: "Quanto mais larga a base de apoio, mais estável o corpo tende a ser."
+    answer: true
+    explanation: "Base larga faz a vertical do centro de gravidade sair da base só em inclinações maiores."
+
+  - id: fis-estabilidade-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-estabilidade]
+    statement: "Um caminhão cargueiro com carga alta tomba com mais facilidade porque:"
+    options:
+      - { id: c, text: "o peso diminui" }
+      - { id: d, text: "a fricção diminui" }
+      - { id: b, text: "o centro de gravidade do conjunto sobe" }
+      - { id: a, text: "a base de apoio aumenta" }
+    answer: b
+    explanation: "Carga alta eleva o centro de gravidade; em curvas, a vertical do peso sai da base com mais facilidade."
+
+  - id: fis-estabilidade-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-estabilidade]
+    statement: "Em veículos, curvar em alta velocidade aumenta o risco de capotagem."
+    answer: true
+    explanation: "Numa curva, a força centrípeta inclina o veículo; a vertical do centro de gravidade pode sair da base externa."
+
+  - id: fis-estabilidade-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-estabilidade]
+    statement: "Um ônibus de dois andares é menos estável que um de andar único porque:"
+    options:
+      - { id: a, text: "tem base mais larga" }
+      - { id: c, text: "tem o centro de gravidade mais alto" }
+      - { id: b, text: "tem massa menor" }
+      - { id: d, text: "tem menos peso por roda" }
+    answer: c
+    explanation: "Com o peso concentrado no andar superior, o centro de gravidade fica mais alto e a estabilidade lateral menor."
+
+  - id: fis-estabilidade-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-estabilidade]
+    statement: "Por isso, cargas pesadas em navios e caminhões são estivadas na parte mais baixa."
+    answer: true
+    explanation: "Estivar peso embaixo baixa o centro de gravidade e aumenta a estabilidade."
+
+  - id: fis-estabilidade-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-estabilidade]
+    statement: "Em um ônibus em movimento, o passageiro em pé abre as pernas e se segura para:"
+    options:
+      - { id: d, text: "reduzir a massa do corpo" }
+      - { id: b, text: "anular a inércia" }
+      - { id: c, text: "diminuir o centro de gravidade do ônibus" }
+      - { id: a, text: "aumentar a base de apoio e não tombar" }
+    answer: a
+    explanation: "Base maior (pernas afastadas) + apoio manual ampliam a estabilidade pessoal em arranques e curvas."
+
+  - id: fis-estabilidade-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-estabilidade]
+    statement: "Um cone apoia-se facilmente sobre a base, mas tomba com facilidade lateral porque:"
+    options:
+      - { id: b, text: "ele é fabricado de metal" }
+      - { id: c, text: "sua massa é grande" }
+      - { id: d, text: "a gravidade não age nele" }
+      - { id: a, text: "sua base é pequena e o centro de gravidade relativamente alto" }
+    answer: a
+    explanation: "Base estreita + centro de gravidade a 1/4 da altura: a vertical do peso sai da base em qualquer inclinação pequena."
+
+  - id: fis-polias-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-polias]
+    statement: "Uma polia fixa ideal serve para:"
+    options:
+      - { id: d, text: "reduzir o trabalho necessário" }
+      - { id: a, text: "multiplicar a força por quatro" }
+      - { id: c, text: "multiplicar a força por dois" }
+      - { id: b, text: "mudar a direção da força, sem multiplicá-la" }
+    answer: b
+    explanation: "Na polia fixa, a corda tem um único suporte: F = peso. Ganha-se só convenção de direção (puxar para baixo em vez de para cima)."
+
+  - id: fis-polias-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-polias]
+    statement: "Numa polia móvel ideal, a força necessária é a metade do peso."
+    answer: true
+    explanation: "Na polia móvel, dois trechos de corda sustentam o peso: cada um suporta W/2."
+
+  - id: fis-polias-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-polias]
+    statement: "Usando uma única polia fixa ideal, que força, em newtons, é necessária para sustentar um peso de 180 N? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 180
+    explanation: "Polia fixa não multiplica força: a tensão da corda iguala o peso."
+
+  - id: fis-polias-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-polias]
+    statement: "Usando uma polia móvel ideal, que força, em newtons, é necessária para sustentar um peso de 180 N? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 90
+    explanation: "Dois trechos de corda sustentam o peso: F = 180 ÷ 2 = 90 N."
+
+  - id: fis-polias-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-polias]
+    statement: "Numa talha, 3 trechos de corda sustentam o bloco móvel. Que força, em newtons, é necessária para sustentar um peso de 180 N? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "F = W ÷ n = 180 ÷ 3 = 60 N."
+
+  - id: fis-polias-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-polias]
+    statement: "Num sistema de polias ideal, ganhar força custa:"
+    options:
+      - { id: d, text: "uma distância proporcionalmente maior puxada na corda" }
+      - { id: c, text: "nenhum custo" }
+      - { id: b, text: "mais trabalho total" }
+      - { id: a, text: "menos energia" }
+    answer: d
+    explanation: "Trabalho conservado: F·d = W·h. Força pela metade exige o dobro de corda puxada."
+
+  - id: fis-polias-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-polias]
+    statement: "Num sistema ideal de polias, o trabalho realizado é o mesmo que elevar o peso diretamente."
+    answer: true
+    explanation: "Sem atrito e com polias sem massa, W_força = W_pesagem: máquinas não criam energia."
+
+  - id: fis-polias-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-polias]
+    statement: "Qual é o trabalho, em joules, para elevar um peso de 180 N a uma altura de 5 m com velocidade constante? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 900
+    explanation: "W_trab = peso × altura = 180 × 5 = 900 J."
+
+  - id: fis-polias-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-polias]
+    statement: "Num sistema real (com atrito), a força necessária para levantar um peso é:"
+    options:
+      - { id: d, text: "maior que a força ideal calculada" }
+      - { id: b, text: "menor que a força ideal" }
+      - { id: a, text: "nula" }
+      - { id: c, text: "igual à força ideal" }
+    answer: d
+    explanation: "Parte do trabalho vai para vencer o atrito: a força real supera F = W/n."
+
+  - id: fis-polias-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-polias]
+    statement: "Uma única polia fixa não multiplica força."
+    answer: true
+    explanation: "Com um suporte de corda, a tensão iguala o peso: vantagem mecânica 1."
+
+  - id: fis-maquinas-simples-g01
+    type: numeric
+    difficulty: easy
+    skills: [fis-maquinas-simples]
+    statement: "Numa rampa sem atrito, que força, em newtons, é necessária para empurrar um corpo de peso 340 N até o topo de uma rampa de 3 m de altura e 12 m de comprimento? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 85
+    explanation: "F·L = W·h: F = 340 × 3 ÷ 12 = 85 N."
+
+  - id: fis-maquinas-simples-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-maquinas-simples]
+    statement: "Numa rampa ideal, quanto mais longa a rampa para uma mesma altura,:"
+    options:
+      - { id: c, text: "maior a força necessária" }
+      - { id: b, text: "menor o trabalho" }
+      - { id: a, text: "maior o peso" }
+      - { id: d, text: "menor a força necessária" }
+    answer: d
+    explanation: "F = W·h/L: com L maior, F menor (o trabalho W·h é o mesmo)."
+
+  - id: fis-maquinas-simples-g03
+    type: true_false
+    difficulty: easy
+    skills: [fis-maquinas-simples]
+    statement: "Numa rampa sem atrito, o trabalho da força de empurrão é igual ao trabalho da gravidade na subida."
+    answer: true
+    explanation: "F·L = W·h: energia conservada; a rampa só distribui o esforço em mais distância."
+
+  - id: fis-maquinas-simples-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-maquinas-simples]
+    statement: "Uma rampa tem 12 m de comprimento e 3 m de altura. Qual é a vantagem mecânica ideal da rampa? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "VM = comprimento ÷ altura = 12 ÷ 3 = 4."
+
+  - id: fis-maquinas-simples-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-maquinas-simples]
+    statement: "Uma cunha pode ser entendida como:"
+    options:
+      - { id: b, text: "uma polia dupla" }
+      - { id: d, text: "dois planos inclinados unidos pela base" }
+      - { id: c, text: "um plano inclinado enrolado num cilindro" }
+      - { id: a, text: "uma alavanca de 1ª classe" }
+    answer: d
+    explanation: "A cunha (como a do machado) é dois planos inclinados costas com costas; o parafuso é o plano enrolado no cilindro."
+
+  - id: fis-maquinas-simples-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-maquinas-simples]
+    statement: "O parafuso é um plano inclinado enrolado em torno de um cilindro."
+    answer: true
+    explanation: "A rosca é o plano inclinado; passos mais próximos multiplicam mais a força."
+
+  - id: fis-maquinas-simples-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-maquinas-simples]
+    statement: "Numa rampa real de 12 m de comprimento e 3 m de altura, o rendimento é de 50%. Que força, em newtons, é necessária para empurrar um corpo de peso 340 N? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 170
+    explanation: "Rendimento = W·h ÷ (F·L) = 50%: F = 2 × 340 × 3 ÷ 12 = 170 N."
+
+  - id: fis-maquinas-simples-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-maquinas-simples]
+    statement: "Usar uma rampa em vez de levantar o corpo diretamente tem como efeito:"
+    options:
+      - { id: b, text: "reduzir a massa do corpo" }
+      - { id: d, text: "eliminar a gravidade" }
+      - { id: a, text: "reduzir o trabalho total" }
+      - { id: c, text: "reduzir a força necessária, aumentado a distância percorrida" }
+    answer: c
+    explanation: "O trabalho mínimo (W·h) é o mesmo; a rampa troque força por distância."
+
+  - id: fis-maquinas-simples-g09
+    type: true_false
+    difficulty: medium
+    skills: [fis-maquinas-simples]
+    statement: "Numa máquina real, parte do trabalho gasto vence o atrito e se dissipa em calor."
+    answer: true
+    explanation: "Rendimento < 100%: o trabalho total (F·L) supera o útil (W·h)."
+
+  - id: fis-maquinas-simples-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-maquinas-simples]
+    statement: "Num parafuso, roscas mais próximas (passo menor) implicam:"
+    options:
+      - { id: c, text: "maior multiplicação de força para cada volta" }
+      - { id: d, text: "menor multiplicação de força" }
+      - { id: a, text: "mais atrito, sempre inviável" }
+      - { id: b, text: "menor distância por volta" }
+    answer: c
+    explanation: "A cada volta, o avanço ao longo do eixo é o passo: passo menor faz a força se multiplicar mais."
+
+  - id: fis-aplicacoes-equilibrio-g01
+    type: numeric
+    difficulty: easy
+    skills: [fis-aplicacoes-equilibrio]
+    statement: "Um corpo de peso 62 N está sustentado por dois cabos verticais idênticos. Qual é a tensão em cada cabo, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 31
+    explanation: "Os dois cabos dividem o peso igualmente: 62 ÷ 2 = 31 N."
+
+  - id: fis-aplicacoes-equilibrio-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-aplicacoes-equilibrio]
+    statement: "Uma escada apoiada em parede lisa não escorrega graças a:"
+    options:
+      - { id: b, text: "normal da parede" }
+      - { id: c, text: "peso da escada" }
+      - { id: a, text: "gravidade reduzida" }
+      - { id: d, text: "à fricção no piso" }
+    answer: d
+    explanation: "Na base, a fricção do piso equilibra a tendência de escorregamento; parede lisa não oferece fricção."
+
+  - id: fis-aplicacoes-equilibrio-g03
+    type: true_false
+    difficulty: easy
+    skills: [fis-aplicacoes-equilibrio]
+    statement: "No equilíbrio de rotação, a soma dos momentos horários é igual à soma dos momentos antihorários."
+    answer: true
+    explanation: "Condição de equilíbrio: ΣM_horário = ΣM_antihorário em relação a qualquer eixo."
+
+  - id: fis-aplicacoes-equilibrio-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-aplicacoes-equilibrio]
+    statement: "Numa gangorra, uma criança de 400 N senta-se a 3 m do apoio. A que distância do apoio deve sentar-se uma criança de 300 N para o equilíbrio? (responda só o número, em metros)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "400 × 3 = 300 × d: d = 1200 ÷ 300 = 4 m."
+
+  - id: fis-aplicacoes-equilibrio-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-aplicacoes-equilibrio]
+    statement: "O contrapeso de um guindaste serve para:"
+    options:
+      - { id: c, text: "aumentar o peso da máquina" }
+      - { id: d, text: "equilibrar o momento da carga e evitar o tombamento" }
+      - { id: b, text: "diminuir a altura da lança" }
+      - { id: a, text: "reduzir a fricção" }
+    answer: d
+    explanation: "O contrapeso gera momento oposto ao da carga, mantendo a resultante de momentos próxima de zero."
+
+  - id: fis-aplicacoes-equilibrio-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-aplicacoes-equilibrio]
+    statement: "Uma viga homogênea de 100 N de peso está apoiada horizontalmente nas duas extremidades. Qual é a reação de cada apoio, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "Simetria: cada apoio suporta metade do peso."
+
+  - id: fis-aplicacoes-equilibrio-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-aplicacoes-equilibrio]
+    statement: "As reações de apoio de uma viga carregada dependem da posição do centro de gravidade das cargas."
+    answer: true
+    explanation: "Com cargas descentralizadas, o apoio mais próximo da carga maior reage com mais força."
+
+  - id: fis-aplicacoes-equilibrio-g08
+    type: numeric
+    difficulty: hard
+    skills: [fis-aplicacoes-equilibrio]
+    statement: "Uma viga de 6 m de comprimento e 120 N de peso está apoiada nas extremidades. Uma carga de 60 N é colocada a 2 m da extremidade A. Qual é a reação do apoio A, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "Momentos em torno de B: R_A × 6 = 120 × 3 + 60 × 4; R_A = 100 N."
+
+  - id: fis-aplicacoes-equilibrio-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-aplicacoes-equilibrio]
+    statement: "Num cabo vertical que sustenta um corpo em equilíbrio, a tensão é:"
+    options:
+      - { id: b, text: "igual ao peso do corpo" }
+      - { id: c, text: "maior que o peso" }
+      - { id: a, text: "igual ao dobro do peso" }
+      - { id: d, text: "menor que o peso" }
+    answer: b
+    explanation: "Soma das forças nula: a tensão do cabo equilibra exatamente o peso."
+
+  - id: fis-aplicacoes-equilibrio-g10
+    type: true_false
+    difficulty: hard
+    skills: [fis-aplicacoes-equilibrio]
+    statement: "Num corpo suspenso em equilíbrio por um único cabo, a tensão do cabo é igual ao peso."
+    answer: true
+    explanation: "Única força para cima (tensão) contra o peso: módulos iguais e sentidos opostos."
+
+  - id: fis-engrenagens-g01
+    type: numeric
+    difficulty: easy
+    skills: [fis-engrenagens]
+    statement: "A engrenagem A (8 dentes) gira a 45 rpm e aciona a engrenagem B (24 dentes). Com que rotação, em rpm, gira B? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "Rotações são inversamente proporcionais aos dentes: rB = 45 × 8 ÷ 24 = 15 rpm."
+
+  - id: fis-engrenagens-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-engrenagens]
+    statement: "Uma engrenagem pequena acionando uma grande faz a grande girar:"
+    options:
+      - { id: c, text: "mais devagar, com menos torque" }
+      - { id: d, text: "mais rápido, com menos torque" }
+      - { id: b, text: "mais rápido, com mais torque" }
+      - { id: a, text: "mais devagar, com mais torque" }
+    answer: a
+    explanation: "Menos voltas por unidade de tempo (rotação menor), mas cada volta transmite mais torque: energia conservada."
+
+  - id: fis-engrenagens-g03
+    type: true_false
+    difficulty: easy
+    skills: [fis-engrenagens]
+    statement: "Em duas engrenagens denteadas, o ponto de contato tem a mesma velocidade linear nas duas."
+    answer: true
+    explanation: "Os dentes não escorregam: velocidades tangenciais iguais no contato."
+
+  - id: fis-engrenagens-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-engrenagens]
+    statement: "Uma engrenagem de 24 dentes recebe um torque de 8 N·m e aciona outra de 12 dentes. Qual é o torque na segunda, em N·m? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Torque é proporcional ao número de dentes: τ2 = 8 × 12 ÷ 24 = 4 N·m."
+
+  - id: fis-engrenagens-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-engrenagens]
+    statement: "Numa bicicleta, pedalar com a coroa grande e a catraca pequena aumenta:"
+    options:
+      - { id: c, text: "o torque da roda" }
+      - { id: b, text: "a velocidade da roda, com menos força no pedal" }
+      - { id: a, text: "a velocidade e a força ao mesmo tempo" }
+      - { id: d, text: "a força no pedal, com menos velocidade" }
+    answer: b
+    explanation: "Relação de transmissão maior: cada volta no pedal gira a roda mais vezes; ganha-se velocidade, perde-se força."
+
+  - id: fis-engrenagens-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-engrenagens]
+    statement: "Engrenagens transmitem torque entre eixos."
+    answer: true
+    explanation: "É a função de sistemas de transmissão: adaptar rotação e torque entre motor e carga."
+
+  - id: fis-engrenagens-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-engrenagens]
+    statement: "A engrenagem A (20 dentes) gira a 30 rpm e aciona a engrenagem B a 10 rpm. Quantos dentes tem B? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "N_B = N_A × r_A ÷ r_B = 20 × 30 ÷ 10 = 60 dentes."
+
+  - id: fis-engrenagens-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-engrenagens]
+    statement: "A caixa de mudanças de um caminhão usa engrenagens para:"
+    options:
+      - { id: c, text: "aumentar a massa do veículo" }
+      - { id: d, text: "reduzir o atrito a zero" }
+      - { id: a, text: "eliminar o consumo" }
+      - { id: b, text: "adaptar rotação e torque às condições de tração" }
+    answer: b
+    explanation: "Marchas curtas multiplicam torque (partida e subidas); marchas longas favorecem velocidade (estrada plana)."
+
+  - id: fis-engrenagens-g09
+    type: true_false
+    difficulty: medium
+    skills: [fis-engrenagens]
+    statement: "Num trem de engrenagens, a relação total é o produto das relações de cada estágio."
+    answer: true
+    explanation: "Cada estágio multiplica a redução: total = (N2/N1) × (N4/N3) etc."
+
+  - id: fis-engrenagens-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-engrenagens]
+    statement: "A engrenagem 1 (10 dentes, girando a 100 rpm) aciona a engrenagem 2 (50 dentes), que está no mesmo eixo da engrenagem 3 (20 dentes); a 3 aciona a engrenagem 4 (40 dentes). Com que rotação, em rpm, gira a engrenagem 4? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Estágio 1: 100 × 10 ÷ 50 = 20 rpm; estágio 2: 20 × 20 ÷ 40 = 10 rpm."
+
+  - id: fis-estatica-corpo-humano-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-estatica-corpo-humano]
+    statement: "O antebraço humano, ao segurar um objeto apoiado na mão, funciona como:"
+    options:
+      - { id: c, text: "uma alavanca de 2ª classe" }
+      - { id: a, text: "uma alavanca de 1ª classe" }
+      - { id: b, text: "uma polia fixa" }
+      - { id: d, text: "uma alavanca de 3ª classe" }
+    answer: d
+    explanation: "O bíceps aplica força entre o cotovelo (fulcro) e a mão (resistência): 3ª classe."
+
+  - id: fis-estatica-corpo-humano-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-estatica-corpo-humano]
+    statement: "Ficar sobre um pé só reduz a base de apoio em relação a ficar com os dois pés."
+    answer: true
+    explanation: "Base menor exige mais controle muscular para manter a vertical do centro de gravidade dentro dela."
+
+  - id: fis-estatica-corpo-humano-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-estatica-corpo-humano]
+    statement: "O bíceps se insere perto do cotovelo; por isso, ao segurar um peso na mão:"
+    options:
+      - { id: b, text: "não há força muscular envolvida" }
+      - { id: d, text: "a força muscular é muito maior que o peso" }
+      - { id: c, text: "a força muscular é menor que o peso" }
+      - { id: a, text: "a força muscular é igual ao peso" }
+    answer: d
+    explanation: "Braço muscular curtíssimo => momento muscular grande só com força alta; ganha-se velocidade e amplitude na mão."
+
+  - id: fis-estatica-corpo-humano-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-estatica-corpo-humano]
+    statement: "No corpo humano em pé, o centro de gravidade fica na região do abdômen, próxima ao umbigo."
+    answer: true
+    explanation: "Para a maioria das pessoas, o centro de gravidade está um pouco abaixo da cintura, na região abdominal."
+
+  - id: fis-estatica-corpo-humano-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-estatica-corpo-humano]
+    statement: "A pinça e o antebraço são exemplos de alavancas de 3ª classe porque:"
+    options:
+      - { id: b, text: "a força muscular é aplicada entre o fulcro e a resistência" }
+      - { id: d, text: "a resistência é aplicada no meio" }
+      - { id: c, text: "o fulcro fica entre força e resistência" }
+      - { id: a, text: "multiplicam sempre a força" }
+    answer: b
+    explanation: "Na 3ª classe, força < resistência, mas o movimento é maior e mais rápido na extremidade."
+
+  - id: fis-estatica-corpo-humano-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-estatica-corpo-humano]
+    statement: "Ao segurar um peso com o braço estendido, o centro de gravidade do corpo mais o peso se desloca em direção ao peso."
+    answer: true
+    explanation: "O sistema corpo + objeto passa a ter centro de gravidade deslocado para o lado do objeto carregado."
+
+  - id: fis-estatica-corpo-humano-g07
+    type: numeric
+    difficulty: hard
+    skills: [fis-estatica-corpo-humano]
+    statement: "No antebraço, a mão sustenta uma carga de 46 N a 30 cm da articulação do cotovelo; o tendão do bíceps se insere a 3 cm do cotovelo. Desprezando o peso do antebraço, qual é a força do bíceps, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 460
+    explanation: "Momentos em torno do cotovelo: F × 3 = 46 × 30; F = 1380 ÷ 3 = 460 N."
+
+  - id: fis-estatica-corpo-humano-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-estatica-corpo-humano]
+    statement: "A maioria das alavancas do corpo humano é de 3ª classe."
+    answer: true
+    explanation: "O corpo prioriza velocidade e amplitude de movimento em vez de multiplicação de força."
+
+  - id: fis-estatica-corpo-humano-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-estatica-corpo-humano]
+    statement: "Em um ser humano em pé, a base de apoio é formada por:"
+    options:
+      - { id: a, text: "pela coluna vertebral" }
+      - { id: b, text: "pelo centro de gravidade" }
+      - { id: d, text: "pela massa muscular" }
+      - { id: c, text: "pela área de contato dos pés com o chão" }
+    answer: c
+    explanation: "A base de apoio em bipedestação é a área de contato dos pés com o chão."
+
+  - id: fis-estatica-corpo-humano-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-estatica-corpo-humano]
+    statement: "Carregar uma mochila próxima às costas é mais estável do que carregá-la com o braço estendido para trás porque:"
+    options:
+      - { id: c, text: "o centro de gravidade sobe" }
+      - { id: a, text: "a gravidade deixa de agir" }
+      - { id: b, text: "a mochila fica mais leve" }
+      - { id: d, text: "o centro de gravidade do conjunto fica mais próximo da base de apoio" }
+    answer: d
+    explanation: "Peso afastado do corpo gera momento maior em relação aos pés; aproximá-lo reduz o risco de tombamento para frente/trás."
