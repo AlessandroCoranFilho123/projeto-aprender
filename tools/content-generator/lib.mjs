@@ -46,6 +46,37 @@ export const numeric = (id, difficulty, skill, statement, value, explanation) =>
     explanation,
   });
 
+/** numeric com gabarito arbitrário: use integer()/decimal()/fraction(). */
+export const numericValue = (
+  id,
+  difficulty,
+  skill,
+  statement,
+  answer,
+  explanation
+) =>
+  base(id, difficulty, skill, statement, {
+    type: 'numeric',
+    answer,
+    explanation,
+  });
+
+/** Gabarito inteiro. */
+export const integer = (value) => ({ type: 'exact_integer', value });
+
+/**
+ * Gabarito decimal serializado como string com vírgula ("2,5"). O backend
+ * trata "1.000" (ponto + grupo de 3 dígitos) como milhar pt-BR, nunca como
+ * decimal — por isso decimais só saem com vírgula. Arredonda a 3 casas.
+ */
+export const decimal = (value) => ({
+  type: 'exact_value',
+  value: String(Math.round(value * 1000) / 1000).replace('.', ','),
+});
+
+/** Gabarito fração ("3/4"); a correção aceita não simplificada. */
+export const fraction = (n, d) => ({ type: 'exact_value', value: `${n}/${d}` });
+
 export const trueFalse = (id, difficulty, skill, statement, value, explanation) =>
   base(id, difficulty, skill, statement, {
     type: 'true_false',
