@@ -9,6 +9,7 @@ import {
 import { distinctAttemptedQuestions, progressPercent } from '@/lib/progress';
 import { useMemo } from 'react';
 import { useProgress } from '@/lib/useProgress';
+import TrailSearch from './TrailSearch';
 
 type TrailIndexProps = {
   subjects: SubjectOverview[];
@@ -49,43 +50,45 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
           <p>O conteúdo ainda está sendo preparado. Volte em breve.</p>
         </div>
       ) : (
-        <div className="grid g2">
-          {disciplines.map((discipline) => {
-            const value = discipline.progress;
+        <TrailSearch subjects={subjects}>
+          <div className="grid g2">
+            {disciplines.map((discipline) => {
+              const value = discipline.progress;
 
-            return (
-              <Link
-                href={`/disciplinas/${encodeURIComponent(discipline.discipline)}`}
-                className="card"
-                key={discipline.discipline}
-              >
-                <div className="row sp" style={{ alignItems: 'flex-start' }}>
-                  <div>
-                    <span className="chip n">Disciplina</span>
-                    <h2 style={{ margin: '8px 0 4px' }}>
-                      <span aria-hidden="true">
-                        {disciplineIcon(discipline.discipline)}
-                      </span>{' '}
-                      {discipline.label}
-                    </h2>
+              return (
+                <Link
+                  href={`/disciplinas/${encodeURIComponent(discipline.discipline)}`}
+                  className="card"
+                  key={discipline.discipline}
+                >
+                  <div className="row sp" style={{ alignItems: 'flex-start' }}>
+                    <div>
+                      <span className="chip n">Disciplina</span>
+                      <h2 style={{ margin: '8px 0 4px' }}>
+                        <span aria-hidden="true">
+                          {disciplineIcon(discipline.discipline)}
+                        </span>{' '}
+                        {discipline.label}
+                      </h2>
+                    </div>
+                    <span className="chip n">
+                      {discipline.progress}% progresso
+                    </span>
                   </div>
-                  <span className="chip n">
-                    {discipline.progress}% progresso
+                  <p className="small muted" style={{ margin: '0 0 8px' }}>
+                    {discipline.themeCount}{' '}
+                    {discipline.themeCount === 1 ? 'tema' : 'temas'} ·{' '}
+                    {discipline.skillCount}{' '}
+                    {discipline.skillCount === 1 ? 'habilidade' : 'habilidades'}
+                  </p>
+                  <span className="track hi">
+                    <i style={{ width: `${value}%` }} />
                   </span>
-                </div>
-                <p className="small muted" style={{ margin: '0 0 8px' }}>
-                  {discipline.themeCount}{' '}
-                  {discipline.themeCount === 1 ? 'tema' : 'temas'} ·{' '}
-                  {discipline.skillCount}{' '}
-                  {discipline.skillCount === 1 ? 'habilidade' : 'habilidades'}
-                </p>
-                <span className="track hi">
-                  <i style={{ width: `${value}%` }} />
-                </span>
-              </Link>
-            );
-          })}
-        </div>
+                </Link>
+              );
+            })}
+          </div>
+        </TrailSearch>
       )}
     </div>
   );

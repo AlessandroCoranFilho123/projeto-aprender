@@ -468,6 +468,53 @@ input[type='number']:focus {
   background: var(--green);
 }
 
+/* ---------- Trail search ---------- */
+
+.trail-search {
+  margin-bottom: 18px;
+}
+
+.trail-search label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 560px;
+  color: var(--ink2);
+  font-size: 13px;
+}
+
+.trail-search input {
+  width: 100%;
+}
+
+.search-group {
+  margin-top: 18px;
+}
+
+.search-group > h2 {
+  margin-bottom: 8px;
+}
+
+.search-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.search-result-title {
+  margin: 8px 0 4px;
+  font-family: var(--head);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.search-result-meta {
+  margin: 0;
+}
+
 /* ---------- Trail ---------- */
 
 .lvl {
@@ -586,6 +633,7 @@ details.sim[open] > summary {
 
 .step {
   position: relative;
+  scroll-margin-top: 16px;
   padding: 16px;
   border: 1px solid var(--line);
   border-radius: 10px;

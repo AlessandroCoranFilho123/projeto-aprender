@@ -8,6 +8,7 @@ import {
 } from '@/lib/content';
 import { distinctAttemptedQuestions, progressPercent } from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
+import TrailSearch from './TrailSearch';
 
 type DisciplineTrailProps = {
   discipline: string;
@@ -30,38 +31,40 @@ export default function DisciplineTrail({
         {disciplineLabel(discipline)}
       </h1>
 
-      <div className="grid g2">
-        {subjects.map((subject, index) => {
-          const skillIds = subject.skills.map((skill) => skill.id);
-          const value = progressPercent(
-            distinctAttemptedQuestions(attempts, skillIds),
-            subject.questionCount
-          );
+      <TrailSearch subjects={subjects} discipline={discipline}>
+        <div className="grid g2">
+          {subjects.map((subject, index) => {
+            const skillIds = subject.skills.map((skill) => skill.id);
+            const value = progressPercent(
+              distinctAttemptedQuestions(attempts, skillIds),
+              subject.questionCount
+            );
 
-          return (
-            <Link
-              href={`/subjects/${subject.id}`}
-              className="card"
-              key={subject.id}
-            >
-              <div className="row sp" style={{ alignItems: 'flex-start' }}>
-                <div>
-                  <span className="chip n">Tema {index + 1}</span>
-                  <h2 style={{ margin: '8px 0 4px' }}>{subject.title}</h2>
+            return (
+              <Link
+                href={`/subjects/${subject.id}`}
+                className="card"
+                key={subject.id}
+              >
+                <div className="row sp" style={{ alignItems: 'flex-start' }}>
+                  <div>
+                    <span className="chip n">Tema {index + 1}</span>
+                    <h2 style={{ margin: '8px 0 4px' }}>{subject.title}</h2>
+                  </div>
+                  <span className="chip n">{value}% progresso</span>
                 </div>
-                <span className="chip n">{value}% progresso</span>
-              </div>
-              <p className="small muted" style={{ margin: '0 0 8px' }}>
-                {subject.skills.length}{' '}
-                {subject.skills.length === 1 ? 'habilidade' : 'habilidades'}
-              </p>
-              <span className="track hi">
-                <i style={{ width: `${value}%` }} />
-              </span>
-            </Link>
-          );
-        })}
-      </div>
+                <p className="small muted" style={{ margin: '0 0 8px' }}>
+                  {subject.skills.length}{' '}
+                  {subject.skills.length === 1 ? 'habilidade' : 'habilidades'}
+                </p>
+                <span className="track hi">
+                  <i style={{ width: `${value}%` }} />
+                </span>
+              </Link>
+            );
+          })}
+        </div>
+      </TrailSearch>
     </div>
   );
 }
