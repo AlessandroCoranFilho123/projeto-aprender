@@ -15,6 +15,6 @@ Este tema estuda o significado das palavras e dos enunciados e o modo como o con
 
 ### Exemplo
 
-**Pergunta:** Em relação a Mudança de sentido, qual afirmação está correta?
+**Pergunta:** Em "cabeça do prego", "cabeça" é exemplo de:
 
-**Resolução:** Mudança de sentido: deslocamento histórico do significado de uma palavra, como em salário e sal.
+**Resolução:** A analogia com a parte superior do corpo se fixou no léxico, gerando um sentido estável da palavra.

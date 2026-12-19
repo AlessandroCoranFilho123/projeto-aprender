@@ -16,6 +16,6 @@ Este tema conecta a química das biomoléculas às vias metabólicas e aos mecan
 
 ### Exemplo
 
-**Pergunta:** Em relação a Estrutura primária, qual afirmação está correta?
+**Pergunta:** Qual agente rompe pontes dissulfeto de uma proteína?
 
-**Resolução:** Estrutura primária: sequência de resíduos de aminoácidos.
+**Resolução:** Redutores convertem S–S em dois grupos tiol (–SH). Ureia e SDS desnaturam por romper pontes de hidrogênio e interações hidrofóbicas, mas não clivam ligações dissulfeto.

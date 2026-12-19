@@ -9,7 +9,7 @@ Reflexão e refração explicam espelhos, lentes e o olho; combinando lentes, co
 
 ### Conceitos essenciais
 
-- **Equação dos espelhos** — $\frac{1}{f} = \frac{1}{p} + \frac{1}{p'}$.
+- **Equação dos espelhos** — $\frac{1}{f} = \frac{1}{p} + \frac{1}{p'}$, com p' positivo para imagem real à frente do espelho.
 - **Aumento em espelhos** — $A = -\frac{p'}{p}$.
 - **Imagem real em espelho côncavo** — ocorre quando o objeto está além do foco, com imagem invertida.
 - **Espelho convexo** — imagem virtual, direita e menor, com p' negativo.

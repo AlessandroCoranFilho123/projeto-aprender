@@ -9,7 +9,7 @@ Este tema aplica a energia das reações a cálculos e à previsão de espontane
 
 ### Conceitos essenciais
 
-- **Calorímetro** — recipiente isolado que mede o calor trocado em um processo.
+- **Calorímetro adiabático** — recipiente isolado que mede o calor trocado em um processo.
 - **Q = mcΔT na calorimetria** — calcula o calor absorvido ou liberado pela variação de temperatura.
 - **Equilíbrio térmico** — ao final, as partes do sistema ficam na mesma temperatura.
 - **Perdas de calor** — parte do calor pode escapar, tornando o resultado aproximado.

@@ -15,6 +15,6 @@ Este tema estuda como localizar informações, inferir sentidos, reconhecer inte
 
 ### Exemplo
 
-**Pergunta:** Em relação a Estrutura textual, qual afirmação está correta?
+**Pergunta:** Em um artigo de opinião com título, três parágrafos e assinatura, os marcadores gráficos que orientam a leitura são:
 
-**Resolução:** Estrutura textual: organização das partes que compõem o texto, como título, parágrafos e fecho.
+**Resolução:** Marcadores gráficos organizam visualmente o texto e guiam o leitor.

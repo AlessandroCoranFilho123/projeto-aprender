@@ -21,6 +21,6 @@ As leis de Newton explicam por que os corpos aceleram; atrito e planos inclinado
 
 ### Exemplo
 
-**Pergunta:** O ângulo limite de escorregamento em um plano inclinado depende da massa do bloco.
+**Pergunta:** Um bloco desce um plano inclinado de 37° (sen 37° = 0,6; cos 37° = 0,8) com coeficiente de atrito cinético 0,5. Qual é a aceleração do bloco, em m/s²? (use g = 10 m/s²) (responda apenas com o número)
 
-**Resolução:** No ângulo limite, m g senθ = μ m g cosθ; a massa se cancela e resta tanθ = μ.
+**Resolução:** a = g(senθ - μ cosθ) = 10(0,6 - 0,5·0,8) = 1.9999999999999996 m/s². Resposta: 2.

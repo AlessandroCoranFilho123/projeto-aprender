@@ -9,12 +9,12 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 
 ### Conceitos essenciais
 
-- **Intertextualidade** — relação entre textos por citação, paródia, alusão ou outros mecanismos.
-- **Paródia** — retomada com transformação e contraste, frequentemente crítica.
+- **Intertextualidade literária** — relação entre textos por citação, paródia, alusão ou outros mecanismos.
 - **Alusão** — referência breve e indireta a outro texto ou universo cultural.
+- **Paródia** — retomada com transformação e contraste, frequentemente crítica.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Intertextualidade, qual afirmação está correta?
+**Pergunta:** Um verso que ecoa a "Canção do exílio", de Gonçalves Dias, sem citá-la, é exemplo de...
 
-**Resolução:** Intertextualidade: relação entre textos por citação, paródia, alusão ou outros mecanismos.
+**Resolução:** A referência indireta, sem citação formal, é alusão; a paródia envolveria transformação contrastiva do texto retomado.

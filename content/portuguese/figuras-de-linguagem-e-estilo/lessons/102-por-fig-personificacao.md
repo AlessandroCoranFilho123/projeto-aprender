@@ -10,11 +10,11 @@ Este tema estuda os recursos expressivos que desviam do uso literal e produzem e
 ### Conceitos essenciais
 
 - **Personificação** — atribuição de traços humanos a seres inanimados ou a animais.
-- **Hipérbole** — exagero intencional de uma ideia, como em chorei rios de lágrimas.
+- **Hipérbole (exagero)** — exagero intencional de uma ideia, como em chorei rios de lágrimas.
 - **Eufemismo** — suavização de uma expressão considerada desagradável, como em ele nos deixou.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Personificação, qual afirmação está correta?
+**Pergunta:** Em "Chorei rios de lágrimas", ocorre:
 
-**Resolução:** Personificação: atribuição de traços humanos a seres inanimados ou a animais.
+**Resolução:** A hipérbole amplia a ideia para intensificar a expressão; "rios de lágrimas" é exagero figurado.

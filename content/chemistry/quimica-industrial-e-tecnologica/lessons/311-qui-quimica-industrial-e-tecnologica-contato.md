@@ -16,6 +16,6 @@ Este tema percorre a cadeia industrial química, dos balanços e reatores aos pr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Oxidação de SO2, qual afirmação está correta?
+**Pergunta:** Em um processo de contato, 2 mol de SO2 são convertidos com 90% de conversão até H2SO4 (1 SO2 → 1 H2SO4, MM = 98 g/mol). Qual é a massa de ácido obtida, em g? (responda apenas com o número)
 
-**Resolução:** Oxidação de SO2: 2 SO2 + O2 -> 2 SO3, exotérmica e catalisada por V2O5.
+**Resolução:** n(SO2 convertido) = 2 × 0,9 = 1,8 mol; m(H2SO4) = 1,8 × 98 = 176,4 g. Resposta: 176,4.

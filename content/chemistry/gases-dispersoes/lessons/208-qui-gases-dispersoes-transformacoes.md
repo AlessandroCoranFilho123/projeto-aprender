@@ -9,13 +9,13 @@ Este tema liga o comportamento dos gases ao das dispersões, do ar atmosférico 
 
 ### Conceitos essenciais
 
-- **Transformação isotérmica** — temperatura constante; pressão e volume variam na proporção inversa.
-- **Transformação isobárica** — pressão constante; volume e temperatura variam na proporção direta.
+- **Transformação isotérmica (gás ideal)** — temperatura constante; pressão e volume variam na proporção inversa.
+- **Expansão isobárica** — pressão constante; volume e temperatura variam na proporção direta.
 - **Transformação isocórica (isométrica)** — volume constante; pressão e temperatura variam na proporção direta.
 - **Gráfico V × T (isobárica)** — reta crescente que, prolongada, cruza a origem em 0 K.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Transformação isotérmica, qual afirmação está correta?
+**Pergunta:** Em uma transformação isocórica de um gás, qual grandeza permanece constante?
 
-**Resolução:** Transformação isotérmica: temperatura constante; pressão e volume variam na proporção inversa.
+**Resolução:** Isocórica (ou isométrica) significa volume constante, com pressão e temperatura variando proporcionalmente.

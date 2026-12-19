@@ -19,6 +19,6 @@ Este tema aplica a mecânica quântica a átomos e moléculas, ligando estrutura
 
 ### Exemplo
 
-**Pergunta:** Em relação a Regras de seleção de dipolo, qual afirmação está correta?
+**Pergunta:** No hidrogênio, a transição $n = 2 \to n = 1$ tem $h\nu = E_2 - E_1 = -3{,}4 - (-13{,}6)$ eV. Calcule a energia do fóton emitido em eV. (responda apenas com o número)
 
-**Resolução:** Regras de seleção de dipolo: $\Delta l = \pm 1$ e $\Delta m = 0, \pm 1$ para transições de dipolo elétrico.
+**Resolução:** $h\nu = -3{,}4 + 13{,}6 = 10{,}2$ eV. Resposta: 10,2.

@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Mimese, qual afirmação está correta?
+**Pergunta:** Um romance histórico mistura personagens inventados com eventos documentados, mas continua sendo ficção porque...
 
-**Resolução:** Mimese: imitação ou representação da realidade pela obra.
+**Resolução:** A ficção não se define por engano: ela instaura um mundo possível, mesmo quando dialoga com fatos documentados.

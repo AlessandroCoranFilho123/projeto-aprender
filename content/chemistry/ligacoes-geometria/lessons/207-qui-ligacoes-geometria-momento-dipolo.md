@@ -15,6 +15,6 @@ Este tema mostra como os elétrons explicam as ligações, as formas das molécu
 
 ### Exemplo
 
-**Pergunta:** Em relação a Momento de dipolo (μ), qual afirmação está correta?
+**Pergunta:** Qual dessas moléculas tem momento de dipolo resultante nulo?
 
-**Resolução:** Momento de dipolo (μ): grandeza vetorial que mede a separação de carga, expressa em debye.
+**Resolução:** O CO2 é linear e os dipolos C=O se cancelam; a água é angular, a amônia é piramidal e o HCl é linear e heteronuclear, todos polares.

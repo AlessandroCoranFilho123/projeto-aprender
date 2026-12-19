@@ -22,4 +22,4 @@ Reflexão e refração explicam espelhos, lentes e o olho; combinando lentes, co
 
 **Pergunta:** Qual é o aumento aproximado de uma lupa de distância focal 5 cm? (use A = 25/f, com 25 cm o ponto próximo) (responda apenas com o número)
 
-**Resolução:** A = 25/5 = 5. Resposta: 5.
+**Resolução:** Aumento da lupa: A = 25/f = 25/5 = 5 vezes. Resposta: 5.

@@ -15,6 +15,6 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 
 ### Exemplo
 
-**Pergunta:** Em relação a Dialogismo, qual afirmação está correta?
+**Pergunta:** Um anúncio publicitário responde a campanhas anteriores e antecipa objeções do consumidor. Isso ilustra...
 
-**Resolução:** Dialogismo: concepção de que todo enunciado responde a outros e antecipa respostas.
+**Resolução:** O enunciado se constrói na cadeia de outros enunciados, respondendo e antecipando: dialogismo.

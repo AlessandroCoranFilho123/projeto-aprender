@@ -16,6 +16,6 @@ Este tema percorre a cadeia industrial química, dos balanços e reatores aos pr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Matriz de risco, qual afirmação está correta?
+**Pergunta:** Qual é o objetivo do LOPA em análise de risco?
 
-**Resolução:** Matriz de risco: probabilidade vezes severidade de um cenário.
+**Resolução:** O LOPA quantifica frequência de iniciação e probabilidades de falha das camadas independentes de proteção, comparando o risco final com o critério tolerável.

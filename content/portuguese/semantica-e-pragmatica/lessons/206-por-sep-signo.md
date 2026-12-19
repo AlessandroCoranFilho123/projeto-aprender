@@ -15,6 +15,6 @@ Este tema estuda o significado das palavras e dos enunciados e o modo como o con
 
 ### Exemplo
 
-**Pergunta:** Em relação a Significante, qual afirmação está correta?
+**Pergunta:** No signo linguístico "casa", o significante é:
 
-**Resolução:** Significante: forma material do signo, sonora ou escrita.
+**Resolução:** Significante é a forma; significado é o conceito; o prédio é o referente.

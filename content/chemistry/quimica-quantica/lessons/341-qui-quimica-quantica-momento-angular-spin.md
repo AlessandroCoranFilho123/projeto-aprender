@@ -9,13 +9,13 @@ Este tema parte das origens da teoria quântica e chega aos métodos computacion
 
 ### Conceitos essenciais
 
-- **Momento angular orbital** — quantizado com |L| = sqrt(l(l+1)) ħ.
+- **Momento angular orbital quantizado** — quantizado com |L| = sqrt(l(l+1)) ħ.
 - **Spin do elétron** — momento angular intrínseco s = 1/2 com projeções ±ħ/2.
 - **Princípio de exclusão** — dois elétrons não podem ter todos os números quânticos iguais.
 - **Multiplicidade de spin** — 2S + 1 estados possíveis de spin total.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Momento angular orbital, qual afirmação está correta?
+**Pergunta:** Para um elétron com número quântico l = 3, qual é o módulo do momento angular orbital |L|, em unidades de ħ? (responda apenas com o número)
 
-**Resolução:** Momento angular orbital: quantizado com |L| = sqrt(l(l+1)) ħ.
+**Resolução:** |L| = √(l(l+1)) ħ = √(3 × 4) ħ = √12 ħ = 3,464 ħ. Resposta: 3,464.

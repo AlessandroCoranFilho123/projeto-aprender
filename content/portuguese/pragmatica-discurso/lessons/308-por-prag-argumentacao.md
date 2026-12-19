@@ -9,12 +9,12 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 
 ### Conceitos essenciais
 
-- **Argumento** — conjunto de premissas que sustentam uma conclusão.
+- **Argumento persuasivo** — conjunto de premissas que sustentam uma conclusão.
 - **Premissa** — proposição tomada como apoio para a conclusão.
 - **Falácia** — raciocínio que parece válido mas é inválido ou enganoso.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Argumento, qual afirmação está correta?
+**Pergunta:** "Todos os animais são mortais; o cão é animal; logo, o cão é mortal" é...
 
-**Resolução:** Argumento: conjunto de premissas que sustentam uma conclusão.
+**Resolução:** A conclusão decorre das premissas por silogismo válido: se as premissas são verdadeiras, a conclusão também é.

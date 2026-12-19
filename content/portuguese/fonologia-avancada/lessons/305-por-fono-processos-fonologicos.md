@@ -9,12 +9,12 @@ Este tema conecta a fonologia clássica aos modelos formais contemporâneos e ao
 
 ### Conceitos essenciais
 
-- **Assimilação** — processo em que um segmento se torna mais semelhante a outro vizinho.
-- **Elisão** — apagamento de um segmento em determinado contexto.
+- **Assimilação de traços** — processo em que um segmento se torna mais semelhante a outro vizinho.
+- **Cancelamento (elisão)** — apagamento de um segmento em determinado contexto.
 - **Epêntese** — inserção de um segmento para ajustar a estrutura silábica.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Assimilação, qual afirmação está correta?
+**Pergunta:** A pronúncia [ˈpõtʃi] para "ponte" em algumas variedades do português ilustra...
 
-**Resolução:** Assimilação: processo em que um segmento se torna mais semelhante a outro vizinho.
+**Resolução:** O /t/ diante da vogal alta /i/ assimila o ponto palatal, virando [tʃ]: um caso de assimilação.

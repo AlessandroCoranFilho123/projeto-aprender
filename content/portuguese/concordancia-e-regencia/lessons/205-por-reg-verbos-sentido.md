@@ -15,6 +15,6 @@ Este tema estuda as relações de ajuste entre palavras e as exigências que ver
 
 ### Exemplo
 
-**Pergunta:** Em relação a Aspirar, qual afirmação está correta?
+**Pergunta:** Em "Aspiro ao cargo de diretor", o verbo "aspirar" significa:
 
-**Resolução:** Aspirar: com sentido de desejar, exige a; com sentido de sorver, é transitivo direto.
+**Resolução:** Com o sentido de desejar ou almejar, aspirar é transitivo indireto e pede a.

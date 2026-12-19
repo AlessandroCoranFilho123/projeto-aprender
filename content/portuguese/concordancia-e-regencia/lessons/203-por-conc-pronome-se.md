@@ -15,6 +15,6 @@ Este tema estuda as relações de ajuste entre palavras e as exigências que ver
 
 ### Exemplo
 
-**Pergunta:** Em relação a Se reflexivo, qual afirmação está correta?
+**Pergunta:** Em "Vendem-se casas", o "se" é:
 
-**Resolução:** Se reflexivo: pronome que indica que o sujeito pratica e recebe a ação, como em feriu-se.
+**Resolução:** Com verbo transitivo direto, o se forma passiva sintética: "casas são vendidas".

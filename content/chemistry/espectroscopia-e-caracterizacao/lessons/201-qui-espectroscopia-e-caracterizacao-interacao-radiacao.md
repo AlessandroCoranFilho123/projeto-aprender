@@ -20,6 +20,6 @@ Este tema reúne as principais técnicas espectroscópicas e de difração usada
 
 ### Exemplo
 
-**Pergunta:** Em relação a Absorção, qual afirmação está correta?
+**Pergunta:** Qual é a frequência, em unidades de 10^14 Hz, de uma radiação de 250 nm? (c = 3,0 × 10^8 m/s) (responda apenas com o número)
 
-**Resolução:** Absorção: transição entre estados cuja energia do fóton iguala ΔE.
+**Resolução:** ν = c/λ = 3,0 × 10^8 / (250 × 10^−9) = 12 × 10^14 Hz. Resposta: 12.

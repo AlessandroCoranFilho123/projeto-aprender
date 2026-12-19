@@ -15,6 +15,6 @@ Este tema conecta a fonologia clássica aos modelos formais contemporâneos e ao
 
 ### Exemplo
 
-**Pergunta:** Em relação a Autossegmentalidade, qual afirmação está correta?
+**Pergunta:** Em uma língua em que a nasalidade de uma consoante se espalha para as vogais vizinhas, a fonologia autossegmental analisa o fato como...
 
-**Resolução:** Autossegmentalidade: organização em camadas e associação não linear de traços à sequência segmental.
+**Resolução:** O traço nasal é uma camada autônoma que se associa, por espraiamento, a mais de um segmento na cadeia.

@@ -15,6 +15,6 @@ Este tema estuda os sons da fala e o modo como o português os organiza em fonem
 
 ### Exemplo
 
-**Pergunta:** Em relação a Fonética, qual afirmação está correta?
+**Pergunta:** Ao medir a duração do [a] de "casa" com um aparelho, o pesquisador faz um estudo ____; ao comparar /a/ e /ɐ/ para verificar se opõem palavras, faz um estudo ____.
 
-**Resolução:** Fonética: estudo dos sons da fala em sua produção física, articulatória e acústica.
+**Resolução:** A medição acústica do som concreto pertence à fonética; a análise de unidades distintivas e de sua função na língua pertence à fonologia.

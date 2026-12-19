@@ -15,6 +15,6 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 
 ### Exemplo
 
-**Pergunta:** Em relação a Linguística cognitiva, qual afirmação está correta?
+**Pergunta:** A metáfora "os preços subiram" apoia-se em qual noção da linguística cognitiva?
 
-**Resolução:** Linguística cognitiva: abordagem que trata a linguagem como parte do sistema cognitivo geral.
+**Resolução:** A linguística cognitiva explica a metáfora conceptual "mais é para cima" pela experiência corpórea de que quantidades maiores se associam a posições mais altas.

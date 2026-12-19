@@ -16,6 +16,6 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 
 ### Exemplo
 
-**Pergunta:** Em relação a Oxidação de álcool primário, qual afirmação está correta?
+**Pergunta:** O que o PCC produz ao oxidar um álcool primário em diclorometano?
 
-**Resolução:** Oxidação de álcool primário: conversão a aldeído com agentes brandos como PCC e a ácido carboxílico com agentes fortes.
+**Resolução:** O PCC é um oxidante brando em meio anidro: o aldeído formado não é oxidado ao ácido porque não há água suficiente para a segunda etapa.

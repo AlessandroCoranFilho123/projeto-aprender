@@ -16,6 +16,6 @@ Este tema conecta a química das biomoléculas às vias metabólicas e aos mecan
 
 ### Exemplo
 
-**Pergunta:** Em relação a Nucleotídeo, qual afirmação está correta?
+**Pergunta:** Em um DNA de fita dupla, a adenina corresponde a 30% das bases. Pela regra de Chargaff, qual é a porcentagem de guanina? (responda apenas com o número)
 
-**Resolução:** Nucleotídeo: base nitrogenada ligada a açúcar e a um ou mais fosfatos.
+**Resolução:** A = T = 30%, logo A + T = 60% e G + C = 40%; como G = C, G = 20%. Resposta: 20.

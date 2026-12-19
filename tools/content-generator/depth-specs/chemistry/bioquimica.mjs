@@ -5,7 +5,7 @@ const S = (id, name, description, order, prerequisites, concepts, extra = {}) =>
 
 const P = 'qui-bioquimica';
 
-export default {
+const spec = {
   discipline: 'chemistry',
   subject: 'bioquimica',
   orderIndex: 31,
@@ -182,3 +182,336 @@ export default {
       ]),
   ],
 };
+
+// Aplicações autorais adicionais por skill (as declaradas acima são preservadas).
+const EXTRA_APPS = {
+  'qui-bioquimica-aminoacidos': ({ pick, decimal }) => {
+    const pKa1 = pick([2.02, 2.19, 2.34]);
+    const pKa2 = pick([9.11, 9.60, 9.69]);
+    const pI = Math.round(((pKa1 + pKa2) / 2) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Um aminoácido neutro tem pKa1 = ${decimal(pKa1)} (carboxila) e pKa2 = ${decimal(pKa2)} (amino). Qual é o ponto isoelétrico aproximado, pI = (pKa1 + pKa2)/2?`,
+        value: pI,
+        explanation: `pI ≈ (${decimal(pKa1)} + ${decimal(pKa2)})/2 = ${decimal(pI)}.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Em uma solução com pH bem abaixo do pI de um aminoácido neutro, qual é a carga líquida predominante?',
+        correct: 'positiva, pois a carboxila é protonada e o grupo amino também está protonado',
+        wrong: [
+          'negativa, pois a carboxila perdeu o próton',
+          'zero, pois pH ácido neutraliza todas as cargas',
+          'depende apenas da cadeia lateral apolar, que é neutra',
+        ],
+        explanation: 'Em pH baixo o equilíbrio está deslocado para as formas protonadas: COOH (neutra) e NH3+ (positiva), resultando em carga líquida positiva. Acima do pI a carga se torna negativa.',
+      },
+    ];
+  },
+  'qui-bioquimica-proteinas': () => [
+    {
+      type: 'mc',
+      statement: 'Qual agente rompe pontes dissulfeto de uma proteína?',
+      correct: 'um redutor como β-mercaptoetanol ou DTT',
+      wrong: [
+        'ureia em concentração elevada',
+        'detergente SDS',
+        'aquecimento moderado',
+      ],
+      explanation: 'Redutores convertem S–S em dois grupos tiol (–SH). Ureia e SDS desnaturam por romper pontes de hidrogênio e interações hidrofóbicas, mas não clivam ligações dissulfeto.',
+    },
+    {
+      type: 'tf',
+      statement: 'A folha beta antiparalela é estabilizada por ligações de hidrogênio entre o esqueleto de cadeias adjacentes.',
+      answer: true,
+      explanation: 'Os grupos N–H e C=O do esqueleto se emparelham entre fitas vizinhas, com arranjo estendido. Na forma antiparalela as pontes são mais diretas e a fita é mais estável.',
+    },
+  ],
+  'qui-bioquimica-dobramento': ({ pick, decimal }) => {
+    const dH = pick([-200, -300]);
+    const dS = pick([-0.5, -0.6]);
+    const dG = Math.round((dH - 300 * dS) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Para o dobramento de uma proteína a 300 K, ΔH = ${decimal(dH)} kJ/mol e ΔS = ${decimal(dS)} kJ/(mol·K). Qual é ΔG de dobramento, em kJ/mol?`,
+        value: dG,
+        explanation: `ΔG = ΔH − TΔS = ${decimal(dH)} − 300 × (${decimal(dS)}) = ${decimal(dG)} kJ/mol (negativo: dobramento espontâneo nas condições dadas).`,
+      },
+      {
+        type: 'mc',
+        statement: 'Por que ureia e cloridrato de guanidina desnaturam proteínas?',
+        correct: 'competem por pontes de hidrogênio e interferem nas interações hidrofóbicas, desestabilizando a estrutura nativa',
+        wrong: [
+          'clivam as ligações peptídicas em aminoácidos livres',
+          'oxidam as pontes dissulfeto a ácidos sulfônicos',
+          'aumentam a temperatura a ponto de fundir a proteína',
+        ],
+        explanation: 'Esses agentes caotrópicos solvatam bem grupos polares e apolares, reduzindo a força motriz do dobramento; a cadeia se desenrola sem quebra das ligações peptídicas.',
+      },
+    ];
+  },
+  'qui-bioquimica-enzimas': ({ pick, decimal }) => {
+    const kcat = pick([50, 100, 200]);
+    const Km = pick([2, 5, 10]);
+    const eff = Math.round((kcat / Km) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Uma enzima tem kcat = ${decimal(kcat)} s−1 e Km = ${decimal(Km)} mmol/L. Qual é a eficiência catalítica kcat/Km, em s−1·(mmol/L)−1?`,
+        value: eff,
+        explanation: `kcat/Km = ${decimal(kcat)} / ${decimal(Km)} = ${decimal(eff)} s−1·(mmol/L)−1; quanto maior, mais eficiente a enzima em baixa [S].`,
+      },
+      {
+        type: 'mc',
+        statement: 'Um valor alto de Km indica o quê?',
+        correct: 'menor afinidade aparente da enzima pelo substrato',
+        wrong: [
+          'maior afinidade da enzima pelo substrato',
+          'maior velocidade máxima da reação',
+          'inibição irreversível da enzima',
+        ],
+        explanation: 'Km é a concentração de substrato que dá Vmax/2: quanto maior, mais substrato é necessário para saturar, indicando menor afinidade aparente (Km baixo → alta afinidade).',
+      },
+    ];
+  },
+  'qui-bioquimica-inibicao': () => [
+    {
+      type: 'mc',
+      statement: 'Onde um inibidor acompetitivo se liga?',
+      correct: 'apenas ao complexo enzima-substrato, em um sítio que surge com a ligação do substrato',
+      wrong: [
+        'ao sítio ativo, competindo diretamente com o substrato',
+        'a um sítio alostérico da enzima livre, sem relação com o substrato',
+        'ao substrato, impedindo que ele se aproxime da enzima',
+      ],
+      explanation: 'O inibidor acompetitivo (uncompetitive) liga-se exclusivamente ao ES, estabilizando o complexo; isso reduz Vmax e Km aparentes.',
+    },
+    {
+      type: 'tf',
+      statement: 'Na inibição competitiva, aumentar a concentração de substrato pode restaurar a velocidade máxima.',
+      answer: true,
+      explanation: 'Inibidor e substrato disputam o mesmo sítio: com muito substrato, ele desloca o inibidor e Vmax é recuperado, embora Km aparente permaneça maior.',
+    },
+  ],
+  'qui-bioquimica-carboidratos': () => [
+    {
+      type: 'mc',
+      statement: 'Qual dissacarídeo é formado por duas unidades de glicose ligadas α-1,4?',
+      correct: 'maltose',
+      wrong: [
+        'sacarose',
+        'lactose',
+        'trealose',
+      ],
+      explanation: 'Maltose = glicose + glicose (α-1,4). Sacarose = glicose + frutose; lactose = galactose + glicose (β-1,4); trealose = glicose + glicose (α-1,1).',
+    },
+    {
+      type: 'tf',
+      statement: 'A celulose é um polímero de glicose com ligações β-1,4 e não é digerida por humanos por falta de celulase.',
+      answer: true,
+      explanation: 'As ligações β-1,4 dão cadeias rígidas e planas; as enzimas humanas clivam α-glicosídeos, e a microbiota intestinal é que aproveita parte da celulose.',
+    },
+  ],
+  'qui-bioquimica-lipideos': () => [
+    {
+      type: 'mc',
+      statement: 'O que tende a aumentar a fluidez de uma membrana lipídica?',
+      correct: 'mais insaturações cis nas caudas e temperatura mais alta',
+      wrong: [
+        'cadeias mais longas e totalmente saturadas',
+        'redução da temperatura abaixo da transição de fase',
+        'remoção das cabeças polares dos fosfolipídios',
+      ],
+      explanation: 'Duplas cis encurvam as caudas e dificultam o empacotamento; a temperatura aumenta o movimento. Cadeias longas e saturadas e baixas temperaturas reduzem a fluidez.',
+    },
+    {
+      type: 'tf',
+      statement: 'Fosfolipídios são anfipáticos e formam bicamadas quando dispersos em água.',
+      answer: true,
+      explanation: 'A cabeça polar interage com a água enquanto as caudas apolares se segregam no interior, formando espontaneamente bicamadas e vesículas.',
+    },
+  ],
+  'qui-bioquimica-nucleotideos': ({ pick }) => {
+    const A = pick([20, 30]);
+    const G = 50 - A;
+    return [
+      {
+        type: 'numeric',
+        statement: `Em um DNA de fita dupla, a adenina corresponde a ${A}% das bases. Pela regra de Chargaff, qual é a porcentagem de guanina?`,
+        value: G,
+        explanation: `A = T = ${A}%, logo A + T = ${2 * A}% e G + C = ${100 - 2 * A}%; como G = C, G = ${G}%.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Por que um DNA com maior teor de G-C é termicamente mais estável?',
+        correct: 'cada par G-C tem três pontes de hidrogênio, contra duas do A-T',
+        wrong: [
+          'o par G-C é apolar e se orienta no interior da hélice',
+          'a guanina é maior e empacota melhor no sulco menor',
+          'o par G-C forma ligações covalentes entre as fitas',
+        ],
+        explanation: 'Mais pontes de hidrogênio por par (3 vs 2) aumentam a estabilidade da dupla hélice, elevando a temperatura de fusão (Tm) do DNA.',
+      },
+    ];
+  },
+  'qui-bioquimica-sintese-proteinas': ({ randint }) => {
+    const n = randint(10, 60);
+    const bases = 3 * n;
+    return [
+      {
+        type: 'numeric',
+        statement: `Um RNAm sem sinal de parada tem ${bases} nucleotídeos na região codificadora. Quantos aminoácidos são traduzidos, considerando códons de três bases?`,
+        value: n,
+        explanation: `Cada códon tem 3 bases: ${bases}/3 = ${n} códons, portanto ${n} aminoácidos.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Em que direção o ribossomo lê o RNAm?',
+        correct: 'de 5\' para 3\', pareando o anticódon do RNAt pelo códon',
+        wrong: [
+          'de 3\' para 5\', no sentido inverso da síntese de RNA',
+          'em ambos os sentidos, dependendo da enzima',
+          'pela extremidade da cauda poli-A até o cap 5\'',
+        ],
+        explanation: 'O RNAm é lido 5\'→3\'; os RNAt trazem anticódons antiparalelos e entregam aminoácidos na ordem dos códons.',
+      },
+    ];
+  },
+  'qui-bioquimica-glicolise': () => [
+    {
+      type: 'mc',
+      statement: 'Na fermentação láctica, qual é o aceptor de elétrons do NADH?',
+      correct: 'o piruvato, que é reduzido a lactato',
+      wrong: [
+        'o oxigênio molecular, que forma água',
+        'o acetil-CoA, que forma citrato',
+        'o FAD, que se reduz a FADH2',
+      ],
+      explanation: 'Sem O2, a lactato desidrogenase transfere os elétrons do NADH ao piruvato, formando lactato e regenerando NAD+ para a glicólise continuar.',
+    },
+  ],
+  'qui-bioquimica-krebs': () => [
+    {
+      type: 'mc',
+      statement: 'O que significa dizer que o ciclo de Krebs é anfibólico?',
+      correct: 'ele serve tanto ao catabolismo oxidativo quanto à biossíntese, com intermediários repostos por anaplerose',
+      wrong: [
+        'ele ocorre em duas células diferentes, mitocôndria e citosol',
+        'ele produz duas vezes mais ATP do que a glicólise',
+        'ele só funciona em anaerobiose, alternando com a fermentação',
+      ],
+      explanation: 'Intermediários como oxaloacetato e α-cetoglutarato são precursores de aminoácidos e outros compostos; reações anapleróticas repõem o que é desviado.',
+    },
+  ],
+  'qui-bioquimica-fosforilacao-oxidativa': () => [
+    {
+      type: 'mc',
+      statement: 'O que um desacoplador como o 2,4-dinitrofenol causa à mitocôndria?',
+      correct: 'os prótons retornam sem passar pela ATP sintase, reduzindo o ATP e liberando a energia como calor',
+      wrong: [
+        'aumenta o gradiente de prótons e a síntese de ATP',
+        'bloqueia a cadeia respiratória por completo, parando o transporte de elétrons',
+        'inibe a beta-oxidação no citosol',
+      ],
+      explanation: 'O desacoplador transporta H+ pela membrana interna, dissipando o gradiente quimiosmótico; a cadeia continua oxidando substratos, mas menos ATP é sintetizado e o restante vira calor.',
+    },
+  ],
+  'qui-bioquimica-lipideos-metabolismo': ({ pick }) => {
+    const C = pick([14, 16, 18]);
+    const voltas = C / 2 - 1;
+    return [
+      {
+        type: 'numeric',
+        statement: `Um ácido graxo saturado de ${C} carbonos, com número par de carbonos, sofre quantas voltas completas de beta-oxidação?`,
+        value: voltas,
+        explanation: `Cada volta remove 2 carbonos (acetil-CoA): voltas = C/2 − 1 = ${C}/2 − 1 = ${voltas} (a última libera 2 acetil-CoA).`,
+      },
+      {
+        type: 'mc',
+        statement: 'Em jejum prolongado, qual é a origem dos corpos cetônicos?',
+        correct: 'a oxidação de ácidos graxos no fígado, que os exporta como combustível para outros tecidos',
+        wrong: [
+          'a glicólise anaeróbia nos músculos, que os libera no sangue',
+          'a degradação de aminoácidos no intestino',
+          'a síntese de glicose a partir de acetil-CoA no fígado',
+        ],
+        explanation: 'Com baixa disponibilidade de glicose, a beta-oxidação hepática produz acetil-CoA em excesso, convertido em acetoacetato e β-hidroxibutirato, usados por cérebro, músculo e rins.',
+      },
+    ];
+  },
+  'qui-bioquimica-regulacao': () => [
+    {
+      type: 'mc',
+      statement: 'Como o glucagon afeta a glicemia?',
+      correct: 'estimula glicogenólise e gliconeogênese no fígado, elevando a glicose',
+      wrong: [
+        'estimula a captação de glicose e a glicogênese, reduzindo a glicemia',
+        'inibe a beta-oxidação, forçando o uso de glicose',
+        'atua como segundo mensageiro dentro da célula, sem receptor',
+      ],
+      explanation: 'O glucagon, hormônio do jejum, via cAMP ativa quinases que mobilizam glicose hepática; a insulina tem efeito oposto no estado alimentado.',
+    },
+    {
+      type: 'tf',
+      statement: 'A fosforilação por quinases pode ativar ou inibir uma enzima, dependendo do alvo.',
+      answer: true,
+      explanation: 'A modificação covalente muda a conformação: algumas enzimas são ativadas pela fosforilação, outras inibidas. O efeito depende da enzima e do sítio modificado.',
+    },
+  ],
+  'qui-bioquimica-sinalizacao': () => [
+    {
+      type: 'mc',
+      statement: 'Como a toxina da cólera altera a sinalização por proteína Gs?',
+      correct: 'por ADP-ribosilação, mantém Gs ativa e eleva o cAMP, causando secreção de íons e água',
+      wrong: [
+        'bloqueia o receptor, impedindo a troca de GDP por GTP',
+        'inibe a adenilil ciclase e reduz o cAMP',
+        'fosforila o ligante, tornando-o incapaz de se ligar',
+      ],
+      explanation: 'A toxina ADP-ribosila a subunidade alfa de Gs, inibindo sua atividade GTPásica; Gs permanece ativa e a adenilil ciclase produz cAMP contínuo, levando à diarreia secretória.',
+    },
+    {
+      type: 'tf',
+      statement: 'A ligação do ligante a um receptor acoplado à proteína G promove troca de GDP por GTP na subunidade alfa.',
+      answer: true,
+      explanation: 'A ativação do receptor troca GDP por GTP em Gα, que se dissocia de Gβγ e modula efetores como a adenilil ciclase; a hidrólise de GTP encerra o sinal.',
+    },
+  ],
+  'qui-bioquimica-clinica': ({ pick, decimal }) => {
+    const tp = pick([40, 45]);
+    const sens = Math.round((tp / 50) * 100 * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Um teste foi positivo em ${tp} de 50 pessoas doentes. Qual é a sensibilidade, em %?`,
+        value: sens,
+        explanation: `Sensibilidade = positivos verdadeiros / doentes × 100 = ${tp}/50 × 100 = ${decimal(sens)}%.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Por que a hemoglobina glicada não serve para avaliar a glicose do momento da coleta?',
+        correct: 'ela reflete a glicemia média das semanas anteriores, pela glicação lenta da hemoglobina',
+        wrong: [
+          'ela só se altera depois de uma refeição específica',
+          'ela mede a insulina circulante, não a glicose',
+          'ela depende apenas da glicose da urina',
+        ],
+        explanation: 'A HbA1c integra a exposição à glicose ao longo da vida do eritrócito (cerca de 120 dias, com média útil de 6–8 semanas); para glicemia aguda usa-se glicose plasmática ou capilar.',
+      },
+    ];
+  },
+};
+const skillById = new Map(spec.skills.map((skill) => [skill.id, skill]));
+for (const [id, extra] of Object.entries(EXTRA_APPS)) {
+  const skill = skillById.get(id);
+  if (!skill) throw new Error(`EXTRA_APPS: skill inexistente ${id}`);
+  const base = skill.apps;
+  skill.apps = (ctx) => [
+    ...(typeof base === 'function' ? base(ctx) : (base ?? [])),
+    ...extra(ctx),
+  ];
+}
+
+export default spec;

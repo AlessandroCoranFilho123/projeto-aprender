@@ -16,6 +16,6 @@ Este tema ensina a reconhecer, representar e balancear reações químicas corre
 
 ### Exemplo
 
-**Pergunta:** Em relação a Combustão completa, qual afirmação está correta?
+**Pergunta:** Para a combustão completa de uma molécula de C2H6, quantas moléculas de O2 são necessárias? (responda apenas com o número)
 
-**Resolução:** Combustão completa: forma CO2 e H2O com oxigênio suficiente.
+**Resolução:** C2H6 + 3.5 O2 -> 2 CO2 + 3 H2O; o coeficiente do O2 é 2 + 6/4 = 3.5. Resposta: 3,5.

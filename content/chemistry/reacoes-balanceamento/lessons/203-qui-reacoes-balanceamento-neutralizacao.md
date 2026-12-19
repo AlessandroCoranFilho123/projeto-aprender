@@ -16,6 +16,6 @@ Este tema ensina a reconhecer, representar e balancear reações químicas corre
 
 ### Exemplo
 
-**Pergunta:** Em relação a Reação ácido-base, qual afirmação está correta?
+**Pergunta:** Na equação Ca(OH)2 + 2 HCl -> X + 2 H2O, qual é X?
 
-**Resolução:** Reação ácido-base: ácido e base formam sal e água, como HCl + NaOH -> NaCl + H2O.
+**Resolução:** O Ca2+ se combina com dois Cl-, formando CaCl2; os dois H+ e os dois OH- formam 2 H2O.

@@ -15,6 +15,6 @@ Este tema articula a análise estrutural da oração a modelos gerativos e funci
 
 ### Exemplo
 
-**Pergunta:** Em relação a Princípio A, qual afirmação está correta?
+**Pergunta:** Em "Maria disse que ela chegou cedo", "ela" pode ter "Maria" como antecedente porque...
 
-**Resolução:** Princípio A: uma anáfora deve ser vinculada dentro de seu domínio local.
+**Resolução:** O Princípio B proíbe vínculo dentro do domínio local; como "ela" está na encaixada, "Maria" está fora desse domínio e a correferência é possível.

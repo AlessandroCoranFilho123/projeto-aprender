@@ -15,6 +15,6 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 
 ### Exemplo
 
-**Pergunta:** Em relação a Recursão, qual afirmação está correta?
+**Pergunta:** Em "O gato que o cão que o menino adotou mordeu fugiu", a estrutura é possível porque...
 
-**Resolução:** Recursão: propriedade que permite a uma regra aplicar-se ao próprio produto, gerando estruturas ilimitadas.
+**Resolução:** A recursão permite que a regra de relativa se aplique a um constituinte que já contém uma relativa, gerando estruturas hierárquicas ilimitadas.

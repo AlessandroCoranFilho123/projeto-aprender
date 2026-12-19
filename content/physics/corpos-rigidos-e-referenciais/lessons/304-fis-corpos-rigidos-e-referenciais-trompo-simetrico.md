@@ -19,6 +19,6 @@ Este tema estuda a rotação de corpos extensos e a descrição do movimento em 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Trompo simétrico, qual afirmação está correta?
+**Pergunta:** Um trompo simétrico gira em torno do eixo de simetria com $I_3 = 5$ kg m² e $\dot\psi = 3$ rad/s. Calcule o momento angular de spin $L_3 = I_3 \dot\psi$ em kg m²/s. (responda apenas com o número)
 
-**Resolução:** Trompo simétrico: corpo com dois momentos de inércia iguais e um distinto.
+**Resolução:** $L_3 = I_3 \dot\psi = 5 \cdot 3 = 15$ kg m²/s. Resposta: 15.

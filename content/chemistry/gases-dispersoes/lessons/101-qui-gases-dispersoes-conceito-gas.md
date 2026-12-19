@@ -16,6 +16,6 @@ Este tema liga o comportamento dos gases ao das dispersões, do ar atmosférico 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Gás, qual afirmação está correta?
+**Pergunta:** A temperatura de um gás é 5 °C. Qual é essa temperatura em kelvin (responda apenas com o número)?
 
-**Resolução:** Gás: substância que se expande ocupando todo o recipiente, sem forma e volume próprios.
+**Resolução:** T(K) = T(°C) + 273 = 5 + 273 = 278 K. Resposta: 278.

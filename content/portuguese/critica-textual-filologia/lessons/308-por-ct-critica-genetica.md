@@ -15,6 +15,6 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Crítica genética, qual afirmação está correta?
+**Pergunta:** Analisar rascunhos, versões e cadernos de um romance para entender seu processo de criação é fazer...
 
-**Resolução:** Crítica genética: estudo dos processos de criação a partir de manuscritos e versões.
+**Resolução:** A crítica genética reconstrói o processo criativo a partir dos documentos de gênese.

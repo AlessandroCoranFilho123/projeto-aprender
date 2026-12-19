@@ -15,6 +15,6 @@ Este tema estuda como localizar informações, inferir sentidos, reconhecer inte
 
 ### Exemplo
 
-**Pergunta:** Em relação a Enunciado da questão, qual afirmação está correta?
+**Pergunta:** Uma questão pede "o que NÃO se pode afirmar segundo o texto". A palavra "NÃO" indica que se deve:
 
-**Resolução:** Enunciado da questão: texto que define o que deve ser respondido.
+**Resolução:** A restrição inverte o critério: três alternativas estarão de acordo com o texto, e a resposta é a que o contraria.

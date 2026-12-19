@@ -15,6 +15,6 @@ Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Fernando Pessoa, qual afirmação está correta?
+**Pergunta:** Os heterônimos de Fernando Pessoa são:
 
-**Resolução:** Fernando Pessoa: poeta português do século XX, figura central do modernismo.
+**Resolução:** Cada heterônimo tem biografia e estilo próprios, distintos de um simples pseudônimo.

@@ -20,6 +20,6 @@ Este tema consolida o eletromagnetismo clássico na forma vetorial e relativíst
 
 ### Exemplo
 
-**Pergunta:** Em relação a Lei de Gauss, qual afirmação está correta?
+**Pergunta:** Uma superfície gaussiana fechada envolve uma carga de 6 C. Se essa carga dobrar, por qual fator o fluxo elétrico através da superfície se multiplica? (responda apenas com o número)
 
-**Resolução:** Lei de Gauss: o fluxo de $\vec{E}$ por uma superfície fechada é a carga interna dividida por $\varepsilon_0$.
+**Resolução:** O fluxo vale $Q_{int}/\varepsilon_0$: dobrando a carga interna, o fluxo dobra. Resposta: 2.

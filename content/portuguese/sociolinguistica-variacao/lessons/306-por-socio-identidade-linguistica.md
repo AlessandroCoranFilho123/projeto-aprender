@@ -15,6 +15,6 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Identidade linguística, qual afirmação está correta?
+**Pergunta:** Jovens de periferia veem gírias antes estigmatizadas circularem em músicas comerciais. Esse movimento é...
 
-**Resolução:** Identidade linguística: construção de pertencimento e distinção por usos da língua.
+**Resolução:** A circulação e reapropriação de traços estilísticos em mercados culturais é a comodidade estilística.

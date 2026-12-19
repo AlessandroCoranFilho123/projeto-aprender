@@ -19,6 +19,6 @@ Este tema final fecha a trilha aplicando a mecânica quântica a sólidos, da es
 
 ### Exemplo
 
-**Pergunta:** Em relação a Par de Cooper, qual afirmação está correta?
+**Pergunta:** Com $\Delta \approx 1{,}76\, k_B T_c$, se a temperatura crítica dobra, por qual fator o gap supercondutor se multiplica? (responda apenas com o número)
 
-**Resolução:** Par de Cooper: par de elétrons ligado indiretamente por fônons.
+**Resolução:** $\Delta$ é proporcional a $T_c$: dobrando $T_c$, $\Delta$ dobra. Resposta: 2.

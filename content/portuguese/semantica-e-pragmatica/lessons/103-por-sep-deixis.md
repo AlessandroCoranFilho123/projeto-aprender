@@ -10,11 +10,11 @@ Este tema estuda o significado das palavras e dos enunciados e o modo como o con
 ### Conceitos essenciais
 
 - **Dêixis pessoal** — referência aos participantes do discurso, como eu e você.
-- **Dêixis espacial** — referência a lugares relativos à situação de fala, como aqui e lá.
+- **Dêixis espacial (aqui/lá)** — referência a lugares relativos à situação de fala, como aqui e lá.
 - **Dêixis temporal** — referência a momentos relativos ao ato de fala, como hoje e amanhã.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Dêixis pessoal, qual afirmação está correta?
+**Pergunta:** Em "Eu chego aí amanhã", os termos que dependem da situação de fala são:
 
-**Resolução:** Dêixis pessoal: referência aos participantes do discurso, como eu e você.
+**Resolução:** Dêiticos remetem aos participantes, ao lugar e ao momento do ato de fala.

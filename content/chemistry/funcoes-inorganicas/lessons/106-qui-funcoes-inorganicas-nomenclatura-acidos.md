@@ -15,6 +15,6 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Sufixo dos hidrácidos, qual afirmação está correta?
+**Pergunta:** Qual é o nome do H2SO4?
 
-**Resolução:** Sufixo dos hidrácidos: terminação ídrico, como HCl = ácido clorídrico.
+**Resolução:** O ânion sulfato vem do ácido sulfúrico; o sulfuroso deriva do sulfito e o sulfídrico é o H2S.

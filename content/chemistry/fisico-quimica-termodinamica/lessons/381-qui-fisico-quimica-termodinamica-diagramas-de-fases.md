@@ -10,7 +10,7 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 ### Conceitos essenciais
 
 - **Ponto triplo** — condição em que três fases coexistem em equilíbrio.
-- **Ponto crítico** — limite em que líquido e gás deixam de se distinguir.
+- **Ponto crítico no diagrama de fases** — limite em que líquido e gás deixam de se distinguir.
 - **Equação de Clapeyron** — dP/dT = ΔH/(T ΔV) ao longo de uma linha de coexistência.
 - **Inclinação da linha de fusão** — negativa para a água porque o líquido é mais denso que o gelo.
 
@@ -20,6 +20,6 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ponto triplo, qual afirmação está correta?
+**Pergunta:** Na vaporização de uma substância, ΔHvap = 40000 J/mol, T = 373 K e ΔV ≈ 0,031 m³/mol. Pela equação de Clapeyron, qual é dP/dT aproximado, em Pa/K? (responda apenas com o número)
 
-**Resolução:** Ponto triplo: condição em que três fases coexistem em equilíbrio.
+**Resolução:** dP/dT = ΔH/(TΔV) = 40000 / (373 × 0,031) = 3516,02 Pa/K. Resposta: 3516,02.

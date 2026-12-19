@@ -20,6 +20,6 @@ Este tema aplica a mecânica quântica a átomos e moléculas, ligando estrutura
 
 ### Exemplo
 
-**Pergunta:** Em relação a Acoplamento spin–órbita, qual afirmação está correta?
+**Pergunta:** Para $l = 2$ e $s = 1/2$, calcule o valor máximo de $j = l + s$ como fração. (responda apenas com o número)
 
-**Resolução:** Acoplamento spin–órbita: interação entre o momento magnético de spin e o campo magnético orbital.
+**Resolução:** $j_{max} = 2 + \frac{1}{2} = \frac{5}{2}$. Resposta: 5/2.

@@ -16,6 +16,6 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Eletrodo indicador, qual afirmação está correta?
+**Pergunta:** Em uma célula potenciométrica, o eletrodo indicador está a 0,3 V e a referência de Ag/AgCl a 0,197 V. Qual é o potencial medido, em V? (responda apenas com o número)
 
-**Resolução:** Eletrodo indicador: responde ao analito com potencial dependente de sua atividade.
+**Resolução:** E_célula = E_indicador − E_referência = 0,3 − 0,197 = 0,103 V. Resposta: 0,103.

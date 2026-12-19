@@ -15,6 +15,6 @@ Este tema estuda o planejamento, a escrita e a revisão de textos, com atenção
 
 ### Exemplo
 
-**Pergunta:** Em relação a Introdução, qual afirmação está correta?
+**Pergunta:** Qual sequência corresponde à estrutura básica da dissertação escolar?
 
-**Resolução:** Introdução: parte que situa o tema e anuncia a tese ou a direção do texto.
+**Resolução:** A dissertação se organiza em introdução (tema e tese), desenvolvimento (argumentos) e conclusão (fechamento).

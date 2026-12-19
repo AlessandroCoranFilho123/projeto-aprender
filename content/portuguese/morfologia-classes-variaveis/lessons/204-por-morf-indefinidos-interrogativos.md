@@ -15,6 +15,6 @@ Este tema estuda as classes de palavras que flexionam em gênero, número, pesso
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pronome indefinido, qual afirmação está correta?
+**Pergunta:** Em "Alguém deixou este pacote", o "alguém" é:
 
-**Resolução:** Pronome indefinido: pronome que se refere a seres de modo vago ou impreciso, como alguém e qualquer.
+**Resolução:** Os indefinidos designam seres de modo vago (alguém, ninguém, qualquer); os interrogativos servem para perguntar (quem, que).

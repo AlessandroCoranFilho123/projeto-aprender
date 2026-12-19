@@ -9,7 +9,7 @@ Fluidos em repouso exercem pressão e empuxo; em movimento, vazão e energia exp
 
 ### Conceitos essenciais
 
-- **Equação de Bernoulli** — $p + \frac{1}{2}\rho v^2 + \rho g h = constante$ ao longo de uma linha de corrente.
+- **Equação de Bernoulli em linha de corrente** — $p + \frac{1}{2}\rho v^2 + \rho g h = constante$ ao longo de uma linha de corrente.
 - **Relação pressão-velocidade** — onde a velocidade aumenta, a pressão diminui, em mesma altura.
 - **Relação pressão-altura** — subindo no fluido em repouso, a pressão diminui.
 - **Limitações de Bernoulli** — vale para escoamento ideal, incompressível e em regime estacionário.

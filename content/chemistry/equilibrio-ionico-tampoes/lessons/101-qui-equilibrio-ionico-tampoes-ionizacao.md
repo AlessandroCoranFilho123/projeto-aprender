@@ -16,6 +16,6 @@ Este tema aprofunda o comportamento ácido-base em solução e os métodos de me
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ionização, qual afirmação está correta?
+**Pergunta:** Qual das substâncias abaixo se dissocia em água, em vez de ionizar?
 
-**Resolução:** Ionização: separação de íons a partir de molécula covalente, como HCl -> H+ + Cl-.
+**Resolução:** O NaCl já é iônico: seus íons apenas se separam (dissociação). HCl, H2SO4 e CH3COOH são moleculares e formam íons ao reagir com a água (ionização).

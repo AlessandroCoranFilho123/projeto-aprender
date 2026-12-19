@@ -15,6 +15,6 @@ Este tema mostra como os elétrons explicam as ligações, as formas das molécu
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ponto de fusão e tipo de ligação, qual afirmação está correta?
+**Pergunta:** Por que o NaCl sólido não conduz corrente, mas sua solução aquosa conduz?
 
-**Resolução:** Ponto de fusão e tipo de ligação: sólidos iônicos e metálicos têm pontos de fusão altos por causa dos retículos extensos.
+**Resolução:** A condução iônica exige íons móveis; a água separa os íons do retículo, permitindo o transporte de carga.

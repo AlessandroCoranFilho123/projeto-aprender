@@ -16,6 +16,6 @@ Este tema leva a química ao laboratório e à vida diária, com práticas, medi
 
 ### Exemplo
 
-**Pergunta:** Em relação a CO2 e água de cal, qual afirmação está correta?
+**Pergunta:** Qual gás turva a água de cal?
 
-**Resolução:** CO2 e água de cal: turva a água de cal (hidróxido de cálcio), formando CaCO3.
+**Resolução:** O CO2 forma carbonato de cálcio insolúvel com o hidróxido de cálcio, deixando a solução leitosa.

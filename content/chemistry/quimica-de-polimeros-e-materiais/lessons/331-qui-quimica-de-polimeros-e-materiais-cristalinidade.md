@@ -16,6 +16,6 @@ Este tema conecta a síntese e a estrutura macromolecular às propriedades térm
 
 ### Exemplo
 
-**Pergunta:** Em relação a Cristalinidade, qual afirmação está correta?
+**Pergunta:** Um polietileno tem densidade 0,94 g/cm³, com densidade da fase cristalina 1,00 g/cm³ e da amorfa 0,85 g/cm³. Qual é a fração cristalina, em %? (responda apenas com o número)
 
-**Resolução:** Cristalinidade: fração de cadeias ordenadas em regiões cristalinas, metaestáveis.
+**Resolução:** ρ = x ρc + (1 − x) ρa → x = (ρ − ρa)/(ρc − ρa) = (0,94 − 0,85)/(1,00 − 0,85) = 60 = 6000%. Resposta: 60.

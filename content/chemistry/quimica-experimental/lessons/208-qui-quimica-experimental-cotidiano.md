@@ -16,6 +16,6 @@ Este tema leva a química ao laboratório e à vida diária, com práticas, medi
 
 ### Exemplo
 
-**Pergunta:** Em relação a Fermentação no pão, qual afirmação está correta?
+**Pergunta:** Por que os alimentos cozinham mais rápido em uma panela de pressão?
 
-**Resolução:** Fermentação no pão: o CO2 do fermento e da levedura expande a massa.
+**Resolução:** Com a válvula lacrada, o vapor eleva a pressão interna; a água passa de 100 °C sem ferver, acelerando o cozimento.

@@ -15,6 +15,6 @@ Este tema estuda o planejamento, a escrita e a revisão de textos, com atenção
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tese, qual afirmação está correta?
+**Pergunta:** Em um texto que defende o transporte público gratuito, a tese é:
 
-**Resolução:** Tese: posição central que o texto defende e procura justificar.
+**Resolução:** A tese é a posição defendida; dados, citações e exemplos são argumentos que a sustentam.

@@ -21,6 +21,6 @@ Este tema aplica princípios físico-químicos ao destino, ao transporte e ao tr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Smog fotoquímico, qual afirmação está correta?
+**Pergunta:** Em uma manhã ensolarada, o O3 troposférico passou de 43 ppb para 82 ppb em 3 horas. Qual foi a taxa média de formação de O3, em ppb/h? (responda apenas com o número)
 
-**Resolução:** Smog fotoquímico: formação de oxidantes como O3 e PAN por NOx e hidrocarbonetos sob luz solar.
+**Resolução:** Taxa = (82 − 43)/3 = 39/3 = 13 ppb/h. Resposta: 13.

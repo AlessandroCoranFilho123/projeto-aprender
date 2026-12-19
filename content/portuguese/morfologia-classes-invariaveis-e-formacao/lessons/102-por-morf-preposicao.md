@@ -15,6 +15,6 @@ Este tema estuda advérbios, preposições, conjunções e interjeições, além
 
 ### Exemplo
 
-**Pergunta:** Em relação a Preposição, qual afirmação está correta?
+**Pergunta:** Em "Ele agiu por causa do atraso", a expressão "por causa de" é:
 
-**Resolução:** Preposição: palavra invariável que liga termos subordinando um ao outro.
+**Resolução:** A locução prepositiva é um conjunto de palavras que liga termos como uma preposição; "por causa de" expressa causa.

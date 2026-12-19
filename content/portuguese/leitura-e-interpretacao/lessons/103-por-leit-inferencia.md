@@ -15,6 +15,6 @@ Este tema estuda como localizar informações, inferir sentidos, reconhecer inte
 
 ### Exemplo
 
-**Pergunta:** Em relação a Inferência, qual afirmação está correta?
+**Pergunta:** Leia: "João pegou o guarda-chuva antes de sair." Pode-se inferir que:
 
-**Resolução:** Inferência: conclusão obtida a partir de pistas do texto e de conhecimentos prévios.
+**Resolução:** A inferência une a pista (pegar o guarda-chuva) ao conhecimento prévio (ele protege da chuva); as demais não se sustentam no texto.

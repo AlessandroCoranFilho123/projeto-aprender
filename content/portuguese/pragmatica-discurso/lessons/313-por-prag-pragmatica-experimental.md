@@ -15,6 +15,6 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pragmática experimental, qual afirmação está correta?
+**Pergunta:** Um experimento mostra que, ao ouvir "O botão vermelho...", os participantes olham mais rápido para o objeto vermelho. Isso evidencia...
 
-**Resolução:** Pragmática experimental: estudo empírico de inferências pragmáticas com tarefas controladas.
+**Resolução:** O olhar antecipado revela previsão guiada pelo contexto: uma medida on-line de inferência pragmática.

@@ -15,6 +15,6 @@ Este tema estuda os sons da fala e o modo como o português os organiza em fonem
 
 ### Exemplo
 
-**Pergunta:** Em relação a Sílaba, qual afirmação está correta?
+**Pergunta:** Na palavra "mar", como se analisa a sílaba?
 
-**Resolução:** Sílaba: unidade sonora organizada em torno de um núcleo vocálico.
+**Resolução:** O [m] precede o núcleo (ataque), o [a] é o núcleo obrigatório e o [r] fecha a sílaba (coda).

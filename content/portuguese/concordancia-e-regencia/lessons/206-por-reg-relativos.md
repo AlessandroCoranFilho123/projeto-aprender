@@ -15,6 +15,6 @@ Este tema estuda as relações de ajuste entre palavras e as exigências que ver
 
 ### Exemplo
 
-**Pergunta:** Em relação a Regência do relativo, qual afirmação está correta?
+**Pergunta:** Em "O livro ___ eu gosto é este", a forma correta é:
 
-**Resolução:** Regência do relativo: o pronome relativo herda a exigência prepositiva do termo que retoma.
+**Resolução:** O relativo herda a regência do verbo: gostar de algo → de que.

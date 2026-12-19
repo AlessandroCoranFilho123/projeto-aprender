@@ -15,6 +15,6 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 
 ### Exemplo
 
-**Pergunta:** Em relação a Primeira articulação, qual afirmação está correta?
+**Pergunta:** Na palavra "gatos", o elemento -s que marca plural pertence a qual nível da dupla articulação?
 
-**Resolução:** Primeira articulação: segmentação do enunciado em unidades significativas mínimas, os morfemas.
+**Resolução:** O -s é um morfema, unidade significativa mínima (primeira articulação); a segunda articulação segmenta em fonemas, como /s/, sem sentido próprio.

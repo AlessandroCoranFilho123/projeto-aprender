@@ -26,9 +26,20 @@ export default {
       apps: () => [
         {
           type: 'tf',
-          statement: 'O som não se propaga no vácuo.',
+          statement: 'O som precisa de um meio material e, por isso, não se propaga no vácuo.',
           answer: true,
           explanation: 'O som é onda mecânica e depende de um meio material para transferir vibração; no vácuo não há partículas.',
+        },
+        {
+          type: 'mc',
+          statement: 'Uma campainha toca dentro de um sino de vidro do qual se retira o ar. O que se observa?',
+          correct: 'o som enfraquece até deixar de ser ouvido, pois falta meio material',
+          wrong: [
+            'o som fica mais forte, pois não há ar atrapalhando',
+            'o som não muda, pois a campainha continua vibrando',
+            'o som se torna mais agudo',
+          ],
+          explanation: 'Sem ar (ou outro meio) não há como a vibração se propagar até o ouvido; a campainha vibra, mas o som não chega.',
         },
       ],
     },
@@ -45,15 +56,34 @@ export default {
         ['Som e luz', 'o som é muito mais lento que a luz, por isso o trovão chega depois do relâmpago', 'o som chega antes da luz, pois é uma onda mais energética'],
       ],
       formulas: ['$v = \\frac{d}{\\Delta t}$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, pick }) => {
         const t = randint(1, 10);
         const d = 340 * t;
+        const dist = pick([680, 1700, 3400]);
+        const tempo = dist / 340;
         return [
           {
             type: 'numeric',
             statement: `Um trovão é ouvido ${t} s após o relâmpago. Estimando a velocidade do som em 340 m/s, a que distância caiu o raio, em metros?`,
             value: d,
             explanation: `d = v·Δt = 340·${t} = ${d} m.`,
+          },
+          {
+            type: 'numeric',
+            statement: `O som percorre ${dist} m no ar, onde v = 340 m/s. Em quanto tempo, em segundos, ele completa esse percurso?`,
+            value: tempo,
+            explanation: `Δt = d/v = ${dist}/340 = ${tempo} s.`,
+          },
+          {
+            type: 'mc',
+            statement: 'O trovão é ouvido depois do relâmpago porque:',
+            correct: 'o som se propaga muito mais devagar que a luz',
+            wrong: [
+              'a luz demora mais que o som para chegar',
+              'o som vem do chão, enquanto a luz vem do céu',
+              'o relâmpago ocorre antes do raio, por definição',
+            ],
+            explanation: 'A luz viaja a ~3×10⁸ m/s e o som a ~340 m/s; para a mesma distância, o som chega muito depois.',
           },
         ];
       },
@@ -71,15 +101,34 @@ export default {
         ['Faixa audível humana', 'aproximadamente de 20 Hz a 20 kHz', 'de 20 kHz a 20 MHz, incluindo o ultrassom'],
       ],
       formulas: ['$T = \\frac{1}{f}$'],
-      apps: ({ pick }) => {
+      apps: ({ pick, decimal }) => {
         const T = pick([0.5, 0.25, 0.1, 0.01]);
         const f = 1 / T;
+        const f2 = pick([2, 4, 5, 10]);
+        const T2 = 1 / f2;
         return [
           {
             type: 'numeric',
             statement: `Uma onda sonora tem período de ${String(T).replace('.', ',')} s. Qual é a sua frequência, em hertz?`,
             value: f,
             explanation: `f = 1/T = 1/${String(T).replace('.', ',')} = ${f} Hz.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Uma onda sonora tem frequência de ${f2} Hz. Qual é o seu período, em segundos?`,
+            value: T2,
+            explanation: `T = 1/f = 1/${f2} = ${decimal(T2)} s.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A qualidade do som que distingue grave de agudo é:',
+            correct: 'a altura, relacionada à frequência',
+            wrong: [
+              'o timbre, relacionado aos harmônicos',
+              'a intensidade, relacionada à amplitude',
+              'a velocidade de propagação no meio',
+            ],
+            explanation: 'Frequências baixas soam graves e altas soam agudas: é a altura. Timbre distingue instrumentos e intensidade distingue forte de fraco.',
           },
         ];
       },
@@ -97,14 +146,35 @@ export default {
         ['Limite de dor', 'acima de aproximadamente 120 dB, com risco de dano', 'abaixo de 20 dB, onde o som é inaudível'],
       ],
       formulas: ['$L = 10 \\log_{10}\\left(\\frac{I}{I_0}\\right)$'],
-      apps: () => [
-        {
-          type: 'tf',
-          statement: 'Ao dobrar a intensidade sonora, o nível em decibéis aumenta cerca de 3 dB.',
-          answer: true,
-          explanation: 'ΔL = 10 log(2) ≈ 10·0,301 ≈ 3 dB.',
-        },
-      ],
+      apps: ({ pick }) => {
+        const n = pick([2, 4, 6, 9]);
+        const L = 10 * n;
+        return [
+          {
+            type: 'tf',
+            statement: 'Ao dobrar a intensidade sonora, o nível em decibéis aumenta cerca de 3 dB.',
+            answer: true,
+            explanation: 'ΔL = 10 log(2) ≈ 10·0,301 ≈ 3 dB.',
+          },
+          {
+            type: 'numeric',
+            statement: `Uma fonte sonora produz um ambiente com intensidade de $10^{-${n}}$ W/m². Qual é o nível sonoro, em decibéis? (I₀ = 10⁻¹² W/m²)`,
+            value: L,
+            explanation: `L = 10 log(I/I₀) = 10 log(10⁻${n}/10⁻¹²) = 10·${n} = ${L} dB.`,
+          },
+          {
+            type: 'mc',
+            statement: 'Um som de 90 dB tem intensidade quantas vezes maior que um de 60 dB?',
+            correct: '1000 vezes, pois 30 dB = 3·10 dB e cada 10 dB multiplica por 10',
+            wrong: [
+              '30 vezes, pois a diferença de nível é 30 dB',
+              '2 vezes, pois é o dobro do nível em dB',
+              '10 vezes, pois a escala é decimal',
+            ],
+            explanation: 'ΔL = 10 log(I₂/I₁): 30 = 10 log(r), logo log(r) = 3 e r = 10³ = 1000.',
+          },
+        ];
+      },
     },
     {
       id: 'fis-acu-timbre-harmonicos',
@@ -119,15 +189,34 @@ export default {
         ['Espectro sonoro', 'representação das amplitudes por frequência que caracteriza o timbre', 'número total de decibéis do som, sem distinguir frequências'],
       ],
       formulas: ['$f_n = n f_1$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, pick }) => {
         const f1 = randint(50, 500);
         const f3 = 3 * f1;
+        const n = pick([2, 4, 5]);
+        const fn = n * f1;
         return [
           {
             type: 'numeric',
             statement: `A frequência fundamental de um som é ${f1} Hz. Qual é a frequência do terceiro harmônico, em hertz?`,
             value: f3,
             explanation: `f₃ = 3·f₁ = 3·${f1} = ${f3} Hz.`,
+          },
+          {
+            type: 'numeric',
+            statement: `A frequência fundamental de um som é ${f1} Hz e um de seus harmônicos tem ${fn} Hz. Qual é a ordem n desse harmônico?`,
+            value: n,
+            explanation: `f_n = n·f₁, logo n = ${fn}/${f1} = ${n}.`,
+          },
+          {
+            type: 'mc',
+            statement: 'Dois instrumentos tocam a mesma nota, com a mesma frequência fundamental. O que os distingue é:',
+            correct: 'o timbre, dado pela mistura de harmônicos',
+            wrong: [
+              'a altura, pois as fundamentais diferem',
+              'a velocidade do som em cada instrumento',
+              'o período, que é diferente',
+            ],
+            explanation: 'Mesma fundamental → mesma altura; a composição em harmônicos (espectro) define o timbre de cada instrumento.',
           },
         ];
       },
@@ -145,15 +234,34 @@ export default {
         ['Cálculo da distância do eco', '$d = \\frac{v \\Delta t}{2}$, dividindo o tempo de ida e volta por dois', '$d = v \\Delta t$, sem dividir por dois, como se o som fosse só de ida'],
       ],
       formulas: ['$d = \\frac{v \\Delta t}{2}$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, pick }) => {
         const t = randint(2, 10);
         const d = 170 * t;
+        const dist = pick([340, 680, 1700]);
+        const tempo = (2 * dist) / 340;
         return [
           {
             type: 'numeric',
             statement: `O eco de um grito retorna após ${t} s. Com velocidade do som de 340 m/s, qual é a distância ao obstáculo, em metros?`,
             value: d,
             explanation: `d = vΔt/2 = 340·${t}/2 = ${d} m.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Um grito é emitido diante de um obstáculo a ${dist} m. Com v = 340 m/s, após quantos segundos o eco retorna, em segundos?`,
+            value: tempo,
+            explanation: `O som percorre ida e volta (2d): Δt = 2d/v = 2·${dist}/340 = ${tempo} s.`,
+          },
+          {
+            type: 'mc',
+            statement: 'Eco e reverberação diferem porque:',
+            correct: 'no eco o som refletido é ouvido separadamente; na reverberação as reflexões se sobrepõem ao som',
+            wrong: [
+              'o eco é mais grave que o som original',
+              'a reverberação só ocorre em ambientes abertos',
+              'o eco é o resultado da refração do som',
+            ],
+            explanation: 'O eco chega com atraso suficiente para ser distinguido; na reverberação, múltiplas reflexões próximas se fundem e prolongam o som.',
           },
         ];
       },
@@ -174,12 +282,31 @@ export default {
       apps: ({ pick }) => {
         const L = pick([0.25, 0.5, 1]);
         const f = 340 / (4 * L);
+        const La = pick([0.5, 1, 2]);
+        const fa = 340 / (2 * La);
         return [
           {
             type: 'numeric',
             statement: `Qual é a frequência fundamental, em hertz, de um tubo sonoro fechado em uma extremidade com ${String(L).replace('.', ',')} m de comprimento? (v = 340 m/s)`,
             value: f,
             explanation: `f₁ = v/(4L) = 340/(4·${String(L).replace('.', ',')}) = ${f} Hz.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Qual é a frequência fundamental, em hertz, de um tubo sonoro aberto nas duas extremidades com ${String(La).replace('.', ',')} m de comprimento? (v = 340 m/s)`,
+            value: fa,
+            explanation: `f₁ = v/(2L) = 340/(2·${String(La).replace('.', ',')}) = ${fa} Hz.`,
+          },
+          {
+            type: 'mc',
+            statement: 'Em um tubo fechado em uma extremidade, só existem harmônicos ímpares porque:',
+            correct: 'há um nó na extremidade fechada e um ventre na aberta, o que exige quartos de comprimento de onda ímpares',
+            wrong: [
+              'o tubo fechado não entra em ressonância',
+              'os harmônicos pares têm frequência acima da audível',
+              'a reflexão na extremidade aberta inverte a fase duas vezes',
+            ],
+            explanation: 'A configuração nó-ventre cabe em L = (2n-1)λ/4, gerando apenas múltiplos ímpares da fundamental; no tubo aberto os harmônicos são todos inteiros.',
           },
         ];
       },
@@ -200,12 +327,32 @@ export default {
       apps: ({ pick }) => {
         const L = pick([0.5, 1, 2, 5]);
         const f = 340 / (2 * L);
+        const v = pick([200, 340, 400]);
+        const L2 = pick([0.5, 1, 2]);
+        const f2 = v / L2;
         return [
           {
             type: 'numeric',
             statement: `Uma corda de ${String(L).replace('.', ',')} m, fixa nas duas extremidades, tem velocidade de onda de 340 m/s. Qual é a frequência fundamental, em hertz?`,
             value: f,
             explanation: `f₁ = v/(2L) = 340/(2·${String(L).replace('.', ',')}) = ${f} Hz.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Uma corda de ${String(L2).replace('.', ',')} m, fixa nas duas extremidades, tem velocidade de onda de ${v} m/s. Qual é a frequência do segundo harmônico, em hertz?`,
+            value: f2,
+            explanation: `f₂ = 2·v/(2L) = v/L = ${v}/${String(L2).replace('.', ',')} = ${f2} Hz.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A velocidade da onda em uma corda, v = √(T/μ), aumenta quando:',
+            correct: 'a tensão aumenta ou a densidade linear diminui',
+            wrong: [
+              'a tensão diminui',
+              'a densidade linear aumenta',
+              'o comprimento da corda aumenta',
+            ],
+            explanation: 'v depende da tensão T (numerador) e da densidade linear μ (denominador); o comprimento não entra na velocidade.',
           },
         ];
       },
@@ -223,14 +370,35 @@ export default {
         ['Velocidade relativa ao meio', 'a fórmula depende do movimento em relação ao ar, não apenas entre fonte e observador', 'a fórmula depende apenas da velocidade entre fonte e observador'],
       ],
       formulas: ['$f_{obs} = f\\frac{v \\pm v_{obs}}{v \\mp v_{fonte}}$'],
-      apps: () => [
-        {
-          type: 'tf',
-          statement: 'Uma sirene em aproximação é percebida mais aguda.',
-          answer: true,
-          explanation: 'Na aproximação o comprimento de onda percebido diminui e a frequência percebida aumenta, deixando o som mais agudo.',
-        },
-      ],
+      apps: ({ pick }) => {
+        const f = pick([200, 300, 400]);
+        const fobs = f + f / 10;
+        return [
+          {
+            type: 'tf',
+            statement: 'Uma sirene em aproximação é percebida mais aguda.',
+            answer: true,
+            explanation: 'Na aproximação o comprimento de onda percebido diminui e a frequência percebida aumenta, deixando o som mais agudo.',
+          },
+          {
+            type: 'numeric',
+            statement: `Uma fonte estacionária emite ${f} Hz. Um observador se aproxima dela a 34 m/s. Qual é a frequência percebida, em hertz? (v = 340 m/s)`,
+            value: fobs,
+            explanation: `f_obs = f·(v + v_obs)/v = ${f}·(340 + 34)/340 = ${f}·1,1 = ${fobs} Hz.`,
+          },
+          {
+            type: 'mc',
+            statement: 'Quando uma ambulância se aproxima com a sirene ligada, o som percebido é:',
+            correct: 'mais agudo, pois o comprimento de onda percebido diminui',
+            wrong: [
+              'mais grave, pois a fonte se aproxima',
+              'de mesma frequência, apenas mais intenso',
+              'mais agudo, pois a velocidade do som aumenta',
+            ],
+            explanation: 'Com a fonte se aproximando, as frentes de onda se comprimem: λ percebido menor e f percebida maior (Doppler).',
+          },
+        ];
+      },
     },
     {
       id: 'fis-acu-difracao-interferencia',
@@ -245,14 +413,35 @@ export default {
         ['Condição para difração audível', 'fendas e obstáculos da ordem do comprimento de onda produzem difração perceptível', 'a difração só ocorre para obstáculos muito menores que o comprimento de onda'],
       ],
       formulas: ['$\\Delta x = n\\lambda$ (reforço)', '$\\Delta x = \\frac{\\lambda}{2}$ (anulação)'],
-      apps: () => [
-        {
-          type: 'tf',
-          statement: 'A difração é mais pronunciada quando a fenda tem dimensão da ordem do comprimento de onda.',
-          answer: true,
-          explanation: 'Quanto mais próxima do comprimento de onda for a abertura, mais o som se espalha para além da fenda.',
-        },
-      ],
+      apps: ({ pick }) => {
+        const lambda = pick([2, 4, 6]);
+        const n = pick([1, 2]);
+        return [
+          {
+            type: 'tf',
+            statement: 'A difração é mais pronunciada quando a fenda tem dimensão da ordem do comprimento de onda.',
+            answer: true,
+            explanation: 'Quanto mais próxima do comprimento de onda for a abertura, mais o som se espalha para além da fenda.',
+          },
+          {
+            type: 'numeric',
+            statement: `Duas fontes sonoras emitem em fase, com comprimento de onda de ${lambda} m. Para um reforço de ordem n = ${n}, qual deve ser a diferença de caminho, em metros?`,
+            value: n * lambda,
+            explanation: `Interferência construtiva: Δx = nλ = ${n}·${lambda} = ${n * lambda} m.`,
+          },
+          {
+            type: 'mc',
+            statement: 'O som contorna cantos e obstáculos com mais facilidade que a luz porque:',
+            correct: 'o comprimento de onda do som é muito maior, favorecendo a difração',
+            wrong: [
+              'o som é uma onda transversal',
+              'a velocidade do som é menor',
+              'o som tem frequência maior que a luz',
+            ],
+            explanation: 'A difração é perceptível quando o obstáculo tem dimensão da ordem de λ; com λ do som em metros, ele contorna o que a luz (λ ~ 10⁻⁷ m) não contorna.',
+          },
+        ];
+      },
     },
     {
       id: 'fis-acu-batimentos',
@@ -267,16 +456,36 @@ export default {
         ['Afinação de instrumentos', 'o ajuste busca a coincidência de frequências e o desaparecimento do batimento', 'o ajuste busca maximizar o batimento para reforçar o som'],
       ],
       formulas: ['$f_{bat} = |f_1 - f_2|$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, pick }) => {
         const f1 = randint(400, 450);
         const delta = randint(1, 10);
         const f2 = f1 + delta;
+        const target = pick([220, 330, 440]);
+        const detune = randint(1, 8);
+        const actual = target + detune;
         return [
           {
             type: 'numeric',
             statement: `Duas notas de ${f1} Hz e ${f2} Hz soam juntas. Qual é a frequência do batimento, em hertz?`,
             value: delta,
             explanation: `f_bat = |f₂ - f₁| = |${f2} - ${f1}| = ${delta} Hz.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Um instrumento deveria emitir ${target} Hz, mas está em ${actual} Hz. Qual é a frequência de batimento percebida, em hertz?`,
+            value: actual - target,
+            explanation: `f_bat = |${actual} - ${target}| = ${actual - target} Hz.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A afinação de um instrumento por batimentos busca:',
+            correct: 'igualar as frequências, até o batimento desaparecer',
+            wrong: [
+              'maximizar o batimento para reforçar o som',
+              'aumentar a intensidade do som',
+              'ajustar o timbre, sem mexer na frequência',
+            ],
+            explanation: 'O batimento é a pulsação da diferença de frequências; quando ela tende a zero, a pulsação some e as notas coincidem.',
           },
         ];
       },
@@ -300,6 +509,17 @@ export default {
           answer: true,
           explanation: 'Materiais fibrosos convertem energia sonora em calor, diminuindo as reflexões internas.',
         },
+        {
+          type: 'mc',
+          statement: 'Tratamento acústico e isolamento acústico diferem porque:',
+          correct: 'o tratamento controla a reverberação interna com absorvedores; o isolamento reduz a transmissão entre ambientes com massa e vedação',
+          wrong: [
+            'são sinônimos: ambos aumentam a reflexão',
+            'o tratamento reduz o ruído externo, e o isolamento, a reverberação',
+            'o isolamento é feito com materiais macios, e o tratamento, com paredes pesadas',
+          ],
+          explanation: 'Absorção trata o som dentro do ambiente (reverberação); isolamento bloqueia a passagem do som entre ambientes (massa e vedações).',
+        },
       ],
     },
     {
@@ -315,15 +535,34 @@ export default {
         ['Limpeza por ultrassom', 'usa cavitação para remover resíduos em peças e instrumentos', 'usa jatos de ar quente para secar peças'],
       ],
       formulas: ['$d = \\frac{v \\Delta t}{2}$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, pick }) => {
         const t = randint(2, 10);
         const d = 750 * t;
+        const dist = pick([1500, 3000, 7500]);
+        const tempo = (2 * dist) / 1500;
         return [
           {
             type: 'numeric',
             statement: `Um sonar emite um pulso na água (v = 1500 m/s) e recebe o eco após ${t} s. Qual é a distância ao obstáculo, em metros?`,
             value: d,
             explanation: `d = vΔt/2 = 1500·${t}/2 = ${d} m.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Um sonar emite um pulso na água (v = 1500 m/s) e o eco retorna de um obstáculo a ${dist} m. Qual é o tempo total entre emissão e recepção, em segundos?`,
+            value: tempo,
+            explanation: `O pulso percorre ida e volta (2d): Δt = 2d/v = 2·${dist}/1500 = ${tempo} s.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A ecografia médica usa ultrassom porque:',
+            correct: 'as reflexões dos pulsos em interfaces de tecidos permitem formar imagens sem radiação ionizante',
+            wrong: [
+              'as ondas eletromagnéticas são mais lentas nos tecidos',
+              'o ultrassom atravessa qualquer material sem refletir',
+              'usa radiação ionizante de baixa energia',
+            ],
+            explanation: 'Pulsos de ultrassom refletem em interfaces de impedância diferente entre tecidos; o tempo dos ecos gera a imagem, sem radiação ionizante.',
           },
         ];
       },
@@ -346,6 +585,17 @@ export default {
           statement: 'Exposição prolongada a sons muito altos pode causar perda auditiva irreversível.',
           answer: true,
           explanation: 'O som intenso danifica as células ciliadas da cóclea, que não se regeneram em mamíferos.',
+        },
+        {
+          type: 'mc',
+          statement: 'A cóclea, no ouvido interno, é responsável por:',
+          correct: 'converter vibrações em sinais nervosos por meio das células ciliadas',
+          wrong: [
+            'amplificar o som como o ouvido externo',
+            'equilibrar a pressão do ar com o ambiente',
+            'detectar apenas sons acima de 20 kHz',
+          ],
+          explanation: 'As células ciliadas da cóclea transformam a vibração mecânica em impulsos elétricos enviados ao nervo auditivo.',
         },
       ],
     },

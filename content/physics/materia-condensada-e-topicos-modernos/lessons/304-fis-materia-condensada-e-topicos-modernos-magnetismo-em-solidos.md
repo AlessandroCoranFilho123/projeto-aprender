@@ -15,6 +15,6 @@ Este tema final fecha a trilha aplicando a mecânica quântica a sólidos, da es
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ferromagnetismo, qual afirmação está correta?
+**Pergunta:** No antiferromagnetismo, spins vizinhos:
 
-**Resolução:** Ferromagnetismo: alinhamento espontâneo de momentos magnéticos abaixo da temperatura de Curie.
+**Resolução:** O acoplamento de troca negativo favorece spins antiparalelos, com magnetização líquida nula.

@@ -16,6 +16,6 @@ Este tema aplica a cinética e o equilíbrio a situações concretas e a cálcul
 
 ### Exemplo
 
-**Pergunta:** Em relação a Catalisador, qual afirmação está correta?
+**Pergunta:** Um catalisador aumenta a velocidade de uma reação porque...
 
-**Resolução:** Catalisador: aumenta a velocidade diminuindo a energia de ativação.
+**Resolução:** Ele oferece um caminho alternativo de menor barreira; ΔH e a posição do equilíbrio não mudam.

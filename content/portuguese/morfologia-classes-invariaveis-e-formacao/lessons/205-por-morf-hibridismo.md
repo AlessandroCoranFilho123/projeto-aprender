@@ -15,6 +15,6 @@ Este tema estuda advérbios, preposições, conjunções e interjeições, além
 
 ### Exemplo
 
-**Pergunta:** Em relação a Hibridismo, qual afirmação está correta?
+**Pergunta:** A palavra "automóvel" é um hibridismo porque:
 
-**Resolução:** Hibridismo: formação com elementos de línguas diferentes, como automóvel (grego + latim).
+**Resolução:** Hibridismo combina elementos de línguas diferentes; em automóvel, auto- vem do grego e móvel, do latim.

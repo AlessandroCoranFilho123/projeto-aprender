@@ -16,6 +16,6 @@ Este tema conecta a síntese e a estrutura macromolecular às propriedades térm
 
 ### Exemplo
 
-**Pergunta:** Em relação a Copolímero aleatório, qual afirmação está correta?
+**Pergunta:** Como se chama o copolímero com sequência do tipo ABABAB?
 
-**Resolução:** Copolímero aleatório: monômeros distribuídos sem ordem definida.
+**Resolução:** Alternado = ...ABAB...; aleatório não tem padrão; em bloco tem segmentos longos de cada monômero; enxertado tem ramos de um monômero sobre a cadeia principal de outro.

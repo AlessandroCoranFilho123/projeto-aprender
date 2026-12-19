@@ -15,6 +15,6 @@ Este tema explica por que soluções fervem mais alto, congelam mais baixo e exe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Comparação de efeitos, qual afirmação está correta?
+**Pergunta:** Duas soluções aquosas têm a mesma molalidade: NaCl 0,1 mol/kg e glicose 0,1 mol/kg. Qual tem maior elevação do ponto de ebulição?
 
-**Resolução:** Comparação de efeitos: para a mesma molalidade, soluções que geram mais partículas têm efeitos maiores.
+**Resolução:** Com i ≈ 2 para o NaCl e i = 1 para a glicose, a solução salina tem maior número efetivo de partículas.

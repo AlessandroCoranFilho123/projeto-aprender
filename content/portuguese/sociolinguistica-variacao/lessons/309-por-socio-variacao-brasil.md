@@ -15,6 +15,6 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Concordância nominal variável, qual afirmação está correta?
+**Pergunta:** A pronúncia "arto" para "alto" em algumas variedades é um caso de...
 
-**Resolução:** Concordância nominal variável: marcação opcional de plural em certas variedades do português brasileiro.
+**Resolução:** O rotacismo troca o /l/ pós-vocálico por /r/ em certas variedades: uma variável fonológica sistemática.

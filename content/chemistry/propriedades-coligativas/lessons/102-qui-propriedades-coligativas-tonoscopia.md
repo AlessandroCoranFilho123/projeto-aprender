@@ -10,11 +10,11 @@ Este tema explica por que soluções fervem mais alto, congelam mais baixo e exe
 ### Conceitos essenciais
 
 - **Tonoscopia** — abaixamento da pressão de vapor do solvente pela adição de soluto não volante.
-- **Pressão de vapor** — pressão exercida pelo vapor em equilíbrio com o líquido.
+- **Pressão de vapor do solvente** — pressão exercida pelo vapor em equilíbrio com o líquido.
 - **Relação com a volatilidade** — quanto menos volátil o solvente, menor sua pressão de vapor.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tonoscopia, qual afirmação está correta?
+**Pergunta:** Ao adicionar açúcar à água, o que acontece com a pressão de vapor da solução?
 
-**Resolução:** Tonoscopia: abaixamento da pressão de vapor do solvente pela adição de soluto não volante.
+**Resolução:** As partículas de soluto não volante ocupam a superfície e dificultam a saída de solvente: é a tonoscopia.

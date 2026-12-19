@@ -10,7 +10,7 @@ Cinemática vetorial descreve o movimento com vetores; lançamentos combinam mov
 ### Conceitos essenciais
 
 - **Gráfico s × t** — a inclinação da reta tangente representa a velocidade.
-- **Gráfico v × t** — a inclinação representa a aceleração e a área sob a curva o deslocamento.
+- **Gráfico v × t do movimento** — a inclinação representa a aceleração e a área sob a curva o deslocamento.
 - **Gráfico a × t** — a área sob a curva representa a variação da velocidade.
 
 ### Exemplo

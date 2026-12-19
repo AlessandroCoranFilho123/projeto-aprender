@@ -15,6 +15,6 @@ Este tema estuda o planejamento, a escrita e a revisão de textos, com atenção
 
 ### Exemplo
 
-**Pergunta:** Em relação a Conectivo, qual afirmação está correta?
+**Pergunta:** Em "O projeto economiza água; ____, muitos ainda o ignoram", o conectivo adequado é:
 
-**Resolução:** Conectivo: palavra ou expressão que articula ideias, como portanto e além disso.
+**Resolução:** A relação entre economizar água e ser ignorado é de contraste, expressa por "contudo".

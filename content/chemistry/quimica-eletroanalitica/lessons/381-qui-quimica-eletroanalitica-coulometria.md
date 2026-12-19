@@ -9,7 +9,7 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 
 ### Conceitos essenciais
 
-- **Lei de Faraday** — n mols de elétrons correspondem a Q = nF.
+- **Lei de Faraday da eletrólise** — n mols de elétrons correspondem a Q = nF.
 - **Coulometria a potencial controlado** — eletrólise completa com medida da carga total.
 - **Coulometria a corrente constante** — Q = i t, e o tempo determina a carga.
 - **Eficiência de corrente** — fração da carga usada na reação desejada.

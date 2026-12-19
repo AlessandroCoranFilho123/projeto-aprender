@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Planejamento conceitual, qual afirmação está correta?
+**Pergunta:** Ao planejar dizer "o vaso caiu", o falante formula a intenção, seleciona as palavras e só então articula. A seleção da palavra com sua informação sintática e semântica é...
 
-**Resolução:** Planejamento conceitual: etapa em que a intenção comunicativa é formulada.
+**Resolução:** A lematização escolhe o lema (palavra com traços sintáticos e semânticos); a articulação vem depois.

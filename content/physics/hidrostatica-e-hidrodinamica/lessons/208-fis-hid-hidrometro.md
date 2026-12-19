@@ -10,7 +10,7 @@ Fluidos em repouso exercem pressão e empuxo; em movimento, vazão e energia exp
 ### Conceitos essenciais
 
 - **Densímetro** — flutua com volume submerso inversamente proporcional à densidade do líquido.
-- **Densidade relativa** — compara a densidade de um líquido com a da água.
+- **Densidade relativa do líquido** — compara a densidade de um líquido com a da água.
 - **Leitura do densímetro** — quanto maior a densidade do líquido, menor a parte submersa do instrumento.
 - **Aplicação em baterias e leite** — a densidade indica estado de carga da bateria e adulteração do leite.
 

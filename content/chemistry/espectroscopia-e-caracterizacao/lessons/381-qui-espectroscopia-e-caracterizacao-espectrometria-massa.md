@@ -16,6 +16,6 @@ Este tema reúne as principais técnicas espectroscópicas e de difração usada
 
 ### Exemplo
 
-**Pergunta:** Em relação a Íon molecular, qual afirmação está correta?
+**Pergunta:** Em ionização por eletronebulização no modo positivo, um composto de massa molecular 500 g/mol gera principalmente [M+H]+. Qual é o m/z do íon observado? (responda apenas com o número)
 
-**Resolução:** Íon molecular: pico da molécula ionizada sem fragmentação.
+**Resolução:** [M+H]+ tem m/z = M + 1 = 500 + 1 = 501. Resposta: 501.

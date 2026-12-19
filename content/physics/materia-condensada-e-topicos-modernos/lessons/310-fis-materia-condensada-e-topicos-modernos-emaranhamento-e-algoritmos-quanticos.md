@@ -19,6 +19,6 @@ Este tema final fecha a trilha aplicando a mecânica quântica a sólidos, da es
 
 ### Exemplo
 
-**Pergunta:** Em relação a Emaranhamento, qual afirmação está correta?
+**Pergunta:** Para o estado de Bell $|\Phi^+\rangle = \frac{1}{\sqrt{2}}(|00\rangle + |11\rangle)$, calcule a probabilidade de medir $|00\rangle$. (responda apenas com o número)
 
-**Resolução:** Emaranhamento: estado de dois ou mais sistemas que não fatora em estados individuais.
+**Resolução:** Os coeficientes ao quadrado valem $1/2$ para cada termo: $P(00) = \frac{1}{2}$. Resposta: 0,5.

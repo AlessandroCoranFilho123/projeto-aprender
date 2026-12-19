@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Afasia, qual afirmação está correta?
+**Pergunta:** Um paciente com fala lenta e agramática, mas compreensão relativamente preservada, é compatível com...
 
-**Resolução:** Afasia: perda ou alteração da linguagem por lesão cerebral adquirida.
+**Resolução:** Produção comprometida com compreensão preservada é o perfil clássico da afasia de Broca; Wernicke inverte o padrão.

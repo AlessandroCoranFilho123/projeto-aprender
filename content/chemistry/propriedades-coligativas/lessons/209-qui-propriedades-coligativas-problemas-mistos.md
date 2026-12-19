@@ -15,6 +15,6 @@ Este tema explica por que soluções fervem mais alto, congelam mais baixo e exe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Cálculo comparativo, qual afirmação está correta?
+**Pergunta:** Soluções 0,1 mol/kg de glicose, NaCl e CaCl2, com dissociação completa, qual terá o maior abaixamento crioscópico?
 
-**Resolução:** Cálculo comparativo: para a mesma molalidade, NaCl (i próximo de 2) gera efeito quase o dobro da glicose (i = 1).
+**Resolução:** O efeito cresce com o número de partículas: CaCl2 gera Ca2+ e dois Cl- (i = 3), NaCl gera 2 e a glicose 1.

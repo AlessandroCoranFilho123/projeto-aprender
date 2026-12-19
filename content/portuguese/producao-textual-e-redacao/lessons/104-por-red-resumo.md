@@ -15,6 +15,6 @@ Este tema estuda o planejamento, a escrita e a revisão de textos, com atenção
 
 ### Exemplo
 
-**Pergunta:** Em relação a Resumo, qual afirmação está correta?
+**Pergunta:** Um bom resumo informativo deve:
 
-**Resolução:** Resumo: texto breve que conserva as ideias principais do original sem comentários pessoais.
+**Resolução:** O resumo reduz o texto-fonte preservando suas ideias centrais, sem avaliação do resumidor.

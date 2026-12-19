@@ -15,6 +15,6 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pesquisa da brasilidade, qual afirmação está correta?
+**Pergunta:** O "poema-piada" é a composição breve e humorística que...
 
-**Resolução:** Pesquisa da brasilidade: busca modernista de reinventar a cultura nacional em clave crítica.
+**Resolução:** O poema-piada é a forma modernista breve e humorística que desmonta o lirismo solene e o formalismo parnasiano.

@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Estrutura narrativa, qual afirmação está correta?
+**Pergunta:** Propp identifica ações constantes (partida, prova, castigo) em contos de fadas, apesar de personagens diferentes. Essas ações são...
 
-**Resolução:** Estrutura narrativa: organização de funções e unidades que regula a narrativa.
+**Resolução:** A função narrativa é a ação constante que move a história, independentemente de quem a realiza: a base da morfologia do conto.

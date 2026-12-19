@@ -21,6 +21,6 @@ Reflexão e refração explicam espelhos, lentes e o olho; combinando lentes, co
 
 ### Exemplo
 
-**Pergunta:** Ao passar de um meio para outro com índice de refração maior, a luz diminui sua velocidade.
+**Pergunta:** Em certo meio, a luz se propaga a 2×10⁸ m/s. Qual é o índice de refração desse meio? (use c = 3×10⁸ m/s) (responda apenas com o número)
 
-**Resolução:** v = c/n: quanto maior o índice do meio, menor a velocidade de propagação da luz nele.
+**Resolução:** n = c/v = 3/2 = 1,5. Resposta: 1,5.

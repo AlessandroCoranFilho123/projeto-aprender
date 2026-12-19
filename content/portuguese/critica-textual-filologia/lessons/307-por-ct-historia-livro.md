@@ -15,6 +15,6 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Exemplo
 
-**Pergunta:** Em relação a História do livro, qual afirmação está correta?
+**Pergunta:** Estudar como um livro do século XVI foi impresso, vendido e lido é fazer...
 
-**Resolução:** História do livro: estudo da produção, circulação e leitura de textos impressos.
+**Resolução:** A história do livro abrange produção, circulação e leitura dos textos impressos.

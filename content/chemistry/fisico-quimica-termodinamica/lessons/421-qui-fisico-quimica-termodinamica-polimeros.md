@@ -16,6 +16,6 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 
 ### Exemplo
 
-**Pergunta:** Em relação a Cadeia aleatória, qual afirmação está correta?
+**Pergunta:** Uma cadeia polimérica ideal tem 900 segmentos de comprimento 0,5 nm. Qual é a distância quadrática média ponta a ponta, em nm? (responda apenas com o número)
 
-**Resolução:** Cadeia aleatória: modelo estatístico de conformações com distância quadrática média proporcional ao número de segmentos.
+**Resolução:** Para a cadeia aleatória, ⟨r²⟩ = n l² → r_rms = l√n = 0,5 × √900 = 15 nm. Resposta: 15.

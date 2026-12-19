@@ -17,6 +17,6 @@ Este tema consolida a linguagem da química orgânica, das cadeias às reações
 
 ### Exemplo
 
-**Pergunta:** Em relação a Cadeia aberta (acíclica), qual afirmação está correta?
+**Pergunta:** A cadeia do hexano é classificada como...
 
-**Resolução:** Cadeia aberta (acíclica): sem anel, com extremidades livres.
+**Resolução:** O hexano é acíclico, só tem ligações simples entre carbonos e nenhum heteroátomo.

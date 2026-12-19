@@ -10,12 +10,12 @@ Este tema conecta a estrutura eletrônica dos elementos à química de coordena�
 ### Conceitos essenciais
 
 - **Teoria do orbital molecular** — combinação de orbitais atômicos em orbitais ligantes e antiligantes delocalizados.
-- **Ordem de ligação** — metade da diferença entre elétrons ligantes e antiligantes.
+- **Ordem de ligação pela TOM** — metade da diferença entre elétrons ligantes e antiligantes.
 - **Hibridização do N em NH3** — sp3 com um par não ligante que resulta em geometria piramidal.
 - **Geometria VSEPR** — arranjo que minimiza a repulsão entre pares ligantes e não ligantes.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Teoria do orbital molecular, qual afirmação está correta?
+**Pergunta:** Na molécula de O2, considerando o diagrama de orbitais moleculares, há 8 elétrons em orbitais ligantes e 4 em antiligantes. Qual é a ordem de ligação? (responda apenas com o número)
 
-**Resolução:** Teoria do orbital molecular: combinação de orbitais atômicos em orbitais ligantes e antiligantes delocalizados.
+**Resolução:** Ordem de ligação = (ligantes − antiligantes) / 2 = (8 − 4) / 2 = 2. Resposta: 2.

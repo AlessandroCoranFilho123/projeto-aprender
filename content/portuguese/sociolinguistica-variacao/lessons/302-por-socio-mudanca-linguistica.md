@@ -15,6 +15,6 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Mudança em progresso, qual afirmação está correta?
+**Pergunta:** Se jovens usam a forma X mais que idosos em contextos semelhantes, o pesquisador pode interpretar o padrão como...
 
-**Resolução:** Mudança em progresso: processo observável na distribuição de variantes por idade e estilo.
+**Resolução:** A distribuição por idade em tempo aparente sugere mudança em progresso, a ser confirmada em tempo real.

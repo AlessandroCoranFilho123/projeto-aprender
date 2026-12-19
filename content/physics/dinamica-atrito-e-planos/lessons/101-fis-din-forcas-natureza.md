@@ -20,6 +20,6 @@ As leis de Newton explicam por que os corpos aceleram; atrito e planos inclinado
 
 ### Exemplo
 
-**Pergunta:** A força é uma grandeza escalar, medida apenas por seu módulo.
+**Pergunta:** Duas forças de 72 N e 23 N atuam em sentidos opostos sobre um corpo. Qual é o módulo da força resultante, em newtons? (responda apenas com o número)
 
-**Resolução:** Força é uma grandeza vetorial: tem módulo, direção e sentido, e por isso se representa por setas.
+**Resolução:** Sentidos opostos: R = 72 - 23 = 49 N. Resposta: 49.

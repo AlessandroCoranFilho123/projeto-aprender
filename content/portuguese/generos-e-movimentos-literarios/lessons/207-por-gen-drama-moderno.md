@@ -15,6 +15,6 @@ Este tema estuda a classificação dos textos literários em gêneros e os conce
 
 ### Exemplo
 
-**Pergunta:** Em relação a Drama moderno, qual afirmação está correta?
+**Pergunta:** A peça que rompe com as unidades clássicas e explora conflito psicológico é exemplo de:
 
-**Resolução:** Drama moderno: teatro que rompe com regras clássicas e explora conflitos psicológicos e sociais.
+**Resolução:** O drama moderno abandona regras clássicas e privilegia conflitos psicológicos e sociais.

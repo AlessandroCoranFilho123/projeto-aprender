@@ -15,6 +15,6 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Censura, qual afirmação está correta?
+**Pergunta:** Um livro proibido é vendido e lido por canais paralelos. Isso é um exemplo de...
 
-**Resolução:** Censura: controle institucional da circulação de textos.
+**Resolução:** A circulação clandestina é a resposta prática à censura: textos proibidos correm por canais não oficiais.

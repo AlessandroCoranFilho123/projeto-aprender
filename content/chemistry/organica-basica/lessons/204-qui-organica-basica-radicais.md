@@ -16,6 +16,6 @@ Este tema consolida a linguagem da química orgânica, das cadeias às reações
 
 ### Exemplo
 
-**Pergunta:** Em relação a Radical orgânico, qual afirmação está correta?
+**Pergunta:** O radical derivado do metano é...
 
-**Resolução:** Radical orgânico: grupo que sobra ao retirar um hidrogênio, como metila e etila.
+**Resolução:** Retirando um H do metano (CH4) sobra CH3-, a metila.

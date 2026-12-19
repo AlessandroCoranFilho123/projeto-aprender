@@ -15,6 +15,6 @@ Este tema estuda a rotação de corpos extensos e a descrição do movimento em 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Estabilização giroscópica, qual afirmação está correta?
+**Pergunta:** A estabilização giroscópica de um drone se apoia em qual propriedade?
 
-**Resolução:** Estabilização giroscópica: tendência do eixo do giroscópio a manter sua direção.
+**Resolução:** Com momento angular grande, o eixo resiste a mudanças de direção ($\dot{\vec L} = \vec\tau$), ajudando a manter a atitude.

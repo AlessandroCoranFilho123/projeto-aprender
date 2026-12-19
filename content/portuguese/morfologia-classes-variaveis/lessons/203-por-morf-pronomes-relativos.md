@@ -15,6 +15,6 @@ Este tema estuda as classes de palavras que flexionam em gênero, número, pesso
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pronome relativo, qual afirmação está correta?
+**Pergunta:** Em "O aluno cujo trabalho foi premiado chegou", o "cujo":
 
-**Resolução:** Pronome relativo: pronome que retoma um antecedente e introduz uma oração subordinada adjetiva.
+**Resolução:** Cujo é pronome relativo possessivo: retoma o antecedente (aluno) e se liga ao possuído (trabalho), sem preposição depois.

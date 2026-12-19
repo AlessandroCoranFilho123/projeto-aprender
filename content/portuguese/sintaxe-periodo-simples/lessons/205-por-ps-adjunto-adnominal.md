@@ -15,6 +15,6 @@ Este tema estuda como se organizam os termos da oração, identificando funçõe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Adjunto adnominal, qual afirmação está correta?
+**Pergunta:** Em "Aqueles três meninos chegaram", os termos "aqueles" e "três" são:
 
-**Resolução:** Adjunto adnominal: termo que caracteriza ou determina um substantivo, como em o velho livro.
+**Resolução:** Artigos, numerais, adjetivos e possessivos que acompanham o substantivo são adjuntos adnominais.

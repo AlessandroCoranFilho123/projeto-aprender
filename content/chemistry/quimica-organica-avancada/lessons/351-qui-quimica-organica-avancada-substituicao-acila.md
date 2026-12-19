@@ -16,6 +16,6 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 
 ### Exemplo
 
-**Pergunta:** Em relação a Cloreto de acila, qual afirmação está correta?
+**Pergunta:** Qual derivado de ácido carboxílico hidrolisa mais rapidamente em meio básico?
 
-**Resolução:** Cloreto de acila: derivado altamente reativo que hidrolisa com facilidade.
+**Resolução:** A reatividade cai na ordem cloreto de acila > anidrido > éster > amida, conforme a capacidade do grupo de saída e a doação do par do heteroátomo ao carbonilo.

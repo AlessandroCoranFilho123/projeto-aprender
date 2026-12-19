@@ -15,6 +15,6 @@ Este tema aplica a cinética e o equilíbrio a situações concretas e a cálcul
 
 ### Exemplo
 
-**Pergunta:** Em relação a Kp, qual afirmação está correta?
+**Pergunta:** Para H2(g) + I2(g) ⇌ 2 HI(g), qual é o valor de Δn gasoso usado em Kp = Kc(RT)^Δn?
 
-**Resolução:** Kp: constante em termos de pressões parciais dos gases.
+**Resolução:** Δn = mols gasosos dos produtos - dos reagentes = 2 - (1 + 1) = 0.

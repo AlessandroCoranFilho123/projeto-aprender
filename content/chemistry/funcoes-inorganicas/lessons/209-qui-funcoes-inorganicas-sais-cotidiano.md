@@ -16,6 +16,6 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 
 ### Exemplo
 
-**Pergunta:** Em relação a NaCl no dia a dia, qual afirmação está correta?
+**Pergunta:** Qual sal é o principal constituinte do calcário e do mármore?
 
-**Resolução:** NaCl no dia a dia: sal de cozinha usado na conservação de alimentos e na reposição de eletrólitos.
+**Resolução:** O carbonato de cálcio forma o calcário e o mármore; NaCl é o sal de cozinha e NaHCO3 é o bicarbonato.

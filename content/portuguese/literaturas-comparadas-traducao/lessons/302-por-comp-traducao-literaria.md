@@ -15,6 +15,6 @@ Este tema conecta a leitura comparada de literaturas às teorias e práticas da 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tradução literária, qual afirmação está correta?
+**Pergunta:** Traduzir um poema de Drummond para o inglês exige recriar ritmo e voz, não só o sentido. Isso caracteriza...
 
-**Resolução:** Tradução literária: recriação que negocia forma, voz e efeitos estéticos.
+**Resolução:** A tradução literária negocia forma, voz e efeitos estéticos: recria, não decalca.

@@ -16,6 +16,6 @@ Este tema aplica a cinética e o equilíbrio a situações concretas e a cálcul
 
 ### Exemplo
 
-**Pergunta:** Em relação a Mecanismo de reação, qual afirmação está correta?
+**Pergunta:** A etapa determinante da velocidade de uma reação é...
 
-**Resolução:** Mecanismo de reação: sequência de etapas elementares que formam a reação global.
+**Resolução:** A etapa mais lenta limita o ritmo global, como o gargalo de uma fila.

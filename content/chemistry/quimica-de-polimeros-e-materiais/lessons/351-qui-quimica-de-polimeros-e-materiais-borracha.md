@@ -15,6 +15,6 @@ Este tema conecta a síntese e a estrutura macromolecular às propriedades térm
 
 ### Exemplo
 
-**Pergunta:** Em relação a Elasticidade entrópica, qual afirmação está correta?
+**Pergunta:** Por que a borracha vulcanizada não escoa como um polímero linear fundido?
 
-**Resolução:** Elasticidade entrópica: força de retorno pela redução da entropia conformacional ao estirar.
+**Resolução:** A vulcanização cria pontos de reticulação covalente: as cadeias deformam, mas não deslizam umas sobre as outras, preservando a memória de forma.

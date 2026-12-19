@@ -15,6 +15,6 @@ Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco e
 
 ### Exemplo
 
-**Pergunta:** Em relação a António Lobo Antunes, qual afirmação está correta?
+**Pergunta:** Qual escritora portuguesa contemporânea tematiza memória e pós-colonialismo em seus romances?
 
-**Resolução:** António Lobo Antunes: romancista português contemporâneo, autor de O Manual dos Inquisidores.
+**Resolução:** Lídia Jorge é romancista portuguesa que aborda memória e o legado colonial; as demais são poetisas de outros contextos.

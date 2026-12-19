@@ -15,6 +15,6 @@ Este tema estuda o planejamento, a escrita e a revisão de textos, com atenção
 
 ### Exemplo
 
-**Pergunta:** Em relação a Revisão textual, qual afirmação está correta?
+**Pergunta:** Na revisão de "Os aluno que estudou passaram", a correção adequada é:
 
-**Resolução:** Revisão textual: leitura crítica do texto para corrigir problemas de sentido, gramática e estrutura.
+**Resolução:** Há concordância do artigo e do verbo com "alunos" (plural) e da oração relativa com "os alunos": estudaram.

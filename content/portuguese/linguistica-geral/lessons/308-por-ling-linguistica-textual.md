@@ -15,6 +15,6 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 
 ### Exemplo
 
-**Pergunta:** Em relação a Coesão, qual afirmação está correta?
+**Pergunta:** Em "Ele chegou tarde. Por isso, perdeu a reunião.", o conectivo "por isso" contribui principalmente para a...
 
-**Resolução:** Coesão: encadeamento formal entre partes do texto por mecanismos como referenciação e conectivos.
+**Resolução:** "Por isso" é um mecanismo de coesão (conexão formal), que sinaliza a relação de causa e consequência entre os enunciados.

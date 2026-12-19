@@ -15,6 +15,6 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Língua ameaçada, qual afirmação está correta?
+**Pergunta:** Uma comunidade com poucos falantes idosos inicia escolas de imersão e documentação. Essas ações são de...
 
-**Resolução:** Língua ameaçada: língua com transmissão intergeracional reduzida ou interrompida.
+**Resolução:** Imersão e documentação buscam retomar uso e transmissão: é revitalização, não morte da língua.

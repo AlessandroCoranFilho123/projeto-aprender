@@ -16,6 +16,6 @@ Este tema aplica a energia das reações a cálculos e à previsão de espontane
 
 ### Exemplo
 
-**Pergunta:** Em relação a ΔH negativo e ΔS positivo, qual afirmação está correta?
+**Pergunta:** Uma reação tem ΔH > 0 e ΔS > 0. Em que condições ela é espontânea?
 
-**Resolução:** ΔH negativo e ΔS positivo: sempre espontâneo, qualquer que seja a temperatura.
+**Resolução:** ΔG = ΔH - TΔS; com ambos positivos, o termo -TΔS domina apenas quando T é alta, tornando ΔG negativo.

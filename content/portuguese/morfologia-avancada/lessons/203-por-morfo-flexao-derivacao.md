@@ -15,6 +15,6 @@ Este tema examina a palavra como construção estruturada, articulando modelos c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Flexão, qual afirmação está correta?
+**Pergunta:** A passagem de "livro" para "livraria" é um caso de...
 
-**Resolução:** Flexão: processo que produz formas da mesma palavra, expressando categorias gramaticais exigidas pelo contexto.
+**Resolução:** "Livraria" não é forma de "livro": é palavra nova formada por sufixo derivacional, típico da derivação.

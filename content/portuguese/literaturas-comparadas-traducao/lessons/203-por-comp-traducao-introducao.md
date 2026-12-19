@@ -15,6 +15,6 @@ Este tema conecta a leitura comparada de literaturas às teorias e práticas da 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tradução, qual afirmação está correta?
+**Pergunta:** Ao traduzir um poema, o tradutor troca uma rima por outra para preservar o efeito rítmico. Isso ilustra...
 
-**Resolução:** Tradução: produção de um texto em outra língua que mantém funções comunicativas.
+**Resolução:** Traduzir é negociar equivalências: nem sempre se preserva tudo, e o tradutor escolhe entre sentido, forma, efeito ou função.

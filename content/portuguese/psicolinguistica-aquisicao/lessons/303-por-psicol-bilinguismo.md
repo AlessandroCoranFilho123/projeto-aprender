@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Bilinguismo, qual afirmação está correta?
+**Pergunta:** Um bilíngue diz "Vou comprar um book amanhã", alternando línguas no mesmo enunciado. O fenômeno é...
 
-**Resolução:** Bilinguismo: uso funcional de duas ou mais línguas pelo mesmo indivíduo.
+**Resolução:** Trocar entre línguas dentro do enunciado ou da interação é alternância de código, prática comum de bilíngues.

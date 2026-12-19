@@ -9,12 +9,12 @@ Este tema explica por que soluções fervem mais alto, congelam mais baixo e exe
 
 ### Conceitos essenciais
 
-- **Pressão de vapor e temperatura** — aumenta com a temperatura, pois mais moléculas escapam do líquido.
+- **Pressão de vapor e temperatura** — cresce com o aquecimento, pois mais moléculas adquirem energia para escapar do líquido.
 - **Líquido volátil** — tem pressão de vapor alta e ferve a temperatura menor.
 - **Pressão de vapor e ponto de ebulição** — quanto maior a pressão de vapor, menor o ponto de ebulição.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pressão de vapor e temperatura, qual afirmação está correta?
+**Pergunta:** Dois líquidos: A tem pressão de vapor alta e B tem pressão de vapor baixa. Qual ferve a menor temperatura?
 
-**Resolução:** Pressão de vapor e temperatura: aumenta com a temperatura, pois mais moléculas escapam do líquido.
+**Resolução:** Quanto maior a pressão de vapor, menos calor é preciso para igualá-la à pressão externa: A ferve primeiro.

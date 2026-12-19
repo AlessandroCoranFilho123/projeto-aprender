@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ecocrítica, qual afirmação está correta?
+**Pergunta:** Em um romance, o rio deixa de ser cenário e passa a determinar as ações dos personagens. Isso ilustra...
 
-**Resolução:** Ecocrítica: estudo das relações entre literatura e meio ambiente.
+**Resolução:** A ecocrítica lê o ambiente como agência ativa na narrativa, e não como pano de fundo inerte.

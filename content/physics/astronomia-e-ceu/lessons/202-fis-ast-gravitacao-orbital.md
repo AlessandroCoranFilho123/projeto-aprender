@@ -20,6 +20,6 @@ Da esfera celeste às galáxias distantes, a astronomia aplica gravitação, óp
 
 ### Exemplo
 
-**Pergunta:** A velocidade orbital de um satélite diminui quando aumenta o raio da órbita.
+**Pergunta:** Um satélite em órbita circular tem velocidade v. Se o raio da órbita for multiplicado por 16, qual passa a ser a razão v'/v entre as velocidades? (responda apenas com o número)
 
-**Resolução:** v = √(GM/r): a velocidade é inversamente proporcional à raiz do raio orbital.
+**Resolução:** v ∝ 1/√r, logo v'/v = √(r/r') = √(1/16) = 0.25. Resposta: 0,25.

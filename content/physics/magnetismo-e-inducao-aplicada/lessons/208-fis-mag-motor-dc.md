@@ -20,6 +20,6 @@ Campos magnéticos vêm de ímãs e correntes; a indução transforma movimento 
 
 ### Exemplo
 
-**Pergunta:** O comutador de um motor de corrente contínua inverte o sentido da corrente na espira a cada meia volta.
+**Pergunta:** Uma espira de área 2 m² é percorrida por 4 A e está com o plano paralelo a um campo de 5 T (θ = 90° entre a normal e o campo). Qual é o módulo do torque magnético, em N·m? (responda apenas com o número)
 
-**Resolução:** Sem essa inversão, o torque mudaria de sentido e o rotor apenas oscilaria em torno do equilíbrio.
+**Resolução:** τ = B i A sen90° = 5·4·2 = 40 N·m. Resposta: 40.

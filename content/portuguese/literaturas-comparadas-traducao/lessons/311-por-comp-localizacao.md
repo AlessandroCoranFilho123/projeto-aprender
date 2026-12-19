@@ -15,6 +15,6 @@ Este tema conecta a leitura comparada de literaturas às teorias e práticas da 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Localização, qual afirmação está correta?
+**Pergunta:** Adaptar um aplicativo ao mercado japonês, mudando idioma, formato de data e cores, é...
 
-**Resolução:** Localização: adaptação de produtos digitais a línguas e culturas de destino.
+**Resolução:** Localizar é adaptar o produto à cultura de destino; internacionalizar é prepará-lo tecnicamente para vários mercados.

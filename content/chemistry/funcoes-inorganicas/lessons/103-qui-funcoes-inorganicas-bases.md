@@ -16,6 +16,6 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Base de Arrhenius, qual afirmação está correta?
+**Pergunta:** Qual é a fórmula do hidróxido de cálcio, usado em argamassa?
 
-**Resolução:** Base de Arrhenius: substância que libera OH- em solução aquosa.
+**Resolução:** O cálcio forma Ca2+ e cada hidróxido é OH-, então são necessários dois OH-: Ca(OH)2. CaO é o óxido de cálcio.

@@ -15,6 +15,6 @@ Este tema estuda advérbios, preposições, conjunções e interjeições, além
 
 ### Exemplo
 
-**Pergunta:** Em relação a Derivação prefixal, qual afirmação está correta?
+**Pergunta:** A palavra "infelizmente" resulta de:
 
-**Resolução:** Derivação prefixal: formação de palavra pela adição de prefixo ao radical, como em infeliz.
+**Resolução:** Existem "infeliz" e "felizmente", logo cada afixo pode ser retirado deixando uma palavra existente: é derivação prefixal e sufixal, não parassíntese.

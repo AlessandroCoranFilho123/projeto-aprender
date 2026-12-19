@@ -15,6 +15,6 @@ Este tema estuda os recursos expressivos que desviam do uso literal e produzem e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Anáfora, qual afirmação está correta?
+**Pergunta:** Em "Tudo é escuro, tudo é frio, tudo é triste", a repetição de "tudo" no início dos segmentos é:
 
-**Resolução:** Anáfora: repetição de palavra ou expressão no início de versos ou frases.
+**Resolução:** A anáfora repete um termo no início de versos, frases ou segmentos, enfatizando a ideia.

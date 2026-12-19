@@ -15,6 +15,6 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 
 ### Exemplo
 
-**Pergunta:** Em relação a Estilometria, qual afirmação está correta?
+**Pergunta:** Um pesquisador compara a frequência de palavras funcionais em romances atribuídos a dois autores e conclui pela autoria de X. Ele aplica...
 
-**Resolução:** Estilometria: método quantitativo de atribuição e caracterização de estilo.
+**Resolução:** A comparação quantitativa de traços estilísticos para inferir autoria é estilometria.

@@ -15,6 +15,6 @@ Este tema articula a análise estrutural da oração a modelos gerativos e funci
 
 ### Exemplo
 
-**Pergunta:** Em relação a Constituinte, qual afirmação está correta?
+**Pergunta:** Em "O menino comprou um livro novo", qual procedimento evidencia que "um livro novo" é um constituinte?
 
-**Resolução:** Constituinte: grupo de palavras que funciona como unidade sintática.
+**Resolução:** A clivagem desloca o segmento como um bloco: só constituintes podem ser focalizados desse modo.

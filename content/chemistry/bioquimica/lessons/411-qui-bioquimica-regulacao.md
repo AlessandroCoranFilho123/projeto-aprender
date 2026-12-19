@@ -16,6 +16,6 @@ Este tema conecta a química das biomoléculas às vias metabólicas e aos mecan
 
 ### Exemplo
 
-**Pergunta:** Em relação a Retroalimentação negativa, qual afirmação está correta?
+**Pergunta:** Como o glucagon afeta a glicemia?
 
-**Resolução:** Retroalimentação negativa: o produto inibe uma etapa inicial da via.
+**Resolução:** O glucagon, hormônio do jejum, via cAMP ativa quinases que mobilizam glicose hepática; a insulina tem efeito oposto no estado alimentado.

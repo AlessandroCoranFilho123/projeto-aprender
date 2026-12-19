@@ -15,6 +15,6 @@ Este tema estuda a classificação dos textos literários em gêneros e os conce
 
 ### Exemplo
 
-**Pergunta:** Em relação a Gênero épico, qual afirmação está correta?
+**Pergunta:** Em "As armas e os barões assinalados...", abertura de Os Lusíadas, reconhece-se:
 
-**Resolução:** Gênero épico: gênero narrativo em verso que celebra feitos heroicos coletivos.
+**Resolução:** A proposição épica anuncia armas e heróis, e o narrador invoca as musas, marcas do gênero.

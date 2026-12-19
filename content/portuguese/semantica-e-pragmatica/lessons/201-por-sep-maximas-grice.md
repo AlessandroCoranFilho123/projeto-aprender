@@ -15,6 +15,6 @@ Este tema estuda o significado das palavras e dos enunciados e o modo como o con
 
 ### Exemplo
 
-**Pergunta:** Em relação a Máxima da quantidade, qual afirmação está correta?
+**Pergunta:** Na conversa "A: Você viu meu livro? B: Está na estante, na segunda prateleira, encostado no romance azul que comprei em 2019, quando eu morava em Recife...", o excesso de detalhes viola principalmente:
 
-**Resolução:** Máxima da quantidade: fornecer a informação necessária, nem mais nem menos.
+**Resolução:** Fala-se mais do que o necessário, ferindo a quantidade; o núcleo relevante estava no início da resposta.

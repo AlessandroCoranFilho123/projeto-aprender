@@ -15,6 +15,6 @@ Este tema contrasta a semântica formal, baseada em condições de verdade, com 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Extensão, qual afirmação está correta?
+**Pergunta:** A expressão "o atual rei da França" não tem referente no mundo atual, mas ainda é compreensível. Isso mostra...
 
-**Resolução:** Extensão: conjunto de objetos aos quais uma expressão se aplica em uma situação.
+**Resolução:** A extensão pode ser vazia numa situação sem que se perca o sentido: a intensão é a função que dá a extensão em cada situação possível.

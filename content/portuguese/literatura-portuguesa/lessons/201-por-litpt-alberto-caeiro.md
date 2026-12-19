@@ -15,6 +15,6 @@ Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Alberto Caeiro, qual afirmação está correta?
+**Pergunta:** Alberto Caeiro é apresentado como:
 
-**Resolução:** Alberto Caeiro: heterônimo de Pessoa apresentado como o mestre dos demais.
+**Resolução:** No mundo heteronímico pessoano, Caeiro é o mestre de Reis e Campos.

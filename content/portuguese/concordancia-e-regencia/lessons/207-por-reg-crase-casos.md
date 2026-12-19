@@ -15,6 +15,6 @@ Este tema estuda as relações de ajuste entre palavras e as exigências que ver
 
 ### Exemplo
 
-**Pergunta:** Em relação a Crase proibida antes de verbo, qual afirmação está correta?
+**Pergunta:** Em "Começou a falar", não há crase porque:
 
-**Resolução:** Crase proibida antes de verbo: não há crase diante de formas verbais, como em começou a falar.
+**Resolução:** A crase pressupõe artigo feminino; diante de verbo, há apenas a preposição a.

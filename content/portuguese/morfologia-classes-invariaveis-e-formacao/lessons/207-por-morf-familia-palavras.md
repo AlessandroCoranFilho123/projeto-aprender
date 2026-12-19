@@ -15,6 +15,6 @@ Este tema estuda advérbios, preposições, conjunções e interjeições, além
 
 ### Exemplo
 
-**Pergunta:** Em relação a Família de palavras, qual afirmação está correta?
+**Pergunta:** Qual conjunto forma uma família de palavras?
 
-**Resolução:** Família de palavras: conjunto de palavras que compartilham o mesmo radical, como pedra, pedreiro e pedrada.
+**Resolução:** A família reúne palavras do mesmo radical (pedr-); os outros conjuntos são sinônimos ou termos próximos, sem radical comum.

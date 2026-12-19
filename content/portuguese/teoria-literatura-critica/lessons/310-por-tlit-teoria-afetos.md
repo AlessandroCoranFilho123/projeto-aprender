@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Afeto, qual afirmação está correta?
+**Pergunta:** Analisar como uma obra circula em redes sociais e mobiliza públicos corporificados é estudar...
 
-**Resolução:** Afeto: intensidade de estados corporais e pré-reflexivos que acompanham a experiência.
+**Resolução:** A economia afetiva descreve a circulação de intensidades entre textos, corpos e públicos, não finanças nem biografia.

@@ -19,6 +19,6 @@ Este tema aprofunda a termodinâmica clássica com potenciais, relações formai
 
 ### Exemplo
 
-**Pergunta:** Em relação a Terceira lei, qual afirmação está correta?
+**Pergunta:** Com $C_p = 2T$ J/K, calcule $S(T) = \int_0^T \frac{C_p}{T}\,dT$ para $T = 10$ K, em J/K. (responda apenas com o número)
 
-**Resolução:** Terceira lei: a entropia de um cristal perfeito tende a zero quando a temperatura tende a zero.
+**Resolução:** $\int_0^{10} \frac{2T}{T}\,dT = \int_0^{10} 2\,dT = 2 \cdot 10 = 20$ J/K. Resposta: 20.

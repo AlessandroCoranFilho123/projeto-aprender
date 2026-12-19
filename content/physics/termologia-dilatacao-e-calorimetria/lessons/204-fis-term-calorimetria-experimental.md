@@ -9,7 +9,7 @@ Temperatura mede a agitação térmica; dilatação e trocas de calor explicam d
 
 ### Conceitos essenciais
 
-- **Calorímetro** — recipiente isolado usado para medir calor trocado sem perdas ao ambiente.
+- **Calorímetro de misturas** — recipiente isolado em que se mede o calor trocado entre corpos, sem perdas ao ambiente.
 - **Método das misturas** — determina calor específico igualando o calor cedido ao recebido.
 - **Correção da capacidade do calorímetro** — soma-se $C_{cal} \Delta T$ às trocas quando ela não é desprezível.
 - **Equivalente em água** — massa de água com a mesma capacidade térmica do calorímetro.

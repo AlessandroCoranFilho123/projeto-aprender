@@ -229,6 +229,8 @@ Toda disciplina do catálogo deve cobrir do básico ao avançado, com profundida
 
 - `tools/quality/check-depth.mjs` exige, por disciplina, cobertura dos três níveis: pelo menos uma skill básica (`order_index` 101–199), uma intermediária (201–299) e uma avançada (301+). Não há piso de número de subjects ou de skills totais — a regra é sobre amplitude de níveis, não sobre tamanho. O catálogo atual tem 34 subjects por disciplina, com 434–445 skills e 180+ avançadas em cada uma.
 - `node tools/content-generator/depth-build.mjs --check` confere que todo o conteúdo gerado está em dia com os specs determinísticos de `tools/content-generator/depth-specs/` (o contrato do spec está em [`depth-specs/README.md`](../tools/content-generator/depth-specs/README.md)).
+- `depth-build` exige **aplicações autorais** por skill: no mínimo 2 apps (3 quando a skill tem `formulas`, com ao menos uma numérica). As apps são questões próprias da skill e ocupam as primeiras posições antes dos templates conceituais.
+- **Enunciados únicos:** nenhuma questão pode repetir o enunciado de outra skill ou tema. `tools/quality/duplicates.mjs` lista os pares (com `--subject` para filtrar) e o `analyze-questions` trata duplicata como erro.
 - Os dois comandos rodam no CI; uma disciplina nova só é aceita quando atinge os pisos e é reproduzível a partir dos specs.
 
 ---

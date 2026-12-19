@@ -16,6 +16,6 @@ Este tema conecta a síntese e a estrutura macromolecular às propriedades térm
 
 ### Exemplo
 
-**Pergunta:** Em relação a Temperatura de transição vítrea, qual afirmação está correta?
+**Pergunta:** No DSC de um PET semicristalino aquecido, qual conjunto de eventos pode ser observado?
 
-**Resolução:** Temperatura de transição vítrea: Tg, em que a mobilidade da fase amorfa muda abruptamente.
+**Resolução:** A fração amorfa relaxa na Tg; acima dela, cadeias podem cristalizar (cristalização fria, exotérmica) e depois os cristais fundem na Tm (endotérmica).

@@ -10,12 +10,12 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 ### Conceitos essenciais
 
 - **Nomenclatura de sais** — nome do ânion + nome do cátion: NaCl = cloreto de sódio.
-- **CaCO3** — carbonato de cálcio, principal constituinte do calcário.
+- **Carbonato de cálcio (CaCO3)** — carbonato de cálcio, principal constituinte do calcário.
 - **KMnO4** — permanganato de potássio, agente oxidante de cor violeta.
 - **Sufixos do ânion em sais** — ato vem de ácido ico e ito vem de ácido oso.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Nomenclatura de sais, qual afirmação está correta?
+**Pergunta:** Qual é o nome do KMnO4?
 
-**Resolução:** Nomenclatura de sais: nome do ânion + nome do cátion: NaCl = cloreto de sódio.
+**Resolução:** O ânion MnO4- é o permanganato e o cátion é K+: permanganato de potássio, oxidante de cor violeta.

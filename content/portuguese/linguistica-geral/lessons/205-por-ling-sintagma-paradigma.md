@@ -15,6 +15,6 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 
 ### Exemplo
 
-**Pergunta:** Em relação a Relação sintagmática, qual afirmação está correta?
+**Pergunta:** Na frase "o gato dorme", a relação de combinação entre "o", "gato" e "dorme", que coocorrem na cadeia, é...
 
-**Resolução:** Relação sintagmática: combinação linear entre elementos presentes na mesma cadeia, sujeita a regras de compatibilidade.
+**Resolução:** Relações sintagmáticas unem elementos que coocorrem na mesma cadeia; as paradigmáticas ligam um elemento aos ausentes que o substituiriam.

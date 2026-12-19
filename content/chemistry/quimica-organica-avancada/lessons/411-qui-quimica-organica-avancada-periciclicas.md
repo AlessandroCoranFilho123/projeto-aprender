@@ -16,6 +16,6 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 
 ### Exemplo
 
-**Pergunta:** Em relação a Reação pericíclica, qual afirmação está correta?
+**Pergunta:** Qual é o produto da cicloadição de Diels-Alder entre 1,3-butadieno e eteno?
 
-**Resolução:** Reação pericíclica: reorganização concertada de elétrons pi com regras de simetria orbital.
+**Resolução:** A cicloadição [4+2] usa quatro elétrons pi do dieno e dois do dienófilo, fechando um anel de seis membros com uma única dupla ligação: o cicloexeno.

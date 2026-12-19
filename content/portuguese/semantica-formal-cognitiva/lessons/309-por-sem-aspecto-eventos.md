@@ -15,6 +15,6 @@ Este tema contrasta a semântica formal, baseada em condições de verdade, com 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Aspecto lexical, qual afirmação está correta?
+**Pergunta:** "Ele leu o livro" tem ponto final intrínseco, enquanto "Ele caminhou" pode durar indefinidamente. A diferença está...
 
-**Resolução:** Aspecto lexical: propriedade interna do evento, como estado, atividade ou realização.
+**Resolução:** A telicidade é propriedade do evento: "ler o livro" culmina quando o livro termina; "caminhar" é atélico.

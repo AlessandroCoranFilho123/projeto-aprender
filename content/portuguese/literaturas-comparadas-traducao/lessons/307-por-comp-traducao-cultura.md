@@ -15,6 +15,6 @@ Este tema conecta a leitura comparada de literaturas às teorias e práticas da 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tradução cultural, qual afirmação está correta?
+**Pergunta:** Um tradutor troca uma expressão cultural brasileira por equivalente familiar ao leitor francês. Ele adota...
 
-**Resolução:** Tradução cultural: negociação de valores e práticas entre culturas mediada pelo texto.
+**Resolução:** Domesticar é aproximar do leitor de chegada; estrangeirizar é preservar o estranhamento da cultura de partida.

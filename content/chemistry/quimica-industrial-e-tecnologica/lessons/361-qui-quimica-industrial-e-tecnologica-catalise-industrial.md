@@ -16,6 +16,6 @@ Este tema percorre a cadeia industrial química, dos balanços e reatores aos pr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Catalisador heterogêneo industrial, qual afirmação está correta?
+**Pergunta:** Como se regenera normalmente um catalisador desativado por deposição de coque?
 
-**Resolução:** Catalisador heterogêneo industrial: sólido poroso que permite separação fácil e regeneração.
+**Resolução:** A queima controlada do coque remove o carbono dos poros e restaura a área ativa; temperaturas excessivas podem sinterizar o catalisador.

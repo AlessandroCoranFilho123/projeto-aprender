@@ -24,6 +24,21 @@ export default {
         ['Cheiro de substâncias', 'nunca se inala diretamente; abana-se o vapor com a mão em direção ao nariz', 'pode-se inalar diretamente do frasco para identificar o produto'],
         ['Descarte de reagentes', 'reagentes vão para recipientes apropriados, nunca para a pia', 'podem ser descartados na pia quando diluídos'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Ao preparar uma solução diluída de ácido sulfúrico, deve-se...',
+          correct: 'adicionar o ácido lentamente à água, sob agitação',
+          wrong: ['adicionar água ao ácido concentrado', 'aquecer o ácido antes de diluir', 'verter os dois rapidamente no mesmo béquer'],
+          explanation: 'A diluição é muito exotérmica; jogar água sobre o ácido concentrado pode provocar respingos violentos.',
+        },
+        {
+          type: 'tf',
+          statement: 'Jaleco e óculos de proteção são EPIs obrigatórios no laboratório.',
+          answer: true,
+          explanation: 'Protegem a pele e os olhos de respingos, vapores e fragmentos.',
+        },
+      ],
     },
     {
       id: 'qui-quimica-experimental-vidrarias',
@@ -37,6 +52,21 @@ export default {
         ['Pipeta', 'transfere volumes precisos, como a volumétrica de volume único', 'recipiente para aquecer líquidos diretamente'],
         ['Bureta', 'mede volumes variáveis com precisão, usada em titulações', 'mede apenas um volume fixo, como o balão volumétrico'],
         ['Béquer', 'recipiente para misturar e aquecer, sem precisão de volume', 'vidraria de precisão para medir volume exato'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual vidraria é mais adequada para transferir 25,0 mL com precisão?',
+          correct: 'Pipeta volumétrica',
+          wrong: ['Proveta', 'Béquer', 'Erlenmeyer'],
+          explanation: 'A pipeta volumétrica tem volume único e calibrado com alta precisão; proveta e béquer são graduados de forma aproximada.',
+        },
+        {
+          type: 'tf',
+          statement: 'A bureta é usada em titulações por medir volumes variáveis com precisão.',
+          answer: true,
+          explanation: 'Sua escala fina permite controlar e ler o volume escoado gota a gota.',
+        },
       ],
     },
     {
@@ -58,6 +88,12 @@ export default {
           statement: `Converta ${ml} mL para litros (responda apenas com o número).`,
           value: ml / 1000,
           explanation: `1 L = 1000 mL, logo ${ml} / 1000 = ${decimal(ml / 1000)} L.`,
+        }, {
+          type: 'mc',
+          statement: 'No SI, a unidade oficial de temperatura é...',
+          correct: 'kelvin (K)',
+          wrong: ['grau Celsius (°C)', 'grau Fahrenheit (°F)', 'caloria (cal)'],
+          explanation: 'O kelvin é a unidade do SI; Celsius é muito usada no cotidiano e no laboratório, mas é derivada.',
         }];
       },
     },
@@ -74,6 +110,21 @@ export default {
         ['Grupo de controle', 'referência sem tratamento, para comparação', 'grupo que recebe todos os tratamentos ao mesmo tempo'],
         ['Conclusão experimental', 'derivada dos dados, pode apoiar ou refutar a hipótese', 'sempre confirma a hipótese inicial'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Em um experimento que testa o efeito da temperatura na velocidade de dissolução, a temperatura é...',
+          correct: 'a variável independente',
+          wrong: ['a variável dependente', 'o grupo de controle', 'a conclusão'],
+          explanation: 'É o fator manipulado pelo experimentador; a velocidade de dissolução medida é a variável dependente.',
+        },
+        {
+          type: 'tf',
+          statement: 'Uma conclusão experimental pode refutar a hipótese inicial.',
+          answer: true,
+          explanation: 'A conclusão deve ser derivada dos dados: se eles não apoiam a hipótese, ela é reformulada ou descartada.',
+        },
+      ],
     },
     {
       id: 'qui-quimica-experimental-algarismos-significativos',
@@ -87,6 +138,21 @@ export default {
         ['Zeros à direita após a vírgula', 'são significativos, como em 2,50 (3 algarismos)', 'nunca são significativos, independentemente da vírgula'],
         ['Regra da soma e subtração', 'o resultado fica com o menor número de casas decimais', 'o resultado fica com o maior número de algarismos significativos'],
         ['Regra da multiplicação e divisão', 'o resultado tem o menor número de algarismos significativos', 'o resultado tem sempre mais algarismos que os fatores'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Quantos algarismos significativos há na medida 0,0250 g?',
+          correct: '3',
+          wrong: ['2', '4', '5'],
+          explanation: 'Zeros à esquerda não contam; contam o 2, o 5 e o zero final após a vírgula: 3 algarismos significativos.',
+        },
+        {
+          type: 'tf',
+          statement: 'Na soma 12,1 mL + 0,35 mL, o resultado deve ser expresso com uma casa decimal.',
+          answer: true,
+          explanation: 'Na adição, vale a menor quantidade de casas decimais entre as parcelas: 12,1 tem uma casa decimal.',
+        },
       ],
     },
     {
@@ -138,6 +204,21 @@ export default {
         ['Extração líquido-líquido', 'usa solvente que dissolve preferencialmente um componente', 'separa por aquecimento até decompor o soluto'],
         ['Cromatografia', 'separa componentes pela diferente afinidade entre fase móvel e estacionária', 'separa por tamanho de molécula sempre'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Para separar areia de água, a técnica mais simples é...',
+          correct: 'filtração',
+          wrong: ['destilação fracionada', 'cromatografia em papel', 'extração líquido-líquido'],
+          explanation: 'A areia é sólido insolúvel: o funil com papel retém o sólido e a água passa como filtrado.',
+        },
+        {
+          type: 'tf',
+          statement: 'A destilação fracionada separa líquidos miscíveis por diferença de ponto de ebulição.',
+          answer: true,
+          explanation: 'A coluna de fracionamento explora a volatilidade distinta dos componentes, como na separação de etanol e água.',
+        },
+      ],
     },
     {
       id: 'qui-quimica-experimental-titulacao-pratica',
@@ -160,6 +241,12 @@ export default {
           statement: `Quantos milimols de NaOH há em ${v} mL de solução ${decimal(c)} mol/L? (responda apenas com o número)`,
           value: n,
           explanation: `n = C × V = ${decimal(c)} mol/L × ${v} mL = ${decimal(n)} mmol.`,
+        }, {
+          type: 'mc',
+          statement: 'Na titulação, o volume gasto de titulante é obtido por...',
+          correct: 'volume final menos volume inicial da bureta',
+          wrong: ['volume final da bureta apenas', 'massa final menos a inicial', 'diferença entre as concentrações'],
+          explanation: 'A bureta é zerada (ou anotada) antes; o que reagiu é a diferença entre a leitura final e a inicial.',
         }];
       },
     },
@@ -176,6 +263,21 @@ export default {
         ['Cobre', 'verde-azulado', 'violeta'],
         ['Cálcio', 'vermelho-tijolo', 'azul'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual cor é observada no teste de chama para o sódio?',
+          correct: 'Amarelo intenso',
+          wrong: ['Violeta', 'Verde-azulado', 'Vermelho-tijolo'],
+          explanation: 'O sódio emite amarelo intenso; violeta é do potássio, verde-azulado do cobre e vermelho-tijolo do cálcio.',
+        },
+        {
+          type: 'tf',
+          statement: 'No teste de chama, são os cátions metálicos que emitem cores características.',
+          answer: true,
+          explanation: 'Elétrons excitados desses cátions retornam a níveis inferiores emitindo luz de comprimentos de onda próprios.',
+        },
+      ],
     },
     {
       id: 'qui-quimica-experimental-identificacao-gases',
@@ -188,6 +290,21 @@ export default {
         ['H2 e teste da chama', 'queima com estalo e popula explosivamente', 'apaga a chama sem som'],
         ['O2 e teste da brasa', 'reaviva brasa incandescente', 'apaga completamente qualquer brasa'],
         ['Amônia e papel indicador', 'vira o tornassol vermelho umedecido para azul', 'não altera o papel de tornassol'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual gás turva a água de cal?',
+          correct: 'CO2',
+          wrong: ['O2', 'H2', 'NH3'],
+          explanation: 'O CO2 forma carbonato de cálcio insolúvel com o hidróxido de cálcio, deixando a solução leitosa.',
+        },
+        {
+          type: 'tf',
+          statement: 'Uma brasa incandescente reaviva em presença de oxigênio.',
+          answer: true,
+          explanation: 'O O2 intensifica a combustão da brasa, o que serve de teste para identificar o gás.',
+        },
       ],
     },
     {
@@ -202,6 +319,21 @@ export default {
         ['pHmetro', 'mede o pH eletronicamente, com calibração prévia', 'não precisa de calibração e é apenas qualitativo'],
         ['Fenolftaleína na prática', 'faixa útil em meio básico, entre incolor e rosa', 'faixa útil apenas em meio ácido'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual método mede o pH com maior precisão?',
+          correct: 'pHmetro calibrado',
+          wrong: ['Papel de tornassol', 'Fenolftaleína', 'Teste de chama'],
+          explanation: 'O pHmetro é eletrônico e calibrado com soluções padrão; tornassol e fenolftaleína dão apenas indicações qualitativas.',
+        },
+        {
+          type: 'tf',
+          statement: 'O papel de tornassol apenas indica se a solução é ácida ou básica.',
+          answer: true,
+          explanation: 'Ele muda de cor em função do caráter ácido-base, mas não fornece um valor numérico de pH.',
+        },
+      ],
     },
     {
       id: 'qui-quimica-experimental-cromatografia',
@@ -215,6 +347,26 @@ export default {
         ['Fator de retenção (Rf)', 'distância percorrida pela substância dividida pela do solvente, sempre entre 0 e 1', 'distância percorrida pelo solvente dividida pela da substância, maior que 1'],
         ['Separação por afinidade', 'componentes mais afins à fase estacionária sobem menos', 'componentes mais afins à fase estacionária sobem mais'],
       ],
+      apps: ({ pick, randint, decimal }) => {
+        const ds = pick([8, 10, 12]);
+        const d = randint(2, ds - 1);
+        const rf = Math.round((d / ds) * 1000) / 1000;
+        return [
+          {
+            type: 'mc',
+            statement: 'Na cromatografia em papel, a fase estacionária é...',
+            correct: 'a água adsorvida no papel',
+            wrong: ['o solvente que escorre', 'a cuba de vidro', 'o composto colorido'],
+            explanation: 'O papel retém água como fase fixa, enquanto o solvente (fase móvel) arrasta os componentes.',
+          },
+          {
+            type: 'numeric',
+            statement: `Em uma cromatografia, uma mancha percorreu ${d} cm e o solvente percorreu ${ds} cm. Qual é o fator de retenção Rf (responda apenas com o número)?`,
+            value: rf,
+            explanation: `Rf = distância da substância / distância do solvente = ${d} / ${ds} = ${decimal(rf)}.`,
+          },
+        ];
+      },
     },
     {
       id: 'qui-quimica-experimental-residuos',
@@ -227,6 +379,21 @@ export default {
         ['Resíduos de metais pesados', 'são perigosos e exigem tratamento especial, como prata e chumbo', 'podem ser despejados na pia por serem sais'],
         ['Neutralização de resíduos ácidos e básicos', 'pode ser feita antes do descarte, ajustando o pH', 'deve ser feita jogando os dois na pia ao mesmo tempo'],
         ['Descarte de solventes orgânicos', 'são coletados separadamente por serem inflamáveis e tóxicos', 'podem ser evaporados abertamente no laboratório'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Uma solução contendo íons de prata deve ser...',
+          correct: 'coletada em recipiente identificado e tratada antes do descarte',
+          wrong: ['despejada na pia com bastante água', 'evaporada abertamente', 'misturada com solventes orgânicos'],
+          explanation: 'Metais pesados como a prata exigem segregação e tratamento; o descarte na pia contamina o ambiente.',
+        },
+        {
+          type: 'tf',
+          statement: 'Resíduos ácidos podem ser neutralizados antes do descarte.',
+          answer: true,
+          explanation: 'Ajustar o pH com base apropriada reduz o risco e é uma etapa comum de tratamento.',
+        },
       ],
     },
     {
@@ -241,6 +408,21 @@ export default {
         ['Limpeza com hipoclorito e amônia', 'nunca se misturam, pois formam gases tóxicos', 'misturam-se para aumentar o poder de limpeza'],
         ['Panela de pressão', 'aumenta a pressão e eleva o ponto de ebulição, cozinhando mais rápido', 'diminui a pressão e abaixa o ponto de ebulição'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Por que os alimentos cozinham mais rápido em uma panela de pressão?',
+          correct: 'Aumenta a pressão e eleva o ponto de ebulição da água',
+          wrong: ['Diminui a pressão e abaixa o ponto de ebulição', 'Aumenta o calor específico da água', 'Reduz a temperatura máxima possível'],
+          explanation: 'Com a válvula lacrada, o vapor eleva a pressão interna; a água passa de 100 °C sem ferver, acelerando o cozimento.',
+        },
+        {
+          type: 'tf',
+          statement: 'Misturar hipoclorito de sódio com amônia é seguro e aumenta o poder de limpeza.',
+          answer: false,
+          explanation: 'A mistura gera cloraminas tóxicas; esses produtos nunca devem ser combinados.',
+        },
+      ],
     },
     {
       id: 'qui-quimica-experimental-relatorio',
@@ -253,6 +435,21 @@ export default {
         ['Materiais e métodos', 'descreve o que foi usado e como o experimento foi feito', 'apresenta discussões e conclusões finais'],
         ['Resultados', 'dados brutos e tratados, com tabelas e unidades', 'opinião pessoal sobre o experimento'],
         ['Conclusão', 'retoma o objetivo à luz dos dados, apontando limitações', 'repete a introdução sem análise dos dados'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual seção do relatório descreve o que foi usado e como o experimento foi feito?',
+          correct: 'Materiais e métodos',
+          wrong: ['Objetivo', 'Resultados', 'Conclusão'],
+          explanation: 'Materiais e métodos detalham os recursos e o procedimento; resultados trazem os dados e a conclusão os interpreta.',
+        },
+        {
+          type: 'tf',
+          statement: 'Os resultados devem ser apresentados com dados, tabelas e unidades.',
+          answer: true,
+          explanation: 'A apresentação organizada e com unidades permite que qualquer leitor reproduza e avalie o experimento.',
+        },
       ],
     },
   ],

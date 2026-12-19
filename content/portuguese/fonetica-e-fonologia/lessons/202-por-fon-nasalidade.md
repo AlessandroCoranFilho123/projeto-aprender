@@ -15,6 +15,6 @@ Este tema estuda os sons da fala e o modo como o português os organiza em fonem
 
 ### Exemplo
 
-**Pergunta:** Em relação a Vogal nasal, qual afirmação está correta?
+**Pergunta:** Na palavra "lã", o til sobre o a indica:
 
-**Resolução:** Vogal nasal: vogal produzida com ressonância na cavidade nasal.
+**Resolução:** O til marca a nasalidade da vogal, produzida com o véu palatino abaixado, o que permite a passagem do ar pela cavidade nasal.

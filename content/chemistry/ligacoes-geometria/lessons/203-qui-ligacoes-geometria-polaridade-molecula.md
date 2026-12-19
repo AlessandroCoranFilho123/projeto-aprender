@@ -16,6 +16,6 @@ Este tema mostra como os elétrons explicam as ligações, as formas das molécu
 
 ### Exemplo
 
-**Pergunta:** Em relação a Molécula polar, qual afirmação está correta?
+**Pergunta:** Qual dessas moléculas é apolar apesar de ter ligações polares?
 
-**Resolução:** Molécula polar: soma vetorial dos dipolos de ligação diferente de zero.
+**Resolução:** No CO2, linear, os dois dipolos C=O se cancelam; na água, na amônia e no HCl a soma vetorial não é nula.

@@ -15,6 +15,6 @@ Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Voz reflexiva, qual afirmação está correta?
+**Pergunta:** Em "As crianças abraçaram-se", o "se" indica:
 
-**Resolução:** Voz reflexiva: construção em que o sujeito pratica e recebe a ação, como em penteei-me.
+**Resolução:** O sujeito plural e o sentido mútuo indicam reciprocidade; a reflexiva pura aparece em "ela se abraçou" (a si mesma).

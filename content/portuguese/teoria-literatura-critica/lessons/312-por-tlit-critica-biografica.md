@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Autor empírico, qual afirmação está correta?
+**Pergunta:** Um crítico lê o romance como autobiografia porque o protagonista nasceu na mesma cidade do autor. Ele incorre em...
 
-**Resolução:** Autor empírico: pessoa histórica que escreveu a obra.
+**Resolução:** Coincidências entre autor e personagem não autorizam tratar a obra como transparência da vida: é a ilusão biográfica.

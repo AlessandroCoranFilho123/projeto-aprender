@@ -16,6 +16,6 @@ Este tema conecta dados experimentais de velocidade a mecanismos moleculares, pa
 
 ### Exemplo
 
-**Pergunta:** Em relação a Polimerização em cadeia, qual afirmação está correta?
+**Pergunta:** Um polímero tem massa molar numérica média de 100 kg/mol e o monômero tem massa molar de 100 g/mol. Qual é o grau de polimerização médio? (responda apenas com o número)
 
-**Resolução:** Polimerização em cadeia: centro ativo que cresce por adição rápida de monômeros.
+**Resolução:** Convertendo: Mn = 100000 g/mol; DP = Mn/M0 = 100000 / 100 = 1000. Resposta: 1000.

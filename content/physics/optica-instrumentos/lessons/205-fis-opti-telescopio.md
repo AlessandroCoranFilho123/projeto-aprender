@@ -22,4 +22,4 @@ Reflexão e refração explicam espelhos, lentes e o olho; combinando lentes, co
 
 **Pergunta:** Um telescópio tem objetiva de 400 mm de focal e ocular de 10 mm. Qual é o aumento angular? (use A = f_ob/f_oc) (responda apenas com o número)
 
-**Resolução:** A = 400/10 = 40. Resposta: 40.
+**Resolução:** Aumento do telescópio: A = f_objetiva/f_ocular = 400/10 = 40 vezes. Resposta: 40.

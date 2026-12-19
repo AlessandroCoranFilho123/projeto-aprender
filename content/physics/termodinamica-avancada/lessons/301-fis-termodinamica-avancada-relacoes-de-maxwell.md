@@ -20,6 +20,6 @@ Este tema aprofunda a termodinâmica clássica com potenciais, relações formai
 
 ### Exemplo
 
-**Pergunta:** Em relação a Relações de Maxwell, qual afirmação está correta?
+**Pergunta:** Para um sistema em que $\left(\frac{\partial V}{\partial T}\right)_p = 9$ m³/K, use a relação de Maxwell para calcular $\left|\left(\frac{\partial S}{\partial p}\right)_T\right|$ em m³/K. (responda apenas com o número)
 
-**Resolução:** Relações de Maxwell: igualdades entre derivadas segundas cruzadas dos potenciais termodinâmicos.
+**Resolução:** Da relação de Maxwell, $\left(\frac{\partial S}{\partial p}\right)_T = -\left(\frac{\partial V}{\partial T}\right)_p = -9$ m³/K; o módulo vale 9 m³/K. Resposta: 9.

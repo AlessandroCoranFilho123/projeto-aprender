@@ -10,11 +10,11 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 ### Conceitos essenciais
 
 - **Dêixis** — referência a elementos da situação de fala que depende do contexto.
-- **Dêixis espacial** — indicação de lugar relativa ao falante, como aqui e ali.
+- **Dêixis de lugar** — indicação de lugar relativa ao falante, como aqui e ali.
 - **Dêixis social** — expressão de relações sociais e hierarquias por formas como pronomes de tratamento.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Dêixis, qual afirmação está correta?
+**Pergunta:** Em "Amanhã eu trago isto aqui", os termos "amanhã", "eu", "isto" e "aqui" são dêiticos porque...
 
-**Resolução:** Dêixis: referência a elementos da situação de fala que depende do contexto.
+**Resolução:** Dêiticos ancoram-se na situação enunciativa: sem saber quem fala, quando e onde, não se determina a referência.

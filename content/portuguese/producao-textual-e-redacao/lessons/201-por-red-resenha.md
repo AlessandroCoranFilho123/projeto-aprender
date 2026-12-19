@@ -15,6 +15,6 @@ Este tema estuda o planejamento, a escrita e a revisão de textos, com atenção
 
 ### Exemplo
 
-**Pergunta:** Em relação a Resenha, qual afirmação está correta?
+**Pergunta:** Uma resenha se distingue de um resumo porque:
 
-**Resolução:** Resenha: texto que apresenta uma obra e a comenta criticamente.
+**Resolução:** A resenha descreve e avalia; o resumo apenas condensa.

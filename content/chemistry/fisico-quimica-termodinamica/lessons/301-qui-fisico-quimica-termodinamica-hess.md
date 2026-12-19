@@ -9,8 +9,8 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 
 ### Conceitos essenciais
 
-- **Lei de Hess** — a entalpia total depende apenas dos estados inicial e final, somando-se as etapas.
-- **Entalpia de formação** — variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão.
+- **Lei de Hess em termoquímica** — a entalpia total depende apenas dos estados inicial e final, somando-se as etapas.
+- **Entalpia padrão de formação** — variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão.
 - **Entalpia de combustão** — variação de entalpia na queima completa de 1 mol da substância.
 - **Entalpia de ligação** — energia média para quebrar 1 mol de ligações no estado gasoso.
 

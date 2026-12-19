@@ -20,6 +20,6 @@ Este tema conecta a mecânica estatística de equilíbrio à termodinâmica, pas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ensemble canônico, qual afirmação está correta?
+**Pergunta:** Para um sistema de dois níveis ($E_1 = 0$, $E_2 = \varepsilon$) com $e^{\varepsilon/k_BT} = 3$, calcule a probabilidade do estado excitado. (responda apenas com o número)
 
-**Resolução:** Ensemble canônico: conjunto de sistemas em contato com reservatório térmico com temperatura, volume e número de partículas fixos.
+**Resolução:** $Z = 1 + e^{-\varepsilon/k_BT} = 1 + \frac{1}{3} = \frac{4}{3}$; $p_2 = \frac{e^{-\varepsilon/k_BT}}{Z} = \frac{1/3}{4/3} = \frac{1}{4}$. Resposta: 0,25.

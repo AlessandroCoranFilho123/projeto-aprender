@@ -9,12 +9,12 @@ Este tema estuda autores e obras de Angola, Moçambique, Cabo Verde, Guiné-Biss
 
 ### Conceitos essenciais
 
-- **Resistência** — tema da luta cultural e política contra a opressão colonial.
+- **Resistência anticolonial** — tema da luta cultural e política contra a opressão colonial.
 - **Identidade** — questão da construção do eu africano e diaspórico diante do colonialismo.
 - **Memória** — recurso de recuperação do passado e da ancestralidade na narrativa.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Resistência, qual afirmação está correta?
+**Pergunta:** Qual conjunto reúne temas recorrentes nessas literaturas?
 
-**Resolução:** Resistência: tema da luta cultural e política contra a opressão colonial.
+**Resolução:** A luta contra a opressão, a construção da identidade e a recuperação do passado são eixos frequentes.

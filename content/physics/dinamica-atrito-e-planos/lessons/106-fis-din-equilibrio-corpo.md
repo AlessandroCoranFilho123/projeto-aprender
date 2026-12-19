@@ -10,7 +10,7 @@ As leis de Newton explicam por que os corpos aceleram; atrito e planos inclinado
 ### Conceitos essenciais
 
 - **Equilíbrio de translação** — resultante das forças nula, com aceleração do centro de massa zero.
-- **Equilíbrio estático** — corpo em repouso e com resultante de forças nula.
+- **Equilíbrio estático de um ponto material** — corpo em repouso e com resultante de forças nula.
 - **Equilíbrio dinâmico** — corpo em movimento com velocidade constante e resultante nula.
 - **Resultante** — soma vetorial de todas as forças que atuam no corpo.
 
@@ -20,6 +20,6 @@ As leis de Newton explicam por que os corpos aceleram; atrito e planos inclinado
 
 ### Exemplo
 
-**Pergunta:** Um bloco sobe um plano inclinado em linha reta com velocidade constante. Qual é a sua aceleração?
+**Pergunta:** Três forças colineares atuam sobre um corpo em equilíbrio: duas apontam para a direita, de 17 N e 11 N, e uma aponta para a esquerda. Qual é o módulo da terceira força, em newtons? (responda apenas com o número)
 
-**Resolução:** Velocidade constante significa aceleração nula, o que exige resultante nula: o atrito e a componente do peso se equilibram com a força aplicada.
+**Resolução:** Em equilíbrio, a resultante é nula: a força para a esquerda deve valer 17 + 11 = 28 N. Resposta: 28.

@@ -15,6 +15,6 @@ Este tema estuda a classificação dos textos literários em gêneros e os conce
 
 ### Exemplo
 
-**Pergunta:** Em relação a Movimento literário, qual afirmação está correta?
+**Pergunta:** Autores próximos no tempo e marcados por experiências comuns formam uma:
 
-**Resolução:** Movimento literário: grupo de autores com propostas estéticas e ideológicas comuns em certo período.
+**Resolução:** A geração se define pela proximidade temporal e por experiências compartilhadas, distintos de escola e movimento.

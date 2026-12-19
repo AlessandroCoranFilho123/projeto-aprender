@@ -15,6 +15,6 @@ Este tema mostra como os elétrons explicam as ligações, as formas das molécu
 
 ### Exemplo
 
-**Pergunta:** Em relação a Condições da ponte de hidrogênio, qual afirmação está correta?
+**Pergunta:** Quantas pontes de hidrogênio, no máximo, cada molécula de água pode formar no retículo do gelo? (responda apenas com o número)
 
-**Resolução:** Condições da ponte de hidrogênio: H ligado a F, O ou N interage com par de elétrons de molécula vizinha.
+**Resolução:** Cada oxigênio tem dois hidrogênios doadores e dois pares de elétrons aceptores, totalizando quatro pontes. Resposta: 4.

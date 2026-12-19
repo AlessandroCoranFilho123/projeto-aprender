@@ -16,6 +16,6 @@ Este tema liga o comportamento dos gases ao das dispersões, do ar atmosférico 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Aerossol, qual afirmação está correta?
+**Pergunta:** A maionese é um exemplo de...
 
-**Resolução:** Aerossol: dispersão de líquido ou sólido em gás, como neblina e fumaça.
+**Resolução:** É a dispersão de gotículas de óleo em meio aquoso (líquido em líquido imiscível): emulsão.

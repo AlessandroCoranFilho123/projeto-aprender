@@ -9,7 +9,7 @@ As leis dos gases conectam pressão, volume e temperatura; a termodinâmica most
 
 ### Conceitos essenciais
 
-- **Teoria cinética** — a pressão resulta das colisões das moléculas com as paredes.
+- **Teoria cinética dos gases** — a pressão resulta das colisões das moléculas com as paredes.
 - **Energia cinética média** — proporcional à temperatura absoluta: $E_c \propto T$.
 - **Velocidade quadrática média** — $v_{rms} = \sqrt{\frac{3 R T}{M}}$, maior para gases mais leves a mesma T.
 - **Colisões moleculares** — responsáveis pela troca de energia sem perdas no modelo ideal.
@@ -20,6 +20,6 @@ As leis dos gases conectam pressão, volume e temperatura; a termodinâmica most
 
 ### Exemplo
 
-**Pergunta:** À mesma temperatura, moléculas de hidrogênio têm velocidade quadrática média maior que as de oxigênio.
+**Pergunta:** À mesma temperatura, quantas vezes a velocidade quadrática média do hidrogênio (M = 2 g/mol) é maior que a do oxigênio (M = 32 g/mol)? (responda apenas com o número)
 
-**Resolução:** v_rms ∝ 1/√M: o hidrogênio (M = 2 g/mol) é mais leve que o oxigênio (M = 32 g/mol).
+**Resolução:** v_rms ∝ 1/√M, logo v_H/v_O = √(M_O/M_H) = √(32/2) = √16 = 4. Resposta: 4.

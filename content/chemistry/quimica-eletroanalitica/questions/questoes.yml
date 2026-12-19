@@ -1,18 +1,49 @@
 questions:
   - id: qui-quimica-eletroanalitica-potenciais-celulas-g01
+    type: numeric
+    difficulty: medium
+    skills: [qui-quimica-eletroanalitica-potenciais-celulas]
+    statement: "Na pilha de Daniell, E°(Cu2+/Cu) = 0,34 V e E°(Zn2+/Zn) = -0,76 V. Qual é o potencial padrão da célula, em V? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 1,1
+    explanation: "E°_célula = E_cátodo − E_ânodo = 0,34 − (-0,76) = 1,1 V (o cobre é o cátodo, o zinco o ânodo)."
+
+  - id: qui-quimica-eletroanalitica-potenciais-celulas-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-quimica-eletroanalitica-potenciais-celulas]
+    statement: "Na pilha de Daniell (Zn/Cu), qual eletrodo é o ânodo e por quê?"
+    options:
+      - { id: a, text: "o cobre, porque é o polo negativo da pilha" }
+      - { id: b, text: "o zinco, porque se oxida e libera elétrons para o circuito" }
+      - { id: c, text: "o zinco, porque recebe elétrons e se reduz" }
+      - { id: d, text: "o cobre, porque se oxida e libera elétrons" }
+    answer: b
+    explanation: "O zinco tem menor potencial de redução e se oxida (Zn → Zn2+ + 2e−): é o ânodo, polo negativo da célula galvânica. O cobre, cátodo, é onde ocorre a redução."
+
+  - id: qui-quimica-eletroanalitica-potenciais-celulas-g03
+    type: true_false
+    difficulty: medium
+    skills: [qui-quimica-eletroanalitica-potenciais-celulas]
+    statement: "O potencial padrão do eletrodo padrão de hidrogênio é definido como 0,00 V."
+    answer: true
+    explanation: "O SHE é a referência convencional: Pt em H2 a 1 bar e H+ em atividade unitária, com E° = 0,00 V por definição, e os demais potenciais padrão são relativos a ele."
+
+  - id: qui-quimica-eletroanalitica-potenciais-celulas-g04
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-eletroanalitica-potenciais-celulas]
     statement: "Em relação a Potencial de célula, qual afirmação está correta?"
     options:
-      - { id: a, text: "E = E_cátodo - E_ânodo para a reação espontânea, que é positiva" }
-      - { id: b, text: "eletrodo em que ocorre redução" }
+      - { id: a, text: "eletrodo em que ocorre oxidação e de onde saem elétrons" }
+      - { id: b, text: "E = E_cátodo - E_ânodo para a reação espontânea, que é positiva" }
       - { id: c, text: "E = E_ânodo - E_cátodo porque o ânodo é o polo positivo" }
-      - { id: d, text: "eletrodo em que ocorre oxidação e de onde saem elétrons" }
-    answer: a
+      - { id: d, text: "eletrodo em que ocorre redução" }
+    answer: b
     explanation: "Potencial de célula: E = E_cátodo - E_ânodo para a reação espontânea, que é positiva."
 
-  - id: qui-quimica-eletroanalitica-potenciais-celulas-g02
+  - id: qui-quimica-eletroanalitica-potenciais-celulas-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-potenciais-celulas]
@@ -20,20 +51,20 @@ questions:
     answer: true
     explanation: "Correto. Potencial de célula: E = E_cátodo - E_ânodo para a reação espontânea, que é positiva."
 
-  - id: qui-quimica-eletroanalitica-potenciais-celulas-g03
+  - id: qui-quimica-eletroanalitica-potenciais-celulas-g06
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-potenciais-celulas]
     statement: "Qual conceito corresponde à descrição: E = E_cátodo - E_ânodo para a reação espontânea, que é positiva?"
     options:
-      - { id: a, text: "Potencial de célula" }
-      - { id: b, text: "Potencial padrão" }
-      - { id: c, text: "Cátodo" }
-      - { id: d, text: "Ânodo" }
-    answer: a
+      - { id: a, text: "Ânodo" }
+      - { id: b, text: "Cátodo" }
+      - { id: c, text: "Potencial padrão" }
+      - { id: d, text: "Potencial de célula" }
+    answer: d
     explanation: "A descrição corresponde a Potencial de célula: E = E_cátodo - E_ânodo para a reação espontânea, que é positiva."
 
-  - id: qui-quimica-eletroanalitica-potenciais-celulas-g04
+  - id: qui-quimica-eletroanalitica-potenciais-celulas-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-potenciais-celulas]
@@ -41,20 +72,20 @@ questions:
     answer: false
     explanation: "Incorreto. Potencial de célula: E = E_cátodo - E_ânodo para a reação espontânea, que é positiva. A formulação \"E = E_ânodo - E_cátodo porque o ânodo é o polo positivo\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-potenciais-celulas-g05
+  - id: qui-quimica-eletroanalitica-potenciais-celulas-g08
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-eletroanalitica-potenciais-celulas]
     statement: "Em relação a Ânodo, qual afirmação está correta?"
     options:
-      - { id: a, text: "eletrodo em que ocorre oxidação e de onde saem elétrons" }
-      - { id: b, text: "eletrodo em que ocorre redução" }
-      - { id: c, text: "eletrodo em que ocorre redução e há entrada de elétrons" }
-      - { id: d, text: "medido em atividades unitárias e 1 bar a 25 °C" }
-    answer: a
+      - { id: a, text: "eletrodo em que ocorre redução e há entrada de elétrons" }
+      - { id: b, text: "medido em atividades unitárias e 1 bar a 25 °C" }
+      - { id: c, text: "eletrodo em que ocorre redução" }
+      - { id: d, text: "eletrodo em que ocorre oxidação e de onde saem elétrons" }
+    answer: d
     explanation: "Ânodo: eletrodo em que ocorre oxidação e de onde saem elétrons."
 
-  - id: qui-quimica-eletroanalitica-potenciais-celulas-g06
+  - id: qui-quimica-eletroanalitica-potenciais-celulas-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-potenciais-celulas]
@@ -62,47 +93,18 @@ questions:
     answer: true
     explanation: "Correto. Ânodo: eletrodo em que ocorre oxidação e de onde saem elétrons."
 
-  - id: qui-quimica-eletroanalitica-potenciais-celulas-g07
+  - id: qui-quimica-eletroanalitica-potenciais-celulas-g10
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-potenciais-celulas]
     statement: "Qual conceito corresponde à descrição: eletrodo em que ocorre oxidação e de onde saem elétrons?"
     options:
-      - { id: a, text: "Potencial padrão" }
-      - { id: b, text: "Ânodo" }
-      - { id: c, text: "Cátodo" }
-      - { id: d, text: "Potencial de célula" }
-    answer: b
-    explanation: "A descrição corresponde a Ânodo: eletrodo em que ocorre oxidação e de onde saem elétrons."
-
-  - id: qui-quimica-eletroanalitica-potenciais-celulas-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-eletroanalitica-potenciais-celulas]
-    statement: "Ânodo: eletrodo em que ocorre redução e há entrada de elétrons."
-    answer: false
-    explanation: "Incorreto. Ânodo: eletrodo em que ocorre oxidação e de onde saem elétrons. A formulação \"eletrodo em que ocorre redução e há entrada de elétrons\" é um erro comum."
-
-  - id: qui-quimica-eletroanalitica-potenciais-celulas-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-quimica-eletroanalitica-potenciais-celulas]
-    statement: "Em relação a Cátodo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "eletrodo em que ocorre redução" }
-      - { id: b, text: "medido em atividades unitárias e 1 bar a 25 °C" }
-      - { id: c, text: "E = E_cátodo - E_ânodo para a reação espontânea, que é positiva" }
-      - { id: d, text: "eletrodo em que ocorre oxidação" }
+      - { id: a, text: "Ânodo" }
+      - { id: b, text: "Potencial padrão" }
+      - { id: c, text: "Potencial de célula" }
+      - { id: d, text: "Cátodo" }
     answer: a
-    explanation: "Cátodo: eletrodo em que ocorre redução."
-
-  - id: qui-quimica-eletroanalitica-potenciais-celulas-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-potenciais-celulas]
-    statement: "Cátodo: eletrodo em que ocorre redução."
-    answer: true
-    explanation: "Correto. Cátodo: eletrodo em que ocorre redução."
+    explanation: "A descrição corresponde a Ânodo: eletrodo em que ocorre oxidação e de onde saem elétrons."
 
   - id: qui-quimica-eletroanalitica-nernst-g01
     type: numeric
@@ -115,19 +117,42 @@ questions:
     explanation: "E = E° + (0,0592/1) log[Ag+] = 0,800 + 0,0592 × log(1) = 0,8 V."
 
   - id: qui-quimica-eletroanalitica-nernst-g02
+    type: numeric
+    difficulty: medium
+    skills: [qui-quimica-eletroanalitica-nernst]
+    statement: "Para a pilha de Daniell (n = 2), E° = 1,100 V e Q = [Zn2+]/[Cu2+] = 0,1. Qual é o potencial da célula a 25 °C, em V? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 1,13
+    explanation: "E = E° − (0,0592/n) log Q = 1,100 − (0,0592/2) × log(0,1) = 1,100 − -0,03 = 1,13 V."
+
+  - id: qui-quimica-eletroanalitica-nernst-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-quimica-eletroanalitica-nernst]
+    statement: "Para o par H+/H2, como o potencial de redução varia quando o pH aumenta uma unidade?"
+    options:
+      - { id: a, text: "dobra, pois a concentração de H+ cai por fator 10" }
+      - { id: b, text: "aumenta cerca de 59 mV, pois menos H+ favorece a redução" }
+      - { id: c, text: "permanece constante, pois o par envolve apenas elétrons" }
+      - { id: d, text: "diminui cerca de 59 mV, pois E depende linearmente do pH com inclinação negativa" }
+    answer: d
+    explanation: "2H+ + 2e− → H2: E = E° − (0,0592/2)·log(P_H2/[H+]²) = E° − 0,0592·pH. Aumentar o pH em 1 unidade reduz E em aproximadamente 59 mV."
+
+  - id: qui-quimica-eletroanalitica-nernst-g04
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-eletroanalitica-nernst]
     statement: "Em relação a Equação de Nernst, qual afirmação está correta?"
     options:
-      - { id: a, text: "E é zero quando a célula está em equilíbrio, com Q = K" }
-      - { id: b, text: "E = E° - (RT/nF) ln Q" }
-      - { id: c, text: "E = E° + (RT/nF) ln Q sem o sinal negativo" }
+      - { id: a, text: "E = E° + (RT/nF) ln Q sem o sinal negativo" }
+      - { id: b, text: "E é zero quando a célula está em equilíbrio, com Q = K" }
+      - { id: c, text: "E = E° - (RT/nF) ln Q" }
       - { id: d, text: "usa atividades, aproximadas por concentrações em soluções diluídas" }
-    answer: b
+    answer: c
     explanation: "Equação de Nernst: E = E° - (RT/nF) ln Q."
 
-  - id: qui-quimica-eletroanalitica-nernst-g03
+  - id: qui-quimica-eletroanalitica-nernst-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-nernst]
@@ -135,20 +160,20 @@ questions:
     answer: true
     explanation: "Correto. Equação de Nernst: E = E° - (RT/nF) ln Q."
 
-  - id: qui-quimica-eletroanalitica-nernst-g04
+  - id: qui-quimica-eletroanalitica-nernst-g06
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-nernst]
     statement: "Qual conceito corresponde à descrição: E = E° - (RT/nF) ln Q?"
     options:
-      - { id: a, text: "Potencial de equilíbrio" }
-      - { id: b, text: "Atividade em Nernst" }
-      - { id: c, text: "Equação de Nernst" }
+      - { id: a, text: "Atividade em Nernst" }
+      - { id: b, text: "Equação de Nernst" }
+      - { id: c, text: "Potencial de equilíbrio" }
       - { id: d, text: "Influência do pH" }
-    answer: c
+    answer: b
     explanation: "A descrição corresponde a Equação de Nernst: E = E° - (RT/nF) ln Q."
 
-  - id: qui-quimica-eletroanalitica-nernst-g05
+  - id: qui-quimica-eletroanalitica-nernst-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-nernst]
@@ -156,7 +181,7 @@ questions:
     answer: false
     explanation: "Incorreto. Equação de Nernst: E = E° - (RT/nF) ln Q. A formulação \"E = E° + (RT/nF) ln Q sem o sinal negativo\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-nernst-g06
+  - id: qui-quimica-eletroanalitica-nernst-g08
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-eletroanalitica-nernst]
@@ -169,7 +194,7 @@ questions:
     answer: b
     explanation: "Potencial de equilíbrio: E é zero quando a célula está em equilíbrio, com Q = K."
 
-  - id: qui-quimica-eletroanalitica-nernst-g07
+  - id: qui-quimica-eletroanalitica-nernst-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-nernst]
@@ -177,54 +202,56 @@ questions:
     answer: true
     explanation: "Correto. Potencial de equilíbrio: E é zero quando a célula está em equilíbrio, com Q = K."
 
-  - id: qui-quimica-eletroanalitica-nernst-g08
+  - id: qui-quimica-eletroanalitica-nernst-g10
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-nernst]
     statement: "Qual conceito corresponde à descrição: E é zero quando a célula está em equilíbrio, com Q = K?"
     options:
-      - { id: a, text: "Atividade em Nernst" }
+      - { id: a, text: "Equação de Nernst" }
       - { id: b, text: "Potencial de equilíbrio" }
-      - { id: c, text: "Equação de Nernst" }
+      - { id: c, text: "Atividade em Nernst" }
       - { id: d, text: "Influência do pH" }
     answer: b
     explanation: "A descrição corresponde a Potencial de equilíbrio: E é zero quando a célula está em equilíbrio, com Q = K."
 
-  - id: qui-quimica-eletroanalitica-nernst-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-eletroanalitica-nernst]
-    statement: "Potencial de equilíbrio: E é máximo quando a célula está em equilíbrio."
-    answer: false
-    explanation: "Incorreto. Potencial de equilíbrio: E é zero quando a célula está em equilíbrio, com Q = K. A formulação \"E é máximo quando a célula está em equilíbrio\" é um erro comum."
-
-  - id: qui-quimica-eletroanalitica-nernst-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-quimica-eletroanalitica-nernst]
-    statement: "Em relação a Atividade em Nernst, qual afirmação está correta?"
-    options:
-      - { id: a, text: "usa massas molares em vez de concentrações" }
-      - { id: b, text: "usa atividades, aproximadas por concentrações em soluções diluídas" }
-      - { id: c, text: "reações com H+ têm potencial dependente do pH" }
-      - { id: d, text: "E = E° - (RT/nF) ln Q" }
-    answer: b
-    explanation: "Atividade em Nernst: usa atividades, aproximadas por concentrações em soluções diluídas."
-
   - id: qui-quimica-eletroanalitica-condutometria-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-condutometria]
+    statement: "Uma solução tem condutividade κ = 0,006 S/cm e concentração 0,1 mol/L. Qual é a condutividade molar Λm = 1000κ/c, em S·cm²/mol? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "Λm = 1000 × 0,006 / 0,1 = 60 S·cm²/mol (o fator 1000 passa L a cm³)."
+
+  - id: qui-quimica-eletroanalitica-condutometria-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-condutometria]
+    statement: "Na titulação condutométrica de HCl com NaOH, o que ocorre com a condutância antes da equivalência?"
+    options:
+      - { id: a, text: "diminui, pois o H+ (muito móvel) é substituído por Na+ (menos móvel)" }
+      - { id: b, text: "cai a zero, pois o NaCl precipita" }
+      - { id: c, text: "aumenta, pois se formam mais íons em solução" }
+      - { id: d, text: "permanece constante até o ponto de equivalência" }
+    answer: a
+    explanation: "Antes da equivalência: H+ + Cl− + Na+ + OH− → Na+ + Cl− + H2O. O H+ de alta mobilidade é trocado por Na+, reduzindo a condutância; após a equivalência, o excesso de OH− (também móvel) a faz crescer."
+
+  - id: qui-quimica-eletroanalitica-condutometria-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-condutometria]
     statement: "Em relação a Condutância, qual afirmação está correta?"
     options:
-      - { id: a, text: "inverso da resistência, medido em siemens" }
-      - { id: b, text: "igual à resistência medida em ohms" }
-      - { id: c, text: "condutância normalizada pela concentração, Λm = κ/c" }
-      - { id: d, text: "Λm = Λm° - K sqrt(c) em eletrólitos fortes" }
-    answer: a
+      - { id: a, text: "Λm = Λm° - K sqrt(c) em eletrólitos fortes" }
+      - { id: b, text: "condutância normalizada pela concentração, Λm = κ/c" }
+      - { id: c, text: "inverso da resistência, medido em siemens" }
+      - { id: d, text: "igual à resistência medida em ohms" }
+    answer: c
     explanation: "Condutância: inverso da resistência, medido em siemens."
 
-  - id: qui-quimica-eletroanalitica-condutometria-g02
+  - id: qui-quimica-eletroanalitica-condutometria-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-condutometria]
@@ -232,20 +259,20 @@ questions:
     answer: true
     explanation: "Correto. Condutância: inverso da resistência, medido em siemens."
 
-  - id: qui-quimica-eletroanalitica-condutometria-g03
+  - id: qui-quimica-eletroanalitica-condutometria-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-condutometria]
     statement: "Qual conceito corresponde à descrição: inverso da resistência, medido em siemens?"
     options:
       - { id: a, text: "Ponto final condutométrico" }
-      - { id: b, text: "Lei de Kohlrausch" }
-      - { id: c, text: "Condutância" }
-      - { id: d, text: "Condutividade molar" }
-    answer: c
+      - { id: b, text: "Condutância" }
+      - { id: c, text: "Condutividade molar" }
+      - { id: d, text: "Lei de Kohlrausch" }
+    answer: b
     explanation: "A descrição corresponde a Condutância: inverso da resistência, medido em siemens."
 
-  - id: qui-quimica-eletroanalitica-condutometria-g04
+  - id: qui-quimica-eletroanalitica-condutometria-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-condutometria]
@@ -253,20 +280,20 @@ questions:
     answer: false
     explanation: "Incorreto. Condutância: inverso da resistência, medido em siemens. A formulação \"igual à resistência medida em ohms\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-condutometria-g05
+  - id: qui-quimica-eletroanalitica-condutometria-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-condutometria]
     statement: "Em relação a Condutividade molar, qual afirmação está correta?"
     options:
-      - { id: a, text: "indicado pelo mínimo ou máximo da condutância na titulação" }
-      - { id: b, text: "condutância normalizada pela concentração, Λm = κ/c" }
-      - { id: c, text: "concentração dividida pela condutância" }
-      - { id: d, text: "Λm = Λm° - K sqrt(c) em eletrólitos fortes" }
-    answer: b
+      - { id: a, text: "Λm = Λm° - K sqrt(c) em eletrólitos fortes" }
+      - { id: b, text: "indicado pelo mínimo ou máximo da condutância na titulação" }
+      - { id: c, text: "condutância normalizada pela concentração, Λm = κ/c" }
+      - { id: d, text: "concentração dividida pela condutância" }
+    answer: c
     explanation: "Condutividade molar: condutância normalizada pela concentração, Λm = κ/c."
 
-  - id: qui-quimica-eletroanalitica-condutometria-g06
+  - id: qui-quimica-eletroanalitica-condutometria-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-condutometria]
@@ -274,20 +301,20 @@ questions:
     answer: true
     explanation: "Correto. Condutividade molar: condutância normalizada pela concentração, Λm = κ/c."
 
-  - id: qui-quimica-eletroanalitica-condutometria-g07
+  - id: qui-quimica-eletroanalitica-condutometria-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-condutometria]
     statement: "Qual conceito corresponde à descrição: condutância normalizada pela concentração, Λm = κ/c?"
     options:
-      - { id: a, text: "Lei de Kohlrausch" }
+      - { id: a, text: "Condutância" }
       - { id: b, text: "Ponto final condutométrico" }
       - { id: c, text: "Condutividade molar" }
-      - { id: d, text: "Condutância" }
+      - { id: d, text: "Lei de Kohlrausch" }
     answer: c
     explanation: "A descrição corresponde a Condutividade molar: condutância normalizada pela concentração, Λm = κ/c."
 
-  - id: qui-quimica-eletroanalitica-condutometria-g08
+  - id: qui-quimica-eletroanalitica-condutometria-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-condutometria]
@@ -295,41 +322,43 @@ questions:
     answer: false
     explanation: "Incorreto. Condutividade molar: condutância normalizada pela concentração, Λm = κ/c. A formulação \"concentração dividida pela condutância\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-condutometria-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-condutometria]
-    statement: "Em relação a Lei de Kohlrausch, qual afirmação está correta?"
-    options:
-      - { id: a, text: "Λm cresce com a raiz da concentração" }
-      - { id: b, text: "inverso da resistência, medido em siemens" }
-      - { id: c, text: "Λm = Λm° - K sqrt(c) em eletrólitos fortes" }
-      - { id: d, text: "indicado pelo mínimo ou máximo da condutância na titulação" }
-    answer: c
-    explanation: "Lei de Kohlrausch: Λm = Λm° - K sqrt(c) em eletrólitos fortes."
-
-  - id: qui-quimica-eletroanalitica-condutometria-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-condutometria]
-    statement: "Lei de Kohlrausch: Λm = Λm° - K sqrt(c) em eletrólitos fortes."
-    answer: true
-    explanation: "Correto. Lei de Kohlrausch: Λm = Λm° - K sqrt(c) em eletrólitos fortes."
-
   - id: qui-quimica-eletroanalitica-potenciometria-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-potenciometria]
+    statement: "Em uma célula potenciométrica, o eletrodo indicador está a 0,3 V e a referência de Ag/AgCl a 0,197 V. Qual é o potencial medido, em V? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,103
+    explanation: "E_célula = E_indicador − E_referência = 0,3 − 0,197 = 0,103 V."
+
+  - id: qui-quimica-eletroanalitica-potenciometria-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-potenciometria]
+    statement: "Por que a medida potenciométrica é feita com corrente praticamente nula?"
+    options:
+      - { id: a, text: "para aumentar a corrente capacitiva da dupla camada" }
+      - { id: b, text: "para aquecer a solução e acelerar a resposta" }
+      - { id: c, text: "porque a lei de Nernst só vale com corrente muito alta" }
+      - { id: d, text: "para não polarizar os eletrodos e preservar o potencial de equilíbrio termodinâmico" }
+    answer: d
+    explanation: "Com corrente desprezível, não há sobrepotencial nem queda ôhmica relevantes, e o potencial medido reflete a diferença de potenciais de equilíbrio dada por Nernst."
+
+  - id: qui-quimica-eletroanalitica-potenciometria-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-potenciometria]
     statement: "Em relação a Eletrodo indicador, qual afirmação está correta?"
     options:
-      - { id: a, text: "responde ao analito com potencial dependente de sua atividade" }
-      - { id: b, text: "referência estável com potencial definido pelo equilíbrio Ag/AgCl" }
+      - { id: a, text: "referência estável com potencial definido pelo equilíbrio Ag/AgCl" }
+      - { id: b, text: "responde ao analito com potencial dependente de sua atividade" }
       - { id: c, text: "eletrodo que mantém potencial constante durante a medida" }
       - { id: d, text: "potencial constante e independente do analito" }
-    answer: a
+    answer: b
     explanation: "Eletrodo indicador: responde ao analito com potencial dependente de sua atividade."
 
-  - id: qui-quimica-eletroanalitica-potenciometria-g02
+  - id: qui-quimica-eletroanalitica-potenciometria-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-potenciometria]
@@ -337,20 +366,20 @@ questions:
     answer: true
     explanation: "Correto. Eletrodo indicador: responde ao analito com potencial dependente de sua atividade."
 
-  - id: qui-quimica-eletroanalitica-potenciometria-g03
+  - id: qui-quimica-eletroanalitica-potenciometria-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-potenciometria]
     statement: "Qual conceito corresponde à descrição: responde ao analito com potencial dependente de sua atividade?"
     options:
       - { id: a, text: "Célula potenciométrica" }
-      - { id: b, text: "Eletrodo indicador" }
-      - { id: c, text: "Eletrodo de referência" }
-      - { id: d, text: "Eletrodo de prata/cloreto de prata" }
-    answer: b
+      - { id: b, text: "Eletrodo de referência" }
+      - { id: c, text: "Eletrodo de prata/cloreto de prata" }
+      - { id: d, text: "Eletrodo indicador" }
+    answer: d
     explanation: "A descrição corresponde a Eletrodo indicador: responde ao analito com potencial dependente de sua atividade."
 
-  - id: qui-quimica-eletroanalitica-potenciometria-g04
+  - id: qui-quimica-eletroanalitica-potenciometria-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-potenciometria]
@@ -358,20 +387,20 @@ questions:
     answer: false
     explanation: "Incorreto. Eletrodo indicador: responde ao analito com potencial dependente de sua atividade. A formulação \"eletrodo que mantém potencial constante durante a medida\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-potenciometria-g05
+  - id: qui-quimica-eletroanalitica-potenciometria-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-potenciometria]
     statement: "Em relação a Eletrodo de referência, qual afirmação está correta?"
     options:
-      - { id: a, text: "o potencial medido é a diferença entre indicador e referência, incluindo a junção" }
+      - { id: a, text: "referência estável com potencial definido pelo equilíbrio Ag/AgCl" }
       - { id: b, text: "eletrodo que varia com o analito e define a resposta" }
-      - { id: c, text: "referência estável com potencial definido pelo equilíbrio Ag/AgCl" }
+      - { id: c, text: "o potencial medido é a diferença entre indicador e referência, incluindo a junção" }
       - { id: d, text: "potencial constante e independente do analito" }
     answer: d
     explanation: "Eletrodo de referência: potencial constante e independente do analito."
 
-  - id: qui-quimica-eletroanalitica-potenciometria-g06
+  - id: qui-quimica-eletroanalitica-potenciometria-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-potenciometria]
@@ -379,20 +408,20 @@ questions:
     answer: true
     explanation: "Correto. Eletrodo de referência: potencial constante e independente do analito."
 
-  - id: qui-quimica-eletroanalitica-potenciometria-g07
+  - id: qui-quimica-eletroanalitica-potenciometria-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-potenciometria]
     statement: "Qual conceito corresponde à descrição: potencial constante e independente do analito?"
     options:
-      - { id: a, text: "Eletrodo de prata/cloreto de prata" }
-      - { id: b, text: "Eletrodo indicador" }
+      - { id: a, text: "Eletrodo indicador" }
+      - { id: b, text: "Eletrodo de prata/cloreto de prata" }
       - { id: c, text: "Célula potenciométrica" }
       - { id: d, text: "Eletrodo de referência" }
     answer: d
     explanation: "A descrição corresponde a Eletrodo de referência: potencial constante e independente do analito."
 
-  - id: qui-quimica-eletroanalitica-potenciometria-g08
+  - id: qui-quimica-eletroanalitica-potenciometria-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-potenciometria]
@@ -400,41 +429,51 @@ questions:
     answer: false
     explanation: "Incorreto. Eletrodo de referência: potencial constante e independente do analito. A formulação \"eletrodo que varia com o analito e define a resposta\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-potenciometria-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-potenciometria]
-    statement: "Em relação a Eletrodo de prata/cloreto de prata, qual afirmação está correta?"
-    options:
-      - { id: a, text: "eletrodo indicador sensível a qualquer cátion" }
-      - { id: b, text: "o potencial medido é a diferença entre indicador e referência, incluindo a junção" }
-      - { id: c, text: "responde ao analito com potencial dependente de sua atividade" }
-      - { id: d, text: "referência estável com potencial definido pelo equilíbrio Ag/AgCl" }
-    answer: d
-    explanation: "Eletrodo de prata/cloreto de prata: referência estável com potencial definido pelo equilíbrio Ag/AgCl."
-
-  - id: qui-quimica-eletroanalitica-potenciometria-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-potenciometria]
-    statement: "Eletrodo de prata/cloreto de prata: referência estável com potencial definido pelo equilíbrio Ag/AgCl."
-    answer: true
-    explanation: "Correto. Eletrodo de prata/cloreto de prata: referência estável com potencial definido pelo equilíbrio Ag/AgCl."
-
   - id: qui-quimica-eletroanalitica-eletrodos-membrana-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-eletrodos-membrana]
+    statement: "Um eletrodo de vidro tem E = K + 59,2 pH (mV), com K = 400 mV a 25 °C. Qual é o potencial, em mV, em uma solução de pH 7? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 814,4
+    explanation: "E = 400 + 59,2 × 7 = 814,4 mV."
+
+  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-eletrodos-membrana]
+    statement: "O que limita a resposta de um eletrodo íon-seletivo em concentrações muito baixas do íon alvo?"
+    options:
+      - { id: a, text: "a corrente faradaica elevada, que aquece a membrana" }
+      - { id: b, text: "a alta concentração do íon alvo, que satura a membrana" }
+      - { id: c, text: "a ausência total de potencial de junção líquida" }
+      - { id: d, text: "a interferência de outros íons e o limite de detecção da membrana" }
+    answer: d
+    explanation: "Em baixa atividade do alvo, o potencial da membrana fica comparável ao de interferentes e ao próprio limite da membrana (descrito pelo coeficiente de seletividade)."
+
+  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g03
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-eletrodos-membrana]
+    statement: "A 25 °C, o eletrodo de vidro responde ao pH com inclinação próxima de 59 mV por unidade."
+    answer: true
+    explanation: "A equação do eletrodo de vidro tem inclinação 2,303RT/F, que a 25 °C vale cerca de 59,2 mV por unidade de pH."
+
+  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-eletrodos-membrana]
     statement: "Em relação a Eletrodo de vidro, qual afirmação está correta?"
     options:
-      - { id: a, text: "membrana que responde apenas a cátions metálicos" }
-      - { id: b, text: "E = K + (2,303RT/F) pH" }
-      - { id: c, text: "membrana com seletividade para um íon específico" }
-      - { id: d, text: "membrana sensível a H+ com potencial logarítmico" }
-    answer: d
+      - { id: a, text: "membrana sensível a H+ com potencial logarítmico" }
+      - { id: b, text: "membrana que responde apenas a cátions metálicos" }
+      - { id: c, text: "E = K + (2,303RT/F) pH" }
+      - { id: d, text: "membrana com seletividade para um íon específico" }
+    answer: a
     explanation: "Eletrodo de vidro: membrana sensível a H+ com potencial logarítmico."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g02
+  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-eletrodos-membrana]
@@ -442,20 +481,20 @@ questions:
     answer: true
     explanation: "Correto. Eletrodo de vidro: membrana sensível a H+ com potencial logarítmico."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g03
+  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-eletrodos-membrana]
     statement: "Qual conceito corresponde à descrição: membrana sensível a H+ com potencial logarítmico?"
     options:
-      - { id: a, text: "Eletrodo íon-seletivo" }
-      - { id: b, text: "Coeficiente de seletividade" }
-      - { id: c, text: "Equação do eletrodo de vidro" }
-      - { id: d, text: "Eletrodo de vidro" }
-    answer: d
+      - { id: a, text: "Eletrodo de vidro" }
+      - { id: b, text: "Equação do eletrodo de vidro" }
+      - { id: c, text: "Coeficiente de seletividade" }
+      - { id: d, text: "Eletrodo íon-seletivo" }
+    answer: a
     explanation: "A descrição corresponde a Eletrodo de vidro: membrana sensível a H+ com potencial logarítmico."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g04
+  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-eletrodos-membrana]
@@ -463,20 +502,20 @@ questions:
     answer: false
     explanation: "Incorreto. Eletrodo de vidro: membrana sensível a H+ com potencial logarítmico. A formulação \"membrana que responde apenas a cátions metálicos\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g05
+  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-eletrodos-membrana]
     statement: "Em relação a Equação do eletrodo de vidro, qual afirmação está correta?"
     options:
       - { id: a, text: "E = K + (2,303RT/F) pH" }
-      - { id: b, text: "E = K - pH porque o potencial cresce quando o pH cai" }
-      - { id: c, text: "descreve a resposta a interferentes em relação ao íon alvo" }
+      - { id: b, text: "descreve a resposta a interferentes em relação ao íon alvo" }
+      - { id: c, text: "E = K - pH porque o potencial cresce quando o pH cai" }
       - { id: d, text: "membrana com seletividade para um íon específico" }
     answer: a
     explanation: "Equação do eletrodo de vidro: E = K + (2,303RT/F) pH."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g06
+  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-eletrodos-membrana]
@@ -484,62 +523,56 @@ questions:
     answer: true
     explanation: "Correto. Equação do eletrodo de vidro: E = K + (2,303RT/F) pH."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g07
+  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-eletrodos-membrana]
     statement: "Qual conceito corresponde à descrição: E = K + (2,303RT/F) pH?"
     options:
-      - { id: a, text: "Equação do eletrodo de vidro" }
-      - { id: b, text: "Coeficiente de seletividade" }
-      - { id: c, text: "Eletrodo de vidro" }
-      - { id: d, text: "Eletrodo íon-seletivo" }
-    answer: a
+      - { id: a, text: "Eletrodo de vidro" }
+      - { id: b, text: "Equação do eletrodo de vidro" }
+      - { id: c, text: "Eletrodo íon-seletivo" }
+      - { id: d, text: "Coeficiente de seletividade" }
+    answer: b
     explanation: "A descrição corresponde a Equação do eletrodo de vidro: E = K + (2,303RT/F) pH."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-eletroanalitica-eletrodos-membrana]
-    statement: "Equação do eletrodo de vidro: E = K - pH porque o potencial cresce quando o pH cai."
-    answer: false
-    explanation: "Incorreto. Equação do eletrodo de vidro: E = K + (2,303RT/F) pH. A formulação \"E = K - pH porque o potencial cresce quando o pH cai\" é um erro comum."
-
-  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-eletrodos-membrana]
-    statement: "Em relação a Eletrodo íon-seletivo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "membrana com seletividade para um íon específico" }
-      - { id: b, text: "membrana que responde igualmente a todos os íons" }
-      - { id: c, text: "membrana sensível a H+ com potencial logarítmico" }
-      - { id: d, text: "descreve a resposta a interferentes em relação ao íon alvo" }
-    answer: a
-    explanation: "Eletrodo íon-seletivo: membrana com seletividade para um íon específico."
-
-  - id: qui-quimica-eletroanalitica-eletrodos-membrana-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-eletrodos-membrana]
-    statement: "Eletrodo íon-seletivo: membrana com seletividade para um íon específico."
-    answer: true
-    explanation: "Correto. Eletrodo íon-seletivo: membrana com seletividade para um íon específico."
-
   - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-titulacoes-potenciometricas]
+    statement: "Na padronização de um pHmetro com tampão de pH 4,00, a leitura foi 4,08. Qual é o erro de calibração, em unidades de pH, considerando leitura − valor nominal? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,08
+    explanation: "Erro = leitura − nominal = 4,08 − 4,00 = +0,08 unidades de pH (desvio sistemático que desloca toda a curva)."
+
+  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-titulacoes-potenciometricas]
+    statement: "Na curva potenciométrica E versus volume, onde se localiza a equivalência?"
+    options:
+      - { id: a, text: "no início da queda do potencial" }
+      - { id: b, text: "no mínimo da primeira derivada" }
+      - { id: c, text: "no maior valor absoluto de E medido" }
+      - { id: d, text: "no ponto de inflexão, que corresponde ao máximo da primeira derivada" }
+    answer: d
+    explanation: "A maior variação de E por volume ocorre na equivalência: a primeira derivada tem máximo ali (e a segunda derivada cruza zero)."
+
+  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-titulacoes-potenciometricas]
     statement: "Em relação a Curva E versus volume, qual afirmação está correta?"
     options:
-      - { id: a, text: "o máximo da derivada indica o ponto de equivalência" }
-      - { id: b, text: "calibração com tampões de pH conhecido antes das leituras" }
-      - { id: c, text: "o ponto final é o ponto de inflexão da curva" }
-      - { id: d, text: "o ponto final é o início da queda do potencial" }
-    answer: c
+      - { id: a, text: "o ponto final é o início da queda do potencial" }
+      - { id: b, text: "o ponto final é o ponto de inflexão da curva" }
+      - { id: c, text: "o máximo da derivada indica o ponto de equivalência" }
+      - { id: d, text: "calibração com tampões de pH conhecido antes das leituras" }
+    answer: b
     explanation: "Curva E versus volume: o ponto final é o ponto de inflexão da curva."
 
-  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g02
+  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-titulacoes-potenciometricas]
@@ -547,20 +580,20 @@ questions:
     answer: true
     explanation: "Correto. Curva E versus volume: o ponto final é o ponto de inflexão da curva."
 
-  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g03
+  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-titulacoes-potenciometricas]
     statement: "Qual conceito corresponde à descrição: o ponto final é o ponto de inflexão da curva?"
     options:
-      - { id: a, text: "Primeira derivada" }
-      - { id: b, text: "Curva E versus volume" }
-      - { id: c, text: "Padronização do pHmetro" }
-      - { id: d, text: "Erro de calibração" }
-    answer: b
+      - { id: a, text: "Erro de calibração" }
+      - { id: b, text: "Padronização do pHmetro" }
+      - { id: c, text: "Curva E versus volume" }
+      - { id: d, text: "Primeira derivada" }
+    answer: c
     explanation: "A descrição corresponde a Curva E versus volume: o ponto final é o ponto de inflexão da curva."
 
-  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g04
+  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-titulacoes-potenciometricas]
@@ -568,20 +601,20 @@ questions:
     answer: false
     explanation: "Incorreto. Curva E versus volume: o ponto final é o ponto de inflexão da curva. A formulação \"o ponto final é o início da queda do potencial\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g05
+  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-titulacoes-potenciometricas]
     statement: "Em relação a Primeira derivada, qual afirmação está correta?"
     options:
-      - { id: a, text: "desvio sistemático que desloca a curva sem mudar sua forma" }
-      - { id: b, text: "calibração com tampões de pH conhecido antes das leituras" }
-      - { id: c, text: "o máximo da derivada indica o ponto de equivalência" }
+      - { id: a, text: "o máximo da derivada indica o ponto de equivalência" }
+      - { id: b, text: "desvio sistemático que desloca a curva sem mudar sua forma" }
+      - { id: c, text: "calibração com tampões de pH conhecido antes das leituras" }
       - { id: d, text: "o mínimo da derivada indica o ponto de equivalência" }
-    answer: c
+    answer: a
     explanation: "Primeira derivada: o máximo da derivada indica o ponto de equivalência."
 
-  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g06
+  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-titulacoes-potenciometricas]
@@ -589,20 +622,20 @@ questions:
     answer: true
     explanation: "Correto. Primeira derivada: o máximo da derivada indica o ponto de equivalência."
 
-  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g07
+  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-titulacoes-potenciometricas]
     statement: "Qual conceito corresponde à descrição: o máximo da derivada indica o ponto de equivalência?"
     options:
-      - { id: a, text: "Primeira derivada" }
-      - { id: b, text: "Erro de calibração" }
-      - { id: c, text: "Padronização do pHmetro" }
-      - { id: d, text: "Curva E versus volume" }
-    answer: a
+      - { id: a, text: "Erro de calibração" }
+      - { id: b, text: "Padronização do pHmetro" }
+      - { id: c, text: "Curva E versus volume" }
+      - { id: d, text: "Primeira derivada" }
+    answer: d
     explanation: "A descrição corresponde a Primeira derivada: o máximo da derivada indica o ponto de equivalência."
 
-  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g08
+  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-titulacoes-potenciometricas]
@@ -610,41 +643,41 @@ questions:
     answer: false
     explanation: "Incorreto. Primeira derivada: o máximo da derivada indica o ponto de equivalência. A formulação \"o mínimo da derivada indica o ponto de equivalência\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-titulacoes-potenciometricas]
-    statement: "Em relação a Padronização do pHmetro, qual afirmação está correta?"
-    options:
-      - { id: a, text: "o ponto final é o ponto de inflexão da curva" }
-      - { id: b, text: "desvio sistemático que desloca a curva sem mudar sua forma" }
-      - { id: c, text: "uso de água destilada como tampão de calibração" }
-      - { id: d, text: "calibração com tampões de pH conhecido antes das leituras" }
-    answer: d
-    explanation: "Padronização do pHmetro: calibração com tampões de pH conhecido antes das leituras."
-
-  - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-titulacoes-potenciometricas]
-    statement: "Padronização do pHmetro: calibração com tampões de pH conhecido antes das leituras."
-    answer: true
-    explanation: "Correto. Padronização do pHmetro: calibração com tampões de pH conhecido antes das leituras."
-
   - id: qui-quimica-eletroanalitica-voltametria-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-voltametria]
+    statement: "Em uma célula voltamétrica de três eletrodos, qual é a função do contra-eletrodo?"
+    options:
+      - { id: a, text: "fornecer potencial constante de referência" }
+      - { id: b, text: "medir o pH da solução durante a varredura" }
+      - { id: c, text: "fechar o circuito, permitindo a passagem da corrente sem limitar a medida no eletrodo de trabalho" }
+      - { id: d, text: "ser o eletrodo onde ocorre a reação de interesse" }
+    answer: c
+    explanation: "A corrente flui entre trabalho e contra-eletrodo; a referência apenas fixa o potencial do trabalho. Assim o contra-eletrodo pode ser polarizado sem afetar a referência."
+
+  - id: qui-quimica-eletroanalitica-voltametria-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-voltametria]
+    statement: "A corrente capacitiva em uma varredura voltamétrica é proporcional à velocidade de varredura."
+    answer: true
+    explanation: "i_c = C_dl × v (carga da dupla camada por unidade de tempo), enquanto a corrente faradaica de pico difusional cresce com sqrt(v); velocidades altas favorecem a contribuição capacitiva."
+
+  - id: qui-quimica-eletroanalitica-voltametria-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-voltametria]
     statement: "Em relação a Voltametria, qual afirmação está correta?"
     options:
-      - { id: a, text: "medida do potencial em função do tempo, sem corrente" }
-      - { id: b, text: "eletrodo onde ocorre a reação de interesse" }
-      - { id: c, text: "medida da corrente em função do potencial aplicado" }
-      - { id: d, text: "corrente devida à transferência de elétrons no eletrodo" }
-    answer: c
+      - { id: a, text: "eletrodo onde ocorre a reação de interesse" }
+      - { id: b, text: "medida do potencial em função do tempo, sem corrente" }
+      - { id: c, text: "corrente devida à transferência de elétrons no eletrodo" }
+      - { id: d, text: "medida da corrente em função do potencial aplicado" }
+    answer: d
     explanation: "Voltametria: medida da corrente em função do potencial aplicado."
 
-  - id: qui-quimica-eletroanalitica-voltametria-g02
+  - id: qui-quimica-eletroanalitica-voltametria-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-voltametria]
@@ -652,7 +685,7 @@ questions:
     answer: true
     explanation: "Correto. Voltametria: medida da corrente em função do potencial aplicado."
 
-  - id: qui-quimica-eletroanalitica-voltametria-g03
+  - id: qui-quimica-eletroanalitica-voltametria-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-voltametria]
@@ -665,7 +698,7 @@ questions:
     answer: d
     explanation: "A descrição corresponde a Voltametria: medida da corrente em função do potencial aplicado."
 
-  - id: qui-quimica-eletroanalitica-voltametria-g04
+  - id: qui-quimica-eletroanalitica-voltametria-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-voltametria]
@@ -673,20 +706,20 @@ questions:
     answer: false
     explanation: "Incorreto. Voltametria: medida da corrente em função do potencial aplicado. A formulação \"medida do potencial em função do tempo, sem corrente\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-voltametria-g05
+  - id: qui-quimica-eletroanalitica-voltametria-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-voltametria]
     statement: "Em relação a Eletrodo de trabalho, qual afirmação está correta?"
     options:
-      - { id: a, text: "corrente devida à transferência de elétrons no eletrodo" }
+      - { id: a, text: "eletrodo onde ocorre a reação de interesse" }
       - { id: b, text: "eletrodo que apenas fornece corrente de referência" }
       - { id: c, text: "corrente de carga da dupla camada que acompanha a varredura" }
-      - { id: d, text: "eletrodo onde ocorre a reação de interesse" }
-    answer: d
+      - { id: d, text: "corrente devida à transferência de elétrons no eletrodo" }
+    answer: a
     explanation: "Eletrodo de trabalho: eletrodo onde ocorre a reação de interesse."
 
-  - id: qui-quimica-eletroanalitica-voltametria-g06
+  - id: qui-quimica-eletroanalitica-voltametria-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-voltametria]
@@ -694,7 +727,7 @@ questions:
     answer: true
     explanation: "Correto. Eletrodo de trabalho: eletrodo onde ocorre a reação de interesse."
 
-  - id: qui-quimica-eletroanalitica-voltametria-g07
+  - id: qui-quimica-eletroanalitica-voltametria-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-voltametria]
@@ -702,39 +735,18 @@ questions:
     options:
       - { id: a, text: "Eletrodo de trabalho" }
       - { id: b, text: "Voltametria" }
-      - { id: c, text: "Corrente capacitiva" }
-      - { id: d, text: "Corrente faradaica" }
+      - { id: c, text: "Corrente faradaica" }
+      - { id: d, text: "Corrente capacitiva" }
     answer: a
     explanation: "A descrição corresponde a Eletrodo de trabalho: eletrodo onde ocorre a reação de interesse."
 
-  - id: qui-quimica-eletroanalitica-voltametria-g08
+  - id: qui-quimica-eletroanalitica-voltametria-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-voltametria]
     statement: "Eletrodo de trabalho: eletrodo que apenas fornece corrente de referência."
     answer: false
     explanation: "Incorreto. Eletrodo de trabalho: eletrodo onde ocorre a reação de interesse. A formulação \"eletrodo que apenas fornece corrente de referência\" é um erro comum."
-
-  - id: qui-quimica-eletroanalitica-voltametria-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-voltametria]
-    statement: "Em relação a Corrente faradaica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "corrente devida à transferência de elétrons no eletrodo" }
-      - { id: b, text: "corrente devida apenas à carga da dupla camada" }
-      - { id: c, text: "corrente de carga da dupla camada que acompanha a varredura" }
-      - { id: d, text: "medida da corrente em função do potencial aplicado" }
-    answer: a
-    explanation: "Corrente faradaica: corrente devida à transferência de elétrons no eletrodo."
-
-  - id: qui-quimica-eletroanalitica-voltametria-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-voltametria]
-    statement: "Corrente faradaica: corrente devida à transferência de elétrons no eletrodo."
-    answer: true
-    explanation: "Correto. Corrente faradaica: corrente devida à transferência de elétrons no eletrodo."
 
   - id: qui-quimica-eletroanalitica-voltametria-ciclica-g01
     type: numeric
@@ -747,19 +759,42 @@ questions:
     explanation: "ip ∝ sqrt(v), então o fator é sqrt(16) = 4."
 
   - id: qui-quimica-eletroanalitica-voltametria-ciclica-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-voltametria-ciclica]
+    statement: "Em um processo eletroquímico reversível com n = 2, qual é a separação entre os picos anódico e catódico esperada, em mV? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 29,5
+    explanation: "ΔEp ≈ 59/n mV = 59/2 = 29,5 mV (a 25 °C)."
+
+  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-voltametria-ciclica]
+    statement: "Para um analito adsorvido na superfície do eletrodo, como a corrente de pico ip se relaciona com a velocidade de varredura v?"
+    options:
+      - { id: a, text: "ip é proporcional a v" }
+      - { id: b, text: "ip é inversamente proporcional a v" }
+      - { id: c, text: "ip é independente de v" }
+      - { id: d, text: "ip é proporcional a sqrt(v)" }
+    answer: a
+    explanation: "Para espécies adsorvidas (sem difusão), i_p ∝ v; para transporte difusional, i_p ∝ sqrt(v) (Randles-Sevcik). Comparar as dependências identifica o regime."
+
+  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-voltametria-ciclica]
     statement: "Em relação a Voltametria cíclica, qual afirmação está correta?"
     options:
-      - { id: a, text: "par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1" }
-      - { id: b, text: "varredura triangular de potencial com registro da corrente" }
-      - { id: c, text: "varredura linear única sem retorno do potencial" }
-      - { id: d, text: "a corrente de pico é proporcional a sqrt(v) e à concentração" }
-    answer: b
+      - { id: a, text: "varredura linear única sem retorno do potencial" }
+      - { id: b, text: "a corrente de pico é proporcional a sqrt(v) e à concentração" }
+      - { id: c, text: "varredura triangular de potencial com registro da corrente" }
+      - { id: d, text: "par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1" }
+    answer: c
     explanation: "Voltametria cíclica: varredura triangular de potencial com registro da corrente."
 
-  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g03
+  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-voltametria-ciclica]
@@ -767,20 +802,20 @@ questions:
     answer: true
     explanation: "Correto. Voltametria cíclica: varredura triangular de potencial com registro da corrente."
 
-  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g04
+  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-voltametria-ciclica]
     statement: "Qual conceito corresponde à descrição: varredura triangular de potencial com registro da corrente?"
     options:
-      - { id: a, text: "Processo reversível" }
-      - { id: b, text: "Difusão versus adsorção" }
-      - { id: c, text: "Voltametria cíclica" }
-      - { id: d, text: "Equação de Randles-Sevcik" }
-    answer: c
+      - { id: a, text: "Equação de Randles-Sevcik" }
+      - { id: b, text: "Voltametria cíclica" }
+      - { id: c, text: "Difusão versus adsorção" }
+      - { id: d, text: "Processo eletroquímico reversível" }
+    answer: b
     explanation: "A descrição corresponde a Voltametria cíclica: varredura triangular de potencial com registro da corrente."
 
-  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g05
+  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-voltametria-ciclica]
@@ -788,75 +823,75 @@ questions:
     answer: false
     explanation: "Incorreto. Voltametria cíclica: varredura triangular de potencial com registro da corrente. A formulação \"varredura linear única sem retorno do potencial\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g06
+  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-voltametria-ciclica]
-    statement: "Em relação a Processo reversível, qual afirmação está correta?"
+    statement: "Em relação a Processo eletroquímico reversível, qual afirmação está correta?"
     options:
-      - { id: a, text: "a corrente de pico é proporcional a sqrt(v) e à concentração" }
-      - { id: b, text: "par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1" }
+      - { id: a, text: "pico único porque a reação é sempre irreversível" }
+      - { id: b, text: "a corrente de pico é proporcional a sqrt(v) e à concentração" }
       - { id: c, text: "a difusão dá ip proporcional a sqrt(v); a adsorção dá ip proporcional a v" }
-      - { id: d, text: "pico único porque a reação é sempre irreversível" }
-    answer: b
-    explanation: "Processo reversível: par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1."
+      - { id: d, text: "par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1" }
+    answer: d
+    explanation: "Processo eletroquímico reversível: par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1."
 
-  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g07
+  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-voltametria-ciclica]
-    statement: "Processo reversível: par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1."
+    statement: "Processo eletroquímico reversível: par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1."
     answer: true
-    explanation: "Correto. Processo reversível: par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1."
+    explanation: "Correto. Processo eletroquímico reversível: par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1."
 
-  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g08
+  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-voltametria-ciclica]
     statement: "Qual conceito corresponde à descrição: par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1?"
     options:
-      - { id: a, text: "Voltametria cíclica" }
-      - { id: b, text: "Equação de Randles-Sevcik" }
-      - { id: c, text: "Difusão versus adsorção" }
-      - { id: d, text: "Processo reversível" }
-    answer: d
-    explanation: "A descrição corresponde a Processo reversível: par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1."
-
-  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-eletroanalitica-voltametria-ciclica]
-    statement: "Processo reversível: pico único porque a reação é sempre irreversível."
-    answer: false
-    explanation: "Incorreto. Processo reversível: par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1. A formulação \"pico único porque a reação é sempre irreversível\" é um erro comum."
-
-  - id: qui-quimica-eletroanalitica-voltametria-ciclica-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-voltametria-ciclica]
-    statement: "Em relação a Equação de Randles-Sevcik, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a difusão dá ip proporcional a sqrt(v); a adsorção dá ip proporcional a v" }
-      - { id: b, text: "a corrente de pico é proporcional a sqrt(v) e à concentração" }
-      - { id: c, text: "a corrente de pico é proporcional ao inverso da raiz de v" }
-      - { id: d, text: "varredura triangular de potencial com registro da corrente" }
+      - { id: a, text: "Equação de Randles-Sevcik" }
+      - { id: b, text: "Processo eletroquímico reversível" }
+      - { id: c, text: "Voltametria cíclica" }
+      - { id: d, text: "Difusão versus adsorção" }
     answer: b
-    explanation: "Equação de Randles-Sevcik: a corrente de pico é proporcional a sqrt(v) e à concentração."
+    explanation: "A descrição corresponde a Processo eletroquímico reversível: par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1."
 
   - id: qui-quimica-eletroanalitica-voltametria-pulso-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-voltametria-pulso]
+    statement: "Por que a voltametria de pulso diferencial reduz a contribuição da corrente capacitiva?"
+    options:
+      - { id: a, text: "a técnica mede apenas o potencial, sem corrente" }
+      - { id: b, text: "a corrente é amostrada ao final do pulso, quando a componente capacitiva já decaiu mais que a faradaica" }
+      - { id: c, text: "o pulso elimina completamente qualquer reação faradaica" }
+      - { id: d, text: "a corrente capacitiva cresce com o tempo de pulso" }
+    answer: b
+    explanation: "A corrente capacitiva decai exponencialmente após o pulso, enquanto a faradaica permanece relevante; amostrar tarde melhora a razão faradaica/capacitiva e a sensibilidade."
+
+  - id: qui-quimica-eletroanalitica-voltametria-pulso-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-voltametria-pulso]
+    statement: "A amostragem tardia da corrente em técnicas pulsadas melhora a razão entre corrente faradaica e capacitiva."
+    answer: true
+    explanation: "Como i_c decai mais rápido que i_f após a perturbação, medir atrasado aumenta a seletividade para o processo de interesse."
+
+  - id: qui-quimica-eletroanalitica-voltametria-pulso-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-voltametria-pulso]
     statement: "Em relação a Voltametria de pulso diferencial, qual afirmação está correta?"
     options:
       - { id: a, text: "a amostragem tardia reduz a contribuição da carga da dupla camada" }
-      - { id: b, text: "aplica pulsos crescentes e mede a corrente antes e ao fim do pulso, reduzindo a capacitiva" }
-      - { id: c, text: "mede a corrente contínua sem discriminar a capacitiva" }
+      - { id: b, text: "mede a corrente contínua sem discriminar a capacitiva" }
+      - { id: c, text: "aplica pulsos crescentes e mede a corrente antes e ao fim do pulso, reduzindo a capacitiva" }
       - { id: d, text: "pulsos simétricos com amostragem seletiva e alta sensibilidade" }
-    answer: b
+    answer: c
     explanation: "Voltametria de pulso diferencial: aplica pulsos crescentes e mede a corrente antes e ao fim do pulso, reduzindo a capacitiva."
 
-  - id: qui-quimica-eletroanalitica-voltametria-pulso-g02
+  - id: qui-quimica-eletroanalitica-voltametria-pulso-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-voltametria-pulso]
@@ -864,20 +899,20 @@ questions:
     answer: true
     explanation: "Correto. Voltametria de pulso diferencial: aplica pulsos crescentes e mede a corrente antes e ao fim do pulso, reduzindo a capacitiva."
 
-  - id: qui-quimica-eletroanalitica-voltametria-pulso-g03
+  - id: qui-quimica-eletroanalitica-voltametria-pulso-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-voltametria-pulso]
     statement: "Qual conceito corresponde à descrição: aplica pulsos crescentes e mede a corrente antes e ao fim do pulso, reduzindo a capacitiva?"
     options:
-      - { id: a, text: "Limite de detecção em pulso" }
-      - { id: b, text: "Voltametria de onda quadrada" }
-      - { id: c, text: "Voltametria de pulso diferencial" }
+      - { id: a, text: "Voltametria de onda quadrada" }
+      - { id: b, text: "Voltametria de pulso diferencial" }
+      - { id: c, text: "Limite de detecção em pulso" }
       - { id: d, text: "Supressão da corrente capacitiva" }
-    answer: c
+    answer: b
     explanation: "A descrição corresponde a Voltametria de pulso diferencial: aplica pulsos crescentes e mede a corrente antes e ao fim do pulso, reduzindo a capacitiva."
 
-  - id: qui-quimica-eletroanalitica-voltametria-pulso-g04
+  - id: qui-quimica-eletroanalitica-voltametria-pulso-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-voltametria-pulso]
@@ -885,20 +920,20 @@ questions:
     answer: false
     explanation: "Incorreto. Voltametria de pulso diferencial: aplica pulsos crescentes e mede a corrente antes e ao fim do pulso, reduzindo a capacitiva. A formulação \"mede a corrente contínua sem discriminar a capacitiva\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-voltametria-pulso-g05
+  - id: qui-quimica-eletroanalitica-voltametria-pulso-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-voltametria-pulso]
     statement: "Em relação a Voltametria de onda quadrada, qual afirmação está correta?"
     options:
-      - { id: a, text: "varredura linear lenta, sem pulsos" }
-      - { id: b, text: "pulsos simétricos com amostragem seletiva e alta sensibilidade" }
-      - { id: c, text: "a maior sensibilidade leva a limites de detecção menores que na voltametria linear" }
-      - { id: d, text: "a amostragem tardia reduz a contribuição da carga da dupla camada" }
-    answer: b
+      - { id: a, text: "a maior sensibilidade leva a limites de detecção menores que na voltametria linear" }
+      - { id: b, text: "varredura linear lenta, sem pulsos" }
+      - { id: c, text: "a amostragem tardia reduz a contribuição da carga da dupla camada" }
+      - { id: d, text: "pulsos simétricos com amostragem seletiva e alta sensibilidade" }
+    answer: d
     explanation: "Voltametria de onda quadrada: pulsos simétricos com amostragem seletiva e alta sensibilidade."
 
-  - id: qui-quimica-eletroanalitica-voltametria-pulso-g06
+  - id: qui-quimica-eletroanalitica-voltametria-pulso-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-voltametria-pulso]
@@ -906,20 +941,20 @@ questions:
     answer: true
     explanation: "Correto. Voltametria de onda quadrada: pulsos simétricos com amostragem seletiva e alta sensibilidade."
 
-  - id: qui-quimica-eletroanalitica-voltametria-pulso-g07
+  - id: qui-quimica-eletroanalitica-voltametria-pulso-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-voltametria-pulso]
     statement: "Qual conceito corresponde à descrição: pulsos simétricos com amostragem seletiva e alta sensibilidade?"
     options:
-      - { id: a, text: "Limite de detecção em pulso" }
-      - { id: b, text: "Voltametria de pulso diferencial" }
-      - { id: c, text: "Supressão da corrente capacitiva" }
+      - { id: a, text: "Voltametria de pulso diferencial" }
+      - { id: b, text: "Supressão da corrente capacitiva" }
+      - { id: c, text: "Limite de detecção em pulso" }
       - { id: d, text: "Voltametria de onda quadrada" }
     answer: d
     explanation: "A descrição corresponde a Voltametria de onda quadrada: pulsos simétricos com amostragem seletiva e alta sensibilidade."
 
-  - id: qui-quimica-eletroanalitica-voltametria-pulso-g08
+  - id: qui-quimica-eletroanalitica-voltametria-pulso-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-voltametria-pulso]
@@ -927,41 +962,43 @@ questions:
     answer: false
     explanation: "Incorreto. Voltametria de onda quadrada: pulsos simétricos com amostragem seletiva e alta sensibilidade. A formulação \"varredura linear lenta, sem pulsos\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-voltametria-pulso-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-voltametria-pulso]
-    statement: "Em relação a Supressão da corrente capacitiva, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a amostragem imediata amplifica a corrente capacitiva" }
-      - { id: b, text: "a maior sensibilidade leva a limites de detecção menores que na voltametria linear" }
-      - { id: c, text: "aplica pulsos crescentes e mede a corrente antes e ao fim do pulso, reduzindo a capacitiva" }
-      - { id: d, text: "a amostragem tardia reduz a contribuição da carga da dupla camada" }
-    answer: d
-    explanation: "Supressão da corrente capacitiva: a amostragem tardia reduz a contribuição da carga da dupla camada."
-
-  - id: qui-quimica-eletroanalitica-voltametria-pulso-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-voltametria-pulso]
-    statement: "Supressão da corrente capacitiva: a amostragem tardia reduz a contribuição da carga da dupla camada."
-    answer: true
-    explanation: "Correto. Supressão da corrente capacitiva: a amostragem tardia reduz a contribuição da carga da dupla camada."
-
   - id: qui-quimica-eletroanalitica-amperometria-sensores-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-amperometria-sensores]
+    statement: "Um sensor amperométrico responde linearmente: 0,2 mmol/L geram 1 µA. Qual é a corrente, em µA, para 0,8 mmol/L? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Sensibilidade = 1/0,2 = 5 µA/(mmol/L); i = 5 × 0,8 = 4 µA."
+
+  - id: qui-quimica-eletroanalitica-amperometria-sensores-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-amperometria-sensores]
+    statement: "No sensor de Clark para oxigênio dissolvido, qual é o papel da membrana permeável?"
+    options:
+      - { id: a, text: "gerar corrente elétrica por si só" }
+      - { id: b, text: "impedir totalmente a entrada de oxigênio no sensor" }
+      - { id: c, text: "fixar o potencial do eletrodo de referência" }
+      - { id: d, text: "permitir a difusão controlada do O2 e separar o eletrólito da amostra" }
+    answer: d
+    explanation: "A membrana deixa o O2 difundir até o cátodo em taxa limitada por difusão, dando corrente proporcional à concentração, e impede que a amostra contamine o eletrólito interno."
+
+  - id: qui-quimica-eletroanalitica-amperometria-sensores-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-amperometria-sensores]
     statement: "Em relação a Amperometria, qual afirmação está correta?"
     options:
-      - { id: a, text: "sensor amperométrico de O2 com membrana e eletrodo de ouro ou platina" }
-      - { id: b, text: "a corrente é proporcional à concentração quando o transporte é difusivo" }
-      - { id: c, text: "medida de potencial em corrente nula" }
-      - { id: d, text: "medida de corrente em potencial fixo sob transporte controlado" }
-    answer: d
+      - { id: a, text: "medida de potencial em corrente nula" }
+      - { id: b, text: "sensor amperométrico de O2 com membrana e eletrodo de ouro ou platina" }
+      - { id: c, text: "medida de corrente em potencial fixo sob transporte controlado" }
+      - { id: d, text: "a corrente é proporcional à concentração quando o transporte é difusivo" }
+    answer: c
     explanation: "Amperometria: medida de corrente em potencial fixo sob transporte controlado."
 
-  - id: qui-quimica-eletroanalitica-amperometria-sensores-g02
+  - id: qui-quimica-eletroanalitica-amperometria-sensores-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-amperometria-sensores]
@@ -969,20 +1006,20 @@ questions:
     answer: true
     explanation: "Correto. Amperometria: medida de corrente em potencial fixo sob transporte controlado."
 
-  - id: qui-quimica-eletroanalitica-amperometria-sensores-g03
+  - id: qui-quimica-eletroanalitica-amperometria-sensores-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-amperometria-sensores]
     statement: "Qual conceito corresponde à descrição: medida de corrente em potencial fixo sob transporte controlado?"
     options:
-      - { id: a, text: "Eletrodo de Clark" }
+      - { id: a, text: "Amperometria" }
       - { id: b, text: "Limite de difusão" }
-      - { id: c, text: "Amperometria" }
-      - { id: d, text: "Sensor eletroquímico" }
-    answer: c
+      - { id: c, text: "Sensor eletroquímico" }
+      - { id: d, text: "Eletrodo de Clark" }
+    answer: a
     explanation: "A descrição corresponde a Amperometria: medida de corrente em potencial fixo sob transporte controlado."
 
-  - id: qui-quimica-eletroanalitica-amperometria-sensores-g04
+  - id: qui-quimica-eletroanalitica-amperometria-sensores-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-amperometria-sensores]
@@ -990,20 +1027,20 @@ questions:
     answer: false
     explanation: "Incorreto. Amperometria: medida de corrente em potencial fixo sob transporte controlado. A formulação \"medida de potencial em corrente nula\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-amperometria-sensores-g05
+  - id: qui-quimica-eletroanalitica-amperometria-sensores-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-amperometria-sensores]
     statement: "Em relação a Eletrodo de Clark, qual afirmação está correta?"
     options:
-      - { id: a, text: "sensor amperométrico de O2 com membrana e eletrodo de ouro ou platina" }
-      - { id: b, text: "a corrente é proporcional à concentração quando o transporte é difusivo" }
-      - { id: c, text: "combina eletrodo seletivo e transdução de corrente" }
-      - { id: d, text: "sensor potenciométrico de pH sem membrana" }
-    answer: a
+      - { id: a, text: "a corrente é proporcional à concentração quando o transporte é difusivo" }
+      - { id: b, text: "sensor amperométrico de O2 com membrana e eletrodo de ouro ou platina" }
+      - { id: c, text: "sensor potenciométrico de pH sem membrana" }
+      - { id: d, text: "combina eletrodo seletivo e transdução de corrente" }
+    answer: b
     explanation: "Eletrodo de Clark: sensor amperométrico de O2 com membrana e eletrodo de ouro ou platina."
 
-  - id: qui-quimica-eletroanalitica-amperometria-sensores-g06
+  - id: qui-quimica-eletroanalitica-amperometria-sensores-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-amperometria-sensores]
@@ -1011,47 +1048,26 @@ questions:
     answer: true
     explanation: "Correto. Eletrodo de Clark: sensor amperométrico de O2 com membrana e eletrodo de ouro ou platina."
 
-  - id: qui-quimica-eletroanalitica-amperometria-sensores-g07
+  - id: qui-quimica-eletroanalitica-amperometria-sensores-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-amperometria-sensores]
     statement: "Qual conceito corresponde à descrição: sensor amperométrico de O2 com membrana e eletrodo de ouro ou platina?"
     options:
-      - { id: a, text: "Limite de difusão" }
-      - { id: b, text: "Eletrodo de Clark" }
+      - { id: a, text: "Eletrodo de Clark" }
+      - { id: b, text: "Sensor eletroquímico" }
       - { id: c, text: "Amperometria" }
-      - { id: d, text: "Sensor eletroquímico" }
-    answer: b
+      - { id: d, text: "Limite de difusão" }
+    answer: a
     explanation: "A descrição corresponde a Eletrodo de Clark: sensor amperométrico de O2 com membrana e eletrodo de ouro ou platina."
 
-  - id: qui-quimica-eletroanalitica-amperometria-sensores-g08
+  - id: qui-quimica-eletroanalitica-amperometria-sensores-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-amperometria-sensores]
     statement: "Eletrodo de Clark: sensor potenciométrico de pH sem membrana."
     answer: false
     explanation: "Incorreto. Eletrodo de Clark: sensor amperométrico de O2 com membrana e eletrodo de ouro ou platina. A formulação \"sensor potenciométrico de pH sem membrana\" é um erro comum."
-
-  - id: qui-quimica-eletroanalitica-amperometria-sensores-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-amperometria-sensores]
-    statement: "Em relação a Limite de difusão, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a corrente é proporcional à concentração quando o transporte é difusivo" }
-      - { id: b, text: "medida de corrente em potencial fixo sob transporte controlado" }
-      - { id: c, text: "a corrente independe da concentração em qualquer condição" }
-      - { id: d, text: "combina eletrodo seletivo e transdução de corrente" }
-    answer: a
-    explanation: "Limite de difusão: a corrente é proporcional à concentração quando o transporte é difusivo."
-
-  - id: qui-quimica-eletroanalitica-amperometria-sensores-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-amperometria-sensores]
-    statement: "Limite de difusão: a corrente é proporcional à concentração quando o transporte é difusivo."
-    answer: true
-    explanation: "Correto. Limite de difusão: a corrente é proporcional à concentração quando o transporte é difusivo."
 
   - id: qui-quimica-eletroanalitica-coulometria-g01
     type: numeric
@@ -1064,27 +1080,50 @@ questions:
     explanation: "Q = i t = 1 × 106 = 106 C."
 
   - id: qui-quimica-eletroanalitica-coulometria-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-coulometria]
+    statement: "Em uma eletrólise de Ag+ (n = 1), passaram 965 C pela célula. Quantos mols de prata foram depositados? (F = 96 485 C/mol) (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,01
+    explanation: "Pela lei de Faraday, n(Ag) = Q/F = 965/96 485 = 0,01 mol (com 1 elétron por Ag)."
+
+  - id: qui-quimica-eletroanalitica-coulometria-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-coulometria]
+    statement: "Por que a coulometria a potencial controlado exige eletrólise exaustiva?"
+    options:
+      - { id: a, text: "para que a corrente permaneça constante durante a medida" }
+      - { id: b, text: "para evitar a formação de qualquer produto na superfície" }
+      - { id: c, text: "para que toda a carga medida corresponda à conversão completa do analito" }
+      - { id: d, text: "para que o eletrodo de referência não seja polarizado" }
+    answer: c
+    explanation: "A carga só se relaciona estequiometricamente ao analito se ele for totalmente consumido; então Q = nF liga a carga à quantidade convertida."
+
+  - id: qui-quimica-eletroanalitica-coulometria-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-coulometria]
-    statement: "Em relação a Lei de Faraday, qual afirmação está correta?"
+    statement: "Em relação a Lei de Faraday da eletrólise, qual afirmação está correta?"
     options:
       - { id: a, text: "eletrólise completa com medida da carga total" }
-      - { id: b, text: "Q = i t, e o tempo determina a carga" }
-      - { id: c, text: "Q = nF² porque a carga é o quadrado da constante" }
-      - { id: d, text: "n mols de elétrons correspondem a Q = nF" }
-    answer: d
-    explanation: "Lei de Faraday: n mols de elétrons correspondem a Q = nF."
+      - { id: b, text: "Q = nF² porque a carga é o quadrado da constante" }
+      - { id: c, text: "n mols de elétrons correspondem a Q = nF" }
+      - { id: d, text: "Q = i t, e o tempo determina a carga" }
+    answer: c
+    explanation: "Lei de Faraday da eletrólise: n mols de elétrons correspondem a Q = nF."
 
-  - id: qui-quimica-eletroanalitica-coulometria-g03
+  - id: qui-quimica-eletroanalitica-coulometria-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-coulometria]
-    statement: "Lei de Faraday: n mols de elétrons correspondem a Q = nF."
+    statement: "Lei de Faraday da eletrólise: n mols de elétrons correspondem a Q = nF."
     answer: true
-    explanation: "Correto. Lei de Faraday: n mols de elétrons correspondem a Q = nF."
+    explanation: "Correto. Lei de Faraday da eletrólise: n mols de elétrons correspondem a Q = nF."
 
-  - id: qui-quimica-eletroanalitica-coulometria-g04
+  - id: qui-quimica-eletroanalitica-coulometria-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-coulometria]
@@ -1092,20 +1131,20 @@ questions:
     options:
       - { id: a, text: "Coulometria a corrente constante" }
       - { id: b, text: "Coulometria a potencial controlado" }
-      - { id: c, text: "Lei de Faraday" }
+      - { id: c, text: "Lei de Faraday da eletrólise" }
       - { id: d, text: "Eficiência de corrente" }
     answer: c
-    explanation: "A descrição corresponde a Lei de Faraday: n mols de elétrons correspondem a Q = nF."
+    explanation: "A descrição corresponde a Lei de Faraday da eletrólise: n mols de elétrons correspondem a Q = nF."
 
-  - id: qui-quimica-eletroanalitica-coulometria-g05
+  - id: qui-quimica-eletroanalitica-coulometria-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-coulometria]
-    statement: "Lei de Faraday: Q = nF² porque a carga é o quadrado da constante."
+    statement: "Lei de Faraday da eletrólise: Q = nF² porque a carga é o quadrado da constante."
     answer: false
-    explanation: "Incorreto. Lei de Faraday: n mols de elétrons correspondem a Q = nF. A formulação \"Q = nF² porque a carga é o quadrado da constante\" é um erro comum."
+    explanation: "Incorreto. Lei de Faraday da eletrólise: n mols de elétrons correspondem a Q = nF. A formulação \"Q = nF² porque a carga é o quadrado da constante\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-coulometria-g06
+  - id: qui-quimica-eletroanalitica-coulometria-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-coulometria]
@@ -1113,12 +1152,12 @@ questions:
     options:
       - { id: a, text: "Q = i t, e o tempo determina a carga" }
       - { id: b, text: "medida de corrente sem integrar o tempo" }
-      - { id: c, text: "eletrólise completa com medida da carga total" }
-      - { id: d, text: "fração da carga usada na reação desejada" }
-    answer: c
+      - { id: c, text: "fração da carga usada na reação desejada" }
+      - { id: d, text: "eletrólise completa com medida da carga total" }
+    answer: d
     explanation: "Coulometria a potencial controlado: eletrólise completa com medida da carga total."
 
-  - id: qui-quimica-eletroanalitica-coulometria-g07
+  - id: qui-quimica-eletroanalitica-coulometria-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-coulometria]
@@ -1126,54 +1165,56 @@ questions:
     answer: true
     explanation: "Correto. Coulometria a potencial controlado: eletrólise completa com medida da carga total."
 
-  - id: qui-quimica-eletroanalitica-coulometria-g08
+  - id: qui-quimica-eletroanalitica-coulometria-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-coulometria]
     statement: "Qual conceito corresponde à descrição: eletrólise completa com medida da carga total?"
     options:
-      - { id: a, text: "Coulometria a corrente constante" }
-      - { id: b, text: "Lei de Faraday" }
-      - { id: c, text: "Eficiência de corrente" }
+      - { id: a, text: "Lei de Faraday da eletrólise" }
+      - { id: b, text: "Eficiência de corrente" }
+      - { id: c, text: "Coulometria a corrente constante" }
       - { id: d, text: "Coulometria a potencial controlado" }
     answer: d
     explanation: "A descrição corresponde a Coulometria a potencial controlado: eletrólise completa com medida da carga total."
 
-  - id: qui-quimica-eletroanalitica-coulometria-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-eletroanalitica-coulometria]
-    statement: "Coulometria a potencial controlado: medida de corrente sem integrar o tempo."
-    answer: false
-    explanation: "Incorreto. Coulometria a potencial controlado: eletrólise completa com medida da carga total. A formulação \"medida de corrente sem integrar o tempo\" é um erro comum."
-
-  - id: qui-quimica-eletroanalitica-coulometria-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-coulometria]
-    statement: "Em relação a Coulometria a corrente constante, qual afirmação está correta?"
-    options:
-      - { id: a, text: "Q = i/t porque a corrente divide o tempo" }
-      - { id: b, text: "n mols de elétrons correspondem a Q = nF" }
-      - { id: c, text: "fração da carga usada na reação desejada" }
-      - { id: d, text: "Q = i t, e o tempo determina a carga" }
-    answer: d
-    explanation: "Coulometria a corrente constante: Q = i t, e o tempo determina a carga."
-
   - id: qui-quimica-eletroanalitica-eletrolise-transporte-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-eletrolise-transporte]
+    statement: "Em uma solução, as mobilidades iônicas relativas são u(cátion) = 7 e u(ânion) = 1 (unidades arbitrárias). Qual é o número de transporte do cátion? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,875
+    explanation: "t+ = u+/(u+ + u−) = 7/(7 + 1) = 0,875 (e t− = 1 − t+ = 0,125)."
+
+  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-eletrolise-transporte]
+    statement: "Quais são os três mecanismos de transporte de massa em uma célula eletrolítica?"
+    options:
+      - { id: a, text: "oxidação, redução e passivação" }
+      - { id: b, text: "migração (campo elétrico), difusão (gradiente de concentração) e convecção (agitação)" }
+      - { id: c, text: "adsorção, dessorção e sublimação" }
+      - { id: d, text: "resistência, capacitância e indutância" }
+    answer: b
+    explanation: "Íons e moléculas chegam ao eletrodo por migração sob o campo, difusão pelo gradiente e convecção pelo movimento do fluido; adiciona-se eletrólito suporte para minimizar a migração."
+
+  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-eletrolise-transporte]
     statement: "Em relação a Eletrólise, qual afirmação está correta?"
     options:
-      - { id: a, text: "reação espontânea que gera corrente sem fonte" }
-      - { id: b, text: "fração da corrente carregada por um íon" }
-      - { id: c, text: "transporte de íons sob campo elétrico" }
-      - { id: d, text: "reação não espontânea forçada por corrente externa" }
-    answer: d
+      - { id: a, text: "transporte de íons sob campo elétrico" }
+      - { id: b, text: "reação espontânea que gera corrente sem fonte" }
+      - { id: c, text: "reação não espontânea forçada por corrente externa" }
+      - { id: d, text: "fração da corrente carregada por um íon" }
+    answer: c
     explanation: "Eletrólise: reação não espontânea forçada por corrente externa."
 
-  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g02
+  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-eletrolise-transporte]
@@ -1181,7 +1222,7 @@ questions:
     answer: true
     explanation: "Correto. Eletrólise: reação não espontânea forçada por corrente externa."
 
-  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g03
+  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-eletrolise-transporte]
@@ -1194,7 +1235,7 @@ questions:
     answer: c
     explanation: "A descrição corresponde a Eletrólise: reação não espontânea forçada por corrente externa."
 
-  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g04
+  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-eletrolise-transporte]
@@ -1202,20 +1243,20 @@ questions:
     answer: false
     explanation: "Incorreto. Eletrólise: reação não espontânea forçada por corrente externa. A formulação \"reação espontânea que gera corrente sem fonte\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g05
+  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-eletrolise-transporte]
     statement: "Em relação a Número de transporte, qual afirmação está correta?"
     options:
-      - { id: a, text: "transporte por gradiente de concentração" }
-      - { id: b, text: "carga total do eletrodo dividida pela massa" }
-      - { id: c, text: "fração da corrente carregada por um íon" }
-      - { id: d, text: "transporte de íons sob campo elétrico" }
-    answer: c
+      - { id: a, text: "transporte de íons sob campo elétrico" }
+      - { id: b, text: "transporte por gradiente de concentração" }
+      - { id: c, text: "carga total do eletrodo dividida pela massa" }
+      - { id: d, text: "fração da corrente carregada por um íon" }
+    answer: d
     explanation: "Número de transporte: fração da corrente carregada por um íon."
 
-  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g06
+  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-eletrolise-transporte]
@@ -1223,20 +1264,20 @@ questions:
     answer: true
     explanation: "Correto. Número de transporte: fração da corrente carregada por um íon."
 
-  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g07
+  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-eletrolise-transporte]
     statement: "Qual conceito corresponde à descrição: fração da corrente carregada por um íon?"
     options:
       - { id: a, text: "Migração" }
-      - { id: b, text: "Difusão" }
-      - { id: c, text: "Eletrólise" }
-      - { id: d, text: "Número de transporte" }
-    answer: d
+      - { id: b, text: "Eletrólise" }
+      - { id: c, text: "Número de transporte" }
+      - { id: d, text: "Difusão" }
+    answer: c
     explanation: "A descrição corresponde a Número de transporte: fração da corrente carregada por um íon."
 
-  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g08
+  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-eletrolise-transporte]
@@ -1244,41 +1285,43 @@ questions:
     answer: false
     explanation: "Incorreto. Número de transporte: fração da corrente carregada por um íon. A formulação \"carga total do eletrodo dividida pela massa\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-eletrolise-transporte]
-    statement: "Em relação a Migração, qual afirmação está correta?"
-    options:
-      - { id: a, text: "transporte por gradiente de concentração" }
-      - { id: b, text: "transporte apenas por gradiente de concentração" }
-      - { id: c, text: "transporte de íons sob campo elétrico" }
-      - { id: d, text: "reação não espontânea forçada por corrente externa" }
-    answer: c
-    explanation: "Migração: transporte de íons sob campo elétrico."
-
-  - id: qui-quimica-eletroanalitica-eletrolise-transporte-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-eletrolise-transporte]
-    statement: "Migração: transporte de íons sob campo elétrico."
-    answer: true
-    explanation: "Correto. Migração: transporte de íons sob campo elétrico."
-
   - id: qui-quimica-eletroanalitica-impedancia-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-impedancia]
+    statement: "Uma impedância tem parte real 3 Ω e parte imaginária (reatância) 4 Ω. Qual é o módulo |Z|, em Ω? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "|Z| = √(R² + X²) = √(3² + 4²) = √25 = 5 Ω."
+
+  - id: qui-quimica-eletroanalitica-impedancia-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-impedancia]
+    statement: "No diagrama de Nyquist de uma interface eletroquímica simples, o que representa o diâmetro do semicírculo?"
+    options:
+      - { id: a, text: "a capacitância da dupla camada" }
+      - { id: b, text: "a frequência em que Z é mínimo" }
+      - { id: c, text: "a resistência da solução" }
+      - { id: d, text: "a resistência de transferência de carga" }
+    answer: d
+    explanation: "No circuito de Randles, o semicírculo tem diâmetro Rct; a altura do arco se relaciona com a capacitância da dupla camada e o deslocamento inicial com Rs."
+
+  - id: qui-quimica-eletroanalitica-impedancia-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-impedancia]
     statement: "Em relação a Impedância, qual afirmação está correta?"
     options:
-      - { id: a, text: "resistência medida apenas em corrente contínua" }
-      - { id: b, text: "plano -Zim versus Zre com semicírculos dos processos" }
+      - { id: a, text: "plano -Zim versus Zre com semicírculos dos processos" }
+      - { id: b, text: "razão complexa entre potencial e corrente alternada" }
       - { id: c, text: "mede Z em função da frequência" }
-      - { id: d, text: "razão complexa entre potencial e corrente alternada" }
-    answer: d
+      - { id: d, text: "resistência medida apenas em corrente contínua" }
+    answer: b
     explanation: "Impedância: razão complexa entre potencial e corrente alternada."
 
-  - id: qui-quimica-eletroanalitica-impedancia-g02
+  - id: qui-quimica-eletroanalitica-impedancia-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-impedancia]
@@ -1286,20 +1329,20 @@ questions:
     answer: true
     explanation: "Correto. Impedância: razão complexa entre potencial e corrente alternada."
 
-  - id: qui-quimica-eletroanalitica-impedancia-g03
+  - id: qui-quimica-eletroanalitica-impedancia-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-impedancia]
     statement: "Qual conceito corresponde à descrição: razão complexa entre potencial e corrente alternada?"
     options:
       - { id: a, text: "Elemento de fase constante" }
-      - { id: b, text: "Impedância" }
-      - { id: c, text: "Diagrama de Nyquist" }
-      - { id: d, text: "Espectroscopia de impedância" }
-    answer: b
+      - { id: b, text: "Diagrama de Nyquist" }
+      - { id: c, text: "Espectroscopia de impedância" }
+      - { id: d, text: "Impedância" }
+    answer: d
     explanation: "A descrição corresponde a Impedância: razão complexa entre potencial e corrente alternada."
 
-  - id: qui-quimica-eletroanalitica-impedancia-g04
+  - id: qui-quimica-eletroanalitica-impedancia-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-impedancia]
@@ -1307,20 +1350,20 @@ questions:
     answer: false
     explanation: "Incorreto. Impedância: razão complexa entre potencial e corrente alternada. A formulação \"resistência medida apenas em corrente contínua\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-impedancia-g05
+  - id: qui-quimica-eletroanalitica-impedancia-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-impedancia]
     statement: "Em relação a Espectroscopia de impedância, qual afirmação está correta?"
     options:
-      - { id: a, text: "modelo empírico de superfície rugosa que substitui o capacitor ideal" }
-      - { id: b, text: "plano -Zim versus Zre com semicírculos dos processos" }
-      - { id: c, text: "mede apenas a corrente em função do tempo" }
-      - { id: d, text: "mede Z em função da frequência" }
-    answer: d
+      - { id: a, text: "mede apenas a corrente em função do tempo" }
+      - { id: b, text: "mede Z em função da frequência" }
+      - { id: c, text: "modelo empírico de superfície rugosa que substitui o capacitor ideal" }
+      - { id: d, text: "plano -Zim versus Zre com semicírculos dos processos" }
+    answer: b
     explanation: "Espectroscopia de impedância: mede Z em função da frequência."
 
-  - id: qui-quimica-eletroanalitica-impedancia-g06
+  - id: qui-quimica-eletroanalitica-impedancia-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-impedancia]
@@ -1328,7 +1371,7 @@ questions:
     answer: true
     explanation: "Correto. Espectroscopia de impedância: mede Z em função da frequência."
 
-  - id: qui-quimica-eletroanalitica-impedancia-g07
+  - id: qui-quimica-eletroanalitica-impedancia-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-impedancia]
@@ -1336,12 +1379,12 @@ questions:
     options:
       - { id: a, text: "Impedância" }
       - { id: b, text: "Espectroscopia de impedância" }
-      - { id: c, text: "Elemento de fase constante" }
-      - { id: d, text: "Diagrama de Nyquist" }
+      - { id: c, text: "Diagrama de Nyquist" }
+      - { id: d, text: "Elemento de fase constante" }
     answer: b
     explanation: "A descrição corresponde a Espectroscopia de impedância: mede Z em função da frequência."
 
-  - id: qui-quimica-eletroanalitica-impedancia-g08
+  - id: qui-quimica-eletroanalitica-impedancia-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-impedancia]
@@ -1349,41 +1392,41 @@ questions:
     answer: false
     explanation: "Incorreto. Espectroscopia de impedância: mede Z em função da frequência. A formulação \"mede apenas a corrente em função do tempo\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-impedancia-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-impedancia]
-    statement: "Em relação a Diagrama de Nyquist, qual afirmação está correta?"
-    options:
-      - { id: a, text: "gráfico de potencial versus corrente" }
-      - { id: b, text: "plano -Zim versus Zre com semicírculos dos processos" }
-      - { id: c, text: "modelo empírico de superfície rugosa que substitui o capacitor ideal" }
-      - { id: d, text: "razão complexa entre potencial e corrente alternada" }
-    answer: b
-    explanation: "Diagrama de Nyquist: plano -Zim versus Zre com semicírculos dos processos."
-
-  - id: qui-quimica-eletroanalitica-impedancia-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-impedancia]
-    statement: "Diagrama de Nyquist: plano -Zim versus Zre com semicírculos dos processos."
-    answer: true
-    explanation: "Correto. Diagrama de Nyquist: plano -Zim versus Zre com semicírculos dos processos."
-
   - id: qui-quimica-eletroanalitica-eletrodos-modificados-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-eletrodos-modificados]
+    statement: "Como uma monocamada automontada de alcanotióis se organiza sobre ouro?"
+    options:
+      - { id: a, text: "as cadeias se ligam ao ouro por hidrogênio e o enxofre fica voltado para a solução" }
+      - { id: b, text: "o enxofre se liga à superfície do ouro e as cadeias se empacotam por interações de van der Waals" }
+      - { id: c, text: "o filme se forma apenas por evaporação a vácuo, sem ligação química" }
+      - { id: d, text: "a monocamada cresce em multicamadas ilimitadas por ligação iônica" }
+    answer: b
+    explanation: "O tiolato se quimissorve no ouro (Au–S) formando monocamada densa e ordenada; o grupo terminal é escolhido para controlar molhabilidade, carga e função."
+
+  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-eletrodos-modificados]
+    statement: "Um mediador redox pode transferir elétrons entre o analito e o eletrodo, reduzindo o sobrepotencial necessário."
+    answer: true
+    explanation: "O mediador se oxida/reduz no eletrodo e troca elétrons com o analito por meio de um caminho mais rápido, abaixando a barreira cinética efetiva."
+
+  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-eletrodos-modificados]
     statement: "Em relação a Monocamada automontada, qual afirmação está correta?"
     options:
-      - { id: a, text: "filme depositado apenas por evaporação a vácuo" }
-      - { id: b, text: "organização espontânea de alcanotióis sobre ouro" }
-      - { id: c, text: "recobrimento que imobiliza mediadores e aumenta a seletividade" }
-      - { id: d, text: "espécie que transfere elétrons entre analito e eletrodo" }
-    answer: b
+      - { id: a, text: "recobrimento que imobiliza mediadores e aumenta a seletividade" }
+      - { id: b, text: "espécie que transfere elétrons entre analito e eletrodo" }
+      - { id: c, text: "organização espontânea de alcanotióis sobre ouro" }
+      - { id: d, text: "filme depositado apenas por evaporação a vácuo" }
+    answer: c
     explanation: "Monocamada automontada: organização espontânea de alcanotióis sobre ouro."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g02
+  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-eletrodos-modificados]
@@ -1391,20 +1434,20 @@ questions:
     answer: true
     explanation: "Correto. Monocamada automontada: organização espontânea de alcanotióis sobre ouro."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g03
+  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-eletrodos-modificados]
     statement: "Qual conceito corresponde à descrição: organização espontânea de alcanotióis sobre ouro?"
     options:
-      - { id: a, text: "Mediador redox" }
-      - { id: b, text: "Carbono vítreo" }
-      - { id: c, text: "Monocamada automontada" }
-      - { id: d, text: "Filme polimérico" }
-    answer: c
+      - { id: a, text: "Monocamada automontada" }
+      - { id: b, text: "Filme polimérico" }
+      - { id: c, text: "Carbono vítreo" }
+      - { id: d, text: "Mediador redox" }
+    answer: a
     explanation: "A descrição corresponde a Monocamada automontada: organização espontânea de alcanotióis sobre ouro."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g04
+  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-eletrodos-modificados]
@@ -1412,20 +1455,20 @@ questions:
     answer: false
     explanation: "Incorreto. Monocamada automontada: organização espontânea de alcanotióis sobre ouro. A formulação \"filme depositado apenas por evaporação a vácuo\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g05
+  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-eletrodos-modificados]
     statement: "Em relação a Filme polimérico, qual afirmação está correta?"
     options:
-      - { id: a, text: "recobrimento que imobiliza mediadores e aumenta a seletividade" }
+      - { id: a, text: "superfície muito usada, polida antes das modificações" }
       - { id: b, text: "material que dissolve o eletrodo e impede qualquer reação" }
-      - { id: c, text: "superfície muito usada, polida antes das modificações" }
+      - { id: c, text: "recobrimento que imobiliza mediadores e aumenta a seletividade" }
       - { id: d, text: "espécie que transfere elétrons entre analito e eletrodo" }
-    answer: a
+    answer: c
     explanation: "Filme polimérico: recobrimento que imobiliza mediadores e aumenta a seletividade."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g06
+  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-eletrodos-modificados]
@@ -1433,20 +1476,20 @@ questions:
     answer: true
     explanation: "Correto. Filme polimérico: recobrimento que imobiliza mediadores e aumenta a seletividade."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g07
+  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-eletrodos-modificados]
     statement: "Qual conceito corresponde à descrição: recobrimento que imobiliza mediadores e aumenta a seletividade?"
     options:
-      - { id: a, text: "Carbono vítreo" }
-      - { id: b, text: "Monocamada automontada" }
+      - { id: a, text: "Monocamada automontada" }
+      - { id: b, text: "Carbono vítreo" }
       - { id: c, text: "Filme polimérico" }
       - { id: d, text: "Mediador redox" }
     answer: c
     explanation: "A descrição corresponde a Filme polimérico: recobrimento que imobiliza mediadores e aumenta a seletividade."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g08
+  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-eletrodos-modificados]
@@ -1454,41 +1497,43 @@ questions:
     answer: false
     explanation: "Incorreto. Filme polimérico: recobrimento que imobiliza mediadores e aumenta a seletividade. A formulação \"material que dissolve o eletrodo e impede qualquer reação\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-eletrodos-modificados]
-    statement: "Em relação a Mediador redox, qual afirmação está correta?"
-    options:
-      - { id: a, text: "eletrólito inerte que não troca elétrons" }
-      - { id: b, text: "organização espontânea de alcanotióis sobre ouro" }
-      - { id: c, text: "espécie que transfere elétrons entre analito e eletrodo" }
-      - { id: d, text: "superfície muito usada, polida antes das modificações" }
-    answer: c
-    explanation: "Mediador redox: espécie que transfere elétrons entre analito e eletrodo."
-
-  - id: qui-quimica-eletroanalitica-eletrodos-modificados-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-eletrodos-modificados]
-    statement: "Mediador redox: espécie que transfere elétrons entre analito e eletrodo."
-    answer: true
-    explanation: "Correto. Mediador redox: espécie que transfere elétrons entre analito e eletrodo."
-
   - id: qui-quimica-eletroanalitica-biossensores-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-biossensores]
+    statement: "Em um biossensor amperométrico, 0,2 mmol/L de analito geram 1 µA e a resposta é linear. Qual é a corrente, em µA, para 0,8 mmol/L? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Sensibilidade = 1/0,2 = 5 µA/(mmol/L); i = 5 × 0,8 = 4 µA."
+
+  - id: qui-quimica-eletroanalitica-biossensores-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-biossensores]
+    statement: "No sensor de glicose, por que a oxidase de glicose é acoplada a um eletrodo amperométrico?"
+    options:
+      - { id: a, text: "a glicose é oxidada direto no eletrodo sem participação da enzima" }
+      - { id: b, text: "o eletrodo mede o pH que a glicose produz ao se dissolver" }
+      - { id: c, text: "a enzima gera H2O2 (ou mediador reduzido) em quantidade proporcional à glicose, e sua oxidação gera corrente mensurável" }
+      - { id: d, text: "a enzima transfere elétrons diretamente ao eletrodo sem produto químico" }
+    answer: c
+    explanation: "Glicose + O2 → ácido glucônico + H2O2. O H2O2 é oxidado no eletrodo (ou um mediador é reduzido), e a corrente é proporcional à glicose consumida."
+
+  - id: qui-quimica-eletroanalitica-biossensores-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-biossensores]
     statement: "Em relação a Biossensor, qual afirmação está correta?"
     options:
-      - { id: a, text: "reconhecimento anticorpo-antígeno combinado a um transdutor" }
-      - { id: b, text: "oxidase de glicose com transdução amperométrica de H2O2 ou mediador" }
-      - { id: c, text: "bomba que apenas injeta amostra, sem reconhecimento" }
-      - { id: d, text: "dispositivo com elemento biológico e transdutor que gera sinal mensurável" }
-    answer: d
+      - { id: a, text: "bomba que apenas injeta amostra, sem reconhecimento" }
+      - { id: b, text: "dispositivo com elemento biológico e transdutor que gera sinal mensurável" }
+      - { id: c, text: "reconhecimento anticorpo-antígeno combinado a um transdutor" }
+      - { id: d, text: "oxidase de glicose com transdução amperométrica de H2O2 ou mediador" }
+    answer: b
     explanation: "Biossensor: dispositivo com elemento biológico e transdutor que gera sinal mensurável."
 
-  - id: qui-quimica-eletroanalitica-biossensores-g02
+  - id: qui-quimica-eletroanalitica-biossensores-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-biossensores]
@@ -1496,20 +1541,20 @@ questions:
     answer: true
     explanation: "Correto. Biossensor: dispositivo com elemento biológico e transdutor que gera sinal mensurável."
 
-  - id: qui-quimica-eletroanalitica-biossensores-g03
+  - id: qui-quimica-eletroanalitica-biossensores-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-biossensores]
     statement: "Qual conceito corresponde à descrição: dispositivo com elemento biológico e transdutor que gera sinal mensurável?"
     options:
-      - { id: a, text: "Sensor de glicose" }
+      - { id: a, text: "Imunossensor" }
       - { id: b, text: "Biossensor" }
-      - { id: c, text: "Transdutor" }
-      - { id: d, text: "Imunossensor" }
+      - { id: c, text: "Sensor de glicose" }
+      - { id: d, text: "Transdutor" }
     answer: b
     explanation: "A descrição corresponde a Biossensor: dispositivo com elemento biológico e transdutor que gera sinal mensurável."
 
-  - id: qui-quimica-eletroanalitica-biossensores-g04
+  - id: qui-quimica-eletroanalitica-biossensores-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-biossensores]
@@ -1517,20 +1562,20 @@ questions:
     answer: false
     explanation: "Incorreto. Biossensor: dispositivo com elemento biológico e transdutor que gera sinal mensurável. A formulação \"bomba que apenas injeta amostra, sem reconhecimento\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-biossensores-g05
+  - id: qui-quimica-eletroanalitica-biossensores-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-biossensores]
     statement: "Em relação a Sensor de glicose, qual afirmação está correta?"
     options:
-      - { id: a, text: "reconhecimento anticorpo-antígeno combinado a um transdutor" }
-      - { id: b, text: "oxidase de glicose com transdução amperométrica de H2O2 ou mediador" }
-      - { id: c, text: "sensor potenciométrico de pH sem enzima" }
+      - { id: a, text: "oxidase de glicose com transdução amperométrica de H2O2 ou mediador" }
+      - { id: b, text: "sensor potenciométrico de pH sem enzima" }
+      - { id: c, text: "reconhecimento anticorpo-antígeno combinado a um transdutor" }
       - { id: d, text: "converte o evento biológico em sinal elétrico ou óptico" }
-    answer: b
+    answer: a
     explanation: "Sensor de glicose: oxidase de glicose com transdução amperométrica de H2O2 ou mediador."
 
-  - id: qui-quimica-eletroanalitica-biossensores-g06
+  - id: qui-quimica-eletroanalitica-biossensores-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-biossensores]
@@ -1538,20 +1583,20 @@ questions:
     answer: true
     explanation: "Correto. Sensor de glicose: oxidase de glicose com transdução amperométrica de H2O2 ou mediador."
 
-  - id: qui-quimica-eletroanalitica-biossensores-g07
+  - id: qui-quimica-eletroanalitica-biossensores-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-biossensores]
     statement: "Qual conceito corresponde à descrição: oxidase de glicose com transdução amperométrica de H2O2 ou mediador?"
     options:
       - { id: a, text: "Sensor de glicose" }
-      - { id: b, text: "Biossensor" }
+      - { id: b, text: "Transdutor" }
       - { id: c, text: "Imunossensor" }
-      - { id: d, text: "Transdutor" }
+      - { id: d, text: "Biossensor" }
     answer: a
     explanation: "A descrição corresponde a Sensor de glicose: oxidase de glicose com transdução amperométrica de H2O2 ou mediador."
 
-  - id: qui-quimica-eletroanalitica-biossensores-g08
+  - id: qui-quimica-eletroanalitica-biossensores-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-biossensores]
@@ -1559,28 +1604,28 @@ questions:
     answer: false
     explanation: "Incorreto. Sensor de glicose: oxidase de glicose com transdução amperométrica de H2O2 ou mediador. A formulação \"sensor potenciométrico de pH sem enzima\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-biossensores-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-biossensores]
-    statement: "Em relação a Imunossensor, qual afirmação está correta?"
-    options:
-      - { id: a, text: "reconhecimento anticorpo-antígeno combinado a um transdutor" }
-      - { id: b, text: "dispositivo com elemento biológico e transdutor que gera sinal mensurável" }
-      - { id: c, text: "converte o evento biológico em sinal elétrico ou óptico" }
-      - { id: d, text: "sensor que depende apenas da oxidação do anticorpo" }
-    answer: a
-    explanation: "Imunossensor: reconhecimento anticorpo-antígeno combinado a um transdutor."
-
-  - id: qui-quimica-eletroanalitica-biossensores-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-biossensores]
-    statement: "Imunossensor: reconhecimento anticorpo-antígeno combinado a um transdutor."
-    answer: true
-    explanation: "Correto. Imunossensor: reconhecimento anticorpo-antígeno combinado a um transdutor."
-
   - id: qui-quimica-eletroanalitica-corrosao-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-corrosao]
+    statement: "Por que o zinco protege o ferro galvanizado mesmo quando o revestimento é riscado?"
+    options:
+      - { id: a, text: "o zinco forma uma camada isolante que veda o risco" }
+      - { id: b, text: "o zinco aumenta o potencial de redução do ferro" }
+      - { id: c, text: "o ferro passa a ser o ânodo e se oxida mais rápido" }
+      - { id: d, text: "o zinco, menos nobre, se oxida preferencialmente, atuando como ânodo sacrificial" }
+    answer: d
+    explanation: "Com o zinco exposto, a pilha local faz o Zn (E° mais negativo) se oxidar no lugar do Fe, protegendo-o catodicamente; é a proteção sacrificial."
+
+  - id: qui-quimica-eletroanalitica-corrosao-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-eletroanalitica-corrosao]
+    statement: "A passivação do aço inoxidável se deve ao filme de óxido de cromo, que reduz drasticamente a velocidade de corrosão."
+    answer: true
+    explanation: "O cromo forma uma camada fina e aderente de óxido que isola o metal do meio, diminuindo a dissolução anódica; se o filme é destruído (cloretos, por exemplo), a corrosão localizada pode acelerar."
+
+  - id: qui-quimica-eletroanalitica-corrosao-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-corrosao]
@@ -1593,7 +1638,7 @@ questions:
     answer: d
     explanation: "Corrosão eletroquímica: oxidação do metal com redução de espécie do meio, formando pilhas locais."
 
-  - id: qui-quimica-eletroanalitica-corrosao-g02
+  - id: qui-quimica-eletroanalitica-corrosao-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-corrosao]
@@ -1601,20 +1646,20 @@ questions:
     answer: true
     explanation: "Correto. Corrosão eletroquímica: oxidação do metal com redução de espécie do meio, formando pilhas locais."
 
-  - id: qui-quimica-eletroanalitica-corrosao-g03
+  - id: qui-quimica-eletroanalitica-corrosao-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-corrosao]
     statement: "Qual conceito corresponde à descrição: oxidação do metal com redução de espécie do meio, formando pilhas locais?"
     options:
-      - { id: a, text: "Potencial de corrosão" }
-      - { id: b, text: "Proteção catódica" }
-      - { id: c, text: "Passivação" }
+      - { id: a, text: "Passivação" }
+      - { id: b, text: "Potencial de corrosão" }
+      - { id: c, text: "Proteção catódica" }
       - { id: d, text: "Corrosão eletroquímica" }
     answer: d
     explanation: "A descrição corresponde a Corrosão eletroquímica: oxidação do metal com redução de espécie do meio, formando pilhas locais."
 
-  - id: qui-quimica-eletroanalitica-corrosao-g04
+  - id: qui-quimica-eletroanalitica-corrosao-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-corrosao]
@@ -1622,20 +1667,20 @@ questions:
     answer: false
     explanation: "Incorreto. Corrosão eletroquímica: oxidação do metal com redução de espécie do meio, formando pilhas locais. A formulação \"metal que se oxida sem contato com água\" é um erro comum."
 
-  - id: qui-quimica-eletroanalitica-corrosao-g05
+  - id: qui-quimica-eletroanalitica-corrosao-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-corrosao]
     statement: "Em relação a Potencial de corrosão, qual afirmação está correta?"
     options:
-      - { id: a, text: "filme de óxido que reduz drasticamente a velocidade de corrosão" }
-      - { id: b, text: "potencial de equilíbrio do metal puro em solução 1 M" }
-      - { id: c, text: "impor potencial que torna o metal o cátodo da célula de corrosão" }
-      - { id: d, text: "potencial misto em que as correntes anódica e catódica se igualam" }
-    answer: d
+      - { id: a, text: "impor potencial que torna o metal o cátodo da célula de corrosão" }
+      - { id: b, text: "potencial misto em que as correntes anódica e catódica se igualam" }
+      - { id: c, text: "potencial de equilíbrio do metal puro em solução 1 M" }
+      - { id: d, text: "filme de óxido que reduz drasticamente a velocidade de corrosão" }
+    answer: b
     explanation: "Potencial de corrosão: potencial misto em que as correntes anódica e catódica se igualam."
 
-  - id: qui-quimica-eletroanalitica-corrosao-g06
+  - id: qui-quimica-eletroanalitica-corrosao-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-eletroanalitica-corrosao]
@@ -1643,44 +1688,23 @@ questions:
     answer: true
     explanation: "Correto. Potencial de corrosão: potencial misto em que as correntes anódica e catódica se igualam."
 
-  - id: qui-quimica-eletroanalitica-corrosao-g07
+  - id: qui-quimica-eletroanalitica-corrosao-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-corrosao]
     statement: "Qual conceito corresponde à descrição: potencial misto em que as correntes anódica e catódica se igualam?"
     options:
-      - { id: a, text: "Proteção catódica" }
-      - { id: b, text: "Potencial de corrosão" }
-      - { id: c, text: "Corrosão eletroquímica" }
-      - { id: d, text: "Passivação" }
-    answer: b
+      - { id: a, text: "Corrosão eletroquímica" }
+      - { id: b, text: "Proteção catódica" }
+      - { id: c, text: "Passivação" }
+      - { id: d, text: "Potencial de corrosão" }
+    answer: d
     explanation: "A descrição corresponde a Potencial de corrosão: potencial misto em que as correntes anódica e catódica se igualam."
 
-  - id: qui-quimica-eletroanalitica-corrosao-g08
+  - id: qui-quimica-eletroanalitica-corrosao-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-eletroanalitica-corrosao]
     statement: "Potencial de corrosão: potencial de equilíbrio do metal puro em solução 1 M."
     answer: false
     explanation: "Incorreto. Potencial de corrosão: potencial misto em que as correntes anódica e catódica se igualam. A formulação \"potencial de equilíbrio do metal puro em solução 1 M\" é um erro comum."
-
-  - id: qui-quimica-eletroanalitica-corrosao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-corrosao]
-    statement: "Em relação a Passivação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "dissolução completa do óxido, que acelera a corrosão" }
-      - { id: b, text: "oxidação do metal com redução de espécie do meio, formando pilhas locais" }
-      - { id: c, text: "impor potencial que torna o metal o cátodo da célula de corrosão" }
-      - { id: d, text: "filme de óxido que reduz drasticamente a velocidade de corrosão" }
-    answer: d
-    explanation: "Passivação: filme de óxido que reduz drasticamente a velocidade de corrosão."
-
-  - id: qui-quimica-eletroanalitica-corrosao-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-eletroanalitica-corrosao]
-    statement: "Passivação: filme de óxido que reduz drasticamente a velocidade de corrosão."
-    answer: true
-    explanation: "Correto. Passivação: filme de óxido que reduz drasticamente a velocidade de corrosão."

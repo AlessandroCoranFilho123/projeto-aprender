@@ -16,6 +16,6 @@ Este tema conecta dados experimentais de velocidade a mecanismos moleculares, pa
 
 ### Exemplo
 
-**Pergunta:** Em relação a Adsorção em catalisador, qual afirmação está correta?
+**Pergunta:** Na isoterma de Langmuir, a cobertura é θ = Kp/(1 + Kp). Para K = 0,5 atm−1 e p = 1 atm, qual é θ? (responda apenas com o número)
 
-**Resolução:** Adsorção em catalisador: ligação do reagente à superfície ativa antes da reação.
+**Resolução:** θ = 0,5 × 1 / (1 + 0,5 × 1) = 0,5 / 1,5 = 0,333. Resposta: 0,333.

@@ -10,12 +10,12 @@ Temperatura mede a agitação térmica; dilatação e trocas de calor explicam d
 ### Conceitos essenciais
 
 - **Panela de pressão** — aumenta a pressão e eleva o ponto de ebulição, acelerando o cozimento.
-- **Sensação térmica** — depende de vento, umidade e radiação, não só da temperatura.
+- **Sensação térmica percebida** — depende de vento, umidade e radiação, não só da temperatura do ar.
 - **Roupa escura no sol** — absorve mais radiação e esquenta mais que roupa clara.
 - **Geladeira** — remove calor do interior e o libera no ambiente externo, gastando trabalho.
 
 ### Exemplo
 
-**Pergunta:** Por que a panela de pressão cozinha mais rápido?
+**Pergunta:** O que explica o cozimento mais rápido dos alimentos na panela de pressão?
 
 **Resolução:** Com mais pressão, a água ferve acima de 100 °C, e o alimento cozinha mais rápido nessa temperatura maior.

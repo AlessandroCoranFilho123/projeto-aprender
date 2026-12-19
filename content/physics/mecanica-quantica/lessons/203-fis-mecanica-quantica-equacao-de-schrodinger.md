@@ -20,6 +20,6 @@ Este tema constrói a mecânica quântica de forma axiomática e resolve os sist
 
 ### Exemplo
 
-**Pergunta:** Um fóton tem comprimento de onda $\lambda = 310$ nm. Com $hc = 1240$ eV nm, calcule sua energia em eV. (responda apenas com o número)
+**Pergunta:** Para a onda plana $\psi = e^{ikx}$ em uma região com $V = 0$, a equação de Schrödinger dá $E = \frac{\hbar^2 k^2}{2m}$. Se $k$ dobra, por qual fator $E$ se multiplica? (responda apenas com o número)
 
-**Resolução:** $E = \frac{hc}{\lambda} = \frac{1240}{310} = 4$ eV. Resposta: 4.
+**Resolução:** $E \propto k^2$: dobrando $k$, a energia quadruplica. Resposta: 4.

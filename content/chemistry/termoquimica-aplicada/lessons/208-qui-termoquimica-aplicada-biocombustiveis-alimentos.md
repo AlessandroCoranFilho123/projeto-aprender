@@ -16,6 +16,6 @@ Este tema aplica a energia das reações a cálculos e à previsão de espontane
 
 ### Exemplo
 
-**Pergunta:** Em relação a Poder calorífico do etanol, qual afirmação está correta?
+**Pergunta:** Uma porção contém 10 g de carboidratos (4 kcal/g) e 10 g de gorduras (9 kcal/g). Qual é o valor energético total em kcal (responda apenas com o número)?
 
-**Resolução:** Poder calorífico do etanol: cerca de 30 kJ/g, menor que o da gasolina por grama, mas renovável.
+**Resolução:** E = 10 × 4 + 10 × 9 = 40 + 90 = 130 kcal. Resposta: 130.

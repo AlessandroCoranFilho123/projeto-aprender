@@ -15,6 +15,6 @@ Este tema articula a análise estrutural da oração a modelos gerativos e funci
 
 ### Exemplo
 
-**Pergunta:** Em relação a Interpretação composicional, qual afirmação está correta?
+**Pergunta:** A frase "Todos os meninos leram um livro" admite a leitura de um mesmo livro para todos e a de um livro por menino. Isso ilustra...
 
-**Resolução:** Interpretação composicional: cálculo do sentido da frase a partir das partes e de sua estrutura.
+**Resolução:** A ordem relativa dos quantificadores na interpretação define escopos diferentes: "todos > um" ou "um > todos".

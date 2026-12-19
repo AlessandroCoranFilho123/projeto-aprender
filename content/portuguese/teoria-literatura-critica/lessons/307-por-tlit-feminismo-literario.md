@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Crítica feminista, qual afirmação está correta?
+**Pergunta:** Investigar quais autoras foram excluídas do cânone e por quê é tarefa da crítica...
 
-**Resolução:** Crítica feminista: abordagem que examina gênero, poder e representação na literatura.
+**Resolução:** A crítica feminista problematiza gênero, poder e representação, incluindo a formação do cânone.

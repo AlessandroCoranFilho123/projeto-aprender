@@ -15,6 +15,6 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 
 ### Exemplo
 
-**Pergunta:** Em relação a Discurso literário, qual afirmação está correta?
+**Pergunta:** Um leitor espera de um romance policial certas pistas e soluções; ao receber uma obra que subverte isso, ela joga com...
 
-**Resolução:** Discurso literário: prática verbal com regras próprias de circulação e valor.
+**Resolução:** O horizonte de expectativa é o conjunto de convenções com que o público recebe a obra; subvertê-lo produz estranhamento.

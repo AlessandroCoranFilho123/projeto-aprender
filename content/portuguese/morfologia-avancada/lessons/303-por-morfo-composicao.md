@@ -15,6 +15,6 @@ Este tema examina a palavra como construção estruturada, articulando modelos c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Composição, qual afirmação está correta?
+**Pergunta:** Em "porta-aviões", o referente é um navio, que não está expresso na estrutura. Trata-se de um composto...
 
-**Resolução:** Composição: formação de palavra por combinação de dois ou mais radicais ou bases.
+**Resolução:** Como o referente (navio) não é "porta" nem "aviões", o composto tem núcleo externo: é exocêntrico.

@@ -15,6 +15,6 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Codicologia, qual afirmação está correta?
+**Pergunta:** Descrever cadernos, encadernação e tipo de pergaminho de um livro manuscrito é tarefa da...
 
-**Resolução:** Codicologia: estudo material dos códices: suporte, encadernação e fabricação.
+**Resolução:** A codicologia estuda o códice como objeto material: suporte, cadernos, encadernação.

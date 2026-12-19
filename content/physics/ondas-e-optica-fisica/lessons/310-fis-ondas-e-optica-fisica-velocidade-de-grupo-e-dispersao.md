@@ -10,7 +10,7 @@ Este tema trata a luz como onda, cobrindo polarização, interferência, difraç
 ### Conceitos essenciais
 
 - **Velocidade de grupo** — velocidade do envelope do pacote de ondas.
-- **Dispersão** — dependência da velocidade de fase com o número de onda.
+- **Dispersão de ondas** — dependência da velocidade de fase com o número de onda.
 - **Relação de dispersão** — relação entre frequência angular e número de onda para o meio.
 
 ### Fórmulas e propriedades

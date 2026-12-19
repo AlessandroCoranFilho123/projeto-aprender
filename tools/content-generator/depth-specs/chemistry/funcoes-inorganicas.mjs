@@ -22,6 +22,21 @@ export default {
         ['Composto inorgânico', 'em geral não apresenta cadeias de carbono, com exceções como CO2 e carbonatos', 'composto que obrigatoriamente tem carbono e hidrogênio'],
         ['Ionização em água', 'ácidos e bases produzem íons quando dissolvidos, permitindo conduzir corrente', 'nenhum composto inorgânico forma íons em água'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual destes compostos é uma base segundo Arrhenius?',
+          correct: 'NaOH',
+          wrong: ['HCl', 'CO2', 'NaCl'],
+          explanation: 'O NaOH libera OH- em água; HCl é ácido, CO2 é óxido ácido e NaCl é sal.',
+        },
+        {
+          type: 'tf',
+          statement: 'Soluções de ácidos e bases conduzem corrente porque liberam íons em água.',
+          answer: true,
+          explanation: 'Os íons livres são portadores de carga; por isso essas soluções são eletrólitos.',
+        },
+      ],
     },
     {
       id: 'qui-funcoes-inorganicas-acidos',
@@ -34,6 +49,21 @@ export default {
         ['Sabor azedo dos ácidos', 'propriedade do limão e do vinagre, devida a ácidos orgânicos', 'propriedade dos ácidos que nunca aparece em alimentos'],
         ['Ácido e indicador', 'torna o papel de tornassol azul em vermelho', 'torna o papel de tornassol vermelho em azul'],
         ['Hidrácidos e oxiácidos', 'hidrácidos não têm oxigênio e oxiácidos têm, como HCl e H2SO4', 'hidrácidos sempre têm oxigênio e oxiácidos nunca têm'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual alternativa traz, respectivamente, um hidrácido e um oxiácido?',
+          correct: 'HCl e H2SO4',
+          wrong: ['H2SO4 e HCl', 'HNO3 e H2CO3', 'HBr e HI'],
+          explanation: 'HCl não tem oxigênio (hidrácido); H2SO4 tem oxigênio (oxiácido). HBr e HI são ambos hidrácidos e HNO3 e H2CO3 são ambos oxiácidos.',
+        },
+        {
+          type: 'tf',
+          statement: 'O vinagre contém ácido acético, responsável pelo seu sabor azedo.',
+          answer: true,
+          explanation: 'O ácido acético (CH3COOH) é um ácido orgânico fraco presente no vinagre.',
+        },
       ],
     },
     {
@@ -48,6 +78,21 @@ export default {
         ['Bases e indicadores', 'tornam o tornassol vermelho em azul', 'tornam o tornassol azul em vermelho'],
         ['NaOH e KOH', 'bases fortes e solúveis, muito usadas em limpeza e titulações', 'bases fracas e insolúveis em água'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual é a fórmula do hidróxido de cálcio, usado em argamassa?',
+          correct: 'Ca(OH)2',
+          wrong: ['CaOH', 'CaO', 'Ca2OH'],
+          explanation: 'O cálcio forma Ca2+ e cada hidróxido é OH-, então são necessários dois OH-: Ca(OH)2. CaO é o óxido de cálcio.',
+        },
+        {
+          type: 'tf',
+          statement: 'Bases tornam o papel de tornassol vermelho em azul.',
+          answer: true,
+          explanation: 'É a cor oposta à dos ácidos, que tornam o tornassol azul em vermelho.',
+        },
+      ],
     },
     {
       id: 'qui-funcoes-inorganicas-sais',
@@ -60,6 +105,21 @@ export default {
         ['Origem do sal', 'resulta da neutralização entre ácido e base', 'resulta da combustão completa de qualquer óxido'],
         ['NaCl', 'sal neutro de forte usado em conservação de alimentos e soro fisiológico', 'ácido forte usado como conservante de alimentos'],
         ['Condutividade de sais', 'soluções salinas conduzem corrente por conter íons livres', 'sais dissolvidos não conduzem corrente porque são covalentes'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'O sal formado na reação entre HCl e NaOH é...',
+          correct: 'NaCl',
+          wrong: ['NaH', 'ClOH', 'NaOH'],
+          explanation: 'O H+ do ácido e o OH- da base formam água; sobram Na+ e Cl-, que formam NaCl.',
+        },
+        {
+          type: 'tf',
+          statement: 'Soluções de sais iônicos conduzem corrente elétrica por conter íons livres.',
+          answer: true,
+          explanation: 'Dissolvidos, os sais se dissociam em cátions e ânions móveis, que transportam carga.',
+        },
       ],
     },
     {
@@ -74,6 +134,21 @@ export default {
         ['Óxido ácido', 'reage com base formando sal e água, como o CO2', 'reage com ácido formando sal e água'],
         ['Peróxidos', 'óxidos com a estrutura O-O, como H2O2', 'óxidos que nunca contêm oxigênio em excesso'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual destes óxidos é básico?',
+          correct: 'CaO',
+          wrong: ['CO2', 'SO2', 'N2O5'],
+          explanation: 'CaO reage com ácido formando sal e água; CO2, SO2 e N2O5 são óxidos ácidos.',
+        },
+        {
+          type: 'tf',
+          statement: 'O peróxido de hidrogênio (H2O2) contém uma ligação O-O.',
+          answer: true,
+          explanation: 'A ligação entre os dois oxigênios caracteriza os peróxidos.',
+        },
+      ],
     },
     {
       id: 'qui-funcoes-inorganicas-nomenclatura-acidos',
@@ -85,6 +160,21 @@ export default {
         ['Sufixo dos hidrácidos', 'terminação ídrico, como HCl = ácido clorídrico', 'terminação ico para todos os hidrácidos, como HCl = ácido clórico'],
         ['Sufixo dos oxiácidos', 'terminação ico quando o ânion termina em ato e oso quando termina em ito', 'terminação ico quando o ânion termina em ito e oso quando termina em ato'],
         ['HNO3', 'ácido nítrico, derivado do nitrato', 'ácido nitroso, derivado do nitrito'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual é o nome do H2SO4?',
+          correct: 'Ácido sulfúrico',
+          wrong: ['Ácido sulfuroso', 'Ácido sulfídrico', 'Ácido persulfúrico'],
+          explanation: 'O ânion sulfato vem do ácido sulfúrico; o sulfuroso deriva do sulfito e o sulfídrico é o H2S.',
+        },
+        {
+          type: 'tf',
+          statement: 'O H2S é o ácido sulfídrico, um hidrácido.',
+          answer: true,
+          explanation: 'Como não tem oxigênio, recebe o sufixo ídrico; vem do ânion sulfeto.',
+        },
       ],
     },
     {
@@ -99,6 +189,21 @@ export default {
         ['NH4OH', 'hidróxido de amônio, embora a amônia NH3 seja a forma molecular predominante', 'hidróxido de amônia, que é uma base covalente sem íons'],
         ['KOH', 'hidróxido de potássio, base forte chamada de potassa cáustica', 'hidróxido de cálcio, usado em concreto'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual é o nome do Fe(OH)3?',
+          correct: 'Hidróxido de ferro III',
+          wrong: ['Hidróxido de ferro II', 'Óxido de ferro III', 'Hidróxido férrico II'],
+          explanation: 'O ferro tem carga +3 nesse composto, indicada pelo algarismo romano: hidróxido de ferro III. Fe(OH)2 seria o ferro II.',
+        },
+        {
+          type: 'tf',
+          statement: 'A amônia (NH3) dissolvida em água é frequentemente representada como NH4OH.',
+          answer: true,
+          explanation: 'O NH3 recebe H+ da água formando NH4+ e OH-; a notação NH4OH é uma simplificação dessa solução básica.',
+        },
+      ],
     },
     {
       id: 'qui-funcoes-inorganicas-nomenclatura-sais',
@@ -108,9 +213,24 @@ export default {
       prerequisites: ['qui-funcoes-inorganicas-nomenclatura-bases'],
       concepts: [
         ['Nomenclatura de sais', 'nome do ânion + nome do cátion: NaCl = cloreto de sódio', 'nome do cátion + nome do ânion: NaCl = sódio de cloreto'],
-        ['CaCO3', 'carbonato de cálcio, principal constituinte do calcário', 'carboneto de cálcio, usado para produzir acetileno'],
+        ['Carbonato de cálcio (CaCO3)', 'carbonato de cálcio, principal constituinte do calcário', 'carboneto de cálcio, usado para produzir acetileno'],
         ['KMnO4', 'permanganato de potássio, agente oxidante de cor violeta', 'manganato de potássio, que é incolor'],
         ['Sufixos do ânion em sais', 'ato vem de ácido ico e ito vem de ácido oso', 'ato vem de ácido oso e ito vem de ácido ico'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual é o nome do KMnO4?',
+          correct: 'Permanganato de potássio',
+          wrong: ['Manganato de potássio', 'Permanganato de sódio', 'Óxido de potássio'],
+          explanation: 'O ânion MnO4- é o permanganato e o cátion é K+: permanganato de potássio, oxidante de cor violeta.',
+        },
+        {
+          type: 'tf',
+          statement: 'O sufixo ato no ânion corresponde a um ácido de sufixo ico.',
+          answer: true,
+          explanation: 'Exemplo: sulfato (SO4 2-) vem do ácido sulfúrico; nitrito (NO2-) vem do ácido nitroso.',
+        },
       ],
     },
     {
@@ -125,6 +245,21 @@ export default {
         ['CO2', 'dióxido de carbono, também chamado anidrido carbônico', 'monóxido de carbono, que é o gás consumido na fotossíntese'],
         ['CO', 'monóxido de carbono, gás tóxico da combustão incompleta', 'dióxido de carbono, gás totalmente destituído de risco à saúde'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual é o nome do Fe2O3?',
+          correct: 'Óxido de ferro III',
+          wrong: ['Óxido de ferro II', 'Hidróxido de ferro III', 'Dióxido de ferro'],
+          explanation: 'O ferro está com carga +3 (2 × 3 = 6 para 3 oxigênios de carga -2): óxido de ferro III. FeO é o ferro II.',
+        },
+        {
+          type: 'tf',
+          statement: 'O CO é o monóxido de carbono, tóxico por se ligar à hemoglobina.',
+          answer: true,
+          explanation: 'O monóxido de carbono ocupa o sítio do oxigênio na hemoglobina e impede o transporte de O2.',
+        },
+      ],
     },
     {
       id: 'qui-funcoes-inorganicas-classificacao-oxidos',
@@ -137,6 +272,21 @@ export default {
         ['Óxidos neutros', 'não reagem com ácidos ou bases, como CO e N2O', 'reagem com ácidos e bases ao mesmo tempo'],
         ['Classificação do CO2', 'óxido ácido, que reage com base formando carbonato', 'óxido básico, que reage com ácido formando carbonato'],
         ['Classificação do Na2O', 'óxido básico, que reage com ácido formando sal e água', 'óxido ácido, que reage com base formando sal e água'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'O óxido de zinco (ZnO) reage tanto com ácido quanto com base. Ele é classificado como...',
+          correct: 'Anfótero',
+          wrong: ['Neutro', 'Ácido', 'Básico'],
+          explanation: 'Óxidos anfóteros, como ZnO e Al2O3, reagem com ácidos e com bases; óxidos neutros, como CO, não reagem com nenhum dos dois.',
+        },
+        {
+          type: 'tf',
+          statement: 'O CO é classificado como óxido neutro.',
+          answer: true,
+          explanation: 'O monóxido de carbono não reage com ácidos nem com bases na forma típica de óxido ácido ou básico.',
+        },
       ],
     },
     {
@@ -151,6 +301,21 @@ export default {
         ['Bases fortes', 'hidróxidos de metais alcalinos e alcalino-terrosos, como NaOH e Ca(OH)2', 'hidróxidos de metais de transição, como Fe(OH)3'],
         ['Força de bases pouco solúveis', 'bases como Mg(OH)2 e Fe(OH)3 são fracas por se dissociarem pouco', 'bases insolúveis são sempre as mais fortes'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual desses ácidos é o mais forte em água?',
+          correct: 'HI',
+          wrong: ['HF', 'H2CO3', 'HCN'],
+          explanation: 'Entre os hidrácidos, HI é forte (assim como HCl e HBr); HF é moderado e H2CO3 e HCN são fracos.',
+        },
+        {
+          type: 'tf',
+          statement: 'Bases insolúveis são, em geral, fracas porque se dissociam pouco em água.',
+          answer: true,
+          explanation: 'A força de uma base depende do grau de dissociação; Mg(OH)2 e Fe(OH)3 se dissociam pouco.',
+        },
+      ],
     },
     {
       id: 'qui-funcoes-inorganicas-neutralizacao',
@@ -164,6 +329,24 @@ export default {
         ['Exemplo HCl + NaOH', 'produz NaCl e água', 'produz NaH e cloro gasoso'],
         ['Reação de sal com ácido', 'pode liberar gás, como carbonato com HCl liberando CO2', 'sempre produz apenas sal sólido, sem gás'],
       ],
+      apps: ({ randint }) => {
+        const mols = randint(1, 3);
+        return [
+          {
+            type: 'mc',
+            statement: 'A reação completa entre H2SO4 e NaOH produz...',
+            correct: 'Na2SO4 e água',
+            wrong: ['NaHSO4 e água', 'Na2O e H2S', 'NaSO4 e H2'],
+            explanation: 'Neutralização total: H2SO4 + 2 NaOH → Na2SO4 + 2 H2O. NaHSO4 apareceria com excesso de ácido.',
+          },
+          {
+            type: 'numeric',
+            statement: `Quantos mols de NaOH são necessários para neutralizar completamente ${mols} mol(s) de H2SO4?`,
+            value: 2 * mols,
+            explanation: `Cada H2SO4 tem dois H+ ionizáveis: 2 × ${mols} = ${2 * mols} mol(s) de NaOH.`,
+          },
+        ];
+      },
     },
     {
       id: 'qui-funcoes-inorganicas-acidos-polioproticos',
@@ -176,6 +359,21 @@ export default {
         ['Ácido diprótico', 'libera dois H+ por molécula, como H2SO4', 'ácido que cede apenas um próton porque o segundo H fica preso ao oxigênio'],
         ['Ácido triprótico', 'libera três H+ por molécula, como H3PO4', 'ácido que cede no máximo dois prótons em água'],
         ['Ionização em etapas', 'cada etapa de ionização de um poliácido tem sua própria constante, decrescente', 'todos os H+ de um poliácido se ionizam de uma vez com a mesma constante'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Quantos hidrogênios ionizáveis tem o H3PO4?',
+          correct: '3',
+          wrong: ['1', '2', '4'],
+          explanation: 'Os três hidrogênios estão ligados a oxigênio, portanto podem se ionizar em etapas; a fórmula tem apenas 3 H.',
+        },
+        {
+          type: 'tf',
+          statement: 'No H2SO4, a segunda constante de ionização é menor que a primeira.',
+          answer: true,
+          explanation: 'Retirar H+ de um ânion (HSO4-) é mais difícil que do ácido neutro, então Ka2 < Ka1.',
+        },
       ],
     },
     {
@@ -190,6 +388,21 @@ export default {
         ['NOx e ozônio troposférico', 'participam da formação do ozônio na baixa atmosfera, que é poluente', 'destroem o ozônio troposférico e limpam o ar'],
         ['CO e intoxicação', 'liga-se à hemoglobina e impede o transporte de oxigênio', 'não tem efeito no corpo humano em nenhuma concentração'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual desses óxidos está mais associado à chuva ácida?',
+          correct: 'SO2',
+          wrong: ['CO2', 'Na2O', 'H2O'],
+          explanation: 'O SO2 forma ácido sulfúrico na atmosfera; CO2 contribui para o efeito estufa e Na2O é óxido básico.',
+        },
+        {
+          type: 'tf',
+          statement: 'O CO é perigoso porque se liga à hemoglobina com mais afinidade que o O2.',
+          answer: true,
+          explanation: 'Essa ligação preferencial bloqueia o transporte de oxigênio e pode levar à intoxicação.',
+        },
+      ],
     },
     {
       id: 'qui-funcoes-inorganicas-sais-cotidiano',
@@ -202,6 +415,21 @@ export default {
         ['CaCO3', 'calcário e mármore, usados em cimento e na correção de solos', 'sal solúvel usado em soro fisiológico'],
         ['Bicarbonato de sódio (NaHCO3)', 'fermento químico e antiácido que libera CO2 com ácidos', 'ácido forte usado para conservar alimentos'],
         ['Fertilizantes', 'sais como nitratos e fosfatos fornecem nutrientes às plantas', 'sais que apenas endurecem o solo sem nutrientes'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual sal é o principal constituinte do calcário e do mármore?',
+          correct: 'CaCO3',
+          wrong: ['NaCl', 'NaHCO3', 'KNO3'],
+          explanation: 'O carbonato de cálcio forma o calcário e o mármore; NaCl é o sal de cozinha e NaHCO3 é o bicarbonato.',
+        },
+        {
+          type: 'tf',
+          statement: 'O bicarbonato de sódio libera CO2 quando reage com ácido, ajudando o crescimento de bolos.',
+          answer: true,
+          explanation: 'O NaHCO3 reage com ácidos da massa produzindo gás que expande as bolhas do bolo.',
+        },
       ],
     },
   ],

@@ -9,12 +9,12 @@ Este tema contrasta a semântica formal, baseada em condições de verdade, com 
 
 ### Conceitos essenciais
 
-- **Proposição** — conteúdo declarativo que pode ser verdadeiro ou falso.
+- **Proposição declarativa** — conteúdo declarativo que pode ser verdadeiro ou falso.
 - **Valor de verdade** — verdadeiro ou falso atribuído a uma proposição em uma situação.
 - **Condição de verdade** — especificação das situações em que a proposição é verdadeira.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Proposição, qual afirmação está correta?
+**Pergunta:** "A porta está aberta" e "A porta está aberta?" têm em comum...
 
-**Resolução:** Proposição: conteúdo declarativo que pode ser verdadeiro ou falso.
+**Resolução:** A interrogativa não declara um conteúdo verdadeiro ou falso: só a declarativa expressa proposição.

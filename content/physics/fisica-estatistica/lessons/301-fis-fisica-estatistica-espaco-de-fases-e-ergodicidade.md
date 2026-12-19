@@ -15,6 +15,6 @@ Este tema conecta a mecânica estatística de equilíbrio à termodinâmica, pas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Espaço de fase estatístico, qual afirmação está correta?
+**Pergunta:** A hipótese ergódica afirma que:
 
-**Resolução:** Espaço de fase estatístico: espaço das posições e momentos de todas as partículas do sistema.
+**Resolução:** A ergodicidade justifica trocar médias temporais medidas em laboratório por médias estatísticas sobre o ensemble.

@@ -16,6 +16,6 @@ Este tema parte das origens da teoria quântica e chega aos métodos computacion
 
 ### Exemplo
 
-**Pergunta:** Em relação a Contração relativística, qual afirmação está correta?
+**Pergunta:** O que a contração relativística faz com os orbitais s de elementos pesados?
 
-**Resolução:** Contração relativística: orbitais s e p penetrantes se contraem quando a velocidade dos elétrons se aproxima de c.
+**Resolução:** Elétrons penetrantes em núcleos pesados atingem velocidades próximas de c; a massa relativística maior diminui o raio de Bohr efetivo, contraindo s (e p) e estabilizando-os.

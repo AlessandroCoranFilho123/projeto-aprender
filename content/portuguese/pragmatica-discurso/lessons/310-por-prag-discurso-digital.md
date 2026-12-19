@@ -15,6 +15,6 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 
 ### Exemplo
 
-**Pergunta:** Em relação a Gênero digital, qual afirmação está correta?
+**Pergunta:** Um comentário com "kkkk" sob um post é um exemplo de...
 
-**Resolução:** Gênero digital: prática textual mediada por tecnologias digitais e comunidades de uso.
+**Resolução:** O comentário é intervenção pública do usuário, típica da participação em gêneros digitais.

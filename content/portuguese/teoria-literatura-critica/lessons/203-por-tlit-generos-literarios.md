@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Gênero literário, qual afirmação está correta?
+**Pergunta:** Um texto breve, em primeira pessoa, com forte musicalidade e expressão subjetiva, é tipicamente...
 
-**Resolução:** Gênero literário: categoria convencional que agrupa obras por traços formais e discursivos.
+**Resolução:** Subjetividade e musicalidade concentradas definem o modo lírico; o dramático se faz para a cena e o épico narra.

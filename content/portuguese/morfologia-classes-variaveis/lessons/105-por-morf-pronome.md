@@ -15,6 +15,6 @@ Este tema estuda as classes de palavras que flexionam em gênero, número, pesso
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pronome, qual afirmação está correta?
+**Pergunta:** Em "Vossa Excelência já chegou?", o termo em destaque é:
 
-**Resolução:** Pronome: palavra que substitui ou acompanha o substantivo situando-o no discurso.
+**Resolução:** Pronomes de tratamento, como Vossa Excelência e senhor, dirigem-se ao interlocutor conforme a formalidade.

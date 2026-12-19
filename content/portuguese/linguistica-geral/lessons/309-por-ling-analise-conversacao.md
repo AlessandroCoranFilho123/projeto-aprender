@@ -15,6 +15,6 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 
 ### Exemplo
 
-**Pergunta:** Em relação a Par adjacente, qual afirmação está correta?
+**Pergunta:** Na conversa "A: Que horas são? B: Três.", os dois turnos formam...
 
-**Resolução:** Par adjacente: par de turnos interdependentes, como pergunta e resposta.
+**Resolução:** Pergunta e resposta são turnos interdependentes: o primeiro par de um par adjacente projeta o segundo.

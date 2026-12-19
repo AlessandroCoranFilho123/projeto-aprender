@@ -16,6 +16,6 @@ Este tema conecta a mecânica estatística de equilíbrio à termodinâmica, pas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Microestado, qual afirmação está correta?
+**Pergunta:** Um ensemble estatístico é:
 
-**Resolução:** Microestado: especificação completa do estado microscópico de um sistema.
+**Resolução:** O ensemble substitui médias temporais de uma amostra por médias sobre muitas cópias preparadas igualmente.

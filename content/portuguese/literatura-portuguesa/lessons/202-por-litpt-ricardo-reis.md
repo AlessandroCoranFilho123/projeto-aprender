@@ -15,6 +15,6 @@ Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ricardo Reis, qual afirmação está correta?
+**Pergunta:** Ricardo Reis cultiva:
 
-**Resolução:** Ricardo Reis: heterônimo classicista que escreve odes com métrica horaciana.
+**Resolução:** Reis escreve odes clássicas, inspiradas em Horácio, com disciplina métrica.

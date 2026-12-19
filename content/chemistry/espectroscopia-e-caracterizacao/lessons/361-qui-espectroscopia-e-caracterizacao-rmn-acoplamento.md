@@ -16,6 +16,6 @@ Este tema reúne as principais técnicas espectroscópicas e de difração usada
 
 ### Exemplo
 
-**Pergunta:** Em relação a Acoplamento spin-spin, qual afirmação está correta?
+**Pergunta:** Um sinal de RMN é desdobrado por 3 núcleo(s) equivalente(s) de spin 1/2 no(s) núcleo(s) vizinho(s). Em quantos picos aparece o múltipleto, pela regra n + 1? (responda apenas com o número)
 
-**Resolução:** Acoplamento spin-spin: desdobramento por núcleos vizinhos com spin, medido por J em Hz.
+**Resolução:** Regra n + 1: 3 vizinhos equivalentes geram 3 + 1 = 4 picos (quarteto). Resposta: 4.

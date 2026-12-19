@@ -16,6 +16,6 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 
 ### Exemplo
 
-**Pergunta:** Em relação a Regra de Markovnikov, qual afirmação está correta?
+**Pergunta:** Qual é o produto majoritário da hidratação ácida do propeno?
 
-**Resolução:** Regra de Markovnikov: o eletrófilo se adiciona de modo a formar o carbocátion mais estável.
+**Resolução:** A adição segue Markovnikov: o próton gera o carbocátion secundário mais estável e a água ataca esse carbono, dando 2-propanol.

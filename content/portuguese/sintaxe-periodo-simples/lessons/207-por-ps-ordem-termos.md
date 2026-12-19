@@ -15,6 +15,6 @@ Este tema estuda como se organizam os termos da oração, identificando funçõe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ordem direta, qual afirmação está correta?
+**Pergunta:** Em "O pão, o menino comprou", a ordem é:
 
-**Resolução:** Ordem direta: disposição sujeito, verbo e complementos, como em o menino comprou o pão.
+**Resolução:** A ordem usual é sujeito-verbo-objeto; o deslocamento do objeto para o início, isolado por vírgula, é inversão com ênfase.

@@ -15,6 +15,6 @@ Este tema conecta a fonologia clássica aos modelos formais contemporâneos e ao
 
 ### Exemplo
 
-**Pergunta:** Em relação a Restrição, qual afirmação está correta?
+**Pergunta:** Na teoria da otimalidade, a forma que de fato aparece na língua é...
 
-**Resolução:** Restrição: condição universal ranqueável que avalia candidatos de forma violável.
+**Resolução:** Restrições são violáveis; o ótimo é o candidato cuja violação recai nas restrições mais baixas na hierarquia da língua.

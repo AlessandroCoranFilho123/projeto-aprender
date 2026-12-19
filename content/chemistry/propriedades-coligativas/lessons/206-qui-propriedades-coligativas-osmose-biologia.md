@@ -16,6 +16,6 @@ Este tema explica por que soluções fervem mais alto, congelam mais baixo e exe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Meio hipertônico, qual afirmação está correta?
+**Pergunta:** Uma célula vegetal colocada em meio hipertônico...
 
-**Resolução:** Meio hipertônico: mais concentrado que a célula, faz a célula perder água e murchar.
+**Resolução:** Se o meio tem maior concentração que a célula, a água sai por osmose e o citoplasma se retrai: plasmólise.

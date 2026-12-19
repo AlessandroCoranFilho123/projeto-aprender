@@ -15,6 +15,6 @@ Este tema estuda a classificação dos textos literários em gêneros e os conce
 
 ### Exemplo
 
-**Pergunta:** Em relação a Gênero lírico, qual afirmação está correta?
+**Pergunta:** Em "Minha terra tem palmeiras / Onde canta o Sabiá", o eu lírico:
 
-**Resolução:** Gênero lírico: gênero que expressa sentimentos e subjetividade em primeira pessoa poética.
+**Resolução:** O eu lírico é a voz construída no poema, que não se confunde com o autor biográfico.

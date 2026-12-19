@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Horizonte de expectativa, qual afirmação está correta?
+**Pergunta:** Dois leitores de épocas distintas interpretam o mesmo romance de modo diverso. A estética da recepção explica isso por...
 
-**Resolução:** Horizonte de expectativa: conjunto de pressupostos com que o leitor recebe a obra.
+**Resolução:** O horizonte histórico do leitor condiciona a concretização: a mesma obra é atualizada de modos diferentes.

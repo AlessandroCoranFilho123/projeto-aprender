@@ -15,6 +15,6 @@ Este tema estuda o significado das palavras e dos enunciados e o modo como o con
 
 ### Exemplo
 
-**Pergunta:** Em relação a Princípio da cooperação, qual afirmação está correta?
+**Pergunta:** Em "Que lindo dia!", dito sob chuva forte, o falante espera que o ouvinte:
 
-**Resolução:** Princípio da cooperação: pressuposto de que os interlocutores colaboram para a comunicação.
+**Resolução:** O princípio da cooperação leva o ouvinte a buscar o sentido pretendido quando a literalidade é implausível.

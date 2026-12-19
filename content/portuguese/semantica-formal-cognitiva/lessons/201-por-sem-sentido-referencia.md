@@ -9,12 +9,12 @@ Este tema contrasta a semântica formal, baseada em condições de verdade, com 
 
 ### Conceitos essenciais
 
-- **Sentido** — modo de apresentação do referente, que distingue expressões de mesma referência.
+- **Sentido fregeano** — modo de apresentação do referente, que distingue expressões de mesma referência.
 - **Referência** — objeto ou conjunto de objetos do mundo aos quais a expressão se aplica.
 - **Sinonímia** — relação entre expressões de mesmo sentido, ainda que contextos de uso variem.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Sentido, qual afirmação está correta?
+**Pergunta:** "Estrela da manhã" e "estrela da tarde" designam o mesmo planeta Vênus, mas têm sentidos diferentes. Isso mostra...
 
-**Resolução:** Sentido: modo de apresentação do referente, que distingue expressões de mesma referência.
+**Resolução:** A referência é a mesma (Vênus), mas o sentido (modo de apresentação) difere: é o argumento clássico de Frege.

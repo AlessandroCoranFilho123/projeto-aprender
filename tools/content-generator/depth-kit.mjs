@@ -227,14 +227,45 @@ function validateSkillBasics(skill, subject) {
   }
 }
 
-/** Valida e gera as 10 questões de uma skill. */
-export function buildSkillQuestions(skill, subjectEngine, subjectTerms) {
-  validateSkillBasics(skill, subjectEngine.subject);
-  const ctx = makeAppContext(`${subjectEngine.discipline}/${subjectEngine.subject}/${skill.id}`);
+/**
+ * Política de aplicações autorais por skill: cada skill precisa de questões
+ * próprias (apps), não só das variações conceituais do template. Skills com
+ * fórmulas (quantitativas) exigem uma aplicação a mais.
+ */
+export const APP_POLICY = Object.freeze({
+  minApps: 2,
+  minAppsWithFormulas: 3,
+});
+
+/** Resolve as apps de uma skill (array fixo ou função do contexto). */
+export function resolveApps(skill, discipline, subject) {
+  const ctx = makeAppContext(`${discipline}/${subject}/${skill.id}`);
   let apps = skill.apps;
   if (typeof apps === 'function') apps = apps(ctx);
   if (apps == null) apps = [];
   if (!Array.isArray(apps)) throw new Error(`${skill.id}: apps deve retornar lista`);
+  return apps;
+}
+
+/** Garante a política de apps autorais e devolve a lista resolvida. */
+export function checkAppPolicy(skill, discipline, subject) {
+  const apps = resolveApps(skill, discipline, subject);
+  const min = Array.isArray(skill.formulas) && skill.formulas.length > 0
+    ? APP_POLICY.minAppsWithFormulas
+    : APP_POLICY.minApps;
+  if (apps.length < min) {
+    throw new Error(
+      `${skill.id}: ${apps.length} aplicação(ões) autoral(is) (mínimo ${min} para ` +
+      `${min === APP_POLICY.minAppsWithFormulas ? 'skill com fórmulas' : 'skill'})`
+    );
+  }
+  return apps;
+}
+
+/** Valida e gera as 10 questões de uma skill. */
+export function buildSkillQuestions(skill, subjectEngine, subjectTerms) {
+  validateSkillBasics(skill, subjectEngine.subject);
+  const apps = resolveApps(skill, subjectEngine.discipline, subjectEngine.subject);
   if (apps.length > 10) throw new Error(`${skill.id}: apps retornou ${apps.length} questões (máximo 10)`);
 
   const level = levelOf(skill.order);

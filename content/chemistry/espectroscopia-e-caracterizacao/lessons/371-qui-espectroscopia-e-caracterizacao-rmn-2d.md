@@ -16,6 +16,6 @@ Este tema reúne as principais técnicas espectroscópicas e de difração usada
 
 ### Exemplo
 
-**Pergunta:** Em relação a COSY, qual afirmação está correta?
+**Pergunta:** Qual experimento 2D correlaciona um 1H com o 13C a ele ligado diretamente (uma ligação)?
 
-**Resolução:** COSY: correlação homonuclear de acoplamentos entre prótons vizinhos.
+**Resolução:** HSQC (heteronuclear single-quantum coherence) mostra correlações 1H–13C a uma ligação; HMBC alcança 2–3 ligações, COSY correlaciona 1H–1H e NOESY indica proximidade espacial.

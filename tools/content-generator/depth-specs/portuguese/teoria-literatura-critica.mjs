@@ -21,6 +21,10 @@ export default {
         ['Verossimilhança', 'aparência de verdade construída pelas convenções do texto', 'verdade factual comprovada por documentos'],
         ['Ficção', 'discurso que cria um mundo possível não comprometido com a referência factual', 'mentira deliberada com intenção de enganar'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um romance histórico mistura personagens inventados com eventos documentados, mas continua sendo ficção porque...', correct: 'cria um mundo possível não comprometido com a referência factual', wrong: ['é cópia fotográfica obrigatória do mundo', 'exige verossimilhança documental comprovada', 'é mentira deliberada com intenção de enganar'], explanation: 'A ficção não se define por engano: ela instaura um mundo possível, mesmo quando dialoga com fatos documentados.' },
+        { type: 'tf', statement: 'A verossimilhança é a aparência de verdade construída pelas convenções do texto, não a verdade factual comprovada.', answer: true, explanation: 'Verossímil é o que parece verdadeiro segundo as convenções do texto e do gênero, não o que foi documentado.' },
+      ],
     },
     {
       id: 'por-tlit-generos-literarios',
@@ -32,6 +36,10 @@ export default {
         ['Gênero literário', 'categoria convencional que agrupa obras por traços formais e discursivos', 'lista imutável definida por lei'],
         ['Lírico', 'modo que expressa a subjetividade e a musicalidade da linguagem', 'texto narrativo em terceira pessoa'],
         ['Dramático', 'modo constituído para a representação cênica por meio do diálogo', 'narrativa sem qualquer personagem'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um texto breve, em primeira pessoa, com forte musicalidade e expressão subjetiva, é tipicamente...', correct: 'lírico', wrong: ['épico', 'dramático', 'narrativo em terceira pessoa'], explanation: 'Subjetividade e musicalidade concentradas definem o modo lírico; o dramático se faz para a cena e o épico narra.' },
+        { type: 'tf', statement: 'O modo dramático é constituído para a representação cênica por meio do diálogo.', answer: true, explanation: 'O drama se estrutura como fala em cena, feito para representação.' },
       ],
     },
     {
@@ -45,6 +53,10 @@ export default {
         ['Estranhamento', 'procedimento que desautomatiza a percepção pela deformação da forma', 'familiaridade obrigatória da linguagem cotidiana'],
         ['Função construtiva', 'papel que um elemento cumpre na economia da obra', 'biografia do autor como explicação total'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Uma narrativa que apresenta o cotidiano sob uma perspectiva inusitada, tornando-o estranho ao leitor, exemplifica...', correct: 'o estranhamento (ostranenie), que desautomatiza a percepção', wrong: ['a familiaridade obrigatória da linguagem cotidiana', 'a biografia do autor como explicação total', 'o tema histórico como único critério de literariedade'], explanation: 'O procedimento de deformação que torna o familiar estranho é o estranhamento formalista, que renova a percepção.' },
+        { type: 'tf', statement: 'A literariedade é a qualidade que torna uma obra especificamente literária, foco do formalismo russo.', answer: true, explanation: 'O formalismo russo busca o que faz de um texto literatura, isto é, a literariedade, em vez de explicá-la pela biografia ou pelo tema.' },
+      ],
     },
     {
       id: 'por-tlit-estruturalismo-literario',
@@ -56,6 +68,10 @@ export default {
         ['Estrutura narrativa', 'organização de funções e unidades que regula a narrativa', 'resumo do enredo em ordem cronológica'],
         ['Função narrativa', 'ação ou papel que contribui para a progressão da história', 'detalhe decorativo sem consequência'],
         ['Código cultural', 'conjunto de saberes pressupostos que o texto mobiliza', 'lista de palavras raras do vocabulário'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Propp identifica ações constantes (partida, prova, castigo) em contos de fadas, apesar de personagens diferentes. Essas ações são...', correct: 'funções narrativas', wrong: ['códigos culturais', 'resumos cronológicos do enredo', 'detalhes decorativos'], explanation: 'A função narrativa é a ação constante que move a história, independentemente de quem a realiza: a base da morfologia do conto.' },
+        { type: 'tf', statement: 'A estrutura narrativa organiza funções e unidades que regulam a narrativa, para além do enredo particular.', answer: true, explanation: 'O estruturalismo busca o sistema que regula as narrativas, não a soma dos enredos particulares.' },
       ],
     },
     {
@@ -69,6 +85,10 @@ export default {
         ['Analepse', 'retrocesso temporal na narrativa, que retoma eventos anteriores', 'salto para eventos futuros'],
         ['Prolepse', 'antecipação de eventos posteriores ao ponto da narrativa', 'retorno ao passado distante'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um romance começa no presente do capítulo 1 e, no capítulo 5, narra a infância do protagonista. Esse retorno ao passado é...', correct: 'analepse', wrong: ['prolepse', 'discurso do autor empírico', 'história sem discurso'], explanation: 'Analepse é o retrocesso temporal na narrativa; a prolepse salta para eventos posteriores.' },
+        { type: 'tf', statement: 'A distinção entre história e discurso separa os eventos contados do modo como são contados.', answer: true, explanation: 'História é o conteúdo (eventos); discurso é a forma de apresentá-los, com ordem, voz e focalização.' },
+      ],
     },
     {
       id: 'por-tlit-materialismo-cultural',
@@ -80,6 +100,10 @@ export default {
         ['Materialismo cultural', 'abordagem que relaciona obras a condições sociais e históricas de produção', 'leitura que ignora qualquer contexto histórico'],
         ['Hegemonia', 'direção cultural e consentimento que sustenta relações de poder', 'coerção física exclusiva'],
         ['Ideologia na forma', 'modo pelo qual contradições sociais se inscrevem na forma literária', 'mensagem explícita do autor apenas'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Analisar como um romance do século XIX inscreve contradições da sociedade vitoriana em sua forma narrativa é...', correct: 'relacionar ideologia e forma, no horizonte do materialismo cultural', wrong: ['uma leitura que ignora qualquer contexto histórico', 'uma abordagem exclusivamente formal, sem história', 'uma crítica biográfica centrada na vida do autor'], explanation: 'O materialismo cultural articula condições sociais e forma literária, sem reduzir a obra a mensagem ou biografia.' },
+        { type: 'tf', statement: 'Hegemonia é direção cultural e consentimento que sustenta relações de poder, e não apenas coerção física.', answer: true, explanation: 'A hegemonia funciona pela adesão e pela direção cultural, não somente pela força.' },
       ],
     },
     {
@@ -93,6 +117,10 @@ export default {
         ['Sintoma', 'formação que expressa conflito recalcado de modo deslocado', 'doença orgânica sem qualquer sentido simbólico'],
         ['Recalque', 'mecanismo que mantém conteúdos fora da consciência', 'lembrança consciente e voluntária'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um personagem repete um gesto aparentemente sem motivo, associado pelo texto a um conflito que nunca nomeia. Na leitura psicanalítica, isso pode ser lido como...', correct: 'sintoma: expressão deslocada de conflito recalcado', wrong: ['doença orgânica sem sentido simbólico', 'lembrança consciente e voluntária', 'mero detalhe decorativo'], explanation: 'O sintoma é a formação de compromisso que expressa, de modo deslocado, um conflito recalcado.' },
+        { type: 'tf', statement: 'Para a psicanálise, o inconsciente produz efeitos fora da consciência do sujeito.', answer: true, explanation: 'Lapsos, sonhos e sintomas são efeitos do inconsciente, que escapa ao controle consciente.' },
+      ],
     },
     {
       id: 'por-tlit-pos-estruturalismo',
@@ -104,6 +132,10 @@ export default {
         ['Desconstrução', 'estratégia de leitura que expõe hierarquias e instabilidades do texto', 'demolição física de prédios antigos'],
         ['Intertextualidade indefinida', 'ideia de que o sentido se forma na rede de textos sem origem única', 'autoria que controla completamente o sentido'],
         ['Suplemento', 'elemento que se acrescenta e ao mesmo tempo revela uma falta constitutiva', 'apêndice sem qualquer função no texto'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Uma leitura derridiana de um texto procura...', correct: 'expor hierarquias e instabilidades, mostrando o que o texto reprime ou marginaliza', wrong: ['demolir fisicamente prédios antigos', 'fixar a interpretação definitiva do texto', 'recuperar a intenção original do autor como chave final'], explanation: 'A desconstrução mostra como o texto depende do que exclui, desestabilizando suas oposições hierárquicas.' },
+        { type: 'tf', statement: 'O suplemento acrescenta-se a algo e, ao mesmo tempo, revela uma falta constitutiva desse algo.', answer: true, explanation: 'O paradoxo do suplemento: a adição evidencia que o "original" já carecia daquilo que recebe.' },
       ],
     },
     {
@@ -117,6 +149,10 @@ export default {
         ['Escrita feminina', 'problematização de uma tradição e de modos de enunciação marcados por gênero', 'estilo biológico fixo determinado pelo sexo'],
         ['Cânone androcêntrico', 'conjunto de obras consagradas que privilegia autores e perspectivas masculinas', 'lista de livros sem qualquer critério de valor'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Investigar quais autoras foram excluídas do cânone e por quê é tarefa da crítica...', correct: 'feminista, que examina gênero, poder e representação', wrong: ['estruturalista, focada só em funções narrativas', 'ecocrítica, focada no ambiente', 'estilométrica, focada em palavras funcionais'], explanation: 'A crítica feminista problematiza gênero, poder e representação, incluindo a formação do cânone.' },
+        { type: 'tf', statement: 'O cânone androcêntrico privilegia obras e perspectivas masculinas na consagração literária.', answer: true, explanation: 'Ele reflete e reforça o privilégio de autores e olhares masculinos na tradição literária.' },
+      ],
     },
     {
       id: 'por-tlit-pos-colonialismo',
@@ -128,6 +164,10 @@ export default {
         ['Pós-colonialismo', 'campo que estuda legados do colonialismo e formas de resistência cultural', 'período histórico que termina com a independência formal'],
         ['Subalternidade', 'posição de grupos silenciados por estruturas de poder', 'hierarquia militar dentro do exército'],
         ['Mímica colonial', 'apropriação ambivalente dos modelos do colonizador pelo colonizado', 'cópia perfeita sem qualquer tensão'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Ao imitar o modelo cultural do colonizador, o colonizado o repete com diferenças que desestabilizam o modelo. Isso é...', correct: 'mímica colonial: apropriação ambivalente', wrong: ['cópia perfeita sem qualquer tensão', 'período histórico que termina com a independência formal', 'hierarquia militar dentro do exército colonial'], explanation: 'A mímica é ambivalente: o mesmo gesto que imita também deforma e ameaça o modelo colonial.' },
+        { type: 'tf', statement: 'A subalternidade designa a posição de grupos silenciados por estruturas de poder.', answer: true, explanation: 'Subalterno é aquele cuja fala é desautorizada pelas estruturas de poder, mesmo quando fala.' },
       ],
     },
     {
@@ -141,6 +181,10 @@ export default {
         ['Leitor implícito', 'papel de leitura inscrito no texto', 'pessoa real que compra o livro'],
         ['Concretização', 'atualização do texto pelo leitor em uma situação histórica', 'interpretação definitiva e única do texto'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Dois leitores de épocas distintas interpretam o mesmo romance de modo diverso. A estética da recepção explica isso por...', correct: 'horizontes de expectativa distintos, que mudam a concretização', wrong: ['uma interpretação definitiva e única do texto', 'um cânone oficial imutável', 'um papel de leitura idêntico em qualquer época'], explanation: 'O horizonte histórico do leitor condiciona a concretização: a mesma obra é atualizada de modos diferentes.' },
+        { type: 'tf', statement: 'O leitor implícito é o papel de leitura inscrito no texto, não a pessoa real que compra o livro.', answer: true, explanation: 'Leitor implícito é uma estrutura textual; o leitor empírico é a pessoa concreta.' },
+      ],
     },
     {
       id: 'por-tlit-teoria-afetos',
@@ -152,6 +196,10 @@ export default {
         ['Afeto', 'intensidade de estados corporais e pré-reflexivos que acompanham a experiência', 'emoção nomeada e consciente apenas'],
         ['Economia afetiva', 'circulação de intensidades entre textos, corpos e públicos', 'orçamento financeiro de uma editora'],
         ['Testemunho', 'narrativa de experiência traumática que demanda leitura ética', 'documento oficial certificado por autoridade'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Analisar como uma obra circula em redes sociais e mobiliza públicos corporificados é estudar...', correct: 'a economia afetiva: circulação de intensidades entre textos, corpos e públicos', wrong: ['o orçamento financeiro de uma editora', 'apenas as emoções nomeadas conscientes', 'a biografia do autor'], explanation: 'A economia afetiva descreve a circulação de intensidades entre textos, corpos e públicos, não finanças nem biografia.' },
+        { type: 'tf', statement: 'O testemunho literário, narrativa de experiência traumática, demanda uma leitura ética.', answer: true, explanation: 'O testemunho exige responsabilidade do leitor diante da dor narrada, não apenas análise formal.' },
       ],
     },
     {
@@ -165,6 +213,10 @@ export default {
         ['Paisagem como agência', 'concepção de que o ambiente não é apenas cenário, mas força ativa', 'descrição neutra sem efeito sobre a ação'],
         ['Antropoceno na literatura', 'representação da era marcada pelo impacto humano no planeta', 'período geológico anterior aos humanos'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em um romance, o rio deixa de ser cenário e passa a determinar as ações dos personagens. Isso ilustra...', correct: 'a paisagem como agência, força ativa e não só cenário', wrong: ['a ecologia como ciência exclusivamente biológica', 'o período geológico anterior aos humanos', 'a descrição neutra sem efeito sobre a ação'], explanation: 'A ecocrítica lê o ambiente como agência ativa na narrativa, e não como pano de fundo inerte.' },
+        { type: 'tf', statement: 'O Antropoceno na literatura se refere à representação da era marcada pelo impacto humano no planeta.', answer: true, explanation: 'A ecocrítica usa o conceito geológico para pensar representações da ação humana sobre o ambiente.' },
+      ],
     },
     {
       id: 'por-tlit-critica-biografica',
@@ -177,6 +229,10 @@ export default {
         ['Ilusão biográfica', 'suposição de que a vida do autor explica a obra de forma direta', 'análise formal que ignora qualquer dado biográfico'],
         ['Pacto biográfico', 'acordo pelo qual o leitor trata o texto como testemunho da vida do autor', 'contrato comercial entre editor e escritor'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um crítico lê o romance como autobiografia porque o protagonista nasceu na mesma cidade do autor. Ele incorre em...', correct: 'ilusão biográfica: supor que a vida do autor explica a obra diretamente', wrong: ['análise formal que ignora dados biográficos', 'pacto biográfico explicitamente declarado', 'distinção entre autor empírico e narrador'], explanation: 'Coincidências entre autor e personagem não autorizam tratar a obra como transparência da vida: é a ilusão biográfica.' },
+        { type: 'tf', statement: 'O pacto biográfico é o acordo pelo qual o leitor trata o texto como testemunho da vida do autor.', answer: true, explanation: 'Quando o texto se apresenta como testemunho, o leitor o recebe sob esse pacto, distinto do pacto ficcional.' },
+      ],
     },
     {
       id: 'por-tlit-literatura-mundo',
@@ -188,6 +244,10 @@ export default {
         ['Literatura-mundo', 'circulação e estudo de obras para além do quadro nacional', 'somatório de todas as obras escritas em inglês'],
         ['Cânone global', 'conjunto de obras legitimadas internacionalmente por instituições e mercado', 'regra jurídica internacional sobre direitos autorais'],
         ['Tradução como mediação', 'processo pelo qual obras circulam entre esferas linguísticas e culturais', 'transcrição literal sem perda nem transformação'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um romance brasileiro é traduzido para o inglês e passa a ser lido em universidades estrangeiras. O caso ilustra...', correct: 'literatura-mundo e a tradução como mediação entre esferas culturais', wrong: ['o somatório das obras escritas em inglês', 'uma regra jurídica sobre direitos autorais', 'a transcrição literal sem perda nem transformação'], explanation: 'A circulação internacional mediada por tradução é o objeto da literatura-mundo, que estuda obras além do quadro nacional.' },
+        { type: 'tf', statement: 'O cânone global é o conjunto de obras legitimadas internacionalmente por instituições e mercado.', answer: true, explanation: 'Prêmios, universidades, editoras e mercado legitimam obras em escala global, formando o cânone mundial.' },
       ],
     },
   ],

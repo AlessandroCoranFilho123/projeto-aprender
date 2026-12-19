@@ -15,6 +15,6 @@ Este tema estuda advérbios, preposições, conjunções e interjeições, além
 
 ### Exemplo
 
-**Pergunta:** Em relação a Sufixo nominal, qual afirmação está correta?
+**Pergunta:** Na palavra "modernizar", o sufixo -izar:
 
-**Resolução:** Sufixo nominal: sufixo que forma substantivos ou adjetivos, como -eiro em pedreiro.
+**Resolução:** Sufixos verbais como -izar criam verbos: moderno (adjetivo) → modernizar (verbo).

@@ -17,6 +17,6 @@ Este tema leva a química ao laboratório e à vida diária, com práticas, medi
 
 ### Exemplo
 
-**Pergunta:** Em relação a Proveta, qual afirmação está correta?
+**Pergunta:** Qual vidraria é mais adequada para transferir 25,0 mL com precisão?
 
-**Resolução:** Proveta: mede volumes aproximados, com graduação.
+**Resolução:** A pipeta volumétrica tem volume único e calibrado com alta precisão; proveta e béquer são graduados de forma aproximada.

@@ -16,6 +16,6 @@ Este tema aplica a energia das reações a cálculos e à previsão de espontane
 
 ### Exemplo
 
-**Pergunta:** Em relação a Equação termoquímica, qual afirmação está correta?
+**Pergunta:** Ao inverter uma equação termoquímica, o que acontece com o valor de ΔH?
 
-**Resolução:** Equação termoquímica: equação química acompanhada do valor de ΔH e dos estados físicos.
+**Resolução:** A reação inversa troca reagentes e produtos: ΔH(inversa) = -ΔH(direta).

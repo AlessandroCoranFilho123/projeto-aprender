@@ -20,6 +20,6 @@ O som é uma onda mecânica longitudinal; frequência, intensidade e forma de on
 
 ### Exemplo
 
-**Pergunta:** Uma sirene em aproximação é percebida mais aguda.
+**Pergunta:** Uma fonte estacionária emite 200 Hz. Um observador se aproxima dela a 34 m/s. Qual é a frequência percebida, em hertz? (v = 340 m/s) (responda apenas com o número)
 
-**Resolução:** Na aproximação o comprimento de onda percebido diminui e a frequência percebida aumenta, deixando o som mais agudo.
+**Resolução:** f_obs = f·(v + v_obs)/v = 200·(340 + 34)/340 = 200·1,1 = 220 Hz. Resposta: 220.

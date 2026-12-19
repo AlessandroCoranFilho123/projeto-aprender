@@ -15,6 +15,6 @@ Este tema conecta a estrutura do núcleo atômico às partículas elementares, c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Detector de partículas, qual afirmação está correta?
+**Pergunta:** Um calorímetro em um experimento de partículas mede:
 
-**Resolução:** Detector de partículas: dispositivo que mede traços, energia ou tempo de partículas.
+**Resolução:** Calorímetros absorvem a partícula e convertem sua energia em sinal proporcional à energia depositada.

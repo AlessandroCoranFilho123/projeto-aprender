@@ -15,6 +15,6 @@ Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco e
 
 ### Exemplo
 
-**Pergunta:** Em relação a José Saramago, qual afirmação está correta?
+**Pergunta:** O estilo de Saramago é marcado por:
 
-**Resolução:** José Saramago: escritor português vencedor do Nobel de 1998, autor de Ensaio sobre a Cegueira.
+**Resolução:** Saramago usa períodos longos, com vírgulas em vez de muitos pontos e diálogos diluídos no texto.

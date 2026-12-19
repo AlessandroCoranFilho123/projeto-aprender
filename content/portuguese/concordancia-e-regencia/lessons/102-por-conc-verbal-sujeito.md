@@ -10,11 +10,11 @@ Este tema estuda as relações de ajuste entre palavras e as exigências que ver
 ### Conceitos essenciais
 
 - **Concordância verbal** — ajuste entre o verbo e o sujeito em pessoa e número.
-- **Sujeito simples** — sujeito com um só núcleo, que determina a flexão do verbo.
+- **Sujeito simples na concordância** — sujeito com um só núcleo, que determina a flexão do verbo.
 - **Sujeito composto** — sujeito com mais de um núcleo, que em geral leva o verbo ao plural.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Concordância verbal, qual afirmação está correta?
+**Pergunta:** Em "Os alunos chegou atrasado" há um erro porque:
 
-**Resolução:** Concordância verbal: ajuste entre o verbo e o sujeito em pessoa e número.
+**Resolução:** A concordância verbal ajusta o verbo ao sujeito em pessoa e número: "os alunos chegaram".

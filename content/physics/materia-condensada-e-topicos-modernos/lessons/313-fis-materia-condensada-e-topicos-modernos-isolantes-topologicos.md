@@ -15,6 +15,6 @@ Este tema final fecha a trilha aplicando a mecânica quântica a sólidos, da es
 
 ### Exemplo
 
-**Pergunta:** Em relação a Isolante topológico, qual afirmação está correta?
+**Pergunta:** Um isolante topológico tem:
 
-**Resolução:** Isolante topológico: material com gap no bulk e estados metálicos protegidos na superfície.
+**Resolução:** O invariante topológico força estados de borda dentro do gap, protegidos por simetrias como a reversão temporal.

@@ -15,6 +15,6 @@ Este tema estuda as classes de palavras que flexionam em gênero, número, pesso
 
 ### Exemplo
 
-**Pergunta:** Em relação a Artigo definido, qual afirmação está correta?
+**Pergunta:** Em "Um menino chegou à porta", o "um" classifica-se como:
 
-**Resolução:** Artigo definido: palavra que determina o substantivo de modo preciso, como o, a, os, as.
+**Resolução:** O artigo indefinido apresenta o substantivo de modo vago, como um, uma; o definido (o, a) o determina de modo preciso.

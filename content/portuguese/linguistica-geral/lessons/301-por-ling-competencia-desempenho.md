@@ -15,6 +15,6 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 
 ### Exemplo
 
-**Pergunta:** Em relação a Competência, qual afirmação está correta?
+**Pergunta:** Um falante julga imediatamente "O menino comprou os livros" como frase do português, mas hesita ao repeti-la sob ruído intenso. A distinção que explica isso é...
 
-**Resolução:** Competência: conhecimento tácito e internalizado que o falante tem da língua.
+**Resolução:** O julgamento revela competência; a hesitação sob ruído é limitação de desempenho, afetado por memória e atenção.

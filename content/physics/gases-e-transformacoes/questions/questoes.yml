@@ -11,16 +11,29 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-conceitos]
+    statement: "Nas leis dos gases ideais, a temperatura deve ser usada em kelvin porque:"
+    options:
+      - { id: a, text: "as proporções pV/T partem do zero absoluto, e a escala Celsius tem zero arbitrário" }
+      - { id: b, text: "Celsius é unidade do SI e não pode ser usada em física" }
+      - { id: c, text: "as leis exigem temperatura negativa para gases ideais" }
+      - { id: d, text: "a temperatura em kelvin é numericamente maior em graus" }
+    answer: a
+    explanation: "As leis dos gases são proporcionais à temperatura absoluta: só o kelvin parte do zero absoluto, em que o volume tende a zero."
+
+  - id: fis-gas-conceitos-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-gas-conceitos]
     statement: "Em relação a Gás ideal, qual afirmação está correta?"
     options:
       - { id: a, text: "modelo em que as partículas não interagem entre si e têm volume desprezível" }
-      - { id: b, text: "gás real em que as forças entre moléculas são dominantes" }
-      - { id: c, text: "deve ser usada em kelvin nas leis dos gases" }
-      - { id: d, text: "pressão, volume e temperatura que descrevem o gás" }
+      - { id: b, text: "deve ser usada em kelvin nas leis dos gases" }
+      - { id: c, text: "pressão, volume e temperatura que descrevem o gás" }
+      - { id: d, text: "gás real em que as forças entre moléculas são dominantes" }
     answer: a
     explanation: "Gás ideal: modelo em que as partículas não interagem entre si e têm volume desprezível."
 
-  - id: fis-gas-conceitos-g03
+  - id: fis-gas-conceitos-g04
     type: true_false
     difficulty: easy
     skills: [fis-gas-conceitos]
@@ -28,7 +41,7 @@ questions:
     answer: true
     explanation: "Correto. Gás ideal: modelo em que as partículas não interagem entre si e têm volume desprezível."
 
-  - id: fis-gas-conceitos-g04
+  - id: fis-gas-conceitos-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-conceitos]
@@ -36,12 +49,12 @@ questions:
     options:
       - { id: a, text: "Temperatura absoluta" }
       - { id: b, text: "Gás ideal" }
-      - { id: c, text: "Variáveis de estado" }
-      - { id: d, text: "Mol" }
+      - { id: c, text: "Mol" }
+      - { id: d, text: "Variáveis de estado" }
     answer: b
     explanation: "A descrição corresponde a Gás ideal: modelo em que as partículas não interagem entre si e têm volume desprezível."
 
-  - id: fis-gas-conceitos-g05
+  - id: fis-gas-conceitos-g06
     type: true_false
     difficulty: medium
     skills: [fis-gas-conceitos]
@@ -49,20 +62,20 @@ questions:
     answer: false
     explanation: "Incorreto. Gás ideal: modelo em que as partículas não interagem entre si e têm volume desprezível. A formulação \"gás real em que as forças entre moléculas são dominantes\" é um erro comum."
 
-  - id: fis-gas-conceitos-g06
+  - id: fis-gas-conceitos-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-conceitos]
     statement: "Em relação a Variáveis de estado, qual afirmação está correta?"
     options:
-      - { id: a, text: "quantidade de matéria com $6,02\\times10^{23}$ entidades" }
+      - { id: a, text: "pressão, volume e temperatura que descrevem o gás" }
       - { id: b, text: "massa, cor e velocidade das moléculas, que não descrevem o estado termodinâmico" }
-      - { id: c, text: "pressão, volume e temperatura que descrevem o gás" }
+      - { id: c, text: "quantidade de matéria com $6,02\\times10^{23}$ entidades" }
       - { id: d, text: "deve ser usada em kelvin nas leis dos gases" }
-    answer: c
+    answer: a
     explanation: "Variáveis de estado: pressão, volume e temperatura que descrevem o gás."
 
-  - id: fis-gas-conceitos-g07
+  - id: fis-gas-conceitos-g08
     type: true_false
     difficulty: easy
     skills: [fis-gas-conceitos]
@@ -70,39 +83,26 @@ questions:
     answer: true
     explanation: "Correto. Variáveis de estado: pressão, volume e temperatura que descrevem o gás."
 
-  - id: fis-gas-conceitos-g08
+  - id: fis-gas-conceitos-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-conceitos]
     statement: "Qual conceito corresponde à descrição: pressão, volume e temperatura que descrevem o gás?"
     options:
-      - { id: a, text: "Temperatura absoluta" }
-      - { id: b, text: "Variáveis de estado" }
-      - { id: c, text: "Gás ideal" }
-      - { id: d, text: "Mol" }
-    answer: b
+      - { id: a, text: "Mol" }
+      - { id: b, text: "Temperatura absoluta" }
+      - { id: c, text: "Variáveis de estado" }
+      - { id: d, text: "Gás ideal" }
+    answer: c
     explanation: "A descrição corresponde a Variáveis de estado: pressão, volume e temperatura que descrevem o gás."
 
-  - id: fis-gas-conceitos-g09
+  - id: fis-gas-conceitos-g10
     type: true_false
     difficulty: medium
     skills: [fis-gas-conceitos]
     statement: "Variáveis de estado: massa, cor e velocidade das moléculas, que não descrevem o estado termodinâmico."
     answer: false
     explanation: "Incorreto. Variáveis de estado: pressão, volume e temperatura que descrevem o gás. A formulação \"massa, cor e velocidade das moléculas, que não descrevem o estado termodinâmico\" é um erro comum."
-
-  - id: fis-gas-conceitos-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-conceitos]
-    statement: "Em relação a Temperatura absoluta, qual afirmação está correta?"
-    options:
-      - { id: a, text: "quantidade de matéria com $6,02\\times10^{23}$ entidades" }
-      - { id: b, text: "deve ser usada em kelvin nas leis dos gases" }
-      - { id: c, text: "modelo em que as partículas não interagem entre si e têm volume desprezível" }
-      - { id: d, text: "pode ser usada em graus Celsius diretamente, pois as razões são iguais" }
-    answer: b
-    explanation: "Temperatura absoluta: deve ser usada em kelvin nas leis dos gases."
 
   - id: fis-gas-boyle-g01
     type: numeric
@@ -115,19 +115,42 @@ questions:
     explanation: "p₁V₁ = p₂V₂, logo p₂ = 7·10/5 = 14 atm."
 
   - id: fis-gas-boyle-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-gas-boyle]
+    statement: "Um gás ocupa 2 L a certa pressão. Em uma compressão isotérmica, a pressão dobra. Qual é o novo volume, em litros? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Como pV é constante, dobrar p reduz V à metade: V' = 2/2 = 1 L."
+
+  - id: fis-gas-boyle-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-gas-boyle]
+    statement: "No gráfico p × V de uma transformação isotérmica de gás ideal, a curva é:"
+    options:
+      - { id: a, text: "uma reta crescente que passa pela origem" }
+      - { id: b, text: "uma parábola com concavidade para cima" }
+      - { id: c, text: "uma hipérbole, com o produto pV constante" }
+      - { id: d, text: "uma reta horizontal, pois a pressão não muda" }
+    answer: c
+    explanation: "p = constante/V: a representação de p em função de V é uma hipérbole equilátera."
+
+  - id: fis-gas-boyle-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-boyle]
     statement: "Em relação a Lei de Boyle, qual afirmação está correta?"
     options:
-      - { id: a, text: "hipérbole, com o produto $pV$ constante" }
-      - { id: b, text: "processo com temperatura constante, em que $p V$ permanece constante" }
+      - { id: a, text: "processo com temperatura constante, em que $p V$ permanece constante" }
+      - { id: b, text: "a pressão e o volume crescem juntos quando a temperatura é constante" }
       - { id: c, text: "a temperatura constante, $p_1 V_1 = p_2 V_2$" }
-      - { id: d, text: "a pressão e o volume crescem juntos quando a temperatura é constante" }
+      - { id: d, text: "hipérbole, com o produto $pV$ constante" }
     answer: c
     explanation: "Lei de Boyle: a temperatura constante, $p_1 V_1 = p_2 V_2$."
 
-  - id: fis-gas-boyle-g03
+  - id: fis-gas-boyle-g05
     type: true_false
     difficulty: easy
     skills: [fis-gas-boyle]
@@ -135,20 +158,20 @@ questions:
     answer: true
     explanation: "Correto. Lei de Boyle: a temperatura constante, $p_1 V_1 = p_2 V_2$."
 
-  - id: fis-gas-boyle-g04
+  - id: fis-gas-boyle-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-boyle]
     statement: "Qual conceito corresponde à descrição: a temperatura constante, $p_1 V_1 = p_2 V_2$?"
     options:
-      - { id: a, text: "Gráfico p × V" }
-      - { id: b, text: "Transformação isotérmica" }
-      - { id: c, text: "Lei de Boyle" }
-      - { id: d, text: "Compressão isotérmica" }
-    answer: c
+      - { id: a, text: "Transformação isotérmica" }
+      - { id: b, text: "Gráfico p × V" }
+      - { id: c, text: "Compressão isotérmica" }
+      - { id: d, text: "Lei de Boyle" }
+    answer: d
     explanation: "A descrição corresponde a Lei de Boyle: a temperatura constante, $p_1 V_1 = p_2 V_2$."
 
-  - id: fis-gas-boyle-g05
+  - id: fis-gas-boyle-g07
     type: true_false
     difficulty: medium
     skills: [fis-gas-boyle]
@@ -156,20 +179,20 @@ questions:
     answer: false
     explanation: "Incorreto. Lei de Boyle: a temperatura constante, $p_1 V_1 = p_2 V_2$. A formulação \"a pressão e o volume crescem juntos quando a temperatura é constante\" é um erro comum."
 
-  - id: fis-gas-boyle-g06
+  - id: fis-gas-boyle-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-boyle]
     statement: "Em relação a Transformação isotérmica, qual afirmação está correta?"
     options:
-      - { id: a, text: "processo com pressão constante, em que o volume muda livremente" }
-      - { id: b, text: "hipérbole, com o produto $pV$ constante" }
-      - { id: c, text: "reduzir o volume aumenta a pressão mantendo a temperatura" }
-      - { id: d, text: "processo com temperatura constante, em que $p V$ permanece constante" }
-    answer: d
+      - { id: a, text: "reduzir o volume aumenta a pressão mantendo a temperatura" }
+      - { id: b, text: "processo com temperatura constante, em que $p V$ permanece constante" }
+      - { id: c, text: "hipérbole, com o produto $pV$ constante" }
+      - { id: d, text: "processo com pressão constante, em que o volume muda livremente" }
+    answer: b
     explanation: "Transformação isotérmica: processo com temperatura constante, em que $p V$ permanece constante."
 
-  - id: fis-gas-boyle-g07
+  - id: fis-gas-boyle-g09
     type: true_false
     difficulty: easy
     skills: [fis-gas-boyle]
@@ -177,39 +200,18 @@ questions:
     answer: true
     explanation: "Correto. Transformação isotérmica: processo com temperatura constante, em que $p V$ permanece constante."
 
-  - id: fis-gas-boyle-g08
+  - id: fis-gas-boyle-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-boyle]
     statement: "Qual conceito corresponde à descrição: processo com temperatura constante, em que $p V$ permanece constante?"
     options:
-      - { id: a, text: "Compressão isotérmica" }
-      - { id: b, text: "Transformação isotérmica" }
-      - { id: c, text: "Gráfico p × V" }
-      - { id: d, text: "Lei de Boyle" }
-    answer: b
-    explanation: "A descrição corresponde a Transformação isotérmica: processo com temperatura constante, em que $p V$ permanece constante."
-
-  - id: fis-gas-boyle-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-gas-boyle]
-    statement: "Transformação isotérmica: processo com pressão constante, em que o volume muda livremente."
-    answer: false
-    explanation: "Incorreto. Transformação isotérmica: processo com temperatura constante, em que $p V$ permanece constante. A formulação \"processo com pressão constante, em que o volume muda livremente\" é um erro comum."
-
-  - id: fis-gas-boyle-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-boyle]
-    statement: "Em relação a Gráfico p × V, qual afirmação está correta?"
-    options:
-      - { id: a, text: "reduzir o volume aumenta a pressão mantendo a temperatura" }
-      - { id: b, text: "a temperatura constante, $p_1 V_1 = p_2 V_2$" }
-      - { id: c, text: "reta crescente, com a pressão proporcional ao volume" }
-      - { id: d, text: "hipérbole, com o produto $pV$ constante" }
+      - { id: a, text: "Gráfico p × V" }
+      - { id: b, text: "Compressão isotérmica" }
+      - { id: c, text: "Lei de Boyle" }
+      - { id: d, text: "Transformação isotérmica" }
     answer: d
-    explanation: "Gráfico p × V: hipérbole, com o produto $pV$ constante."
+    explanation: "A descrição corresponde a Transformação isotérmica: processo com temperatura constante, em que $p V$ permanece constante."
 
   - id: fis-gas-charles-g01
     type: numeric
@@ -222,6 +224,29 @@ questions:
     explanation: "V₁/T₁ = V₂/T₂, logo V₂ = 5·900/300 = 15 L."
 
   - id: fis-gas-charles-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-gas-charles]
+    statement: "Um gás ocupa 5 L a 300 K, sob pressão constante. Aquecido até ocupar 15 L, qual é a temperatura final, em K? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 900
+    explanation: "V₁/T₁ = V₂/T₂, logo T₂ = 300·15/5 = 900 K."
+
+  - id: fis-gas-charles-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-gas-charles]
+    statement: "Extrapolando o gráfico V × T (em kelvin) de um gás ideal para T = 0 K, o volume tende a:"
+    options:
+      - { id: a, text: "o valor inicial, pois o gráfico é horizontal" }
+      - { id: b, text: "infinito, pois o gás se expande ao esfriar" }
+      - { id: c, text: "zero, o que define o zero absoluto" }
+      - { id: d, text: "metade do volume inicial" }
+    answer: c
+    explanation: "A reta V × T passa pela origem: V = kT, então em T = 0 K o volume tende a zero (com T em kelvin)."
+
+  - id: fis-gas-charles-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-charles]
@@ -229,12 +254,12 @@ questions:
     options:
       - { id: a, text: "a pressão constante, $V_1/T_1 = V_2/T_2$" }
       - { id: b, text: "processo com pressão constante, em que o volume varia com a temperatura" }
-      - { id: c, text: "a volume constante, $p_1/T_1 = p_2/T_2$" }
-      - { id: d, text: "reta que passa pela origem quando T está em kelvin" }
+      - { id: c, text: "reta que passa pela origem quando T está em kelvin" }
+      - { id: d, text: "a volume constante, $p_1/T_1 = p_2/T_2$" }
     answer: a
     explanation: "Lei de Charles: a pressão constante, $V_1/T_1 = V_2/T_2$."
 
-  - id: fis-gas-charles-g03
+  - id: fis-gas-charles-g05
     type: true_false
     difficulty: easy
     skills: [fis-gas-charles]
@@ -242,20 +267,20 @@ questions:
     answer: true
     explanation: "Correto. Lei de Charles: a pressão constante, $V_1/T_1 = V_2/T_2$."
 
-  - id: fis-gas-charles-g04
+  - id: fis-gas-charles-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-charles]
     statement: "Qual conceito corresponde à descrição: a pressão constante, $V_1/T_1 = V_2/T_2$?"
     options:
-      - { id: a, text: "Lei de Charles" }
-      - { id: b, text: "Gráfico V × T" }
-      - { id: c, text: "Zero absoluto no gráfico" }
-      - { id: d, text: "Transformação isobárica" }
-    answer: a
+      - { id: a, text: "Transformação isobárica" }
+      - { id: b, text: "Zero absoluto no gráfico" }
+      - { id: c, text: "Lei de Charles" }
+      - { id: d, text: "Gráfico V × T" }
+    answer: c
     explanation: "A descrição corresponde a Lei de Charles: a pressão constante, $V_1/T_1 = V_2/T_2$."
 
-  - id: fis-gas-charles-g05
+  - id: fis-gas-charles-g07
     type: true_false
     difficulty: medium
     skills: [fis-gas-charles]
@@ -263,20 +288,20 @@ questions:
     answer: false
     explanation: "Incorreto. Lei de Charles: a pressão constante, $V_1/T_1 = V_2/T_2$. A formulação \"a volume constante, $p_1/T_1 = p_2/T_2$\" é um erro comum."
 
-  - id: fis-gas-charles-g06
+  - id: fis-gas-charles-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-charles]
     statement: "Em relação a Transformação isobárica, qual afirmação está correta?"
     options:
-      - { id: a, text: "processo com volume constante, em que a pressão varia" }
-      - { id: b, text: "extrapolando a reta V × T, o volume tenderia a zero em T = 0 K" }
-      - { id: c, text: "processo com pressão constante, em que o volume varia com a temperatura" }
-      - { id: d, text: "reta que passa pela origem quando T está em kelvin" }
-    answer: c
+      - { id: a, text: "reta que passa pela origem quando T está em kelvin" }
+      - { id: b, text: "processo com volume constante, em que a pressão varia" }
+      - { id: c, text: "extrapolando a reta V × T, o volume tenderia a zero em T = 0 K" }
+      - { id: d, text: "processo com pressão constante, em que o volume varia com a temperatura" }
+    answer: d
     explanation: "Transformação isobárica: processo com pressão constante, em que o volume varia com a temperatura."
 
-  - id: fis-gas-charles-g07
+  - id: fis-gas-charles-g09
     type: true_false
     difficulty: easy
     skills: [fis-gas-charles]
@@ -284,39 +309,18 @@ questions:
     answer: true
     explanation: "Correto. Transformação isobárica: processo com pressão constante, em que o volume varia com a temperatura."
 
-  - id: fis-gas-charles-g08
+  - id: fis-gas-charles-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-charles]
     statement: "Qual conceito corresponde à descrição: processo com pressão constante, em que o volume varia com a temperatura?"
     options:
-      - { id: a, text: "Gráfico V × T" }
+      - { id: a, text: "Zero absoluto no gráfico" }
       - { id: b, text: "Lei de Charles" }
-      - { id: c, text: "Zero absoluto no gráfico" }
-      - { id: d, text: "Transformação isobárica" }
-    answer: d
-    explanation: "A descrição corresponde a Transformação isobárica: processo com pressão constante, em que o volume varia com a temperatura."
-
-  - id: fis-gas-charles-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-gas-charles]
-    statement: "Transformação isobárica: processo com volume constante, em que a pressão varia."
-    answer: false
-    explanation: "Incorreto. Transformação isobárica: processo com pressão constante, em que o volume varia com a temperatura. A formulação \"processo com volume constante, em que a pressão varia\" é um erro comum."
-
-  - id: fis-gas-charles-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-charles]
-    statement: "Em relação a Gráfico V × T, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a pressão constante, $V_1/T_1 = V_2/T_2$" }
-      - { id: b, text: "reta horizontal, pois o volume não muda com a temperatura" }
-      - { id: c, text: "reta que passa pela origem quando T está em kelvin" }
-      - { id: d, text: "extrapolando a reta V × T, o volume tenderia a zero em T = 0 K" }
+      - { id: c, text: "Transformação isobárica" }
+      - { id: d, text: "Gráfico V × T" }
     answer: c
-    explanation: "Gráfico V × T: reta que passa pela origem quando T está em kelvin."
+    explanation: "A descrição corresponde a Transformação isobárica: processo com pressão constante, em que o volume varia com a temperatura."
 
   - id: fis-gas-gay-lussac-g01
     type: numeric
@@ -329,19 +333,42 @@ questions:
     explanation: "p₁/T₁ = p₂/T₂, logo p₂ = 2·900/300 = 6 atm."
 
   - id: fis-gas-gay-lussac-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-gas-gay-lussac]
+    statement: "Um gás a 300 K exerce 2 atm em um recipiente de volume constante. Aquecido até 6 atm, qual é a temperatura final, em K? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 900
+    explanation: "p₁/T₁ = p₂/T₂, logo T₂ = 300·6/2 = 900 K."
+
+  - id: fis-gas-gay-lussac-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-gas-gay-lussac]
+    statement: "O pneu de um carro apresenta pressão maior após longo trecho. A explicação é:"
+    options:
+      - { id: a, text: "o aquecimento aumenta a temperatura do ar a volume quase constante" }
+      - { id: b, text: "o volume do pneu diminuiu muito" }
+      - { id: c, text: "o ar foi comprimido manualmente dentro do pneu" }
+      - { id: d, text: "a pressão não muda; o que muda é a quantidade de ar" }
+    answer: a
+    explanation: "Pela lei de Gay-Lussac, com V praticamente constante, p cresce proporcionalmente à temperatura absoluta do ar."
+
+  - id: fis-gas-gay-lussac-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-gay-lussac]
     statement: "Em relação a Lei de Gay-Lussac, qual afirmação está correta?"
     options:
-      - { id: a, text: "processo com volume constante, em que a pressão varia com a temperatura" }
-      - { id: b, text: "reta que passa pela origem quando T está em kelvin" }
+      - { id: a, text: "reta que passa pela origem quando T está em kelvin" }
+      - { id: b, text: "a pressão constante, $V_1/T_1 = V_2/T_2$" }
       - { id: c, text: "a volume constante, $p_1/T_1 = p_2/T_2$" }
-      - { id: d, text: "a pressão constante, $V_1/T_1 = V_2/T_2$" }
+      - { id: d, text: "processo com volume constante, em que a pressão varia com a temperatura" }
     answer: c
     explanation: "Lei de Gay-Lussac: a volume constante, $p_1/T_1 = p_2/T_2$."
 
-  - id: fis-gas-gay-lussac-g03
+  - id: fis-gas-gay-lussac-g05
     type: true_false
     difficulty: easy
     skills: [fis-gas-gay-lussac]
@@ -349,20 +376,20 @@ questions:
     answer: true
     explanation: "Correto. Lei de Gay-Lussac: a volume constante, $p_1/T_1 = p_2/T_2$."
 
-  - id: fis-gas-gay-lussac-g04
+  - id: fis-gas-gay-lussac-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-gay-lussac]
     statement: "Qual conceito corresponde à descrição: a volume constante, $p_1/T_1 = p_2/T_2$?"
     options:
       - { id: a, text: "Aplicação em pneus" }
-      - { id: b, text: "Transformação isocórica" }
-      - { id: c, text: "Lei de Gay-Lussac" }
-      - { id: d, text: "Gráfico p × T" }
-    answer: c
+      - { id: b, text: "Lei de Gay-Lussac" }
+      - { id: c, text: "Gráfico p × T" }
+      - { id: d, text: "Transformação isocórica" }
+    answer: b
     explanation: "A descrição corresponde a Lei de Gay-Lussac: a volume constante, $p_1/T_1 = p_2/T_2$."
 
-  - id: fis-gas-gay-lussac-g05
+  - id: fis-gas-gay-lussac-g07
     type: true_false
     difficulty: medium
     skills: [fis-gas-gay-lussac]
@@ -370,7 +397,7 @@ questions:
     answer: false
     explanation: "Incorreto. Lei de Gay-Lussac: a volume constante, $p_1/T_1 = p_2/T_2$. A formulação \"a pressão constante, $V_1/T_1 = V_2/T_2$\" é um erro comum."
 
-  - id: fis-gas-gay-lussac-g06
+  - id: fis-gas-gay-lussac-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-gay-lussac]
@@ -378,12 +405,12 @@ questions:
     options:
       - { id: a, text: "o pneu aquecido tem pressão maior porque o volume quase não muda" }
       - { id: b, text: "processo com volume constante, em que a pressão varia com a temperatura" }
-      - { id: c, text: "reta que passa pela origem quando T está em kelvin" }
-      - { id: d, text: "processo com pressão constante, em que o volume varia" }
+      - { id: c, text: "processo com pressão constante, em que o volume varia" }
+      - { id: d, text: "reta que passa pela origem quando T está em kelvin" }
     answer: b
     explanation: "Transformação isocórica: processo com volume constante, em que a pressão varia com a temperatura."
 
-  - id: fis-gas-gay-lussac-g07
+  - id: fis-gas-gay-lussac-g09
     type: true_false
     difficulty: easy
     skills: [fis-gas-gay-lussac]
@@ -391,39 +418,18 @@ questions:
     answer: true
     explanation: "Correto. Transformação isocórica: processo com volume constante, em que a pressão varia com a temperatura."
 
-  - id: fis-gas-gay-lussac-g08
+  - id: fis-gas-gay-lussac-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-gay-lussac]
     statement: "Qual conceito corresponde à descrição: processo com volume constante, em que a pressão varia com a temperatura?"
     options:
-      - { id: a, text: "Aplicação em pneus" }
-      - { id: b, text: "Transformação isocórica" }
-      - { id: c, text: "Lei de Gay-Lussac" }
-      - { id: d, text: "Gráfico p × T" }
-    answer: b
-    explanation: "A descrição corresponde a Transformação isocórica: processo com volume constante, em que a pressão varia com a temperatura."
-
-  - id: fis-gas-gay-lussac-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-gas-gay-lussac]
-    statement: "Transformação isocórica: processo com pressão constante, em que o volume varia."
-    answer: false
-    explanation: "Incorreto. Transformação isocórica: processo com volume constante, em que a pressão varia com a temperatura. A formulação \"processo com pressão constante, em que o volume varia\" é um erro comum."
-
-  - id: fis-gas-gay-lussac-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-gay-lussac]
-    statement: "Em relação a Gráfico p × T, qual afirmação está correta?"
-    options:
-      - { id: a, text: "o pneu aquecido tem pressão maior porque o volume quase não muda" }
-      - { id: b, text: "hipérbole, pois pressão e temperatura são inversamente proporcionais" }
-      - { id: c, text: "reta que passa pela origem quando T está em kelvin" }
-      - { id: d, text: "a volume constante, $p_1/T_1 = p_2/T_2$" }
+      - { id: a, text: "Gráfico p × T" }
+      - { id: b, text: "Lei de Gay-Lussac" }
+      - { id: c, text: "Transformação isocórica" }
+      - { id: d, text: "Aplicação em pneus" }
     answer: c
-    explanation: "Gráfico p × T: reta que passa pela origem quando T está em kelvin."
+    explanation: "A descrição corresponde a Transformação isocórica: processo com volume constante, em que a pressão varia com a temperatura."
 
   - id: fis-gas-equacao-geral-g01
     type: numeric
@@ -436,19 +442,42 @@ questions:
     explanation: "p₂ = p₁V₁T₂/(V₂T₁) = 10·4·400/(8·400) = 5 atm."
 
   - id: fis-gas-equacao-geral-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-gas-equacao-geral]
+    statement: "Certa massa de gás ocupa 4 L a 10 atm e 400 K. Após uma transformação, passa a 5 atm ocupando 8 L. Qual é a temperatura final, em K? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 400
+    explanation: "p₁V₁/T₁ = p₂V₂/T₂, logo T₂ = p₂V₂T₁/(p₁V₁) = 5·8·400/(10·4) = 400 K."
+
+  - id: fis-gas-equacao-geral-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-gas-equacao-geral]
+    statement: "Ao usar a equação geral dos gases, é correto:"
+    options:
+      - { id: a, text: "usar Celsius desde que nos dois estados" }
+      - { id: b, text: "ignorar a massa do gás, que sempre muda" }
+      - { id: c, text: "usar temperatura em kelvin e as mesmas unidades de pressão e volume nos dois estados" }
+      - { id: d, text: "misturar atm com Pa, pois as unidades se cancelam" }
+    answer: c
+    explanation: "As razões só são válidas com temperatura absoluta e grandezas comparáveis: converter unidades antes de aplicar."
+
+  - id: fis-gas-equacao-geral-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-equacao-geral]
     statement: "Em relação a Equação geral dos gases, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$" }
-      - { id: b, text: "a equação geral vale quando a quantidade de matéria não muda" }
-      - { id: c, text: "reúne Boyle, Charles e Gay-Lussac em uma só relação" }
-      - { id: d, text: "$p_1 V_1 T_1 = p_2 V_2 T_2$, multiplicando a temperatura em vez de dividir" }
-    answer: a
+      - { id: a, text: "a equação geral vale quando a quantidade de matéria não muda" }
+      - { id: b, text: "$p_1 V_1 T_1 = p_2 V_2 T_2$, multiplicando a temperatura em vez de dividir" }
+      - { id: c, text: "$\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$" }
+      - { id: d, text: "reúne Boyle, Charles e Gay-Lussac em uma só relação" }
+    answer: c
     explanation: "Equação geral dos gases: $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$."
 
-  - id: fis-gas-equacao-geral-g03
+  - id: fis-gas-equacao-geral-g05
     type: true_false
     difficulty: easy
     skills: [fis-gas-equacao-geral]
@@ -456,20 +485,20 @@ questions:
     answer: true
     explanation: "Correto. Equação geral dos gases: $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$."
 
-  - id: fis-gas-equacao-geral-g04
+  - id: fis-gas-equacao-geral-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-equacao-geral]
     statement: "Qual conceito corresponde à descrição: $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$?"
     options:
-      - { id: a, text: "Combinação das leis" }
-      - { id: b, text: "Massa fixa de gás" }
-      - { id: c, text: "Equação geral dos gases" }
-      - { id: d, text: "Unidades consistentes" }
-    answer: c
+      - { id: a, text: "Equação geral dos gases" }
+      - { id: b, text: "Unidades consistentes" }
+      - { id: c, text: "Combinação das leis" }
+      - { id: d, text: "Massa fixa de gás" }
+    answer: a
     explanation: "A descrição corresponde a Equação geral dos gases: $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$."
 
-  - id: fis-gas-equacao-geral-g05
+  - id: fis-gas-equacao-geral-g07
     type: true_false
     difficulty: medium
     skills: [fis-gas-equacao-geral]
@@ -477,20 +506,20 @@ questions:
     answer: false
     explanation: "Incorreto. Equação geral dos gases: $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$. A formulação \"$p_1 V_1 T_1 = p_2 V_2 T_2$, multiplicando a temperatura em vez de dividir\" é um erro comum."
 
-  - id: fis-gas-equacao-geral-g06
+  - id: fis-gas-equacao-geral-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-equacao-geral]
     statement: "Em relação a Massa fixa de gás, qual afirmação está correta?"
     options:
-      - { id: a, text: "a equação geral vale quando a quantidade de matéria não muda" }
-      - { id: b, text: "temperatura em kelvin e pressão e volume com as mesmas unidades nos dois estados" }
-      - { id: c, text: "reúne Boyle, Charles e Gay-Lussac em uma só relação" }
-      - { id: d, text: "vale mesmo quando entra ou sai gás do recipiente" }
-    answer: a
+      - { id: a, text: "temperatura em kelvin e pressão e volume com as mesmas unidades nos dois estados" }
+      - { id: b, text: "reúne Boyle, Charles e Gay-Lussac em uma só relação" }
+      - { id: c, text: "vale mesmo quando entra ou sai gás do recipiente" }
+      - { id: d, text: "a equação geral vale quando a quantidade de matéria não muda" }
+    answer: d
     explanation: "Massa fixa de gás: a equação geral vale quando a quantidade de matéria não muda."
 
-  - id: fis-gas-equacao-geral-g07
+  - id: fis-gas-equacao-geral-g09
     type: true_false
     difficulty: easy
     skills: [fis-gas-equacao-geral]
@@ -498,39 +527,18 @@ questions:
     answer: true
     explanation: "Correto. Massa fixa de gás: a equação geral vale quando a quantidade de matéria não muda."
 
-  - id: fis-gas-equacao-geral-g08
+  - id: fis-gas-equacao-geral-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-equacao-geral]
     statement: "Qual conceito corresponde à descrição: a equação geral vale quando a quantidade de matéria não muda?"
     options:
-      - { id: a, text: "Unidades consistentes" }
-      - { id: b, text: "Combinação das leis" }
+      - { id: a, text: "Combinação das leis" }
+      - { id: b, text: "Massa fixa de gás" }
       - { id: c, text: "Equação geral dos gases" }
-      - { id: d, text: "Massa fixa de gás" }
-    answer: d
-    explanation: "A descrição corresponde a Massa fixa de gás: a equação geral vale quando a quantidade de matéria não muda."
-
-  - id: fis-gas-equacao-geral-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-gas-equacao-geral]
-    statement: "Massa fixa de gás: vale mesmo quando entra ou sai gás do recipiente."
-    answer: false
-    explanation: "Incorreto. Massa fixa de gás: a equação geral vale quando a quantidade de matéria não muda. A formulação \"vale mesmo quando entra ou sai gás do recipiente\" é um erro comum."
-
-  - id: fis-gas-equacao-geral-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-equacao-geral]
-    statement: "Em relação a Combinação das leis, qual afirmação está correta?"
-    options:
-      - { id: a, text: "temperatura em kelvin e pressão e volume com as mesmas unidades nos dois estados" }
-      - { id: b, text: "reúne Boyle, Charles e Gay-Lussac em uma só relação" }
-      - { id: c, text: "é válida apenas para transformações isotérmicas" }
-      - { id: d, text: "$\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$" }
+      - { id: d, text: "Unidades consistentes" }
     answer: b
-    explanation: "Combinação das leis: reúne Boyle, Charles e Gay-Lussac em uma só relação."
+    explanation: "A descrição corresponde a Massa fixa de gás: a equação geral vale quando a quantidade de matéria não muda."
 
   - id: fis-gas-clapeyron-g01
     type: numeric
@@ -543,61 +551,84 @@ questions:
     explanation: "n = m/M = 2/2 = 1 mol."
 
   - id: fis-gas-clapeyron-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-gas-clapeyron]
+    statement: "Um recipiente contém 5 mol de gás ideal a 500 K. Qual é o produto pV, em atm·L? (use R = 0,082 atm·L/(mol·K)) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 205
+    explanation: "pV = nRT = 5·0,082·500 = 205 atm·L."
+
+  - id: fis-gas-clapeyron-g03
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-clapeyron]
-    statement: "Em relação a Equação de Clapeyron, qual afirmação está correta?"
+    statement: "A constante universal dos gases R:"
     options:
-      - { id: a, text: "$R \\approx 0,082$ atm·L/(mol·K) ou 8,31 J/(mol·K)" }
-      - { id: b, text: "$p V = n R T$, com n o número de mols" }
-      - { id: c, text: "$p V = R T$, esquecendo o número de mols" }
-      - { id: d, text: "$n = m/M$, massa dividida pela massa molar" }
-    answer: b
-    explanation: "Equação de Clapeyron: $p V = n R T$, com n o número de mols."
+      - { id: a, text: "é a massa molar do gás" }
+      - { id: b, text: "depende do gás utilizado" }
+      - { id: c, text: "é a mesma para qualquer gás ideal: 0,082 atm·L/(mol·K) ou 8,31 J/(mol·K)" }
+      - { id: d, text: "vale sempre 1 em qualquer unidade" }
+    answer: c
+    explanation: "R é uma constante universal; seu valor numérico muda apenas com as unidades escolhidas (atm·L ou J, por exemplo)."
 
-  - id: fis-gas-clapeyron-g03
+  - id: fis-gas-clapeyron-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-gas-clapeyron]
+    statement: "Em relação a Equação de Clapeyron do gás ideal, qual afirmação está correta?"
+    options:
+      - { id: a, text: "$n = m/M$, massa dividida pela massa molar" }
+      - { id: b, text: "$R \\approx 0,082$ atm·L/(mol·K) ou 8,31 J/(mol·K)" }
+      - { id: c, text: "$p V = R T$, esquecendo o número de mols" }
+      - { id: d, text: "$p V = n R T$, com n o número de mols" }
+    answer: d
+    explanation: "Equação de Clapeyron do gás ideal: $p V = n R T$, com n o número de mols."
+
+  - id: fis-gas-clapeyron-g05
     type: true_false
     difficulty: easy
     skills: [fis-gas-clapeyron]
-    statement: "Equação de Clapeyron: $p V = n R T$, com n o número de mols."
+    statement: "Equação de Clapeyron do gás ideal: $p V = n R T$, com n o número de mols."
     answer: true
-    explanation: "Correto. Equação de Clapeyron: $p V = n R T$, com n o número de mols."
+    explanation: "Correto. Equação de Clapeyron do gás ideal: $p V = n R T$, com n o número de mols."
 
-  - id: fis-gas-clapeyron-g04
+  - id: fis-gas-clapeyron-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-clapeyron]
     statement: "Qual conceito corresponde à descrição: $p V = n R T$, com n o número de mols?"
     options:
-      - { id: a, text: "Relação com a densidade" }
-      - { id: b, text: "Número de mols" }
-      - { id: c, text: "Constante universal dos gases" }
-      - { id: d, text: "Equação de Clapeyron" }
-    answer: d
-    explanation: "A descrição corresponde a Equação de Clapeyron: $p V = n R T$, com n o número de mols."
+      - { id: a, text: "Número de mols" }
+      - { id: b, text: "Relação com a densidade" }
+      - { id: c, text: "Equação de Clapeyron do gás ideal" }
+      - { id: d, text: "Constante universal dos gases" }
+    answer: c
+    explanation: "A descrição corresponde a Equação de Clapeyron do gás ideal: $p V = n R T$, com n o número de mols."
 
-  - id: fis-gas-clapeyron-g05
+  - id: fis-gas-clapeyron-g07
     type: true_false
     difficulty: medium
     skills: [fis-gas-clapeyron]
-    statement: "Equação de Clapeyron: $p V = R T$, esquecendo o número de mols."
+    statement: "Equação de Clapeyron do gás ideal: $p V = R T$, esquecendo o número de mols."
     answer: false
-    explanation: "Incorreto. Equação de Clapeyron: $p V = n R T$, com n o número de mols. A formulação \"$p V = R T$, esquecendo o número de mols\" é um erro comum."
+    explanation: "Incorreto. Equação de Clapeyron do gás ideal: $p V = n R T$, com n o número de mols. A formulação \"$p V = R T$, esquecendo o número de mols\" é um erro comum."
 
-  - id: fis-gas-clapeyron-g06
+  - id: fis-gas-clapeyron-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-clapeyron]
     statement: "Em relação a Constante universal dos gases, qual afirmação está correta?"
     options:
-      - { id: a, text: "$n = m/M$, massa dividida pela massa molar" }
-      - { id: b, text: "$\\rho = \\frac{p M}{R T}$ para o gás ideal" }
-      - { id: c, text: "$R \\approx 0,082$ atm·L/(mol·K) ou 8,31 J/(mol·K)" }
-      - { id: d, text: "constante que depende do gás usado, diferente para cada substância" }
-    answer: c
+      - { id: a, text: "$\\rho = \\frac{p M}{R T}$ para o gás ideal" }
+      - { id: b, text: "$R \\approx 0,082$ atm·L/(mol·K) ou 8,31 J/(mol·K)" }
+      - { id: c, text: "constante que depende do gás usado, diferente para cada substância" }
+      - { id: d, text: "$n = m/M$, massa dividida pela massa molar" }
+    answer: b
     explanation: "Constante universal dos gases: $R \\approx 0,082$ atm·L/(mol·K) ou 8,31 J/(mol·K)."
 
-  - id: fis-gas-clapeyron-g07
+  - id: fis-gas-clapeyron-g09
     type: true_false
     difficulty: easy
     skills: [fis-gas-clapeyron]
@@ -605,39 +636,18 @@ questions:
     answer: true
     explanation: "Correto. Constante universal dos gases: $R \\approx 0,082$ atm·L/(mol·K) ou 8,31 J/(mol·K)."
 
-  - id: fis-gas-clapeyron-g08
+  - id: fis-gas-clapeyron-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-clapeyron]
     statement: "Qual conceito corresponde à descrição: $R \\approx 0,082$ atm·L/(mol·K) ou 8,31 J/(mol·K)?"
     options:
-      - { id: a, text: "Relação com a densidade" }
-      - { id: b, text: "Constante universal dos gases" }
-      - { id: c, text: "Equação de Clapeyron" }
+      - { id: a, text: "Constante universal dos gases" }
+      - { id: b, text: "Relação com a densidade" }
+      - { id: c, text: "Equação de Clapeyron do gás ideal" }
       - { id: d, text: "Número de mols" }
-    answer: b
-    explanation: "A descrição corresponde a Constante universal dos gases: $R \\approx 0,082$ atm·L/(mol·K) ou 8,31 J/(mol·K)."
-
-  - id: fis-gas-clapeyron-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-gas-clapeyron]
-    statement: "Constante universal dos gases: constante que depende do gás usado, diferente para cada substância."
-    answer: false
-    explanation: "Incorreto. Constante universal dos gases: $R \\approx 0,082$ atm·L/(mol·K) ou 8,31 J/(mol·K). A formulação \"constante que depende do gás usado, diferente para cada substância\" é um erro comum."
-
-  - id: fis-gas-clapeyron-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-clapeyron]
-    statement: "Em relação a Número de mols, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$n = m/M$, massa dividida pela massa molar" }
-      - { id: b, text: "$p V = n R T$, com n o número de mols" }
-      - { id: c, text: "produto entre massa e massa molar" }
-      - { id: d, text: "$\\rho = \\frac{p M}{R T}$ para o gás ideal" }
     answer: a
-    explanation: "Número de mols: $n = m/M$, massa dividida pela massa molar."
+    explanation: "A descrição corresponde a Constante universal dos gases: $R \\approx 0,082$ atm·L/(mol·K) ou 8,31 J/(mol·K)."
 
   - id: fis-gas-transformacoes-g01
     type: numeric
@@ -650,101 +660,103 @@ questions:
     explanation: "W = p ΔV = 226·(4 - 1) = 678 J."
 
   - id: fis-gas-transformacoes-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-gas-transformacoes]
+    statement: "Um gás é comprimido de 7 m³ para 6 m³ sob pressão constante de 226 Pa. Qual é o trabalho realizado pelo gás, em joules? (atenção ao sinal) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -226
+    explanation: "W = p ΔV = 226·(6 - 7) = -226 J; o trabalho é negativo porque o gás recebe trabalho na compressão."
+
+  - id: fis-gas-transformacoes-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-gas-transformacoes]
+    statement: "Em uma transformação isocórica de um gás, o trabalho realizado é nulo porque:"
+    options:
+      - { id: a, text: "a temperatura é constante" }
+      - { id: b, text: "não há troca de calor" }
+      - { id: c, text: "a pressão não muda" }
+      - { id: d, text: "não há variação de volume, e W = pΔV" }
+    answer: d
+    explanation: "Trabalho de expansão exige mudança de volume; com V constante, ΔV = 0 e W = 0, mesmo que p varie."
+
+  - id: fis-gas-transformacoes-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-transformacoes]
-    statement: "Em relação a Transformação isobárica, qual afirmação está correta?"
+    statement: "Em relação a Transformação isobárica e trabalho, qual afirmação está correta?"
     options:
-      - { id: a, text: "volume constante, sem trabalho ($W = 0$)" }
-      - { id: b, text: "temperatura constante, com $W = n R T \\ln(V_2/V_1)$" }
+      - { id: a, text: "pressão constante, com $W = p \\Delta V$" }
+      - { id: b, text: "volume constante, sem trabalho ($W = 0$)" }
       - { id: c, text: "pressão constante, mas trabalho sempre nulo" }
-      - { id: d, text: "pressão constante, com $W = p \\Delta V$" }
-    answer: d
-    explanation: "Transformação isobárica: pressão constante, com $W = p \\Delta V$."
+      - { id: d, text: "temperatura constante, com $W = n R T \\ln(V_2/V_1)$" }
+    answer: a
+    explanation: "Transformação isobárica e trabalho: pressão constante, com $W = p \\Delta V$."
 
-  - id: fis-gas-transformacoes-g03
+  - id: fis-gas-transformacoes-g05
     type: true_false
     difficulty: medium
     skills: [fis-gas-transformacoes]
-    statement: "Transformação isobárica: pressão constante, com $W = p \\Delta V$."
+    statement: "Transformação isobárica e trabalho: pressão constante, com $W = p \\Delta V$."
     answer: true
-    explanation: "Correto. Transformação isobárica: pressão constante, com $W = p \\Delta V$."
+    explanation: "Correto. Transformação isobárica e trabalho: pressão constante, com $W = p \\Delta V$."
 
-  - id: fis-gas-transformacoes-g04
+  - id: fis-gas-transformacoes-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-transformacoes]
     statement: "Qual conceito corresponde à descrição: pressão constante, com $W = p \\Delta V$?"
     options:
-      - { id: a, text: "Transformação isobárica" }
-      - { id: b, text: "Transformação isotérmica" }
-      - { id: c, text: "Transformação isocórica" }
-      - { id: d, text: "Trabalho do gás" }
-    answer: a
-    explanation: "A descrição corresponde a Transformação isobárica: pressão constante, com $W = p \\Delta V$."
-
-  - id: fis-gas-transformacoes-g05
-    type: true_false
-    difficulty: hard
-    skills: [fis-gas-transformacoes]
-    statement: "Transformação isobárica: pressão constante, mas trabalho sempre nulo."
-    answer: false
-    explanation: "Incorreto. Transformação isobárica: pressão constante, com $W = p \\Delta V$. A formulação \"pressão constante, mas trabalho sempre nulo\" é um erro comum."
-
-  - id: fis-gas-transformacoes-g06
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-transformacoes]
-    statement: "Em relação a Transformação isocórica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "volume constante, com trabalho máximo" }
-      - { id: b, text: "área sob a curva no gráfico p × V" }
-      - { id: c, text: "volume constante, sem trabalho ($W = 0$)" }
-      - { id: d, text: "temperatura constante, com $W = n R T \\ln(V_2/V_1)$" }
+      - { id: a, text: "Transformação isocórica sem trabalho" }
+      - { id: b, text: "Trabalho do gás" }
+      - { id: c, text: "Transformação isobárica e trabalho" }
+      - { id: d, text: "Transformação isotérmica" }
     answer: c
-    explanation: "Transformação isocórica: volume constante, sem trabalho ($W = 0$)."
+    explanation: "A descrição corresponde a Transformação isobárica e trabalho: pressão constante, com $W = p \\Delta V$."
 
   - id: fis-gas-transformacoes-g07
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [fis-gas-transformacoes]
-    statement: "Transformação isocórica: volume constante, sem trabalho ($W = 0$)."
-    answer: true
-    explanation: "Correto. Transformação isocórica: volume constante, sem trabalho ($W = 0$)."
+    statement: "Transformação isobárica e trabalho: pressão constante, mas trabalho sempre nulo."
+    answer: false
+    explanation: "Incorreto. Transformação isobárica e trabalho: pressão constante, com $W = p \\Delta V$. A formulação \"pressão constante, mas trabalho sempre nulo\" é um erro comum."
 
   - id: fis-gas-transformacoes-g08
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-gas-transformacoes]
+    statement: "Em relação a Transformação isocórica sem trabalho, qual afirmação está correta?"
+    options:
+      - { id: a, text: "volume constante, com trabalho máximo" }
+      - { id: b, text: "volume constante, sem trabalho ($W = 0$)" }
+      - { id: c, text: "temperatura constante, com $W = n R T \\ln(V_2/V_1)$" }
+      - { id: d, text: "área sob a curva no gráfico p × V" }
+    answer: b
+    explanation: "Transformação isocórica sem trabalho: volume constante, sem trabalho ($W = 0$)."
+
+  - id: fis-gas-transformacoes-g09
+    type: true_false
+    difficulty: medium
+    skills: [fis-gas-transformacoes]
+    statement: "Transformação isocórica sem trabalho: volume constante, sem trabalho ($W = 0$)."
+    answer: true
+    explanation: "Correto. Transformação isocórica sem trabalho: volume constante, sem trabalho ($W = 0$)."
+
+  - id: fis-gas-transformacoes-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-transformacoes]
     statement: "Qual conceito corresponde à descrição: volume constante, sem trabalho ($W = 0$)?"
     options:
-      - { id: a, text: "Transformação isobárica" }
-      - { id: b, text: "Transformação isocórica" }
-      - { id: c, text: "Transformação isotérmica" }
-      - { id: d, text: "Trabalho do gás" }
+      - { id: a, text: "Transformação isobárica e trabalho" }
+      - { id: b, text: "Transformação isocórica sem trabalho" }
+      - { id: c, text: "Trabalho do gás" }
+      - { id: d, text: "Transformação isotérmica" }
     answer: b
-    explanation: "A descrição corresponde a Transformação isocórica: volume constante, sem trabalho ($W = 0$)."
-
-  - id: fis-gas-transformacoes-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-gas-transformacoes]
-    statement: "Transformação isocórica: volume constante, com trabalho máximo."
-    answer: false
-    explanation: "Incorreto. Transformação isocórica: volume constante, sem trabalho ($W = 0$). A formulação \"volume constante, com trabalho máximo\" é um erro comum."
-
-  - id: fis-gas-transformacoes-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-transformacoes]
-    statement: "Em relação a Transformação isotérmica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "temperatura constante, mas energia interna variando muito" }
-      - { id: b, text: "temperatura constante, com $W = n R T \\ln(V_2/V_1)$" }
-      - { id: c, text: "pressão constante, com $W = p \\Delta V$" }
-      - { id: d, text: "área sob a curva no gráfico p × V" }
-    answer: b
-    explanation: "Transformação isotérmica: temperatura constante, com $W = n R T \\ln(V_2/V_1)$."
+    explanation: "A descrição corresponde a Transformação isocórica sem trabalho: volume constante, sem trabalho ($W = 0$)."
 
   - id: fis-gas-primeira-lei-g01
     type: numeric
@@ -757,19 +769,42 @@ questions:
     explanation: "ΔU = Q - W = 474 - 103 = 371 J."
 
   - id: fis-gas-primeira-lei-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-gas-primeira-lei]
+    statement: "Um gás recebe 405 J de calor e é comprimido, recebendo 102 J de trabalho. Qual é a variação da energia interna, em joules? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 507
+    explanation: "Com trabalho realizado sobre o gás, W = -102 J: ΔU = Q - W = 405 - (-102) = 507 J."
+
+  - id: fis-gas-primeira-lei-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-gas-primeira-lei]
+    statement: "Na transformação isotérmica de um gás ideal, a energia interna não varia porque:"
+    options:
+      - { id: a, text: "a energia interna depende apenas da temperatura, que é constante" }
+      - { id: b, text: "a pressão é constante" }
+      - { id: c, text: "o trabalho realizado é nulo" }
+      - { id: d, text: "o calor recebido é nulo" }
+    answer: a
+    explanation: "Para gás ideal, U depende só de T: isotérmica implica ΔU = 0 e, pela primeira lei, Q = W."
+
+  - id: fis-gas-primeira-lei-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-primeira-lei]
     statement: "Em relação a Primeira lei da termodinâmica, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\Delta U = Q - W$, com W o trabalho realizado pelo gás" }
-      - { id: b, text: "$\\Delta U = Q + W$ para trabalho realizado pelo gás, somando em vez de subtrair" }
+      - { id: a, text: "$\\Delta U = Q + W$ para trabalho realizado pelo gás, somando em vez de subtrair" }
+      - { id: b, text: "$\\Delta U = Q - W$, com W o trabalho realizado pelo gás" }
       - { id: c, text: "Q positivo se o gás recebe calor e W positivo se o gás realiza trabalho" }
       - { id: d, text: "$\\Delta U = 0$, pois a energia interna depende de T" }
-    answer: a
+    answer: b
     explanation: "Primeira lei da termodinâmica: $\\Delta U = Q - W$, com W o trabalho realizado pelo gás."
 
-  - id: fis-gas-primeira-lei-g03
+  - id: fis-gas-primeira-lei-g05
     type: true_false
     difficulty: medium
     skills: [fis-gas-primeira-lei]
@@ -777,20 +812,20 @@ questions:
     answer: true
     explanation: "Correto. Primeira lei da termodinâmica: $\\Delta U = Q - W$, com W o trabalho realizado pelo gás."
 
-  - id: fis-gas-primeira-lei-g04
+  - id: fis-gas-primeira-lei-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-primeira-lei]
     statement: "Qual conceito corresponde à descrição: $\\Delta U = Q - W$, com W o trabalho realizado pelo gás?"
     options:
-      - { id: a, text: "Convenção de sinais" }
-      - { id: b, text: "Primeira lei da termodinâmica" }
-      - { id: c, text: "Transformação isotérmica de gás ideal" }
-      - { id: d, text: "Transformação isocórica" }
-    answer: b
+      - { id: a, text: "Transformação isotérmica de gás ideal" }
+      - { id: b, text: "Transformação isocórica" }
+      - { id: c, text: "Primeira lei da termodinâmica" }
+      - { id: d, text: "Convenção de sinais da primeira lei" }
+    answer: c
     explanation: "A descrição corresponde a Primeira lei da termodinâmica: $\\Delta U = Q - W$, com W o trabalho realizado pelo gás."
 
-  - id: fis-gas-primeira-lei-g05
+  - id: fis-gas-primeira-lei-g07
     type: true_false
     difficulty: hard
     skills: [fis-gas-primeira-lei]
@@ -798,60 +833,39 @@ questions:
     answer: false
     explanation: "Incorreto. Primeira lei da termodinâmica: $\\Delta U = Q - W$, com W o trabalho realizado pelo gás. A formulação \"$\\Delta U = Q + W$ para trabalho realizado pelo gás, somando em vez de subtrair\" é um erro comum."
 
-  - id: fis-gas-primeira-lei-g06
+  - id: fis-gas-primeira-lei-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-primeira-lei]
-    statement: "Em relação a Convenção de sinais, qual afirmação está correta?"
+    statement: "Em relação a Convenção de sinais da primeira lei, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\Delta U = 0$, pois a energia interna depende de T" }
-      - { id: b, text: "$W = 0$ e $\\Delta U = Q$" }
+      - { id: a, text: "$W = 0$ e $\\Delta U = Q$" }
+      - { id: b, text: "Q positivo quando o gás cede calor ao ambiente" }
       - { id: c, text: "Q positivo se o gás recebe calor e W positivo se o gás realiza trabalho" }
-      - { id: d, text: "Q positivo quando o gás cede calor ao ambiente" }
+      - { id: d, text: "$\\Delta U = 0$, pois a energia interna depende de T" }
     answer: c
-    explanation: "Convenção de sinais: Q positivo se o gás recebe calor e W positivo se o gás realiza trabalho."
+    explanation: "Convenção de sinais da primeira lei: Q positivo se o gás recebe calor e W positivo se o gás realiza trabalho."
 
-  - id: fis-gas-primeira-lei-g07
+  - id: fis-gas-primeira-lei-g09
     type: true_false
     difficulty: medium
     skills: [fis-gas-primeira-lei]
-    statement: "Convenção de sinais: Q positivo se o gás recebe calor e W positivo se o gás realiza trabalho."
+    statement: "Convenção de sinais da primeira lei: Q positivo se o gás recebe calor e W positivo se o gás realiza trabalho."
     answer: true
-    explanation: "Correto. Convenção de sinais: Q positivo se o gás recebe calor e W positivo se o gás realiza trabalho."
+    explanation: "Correto. Convenção de sinais da primeira lei: Q positivo se o gás recebe calor e W positivo se o gás realiza trabalho."
 
-  - id: fis-gas-primeira-lei-g08
+  - id: fis-gas-primeira-lei-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-primeira-lei]
     statement: "Qual conceito corresponde à descrição: Q positivo se o gás recebe calor e W positivo se o gás realiza trabalho?"
     options:
-      - { id: a, text: "Transformação isocórica" }
-      - { id: b, text: "Primeira lei da termodinâmica" }
-      - { id: c, text: "Convenção de sinais" }
-      - { id: d, text: "Transformação isotérmica de gás ideal" }
+      - { id: a, text: "Primeira lei da termodinâmica" }
+      - { id: b, text: "Transformação isotérmica de gás ideal" }
+      - { id: c, text: "Convenção de sinais da primeira lei" }
+      - { id: d, text: "Transformação isocórica" }
     answer: c
-    explanation: "A descrição corresponde a Convenção de sinais: Q positivo se o gás recebe calor e W positivo se o gás realiza trabalho."
-
-  - id: fis-gas-primeira-lei-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-gas-primeira-lei]
-    statement: "Convenção de sinais: Q positivo quando o gás cede calor ao ambiente."
-    answer: false
-    explanation: "Incorreto. Convenção de sinais: Q positivo se o gás recebe calor e W positivo se o gás realiza trabalho. A formulação \"Q positivo quando o gás cede calor ao ambiente\" é um erro comum."
-
-  - id: fis-gas-primeira-lei-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-primeira-lei]
-    statement: "Em relação a Transformação isotérmica de gás ideal, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$\\Delta U = Q$, pois a temperatura não muda" }
-      - { id: b, text: "$W = 0$ e $\\Delta U = Q$" }
-      - { id: c, text: "$\\Delta U = 0$, pois a energia interna depende de T" }
-      - { id: d, text: "$\\Delta U = Q - W$, com W o trabalho realizado pelo gás" }
-    answer: c
-    explanation: "Transformação isotérmica de gás ideal: $\\Delta U = 0$, pois a energia interna depende de T."
+    explanation: "A descrição corresponde a Convenção de sinais da primeira lei: Q positivo se o gás recebe calor e W positivo se o gás realiza trabalho."
 
   - id: fis-gas-molar-g01
     type: true_false
@@ -863,18 +877,31 @@ questions:
 
   - id: fis-gas-molar-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-gas-molar]
+    statement: "O número de Avogadro representa:"
+    options:
+      - { id: a, text: "o número de entidades em um mol: 6,02×10²³" }
+      - { id: b, text: "o número de mols em 1 litro de gás" }
+      - { id: c, text: "a constante universal dos gases ideais" }
+      - { id: d, text: "a massa de um mol em gramas" }
+    answer: a
+    explanation: "Um mol contém 6,02×10²³ entidades (átomos, moléculas, íons), qualquer que seja a substância."
+
+  - id: fis-gas-molar-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-gas-molar]
     statement: "Em relação a Massa molar, qual afirmação está correta?"
     options:
-      - { id: a, text: "massa de um mol da substância, em g/mol" }
-      - { id: b, text: "$6,02\\times10^{23}$ entidades por mol" }
-      - { id: c, text: "$\\rho = \\frac{p M}{R T}$, proporcional à pressão e à massa molar" }
-      - { id: d, text: "massa de uma única molécula, em gramas" }
-    answer: a
+      - { id: a, text: "$6,02\\times10^{23}$ entidades por mol" }
+      - { id: b, text: "$\\rho = \\frac{p M}{R T}$, proporcional à pressão e à massa molar" }
+      - { id: c, text: "massa de uma única molécula, em gramas" }
+      - { id: d, text: "massa de um mol da substância, em g/mol" }
+    answer: d
     explanation: "Massa molar: massa de um mol da substância, em g/mol."
 
-  - id: fis-gas-molar-g03
+  - id: fis-gas-molar-g04
     type: true_false
     difficulty: medium
     skills: [fis-gas-molar]
@@ -882,20 +909,20 @@ questions:
     answer: true
     explanation: "Correto. Massa molar: massa de um mol da substância, em g/mol."
 
-  - id: fis-gas-molar-g04
+  - id: fis-gas-molar-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-molar]
     statement: "Qual conceito corresponde à descrição: massa de um mol da substância, em g/mol?"
     options:
-      - { id: a, text: "Densidade de gás ideal" }
+      - { id: a, text: "Número de Avogadro" }
       - { id: b, text: "Massa molar" }
-      - { id: c, text: "Volume molar" }
-      - { id: d, text: "Número de Avogadro" }
+      - { id: c, text: "Densidade de gás ideal" }
+      - { id: d, text: "Volume molar" }
     answer: b
     explanation: "A descrição corresponde a Massa molar: massa de um mol da substância, em g/mol."
 
-  - id: fis-gas-molar-g05
+  - id: fis-gas-molar-g06
     type: true_false
     difficulty: hard
     skills: [fis-gas-molar]
@@ -903,20 +930,20 @@ questions:
     answer: false
     explanation: "Incorreto. Massa molar: massa de um mol da substância, em g/mol. A formulação \"massa de uma única molécula, em gramas\" é um erro comum."
 
-  - id: fis-gas-molar-g06
+  - id: fis-gas-molar-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-molar]
     statement: "Em relação a Número de Avogadro, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\rho = \\frac{p M}{R T}$, proporcional à pressão e à massa molar" }
+      - { id: a, text: "número de mols contido em 1 grama de qualquer substância" }
       - { id: b, text: "$6,02\\times10^{23}$ entidades por mol" }
       - { id: c, text: "nas CNTP, cerca de 22,4 L por mol para gás ideal" }
-      - { id: d, text: "número de mols contido em 1 grama de qualquer substância" }
+      - { id: d, text: "$\\rho = \\frac{p M}{R T}$, proporcional à pressão e à massa molar" }
     answer: b
     explanation: "Número de Avogadro: $6,02\\times10^{23}$ entidades por mol."
 
-  - id: fis-gas-molar-g07
+  - id: fis-gas-molar-g08
     type: true_false
     difficulty: medium
     skills: [fis-gas-molar]
@@ -924,39 +951,26 @@ questions:
     answer: true
     explanation: "Correto. Número de Avogadro: $6,02\\times10^{23}$ entidades por mol."
 
-  - id: fis-gas-molar-g08
+  - id: fis-gas-molar-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-molar]
     statement: "Qual conceito corresponde à descrição: $6,02\\times10^{23}$ entidades por mol?"
     options:
-      - { id: a, text: "Massa molar" }
-      - { id: b, text: "Número de Avogadro" }
-      - { id: c, text: "Densidade de gás ideal" }
+      - { id: a, text: "Número de Avogadro" }
+      - { id: b, text: "Densidade de gás ideal" }
+      - { id: c, text: "Massa molar" }
       - { id: d, text: "Volume molar" }
-    answer: b
+    answer: a
     explanation: "A descrição corresponde a Número de Avogadro: $6,02\\times10^{23}$ entidades por mol."
 
-  - id: fis-gas-molar-g09
+  - id: fis-gas-molar-g10
     type: true_false
     difficulty: hard
     skills: [fis-gas-molar]
     statement: "Número de Avogadro: número de mols contido em 1 grama de qualquer substância."
     answer: false
     explanation: "Incorreto. Número de Avogadro: $6,02\\times10^{23}$ entidades por mol. A formulação \"número de mols contido em 1 grama de qualquer substância\" é um erro comum."
-
-  - id: fis-gas-molar-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-molar]
-    statement: "Em relação a Densidade de gás ideal, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$\\rho = \\frac{p M}{R T}$, proporcional à pressão e à massa molar" }
-      - { id: b, text: "$\\rho = \\frac{p T}{R M}$, com temperatura no numerador" }
-      - { id: c, text: "nas CNTP, cerca de 22,4 L por mol para gás ideal" }
-      - { id: d, text: "massa de um mol da substância, em g/mol" }
-    answer: a
-    explanation: "Densidade de gás ideal: $\\rho = \\frac{p M}{R T}$, proporcional à pressão e à massa molar."
 
   - id: fis-gas-teoria-cinetica-g01
     type: true_false
@@ -967,61 +981,84 @@ questions:
     explanation: "v_rms ∝ 1/√M: o hidrogênio (M = 2 g/mol) é mais leve que o oxigênio (M = 32 g/mol)."
 
   - id: fis-gas-teoria-cinetica-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-gas-teoria-cinetica]
+    statement: "À mesma temperatura, quantas vezes a velocidade quadrática média do hidrogênio (M = 2 g/mol) é maior que a do oxigênio (M = 32 g/mol)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "v_rms ∝ 1/√M, logo v_H/v_O = √(M_O/M_H) = √(32/2) = √16 = 4."
+
+  - id: fis-gas-teoria-cinetica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-gas-teoria-cinetica]
+    statement: "No modelo cinético, a pressão de um gás resulta:"
+    options:
+      - { id: a, text: "do peso das moléculas acumuladas no fundo" }
+      - { id: b, text: "da temperatura medida em graus Celsius" }
+      - { id: c, text: "das colisões das moléculas com as paredes do recipiente" }
+      - { id: d, text: "da atração entre as moléculas" }
+    answer: c
+    explanation: "Cada colisão transfere momento às paredes; a taxa de transferência por área é a pressão."
+
+  - id: fis-gas-teoria-cinetica-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-teoria-cinetica]
-    statement: "Em relação a Teoria cinética, qual afirmação está correta?"
+    statement: "Em relação a Teoria cinética dos gases, qual afirmação está correta?"
     options:
       - { id: a, text: "a pressão resulta das colisões das moléculas com as paredes" }
-      - { id: b, text: "$v_{rms} = \\sqrt{\\frac{3 R T}{M}}$, maior para gases mais leves a mesma T" }
-      - { id: c, text: "proporcional à temperatura absoluta: $E_c \\propto T$" }
-      - { id: d, text: "a pressão resulta do peso das moléculas empilhadas no fundo" }
+      - { id: b, text: "proporcional à temperatura absoluta: $E_c \\propto T$" }
+      - { id: c, text: "a pressão resulta do peso das moléculas empilhadas no fundo" }
+      - { id: d, text: "$v_{rms} = \\sqrt{\\frac{3 R T}{M}}$, maior para gases mais leves a mesma T" }
     answer: a
-    explanation: "Teoria cinética: a pressão resulta das colisões das moléculas com as paredes."
+    explanation: "Teoria cinética dos gases: a pressão resulta das colisões das moléculas com as paredes."
 
-  - id: fis-gas-teoria-cinetica-g03
+  - id: fis-gas-teoria-cinetica-g05
     type: true_false
     difficulty: medium
     skills: [fis-gas-teoria-cinetica]
-    statement: "Teoria cinética: a pressão resulta das colisões das moléculas com as paredes."
+    statement: "Teoria cinética dos gases: a pressão resulta das colisões das moléculas com as paredes."
     answer: true
-    explanation: "Correto. Teoria cinética: a pressão resulta das colisões das moléculas com as paredes."
+    explanation: "Correto. Teoria cinética dos gases: a pressão resulta das colisões das moléculas com as paredes."
 
-  - id: fis-gas-teoria-cinetica-g04
+  - id: fis-gas-teoria-cinetica-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-teoria-cinetica]
     statement: "Qual conceito corresponde à descrição: a pressão resulta das colisões das moléculas com as paredes?"
     options:
-      - { id: a, text: "Teoria cinética" }
+      - { id: a, text: "Colisões moleculares" }
       - { id: b, text: "Velocidade quadrática média" }
-      - { id: c, text: "Energia cinética média" }
-      - { id: d, text: "Colisões moleculares" }
-    answer: a
-    explanation: "A descrição corresponde a Teoria cinética: a pressão resulta das colisões das moléculas com as paredes."
+      - { id: c, text: "Teoria cinética dos gases" }
+      - { id: d, text: "Energia cinética média" }
+    answer: c
+    explanation: "A descrição corresponde a Teoria cinética dos gases: a pressão resulta das colisões das moléculas com as paredes."
 
-  - id: fis-gas-teoria-cinetica-g05
+  - id: fis-gas-teoria-cinetica-g07
     type: true_false
     difficulty: hard
     skills: [fis-gas-teoria-cinetica]
-    statement: "Teoria cinética: a pressão resulta do peso das moléculas empilhadas no fundo."
+    statement: "Teoria cinética dos gases: a pressão resulta do peso das moléculas empilhadas no fundo."
     answer: false
-    explanation: "Incorreto. Teoria cinética: a pressão resulta das colisões das moléculas com as paredes. A formulação \"a pressão resulta do peso das moléculas empilhadas no fundo\" é um erro comum."
+    explanation: "Incorreto. Teoria cinética dos gases: a pressão resulta das colisões das moléculas com as paredes. A formulação \"a pressão resulta do peso das moléculas empilhadas no fundo\" é um erro comum."
 
-  - id: fis-gas-teoria-cinetica-g06
+  - id: fis-gas-teoria-cinetica-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-teoria-cinetica]
     statement: "Em relação a Energia cinética média, qual afirmação está correta?"
     options:
-      - { id: a, text: "responsáveis pela troca de energia sem perdas no modelo ideal" }
-      - { id: b, text: "$v_{rms} = \\sqrt{\\frac{3 R T}{M}}$, maior para gases mais leves a mesma T" }
-      - { id: c, text: "proporcional à temperatura absoluta: $E_c \\propto T$" }
-      - { id: d, text: "proporcional ao volume ocupado pelo gás" }
-    answer: c
+      - { id: a, text: "proporcional ao volume ocupado pelo gás" }
+      - { id: b, text: "responsáveis pela troca de energia sem perdas no modelo ideal" }
+      - { id: c, text: "$v_{rms} = \\sqrt{\\frac{3 R T}{M}}$, maior para gases mais leves a mesma T" }
+      - { id: d, text: "proporcional à temperatura absoluta: $E_c \\propto T$" }
+    answer: d
     explanation: "Energia cinética média: proporcional à temperatura absoluta: $E_c \\propto T$."
 
-  - id: fis-gas-teoria-cinetica-g07
+  - id: fis-gas-teoria-cinetica-g09
     type: true_false
     difficulty: medium
     skills: [fis-gas-teoria-cinetica]
@@ -1029,39 +1066,18 @@ questions:
     answer: true
     explanation: "Correto. Energia cinética média: proporcional à temperatura absoluta: $E_c \\propto T$."
 
-  - id: fis-gas-teoria-cinetica-g08
+  - id: fis-gas-teoria-cinetica-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-teoria-cinetica]
     statement: "Qual conceito corresponde à descrição: proporcional à temperatura absoluta: $E_c \\propto T$?"
     options:
-      - { id: a, text: "Teoria cinética" }
-      - { id: b, text: "Colisões moleculares" }
-      - { id: c, text: "Velocidade quadrática média" }
-      - { id: d, text: "Energia cinética média" }
-    answer: d
-    explanation: "A descrição corresponde a Energia cinética média: proporcional à temperatura absoluta: $E_c \\propto T$."
-
-  - id: fis-gas-teoria-cinetica-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-gas-teoria-cinetica]
-    statement: "Energia cinética média: proporcional ao volume ocupado pelo gás."
-    answer: false
-    explanation: "Incorreto. Energia cinética média: proporcional à temperatura absoluta: $E_c \\propto T$. A formulação \"proporcional ao volume ocupado pelo gás\" é um erro comum."
-
-  - id: fis-gas-teoria-cinetica-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-teoria-cinetica]
-    statement: "Em relação a Velocidade quadrática média, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$v_{rms} = \\sqrt{\\frac{3 R T}{M}}$, maior para gases mais leves a mesma T" }
-      - { id: b, text: "responsáveis pela troca de energia sem perdas no modelo ideal" }
-      - { id: c, text: "maior para gases mais pesados a mesma temperatura" }
-      - { id: d, text: "a pressão resulta das colisões das moléculas com as paredes" }
+      - { id: a, text: "Energia cinética média" }
+      - { id: b, text: "Velocidade quadrática média" }
+      - { id: c, text: "Teoria cinética dos gases" }
+      - { id: d, text: "Colisões moleculares" }
     answer: a
-    explanation: "Velocidade quadrática média: $v_{rms} = \\sqrt{\\frac{3 R T}{M}}$, maior para gases mais leves a mesma T."
+    explanation: "A descrição corresponde a Energia cinética média: proporcional à temperatura absoluta: $E_c \\propto T$."
 
   - id: fis-gas-energia-interna-g01
     type: true_false
@@ -1072,19 +1088,42 @@ questions:
     explanation: "No gás ideal não há energia potencial de interação; toda a energia interna é cinética e depende só de T."
 
   - id: fis-gas-energia-interna-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-gas-energia-interna]
+    statement: "Qual é a energia interna de 2 mol de gás monoatômico ideal a 500 K, em joules? (use R = 8,31 J/(mol·K)) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12465
+    explanation: "U = (3/2)nRT = 1,5·2·8,31·500 = 12465 J."
+
+  - id: fis-gas-energia-interna-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-gas-energia-interna]
+    statement: "Para um gás diatômico à temperatura ambiente, o calor específico molar a volume constante C_V vale:"
+    options:
+      - { id: a, text: "5R/2, somando translação e rotação" }
+      - { id: b, text: "7R/2, somando sempre a vibração" }
+      - { id: c, text: "3R/2, como no gás monoatômico" }
+      - { id: d, text: "R, contando apenas a translação" }
+    answer: a
+    explanation: "À temperatura ambiente, a diatômica tem 3 graus de translação e 2 de rotação: C_V = (5/2)R. A vibração só contribui em temperaturas altas."
+
+  - id: fis-gas-energia-interna-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-energia-interna]
     statement: "Em relação a Energia interna de gás ideal, qual afirmação está correta?"
     options:
       - { id: a, text: "número de modos independentes de movimento das moléculas" }
-      - { id: b, text: "depende apenas da temperatura: $U = \\frac{3}{2} n R T$ para gás monoatômico" }
+      - { id: b, text: "depende da pressão e do volume separadamente, mesmo a temperatura fixa" }
       - { id: c, text: "$C_V = \\frac{3}{2} R$, com três graus de liberdade de translação" }
-      - { id: d, text: "depende da pressão e do volume separadamente, mesmo a temperatura fixa" }
-    answer: b
+      - { id: d, text: "depende apenas da temperatura: $U = \\frac{3}{2} n R T$ para gás monoatômico" }
+    answer: d
     explanation: "Energia interna de gás ideal: depende apenas da temperatura: $U = \\frac{3}{2} n R T$ para gás monoatômico."
 
-  - id: fis-gas-energia-interna-g03
+  - id: fis-gas-energia-interna-g05
     type: true_false
     difficulty: medium
     skills: [fis-gas-energia-interna]
@@ -1092,20 +1131,20 @@ questions:
     answer: true
     explanation: "Correto. Energia interna de gás ideal: depende apenas da temperatura: $U = \\frac{3}{2} n R T$ para gás monoatômico."
 
-  - id: fis-gas-energia-interna-g04
+  - id: fis-gas-energia-interna-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-energia-interna]
     statement: "Qual conceito corresponde à descrição: depende apenas da temperatura: $U = \\frac{3}{2} n R T$ para gás monoatômico?"
     options:
       - { id: a, text: "Gás monoatômico" }
-      - { id: b, text: "Graus de liberdade" }
-      - { id: c, text: "Gás diatômico" }
-      - { id: d, text: "Energia interna de gás ideal" }
-    answer: d
+      - { id: b, text: "Energia interna de gás ideal" }
+      - { id: c, text: "Graus de liberdade moleculares" }
+      - { id: d, text: "Gás diatômico" }
+    answer: b
     explanation: "A descrição corresponde a Energia interna de gás ideal: depende apenas da temperatura: $U = \\frac{3}{2} n R T$ para gás monoatômico."
 
-  - id: fis-gas-energia-interna-g05
+  - id: fis-gas-energia-interna-g07
     type: true_false
     difficulty: hard
     skills: [fis-gas-energia-interna]
@@ -1113,60 +1152,39 @@ questions:
     answer: false
     explanation: "Incorreto. Energia interna de gás ideal: depende apenas da temperatura: $U = \\frac{3}{2} n R T$ para gás monoatômico. A formulação \"depende da pressão e do volume separadamente, mesmo a temperatura fixa\" é um erro comum."
 
-  - id: fis-gas-energia-interna-g06
+  - id: fis-gas-energia-interna-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-energia-interna]
-    statement: "Em relação a Graus de liberdade, qual afirmação está correta?"
+    statement: "Em relação a Graus de liberdade moleculares, qual afirmação está correta?"
     options:
-      - { id: a, text: "$C_V = \\frac{3}{2} R$, com três graus de liberdade de translação" }
-      - { id: b, text: "número de modos independentes de movimento das moléculas" }
-      - { id: c, text: "número de mols do gás, medido em mols" }
-      - { id: d, text: "$C_V = \\frac{5}{2} R$ à temperatura ambiente, somando rotação" }
-    answer: b
-    explanation: "Graus de liberdade: número de modos independentes de movimento das moléculas."
+      - { id: a, text: "número de modos independentes de movimento das moléculas" }
+      - { id: b, text: "$C_V = \\frac{3}{2} R$, com três graus de liberdade de translação" }
+      - { id: c, text: "$C_V = \\frac{5}{2} R$ à temperatura ambiente, somando rotação" }
+      - { id: d, text: "número de mols do gás, medido em mols" }
+    answer: a
+    explanation: "Graus de liberdade moleculares: número de modos independentes de movimento das moléculas."
 
-  - id: fis-gas-energia-interna-g07
+  - id: fis-gas-energia-interna-g09
     type: true_false
     difficulty: medium
     skills: [fis-gas-energia-interna]
-    statement: "Graus de liberdade: número de modos independentes de movimento das moléculas."
+    statement: "Graus de liberdade moleculares: número de modos independentes de movimento das moléculas."
     answer: true
-    explanation: "Correto. Graus de liberdade: número de modos independentes de movimento das moléculas."
+    explanation: "Correto. Graus de liberdade moleculares: número de modos independentes de movimento das moléculas."
 
-  - id: fis-gas-energia-interna-g08
+  - id: fis-gas-energia-interna-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-energia-interna]
     statement: "Qual conceito corresponde à descrição: número de modos independentes de movimento das moléculas?"
     options:
-      - { id: a, text: "Graus de liberdade" }
+      - { id: a, text: "Graus de liberdade moleculares" }
       - { id: b, text: "Gás monoatômico" }
       - { id: c, text: "Gás diatômico" }
       - { id: d, text: "Energia interna de gás ideal" }
     answer: a
-    explanation: "A descrição corresponde a Graus de liberdade: número de modos independentes de movimento das moléculas."
-
-  - id: fis-gas-energia-interna-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-gas-energia-interna]
-    statement: "Graus de liberdade: número de mols do gás, medido em mols."
-    answer: false
-    explanation: "Incorreto. Graus de liberdade: número de modos independentes de movimento das moléculas. A formulação \"número de mols do gás, medido em mols\" é um erro comum."
-
-  - id: fis-gas-energia-interna-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-energia-interna]
-    statement: "Em relação a Gás monoatômico, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$C_V = \\frac{3}{2} R$, com três graus de liberdade de translação" }
-      - { id: b, text: "$C_V = \\frac{5}{2} R$ à temperatura ambiente, somando rotação" }
-      - { id: c, text: "depende apenas da temperatura: $U = \\frac{3}{2} n R T$ para gás monoatômico" }
-      - { id: d, text: "$C_V = \\frac{5}{2} R$, como se fosse diatômico" }
-    answer: a
-    explanation: "Gás monoatômico: $C_V = \\frac{3}{2} R$, com três graus de liberdade de translação."
+    explanation: "A descrição corresponde a Graus de liberdade moleculares: número de modos independentes de movimento das moléculas."
 
   - id: fis-gas-adiabatica-g01
     type: multiple_choice
@@ -1182,19 +1200,42 @@ questions:
     explanation: "Com Q = 0, ΔU = -W; na expansão W > 0, então ΔU < 0 e a temperatura cai."
 
   - id: fis-gas-adiabatica-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-gas-adiabatica]
+    statement: "Um gás ideal se expande adiabaticamente realizando 103 J de trabalho. Qual é a variação da energia interna, em joules? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -103
+    explanation: "Q = 0, então ΔU = -W = -103 J: a energia interna diminui."
+
+  - id: fis-gas-adiabatica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-gas-adiabatica]
+    statement: "Uma compressão adiabática de um gás ideal:"
+    options:
+      - { id: a, text: "troca calor com o ambiente para manter a temperatura" }
+      - { id: b, text: "não altera a temperatura, pois não há troca de calor" }
+      - { id: c, text: "reduz a temperatura, pois o volume diminui" }
+      - { id: d, text: "aumenta a temperatura, pois o trabalho sobre o gás aumenta a energia interna" }
+    answer: d
+    explanation: "Na compressão adiabática, Q = 0 e o trabalho é realizado sobre o gás (W < 0): ΔU = -W > 0, aquecendo-o."
+
+  - id: fis-gas-adiabatica-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-adiabatica]
     statement: "Em relação a Transformação adiabática, qual afirmação está correta?"
     options:
-      - { id: a, text: "$p V^{\\gamma} = constante$, com $\\gamma = C_p/C_V$" }
-      - { id: b, text: "na expansão adiabática o gás realiza trabalho às custas da energia interna e esfria" }
-      - { id: c, text: "$Q = 0$, com $\\Delta U = -W$" }
+      - { id: a, text: "$Q = 0$, com $\\Delta U = -W$" }
+      - { id: b, text: "$p V^{\\gamma} = constante$, com $\\gamma = C_p/C_V$" }
+      - { id: c, text: "na expansão adiabática o gás realiza trabalho às custas da energia interna e esfria" }
       - { id: d, text: "processo que troca calor sem realizar trabalho" }
-    answer: c
+    answer: a
     explanation: "Transformação adiabática: $Q = 0$, com $\\Delta U = -W$."
 
-  - id: fis-gas-adiabatica-g03
+  - id: fis-gas-adiabatica-g05
     type: true_false
     difficulty: medium
     skills: [fis-gas-adiabatica]
@@ -1202,20 +1243,20 @@ questions:
     answer: true
     explanation: "Correto. Transformação adiabática: $Q = 0$, com $\\Delta U = -W$."
 
-  - id: fis-gas-adiabatica-g04
+  - id: fis-gas-adiabatica-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-adiabatica]
     statement: "Qual conceito corresponde à descrição: $Q = 0$, com $\\Delta U = -W$?"
     options:
-      - { id: a, text: "Transformação adiabática" }
-      - { id: b, text: "Resfriamento por expansão" }
-      - { id: c, text: "Compressão adiabática" }
-      - { id: d, text: "Lei de Poisson" }
-    answer: a
+      - { id: a, text: "Compressão adiabática" }
+      - { id: b, text: "Transformação adiabática" }
+      - { id: c, text: "Lei de Poisson" }
+      - { id: d, text: "Resfriamento por expansão" }
+    answer: b
     explanation: "A descrição corresponde a Transformação adiabática: $Q = 0$, com $\\Delta U = -W$."
 
-  - id: fis-gas-adiabatica-g05
+  - id: fis-gas-adiabatica-g07
     type: true_false
     difficulty: hard
     skills: [fis-gas-adiabatica]
@@ -1223,20 +1264,20 @@ questions:
     answer: false
     explanation: "Incorreto. Transformação adiabática: $Q = 0$, com $\\Delta U = -W$. A formulação \"processo que troca calor sem realizar trabalho\" é um erro comum."
 
-  - id: fis-gas-adiabatica-g06
+  - id: fis-gas-adiabatica-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-adiabatica]
     statement: "Em relação a Lei de Poisson, qual afirmação está correta?"
     options:
-      - { id: a, text: "comprime o gás aumentando sua temperatura, sem troca de calor" }
-      - { id: b, text: "$p V^{\\gamma} = constante$, com $\\gamma = C_p/C_V$" }
-      - { id: c, text: "$p V = constante$, como se fosse isotérmica" }
-      - { id: d, text: "na expansão adiabática o gás realiza trabalho às custas da energia interna e esfria" }
-    answer: b
+      - { id: a, text: "$p V = constante$, como se fosse isotérmica" }
+      - { id: b, text: "na expansão adiabática o gás realiza trabalho às custas da energia interna e esfria" }
+      - { id: c, text: "$p V^{\\gamma} = constante$, com $\\gamma = C_p/C_V$" }
+      - { id: d, text: "comprime o gás aumentando sua temperatura, sem troca de calor" }
+    answer: c
     explanation: "Lei de Poisson: $p V^{\\gamma} = constante$, com $\\gamma = C_p/C_V$."
 
-  - id: fis-gas-adiabatica-g07
+  - id: fis-gas-adiabatica-g09
     type: true_false
     difficulty: medium
     skills: [fis-gas-adiabatica]
@@ -1244,39 +1285,18 @@ questions:
     answer: true
     explanation: "Correto. Lei de Poisson: $p V^{\\gamma} = constante$, com $\\gamma = C_p/C_V$."
 
-  - id: fis-gas-adiabatica-g08
+  - id: fis-gas-adiabatica-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-adiabatica]
     statement: "Qual conceito corresponde à descrição: $p V^{\\gamma} = constante$, com $\\gamma = C_p/C_V$?"
     options:
-      - { id: a, text: "Transformação adiabática" }
+      - { id: a, text: "Compressão adiabática" }
       - { id: b, text: "Resfriamento por expansão" }
-      - { id: c, text: "Lei de Poisson" }
-      - { id: d, text: "Compressão adiabática" }
-    answer: c
-    explanation: "A descrição corresponde a Lei de Poisson: $p V^{\\gamma} = constante$, com $\\gamma = C_p/C_V$."
-
-  - id: fis-gas-adiabatica-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-gas-adiabatica]
-    statement: "Lei de Poisson: $p V = constante$, como se fosse isotérmica."
-    answer: false
-    explanation: "Incorreto. Lei de Poisson: $p V^{\\gamma} = constante$, com $\\gamma = C_p/C_V$. A formulação \"$p V = constante$, como se fosse isotérmica\" é um erro comum."
-
-  - id: fis-gas-adiabatica-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-adiabatica]
-    statement: "Em relação a Resfriamento por expansão, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$Q = 0$, com $\\Delta U = -W$" }
-      - { id: b, text: "comprime o gás aumentando sua temperatura, sem troca de calor" }
-      - { id: c, text: "na expansão adiabática o gás esquenta porque o volume aumenta" }
-      - { id: d, text: "na expansão adiabática o gás realiza trabalho às custas da energia interna e esfria" }
+      - { id: c, text: "Transformação adiabática" }
+      - { id: d, text: "Lei de Poisson" }
     answer: d
-    explanation: "Resfriamento por expansão: na expansão adiabática o gás realiza trabalho às custas da energia interna e esfria."
+    explanation: "A descrição corresponde a Lei de Poisson: $p V^{\\gamma} = constante$, com $\\gamma = C_p/C_V$."
 
   - id: fis-gas-ciclos-g01
     type: true_false
@@ -1287,61 +1307,84 @@ questions:
     explanation: "A energia interna é função de estado: voltando ao estado inicial, ΔU = 0."
 
   - id: fis-gas-ciclos-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-gas-ciclos]
+    statement: "Uma máquina térmica recebe 400 J de calor da fonte quente e realiza 100 J de trabalho por ciclo. Qual é o rendimento, em porcentagem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "η = W/Q_quente = 100/400 = 0,25 = 25%."
+
+  - id: fis-gas-ciclos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-gas-ciclos]
+    statement: "Em um ciclo termodinâmico completo, a variação de energia interna é nula porque:"
+    options:
+      - { id: a, text: "o trabalho é sempre nulo" }
+      - { id: b, text: "não há calor trocado no ciclo" }
+      - { id: c, text: "a temperatura final é maior que a inicial" }
+      - { id: d, text: "a energia interna é função de estado e o estado final é igual ao inicial" }
+    answer: d
+    explanation: "ΔU depende só dos estados inicial e final; em um ciclo eles coincidem, então ΔU = 0 e W = Q líquido."
+
+  - id: fis-gas-ciclos-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-ciclos]
-    statement: "Em relação a Ciclo termodinâmico, qual afirmação está correta?"
+    statement: "Em relação a Ciclo termodinâmico completo, qual afirmação está correta?"
     options:
       - { id: a, text: "sequência que retorna ao estado inicial, com $\\Delta U = 0$ no ciclo completo" }
-      - { id: b, text: "área interna no gráfico p × V, com sinal positivo se o ciclo é horário" }
+      - { id: b, text: "sequência que termina em temperatura maior que a inicial, pois há calor envolvido" }
       - { id: c, text: "$\\eta = \\frac{W}{Q_{quente}}$, energia útil sobre calor recebido" }
-      - { id: d, text: "sequência que termina em temperatura maior que a inicial, pois há calor envolvido" }
+      - { id: d, text: "área interna no gráfico p × V, com sinal positivo se o ciclo é horário" }
     answer: a
-    explanation: "Ciclo termodinâmico: sequência que retorna ao estado inicial, com $\\Delta U = 0$ no ciclo completo."
+    explanation: "Ciclo termodinâmico completo: sequência que retorna ao estado inicial, com $\\Delta U = 0$ no ciclo completo."
 
-  - id: fis-gas-ciclos-g03
+  - id: fis-gas-ciclos-g05
     type: true_false
     difficulty: medium
     skills: [fis-gas-ciclos]
-    statement: "Ciclo termodinâmico: sequência que retorna ao estado inicial, com $\\Delta U = 0$ no ciclo completo."
+    statement: "Ciclo termodinâmico completo: sequência que retorna ao estado inicial, com $\\Delta U = 0$ no ciclo completo."
     answer: true
-    explanation: "Correto. Ciclo termodinâmico: sequência que retorna ao estado inicial, com $\\Delta U = 0$ no ciclo completo."
+    explanation: "Correto. Ciclo termodinâmico completo: sequência que retorna ao estado inicial, com $\\Delta U = 0$ no ciclo completo."
 
-  - id: fis-gas-ciclos-g04
+  - id: fis-gas-ciclos-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-ciclos]
     statement: "Qual conceito corresponde à descrição: sequência que retorna ao estado inicial, com $\\Delta U = 0$ no ciclo completo?"
     options:
-      - { id: a, text: "Ciclo termodinâmico" }
+      - { id: a, text: "Ciclo termodinâmico completo" }
       - { id: b, text: "Trabalho no ciclo" }
-      - { id: c, text: "Sentido do ciclo" }
-      - { id: d, text: "Rendimento de ciclo" }
+      - { id: c, text: "Rendimento de ciclo" }
+      - { id: d, text: "Sentido do ciclo" }
     answer: a
-    explanation: "A descrição corresponde a Ciclo termodinâmico: sequência que retorna ao estado inicial, com $\\Delta U = 0$ no ciclo completo."
+    explanation: "A descrição corresponde a Ciclo termodinâmico completo: sequência que retorna ao estado inicial, com $\\Delta U = 0$ no ciclo completo."
 
-  - id: fis-gas-ciclos-g05
+  - id: fis-gas-ciclos-g07
     type: true_false
     difficulty: hard
     skills: [fis-gas-ciclos]
-    statement: "Ciclo termodinâmico: sequência que termina em temperatura maior que a inicial, pois há calor envolvido."
+    statement: "Ciclo termodinâmico completo: sequência que termina em temperatura maior que a inicial, pois há calor envolvido."
     answer: false
-    explanation: "Incorreto. Ciclo termodinâmico: sequência que retorna ao estado inicial, com $\\Delta U = 0$ no ciclo completo. A formulação \"sequência que termina em temperatura maior que a inicial, pois há calor envolvido\" é um erro comum."
+    explanation: "Incorreto. Ciclo termodinâmico completo: sequência que retorna ao estado inicial, com $\\Delta U = 0$ no ciclo completo. A formulação \"sequência que termina em temperatura maior que a inicial, pois há calor envolvido\" é um erro comum."
 
-  - id: fis-gas-ciclos-g06
+  - id: fis-gas-ciclos-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-ciclos]
     statement: "Em relação a Trabalho no ciclo, qual afirmação está correta?"
     options:
-      - { id: a, text: "área interna no gráfico p × V, com sinal positivo se o ciclo é horário" }
-      - { id: b, text: "igual ao calor total recebido apenas quando o ciclo é anti-horário" }
-      - { id: c, text: "$\\eta = \\frac{W}{Q_{quente}}$, energia útil sobre calor recebido" }
-      - { id: d, text: "horário indica máquina térmica; anti-horário, refrigerador" }
-    answer: a
+      - { id: a, text: "$\\eta = \\frac{W}{Q_{quente}}$, energia útil sobre calor recebido" }
+      - { id: b, text: "horário indica máquina térmica; anti-horário, refrigerador" }
+      - { id: c, text: "igual ao calor total recebido apenas quando o ciclo é anti-horário" }
+      - { id: d, text: "área interna no gráfico p × V, com sinal positivo se o ciclo é horário" }
+    answer: d
     explanation: "Trabalho no ciclo: área interna no gráfico p × V, com sinal positivo se o ciclo é horário."
 
-  - id: fis-gas-ciclos-g07
+  - id: fis-gas-ciclos-g09
     type: true_false
     difficulty: medium
     skills: [fis-gas-ciclos]
@@ -1349,39 +1392,18 @@ questions:
     answer: true
     explanation: "Correto. Trabalho no ciclo: área interna no gráfico p × V, com sinal positivo se o ciclo é horário."
 
-  - id: fis-gas-ciclos-g08
+  - id: fis-gas-ciclos-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-ciclos]
     statement: "Qual conceito corresponde à descrição: área interna no gráfico p × V, com sinal positivo se o ciclo é horário?"
     options:
-      - { id: a, text: "Rendimento de ciclo" }
-      - { id: b, text: "Sentido do ciclo" }
-      - { id: c, text: "Ciclo termodinâmico" }
-      - { id: d, text: "Trabalho no ciclo" }
-    answer: d
-    explanation: "A descrição corresponde a Trabalho no ciclo: área interna no gráfico p × V, com sinal positivo se o ciclo é horário."
-
-  - id: fis-gas-ciclos-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-gas-ciclos]
-    statement: "Trabalho no ciclo: igual ao calor total recebido apenas quando o ciclo é anti-horário."
-    answer: false
-    explanation: "Incorreto. Trabalho no ciclo: área interna no gráfico p × V, com sinal positivo se o ciclo é horário. A formulação \"igual ao calor total recebido apenas quando o ciclo é anti-horário\" é um erro comum."
-
-  - id: fis-gas-ciclos-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-ciclos]
-    statement: "Em relação a Rendimento de ciclo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$\\eta = \\frac{Q_{quente}}{W}$, invertendo a razão" }
-      - { id: b, text: "$\\eta = \\frac{W}{Q_{quente}}$, energia útil sobre calor recebido" }
-      - { id: c, text: "sequência que retorna ao estado inicial, com $\\Delta U = 0$ no ciclo completo" }
-      - { id: d, text: "horário indica máquina térmica; anti-horário, refrigerador" }
+      - { id: a, text: "Ciclo termodinâmico completo" }
+      - { id: b, text: "Trabalho no ciclo" }
+      - { id: c, text: "Sentido do ciclo" }
+      - { id: d, text: "Rendimento de ciclo" }
     answer: b
-    explanation: "Rendimento de ciclo: $\\eta = \\frac{W}{Q_{quente}}$, energia útil sobre calor recebido."
+    explanation: "A descrição corresponde a Trabalho no ciclo: área interna no gráfico p × V, com sinal positivo se o ciclo é horário."
 
   - id: fis-gas-aplicacoes-g01
     type: multiple_choice
@@ -1398,18 +1420,31 @@ questions:
 
   - id: fis-gas-aplicacoes-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-gas-aplicacoes]
+    statement: "Um pneu aquecido após rodar muito tempo tem pressão maior porque:"
+    options:
+      - { id: a, text: "a pressão diminui porque o ar esfria ao rodar" }
+      - { id: b, text: "a quantidade de ar no pneu aumenta durante o trajeto" }
+      - { id: c, text: "o volume do pneu diminui muito ao rodar" }
+      - { id: d, text: "a temperatura do ar aumenta e, a volume quase constante, a pressão cresce" }
+    answer: d
+    explanation: "É a lei de Gay-Lussac aplicada: com V praticamente constante, p cresce junto com a temperatura absoluta do ar."
+
+  - id: fis-gas-aplicacoes-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-gas-aplicacoes]
     statement: "Em relação a Pneus e temperatura, qual afirmação está correta?"
     options:
-      - { id: a, text: "o diafragma aumenta o volume dos pulmões e a pressão interna cai, deixando o ar entrar" }
-      - { id: b, text: "a pressão cai porque o ar esfria ao rodar" }
-      - { id: c, text: "ciclos com admissão, compressão, explosão e escape realizam trabalho" }
-      - { id: d, text: "a pressão aumenta com o aquecimento a volume quase constante" }
-    answer: d
+      - { id: a, text: "a pressão aumenta com o aquecimento a volume quase constante" }
+      - { id: b, text: "o diafragma aumenta o volume dos pulmões e a pressão interna cai, deixando o ar entrar" }
+      - { id: c, text: "a pressão cai porque o ar esfria ao rodar" }
+      - { id: d, text: "ciclos com admissão, compressão, explosão e escape realizam trabalho" }
+    answer: a
     explanation: "Pneus e temperatura: a pressão aumenta com o aquecimento a volume quase constante."
 
-  - id: fis-gas-aplicacoes-g03
+  - id: fis-gas-aplicacoes-g04
     type: true_false
     difficulty: medium
     skills: [fis-gas-aplicacoes]
@@ -1417,20 +1452,20 @@ questions:
     answer: true
     explanation: "Correto. Pneus e temperatura: a pressão aumenta com o aquecimento a volume quase constante."
 
-  - id: fis-gas-aplicacoes-g04
+  - id: fis-gas-aplicacoes-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-aplicacoes]
     statement: "Qual conceito corresponde à descrição: a pressão aumenta com o aquecimento a volume quase constante?"
     options:
-      - { id: a, text: "Pneus e temperatura" }
-      - { id: b, text: "Garrafa de gás" }
-      - { id: c, text: "Motor a combustão" }
-      - { id: d, text: "Respiração" }
-    answer: a
+      - { id: a, text: "Respiração" }
+      - { id: b, text: "Pneus e temperatura" }
+      - { id: c, text: "Garrafa de gás" }
+      - { id: d, text: "Motor a combustão interna" }
+    answer: b
     explanation: "A descrição corresponde a Pneus e temperatura: a pressão aumenta com o aquecimento a volume quase constante."
 
-  - id: fis-gas-aplicacoes-g05
+  - id: fis-gas-aplicacoes-g06
     type: true_false
     difficulty: hard
     skills: [fis-gas-aplicacoes]
@@ -1438,57 +1473,44 @@ questions:
     answer: false
     explanation: "Incorreto. Pneus e temperatura: a pressão aumenta com o aquecimento a volume quase constante. A formulação \"a pressão cai porque o ar esfria ao rodar\" é um erro comum."
 
-  - id: fis-gas-aplicacoes-g06
+  - id: fis-gas-aplicacoes-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-gas-aplicacoes]
-    statement: "Em relação a Motor a combustão, qual afirmação está correta?"
+    statement: "Em relação a Motor a combustão interna, qual afirmação está correta?"
     options:
       - { id: a, text: "o diafragma aumenta o volume dos pulmões e a pressão interna cai, deixando o ar entrar" }
       - { id: b, text: "ao abrir, a expansão rápida do gás resfria o frasco" }
       - { id: c, text: "funciona porque a explosão ocorre em volume constante e temperatura constante" }
       - { id: d, text: "ciclos com admissão, compressão, explosão e escape realizam trabalho" }
     answer: d
-    explanation: "Motor a combustão: ciclos com admissão, compressão, explosão e escape realizam trabalho."
+    explanation: "Motor a combustão interna: ciclos com admissão, compressão, explosão e escape realizam trabalho."
 
-  - id: fis-gas-aplicacoes-g07
+  - id: fis-gas-aplicacoes-g08
     type: true_false
     difficulty: medium
     skills: [fis-gas-aplicacoes]
-    statement: "Motor a combustão: ciclos com admissão, compressão, explosão e escape realizam trabalho."
+    statement: "Motor a combustão interna: ciclos com admissão, compressão, explosão e escape realizam trabalho."
     answer: true
-    explanation: "Correto. Motor a combustão: ciclos com admissão, compressão, explosão e escape realizam trabalho."
+    explanation: "Correto. Motor a combustão interna: ciclos com admissão, compressão, explosão e escape realizam trabalho."
 
-  - id: fis-gas-aplicacoes-g08
+  - id: fis-gas-aplicacoes-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-gas-aplicacoes]
     statement: "Qual conceito corresponde à descrição: ciclos com admissão, compressão, explosão e escape realizam trabalho?"
     options:
-      - { id: a, text: "Pneus e temperatura" }
+      - { id: a, text: "Respiração" }
       - { id: b, text: "Garrafa de gás" }
-      - { id: c, text: "Motor a combustão" }
-      - { id: d, text: "Respiração" }
+      - { id: c, text: "Motor a combustão interna" }
+      - { id: d, text: "Pneus e temperatura" }
     answer: c
-    explanation: "A descrição corresponde a Motor a combustão: ciclos com admissão, compressão, explosão e escape realizam trabalho."
+    explanation: "A descrição corresponde a Motor a combustão interna: ciclos com admissão, compressão, explosão e escape realizam trabalho."
 
-  - id: fis-gas-aplicacoes-g09
+  - id: fis-gas-aplicacoes-g10
     type: true_false
     difficulty: hard
     skills: [fis-gas-aplicacoes]
-    statement: "Motor a combustão: funciona porque a explosão ocorre em volume constante e temperatura constante."
+    statement: "Motor a combustão interna: funciona porque a explosão ocorre em volume constante e temperatura constante."
     answer: false
-    explanation: "Incorreto. Motor a combustão: ciclos com admissão, compressão, explosão e escape realizam trabalho. A formulação \"funciona porque a explosão ocorre em volume constante e temperatura constante\" é um erro comum."
-
-  - id: fis-gas-aplicacoes-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-gas-aplicacoes]
-    statement: "Em relação a Respiração, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ao abrir, a expansão rápida do gás resfria o frasco" }
-      - { id: b, text: "a pressão aumenta com o aquecimento a volume quase constante" }
-      - { id: c, text: "o pulmão puxa o ar com uma força muscular sem diferença de pressão" }
-      - { id: d, text: "o diafragma aumenta o volume dos pulmões e a pressão interna cai, deixando o ar entrar" }
-    answer: d
-    explanation: "Respiração: o diafragma aumenta o volume dos pulmões e a pressão interna cai, deixando o ar entrar."
+    explanation: "Incorreto. Motor a combustão interna: ciclos com admissão, compressão, explosão e escape realizam trabalho. A formulação \"funciona porque a explosão ocorre em volume constante e temperatura constante\" é um erro comum."

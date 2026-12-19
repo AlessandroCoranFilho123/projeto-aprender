@@ -16,6 +16,6 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Condutância, qual afirmação está correta?
+**Pergunta:** Uma solução tem condutividade κ = 0,006 S/cm e concentração 0,1 mol/L. Qual é a condutividade molar Λm = 1000κ/c, em S·cm²/mol? (responda apenas com o número)
 
-**Resolução:** Condutância: inverso da resistência, medido em siemens.
+**Resolução:** Λm = 1000 × 0,006 / 0,1 = 60 S·cm²/mol (o fator 1000 passa L a cm³). Resposta: 60.

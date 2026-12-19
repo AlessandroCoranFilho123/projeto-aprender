@@ -15,6 +15,6 @@ Este tema explica por que soluções fervem mais alto, congelam mais baixo e exe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Osmose, qual afirmação está correta?
+**Pergunta:** O que acontece com uma hemácia colocada em água destilada?
 
-**Resolução:** Osmose: passagem espontânea de solvente por membrana semipermeável para o lado mais concentrado.
+**Resolução:** A água destilada é hipotônica em relação ao interior da célula; a água entra até a membrana se romper.

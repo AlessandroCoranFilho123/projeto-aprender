@@ -15,6 +15,6 @@ Este tema estuda as relações de ajuste entre palavras e as exigências que ver
 
 ### Exemplo
 
-**Pergunta:** Em relação a Silepse de número, qual afirmação está correta?
+**Pergunta:** Em "Os brasileiros somos otimistas", a concordância com "somos" exemplifica:
 
-**Resolução:** Silepse de número: concordância feita com a ideia de plural embora a forma esteja no singular.
+**Resolução:** A silepse concorda com a ideia, não com a forma: o falante se inclui no grupo.

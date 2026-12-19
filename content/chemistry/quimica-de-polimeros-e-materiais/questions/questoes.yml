@@ -1,18 +1,39 @@
 questions:
   - id: qui-quimica-de-polimeros-e-materiais-classificacao-g01
     type: multiple_choice
+    difficulty: medium
+    skills: [qui-quimica-de-polimeros-e-materiais-classificacao]
+    statement: "Qual destes materiais é um termofixo, que reticula e não pode ser refundido?"
+    options:
+      - { id: a, text: "poliestireno" }
+      - { id: b, text: "resina epóxi curada" }
+      - { id: c, text: "poli(tereftalato de etileno)" }
+      - { id: d, text: "polietileno de alta densidade" }
+    answer: b
+    explanation: "A epóxi cura formando rede covalente tridimensional irreversível. PE, PS e PET são termoplásticos: amolecem ao aquecer e podem ser reprocessados."
+
+  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g02
+    type: true_false
+    difficulty: medium
+    skills: [qui-quimica-de-polimeros-e-materiais-classificacao]
+    statement: "Um elastômero termoplástico em bloco, como o SBS, não pode ser reprocessado porque suas cadeias são reticuladas covalentemente."
+    answer: false
+    explanation: "O SBS é reticulado fisicamente: domínios rígidos de estireno atuam como pontos de ancoragem que se desfazem ao aquecer. Por isso ele é termoplástico e pode ser reprocessado, diferente de uma borracha vulcanizada."
+
+  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g03
+    type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-de-polimeros-e-materiais-classificacao]
     statement: "Em relação a Polímero, qual afirmação está correta?"
     options:
-      - { id: a, text: "unidade que se repete na cadeia polimérica" }
-      - { id: b, text: "macromolécula formada pela repetição de unidades monoméricas" }
-      - { id: c, text: "cadeia formada por um único tipo de monômero" }
+      - { id: a, text: "macromolécula formada pela repetição de unidades monoméricas" }
+      - { id: b, text: "cadeia formada por um único tipo de monômero" }
+      - { id: c, text: "unidade que se repete na cadeia polimérica" }
       - { id: d, text: "molécula pequena que não se repete" }
-    answer: b
+    answer: a
     explanation: "Polímero: macromolécula formada pela repetição de unidades monoméricas."
 
-  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g02
+  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-classificacao]
@@ -20,20 +41,20 @@ questions:
     answer: true
     explanation: "Correto. Polímero: macromolécula formada pela repetição de unidades monoméricas."
 
-  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g03
+  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-classificacao]
     statement: "Qual conceito corresponde à descrição: macromolécula formada pela repetição de unidades monoméricas?"
     options:
-      - { id: a, text: "Polímero" }
+      - { id: a, text: "Homopolímero" }
       - { id: b, text: "Termoplástico" }
-      - { id: c, text: "Homopolímero" }
-      - { id: d, text: "Monômero" }
-    answer: a
+      - { id: c, text: "Monômero" }
+      - { id: d, text: "Polímero" }
+    answer: d
     explanation: "A descrição corresponde a Polímero: macromolécula formada pela repetição de unidades monoméricas."
 
-  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g04
+  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-classificacao]
@@ -41,20 +62,20 @@ questions:
     answer: false
     explanation: "Incorreto. Polímero: macromolécula formada pela repetição de unidades monoméricas. A formulação \"molécula pequena que não se repete\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g05
+  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-de-polimeros-e-materiais-classificacao]
     statement: "Em relação a Monômero, qual afirmação está correta?"
     options:
       - { id: a, text: "cadeia formada por um único tipo de monômero" }
-      - { id: b, text: "polímero que amolece com aquecimento e pode ser reprocessado" }
-      - { id: c, text: "polímero de baixa massa molar" }
-      - { id: d, text: "unidade que se repete na cadeia polimérica" }
-    answer: d
+      - { id: b, text: "polímero de baixa massa molar" }
+      - { id: c, text: "unidade que se repete na cadeia polimérica" }
+      - { id: d, text: "polímero que amolece com aquecimento e pode ser reprocessado" }
+    answer: c
     explanation: "Monômero: unidade que se repete na cadeia polimérica."
 
-  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g06
+  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-classificacao]
@@ -62,47 +83,26 @@ questions:
     answer: true
     explanation: "Correto. Monômero: unidade que se repete na cadeia polimérica."
 
-  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g07
+  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-classificacao]
     statement: "Qual conceito corresponde à descrição: unidade que se repete na cadeia polimérica?"
     options:
-      - { id: a, text: "Homopolímero" }
-      - { id: b, text: "Polímero" }
-      - { id: c, text: "Monômero" }
-      - { id: d, text: "Termoplástico" }
-    answer: c
+      - { id: a, text: "Monômero" }
+      - { id: b, text: "Termoplástico" }
+      - { id: c, text: "Homopolímero" }
+      - { id: d, text: "Polímero" }
+    answer: a
     explanation: "A descrição corresponde a Monômero: unidade que se repete na cadeia polimérica."
 
-  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g08
+  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-classificacao]
     statement: "Monômero: polímero de baixa massa molar."
     answer: false
     explanation: "Incorreto. Monômero: unidade que se repete na cadeia polimérica. A formulação \"polímero de baixa massa molar\" é um erro comum."
-
-  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-quimica-de-polimeros-e-materiais-classificacao]
-    statement: "Em relação a Homopolímero, qual afirmação está correta?"
-    options:
-      - { id: a, text: "cadeia formada por um único tipo de monômero" }
-      - { id: b, text: "macromolécula formada pela repetição de unidades monoméricas" }
-      - { id: c, text: "polímero que amolece com aquecimento e pode ser reprocessado" }
-      - { id: d, text: "cadeia com dois ou mais monômeros diferentes" }
-    answer: a
-    explanation: "Homopolímero: cadeia formada por um único tipo de monômero."
-
-  - id: qui-quimica-de-polimeros-e-materiais-classificacao-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-classificacao]
-    statement: "Homopolímero: cadeia formada por um único tipo de monômero."
-    answer: true
-    explanation: "Correto. Homopolímero: cadeia formada por um único tipo de monômero."
 
   - id: qui-quimica-de-polimeros-e-materiais-massas-molares-g01
     type: numeric
@@ -209,19 +209,42 @@ questions:
     explanation: "Incorreto. Massa molar ponderal média: Mw = soma(Ni Mi²)/soma(Ni Mi), sensível às cadeias grandes. A formulação \"média simples das massas molares\" é um erro comum."
 
   - id: qui-quimica-de-polimeros-e-materiais-cadeia-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-cadeia]
+    statement: "Uma amostra de 20 g de um polímero tem Mn = 50000 g/mol. Quantos milimols de cadeias poliméricas ela contém? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,4
+    explanation: "n = m/Mn = 20/50000 = 0 mol = 0,4 mmol."
+
+  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-cadeia]
+    statement: "Qual destes monômeros polimeriza por adição radicalar?"
+    options:
+      - { id: a, text: "etilenoglicol" }
+      - { id: b, text: "hexametilenodiamina" }
+      - { id: c, text: "estireno" }
+      - { id: d, text: "ácido adípico" }
+    answer: c
+    explanation: "O estireno tem dupla ligação C=C e cresce por adição em cadeia. Ácido adípico, etilenoglicol e hexametilenodiamina são bifuncionais e polimerizam por etapas (policondensação)."
+
+  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-cadeia]
     statement: "Em relação a Polimerização por adição, qual afirmação está correta?"
     options:
-      - { id: a, text: "adições sucessivas que alongam a cadeia" }
-      - { id: b, text: "formação do centro ativo a partir do iniciador" }
-      - { id: c, text: "crescimento por reação entre grupos funcionais com perda de molécula" }
-      - { id: d, text: "crescimento por adição de monômeros a um centro ativo radicalar, aniônico ou catiônico" }
-    answer: d
+      - { id: a, text: "formação do centro ativo a partir do iniciador" }
+      - { id: b, text: "crescimento por adição de monômeros a um centro ativo radicalar, aniônico ou catiônico" }
+      - { id: c, text: "adições sucessivas que alongam a cadeia" }
+      - { id: d, text: "crescimento por reação entre grupos funcionais com perda de molécula" }
+    answer: b
     explanation: "Polimerização por adição: crescimento por adição de monômeros a um centro ativo radicalar, aniônico ou catiônico."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g02
+  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-cadeia]
@@ -229,20 +252,20 @@ questions:
     answer: true
     explanation: "Correto. Polimerização por adição: crescimento por adição de monômeros a um centro ativo radicalar, aniônico ou catiônico."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g03
+  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-cadeia]
     statement: "Qual conceito corresponde à descrição: crescimento por adição de monômeros a um centro ativo radicalar, aniônico ou catiônico?"
     options:
-      - { id: a, text: "Propagação" }
+      - { id: a, text: "Terminação" }
       - { id: b, text: "Polimerização por adição" }
-      - { id: c, text: "Terminação" }
+      - { id: c, text: "Propagação" }
       - { id: d, text: "Iniciação" }
     answer: b
     explanation: "A descrição corresponde a Polimerização por adição: crescimento por adição de monômeros a um centro ativo radicalar, aniônico ou catiônico."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g04
+  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-cadeia]
@@ -250,20 +273,20 @@ questions:
     answer: false
     explanation: "Incorreto. Polimerização por adição: crescimento por adição de monômeros a um centro ativo radicalar, aniônico ou catiônico. A formulação \"crescimento por reação entre grupos funcionais com perda de molécula\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g05
+  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-cadeia]
     statement: "Em relação a Iniciação, qual afirmação está correta?"
     options:
-      - { id: a, text: "desativação do centro ativo por combinação ou desproporcionamento" }
-      - { id: b, text: "formação do centro ativo a partir do iniciador" }
-      - { id: c, text: "adições sucessivas que alongam a cadeia" }
-      - { id: d, text: "etapa em que o centro ativo é destruído" }
-    answer: b
+      - { id: a, text: "etapa em que o centro ativo é destruído" }
+      - { id: b, text: "desativação do centro ativo por combinação ou desproporcionamento" }
+      - { id: c, text: "formação do centro ativo a partir do iniciador" }
+      - { id: d, text: "adições sucessivas que alongam a cadeia" }
+    answer: c
     explanation: "Iniciação: formação do centro ativo a partir do iniciador."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g06
+  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-cadeia]
@@ -271,47 +294,26 @@ questions:
     answer: true
     explanation: "Correto. Iniciação: formação do centro ativo a partir do iniciador."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g07
+  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-cadeia]
     statement: "Qual conceito corresponde à descrição: formação do centro ativo a partir do iniciador?"
     options:
-      - { id: a, text: "Polimerização por adição" }
-      - { id: b, text: "Terminação" }
-      - { id: c, text: "Iniciação" }
-      - { id: d, text: "Propagação" }
-    answer: c
+      - { id: a, text: "Terminação" }
+      - { id: b, text: "Iniciação" }
+      - { id: c, text: "Propagação" }
+      - { id: d, text: "Polimerização por adição" }
+    answer: b
     explanation: "A descrição corresponde a Iniciação: formação do centro ativo a partir do iniciador."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g08
+  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-cadeia]
     statement: "Iniciação: etapa em que o centro ativo é destruído."
     answer: false
     explanation: "Incorreto. Iniciação: formação do centro ativo a partir do iniciador. A formulação \"etapa em que o centro ativo é destruído\" é um erro comum."
-
-  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-cadeia]
-    statement: "Em relação a Propagação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "crescimento por adição de monômeros a um centro ativo radicalar, aniônico ou catiônico" }
-      - { id: b, text: "adições sucessivas que alongam a cadeia" }
-      - { id: c, text: "desativação do centro ativo por combinação ou desproporcionamento" }
-      - { id: d, text: "etapa que combina duas cadeias em uma rede reticulada" }
-    answer: b
-    explanation: "Propagação: adições sucessivas que alongam a cadeia."
-
-  - id: qui-quimica-de-polimeros-e-materiais-cadeia-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-cadeia]
-    statement: "Propagação: adições sucessivas que alongam a cadeia."
-    answer: true
-    explanation: "Correto. Propagação: adições sucessivas que alongam a cadeia."
 
   - id: qui-quimica-de-polimeros-e-materiais-etapas-g01
     type: numeric
@@ -324,19 +326,42 @@ questions:
     explanation: "Xn = 1/(1 - p) = 1/(1 - 0,95) = 20."
 
   - id: qui-quimica-de-polimeros-e-materiais-etapas-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-etapas]
+    statement: "Em uma policondensação A-A + B-B estequiométrica, qual grau de conversão p é necessário para atingir Xn = 200? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,995
+    explanation: "Xn = 1/(1 − p) → p = 1 − 1/Xn = 1 − 1/200 = 0,995 (99,5%)."
+
+  - id: qui-quimica-de-polimeros-e-materiais-etapas-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-etapas]
+    statement: "O que acontece com a massa molar máxima de uma policondensação A-A + B-B se a estequiometria for desbalanceada?"
+    options:
+      - { id: a, text: "ela dobra, pois cada excesso cria dois centros ativos" }
+      - { id: b, text: "ela fica limitada, pois o excesso de um grupo funcional encerra as cadeias" }
+      - { id: c, text: "ela não muda, pois só depende da conversão" }
+      - { id: d, text: "ela aumenta, pois há mais monômero disponível" }
+    answer: b
+    explanation: "A equação de Carothers com desbalanceamento inclui o fator (1 + r)/(1 − r): quando a razão r entre grupos se afasta de 1, o Xn máximo cai. Por isso a pureza e a estequiometria são críticas."
+
+  - id: qui-quimica-de-polimeros-e-materiais-etapas-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-etapas]
     statement: "Em relação a Policondensação, qual afirmação está correta?"
     options:
       - { id: a, text: "reação entre grupos funcionais com eliminação de pequena molécula" }
-      - { id: b, text: "adição de monômeros sem perda de nenhum grupo" }
-      - { id: c, text: "reagem entre si e exigem pureza e estequiometria adequadas" }
-      - { id: d, text: "relaciona o grau de polimerização ao grau de conversão p em A-A + B-B" }
+      - { id: b, text: "reagem entre si e exigem pureza e estequiometria adequadas" }
+      - { id: c, text: "relaciona o grau de polimerização ao grau de conversão p em A-A + B-B" }
+      - { id: d, text: "adição de monômeros sem perda de nenhum grupo" }
     answer: a
     explanation: "Policondensação: reação entre grupos funcionais com eliminação de pequena molécula."
 
-  - id: qui-quimica-de-polimeros-e-materiais-etapas-g03
+  - id: qui-quimica-de-polimeros-e-materiais-etapas-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-etapas]
@@ -344,20 +369,20 @@ questions:
     answer: true
     explanation: "Correto. Policondensação: reação entre grupos funcionais com eliminação de pequena molécula."
 
-  - id: qui-quimica-de-polimeros-e-materiais-etapas-g04
+  - id: qui-quimica-de-polimeros-e-materiais-etapas-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-etapas]
     statement: "Qual conceito corresponde à descrição: reação entre grupos funcionais com eliminação de pequena molécula?"
     options:
-      - { id: a, text: "Policondensação" }
+      - { id: a, text: "Grupos funcionais" }
       - { id: b, text: "Equação de Carothers" }
-      - { id: c, text: "Estágio inicial" }
-      - { id: d, text: "Grupos funcionais" }
-    answer: a
+      - { id: c, text: "Policondensação" }
+      - { id: d, text: "Estágio inicial" }
+    answer: c
     explanation: "A descrição corresponde a Policondensação: reação entre grupos funcionais com eliminação de pequena molécula."
 
-  - id: qui-quimica-de-polimeros-e-materiais-etapas-g05
+  - id: qui-quimica-de-polimeros-e-materiais-etapas-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-etapas]
@@ -365,20 +390,20 @@ questions:
     answer: false
     explanation: "Incorreto. Policondensação: reação entre grupos funcionais com eliminação de pequena molécula. A formulação \"adição de monômeros sem perda de nenhum grupo\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-etapas-g06
+  - id: qui-quimica-de-polimeros-e-materiais-etapas-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-etapas]
     statement: "Em relação a Grupos funcionais, qual afirmação está correta?"
     options:
-      - { id: a, text: "não influenciam a massa molar final" }
-      - { id: b, text: "relaciona o grau de polimerização ao grau de conversão p em A-A + B-B" }
-      - { id: c, text: "reagem entre si e exigem pureza e estequiometria adequadas" }
+      - { id: a, text: "relaciona o grau de polimerização ao grau de conversão p em A-A + B-B" }
+      - { id: b, text: "reagem entre si e exigem pureza e estequiometria adequadas" }
+      - { id: c, text: "não influenciam a massa molar final" }
       - { id: d, text: "monômeros formam dímeros, trímeros e oligômeros antes das cadeias longas" }
-    answer: c
+    answer: b
     explanation: "Grupos funcionais: reagem entre si e exigem pureza e estequiometria adequadas."
 
-  - id: qui-quimica-de-polimeros-e-materiais-etapas-g07
+  - id: qui-quimica-de-polimeros-e-materiais-etapas-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-etapas]
@@ -386,54 +411,54 @@ questions:
     answer: true
     explanation: "Correto. Grupos funcionais: reagem entre si e exigem pureza e estequiometria adequadas."
 
-  - id: qui-quimica-de-polimeros-e-materiais-etapas-g08
+  - id: qui-quimica-de-polimeros-e-materiais-etapas-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-etapas]
     statement: "Qual conceito corresponde à descrição: reagem entre si e exigem pureza e estequiometria adequadas?"
     options:
       - { id: a, text: "Equação de Carothers" }
-      - { id: b, text: "Grupos funcionais" }
-      - { id: c, text: "Policondensação" }
-      - { id: d, text: "Estágio inicial" }
-    answer: b
+      - { id: b, text: "Policondensação" }
+      - { id: c, text: "Estágio inicial" }
+      - { id: d, text: "Grupos funcionais" }
+    answer: d
     explanation: "A descrição corresponde a Grupos funcionais: reagem entre si e exigem pureza e estequiometria adequadas."
 
-  - id: qui-quimica-de-polimeros-e-materiais-etapas-g09
+  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-copolimeros]
+    statement: "Como se chama o copolímero com sequência do tipo ABABAB?"
+    options:
+      - { id: a, text: "enxertado" }
+      - { id: b, text: "em bloco" }
+      - { id: c, text: "alternado" }
+      - { id: d, text: "aleatório" }
+    answer: c
+    explanation: "Alternado = ...ABAB...; aleatório não tem padrão; em bloco tem segmentos longos de cada monômero; enxertado tem ramos de um monômero sobre a cadeia principal de outro."
+
+  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g02
     type: true_false
     difficulty: hard
-    skills: [qui-quimica-de-polimeros-e-materiais-etapas]
-    statement: "Grupos funcionais: não influenciam a massa molar final."
+    skills: [qui-quimica-de-polimeros-e-materiais-copolimeros]
+    statement: "A mistura física de dois homopolímeros é considerada um copolímero."
     answer: false
-    explanation: "Incorreto. Grupos funcionais: reagem entre si e exigem pureza e estequiometria adequadas. A formulação \"não influenciam a massa molar final\" é um erro comum."
+    explanation: "Copolímero exige monômeros unidos covalentemente na mesma cadeia. A mistura física de dois polímeros é uma blenda, com domínios separados."
 
-  - id: qui-quimica-de-polimeros-e-materiais-etapas-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-etapas]
-    statement: "Em relação a Equação de Carothers, qual afirmação está correta?"
-    options:
-      - { id: a, text: "monômeros formam dímeros, trímeros e oligômeros antes das cadeias longas" }
-      - { id: b, text: "prevê grau de polimerização independente da conversão" }
-      - { id: c, text: "reação entre grupos funcionais com eliminação de pequena molécula" }
-      - { id: d, text: "relaciona o grau de polimerização ao grau de conversão p em A-A + B-B" }
-    answer: d
-    explanation: "Equação de Carothers: relaciona o grau de polimerização ao grau de conversão p em A-A + B-B."
-
-  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g01
+  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-copolimeros]
     statement: "Em relação a Copolímero aleatório, qual afirmação está correta?"
     options:
       - { id: a, text: "sequência do tipo ABAB" }
-      - { id: b, text: "segmentos longos de cada monômero" }
+      - { id: b, text: "monômeros em blocos longos alternados" }
       - { id: c, text: "monômeros distribuídos sem ordem definida" }
-      - { id: d, text: "monômeros em blocos longos alternados" }
+      - { id: d, text: "segmentos longos de cada monômero" }
     answer: c
     explanation: "Copolímero aleatório: monômeros distribuídos sem ordem definida."
 
-  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g02
+  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-copolimeros]
@@ -441,20 +466,20 @@ questions:
     answer: true
     explanation: "Correto. Copolímero aleatório: monômeros distribuídos sem ordem definida."
 
-  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g03
+  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-copolimeros]
     statement: "Qual conceito corresponde à descrição: monômeros distribuídos sem ordem definida?"
     options:
-      - { id: a, text: "Copolímero enxertado" }
-      - { id: b, text: "Copolímero em bloco" }
-      - { id: c, text: "Copolímero aleatório" }
-      - { id: d, text: "Copolímero alternado" }
-    answer: c
+      - { id: a, text: "Copolímero alternado" }
+      - { id: b, text: "Copolímero aleatório" }
+      - { id: c, text: "Copolímero enxertado" }
+      - { id: d, text: "Copolímero em bloco" }
+    answer: b
     explanation: "A descrição corresponde a Copolímero aleatório: monômeros distribuídos sem ordem definida."
 
-  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g04
+  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-copolimeros]
@@ -462,20 +487,20 @@ questions:
     answer: false
     explanation: "Incorreto. Copolímero aleatório: monômeros distribuídos sem ordem definida. A formulação \"monômeros em blocos longos alternados\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g05
+  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-copolimeros]
     statement: "Em relação a Copolímero em bloco, qual afirmação está correta?"
     options:
-      - { id: a, text: "sequência do tipo ABAB" }
-      - { id: b, text: "segmentos longos de cada monômero" }
-      - { id: c, text: "cadeias de um monômero enxertadas sobre a cadeia principal de outro" }
-      - { id: d, text: "alternância rigorosa de monômeros" }
-    answer: b
+      - { id: a, text: "segmentos longos de cada monômero" }
+      - { id: b, text: "cadeias de um monômero enxertadas sobre a cadeia principal de outro" }
+      - { id: c, text: "alternância rigorosa de monômeros" }
+      - { id: d, text: "sequência do tipo ABAB" }
+    answer: a
     explanation: "Copolímero em bloco: segmentos longos de cada monômero."
 
-  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g06
+  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-copolimeros]
@@ -483,20 +508,20 @@ questions:
     answer: true
     explanation: "Correto. Copolímero em bloco: segmentos longos de cada monômero."
 
-  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g07
+  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-copolimeros]
     statement: "Qual conceito corresponde à descrição: segmentos longos de cada monômero?"
     options:
-      - { id: a, text: "Copolímero em bloco" }
-      - { id: b, text: "Copolímero enxertado" }
+      - { id: a, text: "Copolímero enxertado" }
+      - { id: b, text: "Copolímero em bloco" }
       - { id: c, text: "Copolímero aleatório" }
       - { id: d, text: "Copolímero alternado" }
-    answer: a
+    answer: b
     explanation: "A descrição corresponde a Copolímero em bloco: segmentos longos de cada monômero."
 
-  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g08
+  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-copolimeros]
@@ -504,41 +529,43 @@ questions:
     answer: false
     explanation: "Incorreto. Copolímero em bloco: segmentos longos de cada monômero. A formulação \"alternância rigorosa de monômeros\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-copolimeros]
-    statement: "Em relação a Copolímero alternado, qual afirmação está correta?"
-    options:
-      - { id: a, text: "monômeros distribuídos sem ordem definida" }
-      - { id: b, text: "sequência do tipo ABAB" }
-      - { id: c, text: "mistura física de dois homopolímeros" }
-      - { id: d, text: "cadeias de um monômero enxertadas sobre a cadeia principal de outro" }
-    answer: b
-    explanation: "Copolímero alternado: sequência do tipo ABAB."
-
-  - id: qui-quimica-de-polimeros-e-materiais-copolimeros-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-copolimeros]
-    statement: "Copolímero alternado: sequência do tipo ABAB."
-    answer: true
-    explanation: "Correto. Copolímero alternado: sequência do tipo ABAB."
-
   - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-cristalinidade]
+    statement: "Um polietileno tem densidade 0,94 g/cm³, com densidade da fase cristalina 1,00 g/cm³ e da amorfa 0,85 g/cm³. Qual é a fração cristalina, em %? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "ρ = x ρc + (1 − x) ρa → x = (ρ − ρa)/(ρc − ρa) = (0,94 − 0,85)/(1,00 − 0,85) = 60 = 6000%."
+
+  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-cristalinidade]
+    statement: "Por que polímeros nunca apresentam cristalinidade de 100%?"
+    options:
+      - { id: a, text: "emaranhamento e imperfeições cinéticas impedem o ordenamento completo das cadeias" }
+      - { id: b, text: "porque as lamelas são maiores que a célula unitária" }
+      - { id: c, text: "porque todos os polímeros são reticulados covalentemente" }
+      - { id: d, text: "porque a fusão dos cristais é sempre reversível" }
+    answer: a
+    explanation: "Cadeias longas e emaranhadas cristalizam parcialmente, deixando regiões amorfas entre lamelas. A cristalinidade é cineticamente controlada e nunca completa."
+
+  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-cristalinidade]
     statement: "Em relação a Cristalinidade, qual afirmação está correta?"
     options:
-      - { id: a, text: "fração de cadeias ordenadas em regiões cristalinas, metaestáveis" }
-      - { id: b, text: "agregados lamelares radiais observados em filmes poliméricos" }
-      - { id: c, text: "cristais finos formados por cadeias dobradas" }
+      - { id: a, text: "cristais finos formados por cadeias dobradas" }
+      - { id: b, text: "fração de cadeias ordenadas em regiões cristalinas, metaestáveis" }
+      - { id: c, text: "agregados lamelares radiais observados em filmes poliméricos" }
       - { id: d, text: "fração amorfa que determina a rigidez" }
-    answer: a
+    answer: b
     explanation: "Cristalinidade: fração de cadeias ordenadas em regiões cristalinas, metaestáveis."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g02
+  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-cristalinidade]
@@ -546,20 +573,20 @@ questions:
     answer: true
     explanation: "Correto. Cristalinidade: fração de cadeias ordenadas em regiões cristalinas, metaestáveis."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g03
+  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-cristalinidade]
     statement: "Qual conceito corresponde à descrição: fração de cadeias ordenadas em regiões cristalinas, metaestáveis?"
     options:
-      - { id: a, text: "Esferulitos" }
-      - { id: b, text: "Cristalinidade" }
-      - { id: c, text: "Região amorfa" }
-      - { id: d, text: "Lamelas" }
-    answer: b
+      - { id: a, text: "Região amorfa" }
+      - { id: b, text: "Lamelas" }
+      - { id: c, text: "Cristalinidade" }
+      - { id: d, text: "Esferulitos" }
+    answer: c
     explanation: "A descrição corresponde a Cristalinidade: fração de cadeias ordenadas em regiões cristalinas, metaestáveis."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g04
+  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-cristalinidade]
@@ -567,7 +594,7 @@ questions:
     answer: false
     explanation: "Incorreto. Cristalinidade: fração de cadeias ordenadas em regiões cristalinas, metaestáveis. A formulação \"fração amorfa que determina a rigidez\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g05
+  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-cristalinidade]
@@ -580,7 +607,7 @@ questions:
     answer: c
     explanation: "Lamelas: cristais finos formados por cadeias dobradas."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g06
+  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-cristalinidade]
@@ -588,20 +615,20 @@ questions:
     answer: true
     explanation: "Correto. Lamelas: cristais finos formados por cadeias dobradas."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g07
+  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-cristalinidade]
     statement: "Qual conceito corresponde à descrição: cristais finos formados por cadeias dobradas?"
     options:
-      - { id: a, text: "Região amorfa" }
+      - { id: a, text: "Esferulitos" }
       - { id: b, text: "Cristalinidade" }
       - { id: c, text: "Lamelas" }
-      - { id: d, text: "Esferulitos" }
+      - { id: d, text: "Região amorfa" }
     answer: c
     explanation: "A descrição corresponde a Lamelas: cristais finos formados por cadeias dobradas."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g08
+  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-cristalinidade]
@@ -609,41 +636,41 @@ questions:
     answer: false
     explanation: "Incorreto. Lamelas: cristais finos formados por cadeias dobradas. A formulação \"regiões amorfas emaranhadas\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-cristalinidade]
-    statement: "Em relação a Esferulitos, qual afirmação está correta?"
-    options:
-      - { id: a, text: "cadeias desordenadas que conferem flexibilidade" }
-      - { id: b, text: "cadeias isoladas em solução diluída" }
-      - { id: c, text: "agregados lamelares radiais observados em filmes poliméricos" }
-      - { id: d, text: "fração de cadeias ordenadas em regiões cristalinas, metaestáveis" }
-    answer: c
-    explanation: "Esferulitos: agregados lamelares radiais observados em filmes poliméricos."
-
-  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-cristalinidade]
-    statement: "Esferulitos: agregados lamelares radiais observados em filmes poliméricos."
-    answer: true
-    explanation: "Correto. Esferulitos: agregados lamelares radiais observados em filmes poliméricos."
-
   - id: qui-quimica-de-polimeros-e-materiais-transicoes-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-transicoes]
+    statement: "No DSC de um PET semicristalino aquecido, qual conjunto de eventos pode ser observado?"
+    options:
+      - { id: a, text: "apenas Tg, pois o PET é totalmente amorfo" }
+      - { id: b, text: "apenas Tm, pois a fração amorfa não tem transições" }
+      - { id: c, text: "apenas degradação oxidativa, sem transições térmicas" }
+      - { id: d, text: "Tg da fração amorfa, eventual cristalização fria e Tm dos cristais" }
+    answer: d
+    explanation: "A fração amorfa relaxa na Tg; acima dela, cadeias podem cristalizar (cristalização fria, exotérmica) e depois os cristais fundem na Tm (endotérmica)."
+
+  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-transicoes]
+    statement: "A Tg é uma transição cinética (relaxação), enquanto a Tm é uma transição termodinâmica de primeira ordem."
+    answer: true
+    explanation: "A fusão tem calor latente e descontinuidade em V e S. A Tg reflete a mudança de mobilidade e depende da taxa de aquecimento, não sendo uma transição de equilíbrio."
+
+  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-transicoes]
     statement: "Em relação a Temperatura de transição vítrea, qual afirmação está correta?"
     options:
       - { id: a, text: "Tm, em que as regiões cristalinas se desorganizam" }
-      - { id: b, text: "temperatura de fusão completa dos cristais" }
-      - { id: c, text: "exibe a Tg da fração amorfa e a Tm dos cristais" }
-      - { id: d, text: "Tg, em que a mobilidade da fase amorfa muda abruptamente" }
-    answer: d
+      - { id: b, text: "exibe a Tg da fração amorfa e a Tm dos cristais" }
+      - { id: c, text: "Tg, em que a mobilidade da fase amorfa muda abruptamente" }
+      - { id: d, text: "temperatura de fusão completa dos cristais" }
+    answer: c
     explanation: "Temperatura de transição vítrea: Tg, em que a mobilidade da fase amorfa muda abruptamente."
 
-  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g02
+  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-transicoes]
@@ -651,20 +678,20 @@ questions:
     answer: true
     explanation: "Correto. Temperatura de transição vítrea: Tg, em que a mobilidade da fase amorfa muda abruptamente."
 
-  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g03
+  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-transicoes]
     statement: "Qual conceito corresponde à descrição: Tg, em que a mobilidade da fase amorfa muda abruptamente?"
     options:
-      - { id: a, text: "Semicristalino" }
-      - { id: b, text: "Tg e estrutura" }
-      - { id: c, text: "Temperatura de transição vítrea" }
-      - { id: d, text: "Temperatura de fusão" }
-    answer: c
+      - { id: a, text: "Temperatura de fusão" }
+      - { id: b, text: "Temperatura de transição vítrea" }
+      - { id: c, text: "Semicristalino" }
+      - { id: d, text: "Tg e estrutura" }
+    answer: b
     explanation: "A descrição corresponde a Temperatura de transição vítrea: Tg, em que a mobilidade da fase amorfa muda abruptamente."
 
-  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g04
+  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-transicoes]
@@ -672,20 +699,20 @@ questions:
     answer: false
     explanation: "Incorreto. Temperatura de transição vítrea: Tg, em que a mobilidade da fase amorfa muda abruptamente. A formulação \"temperatura de fusão completa dos cristais\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g05
+  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-transicoes]
     statement: "Em relação a Temperatura de fusão, qual afirmação está correta?"
     options:
       - { id: a, text: "transição do vidro para o fundido sem cristais" }
-      - { id: b, text: "Tm, em que as regiões cristalinas se desorganizam" }
-      - { id: c, text: "exibe a Tg da fração amorfa e a Tm dos cristais" }
+      - { id: b, text: "exibe a Tg da fração amorfa e a Tm dos cristais" }
+      - { id: c, text: "Tm, em que as regiões cristalinas se desorganizam" }
       - { id: d, text: "cadeias rígidas e interações fortes elevam a Tg" }
-    answer: b
+    answer: c
     explanation: "Temperatura de fusão: Tm, em que as regiões cristalinas se desorganizam."
 
-  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g06
+  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-transicoes]
@@ -693,20 +720,20 @@ questions:
     answer: true
     explanation: "Correto. Temperatura de fusão: Tm, em que as regiões cristalinas se desorganizam."
 
-  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g07
+  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-transicoes]
     statement: "Qual conceito corresponde à descrição: Tm, em que as regiões cristalinas se desorganizam?"
     options:
-      - { id: a, text: "Temperatura de transição vítrea" }
+      - { id: a, text: "Temperatura de fusão" }
       - { id: b, text: "Semicristalino" }
-      - { id: c, text: "Temperatura de fusão" }
-      - { id: d, text: "Tg e estrutura" }
-    answer: c
+      - { id: c, text: "Tg e estrutura" }
+      - { id: d, text: "Temperatura de transição vítrea" }
+    answer: a
     explanation: "A descrição corresponde a Temperatura de fusão: Tm, em que as regiões cristalinas se desorganizam."
 
-  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g08
+  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-transicoes]
@@ -714,41 +741,41 @@ questions:
     answer: false
     explanation: "Incorreto. Temperatura de fusão: Tm, em que as regiões cristalinas se desorganizam. A formulação \"transição do vidro para o fundido sem cristais\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-transicoes]
-    statement: "Em relação a Semicristalino, qual afirmação está correta?"
-    options:
-      - { id: a, text: "exibe a Tg da fração amorfa e a Tm dos cristais" }
-      - { id: b, text: "cadeias rígidas e interações fortes elevam a Tg" }
-      - { id: c, text: "Tg, em que a mobilidade da fase amorfa muda abruptamente" }
-      - { id: d, text: "material apenas cristalino, sem fase amorfa" }
-    answer: a
-    explanation: "Semicristalino: exibe a Tg da fração amorfa e a Tm dos cristais."
-
-  - id: qui-quimica-de-polimeros-e-materiais-transicoes-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-transicoes]
-    statement: "Semicristalino: exibe a Tg da fração amorfa e a Tm dos cristais."
-    answer: true
-    explanation: "Correto. Semicristalino: exibe a Tg da fração amorfa e a Tm dos cristais."
-
   - id: qui-quimica-de-polimeros-e-materiais-borracha-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-borracha]
+    statement: "Por que a borracha vulcanizada não escoa como um polímero linear fundido?"
+    options:
+      - { id: a, text: "porque o enxofre aumenta a massa molar do monômero" }
+      - { id: b, text: "as ligações covalentes entre cadeias formam uma rede que impede o escoamento" }
+      - { id: c, text: "porque a cristalinidade impede a mobilidade das cadeias" }
+      - { id: d, text: "porque as cadeias se tornam totalmente rígidas e estendidas" }
+    answer: b
+    explanation: "A vulcanização cria pontos de reticulação covalente: as cadeias deformam, mas não deslizam umas sobre as outras, preservando a memória de forma."
+
+  - id: qui-quimica-de-polimeros-e-materiais-borracha-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-borracha]
+    statement: "Em um elastômero ideal, a força de retorno aumenta com a temperatura."
+    answer: true
+    explanation: "A elasticidade é entrópica: f = −T(∂S/∂L). Como estirar reduz a entropia conformacional, maior T aumenta a força de retorno, comportamento oposto ao de um sólido energético comum."
+
+  - id: qui-quimica-de-polimeros-e-materiais-borracha-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-borracha]
     statement: "Em relação a Elasticidade entrópica, qual afirmação está correta?"
     options:
-      - { id: a, text: "ligações covalentes que impedem o escoamento e mantêm a memória de forma" }
-      - { id: b, text: "força de retorno pela redução da entropia conformacional ao estirar" }
-      - { id: c, text: "energia interna de ligações esticadas como causa principal" }
-      - { id: d, text: "em elastômeros ideais, a força de retorno cresce com a temperatura" }
-    answer: b
+      - { id: a, text: "em elastômeros ideais, a força de retorno cresce com a temperatura" }
+      - { id: b, text: "energia interna de ligações esticadas como causa principal" }
+      - { id: c, text: "força de retorno pela redução da entropia conformacional ao estirar" }
+      - { id: d, text: "ligações covalentes que impedem o escoamento e mantêm a memória de forma" }
+    answer: c
     explanation: "Elasticidade entrópica: força de retorno pela redução da entropia conformacional ao estirar."
 
-  - id: qui-quimica-de-polimeros-e-materiais-borracha-g02
+  - id: qui-quimica-de-polimeros-e-materiais-borracha-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-borracha]
@@ -756,20 +783,20 @@ questions:
     answer: true
     explanation: "Correto. Elasticidade entrópica: força de retorno pela redução da entropia conformacional ao estirar."
 
-  - id: qui-quimica-de-polimeros-e-materiais-borracha-g03
+  - id: qui-quimica-de-polimeros-e-materiais-borracha-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-borracha]
     statement: "Qual conceito corresponde à descrição: força de retorno pela redução da entropia conformacional ao estirar?"
     options:
-      - { id: a, text: "Polímero" }
-      - { id: b, text: "Reticulação" }
+      - { id: a, text: "Reticulação" }
+      - { id: b, text: "Polímero" }
       - { id: c, text: "Elasticidade entrópica" }
       - { id: d, text: "Dependência térmica" }
     answer: c
     explanation: "A descrição corresponde a Elasticidade entrópica: força de retorno pela redução da entropia conformacional ao estirar."
 
-  - id: qui-quimica-de-polimeros-e-materiais-borracha-g04
+  - id: qui-quimica-de-polimeros-e-materiais-borracha-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-borracha]
@@ -777,20 +804,20 @@ questions:
     answer: false
     explanation: "Incorreto. Elasticidade entrópica: força de retorno pela redução da entropia conformacional ao estirar. A formulação \"energia interna de ligações esticadas como causa principal\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-borracha-g05
+  - id: qui-quimica-de-polimeros-e-materiais-borracha-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-borracha]
     statement: "Em relação a Reticulação, qual afirmação está correta?"
     options:
-      - { id: a, text: "ligações que permitem às cadeias fluir livremente" }
+      - { id: a, text: "em elastômeros ideais, a força de retorno cresce com a temperatura" }
       - { id: b, text: "força de retorno pela redução da entropia conformacional ao estirar" }
-      - { id: c, text: "ligações covalentes que impedem o escoamento e mantêm a memória de forma" }
-      - { id: d, text: "em elastômeros ideais, a força de retorno cresce com a temperatura" }
-    answer: c
+      - { id: c, text: "ligações que permitem às cadeias fluir livremente" }
+      - { id: d, text: "ligações covalentes que impedem o escoamento e mantêm a memória de forma" }
+    answer: d
     explanation: "Reticulação: ligações covalentes que impedem o escoamento e mantêm a memória de forma."
 
-  - id: qui-quimica-de-polimeros-e-materiais-borracha-g06
+  - id: qui-quimica-de-polimeros-e-materiais-borracha-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-borracha]
@@ -798,20 +825,20 @@ questions:
     answer: true
     explanation: "Correto. Reticulação: ligações covalentes que impedem o escoamento e mantêm a memória de forma."
 
-  - id: qui-quimica-de-polimeros-e-materiais-borracha-g07
+  - id: qui-quimica-de-polimeros-e-materiais-borracha-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-borracha]
     statement: "Qual conceito corresponde à descrição: ligações covalentes que impedem o escoamento e mantêm a memória de forma?"
     options:
-      - { id: a, text: "Dependência térmica" }
+      - { id: a, text: "Reticulação" }
       - { id: b, text: "Polímero" }
       - { id: c, text: "Elasticidade entrópica" }
-      - { id: d, text: "Reticulação" }
-    answer: d
+      - { id: d, text: "Dependência térmica" }
+    answer: a
     explanation: "A descrição corresponde a Reticulação: ligações covalentes que impedem o escoamento e mantêm a memória de forma."
 
-  - id: qui-quimica-de-polimeros-e-materiais-borracha-g08
+  - id: qui-quimica-de-polimeros-e-materiais-borracha-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-borracha]
@@ -819,41 +846,43 @@ questions:
     answer: false
     explanation: "Incorreto. Reticulação: ligações covalentes que impedem o escoamento e mantêm a memória de forma. A formulação \"ligações que permitem às cadeias fluir livremente\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-borracha-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-borracha]
-    statement: "Em relação a Dependência térmica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "em elastômeros ideais, a força de retorno cresce com a temperatura" }
-      - { id: b, text: "ligações covalentes que impedem o escoamento e mantêm a memória de forma" }
-      - { id: c, text: "a força diminui com a temperatura porque a borracha amolece" }
-      - { id: d, text: "força de retorno pela redução da entropia conformacional ao estirar" }
-    answer: a
-    explanation: "Dependência térmica: em elastômeros ideais, a força de retorno cresce com a temperatura."
-
-  - id: qui-quimica-de-polimeros-e-materiais-borracha-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-borracha]
-    statement: "Dependência térmica: em elastômeros ideais, a força de retorno cresce com a temperatura."
-    answer: true
-    explanation: "Correto. Dependência térmica: em elastômeros ideais, a força de retorno cresce com a temperatura."
-
   - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-mecanicas]
+    statement: "Em um ensaio de tração na região elástica, o material suporta tensão de 20 MPa com deformação de 0,01. Qual é o módulo de Young, em MPa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2000
+    explanation: "E = σ/ε = 20/0,01 = 2000 MPa."
+
+  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-mecanicas]
+    statement: "Um polímero com baixo módulo, alta deformação na ruptura e alta tenacidade é típico de qual classe?"
+    options:
+      - { id: a, text: "termofixo altamente reticulado" }
+      - { id: b, text: "vidro acrílico rígido" }
+      - { id: c, text: "elastômero" }
+      - { id: d, text: "fibra de carbono" }
+    answer: c
+    explanation: "Elastômeros são macios (baixo módulo), muito deformáveis e absorvem bastante energia antes de romper. Materiais como vidro acrílico e termofixos são rígidos e quebradiços; fibras de carbono são rígidas e resistentes."
+
+  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-mecanicas]
     statement: "Em relação a Módulo de Young, qual afirmação está correta?"
     options:
-      - { id: a, text: "razão entre tensão e deformação na região elástica" }
-      - { id: b, text: "deformação total até a fratura" }
+      - { id: a, text: "deformação total até a fratura" }
+      - { id: b, text: "razão entre tensão e deformação na região elástica" }
       - { id: c, text: "limite em que a deformação plástica se inicia" }
       - { id: d, text: "tensão máxima antes da ruptura" }
-    answer: a
+    answer: b
     explanation: "Módulo de Young: razão entre tensão e deformação na região elástica."
 
-  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g02
+  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-mecanicas]
@@ -861,20 +890,20 @@ questions:
     answer: true
     explanation: "Correto. Módulo de Young: razão entre tensão e deformação na região elástica."
 
-  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g03
+  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-mecanicas]
     statement: "Qual conceito corresponde à descrição: razão entre tensão e deformação na região elástica?"
     options:
-      - { id: a, text: "Tenacidade" }
-      - { id: b, text: "Módulo de Young" }
-      - { id: c, text: "Alongamento na ruptura" }
-      - { id: d, text: "Tensão de escoamento" }
-    answer: b
+      - { id: a, text: "Módulo de Young" }
+      - { id: b, text: "Tensão de escoamento" }
+      - { id: c, text: "Tenacidade" }
+      - { id: d, text: "Alongamento na ruptura" }
+    answer: a
     explanation: "A descrição corresponde a Módulo de Young: razão entre tensão e deformação na região elástica."
 
-  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g04
+  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-mecanicas]
@@ -882,20 +911,20 @@ questions:
     answer: false
     explanation: "Incorreto. Módulo de Young: razão entre tensão e deformação na região elástica. A formulação \"tensão máxima antes da ruptura\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g05
+  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-mecanicas]
     statement: "Em relação a Tensão de escoamento, qual afirmação está correta?"
     options:
-      - { id: a, text: "limite em que a deformação plástica se inicia" }
-      - { id: b, text: "tensão em que o material retorna perfeitamente ao estado original" }
-      - { id: c, text: "energia absorvida até a fratura" }
-      - { id: d, text: "deformação total até a fratura" }
-    answer: a
+      - { id: a, text: "energia absorvida até a fratura" }
+      - { id: b, text: "limite em que a deformação plástica se inicia" }
+      - { id: c, text: "deformação total até a fratura" }
+      - { id: d, text: "tensão em que o material retorna perfeitamente ao estado original" }
+    answer: b
     explanation: "Tensão de escoamento: limite em que a deformação plástica se inicia."
 
-  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g06
+  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-mecanicas]
@@ -903,20 +932,20 @@ questions:
     answer: true
     explanation: "Correto. Tensão de escoamento: limite em que a deformação plástica se inicia."
 
-  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g07
+  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-mecanicas]
     statement: "Qual conceito corresponde à descrição: limite em que a deformação plástica se inicia?"
     options:
-      - { id: a, text: "Tenacidade" }
-      - { id: b, text: "Tensão de escoamento" }
-      - { id: c, text: "Alongamento na ruptura" }
+      - { id: a, text: "Tensão de escoamento" }
+      - { id: b, text: "Alongamento na ruptura" }
+      - { id: c, text: "Tenacidade" }
       - { id: d, text: "Módulo de Young" }
-    answer: b
+    answer: a
     explanation: "A descrição corresponde a Tensão de escoamento: limite em que a deformação plástica se inicia."
 
-  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g08
+  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-mecanicas]
@@ -924,41 +953,41 @@ questions:
     answer: false
     explanation: "Incorreto. Tensão de escoamento: limite em que a deformação plástica se inicia. A formulação \"tensão em que o material retorna perfeitamente ao estado original\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-mecanicas]
-    statement: "Em relação a Alongamento na ruptura, qual afirmação está correta?"
-    options:
-      - { id: a, text: "deformação total até a fratura" }
-      - { id: b, text: "energia absorvida até a fratura" }
-      - { id: c, text: "razão entre tensão e deformação na região elástica" }
-      - { id: d, text: "energia absorvida antes da fratura" }
-    answer: a
-    explanation: "Alongamento na ruptura: deformação total até a fratura."
-
-  - id: qui-quimica-de-polimeros-e-materiais-mecanicas-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-mecanicas]
-    statement: "Alongamento na ruptura: deformação total até a fratura."
-    answer: true
-    explanation: "Correto. Alongamento na ruptura: deformação total até a fratura."
-
   - id: qui-quimica-de-polimeros-e-materiais-processamento-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-processamento]
+    statement: "Qual sequência é usada na produção de garrafas PET?"
+    options:
+      - { id: a, text: "calandragem de filmes e termoformação" }
+      - { id: b, text: "compressão pura do pó a frio" }
+      - { id: c, text: "injeção de uma pré-forma e sopro subsequente dentro do molde" }
+      - { id: d, text: "extrusão contínua de perfis e corte" }
+    answer: c
+    explanation: "A pré-forma é injetada e depois soprada (estiramento biaxial) contra o molde, orientando as cadeias e aumentando a resistência da garrafa."
+
+  - id: qui-quimica-de-polimeros-e-materiais-processamento-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-processamento]
+    statement: "A viscosidade do polímero fundido diminui quando a temperatura aumenta."
+    answer: true
+    explanation: "Maior temperatura aumenta o volume livre e a mobilidade das cadeias, reduzindo a viscosidade de cisalhamento, o que facilita o processamento (mas também favorece degradação)."
+
+  - id: qui-quimica-de-polimeros-e-materiais-processamento-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-processamento]
     statement: "Em relação a Extrusão, qual afirmação está correta?"
     options:
-      - { id: a, text: "inflar um parison contra as paredes do molde" }
-      - { id: b, text: "fundir e injetar o polímero em um molde" }
-      - { id: c, text: "forçar o polímero fundido através de uma matriz" }
-      - { id: d, text: "moldagem por sopro em molde fechado" }
-    answer: c
+      - { id: a, text: "forçar o polímero fundido através de uma matriz" }
+      - { id: b, text: "moldagem por sopro em molde fechado" }
+      - { id: c, text: "fundir e injetar o polímero em um molde" }
+      - { id: d, text: "inflar um parison contra as paredes do molde" }
+    answer: a
     explanation: "Extrusão: forçar o polímero fundido através de uma matriz."
 
-  - id: qui-quimica-de-polimeros-e-materiais-processamento-g02
+  - id: qui-quimica-de-polimeros-e-materiais-processamento-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-processamento]
@@ -966,20 +995,20 @@ questions:
     answer: true
     explanation: "Correto. Extrusão: forçar o polímero fundido através de uma matriz."
 
-  - id: qui-quimica-de-polimeros-e-materiais-processamento-g03
+  - id: qui-quimica-de-polimeros-e-materiais-processamento-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-processamento]
     statement: "Qual conceito corresponde à descrição: forçar o polímero fundido através de uma matriz?"
     options:
       - { id: a, text: "Extrusão" }
-      - { id: b, text: "Injeção" }
-      - { id: c, text: "Sopro" }
+      - { id: b, text: "Sopro" }
+      - { id: c, text: "Injeção" }
       - { id: d, text: "Viscosidade de fusão" }
     answer: a
     explanation: "A descrição corresponde a Extrusão: forçar o polímero fundido através de uma matriz."
 
-  - id: qui-quimica-de-polimeros-e-materiais-processamento-g04
+  - id: qui-quimica-de-polimeros-e-materiais-processamento-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-processamento]
@@ -987,7 +1016,7 @@ questions:
     answer: false
     explanation: "Incorreto. Extrusão: forçar o polímero fundido através de uma matriz. A formulação \"moldagem por sopro em molde fechado\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-processamento-g05
+  - id: qui-quimica-de-polimeros-e-materiais-processamento-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-processamento]
@@ -995,12 +1024,12 @@ questions:
     options:
       - { id: a, text: "fundir e injetar o polímero em um molde" }
       - { id: b, text: "inflar um parison contra as paredes do molde" }
-      - { id: c, text: "prensagem do pó apenas a frio" }
-      - { id: d, text: "depende da massa molar e da temperatura durante o processamento" }
+      - { id: c, text: "depende da massa molar e da temperatura durante o processamento" }
+      - { id: d, text: "prensagem do pó apenas a frio" }
     answer: a
     explanation: "Injeção: fundir e injetar o polímero em um molde."
 
-  - id: qui-quimica-de-polimeros-e-materiais-processamento-g06
+  - id: qui-quimica-de-polimeros-e-materiais-processamento-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-processamento]
@@ -1008,20 +1037,20 @@ questions:
     answer: true
     explanation: "Correto. Injeção: fundir e injetar o polímero em um molde."
 
-  - id: qui-quimica-de-polimeros-e-materiais-processamento-g07
+  - id: qui-quimica-de-polimeros-e-materiais-processamento-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-processamento]
     statement: "Qual conceito corresponde à descrição: fundir e injetar o polímero em um molde?"
     options:
       - { id: a, text: "Injeção" }
-      - { id: b, text: "Sopro" }
-      - { id: c, text: "Viscosidade de fusão" }
-      - { id: d, text: "Extrusão" }
+      - { id: b, text: "Viscosidade de fusão" }
+      - { id: c, text: "Extrusão" }
+      - { id: d, text: "Sopro" }
     answer: a
     explanation: "A descrição corresponde a Injeção: fundir e injetar o polímero em um molde."
 
-  - id: qui-quimica-de-polimeros-e-materiais-processamento-g08
+  - id: qui-quimica-de-polimeros-e-materiais-processamento-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-processamento]
@@ -1029,41 +1058,41 @@ questions:
     answer: false
     explanation: "Incorreto. Injeção: fundir e injetar o polímero em um molde. A formulação \"prensagem do pó apenas a frio\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-processamento-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-processamento]
-    statement: "Em relação a Sopro, qual afirmação está correta?"
-    options:
-      - { id: a, text: "inflar um parison contra as paredes do molde" }
-      - { id: b, text: "forçar o polímero fundido através de uma matriz" }
-      - { id: c, text: "extrusão de perfis contínuos sem molde" }
-      - { id: d, text: "depende da massa molar e da temperatura durante o processamento" }
-    answer: a
-    explanation: "Sopro: inflar um parison contra as paredes do molde."
-
-  - id: qui-quimica-de-polimeros-e-materiais-processamento-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-processamento]
-    statement: "Sopro: inflar um parison contra as paredes do molde."
-    answer: true
-    explanation: "Correto. Sopro: inflar um parison contra as paredes do molde."
-
   - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-nanocompositos]
+    statement: "Qual vantagem um nanocompósito de argila tem sobre um compósito convencional com fibra de vidro?"
+    options:
+      - { id: a, text: "elimina qualquer necessidade de compatibilização" }
+      - { id: b, text: "dispensa a etapa de mistura com o polímero" }
+      - { id: c, text: "aumenta a densidade do material final" }
+      - { id: d, text: "ganhos de módulo e barreira com teores de carga muito menores" }
+    answer: d
+    explanation: "A alta área superficial específica das nanopartículas permite reforçar e melhorar a barreira com pouca massa de carga, mantendo leveza e processabilidade."
+
+  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-nanocompositos]
+    statement: "A percolação marca a formação de uma rede contínua de carga, mudando abruptamente propriedades como a condutividade elétrica."
+    answer: true
+    explanation: "Abaixo do limiar de percolação os portadores ficam isolados; acima dele surge um caminho contínuo, e a condutividade cresce por ordens de grandeza."
+
+  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-nanocompositos]
     statement: "Em relação a Nanocompósito, qual afirmação está correta?"
     options:
       - { id: a, text: "dispersão completa das lamelas de argila na matriz" }
-      - { id: b, text: "mistura de dois polímeros de alta massa molar" }
-      - { id: c, text: "formação de rede contínua de carga que altera as propriedades" }
+      - { id: b, text: "formação de rede contínua de carga que altera as propriedades" }
+      - { id: c, text: "mistura de dois polímeros de alta massa molar" }
       - { id: d, text: "polímero com carga de dimensão nanométrica dispersa" }
     answer: d
     explanation: "Nanocompósito: polímero com carga de dimensão nanométrica dispersa."
 
-  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g02
+  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-nanocompositos]
@@ -1071,20 +1100,20 @@ questions:
     answer: true
     explanation: "Correto. Nanocompósito: polímero com carga de dimensão nanométrica dispersa."
 
-  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g03
+  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-nanocompositos]
     statement: "Qual conceito corresponde à descrição: polímero com carga de dimensão nanométrica dispersa?"
     options:
-      - { id: a, text: "Percolação" }
+      - { id: a, text: "Nanocompósito" }
       - { id: b, text: "Área superficial específica" }
       - { id: c, text: "Esfoliação" }
-      - { id: d, text: "Nanocompósito" }
-    answer: d
+      - { id: d, text: "Percolação" }
+    answer: a
     explanation: "A descrição corresponde a Nanocompósito: polímero com carga de dimensão nanométrica dispersa."
 
-  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g04
+  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-nanocompositos]
@@ -1092,20 +1121,20 @@ questions:
     answer: false
     explanation: "Incorreto. Nanocompósito: polímero com carga de dimensão nanométrica dispersa. A formulação \"mistura de dois polímeros de alta massa molar\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g05
+  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-nanocompositos]
     statement: "Em relação a Esfoliação, qual afirmação está correta?"
     options:
       - { id: a, text: "dispersão completa das lamelas de argila na matriz" }
-      - { id: b, text: "grande área da carga modifica propriedades com pouca massa" }
+      - { id: b, text: "formação de rede contínua de carga que altera as propriedades" }
       - { id: c, text: "aglomeração das lamelas em pilhas grandes" }
-      - { id: d, text: "formação de rede contínua de carga que altera as propriedades" }
+      - { id: d, text: "grande área da carga modifica propriedades com pouca massa" }
     answer: a
     explanation: "Esfoliação: dispersão completa das lamelas de argila na matriz."
 
-  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g06
+  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-nanocompositos]
@@ -1113,20 +1142,20 @@ questions:
     answer: true
     explanation: "Correto. Esfoliação: dispersão completa das lamelas de argila na matriz."
 
-  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g07
+  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-nanocompositos]
     statement: "Qual conceito corresponde à descrição: dispersão completa das lamelas de argila na matriz?"
     options:
-      - { id: a, text: "Esfoliação" }
-      - { id: b, text: "Percolação" }
-      - { id: c, text: "Nanocompósito" }
-      - { id: d, text: "Área superficial específica" }
-    answer: a
+      - { id: a, text: "Área superficial específica" }
+      - { id: b, text: "Nanocompósito" }
+      - { id: c, text: "Esfoliação" }
+      - { id: d, text: "Percolação" }
+    answer: c
     explanation: "A descrição corresponde a Esfoliação: dispersão completa das lamelas de argila na matriz."
 
-  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g08
+  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-nanocompositos]
@@ -1134,41 +1163,41 @@ questions:
     answer: false
     explanation: "Incorreto. Esfoliação: dispersão completa das lamelas de argila na matriz. A formulação \"aglomeração das lamelas em pilhas grandes\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-nanocompositos]
-    statement: "Em relação a Percolação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "polímero com carga de dimensão nanométrica dispersa" }
-      - { id: b, text: "concentração em que a carga se dissolve na matriz" }
-      - { id: c, text: "formação de rede contínua de carga que altera as propriedades" }
-      - { id: d, text: "grande área da carga modifica propriedades com pouca massa" }
-    answer: c
-    explanation: "Percolação: formação de rede contínua de carga que altera as propriedades."
-
-  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-nanocompositos]
-    statement: "Percolação: formação de rede contínua de carga que altera as propriedades."
-    answer: true
-    explanation: "Correto. Percolação: formação de rede contínua de carga que altera as propriedades."
-
   - id: qui-quimica-de-polimeros-e-materiais-condutores-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-condutores]
+    statement: "O que a dopagem oxidativa (p-doping) faz na polianilina?"
+    options:
+      - { id: a, text: "remove elétrons da cadeia, criando polarons positivos que conduzem" }
+      - { id: b, text: "reticula covalentemente as cadeias, torneando-as rígidas" }
+      - { id: c, text: "quebra a conjugação, tornando o material isolante" }
+      - { id: d, text: "adiciona prótons ao anel sem alterar o número de elétrons" }
+    answer: a
+    explanation: "A oxidação da cadeia conjugada gera estados de carga (polarons/bipolarons) que transportam carga ao longo da cadeia; a protonação modula esse equilíbrio."
+
+  - id: qui-quimica-de-polimeros-e-materiais-condutores-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-condutores]
+    statement: "A condutividade de polímeros conjugados depende da extensão da conjugação e do grau de dopagem."
+    answer: true
+    explanation: "Defeitos, quebras de conjugação e baixa dopagem limitam a mobilidade dos portadores; cadeias estendidas e bem dopadas conduzem mais."
+
+  - id: qui-quimica-de-polimeros-e-materiais-condutores-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-condutores]
     statement: "Em relação a Polímero condutor, qual afirmação está correta?"
     options:
-      - { id: a, text: "cadeia conjugada que, dopada, conduz eletricidade" }
-      - { id: b, text: "polímero conjugado cujos estados oxidados e de protonação alteram a condutividade" }
-      - { id: c, text: "oxidação ou redução da cadeia que cria portadores de carga" }
-      - { id: d, text: "polímero saturado que conduz pela mobilidade de prótons" }
-    answer: a
+      - { id: a, text: "oxidação ou redução da cadeia que cria portadores de carga" }
+      - { id: b, text: "cadeia conjugada que, dopada, conduz eletricidade" }
+      - { id: c, text: "polímero saturado que conduz pela mobilidade de prótons" }
+      - { id: d, text: "polímero conjugado cujos estados oxidados e de protonação alteram a condutividade" }
+    answer: b
     explanation: "Polímero condutor: cadeia conjugada que, dopada, conduz eletricidade."
 
-  - id: qui-quimica-de-polimeros-e-materiais-condutores-g02
+  - id: qui-quimica-de-polimeros-e-materiais-condutores-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-condutores]
@@ -1176,20 +1205,20 @@ questions:
     answer: true
     explanation: "Correto. Polímero condutor: cadeia conjugada que, dopada, conduz eletricidade."
 
-  - id: qui-quimica-de-polimeros-e-materiais-condutores-g03
+  - id: qui-quimica-de-polimeros-e-materiais-condutores-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-condutores]
     statement: "Qual conceito corresponde à descrição: cadeia conjugada que, dopada, conduz eletricidade?"
     options:
       - { id: a, text: "Polaron e bipolaron" }
-      - { id: b, text: "Polímero condutor" }
-      - { id: c, text: "Polianilina" }
-      - { id: d, text: "Dopagem" }
-    answer: b
+      - { id: b, text: "Polianilina" }
+      - { id: c, text: "Dopagem" }
+      - { id: d, text: "Polímero condutor" }
+    answer: d
     explanation: "A descrição corresponde a Polímero condutor: cadeia conjugada que, dopada, conduz eletricidade."
 
-  - id: qui-quimica-de-polimeros-e-materiais-condutores-g04
+  - id: qui-quimica-de-polimeros-e-materiais-condutores-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-condutores]
@@ -1197,20 +1226,20 @@ questions:
     answer: false
     explanation: "Incorreto. Polímero condutor: cadeia conjugada que, dopada, conduz eletricidade. A formulação \"polímero saturado que conduz pela mobilidade de prótons\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-condutores-g05
+  - id: qui-quimica-de-polimeros-e-materiais-condutores-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-condutores]
     statement: "Em relação a Polianilina, qual afirmação está correta?"
     options:
-      - { id: a, text: "portadores estendidos ao longo da cadeia conjugada" }
-      - { id: b, text: "polímero saturado usado apenas como isolante" }
-      - { id: c, text: "oxidação ou redução da cadeia que cria portadores de carga" }
-      - { id: d, text: "polímero conjugado cujos estados oxidados e de protonação alteram a condutividade" }
-    answer: d
+      - { id: a, text: "oxidação ou redução da cadeia que cria portadores de carga" }
+      - { id: b, text: "polímero conjugado cujos estados oxidados e de protonação alteram a condutividade" }
+      - { id: c, text: "polímero saturado usado apenas como isolante" }
+      - { id: d, text: "portadores estendidos ao longo da cadeia conjugada" }
+    answer: b
     explanation: "Polianilina: polímero conjugado cujos estados oxidados e de protonação alteram a condutividade."
 
-  - id: qui-quimica-de-polimeros-e-materiais-condutores-g06
+  - id: qui-quimica-de-polimeros-e-materiais-condutores-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-condutores]
@@ -1218,20 +1247,20 @@ questions:
     answer: true
     explanation: "Correto. Polianilina: polímero conjugado cujos estados oxidados e de protonação alteram a condutividade."
 
-  - id: qui-quimica-de-polimeros-e-materiais-condutores-g07
+  - id: qui-quimica-de-polimeros-e-materiais-condutores-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-condutores]
     statement: "Qual conceito corresponde à descrição: polímero conjugado cujos estados oxidados e de protonação alteram a condutividade?"
     options:
       - { id: a, text: "Dopagem" }
-      - { id: b, text: "Polianilina" }
-      - { id: c, text: "Polímero condutor" }
+      - { id: b, text: "Polímero condutor" }
+      - { id: c, text: "Polianilina" }
       - { id: d, text: "Polaron e bipolaron" }
-    answer: b
+    answer: c
     explanation: "A descrição corresponde a Polianilina: polímero conjugado cujos estados oxidados e de protonação alteram a condutividade."
 
-  - id: qui-quimica-de-polimeros-e-materiais-condutores-g08
+  - id: qui-quimica-de-polimeros-e-materiais-condutores-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-condutores]
@@ -1239,41 +1268,41 @@ questions:
     answer: false
     explanation: "Incorreto. Polianilina: polímero conjugado cujos estados oxidados e de protonação alteram a condutividade. A formulação \"polímero saturado usado apenas como isolante\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-condutores-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-condutores]
-    statement: "Em relação a Dopagem, qual afirmação está correta?"
-    options:
-      - { id: a, text: "portadores estendidos ao longo da cadeia conjugada" }
-      - { id: b, text: "adição de plastificante que amolece o polímero" }
-      - { id: c, text: "oxidação ou redução da cadeia que cria portadores de carga" }
-      - { id: d, text: "cadeia conjugada que, dopada, conduz eletricidade" }
-    answer: c
-    explanation: "Dopagem: oxidação ou redução da cadeia que cria portadores de carga."
-
-  - id: qui-quimica-de-polimeros-e-materiais-condutores-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-condutores]
-    statement: "Dopagem: oxidação ou redução da cadeia que cria portadores de carga."
-    answer: true
-    explanation: "Correto. Dopagem: oxidação ou redução da cadeia que cria portadores de carga."
-
   - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-biopolimeros]
+    statement: "Por que o PLA se degrada em meio fisiológico?"
+    options:
+      - { id: a, text: "é um poliéster que sofre hidrólise da ligação éster, acelerada por água e condições ácidas ou enzimáticas" }
+      - { id: b, text: "é totalmente apolar e insolúvel em água" }
+      - { id: c, text: "é reticulado covalentemente e só degrada por radiação UV" }
+      - { id: d, text: "é uma poliamida que sofre hidrólise das ligações peptídicas" }
+    answer: a
+    explanation: "O PLA (poliácido lático) tem ligações éster hidrolisáveis, o que permite sua degradação em ácido lático, absorvível pelo organismo."
+
+  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-biopolimeros]
+    statement: "Todo bioplástico é necessariamente biodegradável."
+    answer: false
+    explanation: "Bioplástico indica origem renovável (ou biodegradabilidade), não as duas coisas: polietileno verde (de cana) é biobased, mas não biodegradável. E alguns fósseis são compostáveis."
+
+  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-biopolimeros]
     statement: "Em relação a Bioplástico, qual afirmação está correta?"
     options:
-      - { id: a, text: "polímero de fonte renovável ou biodegradável" }
-      - { id: b, text: "poliéster de ácido lático obtido de fontes renováveis e hidrolisável" }
-      - { id: c, text: "quebra por micro-organismos em moléculas simples" }
+      - { id: a, text: "poliéster de ácido lático obtido de fontes renováveis e hidrolisável" }
+      - { id: b, text: "quebra por micro-organismos em moléculas simples" }
+      - { id: c, text: "polímero de fonte renovável ou biodegradável" }
       - { id: d, text: "polímero fóssil que não degrada" }
-    answer: a
+    answer: c
     explanation: "Bioplástico: polímero de fonte renovável ou biodegradável."
 
-  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g02
+  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-biopolimeros]
@@ -1281,20 +1310,20 @@ questions:
     answer: true
     explanation: "Correto. Bioplástico: polímero de fonte renovável ou biodegradável."
 
-  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g03
+  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-biopolimeros]
     statement: "Qual conceito corresponde à descrição: polímero de fonte renovável ou biodegradável?"
     options:
-      - { id: a, text: "Hidrólise de poliésteres" }
+      - { id: a, text: "Biodegradação" }
       - { id: b, text: "PLA" }
-      - { id: c, text: "Bioplástico" }
-      - { id: d, text: "Biodegradação" }
-    answer: c
+      - { id: c, text: "Hidrólise de poliésteres" }
+      - { id: d, text: "Bioplástico" }
+    answer: d
     explanation: "A descrição corresponde a Bioplástico: polímero de fonte renovável ou biodegradável."
 
-  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g04
+  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-biopolimeros]
@@ -1302,20 +1331,20 @@ questions:
     answer: false
     explanation: "Incorreto. Bioplástico: polímero de fonte renovável ou biodegradável. A formulação \"polímero fóssil que não degrada\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g05
+  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-biopolimeros]
     statement: "Em relação a Biodegradação, qual afirmação está correta?"
     options:
-      - { id: a, text: "decomposição apenas por calor, sem ação biológica" }
-      - { id: b, text: "poliéster de ácido lático obtido de fontes renováveis e hidrolisável" }
+      - { id: a, text: "quebra por micro-organismos em moléculas simples" }
+      - { id: b, text: "decomposição apenas por calor, sem ação biológica" }
       - { id: c, text: "degradação pela água, mais rápida em meio ácido ou básico" }
-      - { id: d, text: "quebra por micro-organismos em moléculas simples" }
-    answer: d
+      - { id: d, text: "poliéster de ácido lático obtido de fontes renováveis e hidrolisável" }
+    answer: a
     explanation: "Biodegradação: quebra por micro-organismos em moléculas simples."
 
-  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g06
+  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-biopolimeros]
@@ -1323,20 +1352,20 @@ questions:
     answer: true
     explanation: "Correto. Biodegradação: quebra por micro-organismos em moléculas simples."
 
-  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g07
+  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-biopolimeros]
     statement: "Qual conceito corresponde à descrição: quebra por micro-organismos em moléculas simples?"
     options:
-      - { id: a, text: "Biodegradação" }
-      - { id: b, text: "Bioplástico" }
-      - { id: c, text: "Hidrólise de poliésteres" }
-      - { id: d, text: "PLA" }
-    answer: a
+      - { id: a, text: "Bioplástico" }
+      - { id: b, text: "PLA" }
+      - { id: c, text: "Biodegradação" }
+      - { id: d, text: "Hidrólise de poliésteres" }
+    answer: c
     explanation: "A descrição corresponde a Biodegradação: quebra por micro-organismos em moléculas simples."
 
-  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g08
+  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-biopolimeros]
@@ -1344,41 +1373,41 @@ questions:
     answer: false
     explanation: "Incorreto. Biodegradação: quebra por micro-organismos em moléculas simples. A formulação \"decomposição apenas por calor, sem ação biológica\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-biopolimeros]
-    statement: "Em relação a PLA, qual afirmação está correta?"
-    options:
-      - { id: a, text: "poliamida sintética não degradável" }
-      - { id: b, text: "degradação pela água, mais rápida em meio ácido ou básico" }
-      - { id: c, text: "poliéster de ácido lático obtido de fontes renováveis e hidrolisável" }
-      - { id: d, text: "polímero de fonte renovável ou biodegradável" }
-    answer: c
-    explanation: "PLA: poliéster de ácido lático obtido de fontes renováveis e hidrolisável."
-
-  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-biopolimeros]
-    statement: "PLA: poliéster de ácido lático obtido de fontes renováveis e hidrolisável."
-    answer: true
-    explanation: "Correto. PLA: poliéster de ácido lático obtido de fontes renováveis e hidrolisável."
-
   - id: qui-quimica-de-polimeros-e-materiais-aditivos-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-aditivos]
+    statement: "Qual é o efeito de um plastificante na temperatura de transição vítrea?"
+    options:
+      - { id: a, text: "aumenta a Tg, tornando o polímero mais rígido" }
+      - { id: b, text: "reduz a Tg, aumentando a mobilidade das cadeias" }
+      - { id: c, text: "elimina sempre a cristalinidade, sem afetar a Tg" }
+      - { id: d, text: "não altera a Tg, apenas a cor do material" }
+    answer: b
+    explanation: "Moléculas pequenas se acomodam entre cadeias e reduzem as interações entre elas, aumentando o volume livre e a mobilidade: a Tg cai."
+
+  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-aditivos]
+    statement: "Antioxidantes fenólicos atuam interceptando radicais que propagam a oxidação do polímero."
+    answer: true
+    explanation: "Eles transferem um hidrogênio fenólico a radicais alcoxila/peroxila, formando radicais estabilizados por ressonância e interrompendo a cadeia de oxidação."
+
+  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-aditivos]
     statement: "Em relação a Plastificante, qual afirmação está correta?"
     options:
       - { id: a, text: "aumenta a rigidez e eleva a Tg" }
-      - { id: b, text: "aumenta a mobilidade e reduz a Tg" }
+      - { id: b, text: "intercepta radicais formados por oxidação" }
       - { id: c, text: "aumenta módulo e resistência com perda de alongamento" }
-      - { id: d, text: "intercepta radicais formados por oxidação" }
-    answer: b
+      - { id: d, text: "aumenta a mobilidade e reduz a Tg" }
+    answer: d
     explanation: "Plastificante: aumenta a mobilidade e reduz a Tg."
 
-  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g02
+  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-aditivos]
@@ -1386,20 +1415,20 @@ questions:
     answer: true
     explanation: "Correto. Plastificante: aumenta a mobilidade e reduz a Tg."
 
-  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g03
+  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-aditivos]
     statement: "Qual conceito corresponde à descrição: aumenta a mobilidade e reduz a Tg?"
     options:
-      - { id: a, text: "Antioxidante" }
-      - { id: b, text: "Carga reforçante" }
+      - { id: a, text: "Carga reforçante" }
+      - { id: b, text: "Antioxidante" }
       - { id: c, text: "Retardante de chama" }
       - { id: d, text: "Plastificante" }
     answer: d
     explanation: "A descrição corresponde a Plastificante: aumenta a mobilidade e reduz a Tg."
 
-  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g04
+  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-aditivos]
@@ -1407,20 +1436,20 @@ questions:
     answer: false
     explanation: "Incorreto. Plastificante: aumenta a mobilidade e reduz a Tg. A formulação \"aumenta a rigidez e eleva a Tg\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g05
+  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-aditivos]
     statement: "Em relação a Antioxidante, qual afirmação está correta?"
     options:
-      - { id: a, text: "aumenta módulo e resistência com perda de alongamento" }
-      - { id: b, text: "inicia a oxidação para acelerar a degradação" }
-      - { id: c, text: "reduz a propagação do fogo" }
-      - { id: d, text: "intercepta radicais formados por oxidação" }
-    answer: d
+      - { id: a, text: "reduz a propagação do fogo" }
+      - { id: b, text: "intercepta radicais formados por oxidação" }
+      - { id: c, text: "inicia a oxidação para acelerar a degradação" }
+      - { id: d, text: "aumenta módulo e resistência com perda de alongamento" }
+    answer: b
     explanation: "Antioxidante: intercepta radicais formados por oxidação."
 
-  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g06
+  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-aditivos]
@@ -1428,20 +1457,20 @@ questions:
     answer: true
     explanation: "Correto. Antioxidante: intercepta radicais formados por oxidação."
 
-  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g07
+  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-aditivos]
     statement: "Qual conceito corresponde à descrição: intercepta radicais formados por oxidação?"
     options:
-      - { id: a, text: "Retardante de chama" }
-      - { id: b, text: "Antioxidante" }
-      - { id: c, text: "Plastificante" }
-      - { id: d, text: "Carga reforçante" }
-    answer: b
+      - { id: a, text: "Carga reforçante" }
+      - { id: b, text: "Plastificante" }
+      - { id: c, text: "Retardante de chama" }
+      - { id: d, text: "Antioxidante" }
+    answer: d
     explanation: "A descrição corresponde a Antioxidante: intercepta radicais formados por oxidação."
 
-  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g08
+  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-aditivos]
@@ -1449,41 +1478,41 @@ questions:
     answer: false
     explanation: "Incorreto. Antioxidante: intercepta radicais formados por oxidação. A formulação \"inicia a oxidação para acelerar a degradação\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-aditivos]
-    statement: "Em relação a Carga reforçante, qual afirmação está correta?"
-    options:
-      - { id: a, text: "reduz a propagação do fogo" }
-      - { id: b, text: "reduz sempre a resistência mecânica" }
-      - { id: c, text: "aumenta a mobilidade e reduz a Tg" }
-      - { id: d, text: "aumenta módulo e resistência com perda de alongamento" }
-    answer: d
-    explanation: "Carga reforçante: aumenta módulo e resistência com perda de alongamento."
-
-  - id: qui-quimica-de-polimeros-e-materiais-aditivos-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-aditivos]
-    statement: "Carga reforçante: aumenta módulo e resistência com perda de alongamento."
-    answer: true
-    explanation: "Correto. Carga reforçante: aumenta módulo e resistência com perda de alongamento."
-
   - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-caracterizacao]
+    statement: "Qual técnica determina a distribuição de massas molares de um polímero?"
+    options:
+      - { id: a, text: "espectroscopia no infravermelho (IV)" }
+      - { id: b, text: "calorimetria exploratória diferencial (DSC)" }
+      - { id: c, text: "cromatografia de exclusão por tamanho (SEC/GPC) com detector apropriado" }
+      - { id: d, text: "análise termogravimétrica (TGA)" }
+    answer: c
+    explanation: "A SEC separa as cadeias por volume hidrodinâmico, e o detector (índice de refração, viscosimétrico, multiângulo) permite obter Mn, Mw e o índice de polidispersão. DSC e TGA medem transições e perda de massa; IV mostra grupos funcionais."
+
+  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-de-polimeros-e-materiais-caracterizacao]
+    statement: "O DSC permite observar Tg, Tm e entalpia de fusão, da qual se estima a cristalinidade."
+    answer: true
+    explanation: "A área do pico endotérmico de fusão dá ΔHf; comparando com ΔHf do cristal 100% puro estima-se a fração cristalina. A Tg aparece como degrau na linha de base."
+
+  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-caracterizacao]
     statement: "Em relação a Cromatografia de exclusão por tamanho, qual afirmação está correta?"
     options:
-      - { id: a, text: "mede a perda de massa com a temperatura" }
-      - { id: b, text: "separa por massa em fase gasosa" }
-      - { id: c, text: "separa por volume hidrodinâmico e determina a distribuição de massas molares" }
+      - { id: a, text: "separa por volume hidrodinâmico e determina a distribuição de massas molares" }
+      - { id: b, text: "mede a perda de massa com a temperatura" }
+      - { id: c, text: "separa por massa em fase gasosa" }
       - { id: d, text: "mede fluxo de calor e revela Tg, Tm e cristalinidade" }
-    answer: c
+    answer: a
     explanation: "Cromatografia de exclusão por tamanho: separa por volume hidrodinâmico e determina a distribuição de massas molares."
 
-  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g02
+  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-caracterizacao]
@@ -1491,20 +1520,20 @@ questions:
     answer: true
     explanation: "Correto. Cromatografia de exclusão por tamanho: separa por volume hidrodinâmico e determina a distribuição de massas molares."
 
-  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g03
+  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-caracterizacao]
     statement: "Qual conceito corresponde à descrição: separa por volume hidrodinâmico e determina a distribuição de massas molares?"
     options:
-      - { id: a, text: "Cromatografia de exclusão por tamanho" }
-      - { id: b, text: "Espectroscopia no infravermelho" }
+      - { id: a, text: "Espectroscopia no infravermelho" }
+      - { id: b, text: "Análise termogravimétrica" }
       - { id: c, text: "Calorimetria exploratória diferencial" }
-      - { id: d, text: "Análise termogravimétrica" }
-    answer: a
+      - { id: d, text: "Cromatografia de exclusão por tamanho" }
+    answer: d
     explanation: "A descrição corresponde a Cromatografia de exclusão por tamanho: separa por volume hidrodinâmico e determina a distribuição de massas molares."
 
-  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g04
+  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-caracterizacao]
@@ -1512,20 +1541,20 @@ questions:
     answer: false
     explanation: "Incorreto. Cromatografia de exclusão por tamanho: separa por volume hidrodinâmico e determina a distribuição de massas molares. A formulação \"separa por massa em fase gasosa\" é um erro comum."
 
-  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g05
+  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-caracterizacao]
     statement: "Em relação a Calorimetria exploratória diferencial, qual afirmação está correta?"
     options:
-      - { id: a, text: "identifica grupos funcionais por vibrações" }
-      - { id: b, text: "mede a perda de massa com a temperatura" }
-      - { id: c, text: "mede apenas a condutividade elétrica" }
-      - { id: d, text: "mede fluxo de calor e revela Tg, Tm e cristalinidade" }
-    answer: d
+      - { id: a, text: "mede apenas a condutividade elétrica" }
+      - { id: b, text: "identifica grupos funcionais por vibrações" }
+      - { id: c, text: "mede fluxo de calor e revela Tg, Tm e cristalinidade" }
+      - { id: d, text: "mede a perda de massa com a temperatura" }
+    answer: c
     explanation: "Calorimetria exploratória diferencial: mede fluxo de calor e revela Tg, Tm e cristalinidade."
 
-  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g06
+  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-de-polimeros-e-materiais-caracterizacao]
@@ -1533,44 +1562,23 @@ questions:
     answer: true
     explanation: "Correto. Calorimetria exploratória diferencial: mede fluxo de calor e revela Tg, Tm e cristalinidade."
 
-  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g07
+  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-caracterizacao]
     statement: "Qual conceito corresponde à descrição: mede fluxo de calor e revela Tg, Tm e cristalinidade?"
     options:
-      - { id: a, text: "Cromatografia de exclusão por tamanho" }
-      - { id: b, text: "Espectroscopia no infravermelho" }
-      - { id: c, text: "Calorimetria exploratória diferencial" }
-      - { id: d, text: "Análise termogravimétrica" }
-    answer: c
+      - { id: a, text: "Espectroscopia no infravermelho" }
+      - { id: b, text: "Cromatografia de exclusão por tamanho" }
+      - { id: c, text: "Análise termogravimétrica" }
+      - { id: d, text: "Calorimetria exploratória diferencial" }
+    answer: d
     explanation: "A descrição corresponde a Calorimetria exploratória diferencial: mede fluxo de calor e revela Tg, Tm e cristalinidade."
 
-  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g08
+  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-de-polimeros-e-materiais-caracterizacao]
     statement: "Calorimetria exploratória diferencial: mede apenas a condutividade elétrica."
     answer: false
     explanation: "Incorreto. Calorimetria exploratória diferencial: mede fluxo de calor e revela Tg, Tm e cristalinidade. A formulação \"mede apenas a condutividade elétrica\" é um erro comum."
-
-  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-caracterizacao]
-    statement: "Em relação a Análise termogravimétrica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "separa por volume hidrodinâmico e determina a distribuição de massas molares" }
-      - { id: b, text: "mede a massa molar absoluta por osmometria" }
-      - { id: c, text: "identifica grupos funcionais por vibrações" }
-      - { id: d, text: "mede a perda de massa com a temperatura" }
-    answer: d
-    explanation: "Análise termogravimétrica: mede a perda de massa com a temperatura."
-
-  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-de-polimeros-e-materiais-caracterizacao]
-    statement: "Análise termogravimétrica: mede a perda de massa com a temperatura."
-    answer: true
-    explanation: "Correto. Análise termogravimétrica: mede a perda de massa com a temperatura."

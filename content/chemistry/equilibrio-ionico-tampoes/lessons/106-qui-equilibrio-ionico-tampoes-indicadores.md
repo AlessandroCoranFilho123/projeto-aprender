@@ -16,6 +16,6 @@ Este tema aprofunda o comportamento ácido-base em solução e os métodos de me
 
 ### Exemplo
 
-**Pergunta:** Em relação a Indicador ácido-base, qual afirmação está correta?
+**Pergunta:** A fenolftaleína é incolor em meio ácido e rosa em meio básico. Em uma solução de pH 10, ela fica...
 
-**Resolução:** Indicador ácido-base: substância que muda de cor conforme o pH.
+**Resolução:** pH 10 está acima da faixa de viragem da fenolftaleína (cerca de 8,2 a 10), então predomina a forma rosa.

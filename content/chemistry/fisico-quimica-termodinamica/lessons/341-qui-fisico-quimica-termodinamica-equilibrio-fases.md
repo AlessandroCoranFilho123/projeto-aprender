@@ -20,6 +20,6 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 
 ### Exemplo
 
-**Pergunta:** Em relação a Regra das fases de Gibbs, qual afirmação está correta?
+**Pergunta:** Para o sistema “sal sólido em equilíbrio com solução saturada” (C = 2 componentes e P = 3 fases), quantos graus de liberdade prevê a regra das fases de Gibbs, F = C − P + 2? (responda apenas com o número)
 
-**Resolução:** Regra das fases de Gibbs: F = C - P + 2 para sistemas não restritos.
+**Resolução:** F = C − P + 2 = 2 − 3 + 2 = 1. Resposta: 1.

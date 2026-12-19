@@ -9,7 +9,7 @@ As leis dos gases conectam pressão, volume e temperatura; a termodinâmica most
 
 ### Conceitos essenciais
 
-- **Ciclo termodinâmico** — sequência que retorna ao estado inicial, com $\Delta U = 0$ no ciclo completo.
+- **Ciclo termodinâmico completo** — sequência que retorna ao estado inicial, com $\Delta U = 0$ no ciclo completo.
 - **Trabalho no ciclo** — área interna no gráfico p × V, com sinal positivo se o ciclo é horário.
 - **Rendimento de ciclo** — $\eta = \frac{W}{Q_{quente}}$, energia útil sobre calor recebido.
 - **Sentido do ciclo** — horário indica máquina térmica; anti-horário, refrigerador.
@@ -21,6 +21,6 @@ As leis dos gases conectam pressão, volume e temperatura; a termodinâmica most
 
 ### Exemplo
 
-**Pergunta:** Em um ciclo termodinâmico completo, a variação da energia interna é nula.
+**Pergunta:** Uma máquina térmica recebe 400 J de calor da fonte quente e realiza 100 J de trabalho por ciclo. Qual é o rendimento, em porcentagem? (responda apenas com o número)
 
-**Resolução:** A energia interna é função de estado: voltando ao estado inicial, ΔU = 0.
+**Resolução:** η = W/Q_quente = 100/400 = 0,25 = 25%. Resposta: 25.

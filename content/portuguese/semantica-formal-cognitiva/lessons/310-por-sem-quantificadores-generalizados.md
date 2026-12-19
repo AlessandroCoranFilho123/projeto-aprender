@@ -15,6 +15,6 @@ Este tema contrasta a semântica formal, baseada em condições de verdade, com 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Quantificador generalizado, qual afirmação está correta?
+**Pergunta:** "Todos os alunos passaram" equivale a dizer que o conjunto dos alunos está contido no conjunto dos que passaram. Isso ilustra o quantificador generalizado como...
 
-**Resolução:** Quantificador generalizado: função de conjuntos que denota a relação entre conjuntos.
+**Resolução:** O determinante "todos" denota uma relação entre dois conjuntos: restrição (alunos) e escopo nuclear (passaram).

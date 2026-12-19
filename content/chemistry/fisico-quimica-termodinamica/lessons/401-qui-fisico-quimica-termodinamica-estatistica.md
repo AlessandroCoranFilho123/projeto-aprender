@@ -9,13 +9,13 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 
 ### Conceitos essenciais
 
-- **Função de partição** — soma sobre os estados ponderada por exp(-Ei/kT).
-- **Fator de Boltzmann** — população relativa exp(-ΔE/kT).
+- **Função de partição molecular Q** — soma sobre os estados ponderada por exp(-Ei/kT).
+- **Fator de Boltzmann populacional** — população relativa exp(-ΔE/kT).
 - **Entropia estatística** — S = k ln W, ou S = U/T + k ln Q.
 - **Temperatura característica** — escala θ = hν/k que compara o espaçamento de níveis com kT.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Função de partição, qual afirmação está correta?
+**Pergunta:** A 300 K, dois estados são separados por ΔE = 2 kJ/mol. Qual é a razão de populações n1/n0 = exp(−ΔE/RT)? (R = 8,314 J/(mol·K)) (responda apenas com o número)
 
-**Resolução:** Função de partição: soma sobre os estados ponderada por exp(-Ei/kT).
+**Resolução:** n1/n0 = exp(−2000 / (8,314 × 300)) = exp(-0,802) = 0,448. Resposta: 0,448.

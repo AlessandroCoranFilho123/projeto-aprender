@@ -10,11 +10,11 @@ Este tema estuda como localizar informações, inferir sentidos, reconhecer inte
 ### Conceitos essenciais
 
 - **Dado em gráfico** — valor representado visualmente por barras, linhas ou setores.
-- **Legenda** — explicação dos símbolos e cores usados no gráfico.
+- **Legenda de gráfico** — explicação dos símbolos e cores usados no gráfico.
 - **Tendência** — direção geral dos dados, como crescimento ou queda.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Dado em gráfico, qual afirmação está correta?
+**Pergunta:** Um gráfico de barras mostra vendas subindo de 10 para 30 entre janeiro e março. A tendência é:
 
-**Resolução:** Dado em gráfico: valor representado visualmente por barras, linhas ou setores.
+**Resolução:** A tendência é a direção geral dos dados: os valores aumentam de janeiro a março.

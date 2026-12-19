@@ -10,11 +10,11 @@ Este tema liga o comportamento dos gases ao das dispersões, do ar atmosférico 
 ### Conceitos essenciais
 
 - **Mergulho e pressão** — a pressão aumenta com a profundidade, exigindo descompressão cuidadosa.
-- **Pneus e temperatura** — a pressão aumenta com a temperatura a volume quase constante.
+- **Pneus e variação de temperatura** — a pressão aumenta com a temperatura a volume quase constante.
 - **Respiração e gases** — a troca gasosa depende de diferenças de pressão parcial de O2 e CO2.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Mergulho e pressão, qual afirmação está correta?
+**Pergunta:** Por que um pneu pode estourar em dias muito quentes?
 
-**Resolução:** Mergulho e pressão: a pressão aumenta com a profundidade, exigindo descompressão cuidadosa.
+**Resolução:** P/T é constante a volume constante: aquecer o gás eleva a pressão interna até o limite do pneu.

@@ -15,6 +15,6 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Diglossia, qual afirmação está correta?
+**Pergunta:** Em uma comunidade em que o francês domina a escola e a administração, e o crioulo, a vida doméstica, a distribuição funcional das variedades alta e baixa caracteriza...
 
-**Resolução:** Diglossia: distribuição funcional de variedades alta e baixa em uma comunidade.
+**Resolução:** Diglossia é a repartição funcional entre variedade alta (formal) e baixa (informal) em uma comunidade, independentemente do bilinguismo individual.

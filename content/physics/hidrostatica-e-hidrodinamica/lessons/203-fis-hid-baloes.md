@@ -20,6 +20,6 @@ Fluidos em repouso exercem pressão e empuxo; em movimento, vazão e energia exp
 
 ### Exemplo
 
-**Pergunta:** Um balão sobe quando o empuxo do ar sobre ele é maior que o peso total.
+**Pergunta:** Um balão desloca 10 m³ de ar. Qual é o empuxo exercido pelo ar, em newtons? (use ρ_ar = 1,2 kg/m³ e g = 10 m/s²) (responda apenas com o número)
 
-**Resolução:** A resultante para cima é empuxo menos peso; se for positiva, o balão acelera para cima.
+**Resolução:** E = ρ_ar g V = 1,2·10·10 = 120 N. Resposta: 120.

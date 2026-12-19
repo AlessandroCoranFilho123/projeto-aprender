@@ -15,6 +15,6 @@ Este tema estuda a classificação dos textos literários em gêneros e os conce
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ensaio, qual afirmação está correta?
+**Pergunta:** O ensaio se distingue do romance por:
 
-**Resolução:** Ensaio: texto argumentativo breve e pessoal que explora uma ideia sem esgotá-la.
+**Resolução:** O ensaio é argumentativo e subjetivo, sem a estrutura narrativa ficcional do romance.

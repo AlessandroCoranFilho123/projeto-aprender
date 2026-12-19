@@ -20,6 +20,6 @@ Reflexão e refração explicam espelhos, lentes e o olho; combinando lentes, co
 
 ### Exemplo
 
-**Pergunta:** Espelhos convexos são usados em retrovisores por ampliarem o campo de visão.
+**Pergunta:** Um espelho esférico tem raio de curvatura de 60 cm. Qual é a sua distância focal, em centímetros? (responda apenas com o número)
 
-**Resolução:** A imagem menor e virtual permite enquadrar mais cena no mesmo espelho.
+**Resolução:** f = R/2 = 60/2 = 30 cm. Resposta: 30.

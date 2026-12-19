@@ -9,12 +9,12 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Conceitos essenciais
 
-- **Literatura afro-brasileira** — produção marcada por experiências negras, com autoria e perspectivas afrodescendentes.
+- **Literatura afro-brasileira de autoria negra** — produção marcada por experiências negras, com autoria e perspectivas afrodescendentes.
 - **Oralidade** — traços de performance e memória oral incorporados ao texto.
 - **Resistência** — estratégias estéticas e políticas de enfrentamento ao racismo no campo literário.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Literatura afro-brasileira, qual afirmação está correta?
+**Pergunta:** Um romance de autoria negra em que a oralidade e a memória comunitária marcam a forma narrativa se filia à...
 
-**Resolução:** Literatura afro-brasileira: produção marcada por experiências negras, com autoria e perspectivas afrodescendentes.
+**Resolução:** A presença da oralidade e da memória comunitária com autoria negra caracteriza a literatura afro-brasileira.

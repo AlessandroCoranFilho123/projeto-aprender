@@ -15,6 +15,6 @@ Este tema articula a análise estrutural da oração a modelos gerativos e funci
 
 ### Exemplo
 
-**Pergunta:** Em relação a Caso nominativo, qual afirmação está correta?
+**Pergunta:** Em "O Pedro comprou o carro", o DP "o carro" recebe caso...
 
-**Resolução:** Caso nominativo: caso atribuído ao sujeito finito em muitas línguas.
+**Resolução:** O objeto direto de verbo transitivo recebe caso acusativo; o nominativo cabe ao sujeito finito.

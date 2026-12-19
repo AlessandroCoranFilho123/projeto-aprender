@@ -10,7 +10,7 @@ As leis dos gases conectam pressão, volume e temperatura; a termodinâmica most
 ### Conceitos essenciais
 
 - **Energia interna de gás ideal** — depende apenas da temperatura: $U = \frac{3}{2} n R T$ para gás monoatômico.
-- **Graus de liberdade** — número de modos independentes de movimento das moléculas.
+- **Graus de liberdade moleculares** — número de modos independentes de movimento das moléculas.
 - **Gás monoatômico** — $C_V = \frac{3}{2} R$, com três graus de liberdade de translação.
 - **Gás diatômico** — $C_V = \frac{5}{2} R$ à temperatura ambiente, somando rotação.
 
@@ -21,6 +21,6 @@ As leis dos gases conectam pressão, volume e temperatura; a termodinâmica most
 
 ### Exemplo
 
-**Pergunta:** Para um gás ideal, a energia interna depende apenas da temperatura.
+**Pergunta:** Qual é a energia interna de 2 mol de gás monoatômico ideal a 500 K, em joules? (use R = 8,31 J/(mol·K)) (responda apenas com o número)
 
-**Resolução:** No gás ideal não há energia potencial de interação; toda a energia interna é cinética e depende só de T.
+**Resolução:** U = (3/2)nRT = 1,5·2·8,31·500 = 12465 J. Resposta: 12465.

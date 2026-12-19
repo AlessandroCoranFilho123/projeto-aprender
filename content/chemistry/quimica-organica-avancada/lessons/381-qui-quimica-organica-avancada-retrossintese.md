@@ -16,6 +16,6 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 
 ### Exemplo
 
-**Pergunta:** Em relação a Retrossíntese, qual afirmação está correta?
+**Pergunta:** Ao planejar a síntese de um álcool secundário por adição de Grignard, qual desconexão é mais direta?
 
-**Resolução:** Retrossíntese: análise que desmonta a molécula por setas a partir de reações conhecidas.
+**Resolução:** A análise retrossintética busca o último passo formador de ligação: no Grignard, o carbono carbinólico nasce da ligação entre o nucleófilo organometálico e o carbonilo.

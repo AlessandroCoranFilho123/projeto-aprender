@@ -1,60 +1,81 @@
 questions:
   - id: por-sem-sentido-referencia-g01
     type: multiple_choice
-    difficulty: easy
+    difficulty: medium
     skills: [por-sem-sentido-referencia]
-    statement: "Em relação a Sentido, qual afirmação está correta?"
+    statement: "\"Estrela da manhã\" e \"estrela da tarde\" designam o mesmo planeta Vênus, mas têm sentidos diferentes. Isso mostra..."
     options:
-      - { id: a, text: "objeto do mundo ao qual a expressão aponta" }
-      - { id: b, text: "modo de apresentação do referente, que distingue expressões de mesma referência" }
-      - { id: c, text: "objeto ou conjunto de objetos do mundo aos quais a expressão se aplica" }
-      - { id: d, text: "relação entre expressões de mesmo sentido, ainda que contextos de uso variem" }
+      - { id: a, text: "que as duas expressões são sinônimas" }
+      - { id: b, text: "a distinção entre sentido e referência: mesma referência, modos de apresentação distintos" }
+      - { id: c, text: "que a referência determina o sentido" }
+      - { id: d, text: "que expressões referenciais não têm relação com o mundo" }
     answer: b
-    explanation: "Sentido: modo de apresentação do referente, que distingue expressões de mesma referência."
+    explanation: "A referência é a mesma (Vênus), mas o sentido (modo de apresentação) difere: é o argumento clássico de Frege."
 
   - id: por-sem-sentido-referencia-g02
     type: true_false
     difficulty: medium
     skills: [por-sem-sentido-referencia]
-    statement: "Sentido: modo de apresentação do referente, que distingue expressões de mesma referência."
+    statement: "Duas expressões podem ter a mesma referência e sentidos diferentes, como \"Vênus\" e \"a estrela da manhã\"."
     answer: true
-    explanation: "Correto. Sentido: modo de apresentação do referente, que distingue expressões de mesma referência."
+    explanation: "A distinção sentido/referência permite mesma referência com modos de apresentação distintos."
 
   - id: por-sem-sentido-referencia-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [por-sem-sentido-referencia]
+    statement: "Em relação a Sentido fregeano, qual afirmação está correta?"
+    options:
+      - { id: a, text: "relação entre expressões de mesmo sentido, ainda que contextos de uso variem" }
+      - { id: b, text: "modo de apresentação do referente, que distingue expressões de mesma referência" }
+      - { id: c, text: "objeto do mundo ao qual a expressão aponta" }
+      - { id: d, text: "objeto ou conjunto de objetos do mundo aos quais a expressão se aplica" }
+    answer: b
+    explanation: "Sentido fregeano: modo de apresentação do referente, que distingue expressões de mesma referência."
+
+  - id: por-sem-sentido-referencia-g04
+    type: true_false
+    difficulty: medium
+    skills: [por-sem-sentido-referencia]
+    statement: "Sentido fregeano: modo de apresentação do referente, que distingue expressões de mesma referência."
+    answer: true
+    explanation: "Correto. Sentido fregeano: modo de apresentação do referente, que distingue expressões de mesma referência."
+
+  - id: por-sem-sentido-referencia-g05
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-sentido-referencia]
     statement: "Qual conceito corresponde à descrição: modo de apresentação do referente, que distingue expressões de mesma referência?"
     options:
-      - { id: a, text: "Proposição" }
-      - { id: b, text: "Sentido" }
-      - { id: c, text: "Referência" }
-      - { id: d, text: "Sinonímia" }
-    answer: b
-    explanation: "A descrição corresponde a Sentido: modo de apresentação do referente, que distingue expressões de mesma referência."
+      - { id: a, text: "Sinonímia" }
+      - { id: b, text: "Referência" }
+      - { id: c, text: "Proposição declarativa" }
+      - { id: d, text: "Sentido fregeano" }
+    answer: d
+    explanation: "A descrição corresponde a Sentido fregeano: modo de apresentação do referente, que distingue expressões de mesma referência."
 
-  - id: por-sem-sentido-referencia-g04
+  - id: por-sem-sentido-referencia-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-sentido-referencia]
-    statement: "Sentido: objeto do mundo ao qual a expressão aponta."
+    statement: "Sentido fregeano: objeto do mundo ao qual a expressão aponta."
     answer: false
-    explanation: "Incorreto. Sentido: modo de apresentação do referente, que distingue expressões de mesma referência. A formulação \"objeto do mundo ao qual a expressão aponta\" é um erro comum."
+    explanation: "Incorreto. Sentido fregeano: modo de apresentação do referente, que distingue expressões de mesma referência. A formulação \"objeto do mundo ao qual a expressão aponta\" é um erro comum."
 
-  - id: por-sem-sentido-referencia-g05
+  - id: por-sem-sentido-referencia-g07
     type: multiple_choice
     difficulty: easy
     skills: [por-sem-sentido-referencia]
     statement: "Em relação a Referência, qual afirmação está correta?"
     options:
       - { id: a, text: "relação entre expressões de mesmo sentido, ainda que contextos de uso variem" }
-      - { id: b, text: "significado interno independente do mundo" }
-      - { id: c, text: "modo de apresentação do referente, que distingue expressões de mesma referência" }
+      - { id: b, text: "modo de apresentação do referente, que distingue expressões de mesma referência" }
+      - { id: c, text: "significado interno independente do mundo" }
       - { id: d, text: "objeto ou conjunto de objetos do mundo aos quais a expressão se aplica" }
     answer: d
     explanation: "Referência: objeto ou conjunto de objetos do mundo aos quais a expressão se aplica."
 
-  - id: por-sem-sentido-referencia-g06
+  - id: por-sem-sentido-referencia-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-sentido-referencia]
@@ -62,20 +83,20 @@ questions:
     answer: true
     explanation: "Correto. Referência: objeto ou conjunto de objetos do mundo aos quais a expressão se aplica."
 
-  - id: por-sem-sentido-referencia-g07
+  - id: por-sem-sentido-referencia-g09
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-sentido-referencia]
     statement: "Qual conceito corresponde à descrição: objeto ou conjunto de objetos do mundo aos quais a expressão se aplica?"
     options:
       - { id: a, text: "Sinonímia" }
-      - { id: b, text: "Proposição" }
-      - { id: c, text: "Sentido" }
+      - { id: b, text: "Sentido fregeano" }
+      - { id: c, text: "Proposição declarativa" }
       - { id: d, text: "Referência" }
     answer: d
     explanation: "A descrição corresponde a Referência: objeto ou conjunto de objetos do mundo aos quais a expressão se aplica."
 
-  - id: por-sem-sentido-referencia-g08
+  - id: por-sem-sentido-referencia-g10
     type: true_false
     difficulty: hard
     skills: [por-sem-sentido-referencia]
@@ -83,83 +104,83 @@ questions:
     answer: false
     explanation: "Incorreto. Referência: objeto ou conjunto de objetos do mundo aos quais a expressão se aplica. A formulação \"significado interno independente do mundo\" é um erro comum."
 
-  - id: por-sem-sentido-referencia-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [por-sem-sentido-referencia]
-    statement: "Em relação a Sinonímia, qual afirmação está correta?"
-    options:
-      - { id: a, text: "modo de apresentação do referente, que distingue expressões de mesma referência" }
-      - { id: b, text: "identidade de referência que garante substituição em todos os contextos" }
-      - { id: c, text: "objeto ou conjunto de objetos do mundo aos quais a expressão se aplica" }
-      - { id: d, text: "relação entre expressões de mesmo sentido, ainda que contextos de uso variem" }
-    answer: d
-    explanation: "Sinonímia: relação entre expressões de mesmo sentido, ainda que contextos de uso variem."
-
-  - id: por-sem-sentido-referencia-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-sem-sentido-referencia]
-    statement: "Sinonímia: relação entre expressões de mesmo sentido, ainda que contextos de uso variem."
-    answer: true
-    explanation: "Correto. Sinonímia: relação entre expressões de mesmo sentido, ainda que contextos de uso variem."
-
   - id: por-sem-proposicao-verdade-g01
     type: multiple_choice
-    difficulty: easy
+    difficulty: medium
     skills: [por-sem-proposicao-verdade]
-    statement: "Em relação a Proposição, qual afirmação está correta?"
+    statement: "\"A porta está aberta\" e \"A porta está aberta?\" têm em comum..."
     options:
-      - { id: a, text: "verdadeiro ou falso atribuído a uma proposição em uma situação" }
-      - { id: b, text: "conteúdo declarativo que pode ser verdadeiro ou falso" }
-      - { id: c, text: "frase imperativa sem valor de verdade" }
-      - { id: d, text: "especificação das situações em que a proposição é verdadeira" }
+      - { id: a, text: "ambas são imperativas" }
+      - { id: b, text: "as mesmas palavras, mas só a primeira expressa uma proposição com valor de verdade" }
+      - { id: c, text: "ambas expressam proposições verdadeiras" }
+      - { id: d, text: "nenhuma tem condições de verdade" }
     answer: b
-    explanation: "Proposição: conteúdo declarativo que pode ser verdadeiro ou falso."
+    explanation: "A interrogativa não declara um conteúdo verdadeiro ou falso: só a declarativa expressa proposição."
 
   - id: por-sem-proposicao-verdade-g02
     type: true_false
     difficulty: medium
     skills: [por-sem-proposicao-verdade]
-    statement: "Proposição: conteúdo declarativo que pode ser verdadeiro ou falso."
+    statement: "O valor de verdade depende da situação: \"Chove em São Paulo\" pode ser verdadeiro hoje e falso amanhã."
     answer: true
-    explanation: "Correto. Proposição: conteúdo declarativo que pode ser verdadeiro ou falso."
+    explanation: "O valor de verdade é atribuído a uma proposição em uma situação particular, podendo variar com ela."
 
   - id: por-sem-proposicao-verdade-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [por-sem-proposicao-verdade]
+    statement: "Em relação a Proposição declarativa, qual afirmação está correta?"
+    options:
+      - { id: a, text: "verdadeiro ou falso atribuído a uma proposição em uma situação" }
+      - { id: b, text: "conteúdo declarativo que pode ser verdadeiro ou falso" }
+      - { id: c, text: "especificação das situações em que a proposição é verdadeira" }
+      - { id: d, text: "frase imperativa sem valor de verdade" }
+    answer: b
+    explanation: "Proposição declarativa: conteúdo declarativo que pode ser verdadeiro ou falso."
+
+  - id: por-sem-proposicao-verdade-g04
+    type: true_false
+    difficulty: medium
+    skills: [por-sem-proposicao-verdade]
+    statement: "Proposição declarativa: conteúdo declarativo que pode ser verdadeiro ou falso."
+    answer: true
+    explanation: "Correto. Proposição declarativa: conteúdo declarativo que pode ser verdadeiro ou falso."
+
+  - id: por-sem-proposicao-verdade-g05
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-proposicao-verdade]
     statement: "Qual conceito corresponde à descrição: conteúdo declarativo que pode ser verdadeiro ou falso?"
     options:
-      - { id: a, text: "Condição de verdade" }
-      - { id: b, text: "Proposição" }
-      - { id: c, text: "Sentido" }
-      - { id: d, text: "Valor de verdade" }
-    answer: b
-    explanation: "A descrição corresponde a Proposição: conteúdo declarativo que pode ser verdadeiro ou falso."
+      - { id: a, text: "Valor de verdade" }
+      - { id: b, text: "Condição de verdade" }
+      - { id: c, text: "Proposição declarativa" }
+      - { id: d, text: "Sentido fregeano" }
+    answer: c
+    explanation: "A descrição corresponde a Proposição declarativa: conteúdo declarativo que pode ser verdadeiro ou falso."
 
-  - id: por-sem-proposicao-verdade-g04
+  - id: por-sem-proposicao-verdade-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-proposicao-verdade]
-    statement: "Proposição: frase imperativa sem valor de verdade."
+    statement: "Proposição declarativa: frase imperativa sem valor de verdade."
     answer: false
-    explanation: "Incorreto. Proposição: conteúdo declarativo que pode ser verdadeiro ou falso. A formulação \"frase imperativa sem valor de verdade\" é um erro comum."
+    explanation: "Incorreto. Proposição declarativa: conteúdo declarativo que pode ser verdadeiro ou falso. A formulação \"frase imperativa sem valor de verdade\" é um erro comum."
 
-  - id: por-sem-proposicao-verdade-g05
+  - id: por-sem-proposicao-verdade-g07
     type: multiple_choice
     difficulty: easy
     skills: [por-sem-proposicao-verdade]
     statement: "Em relação a Valor de verdade, qual afirmação está correta?"
     options:
       - { id: a, text: "grau de beleza ou adequação estilística" }
-      - { id: b, text: "especificação das situações em que a proposição é verdadeira" }
-      - { id: c, text: "verdadeiro ou falso atribuído a uma proposição em uma situação" }
-      - { id: d, text: "conteúdo declarativo que pode ser verdadeiro ou falso" }
-    answer: c
+      - { id: b, text: "conteúdo declarativo que pode ser verdadeiro ou falso" }
+      - { id: c, text: "especificação das situações em que a proposição é verdadeira" }
+      - { id: d, text: "verdadeiro ou falso atribuído a uma proposição em uma situação" }
+    answer: d
     explanation: "Valor de verdade: verdadeiro ou falso atribuído a uma proposição em uma situação."
 
-  - id: por-sem-proposicao-verdade-g06
+  - id: por-sem-proposicao-verdade-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-proposicao-verdade]
@@ -167,20 +188,20 @@ questions:
     answer: true
     explanation: "Correto. Valor de verdade: verdadeiro ou falso atribuído a uma proposição em uma situação."
 
-  - id: por-sem-proposicao-verdade-g07
+  - id: por-sem-proposicao-verdade-g09
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-proposicao-verdade]
     statement: "Qual conceito corresponde à descrição: verdadeiro ou falso atribuído a uma proposição em uma situação?"
     options:
-      - { id: a, text: "Proposição" }
-      - { id: b, text: "Sentido" }
+      - { id: a, text: "Proposição declarativa" }
+      - { id: b, text: "Sentido fregeano" }
       - { id: c, text: "Condição de verdade" }
       - { id: d, text: "Valor de verdade" }
     answer: d
     explanation: "A descrição corresponde a Valor de verdade: verdadeiro ou falso atribuído a uma proposição em uma situação."
 
-  - id: por-sem-proposicao-verdade-g08
+  - id: por-sem-proposicao-verdade-g10
     type: true_false
     difficulty: hard
     skills: [por-sem-proposicao-verdade]
@@ -188,41 +209,41 @@ questions:
     answer: false
     explanation: "Incorreto. Valor de verdade: verdadeiro ou falso atribuído a uma proposição em uma situação. A formulação \"grau de beleza ou adequação estilística\" é um erro comum."
 
-  - id: por-sem-proposicao-verdade-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [por-sem-proposicao-verdade]
-    statement: "Em relação a Condição de verdade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "lista de palavras que compõem a sentença" }
-      - { id: b, text: "verdadeiro ou falso atribuído a uma proposição em uma situação" }
-      - { id: c, text: "conteúdo declarativo que pode ser verdadeiro ou falso" }
-      - { id: d, text: "especificação das situações em que a proposição é verdadeira" }
-    answer: d
-    explanation: "Condição de verdade: especificação das situações em que a proposição é verdadeira."
-
-  - id: por-sem-proposicao-verdade-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-sem-proposicao-verdade]
-    statement: "Condição de verdade: especificação das situações em que a proposição é verdadeira."
-    answer: true
-    explanation: "Correto. Condição de verdade: especificação das situações em que a proposição é verdadeira."
-
   - id: por-sem-logica-predicados-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-sem-logica-predicados]
+    statement: "Na fórmula ∀x (Homem(x) → Mortal(x)), o escopo do quantificador universal..."
+    options:
+      - { id: a, text: "aplica-se apenas ao conectivo de implicação" }
+      - { id: b, text: "abrange toda a fórmula, ligando a variável x nas duas ocorrências" }
+      - { id: c, text: "limita-se ao predicado Homem" }
+      - { id: d, text: "não liga nenhuma variável" }
+    answer: b
+    explanation: "O quantificador ∀x tem escopo sobre a fórmula inteira entre parênteses, ligando as ocorrências de x em Homem(x) e Mortal(x)."
+
+  - id: por-sem-logica-predicados-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-sem-logica-predicados]
+    statement: "Uma variável sob o escopo de um quantificador que a governa é ligada; fora desse escopo, é livre."
+    answer: true
+    explanation: "Essa é a definição de variável ligada versus livre na lógica de predicados."
+
+  - id: por-sem-logica-predicados-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-logica-predicados]
     statement: "Em relação a Predicado, qual afirmação está correta?"
     options:
-      - { id: a, text: "ocorrência de variável sob o escopo de um quantificador que a governa" }
-      - { id: b, text: "expressão que denota propriedade ou relação e se aplica a argumentos" }
-      - { id: c, text: "conectivo que apenas nega uma proposição" }
-      - { id: d, text: "operador que afirma que o predicado vale para todos os elementos do domínio" }
-    answer: b
+      - { id: a, text: "operador que afirma que o predicado vale para todos os elementos do domínio" }
+      - { id: b, text: "conectivo que apenas nega uma proposição" }
+      - { id: c, text: "expressão que denota propriedade ou relação e se aplica a argumentos" }
+      - { id: d, text: "ocorrência de variável sob o escopo de um quantificador que a governa" }
+    answer: c
     explanation: "Predicado: expressão que denota propriedade ou relação e se aplica a argumentos."
 
-  - id: por-sem-logica-predicados-g02
+  - id: por-sem-logica-predicados-g04
     type: true_false
     difficulty: medium
     skills: [por-sem-logica-predicados]
@@ -230,20 +251,20 @@ questions:
     answer: true
     explanation: "Correto. Predicado: expressão que denota propriedade ou relação e se aplica a argumentos."
 
-  - id: por-sem-logica-predicados-g03
+  - id: por-sem-logica-predicados-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-logica-predicados]
     statement: "Qual conceito corresponde à descrição: expressão que denota propriedade ou relação e se aplica a argumentos?"
     options:
-      - { id: a, text: "Variável ligada" }
-      - { id: b, text: "Quantificador universal" }
-      - { id: c, text: "Predicado" }
-      - { id: d, text: "Sentido" }
-    answer: c
+      - { id: a, text: "Predicado" }
+      - { id: b, text: "Sentido fregeano" }
+      - { id: c, text: "Quantificador universal" }
+      - { id: d, text: "Variável ligada" }
+    answer: a
     explanation: "A descrição corresponde a Predicado: expressão que denota propriedade ou relação e se aplica a argumentos."
 
-  - id: por-sem-logica-predicados-g04
+  - id: por-sem-logica-predicados-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-logica-predicados]
@@ -251,20 +272,20 @@ questions:
     answer: false
     explanation: "Incorreto. Predicado: expressão que denota propriedade ou relação e se aplica a argumentos. A formulação \"conectivo que apenas nega uma proposição\" é um erro comum."
 
-  - id: por-sem-logica-predicados-g05
+  - id: por-sem-logica-predicados-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-logica-predicados]
     statement: "Em relação a Quantificador universal, qual afirmação está correta?"
     options:
-      - { id: a, text: "operador que afirma que o predicado vale para todos os elementos do domínio" }
-      - { id: b, text: "expressão que denota propriedade ou relação e se aplica a argumentos" }
-      - { id: c, text: "operador que afirma existência de ao menos um elemento" }
-      - { id: d, text: "ocorrência de variável sob o escopo de um quantificador que a governa" }
-    answer: a
+      - { id: a, text: "operador que afirma existência de ao menos um elemento" }
+      - { id: b, text: "operador que afirma que o predicado vale para todos os elementos do domínio" }
+      - { id: c, text: "ocorrência de variável sob o escopo de um quantificador que a governa" }
+      - { id: d, text: "expressão que denota propriedade ou relação e se aplica a argumentos" }
+    answer: b
     explanation: "Quantificador universal: operador que afirma que o predicado vale para todos os elementos do domínio."
 
-  - id: por-sem-logica-predicados-g06
+  - id: por-sem-logica-predicados-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-logica-predicados]
@@ -272,20 +293,20 @@ questions:
     answer: true
     explanation: "Correto. Quantificador universal: operador que afirma que o predicado vale para todos os elementos do domínio."
 
-  - id: por-sem-logica-predicados-g07
+  - id: por-sem-logica-predicados-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-logica-predicados]
     statement: "Qual conceito corresponde à descrição: operador que afirma que o predicado vale para todos os elementos do domínio?"
     options:
-      - { id: a, text: "Predicado" }
-      - { id: b, text: "Quantificador universal" }
-      - { id: c, text: "Variável ligada" }
-      - { id: d, text: "Sentido" }
-    answer: b
+      - { id: a, text: "Variável ligada" }
+      - { id: b, text: "Predicado" }
+      - { id: c, text: "Quantificador universal" }
+      - { id: d, text: "Sentido fregeano" }
+    answer: c
     explanation: "A descrição corresponde a Quantificador universal: operador que afirma que o predicado vale para todos os elementos do domínio."
 
-  - id: por-sem-logica-predicados-g08
+  - id: por-sem-logica-predicados-g10
     type: true_false
     difficulty: hard
     skills: [por-sem-logica-predicados]
@@ -293,41 +314,41 @@ questions:
     answer: false
     explanation: "Incorreto. Quantificador universal: operador que afirma que o predicado vale para todos os elementos do domínio. A formulação \"operador que afirma existência de ao menos um elemento\" é um erro comum."
 
-  - id: por-sem-logica-predicados-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-sem-logica-predicados]
-    statement: "Em relação a Variável ligada, qual afirmação está correta?"
-    options:
-      - { id: a, text: "expressão que denota propriedade ou relação e se aplica a argumentos" }
-      - { id: b, text: "variável livre sem qualquer ligação" }
-      - { id: c, text: "ocorrência de variável sob o escopo de um quantificador que a governa" }
-      - { id: d, text: "operador que afirma que o predicado vale para todos os elementos do domínio" }
-    answer: c
-    explanation: "Variável ligada: ocorrência de variável sob o escopo de um quantificador que a governa."
-
-  - id: por-sem-logica-predicados-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-sem-logica-predicados]
-    statement: "Variável ligada: ocorrência de variável sob o escopo de um quantificador que a governa."
-    answer: true
-    explanation: "Correto. Variável ligada: ocorrência de variável sob o escopo de um quantificador que a governa."
-
   - id: por-sem-composicionalidade-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-sem-composicionalidade]
+    statement: "\"Pedro acredita que a estrela da manhã é Vênus\" pode ser falso mesmo que \"a estrela da manhã\" e \"Vênus\" sejam correferentes. Isso motiva..."
+    options:
+      - { id: a, text: "a ideia de que o significado global independe das partes" }
+      - { id: b, text: "contextos intensionais, em que a substituição de termos correferentes pode alterar o valor de verdade" }
+      - { id: c, text: "a ausência de opacidade referencial" }
+      - { id: d, text: "o princípio de que sinônimos são sempre intercambiáveis" }
+    answer: b
+    explanation: "Sob verbos de atitude proposicional, a substituição salva veritate falha: é a opacidade referencial típica de contextos intensionais."
+
+  - id: por-sem-composicionalidade-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-sem-composicionalidade]
+    statement: "O princípio da composicionalidade afirma que o significado da expressão complexa é função do significado das partes e da estrutura sintática."
+    answer: true
+    explanation: "Essa é a formulação clássica do princípio: o todo é calculado a partir das partes e de sua combinação."
+
+  - id: por-sem-composicionalidade-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-composicionalidade]
     statement: "Em relação a Princípio da composicionalidade, qual afirmação está correta?"
     options:
       - { id: a, text: "ambiente em que a substituição de termos de mesma referência pode alterar o valor de verdade" }
-      - { id: b, text: "o significado da expressão complexa é função do significado das partes e da estrutura sintática" }
-      - { id: c, text: "fenômeno em que a referência de um termo não é transparente para substituição" }
+      - { id: b, text: "fenômeno em que a referência de um termo não é transparente para substituição" }
+      - { id: c, text: "o significado da expressão complexa é função do significado das partes e da estrutura sintática" }
       - { id: d, text: "o significado global independe das partes" }
-    answer: b
+    answer: c
     explanation: "Princípio da composicionalidade: o significado da expressão complexa é função do significado das partes e da estrutura sintática."
 
-  - id: por-sem-composicionalidade-g02
+  - id: por-sem-composicionalidade-g04
     type: true_false
     difficulty: medium
     skills: [por-sem-composicionalidade]
@@ -335,20 +356,20 @@ questions:
     answer: true
     explanation: "Correto. Princípio da composicionalidade: o significado da expressão complexa é função do significado das partes e da estrutura sintática."
 
-  - id: por-sem-composicionalidade-g03
+  - id: por-sem-composicionalidade-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-composicionalidade]
     statement: "Qual conceito corresponde à descrição: o significado da expressão complexa é função do significado das partes e da estrutura sintática?"
     options:
-      - { id: a, text: "Opacidade referencial" }
-      - { id: b, text: "Sentido" }
-      - { id: c, text: "Princípio da composicionalidade" }
+      - { id: a, text: "Sentido fregeano" }
+      - { id: b, text: "Princípio da composicionalidade" }
+      - { id: c, text: "Opacidade referencial" }
       - { id: d, text: "Contexto intensional" }
-    answer: c
+    answer: b
     explanation: "A descrição corresponde a Princípio da composicionalidade: o significado da expressão complexa é função do significado das partes e da estrutura sintática."
 
-  - id: por-sem-composicionalidade-g04
+  - id: por-sem-composicionalidade-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-composicionalidade]
@@ -356,20 +377,20 @@ questions:
     answer: false
     explanation: "Incorreto. Princípio da composicionalidade: o significado da expressão complexa é função do significado das partes e da estrutura sintática. A formulação \"o significado global independe das partes\" é um erro comum."
 
-  - id: por-sem-composicionalidade-g05
+  - id: por-sem-composicionalidade-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-composicionalidade]
     statement: "Em relação a Contexto intensional, qual afirmação está correta?"
     options:
-      - { id: a, text: "o significado da expressão complexa é função do significado das partes e da estrutura sintática" }
-      - { id: b, text: "ambiente em que a substituição de termos de mesma referência pode alterar o valor de verdade" }
-      - { id: c, text: "fenômeno em que a referência de um termo não é transparente para substituição" }
-      - { id: d, text: "contexto em que sinônimos são sempre intercambiáveis" }
-    answer: b
+      - { id: a, text: "fenômeno em que a referência de um termo não é transparente para substituição" }
+      - { id: b, text: "contexto em que sinônimos são sempre intercambiáveis" }
+      - { id: c, text: "o significado da expressão complexa é função do significado das partes e da estrutura sintática" }
+      - { id: d, text: "ambiente em que a substituição de termos de mesma referência pode alterar o valor de verdade" }
+    answer: d
     explanation: "Contexto intensional: ambiente em que a substituição de termos de mesma referência pode alterar o valor de verdade."
 
-  - id: por-sem-composicionalidade-g06
+  - id: por-sem-composicionalidade-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-composicionalidade]
@@ -377,20 +398,20 @@ questions:
     answer: true
     explanation: "Correto. Contexto intensional: ambiente em que a substituição de termos de mesma referência pode alterar o valor de verdade."
 
-  - id: por-sem-composicionalidade-g07
+  - id: por-sem-composicionalidade-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-composicionalidade]
     statement: "Qual conceito corresponde à descrição: ambiente em que a substituição de termos de mesma referência pode alterar o valor de verdade?"
     options:
-      - { id: a, text: "Opacidade referencial" }
-      - { id: b, text: "Princípio da composicionalidade" }
-      - { id: c, text: "Sentido" }
-      - { id: d, text: "Contexto intensional" }
-    answer: d
+      - { id: a, text: "Sentido fregeano" }
+      - { id: b, text: "Contexto intensional" }
+      - { id: c, text: "Princípio da composicionalidade" }
+      - { id: d, text: "Opacidade referencial" }
+    answer: b
     explanation: "A descrição corresponde a Contexto intensional: ambiente em que a substituição de termos de mesma referência pode alterar o valor de verdade."
 
-  - id: por-sem-composicionalidade-g08
+  - id: por-sem-composicionalidade-g10
     type: true_false
     difficulty: hard
     skills: [por-sem-composicionalidade]
@@ -398,41 +419,41 @@ questions:
     answer: false
     explanation: "Incorreto. Contexto intensional: ambiente em que a substituição de termos de mesma referência pode alterar o valor de verdade. A formulação \"contexto em que sinônimos são sempre intercambiáveis\" é um erro comum."
 
-  - id: por-sem-composicionalidade-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-sem-composicionalidade]
-    statement: "Em relação a Opacidade referencial, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ambiente em que a substituição de termos de mesma referência pode alterar o valor de verdade" }
-      - { id: b, text: "fenômeno em que a referência de um termo não é transparente para substituição" }
-      - { id: c, text: "transparência total em qualquer oração subordinada" }
-      - { id: d, text: "o significado da expressão complexa é função do significado das partes e da estrutura sintática" }
-    answer: b
-    explanation: "Opacidade referencial: fenômeno em que a referência de um termo não é transparente para substituição."
-
-  - id: por-sem-composicionalidade-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-sem-composicionalidade]
-    statement: "Opacidade referencial: fenômeno em que a referência de um termo não é transparente para substituição."
-    answer: true
-    explanation: "Correto. Opacidade referencial: fenômeno em que a referência de um termo não é transparente para substituição."
-
   - id: por-sem-intensao-extensao-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-sem-intensao-extensao]
+    statement: "A expressão \"o atual rei da França\" não tem referente no mundo atual, mas ainda é compreensível. Isso mostra..."
+    options:
+      - { id: a, text: "que a expressão não tem condições de verdade" }
+      - { id: b, text: "que extensão e intensão são idênticas" }
+      - { id: c, text: "que toda expressão sem referente é agramatical" }
+      - { id: d, text: "que a intensão (modo de apresentação) não se reduz à extensão atual" }
+    answer: d
+    explanation: "A extensão pode ser vazia numa situação sem que se perca o sentido: a intensão é a função que dá a extensão em cada situação possível."
+
+  - id: por-sem-intensao-extensao-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-sem-intensao-extensao]
+    statement: "Na semântica de mundos possíveis, necessidade é verdade em todas as situações possíveis relevantes."
+    answer: true
+    explanation: "Necessário é o que vale em todos os mundos possíveis; contingente, apenas em alguns."
+
+  - id: por-sem-intensao-extensao-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-intensao-extensao]
     statement: "Em relação a Extensão, qual afirmação está correta?"
     options:
-      - { id: a, text: "verdade em todas as situações possíveis relevantes" }
-      - { id: b, text: "função que associa cada situação possível à extensão da expressão" }
-      - { id: c, text: "modo de apresentação do referente" }
-      - { id: d, text: "conjunto de objetos aos quais uma expressão se aplica em uma situação" }
-    answer: d
+      - { id: a, text: "modo de apresentação do referente" }
+      - { id: b, text: "verdade em todas as situações possíveis relevantes" }
+      - { id: c, text: "conjunto de objetos aos quais uma expressão se aplica em uma situação" }
+      - { id: d, text: "função que associa cada situação possível à extensão da expressão" }
+    answer: c
     explanation: "Extensão: conjunto de objetos aos quais uma expressão se aplica em uma situação."
 
-  - id: por-sem-intensao-extensao-g02
+  - id: por-sem-intensao-extensao-g04
     type: true_false
     difficulty: medium
     skills: [por-sem-intensao-extensao]
@@ -440,20 +461,20 @@ questions:
     answer: true
     explanation: "Correto. Extensão: conjunto de objetos aos quais uma expressão se aplica em uma situação."
 
-  - id: por-sem-intensao-extensao-g03
+  - id: por-sem-intensao-extensao-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-intensao-extensao]
     statement: "Qual conceito corresponde à descrição: conjunto de objetos aos quais uma expressão se aplica em uma situação?"
     options:
-      - { id: a, text: "Intensão" }
-      - { id: b, text: "Sentido" }
-      - { id: c, text: "Extensão" }
-      - { id: d, text: "Necessidade" }
-    answer: c
+      - { id: a, text: "Extensão" }
+      - { id: b, text: "Necessidade" }
+      - { id: c, text: "Sentido fregeano" }
+      - { id: d, text: "Intensão" }
+    answer: a
     explanation: "A descrição corresponde a Extensão: conjunto de objetos aos quais uma expressão se aplica em uma situação."
 
-  - id: por-sem-intensao-extensao-g04
+  - id: por-sem-intensao-extensao-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-intensao-extensao]
@@ -461,20 +482,20 @@ questions:
     answer: false
     explanation: "Incorreto. Extensão: conjunto de objetos aos quais uma expressão se aplica em uma situação. A formulação \"modo de apresentação do referente\" é um erro comum."
 
-  - id: por-sem-intensao-extensao-g05
+  - id: por-sem-intensao-extensao-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-intensao-extensao]
     statement: "Em relação a Intensão, qual afirmação está correta?"
     options:
-      - { id: a, text: "função que associa cada situação possível à extensão da expressão" }
+      - { id: a, text: "lista concreta dos objetos existentes" }
       - { id: b, text: "verdade em todas as situações possíveis relevantes" }
-      - { id: c, text: "conjunto de objetos aos quais uma expressão se aplica em uma situação" }
-      - { id: d, text: "lista concreta dos objetos existentes" }
-    answer: a
+      - { id: c, text: "função que associa cada situação possível à extensão da expressão" }
+      - { id: d, text: "conjunto de objetos aos quais uma expressão se aplica em uma situação" }
+    answer: c
     explanation: "Intensão: função que associa cada situação possível à extensão da expressão."
 
-  - id: por-sem-intensao-extensao-g06
+  - id: por-sem-intensao-extensao-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-intensao-extensao]
@@ -482,20 +503,20 @@ questions:
     answer: true
     explanation: "Correto. Intensão: função que associa cada situação possível à extensão da expressão."
 
-  - id: por-sem-intensao-extensao-g07
+  - id: por-sem-intensao-extensao-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-intensao-extensao]
     statement: "Qual conceito corresponde à descrição: função que associa cada situação possível à extensão da expressão?"
     options:
-      - { id: a, text: "Extensão" }
+      - { id: a, text: "Sentido fregeano" }
       - { id: b, text: "Necessidade" }
       - { id: c, text: "Intensão" }
-      - { id: d, text: "Sentido" }
+      - { id: d, text: "Extensão" }
     answer: c
     explanation: "A descrição corresponde a Intensão: função que associa cada situação possível à extensão da expressão."
 
-  - id: por-sem-intensao-extensao-g08
+  - id: por-sem-intensao-extensao-g10
     type: true_false
     difficulty: hard
     skills: [por-sem-intensao-extensao]
@@ -503,41 +524,41 @@ questions:
     answer: false
     explanation: "Incorreto. Intensão: função que associa cada situação possível à extensão da expressão. A formulação \"lista concreta dos objetos existentes\" é um erro comum."
 
-  - id: por-sem-intensao-extensao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-sem-intensao-extensao]
-    statement: "Em relação a Necessidade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "função que associa cada situação possível à extensão da expressão" }
-      - { id: b, text: "conjunto de objetos aos quais uma expressão se aplica em uma situação" }
-      - { id: c, text: "verdade em todas as situações possíveis relevantes" }
-      - { id: d, text: "verdade apenas na situação atual" }
-    answer: c
-    explanation: "Necessidade: verdade em todas as situações possíveis relevantes."
-
-  - id: por-sem-intensao-extensao-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-sem-intensao-extensao]
-    statement: "Necessidade: verdade em todas as situações possíveis relevantes."
-    answer: true
-    explanation: "Correto. Necessidade: verdade em todas as situações possíveis relevantes."
-
   - id: por-sem-mundos-possiveis-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-sem-mundos-possiveis]
+    statement: "\"Se eu tivesse nascido em Lisboa, teria outra variedade de português\" é um exemplo de..."
+    options:
+      - { id: a, text: "proposição necessária verdadeira em todos os mundos" }
+      - { id: b, text: "condicional que só trata do futuro real" }
+      - { id: c, text: "contrafactual: descreve uma situação alternativa à real" }
+      - { id: d, text: "enunciado sem qualquer interpretação modal" }
+    answer: c
+    explanation: "O antecedente é contrário ao fato (não nasci em Lisboa), e a frase avalia o que seria o caso na alternativa: um contrafactual."
+
+  - id: por-sem-mundos-possiveis-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-sem-mundos-possiveis]
+    statement: "Um mundo possível, na semântica formal, é uma maneira completa de como as coisas poderiam ser, não um planeta distinto."
+    answer: true
+    explanation: "Mundo possível é uma situação total alternativa, um dispositivo de avaliação de modalidade, não um lugar físico."
+
+  - id: por-sem-mundos-possiveis-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-mundos-possiveis]
     statement: "Em relação a Mundo possível, qual afirmação está correta?"
     options:
-      - { id: a, text: "propriedade expressa por operadores como necessário e possível" }
-      - { id: b, text: "planeta habitado distinto do nosso" }
-      - { id: c, text: "maneira completa de como as coisas poderiam ser" }
+      - { id: a, text: "maneira completa de como as coisas poderiam ser" }
+      - { id: b, text: "propriedade expressa por operadores como necessário e possível" }
+      - { id: c, text: "planeta habitado distinto do nosso" }
       - { id: d, text: "condicional que descreve situação alternativa à real" }
-    answer: c
+    answer: a
     explanation: "Mundo possível: maneira completa de como as coisas poderiam ser."
 
-  - id: por-sem-mundos-possiveis-g02
+  - id: por-sem-mundos-possiveis-g04
     type: true_false
     difficulty: medium
     skills: [por-sem-mundos-possiveis]
@@ -545,20 +566,20 @@ questions:
     answer: true
     explanation: "Correto. Mundo possível: maneira completa de como as coisas poderiam ser."
 
-  - id: por-sem-mundos-possiveis-g03
+  - id: por-sem-mundos-possiveis-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-mundos-possiveis]
     statement: "Qual conceito corresponde à descrição: maneira completa de como as coisas poderiam ser?"
     options:
       - { id: a, text: "Mundo possível" }
-      - { id: b, text: "Sentido" }
-      - { id: c, text: "Contrafactual" }
+      - { id: b, text: "Contrafactual" }
+      - { id: c, text: "Sentido fregeano" }
       - { id: d, text: "Propriedade modal" }
     answer: a
     explanation: "A descrição corresponde a Mundo possível: maneira completa de como as coisas poderiam ser."
 
-  - id: por-sem-mundos-possiveis-g04
+  - id: por-sem-mundos-possiveis-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-mundos-possiveis]
@@ -566,20 +587,20 @@ questions:
     answer: false
     explanation: "Incorreto. Mundo possível: maneira completa de como as coisas poderiam ser. A formulação \"planeta habitado distinto do nosso\" é um erro comum."
 
-  - id: por-sem-mundos-possiveis-g05
+  - id: por-sem-mundos-possiveis-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-mundos-possiveis]
     statement: "Em relação a Contrafactual, qual afirmação está correta?"
     options:
-      - { id: a, text: "condicional que descreve situação alternativa à real" }
-      - { id: b, text: "frase condicional que só trata do futuro real" }
-      - { id: c, text: "maneira completa de como as coisas poderiam ser" }
-      - { id: d, text: "propriedade expressa por operadores como necessário e possível" }
-    answer: a
+      - { id: a, text: "maneira completa de como as coisas poderiam ser" }
+      - { id: b, text: "propriedade expressa por operadores como necessário e possível" }
+      - { id: c, text: "condicional que descreve situação alternativa à real" }
+      - { id: d, text: "frase condicional que só trata do futuro real" }
+    answer: c
     explanation: "Contrafactual: condicional que descreve situação alternativa à real."
 
-  - id: por-sem-mundos-possiveis-g06
+  - id: por-sem-mundos-possiveis-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-mundos-possiveis]
@@ -587,20 +608,20 @@ questions:
     answer: true
     explanation: "Correto. Contrafactual: condicional que descreve situação alternativa à real."
 
-  - id: por-sem-mundos-possiveis-g07
+  - id: por-sem-mundos-possiveis-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-mundos-possiveis]
     statement: "Qual conceito corresponde à descrição: condicional que descreve situação alternativa à real?"
     options:
-      - { id: a, text: "Sentido" }
+      - { id: a, text: "Sentido fregeano" }
       - { id: b, text: "Propriedade modal" }
-      - { id: c, text: "Contrafactual" }
-      - { id: d, text: "Mundo possível" }
-    answer: c
+      - { id: c, text: "Mundo possível" }
+      - { id: d, text: "Contrafactual" }
+    answer: d
     explanation: "A descrição corresponde a Contrafactual: condicional que descreve situação alternativa à real."
 
-  - id: por-sem-mundos-possiveis-g08
+  - id: por-sem-mundos-possiveis-g10
     type: true_false
     difficulty: hard
     skills: [por-sem-mundos-possiveis]
@@ -608,41 +629,41 @@ questions:
     answer: false
     explanation: "Incorreto. Contrafactual: condicional que descreve situação alternativa à real. A formulação \"frase condicional que só trata do futuro real\" é um erro comum."
 
-  - id: por-sem-mundos-possiveis-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-sem-mundos-possiveis]
-    statement: "Em relação a Propriedade modal, qual afirmação está correta?"
-    options:
-      - { id: a, text: "condicional que descreve situação alternativa à real" }
-      - { id: b, text: "maneira completa de como as coisas poderiam ser" }
-      - { id: c, text: "propriedade física medida no mundo atual" }
-      - { id: d, text: "propriedade expressa por operadores como necessário e possível" }
-    answer: d
-    explanation: "Propriedade modal: propriedade expressa por operadores como necessário e possível."
-
-  - id: por-sem-mundos-possiveis-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-sem-mundos-possiveis]
-    statement: "Propriedade modal: propriedade expressa por operadores como necessário e possível."
-    answer: true
-    explanation: "Correto. Propriedade modal: propriedade expressa por operadores como necessário e possível."
-
   - id: por-sem-semantica-cognitiva-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-sem-semantica-cognitiva]
+    statement: "\"Ele está dentro da dívida\" usa a experiência corporal de contenção para um domínio abstrato. Isso ilustra..."
+    options:
+      - { id: a, text: "a sinonímia entre \"dentro\" e \"fora\"" }
+      - { id: b, text: "a projeção de esquemas imagéticos da experiência sensório-motora para domínios abstratos" }
+      - { id: c, text: "a arbitrariedade total, sem base experiencial" }
+      - { id: d, text: "uma regra puramente formal sem conteúdo" }
+    answer: b
+    explanation: "Esquemas como recipiente/contenção derivam da experiência corpórea e são projetados metaforicamente para domínios abstratos."
+
+  - id: por-sem-semantica-cognitiva-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-sem-semantica-cognitiva]
+    statement: "Na semântica cognitiva, o significado é conceptualização ligada à experiência, e não apenas condições de verdade objetivas."
+    answer: true
+    explanation: "A semântica cognitiva trata o sentido como conceptualização corporificada, contrastando com a semântica vericondicional."
+
+  - id: por-sem-semantica-cognitiva-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-semantica-cognitiva]
     statement: "Em relação a Semântica cognitiva, qual afirmação está correta?"
     options:
-      - { id: a, text: "parte focalizada de um conceito sobre o domínio de fundo que a sustenta" }
-      - { id: b, text: "abordagem que trata o significado como conceptualização ligada à experiência" }
-      - { id: c, text: "doutrina de que o sentido é uma entidade abstrata independente da mente" }
-      - { id: d, text: "estrutura recorrente derivada da experiência sensório-motora" }
-    answer: b
+      - { id: a, text: "doutrina de que o sentido é uma entidade abstrata independente da mente" }
+      - { id: b, text: "parte focalizada de um conceito sobre o domínio de fundo que a sustenta" }
+      - { id: c, text: "estrutura recorrente derivada da experiência sensório-motora" }
+      - { id: d, text: "abordagem que trata o significado como conceptualização ligada à experiência" }
+    answer: d
     explanation: "Semântica cognitiva: abordagem que trata o significado como conceptualização ligada à experiência."
 
-  - id: por-sem-semantica-cognitiva-g02
+  - id: por-sem-semantica-cognitiva-g04
     type: true_false
     difficulty: medium
     skills: [por-sem-semantica-cognitiva]
@@ -650,20 +671,20 @@ questions:
     answer: true
     explanation: "Correto. Semântica cognitiva: abordagem que trata o significado como conceptualização ligada à experiência."
 
-  - id: por-sem-semantica-cognitiva-g03
+  - id: por-sem-semantica-cognitiva-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-semantica-cognitiva]
     statement: "Qual conceito corresponde à descrição: abordagem que trata o significado como conceptualização ligada à experiência?"
     options:
       - { id: a, text: "Esquema imagético" }
-      - { id: b, text: "Sentido" }
-      - { id: c, text: "Perfil e base" }
-      - { id: d, text: "Semântica cognitiva" }
-    answer: d
+      - { id: b, text: "Perfil e base" }
+      - { id: c, text: "Semântica cognitiva" }
+      - { id: d, text: "Sentido fregeano" }
+    answer: c
     explanation: "A descrição corresponde a Semântica cognitiva: abordagem que trata o significado como conceptualização ligada à experiência."
 
-  - id: por-sem-semantica-cognitiva-g04
+  - id: por-sem-semantica-cognitiva-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-semantica-cognitiva]
@@ -671,20 +692,20 @@ questions:
     answer: false
     explanation: "Incorreto. Semântica cognitiva: abordagem que trata o significado como conceptualização ligada à experiência. A formulação \"doutrina de que o sentido é uma entidade abstrata independente da mente\" é um erro comum."
 
-  - id: por-sem-semantica-cognitiva-g05
+  - id: por-sem-semantica-cognitiva-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-semantica-cognitiva]
     statement: "Em relação a Esquema imagético, qual afirmação está correta?"
     options:
-      - { id: a, text: "regra sintática sem conteúdo conceptual" }
+      - { id: a, text: "estrutura recorrente derivada da experiência sensório-motora" }
       - { id: b, text: "parte focalizada de um conceito sobre o domínio de fundo que a sustenta" }
-      - { id: c, text: "estrutura recorrente derivada da experiência sensório-motora" }
+      - { id: c, text: "regra sintática sem conteúdo conceptual" }
       - { id: d, text: "abordagem que trata o significado como conceptualização ligada à experiência" }
-    answer: c
+    answer: a
     explanation: "Esquema imagético: estrutura recorrente derivada da experiência sensório-motora."
 
-  - id: por-sem-semantica-cognitiva-g06
+  - id: por-sem-semantica-cognitiva-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-semantica-cognitiva]
@@ -692,20 +713,20 @@ questions:
     answer: true
     explanation: "Correto. Esquema imagético: estrutura recorrente derivada da experiência sensório-motora."
 
-  - id: por-sem-semantica-cognitiva-g07
+  - id: por-sem-semantica-cognitiva-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-semantica-cognitiva]
     statement: "Qual conceito corresponde à descrição: estrutura recorrente derivada da experiência sensório-motora?"
     options:
       - { id: a, text: "Esquema imagético" }
-      - { id: b, text: "Perfil e base" }
-      - { id: c, text: "Semântica cognitiva" }
-      - { id: d, text: "Sentido" }
+      - { id: b, text: "Semântica cognitiva" }
+      - { id: c, text: "Sentido fregeano" }
+      - { id: d, text: "Perfil e base" }
     answer: a
     explanation: "A descrição corresponde a Esquema imagético: estrutura recorrente derivada da experiência sensório-motora."
 
-  - id: por-sem-semantica-cognitiva-g08
+  - id: por-sem-semantica-cognitiva-g10
     type: true_false
     difficulty: hard
     skills: [por-sem-semantica-cognitiva]
@@ -713,41 +734,41 @@ questions:
     answer: false
     explanation: "Incorreto. Esquema imagético: estrutura recorrente derivada da experiência sensório-motora. A formulação \"regra sintática sem conteúdo conceptual\" é um erro comum."
 
-  - id: por-sem-semantica-cognitiva-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-sem-semantica-cognitiva]
-    statement: "Em relação a Perfil e base, qual afirmação está correta?"
-    options:
-      - { id: a, text: "parte focalizada de um conceito sobre o domínio de fundo que a sustenta" }
-      - { id: b, text: "lista de sinônimos de uma palavra" }
-      - { id: c, text: "estrutura recorrente derivada da experiência sensório-motora" }
-      - { id: d, text: "abordagem que trata o significado como conceptualização ligada à experiência" }
-    answer: a
-    explanation: "Perfil e base: parte focalizada de um conceito sobre o domínio de fundo que a sustenta."
-
-  - id: por-sem-semantica-cognitiva-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-sem-semantica-cognitiva]
-    statement: "Perfil e base: parte focalizada de um conceito sobre o domínio de fundo que a sustenta."
-    answer: true
-    explanation: "Correto. Perfil e base: parte focalizada de um conceito sobre o domínio de fundo que a sustenta."
-
   - id: por-sem-frames-prototipos-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-sem-frames-prototipos]
+    statement: "A palavra \"aposentar\" evoca uma cena com trabalhador, emprego, tempo de serviço e benefício. Esse conjunto organizado de participantes é um..."
+    options:
+      - { id: a, text: "valor de verdade da proposição" }
+      - { id: b, text: "esquema sintático sem conteúdo" }
+      - { id: c, text: "moldura física usada em exposições" }
+      - { id: d, text: "frame semântico" }
+    answer: d
+    explanation: "O frame é a estrutura de conhecimento que organiza os participantes da cena evocada pela palavra."
+
+  - id: por-sem-frames-prototipos-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-sem-frames-prototipos]
+    statement: "Protótipo é o membro mais representativo de uma categoria, e não a regra necessária e suficiente que a define."
+    answer: true
+    explanation: "A categorização por protótipos admite graus, em contraste com a definição por condições necessárias e suficientes."
+
+  - id: por-sem-frames-prototipos-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-frames-prototipos]
     statement: "Em relação a Frame semântico, qual afirmação está correta?"
     options:
-      - { id: a, text: "graus de pertencimento a uma categoria avaliados por falantes" }
-      - { id: b, text: "membro mais representativo de uma categoria" }
-      - { id: c, text: "moldura física usada em exposições" }
-      - { id: d, text: "estrutura de conhecimento que organiza os participantes de uma cena" }
-    answer: d
+      - { id: a, text: "membro mais representativo de uma categoria" }
+      - { id: b, text: "estrutura de conhecimento que organiza os participantes de uma cena" }
+      - { id: c, text: "graus de pertencimento a uma categoria avaliados por falantes" }
+      - { id: d, text: "moldura física usada em exposições" }
+    answer: b
     explanation: "Frame semântico: estrutura de conhecimento que organiza os participantes de uma cena."
 
-  - id: por-sem-frames-prototipos-g02
+  - id: por-sem-frames-prototipos-g04
     type: true_false
     difficulty: medium
     skills: [por-sem-frames-prototipos]
@@ -755,20 +776,20 @@ questions:
     answer: true
     explanation: "Correto. Frame semântico: estrutura de conhecimento que organiza os participantes de uma cena."
 
-  - id: por-sem-frames-prototipos-g03
+  - id: por-sem-frames-prototipos-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-frames-prototipos]
     statement: "Qual conceito corresponde à descrição: estrutura de conhecimento que organiza os participantes de uma cena?"
     options:
-      - { id: a, text: "Efeitos de tipicalidade" }
+      - { id: a, text: "Sentido fregeano" }
       - { id: b, text: "Frame semântico" }
-      - { id: c, text: "Sentido" }
-      - { id: d, text: "Protótipo" }
+      - { id: c, text: "Protótipo" }
+      - { id: d, text: "Efeitos de tipicalidade" }
     answer: b
     explanation: "A descrição corresponde a Frame semântico: estrutura de conhecimento que organiza os participantes de uma cena."
 
-  - id: por-sem-frames-prototipos-g04
+  - id: por-sem-frames-prototipos-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-frames-prototipos]
@@ -776,20 +797,20 @@ questions:
     answer: false
     explanation: "Incorreto. Frame semântico: estrutura de conhecimento que organiza os participantes de uma cena. A formulação \"moldura física usada em exposições\" é um erro comum."
 
-  - id: por-sem-frames-prototipos-g05
+  - id: por-sem-frames-prototipos-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-frames-prototipos]
     statement: "Em relação a Protótipo, qual afirmação está correta?"
     options:
-      - { id: a, text: "estrutura de conhecimento que organiza os participantes de uma cena" }
-      - { id: b, text: "membro mais representativo de uma categoria" }
-      - { id: c, text: "regra necessária e suficiente que define a categoria" }
+      - { id: a, text: "regra necessária e suficiente que define a categoria" }
+      - { id: b, text: "estrutura de conhecimento que organiza os participantes de uma cena" }
+      - { id: c, text: "membro mais representativo de uma categoria" }
       - { id: d, text: "graus de pertencimento a uma categoria avaliados por falantes" }
-    answer: b
+    answer: c
     explanation: "Protótipo: membro mais representativo de uma categoria."
 
-  - id: por-sem-frames-prototipos-g06
+  - id: por-sem-frames-prototipos-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-frames-prototipos]
@@ -797,20 +818,20 @@ questions:
     answer: true
     explanation: "Correto. Protótipo: membro mais representativo de uma categoria."
 
-  - id: por-sem-frames-prototipos-g07
+  - id: por-sem-frames-prototipos-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-frames-prototipos]
     statement: "Qual conceito corresponde à descrição: membro mais representativo de uma categoria?"
     options:
-      - { id: a, text: "Frame semântico" }
-      - { id: b, text: "Sentido" }
-      - { id: c, text: "Protótipo" }
-      - { id: d, text: "Efeitos de tipicalidade" }
-    answer: c
+      - { id: a, text: "Sentido fregeano" }
+      - { id: b, text: "Frame semântico" }
+      - { id: c, text: "Efeitos de tipicalidade" }
+      - { id: d, text: "Protótipo" }
+    answer: d
     explanation: "A descrição corresponde a Protótipo: membro mais representativo de uma categoria."
 
-  - id: por-sem-frames-prototipos-g08
+  - id: por-sem-frames-prototipos-g10
     type: true_false
     difficulty: hard
     skills: [por-sem-frames-prototipos]
@@ -818,41 +839,41 @@ questions:
     answer: false
     explanation: "Incorreto. Protótipo: membro mais representativo de uma categoria. A formulação \"regra necessária e suficiente que define a categoria\" é um erro comum."
 
-  - id: por-sem-frames-prototipos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-sem-frames-prototipos]
-    statement: "Em relação a Efeitos de tipicalidade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "membro mais representativo de uma categoria" }
-      - { id: b, text: "julgamento binário de pertencimento sem qualquer gradação" }
-      - { id: c, text: "estrutura de conhecimento que organiza os participantes de uma cena" }
-      - { id: d, text: "graus de pertencimento a uma categoria avaliados por falantes" }
-    answer: d
-    explanation: "Efeitos de tipicalidade: graus de pertencimento a uma categoria avaliados por falantes."
-
-  - id: por-sem-frames-prototipos-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-sem-frames-prototipos]
-    statement: "Efeitos de tipicalidade: graus de pertencimento a uma categoria avaliados por falantes."
-    answer: true
-    explanation: "Correto. Efeitos de tipicalidade: graus de pertencimento a uma categoria avaliados por falantes."
-
   - id: por-sem-metafora-conceptual-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-sem-metafora-conceptual]
+    statement: "Em \"Ele defendeu suas ideias\", a metáfora conceptual subjacente é..."
+    options:
+      - { id: a, text: "palavras são objetos: o enunciado como coisa física" }
+      - { id: b, text: "tempo é espaço: duração como distância" }
+      - { id: c, text: "mais é para cima: quantidade como altura" }
+      - { id: d, text: "argumentar é guerrear: a argumentação é estruturada como combate" }
+    answer: d
+    explanation: "\"Defender\" traz o domínio-fonte da guerra para o alvo da argumentação: a metáfora conceptual ARGUMENTAR É GUERREAR."
+
+  - id: por-sem-metafora-conceptual-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-sem-metafora-conceptual]
+    statement: "Na metáfora conceptual, o domínio-fonte, concreto, fornece estrutura ao domínio-alvo, abstrato."
+    answer: true
+    explanation: "O mapeamento vai do domínio concreto (fonte) ao abstrato (alvo), preservando a estrutura inferencial."
+
+  - id: por-sem-metafora-conceptual-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-metafora-conceptual]
     statement: "Em relação a Metáfora conceptual, qual afirmação está correta?"
     options:
-      - { id: a, text: "metáfora baseada em orientação espacial, como mais é para cima" }
-      - { id: b, text: "domínio concreto que fornece a estrutura e domínio abstrato que a recebe" }
-      - { id: c, text: "figura de estilo restrita à poesia" }
+      - { id: a, text: "figura de estilo restrita à poesia" }
+      - { id: b, text: "metáfora baseada em orientação espacial, como mais é para cima" }
+      - { id: c, text: "domínio concreto que fornece a estrutura e domínio abstrato que a recebe" }
       - { id: d, text: "mapeamento sistemático entre domínios que estrutura o pensamento" }
     answer: d
     explanation: "Metáfora conceptual: mapeamento sistemático entre domínios que estrutura o pensamento."
 
-  - id: por-sem-metafora-conceptual-g02
+  - id: por-sem-metafora-conceptual-g04
     type: true_false
     difficulty: medium
     skills: [por-sem-metafora-conceptual]
@@ -860,20 +881,20 @@ questions:
     answer: true
     explanation: "Correto. Metáfora conceptual: mapeamento sistemático entre domínios que estrutura o pensamento."
 
-  - id: por-sem-metafora-conceptual-g03
+  - id: por-sem-metafora-conceptual-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-metafora-conceptual]
     statement: "Qual conceito corresponde à descrição: mapeamento sistemático entre domínios que estrutura o pensamento?"
     options:
-      - { id: a, text: "Domínio-fonte e alvo" }
-      - { id: b, text: "Sentido" }
-      - { id: c, text: "Metáfora orientacional" }
-      - { id: d, text: "Metáfora conceptual" }
-    answer: d
+      - { id: a, text: "Metáfora conceptual" }
+      - { id: b, text: "Metáfora orientacional" }
+      - { id: c, text: "Sentido fregeano" }
+      - { id: d, text: "Domínio-fonte e alvo" }
+    answer: a
     explanation: "A descrição corresponde a Metáfora conceptual: mapeamento sistemático entre domínios que estrutura o pensamento."
 
-  - id: por-sem-metafora-conceptual-g04
+  - id: por-sem-metafora-conceptual-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-metafora-conceptual]
@@ -881,7 +902,7 @@ questions:
     answer: false
     explanation: "Incorreto. Metáfora conceptual: mapeamento sistemático entre domínios que estrutura o pensamento. A formulação \"figura de estilo restrita à poesia\" é um erro comum."
 
-  - id: por-sem-metafora-conceptual-g05
+  - id: por-sem-metafora-conceptual-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-metafora-conceptual]
@@ -889,12 +910,12 @@ questions:
     options:
       - { id: a, text: "domínio concreto que fornece a estrutura e domínio abstrato que a recebe" }
       - { id: b, text: "metáfora baseada em orientação espacial, como mais é para cima" }
-      - { id: c, text: "mapeamento sistemático entre domínios que estrutura o pensamento" }
-      - { id: d, text: "som e escrita de uma palavra" }
+      - { id: c, text: "som e escrita de uma palavra" }
+      - { id: d, text: "mapeamento sistemático entre domínios que estrutura o pensamento" }
     answer: a
     explanation: "Domínio-fonte e alvo: domínio concreto que fornece a estrutura e domínio abstrato que a recebe."
 
-  - id: por-sem-metafora-conceptual-g06
+  - id: por-sem-metafora-conceptual-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-metafora-conceptual]
@@ -902,20 +923,20 @@ questions:
     answer: true
     explanation: "Correto. Domínio-fonte e alvo: domínio concreto que fornece a estrutura e domínio abstrato que a recebe."
 
-  - id: por-sem-metafora-conceptual-g07
+  - id: por-sem-metafora-conceptual-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-metafora-conceptual]
     statement: "Qual conceito corresponde à descrição: domínio concreto que fornece a estrutura e domínio abstrato que a recebe?"
     options:
       - { id: a, text: "Domínio-fonte e alvo" }
-      - { id: b, text: "Metáfora orientacional" }
-      - { id: c, text: "Metáfora conceptual" }
-      - { id: d, text: "Sentido" }
+      - { id: b, text: "Sentido fregeano" }
+      - { id: c, text: "Metáfora orientacional" }
+      - { id: d, text: "Metáfora conceptual" }
     answer: a
     explanation: "A descrição corresponde a Domínio-fonte e alvo: domínio concreto que fornece a estrutura e domínio abstrato que a recebe."
 
-  - id: por-sem-metafora-conceptual-g08
+  - id: por-sem-metafora-conceptual-g10
     type: true_false
     difficulty: hard
     skills: [por-sem-metafora-conceptual]
@@ -923,41 +944,41 @@ questions:
     answer: false
     explanation: "Incorreto. Domínio-fonte e alvo: domínio concreto que fornece a estrutura e domínio abstrato que a recebe. A formulação \"som e escrita de uma palavra\" é um erro comum."
 
-  - id: por-sem-metafora-conceptual-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-sem-metafora-conceptual]
-    statement: "Em relação a Metáfora orientacional, qual afirmação está correta?"
-    options:
-      - { id: a, text: "metáfora baseada em orientação espacial, como mais é para cima" }
-      - { id: b, text: "domínio concreto que fornece a estrutura e domínio abstrato que a recebe" }
-      - { id: c, text: "mapeamento sistemático entre domínios que estrutura o pensamento" }
-      - { id: d, text: "metáfora que só troca nomes próprios" }
-    answer: a
-    explanation: "Metáfora orientacional: metáfora baseada em orientação espacial, como mais é para cima."
-
-  - id: por-sem-metafora-conceptual-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-sem-metafora-conceptual]
-    statement: "Metáfora orientacional: metáfora baseada em orientação espacial, como mais é para cima."
-    answer: true
-    explanation: "Correto. Metáfora orientacional: metáfora baseada em orientação espacial, como mais é para cima."
-
   - id: por-sem-implicacao-pressuposicao-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-sem-implicacao-pressuposicao]
+    statement: "\"O rei da França é calvo\" pressupõe que existe um rei da França. Se negarmos a frase (\"O rei da França não é calvo\"), a pressuposição..."
+    options:
+      - { id: a, text: "desaparece totalmente sob negação" }
+      - { id: b, text: "torna a frase automaticamente verdadeira" }
+      - { id: c, text: "transforma-se em implicação lógica inevitável" }
+      - { id: d, text: "sobrevive à negação, diferentemente da asserção" }
+    answer: d
+    explanation: "A pressuposição é projetada pela negação: tanto a afirmativa quanto a negativa mantêm o pressuposto de existência."
+
+  - id: por-sem-implicacao-pressuposicao-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-sem-implicacao-pressuposicao]
+    statement: "\"João parou de fumar\" pressupõe que João já fumou; esse conteúdo sobrevive à negação da frase."
+    answer: true
+    explanation: "A pressuposição de que fumava permanece em \"João não parou de fumar\": é conteúdo pressuposto, não asserido."
+
+  - id: por-sem-implicacao-pressuposicao-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-implicacao-pressuposicao]
     statement: "Em relação a Implicação lógica, qual afirmação está correta?"
     options:
-      - { id: a, text: "sugestão cancelável pelo contexto" }
+      - { id: a, text: "conteúdo tomado como dado que sobrevive à negação do enunciado" }
       - { id: b, text: "relação de sentido entre palavras, como entre solteiro e não casado" }
-      - { id: c, text: "conteúdo tomado como dado que sobrevive à negação do enunciado" }
-      - { id: d, text: "relação em que sempre que uma proposição é verdadeira a outra também é" }
-    answer: d
+      - { id: c, text: "relação em que sempre que uma proposição é verdadeira a outra também é" }
+      - { id: d, text: "sugestão cancelável pelo contexto" }
+    answer: c
     explanation: "Implicação lógica: relação em que sempre que uma proposição é verdadeira a outra também é."
 
-  - id: por-sem-implicacao-pressuposicao-g02
+  - id: por-sem-implicacao-pressuposicao-g04
     type: true_false
     difficulty: medium
     skills: [por-sem-implicacao-pressuposicao]
@@ -965,20 +986,20 @@ questions:
     answer: true
     explanation: "Correto. Implicação lógica: relação em que sempre que uma proposição é verdadeira a outra também é."
 
-  - id: por-sem-implicacao-pressuposicao-g03
+  - id: por-sem-implicacao-pressuposicao-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-implicacao-pressuposicao]
     statement: "Qual conceito corresponde à descrição: relação em que sempre que uma proposição é verdadeira a outra também é?"
     options:
-      - { id: a, text: "Acarretamento lexical" }
-      - { id: b, text: "Sentido" }
-      - { id: c, text: "Implicação lógica" }
-      - { id: d, text: "Pressuposição" }
-    answer: c
+      - { id: a, text: "Sentido fregeano" }
+      - { id: b, text: "Implicação lógica" }
+      - { id: c, text: "Acarretamento lexical" }
+      - { id: d, text: "Pressuposição semântica" }
+    answer: b
     explanation: "A descrição corresponde a Implicação lógica: relação em que sempre que uma proposição é verdadeira a outra também é."
 
-  - id: por-sem-implicacao-pressuposicao-g04
+  - id: por-sem-implicacao-pressuposicao-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-implicacao-pressuposicao]
@@ -986,83 +1007,83 @@ questions:
     answer: false
     explanation: "Incorreto. Implicação lógica: relação em que sempre que uma proposição é verdadeira a outra também é. A formulação \"sugestão cancelável pelo contexto\" é um erro comum."
 
-  - id: por-sem-implicacao-pressuposicao-g05
+  - id: por-sem-implicacao-pressuposicao-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-implicacao-pressuposicao]
-    statement: "Em relação a Pressuposição, qual afirmação está correta?"
+    statement: "Em relação a Pressuposição semântica, qual afirmação está correta?"
     options:
-      - { id: a, text: "relação em que sempre que uma proposição é verdadeira a outra também é" }
-      - { id: b, text: "conteúdo tomado como dado que sobrevive à negação do enunciado" }
-      - { id: c, text: "relação de sentido entre palavras, como entre solteiro e não casado" }
-      - { id: d, text: "informação que desaparece sob negação" }
-    answer: b
-    explanation: "Pressuposição: conteúdo tomado como dado que sobrevive à negação do enunciado."
+      - { id: a, text: "conteúdo tomado como dado que sobrevive à negação do enunciado" }
+      - { id: b, text: "relação em que sempre que uma proposição é verdadeira a outra também é" }
+      - { id: c, text: "informação que desaparece sob negação" }
+      - { id: d, text: "relação de sentido entre palavras, como entre solteiro e não casado" }
+    answer: a
+    explanation: "Pressuposição semântica: conteúdo tomado como dado que sobrevive à negação do enunciado."
 
-  - id: por-sem-implicacao-pressuposicao-g06
+  - id: por-sem-implicacao-pressuposicao-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-implicacao-pressuposicao]
-    statement: "Pressuposição: conteúdo tomado como dado que sobrevive à negação do enunciado."
+    statement: "Pressuposição semântica: conteúdo tomado como dado que sobrevive à negação do enunciado."
     answer: true
-    explanation: "Correto. Pressuposição: conteúdo tomado como dado que sobrevive à negação do enunciado."
+    explanation: "Correto. Pressuposição semântica: conteúdo tomado como dado que sobrevive à negação do enunciado."
 
-  - id: por-sem-implicacao-pressuposicao-g07
+  - id: por-sem-implicacao-pressuposicao-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-implicacao-pressuposicao]
     statement: "Qual conceito corresponde à descrição: conteúdo tomado como dado que sobrevive à negação do enunciado?"
     options:
-      - { id: a, text: "Pressuposição" }
-      - { id: b, text: "Sentido" }
-      - { id: c, text: "Implicação lógica" }
-      - { id: d, text: "Acarretamento lexical" }
-    answer: a
-    explanation: "A descrição corresponde a Pressuposição: conteúdo tomado como dado que sobrevive à negação do enunciado."
-
-  - id: por-sem-implicacao-pressuposicao-g08
-    type: true_false
-    difficulty: hard
-    skills: [por-sem-implicacao-pressuposicao]
-    statement: "Pressuposição: informação que desaparece sob negação."
-    answer: false
-    explanation: "Incorreto. Pressuposição: conteúdo tomado como dado que sobrevive à negação do enunciado. A formulação \"informação que desaparece sob negação\" é um erro comum."
-
-  - id: por-sem-implicacao-pressuposicao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-sem-implicacao-pressuposicao]
-    statement: "Em relação a Acarretamento lexical, qual afirmação está correta?"
-    options:
-      - { id: a, text: "conteúdo tomado como dado que sobrevive à negação do enunciado" }
-      - { id: b, text: "relação de sentido entre palavras, como entre solteiro e não casado" }
-      - { id: c, text: "relação em que sempre que uma proposição é verdadeira a outra também é" }
-      - { id: d, text: "coincidência ortográfica entre termos" }
+      - { id: a, text: "Sentido fregeano" }
+      - { id: b, text: "Pressuposição semântica" }
+      - { id: c, text: "Acarretamento lexical" }
+      - { id: d, text: "Implicação lógica" }
     answer: b
-    explanation: "Acarretamento lexical: relação de sentido entre palavras, como entre solteiro e não casado."
+    explanation: "A descrição corresponde a Pressuposição semântica: conteúdo tomado como dado que sobrevive à negação do enunciado."
 
   - id: por-sem-implicacao-pressuposicao-g10
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [por-sem-implicacao-pressuposicao]
-    statement: "Acarretamento lexical: relação de sentido entre palavras, como entre solteiro e não casado."
-    answer: true
-    explanation: "Correto. Acarretamento lexical: relação de sentido entre palavras, como entre solteiro e não casado."
+    statement: "Pressuposição semântica: informação que desaparece sob negação."
+    answer: false
+    explanation: "Incorreto. Pressuposição semântica: conteúdo tomado como dado que sobrevive à negação do enunciado. A formulação \"informação que desaparece sob negação\" é um erro comum."
 
   - id: por-sem-aspecto-eventos-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-sem-aspecto-eventos]
+    statement: "\"Ele leu o livro\" tem ponto final intrínseco, enquanto \"Ele caminhou\" pode durar indefinidamente. A diferença está..."
+    options:
+      - { id: a, text: "na pessoa do verbo" }
+      - { id: b, text: "na modalidade da frase" }
+      - { id: c, text: "na telicidade: o evento com objeto definido é télico, com fim intrínseco" }
+      - { id: d, text: "no tempo verbal, pois ambos estão no pretérito" }
+    answer: c
+    explanation: "A telicidade é propriedade do evento: \"ler o livro\" culmina quando o livro termina; \"caminhar\" é atélico."
+
+  - id: por-sem-aspecto-eventos-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-sem-aspecto-eventos]
+    statement: "O aspecto lexical distingue estados, atividades e realizações pela propriedade interna do evento, não pela marca de tempo."
+    answer: true
+    explanation: "O aspecto lexical (Aktionsart) está no conteúdo do predicado; o tempo verbal é outra categoria."
+
+  - id: por-sem-aspecto-eventos-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-aspecto-eventos]
     statement: "Em relação a Aspecto lexical, qual afirmação está correta?"
     options:
-      - { id: a, text: "propriedade de eventos com ponto final intrínseco" }
-      - { id: b, text: "distinção entre visão global do evento e visão de seu desenvolvimento interno" }
-      - { id: c, text: "propriedade interna do evento, como estado, atividade ou realização" }
-      - { id: d, text: "marca de tempo passado no verbo" }
-    answer: c
+      - { id: a, text: "distinção entre visão global do evento e visão de seu desenvolvimento interno" }
+      - { id: b, text: "propriedade de eventos com ponto final intrínseco" }
+      - { id: c, text: "marca de tempo passado no verbo" }
+      - { id: d, text: "propriedade interna do evento, como estado, atividade ou realização" }
+    answer: d
     explanation: "Aspecto lexical: propriedade interna do evento, como estado, atividade ou realização."
 
-  - id: por-sem-aspecto-eventos-g02
+  - id: por-sem-aspecto-eventos-g04
     type: true_false
     difficulty: medium
     skills: [por-sem-aspecto-eventos]
@@ -1070,20 +1091,20 @@ questions:
     answer: true
     explanation: "Correto. Aspecto lexical: propriedade interna do evento, como estado, atividade ou realização."
 
-  - id: por-sem-aspecto-eventos-g03
+  - id: por-sem-aspecto-eventos-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-aspecto-eventos]
     statement: "Qual conceito corresponde à descrição: propriedade interna do evento, como estado, atividade ou realização?"
     options:
-      - { id: a, text: "Sentido" }
-      - { id: b, text: "Perfectivo e imperfectivo" }
-      - { id: c, text: "Telicidade" }
-      - { id: d, text: "Aspecto lexical" }
-    answer: d
+      - { id: a, text: "Perfectivo e imperfectivo" }
+      - { id: b, text: "Sentido fregeano" }
+      - { id: c, text: "Aspecto lexical" }
+      - { id: d, text: "Telicidade" }
+    answer: c
     explanation: "A descrição corresponde a Aspecto lexical: propriedade interna do evento, como estado, atividade ou realização."
 
-  - id: por-sem-aspecto-eventos-g04
+  - id: por-sem-aspecto-eventos-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-aspecto-eventos]
@@ -1091,20 +1112,20 @@ questions:
     answer: false
     explanation: "Incorreto. Aspecto lexical: propriedade interna do evento, como estado, atividade ou realização. A formulação \"marca de tempo passado no verbo\" é um erro comum."
 
-  - id: por-sem-aspecto-eventos-g05
+  - id: por-sem-aspecto-eventos-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-aspecto-eventos]
     statement: "Em relação a Telicidade, qual afirmação está correta?"
     options:
-      - { id: a, text: "distinção entre visão global do evento e visão de seu desenvolvimento interno" }
-      - { id: b, text: "propriedade interna do evento, como estado, atividade ou realização" }
+      - { id: a, text: "duração indefinida de qualquer evento" }
+      - { id: b, text: "distinção entre visão global do evento e visão de seu desenvolvimento interno" }
       - { id: c, text: "propriedade de eventos com ponto final intrínseco" }
-      - { id: d, text: "duração indefinida de qualquer evento" }
+      - { id: d, text: "propriedade interna do evento, como estado, atividade ou realização" }
     answer: c
     explanation: "Telicidade: propriedade de eventos com ponto final intrínseco."
 
-  - id: por-sem-aspecto-eventos-g06
+  - id: por-sem-aspecto-eventos-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-aspecto-eventos]
@@ -1112,20 +1133,20 @@ questions:
     answer: true
     explanation: "Correto. Telicidade: propriedade de eventos com ponto final intrínseco."
 
-  - id: por-sem-aspecto-eventos-g07
+  - id: por-sem-aspecto-eventos-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-aspecto-eventos]
     statement: "Qual conceito corresponde à descrição: propriedade de eventos com ponto final intrínseco?"
     options:
-      - { id: a, text: "Aspecto lexical" }
-      - { id: b, text: "Perfectivo e imperfectivo" }
-      - { id: c, text: "Telicidade" }
-      - { id: d, text: "Sentido" }
-    answer: c
+      - { id: a, text: "Telicidade" }
+      - { id: b, text: "Sentido fregeano" }
+      - { id: c, text: "Aspecto lexical" }
+      - { id: d, text: "Perfectivo e imperfectivo" }
+    answer: a
     explanation: "A descrição corresponde a Telicidade: propriedade de eventos com ponto final intrínseco."
 
-  - id: por-sem-aspecto-eventos-g08
+  - id: por-sem-aspecto-eventos-g10
     type: true_false
     difficulty: hard
     skills: [por-sem-aspecto-eventos]
@@ -1133,41 +1154,41 @@ questions:
     answer: false
     explanation: "Incorreto. Telicidade: propriedade de eventos com ponto final intrínseco. A formulação \"duração indefinida de qualquer evento\" é um erro comum."
 
-  - id: por-sem-aspecto-eventos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-sem-aspecto-eventos]
-    statement: "Em relação a Perfectivo e imperfectivo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "distinção entre visão global do evento e visão de seu desenvolvimento interno" }
-      - { id: b, text: "propriedade de eventos com ponto final intrínseco" }
-      - { id: c, text: "distinção entre presente e futuro" }
-      - { id: d, text: "propriedade interna do evento, como estado, atividade ou realização" }
-    answer: a
-    explanation: "Perfectivo e imperfectivo: distinção entre visão global do evento e visão de seu desenvolvimento interno."
-
-  - id: por-sem-aspecto-eventos-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-sem-aspecto-eventos]
-    statement: "Perfectivo e imperfectivo: distinção entre visão global do evento e visão de seu desenvolvimento interno."
-    answer: true
-    explanation: "Correto. Perfectivo e imperfectivo: distinção entre visão global do evento e visão de seu desenvolvimento interno."
-
   - id: por-sem-quantificadores-generalizados-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-sem-quantificadores-generalizados]
+    statement: "\"Todos os alunos passaram\" equivale a dizer que o conjunto dos alunos está contido no conjunto dos que passaram. Isso ilustra o quantificador generalizado como..."
+    options:
+      - { id: a, text: "palavra que só indica número cardinal" }
+      - { id: b, text: "variável livre sem escopo" }
+      - { id: c, text: "conectivo que nega proposições" }
+      - { id: d, text: "função de conjuntos que relaciona o conjunto restritivo e o conjunto nuclear" }
+    answer: d
+    explanation: "O determinante \"todos\" denota uma relação entre dois conjuntos: restrição (alunos) e escopo nuclear (passaram)."
+
+  - id: por-sem-quantificadores-generalizados-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-sem-quantificadores-generalizados]
+    statement: "Se \"todos os alunos passaram\" é verdadeiro e todo aprovado recebe diploma, então \"todos os alunos receberam diploma\" também é verdadeiro."
+    answer: true
+    explanation: "Monotonicidade ascendente: a inclusão \"aprovados ⊆ diplomados\" preserva a inferência do quantificador \"todos\"."
+
+  - id: por-sem-quantificadores-generalizados-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-quantificadores-generalizados]
     statement: "Em relação a Quantificador generalizado, qual afirmação está correta?"
     options:
-      - { id: a, text: "palavra que só indica número cardinal" }
-      - { id: b, text: "domínio em que o quantificador opera e afeta outros operadores" }
-      - { id: c, text: "quantificador cujo comportamento inferencial se preserva sob inclusão de conjuntos" }
-      - { id: d, text: "função de conjuntos que denota a relação entre conjuntos" }
-    answer: d
+      - { id: a, text: "domínio em que o quantificador opera e afeta outros operadores" }
+      - { id: b, text: "função de conjuntos que denota a relação entre conjuntos" }
+      - { id: c, text: "palavra que só indica número cardinal" }
+      - { id: d, text: "quantificador cujo comportamento inferencial se preserva sob inclusão de conjuntos" }
+    answer: b
     explanation: "Quantificador generalizado: função de conjuntos que denota a relação entre conjuntos."
 
-  - id: por-sem-quantificadores-generalizados-g02
+  - id: por-sem-quantificadores-generalizados-g04
     type: true_false
     difficulty: medium
     skills: [por-sem-quantificadores-generalizados]
@@ -1175,20 +1196,20 @@ questions:
     answer: true
     explanation: "Correto. Quantificador generalizado: função de conjuntos que denota a relação entre conjuntos."
 
-  - id: por-sem-quantificadores-generalizados-g03
+  - id: por-sem-quantificadores-generalizados-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-quantificadores-generalizados]
     statement: "Qual conceito corresponde à descrição: função de conjuntos que denota a relação entre conjuntos?"
     options:
-      - { id: a, text: "Sentido" }
-      - { id: b, text: "Quantificador generalizado" }
-      - { id: c, text: "Determinante monotônico" }
+      - { id: a, text: "Sentido fregeano" }
+      - { id: b, text: "Determinante monotônico" }
+      - { id: c, text: "Quantificador generalizado" }
       - { id: d, text: "Escopo quantificacional" }
-    answer: b
+    answer: c
     explanation: "A descrição corresponde a Quantificador generalizado: função de conjuntos que denota a relação entre conjuntos."
 
-  - id: por-sem-quantificadores-generalizados-g04
+  - id: por-sem-quantificadores-generalizados-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-quantificadores-generalizados]
@@ -1196,20 +1217,20 @@ questions:
     answer: false
     explanation: "Incorreto. Quantificador generalizado: função de conjuntos que denota a relação entre conjuntos. A formulação \"palavra que só indica número cardinal\" é um erro comum."
 
-  - id: por-sem-quantificadores-generalizados-g05
+  - id: por-sem-quantificadores-generalizados-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-quantificadores-generalizados]
     statement: "Em relação a Determinante monotônico, qual afirmação está correta?"
     options:
-      - { id: a, text: "função de conjuntos que denota a relação entre conjuntos" }
-      - { id: b, text: "quantificador sem qualquer propriedade inferencial" }
-      - { id: c, text: "quantificador cujo comportamento inferencial se preserva sob inclusão de conjuntos" }
-      - { id: d, text: "domínio em que o quantificador opera e afeta outros operadores" }
-    answer: c
+      - { id: a, text: "domínio em que o quantificador opera e afeta outros operadores" }
+      - { id: b, text: "função de conjuntos que denota a relação entre conjuntos" }
+      - { id: c, text: "quantificador sem qualquer propriedade inferencial" }
+      - { id: d, text: "quantificador cujo comportamento inferencial se preserva sob inclusão de conjuntos" }
+    answer: d
     explanation: "Determinante monotônico: quantificador cujo comportamento inferencial se preserva sob inclusão de conjuntos."
 
-  - id: por-sem-quantificadores-generalizados-g06
+  - id: por-sem-quantificadores-generalizados-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-quantificadores-generalizados]
@@ -1217,20 +1238,20 @@ questions:
     answer: true
     explanation: "Correto. Determinante monotônico: quantificador cujo comportamento inferencial se preserva sob inclusão de conjuntos."
 
-  - id: por-sem-quantificadores-generalizados-g07
+  - id: por-sem-quantificadores-generalizados-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-quantificadores-generalizados]
     statement: "Qual conceito corresponde à descrição: quantificador cujo comportamento inferencial se preserva sob inclusão de conjuntos?"
     options:
-      - { id: a, text: "Escopo quantificacional" }
-      - { id: b, text: "Sentido" }
-      - { id: c, text: "Quantificador generalizado" }
+      - { id: a, text: "Quantificador generalizado" }
+      - { id: b, text: "Escopo quantificacional" }
+      - { id: c, text: "Sentido fregeano" }
       - { id: d, text: "Determinante monotônico" }
     answer: d
     explanation: "A descrição corresponde a Determinante monotônico: quantificador cujo comportamento inferencial se preserva sob inclusão de conjuntos."
 
-  - id: por-sem-quantificadores-generalizados-g08
+  - id: por-sem-quantificadores-generalizados-g10
     type: true_false
     difficulty: hard
     skills: [por-sem-quantificadores-generalizados]
@@ -1238,41 +1259,41 @@ questions:
     answer: false
     explanation: "Incorreto. Determinante monotônico: quantificador cujo comportamento inferencial se preserva sob inclusão de conjuntos. A formulação \"quantificador sem qualquer propriedade inferencial\" é um erro comum."
 
-  - id: por-sem-quantificadores-generalizados-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-sem-quantificadores-generalizados]
-    statement: "Em relação a Escopo quantificacional, qual afirmação está correta?"
-    options:
-      - { id: a, text: "posição física do número na frase" }
-      - { id: b, text: "função de conjuntos que denota a relação entre conjuntos" }
-      - { id: c, text: "quantificador cujo comportamento inferencial se preserva sob inclusão de conjuntos" }
-      - { id: d, text: "domínio em que o quantificador opera e afeta outros operadores" }
-    answer: d
-    explanation: "Escopo quantificacional: domínio em que o quantificador opera e afeta outros operadores."
-
-  - id: por-sem-quantificadores-generalizados-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-sem-quantificadores-generalizados]
-    statement: "Escopo quantificacional: domínio em que o quantificador opera e afeta outros operadores."
-    answer: true
-    explanation: "Correto. Escopo quantificacional: domínio em que o quantificador opera e afeta outros operadores."
-
   - id: por-sem-escalas-graduaveis-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-sem-escalas-graduaveis]
+    statement: "\"Esta torre é alta\" é avaliado de modo diferente de \"Esta formiga é alta\". Isso mostra..."
+    options:
+      - { id: a, text: "que o adjetivo é absoluto e dispensa escala" }
+      - { id: b, text: "que há uma lista alfabética de adjetivos" }
+      - { id: c, text: "que a verdade não admite graus" }
+      - { id: d, text: "que adjetivos graduáveis dependem de um limiar contextual na escala" }
+    answer: d
+    explanation: "O padrão de comparação varia com a classe do sujeito: o limiar de \"alta\" é contextual, não fixo."
+
+  - id: por-sem-escalas-graduaveis-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-sem-escalas-graduaveis]
+    statement: "Um predicado graduável admite intensificação (\"muito alto\") e comparação (\"mais alto que\"), ao contrário de um absoluto como \"solteiro\"."
+    answer: true
+    explanation: "Graduáveis operam em escalas; absolutos como \"solteiro\" não admitem graus do mesmo modo."
+
+  - id: por-sem-escalas-graduaveis-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-escalas-graduaveis]
     statement: "Em relação a Adjetivo graduável, qual afirmação está correta?"
     options:
-      - { id: a, text: "predicado absoluto que nunca admite intensificação" }
+      - { id: a, text: "predicado cuja aplicação admite graus ao longo de uma escala" }
       - { id: b, text: "predicado cuja verdade depende de um padrão mínimo na escala" }
-      - { id: c, text: "ordenação de graus em relação a uma dimensão" }
-      - { id: d, text: "predicado cuja aplicação admite graus ao longo de uma escala" }
-    answer: d
+      - { id: c, text: "predicado absoluto que nunca admite intensificação" }
+      - { id: d, text: "ordenação de graus em relação a uma dimensão" }
+    answer: a
     explanation: "Adjetivo graduável: predicado cuja aplicação admite graus ao longo de uma escala."
 
-  - id: por-sem-escalas-graduaveis-g02
+  - id: por-sem-escalas-graduaveis-g04
     type: true_false
     difficulty: medium
     skills: [por-sem-escalas-graduaveis]
@@ -1280,20 +1301,20 @@ questions:
     answer: true
     explanation: "Correto. Adjetivo graduável: predicado cuja aplicação admite graus ao longo de uma escala."
 
-  - id: por-sem-escalas-graduaveis-g03
+  - id: por-sem-escalas-graduaveis-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-escalas-graduaveis]
     statement: "Qual conceito corresponde à descrição: predicado cuja aplicação admite graus ao longo de uma escala?"
     options:
-      - { id: a, text: "Adjetivo graduável" }
-      - { id: b, text: "Sentido" }
-      - { id: c, text: "Escala" }
-      - { id: d, text: "Termo de limiar" }
-    answer: a
+      - { id: a, text: "Termo de limiar" }
+      - { id: b, text: "Adjetivo graduável" }
+      - { id: c, text: "Sentido fregeano" }
+      - { id: d, text: "Escala" }
+    answer: b
     explanation: "A descrição corresponde a Adjetivo graduável: predicado cuja aplicação admite graus ao longo de uma escala."
 
-  - id: por-sem-escalas-graduaveis-g04
+  - id: por-sem-escalas-graduaveis-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-escalas-graduaveis]
@@ -1301,20 +1322,20 @@ questions:
     answer: false
     explanation: "Incorreto. Adjetivo graduável: predicado cuja aplicação admite graus ao longo de uma escala. A formulação \"predicado absoluto que nunca admite intensificação\" é um erro comum."
 
-  - id: por-sem-escalas-graduaveis-g05
+  - id: por-sem-escalas-graduaveis-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-escalas-graduaveis]
     statement: "Em relação a Escala, qual afirmação está correta?"
     options:
-      - { id: a, text: "predicado cuja verdade depende de um padrão mínimo na escala" }
-      - { id: b, text: "ordenação de graus em relação a uma dimensão" }
-      - { id: c, text: "predicado cuja aplicação admite graus ao longo de uma escala" }
-      - { id: d, text: "lista alfabética de adjetivos" }
-    answer: b
+      - { id: a, text: "lista alfabética de adjetivos" }
+      - { id: b, text: "predicado cuja aplicação admite graus ao longo de uma escala" }
+      - { id: c, text: "ordenação de graus em relação a uma dimensão" }
+      - { id: d, text: "predicado cuja verdade depende de um padrão mínimo na escala" }
+    answer: c
     explanation: "Escala: ordenação de graus em relação a uma dimensão."
 
-  - id: por-sem-escalas-graduaveis-g06
+  - id: por-sem-escalas-graduaveis-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-escalas-graduaveis]
@@ -1322,20 +1343,20 @@ questions:
     answer: true
     explanation: "Correto. Escala: ordenação de graus em relação a uma dimensão."
 
-  - id: por-sem-escalas-graduaveis-g07
+  - id: por-sem-escalas-graduaveis-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-escalas-graduaveis]
     statement: "Qual conceito corresponde à descrição: ordenação de graus em relação a uma dimensão?"
     options:
-      - { id: a, text: "Adjetivo graduável" }
-      - { id: b, text: "Sentido" }
+      - { id: a, text: "Termo de limiar" }
+      - { id: b, text: "Adjetivo graduável" }
       - { id: c, text: "Escala" }
-      - { id: d, text: "Termo de limiar" }
+      - { id: d, text: "Sentido fregeano" }
     answer: c
     explanation: "A descrição corresponde a Escala: ordenação de graus em relação a uma dimensão."
 
-  - id: por-sem-escalas-graduaveis-g08
+  - id: por-sem-escalas-graduaveis-g10
     type: true_false
     difficulty: hard
     skills: [por-sem-escalas-graduaveis]
@@ -1343,41 +1364,41 @@ questions:
     answer: false
     explanation: "Incorreto. Escala: ordenação de graus em relação a uma dimensão. A formulação \"lista alfabética de adjetivos\" é um erro comum."
 
-  - id: por-sem-escalas-graduaveis-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-sem-escalas-graduaveis]
-    statement: "Em relação a Termo de limiar, qual afirmação está correta?"
-    options:
-      - { id: a, text: "predicado cuja aplicação admite graus ao longo de uma escala" }
-      - { id: b, text: "predicado que só pode ser verdadeiro ou falso sem escala" }
-      - { id: c, text: "predicado cuja verdade depende de um padrão mínimo na escala" }
-      - { id: d, text: "ordenação de graus em relação a uma dimensão" }
-    answer: c
-    explanation: "Termo de limiar: predicado cuja verdade depende de um padrão mínimo na escala."
-
-  - id: por-sem-escalas-graduaveis-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-sem-escalas-graduaveis]
-    statement: "Termo de limiar: predicado cuja verdade depende de um padrão mínimo na escala."
-    answer: true
-    explanation: "Correto. Termo de limiar: predicado cuja verdade depende de um padrão mínimo na escala."
-
   - id: por-sem-dinamica-discurso-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-sem-dinamica-discurso]
+    statement: "Em \"Um homem entrou. Ele estava cansado.\", a interpretação de \"ele\"..."
+    options:
+      - { id: a, text: "é a de um nome próprio sem antecedente" }
+      - { id: b, text: "independe do contexto anterior" }
+      - { id: c, text: "refere-se sempre ao falante" }
+      - { id: d, text: "retoma o referente introduzido antes, atualizando o estado de informação do discurso" }
+    answer: d
+    explanation: "O pronome anafórico busca seu antecedente no discurso já processado: a semântica dinâmica modela essa atualização."
+
+  - id: por-sem-dinamica-discurso-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-sem-dinamica-discurso]
+    statement: "Na semântica dinâmica, o significado de uma sentença é a função que ela cumpre sobre o estado de informação do contexto."
+    answer: true
+    explanation: "Sentenças são instruções de atualização: seu significado é o efeito sobre as possibilidades em aberto."
+
+  - id: por-sem-dinamica-discurso-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-dinamica-discurso]
     statement: "Em relação a Semântica dinâmica, qual afirmação está correta?"
     options:
-      - { id: a, text: "semântica que ignora o contexto e só atribui valores fixos" }
-      - { id: b, text: "retomada de referente introduzido anteriormente" }
-      - { id: c, text: "conjunto de possibilidades compatível com o que foi dito até o momento" }
+      - { id: a, text: "retomada de referente introduzido anteriormente" }
+      - { id: b, text: "conjunto de possibilidades compatível com o que foi dito até o momento" }
+      - { id: c, text: "semântica que ignora o contexto e só atribui valores fixos" }
       - { id: d, text: "abordagem em que o significado é função de atualização de informação no contexto" }
     answer: d
     explanation: "Semântica dinâmica: abordagem em que o significado é função de atualização de informação no contexto."
 
-  - id: por-sem-dinamica-discurso-g02
+  - id: por-sem-dinamica-discurso-g04
     type: true_false
     difficulty: medium
     skills: [por-sem-dinamica-discurso]
@@ -1385,20 +1406,20 @@ questions:
     answer: true
     explanation: "Correto. Semântica dinâmica: abordagem em que o significado é função de atualização de informação no contexto."
 
-  - id: por-sem-dinamica-discurso-g03
+  - id: por-sem-dinamica-discurso-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-dinamica-discurso]
     statement: "Qual conceito corresponde à descrição: abordagem em que o significado é função de atualização de informação no contexto?"
     options:
-      - { id: a, text: "Estado de informação" }
-      - { id: b, text: "Sentido" }
-      - { id: c, text: "Anáfora" }
-      - { id: d, text: "Semântica dinâmica" }
-    answer: d
+      - { id: a, text: "Semântica dinâmica" }
+      - { id: b, text: "Sentido fregeano" }
+      - { id: c, text: "Retomada anafórica" }
+      - { id: d, text: "Estado de informação" }
+    answer: a
     explanation: "A descrição corresponde a Semântica dinâmica: abordagem em que o significado é função de atualização de informação no contexto."
 
-  - id: por-sem-dinamica-discurso-g04
+  - id: por-sem-dinamica-discurso-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-dinamica-discurso]
@@ -1406,70 +1427,70 @@ questions:
     answer: false
     explanation: "Incorreto. Semântica dinâmica: abordagem em que o significado é função de atualização de informação no contexto. A formulação \"semântica que ignora o contexto e só atribui valores fixos\" é um erro comum."
 
-  - id: por-sem-dinamica-discurso-g05
+  - id: por-sem-dinamica-discurso-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-dinamica-discurso]
-    statement: "Em relação a Anáfora, qual afirmação está correta?"
+    statement: "Em relação a Retomada anafórica, qual afirmação está correta?"
     options:
       - { id: a, text: "retomada de referente introduzido anteriormente" }
-      - { id: b, text: "abordagem em que o significado é função de atualização de informação no contexto" }
-      - { id: c, text: "nome próprio sem antecedente" }
-      - { id: d, text: "conjunto de possibilidades compatível com o que foi dito até o momento" }
+      - { id: b, text: "nome próprio sem antecedente" }
+      - { id: c, text: "conjunto de possibilidades compatível com o que foi dito até o momento" }
+      - { id: d, text: "abordagem em que o significado é função de atualização de informação no contexto" }
     answer: a
-    explanation: "Anáfora: retomada de referente introduzido anteriormente."
+    explanation: "Retomada anafórica: retomada de referente introduzido anteriormente."
 
-  - id: por-sem-dinamica-discurso-g06
+  - id: por-sem-dinamica-discurso-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-dinamica-discurso]
-    statement: "Anáfora: retomada de referente introduzido anteriormente."
+    statement: "Retomada anafórica: retomada de referente introduzido anteriormente."
     answer: true
-    explanation: "Correto. Anáfora: retomada de referente introduzido anteriormente."
+    explanation: "Correto. Retomada anafórica: retomada de referente introduzido anteriormente."
 
-  - id: por-sem-dinamica-discurso-g07
+  - id: por-sem-dinamica-discurso-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-dinamica-discurso]
     statement: "Qual conceito corresponde à descrição: retomada de referente introduzido anteriormente?"
     options:
-      - { id: a, text: "Anáfora" }
-      - { id: b, text: "Semântica dinâmica" }
-      - { id: c, text: "Estado de informação" }
-      - { id: d, text: "Sentido" }
-    answer: a
-    explanation: "A descrição corresponde a Anáfora: retomada de referente introduzido anteriormente."
-
-  - id: por-sem-dinamica-discurso-g08
-    type: true_false
-    difficulty: hard
-    skills: [por-sem-dinamica-discurso]
-    statement: "Anáfora: nome próprio sem antecedente."
-    answer: false
-    explanation: "Incorreto. Anáfora: retomada de referente introduzido anteriormente. A formulação \"nome próprio sem antecedente\" é um erro comum."
-
-  - id: por-sem-dinamica-discurso-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-sem-dinamica-discurso]
-    statement: "Em relação a Estado de informação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "abordagem em que o significado é função de atualização de informação no contexto" }
-      - { id: b, text: "retomada de referente introduzido anteriormente" }
-      - { id: c, text: "lista de palavras do dicionário mental" }
-      - { id: d, text: "conjunto de possibilidades compatível com o que foi dito até o momento" }
+      - { id: a, text: "Estado de informação" }
+      - { id: b, text: "Sentido fregeano" }
+      - { id: c, text: "Semântica dinâmica" }
+      - { id: d, text: "Retomada anafórica" }
     answer: d
-    explanation: "Estado de informação: conjunto de possibilidades compatível com o que foi dito até o momento."
+    explanation: "A descrição corresponde a Retomada anafórica: retomada de referente introduzido anteriormente."
 
   - id: por-sem-dinamica-discurso-g10
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [por-sem-dinamica-discurso]
-    statement: "Estado de informação: conjunto de possibilidades compatível com o que foi dito até o momento."
-    answer: true
-    explanation: "Correto. Estado de informação: conjunto de possibilidades compatível com o que foi dito até o momento."
+    statement: "Retomada anafórica: nome próprio sem antecedente."
+    answer: false
+    explanation: "Incorreto. Retomada anafórica: retomada de referente introduzido anteriormente. A formulação \"nome próprio sem antecedente\" é um erro comum."
 
   - id: por-sem-experimental-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-sem-experimental]
+    statement: "Um experimento compara tempos de leitura de frases ambíguas e não ambíguas. O tempo de leitura é usado como..."
+    options:
+      - { id: a, text: "julgamento de aceitabilidade estático" }
+      - { id: b, text: "contagem de sílabas da palavra" }
+      - { id: c, text: "frequência no corpus apenas" }
+      - { id: d, text: "medida on-line para inferir esforço de processamento" }
+    answer: d
+    explanation: "O tempo de leitura é uma medida on-line: maior esforço de processamento se reflete em leitura mais lenta."
+
+  - id: por-sem-experimental-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-sem-experimental]
+    statement: "O julgamento de aceitabilidade é uma avaliação de falantes sobre a naturalidade de uma expressão."
+    answer: true
+    explanation: "É uma tarefa metalinguística de avaliação, complementar a medidas on-line como tempo de leitura."
+
+  - id: por-sem-experimental-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-experimental]
@@ -1482,7 +1503,7 @@ questions:
     answer: d
     explanation: "Semântica experimental: teste de hipóteses semânticas com dados de julgamento e tempo de resposta."
 
-  - id: por-sem-experimental-g02
+  - id: por-sem-experimental-g04
     type: true_false
     difficulty: medium
     skills: [por-sem-experimental]
@@ -1490,20 +1511,20 @@ questions:
     answer: true
     explanation: "Correto. Semântica experimental: teste de hipóteses semânticas com dados de julgamento e tempo de resposta."
 
-  - id: por-sem-experimental-g03
+  - id: por-sem-experimental-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-experimental]
     statement: "Qual conceito corresponde à descrição: teste de hipóteses semânticas com dados de julgamento e tempo de resposta?"
     options:
-      - { id: a, text: "Sentido" }
-      - { id: b, text: "Julgamento de aceitabilidade" }
-      - { id: c, text: "Tempo de leitura" }
+      - { id: a, text: "Julgamento de aceitabilidade" }
+      - { id: b, text: "Tempo de leitura" }
+      - { id: c, text: "Sentido fregeano" }
       - { id: d, text: "Semântica experimental" }
     answer: d
     explanation: "A descrição corresponde a Semântica experimental: teste de hipóteses semânticas com dados de julgamento e tempo de resposta."
 
-  - id: por-sem-experimental-g04
+  - id: por-sem-experimental-g06
     type: true_false
     difficulty: hard
     skills: [por-sem-experimental]
@@ -1511,20 +1532,20 @@ questions:
     answer: false
     explanation: "Incorreto. Semântica experimental: teste de hipóteses semânticas com dados de julgamento e tempo de resposta. A formulação \"estudo de campo sem qualquer controle\" é um erro comum."
 
-  - id: por-sem-experimental-g05
+  - id: por-sem-experimental-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-sem-experimental]
     statement: "Em relação a Julgamento de aceitabilidade, qual afirmação está correta?"
     options:
-      - { id: a, text: "medida de frequência em corpus apenas" }
-      - { id: b, text: "medida on-line que infere esforço de processamento" }
+      - { id: a, text: "medida on-line que infere esforço de processamento" }
+      - { id: b, text: "avaliação de falantes sobre a naturalidade de uma expressão" }
       - { id: c, text: "teste de hipóteses semânticas com dados de julgamento e tempo de resposta" }
-      - { id: d, text: "avaliação de falantes sobre a naturalidade de uma expressão" }
-    answer: d
+      - { id: d, text: "medida de frequência em corpus apenas" }
+    answer: b
     explanation: "Julgamento de aceitabilidade: avaliação de falantes sobre a naturalidade de uma expressão."
 
-  - id: por-sem-experimental-g06
+  - id: por-sem-experimental-g08
     type: true_false
     difficulty: medium
     skills: [por-sem-experimental]
@@ -1532,44 +1553,23 @@ questions:
     answer: true
     explanation: "Correto. Julgamento de aceitabilidade: avaliação de falantes sobre a naturalidade de uma expressão."
 
-  - id: por-sem-experimental-g07
+  - id: por-sem-experimental-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-sem-experimental]
     statement: "Qual conceito corresponde à descrição: avaliação de falantes sobre a naturalidade de uma expressão?"
     options:
-      - { id: a, text: "Tempo de leitura" }
-      - { id: b, text: "Julgamento de aceitabilidade" }
-      - { id: c, text: "Sentido" }
-      - { id: d, text: "Semântica experimental" }
-    answer: b
+      - { id: a, text: "Sentido fregeano" }
+      - { id: b, text: "Tempo de leitura" }
+      - { id: c, text: "Semântica experimental" }
+      - { id: d, text: "Julgamento de aceitabilidade" }
+    answer: d
     explanation: "A descrição corresponde a Julgamento de aceitabilidade: avaliação de falantes sobre a naturalidade de uma expressão."
 
-  - id: por-sem-experimental-g08
+  - id: por-sem-experimental-g10
     type: true_false
     difficulty: hard
     skills: [por-sem-experimental]
     statement: "Julgamento de aceitabilidade: medida de frequência em corpus apenas."
     answer: false
     explanation: "Incorreto. Julgamento de aceitabilidade: avaliação de falantes sobre a naturalidade de uma expressão. A formulação \"medida de frequência em corpus apenas\" é um erro comum."
-
-  - id: por-sem-experimental-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-sem-experimental]
-    statement: "Em relação a Tempo de leitura, qual afirmação está correta?"
-    options:
-      - { id: a, text: "avaliação de falantes sobre a naturalidade de uma expressão" }
-      - { id: b, text: "teste de hipóteses semânticas com dados de julgamento e tempo de resposta" }
-      - { id: c, text: "número de sílabas de uma palavra" }
-      - { id: d, text: "medida on-line que infere esforço de processamento" }
-    answer: d
-    explanation: "Tempo de leitura: medida on-line que infere esforço de processamento."
-
-  - id: por-sem-experimental-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-sem-experimental]
-    statement: "Tempo de leitura: medida on-line que infere esforço de processamento."
-    answer: true
-    explanation: "Correto. Tempo de leitura: medida on-line que infere esforço de processamento."

@@ -16,6 +16,6 @@ Este tema aplica princípios físico-químicos ao destino, ao transporte e ao tr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Avaliação de ciclo de vida, qual afirmação está correta?
+**Pergunta:** Para que serve a unidade funcional em uma avaliação de ciclo de vida?
 
-**Resolução:** Avaliação de ciclo de vida: compilação de entradas, saídas e impactos ao longo do ciclo do produto.
+**Resolução:** A unidade funcional (por exemplo, “lavar 1 kg de roupa”) expressa a função, não o produto, de modo que sistemas diferentes possam ser comparados com base no mesmo serviço.

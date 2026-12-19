@@ -15,6 +15,6 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pidgin, qual afirmação está correta?
+**Pergunta:** Uma língua de contato surge entre grupos sem língua comum, sem falantes nativos, para comunicação prática. Ela é um...
 
-**Resolução:** Pidgin: língua de contato reduzida, sem falantes nativos, surgida de necessidades comunicativas.
+**Resolução:** O pidgin é a língua de contato reduzida e sem falantes nativos; quando nativizada por crianças, torna-se crioulo.

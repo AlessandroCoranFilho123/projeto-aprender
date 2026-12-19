@@ -20,6 +20,6 @@ Este tema cobre a relatividade especial de forma covariante e introduz a relativ
 
 ### Exemplo
 
-**Pergunta:** Em relação a Matéria escura, qual afirmação está correta?
+**Pergunta:** Se a densidade de matéria é 30% da densidade crítica, calcule o parâmetro de densidade $\Omega_m$. (responda apenas com o número)
 
-**Resolução:** Matéria escura: componente não luminosa que explica curvas de rotação e lentes gravitacionais.
+**Resolução:** $\Omega_m = \rho_m/\rho_c = 0{,}3$. Resposta: 0,3.

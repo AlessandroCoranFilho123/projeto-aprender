@@ -9,7 +9,7 @@ Este tema parte das origens da teoria quântica e chega aos métodos computacion
 
 ### Conceitos essenciais
 
-- **Número quântico principal** — define a energia -13,6/n² eV no hidrogênio.
+- **Número quântico principal n** — define a energia -13,6/n² eV no hidrogênio.
 - **Número quântico l** — define o módulo do momento angular e o tipo de orbital.
 - **Número quântico m** — projeção do momento angular no eixo z.
 - **Densidade de probabilidade radial** — probabilidade de encontrar o elétron em uma casca radial.

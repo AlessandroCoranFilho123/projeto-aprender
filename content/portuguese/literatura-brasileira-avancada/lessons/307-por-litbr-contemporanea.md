@@ -15,6 +15,6 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Literatura contemporânea, qual afirmação está correta?
+**Pergunta:** Um romance em que o narrador comenta o próprio ato de escrever e expõe seus procedimentos é um caso de...
 
-**Resolução:** Literatura contemporânea: produção posterior aos grandes projetos modernistas, marcada por diversidade de sujeitos e formas.
+**Resolução:** Metaficção é a ficção que problematiza seus próprios procedimentos, expondo a construção do texto.

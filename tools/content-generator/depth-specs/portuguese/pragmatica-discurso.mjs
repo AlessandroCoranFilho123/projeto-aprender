@@ -17,9 +17,13 @@ export default {
       order: 201,
       prerequisites: [],
       concepts: [
-        ['Ato locucionário', 'produção de um enunciado com conteúdo proposicional e forma linguística', 'efeito produzido no interlocutor'],
-        ['Ato ilocucionário', 'ação realizada ao dizer algo, como prometer, pedir ou afirmar', 'conteúdo literal da proposição apenas'],
+        ['Ato locutório', 'produção de um enunciado com conteúdo proposicional e forma linguística', 'efeito produzido no interlocutor'],
+        ['Ato ilocutório', 'ação realizada ao dizer algo, como prometer, pedir ou afirmar', 'conteúdo literal da proposição apenas'],
         ['Ato perlocucionário', 'efeito produzido no interlocutor pela realização do ato de fala', 'intenção do falante independente de qualquer reação'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Ao dizer "Prometo chegar cedo", o ato ilocucionário é a promessa; o ato perlocucionário seria...', correct: 'o efeito no interlocutor, como tranquilizá-lo ou decepcioná-lo', wrong: ['o conteúdo proposicional da frase', 'a forma linguística do enunciado', 'a intenção do falante independente de reação'], explanation: 'Locução = dizer; ilocução = ação (prometer); perlocução = efeito produzido no ouvinte pela fala.' },
+        { type: 'tf', statement: 'O ato locucionário corresponde à produção do enunciado com seu conteúdo proposicional e forma linguística.', answer: true, explanation: 'O nível locucionário é o dizer com forma e conteúdo; os efeitos e ações vêm nos níveis seguintes.' },
       ],
     },
     {
@@ -33,6 +37,10 @@ export default {
         ['Máxima de quantidade', 'orientação para fornecer a informação necessária, nem mais nem menos', 'regra que obriga a falar sempre a verdade sem contexto'],
         ['Cancelabilidade', 'propriedade de uma inferência que pode ser desfeita por acréscimo de contexto', 'impossibilidade de reinterpretar qualquer enunciado'],
       ],
+      apps: [
+        { type: 'mc', statement: '"Alguns alunos passaram" sugere que não todos; se o contexto acrescentar "...talvez até todos", a sugestão desaparece. Isso mostra que a implicatura é...', correct: 'cancelável: pode ser desfeita pelo acréscimo de contexto', wrong: ['uma regra sintática obrigatória', 'uma verdade lógica imune ao contexto', 'o conteúdo dito literalmente'], explanation: 'A implicatura conversacional é cancelável: o acréscimo de contexto a desfaz sem contradição, ao contrário do conteúdo literal.' },
+        { type: 'tf', statement: 'A máxima de quantidade orienta a fornecer a informação necessária, nem mais nem menos.', answer: true, explanation: 'A quantidade regula o volume informativo: nem excesso nem falta de informação.' },
+      ],
     },
     {
       id: 'por-prag-relevancia',
@@ -44,6 +52,10 @@ export default {
         ['Princípio da relevância', 'estímulo ostensivo leva o ouvinte a buscar o máximo de efeitos com mínimo de esforço', 'regra de que todo enunciado deve ser literal'],
         ['Contexto inferencial', 'conjunto de premissas usado na interpretação de um enunciado', 'lista fixa de frases decoradas'],
         ['Efeito cognitivo', 'acréscimo de informação que reforça, elimina ou altera crenças do ouvinte', 'número de palavras de um enunciado'],
+      ],
+      apps: [
+        { type: 'mc', statement: '"Já é tarde." dita em resposta a "Podemos continuar a reunião?" é interpretada como "não continuemos". Segundo a teoria da relevância, essa interpretação maximiza...', correct: 'efeitos cognitivos com o mínimo de esforço de processamento', wrong: ['a literalidade obrigatória do enunciado', 'o número de palavras proferidas', 'a completude gramatical da frase'], explanation: 'O ouvinte busca a interpretação mais relevante: o maior efeito interpretativo com o menor custo de processamento.' },
+        { type: 'tf', statement: 'Um estímulo ostensivo leva o ouvinte a buscar o máximo de efeitos cognitivos com o mínimo esforço.', answer: true, explanation: 'É o princípio da relevância: a comunicação ostensiva orienta essa busca por efeito e economia.' },
       ],
     },
     {
@@ -57,6 +69,10 @@ export default {
         ['Gatilho pressuposicional', 'expressão como o verbo saber ou o artigo definido que gera pressuposição', 'conectivo que apenas coordena orações'],
         ['Projeção', 'manutenção da pressuposição sob negação, interrogação e condicionais', 'desaparecimento automático do conteúdo sob negação'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "O Pedro parou de fumar?", a pressuposição de que Pedro fumava...', correct: 'se mantém sob interrogação: é projetada pelo gatilho "parar"', wrong: ['desaparece porque a frase é uma pergunta', 'é negada pela própria pergunta', 'transforma a pergunta em afirmação'], explanation: 'Pressuposições projetam através de interrogação e negação: o gatilho "parar" mantém o pressuposto em qualquer desses ambientes.' },
+        { type: 'tf', statement: 'O artigo definido é um gatilho pressuposicional: "a filha do Pedro" pressupõe que Pedro tem filha.', answer: true, explanation: 'O definido pressupõe a existência (ou unicidade) do referente, mesmo sob negação ou pergunta.' },
+      ],
     },
     {
       id: 'por-prag-deixis',
@@ -66,8 +82,12 @@ export default {
       prerequisites: ['por-prag-pressuposicao'],
       concepts: [
         ['Dêixis', 'referência a elementos da situação de fala que depende do contexto', 'referência fixa independente de quem fala'],
-        ['Dêixis espacial', 'indicação de lugar relativa ao falante, como aqui e ali', 'marcação de tempo verbal'],
+        ['Dêixis de lugar', 'indicação de lugar relativa ao falante, como aqui e ali', 'marcação de tempo verbal'],
         ['Dêixis social', 'expressão de relações sociais e hierarquias por formas como pronomes de tratamento', 'marcação de gênero gramatical do substantivo'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em "Amanhã eu trago isto aqui", os termos "amanhã", "eu", "isto" e "aqui" são dêiticos porque...', correct: 'sua referência depende da situação de fala: quem fala, quando e onde', wrong: ['têm referência fixa em qualquer contexto', 'marcam apenas gênero gramatical', 'são palavras sem relação com o falante'], explanation: 'Dêiticos ancoram-se na situação enunciativa: sem saber quem fala, quando e onde, não se determina a referência.' },
+        { type: 'tf', statement: 'O pronome de tratamento "senhoria" expressa dêixis social, marcando relações hierárquicas.', answer: true, explanation: 'Formas de tratamento codificam a relação social entre interlocutores: é dêixis social.' },
       ],
     },
     {
@@ -81,6 +101,10 @@ export default {
         ['Face positiva', 'desejo de ser aprovado e valorizado pelos outros', 'necessidade de evitar qualquer contato social'],
         ['Ato ameaçador da face', 'ato que põe em risco a autoimagem do falante ou do ouvinte', 'enunciado neutro sem consequências sociais'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Dizer "Você poderia fechar a janela, por favor?" em vez de "Feche a janela" ilustra...', correct: 'uma estratégia de polidez que preserva a face do interlocutor, atenuando o pedido', wrong: ['mera correção gramatical formal', 'uma ameaça deliberada à face do ouvinte', 'um enunciado neutro sem consequência social'], explanation: 'O pedido é um ato potencialmente ameaçador; a mitigação ("poderia", "por favor") protege a face do ouvinte.' },
+        { type: 'tf', statement: 'Atos como pedir, criticar ou discordar são potencialmente ameaçadores da face e costumam vir acompanhados de mitigação.', answer: true, explanation: 'São atos que impõem ou avaliam o outro; a polidez linguística mitiga esse risco à autoimagem.' },
+      ],
     },
     {
       id: 'por-prag-analise-discurso',
@@ -89,9 +113,13 @@ export default {
       order: 305,
       prerequisites: ['por-prag-politidez'],
       concepts: [
-        ['Discurso', 'prática de linguagem atravessada por condições históricas e sociais', 'frase isolada sem contexto de produção'],
+        ['Prática discursiva', 'prática de linguagem atravessada por condições históricas e sociais', 'frase isolada sem contexto de produção'],
         ['Formação discursiva', 'conjunto de regras que definem objetos e modos de enunciação em uma época', 'lista de palavras proibidas por gramáticos'],
         ['Interdiscurso', 'memória de discursos anteriores que constitui o que pode ser dito', 'diálogo restrito a duas pessoas no mesmo turno'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Uma mesma notícia publicada em jornal impresso e em rede social muda de sentido porque...', correct: 'práticas discursivas são atravessadas por condições históricas, sociais e de circulação' , wrong: ['as palavras mudam de valor de verdade', 'a gramática do português é diferente em cada meio', 'o discurso independe do contexto de produção'], explanation: 'O discurso é prática situada: condições de produção e circulação afetam os efeitos de sentido.' },
+        { type: 'tf', statement: 'O interdiscurso é a memória de discursos anteriores que constitui o que pode ser dito em um momento.', answer: true, explanation: 'O já-dito sustenta o dizível: formações discursivas se apoiam em memória de discursos anteriores.' },
       ],
     },
     {
@@ -105,6 +133,10 @@ export default {
         ['Ideologia', 'sistema de representações que orienta práticas e pode naturalizar relações de poder', 'verdade objetiva independente de qualquer interesse'],
         ['Naturalização', 'processo pelo qual construções históricas passam a parecer evidentes', 'transformação de um fato em lei científica comprovada'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Chamar uma ocupação urbana de "invasão", em vez de "ocupação", é um caso em que a escolha lexical...', correct: 'naturaliza uma avaliação ideológica, tornando-a aparentemente evidente', wrong: ['é neutra e sem efeito de poder', 'é apenas uma questão ortográfica', 'não se relaciona com a prática social'], explanation: 'A lexicalização de uma avaliação ("invasão" pressupõe ilegalidade) naturaliza uma perspectiva ideológica sobre a prática.' },
+        { type: 'tf', statement: 'A naturalização faz construções históricas parecerem evidentes, encobrindo seu caráter contingente.', answer: true, explanation: 'É o mecanismo pelo qual relações de poder se tornam "senso comum", como se fossem naturais.' },
+      ],
     },
     {
       id: 'por-prag-conversacao-turnos',
@@ -117,6 +149,10 @@ export default {
         ['Sobreposição de fala', 'fala simultânea de dois ou mais participantes', 'silêncio completo entre os turnos'],
         ['Marcador de contextualização', 'pista verbal ou prosódica que orienta a interpretação do enunciado', 'erro de concordância em uma frase'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em uma conversa, dois participantes falam ao mesmo tempo. Na análise da conversação, a sobreposição...', correct: 'é localmente gerenciada: os participantes negociam e cedem turnos', wrong: ['é proibida por regra gramatical', 'segue a ordem alfabética das palavras', 'indica ausência de organização sequencial'], explanation: 'A sobreposição de fala é tratada como fenômeno interacional: os participantes se orientam e se corrigem mutuamente.' },
+        { type: 'tf', statement: 'Marcadores de contextualização, como "então" ou a entonação final, orientam como interpretar o enunciado.', answer: true, explanation: 'São pistas verbais e prosódicas que sinalizam a leitura pretendida do enunciado.' },
+      ],
     },
     {
       id: 'por-prag-argumentacao',
@@ -125,9 +161,13 @@ export default {
       order: 308,
       prerequisites: ['por-prag-conversacao-turnos'],
       concepts: [
-        ['Argumento', 'conjunto de premissas que sustentam uma conclusão', 'frase exclamativa sem qualquer justificação'],
+        ['Argumento persuasivo', 'conjunto de premissas que sustentam uma conclusão', 'frase exclamativa sem qualquer justificação'],
         ['Premissa', 'proposição tomada como apoio para a conclusão', 'conclusão final que se quer provar'],
         ['Falácia', 'raciocínio que parece válido mas é inválido ou enganoso', 'argumento formalmente válido com premissas verdadeiras'],
+      ],
+      apps: [
+        { type: 'mc', statement: '"Todos os animais são mortais; o cão é animal; logo, o cão é mortal" é...', correct: 'um argumento válido, com premissas que sustentam a conclusão', wrong: ['uma falácia por circularidade', 'uma pergunta retórica sem conclusão', 'uma conclusão sem premissas' ], explanation: 'A conclusão decorre das premissas por silogismo válido: se as premissas são verdadeiras, a conclusão também é.' },
+        { type: 'tf', statement: 'A falácia parece válida, mas é inválida ou enganosa, como atacar a pessoa em vez do argumento.', answer: true, explanation: 'Falácias têm aparência de validade; o ataque à pessoa (ad hominem) desvia do argumento.' },
       ],
     },
     {
@@ -141,6 +181,10 @@ export default {
         ['Recurso semiótico', 'elemento com potencial de significado disponível para a comunicação', 'palavra que não possui significado'],
         ['Relação intersemiótica', 'articulação entre modos diferentes em um mesmo texto', 'tradução de uma língua para outra apenas'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Uma propaganda com imagem, slogan escrito e jingle articula...', correct: 'recursos semióticos de modos diferentes, combinados na produção de sentido', wrong: ['apenas a modalidade oral', 'apenas palavras, sem imagem', 'modos sem potencial de significado'], explanation: 'Multimodalidade é a combinação de recursos (imagem, escrita, som) que conjuntamente produzem sentido.' },
+        { type: 'tf', statement: 'A relação intersemiótica articula modos diferentes em um mesmo texto, como gesto e fala.', answer: true, explanation: 'Intersemiótico é o diálogo entre modos no mesmo texto: imagem e palavra, gesto e fala.' },
+      ],
     },
     {
       id: 'por-prag-discurso-digital',
@@ -152,6 +196,10 @@ export default {
         ['Gênero digital', 'prática textual mediada por tecnologias digitais e comunidades de uso', 'texto impresso sem circulação eletrônica'],
         ['Hipertexto', 'organização não linear por links entre unidades de texto', 'texto linear que não permite qualquer desvio'],
         ['Participação do leitor', 'intervenção do usuário que comenta, compartilha e recria conteúdo', 'leitura silenciosa sem qualquer registro público'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um comentário com "kkkk" sob um post é um exemplo de...', correct: 'participação do leitor: intervenção que comenta e recria conteúdo em gênero digital', wrong: ['leitura silenciosa sem registro público', 'texto impresso sem circulação eletrônica', 'hipertexto sem links'], explanation: 'O comentário é intervenção pública do usuário, típica da participação em gêneros digitais.' },
+        { type: 'tf', statement: 'O hipertexto organiza o texto de modo não linear, por links entre unidades.', answer: true, explanation: 'A navegação por links rompe a linearidade do texto impresso: é a marca do hipertexto.' },
       ],
     },
     {
@@ -165,6 +213,10 @@ export default {
         ['Gramaticalização de marcadores', 'processo em que expressões passam a cumprir funções de organização interacional', 'criação deliberada de palavras novas por escritores'],
         ['Subjetividade', 'expressão da perspectiva do falante na codificação linguística', 'propriedade do objeto descrito independente de quem fala'],
       ],
+      apps: [
+        { type: 'mc', statement: 'No início da fala "Olha, eu acho que vai chover", a palavra "olha" funciona como...', correct: 'marcador discursivo que orienta a interpretação e organiza a fala', wrong: ['verbo pleno com sentido de olhar físico', 'conteúdo lexical que descreve um objeto', 'erro de concordância'], explanation: 'Esvaziado do sentido visual, "olha" virou recurso de organização interacional: um marcador discursivo.' },
+        { type: 'tf', statement: 'A gramaticalização de marcadores transforma expressões lexicais em recursos de organização interacional.', answer: true, explanation: 'Expressões como "olha", "então" e "tipo" perdem conteúdo lexical e ganham função discursiva.' },
+      ],
     },
     {
       id: 'por-prag-corpus-pragmatica',
@@ -177,6 +229,10 @@ export default {
         ['Anotação de atos de fala', 'marcação manual ou automática de funções como pedido e desculpa', 'transcrição fonética sem contexto interacional'],
         ['Frequência contextual', 'distribuição de uma forma por contextos que revela sua função', 'contagem de letras de uma palavra'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um corpus em que cada enunciado recebe a marca "pedido" ou "desculpa" permite...', correct: 'medir a distribuição das funções comunicativas em dados reais', wrong: ['substituir dados por especulação teórica', 'contar letras das palavras', 'transcrever fonética sem contexto interacional'], explanation: 'A anotação de atos de fala torna o corpus pragmático mensurável, permitindo estudar funções em uso real.' },
+        { type: 'tf', statement: 'A frequência contextual de uma forma, como "poderia" em pedidos, revela sua função pragmática.', answer: true, explanation: 'A distribuição por contextos é indício da função: formas que concentram certos contextos revelam seu papel comunicativo.' },
+      ],
     },
     {
       id: 'por-prag-pragmatica-experimental',
@@ -188,6 +244,10 @@ export default {
         ['Pragmática experimental', 'estudo empírico de inferências pragmáticas com tarefas controladas', 'especulação teórica sem qualquer dado'],
         ['Paradigma de compreensão', 'tarefa que mede como ouvintes interpretam enunciados em tempo real', 'teste de memória de listas de palavras'],
         ['Antecipação inferencial', 'uso de informação contextual que leva o ouvinte a prever o que será dito', 'resposta atrasada após o fim da fala'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um experimento mostra que, ao ouvir "O botão vermelho...", os participantes olham mais rápido para o objeto vermelho. Isso evidencia...', correct: 'antecipação inferencial: o contexto leva o ouvinte a prever o que será dito', wrong: ['teste de memória de listas de palavras', 'resposta atrasada após o fim da fala', 'especulação teórica sem dado experimental'], explanation: 'O olhar antecipado revela previsão guiada pelo contexto: uma medida on-line de inferência pragmática.' },
+        { type: 'tf', statement: 'A pragmática experimental estuda inferências com tarefas controladas, medindo a compreensão em tempo real.', answer: true, explanation: 'Ela combina controle experimental com medidas on-line (tempo de leitura, rastreamento ocular) para testar hipóteses pragmáticas.' },
       ],
     },
   ],

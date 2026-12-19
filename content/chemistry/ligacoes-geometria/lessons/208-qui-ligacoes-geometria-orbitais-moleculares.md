@@ -9,12 +9,12 @@ Este tema mostra como os elétrons explicam as ligações, as formas das molécu
 
 ### Conceitos essenciais
 
-- **Orbital molecular ligante** — combinação de orbitais atômicos que aumenta a densidade eletrônica entre os núcleos.
+- **Orbital ligante** — combinação de orbitais atômicos que aumenta a densidade eletrônica entre os núcleos.
 - **Orbital molecular antiligante** — combinação com nodo entre os núcleos que desestabiliza a ligação.
 - **Ordem de ligação** — metade da diferença entre elétrons ligantes e antiligantes.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Orbital molecular ligante, qual afirmação está correta?
+**Pergunta:** Uma molécula diatômica tem 7 elétrons em orbitais ligantes e 7 em orbitais antiligantes. Qual é a ordem de ligação? (responda apenas com o número)
 
-**Resolução:** Orbital molecular ligante: combinação de orbitais atômicos que aumenta a densidade eletrônica entre os núcleos.
+**Resolução:** OL = (7 - 7) / 2 = 0. Resposta: 0.

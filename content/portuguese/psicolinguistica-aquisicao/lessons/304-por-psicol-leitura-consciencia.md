@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Consciência fonológica, qual afirmação está correta?
+**Pergunta:** A tarefa de dizer que "gato" começa com o som /g/ mede...
 
-**Resolução:** Consciência fonológica: habilidade de perceber e manipular unidades sonoras da fala.
+**Resolução:** Manipular unidades sonoras da fala (identificar o fonema inicial) é exatamente consciência fonológica, preditora da leitura.

@@ -15,6 +15,6 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Realismo social, qual afirmação está correta?
+**Pergunta:** Em "Vidas secas", de Graciliano Ramos, a família de retirantes funciona como...
 
-**Resolução:** Realismo social: representação crítica das desigualdades regionais e de classe.
+**Resolução:** O grupo familiar ganha protagonismo coletivo, traço do romance de 1930 e do realismo social.

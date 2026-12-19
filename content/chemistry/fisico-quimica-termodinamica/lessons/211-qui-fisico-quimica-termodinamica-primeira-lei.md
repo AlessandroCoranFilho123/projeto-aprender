@@ -9,7 +9,7 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 
 ### Conceitos essenciais
 
-- **Primeira lei** — ΔU = q + w, com a energia interna como função de estado.
+- **Primeira lei e balanço de energia** — ΔU = q + w, com a energia interna como função de estado.
 - **Trabalho de expansão** — w = -P_ext ΔV, negativo quando o sistema se expande.
 - **Entalpia** — H = U + PV, igual ao calor trocado a pressão constante.
 - **Capacidade calorífica** — razão entre calor trocado e variação de temperatura, a volume ou a pressão constante.

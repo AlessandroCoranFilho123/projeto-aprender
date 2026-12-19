@@ -16,6 +16,6 @@ Este tema percorre a cadeia industrial química, dos balanços e reatores aos pr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Conservação de alimentos, qual afirmação está correta?
+**Pergunta:** Por que reduzir a atividade de água conserva alimentos?
 
-**Resolução:** Conservação de alimentos: controle de atividade de água, pH, temperatura e oxigênio.
+**Resolução:** Atividade de água é a fração de água disponível, diferente do teor total. Secagem, salga e adição de açúcar reduzem aw e inibem crescimento microbiano e reações.

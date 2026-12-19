@@ -16,6 +16,6 @@ Este tema conecta a estrutura eletrônica dos elementos à química de coordena�
 
 ### Exemplo
 
-**Pergunta:** Em relação a Regra dos 18 elétrons, qual afirmação está correta?
+**Pergunta:** O Fe(0) tem 8 elétrons d e cada ligante CO doa 2 elétrons. Quantos elétrons de valência o complexo Fe(CO)5 possui? (responda apenas com o número)
 
-**Resolução:** Regra dos 18 elétrons: estabilidade associada a metal d mais ligantes totalizando 18 elétrons.
+**Resolução:** 8 elétrons d do Fe + 5 CO × 2 elétrons = 8 + 10 = 18 elétrons, satisfazendo a regra dos 18 elétrons. Resposta: 18.

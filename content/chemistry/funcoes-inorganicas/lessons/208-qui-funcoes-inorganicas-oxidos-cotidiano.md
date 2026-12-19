@@ -16,6 +16,6 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 
 ### Exemplo
 
-**Pergunta:** Em relação a CO2 e efeito estufa, qual afirmação está correta?
+**Pergunta:** Qual desses óxidos está mais associado à chuva ácida?
 
-**Resolução:** CO2 e efeito estufa: gás do efeito estufa emitido na queima de combustíveis fósseis.
+**Resolução:** O SO2 forma ácido sulfúrico na atmosfera; CO2 contribui para o efeito estufa e Na2O é óxido básico.

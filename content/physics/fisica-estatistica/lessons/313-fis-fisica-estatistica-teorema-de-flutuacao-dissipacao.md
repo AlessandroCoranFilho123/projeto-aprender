@@ -19,6 +19,6 @@ Este tema conecta a mecânica estatística de equilíbrio à termodinâmica, pas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Teorema de flutuação–dissipação, qual afirmação está correta?
+**Pergunta:** Para uma partícula browniana, $D = k_BT/\gamma$. Com $k_BT = 2$ J e $\gamma = 2$ kg/s, calcule $D$ em m²/s. (responda apenas com o número)
 
-**Resolução:** Teorema de flutuação–dissipação: relaciona correlações espontâneas ao coeficiente de resposta a perturbações externas.
+**Resolução:** $D = \frac{k_BT}{\gamma} = \frac{2}{2} = 1$ m²/s. Resposta: 1.

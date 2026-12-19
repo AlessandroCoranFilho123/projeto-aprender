@@ -19,6 +19,6 @@ Este tema conecta a mecânica estatística de equilíbrio à termodinâmica, pas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Gás de Fermi, qual afirmação está correta?
+**Pergunta:** Em unidades em que $\hbar^2/(2m) = 1$, calcule a energia de Fermi $E_F = k_F^2$ para $k_F = 4$ (em unidades inversas de comprimento). (responda apenas com o número)
 
-**Resolução:** Gás de Fermi: gás de férmions não interagentes em que a energia de Fermi separa estados ocupados.
+**Resolução:** $E_F = \frac{\hbar^2 k_F^2}{2m} = k_F^2 = 4^2 = 16$. Resposta: 16.

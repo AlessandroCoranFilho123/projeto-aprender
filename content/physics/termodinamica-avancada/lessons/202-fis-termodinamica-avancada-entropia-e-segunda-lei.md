@@ -9,7 +9,7 @@ Este tema aprofunda a termodinâmica clássica com potenciais, relações formai
 
 ### Conceitos essenciais
 
-- **Entropia** — função de estado cuja variação em processo reversível é $dS = \delta Q_{rev}/T$.
+- **Entropia termodinâmica** — função de estado cuja variação em processo reversível é $dS = \delta Q_{rev}/T$.
 - **Segunda lei** — a entropia do universo não diminui em processos reais.
 - **Processo reversível** — processo em que sistema e vizinhança podem ser restaurados ao estado inicial.
 - **Processo irreversível** — processo que gera entropia e não pode ser revertido sem deixar marca na vizinhança.

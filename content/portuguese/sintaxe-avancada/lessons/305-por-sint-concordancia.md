@@ -15,6 +15,6 @@ Este tema articula a análise estrutural da oração a modelos gerativos e funci
 
 ### Exemplo
 
-**Pergunta:** Em relação a Concordância, qual afirmação está correta?
+**Pergunta:** Em "As flores estão bonitas", o verbo "estão" concorda em pessoa e número com o sujeito. Em termos de sondagem (Agree)...
 
-**Resolução:** Concordância: covariação formal entre dois elementos em traços como pessoa, número e gênero.
+**Resolução:** A sonda (núcleo de T) localiza o alvo (o DP sujeito) e valora traços de pessoa e número, realizados na flexão.

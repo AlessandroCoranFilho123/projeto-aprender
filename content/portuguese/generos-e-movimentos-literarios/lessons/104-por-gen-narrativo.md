@@ -15,6 +15,6 @@ Este tema estuda a classificação dos textos literários em gêneros e os conce
 
 ### Exemplo
 
-**Pergunta:** Em relação a Gênero narrativo, qual afirmação está correta?
+**Pergunta:** Em "Era uma vez um rei que tinha três filhas. Um dia, a mais nova partiu...", o narrador é:
 
-**Resolução:** Gênero narrativo: gênero que conta uma história por meio de um narrador.
+**Resolução:** O narrador é a voz que conta; neste trecho, ele observa de fora, sem participar dos acontecimentos.

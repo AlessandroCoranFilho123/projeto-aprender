@@ -15,6 +15,6 @@ Este tema estuda as classes de palavras que flexionam em gênero, número, pesso
 
 ### Exemplo
 
-**Pergunta:** Em relação a Gênero, qual afirmação está correta?
+**Pergunta:** Qual par mostra o gênero expresso por desinência?
 
-**Resolução:** Gênero: flexão que classifica os substantivos e adjetivos em masculino e feminino.
+**Resolução:** A oposição -o/-a marca masculino/feminino; os outros pares variam apenas em número.

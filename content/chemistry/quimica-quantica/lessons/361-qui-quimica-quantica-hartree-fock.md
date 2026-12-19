@@ -20,6 +20,6 @@ Este tema parte das origens da teoria quântica e chega aos métodos computacion
 
 ### Exemplo
 
-**Pergunta:** Em relação a Aproximação de Born-Oppenheimer, qual afirmação está correta?
+**Pergunta:** Para uma molécula, E_HF = -76 u.a. e a energia não relativística exata é -76,5 u.a. Qual é a energia de correlação, em u.a.? (responda apenas com o número)
 
-**Resolução:** Aproximação de Born-Oppenheimer: separa movimento nuclear e eletrônico porque os núcleos são muito mais pesados.
+**Resolução:** E_corr = E_exata − E_HF = -76,5 − (-76) = -0,5 u.a. (valor negativo, como esperado). Resposta: -0,5.

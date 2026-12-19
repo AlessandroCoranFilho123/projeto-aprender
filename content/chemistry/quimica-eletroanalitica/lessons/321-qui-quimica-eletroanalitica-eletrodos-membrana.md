@@ -20,6 +20,6 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Eletrodo de vidro, qual afirmação está correta?
+**Pergunta:** Um eletrodo de vidro tem E = K + 59,2 pH (mV), com K = 400 mV a 25 °C. Qual é o potencial, em mV, em uma solução de pH 7? (responda apenas com o número)
 
-**Resolução:** Eletrodo de vidro: membrana sensível a H+ com potencial logarítmico.
+**Resolução:** E = 400 + 59,2 × 7 = 814,4 mV. Resposta: 814,4.

@@ -149,7 +149,7 @@ function analyzeTheme(theme) {
     if (statement) {
       const key = statement.toLowerCase();
       const prev = globalStatements.get(key);
-      if (prev) add('warn', id, `enunciado duplicado de ${prev.id} (${prev.theme})`);
+      if (prev) add('error', id, `enunciado duplicado de ${prev.id} (${prev.theme})`);
       else globalStatements.set(key, { theme: theme.slug, id });
     }
 

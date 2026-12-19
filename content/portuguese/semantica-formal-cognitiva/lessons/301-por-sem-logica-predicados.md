@@ -15,6 +15,6 @@ Este tema contrasta a semântica formal, baseada em condições de verdade, com 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Predicado, qual afirmação está correta?
+**Pergunta:** Na fórmula ∀x (Homem(x) → Mortal(x)), o escopo do quantificador universal...
 
-**Resolução:** Predicado: expressão que denota propriedade ou relação e se aplica a argumentos.
+**Resolução:** O quantificador ∀x tem escopo sobre a fórmula inteira entre parênteses, ligando as ocorrências de x em Homem(x) e Mortal(x).

@@ -10,11 +10,11 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 ### Conceitos essenciais
 
 - **Função poética** — projeção do eixo paradigmático sobre o sintagmático, valorizando a forma.
-- **Sonoridade** — exploração de aliterações, assonâncias e padrões fônicos.
+- **Sonoridade do verso** — exploração de aliterações, assonâncias e padrões fônicos.
 - **Imagem poética** — combinação de termos que produz efeito de sentido novo.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Função poética, qual afirmação está correta?
+**Pergunta:** Em "Vozes veladas, veludosas vozes", a repetição do /v/ explora...
 
-**Resolução:** Função poética: projeção do eixo paradigmático sobre o sintagmático, valorizando a forma.
+**Resolução:** A repetição consonantal (aliteração em /v/) é trabalho de sonoridade, explorando a materialidade fônica do verso.

@@ -16,6 +16,6 @@ Este tema conecta a química das biomoléculas às vias metabólicas e aos mecan
 
 ### Exemplo
 
-**Pergunta:** Em relação a Códon, qual afirmação está correta?
+**Pergunta:** Um RNAm sem sinal de parada tem 174 nucleotídeos na região codificadora. Quantos aminoácidos são traduzidos, considerando códons de três bases? (responda apenas com o número)
 
-**Resolução:** Códon: trinca de nucleotídeos do RNAm que especifica um aminoácido ou sinal de parada.
+**Resolução:** Cada códon tem 3 bases: 174/3 = 58 códons, portanto 58 aminoácidos. Resposta: 58.

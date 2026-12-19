@@ -15,6 +15,6 @@ Este tema trata fluidos como meios contínuos, passando da estática e da cinem�
 
 ### Exemplo
 
-**Pergunta:** Em relação a Escoamento laminar, qual afirmação está correta?
+**Pergunta:** Em dutos, o escoamento laminar ocorre tipicamente para números de Reynolds:
 
-**Resolução:** Escoamento laminar: movimento ordenado em camadas paralelas sem mistura macroscópica.
+**Resolução:** Abaixo do Reynolds crítico a viscosidade estabiliza o escoamento em camadas; acima dele aparecem flutuações e turbulência.

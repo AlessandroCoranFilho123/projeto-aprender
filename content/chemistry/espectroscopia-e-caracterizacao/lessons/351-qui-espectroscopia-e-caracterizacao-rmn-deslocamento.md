@@ -16,6 +16,6 @@ Este tema reúne as principais técnicas espectroscópicas e de difração usada
 
 ### Exemplo
 
-**Pergunta:** Em relação a Deslocamento químico, qual afirmação está correta?
+**Pergunta:** Em um espectrômetro de 200 MHz, um sinal está deslocado 1200 Hz do padrão TMS. Qual é o deslocamento químico, em ppm? (responda apenas com o número)
 
-**Resolução:** Deslocamento químico: posição do sinal em ppm relativa a um padrão, dependente do ambiente magnético.
+**Resolução:** δ = Δν(Hz)/frequência(MHz) = 1200/200 = 6 ppm. Resposta: 6.

@@ -10,19 +10,42 @@ questions:
     explanation: "i = ΔQ/Δt = 36/6 = 6 A."
 
   - id: fis-el-corrente-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-el-corrente]
+    statement: "Uma corrente de 6 A percorre um condutor por 6 s. Qual é a carga que atravessa a seção, em coulombs? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 36
+    explanation: "i = ΔQ/Δt, logo ΔQ = i·Δt = 6·6 = 36 C."
+
+  - id: fis-el-corrente-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-el-corrente]
+    statement: "O sentido convencional da corrente elétrica é:"
+    options:
+      - { id: a, text: "alternado, independentemente do tipo de corrente" }
+      - { id: b, text: "do polo positivo para o negativo no circuito externo, oposto ao movimento dos elétrons" }
+      - { id: c, text: "o mesmo sentido do movimento dos elétrons" }
+      - { id: d, text: "do polo negativo para o positivo, sempre" }
+    answer: b
+    explanation: "Por convenção, a corrente segue o fluxo de cargas positivas; nos condutores metálicos os elétrons se movem em sentido oposto."
+
+  - id: fis-el-corrente-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-corrente]
     statement: "Em relação a Corrente elétrica, qual afirmação está correta?"
     options:
-      - { id: a, text: "$i = \\Delta Q/\\Delta t$, fluxo ordenado de carga, em ampères" }
-      - { id: b, text: "velocidade dos elétrons, medida em metros por segundo" }
-      - { id: c, text: "sentido constante, como em pilhas e baterias" }
-      - { id: d, text: "oposto ao movimento dos elétrons, do polo positivo para o negativo no circuito externo" }
-    answer: a
+      - { id: a, text: "velocidade dos elétrons, medida em metros por segundo" }
+      - { id: b, text: "sentido constante, como em pilhas e baterias" }
+      - { id: c, text: "oposto ao movimento dos elétrons, do polo positivo para o negativo no circuito externo" }
+      - { id: d, text: "$i = \\Delta Q/\\Delta t$, fluxo ordenado de carga, em ampères" }
+    answer: d
     explanation: "Corrente elétrica: $i = \\Delta Q/\\Delta t$, fluxo ordenado de carga, em ampères."
 
-  - id: fis-el-corrente-g03
+  - id: fis-el-corrente-g05
     type: true_false
     difficulty: easy
     skills: [fis-el-corrente]
@@ -30,20 +53,20 @@ questions:
     answer: true
     explanation: "Correto. Corrente elétrica: $i = \\Delta Q/\\Delta t$, fluxo ordenado de carga, em ampères."
 
-  - id: fis-el-corrente-g04
+  - id: fis-el-corrente-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-corrente]
     statement: "Qual conceito corresponde à descrição: $i = \\Delta Q/\\Delta t$, fluxo ordenado de carga, em ampères?"
     options:
       - { id: a, text: "Sentido convencional" }
-      - { id: b, text: "Corrente alternada" }
-      - { id: c, text: "Corrente contínua" }
+      - { id: b, text: "Corrente contínua" }
+      - { id: c, text: "Corrente alternada" }
       - { id: d, text: "Corrente elétrica" }
     answer: d
     explanation: "A descrição corresponde a Corrente elétrica: $i = \\Delta Q/\\Delta t$, fluxo ordenado de carga, em ampères."
 
-  - id: fis-el-corrente-g05
+  - id: fis-el-corrente-g07
     type: true_false
     difficulty: medium
     skills: [fis-el-corrente]
@@ -51,20 +74,20 @@ questions:
     answer: false
     explanation: "Incorreto. Corrente elétrica: $i = \\Delta Q/\\Delta t$, fluxo ordenado de carga, em ampères. A formulação \"velocidade dos elétrons, medida em metros por segundo\" é um erro comum."
 
-  - id: fis-el-corrente-g06
+  - id: fis-el-corrente-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-corrente]
     statement: "Em relação a Sentido convencional, qual afirmação está correta?"
     options:
-      - { id: a, text: "mesmo sentido do movimento dos elétrons, por convenção" }
-      - { id: b, text: "sentido constante, como em pilhas e baterias" }
+      - { id: a, text: "sentido constante, como em pilhas e baterias" }
+      - { id: b, text: "oposto ao movimento dos elétrons, do polo positivo para o negativo no circuito externo" }
       - { id: c, text: "sentido que se inverte periodicamente, como na rede elétrica" }
-      - { id: d, text: "oposto ao movimento dos elétrons, do polo positivo para o negativo no circuito externo" }
-    answer: d
+      - { id: d, text: "mesmo sentido do movimento dos elétrons, por convenção" }
+    answer: b
     explanation: "Sentido convencional: oposto ao movimento dos elétrons, do polo positivo para o negativo no circuito externo."
 
-  - id: fis-el-corrente-g07
+  - id: fis-el-corrente-g09
     type: true_false
     difficulty: easy
     skills: [fis-el-corrente]
@@ -72,39 +95,18 @@ questions:
     answer: true
     explanation: "Correto. Sentido convencional: oposto ao movimento dos elétrons, do polo positivo para o negativo no circuito externo."
 
-  - id: fis-el-corrente-g08
+  - id: fis-el-corrente-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-corrente]
     statement: "Qual conceito corresponde à descrição: oposto ao movimento dos elétrons, do polo positivo para o negativo no circuito externo?"
     options:
-      - { id: a, text: "Corrente contínua" }
+      - { id: a, text: "Corrente elétrica" }
       - { id: b, text: "Sentido convencional" }
       - { id: c, text: "Corrente alternada" }
-      - { id: d, text: "Corrente elétrica" }
+      - { id: d, text: "Corrente contínua" }
     answer: b
     explanation: "A descrição corresponde a Sentido convencional: oposto ao movimento dos elétrons, do polo positivo para o negativo no circuito externo."
-
-  - id: fis-el-corrente-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-el-corrente]
-    statement: "Sentido convencional: mesmo sentido do movimento dos elétrons, por convenção."
-    answer: false
-    explanation: "Incorreto. Sentido convencional: oposto ao movimento dos elétrons, do polo positivo para o negativo no circuito externo. A formulação \"mesmo sentido do movimento dos elétrons, por convenção\" é um erro comum."
-
-  - id: fis-el-corrente-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-corrente]
-    statement: "Em relação a Corrente contínua, qual afirmação está correta?"
-    options:
-      - { id: a, text: "corrente que inverte o sentido 60 vezes por segundo" }
-      - { id: b, text: "sentido constante, como em pilhas e baterias" }
-      - { id: c, text: "$i = \\Delta Q/\\Delta t$, fluxo ordenado de carga, em ampères" }
-      - { id: d, text: "sentido que se inverte periodicamente, como na rede elétrica" }
-    answer: b
-    explanation: "Corrente contínua: sentido constante, como em pilhas e baterias."
 
   - id: fis-el-resistencia-ohm-g01
     type: numeric
@@ -117,19 +119,42 @@ questions:
     explanation: "U = R i = 32·9 = 288 V."
 
   - id: fis-el-resistencia-ohm-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-el-resistencia-ohm]
+    statement: "Um resistor de 32 Ω está submetido a uma tensão de 288 V. Qual é a corrente que o percorre, em ampères? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "U = R i, logo i = U/R = 288/32 = 9 A."
+
+  - id: fis-el-resistencia-ohm-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-el-resistencia-ohm]
+    statement: "A segunda lei de Ohm, R = ρL/A, indica que a resistência de um fio:"
+    options:
+      - { id: a, text: "depende apenas da tensão aplicada" }
+      - { id: b, text: "aumenta com o comprimento e diminui com a área da seção transversal" }
+      - { id: c, text: "independe do material do fio" }
+      - { id: d, text: "aumenta com a área e diminui com o comprimento" }
+    answer: b
+    explanation: "R é proporcional ao comprimento L e à resistividade ρ, e inversamente proporcional à área A."
+
+  - id: fis-el-resistencia-ohm-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-resistencia-ohm]
     statement: "Em relação a Resistência elétrica, qual afirmação está correta?"
     options:
-      - { id: a, text: "capacidade de armazenar carga, medida em farads" }
-      - { id: b, text: "oposição à passagem de corrente, medida em ohms" }
-      - { id: c, text: "$U = R i$ para resistores ôhmicos" }
-      - { id: d, text: "resistência constante, com U proporcional a i" }
-    answer: b
+      - { id: a, text: "resistência constante, com U proporcional a i" }
+      - { id: b, text: "$U = R i$ para resistores ôhmicos" }
+      - { id: c, text: "oposição à passagem de corrente, medida em ohms" }
+      - { id: d, text: "capacidade de armazenar carga, medida em farads" }
+    answer: c
     explanation: "Resistência elétrica: oposição à passagem de corrente, medida em ohms."
 
-  - id: fis-el-resistencia-ohm-g03
+  - id: fis-el-resistencia-ohm-g05
     type: true_false
     difficulty: easy
     skills: [fis-el-resistencia-ohm]
@@ -137,20 +162,20 @@ questions:
     answer: true
     explanation: "Correto. Resistência elétrica: oposição à passagem de corrente, medida em ohms."
 
-  - id: fis-el-resistencia-ohm-g04
+  - id: fis-el-resistencia-ohm-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-resistencia-ohm]
     statement: "Qual conceito corresponde à descrição: oposição à passagem de corrente, medida em ohms?"
     options:
-      - { id: a, text: "Segunda lei de Ohm" }
-      - { id: b, text: "Resistor ôhmico" }
-      - { id: c, text: "Resistência elétrica" }
-      - { id: d, text: "Primeira lei de Ohm" }
-    answer: c
+      - { id: a, text: "Primeira lei de Ohm" }
+      - { id: b, text: "Segunda lei de Ohm" }
+      - { id: c, text: "Resistor ôhmico" }
+      - { id: d, text: "Resistência elétrica" }
+    answer: d
     explanation: "A descrição corresponde a Resistência elétrica: oposição à passagem de corrente, medida em ohms."
 
-  - id: fis-el-resistencia-ohm-g05
+  - id: fis-el-resistencia-ohm-g07
     type: true_false
     difficulty: medium
     skills: [fis-el-resistencia-ohm]
@@ -158,20 +183,20 @@ questions:
     answer: false
     explanation: "Incorreto. Resistência elétrica: oposição à passagem de corrente, medida em ohms. A formulação \"capacidade de armazenar carga, medida em farads\" é um erro comum."
 
-  - id: fis-el-resistencia-ohm-g06
+  - id: fis-el-resistencia-ohm-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-resistencia-ohm]
     statement: "Em relação a Primeira lei de Ohm, qual afirmação está correta?"
     options:
-      - { id: a, text: "$U = i/R$, dividindo a corrente pela resistência" }
-      - { id: b, text: "$R = \\rho L/A$, dependendo do material, comprimento e área" }
-      - { id: c, text: "resistência constante, com U proporcional a i" }
-      - { id: d, text: "$U = R i$ para resistores ôhmicos" }
-    answer: d
+      - { id: a, text: "$U = R i$ para resistores ôhmicos" }
+      - { id: b, text: "resistência constante, com U proporcional a i" }
+      - { id: c, text: "$R = \\rho L/A$, dependendo do material, comprimento e área" }
+      - { id: d, text: "$U = i/R$, dividindo a corrente pela resistência" }
+    answer: a
     explanation: "Primeira lei de Ohm: $U = R i$ para resistores ôhmicos."
 
-  - id: fis-el-resistencia-ohm-g07
+  - id: fis-el-resistencia-ohm-g09
     type: true_false
     difficulty: easy
     skills: [fis-el-resistencia-ohm]
@@ -179,39 +204,18 @@ questions:
     answer: true
     explanation: "Correto. Primeira lei de Ohm: $U = R i$ para resistores ôhmicos."
 
-  - id: fis-el-resistencia-ohm-g08
+  - id: fis-el-resistencia-ohm-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-resistencia-ohm]
     statement: "Qual conceito corresponde à descrição: $U = R i$ para resistores ôhmicos?"
     options:
-      - { id: a, text: "Primeira lei de Ohm" }
+      - { id: a, text: "Resistência elétrica" }
       - { id: b, text: "Resistor ôhmico" }
-      - { id: c, text: "Segunda lei de Ohm" }
-      - { id: d, text: "Resistência elétrica" }
-    answer: a
-    explanation: "A descrição corresponde a Primeira lei de Ohm: $U = R i$ para resistores ôhmicos."
-
-  - id: fis-el-resistencia-ohm-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-el-resistencia-ohm]
-    statement: "Primeira lei de Ohm: $U = i/R$, dividindo a corrente pela resistência."
-    answer: false
-    explanation: "Incorreto. Primeira lei de Ohm: $U = R i$ para resistores ôhmicos. A formulação \"$U = i/R$, dividindo a corrente pela resistência\" é um erro comum."
-
-  - id: fis-el-resistencia-ohm-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-resistencia-ohm]
-    statement: "Em relação a Resistor ôhmico, qual afirmação está correta?"
-    options:
-      - { id: a, text: "resistência que aumenta com a corrente em toda a faixa" }
-      - { id: b, text: "$R = \\rho L/A$, dependendo do material, comprimento e área" }
-      - { id: c, text: "resistência constante, com U proporcional a i" }
-      - { id: d, text: "oposição à passagem de corrente, medida em ohms" }
+      - { id: c, text: "Primeira lei de Ohm" }
+      - { id: d, text: "Segunda lei de Ohm" }
     answer: c
-    explanation: "Resistor ôhmico: resistência constante, com U proporcional a i."
+    explanation: "A descrição corresponde a Primeira lei de Ohm: $U = R i$ para resistores ôhmicos."
 
   - id: fis-el-potencia-g01
     type: numeric
@@ -224,19 +228,42 @@ questions:
     explanation: "E = P·Δt = 899·9 = 8091 Wh."
 
   - id: fis-el-potencia-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-el-potencia]
+    statement: "Um aparelho ligado a 12 V é percorrido por 4 A. Qual é a sua potência, em watts? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 48
+    explanation: "P = U i = 12·4 = 48 W."
+
+  - id: fis-el-potencia-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-el-potencia]
+    statement: "O efeito Joule em um resistor corresponde a:"
+    options:
+      - { id: a, text: "resfriamento do resistor quando passa corrente" }
+      - { id: b, text: "armazenamento de carga no resistor" }
+      - { id: c, text: "conversão de energia elétrica em calor, com potência proporcional a R i²" }
+      - { id: d, text: "aumento da resistência sem dissipação de energia" }
+    answer: c
+    explanation: "A passagem de corrente dissipa energia no resistor na forma de calor: P = R i²."
+
+  - id: fis-el-potencia-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-potencia]
     statement: "Em relação a Potência elétrica, qual afirmação está correta?"
     options:
-      - { id: a, text: "$P = U i$, em watts" }
-      - { id: b, text: "$P = U/i$, dividindo tensão por corrente" }
-      - { id: c, text: "conversão de energia elétrica em calor no resistor: $P = R i^2$" }
-      - { id: d, text: "$E = P \\Delta t$, consumida ao longo do tempo" }
-    answer: a
+      - { id: a, text: "conversão de energia elétrica em calor no resistor: $P = R i^2$" }
+      - { id: b, text: "$E = P \\Delta t$, consumida ao longo do tempo" }
+      - { id: c, text: "$P = U i$, em watts" }
+      - { id: d, text: "$P = U/i$, dividindo tensão por corrente" }
+    answer: c
     explanation: "Potência elétrica: $P = U i$, em watts."
 
-  - id: fis-el-potencia-g03
+  - id: fis-el-potencia-g05
     type: true_false
     difficulty: easy
     skills: [fis-el-potencia]
@@ -244,20 +271,20 @@ questions:
     answer: true
     explanation: "Correto. Potência elétrica: $P = U i$, em watts."
 
-  - id: fis-el-potencia-g04
+  - id: fis-el-potencia-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-potencia]
     statement: "Qual conceito corresponde à descrição: $P = U i$, em watts?"
     options:
-      - { id: a, text: "Energia elétrica" }
+      - { id: a, text: "Potência elétrica" }
       - { id: b, text: "Relação P = U²/R" }
-      - { id: c, text: "Potência elétrica" }
+      - { id: c, text: "Energia elétrica" }
       - { id: d, text: "Efeito Joule" }
-    answer: c
+    answer: a
     explanation: "A descrição corresponde a Potência elétrica: $P = U i$, em watts."
 
-  - id: fis-el-potencia-g05
+  - id: fis-el-potencia-g07
     type: true_false
     difficulty: medium
     skills: [fis-el-potencia]
@@ -265,7 +292,7 @@ questions:
     answer: false
     explanation: "Incorreto. Potência elétrica: $P = U i$, em watts. A formulação \"$P = U/i$, dividindo tensão por corrente\" é um erro comum."
 
-  - id: fis-el-potencia-g06
+  - id: fis-el-potencia-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-potencia]
@@ -278,7 +305,7 @@ questions:
     answer: a
     explanation: "Efeito Joule: conversão de energia elétrica em calor no resistor: $P = R i^2$."
 
-  - id: fis-el-potencia-g07
+  - id: fis-el-potencia-g09
     type: true_false
     difficulty: easy
     skills: [fis-el-potencia]
@@ -286,39 +313,18 @@ questions:
     answer: true
     explanation: "Correto. Efeito Joule: conversão de energia elétrica em calor no resistor: $P = R i^2$."
 
-  - id: fis-el-potencia-g08
+  - id: fis-el-potencia-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-potencia]
     statement: "Qual conceito corresponde à descrição: conversão de energia elétrica em calor no resistor: $P = R i^2$?"
     options:
-      - { id: a, text: "Efeito Joule" }
-      - { id: b, text: "Relação P = U²/R" }
-      - { id: c, text: "Energia elétrica" }
-      - { id: d, text: "Potência elétrica" }
-    answer: a
-    explanation: "A descrição corresponde a Efeito Joule: conversão de energia elétrica em calor no resistor: $P = R i^2$."
-
-  - id: fis-el-potencia-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-el-potencia]
-    statement: "Efeito Joule: resfriamento do resistor quando passa corrente."
-    answer: false
-    explanation: "Incorreto. Efeito Joule: conversão de energia elétrica em calor no resistor: $P = R i^2$. A formulação \"resfriamento do resistor quando passa corrente\" é um erro comum."
-
-  - id: fis-el-potencia-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-potencia]
-    statement: "Em relação a Energia elétrica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "igual à potência, independentemente do tempo" }
-      - { id: b, text: "$E = P \\Delta t$, consumida ao longo do tempo" }
-      - { id: c, text: "$P = U i$, em watts" }
-      - { id: d, text: "útil quando a tensão é conhecida e constante" }
+      - { id: a, text: "Potência elétrica" }
+      - { id: b, text: "Efeito Joule" }
+      - { id: c, text: "Relação P = U²/R" }
+      - { id: d, text: "Energia elétrica" }
     answer: b
-    explanation: "Energia elétrica: $E = P \\Delta t$, consumida ao longo do tempo."
+    explanation: "A descrição corresponde a Efeito Joule: conversão de energia elétrica em calor no resistor: $P = R i^2$."
 
   - id: fis-el-circuitos-serie-g01
     type: numeric
@@ -331,19 +337,42 @@ questions:
     explanation: "Em série: R_eq = 4 + 11 = 15 Ω."
 
   - id: fis-el-circuitos-serie-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-el-circuitos-serie]
+    statement: "Dois resistores de 4 Ω e 11 Ω em série são ligados a uma fonte de 45 V. Qual é a corrente do circuito, em ampères? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "R_eq = 4 + 11 = 15 Ω; i = U/R_eq = 45/15 = 3 A."
+
+  - id: fis-el-circuitos-serie-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-el-circuitos-serie]
+    statement: "Em uma associação em série, a tensão da fonte:"
+    options:
+      - { id: a, text: "se divide entre os resistores, proporcionalmente às resistências" }
+      - { id: b, text: "é igual em todos os resistores" }
+      - { id: c, text: "se concentra no resistor de menor resistência" }
+      - { id: d, text: "é a mesma da fonte em cada resistor" }
+    answer: a
+    explanation: "Todos são percorridos pela mesma corrente i, então U_k = R_k·i: a maior resistência recebe a maior parcela da tensão."
+
+  - id: fis-el-circuitos-serie-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-circuitos-serie]
     statement: "Em relação a Associação em série, qual afirmação está correta?"
     options:
       - { id: a, text: "a corrente se divide entre os resistores" }
-      - { id: b, text: "a mesma corrente passa por todos os componentes" }
-      - { id: c, text: "$R_{eq} = R_1 + R_2 + \\ldots$" }
-      - { id: d, text: "a tensão total se divide entre os resistores, proporcionalmente às resistências" }
-    answer: b
+      - { id: b, text: "a tensão total se divide entre os resistores, proporcionalmente às resistências" }
+      - { id: c, text: "a mesma corrente passa por todos os componentes" }
+      - { id: d, text: "$R_{eq} = R_1 + R_2 + \\ldots$" }
+    answer: c
     explanation: "Associação em série: a mesma corrente passa por todos os componentes."
 
-  - id: fis-el-circuitos-serie-g03
+  - id: fis-el-circuitos-serie-g05
     type: true_false
     difficulty: easy
     skills: [fis-el-circuitos-serie]
@@ -351,20 +380,20 @@ questions:
     answer: true
     explanation: "Correto. Associação em série: a mesma corrente passa por todos os componentes."
 
-  - id: fis-el-circuitos-serie-g04
+  - id: fis-el-circuitos-serie-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-circuitos-serie]
     statement: "Qual conceito corresponde à descrição: a mesma corrente passa por todos os componentes?"
     options:
-      - { id: a, text: "Resistência equivalente em série" }
+      - { id: a, text: "Tensão em série" }
       - { id: b, text: "Interrupção em série" }
       - { id: c, text: "Associação em série" }
-      - { id: d, text: "Tensão em série" }
+      - { id: d, text: "Resistência equivalente em série" }
     answer: c
     explanation: "A descrição corresponde a Associação em série: a mesma corrente passa por todos os componentes."
 
-  - id: fis-el-circuitos-serie-g05
+  - id: fis-el-circuitos-serie-g07
     type: true_false
     difficulty: medium
     skills: [fis-el-circuitos-serie]
@@ -372,20 +401,20 @@ questions:
     answer: false
     explanation: "Incorreto. Associação em série: a mesma corrente passa por todos os componentes. A formulação \"a corrente se divide entre os resistores\" é um erro comum."
 
-  - id: fis-el-circuitos-serie-g06
+  - id: fis-el-circuitos-serie-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-circuitos-serie]
     statement: "Em relação a Resistência equivalente em série, qual afirmação está correta?"
     options:
-      - { id: a, text: "a tensão total se divide entre os resistores, proporcionalmente às resistências" }
-      - { id: b, text: "abrir o circuito desliga todos os componentes" }
-      - { id: c, text: "$R_{eq} = R_1 + R_2 + \\ldots$" }
-      - { id: d, text: "$1/R_{eq} = 1/R_1 + 1/R_2$, como no paralelo" }
-    answer: c
+      - { id: a, text: "$1/R_{eq} = 1/R_1 + 1/R_2$, como no paralelo" }
+      - { id: b, text: "a tensão total se divide entre os resistores, proporcionalmente às resistências" }
+      - { id: c, text: "abrir o circuito desliga todos os componentes" }
+      - { id: d, text: "$R_{eq} = R_1 + R_2 + \\ldots$" }
+    answer: d
     explanation: "Resistência equivalente em série: $R_{eq} = R_1 + R_2 + \\ldots$."
 
-  - id: fis-el-circuitos-serie-g07
+  - id: fis-el-circuitos-serie-g09
     type: true_false
     difficulty: easy
     skills: [fis-el-circuitos-serie]
@@ -393,39 +422,18 @@ questions:
     answer: true
     explanation: "Correto. Resistência equivalente em série: $R_{eq} = R_1 + R_2 + \\ldots$."
 
-  - id: fis-el-circuitos-serie-g08
+  - id: fis-el-circuitos-serie-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-circuitos-serie]
     statement: "Qual conceito corresponde à descrição: $R_{eq} = R_1 + R_2 + \\ldots$?"
     options:
-      - { id: a, text: "Associação em série" }
-      - { id: b, text: "Tensão em série" }
-      - { id: c, text: "Interrupção em série" }
-      - { id: d, text: "Resistência equivalente em série" }
-    answer: d
-    explanation: "A descrição corresponde a Resistência equivalente em série: $R_{eq} = R_1 + R_2 + \\ldots$."
-
-  - id: fis-el-circuitos-serie-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-el-circuitos-serie]
-    statement: "Resistência equivalente em série: $1/R_{eq} = 1/R_1 + 1/R_2$, como no paralelo."
-    answer: false
-    explanation: "Incorreto. Resistência equivalente em série: $R_{eq} = R_1 + R_2 + \\ldots$. A formulação \"$1/R_{eq} = 1/R_1 + 1/R_2$, como no paralelo\" é um erro comum."
-
-  - id: fis-el-circuitos-serie-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-circuitos-serie]
-    statement: "Em relação a Tensão em série, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a mesma corrente passa por todos os componentes" }
-      - { id: b, text: "a tensão total se divide entre os resistores, proporcionalmente às resistências" }
-      - { id: c, text: "a tensão é igual em todos os resistores da série" }
-      - { id: d, text: "abrir o circuito desliga todos os componentes" }
+      - { id: a, text: "Interrupção em série" }
+      - { id: b, text: "Resistência equivalente em série" }
+      - { id: c, text: "Associação em série" }
+      - { id: d, text: "Tensão em série" }
     answer: b
-    explanation: "Tensão em série: a tensão total se divide entre os resistores, proporcionalmente às resistências."
+    explanation: "A descrição corresponde a Resistência equivalente em série: $R_{eq} = R_1 + R_2 + \\ldots$."
 
   - id: fis-el-circuitos-paralelo-g01
     type: numeric
@@ -438,19 +446,42 @@ questions:
     explanation: "1/R_eq = 1/6 + 1/6 = 2/6, logo R_eq = 6/2 = 3 Ω."
 
   - id: fis-el-circuitos-paralelo-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-el-circuitos-paralelo]
+    statement: "Dois resistores de 20 Ω e 5 Ω são ligados em paralelo. Qual é a resistência equivalente, em ohms? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "R_eq = R₁R₂/(R₁ + R₂) = 20·5/(20 + 5) = 4 Ω."
+
+  - id: fis-el-circuitos-paralelo-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-el-circuitos-paralelo]
+    statement: "Em uma associação em paralelo, a corrente total:"
+    options:
+      - { id: a, text: "se concentra no ramo de maior tensão" }
+      - { id: b, text: "é maior no ramo de maior resistência" }
+      - { id: c, text: "se divide entre os ramos, sendo maior no ramo de menor resistência" }
+      - { id: d, text: "é igual em todos os ramos" }
+    answer: c
+    explanation: "Todos os ramos têm a mesma tensão U, então i_k = U/R_k: menor resistência implica maior corrente."
+
+  - id: fis-el-circuitos-paralelo-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-circuitos-paralelo]
     statement: "Em relação a Associação em paralelo, qual afirmação está correta?"
     options:
-      - { id: a, text: "$1/R_{eq} = 1/R_1 + 1/R_2 + \\ldots$" }
-      - { id: b, text: "a corrente total se divide, maior no ramo de menor resistência" }
-      - { id: c, text: "todos os componentes têm a mesma tensão" }
-      - { id: d, text: "todos os componentes têm a mesma corrente" }
-    answer: c
+      - { id: a, text: "todos os componentes têm a mesma tensão" }
+      - { id: b, text: "$1/R_{eq} = 1/R_1 + 1/R_2 + \\ldots$" }
+      - { id: c, text: "todos os componentes têm a mesma corrente" }
+      - { id: d, text: "a corrente total se divide, maior no ramo de menor resistência" }
+    answer: a
     explanation: "Associação em paralelo: todos os componentes têm a mesma tensão."
 
-  - id: fis-el-circuitos-paralelo-g03
+  - id: fis-el-circuitos-paralelo-g05
     type: true_false
     difficulty: easy
     skills: [fis-el-circuitos-paralelo]
@@ -458,20 +489,20 @@ questions:
     answer: true
     explanation: "Correto. Associação em paralelo: todos os componentes têm a mesma tensão."
 
-  - id: fis-el-circuitos-paralelo-g04
+  - id: fis-el-circuitos-paralelo-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-circuitos-paralelo]
     statement: "Qual conceito corresponde à descrição: todos os componentes têm a mesma tensão?"
     options:
-      - { id: a, text: "Associação em paralelo" }
-      - { id: b, text: "Corrente em paralelo" }
-      - { id: c, text: "Resistência equivalente em paralelo" }
-      - { id: d, text: "Interrupção em paralelo" }
-    answer: a
+      - { id: a, text: "Resistência equivalente em paralelo" }
+      - { id: b, text: "Interrupção em paralelo" }
+      - { id: c, text: "Associação em paralelo" }
+      - { id: d, text: "Corrente em paralelo" }
+    answer: c
     explanation: "A descrição corresponde a Associação em paralelo: todos os componentes têm a mesma tensão."
 
-  - id: fis-el-circuitos-paralelo-g05
+  - id: fis-el-circuitos-paralelo-g07
     type: true_false
     difficulty: medium
     skills: [fis-el-circuitos-paralelo]
@@ -479,20 +510,20 @@ questions:
     answer: false
     explanation: "Incorreto. Associação em paralelo: todos os componentes têm a mesma tensão. A formulação \"todos os componentes têm a mesma corrente\" é um erro comum."
 
-  - id: fis-el-circuitos-paralelo-g06
+  - id: fis-el-circuitos-paralelo-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-circuitos-paralelo]
     statement: "Em relação a Resistência equivalente em paralelo, qual afirmação está correta?"
     options:
       - { id: a, text: "$R_{eq} = R_1 + R_2$, somando diretamente" }
-      - { id: b, text: "abrir um ramo mantém os outros funcionando" }
-      - { id: c, text: "$1/R_{eq} = 1/R_1 + 1/R_2 + \\ldots$" }
-      - { id: d, text: "a corrente total se divide, maior no ramo de menor resistência" }
-    answer: c
+      - { id: b, text: "$1/R_{eq} = 1/R_1 + 1/R_2 + \\ldots$" }
+      - { id: c, text: "a corrente total se divide, maior no ramo de menor resistência" }
+      - { id: d, text: "abrir um ramo mantém os outros funcionando" }
+    answer: b
     explanation: "Resistência equivalente em paralelo: $1/R_{eq} = 1/R_1 + 1/R_2 + \\ldots$."
 
-  - id: fis-el-circuitos-paralelo-g07
+  - id: fis-el-circuitos-paralelo-g09
     type: true_false
     difficulty: easy
     skills: [fis-el-circuitos-paralelo]
@@ -500,39 +531,18 @@ questions:
     answer: true
     explanation: "Correto. Resistência equivalente em paralelo: $1/R_{eq} = 1/R_1 + 1/R_2 + \\ldots$."
 
-  - id: fis-el-circuitos-paralelo-g08
+  - id: fis-el-circuitos-paralelo-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-circuitos-paralelo]
     statement: "Qual conceito corresponde à descrição: $1/R_{eq} = 1/R_1 + 1/R_2 + \\ldots$?"
     options:
-      - { id: a, text: "Associação em paralelo" }
+      - { id: a, text: "Interrupção em paralelo" }
       - { id: b, text: "Resistência equivalente em paralelo" }
       - { id: c, text: "Corrente em paralelo" }
-      - { id: d, text: "Interrupção em paralelo" }
+      - { id: d, text: "Associação em paralelo" }
     answer: b
     explanation: "A descrição corresponde a Resistência equivalente em paralelo: $1/R_{eq} = 1/R_1 + 1/R_2 + \\ldots$."
-
-  - id: fis-el-circuitos-paralelo-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-el-circuitos-paralelo]
-    statement: "Resistência equivalente em paralelo: $R_{eq} = R_1 + R_2$, somando diretamente."
-    answer: false
-    explanation: "Incorreto. Resistência equivalente em paralelo: $1/R_{eq} = 1/R_1 + 1/R_2 + \\ldots$. A formulação \"$R_{eq} = R_1 + R_2$, somando diretamente\" é um erro comum."
-
-  - id: fis-el-circuitos-paralelo-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-circuitos-paralelo]
-    statement: "Em relação a Corrente em paralelo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "todos os componentes têm a mesma tensão" }
-      - { id: b, text: "a corrente total se divide, maior no ramo de menor resistência" }
-      - { id: c, text: "abrir um ramo mantém os outros funcionando" }
-      - { id: d, text: "a corrente é igual em todos os ramos" }
-    answer: b
-    explanation: "Corrente em paralelo: a corrente total se divide, maior no ramo de menor resistência."
 
   - id: fis-el-geradores-g01
     type: numeric
@@ -545,6 +555,29 @@ questions:
     explanation: "U = ε - r i = 13 - 2·1 = 11 V."
 
   - id: fis-el-geradores-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-el-geradores]
+    statement: "Um gerador tem resistência interna de 2 Ω e é percorrido por uma corrente de 1 A. Qual é a potência dissipada internamente, em watts? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "P_int = r i² = 2·1² = 2 W."
+
+  - id: fis-el-geradores-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-el-geradores]
+    statement: "O rendimento de um gerador elétrico é:"
+    options:
+      - { id: a, text: "sempre 100%, pois a energia se conserva" }
+      - { id: b, text: "a razão r/ε, usando a resistência interna" }
+      - { id: c, text: "a razão ε/U, que pode ser maior que 1" }
+      - { id: d, text: "a razão U/ε entre a tensão nos terminais e a f.e.m." }
+    answer: d
+    explanation: "O rendimento mede quanto da f.e.m. chega aos terminais: η = U/ε = (ε - r i)/ε, sempre menor que 1 quando há corrente."
+
+  - id: fis-el-geradores-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-geradores]
@@ -557,7 +590,7 @@ questions:
     answer: a
     explanation: "Gerador: dispositivo que converte outras formas de energia em elétrica, com f.e.m. ε."
 
-  - id: fis-el-geradores-g03
+  - id: fis-el-geradores-g05
     type: true_false
     difficulty: easy
     skills: [fis-el-geradores]
@@ -565,20 +598,20 @@ questions:
     answer: true
     explanation: "Correto. Gerador: dispositivo que converte outras formas de energia em elétrica, com f.e.m. ε."
 
-  - id: fis-el-geradores-g04
+  - id: fis-el-geradores-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-geradores]
     statement: "Qual conceito corresponde à descrição: dispositivo que converte outras formas de energia em elétrica, com f.e.m. ε?"
     options:
-      - { id: a, text: "Gerador" }
-      - { id: b, text: "Equação do gerador" }
-      - { id: c, text: "Força eletromotriz" }
-      - { id: d, text: "Rendimento do gerador" }
-    answer: a
+      - { id: a, text: "Força eletromotriz" }
+      - { id: b, text: "Rendimento do gerador" }
+      - { id: c, text: "Equação do gerador" }
+      - { id: d, text: "Gerador" }
+    answer: d
     explanation: "A descrição corresponde a Gerador: dispositivo que converte outras formas de energia em elétrica, com f.e.m. ε."
 
-  - id: fis-el-geradores-g05
+  - id: fis-el-geradores-g07
     type: true_false
     difficulty: medium
     skills: [fis-el-geradores]
@@ -586,20 +619,20 @@ questions:
     answer: false
     explanation: "Incorreto. Gerador: dispositivo que converte outras formas de energia em elétrica, com f.e.m. ε. A formulação \"componente que apenas consome energia elétrica\" é um erro comum."
 
-  - id: fis-el-geradores-g06
+  - id: fis-el-geradores-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-geradores]
     statement: "Em relação a Força eletromotriz, qual afirmação está correta?"
     options:
       - { id: a, text: "força em newtons exercida sobre os elétrons" }
-      - { id: b, text: "$\\eta = U/\\varepsilon$, razão entre tensão útil e f.e.m." }
+      - { id: b, text: "energia fornecida por unidade de carga, em volts" }
       - { id: c, text: "$U = \\varepsilon - r i$, com r a resistência interna" }
-      - { id: d, text: "energia fornecida por unidade de carga, em volts" }
-    answer: d
+      - { id: d, text: "$\\eta = U/\\varepsilon$, razão entre tensão útil e f.e.m." }
+    answer: b
     explanation: "Força eletromotriz: energia fornecida por unidade de carga, em volts."
 
-  - id: fis-el-geradores-g07
+  - id: fis-el-geradores-g09
     type: true_false
     difficulty: easy
     skills: [fis-el-geradores]
@@ -607,39 +640,18 @@ questions:
     answer: true
     explanation: "Correto. Força eletromotriz: energia fornecida por unidade de carga, em volts."
 
-  - id: fis-el-geradores-g08
+  - id: fis-el-geradores-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-geradores]
     statement: "Qual conceito corresponde à descrição: energia fornecida por unidade de carga, em volts?"
     options:
-      - { id: a, text: "Gerador" }
-      - { id: b, text: "Força eletromotriz" }
-      - { id: c, text: "Equação do gerador" }
-      - { id: d, text: "Rendimento do gerador" }
-    answer: b
-    explanation: "A descrição corresponde a Força eletromotriz: energia fornecida por unidade de carga, em volts."
-
-  - id: fis-el-geradores-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-el-geradores]
-    statement: "Força eletromotriz: força em newtons exercida sobre os elétrons."
-    answer: false
-    explanation: "Incorreto. Força eletromotriz: energia fornecida por unidade de carga, em volts. A formulação \"força em newtons exercida sobre os elétrons\" é um erro comum."
-
-  - id: fis-el-geradores-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-geradores]
-    statement: "Em relação a Equação do gerador, qual afirmação está correta?"
-    options:
-      - { id: a, text: "dispositivo que converte outras formas de energia em elétrica, com f.e.m. ε" }
-      - { id: b, text: "$\\eta = U/\\varepsilon$, razão entre tensão útil e f.e.m." }
-      - { id: c, text: "$U = \\varepsilon + r i$, somando a perda interna" }
-      - { id: d, text: "$U = \\varepsilon - r i$, com r a resistência interna" }
+      - { id: a, text: "Rendimento do gerador" }
+      - { id: b, text: "Equação do gerador" }
+      - { id: c, text: "Gerador" }
+      - { id: d, text: "Força eletromotriz" }
     answer: d
-    explanation: "Equação do gerador: $U = \\varepsilon - r i$, com r a resistência interna."
+    explanation: "A descrição corresponde a Força eletromotriz: energia fornecida por unidade de carga, em volts."
 
   - id: fis-el-associacao-mista-g01
     type: numeric
@@ -652,19 +664,42 @@ questions:
     explanation: "Paralelo: 18/2 = 9 Ω; em série com 7: R_eq = 9 + 7 = 16 Ω."
 
   - id: fis-el-associacao-mista-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-el-associacao-mista]
+    statement: "Dois resistores de 18 Ω em paralelo são ligados em série com 7 Ω, sob tensão total de 48 V. Qual é a corrente total, em ampères? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "R_eq = 9 + 7 = 16 Ω; i = U/R_eq = 48/16 = 3 A."
+
+  - id: fis-el-associacao-mista-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-el-associacao-mista]
+    statement: "Para reduzir um circuito misto, a estratégia correta é:"
+    options:
+      - { id: a, text: "começar pela fonte e ignorar os nós internos" }
+      - { id: b, text: "alterar as conexões ao mover componentes de lugar" }
+      - { id: c, text: "somar todas as resistências ignorando a topologia" }
+      - { id: d, text: "identificar o trecho mais interno e calcular equivalentes de dentro para fora" }
+    answer: d
+    explanation: "Reduz-se por partes: cada trecho série ou paralelo vira um equivalente, até restar uma única resistência."
+
+  - id: fis-el-associacao-mista-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-associacao-mista]
     statement: "Em relação a Associação mista, qual afirmação está correta?"
     options:
-      - { id: a, text: "combinação de trechos em série e em paralelo, resolvida por partes" }
-      - { id: b, text: "identificar o trecho mais interno e calcular a equivalente de dentro para fora" }
+      - { id: a, text: "identificar o trecho mais interno e calcular a equivalente de dentro para fora" }
+      - { id: b, text: "soma simples de todas as resistências, ignorando a topologia" }
       - { id: c, text: "ajuda a visualizar a topologia sem alterar as conexões elétricas" }
-      - { id: d, text: "soma simples de todas as resistências, ignorando a topologia" }
-    answer: a
+      - { id: d, text: "combinação de trechos em série e em paralelo, resolvida por partes" }
+    answer: d
     explanation: "Associação mista: combinação de trechos em série e em paralelo, resolvida por partes."
 
-  - id: fis-el-associacao-mista-g03
+  - id: fis-el-associacao-mista-g05
     type: true_false
     difficulty: medium
     skills: [fis-el-associacao-mista]
@@ -672,20 +707,20 @@ questions:
     answer: true
     explanation: "Correto. Associação mista: combinação de trechos em série e em paralelo, resolvida por partes."
 
-  - id: fis-el-associacao-mista-g04
+  - id: fis-el-associacao-mista-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-associacao-mista]
     statement: "Qual conceito corresponde à descrição: combinação de trechos em série e em paralelo, resolvida por partes?"
     options:
       - { id: a, text: "Redesenho do circuito" }
-      - { id: b, text: "Estratégia de resolução" }
+      - { id: b, text: "Associação mista" }
       - { id: c, text: "Resistência equivalente total" }
-      - { id: d, text: "Associação mista" }
-    answer: d
+      - { id: d, text: "Estratégia de resolução" }
+    answer: b
     explanation: "A descrição corresponde a Associação mista: combinação de trechos em série e em paralelo, resolvida por partes."
 
-  - id: fis-el-associacao-mista-g05
+  - id: fis-el-associacao-mista-g07
     type: true_false
     difficulty: hard
     skills: [fis-el-associacao-mista]
@@ -693,20 +728,20 @@ questions:
     answer: false
     explanation: "Incorreto. Associação mista: combinação de trechos em série e em paralelo, resolvida por partes. A formulação \"soma simples de todas as resistências, ignorando a topologia\" é um erro comum."
 
-  - id: fis-el-associacao-mista-g06
+  - id: fis-el-associacao-mista-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-associacao-mista]
     statement: "Em relação a Estratégia de resolução, qual afirmação está correta?"
     options:
-      - { id: a, text: "ajuda a visualizar a topologia sem alterar as conexões elétricas" }
-      - { id: b, text: "identificar o trecho mais interno e calcular a equivalente de dentro para fora" }
+      - { id: a, text: "começar pela fonte e ignorar os nós internos" }
+      - { id: b, text: "ajuda a visualizar a topologia sem alterar as conexões elétricas" }
       - { id: c, text: "determina a corrente total fornecida pela fonte: $i = U/R_{eq}$" }
-      - { id: d, text: "começar pela fonte e ignorar os nós internos" }
-    answer: b
+      - { id: d, text: "identificar o trecho mais interno e calcular a equivalente de dentro para fora" }
+    answer: d
     explanation: "Estratégia de resolução: identificar o trecho mais interno e calcular a equivalente de dentro para fora."
 
-  - id: fis-el-associacao-mista-g07
+  - id: fis-el-associacao-mista-g09
     type: true_false
     difficulty: medium
     skills: [fis-el-associacao-mista]
@@ -714,7 +749,7 @@ questions:
     answer: true
     explanation: "Correto. Estratégia de resolução: identificar o trecho mais interno e calcular a equivalente de dentro para fora."
 
-  - id: fis-el-associacao-mista-g08
+  - id: fis-el-associacao-mista-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-associacao-mista]
@@ -722,31 +757,10 @@ questions:
     options:
       - { id: a, text: "Associação mista" }
       - { id: b, text: "Redesenho do circuito" }
-      - { id: c, text: "Resistência equivalente total" }
-      - { id: d, text: "Estratégia de resolução" }
-    answer: d
-    explanation: "A descrição corresponde a Estratégia de resolução: identificar o trecho mais interno e calcular a equivalente de dentro para fora."
-
-  - id: fis-el-associacao-mista-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-el-associacao-mista]
-    statement: "Estratégia de resolução: começar pela fonte e ignorar os nós internos."
-    answer: false
-    explanation: "Incorreto. Estratégia de resolução: identificar o trecho mais interno e calcular a equivalente de dentro para fora. A formulação \"começar pela fonte e ignorar os nós internos\" é um erro comum."
-
-  - id: fis-el-associacao-mista-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-associacao-mista]
-    statement: "Em relação a Redesenho do circuito, qual afirmação está correta?"
-    options:
-      - { id: a, text: "altera as conexões quando se move componentes de lugar" }
-      - { id: b, text: "determina a corrente total fornecida pela fonte: $i = U/R_{eq}$" }
-      - { id: c, text: "ajuda a visualizar a topologia sem alterar as conexões elétricas" }
-      - { id: d, text: "combinação de trechos em série e em paralelo, resolvida por partes" }
+      - { id: c, text: "Estratégia de resolução" }
+      - { id: d, text: "Resistência equivalente total" }
     answer: c
-    explanation: "Redesenho do circuito: ajuda a visualizar a topologia sem alterar as conexões elétricas."
+    explanation: "A descrição corresponde a Estratégia de resolução: identificar o trecho mais interno e calcular a equivalente de dentro para fora."
 
   - id: fis-el-kirchhoff-g01
     type: numeric
@@ -759,6 +773,29 @@ questions:
     explanation: "Malha única: i = ε/(R₁ + R₂) = 50/10 = 5 A."
 
   - id: fis-el-kirchhoff-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-el-kirchhoff]
+    statement: "Em um nó de um circuito, entram correntes de 2 A e 5 A e sai uma única corrente. Qual é a corrente que sai, em ampères? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Primeira lei de Kirchhoff: i_sai = 2 + 5 = 7 A."
+
+  - id: fis-el-kirchhoff-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-el-kirchhoff]
+    statement: "A segunda lei de Kirchhoff, ΣU = 0 em uma malha fechada, é consequência da:"
+    options:
+      - { id: a, text: "conservação da carga em um nó" }
+      - { id: b, text: "segunda lei de Newton aplicada à carga elétrica" }
+      - { id: c, text: "lei de Ohm, válida apenas para resistores ôhmicos" }
+      - { id: d, text: "conservação da energia ao percorrer o circuito fechado" }
+    answer: d
+    explanation: "A soma das quedas e ganhos de tensão em um percurso fechado deve ser nula: é a conservação de energia por unidade de carga."
+
+  - id: fis-el-kirchhoff-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-kirchhoff]
@@ -766,12 +803,12 @@ questions:
     options:
       - { id: a, text: "a soma algébrica das tensões em uma malha fechada é nula" }
       - { id: b, text: "a soma das correntes que entram em um nó é igual à soma das que saem" }
-      - { id: c, text: "a corrente que entra em um nó se divide em partes iguais entre os ramos que saem" }
-      - { id: d, text: "ponto de encontro de três ou mais condutores" }
+      - { id: c, text: "ponto de encontro de três ou mais condutores" }
+      - { id: d, text: "a corrente que entra em um nó se divide em partes iguais entre os ramos que saem" }
     answer: b
     explanation: "Primeira lei de Kirchhoff: a soma das correntes que entram em um nó é igual à soma das que saem."
 
-  - id: fis-el-kirchhoff-g03
+  - id: fis-el-kirchhoff-g05
     type: true_false
     difficulty: medium
     skills: [fis-el-kirchhoff]
@@ -779,20 +816,20 @@ questions:
     answer: true
     explanation: "Correto. Primeira lei de Kirchhoff: a soma das correntes que entram em um nó é igual à soma das que saem."
 
-  - id: fis-el-kirchhoff-g04
+  - id: fis-el-kirchhoff-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-kirchhoff]
     statement: "Qual conceito corresponde à descrição: a soma das correntes que entram em um nó é igual à soma das que saem?"
     options:
-      - { id: a, text: "Nó" }
-      - { id: b, text: "Primeira lei de Kirchhoff" }
-      - { id: c, text: "Malha" }
+      - { id: a, text: "Primeira lei de Kirchhoff" }
+      - { id: b, text: "Malha" }
+      - { id: c, text: "Nó" }
       - { id: d, text: "Segunda lei de Kirchhoff" }
-    answer: b
+    answer: a
     explanation: "A descrição corresponde a Primeira lei de Kirchhoff: a soma das correntes que entram em um nó é igual à soma das que saem."
 
-  - id: fis-el-kirchhoff-g05
+  - id: fis-el-kirchhoff-g07
     type: true_false
     difficulty: hard
     skills: [fis-el-kirchhoff]
@@ -800,20 +837,20 @@ questions:
     answer: false
     explanation: "Incorreto. Primeira lei de Kirchhoff: a soma das correntes que entram em um nó é igual à soma das que saem. A formulação \"a corrente que entra em um nó se divide em partes iguais entre os ramos que saem\" é um erro comum."
 
-  - id: fis-el-kirchhoff-g06
+  - id: fis-el-kirchhoff-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-kirchhoff]
     statement: "Em relação a Segunda lei de Kirchhoff, qual afirmação está correta?"
     options:
       - { id: a, text: "a soma algébrica das tensões em uma malha fechada é nula" }
-      - { id: b, text: "caminho fechado percorrido no circuito" }
-      - { id: c, text: "ponto de encontro de três ou mais condutores" }
-      - { id: d, text: "a soma das tensões em uma malha aberta é nula" }
+      - { id: b, text: "ponto de encontro de três ou mais condutores" }
+      - { id: c, text: "a soma das tensões em uma malha aberta é nula" }
+      - { id: d, text: "caminho fechado percorrido no circuito" }
     answer: a
     explanation: "Segunda lei de Kirchhoff: a soma algébrica das tensões em uma malha fechada é nula."
 
-  - id: fis-el-kirchhoff-g07
+  - id: fis-el-kirchhoff-g09
     type: true_false
     difficulty: medium
     skills: [fis-el-kirchhoff]
@@ -821,39 +858,18 @@ questions:
     answer: true
     explanation: "Correto. Segunda lei de Kirchhoff: a soma algébrica das tensões em uma malha fechada é nula."
 
-  - id: fis-el-kirchhoff-g08
+  - id: fis-el-kirchhoff-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-kirchhoff]
     statement: "Qual conceito corresponde à descrição: a soma algébrica das tensões em uma malha fechada é nula?"
     options:
-      - { id: a, text: "Segunda lei de Kirchhoff" }
-      - { id: b, text: "Nó" }
-      - { id: c, text: "Primeira lei de Kirchhoff" }
-      - { id: d, text: "Malha" }
-    answer: a
-    explanation: "A descrição corresponde a Segunda lei de Kirchhoff: a soma algébrica das tensões em uma malha fechada é nula."
-
-  - id: fis-el-kirchhoff-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-el-kirchhoff]
-    statement: "Segunda lei de Kirchhoff: a soma das tensões em uma malha aberta é nula."
-    answer: false
-    explanation: "Incorreto. Segunda lei de Kirchhoff: a soma algébrica das tensões em uma malha fechada é nula. A formulação \"a soma das tensões em uma malha aberta é nula\" é um erro comum."
-
-  - id: fis-el-kirchhoff-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-kirchhoff]
-    statement: "Em relação a Nó, qual afirmação está correta?"
-    options:
-      - { id: a, text: "caminho fechado percorrido no circuito" }
-      - { id: b, text: "trecho de circuito entre dois resistores em série" }
-      - { id: c, text: "a soma das correntes que entram em um nó é igual à soma das que saem" }
-      - { id: d, text: "ponto de encontro de três ou mais condutores" }
+      - { id: a, text: "Nó" }
+      - { id: b, text: "Primeira lei de Kirchhoff" }
+      - { id: c, text: "Malha" }
+      - { id: d, text: "Segunda lei de Kirchhoff" }
     answer: d
-    explanation: "Nó: ponto de encontro de três ou mais condutores."
+    explanation: "A descrição corresponde a Segunda lei de Kirchhoff: a soma algébrica das tensões em uma malha fechada é nula."
 
   - id: fis-el-instrumentos-g01
     type: multiple_choice
@@ -870,6 +886,19 @@ questions:
 
   - id: fis-el-instrumentos-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-el-instrumentos]
+    statement: "Um voltímetro ideal tem resistência infinita porque:"
+    options:
+      - { id: a, text: "é ligado em paralelo e não deve desviar corrente do trecho medido" }
+      - { id: b, text: "resistência infinita aumenta a corrente medida" }
+      - { id: c, text: "é ligado em série e precisa limitar a corrente" }
+      - { id: d, text: "assim ele mede a corrente que passa por ele" }
+    answer: a
+    explanation: "Em paralelo com o trecho, o voltímetro mede a diferença de potencial; resistência infinita garante que quase nenhuma corrente é desviada."
+
+  - id: fis-el-instrumentos-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-el-instrumentos]
     statement: "Em relação a Amperímetro, qual afirmação está correta?"
@@ -881,7 +910,7 @@ questions:
     answer: a
     explanation: "Amperímetro: mede corrente e deve ser ligado em série, com resistência ideal nula."
 
-  - id: fis-el-instrumentos-g03
+  - id: fis-el-instrumentos-g04
     type: true_false
     difficulty: medium
     skills: [fis-el-instrumentos]
@@ -889,20 +918,20 @@ questions:
     answer: true
     explanation: "Correto. Amperímetro: mede corrente e deve ser ligado em série, com resistência ideal nula."
 
-  - id: fis-el-instrumentos-g04
+  - id: fis-el-instrumentos-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-instrumentos]
     statement: "Qual conceito corresponde à descrição: mede corrente e deve ser ligado em série, com resistência ideal nula?"
     options:
-      - { id: a, text: "Voltímetro" }
-      - { id: b, text: "Alta resistência do voltímetro" }
-      - { id: c, text: "Baixa resistência do amperímetro" }
-      - { id: d, text: "Amperímetro" }
-    answer: d
+      - { id: a, text: "Alta resistência do voltímetro" }
+      - { id: b, text: "Baixa resistência do amperímetro" }
+      - { id: c, text: "Amperímetro" }
+      - { id: d, text: "Voltímetro" }
+    answer: c
     explanation: "A descrição corresponde a Amperímetro: mede corrente e deve ser ligado em série, com resistência ideal nula."
 
-  - id: fis-el-instrumentos-g05
+  - id: fis-el-instrumentos-g06
     type: true_false
     difficulty: hard
     skills: [fis-el-instrumentos]
@@ -910,20 +939,20 @@ questions:
     answer: false
     explanation: "Incorreto. Amperímetro: mede corrente e deve ser ligado em série, com resistência ideal nula. A formulação \"mede tensão e deve ser ligado em paralelo\" é um erro comum."
 
-  - id: fis-el-instrumentos-g06
+  - id: fis-el-instrumentos-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-instrumentos]
     statement: "Em relação a Voltímetro, qual afirmação está correta?"
     options:
       - { id: a, text: "mede tensão e deve ser ligado em paralelo, com resistência ideal infinita" }
-      - { id: b, text: "evita desviar corrente do trecho medido" }
+      - { id: b, text: "mede corrente e deve ser ligado em série" }
       - { id: c, text: "evita alterar o circuito medido, pois a queda de tensão é mínima" }
-      - { id: d, text: "mede corrente e deve ser ligado em série" }
+      - { id: d, text: "evita desviar corrente do trecho medido" }
     answer: a
     explanation: "Voltímetro: mede tensão e deve ser ligado em paralelo, com resistência ideal infinita."
 
-  - id: fis-el-instrumentos-g07
+  - id: fis-el-instrumentos-g08
     type: true_false
     difficulty: medium
     skills: [fis-el-instrumentos]
@@ -931,39 +960,26 @@ questions:
     answer: true
     explanation: "Correto. Voltímetro: mede tensão e deve ser ligado em paralelo, com resistência ideal infinita."
 
-  - id: fis-el-instrumentos-g08
+  - id: fis-el-instrumentos-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-instrumentos]
     statement: "Qual conceito corresponde à descrição: mede tensão e deve ser ligado em paralelo, com resistência ideal infinita?"
     options:
-      - { id: a, text: "Alta resistência do voltímetro" }
-      - { id: b, text: "Baixa resistência do amperímetro" }
-      - { id: c, text: "Amperímetro" }
-      - { id: d, text: "Voltímetro" }
-    answer: d
+      - { id: a, text: "Amperímetro" }
+      - { id: b, text: "Voltímetro" }
+      - { id: c, text: "Alta resistência do voltímetro" }
+      - { id: d, text: "Baixa resistência do amperímetro" }
+    answer: b
     explanation: "A descrição corresponde a Voltímetro: mede tensão e deve ser ligado em paralelo, com resistência ideal infinita."
 
-  - id: fis-el-instrumentos-g09
+  - id: fis-el-instrumentos-g10
     type: true_false
     difficulty: hard
     skills: [fis-el-instrumentos]
     statement: "Voltímetro: mede corrente e deve ser ligado em série."
     answer: false
     explanation: "Incorreto. Voltímetro: mede tensão e deve ser ligado em paralelo, com resistência ideal infinita. A formulação \"mede corrente e deve ser ligado em série\" é um erro comum."
-
-  - id: fis-el-instrumentos-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-instrumentos]
-    statement: "Em relação a Baixa resistência do amperímetro, qual afirmação está correta?"
-    options:
-      - { id: a, text: "evita alterar o circuito medido, pois a queda de tensão é mínima" }
-      - { id: b, text: "mede corrente e deve ser ligado em série, com resistência ideal nula" }
-      - { id: c, text: "resistência alta para limitar a corrente a ser medida" }
-      - { id: d, text: "evita desviar corrente do trecho medido" }
-    answer: a
-    explanation: "Baixa resistência do amperímetro: evita alterar o circuito medido, pois a queda de tensão é mínima."
 
   - id: fis-el-receptores-g01
     type: true_false
@@ -974,19 +990,42 @@ questions:
     explanation: "No receptor a corrente é forçada contra a f.c.e.m., entrando pelo polo positivo e saindo pelo negativo."
 
   - id: fis-el-receptores-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-el-receptores]
+    statement: "Um receptor de f.c.e.m. 14 V e resistência interna 3 Ω é percorrido por 1 A. Qual é a tensão nos seus terminais, em volts? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 17
+    explanation: "U = E + r i = 14 + 3·1 = 17 V."
+
+  - id: fis-el-receptores-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-el-receptores]
+    statement: "A diferença entre um gerador e um receptor elétrico é que:"
+    options:
+      - { id: a, text: "no receptor a corrente também sai pelo polo positivo" }
+      - { id: b, text: "no gerador a corrente sai pelo polo positivo; no receptor ela entra pelo positivo" }
+      - { id: c, text: "o gerador consome energia elétrica, e o receptor a produz" }
+      - { id: d, text: "os dois obedecem à mesma equação U = ε + r i" }
+    answer: b
+    explanation: "O gerador fornece energia à carga (U = ε - r i); o receptor a consome (U = E + r i), o que inverte o sentido da corrente em relação à sua f.c.e.m."
+
+  - id: fis-el-receptores-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-receptores]
     statement: "Em relação a Receptor, qual afirmação está correta?"
     options:
       - { id: a, text: "$U = E + r i$, com E a força contraeletromotriz" }
-      - { id: b, text: "componente que gera energia elétrica a partir de movimento" }
-      - { id: c, text: "$\\eta = E/U$, fração da tensão útil convertida" }
-      - { id: d, text: "converte energia elétrica em outra forma, como calor ou movimento, com f.c.e.m. E" }
-    answer: d
+      - { id: b, text: "converte energia elétrica em outra forma, como calor ou movimento, com f.c.e.m. E" }
+      - { id: c, text: "componente que gera energia elétrica a partir de movimento" }
+      - { id: d, text: "$\\eta = E/U$, fração da tensão útil convertida" }
+    answer: b
     explanation: "Receptor: converte energia elétrica em outra forma, como calor ou movimento, com f.c.e.m. E."
 
-  - id: fis-el-receptores-g03
+  - id: fis-el-receptores-g05
     type: true_false
     difficulty: medium
     skills: [fis-el-receptores]
@@ -994,20 +1033,20 @@ questions:
     answer: true
     explanation: "Correto. Receptor: converte energia elétrica em outra forma, como calor ou movimento, com f.c.e.m. E."
 
-  - id: fis-el-receptores-g04
+  - id: fis-el-receptores-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-receptores]
     statement: "Qual conceito corresponde à descrição: converte energia elétrica em outra forma, como calor ou movimento, com f.c.e.m. E?"
     options:
-      - { id: a, text: "Rendimento do receptor" }
-      - { id: b, text: "Receptor" }
+      - { id: a, text: "Receptor" }
+      - { id: b, text: "Diferença entre gerador e receptor" }
       - { id: c, text: "Equação do receptor" }
-      - { id: d, text: "Diferença entre gerador e receptor" }
-    answer: b
+      - { id: d, text: "Rendimento do receptor" }
+    answer: a
     explanation: "A descrição corresponde a Receptor: converte energia elétrica em outra forma, como calor ou movimento, com f.c.e.m. E."
 
-  - id: fis-el-receptores-g05
+  - id: fis-el-receptores-g07
     type: true_false
     difficulty: hard
     skills: [fis-el-receptores]
@@ -1015,20 +1054,20 @@ questions:
     answer: false
     explanation: "Incorreto. Receptor: converte energia elétrica em outra forma, como calor ou movimento, com f.c.e.m. E. A formulação \"componente que gera energia elétrica a partir de movimento\" é um erro comum."
 
-  - id: fis-el-receptores-g06
+  - id: fis-el-receptores-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-receptores]
     statement: "Em relação a Equação do receptor, qual afirmação está correta?"
     options:
-      - { id: a, text: "$U = E + r i$, com E a força contraeletromotriz" }
+      - { id: a, text: "$U = E - r i$, subtraindo a perda interna" }
       - { id: b, text: "no gerador a corrente sai do polo positivo; no receptor ela entra pelo positivo" }
-      - { id: c, text: "$U = E - r i$, subtraindo a perda interna" }
-      - { id: d, text: "$\\eta = E/U$, fração da tensão útil convertida" }
-    answer: a
+      - { id: c, text: "$\\eta = E/U$, fração da tensão útil convertida" }
+      - { id: d, text: "$U = E + r i$, com E a força contraeletromotriz" }
+    answer: d
     explanation: "Equação do receptor: $U = E + r i$, com E a força contraeletromotriz."
 
-  - id: fis-el-receptores-g07
+  - id: fis-el-receptores-g09
     type: true_false
     difficulty: medium
     skills: [fis-el-receptores]
@@ -1036,7 +1075,7 @@ questions:
     answer: true
     explanation: "Correto. Equação do receptor: $U = E + r i$, com E a força contraeletromotriz."
 
-  - id: fis-el-receptores-g08
+  - id: fis-el-receptores-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-receptores]
@@ -1049,27 +1088,6 @@ questions:
     answer: d
     explanation: "A descrição corresponde a Equação do receptor: $U = E + r i$, com E a força contraeletromotriz."
 
-  - id: fis-el-receptores-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-el-receptores]
-    statement: "Equação do receptor: $U = E - r i$, subtraindo a perda interna."
-    answer: false
-    explanation: "Incorreto. Equação do receptor: $U = E + r i$, com E a força contraeletromotriz. A formulação \"$U = E - r i$, subtraindo a perda interna\" é um erro comum."
-
-  - id: fis-el-receptores-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-receptores]
-    statement: "Em relação a Rendimento do receptor, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$\\eta = U/E$, que pode passar de 1" }
-      - { id: b, text: "converte energia elétrica em outra forma, como calor ou movimento, com f.c.e.m. E" }
-      - { id: c, text: "no gerador a corrente sai do polo positivo; no receptor ela entra pelo positivo" }
-      - { id: d, text: "$\\eta = E/U$, fração da tensão útil convertida" }
-    answer: d
-    explanation: "Rendimento do receptor: $\\eta = E/U$, fração da tensão útil convertida."
-
   - id: fis-el-rc-g01
     type: true_false
     difficulty: medium
@@ -1079,19 +1097,42 @@ questions:
     explanation: "Com o capacitor carregado, a corrente no ramo se anula; ele atua como circuito aberto em regime permanente."
 
   - id: fis-el-rc-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-el-rc]
+    statement: "Um resistor de 10 kΩ e um capacitor de 200 µF formam um circuito RC. Qual é a constante de tempo τ, em segundos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "τ = R C = 10×10³ · 200×10⁻⁶ = 2 s."
+
+  - id: fis-el-rc-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-el-rc]
+    statement: "Após muito tempo ligado em corrente contínua, um capacitor carregado se comporta como:"
+    options:
+      - { id: a, text: "curto-circuito, pois está carregado" }
+      - { id: b, text: "fonte de tensão que inverte a corrente" }
+      - { id: c, text: "circuito aberto, pois a corrente no ramo se anula" }
+      - { id: d, text: "resistor de resistência igual à capacitância" }
+    answer: c
+    explanation: "Carregado, o capacitor impede a passagem de corrente contínua: a tensão nele se estabiliza e i = 0."
+
+  - id: fis-el-rc-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-rc]
     statement: "Em relação a Capacitor, qual afirmação está correta?"
     options:
-      - { id: a, text: "$q(t) = Q_{max}(1 - e^{-t/\\tau})$" }
-      - { id: b, text: "armazena carga, com $Q = C U$, em farads" }
-      - { id: c, text: "$\\tau = R C$, tempo característico de carga e descarga" }
-      - { id: d, text: "dissipa energia como resistor, em ohms" }
-    answer: b
+      - { id: a, text: "dissipa energia como resistor, em ohms" }
+      - { id: b, text: "$\\tau = R C$, tempo característico de carga e descarga" }
+      - { id: c, text: "$q(t) = Q_{max}(1 - e^{-t/\\tau})$" }
+      - { id: d, text: "armazena carga, com $Q = C U$, em farads" }
+    answer: d
     explanation: "Capacitor: armazena carga, com $Q = C U$, em farads."
 
-  - id: fis-el-rc-g03
+  - id: fis-el-rc-g05
     type: true_false
     difficulty: medium
     skills: [fis-el-rc]
@@ -1099,20 +1140,20 @@ questions:
     answer: true
     explanation: "Correto. Capacitor: armazena carga, com $Q = C U$, em farads."
 
-  - id: fis-el-rc-g04
+  - id: fis-el-rc-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-rc]
     statement: "Qual conceito corresponde à descrição: armazena carga, com $Q = C U$, em farads?"
     options:
-      - { id: a, text: "Constante de tempo RC" }
-      - { id: b, text: "Carga do capacitor" }
-      - { id: c, text: "Regime estacionário" }
-      - { id: d, text: "Capacitor" }
-    answer: d
+      - { id: a, text: "Capacitor" }
+      - { id: b, text: "Constante de tempo RC" }
+      - { id: c, text: "Carga do capacitor" }
+      - { id: d, text: "Regime estacionário" }
+    answer: a
     explanation: "A descrição corresponde a Capacitor: armazena carga, com $Q = C U$, em farads."
 
-  - id: fis-el-rc-g05
+  - id: fis-el-rc-g07
     type: true_false
     difficulty: hard
     skills: [fis-el-rc]
@@ -1120,20 +1161,20 @@ questions:
     answer: false
     explanation: "Incorreto. Capacitor: armazena carga, com $Q = C U$, em farads. A formulação \"dissipa energia como resistor, em ohms\" é um erro comum."
 
-  - id: fis-el-rc-g06
+  - id: fis-el-rc-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-rc]
     statement: "Em relação a Constante de tempo RC, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\tau = R C$, tempo característico de carga e descarga" }
-      - { id: b, text: "$\\tau = R/C$, dividindo em vez de multiplicar" }
-      - { id: c, text: "$q(t) = Q_{max}(1 - e^{-t/\\tau})$" }
-      - { id: d, text: "após muito tempo, o capacitor se comporta como circuito aberto em corrente contínua" }
-    answer: a
+      - { id: a, text: "$\\tau = R/C$, dividindo em vez de multiplicar" }
+      - { id: b, text: "$\\tau = R C$, tempo característico de carga e descarga" }
+      - { id: c, text: "após muito tempo, o capacitor se comporta como circuito aberto em corrente contínua" }
+      - { id: d, text: "$q(t) = Q_{max}(1 - e^{-t/\\tau})$" }
+    answer: b
     explanation: "Constante de tempo RC: $\\tau = R C$, tempo característico de carga e descarga."
 
-  - id: fis-el-rc-g07
+  - id: fis-el-rc-g09
     type: true_false
     difficulty: medium
     skills: [fis-el-rc]
@@ -1141,39 +1182,18 @@ questions:
     answer: true
     explanation: "Correto. Constante de tempo RC: $\\tau = R C$, tempo característico de carga e descarga."
 
-  - id: fis-el-rc-g08
+  - id: fis-el-rc-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-rc]
     statement: "Qual conceito corresponde à descrição: $\\tau = R C$, tempo característico de carga e descarga?"
     options:
       - { id: a, text: "Capacitor" }
-      - { id: b, text: "Constante de tempo RC" }
-      - { id: c, text: "Regime estacionário" }
+      - { id: b, text: "Regime estacionário" }
+      - { id: c, text: "Constante de tempo RC" }
       - { id: d, text: "Carga do capacitor" }
-    answer: b
-    explanation: "A descrição corresponde a Constante de tempo RC: $\\tau = R C$, tempo característico de carga e descarga."
-
-  - id: fis-el-rc-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-el-rc]
-    statement: "Constante de tempo RC: $\\tau = R/C$, dividindo em vez de multiplicar."
-    answer: false
-    explanation: "Incorreto. Constante de tempo RC: $\\tau = R C$, tempo característico de carga e descarga. A formulação \"$\\tau = R/C$, dividindo em vez de multiplicar\" é um erro comum."
-
-  - id: fis-el-rc-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-rc]
-    statement: "Em relação a Carga do capacitor, qual afirmação está correta?"
-    options:
-      - { id: a, text: "carga linear no tempo, como no resistor" }
-      - { id: b, text: "armazena carga, com $Q = C U$, em farads" }
-      - { id: c, text: "$q(t) = Q_{max}(1 - e^{-t/\\tau})$" }
-      - { id: d, text: "após muito tempo, o capacitor se comporta como circuito aberto em corrente contínua" }
     answer: c
-    explanation: "Carga do capacitor: $q(t) = Q_{max}(1 - e^{-t/\\tau})$."
+    explanation: "A descrição corresponde a Constante de tempo RC: $\\tau = R C$, tempo característico de carga e descarga."
 
   - id: fis-el-curto-aterramento-g01
     type: multiple_choice
@@ -1189,19 +1209,42 @@ questions:
     explanation: "i = ε/(r + R_ext) e R_ext ≈ 0, então a corrente é limitada apenas pela resistência interna e fica muito alta."
 
   - id: fis-el-curto-aterramento-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-el-curto-aterramento]
+    statement: "Uma bateria de f.e.m. 21 V e resistência interna 3 Ω é curto-circuitada. Qual é a corrente de curto-circuito, em ampères? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Com R_ext ≈ 0: i = ε/r = 21/3 = 7 A, limitada apenas pela resistência interna."
+
+  - id: fis-el-curto-aterramento-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-el-curto-aterramento]
+    statement: "Fusíveis e disjuntores são dispositivos de proteção que:"
+    options:
+      - { id: a, text: "impedem curto-circuitos por terem resistência infinita" }
+      - { id: b, text: "aumentam a tensão da instalação" }
+      - { id: c, text: "interrompem o circuito quando a corrente excede um limite" }
+      - { id: d, text: "aumentam a corrente para o circuito funcionar" }
+    answer: c
+    explanation: "Eles atuam como elos fracos propositais: ao exceder o limite de corrente, abrem o circuito e evitam superaquecimento e incêndio."
+
+  - id: fis-el-curto-aterramento-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-curto-aterramento]
     statement: "Em relação a Curto-circuito, qual afirmação está correta?"
     options:
-      - { id: a, text: "interrompem o circuito quando a corrente excede um limite" }
-      - { id: b, text: "caminho de resistência muito baixa que desvia a corrente" }
-      - { id: c, text: "corrente elevada que pode superaquecer fios e causar incêndio" }
-      - { id: d, text: "ligação que aumenta a resistência total do circuito" }
-    answer: b
+      - { id: a, text: "caminho de resistência muito baixa que desvia a corrente" }
+      - { id: b, text: "corrente elevada que pode superaquecer fios e causar incêndio" }
+      - { id: c, text: "ligação que aumenta a resistência total do circuito" }
+      - { id: d, text: "interrompem o circuito quando a corrente excede um limite" }
+    answer: a
     explanation: "Curto-circuito: caminho de resistência muito baixa que desvia a corrente."
 
-  - id: fis-el-curto-aterramento-g03
+  - id: fis-el-curto-aterramento-g05
     type: true_false
     difficulty: medium
     skills: [fis-el-curto-aterramento]
@@ -1209,20 +1252,20 @@ questions:
     answer: true
     explanation: "Correto. Curto-circuito: caminho de resistência muito baixa que desvia a corrente."
 
-  - id: fis-el-curto-aterramento-g04
+  - id: fis-el-curto-aterramento-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-curto-aterramento]
     statement: "Qual conceito corresponde à descrição: caminho de resistência muito baixa que desvia a corrente?"
     options:
       - { id: a, text: "Curto-circuito" }
-      - { id: b, text: "Fusível e disjuntor" }
-      - { id: c, text: "Consequência do curto" }
-      - { id: d, text: "Aterramento" }
+      - { id: b, text: "Aterramento" }
+      - { id: c, text: "Fusível e disjuntor" }
+      - { id: d, text: "Consequência do curto" }
     answer: a
     explanation: "A descrição corresponde a Curto-circuito: caminho de resistência muito baixa que desvia a corrente."
 
-  - id: fis-el-curto-aterramento-g05
+  - id: fis-el-curto-aterramento-g07
     type: true_false
     difficulty: hard
     skills: [fis-el-curto-aterramento]
@@ -1230,20 +1273,20 @@ questions:
     answer: false
     explanation: "Incorreto. Curto-circuito: caminho de resistência muito baixa que desvia a corrente. A formulação \"ligação que aumenta a resistência total do circuito\" é um erro comum."
 
-  - id: fis-el-curto-aterramento-g06
+  - id: fis-el-curto-aterramento-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-curto-aterramento]
     statement: "Em relação a Consequência do curto, qual afirmação está correta?"
     options:
-      - { id: a, text: "corrente elevada que pode superaquecer fios e causar incêndio" }
+      - { id: a, text: "interrompem o circuito quando a corrente excede um limite" }
       - { id: b, text: "liga a carcaça ao solo para que fugas escoem em segurança" }
-      - { id: c, text: "interrompem o circuito quando a corrente excede um limite" }
+      - { id: c, text: "corrente elevada que pode superaquecer fios e causar incêndio" }
       - { id: d, text: "corrente nula, pois o caminho é muito curto" }
-    answer: a
+    answer: c
     explanation: "Consequência do curto: corrente elevada que pode superaquecer fios e causar incêndio."
 
-  - id: fis-el-curto-aterramento-g07
+  - id: fis-el-curto-aterramento-g09
     type: true_false
     difficulty: medium
     skills: [fis-el-curto-aterramento]
@@ -1251,39 +1294,18 @@ questions:
     answer: true
     explanation: "Correto. Consequência do curto: corrente elevada que pode superaquecer fios e causar incêndio."
 
-  - id: fis-el-curto-aterramento-g08
+  - id: fis-el-curto-aterramento-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-curto-aterramento]
     statement: "Qual conceito corresponde à descrição: corrente elevada que pode superaquecer fios e causar incêndio?"
     options:
-      - { id: a, text: "Fusível e disjuntor" }
-      - { id: b, text: "Aterramento" }
-      - { id: c, text: "Consequência do curto" }
-      - { id: d, text: "Curto-circuito" }
-    answer: c
-    explanation: "A descrição corresponde a Consequência do curto: corrente elevada que pode superaquecer fios e causar incêndio."
-
-  - id: fis-el-curto-aterramento-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-el-curto-aterramento]
-    statement: "Consequência do curto: corrente nula, pois o caminho é muito curto."
-    answer: false
-    explanation: "Incorreto. Consequência do curto: corrente elevada que pode superaquecer fios e causar incêndio. A formulação \"corrente nula, pois o caminho é muito curto\" é um erro comum."
-
-  - id: fis-el-curto-aterramento-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-curto-aterramento]
-    statement: "Em relação a Fusível e disjuntor, qual afirmação está correta?"
-    options:
-      - { id: a, text: "aumentam a corrente para o circuito funcionar" }
-      - { id: b, text: "interrompem o circuito quando a corrente excede um limite" }
-      - { id: c, text: "caminho de resistência muito baixa que desvia a corrente" }
-      - { id: d, text: "liga a carcaça ao solo para que fugas escoem em segurança" }
+      - { id: a, text: "Curto-circuito" }
+      - { id: b, text: "Consequência do curto" }
+      - { id: c, text: "Aterramento" }
+      - { id: d, text: "Fusível e disjuntor" }
     answer: b
-    explanation: "Fusível e disjuntor: interrompem o circuito quando a corrente excede um limite."
+    explanation: "A descrição corresponde a Consequência do curto: corrente elevada que pode superaquecer fios e causar incêndio."
 
   - id: fis-el-consumo-energia-g01
     type: numeric
@@ -1296,19 +1318,42 @@ questions:
     explanation: "E = P·Δt = 1 kW · 4 h = 4 kWh."
 
   - id: fis-el-consumo-energia-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-el-consumo-energia]
+    statement: "Um aparelho de 1000 W fica ligado por 4 h. Com tarifa de R$ 0,50 por kWh, qual é o custo da energia consumida, em reais? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "E = 1 kW · 4 h = 4 kWh; custo = 4·0,50 = R$ 2."
+
+  - id: fis-el-consumo-energia-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-el-consumo-energia]
+    statement: "A unidade kWh da conta de luz mede:"
+    options:
+      - { id: a, text: "energia consumida: potência em kW multiplicada pelo tempo em horas" }
+      - { id: b, text: "a corrente elétrica média" }
+      - { id: c, text: "a potência do aparelho em watts" }
+      - { id: d, text: "a tensão da rede elétrica" }
+    answer: a
+    explanation: "kWh é energia: 1 kWh = 1000 W · 1 h = 3,6×10⁶ J."
+
+  - id: fis-el-consumo-energia-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-consumo-energia]
     statement: "Em relação a Consumo de energia elétrica, qual afirmação está correta?"
     options:
-      - { id: a, text: "energia = potência × tempo, em kWh na conta de luz" }
-      - { id: b, text: "igual à potência do aparelho, independentemente do tempo ligado" }
-      - { id: c, text: "energia de um aparelho de 1 kW ligado por 1 h" }
+      - { id: a, text: "energia de um aparelho de 1 kW ligado por 1 h" }
+      - { id: b, text: "energia = potência × tempo, em kWh na conta de luz" }
+      - { id: c, text: "igual à potência do aparelho, independentemente do tempo ligado" }
       - { id: d, text: "multiplica-se o consumo em kWh pela tarifa" }
-    answer: a
+    answer: b
     explanation: "Consumo de energia elétrica: energia = potência × tempo, em kWh na conta de luz."
 
-  - id: fis-el-consumo-energia-g03
+  - id: fis-el-consumo-energia-g05
     type: true_false
     difficulty: medium
     skills: [fis-el-consumo-energia]
@@ -1316,20 +1361,20 @@ questions:
     answer: true
     explanation: "Correto. Consumo de energia elétrica: energia = potência × tempo, em kWh na conta de luz."
 
-  - id: fis-el-consumo-energia-g04
+  - id: fis-el-consumo-energia-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-consumo-energia]
     statement: "Qual conceito corresponde à descrição: energia = potência × tempo, em kWh na conta de luz?"
     options:
       - { id: a, text: "Cálculo da conta" }
-      - { id: b, text: "Consumo de energia elétrica" }
+      - { id: b, text: "Etiqueta de eficiência" }
       - { id: c, text: "Quilowatt-hora" }
-      - { id: d, text: "Etiqueta de eficiência" }
-    answer: b
+      - { id: d, text: "Consumo de energia elétrica" }
+    answer: d
     explanation: "A descrição corresponde a Consumo de energia elétrica: energia = potência × tempo, em kWh na conta de luz."
 
-  - id: fis-el-consumo-energia-g05
+  - id: fis-el-consumo-energia-g07
     type: true_false
     difficulty: hard
     skills: [fis-el-consumo-energia]
@@ -1337,20 +1382,20 @@ questions:
     answer: false
     explanation: "Incorreto. Consumo de energia elétrica: energia = potência × tempo, em kWh na conta de luz. A formulação \"igual à potência do aparelho, independentemente do tempo ligado\" é um erro comum."
 
-  - id: fis-el-consumo-energia-g06
+  - id: fis-el-consumo-energia-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-consumo-energia]
     statement: "Em relação a Quilowatt-hora, qual afirmação está correta?"
     options:
-      - { id: a, text: "multiplica-se o consumo em kWh pela tarifa" }
-      - { id: b, text: "indica o consumo relativo de aparelhos comparáveis" }
-      - { id: c, text: "potência média de um aparelho em watts" }
-      - { id: d, text: "energia de um aparelho de 1 kW ligado por 1 h" }
-    answer: d
+      - { id: a, text: "indica o consumo relativo de aparelhos comparáveis" }
+      - { id: b, text: "potência média de um aparelho em watts" }
+      - { id: c, text: "energia de um aparelho de 1 kW ligado por 1 h" }
+      - { id: d, text: "multiplica-se o consumo em kWh pela tarifa" }
+    answer: c
     explanation: "Quilowatt-hora: energia de um aparelho de 1 kW ligado por 1 h."
 
-  - id: fis-el-consumo-energia-g07
+  - id: fis-el-consumo-energia-g09
     type: true_false
     difficulty: medium
     skills: [fis-el-consumo-energia]
@@ -1358,39 +1403,18 @@ questions:
     answer: true
     explanation: "Correto. Quilowatt-hora: energia de um aparelho de 1 kW ligado por 1 h."
 
-  - id: fis-el-consumo-energia-g08
+  - id: fis-el-consumo-energia-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-consumo-energia]
     statement: "Qual conceito corresponde à descrição: energia de um aparelho de 1 kW ligado por 1 h?"
     options:
-      - { id: a, text: "Etiqueta de eficiência" }
-      - { id: b, text: "Consumo de energia elétrica" }
-      - { id: c, text: "Quilowatt-hora" }
-      - { id: d, text: "Cálculo da conta" }
-    answer: c
-    explanation: "A descrição corresponde a Quilowatt-hora: energia de um aparelho de 1 kW ligado por 1 h."
-
-  - id: fis-el-consumo-energia-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-el-consumo-energia]
-    statement: "Quilowatt-hora: potência média de um aparelho em watts."
-    answer: false
-    explanation: "Incorreto. Quilowatt-hora: energia de um aparelho de 1 kW ligado por 1 h. A formulação \"potência média de um aparelho em watts\" é um erro comum."
-
-  - id: fis-el-consumo-energia-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-consumo-energia]
-    statement: "Em relação a Cálculo da conta, qual afirmação está correta?"
-    options:
-      - { id: a, text: "indica o consumo relativo de aparelhos comparáveis" }
-      - { id: b, text: "multiplica-se o consumo em kWh pela tarifa" }
-      - { id: c, text: "energia = potência × tempo, em kWh na conta de luz" }
-      - { id: d, text: "soma-se a potência dos aparelhos sem considerar o tempo" }
+      - { id: a, text: "Cálculo da conta" }
+      - { id: b, text: "Quilowatt-hora" }
+      - { id: c, text: "Etiqueta de eficiência" }
+      - { id: d, text: "Consumo de energia elétrica" }
     answer: b
-    explanation: "Cálculo da conta: multiplica-se o consumo em kWh pela tarifa."
+    explanation: "A descrição corresponde a Quilowatt-hora: energia de um aparelho de 1 kW ligado por 1 h."
 
   - id: fis-el-instalacoes-g01
     type: true_false
@@ -1402,18 +1426,31 @@ questions:
 
   - id: fis-el-instalacoes-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-el-instalacoes]
+    statement: "As tomadas de uma residência são ligadas em paralelo para:"
+    options:
+      - { id: a, text: "garantir a mesma corrente em todos os aparelhos" }
+      - { id: b, text: "reduzir o consumo total de energia" }
+      - { id: c, text: "aumentar a tensão total da instalação" }
+      - { id: d, text: "permitir o uso independente dos aparelhos, todos com a mesma tensão da rede" }
+    answer: d
+    explanation: "Em paralelo todos os aparelhos ficam sob a mesma tensão e cada um pode ser ligado ou desligado sem afetar os demais."
+
+  - id: fis-el-instalacoes-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-el-instalacoes]
     statement: "Em relação a Fase e neutro, qual afirmação está correta?"
     options:
-      - { id: a, text: "neutro é o condutor de potencial mais alto da instalação" }
-      - { id: b, text: "protege cada circuito contra sobrecorrente" }
-      - { id: c, text: "permite uso independente dos aparelhos com a mesma tensão" }
-      - { id: d, text: "fase traz o potencial e neutro é o retorno do circuito" }
-    answer: d
+      - { id: a, text: "fase traz o potencial e neutro é o retorno do circuito" }
+      - { id: b, text: "permite uso independente dos aparelhos com a mesma tensão" }
+      - { id: c, text: "neutro é o condutor de potencial mais alto da instalação" }
+      - { id: d, text: "protege cada circuito contra sobrecorrente" }
+    answer: a
     explanation: "Fase e neutro: fase traz o potencial e neutro é o retorno do circuito."
 
-  - id: fis-el-instalacoes-g03
+  - id: fis-el-instalacoes-g04
     type: true_false
     difficulty: medium
     skills: [fis-el-instalacoes]
@@ -1421,20 +1458,20 @@ questions:
     answer: true
     explanation: "Correto. Fase e neutro: fase traz o potencial e neutro é o retorno do circuito."
 
-  - id: fis-el-instalacoes-g04
+  - id: fis-el-instalacoes-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-instalacoes]
     statement: "Qual conceito corresponde à descrição: fase traz o potencial e neutro é o retorno do circuito?"
     options:
       - { id: a, text: "Tomada de três pinos" }
-      - { id: b, text: "Disjuntor no quadro" }
+      - { id: b, text: "Fase e neutro" }
       - { id: c, text: "Ligação em paralelo nas tomadas" }
-      - { id: d, text: "Fase e neutro" }
-    answer: d
+      - { id: d, text: "Disjuntor no quadro" }
+    answer: b
     explanation: "A descrição corresponde a Fase e neutro: fase traz o potencial e neutro é o retorno do circuito."
 
-  - id: fis-el-instalacoes-g05
+  - id: fis-el-instalacoes-g06
     type: true_false
     difficulty: hard
     skills: [fis-el-instalacoes]
@@ -1442,20 +1479,20 @@ questions:
     answer: false
     explanation: "Incorreto. Fase e neutro: fase traz o potencial e neutro é o retorno do circuito. A formulação \"neutro é o condutor de potencial mais alto da instalação\" é um erro comum."
 
-  - id: fis-el-instalacoes-g06
+  - id: fis-el-instalacoes-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-instalacoes]
     statement: "Em relação a Ligação em paralelo nas tomadas, qual afirmação está correta?"
     options:
-      - { id: a, text: "em série, pois a corrente precisa passar por todos os aparelhos" }
-      - { id: b, text: "inclui terra para segurança da carcaça de aparelhos metálicos" }
-      - { id: c, text: "permite uso independente dos aparelhos com a mesma tensão" }
-      - { id: d, text: "protege cada circuito contra sobrecorrente" }
-    answer: c
+      - { id: a, text: "protege cada circuito contra sobrecorrente" }
+      - { id: b, text: "em série, pois a corrente precisa passar por todos os aparelhos" }
+      - { id: c, text: "inclui terra para segurança da carcaça de aparelhos metálicos" }
+      - { id: d, text: "permite uso independente dos aparelhos com a mesma tensão" }
+    answer: d
     explanation: "Ligação em paralelo nas tomadas: permite uso independente dos aparelhos com a mesma tensão."
 
-  - id: fis-el-instalacoes-g07
+  - id: fis-el-instalacoes-g08
     type: true_false
     difficulty: medium
     skills: [fis-el-instalacoes]
@@ -1463,39 +1500,26 @@ questions:
     answer: true
     explanation: "Correto. Ligação em paralelo nas tomadas: permite uso independente dos aparelhos com a mesma tensão."
 
-  - id: fis-el-instalacoes-g08
+  - id: fis-el-instalacoes-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-instalacoes]
     statement: "Qual conceito corresponde à descrição: permite uso independente dos aparelhos com a mesma tensão?"
     options:
-      - { id: a, text: "Tomada de três pinos" }
-      - { id: b, text: "Disjuntor no quadro" }
-      - { id: c, text: "Fase e neutro" }
-      - { id: d, text: "Ligação em paralelo nas tomadas" }
-    answer: d
+      - { id: a, text: "Fase e neutro" }
+      - { id: b, text: "Ligação em paralelo nas tomadas" }
+      - { id: c, text: "Tomada de três pinos" }
+      - { id: d, text: "Disjuntor no quadro" }
+    answer: b
     explanation: "A descrição corresponde a Ligação em paralelo nas tomadas: permite uso independente dos aparelhos com a mesma tensão."
 
-  - id: fis-el-instalacoes-g09
+  - id: fis-el-instalacoes-g10
     type: true_false
     difficulty: hard
     skills: [fis-el-instalacoes]
     statement: "Ligação em paralelo nas tomadas: em série, pois a corrente precisa passar por todos os aparelhos."
     answer: false
     explanation: "Incorreto. Ligação em paralelo nas tomadas: permite uso independente dos aparelhos com a mesma tensão. A formulação \"em série, pois a corrente precisa passar por todos os aparelhos\" é um erro comum."
-
-  - id: fis-el-instalacoes-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-instalacoes]
-    statement: "Em relação a Disjuntor no quadro, qual afirmação está correta?"
-    options:
-      - { id: a, text: "inclui terra para segurança da carcaça de aparelhos metálicos" }
-      - { id: b, text: "aumenta a tensão para aparelhos de maior potência" }
-      - { id: c, text: "protege cada circuito contra sobrecorrente" }
-      - { id: d, text: "fase traz o potencial e neutro é o retorno do circuito" }
-    answer: c
-    explanation: "Disjuntor no quadro: protege cada circuito contra sobrecorrente."
 
   - id: fis-el-capacitores-g01
     type: numeric
@@ -1508,6 +1532,29 @@ questions:
     explanation: "1/C_eq = 1/36 + 1/36 = 2/36, logo C_eq = 36/2 = 18 µF."
 
   - id: fis-el-capacitores-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-el-capacitores]
+    statement: "Um capacitor de 4 µF é carregado a 10 V. Qual é a energia armazenada, em microjoules? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 200
+    explanation: "E = ½ C U² = ½·4·10² = 200 µJ (com C em µF e U em V, o resultado sai em µJ)."
+
+  - id: fis-el-capacitores-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-el-capacitores]
+    statement: "Na associação de capacitores em paralelo:"
+    options:
+      - { id: a, text: "a carga é sempre igual em todos os capacitores" }
+      - { id: b, text: "a capacitância equivalente cai à metade" }
+      - { id: c, text: "os inversos se somam, como nos resistores em paralelo" }
+      - { id: d, text: "as capacitâncias se somam, pois todos compartilham a mesma tensão" }
+    answer: d
+    explanation: "C_eq = C₁ + C₂ + ... em paralelo; em série é que 1/C_eq = 1/C₁ + 1/C₂ + ..."
+
+  - id: fis-el-capacitores-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-capacitores]
@@ -1515,12 +1562,12 @@ questions:
     options:
       - { id: a, text: "$E = \\frac{1}{2} C U^2$" }
       - { id: b, text: "$C_{eq} = C_1 + C_2 + \\ldots$" }
-      - { id: c, text: "$1/C_{eq} = 1/C_1 + 1/C_2$, como em resistores em paralelo" }
-      - { id: d, text: "$1/C_{eq} = 1/C_1 + 1/C_2 + \\ldots$" }
+      - { id: c, text: "$1/C_{eq} = 1/C_1 + 1/C_2 + \\ldots$" }
+      - { id: d, text: "$1/C_{eq} = 1/C_1 + 1/C_2$, como em resistores em paralelo" }
     answer: b
     explanation: "Associação de capacitores em paralelo: $C_{eq} = C_1 + C_2 + \\ldots$."
 
-  - id: fis-el-capacitores-g03
+  - id: fis-el-capacitores-g05
     type: true_false
     difficulty: medium
     skills: [fis-el-capacitores]
@@ -1528,20 +1575,20 @@ questions:
     answer: true
     explanation: "Correto. Associação de capacitores em paralelo: $C_{eq} = C_1 + C_2 + \\ldots$."
 
-  - id: fis-el-capacitores-g04
+  - id: fis-el-capacitores-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-capacitores]
     statement: "Qual conceito corresponde à descrição: $C_{eq} = C_1 + C_2 + \\ldots$?"
     options:
-      - { id: a, text: "Tensão e carga nas associações" }
-      - { id: b, text: "Associação de capacitores em paralelo" }
-      - { id: c, text: "Energia no capacitor" }
-      - { id: d, text: "Associação de capacitores em série" }
-    answer: b
+      - { id: a, text: "Energia no capacitor" }
+      - { id: b, text: "Associação de capacitores em série" }
+      - { id: c, text: "Tensão e carga nas associações" }
+      - { id: d, text: "Associação de capacitores em paralelo" }
+    answer: d
     explanation: "A descrição corresponde a Associação de capacitores em paralelo: $C_{eq} = C_1 + C_2 + \\ldots$."
 
-  - id: fis-el-capacitores-g05
+  - id: fis-el-capacitores-g07
     type: true_false
     difficulty: hard
     skills: [fis-el-capacitores]
@@ -1549,20 +1596,20 @@ questions:
     answer: false
     explanation: "Incorreto. Associação de capacitores em paralelo: $C_{eq} = C_1 + C_2 + \\ldots$. A formulação \"$1/C_{eq} = 1/C_1 + 1/C_2$, como em resistores em paralelo\" é um erro comum."
 
-  - id: fis-el-capacitores-g06
+  - id: fis-el-capacitores-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-el-capacitores]
     statement: "Em relação a Associação de capacitores em série, qual afirmação está correta?"
     options:
-      - { id: a, text: "$E = \\frac{1}{2} C U^2$" }
-      - { id: b, text: "$C_{eq} = C_1 + C_2$, somando diretamente" }
-      - { id: c, text: "em paralelo a tensão é a mesma; em série a carga é a mesma" }
-      - { id: d, text: "$1/C_{eq} = 1/C_1 + 1/C_2 + \\ldots$" }
-    answer: d
+      - { id: a, text: "em paralelo a tensão é a mesma; em série a carga é a mesma" }
+      - { id: b, text: "$E = \\frac{1}{2} C U^2$" }
+      - { id: c, text: "$1/C_{eq} = 1/C_1 + 1/C_2 + \\ldots$" }
+      - { id: d, text: "$C_{eq} = C_1 + C_2$, somando diretamente" }
+    answer: c
     explanation: "Associação de capacitores em série: $1/C_{eq} = 1/C_1 + 1/C_2 + \\ldots$."
 
-  - id: fis-el-capacitores-g07
+  - id: fis-el-capacitores-g09
     type: true_false
     difficulty: medium
     skills: [fis-el-capacitores]
@@ -1570,36 +1617,15 @@ questions:
     answer: true
     explanation: "Correto. Associação de capacitores em série: $1/C_{eq} = 1/C_1 + 1/C_2 + \\ldots$."
 
-  - id: fis-el-capacitores-g08
+  - id: fis-el-capacitores-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-el-capacitores]
     statement: "Qual conceito corresponde à descrição: $1/C_{eq} = 1/C_1 + 1/C_2 + \\ldots$?"
     options:
       - { id: a, text: "Tensão e carga nas associações" }
-      - { id: b, text: "Energia no capacitor" }
-      - { id: c, text: "Associação de capacitores em série" }
-      - { id: d, text: "Associação de capacitores em paralelo" }
-    answer: c
-    explanation: "A descrição corresponde a Associação de capacitores em série: $1/C_{eq} = 1/C_1 + 1/C_2 + \\ldots$."
-
-  - id: fis-el-capacitores-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-el-capacitores]
-    statement: "Associação de capacitores em série: $C_{eq} = C_1 + C_2$, somando diretamente."
-    answer: false
-    explanation: "Incorreto. Associação de capacitores em série: $1/C_{eq} = 1/C_1 + 1/C_2 + \\ldots$. A formulação \"$C_{eq} = C_1 + C_2$, somando diretamente\" é um erro comum."
-
-  - id: fis-el-capacitores-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-el-capacitores]
-    statement: "Em relação a Energia no capacitor, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$C_{eq} = C_1 + C_2 + \\ldots$" }
-      - { id: b, text: "$E = \\frac{1}{2} C U^2$" }
-      - { id: c, text: "$E = C U$, esquecendo o fator meio e o quadrado" }
-      - { id: d, text: "em paralelo a tensão é a mesma; em série a carga é a mesma" }
+      - { id: b, text: "Associação de capacitores em série" }
+      - { id: c, text: "Associação de capacitores em paralelo" }
+      - { id: d, text: "Energia no capacitor" }
     answer: b
-    explanation: "Energia no capacitor: $E = \\frac{1}{2} C U^2$."
+    explanation: "A descrição corresponde a Associação de capacitores em série: $1/C_{eq} = 1/C_1 + 1/C_2 + \\ldots$."

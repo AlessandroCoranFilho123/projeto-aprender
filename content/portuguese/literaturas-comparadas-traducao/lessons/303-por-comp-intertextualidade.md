@@ -15,6 +15,6 @@ Este tema conecta a leitura comparada de literaturas às teorias e práticas da 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Palimpsesto, qual afirmação está correta?
+**Pergunta:** Um poeta contemporâneo dialoga com um precursor consagrado, distorcendo sua obra para abrir espaço próprio. A hipótese de Bloom descreve isso como...
 
-**Resolução:** Palimpsesto: texto sobre texto, em que a obra anterior é retomada e transformada.
+**Resolução:** Na influência ansiosa, o poeta reescreve o precursor para se diferenciar, numa luta criativa.

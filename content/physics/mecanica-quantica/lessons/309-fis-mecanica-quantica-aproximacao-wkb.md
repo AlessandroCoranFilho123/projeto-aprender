@@ -20,6 +20,6 @@ Este tema constrói a mecânica quântica de forma axiomática e resolve os sist
 
 ### Exemplo
 
-**Pergunta:** Em relação a Aproximação WKB, qual afirmação está correta?
+**Pergunta:** A aproximação WKB é válida quando o comprimento de onda varia lentamente. Se a energia cinética quadruplica, por qual fator o número de onda $k(x) = \sqrt{2m(E-V)}/\hbar$ se multiplica? (responda apenas com o número)
 
-**Resolução:** Aproximação WKB: aproximação semiclássica válida quando o comprimento de onda varia lentamente.
+**Resolução:** $k \propto \sqrt{E - V}$: quadruplicando $E - V$, $k$ multiplica por $\sqrt{4} = 2$. Resposta: 2.

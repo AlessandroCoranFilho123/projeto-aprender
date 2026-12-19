@@ -10,11 +10,11 @@ Este tema estuda as classes de palavras que flexionam em gênero, número, pesso
 ### Conceitos essenciais
 
 - **Morfema** — menor unidade da língua portadora de significado ou função gramatical.
-- **Radical** — morfema que carrega o significado básico da palavra e se mantém em sua família.
+- **Radical da palavra** — morfema que carrega o significado básico da palavra e se mantém em sua família.
 - **Desinência** — morfema que indica flexões como tempo, modo, pessoa, número e gênero.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Morfema, qual afirmação está correta?
+**Pergunta:** Na palavra "meninas", como se decompõe em morfemas?
 
-**Resolução:** Morfema: menor unidade da língua portadora de significado ou função gramatical.
+**Resolução:** O radical menin- carrega o sentido básico; -a marca o feminino e -s marca o plural, ambas desinências.

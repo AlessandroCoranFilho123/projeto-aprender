@@ -15,6 +15,6 @@ Este tema estuda as relações de ajuste entre palavras e as exigências que ver
 
 ### Exemplo
 
-**Pergunta:** Em relação a Regência nominal, qual afirmação está correta?
+**Pergunta:** Complete corretamente: "Ele demonstrou obediência ____ regulamento."
 
-**Resolução:** Regência nominal: exigência de preposição por parte de substantivos, adjetivos e advérbios.
+**Resolução:** O substantivo obediência rege a preposição a: obediência a algo → ao regulamento.

@@ -19,6 +19,6 @@ Este tema aprofunda a termodinâmica clássica com potenciais, relações formai
 
 ### Exemplo
 
-**Pergunta:** Em relação a Trabalho magnético, qual afirmação está correta?
+**Pergunta:** Um material magnético sofre variação de magnetização $\Delta M$ com campo $H$ fixo. Se $H$ dobra, por qual fator o trabalho magnético $\mu_0 H \Delta M$ se multiplica? (responda apenas com o número)
 
-**Resolução:** Trabalho magnético: trabalho realizado variando a magnetização em um campo externo.
+**Resolução:** O trabalho magnético é linear em $H$: $\mu_0 (2H)\Delta M = 2\,(\mu_0 H \Delta M)$. Resposta: 2.

@@ -20,6 +20,6 @@ Este tema final fecha a trilha aplicando a mecânica quântica a sólidos, da es
 
 ### Exemplo
 
-**Pergunta:** Em relação a Rede de Bravais, qual afirmação está correta?
+**Pergunta:** Uma célula unitária cúbica tem aresta $a = 3$ nm. Calcule seu volume em nm³. (responda apenas com o número)
 
-**Resolução:** Rede de Bravais: conjunto de pontos gerado por vetores primitivos de translação.
+**Resolução:** $V = a^3 = 3^3 = 27$ nm³. Resposta: 27.

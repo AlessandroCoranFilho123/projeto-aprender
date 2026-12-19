@@ -20,6 +20,6 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 
 ### Exemplo
 
-**Pergunta:** Em relação a Constante termodinâmica, qual afirmação está correta?
+**Pergunta:** Uma reação tem ΔG° = -10 kJ/mol a 298 K (R = 8,314 J/(mol·K)). Qual é o valor de ln K? (responda apenas com o número)
 
-**Resolução:** Constante termodinâmica: K definida por atividades e adimensional.
+**Resolução:** ΔG° = −RT ln K → ln K = −ΔG°/(RT) = −(-10000) / (8,314 × 298) = 4,036. Resposta: 4,036.

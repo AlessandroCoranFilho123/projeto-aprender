@@ -16,6 +16,6 @@ Este tema conecta a estrutura eletrônica dos elementos à química de coordena�
 
 ### Exemplo
 
-**Pergunta:** Em relação a Labialidade, qual afirmação está correta?
+**Pergunta:** Em uma substituição dissociativa de ligante, da velocidade de reação depende de quê?
 
-**Resolução:** Labialidade: velocidade de troca de ligantes da esfera de coordenação.
+**Resolução:** No mecanismo dissociativo (D) a etapa lenta é a saída do ligante, então v = k[complexo]. No associativo, a entrada do nucleófilo aparece na lei de velocidade.

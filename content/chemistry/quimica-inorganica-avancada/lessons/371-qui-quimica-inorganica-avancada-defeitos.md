@@ -16,6 +16,6 @@ Este tema conecta a estrutura eletrônica dos elementos à química de coordena�
 
 ### Exemplo
 
-**Pergunta:** Em relação a Defeito de Schottky, qual afirmação está correta?
+**Pergunta:** Qual defeito pontual preserva a razão estequiométrica global do cristal?
 
-**Resolução:** Defeito de Schottky: par de vacâncias catiônica e aniônica que preserva a estequiometria.
+**Resolução:** No Schottky saem um cátion e um ânion, mantendo a estequiometria; os demais casos alteram a razão entre cátions e ânions.

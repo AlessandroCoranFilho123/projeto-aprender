@@ -15,6 +15,6 @@ Este tema estuda como se organizam os termos da oração, identificando funçõe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Sujeito simples, qual afirmação está correta?
+**Pergunta:** Em "Chegaram Ana e João", o sujeito é:
 
-**Resolução:** Sujeito simples: sujeito com um único núcleo, como em o aluno estudou.
+**Resolução:** Sujeito composto tem dois ou mais núcleos, aqui Ana e João, com os quais o verbo concorda.

@@ -15,6 +15,6 @@ Este tema estuda os sons da fala e o modo como o português os organiza em fonem
 
 ### Exemplo
 
-**Pergunta:** Em relação a Entoação, qual afirmação está correta?
+**Pergunta:** Qual par de enunciados, com as mesmas palavras, se distingue apenas pela entoação?
 
-**Resolução:** Entoação: melodia do enunciado obtida pela variação de altura ao longo da fala.
+**Resolução:** O primeiro é declarativo, com curva descendente, e o segundo é interrogativo, com curva ascendente; nos demais pares mudam palavras ou a ordem.

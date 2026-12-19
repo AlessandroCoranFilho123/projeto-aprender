@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pós-colonialismo, qual afirmação está correta?
+**Pergunta:** Ao imitar o modelo cultural do colonizador, o colonizado o repete com diferenças que desestabilizam o modelo. Isso é...
 
-**Resolução:** Pós-colonialismo: campo que estuda legados do colonialismo e formas de resistência cultural.
+**Resolução:** A mímica é ambivalente: o mesmo gesto que imita também deforma e ameaça o modelo colonial.

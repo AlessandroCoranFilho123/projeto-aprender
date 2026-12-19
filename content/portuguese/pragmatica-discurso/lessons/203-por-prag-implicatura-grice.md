@@ -15,6 +15,6 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 
 ### Exemplo
 
-**Pergunta:** Em relação a Implicatura conversacional, qual afirmação está correta?
+**Pergunta:** "Alguns alunos passaram" sugere que não todos; se o contexto acrescentar "...talvez até todos", a sugestão desaparece. Isso mostra que a implicatura é...
 
-**Resolução:** Implicatura conversacional: conteúdo sugerido inferido a partir do contexto e do princípio de cooperação.
+**Resolução:** A implicatura conversacional é cancelável: o acréscimo de contexto a desfaz sem contradição, ao contrário do conteúdo literal.

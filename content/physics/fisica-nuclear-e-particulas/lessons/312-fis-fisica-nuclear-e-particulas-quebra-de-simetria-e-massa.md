@@ -15,6 +15,6 @@ Este tema conecta a estrutura do núcleo atômico às partículas elementares, c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Mecanismo de Higgs, qual afirmação está correta?
+**Pergunta:** O mecanismo de Higgs confere massa a:
 
-**Resolução:** Mecanismo de Higgs: campo escalar com potencial de quebra espontânea gera massa para W, Z e férmions.
+**Resolução:** A quebra eletrofraca dá massa a W e Z (e aos férmions via acoplamentos de Yukawa), mas a simetria residual mantém o fóton sem massa.

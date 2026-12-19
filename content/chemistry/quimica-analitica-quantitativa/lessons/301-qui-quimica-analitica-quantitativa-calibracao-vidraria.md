@@ -10,12 +10,12 @@ Este tema percorre a base universitária da análise quantitativa, do plano de a
 ### Conceitos essenciais
 
 - **Calibração de vidraria** — determinação experimental do volume contido ou entregue por uma peça volumétrica a dada temperatura.
-- **Balão volumétrico** — material calibrado para conter um volume definido, usado no preparo de soluções.
+- **Balão volumétrico aferido** — material calibrado para conter um volume definido, usado no preparo de soluções.
 - **Bureta** — tubo graduado com torneira calibrado para entregar volumes variáveis em titulações.
 - **Erro de paralaxe** — leitura inclinada do menisco que desloca o valor lido em relação à marca real.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Calibração de vidraria, qual afirmação está correta?
+**Pergunta:** Em uma titulação, a bureta marcava 1 mL antes e 13,6 mL depois. Qual volume foi entregue, em mL? (responda apenas com o número)
 
-**Resolução:** Calibração de vidraria: determinação experimental do volume contido ou entregue por uma peça volumétrica a dada temperatura.
+**Resolução:** Volume entregue = leitura final − leitura inicial = 13,6 − 1 = 12,6 mL. Resposta: 12,6.

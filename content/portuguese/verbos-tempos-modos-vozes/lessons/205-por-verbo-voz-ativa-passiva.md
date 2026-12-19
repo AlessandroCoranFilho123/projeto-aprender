@@ -15,6 +15,6 @@ Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Voz ativa, qual afirmação está correta?
+**Pergunta:** A transposição correta de "O menino chutou a bola" para a voz passiva é:
 
-**Resolução:** Voz ativa: construção em que o sujeito pratica a ação expressa pelo verbo.
+**Resolução:** Na passiva, o objeto direto da ativa vira sujeito paciente e o sujeito da ativa vira agente da passiva.

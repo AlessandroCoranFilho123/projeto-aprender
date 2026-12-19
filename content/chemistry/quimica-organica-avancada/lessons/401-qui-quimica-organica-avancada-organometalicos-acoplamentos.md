@@ -16,6 +16,6 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 
 ### Exemplo
 
-**Pergunta:** Em relação a Grignard, qual afirmação está correta?
+**Pergunta:** No acoplamento de Suzuki, em qual etapa do ciclo do paládio se forma a ligação C–C?
 
-**Resolução:** Grignard: organomagnésio nucleofílico que ataca carbonilos e haletos.
+**Resolução:** O ciclo é adição oxidativa, transmetalação e eliminação redutiva; a última junta os dois fragmentos carbônicos e regenera o Pd(0).

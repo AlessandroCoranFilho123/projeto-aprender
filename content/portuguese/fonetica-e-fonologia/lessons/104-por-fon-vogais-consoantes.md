@@ -15,6 +15,6 @@ Este tema estuda os sons da fala e o modo como o português os organiza em fonem
 
 ### Exemplo
 
-**Pergunta:** Em relação a Vogal, qual afirmação está correta?
+**Pergunta:** Na palavra "quadro", como se classificam os três primeiros segmentos [k], [w] e [a]?
 
-**Resolução:** Vogal: som produzido sem obstrução significativa na passagem do ar e que ocupa o núcleo da sílaba.
+**Resolução:** [k] é consoante oclusiva no ataque; [w] é semivogal que forma ditongo com [a]; [a] é a vogal que ocupa o núcleo da sílaba.

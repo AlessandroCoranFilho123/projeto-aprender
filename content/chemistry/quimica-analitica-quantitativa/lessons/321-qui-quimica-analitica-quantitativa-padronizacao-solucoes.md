@@ -16,6 +16,6 @@ Este tema percorre a base universitária da análise quantitativa, do plano de a
 
 ### Exemplo
 
-**Pergunta:** Em relação a Padrão primário, qual afirmação está correta?
+**Pergunta:** Foram pesados 2,04 g de biftalato de potássio (MM = 204 g/mol), dissolvidos e completados a 200 mL. Qual é a concentração da solução, em mol/L? (responda apenas com o número)
 
-**Resolução:** Padrão primário: substância pura, estável, não higroscópica e de massa molar bem conhecida usada para padronizar soluções.
+**Resolução:** n = m / MM = 2,04 / 204 = 0,01 mol; c = n / V = 0,01 / 0,2 = 0,05 mol/L. Resposta: 0,05.

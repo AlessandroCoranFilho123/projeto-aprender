@@ -16,6 +16,6 @@ Trabalho transfere energia entre sistemas; quantidade de movimento e energia ori
 
 ### Exemplo
 
-**Pergunta:** Em qualquer colisão sem forças externas resultantes, a quantidade de movimento total se conserva.
+**Pergunta:** Um bloco de 2 kg a 50 m/s colide e gruda em outro de 3 kg inicialmente parado. Qual é a energia cinética dissipada na colisão, em joules? (responda apenas com o número)
 
-**Resolução:** A conservação da quantidade de movimento vale em todas as colisões de um sistema isolado; a energia cinética é que só se conserva nas elásticas.
+**Resolução:** Q se conserva: v = 2·50/5 = 20 m/s. Antes: ½·2·50² = 2500 J; depois: ½·5·20² = 1000 J; dissipada = 1500 J. Resposta: 1500.

@@ -16,6 +16,6 @@ Este tema leva a química ao laboratório e à vida diária, com práticas, medi
 
 ### Exemplo
 
-**Pergunta:** Em relação a Papel de tornassol, qual afirmação está correta?
+**Pergunta:** Qual método mede o pH com maior precisão?
 
-**Resolução:** Papel de tornassol: indica apenas se é ácido ou básico.
+**Resolução:** O pHmetro é eletrônico e calibrado com soluções padrão; tornassol e fenolftaleína dão apenas indicações qualitativas.

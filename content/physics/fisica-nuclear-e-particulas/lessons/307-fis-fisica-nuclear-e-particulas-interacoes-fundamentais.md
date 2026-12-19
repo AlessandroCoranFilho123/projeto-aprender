@@ -15,6 +15,6 @@ Este tema conecta a estrutura do núcleo atômico às partículas elementares, c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Interação forte, qual afirmação está correta?
+**Pergunta:** A interação forte é mediada por:
 
-**Resolução:** Interação forte: responsável pela ligação de quarks e núcleos, mediada por glúons.
+**Resolução:** Glúons carregam cor e são os mediadores da interação forte entre quarks.

@@ -29,6 +29,21 @@ export default {
           statement: `Um sistema de ${n} partículas no plano, com 2 coordenadas cartesianas por partícula, está sujeito a ${k} vínculos holonômicos independentes. Quantos graus de liberdade restam?`,
           value: 2 * n - k,
           explanation: `Cada partícula no plano tem 2 coordenadas, total ${2 * n}. Cada vínculo independente remove um grau de liberdade: ${2 * n} - ${k} = ${2 * n - k}.`,
+        }, {
+          type: 'numeric',
+          statement: `As mesmas ${n} partículas, agora no espaço (3 coordenadas por partícula), seguem com ${k} vínculos holonômicos independentes. Quantos graus de liberdade restam?`,
+          value: 3 * n - k,
+          explanation: `No espaço são ${3 * n} coordenadas; cada vínculo remove uma: ${3 * n} - ${k} = ${3 * n - k}.`,
+        }, {
+          type: 'mc',
+          statement: 'Por que as coordenadas generalizadas já incorporam os vínculos?',
+          correct: 'porque são escolhidas independentes, uma para cada grau de liberdade',
+          wrong: [
+            'porque são sempre cartesianas',
+            'porque têm necessariamente dimensão de ângulo',
+            'porque eliminam as forças de reação da energia cinética',
+          ],
+          explanation: 'Parametrizar com coordenadas independentes resolve os vínculos na própria escolha: toda variação delas é um deslocamento compatível.',
         }];
       },
     },
@@ -52,6 +67,16 @@ export default {
           statement: `Uma força generalizada vale $Q = ${a}$ N e o deslocamento virtual da coordenada é $\\delta q = ${b}$ m. Qual é o trabalho virtual $\\delta W$ em joules?`,
           value: a * b,
           explanation: `$\\delta W = Q \\, \\delta q = ${a} \\cdot ${b} = ${a * b}$ J.`,
+        }, {
+          type: 'numeric',
+          statement: `Uma força $F = ${a}$ N age perpendicularmente a uma alavanca de braço $b = ${b}$ m, de modo que a força generalizada do ângulo é $Q = F b$. Calcule o trabalho virtual para uma rotação virtual $\\delta\\theta = 2$ rad, em joules.`,
+          value: 2 * a * b,
+          explanation: `$\\delta W = Q \\, \\delta\\theta = (${a} \\cdot ${b}) \\cdot 2 = ${2 * a * b}$ J.`,
+        }, {
+          type: 'tf',
+          statement: 'O princípio dos trabalhos virtuais usa deslocamentos compatíveis com os vínculos e tomados a tempo congelado.',
+          answer: true,
+          explanation: 'O deslocamento virtual é infinitesimal, compatível com os vínculos e com $\\delta t = 0$; por isso difere de um deslocamento real.',
         }];
       },
     },
@@ -76,6 +101,21 @@ export default {
           statement: `Para $L = \\frac{1}{2} m \\dot{q}^2 - V(q)$, com $m = ${m}$ kg e $\\dot{q} = ${v}$ m/s, calcule o momento conjugado $p = \\frac{\\partial L}{\\partial \\dot{q}}$ em kg m/s.`,
           value: m * v,
           explanation: `$p = \\frac{\\partial L}{\\partial \\dot{q}} = m \\dot{q} = ${m} \\cdot ${v} = ${m * v}$ kg m/s.`,
+        }, {
+          type: 'numeric',
+          statement: `Para $L = \\frac{1}{2} m \\dot{q}^2 - \\frac{1}{2} k q^2$, com $m = ${m}$ kg e $k = ${m * v}$ N/m, calcule $\\omega^2 = k/m$ em (rad/s)².`,
+          value: v,
+          explanation: `Da equação de Euler–Lagrange, $m\\ddot{q} + kq = 0$, logo $\\omega^2 = \\frac{k}{m} = \\frac{${m * v}}{${m}} = ${v}$ (rad/s)².`,
+        }, {
+          type: 'mc',
+          statement: 'Se uma coordenada não aparece na lagrangiana (coordenada cíclica), a equação de Euler–Lagrange implica que:',
+          correct: 'o momento conjugado correspondente é constante',
+          wrong: [
+            'a energia cinética associada é nula',
+            'a velocidade generalizada é constante',
+            'a lagrangiana se anula',
+          ],
+          explanation: '$\\frac{d}{dt}\\frac{\\partial L}{\\partial \\dot{q}} = \\frac{\\partial L}{\\partial q} = 0$, então $p = \\frac{\\partial L}{\\partial \\dot{q}}$ se conserva.',
         }];
       },
     },
@@ -100,6 +140,16 @@ export default {
           statement: `Uma partícula de massa $m = ${m}$ kg se move em coordenadas polares com $r = ${r}$ m e $\\dot{\\theta} = ${w}$ rad/s. Sabendo que $L = \\frac{1}{2}m(\\dot{r}^2 + r^2\\dot{\\theta}^2) - V(r)$, calcule o momento angular conjugado $p_\\theta = \\frac{\\partial L}{\\partial \\dot{\\theta}}$.`,
           value: m * r * r * w,
           explanation: `$p_\\theta = m r^2 \\dot{\\theta} = ${m} \\cdot ${r}^2 \\cdot ${w} = ${m * r * r * w}$ kg m²/s.`,
+        }, {
+          type: 'numeric',
+          statement: `Ainda em coordenadas polares, com $\\dot r = ${w}$ m/s e massa $m = ${m}$ kg, calcule o momento radial $p_r = m\\dot r$ em kg m/s.`,
+          value: m * w,
+          explanation: `$p_r = \\frac{\\partial L}{\\partial \\dot r} = m\\dot r = ${m} \\cdot ${w} = ${m * w}$ kg m/s.`,
+        }, {
+          type: 'tf',
+          statement: 'O momento conjugado associado a uma coordenada angular é o momento angular correspondente.',
+          answer: true,
+          explanation: 'Para $q = \\theta$, $p_\\theta = \\frac{\\partial L}{\\partial \\dot\\theta} = m r^2 \\dot\\theta = L_z$, o momento angular em torno do eixo.',
         }];
       },
     },
@@ -123,6 +173,21 @@ export default {
           statement: `Um oscilador viscoso tem função de dissipação $\\mathcal{F} = \\frac{1}{2} c \\dot{q}^2$ com $c = ${c}$ kg/s. Para a velocidade $\\dot{q} = ${v}$ m/s, qual é o módulo da força dissipativa em newtons?`,
           value: c * v,
           explanation: `$F = \\frac{\\partial \\mathcal{F}}{\\partial \\dot{q}} = c \\dot{q} = ${c} \\cdot ${v} = ${c * v}$ N.`,
+        }, {
+          type: 'numeric',
+          statement: `Para o mesmo oscilador viscoso ($c = ${c}$ kg/s, $\\dot{q} = ${v}$ m/s), calcule a potência dissipada $P = c \\dot{q}^2$ em watts.`,
+          value: c * v * v,
+          explanation: `$P = F \\dot{q} = c \\dot{q}^2 = ${c} \\cdot ${v}^2 = ${c * v * v}$ W.`,
+        }, {
+          type: 'mc',
+          statement: 'Para atrito seco de Coulomb, a função de dissipação de Rayleigh é adequada?',
+          correct: 'não, pois a força de atrito seco não é proporcional à velocidade',
+          wrong: [
+            'sim, pois todo atrito é viscoso',
+            'sim, desde que a velocidade seja constante',
+            'não, pois Rayleigh só se aplica a molas',
+          ],
+          explanation: 'Rayleigh descreve forças viscosas $\\propto \\dot q$; o atrito seco tem módulo aproximadamente constante e sentido oposto ao movimento.',
         }];
       },
     },
@@ -149,6 +214,21 @@ export default {
           statement: `Um oscilador harmônico tem $H = \\frac{p^2}{2m} + \\frac{1}{2}kq^2$, com $m = ${m}$ kg, $k = ${k}$ N/m, $q = ${q}$ m e $p = ${p}$ kg m/s. Calcule a hamiltoniana $H$ em joules.`,
           value: h,
           explanation: `$H = \\frac{${p}^2}{2 \\cdot ${m}} + \\frac{1}{2} \\cdot ${k} \\cdot ${q}^2 = ${(p * p) / (2 * m)} + ${(k * q * q) / 2} = ${h}$ J.`,
+        }, {
+          type: 'numeric',
+          statement: `Para o mesmo oscilador ($m = ${m}$ kg, $p = ${p}$ kg m/s), calcule apenas o termo cinético $T = \\frac{p^2}{2m}$ em joules.`,
+          value: (p * p) / (2 * m),
+          explanation: `$T = \\frac{p^2}{2m} = \\frac{${p}^2}{2 \\cdot ${m}} = ${(p * p) / (2 * m)}$ J.`,
+        }, {
+          type: 'mc',
+          statement: 'Se a lagrangiana não depende explicitamente do tempo, o que se pode afirmar sobre a hamiltoniana?',
+          correct: 'ela se conserva ao longo do movimento',
+          wrong: [
+            'ela é sempre nula',
+            'ela é igual à ação',
+            'ela cresce linearmente com o tempo',
+          ],
+          explanation: '$\\frac{dH}{dt} = \\frac{\\partial H}{\\partial t}$ quando $H$ não depende de $t$ explicitamente, então $dH/dt = 0$.',
         }];
       },
     },
@@ -173,6 +253,21 @@ export default {
           statement: `Para $H = \\frac{p^2}{2m} + \\frac{1}{2}kq^2$, com $m = ${m}$ kg e $p = ${p}$ kg m/s, calcule $\\dot{q} = \\frac{\\partial H}{\\partial p}$ em m/s.`,
           value: qdot,
           explanation: `$\\dot{q} = \\frac{p}{m} = \\frac{${p}}{${m}} = ${qdot}$ m/s.`,
+        }, {
+          type: 'tf',
+          statement: 'As equações de Hamilton são de primeira ordem no tempo e carregam a mesma informação dinâmica das equações de Euler–Lagrange.',
+          answer: true,
+          explanation: 'Com $2n$ variáveis $(q_i, p_i)$ no espaço de fase, as equações de Hamilton substituem as $n$ equações de segunda ordem de Lagrange.',
+        }, {
+          type: 'mc',
+          statement: 'No espaço de fase $(q, p)$, o estado de um sistema é representado por:',
+          correct: 'um ponto que evolui segundo as equações de Hamilton',
+          wrong: [
+            'duas posições independentes no espaço real',
+            'um vetor de força e outro de posição',
+            'apenas a energia e a temperatura',
+          ],
+          explanation: 'Cada ponto $(q,p)$ determina o estado; o fluxo hamiltoniano desenha as trajetórias no espaço de fase.',
         }];
       },
     },
@@ -196,6 +291,21 @@ export default {
           statement: `Para $f = ${a} q$ e $g = ${b} p$, calcule o parêntese de Poisson $\\{f, g\\}$.`,
           value: a * b,
           explanation: `$\\{f, g\\} = \\frac{\\partial f}{\\partial q}\\frac{\\partial g}{\\partial p} - \\frac{\\partial f}{\\partial p}\\frac{\\partial g}{\\partial q} = ${a} \\cdot ${b} - 0 = ${a * b}$.`,
+        }, {
+          type: 'numeric',
+          statement: `Para $q = ${a}$ m e $p$ qualquer, calcule o parêntese de Poisson $\\{q^2, p\\}$ em unidades do SI.`,
+          value: 2 * a,
+          explanation: `$\\{q^2, p\\} = \\frac{\\partial (q^2)}{\\partial q}\\frac{\\partial p}{\\partial p} - 0 = 2q = 2 \\cdot ${a} = ${2 * a}$.`,
+        }, {
+          type: 'mc',
+          statement: 'Se $\\{f, H\\} = 0$ e $f$ não depende explicitamente do tempo, então $f$ é:',
+          correct: 'constante de movimento',
+          wrong: [
+            'necessariamente nula',
+            'igual à hamiltoniana',
+            'uma transformação canônica',
+          ],
+          explanation: '$\\dot f = \\{f, H\\} + \\partial f/\\partial t = 0$: $f$ se conserva ao longo das trajetórias.',
         }];
       },
     },
@@ -218,6 +328,16 @@ export default {
           statement: `A transformação $Q = ${a} q$ e $P = b p$ é canônica quando $\\{Q, P\\} = 1$. Qual é o valor de $b$?`,
           value: decimal(1 / a),
           explanation: `$\\{Q, P\\} = \\frac{\\partial Q}{\\partial q}\\frac{\\partial P}{\\partial p} = ${a} \\cdot b = 1$, logo $b = \\frac{1}{${a}} = ${decimal(1 / a)}$.`,
+        }, {
+          type: 'numeric',
+          statement: `Para a transformação $Q = q$ e $P = ${a} p$, calcule o parêntese de Poisson $\\{Q, P\\}$.`,
+          value: a,
+          explanation: `$\\{Q, P\\} = \\frac{\\partial Q}{\\partial q}\\frac{\\partial P}{\\partial p} - \\frac{\\partial Q}{\\partial p}\\frac{\\partial P}{\\partial q} = 1 \\cdot ${a} - 0 = ${a}$; como ${a} \\neq 1$, essa transformação não é canônica.`,
+        }, {
+          type: 'tf',
+          statement: 'Toda transformação canônica preserva os parênteses de Poisson entre quaisquer funções do espaço de fase.',
+          answer: true,
+          explanation: 'É a definição invariante: $\\{F, G\\}_{q,p} = \\{F, G\\}_{Q,P}$ para transformações canônicas.',
         }];
       },
     },
@@ -233,6 +353,27 @@ export default {
         ['Variáveis de ação–ângulo', 'coordenadas canônicas com momento de ação constante e ângulo variando linearmente no tempo', 'coordenadas cartesianas de um sistema periódico'],
       ],
       formulas: ['$H\\left(q, \\frac{\\partial S}{\\partial q}, t\\right) + \\frac{\\partial S}{\\partial t} = 0$'],
+      apps: ({ randint }) => {
+        const e = randint(1, 5);
+        const t = randint(1, 4);
+        return [{
+          type: 'numeric',
+          statement: `Para $S = W(q) - E t$ com $E = ${e}$ J e $t = ${t}$ s, calcule o módulo $|\\partial S/\\partial t|$ em J.`,
+          value: e,
+          explanation: `$\\frac{\\partial S}{\\partial t} = -E$, logo $|\\partial S/\\partial t| = ${e}$ J.`,
+        }, {
+          type: 'mc',
+          statement: 'Na equação de Hamilton–Jacobi, o gradiente da função principal de Hamilton em relação às coordenadas corresponde a quê?',
+          correct: 'aos momentos conjugados',
+          wrong: ['às velocidades generalizadas', 'aos ângulos de Euler', 'às forças generalizadas'],
+          explanation: 'Com $S(q, t)$, $\\partial S/\\partial q_i = p_i$: a solução completa gera a família de trajetórias.',
+        }, {
+          type: 'tf',
+          statement: 'Se a hamiltoniana não depende explicitamente do tempo, pode-se separar $S = W(q) - E t$ na equação de Hamilton–Jacobi.',
+          answer: true,
+          explanation: 'A separação reduz a equação a $H(q, \\partial W/\\partial q) = E$, a forma estacionária de Hamilton–Jacobi.',
+        }];
+      },
     },
     {
       id: 'fis-mecanica-analitica-simetrias-teorema-noether',
@@ -247,7 +388,7 @@ export default {
         ['Translação no tempo', 'simetria que corresponde à conservação da energia', 'simetria que corresponde à conservação do momento linear'],
       ],
       formulas: ['$Q = \\sum_i p_i \\, \\delta q_i$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, decimal }) => {
         const m = randint(2, 8);
         const v = randint(1, 9);
         return [{
@@ -255,6 +396,21 @@ export default {
           statement: `Uma partícula de massa $m = ${m}$ kg se move com velocidade $v = ${v}$ m/s. Pela simetria de translação espacial, calcule o momento linear conservado em kg m/s.`,
           value: m * v,
           explanation: `$p = m v = ${m} \\cdot ${v} = ${m * v}$ kg m/s.`,
+        }, {
+          type: 'numeric',
+          statement: `Para a mesma partícula ($m = ${m}$ kg, $v = ${v}$ m/s), calcule a energia cinética conservada $E = \\frac{1}{2} m v^2$ em joules.`,
+          value: decimal((m * v * v) / 2),
+          explanation: `$E = \\frac{1}{2} m v^2 = \\frac{1}{2} \\cdot ${m} \\cdot ${v}^2 = ${decimal((m * v * v) / 2)}$ J.`,
+        }, {
+          type: 'mc',
+          statement: 'A conservação do momento angular está associada, pelo teorema de Noether, a qual simetria?',
+          correct: 'invariância sob rotações',
+          wrong: [
+            'invariância sob translações no tempo',
+            'invariância sob translações espaciais',
+            'invariância sob escala',
+          ],
+          explanation: 'Rotação global do sistema é a simetria contínua cuja carga de Noether é o momento angular.',
         }];
       },
     },
@@ -270,7 +426,7 @@ export default {
         ['Equilíbrio estável', 'ponto em que a força se anula e o hessiano do potencial é definido positivo', 'ponto em que a velocidade do sistema se anula instantaneamente'],
       ],
       formulas: ['$V(q) \\approx V_0 + \\frac{1}{2}\\sum_{ij} V_{ij} \\, \\delta q_i \\, \\delta q_j$', '$M \\, \\ddot{\\delta q} + V \\, \\delta q = 0$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, decimal }) => {
         const m = randint(1, 4);
         const s = randint(1, 5);
         const k = m * s * s;
@@ -279,6 +435,17 @@ export default {
           statement: `Um oscilador linearizado tem massa $m = ${m}$ kg e rigidez $k = ${k}$ N/m. Calcule a frequência angular $\\omega = \\sqrt{k/m}$ em rad/s.`,
           value: s,
           explanation: `$\\omega = \\sqrt{k/m} = \\sqrt{${k}/${m}} = ${s}$ rad/s.`,
+        }, {
+          type: 'numeric',
+          statement: `Para o mesmo oscilador ($\\omega = ${s}$ rad/s), calcule o período $T = 2\\pi/\\omega$ em segundos (use $\\pi \\approx 3{,}1416$).`,
+          value: decimal((2 * Math.PI) / s),
+          explanation: `$T = \\frac{2\\pi}{\\omega} = \\frac{2 \\cdot 3{,}1416}{${s}} = ${decimal((2 * Math.PI) / s)}$ s.`,
+        }, {
+          type: 'mc',
+          statement: 'Num equilíbrio estável, o hessiano do potencial é:',
+          correct: 'definido positivo',
+          wrong: ['necessariamente nulo', 'indefinido', 'sempre diagonal'],
+          explanation: 'A estabilidade exige segunda derivada positiva em todas as direções, o que caracteriza o mínimo do potencial.',
         }];
       },
     },
@@ -303,6 +470,17 @@ export default {
           statement: `Duas massas iguais $m = ${m}$ kg ligadas por molas de rigidez $k = ${k}$ N/m apresentam um modo simétrico com $\\omega = \\sqrt{k/m}$. Calcule essa frequência em rad/s.`,
           value: s,
           explanation: `$\\omega = \\sqrt{${k}/${m}} = ${s}$ rad/s.`,
+        }, {
+          type: 'numeric',
+          statement: `Para o modo de frequência $\\omega = ${s}$ rad/s, calcule o autovalor $\\lambda = \\omega^2$ em (rad/s)² da equação $\\det(V - \\lambda M) = 0$.`,
+          value: s * s,
+          explanation: `$\\lambda = \\omega^2 = ${s}^2 = ${s * s}$ (rad/s)².`,
+        }, {
+          type: 'mc',
+          statement: 'Um sistema com $n$ graus de liberdade sujeito a pequenas oscilações tem quantos modos normais?',
+          correct: '$n$ modos',
+          wrong: ['$2n$ modos', '$n/2$ modos', 'infinitos para qualquer $n$'],
+          explanation: 'O problema de autovalores de $M^{-1}V$ tem dimensão $n\\times n$, logo $n$ autovalores e $n$ modos.',
         }];
       },
     },
@@ -318,6 +496,31 @@ export default {
         ['Superfície de energia', 'conjunto de pontos do espaço de fase com a mesma energia acessível a um sistema conservativo', 'curva no espaço de configuração onde o potencial é máximo'],
       ],
       formulas: ['$\\frac{\\partial \\rho}{\\partial t} + \\{\\rho, H\\} = 0$'],
+      apps: ({ randint }) => {
+        const q = randint(1, 6);
+        const p = randint(1, 6);
+        return [{
+          type: 'numeric',
+          statement: `Uma célula do espaço de fase tem lados $\\Delta q = ${q}$ m e $\\Delta p = ${p}$ kg m/s. Calcule sua área em kg m²/s.`,
+          value: q * p,
+          explanation: `$A = \\Delta q \\, \\Delta p = ${q} \\cdot ${p} = ${q * p}$ kg m²/s.`,
+        }, {
+          type: 'mc',
+          statement: 'O teorema de Liouville afirma que, sob o fluxo hamiltoniano, a densidade de pontos no espaço de fase:',
+          correct: 'se conserva ao longo do movimento',
+          wrong: [
+            'decresce sempre até zero',
+            'cresce exponencialmente com o tempo',
+            'só se conserva na presença de atrito',
+          ],
+          explanation: 'O fluxo hamiltoniano é incompressível no espaço de fase, pois $\\nabla \\cdot (\\dot q, \\dot p) = 0$.',
+        }, {
+          type: 'tf',
+          statement: 'No retrato de fase do oscilador harmônico, as trajetórias são elipses em torno do equilíbrio.',
+          answer: true,
+          explanation: 'A energia $E = p^2/2m + kq^2/2$ define elipses concêntricas no plano $(q, p)$.',
+        }];
+      },
     },
     {
       id: 'fis-mecanica-analitica-teoria-classica-de-campos',
@@ -331,6 +534,31 @@ export default {
         ['Tensor momento–energia', 'quantidade conservada associada à invariância por translações do campo', 'tensor que mede apenas a massa inercial de uma partícula'],
       ],
       formulas: ['$S = \\int \\mathcal{L}(\\phi, \\partial_\\mu \\phi) \\, d^4x$', '$\\partial_\\mu \\frac{\\partial \\mathcal{L}}{\\partial(\\partial_\\mu \\phi)} - \\frac{\\partial \\mathcal{L}}{\\partial \\phi} = 0$'],
+      apps: ({ randint }) => {
+        const l = randint(2, 8);
+        const vol = randint(1, 5);
+        return [{
+          type: 'numeric',
+          statement: `Um campo tem densidade lagrangiana uniforme $\\mathcal{L} = ${l}$ J/m³ em um volume $V = ${vol}$ m³. Calcule a lagrangiana total $L = \\int \\mathcal{L}\\, d^3x$ em joules.`,
+          value: l * vol,
+          explanation: `Com $\\mathcal{L}$ uniforme, $L = \\mathcal{L} V = ${l} \\cdot ${vol} = ${l * vol}$ J.`,
+        }, {
+          type: 'mc',
+          statement: 'O tensor momento–energia é a corrente de Noether associada a qual simetria?',
+          correct: 'translações no espaço-tempo',
+          wrong: [
+            'rotações do campo no espaço interno',
+            'inversão temporal',
+            'transformações de gauge',
+          ],
+          explanation: 'A invariância da ação por translações gera $T^{\\mu\\nu}$, cuja componente $T^{00}$ é a densidade de energia.',
+        }, {
+          type: 'tf',
+          statement: 'Na formulação de campo, a equação de Euler–Lagrange envolve derivadas em relação ao campo e às suas derivadas espaço-temporais.',
+          answer: true,
+          explanation: 'Variar $\\phi(x)$ ponto a ponto gera $\\partial_\\mu \\frac{\\partial \\mathcal{L}}{\\partial(\\partial_\\mu \\phi)} - \\frac{\\partial \\mathcal{L}}{\\partial \\phi} = 0$.',
+        }];
+      },
     },
   ],
 };

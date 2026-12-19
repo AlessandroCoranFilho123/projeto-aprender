@@ -16,6 +16,6 @@ Este tema conecta dados experimentais de velocidade a mecanismos moleculares, pa
 
 ### Exemplo
 
-**Pergunta:** Em relação a Teoria de colisões, qual afirmação está correta?
+**Pergunta:** Para uma reação com Ea = 80 kJ/mol, por qual fator aproximado a fração de colisões com energia suficiente cresce ao passar de 300 K para 310 K? (R = 8,314 J/(mol·K)) (responda apenas com o número)
 
-**Resolução:** Teoria de colisões: a velocidade é proporcional às colisões com energia suficiente.
+**Resolução:** A fração é proporcional a exp(−Ea/RT); a razão entre 310 K e 300 K é exp((Ea/R)(1/300 − 1/310)) = exp(1,035) = 2,814. Resposta: 2,814.

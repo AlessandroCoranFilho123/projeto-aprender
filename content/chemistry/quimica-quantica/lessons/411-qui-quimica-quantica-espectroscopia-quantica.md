@@ -16,6 +16,6 @@ Este tema parte das origens da teoria quântica e chega aos métodos computacion
 
 ### Exemplo
 
-**Pergunta:** Em relação a Regra de seleção dipolar, qual afirmação está correta?
+**Pergunta:** Um rotor rígido tem constante rotacional B = 3 cm−1. Qual é a energia da transição J = 0 → J = 1, em cm−1? (ΔE = 2B(J + 1)) (responda apenas com o número)
 
-**Resolução:** Regra de seleção dipolar: transição permitida quando o momento de transição é não nulo.
+**Resolução:** E_J = B J(J + 1) → ΔE = B[(J+1)(J+2) − J(J+1)] = 2B(J + 1) = 2 × 3 × 1 = 6 cm−1. Resposta: 6.

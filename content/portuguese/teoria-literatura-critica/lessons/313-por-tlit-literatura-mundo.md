@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Literatura-mundo, qual afirmação está correta?
+**Pergunta:** Um romance brasileiro é traduzido para o inglês e passa a ser lido em universidades estrangeiras. O caso ilustra...
 
-**Resolução:** Literatura-mundo: circulação e estudo de obras para além do quadro nacional.
+**Resolução:** A circulação internacional mediada por tradução é o objeto da literatura-mundo, que estuda obras além do quadro nacional.

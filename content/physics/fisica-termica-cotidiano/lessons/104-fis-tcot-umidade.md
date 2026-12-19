@@ -16,6 +16,6 @@ Mudanças de estado, umidade, geladeira e motores mostram a termodinâmica em si
 
 ### Exemplo
 
-**Pergunta:** Ao resfriar o ar até o ponto de orvalho, o vapor começa a condensar.
+**Pergunta:** A pressão de vapor atual do ar é 10 hPa e a de saturação, na mesma temperatura, é 40 hPa. Qual é a umidade relativa, em porcentagem? (responda apenas com o número)
 
-**Resolução:** No ponto de orvalho o ar está saturado; abaixo dele, o excesso de vapor condensa em gotículas.
+**Resolução:** UR = 100·e/e_s = 100·10/40 = 25%. Resposta: 25.

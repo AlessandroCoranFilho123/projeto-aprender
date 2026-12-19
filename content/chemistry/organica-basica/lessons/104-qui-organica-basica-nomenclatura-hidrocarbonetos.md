@@ -16,6 +16,6 @@ Este tema consolida a linguagem da química orgânica, das cadeias às reações
 
 ### Exemplo
 
-**Pergunta:** Em relação a Prefixo do número de carbonos, qual afirmação está correta?
+**Pergunta:** Qual é o nome do composto CH3-CH=CH-CH3?
 
-**Resolução:** Prefixo do número de carbonos: met, et, prop e but indicam 1 a 4 carbonos.
+**Resolução:** Quatro carbonos (but), dupla ligação (en) entre C2 e C3, o que exige numerar a partir da extremidade mais próxima.

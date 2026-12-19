@@ -15,6 +15,6 @@ Este tema estuda as relações de ajuste entre palavras e as exigências que ver
 
 ### Exemplo
 
-**Pergunta:** Em relação a Expressão partitiva, qual afirmação está correta?
+**Pergunta:** Em "A maioria dos alunos passou/passaram", o que é correto dizer?
 
-**Resolução:** Expressão partitiva: construção como a maioria dos alunos, que admite verbo no singular ou plural.
+**Resolução:** Expressões partitivas admitem as duas concordâncias, embora a do núcleo seja considerada preferível.

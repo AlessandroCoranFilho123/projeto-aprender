@@ -15,6 +15,6 @@ Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Eça de Queirós, qual afirmação está correta?
+**Pergunta:** Os Maias, de Eça de Queirós, retrata:
 
-**Resolução:** Eça de Queirós: romancista português do século XIX, autor de Os Maias e O Primo Basílio.
+**Resolução:** O romance acompanha a família Maia e critica os costumes da alta sociedade lisboeta.

@@ -16,6 +16,6 @@ Este tema percorre a cadeia industrial química, dos balanços e reatores aos pr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Malha de controle, qual afirmação está correta?
+**Pergunta:** Qual ação do controlador PID elimina o offset em regime permanente?
 
-**Resolução:** Malha de controle: sensor, controlador e elemento final em ciclo fechado.
+**Resolução:** A ação integral acumula o erro ao longo do tempo e move a saída até o erro ser nulo; a proporcional deixa erro residual e a derivativa só antecipa tendências.

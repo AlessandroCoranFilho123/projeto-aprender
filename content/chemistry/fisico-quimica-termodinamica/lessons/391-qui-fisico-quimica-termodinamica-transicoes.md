@@ -20,6 +20,6 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 
 ### Exemplo
 
-**Pergunta:** Em relação a Transição de primeira ordem, qual afirmação está correta?
+**Pergunta:** A água ferve a 760 mmHg em 373 K. Com ΔHvap = 40700 J/mol, qual é a pressão de vapor aproximada, em mmHg, a 353 K? (Use ln(P2/P1) = −ΔH/R (1/T2 − 1/T1).) (responda apenas com o número)
 
-**Resolução:** Transição de primeira ordem: descontinuidade nas primeiras derivadas de G, como S e V, com calor latente.
+**Resolução:** ln(P2/760) = −(40700/8,314) × (1/353 − 1/373) = -0,744; P2 = 760 × exp(-0,744) ≈ 361,3 mmHg. Resposta: 361,3.

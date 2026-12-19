@@ -20,6 +20,6 @@ Este tema constrói a mecânica quântica de forma axiomática e resolve os sist
 
 ### Exemplo
 
-**Pergunta:** Em relação a Seção de choque, qual afirmação está correta?
+**Pergunta:** Um alvo espalha isotropicamente com $\frac{d\sigma}{d\Omega} = \frac{8}{4\pi}$ m²/sr. Calcule a seção de choque total em m². (responda apenas com o número)
 
-**Resolução:** Seção de choque: área efetiva que representa a probabilidade de espalhamento.
+**Resolução:** $\sigma = 4\pi \frac{d\sigma}{d\Omega} = 4\pi \cdot \frac{8}{4\pi} = 8$ m². Resposta: 8.

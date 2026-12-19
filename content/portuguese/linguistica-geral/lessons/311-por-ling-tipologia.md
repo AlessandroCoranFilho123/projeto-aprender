@@ -15,6 +15,6 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tipologia linguística, qual afirmação está correta?
+**Pergunta:** Se uma língua põe o verbo antes do objeto, ela tende a ter preposições. Esse tipo de generalização é...
 
-**Resolução:** Tipologia linguística: comparação de línguas por traços estruturais para encontrar padrões e universais.
+**Resolução:** Universais implicacionais têm a forma "se A então B": a presença de um traço implica a de outro, como V-O implicando preposições.

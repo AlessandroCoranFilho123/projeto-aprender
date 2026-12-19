@@ -16,6 +16,6 @@ Este tema aplica princípios físico-químicos ao destino, ao transporte e ao tr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Biorremediação, qual afirmação está correta?
+**Pergunta:** Qual estratégia costuma ser mais adequada para um contaminante volátil em subsolo permeável?
 
-**Resolução:** Biorremediação: uso de micro-organismos para degradar contaminantes.
+**Resolução:** O composto volátil pode ser arrastado por vácuo (SVE) e oxidado no subsolo; fitorremediação é lenta e superficial, e incineração in situ não é prática para solo.

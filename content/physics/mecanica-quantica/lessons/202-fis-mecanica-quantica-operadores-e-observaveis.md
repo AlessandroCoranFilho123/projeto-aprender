@@ -21,6 +21,6 @@ Este tema constrói a mecânica quântica de forma axiomática e resolve os sist
 
 ### Exemplo
 
-**Pergunta:** Em relação a Operador hermitiano, qual afirmação está correta?
+**Pergunta:** Em unidades de $\hbar$, o estado tem $\langle L_z \rangle = 3$. Usando $[L_x, L_y] = i\hbar L_z$, calcule $|\langle [L_x, L_y] \rangle|$ em unidades de $\hbar^2$. (responda apenas com o número)
 
-**Resolução:** Operador hermitiano: operador igual ao seu adjunto com autovalores reais.
+**Resolução:** $|\langle [L_x, L_y] \rangle| = \hbar |\langle L_z \rangle| = 3\hbar^2$, ou seja 3 em unidades de $\hbar^2$. Resposta: 3.

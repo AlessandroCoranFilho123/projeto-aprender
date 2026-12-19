@@ -9,12 +9,12 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Conceitos essenciais
 
-- **Testemunho** — cada documento que transmite o texto de uma obra.
+- **Testemunho textual** — cada documento que transmite o texto de uma obra.
 - **Original perdido** — texto do autor de que só restam cópias ou versões.
 - **Colação** — confronto sistemático de testemunhos para registrar variantes.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Testemunho, qual afirmação está correta?
+**Pergunta:** Dois manuscritos medievais e uma impressão antiga de uma obra são, para o editor, ...
 
-**Resolução:** Testemunho: cada documento que transmite o texto de uma obra.
+**Resolução:** Testemunho é todo documento que transmite o texto, mesmo cópia ou impressão tardia.

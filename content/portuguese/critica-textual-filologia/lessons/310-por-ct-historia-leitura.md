@@ -15,6 +15,6 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Exemplo
 
-**Pergunta:** Em relação a História da leitura, qual afirmação está correta?
+**Pergunta:** Estudar quem lia o quê e como no século XVIII é fazer...
 
-**Resolução:** História da leitura: estudo das práticas e públicos de leitura em contextos históricos.
+**Resolução:** A história da leitura investiga práticas e públicos de leitura em contextos históricos.

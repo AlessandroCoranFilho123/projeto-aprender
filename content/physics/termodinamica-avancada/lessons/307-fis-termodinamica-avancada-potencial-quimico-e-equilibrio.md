@@ -20,6 +20,6 @@ Este tema aprofunda a termodinâmica clássica com potenciais, relações formai
 
 ### Exemplo
 
-**Pergunta:** Em relação a Potencial químico, qual afirmação está correta?
+**Pergunta:** Com $R = 8{,}314$ J/(mol K), calcule $RT$ em J/mol para $T = 400$ K. (responda apenas com o número)
 
-**Resolução:** Potencial químico: variação da energia livre por partícula adicionada a temperatura e pressão fixas.
+**Resolução:** $RT = 8{,}314 \cdot 400 = 3325,6$ J/mol. Resposta: 3325,6.

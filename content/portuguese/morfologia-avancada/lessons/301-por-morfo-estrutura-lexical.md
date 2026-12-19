@@ -15,6 +15,6 @@ Este tema examina a palavra como construção estruturada, articulando modelos c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Palavra complexa, qual afirmação está correta?
+**Pergunta:** Em "inutilmente" (in- + útil + -mente), a estrutura mostra que...
 
-**Resolução:** Palavra complexa: forma composta por radical e um ou mais afixos, organizados hierarquicamente.
+**Resolução:** A interpretação compositional exige o encaixe [[in-[útil]]-mente]: a ordem dos afixos reflete a hierarquia da estrutura lexical.

@@ -15,6 +15,6 @@ Este tema estuda advérbios, preposições, conjunções e interjeições, além
 
 ### Exemplo
 
-**Pergunta:** Em relação a Conjunção coordenativa, qual afirmação está correta?
+**Pergunta:** Em "Estudou muito, mas não passou", o "mas" é conjunção:
 
-**Resolução:** Conjunção coordenativa: conjunção que liga orações ou termos independentes, como e, mas e ou.
+**Resolução:** O "mas" liga orações independentes contrapondo ideias, o que define a coordenativa adversativa.

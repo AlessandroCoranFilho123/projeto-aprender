@@ -21,6 +21,10 @@ export default {
         ['Estilística', 'estudo das escolhas de expressão e de seus efeitos de sentido', 'doutrina normativa que só corrige erros'],
         ['Desvio estilístico', 'afastamento produtivo do padrão que cria efeito expressivo', 'violação involuntária de regra sem efeito'],
       ],
+      apps: [
+        { type: 'mc', statement: 'No verso "Vou-me embora pra Pasárgada", a escolha de "pra" em vez de "para" pode ser analisada como...', correct: 'escolha expressiva (coloquialismo) que caracteriza o estilo do poema', wrong: ['erro gramatical sem efeito expressivo', 'falha de concordância', 'desvio involuntário da norma'], explanation: 'O desvio da norma culta é produtivo: o coloquialismo cria o tom afetivo e descontraído do poema, não um erro acidental.' },
+        { type: 'tf', statement: 'A estilística estuda as escolhas de expressão e seus efeitos de sentido, e não apenas a correção gramatical.', answer: true, explanation: 'Estilística é a análise das escolhas expressivas e de seus efeitos, distinta da gramática normativa.' },
+      ],
     },
     {
       id: 'por-est-figuras-retoricas',
@@ -30,8 +34,12 @@ export default {
       prerequisites: ['por-est-estilo-linguistico'],
       concepts: [
         ['Figura de linguagem', 'uso expressivo da língua que altera o padrão literal em um nível específico', 'erro de ortografia corrigido pela norma'],
-        ['Comparação', 'aproximação explícita entre dois termos por meio de conectivo comparativo', 'identificação total entre dois termos sem conectivo'],
+        ['Símile', 'aproximação explícita entre dois termos por meio de conectivo comparativo', 'identificação total entre dois termos sem conectivo'],
         ['Metonímia', 'substituição por proximidade de sentido, como causa pelo efeito', 'exagero deliberado de uma quantidade'],
+      ],
+      apps: [
+        { type: 'mc', statement: '"Ele é forte como um touro" e "Ele é um touro" diferem porque a primeira...', correct: 'usa conectivo comparativo explícito (comparação), enquanto a segunda identifica os termos (metáfora)', wrong: ['é metonímia e a segunda é hipérbole', 'é ironia e a segunda é paródia', 'é hipérbole e a segunda é metáfora'], explanation: 'A presença de "como" marca a comparação explícita; sem conectivo, a segunda frase identifica os termos, caracterizando a metáfora.' },
+        { type: 'tf', statement: '"Li Machado" para dizer "li uma obra de Machado" é metonímia: substituição por proximidade (o autor pelo texto).', answer: true, explanation: 'A metonímia substitui por contiguidade de sentido: autor pelo produto, causa pelo efeito.' },
       ],
     },
     {
@@ -45,6 +53,10 @@ export default {
         ['Pathos', 'apelo às emoções e disposições da audiência', 'raciocínio demonstrativo sem qualquer dimensão afetiva'],
         ['Logos', 'apelo ao argumento racional e à coerência discursiva', 'gestos e imagens usados na apresentação'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em um julgamento, o advogado cita seus vinte anos de experiência para ganhar confiança da plateia. Ele explora...', correct: 'o ethos: a imagem de credibilidade projetada pelo orador', wrong: ['o pathos: o apelo às emoções da audiência', 'o logos: a demonstração racional', 'a hipérbole: o exagero da expressão'], explanation: 'Construir credibilidade pela imagem de si é o ethos; pathos apela a emoções e logos ao raciocínio.' },
+        { type: 'tf', statement: 'O pathos é o apelo às emoções e disposições da audiência, distinto do ethos e do logos.', answer: true, explanation: 'As três provas retóricas se distinguem: caráter do orador (ethos), emoção (pathos) e razão (logos).' },
+      ],
     },
     {
       id: 'por-est-tropo-metonimia',
@@ -54,8 +66,12 @@ export default {
       prerequisites: ['por-est-retorica-classica'],
       concepts: [
         ['Tropo', 'figura que opera deslocamento de sentido pelo uso de uma expressão fora do seu significado literal', 'elemento ornamental que não altera o sentido'],
-        ['Ironia', 'dizer o contrário do que se pretende comunicar, apoiado em contexto', 'afirmação que deve ser tomada literalmente'],
+        ['Ironia retórica', 'dizer o contrário do que se pretende comunicar, apoiado em contexto', 'afirmação que deve ser tomada literalmente'],
         ['Hipérbole', 'exagero intencional que intensifica a expressão', 'atenuante que reduz a intensidade'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Dizer "Que dia maravilhoso!" durante uma tempestade é um exemplo de...', correct: 'ironia: dizer o contrário do que se pretende comunicar, apoiado no contexto', wrong: ['hipérbole: exagero intencional', 'comparação explícita entre termos', 'metonímia: substituição por proximidade'], explanation: 'A contradição entre o dito e a situação sinaliza a inversão irônica do sentido literal.' },
+        { type: 'tf', statement: 'A hipérbole é o exagero intencional que intensifica a expressão, como em "chorei rios de lágrimas".', answer: true, explanation: 'O exagero deliberado amplifica o efeito expressivo: é a hipérbole.' },
       ],
     },
     {
@@ -69,6 +85,10 @@ export default {
         ['Marcas de estilo', 'recursos recorrentes como seleção lexical, sintaxe e sonoridade', 'cópia de regras de redação escolar'],
         ['Ritmo da prosa', 'organização de acentos, pausas e extensão dos períodos', 'contagem de páginas de um capítulo'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em uma passagem com períodos longos, acentos regulares e pausas raras, o analista está descrevendo...', correct: 'o ritmo da prosa, pela organização de acentos, pausas e extensão dos períodos', wrong: ['a contagem de páginas do capítulo', 'a cópia de regras de redação escolar', 'um julgamento prescritivo de beleza'], explanation: 'O ritmo da prosa resulta da cadência de acentos, pausas e extensão dos períodos, objeto de descrição, não de prescrição.' },
+        { type: 'tf', statement: 'A estilística descritiva analisa a expressividade a partir de marcas formais do texto, não de julgamentos prescritivos.', answer: true, explanation: 'Ela descreve recursos formais e seus efeitos, em vez de ditar o que é "bonito" ou "correto".' },
+      ],
     },
     {
       id: 'por-est-bakhtin-dialogismo',
@@ -80,6 +100,10 @@ export default {
         ['Dialogismo', 'concepção de que todo enunciado responde a outros e antecipa respostas', 'diálogo apenas entre duas pessoas em cena'],
         ['Polifonia', 'presença de múltiplas vozes sociais no discurso', 'monofonia absoluta de uma única voz sem tensão'],
         ['Gênero do discurso', 'formas relativamente estáveis de enunciado ligadas a esferas de atividade', 'lista fixa de tipos textuais escolares'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um anúncio publicitário responde a campanhas anteriores e antecipa objeções do consumidor. Isso ilustra...', correct: 'o dialogismo: todo enunciado responde a outros e antecipa respostas', wrong: ['a monofonia absoluta de uma única voz', 'o diálogo apenas entre duas pessoas em cena', 'uma lista fixa de gêneros escolares'], explanation: 'O enunciado se constrói na cadeia de outros enunciados, respondendo e antecipando: dialogismo.' },
+        { type: 'tf', statement: 'A polifonia designa a presença de múltiplas vozes sociais no discurso, em tensão ou diálogo.', answer: true, explanation: 'Polifonia é a coexistência de vozes sociais no enunciado, em contraste com a monofonia.' },
       ],
     },
     {
@@ -93,6 +117,10 @@ export default {
         ['Narrador heterodiegético', 'narrador que não participa da história que conta', 'personagem que narra a própria história'],
         ['Tempo da narrativa', 'relação entre tempo da história e tempo do discurso, como anacronias', 'duração cronológica real dos fatos narrados'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "Dom Casmurro", o narrador Bentinho participa da história que conta. Ele é...', correct: 'um narrador homodiegético', wrong: ['um narrador heterodiegético', 'um narrador impessoal', 'uma focalização zero obrigatória'], explanation: 'O narrador que participa da história é homodiegético; heterodiegético é o que não participa.', },
+        { type: 'tf', statement: 'A focalização é a perspectiva pela qual a narrativa apresenta os eventos, distinta da voz que narra.', answer: true, explanation: 'Focalização (quem vê) e voz (quem fala) são dimensões distintas da narrativa.' },
+      ],
     },
     {
       id: 'por-est-intertextualidade',
@@ -101,9 +129,13 @@ export default {
       order: 306,
       prerequisites: ['por-est-narratologia'],
       concepts: [
-        ['Intertextualidade', 'relação entre textos por citação, paródia, alusão ou outros mecanismos', 'coincidência de tema sem qualquer relação discursiva'],
-        ['Paródia', 'retomada com transformação e contraste, frequentemente crítica', 'cópia literal sem qualquer alteração'],
+        ['Intertextualidade literária', 'relação entre textos por citação, paródia, alusão ou outros mecanismos', 'coincidência de tema sem qualquer relação discursiva'],
         ['Alusão', 'referência breve e indireta a outro texto ou universo cultural', 'citação completa com página e autoria'],
+        ['Paródia', 'retomada com transformação e contraste, frequentemente crítica', 'cópia literal sem qualquer alteração'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um verso que ecoa a "Canção do exílio", de Gonçalves Dias, sem citá-la, é exemplo de...', correct: 'alusão: referência breve e indireta a outro texto', wrong: ['paródia: retomada com transformação crítica', 'cópia literal sem alteração', 'coincidência de tema sem relação discursiva'], explanation: 'A referência indireta, sem citação formal, é alusão; a paródia envolveria transformação contrastiva do texto retomado.' },
+        { type: 'tf', statement: 'A paródia retoma um texto transformando-o com contraste, frequentemente crítico, e não é cópia literal.', answer: true, explanation: 'A paródia é retomada transformadora: repete para inverter ou criticar, ao contrário da cópia.' },
       ],
     },
     {
@@ -117,6 +149,10 @@ export default {
         ['Verso livre', 'verso sem esquema métrico regular fixo', 'frase em prosa disfarçada sem qualquer ritmo'],
         ['Enjambement', 'transbordamento sintático do verso para o seguinte', 'rima obrigatória entre versos vizinhos'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Contar sílabas poéticas exige ajustes como a elisão entre vogais vizinhas, diferentes da contagem da prosa. Isso caracteriza...', correct: 'a métrica silábica do verso', wrong: ['a contagem de páginas de um livro', 'a rima obrigatória', 'o enjambement entre versos'], explanation: 'A contagem métrica do verso tem regras próprias (elisão, acento final), distintas da contagem silábica da prosa.' },
+        { type: 'tf', statement: 'O enjambement ocorre quando a sintaxe transborda do verso para o seguinte, sem pausa.', answer: true, explanation: 'No enjambement, a unidade sintática não coincide com a fronteira do verso, criando tensão entre metro e sintaxe.' },
+      ],
     },
     {
       id: 'por-est-estilometria',
@@ -128,6 +164,10 @@ export default {
         ['Estilometria', 'método quantitativo de atribuição e caracterização de estilo', 'leitura impressionista sem qualquer medida'],
         ['Atribuição de autoria', 'inferência sobre autor provável a partir de traços estilométricos', 'certificação documental por assinatura apenas'],
         ['Marca estilométrica', 'traço mensurável como tamanho de frase ou distribuição de palavras funcionais', 'tema preferido de um autor'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um pesquisador compara a frequência de palavras funcionais em romances atribuídos a dois autores e conclui pela autoria de X. Ele aplica...', correct: 'estilometria: método quantitativo de atribuição e caracterização de estilo', wrong: ['leitura impressionista sem medida', 'certificação por assinatura manuscrita', 'análise do tema preferido do autor'], explanation: 'A comparação quantitativa de traços estilísticos para inferir autoria é estilometria.' },
+        { type: 'tf', statement: 'Marcas estilométricas incluem traços mensuráveis como tamanho de frase e distribuição de palavras funcionais.', answer: true, explanation: 'São propriedades quantificáveis do texto usadas para caracterizar e comparar estilos.' },
       ],
     },
     {
@@ -141,6 +181,10 @@ export default {
         ['Lugar-comum', 'premissa compartilhada que sustenta argumentos em uma comunidade', 'frase feita sem qualquer força argumentativa'],
         ['Persuasão', 'produção de adesão a uma tese por meios racionais e afetivos', 'coação física que obriga a concordar'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em um discurso, o orador parte de uma premissa aceita pela plateia ("ninguém quer mais violência") para chegar à sua conclusão. Essa premissa compartilhada é...', correct: 'um lugar-comum', wrong: ['um silogismo retórico completo', 'uma coação física', 'uma demonstração matemática'], explanation: 'O lugar-comum é a premissa partilhada pela comunidade, que sustenta o argumento sem precisar de prova.' },
+        { type: 'tf', statement: 'O silogismo retórico parte de premissas prováveis e se dirige a uma audiência particular, diferentemente da demonstração axiomática.', answer: true, explanation: 'O entimema retórico trabalha com o provável e o verossímil para uma audiência, não com axiomas necessários.' },
+      ],
     },
     {
       id: 'por-est-estilistica-poesia',
@@ -150,8 +194,12 @@ export default {
       prerequisites: ['por-est-argumentacao-retorica'],
       concepts: [
         ['Função poética', 'projeção do eixo paradigmático sobre o sintagmático, valorizando a forma', 'obrigação de rima em todo poema'],
-        ['Sonoridade', 'exploração de aliterações, assonâncias e padrões fônicos', 'conteúdo semântico independente do som'],
+        ['Sonoridade do verso', 'exploração de aliterações, assonâncias e padrões fônicos', 'conteúdo semântico independente do som'],
         ['Imagem poética', 'combinação de termos que produz efeito de sentido novo', 'desenho ilustrativo que acompanha o poema'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em "Vozes veladas, veludosas vozes", a repetição do /v/ explora...', correct: 'a sonoridade do verso, com aliteração e padrão fônico', wrong: ['a assonância de vogais apenas', 'a rima obrigatória entre versos', 'o enjambement sintático'], explanation: 'A repetição consonantal (aliteração em /v/) é trabalho de sonoridade, explorando a materialidade fônica do verso.' },
+        { type: 'tf', statement: 'A função poética projeta o eixo paradigmático sobre o sintagmático, valorizando a forma da mensagem.', answer: true, explanation: 'A definição de Jakobson: a equivalência do paradigma se manifesta na cadeia, chamando atenção para a forma.' },
       ],
     },
     {
@@ -165,6 +213,10 @@ export default {
         ['Signo estético', 'signo cuja materialidade participa do efeito de sentido', 'código de trânsito sem valor expressivo'],
         ['Semiose', 'processo de produção de sentido pela ação dos signos', 'tradução automática de uma língua para outra'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em um poema concreto, o desenho das letras participa do sentido. Isso ilustra o...', correct: 'signo estético: a materialidade participa do efeito de sentido', wrong: ['código de trânsito sem valor expressivo', 'processo de tradução automática', 'estudo exclusivo das palavras do dicionário'], explanation: 'No signo estético, a forma material não é veículo neutro: ela própria constitui o efeito de sentido.' },
+        { type: 'tf', statement: 'Semiose é o processo de produção de sentido pela ação dos signos.', answer: true, explanation: 'É o processo pelo qual signos geram interpretações, no interior de sistemas de significação.' },
+      ],
     },
     {
       id: 'por-est-discurso-literario',
@@ -177,6 +229,10 @@ export default {
         ['Formação de gênero', 'conjunto de convenções que define o que conta como romance, poema ou drama', 'lista de autores premiados'],
         ['Horizonte de expectativa', 'conjunto de convenções e conhecimentos com que o público recebe uma obra', 'previsão meteorológica do dia'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um leitor espera de um romance policial certas pistas e soluções; ao receber uma obra que subverte isso, ela joga com...', correct: 'o horizonte de expectativa do público', wrong: ['a previsão meteorológica', 'a lista de autores premiados', 'a formação de gênero como regra imutável'], explanation: 'O horizonte de expectativa é o conjunto de convenções com que o público recebe a obra; subvertê-lo produz estranhamento.' },
+        { type: 'tf', statement: 'A formação de gênero é o conjunto de convenções que define o que conta como romance, poema ou drama em uma época.', answer: true, explanation: 'Gêneros são formações históricas de convenções, não listas fixas de tipos.' },
+      ],
     },
     {
       id: 'por-est-critica-estilo',
@@ -188,6 +244,10 @@ export default {
         ['Crítica estilística', 'avaliação interpretativa que relaciona escolhas formais a efeitos de sentido', 'correção ortográfica de provas'],
         ['Evidência textual', 'passagens e padrões que sustentam uma interpretação', 'opinião do crítico sem referência ao texto'],
         ['Pluralidade interpretativa', 'possibilidade de leituras divergentes justificadas por diferentes evidências', 'relativismo que dispensa qualquer justificação'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um crítico afirma que o ritmo lento do romance acompanha a decadência do protagonista e cita passagens longas com gerúndios. Ele produz...', correct: 'uma crítica estilística sustentada por evidência textual', wrong: ['correção ortográfica de provas', 'opinião sem referência ao texto', 'relativismo que dispensa justificação'], explanation: 'Relacionar escolhas formais (ritmo, gerúndios) a efeitos de sentido, com passagens que sustentam, é crítica estilística.' },
+        { type: 'tf', statement: 'A pluralidade interpretativa admite leituras divergentes desde que justificadas por diferentes evidências do texto.', answer: true, explanation: 'Divergência legítima é a que se apoia em evidências textuais distintas, não a que dispensa justificação.' },
       ],
     },
   ],

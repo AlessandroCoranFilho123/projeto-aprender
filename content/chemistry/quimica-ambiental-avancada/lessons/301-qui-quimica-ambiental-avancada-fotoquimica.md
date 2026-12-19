@@ -16,6 +16,6 @@ Este tema aplica princípios físico-químicos ao destino, ao transporte e ao tr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Absorção fotônica, qual afirmação está correta?
+**Pergunta:** Um fluoróforo tem constante radiativa kf = 1 × 10^8 s−1 e constante não radiativa knr = 9 × 10^8 s−1. Qual é o rendimento quântico de fluorescência? (responda apenas com o número)
 
-**Resolução:** Absorção fotônica: promoção a estado excitado quando a energia do fóton corresponde a ΔE.
+**Resolução:** Φf = kf/(kf + knr) = 1/(1 + 9) = 0,1. Resposta: 0,1.

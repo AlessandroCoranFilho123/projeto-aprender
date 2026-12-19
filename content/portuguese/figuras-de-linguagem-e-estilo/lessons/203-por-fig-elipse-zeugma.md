@@ -15,6 +15,6 @@ Este tema estuda os recursos expressivos que desviam do uso literal e produzem e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Elipse, qual afirmação está correta?
+**Pergunta:** Em "Ele prefere cinema; ela, teatro", a omissão do verbo "prefere" na segunda parte é:
 
-**Resolução:** Elipse: omissão de um termo facilmente subentendido, como o sujeito em chegou tarde.
+**Resolução:** O zeugma omite um termo que já apareceu antes; a elipse omite algo não expresso previamente.

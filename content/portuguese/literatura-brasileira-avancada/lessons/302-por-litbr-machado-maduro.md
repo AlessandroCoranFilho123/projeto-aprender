@@ -15,6 +15,6 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Narrador irônico, qual afirmação está correta?
+**Pergunta:** Em "Dom Casmurro", Bentinho narra sua versão de Capitu. O efeito de narrativa não confiável vem...
 
-**Resolução:** Narrador irônico: voz que manifesta distância crítica e duplo sentido.
+**Resolução:** O narrador machadiano é irônico e interpela o leitor: sua versão é perspectivada, não objetiva.

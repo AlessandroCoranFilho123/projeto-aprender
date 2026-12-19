@@ -15,6 +15,6 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 
 ### Exemplo
 
-**Pergunta:** Em relação a Langue, qual afirmação está correta?
+**Pergunta:** Um poeta cria a palavra "entreluzes" em um verso. Em termos saussurianos, essa criação é um fenômeno de...
 
-**Resolução:** Langue: sistema social de signos e regras compartilhado pelos falantes de uma comunidade.
+**Resolução:** A criação individual ocorre na parole, o uso concreto; a langue é o sistema social compartilhado que fornece os recursos (raiz, sufixos, padrões).

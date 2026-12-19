@@ -15,6 +15,6 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 
 ### Exemplo
 
-**Pergunta:** Em relação a Polidez linguística, qual afirmação está correta?
+**Pergunta:** Dizer "Você poderia fechar a janela, por favor?" em vez de "Feche a janela" ilustra...
 
-**Resolução:** Polidez linguística: estratégias verbais para preservar a face dos interlocutores.
+**Resolução:** O pedido é um ato potencialmente ameaçador; a mitigação ("poderia", "por favor") protege a face do ouvinte.

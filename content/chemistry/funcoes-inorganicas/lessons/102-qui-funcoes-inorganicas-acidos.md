@@ -16,6 +16,6 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ácido de Arrhenius, qual afirmação está correta?
+**Pergunta:** Qual alternativa traz, respectivamente, um hidrácido e um oxiácido?
 
-**Resolução:** Ácido de Arrhenius: substância que libera H+ em solução aquosa.
+**Resolução:** HCl não tem oxigênio (hidrácido); H2SO4 tem oxigênio (oxiácido). HBr e HI são ambos hidrácidos e HNO3 e H2CO3 são ambos oxiácidos.

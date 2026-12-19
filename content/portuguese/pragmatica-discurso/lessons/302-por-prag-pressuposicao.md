@@ -15,6 +15,6 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pressuposição existencial, qual afirmação está correta?
+**Pergunta:** Em "O Pedro parou de fumar?", a pressuposição de que Pedro fumava...
 
-**Resolução:** Pressuposição existencial: conteúdo tomado como verdadeiro sobre a existência de um referente.
+**Resolução:** Pressuposições projetam através de interrogação e negação: o gatilho "parar" mantém o pressuposto em qualquer desses ambientes.

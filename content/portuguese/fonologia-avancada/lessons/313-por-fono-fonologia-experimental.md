@@ -15,6 +15,6 @@ Este tema conecta a fonologia clássica aos modelos formais contemporâneos e ao
 
 ### Exemplo
 
-**Pergunta:** Em relação a Fonologia experimental, qual afirmação está correta?
+**Pergunta:** Em um experimento, ouvintes identificam estímulos de uma série contínua /ba–da/ como duas categorias distintas, sem passos intermediários estáveis. Esse resultado evidencia...
 
-**Resolução:** Fonologia experimental: uso de dados acústicos e perceptuais para testar hipóteses fonológicas.
+**Resolução:** A identificação abrupta entre categorias, típica da percepção da fala, é a assinatura da percepção categórica.

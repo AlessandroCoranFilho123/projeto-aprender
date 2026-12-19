@@ -19,6 +19,6 @@ Este tema aplica a mecânica quântica a átomos e moléculas, ligando estrutura
 
 ### Exemplo
 
-**Pergunta:** Em relação a Efeito Stark, qual afirmação está correta?
+**Pergunta:** No efeito Stark quadrático, $\Delta E \propto E^2$. Se o campo elétrico dobra, por qual fator o desdobramento se multiplica? (responda apenas com o número)
 
-**Resolução:** Efeito Stark: desdobramento de níveis por campo elétrico externo.
+**Resolução:** $(2E)^2 = 4E^2$: o desdobramento quadruplica. Resposta: 4.

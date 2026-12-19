@@ -16,6 +16,6 @@ Este tema percorre a base universitária da análise quantitativa, do plano de a
 
 ### Exemplo
 
-**Pergunta:** Em relação a Precipitação quantitativa, qual afirmação está correta?
+**Pergunta:** Na argentometria de 10 mL de amostra de cloreto, gastaram-se 9 mL de AgNO3 0,01 mol/L. Qual é a concentração de Cl−, em mol/L? (responda apenas com o número)
 
-**Resolução:** Precipitação quantitativa: formação de composto pouco solúvel que representa estequiometricamente o analito.
+**Resolução:** Na equivalência 1:1, c_Cl V_a = c_Ag V_Ag, logo c_Cl = 0,01 × 9 / 10 = 0,009 mol/L. Resposta: 0,009.

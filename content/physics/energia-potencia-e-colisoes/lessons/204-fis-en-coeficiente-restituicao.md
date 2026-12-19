@@ -20,6 +20,6 @@ Trabalho transfere energia entre sistemas; quantidade de movimento e energia ori
 
 ### Exemplo
 
-**Pergunta:** Um coeficiente de restituição igual a 1 indica colisão perfeitamente elástica.
+**Pergunta:** Uma bola cai de 80 m de altura e, após quicar no chão, sobe até 20 m. Qual é o coeficiente de restituição da colisão com o solo? (responda apenas com o número)
 
-**Resolução:** e = 1 significa que a velocidade de afastamento iguala a de aproximação, sem perda de energia cinética.
+**Resolução:** Na queda e na subida, v = √(2gh), então e = v_afast/v_aprox = √(20/80) = 0,5. Resposta: 0,5.

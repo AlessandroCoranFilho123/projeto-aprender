@@ -21,6 +21,10 @@ export default {
         ['Crítica textual', 'disciplina que reconstrói e estabelece a forma mais confiável de um texto', 'leitura interpretativa sem qualquer base documental'],
         ['Tradição textual', 'conjunto de cópias e transmissões de uma obra ao longo do tempo', 'opinião crítica sobre o valor da obra'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Comparar manuscritos de um poema para estabelecer a melhor versão possível do texto é tarefa da...', correct: 'crítica textual, que reconstrói a forma confiável do texto', wrong: ['correção gramatical normativa', 'leitura interpretativa sem base documental', 'opinião crítica sobre o valor da obra'], explanation: 'A crítica textual reconstrói o texto a partir dos documentos; a interpretação e a opinião vêm depois.' },
+        { type: 'tf', statement: 'A tradição textual é o conjunto de cópias e transmissões de uma obra ao longo do tempo.', answer: true, explanation: 'Tradição é a cadeia histórica de cópias e versões que transmite a obra até nós.' },
+      ],
     },
     {
       id: 'por-ct-testemunho-fonte',
@@ -29,9 +33,13 @@ export default {
       order: 203,
       prerequisites: ['por-ct-filologia'],
       concepts: [
-        ['Testemunho', 'cada documento que transmite o texto de uma obra', 'declaração oral de uma testemunha em tribunal'],
+        ['Testemunho textual', 'cada documento que transmite o texto de uma obra', 'declaração oral de uma testemunha em tribunal'],
         ['Original perdido', 'texto do autor de que só restam cópias ou versões', 'cópia manuscrita feita por escriba'],
         ['Colação', 'confronto sistemático de testemunhos para registrar variantes', 'tradução de uma obra para outra língua'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Dois manuscritos medievais e uma impressão antiga de uma obra são, para o editor, ...', correct: 'testemunhos: cada documento que transmite o texto', wrong: ['originais autógrafos do autor', 'traduções sem relação com o original', 'opiniões críticas sobre a obra'], explanation: 'Testemunho é todo documento que transmite o texto, mesmo cópia ou impressão tardia.' },
+        { type: 'tf', statement: 'A colação confronta sistematicamente os testemunhos para registrar suas variantes.', answer: true, explanation: 'Colacionar é comparar os testemunhos lado a lado, anotando as variantes de cada um.' },
       ],
     },
     {
@@ -45,6 +53,10 @@ export default {
         ['Edição crítica', 'edição que apresenta texto estabelecido com aparato de variantes', 'reimpressão comercial sem qualquer aparato'],
         ['Texto crítico', 'texto resultante de decisões editoriais justificadas', 'transcrição automática de um único testemunho'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Uma edição que traz o texto estabelecido e um aparato com as variantes dos manuscritos é uma...', correct: 'edição crítica', wrong: ['reimpressão comercial sem aparato', 'transcrição automática de um único testemunho', 'estudo filosófico da obra'], explanation: 'A edição crítica reúne texto estabelecido e aparato de variantes, resultado do trabalho ecdótico.' },
+        { type: 'tf', statement: 'A ecdótica é a parte da crítica textual dedicada à edição de textos.', answer: true, explanation: 'Ecdótica é a teoria e a prática da edição, dentro da crítica textual.' },
+      ],
     },
     {
       id: 'por-ct-recensio-emendatio',
@@ -56,6 +68,10 @@ export default {
         ['Recensio', 'levantamento e classificação dos testemunhos para reconstruir a tradição', 'correção conjectural do texto sem base documental'],
         ['Emendatio', 'correção de erros por conjectura ou por outros testemunhos', 'coleta de cópias sem qualquer decisão textual'],
         ['Erro conjuntivo', 'erro compartilhado que indica origem comum dos testemunhos', 'variante isolada em um único manuscrito'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Se dois testemunhos compartilham o mesmo erro estranho, o editor conclui que...', correct: 'há erro conjuntivo, indicando origem comum', wrong: ['há erro separativo, provando que não derivam um do outro', 'um deles é necessariamente o original autógrafo', 'não há qualquer relação entre eles'], explanation: 'Compartilhar um erro significativo indica ancestral comum: é o critério conjuntivo.' },
+        { type: 'tf', statement: 'A emendatio corrige erros por conjectura ou com apoio de outros testemunhos.', answer: true, explanation: 'Emendar é corrigir: por conjetura do editor ou com base em testemunhos que preservam a lição.' },
       ],
     },
     {
@@ -69,6 +85,10 @@ export default {
         ['Erro separativo', 'erro que mostra que dois testemunhos não derivam um do outro', 'variante comum que prova parentesco'],
         ['Arquétipo', 'testemunho perdido do qual derivam os testemunhos conservados', 'primeira edição impressa de uma obra'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Se o testemunho A tem um erro que B não tem, e B tem um erro que A não tem, então...', correct: 'há erros separativos: nenhum deriva do outro', wrong: ['A e B derivam um do outro', 'ambos são o arquétipo', 'os dois são a primeira edição impressa'], explanation: 'Erros exclusivos de cada lado mostram que nenhum é cópia do outro: são ramos separados.' },
+        { type: 'tf', statement: 'O arquétipo é o testemunho perdido do qual derivam os testemunhos conservados.', answer: true, explanation: 'O arquétipo é o ancestral comum perdido de toda a tradição conservada.' },
+      ],
     },
     {
       id: 'por-ct-paleografia',
@@ -80,6 +100,10 @@ export default {
         ['Paleografia', 'estudo das escritas antigas e da leitura de documentos', 'estudo dos autores antigos por biografia'],
         ['Scripta', 'sistema de escrita de uma época e lugar', 'lista de abreviaturas autorizadas pela norma'],
         ['Abreviatura', 'recurso gráfico que reduz uma palavra na escrita manual', 'erro de cópia que altera o sentido'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Ler uma carta medieval não oficial, com letras abreviadas e peculiaridades gráficas, é tarefa da...', correct: 'paleografia', wrong: ['diplomática, que estuda autenticidade de documentos oficiais', 'codicologia, que estuda suporte e encadernação', 'bibliografia material, que estuda a impressão'], explanation: 'A paleografia estuda as escritas antigas e sua leitura; a diplomática cuida de autenticidade documental e a codicologia do objeto-livro.' },
+        { type: 'tf', statement: 'A scripta é o sistema de escrita de uma época e lugar, com suas peculiaridades gráficas.', answer: true, explanation: 'Scripta designa o conjunto de hábitos gráficos de uma época e região.' },
       ],
     },
     {
@@ -93,6 +117,10 @@ export default {
         ['Códice', 'livro manuscrito composto de cadernos', 'fragmento de papiro sem encadernação'],
         ['Suporte material', 'substância em que o texto é escrito, como pergaminho ou papel', 'conteúdo semântico do texto'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Descrever cadernos, encadernação e tipo de pergaminho de um livro manuscrito é tarefa da...', correct: 'codicologia', wrong: ['paleografia, que decifra escritas antigas', 'diplomática, que analisa autenticidade documental', 'crítica genética, que estuda processos de criação'], explanation: 'A codicologia estuda o códice como objeto material: suporte, cadernos, encadernação.' },
+        { type: 'tf', statement: 'O suporte material é a substância em que o texto é escrito, como pergaminho ou papel.', answer: true, explanation: 'O suporte é a base física da escrita, objeto de estudo codicológico.' },
+      ],
     },
     {
       id: 'por-ct-diplomatica',
@@ -104,6 +132,10 @@ export default {
         ['Diplomática', 'estudo da forma e autenticidade de documentos oficiais', 'arte de negociar tratados internacionais'],
         ['Documento autêntico', 'documento cuja origem e forma correspondem ao que declara', 'documento interessante por seu conteúdo'],
         ['Fórmula documental', 'elemento padronizado como invocação, data e subscrição', 'opinião do historiador sobre o documento'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Verificar se uma carta régia é autêntica, comparando fórmulas, data e subscrição, é...', correct: 'uma análise diplomática', wrong: ['um estudo da escrita antiga apenas', 'uma pesquisa de história do livro impresso', 'uma crítica genética de manuscritos literários'], explanation: 'A diplomática examina a forma e a autenticidade de documentos oficiais, comparando suas fórmulas.' },
+        { type: 'tf', statement: 'Um documento autêntico tem origem e forma correspondentes ao que declara.', answer: true, explanation: 'Autenticidade diplomática é a correspondência entre o que o documento declara ser e sua origem real.' },
       ],
     },
     {
@@ -117,6 +149,10 @@ export default {
         ['Incunábulo', 'livro impresso antes de 1501 na tradição tipográfica europeia', 'manuscrito medieval copiado por monges'],
         ['Tipografia', 'técnica de composição e impressão com tipos móveis', 'escrita manual realizada por escribas'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Estudar como um livro do século XVI foi impresso, vendido e lido é fazer...', correct: 'história do livro', wrong: ['catálogo alfabético de títulos', 'paleografia de manuscritos', 'crítica genética'], explanation: 'A história do livro abrange produção, circulação e leitura dos textos impressos.' },
+        { type: 'tf', statement: 'Incunábulo designa livro impresso antes de 1501 na tradição tipográfica europeia.', answer: true, explanation: 'Incunábulos são os impressos do primeiro meio século da tipografia europeia, até 1500.' },
+      ],
     },
     {
       id: 'por-ct-critica-genetica',
@@ -128,6 +164,10 @@ export default {
         ['Crítica genética', 'estudo dos processos de criação a partir de manuscritos e versões', 'crítica que julga apenas a obra publicada'],
         ['Dossiê genético', 'conjunto de documentos que registram a gênese de uma obra', 'processo judicial sobre direitos autorais'],
         ['Fase redacional', 'etapa de escrita identificada em versões sucessivas', 'período histórico em que a obra foi recebida'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Analisar rascunhos, versões e cadernos de um romance para entender seu processo de criação é fazer...', correct: 'crítica genética', wrong: ['crítica da obra publicada apenas', 'diplomática', 'história da leitura'], explanation: 'A crítica genética reconstrói o processo criativo a partir dos documentos de gênese.' },
+        { type: 'tf', statement: 'A fase redacional é uma etapa de escrita identificada em versões sucessivas.', answer: true, explanation: 'Cada fase redacional corresponde a um estágio documentado da escrita da obra.' },
       ],
     },
     {
@@ -141,6 +181,10 @@ export default {
         ['Marcação TEI', 'esquema de codificação XML para textos humanísticos', 'formato de áudio para leitura em voz alta'],
         ['Fac-símile', 'reprodução fiel do documento, em imagem ou transcrição diplomática', 'reinterpretação livre do texto original'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Publicar um texto codificado em XML com aparato navegável em ambiente eletrônico é fazer...', correct: 'edição digital', wrong: ['digitalização de imagem sem codificação', 'fac-símile sem transcrição', 'edição impressa crítica apenas'], explanation: 'A edição digital codifica o texto (por exemplo em TEI) e oferece aparato navegável eletronicamente.' },
+        { type: 'tf', statement: 'A marcação TEI é um esquema de codificação XML para textos humanísticos.', answer: true, explanation: 'TEI (Text Encoding Initiative) é o padrão XML para representar textos das humanidades.' },
+      ],
     },
     {
       id: 'por-ct-historia-leitura',
@@ -152,6 +196,10 @@ export default {
         ['História da leitura', 'estudo das práticas e públicos de leitura em contextos históricos', 'história oficial dos grandes autores'],
         ['Leitura extensiva', 'prática de ler muitos textos de modo mais rápido e silencioso', 'leitura em voz alta restrita a um único livro'],
         ['Alfabetização e letramento', 'distinção entre aprender a decodificar e participar de práticas sociais de escrita', 'processo idêntico em todas as épocas e classes'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Estudar quem lia o quê e como no século XVIII é fazer...', correct: 'história da leitura', wrong: ['história oficial dos grandes autores', 'crítica textual', 'bibliografia material'], explanation: 'A história da leitura investiga práticas e públicos de leitura em contextos históricos.' },
+        { type: 'tf', statement: 'A distinção entre alfabetização e letramento separa aprender a decodificar de participar de práticas sociais de escrita.', answer: true, explanation: 'Alfabetizar é ensinar a decodificar; letrar é inserir nas práticas sociais de leitura e escrita.' },
       ],
     },
     {
@@ -165,6 +213,10 @@ export default {
         ['Index de livros proibidos', 'lista institucional de obras vetadas em contextos históricos', 'ranking de best-sellers de uma editora'],
         ['Circulação clandestina', 'transmissão de textos proibidos por canais paralelos', 'venda legal aprovada por censores'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um livro proibido é vendido e lido por canais paralelos. Isso é um exemplo de...', correct: 'circulação clandestina de texto censurado', wrong: ['Index de livros proibidos', 'venda legal aprovada por censores', 'escolha editorial sem poder'], explanation: 'A circulação clandestina é a resposta prática à censura: textos proibidos correm por canais não oficiais.' },
+        { type: 'tf', statement: 'O Index foi uma lista institucional de obras vetadas em contextos históricos.', answer: true, explanation: 'O Index librorum prohibitorum catalogava obras proibidas pela Igreja, exemplo institucional de censura.' },
+      ],
     },
     {
       id: 'por-ct-bibliografia-material',
@@ -177,6 +229,10 @@ export default {
         ['Colação de cadernos', 'registro da estrutura material do livro com fórmulas descritivas', 'processo de comparar variantes textuais'],
         ['Edição fantasma', 'registro bibliográfico de obra que nunca existiu', 'obra com múltiplas reimpressões reais'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Descrever a composição tipográfica de um livro com fórmulas de cadernos é tarefa da...', correct: 'bibliografia material', wrong: ['lista de referências de um artigo', 'colação de variantes textuais', 'paleografia'], explanation: 'A bibliografia material estuda os processos físicos de fabricação do livro impresso, incluindo a estrutura de cadernos.' },
+        { type: 'tf', statement: 'A edição fantasma é um registro bibliográfico de obra que nunca existiu.', answer: true, explanation: 'Catálogos às vezes registram obras inexistentes, criadas por erros ou fraudes: as edições fantasma.' },
+      ],
     },
     {
       id: 'por-ct-critica-digital-textual',
@@ -188,6 +244,10 @@ export default {
         ['Colação automática', 'comparação computacional de versões que alinha variantes', 'impressão sem qualquer comparação'],
         ['Corpus diacrônico', 'conjunto de textos de épocas diferentes anotado para pesquisa', 'lista de livros de uma única década'],
         ['Licença aberta', 'permissão jurídica de uso e redistribuição de um texto digital', 'cofre fechado sem acesso público'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um conjunto de textos de épocas diferentes, anotado para pesquisa, é um...', correct: 'corpus diacrônico', wrong: ['lista de livros de uma única década', 'edição fantasma', 'fac-símile diplomático'], explanation: 'Corpus diacrônico reúne textos de épocas distintas, anotados para estudos históricos da língua.' },
+        { type: 'tf', statement: 'A licença aberta permite juridicamente o uso e a redistribuição de um texto digital.', answer: true, explanation: 'Licenças abertas autorizam uso, adaptação e redistribuição, em contraste com restrições fechadas.' },
       ],
     },
   ],

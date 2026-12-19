@@ -15,6 +15,6 @@ Este tema estuda advérbios, preposições, conjunções e interjeições, além
 
 ### Exemplo
 
-**Pergunta:** Em relação a Parassíntese, qual afirmação está correta?
+**Pergunta:** Qual palavra exemplifica parassíntese?
 
-**Resolução:** Parassíntese: derivação em que prefixo e sufixo são acrescentados simultaneamente, como em entardecer.
+**Resolução:** Em entardecer não existem "tardecer" nem "entarde": os afixos entram simultaneamente, o que caracteriza a parassíntese.

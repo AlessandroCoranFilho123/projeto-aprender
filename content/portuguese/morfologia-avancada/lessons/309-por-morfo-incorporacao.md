@@ -15,6 +15,6 @@ Este tema examina a palavra como construção estruturada, articulando modelos c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Incorporação, qual afirmação está correta?
+**Pergunta:** Em uma língua que incorpora o objeto: "comer-carne" como palavra verbal. O nome "carne" incorporado...
 
-**Resolução:** Incorporação: processo em que um constituinte nominal se integra à palavra verbal.
+**Resolução:** A incorporação integra o nominal à palavra verbal: ele deixa de se comportar como argumento independente.

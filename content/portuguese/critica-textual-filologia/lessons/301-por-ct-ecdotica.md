@@ -15,6 +15,6 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ecdótica, qual afirmação está correta?
+**Pergunta:** Uma edição que traz o texto estabelecido e um aparato com as variantes dos manuscritos é uma...
 
-**Resolução:** Ecdótica: parte da crítica textual dedicada à edição de textos.
+**Resolução:** A edição crítica reúne texto estabelecido e aparato de variantes, resultado do trabalho ecdótico.

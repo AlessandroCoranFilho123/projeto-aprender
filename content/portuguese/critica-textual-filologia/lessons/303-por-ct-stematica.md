@@ -15,6 +15,6 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Stema, qual afirmação está correta?
+**Pergunta:** Se o testemunho A tem um erro que B não tem, e B tem um erro que A não tem, então...
 
-**Resolução:** Stema: diagrama das relações de dependência entre testemunhos.
+**Resolução:** Erros exclusivos de cada lado mostram que nenhum é cópia do outro: são ramos separados.

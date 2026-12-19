@@ -16,6 +16,6 @@ Este tema conecta a química das biomoléculas às vias metabólicas e aos mecan
 
 ### Exemplo
 
-**Pergunta:** Em relação a Dobramento, qual afirmação está correta?
+**Pergunta:** Para o dobramento de uma proteína a 300 K, ΔH = -300 kJ/mol e ΔS = -0,6 kJ/(mol·K). Qual é ΔG de dobramento, em kJ/mol? (responda apenas com o número)
 
-**Resolução:** Dobramento: busca conformacional guiada pela minimização da energia livre.
+**Resolução:** ΔG = ΔH − TΔS = -300 − 300 × (-0,6) = -120 kJ/mol (negativo: dobramento espontâneo nas condições dadas). Resposta: -120.

@@ -15,6 +15,6 @@ Este tema conecta a estrutura do átomo à organização da tabela periódica e 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Configuração de cátions, qual afirmação está correta?
+**Pergunta:** Um ânion X2- tem número atômico 10. Quantos elétrons ele possui? (responda apenas com o número)
 
-**Resolução:** Configuração de cátions: retiram-se elétrons da camada de valência, começando pelo subnível de maior energia.
+**Resolução:** O ânion ganhou 2 elétron(s): 10 + 2 = 12 elétrons. Resposta: 12.

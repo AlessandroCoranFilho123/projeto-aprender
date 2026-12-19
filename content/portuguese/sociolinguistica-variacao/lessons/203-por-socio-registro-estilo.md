@@ -9,12 +9,12 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Conceitos essenciais
 
-- **Registro** — variedade adequada a uma situação de uso, definida por grau de formalidade e relação entre interlocutores.
-- **Estilo** — ajuste do falante ao grau de atenção e à situação comunicativa.
+- **Registro linguístico** — variedade adequada a uma situação de uso, definida por grau de formalidade e relação entre interlocutores.
+- **Estilo de atenção** — ajuste do falante ao grau de atenção e à situação comunicativa.
 - **Gradação de formalidade** — escala em que o estilo mais cuidado aproxima-se da norma padrão.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Registro, qual afirmação está correta?
+**Pergunta:** Um falante diz "a gente vai" na conversa e "nós iremos" na entrevista de emprego. Essa variação conforme a situação ilustra...
 
-**Resolução:** Registro: variedade adequada a uma situação de uso, definida por grau de formalidade e relação entre interlocutores.
+**Resolução:** A escolha entre formas acompanha o grau de formalidade e atenção: é o contínuo de estilos, não erro.

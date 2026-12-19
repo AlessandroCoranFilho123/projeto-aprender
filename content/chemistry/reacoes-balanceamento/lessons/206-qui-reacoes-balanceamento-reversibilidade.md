@@ -16,6 +16,6 @@ Este tema ensina a reconhecer, representar e balancear reações químicas corre
 
 ### Exemplo
 
-**Pergunta:** Em relação a Reação irreversível, qual afirmação está correta?
+**Pergunta:** No equilíbrio químico, o que é verdadeiro?
 
-**Resolução:** Reação irreversível: ocorre praticamente em um sentido, com consumo quase total dos reagentes.
+**Resolução:** No equilíbrio as duas velocidades são iguais e as concentrações ficam constantes; as reações não param, e K depende da reação e da temperatura.

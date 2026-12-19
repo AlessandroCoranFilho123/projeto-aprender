@@ -15,6 +15,6 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Diplomática, qual afirmação está correta?
+**Pergunta:** Verificar se uma carta régia é autêntica, comparando fórmulas, data e subscrição, é...
 
-**Resolução:** Diplomática: estudo da forma e autenticidade de documentos oficiais.
+**Resolução:** A diplomática examina a forma e a autenticidade de documentos oficiais, comparando suas fórmulas.

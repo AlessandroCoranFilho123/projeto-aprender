@@ -15,6 +15,6 @@ Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Luís de Camões, qual afirmação está correta?
+**Pergunta:** Os Lusíadas, de Camões, é:
 
-**Resolução:** Luís de Camões: poeta português do século XVI, autor de Os Lusíadas e de uma vasta obra lírica.
+**Resolução:** A epopeia camoniana narrativa a viagem de Vasco da Gama e a história de Portugal.

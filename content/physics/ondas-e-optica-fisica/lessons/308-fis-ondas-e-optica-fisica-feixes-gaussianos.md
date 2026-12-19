@@ -19,6 +19,6 @@ Este tema trata a luz como onda, cobrindo polarização, interferência, difraç
 
 ### Exemplo
 
-**Pergunta:** Em relação a Feixe gaussiano, qual afirmação está correta?
+**Pergunta:** Se a cintura de um feixe gaussiano dobra, por qual fator a divergência angular $\theta \approx \lambda/(\pi w_0)$ se multiplica? (responda apenas com o número)
 
-**Resolução:** Feixe gaussiano: perfil transversal de intensidade gaussiano com cintura $w_0$.
+**Resolução:** $\theta \propto 1/w_0$: dobrando $w_0$, a divergência cai pela metade. Resposta: 0,5.

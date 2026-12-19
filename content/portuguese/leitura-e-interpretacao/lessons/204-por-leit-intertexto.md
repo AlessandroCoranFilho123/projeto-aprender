@@ -9,12 +9,12 @@ Este tema estuda como localizar informações, inferir sentidos, reconhecer inte
 
 ### Conceitos essenciais
 
-- **Intertextualidade** — referência ou diálogo de um texto com outro.
+- **Intertextualidade na leitura** — referência ou diálogo de um texto com outro.
 - **Paráfrase** — reformulação que mantém o sentido do texto de origem.
 - **Paródia** — retomada com transformação crítica ou humorística.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Intertextualidade, qual afirmação está correta?
+**Pergunta:** Um poema moderno que retoma o soneto de Camões "Amor é fogo que arde sem se ver" com tom cômico realiza:
 
-**Resolução:** Intertextualidade: referência ou diálogo de um texto com outro.
+**Resolução:** A paródia retoma o texto de origem transformando-o, muitas vezes com crítica ou humor.

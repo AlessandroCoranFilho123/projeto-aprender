@@ -15,6 +15,6 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Dramaturgia, qual afirmação está correta?
+**Pergunta:** Em um texto teatral, a linha "sala de estar ao amanhecer" antes do diálogo é...
 
-**Resolução:** Dramaturgia: escrita destinada à cena, com diálogos e rubricas.
+**Resolução:** Rubricas são as indicações cênicas (cenário, tempo, ações) que orientam a montagem, distintas da fala.

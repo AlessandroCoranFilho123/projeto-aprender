@@ -16,6 +16,6 @@ Este tema aplica princípios físico-químicos ao destino, ao transporte e ao tr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Material particulado, qual afirmação está correta?
+**Pergunta:** Qual fração do material particulado penetra mais profundamente nos alvéolos?
 
-**Resolução:** Material particulado: mistura de sólidos e líquidos suspensos com composição variável.
+**Resolução:** Partículas finas (PM2,5) escapam do filtro nasal e alcançam os alvéolos, podendo entrar na circulação; as maiores são retidas nas vias superiores.

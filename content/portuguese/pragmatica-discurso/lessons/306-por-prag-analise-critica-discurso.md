@@ -15,6 +15,6 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 
 ### Exemplo
 
-**Pergunta:** Em relação a Análise crítica do discurso, qual afirmação está correta?
+**Pergunta:** Chamar uma ocupação urbana de "invasão", em vez de "ocupação", é um caso em que a escolha lexical...
 
-**Resolução:** Análise crítica do discurso: estudo da relação entre linguagem, poder e ideologia em práticas sociais.
+**Resolução:** A lexicalização de uma avaliação ("invasão" pressupõe ilegalidade) naturaliza uma perspectiva ideológica sobre a prática.

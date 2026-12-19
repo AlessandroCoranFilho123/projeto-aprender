@@ -15,6 +15,6 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ideologia linguística, qual afirmação está correta?
+**Pergunta:** Afirmar que "quem não sabe português não pensa direito" é um exemplo de...
 
-**Resolução:** Ideologia linguística: crenças sobre línguas e falantes que sustentam hierarquias sociais.
+**Resolução:** A crença associa competência cognitiva a domínio de uma variedade: ideologia que naturaliza hierarquias sociais.

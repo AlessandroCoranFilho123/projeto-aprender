@@ -10,19 +10,42 @@ questions:
     explanation: "T_K = -35 + 273 = 238 K."
 
   - id: fis-term-temperatura-escalas-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-term-temperatura-escalas]
+    statement: "Qual é a temperatura em Fahrenheit correspondente a -40 °C? (use F = 1,8C + 32) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -40
+    explanation: "F = 1,8·(-40) + 32 = -40 °F."
+
+  - id: fis-term-temperatura-escalas-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-term-temperatura-escalas]
+    statement: "Dois corpos em contato, isolados do ambiente, atingem o equilíbrio térmico quando:"
+    options:
+      - { id: a, text: "têm a mesma temperatura e o calor líquido trocado se anula" }
+      - { id: b, text: "o corpo mais quente perde toda a sua energia" }
+      - { id: c, text: "têm a mesma quantidade de calor armazenada" }
+      - { id: d, text: "as massas dos dois corpos se igualam" }
+    answer: a
+    explanation: "No equilíbrio térmico as temperaturas se igualam e cessa a troca líquida de calor, independentemente das massas e dos materiais."
+
+  - id: fis-term-temperatura-escalas-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-temperatura-escalas]
     statement: "Em relação a Temperatura, qual afirmação está correta?"
     options:
-      - { id: a, text: "escala em que a água ferve a 100 °C e congela a 0 °C ao nível do mar" }
-      - { id: b, text: "estado em que corpos em contato têm a mesma temperatura e não há troca líquida de calor" }
-      - { id: c, text: "quantidade total de calor armazenada no corpo" }
-      - { id: d, text: "grandeza que mede o grau de agitação térmica média das partículas" }
-    answer: d
+      - { id: a, text: "grandeza que mede o grau de agitação térmica média das partículas" }
+      - { id: b, text: "quantidade total de calor armazenada no corpo" }
+      - { id: c, text: "escala em que a água ferve a 100 °C e congela a 0 °C ao nível do mar" }
+      - { id: d, text: "estado em que corpos em contato têm a mesma temperatura e não há troca líquida de calor" }
+    answer: a
     explanation: "Temperatura: grandeza que mede o grau de agitação térmica média das partículas."
 
-  - id: fis-term-temperatura-escalas-g03
+  - id: fis-term-temperatura-escalas-g05
     type: true_false
     difficulty: easy
     skills: [fis-term-temperatura-escalas]
@@ -30,20 +53,20 @@ questions:
     answer: true
     explanation: "Correto. Temperatura: grandeza que mede o grau de agitação térmica média das partículas."
 
-  - id: fis-term-temperatura-escalas-g04
+  - id: fis-term-temperatura-escalas-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-temperatura-escalas]
     statement: "Qual conceito corresponde à descrição: grandeza que mede o grau de agitação térmica média das partículas?"
     options:
-      - { id: a, text: "Temperatura" }
-      - { id: b, text: "Equilíbrio térmico" }
-      - { id: c, text: "Escala Kelvin" }
-      - { id: d, text: "Escala Celsius" }
-    answer: a
+      - { id: a, text: "Equilíbrio térmico" }
+      - { id: b, text: "Escala Kelvin" }
+      - { id: c, text: "Escala Celsius" }
+      - { id: d, text: "Temperatura" }
+    answer: d
     explanation: "A descrição corresponde a Temperatura: grandeza que mede o grau de agitação térmica média das partículas."
 
-  - id: fis-term-temperatura-escalas-g05
+  - id: fis-term-temperatura-escalas-g07
     type: true_false
     difficulty: medium
     skills: [fis-term-temperatura-escalas]
@@ -51,20 +74,20 @@ questions:
     answer: false
     explanation: "Incorreto. Temperatura: grandeza que mede o grau de agitação térmica média das partículas. A formulação \"quantidade total de calor armazenada no corpo\" é um erro comum."
 
-  - id: fis-term-temperatura-escalas-g06
+  - id: fis-term-temperatura-escalas-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-temperatura-escalas]
     statement: "Em relação a Equilíbrio térmico, qual afirmação está correta?"
     options:
-      - { id: a, text: "estado em que os corpos têm a mesma quantidade de calor, mesmo com temperaturas diferentes" }
+      - { id: a, text: "estado em que corpos em contato têm a mesma temperatura e não há troca líquida de calor" }
       - { id: b, text: "escala absoluta com $T = T_C + 273$, usada em cálculos termodinâmicos" }
-      - { id: c, text: "escala em que a água ferve a 100 °C e congela a 0 °C ao nível do mar" }
-      - { id: d, text: "estado em que corpos em contato têm a mesma temperatura e não há troca líquida de calor" }
-    answer: d
+      - { id: c, text: "estado em que os corpos têm a mesma quantidade de calor, mesmo com temperaturas diferentes" }
+      - { id: d, text: "escala em que a água ferve a 100 °C e congela a 0 °C ao nível do mar" }
+    answer: a
     explanation: "Equilíbrio térmico: estado em que corpos em contato têm a mesma temperatura e não há troca líquida de calor."
 
-  - id: fis-term-temperatura-escalas-g07
+  - id: fis-term-temperatura-escalas-g09
     type: true_false
     difficulty: easy
     skills: [fis-term-temperatura-escalas]
@@ -72,39 +95,18 @@ questions:
     answer: true
     explanation: "Correto. Equilíbrio térmico: estado em que corpos em contato têm a mesma temperatura e não há troca líquida de calor."
 
-  - id: fis-term-temperatura-escalas-g08
+  - id: fis-term-temperatura-escalas-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-temperatura-escalas]
     statement: "Qual conceito corresponde à descrição: estado em que corpos em contato têm a mesma temperatura e não há troca líquida de calor?"
     options:
-      - { id: a, text: "Equilíbrio térmico" }
+      - { id: a, text: "Temperatura" }
       - { id: b, text: "Escala Kelvin" }
-      - { id: c, text: "Temperatura" }
+      - { id: c, text: "Equilíbrio térmico" }
       - { id: d, text: "Escala Celsius" }
-    answer: a
-    explanation: "A descrição corresponde a Equilíbrio térmico: estado em que corpos em contato têm a mesma temperatura e não há troca líquida de calor."
-
-  - id: fis-term-temperatura-escalas-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-term-temperatura-escalas]
-    statement: "Equilíbrio térmico: estado em que os corpos têm a mesma quantidade de calor, mesmo com temperaturas diferentes."
-    answer: false
-    explanation: "Incorreto. Equilíbrio térmico: estado em que corpos em contato têm a mesma temperatura e não há troca líquida de calor. A formulação \"estado em que os corpos têm a mesma quantidade de calor, mesmo com temperaturas diferentes\" é um erro comum."
-
-  - id: fis-term-temperatura-escalas-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-term-temperatura-escalas]
-    statement: "Em relação a Escala Celsius, qual afirmação está correta?"
-    options:
-      - { id: a, text: "escala absoluta que começa no zero absoluto" }
-      - { id: b, text: "grandeza que mede o grau de agitação térmica média das partículas" }
-      - { id: c, text: "escala em que a água ferve a 100 °C e congela a 0 °C ao nível do mar" }
-      - { id: d, text: "escala absoluta com $T = T_C + 273$, usada em cálculos termodinâmicos" }
     answer: c
-    explanation: "Escala Celsius: escala em que a água ferve a 100 °C e congela a 0 °C ao nível do mar."
+    explanation: "A descrição corresponde a Equilíbrio térmico: estado em que corpos em contato têm a mesma temperatura e não há troca líquida de calor."
 
   - id: fis-term-dilatacao-linear-g01
     type: numeric
@@ -117,19 +119,42 @@ questions:
     explanation: "ΔL = L₀αΔT = 2·2×10⁻⁵·150 = 0,006 m = 6 mm."
 
   - id: fis-term-dilatacao-linear-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-term-dilatacao-linear]
+    statement: "Uma barra de 2 m, com coeficiente de dilatação linear $2\\times10^{-5}$ °C⁻¹, é aquecida em 150 °C. Qual é o comprimento final, em metros? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 2,006
+    explanation: "L = L₀(1 + αΔT) = 2·(1 + 2×10⁻⁵·150) = 2,006 m."
+
+  - id: fis-term-dilatacao-linear-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-term-dilatacao-linear]
+    statement: "Uma chapa metálica com um orifício é aquecida. O diâmetro do orifício:"
+    options:
+      - { id: a, text: "aumenta, como se o orifício fosse feito do próprio material da chapa" }
+      - { id: b, text: "permanece igual, pois não há material dentro do orifício" }
+      - { id: c, text: "depende do metal: em uns aumenta, em outros diminui" }
+      - { id: d, text: "diminui, pois o material se expande em direção ao centro" }
+    answer: a
+    explanation: "A dilatação térmica é uma expansão homotética: o orifício dilata como uma região do material, com o mesmo coeficiente."
+
+  - id: fis-term-dilatacao-linear-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-dilatacao-linear]
     statement: "Em relação a Dilatação linear, qual afirmação está correta?"
     options:
-      - { id: a, text: "$L = L_0 (1 + \\alpha \\Delta T)$" }
-      - { id: b, text: "mede a variação relativa de comprimento por grau, em °C⁻¹" }
-      - { id: c, text: "$\\Delta L = L_0 \\alpha$ sem depender da variação de temperatura" }
-      - { id: d, text: "$\\Delta L = L_0 \\alpha \\Delta T$" }
-    answer: d
+      - { id: a, text: "$\\Delta L = L_0 \\alpha$ sem depender da variação de temperatura" }
+      - { id: b, text: "$L = L_0 (1 + \\alpha \\Delta T)$" }
+      - { id: c, text: "$\\Delta L = L_0 \\alpha \\Delta T$" }
+      - { id: d, text: "mede a variação relativa de comprimento por grau, em °C⁻¹" }
+    answer: c
     explanation: "Dilatação linear: $\\Delta L = L_0 \\alpha \\Delta T$."
 
-  - id: fis-term-dilatacao-linear-g03
+  - id: fis-term-dilatacao-linear-g05
     type: true_false
     difficulty: easy
     skills: [fis-term-dilatacao-linear]
@@ -137,20 +162,20 @@ questions:
     answer: true
     explanation: "Correto. Dilatação linear: $\\Delta L = L_0 \\alpha \\Delta T$."
 
-  - id: fis-term-dilatacao-linear-g04
+  - id: fis-term-dilatacao-linear-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-dilatacao-linear]
     statement: "Qual conceito corresponde à descrição: $\\Delta L = L_0 \\alpha \\Delta T$?"
     options:
-      - { id: a, text: "Coeficiente de dilatação linear" }
-      - { id: b, text: "Dependência do material" }
-      - { id: c, text: "Dilatação linear" }
+      - { id: a, text: "Dilatação linear" }
+      - { id: b, text: "Coeficiente de dilatação linear" }
+      - { id: c, text: "Dependência do material" }
       - { id: d, text: "Comprimento final" }
-    answer: c
+    answer: a
     explanation: "A descrição corresponde a Dilatação linear: $\\Delta L = L_0 \\alpha \\Delta T$."
 
-  - id: fis-term-dilatacao-linear-g05
+  - id: fis-term-dilatacao-linear-g07
     type: true_false
     difficulty: medium
     skills: [fis-term-dilatacao-linear]
@@ -158,20 +183,20 @@ questions:
     answer: false
     explanation: "Incorreto. Dilatação linear: $\\Delta L = L_0 \\alpha \\Delta T$. A formulação \"$\\Delta L = L_0 \\alpha$ sem depender da variação de temperatura\" é um erro comum."
 
-  - id: fis-term-dilatacao-linear-g06
+  - id: fis-term-dilatacao-linear-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-dilatacao-linear]
     statement: "Em relação a Coeficiente de dilatação linear, qual afirmação está correta?"
     options:
-      - { id: a, text: "mede a variação relativa de comprimento por grau, em °C⁻¹" }
+      - { id: a, text: "cada material tem seu coeficiente e por isso dilata de forma diferente" }
       - { id: b, text: "mede o comprimento final do material em metros" }
-      - { id: c, text: "cada material tem seu coeficiente e por isso dilata de forma diferente" }
-      - { id: d, text: "$L = L_0 (1 + \\alpha \\Delta T)$" }
-    answer: a
+      - { id: c, text: "$L = L_0 (1 + \\alpha \\Delta T)$" }
+      - { id: d, text: "mede a variação relativa de comprimento por grau, em °C⁻¹" }
+    answer: d
     explanation: "Coeficiente de dilatação linear: mede a variação relativa de comprimento por grau, em °C⁻¹."
 
-  - id: fis-term-dilatacao-linear-g07
+  - id: fis-term-dilatacao-linear-g09
     type: true_false
     difficulty: easy
     skills: [fis-term-dilatacao-linear]
@@ -179,39 +204,18 @@ questions:
     answer: true
     explanation: "Correto. Coeficiente de dilatação linear: mede a variação relativa de comprimento por grau, em °C⁻¹."
 
-  - id: fis-term-dilatacao-linear-g08
+  - id: fis-term-dilatacao-linear-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-dilatacao-linear]
     statement: "Qual conceito corresponde à descrição: mede a variação relativa de comprimento por grau, em °C⁻¹?"
     options:
-      - { id: a, text: "Dependência do material" }
-      - { id: b, text: "Dilatação linear" }
-      - { id: c, text: "Comprimento final" }
-      - { id: d, text: "Coeficiente de dilatação linear" }
-    answer: d
-    explanation: "A descrição corresponde a Coeficiente de dilatação linear: mede a variação relativa de comprimento por grau, em °C⁻¹."
-
-  - id: fis-term-dilatacao-linear-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-term-dilatacao-linear]
-    statement: "Coeficiente de dilatação linear: mede o comprimento final do material em metros."
-    answer: false
-    explanation: "Incorreto. Coeficiente de dilatação linear: mede a variação relativa de comprimento por grau, em °C⁻¹. A formulação \"mede o comprimento final do material em metros\" é um erro comum."
-
-  - id: fis-term-dilatacao-linear-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-term-dilatacao-linear]
-    statement: "Em relação a Comprimento final, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$L = L_0 \\alpha \\Delta T$, esquecendo o comprimento inicial" }
-      - { id: b, text: "$\\Delta L = L_0 \\alpha \\Delta T$" }
-      - { id: c, text: "$L = L_0 (1 + \\alpha \\Delta T)$" }
-      - { id: d, text: "cada material tem seu coeficiente e por isso dilata de forma diferente" }
+      - { id: a, text: "Dilatação linear" }
+      - { id: b, text: "Dependência do material" }
+      - { id: c, text: "Coeficiente de dilatação linear" }
+      - { id: d, text: "Comprimento final" }
     answer: c
-    explanation: "Comprimento final: $L = L_0 (1 + \\alpha \\Delta T)$."
+    explanation: "A descrição corresponde a Coeficiente de dilatação linear: mede a variação relativa de comprimento por grau, em °C⁻¹."
 
   - id: fis-term-dilatacao-area-volume-g01
     type: true_false
@@ -222,19 +226,42 @@ questions:
     explanation: "As três dimensões dilatem com α, então o volume varia com γ = 3α (e a área com β = 2α)."
 
   - id: fis-term-dilatacao-area-volume-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-term-dilatacao-area-volume]
+    statement: "Um corpo de volume inicial 500 cm³, com coeficiente de dilatação volumétrica $3\\times10^{-5}$ °C⁻¹, sofre variação de 50 °C. Qual é a variação de volume, em cm³? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,75
+    explanation: "ΔV = V₀γΔT = 500·3×10⁻⁵·50 = 0,75 cm³."
+
+  - id: fis-term-dilatacao-area-volume-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-term-dilatacao-area-volume]
+    statement: "O coeficiente de dilatação superficial β de um sólido isotrópico é:"
+    options:
+      - { id: a, text: "igual ao linear: β = α" }
+      - { id: b, text: "o triplo do linear: β = 3α" }
+      - { id: c, text: "a metade do linear: β = α/2" }
+      - { id: d, text: "o dobro do linear: β = 2α" }
+    answer: d
+    explanation: "A área é produto de duas dimensões lineares, então β = 2α; o volume, de três, γ = 3α."
+
+  - id: fis-term-dilatacao-area-volume-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-dilatacao-area-volume]
     statement: "Em relação a Dilatação superficial, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\Delta V = V_0 \\gamma \\Delta T$ com $\\gamma = 3\\alpha$" }
-      - { id: b, text: "$\\Delta A = A_0 \\beta \\Delta T$ com $\\beta = 2\\alpha$" }
-      - { id: c, text: "$\\beta = 2\\alpha$ e $\\gamma = 3\\alpha$ para sólidos isotrópicos" }
-      - { id: d, text: "$\\Delta A = A_0 \\alpha \\Delta T$ usando o coeficiente linear" }
-    answer: b
+      - { id: a, text: "$\\Delta A = A_0 \\beta \\Delta T$ com $\\beta = 2\\alpha$" }
+      - { id: b, text: "$\\beta = 2\\alpha$ e $\\gamma = 3\\alpha$ para sólidos isotrópicos" }
+      - { id: c, text: "$\\Delta A = A_0 \\alpha \\Delta T$ usando o coeficiente linear" }
+      - { id: d, text: "$\\Delta V = V_0 \\gamma \\Delta T$ com $\\gamma = 3\\alpha$" }
+    answer: a
     explanation: "Dilatação superficial: $\\Delta A = A_0 \\beta \\Delta T$ com $\\beta = 2\\alpha$."
 
-  - id: fis-term-dilatacao-area-volume-g03
+  - id: fis-term-dilatacao-area-volume-g05
     type: true_false
     difficulty: easy
     skills: [fis-term-dilatacao-area-volume]
@@ -242,20 +269,20 @@ questions:
     answer: true
     explanation: "Correto. Dilatação superficial: $\\Delta A = A_0 \\beta \\Delta T$ com $\\beta = 2\\alpha$."
 
-  - id: fis-term-dilatacao-area-volume-g04
+  - id: fis-term-dilatacao-area-volume-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-dilatacao-area-volume]
     statement: "Qual conceito corresponde à descrição: $\\Delta A = A_0 \\beta \\Delta T$ com $\\beta = 2\\alpha$?"
     options:
-      - { id: a, text: "Dilatação superficial" }
-      - { id: b, text: "Orifício em chapa" }
-      - { id: c, text: "Dilatação volumétrica" }
+      - { id: a, text: "Orifício em chapa" }
+      - { id: b, text: "Dilatação volumétrica" }
+      - { id: c, text: "Dilatação superficial" }
       - { id: d, text: "Relação entre coeficientes" }
-    answer: a
+    answer: c
     explanation: "A descrição corresponde a Dilatação superficial: $\\Delta A = A_0 \\beta \\Delta T$ com $\\beta = 2\\alpha$."
 
-  - id: fis-term-dilatacao-area-volume-g05
+  - id: fis-term-dilatacao-area-volume-g07
     type: true_false
     difficulty: medium
     skills: [fis-term-dilatacao-area-volume]
@@ -263,20 +290,20 @@ questions:
     answer: false
     explanation: "Incorreto. Dilatação superficial: $\\Delta A = A_0 \\beta \\Delta T$ com $\\beta = 2\\alpha$. A formulação \"$\\Delta A = A_0 \\alpha \\Delta T$ usando o coeficiente linear\" é um erro comum."
 
-  - id: fis-term-dilatacao-area-volume-g06
+  - id: fis-term-dilatacao-area-volume-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-dilatacao-area-volume]
     statement: "Em relação a Dilatação volumétrica, qual afirmação está correta?"
     options:
-      - { id: a, text: "o orifício dilata como se fosse feito do material da chapa" }
-      - { id: b, text: "$\\Delta V = V_0 \\alpha \\Delta T$ usando o coeficiente linear" }
-      - { id: c, text: "$\\Delta V = V_0 \\gamma \\Delta T$ com $\\gamma = 3\\alpha$" }
-      - { id: d, text: "$\\beta = 2\\alpha$ e $\\gamma = 3\\alpha$ para sólidos isotrópicos" }
-    answer: c
+      - { id: a, text: "$\\Delta V = V_0 \\gamma \\Delta T$ com $\\gamma = 3\\alpha$" }
+      - { id: b, text: "o orifício dilata como se fosse feito do material da chapa" }
+      - { id: c, text: "$\\beta = 2\\alpha$ e $\\gamma = 3\\alpha$ para sólidos isotrópicos" }
+      - { id: d, text: "$\\Delta V = V_0 \\alpha \\Delta T$ usando o coeficiente linear" }
+    answer: a
     explanation: "Dilatação volumétrica: $\\Delta V = V_0 \\gamma \\Delta T$ com $\\gamma = 3\\alpha$."
 
-  - id: fis-term-dilatacao-area-volume-g07
+  - id: fis-term-dilatacao-area-volume-g09
     type: true_false
     difficulty: easy
     skills: [fis-term-dilatacao-area-volume]
@@ -284,39 +311,18 @@ questions:
     answer: true
     explanation: "Correto. Dilatação volumétrica: $\\Delta V = V_0 \\gamma \\Delta T$ com $\\gamma = 3\\alpha$."
 
-  - id: fis-term-dilatacao-area-volume-g08
+  - id: fis-term-dilatacao-area-volume-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-dilatacao-area-volume]
     statement: "Qual conceito corresponde à descrição: $\\Delta V = V_0 \\gamma \\Delta T$ com $\\gamma = 3\\alpha$?"
     options:
-      - { id: a, text: "Dilatação volumétrica" }
-      - { id: b, text: "Orifício em chapa" }
+      - { id: a, text: "Dilatação superficial" }
+      - { id: b, text: "Dilatação volumétrica" }
       - { id: c, text: "Relação entre coeficientes" }
-      - { id: d, text: "Dilatação superficial" }
-    answer: a
-    explanation: "A descrição corresponde a Dilatação volumétrica: $\\Delta V = V_0 \\gamma \\Delta T$ com $\\gamma = 3\\alpha$."
-
-  - id: fis-term-dilatacao-area-volume-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-term-dilatacao-area-volume]
-    statement: "Dilatação volumétrica: $\\Delta V = V_0 \\alpha \\Delta T$ usando o coeficiente linear."
-    answer: false
-    explanation: "Incorreto. Dilatação volumétrica: $\\Delta V = V_0 \\gamma \\Delta T$ com $\\gamma = 3\\alpha$. A formulação \"$\\Delta V = V_0 \\alpha \\Delta T$ usando o coeficiente linear\" é um erro comum."
-
-  - id: fis-term-dilatacao-area-volume-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-term-dilatacao-area-volume]
-    statement: "Em relação a Relação entre coeficientes, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$\\alpha = 2\\beta = 3\\gamma$, invertendo a relação" }
-      - { id: b, text: "$\\beta = 2\\alpha$ e $\\gamma = 3\\alpha$ para sólidos isotrópicos" }
-      - { id: c, text: "o orifício dilata como se fosse feito do material da chapa" }
-      - { id: d, text: "$\\Delta A = A_0 \\beta \\Delta T$ com $\\beta = 2\\alpha$" }
+      - { id: d, text: "Orifício em chapa" }
     answer: b
-    explanation: "Relação entre coeficientes: $\\beta = 2\\alpha$ e $\\gamma = 3\\alpha$ para sólidos isotrópicos."
+    explanation: "A descrição corresponde a Dilatação volumétrica: $\\Delta V = V_0 \\gamma \\Delta T$ com $\\gamma = 3\\alpha$."
 
   - id: fis-term-calor-sensivel-g01
     type: numeric
@@ -329,19 +335,42 @@ questions:
     explanation: "Q = m c ΔT = 50·1·28 = 1400 cal."
 
   - id: fis-term-calor-sensivel-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-term-calor-sensivel]
+    statement: "Qual é a capacidade térmica, em cal/°C, de 50 g de uma substância de calor específico 1 cal/(g·°C)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "C = m c = 50·1 = 50 cal/°C."
+
+  - id: fis-term-calor-sensivel-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-term-calor-sensivel]
+    statement: "A quantidade de calor sensível necessária para aquecer um corpo é maior quando:"
+    options:
+      - { id: a, text: "apenas a temperatura final é maior" }
+      - { id: b, text: "o corpo tem maior volume" }
+      - { id: c, text: "a substância tem menor calor específico" }
+      - { id: d, text: "a massa, o calor específico ou a variação de temperatura são maiores" }
+    answer: d
+    explanation: "Q = m c ΔT: qualquer aumento em m, c ou ΔT aumenta o calor necessário."
+
+  - id: fis-term-calor-sensivel-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-calor-sensivel]
     statement: "Em relação a Calor sensível, qual afirmação está correta?"
     options:
       - { id: a, text: "$Q = m c \\Delta T$, que altera a temperatura sem mudar o estado" }
-      - { id: b, text: "calor que provoca mudança de fase sem alterar a temperatura" }
-      - { id: c, text: "quantidade de calor por unidade de massa e de temperatura, em cal/(g·°C)" }
-      - { id: d, text: "$C = m c$, calor por grau de variação, em cal/°C" }
+      - { id: b, text: "quantidade de calor por unidade de massa e de temperatura, em cal/(g·°C)" }
+      - { id: c, text: "$C = m c$, calor por grau de variação, em cal/°C" }
+      - { id: d, text: "calor que provoca mudança de fase sem alterar a temperatura" }
     answer: a
     explanation: "Calor sensível: $Q = m c \\Delta T$, que altera a temperatura sem mudar o estado."
 
-  - id: fis-term-calor-sensivel-g03
+  - id: fis-term-calor-sensivel-g05
     type: true_false
     difficulty: easy
     skills: [fis-term-calor-sensivel]
@@ -349,7 +378,7 @@ questions:
     answer: true
     explanation: "Correto. Calor sensível: $Q = m c \\Delta T$, que altera a temperatura sem mudar o estado."
 
-  - id: fis-term-calor-sensivel-g04
+  - id: fis-term-calor-sensivel-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-calor-sensivel]
@@ -357,12 +386,12 @@ questions:
     options:
       - { id: a, text: "Calor sensível" }
       - { id: b, text: "Capacidade térmica" }
-      - { id: c, text: "Dependência da massa" }
-      - { id: d, text: "Calor específico" }
+      - { id: c, text: "Calor específico" }
+      - { id: d, text: "Dependência da massa" }
     answer: a
     explanation: "A descrição corresponde a Calor sensível: $Q = m c \\Delta T$, que altera a temperatura sem mudar o estado."
 
-  - id: fis-term-calor-sensivel-g05
+  - id: fis-term-calor-sensivel-g07
     type: true_false
     difficulty: medium
     skills: [fis-term-calor-sensivel]
@@ -370,20 +399,20 @@ questions:
     answer: false
     explanation: "Incorreto. Calor sensível: $Q = m c \\Delta T$, que altera a temperatura sem mudar o estado. A formulação \"calor que provoca mudança de fase sem alterar a temperatura\" é um erro comum."
 
-  - id: fis-term-calor-sensivel-g06
+  - id: fis-term-calor-sensivel-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-calor-sensivel]
     statement: "Em relação a Calor específico, qual afirmação está correta?"
     options:
-      - { id: a, text: "quantidade de calor por unidade de massa e de temperatura, em cal/(g·°C)" }
+      - { id: a, text: "quantidade total de calor que um corpo pode armazenar" }
       - { id: b, text: "$C = m c$, calor por grau de variação, em cal/°C" }
-      - { id: c, text: "quantidade total de calor que um corpo pode armazenar" }
+      - { id: c, text: "quantidade de calor por unidade de massa e de temperatura, em cal/(g·°C)" }
       - { id: d, text: "para o mesmo material, a capacidade térmica cresce com a massa" }
-    answer: a
+    answer: c
     explanation: "Calor específico: quantidade de calor por unidade de massa e de temperatura, em cal/(g·°C)."
 
-  - id: fis-term-calor-sensivel-g07
+  - id: fis-term-calor-sensivel-g09
     type: true_false
     difficulty: easy
     skills: [fis-term-calor-sensivel]
@@ -391,39 +420,18 @@ questions:
     answer: true
     explanation: "Correto. Calor específico: quantidade de calor por unidade de massa e de temperatura, em cal/(g·°C)."
 
-  - id: fis-term-calor-sensivel-g08
+  - id: fis-term-calor-sensivel-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-calor-sensivel]
     statement: "Qual conceito corresponde à descrição: quantidade de calor por unidade de massa e de temperatura, em cal/(g·°C)?"
     options:
-      - { id: a, text: "Calor sensível" }
-      - { id: b, text: "Capacidade térmica" }
-      - { id: c, text: "Calor específico" }
-      - { id: d, text: "Dependência da massa" }
-    answer: c
-    explanation: "A descrição corresponde a Calor específico: quantidade de calor por unidade de massa e de temperatura, em cal/(g·°C)."
-
-  - id: fis-term-calor-sensivel-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-term-calor-sensivel]
-    statement: "Calor específico: quantidade total de calor que um corpo pode armazenar."
-    answer: false
-    explanation: "Incorreto. Calor específico: quantidade de calor por unidade de massa e de temperatura, em cal/(g·°C). A formulação \"quantidade total de calor que um corpo pode armazenar\" é um erro comum."
-
-  - id: fis-term-calor-sensivel-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-term-calor-sensivel]
-    statement: "Em relação a Capacidade térmica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$C = m c$, calor por grau de variação, em cal/°C" }
-      - { id: b, text: "$Q = m c \\Delta T$, que altera a temperatura sem mudar o estado" }
-      - { id: c, text: "calor necessário para fundir o corpo a 0 °C" }
-      - { id: d, text: "para o mesmo material, a capacidade térmica cresce com a massa" }
+      - { id: a, text: "Calor específico" }
+      - { id: b, text: "Dependência da massa" }
+      - { id: c, text: "Calor sensível" }
+      - { id: d, text: "Capacidade térmica" }
     answer: a
-    explanation: "Capacidade térmica: $C = m c$, calor por grau de variação, em cal/°C."
+    explanation: "A descrição corresponde a Calor específico: quantidade de calor por unidade de massa e de temperatura, em cal/(g·°C)."
 
   - id: fis-term-calor-latente-g01
     type: numeric
@@ -436,61 +444,84 @@ questions:
     explanation: "Q = m L = 37·80 = 2960 cal."
 
   - id: fis-term-calor-latente-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-term-calor-latente]
+    statement: "Qual é o calor necessário, em calorias, para vaporizar 37 g de água a 100 °C? (use L_v = 540 cal/g) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 19980
+    explanation: "Q = m L = 37·540 = 19980 cal."
+
+  - id: fis-term-calor-latente-g03
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-calor-latente]
-    statement: "Em relação a Calor latente, qual afirmação está correta?"
+    statement: "Durante a fusão do gelo, à pressão constante, a temperatura:"
+    options:
+      - { id: a, text: "permanece em 0 °C enquanto houver gelo derretendo" }
+      - { id: b, text: "oscila entre 0 °C e 100 °C" }
+      - { id: c, text: "sobe continuamente com o calor recebido" }
+      - { id: d, text: "diminui, pois o gelo absorve calor" }
+    answer: a
+    explanation: "Enquanto coexistem gelo e água, o calor recebido é latente e a temperatura fica constante em 0 °C."
+
+  - id: fis-term-calor-latente-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-term-calor-latente]
+    statement: "Em relação a Calor latente de mudança de fase, qual afirmação está correta?"
     options:
       - { id: a, text: "$Q = m L$, que muda a fase sem alterar a temperatura" }
-      - { id: b, text: "quantidade de calor por grama para fundir a substância no ponto de fusão" }
+      - { id: b, text: "quantidade de calor por grama para vaporizar no ponto de ebulição" }
       - { id: c, text: "calor que sempre aumenta a temperatura durante a fusão" }
-      - { id: d, text: "quantidade de calor por grama para vaporizar no ponto de ebulição" }
+      - { id: d, text: "quantidade de calor por grama para fundir a substância no ponto de fusão" }
     answer: a
-    explanation: "Calor latente: $Q = m L$, que muda a fase sem alterar a temperatura."
+    explanation: "Calor latente de mudança de fase: $Q = m L$, que muda a fase sem alterar a temperatura."
 
-  - id: fis-term-calor-latente-g03
+  - id: fis-term-calor-latente-g05
     type: true_false
     difficulty: easy
     skills: [fis-term-calor-latente]
-    statement: "Calor latente: $Q = m L$, que muda a fase sem alterar a temperatura."
+    statement: "Calor latente de mudança de fase: $Q = m L$, que muda a fase sem alterar a temperatura."
     answer: true
-    explanation: "Correto. Calor latente: $Q = m L$, que muda a fase sem alterar a temperatura."
+    explanation: "Correto. Calor latente de mudança de fase: $Q = m L$, que muda a fase sem alterar a temperatura."
 
-  - id: fis-term-calor-latente-g04
+  - id: fis-term-calor-latente-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-calor-latente]
     statement: "Qual conceito corresponde à descrição: $Q = m L$, que muda a fase sem alterar a temperatura?"
     options:
-      - { id: a, text: "Calor latente" }
-      - { id: b, text: "Durante a mudança de fase" }
-      - { id: c, text: "Calor latente de fusão" }
+      - { id: a, text: "Calor latente de fusão" }
+      - { id: b, text: "Calor latente de mudança de fase" }
+      - { id: c, text: "Durante a mudança de fase" }
       - { id: d, text: "Calor latente de vaporização" }
-    answer: a
-    explanation: "A descrição corresponde a Calor latente: $Q = m L$, que muda a fase sem alterar a temperatura."
+    answer: b
+    explanation: "A descrição corresponde a Calor latente de mudança de fase: $Q = m L$, que muda a fase sem alterar a temperatura."
 
-  - id: fis-term-calor-latente-g05
+  - id: fis-term-calor-latente-g07
     type: true_false
     difficulty: medium
     skills: [fis-term-calor-latente]
-    statement: "Calor latente: calor que sempre aumenta a temperatura durante a fusão."
+    statement: "Calor latente de mudança de fase: calor que sempre aumenta a temperatura durante a fusão."
     answer: false
-    explanation: "Incorreto. Calor latente: $Q = m L$, que muda a fase sem alterar a temperatura. A formulação \"calor que sempre aumenta a temperatura durante a fusão\" é um erro comum."
+    explanation: "Incorreto. Calor latente de mudança de fase: $Q = m L$, que muda a fase sem alterar a temperatura. A formulação \"calor que sempre aumenta a temperatura durante a fusão\" é um erro comum."
 
-  - id: fis-term-calor-latente-g06
+  - id: fis-term-calor-latente-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-calor-latente]
     statement: "Em relação a Calor latente de fusão, qual afirmação está correta?"
     options:
-      - { id: a, text: "calor para vaporizar a substância no ponto de ebulição" }
-      - { id: b, text: "quantidade de calor por grama para fundir a substância no ponto de fusão" }
-      - { id: c, text: "a temperatura permanece constante enquanto a massa muda de fase" }
-      - { id: d, text: "quantidade de calor por grama para vaporizar no ponto de ebulição" }
-    answer: b
+      - { id: a, text: "quantidade de calor por grama para fundir a substância no ponto de fusão" }
+      - { id: b, text: "calor para vaporizar a substância no ponto de ebulição" }
+      - { id: c, text: "quantidade de calor por grama para vaporizar no ponto de ebulição" }
+      - { id: d, text: "a temperatura permanece constante enquanto a massa muda de fase" }
+    answer: a
     explanation: "Calor latente de fusão: quantidade de calor por grama para fundir a substância no ponto de fusão."
 
-  - id: fis-term-calor-latente-g07
+  - id: fis-term-calor-latente-g09
     type: true_false
     difficulty: easy
     skills: [fis-term-calor-latente]
@@ -498,39 +529,18 @@ questions:
     answer: true
     explanation: "Correto. Calor latente de fusão: quantidade de calor por grama para fundir a substância no ponto de fusão."
 
-  - id: fis-term-calor-latente-g08
+  - id: fis-term-calor-latente-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-calor-latente]
     statement: "Qual conceito corresponde à descrição: quantidade de calor por grama para fundir a substância no ponto de fusão?"
     options:
-      - { id: a, text: "Calor latente de fusão" }
-      - { id: b, text: "Calor latente" }
-      - { id: c, text: "Calor latente de vaporização" }
+      - { id: a, text: "Calor latente de vaporização" }
+      - { id: b, text: "Calor latente de mudança de fase" }
+      - { id: c, text: "Calor latente de fusão" }
       - { id: d, text: "Durante a mudança de fase" }
-    answer: a
-    explanation: "A descrição corresponde a Calor latente de fusão: quantidade de calor por grama para fundir a substância no ponto de fusão."
-
-  - id: fis-term-calor-latente-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-term-calor-latente]
-    statement: "Calor latente de fusão: calor para vaporizar a substância no ponto de ebulição."
-    answer: false
-    explanation: "Incorreto. Calor latente de fusão: quantidade de calor por grama para fundir a substância no ponto de fusão. A formulação \"calor para vaporizar a substância no ponto de ebulição\" é um erro comum."
-
-  - id: fis-term-calor-latente-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-term-calor-latente]
-    statement: "Em relação a Calor latente de vaporização, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a temperatura permanece constante enquanto a massa muda de fase" }
-      - { id: b, text: "calor para fundir a substância, que é sempre maior" }
-      - { id: c, text: "quantidade de calor por grama para vaporizar no ponto de ebulição" }
-      - { id: d, text: "$Q = m L$, que muda a fase sem alterar a temperatura" }
     answer: c
-    explanation: "Calor latente de vaporização: quantidade de calor por grama para vaporizar no ponto de ebulição."
+    explanation: "A descrição corresponde a Calor latente de fusão: quantidade de calor por grama para fundir a substância no ponto de fusão."
 
   - id: fis-term-trocas-calor-g01
     type: numeric
@@ -543,19 +553,42 @@ questions:
     explanation: "Massas iguais e mesmo calor específico: T_f = (T₁ + T₂)/2 = (86 + 18)/2 = 52 °C."
 
   - id: fis-term-trocas-calor-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-term-trocas-calor]
+    statement: "Misturam-se 100 g de água a 70 °C com 200 g de água a 13 °C em um recipiente ideal. Qual é a temperatura final, em °C? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 32
+    explanation: "∑Q = 0: 100·(T_f - 70) + 200·(T_f - 13) = 0, logo T_f = (70 + 2·13)/3 = 32 °C."
+
+  - id: fis-term-trocas-calor-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-term-trocas-calor]
+    statement: "Em um sistema termicamente isolado, a condição ∑Q = 0 significa que:"
+    options:
+      - { id: a, text: "o calor total trocado é sempre positivo" }
+      - { id: b, text: "não há troca de calor entre os corpos" }
+      - { id: c, text: "todo o calor cedido por uns corpos é absorvido por outros, sem perdas para o ambiente" }
+      - { id: d, text: "a temperatura final é a soma das temperaturas iniciais" }
+    answer: c
+    explanation: "A energia térmica se conserva dentro do sistema isolado: a soma dos calores recebidos e cedidos (com sinais) é nula."
+
+  - id: fis-term-trocas-calor-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-trocas-calor]
     statement: "Em relação a Princípio das trocas de calor, qual afirmação está correta?"
     options:
-      - { id: a, text: "o corpo mais quente sempre ganha calor do mais frio" }
-      - { id: b, text: "recipiente adiabático de capacidade térmica desprezível nas análises" }
+      - { id: a, text: "a temperatura final se calcula igualando as quantidades de calor trocadas" }
+      - { id: b, text: "o corpo mais quente sempre ganha calor do mais frio" }
       - { id: c, text: "em sistema isolado, $\\sum Q = 0$: o calor cedido é recebido" }
-      - { id: d, text: "a temperatura final se calcula igualando as quantidades de calor trocadas" }
+      - { id: d, text: "recipiente adiabático de capacidade térmica desprezível nas análises" }
     answer: c
     explanation: "Princípio das trocas de calor: em sistema isolado, $\\sum Q = 0$: o calor cedido é recebido."
 
-  - id: fis-term-trocas-calor-g03
+  - id: fis-term-trocas-calor-g05
     type: true_false
     difficulty: easy
     skills: [fis-term-trocas-calor]
@@ -563,20 +596,20 @@ questions:
     answer: true
     explanation: "Correto. Princípio das trocas de calor: em sistema isolado, $\\sum Q = 0$: o calor cedido é recebido."
 
-  - id: fis-term-trocas-calor-g04
+  - id: fis-term-trocas-calor-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-trocas-calor]
     statement: "Qual conceito corresponde à descrição: em sistema isolado, $\\sum Q = 0$: o calor cedido é recebido?"
     options:
       - { id: a, text: "Calorímetro ideal" }
-      - { id: b, text: "Equilíbrio térmico em calorimetria" }
+      - { id: b, text: "Sistema isolado termicamente" }
       - { id: c, text: "Princípio das trocas de calor" }
-      - { id: d, text: "Sistema isolado termicamente" }
+      - { id: d, text: "Equilíbrio térmico em calorimetria" }
     answer: c
     explanation: "A descrição corresponde a Princípio das trocas de calor: em sistema isolado, $\\sum Q = 0$: o calor cedido é recebido."
 
-  - id: fis-term-trocas-calor-g05
+  - id: fis-term-trocas-calor-g07
     type: true_false
     difficulty: medium
     skills: [fis-term-trocas-calor]
@@ -584,20 +617,20 @@ questions:
     answer: false
     explanation: "Incorreto. Princípio das trocas de calor: em sistema isolado, $\\sum Q = 0$: o calor cedido é recebido. A formulação \"o corpo mais quente sempre ganha calor do mais frio\" é um erro comum."
 
-  - id: fis-term-trocas-calor-g06
+  - id: fis-term-trocas-calor-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-trocas-calor]
     statement: "Em relação a Equilíbrio térmico em calorimetria, qual afirmação está correta?"
     options:
-      - { id: a, text: "recipiente adiabático de capacidade térmica desprezível nas análises" }
-      - { id: b, text: "não troca calor com o ambiente externo durante as medições" }
-      - { id: c, text: "a temperatura final se calcula igualando as quantidades de calor trocadas" }
-      - { id: d, text: "é a média aritmética simples das temperaturas iniciais, independentemente das massas" }
-    answer: c
+      - { id: a, text: "a temperatura final se calcula igualando as quantidades de calor trocadas" }
+      - { id: b, text: "é a média aritmética simples das temperaturas iniciais, independentemente das massas" }
+      - { id: c, text: "não troca calor com o ambiente externo durante as medições" }
+      - { id: d, text: "recipiente adiabático de capacidade térmica desprezível nas análises" }
+    answer: a
     explanation: "Equilíbrio térmico em calorimetria: a temperatura final se calcula igualando as quantidades de calor trocadas."
 
-  - id: fis-term-trocas-calor-g07
+  - id: fis-term-trocas-calor-g09
     type: true_false
     difficulty: easy
     skills: [fis-term-trocas-calor]
@@ -605,39 +638,18 @@ questions:
     answer: true
     explanation: "Correto. Equilíbrio térmico em calorimetria: a temperatura final se calcula igualando as quantidades de calor trocadas."
 
-  - id: fis-term-trocas-calor-g08
+  - id: fis-term-trocas-calor-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-trocas-calor]
     statement: "Qual conceito corresponde à descrição: a temperatura final se calcula igualando as quantidades de calor trocadas?"
     options:
-      - { id: a, text: "Equilíbrio térmico em calorimetria" }
+      - { id: a, text: "Sistema isolado termicamente" }
       - { id: b, text: "Princípio das trocas de calor" }
-      - { id: c, text: "Sistema isolado termicamente" }
-      - { id: d, text: "Calorímetro ideal" }
-    answer: a
-    explanation: "A descrição corresponde a Equilíbrio térmico em calorimetria: a temperatura final se calcula igualando as quantidades de calor trocadas."
-
-  - id: fis-term-trocas-calor-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-term-trocas-calor]
-    statement: "Equilíbrio térmico em calorimetria: é a média aritmética simples das temperaturas iniciais, independentemente das massas."
-    answer: false
-    explanation: "Incorreto. Equilíbrio térmico em calorimetria: a temperatura final se calcula igualando as quantidades de calor trocadas. A formulação \"é a média aritmética simples das temperaturas iniciais, independentemente das massas\" é um erro comum."
-
-  - id: fis-term-trocas-calor-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-term-trocas-calor]
-    statement: "Em relação a Calorímetro ideal, qual afirmação está correta?"
-    options:
-      - { id: a, text: "em sistema isolado, $\\sum Q = 0$: o calor cedido é recebido" }
-      - { id: b, text: "recipiente que participa das trocas com capacidade térmica infinita" }
-      - { id: c, text: "não troca calor com o ambiente externo durante as medições" }
-      - { id: d, text: "recipiente adiabático de capacidade térmica desprezível nas análises" }
+      - { id: c, text: "Calorímetro ideal" }
+      - { id: d, text: "Equilíbrio térmico em calorimetria" }
     answer: d
-    explanation: "Calorímetro ideal: recipiente adiabático de capacidade térmica desprezível nas análises."
+    explanation: "A descrição corresponde a Equilíbrio térmico em calorimetria: a temperatura final se calcula igualando as quantidades de calor trocadas."
 
   - id: fis-term-dilatacao-liquidos-g01
     type: true_false
@@ -648,19 +660,42 @@ questions:
     explanation: "O líquido tem coeficiente de dilatação maior que o do recipiente; o excesso aparece como dilatação aparente e transborda."
 
   - id: fis-term-dilatacao-liquidos-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-term-dilatacao-liquidos]
+    statement: "O coeficiente de dilatação real de um líquido é 10×10⁻⁴ °C⁻¹ e o do recipiente é 5×10⁻⁴ °C⁻¹. Qual é o coeficiente de dilatação aparente, em 10⁻⁴ °C⁻¹? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "γ_ap = γ_L - γ_R = (10 - 5)×10⁻⁴ = 5×10⁻⁴ °C⁻¹."
+
+  - id: fis-term-dilatacao-liquidos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-term-dilatacao-liquidos]
+    statement: "Ao aquecer um recipiente cheio de líquido, o transbordamento ocorre quando:"
+    options:
+      - { id: a, text: "a temperatura atinge exatamente 100 °C" }
+      - { id: b, text: "o recipiente dilata mais que o líquido" }
+      - { id: c, text: "o líquido perde massa ao aquecer" }
+      - { id: d, text: "a dilatação do líquido supera a do recipiente" }
+    answer: d
+    explanation: "O que transborda é o excesso da dilatação real do líquido sobre a do recipiente: a dilatação aparente."
+
+  - id: fis-term-dilatacao-liquidos-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-dilatacao-liquidos]
     statement: "Em relação a Dilatação aparente, qual afirmação está correta?"
     options:
-      - { id: a, text: "dilatação do líquido menos a do recipiente: $\\gamma_{ap} = \\gamma_L - \\gamma_R$" }
-      - { id: b, text: "considera o recipiente dilatado: $\\Delta V_{real} = \\Delta V_{ap} + \\Delta V_{recipiente}$" }
-      - { id: c, text: "em geral maior que o dos sólidos, da ordem de $10^{-3}$ °C⁻¹ para líquidos" }
-      - { id: d, text: "dilatação do líquido somada à do recipiente" }
-    answer: a
+      - { id: a, text: "dilatação do líquido somada à do recipiente" }
+      - { id: b, text: "dilatação do líquido menos a do recipiente: $\\gamma_{ap} = \\gamma_L - \\gamma_R$" }
+      - { id: c, text: "considera o recipiente dilatado: $\\Delta V_{real} = \\Delta V_{ap} + \\Delta V_{recipiente}$" }
+      - { id: d, text: "em geral maior que o dos sólidos, da ordem de $10^{-3}$ °C⁻¹ para líquidos" }
+    answer: b
     explanation: "Dilatação aparente: dilatação do líquido menos a do recipiente: $\\gamma_{ap} = \\gamma_L - \\gamma_R$."
 
-  - id: fis-term-dilatacao-liquidos-g03
+  - id: fis-term-dilatacao-liquidos-g05
     type: true_false
     difficulty: medium
     skills: [fis-term-dilatacao-liquidos]
@@ -668,20 +703,20 @@ questions:
     answer: true
     explanation: "Correto. Dilatação aparente: dilatação do líquido menos a do recipiente: $\\gamma_{ap} = \\gamma_L - \\gamma_R$."
 
-  - id: fis-term-dilatacao-liquidos-g04
+  - id: fis-term-dilatacao-liquidos-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-dilatacao-liquidos]
     statement: "Qual conceito corresponde à descrição: dilatação do líquido menos a do recipiente: $\\gamma_{ap} = \\gamma_L - \\gamma_R$?"
     options:
-      - { id: a, text: "Dilatação real do líquido" }
+      - { id: a, text: "Coeficiente de dilatação de líquidos" }
       - { id: b, text: "Dilatação aparente" }
-      - { id: c, text: "Coeficiente de dilatação de líquidos" }
-      - { id: d, text: "Transbordamento" }
+      - { id: c, text: "Transbordamento" }
+      - { id: d, text: "Dilatação real do líquido" }
     answer: b
     explanation: "A descrição corresponde a Dilatação aparente: dilatação do líquido menos a do recipiente: $\\gamma_{ap} = \\gamma_L - \\gamma_R$."
 
-  - id: fis-term-dilatacao-liquidos-g05
+  - id: fis-term-dilatacao-liquidos-g07
     type: true_false
     difficulty: hard
     skills: [fis-term-dilatacao-liquidos]
@@ -689,20 +724,20 @@ questions:
     answer: false
     explanation: "Incorreto. Dilatação aparente: dilatação do líquido menos a do recipiente: $\\gamma_{ap} = \\gamma_L - \\gamma_R$. A formulação \"dilatação do líquido somada à do recipiente\" é um erro comum."
 
-  - id: fis-term-dilatacao-liquidos-g06
+  - id: fis-term-dilatacao-liquidos-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-dilatacao-liquidos]
     statement: "Em relação a Dilatação real do líquido, qual afirmação está correta?"
     options:
-      - { id: a, text: "em geral maior que o dos sólidos, da ordem de $10^{-3}$ °C⁻¹ para líquidos" }
-      - { id: b, text: "considera o recipiente dilatado: $\\Delta V_{real} = \\Delta V_{ap} + \\Delta V_{recipiente}$" }
-      - { id: c, text: "ocorre quando a dilatação do líquido supera a do recipiente" }
-      - { id: d, text: "é igual à aparente, pois o recipiente não dilata" }
-    answer: b
+      - { id: a, text: "é igual à aparente, pois o recipiente não dilata" }
+      - { id: b, text: "ocorre quando a dilatação do líquido supera a do recipiente" }
+      - { id: c, text: "em geral maior que o dos sólidos, da ordem de $10^{-3}$ °C⁻¹ para líquidos" }
+      - { id: d, text: "considera o recipiente dilatado: $\\Delta V_{real} = \\Delta V_{ap} + \\Delta V_{recipiente}$" }
+    answer: d
     explanation: "Dilatação real do líquido: considera o recipiente dilatado: $\\Delta V_{real} = \\Delta V_{ap} + \\Delta V_{recipiente}$."
 
-  - id: fis-term-dilatacao-liquidos-g07
+  - id: fis-term-dilatacao-liquidos-g09
     type: true_false
     difficulty: medium
     skills: [fis-term-dilatacao-liquidos]
@@ -710,39 +745,18 @@ questions:
     answer: true
     explanation: "Correto. Dilatação real do líquido: considera o recipiente dilatado: $\\Delta V_{real} = \\Delta V_{ap} + \\Delta V_{recipiente}$."
 
-  - id: fis-term-dilatacao-liquidos-g08
+  - id: fis-term-dilatacao-liquidos-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-dilatacao-liquidos]
     statement: "Qual conceito corresponde à descrição: considera o recipiente dilatado: $\\Delta V_{real} = \\Delta V_{ap} + \\Delta V_{recipiente}$?"
     options:
-      - { id: a, text: "Dilatação aparente" }
-      - { id: b, text: "Transbordamento" }
-      - { id: c, text: "Coeficiente de dilatação de líquidos" }
-      - { id: d, text: "Dilatação real do líquido" }
-    answer: d
-    explanation: "A descrição corresponde a Dilatação real do líquido: considera o recipiente dilatado: $\\Delta V_{real} = \\Delta V_{ap} + \\Delta V_{recipiente}$."
-
-  - id: fis-term-dilatacao-liquidos-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-term-dilatacao-liquidos]
-    statement: "Dilatação real do líquido: é igual à aparente, pois o recipiente não dilata."
-    answer: false
-    explanation: "Incorreto. Dilatação real do líquido: considera o recipiente dilatado: $\\Delta V_{real} = \\Delta V_{ap} + \\Delta V_{recipiente}$. A formulação \"é igual à aparente, pois o recipiente não dilata\" é um erro comum."
-
-  - id: fis-term-dilatacao-liquidos-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-term-dilatacao-liquidos]
-    statement: "Em relação a Coeficiente de dilatação de líquidos, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ocorre quando a dilatação do líquido supera a do recipiente" }
-      - { id: b, text: "menor que o dos sólidos, pois líquidos não têm forma própria" }
-      - { id: c, text: "em geral maior que o dos sólidos, da ordem de $10^{-3}$ °C⁻¹ para líquidos" }
-      - { id: d, text: "dilatação do líquido menos a do recipiente: $\\gamma_{ap} = \\gamma_L - \\gamma_R$" }
+      - { id: a, text: "Coeficiente de dilatação de líquidos" }
+      - { id: b, text: "Dilatação aparente" }
+      - { id: c, text: "Dilatação real do líquido" }
+      - { id: d, text: "Transbordamento" }
     answer: c
-    explanation: "Coeficiente de dilatação de líquidos: em geral maior que o dos sólidos, da ordem de $10^{-3}$ °C⁻¹ para líquidos."
+    explanation: "A descrição corresponde a Dilatação real do líquido: considera o recipiente dilatado: $\\Delta V_{real} = \\Delta V_{ap} + \\Delta V_{recipiente}$."
 
   - id: fis-term-transmissao-calor-g01
     type: multiple_choice
@@ -759,18 +773,31 @@ questions:
 
   - id: fis-term-transmissao-calor-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-term-transmissao-calor]
+    statement: "Em uma panela de metal com cabo de plástico, o cabo não queima a mão porque:"
+    options:
+      - { id: a, text: "o cabo está mais frio por não ter contato com a panela" }
+      - { id: b, text: "o plástico não recebe calor do metal" }
+      - { id: c, text: "o plástico é mau condutor de calor, ao contrário do metal" }
+      - { id: d, text: "o metal conduz pior o calor do que o plástico" }
+    answer: c
+    explanation: "A condução térmica é rápida nos metais e lenta nos isolantes como o plástico, que limita o fluxo de calor até a mão."
+
+  - id: fis-term-transmissao-calor-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-term-transmissao-calor]
     statement: "Em relação a Condução, qual afirmação está correta?"
     options:
-      - { id: a, text: "transferência por ondas eletromagnéticas, que ocorre inclusive no vácuo" }
+      - { id: a, text: "transferência de calor por contato entre partículas, sem transporte de matéria, típica em sólidos" }
       - { id: b, text: "transferência que ocorre apenas em fluidos, com movimento de massa" }
-      - { id: c, text: "transferência de calor por contato entre partículas, sem transporte de matéria, típica em sólidos" }
-      - { id: d, text: "transferência por movimento de massas de fluido, como ar quente que sobe" }
-    answer: c
+      - { id: c, text: "transferência por movimento de massas de fluido, como ar quente que sobe" }
+      - { id: d, text: "transferência por ondas eletromagnéticas, que ocorre inclusive no vácuo" }
+    answer: a
     explanation: "Condução: transferência de calor por contato entre partículas, sem transporte de matéria, típica em sólidos."
 
-  - id: fis-term-transmissao-calor-g03
+  - id: fis-term-transmissao-calor-g04
     type: true_false
     difficulty: medium
     skills: [fis-term-transmissao-calor]
@@ -778,20 +805,20 @@ questions:
     answer: true
     explanation: "Correto. Condução: transferência de calor por contato entre partículas, sem transporte de matéria, típica em sólidos."
 
-  - id: fis-term-transmissao-calor-g04
+  - id: fis-term-transmissao-calor-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-transmissao-calor]
     statement: "Qual conceito corresponde à descrição: transferência de calor por contato entre partículas, sem transporte de matéria, típica em sólidos?"
     options:
-      - { id: a, text: "Convecção" }
-      - { id: b, text: "Condução" }
-      - { id: c, text: "Radiação" }
-      - { id: d, text: "Condutor e isolante" }
-    answer: b
+      - { id: a, text: "Condução" }
+      - { id: b, text: "Radiação" }
+      - { id: c, text: "Condutor e isolante" }
+      - { id: d, text: "Convecção" }
+    answer: a
     explanation: "A descrição corresponde a Condução: transferência de calor por contato entre partículas, sem transporte de matéria, típica em sólidos."
 
-  - id: fis-term-transmissao-calor-g05
+  - id: fis-term-transmissao-calor-g06
     type: true_false
     difficulty: hard
     skills: [fis-term-transmissao-calor]
@@ -799,20 +826,20 @@ questions:
     answer: false
     explanation: "Incorreto. Condução: transferência de calor por contato entre partículas, sem transporte de matéria, típica em sólidos. A formulação \"transferência que ocorre apenas em fluidos, com movimento de massa\" é um erro comum."
 
-  - id: fis-term-transmissao-calor-g06
+  - id: fis-term-transmissao-calor-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-transmissao-calor]
     statement: "Em relação a Convecção, qual afirmação está correta?"
     options:
       - { id: a, text: "transferência por ondas eletromagnéticas, que ocorre inclusive no vácuo" }
-      - { id: b, text: "metais conduzem bem por elétrons livres; ar e materiais porosos isolam" }
-      - { id: c, text: "transferência por movimento de massas de fluido, como ar quente que sobe" }
-      - { id: d, text: "transferência que ocorre no vácuo, por ondas eletromagnéticas" }
-    answer: c
+      - { id: b, text: "transferência que ocorre no vácuo, por ondas eletromagnéticas" }
+      - { id: c, text: "metais conduzem bem por elétrons livres; ar e materiais porosos isolam" }
+      - { id: d, text: "transferência por movimento de massas de fluido, como ar quente que sobe" }
+    answer: d
     explanation: "Convecção: transferência por movimento de massas de fluido, como ar quente que sobe."
 
-  - id: fis-term-transmissao-calor-g07
+  - id: fis-term-transmissao-calor-g08
     type: true_false
     difficulty: medium
     skills: [fis-term-transmissao-calor]
@@ -820,39 +847,26 @@ questions:
     answer: true
     explanation: "Correto. Convecção: transferência por movimento de massas de fluido, como ar quente que sobe."
 
-  - id: fis-term-transmissao-calor-g08
+  - id: fis-term-transmissao-calor-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-transmissao-calor]
     statement: "Qual conceito corresponde à descrição: transferência por movimento de massas de fluido, como ar quente que sobe?"
     options:
-      - { id: a, text: "Condução" }
-      - { id: b, text: "Convecção" }
-      - { id: c, text: "Radiação" }
-      - { id: d, text: "Condutor e isolante" }
-    answer: b
+      - { id: a, text: "Condutor e isolante" }
+      - { id: b, text: "Condução" }
+      - { id: c, text: "Convecção" }
+      - { id: d, text: "Radiação" }
+    answer: c
     explanation: "A descrição corresponde a Convecção: transferência por movimento de massas de fluido, como ar quente que sobe."
 
-  - id: fis-term-transmissao-calor-g09
+  - id: fis-term-transmissao-calor-g10
     type: true_false
     difficulty: hard
     skills: [fis-term-transmissao-calor]
     statement: "Convecção: transferência que ocorre no vácuo, por ondas eletromagnéticas."
     answer: false
     explanation: "Incorreto. Convecção: transferência por movimento de massas de fluido, como ar quente que sobe. A formulação \"transferência que ocorre no vácuo, por ondas eletromagnéticas\" é um erro comum."
-
-  - id: fis-term-transmissao-calor-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-term-transmissao-calor]
-    statement: "Em relação a Radiação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "transferência que depende de um meio material para se propagar" }
-      - { id: b, text: "metais conduzem bem por elétrons livres; ar e materiais porosos isolam" }
-      - { id: c, text: "transferência de calor por contato entre partículas, sem transporte de matéria, típica em sólidos" }
-      - { id: d, text: "transferência por ondas eletromagnéticas, que ocorre inclusive no vácuo" }
-    answer: d
-    explanation: "Radiação: transferência por ondas eletromagnéticas, que ocorre inclusive no vácuo."
 
   - id: fis-term-lei-fourier-g01
     type: numeric
@@ -865,19 +879,42 @@ questions:
     explanation: "Φ = k A ΔT/L = 0,5·1·22/0,1 = 110 W."
 
   - id: fis-term-lei-fourier-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-term-lei-fourier]
+    statement: "Uma parede de 1 m² conduz um fluxo de calor de 220 W. Dobrando a espessura, mantendo a área e a diferença de temperatura, qual é o novo fluxo, em watts? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 110
+    explanation: "Φ é inversamente proporcional à espessura L: com 2L, Φ' = 220/2 = 110 W."
+
+  - id: fis-term-lei-fourier-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-term-lei-fourier]
+    statement: "A resistência térmica de uma parede, R_t = L/(kA):"
+    options:
+      - { id: a, text: "aumenta com a espessura e diminui com a condutividade e a área" }
+      - { id: b, text: "é a mesma para qualquer material" }
+      - { id: c, text: "depende apenas da diferença de temperatura" }
+      - { id: d, text: "aumenta com a condutividade e a área" }
+    answer: a
+    explanation: "R_t = L/(kA): parede mais espessa resiste mais; material mais condutor (k maior) ou área maior resiste menos."
+
+  - id: fis-term-lei-fourier-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-lei-fourier]
     statement: "Em relação a Lei de Fourier, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\Phi = k A \\Delta T L$, multiplicando pela espessura" }
-      - { id: b, text: "energia térmica transferida por unidade de tempo, em watts" }
-      - { id: c, text: "$\\Phi = \\frac{k A \\Delta T}{L}$, fluxo de calor pela parede" }
-      - { id: d, text: "propriedade do material, em W/(m·K), que mede a facilidade de conduzir calor" }
-    answer: c
+      - { id: a, text: "propriedade do material, em W/(m·K), que mede a facilidade de conduzir calor" }
+      - { id: b, text: "$\\Phi = \\frac{k A \\Delta T}{L}$, fluxo de calor pela parede" }
+      - { id: c, text: "$\\Phi = k A \\Delta T L$, multiplicando pela espessura" }
+      - { id: d, text: "energia térmica transferida por unidade de tempo, em watts" }
+    answer: b
     explanation: "Lei de Fourier: $\\Phi = \\frac{k A \\Delta T}{L}$, fluxo de calor pela parede."
 
-  - id: fis-term-lei-fourier-g03
+  - id: fis-term-lei-fourier-g05
     type: true_false
     difficulty: medium
     skills: [fis-term-lei-fourier]
@@ -885,20 +922,20 @@ questions:
     answer: true
     explanation: "Correto. Lei de Fourier: $\\Phi = \\frac{k A \\Delta T}{L}$, fluxo de calor pela parede."
 
-  - id: fis-term-lei-fourier-g04
+  - id: fis-term-lei-fourier-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-lei-fourier]
     statement: "Qual conceito corresponde à descrição: $\\Phi = \\frac{k A \\Delta T}{L}$, fluxo de calor pela parede?"
     options:
-      - { id: a, text: "Fluxo de calor" }
-      - { id: b, text: "Lei de Fourier" }
-      - { id: c, text: "Condutividade térmica" }
-      - { id: d, text: "Resistência térmica" }
-    answer: b
+      - { id: a, text: "Resistência térmica" }
+      - { id: b, text: "Condutividade térmica" }
+      - { id: c, text: "Lei de Fourier" }
+      - { id: d, text: "Fluxo de calor" }
+    answer: c
     explanation: "A descrição corresponde a Lei de Fourier: $\\Phi = \\frac{k A \\Delta T}{L}$, fluxo de calor pela parede."
 
-  - id: fis-term-lei-fourier-g05
+  - id: fis-term-lei-fourier-g07
     type: true_false
     difficulty: hard
     skills: [fis-term-lei-fourier]
@@ -906,20 +943,20 @@ questions:
     answer: false
     explanation: "Incorreto. Lei de Fourier: $\\Phi = \\frac{k A \\Delta T}{L}$, fluxo de calor pela parede. A formulação \"$\\Phi = k A \\Delta T L$, multiplicando pela espessura\" é um erro comum."
 
-  - id: fis-term-lei-fourier-g06
+  - id: fis-term-lei-fourier-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-lei-fourier]
     statement: "Em relação a Condutividade térmica, qual afirmação está correta?"
     options:
-      - { id: a, text: "oposição à condução, igual a $L/(kA)$" }
-      - { id: b, text: "espessura da parede dividida pela área" }
-      - { id: c, text: "propriedade do material, em W/(m·K), que mede a facilidade de conduzir calor" }
+      - { id: a, text: "propriedade do material, em W/(m·K), que mede a facilidade de conduzir calor" }
+      - { id: b, text: "oposição à condução, igual a $L/(kA)$" }
+      - { id: c, text: "espessura da parede dividida pela área" }
       - { id: d, text: "energia térmica transferida por unidade de tempo, em watts" }
-    answer: c
+    answer: a
     explanation: "Condutividade térmica: propriedade do material, em W/(m·K), que mede a facilidade de conduzir calor."
 
-  - id: fis-term-lei-fourier-g07
+  - id: fis-term-lei-fourier-g09
     type: true_false
     difficulty: medium
     skills: [fis-term-lei-fourier]
@@ -927,39 +964,18 @@ questions:
     answer: true
     explanation: "Correto. Condutividade térmica: propriedade do material, em W/(m·K), que mede a facilidade de conduzir calor."
 
-  - id: fis-term-lei-fourier-g08
+  - id: fis-term-lei-fourier-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-lei-fourier]
     statement: "Qual conceito corresponde à descrição: propriedade do material, em W/(m·K), que mede a facilidade de conduzir calor?"
     options:
-      - { id: a, text: "Condutividade térmica" }
+      - { id: a, text: "Fluxo de calor" }
       - { id: b, text: "Resistência térmica" }
-      - { id: c, text: "Lei de Fourier" }
-      - { id: d, text: "Fluxo de calor" }
-    answer: a
-    explanation: "A descrição corresponde a Condutividade térmica: propriedade do material, em W/(m·K), que mede a facilidade de conduzir calor."
-
-  - id: fis-term-lei-fourier-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-term-lei-fourier]
-    statement: "Condutividade térmica: espessura da parede dividida pela área."
-    answer: false
-    explanation: "Incorreto. Condutividade térmica: propriedade do material, em W/(m·K), que mede a facilidade de conduzir calor. A formulação \"espessura da parede dividida pela área\" é um erro comum."
-
-  - id: fis-term-lei-fourier-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-term-lei-fourier]
-    statement: "Em relação a Fluxo de calor, qual afirmação está correta?"
-    options:
-      - { id: a, text: "oposição à condução, igual a $L/(kA)$" }
-      - { id: b, text: "$\\Phi = \\frac{k A \\Delta T}{L}$, fluxo de calor pela parede" }
-      - { id: c, text: "energia térmica transferida por unidade de tempo, em watts" }
-      - { id: d, text: "energia acumulada na parede, sem transferência" }
+      - { id: c, text: "Condutividade térmica" }
+      - { id: d, text: "Lei de Fourier" }
     answer: c
-    explanation: "Fluxo de calor: energia térmica transferida por unidade de tempo, em watts."
+    explanation: "A descrição corresponde a Condutividade térmica: propriedade do material, em W/(m·K), que mede a facilidade de conduzir calor."
 
   - id: fis-term-calorimetria-experimental-g01
     type: true_false
@@ -971,60 +987,73 @@ questions:
 
   - id: fis-term-calorimetria-experimental-g02
     type: multiple_choice
-    difficulty: easy
+    difficulty: medium
     skills: [fis-term-calorimetria-experimental]
-    statement: "Em relação a Calorímetro, qual afirmação está correta?"
+    statement: "No método das misturas, a equação básica para determinar o calor específico de uma amostra é:"
     options:
-      - { id: a, text: "recipiente isolado usado para medir calor trocado sem perdas ao ambiente" }
-      - { id: b, text: "aparelho que mede temperatura sem isolar o sistema" }
-      - { id: c, text: "soma-se $C_{cal} \\Delta T$ às trocas quando ela não é desprezível" }
-      - { id: d, text: "determina calor específico igualando o calor cedido ao recebido" }
+      - { id: a, text: "m₁c₁(T₁ - T_f) = m₂c₂(T_f - T₂), igualando o calor cedido ao recebido" }
+      - { id: b, text: "m₁c₁T₁ = m₂c₂T₂, ignorando a temperatura final" }
+      - { id: c, text: "Q = P·t, usando apenas a potência do aquecedor" }
+      - { id: d, text: "m₁c₁ + m₂c₂ = T_f, somando capacidades" }
     answer: a
-    explanation: "Calorímetro: recipiente isolado usado para medir calor trocado sem perdas ao ambiente."
+    explanation: "Em um calorímetro ideal, ∑Q = 0: o calor cedido pela amostra quente é igual ao recebido pela água fria (e pelo calorímetro, quando C não é desprezível)."
 
   - id: fis-term-calorimetria-experimental-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-term-calorimetria-experimental]
+    statement: "Em relação a Calorímetro de misturas, qual afirmação está correta?"
+    options:
+      - { id: a, text: "soma-se $C_{cal} \\Delta T$ às trocas quando ela não é desprezível" }
+      - { id: b, text: "recipiente isolado em que se mede o calor trocado entre corpos, sem perdas ao ambiente" }
+      - { id: c, text: "aparelho que mede temperatura sem isolar o sistema" }
+      - { id: d, text: "determina calor específico igualando o calor cedido ao recebido" }
+    answer: b
+    explanation: "Calorímetro de misturas: recipiente isolado em que se mede o calor trocado entre corpos, sem perdas ao ambiente."
+
+  - id: fis-term-calorimetria-experimental-g04
     type: true_false
     difficulty: medium
     skills: [fis-term-calorimetria-experimental]
-    statement: "Calorímetro: recipiente isolado usado para medir calor trocado sem perdas ao ambiente."
+    statement: "Calorímetro de misturas: recipiente isolado em que se mede o calor trocado entre corpos, sem perdas ao ambiente."
     answer: true
-    explanation: "Correto. Calorímetro: recipiente isolado usado para medir calor trocado sem perdas ao ambiente."
+    explanation: "Correto. Calorímetro de misturas: recipiente isolado em que se mede o calor trocado entre corpos, sem perdas ao ambiente."
 
-  - id: fis-term-calorimetria-experimental-g04
+  - id: fis-term-calorimetria-experimental-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-calorimetria-experimental]
-    statement: "Qual conceito corresponde à descrição: recipiente isolado usado para medir calor trocado sem perdas ao ambiente?"
+    statement: "Qual conceito corresponde à descrição: recipiente isolado em que se mede o calor trocado entre corpos, sem perdas ao ambiente?"
     options:
-      - { id: a, text: "Correção da capacidade do calorímetro" }
-      - { id: b, text: "Método das misturas" }
-      - { id: c, text: "Calorímetro" }
-      - { id: d, text: "Equivalente em água" }
+      - { id: a, text: "Equivalente em água" }
+      - { id: b, text: "Correção da capacidade do calorímetro" }
+      - { id: c, text: "Calorímetro de misturas" }
+      - { id: d, text: "Método das misturas" }
     answer: c
-    explanation: "A descrição corresponde a Calorímetro: recipiente isolado usado para medir calor trocado sem perdas ao ambiente."
+    explanation: "A descrição corresponde a Calorímetro de misturas: recipiente isolado em que se mede o calor trocado entre corpos, sem perdas ao ambiente."
 
-  - id: fis-term-calorimetria-experimental-g05
+  - id: fis-term-calorimetria-experimental-g06
     type: true_false
     difficulty: hard
     skills: [fis-term-calorimetria-experimental]
-    statement: "Calorímetro: aparelho que mede temperatura sem isolar o sistema."
+    statement: "Calorímetro de misturas: aparelho que mede temperatura sem isolar o sistema."
     answer: false
-    explanation: "Incorreto. Calorímetro: recipiente isolado usado para medir calor trocado sem perdas ao ambiente. A formulação \"aparelho que mede temperatura sem isolar o sistema\" é um erro comum."
+    explanation: "Incorreto. Calorímetro de misturas: recipiente isolado em que se mede o calor trocado entre corpos, sem perdas ao ambiente. A formulação \"aparelho que mede temperatura sem isolar o sistema\" é um erro comum."
 
-  - id: fis-term-calorimetria-experimental-g06
+  - id: fis-term-calorimetria-experimental-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-calorimetria-experimental]
     statement: "Em relação a Método das misturas, qual afirmação está correta?"
     options:
-      - { id: a, text: "massa de água com a mesma capacidade térmica do calorímetro" }
-      - { id: b, text: "soma-se $C_{cal} \\Delta T$ às trocas quando ela não é desprezível" }
+      - { id: a, text: "soma-se $C_{cal} \\Delta T$ às trocas quando ela não é desprezível" }
+      - { id: b, text: "massa de água com a mesma capacidade térmica do calorímetro" }
       - { id: c, text: "determina calor específico igualando o calor cedido ao recebido" }
       - { id: d, text: "determina a massa da substância a partir da cor da mistura" }
     answer: c
     explanation: "Método das misturas: determina calor específico igualando o calor cedido ao recebido."
 
-  - id: fis-term-calorimetria-experimental-g07
+  - id: fis-term-calorimetria-experimental-g08
     type: true_false
     difficulty: medium
     skills: [fis-term-calorimetria-experimental]
@@ -1032,39 +1061,26 @@ questions:
     answer: true
     explanation: "Correto. Método das misturas: determina calor específico igualando o calor cedido ao recebido."
 
-  - id: fis-term-calorimetria-experimental-g08
+  - id: fis-term-calorimetria-experimental-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-calorimetria-experimental]
     statement: "Qual conceito corresponde à descrição: determina calor específico igualando o calor cedido ao recebido?"
     options:
-      - { id: a, text: "Equivalente em água" }
-      - { id: b, text: "Correção da capacidade do calorímetro" }
-      - { id: c, text: "Calorímetro" }
-      - { id: d, text: "Método das misturas" }
-    answer: d
+      - { id: a, text: "Correção da capacidade do calorímetro" }
+      - { id: b, text: "Equivalente em água" }
+      - { id: c, text: "Método das misturas" }
+      - { id: d, text: "Calorímetro de misturas" }
+    answer: c
     explanation: "A descrição corresponde a Método das misturas: determina calor específico igualando o calor cedido ao recebido."
 
-  - id: fis-term-calorimetria-experimental-g09
+  - id: fis-term-calorimetria-experimental-g10
     type: true_false
     difficulty: hard
     skills: [fis-term-calorimetria-experimental]
     statement: "Método das misturas: determina a massa da substância a partir da cor da mistura."
     answer: false
     explanation: "Incorreto. Método das misturas: determina calor específico igualando o calor cedido ao recebido. A formulação \"determina a massa da substância a partir da cor da mistura\" é um erro comum."
-
-  - id: fis-term-calorimetria-experimental-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-term-calorimetria-experimental]
-    statement: "Em relação a Correção da capacidade do calorímetro, qual afirmação está correta?"
-    options:
-      - { id: a, text: "recipiente isolado usado para medir calor trocado sem perdas ao ambiente" }
-      - { id: b, text: "ignora-se sempre a capacidade do calorímetro, pois ela nunca importa" }
-      - { id: c, text: "soma-se $C_{cal} \\Delta T$ às trocas quando ela não é desprezível" }
-      - { id: d, text: "massa de água com a mesma capacidade térmica do calorímetro" }
-    answer: c
-    explanation: "Correção da capacidade do calorímetro: soma-se $C_{cal} \\Delta T$ às trocas quando ela não é desprezível."
 
   - id: fis-term-curvas-aquecimento-g01
     type: true_false
@@ -1076,18 +1092,31 @@ questions:
 
   - id: fis-term-curvas-aquecimento-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-term-curvas-aquecimento]
+    statement: "No patamar de uma curva T × Q, durante a fusão de uma substância pura:"
+    options:
+      - { id: a, text: "a temperatura sobe com o calor recebido" }
+      - { id: b, text: "a substância deixa de receber calor" }
+      - { id: c, text: "a temperatura fica constante e o calor recebido é latente" }
+      - { id: d, text: "o calor recebido aumenta a massa de gelo" }
+    answer: c
+    explanation: "O patamar horizontal indica mudança de fase: todo o calor recebido transforma o estado, sem alterar a temperatura."
+
+  - id: fis-term-curvas-aquecimento-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-term-curvas-aquecimento]
     statement: "Em relação a Curva de aquecimento, qual afirmação está correta?"
     options:
-      - { id: a, text: "gráfico linear em todo o intervalo, pois o calor é sempre sensível" }
-      - { id: b, text: "trecho horizontal em que a temperatura não muda durante a fusão" }
+      - { id: a, text: "trecho horizontal em que a temperatura não muda durante a fusão" }
+      - { id: b, text: "quanto maior a massa ou o calor específico, menor a inclinação para a mesma potência" }
       - { id: c, text: "gráfico T × Q com patamares nas mudanças de fase" }
-      - { id: d, text: "quanto maior a massa ou o calor específico, menor a inclinação para a mesma potência" }
+      - { id: d, text: "gráfico linear em todo o intervalo, pois o calor é sempre sensível" }
     answer: c
     explanation: "Curva de aquecimento: gráfico T × Q com patamares nas mudanças de fase."
 
-  - id: fis-term-curvas-aquecimento-g03
+  - id: fis-term-curvas-aquecimento-g04
     type: true_false
     difficulty: medium
     skills: [fis-term-curvas-aquecimento]
@@ -1095,20 +1124,20 @@ questions:
     answer: true
     explanation: "Correto. Curva de aquecimento: gráfico T × Q com patamares nas mudanças de fase."
 
-  - id: fis-term-curvas-aquecimento-g04
+  - id: fis-term-curvas-aquecimento-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-curvas-aquecimento]
     statement: "Qual conceito corresponde à descrição: gráfico T × Q com patamares nas mudanças de fase?"
     options:
-      - { id: a, text: "Patamar de fusão" }
-      - { id: b, text: "Inclinação da curva" }
+      - { id: a, text: "Inclinação da curva" }
+      - { id: b, text: "Patamar de fusão" }
       - { id: c, text: "Diagrama de fases" }
       - { id: d, text: "Curva de aquecimento" }
     answer: d
     explanation: "A descrição corresponde a Curva de aquecimento: gráfico T × Q com patamares nas mudanças de fase."
 
-  - id: fis-term-curvas-aquecimento-g05
+  - id: fis-term-curvas-aquecimento-g06
     type: true_false
     difficulty: hard
     skills: [fis-term-curvas-aquecimento]
@@ -1116,7 +1145,7 @@ questions:
     answer: false
     explanation: "Incorreto. Curva de aquecimento: gráfico T × Q com patamares nas mudanças de fase. A formulação \"gráfico linear em todo o intervalo, pois o calor é sempre sensível\" é um erro comum."
 
-  - id: fis-term-curvas-aquecimento-g06
+  - id: fis-term-curvas-aquecimento-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-curvas-aquecimento]
@@ -1124,12 +1153,12 @@ questions:
     options:
       - { id: a, text: "trecho em que a substância para de receber calor" }
       - { id: b, text: "quanto maior a massa ou o calor específico, menor a inclinação para a mesma potência" }
-      - { id: c, text: "trecho horizontal em que a temperatura não muda durante a fusão" }
-      - { id: d, text: "mostra sólido, líquido e vapor em função de pressão e temperatura" }
-    answer: c
+      - { id: c, text: "mostra sólido, líquido e vapor em função de pressão e temperatura" }
+      - { id: d, text: "trecho horizontal em que a temperatura não muda durante a fusão" }
+    answer: d
     explanation: "Patamar de fusão: trecho horizontal em que a temperatura não muda durante a fusão."
 
-  - id: fis-term-curvas-aquecimento-g07
+  - id: fis-term-curvas-aquecimento-g08
     type: true_false
     difficulty: medium
     skills: [fis-term-curvas-aquecimento]
@@ -1137,39 +1166,26 @@ questions:
     answer: true
     explanation: "Correto. Patamar de fusão: trecho horizontal em que a temperatura não muda durante a fusão."
 
-  - id: fis-term-curvas-aquecimento-g08
+  - id: fis-term-curvas-aquecimento-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-curvas-aquecimento]
     statement: "Qual conceito corresponde à descrição: trecho horizontal em que a temperatura não muda durante a fusão?"
     options:
       - { id: a, text: "Diagrama de fases" }
-      - { id: b, text: "Curva de aquecimento" }
-      - { id: c, text: "Patamar de fusão" }
-      - { id: d, text: "Inclinação da curva" }
-    answer: c
+      - { id: b, text: "Inclinação da curva" }
+      - { id: c, text: "Curva de aquecimento" }
+      - { id: d, text: "Patamar de fusão" }
+    answer: d
     explanation: "A descrição corresponde a Patamar de fusão: trecho horizontal em que a temperatura não muda durante a fusão."
 
-  - id: fis-term-curvas-aquecimento-g09
+  - id: fis-term-curvas-aquecimento-g10
     type: true_false
     difficulty: hard
     skills: [fis-term-curvas-aquecimento]
     statement: "Patamar de fusão: trecho em que a substância para de receber calor."
     answer: false
     explanation: "Incorreto. Patamar de fusão: trecho horizontal em que a temperatura não muda durante a fusão. A formulação \"trecho em que a substância para de receber calor\" é um erro comum."
-
-  - id: fis-term-curvas-aquecimento-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-term-curvas-aquecimento]
-    statement: "Em relação a Inclinação da curva, qual afirmação está correta?"
-    options:
-      - { id: a, text: "gráfico T × Q com patamares nas mudanças de fase" }
-      - { id: b, text: "quanto maior o calor específico, maior a inclinação" }
-      - { id: c, text: "mostra sólido, líquido e vapor em função de pressão e temperatura" }
-      - { id: d, text: "quanto maior a massa ou o calor específico, menor a inclinação para a mesma potência" }
-    answer: d
-    explanation: "Inclinação da curva: quanto maior a massa ou o calor específico, menor a inclinação para a mesma potência."
 
   - id: fis-term-potencia-termica-g01
     type: numeric
@@ -1182,19 +1198,42 @@ questions:
     explanation: "Q = m c ΔT = 100·1·20 = 2000 cal; Δt = Q/P = 2000/20 = 100 s."
 
   - id: fis-term-potencia-termica-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-term-potencia-termica]
+    statement: "Um aquecedor de 1000 W funciona por 60 s. Qual é a energia fornecida, em joules? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 60000
+    explanation: "Q = P·Δt = 1000·60 = 60000 J."
+
+  - id: fis-term-potencia-termica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-term-potencia-termica]
+    statement: "O rendimento de um aquecedor real é menor que 100% porque:"
+    options:
+      - { id: a, text: "parte da energia se perde para o ambiente em vez de aquecer a água" }
+      - { id: b, text: "o resistor não dissipa energia elétrica" }
+      - { id: c, text: "a potência elétrica é maior que a potência térmica total" }
+      - { id: d, text: "a energia total não se conserva no aquecedor" }
+    answer: a
+    explanation: "A energia se conserva, mas nem toda a potência dissipada no resistor chega à água: há perdas por condução, convecção e radiação."
+
+  - id: fis-term-potencia-termica-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-potencia-termica]
     statement: "Em relação a Potência térmica, qual afirmação está correta?"
     options:
-      - { id: a, text: "$P = Q \\Delta t$, multiplicando pelo tempo" }
-      - { id: b, text: "$P = Q/\\Delta t$, energia por tempo, em watts" }
-      - { id: c, text: "$Q = P \\Delta t$ e $Q = m c \\Delta T$ podem ser combinados" }
+      - { id: a, text: "$P = Q/\\Delta t$, energia por tempo, em watts" }
+      - { id: b, text: "$Q = P \\Delta t$ e $Q = m c \\Delta T$ podem ser combinados" }
+      - { id: c, text: "$P = Q \\Delta t$, multiplicando pelo tempo" }
       - { id: d, text: "a potência dissipada pelo resistor aquece a água: $P = U i$" }
-    answer: b
+    answer: a
     explanation: "Potência térmica: $P = Q/\\Delta t$, energia por tempo, em watts."
 
-  - id: fis-term-potencia-termica-g03
+  - id: fis-term-potencia-termica-g05
     type: true_false
     difficulty: medium
     skills: [fis-term-potencia-termica]
@@ -1202,20 +1241,20 @@ questions:
     answer: true
     explanation: "Correto. Potência térmica: $P = Q/\\Delta t$, energia por tempo, em watts."
 
-  - id: fis-term-potencia-termica-g04
+  - id: fis-term-potencia-termica-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-potencia-termica]
     statement: "Qual conceito corresponde à descrição: $P = Q/\\Delta t$, energia por tempo, em watts?"
     options:
       - { id: a, text: "Potência térmica" }
-      - { id: b, text: "Rendimento térmico" }
+      - { id: b, text: "Energia necessária" }
       - { id: c, text: "Aquecimento elétrico" }
-      - { id: d, text: "Energia necessária" }
+      - { id: d, text: "Rendimento térmico" }
     answer: a
     explanation: "A descrição corresponde a Potência térmica: $P = Q/\\Delta t$, energia por tempo, em watts."
 
-  - id: fis-term-potencia-termica-g05
+  - id: fis-term-potencia-termica-g07
     type: true_false
     difficulty: hard
     skills: [fis-term-potencia-termica]
@@ -1223,20 +1262,20 @@ questions:
     answer: false
     explanation: "Incorreto. Potência térmica: $P = Q/\\Delta t$, energia por tempo, em watts. A formulação \"$P = Q \\Delta t$, multiplicando pelo tempo\" é um erro comum."
 
-  - id: fis-term-potencia-termica-g06
+  - id: fis-term-potencia-termica-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-potencia-termica]
     statement: "Em relação a Aquecimento elétrico, qual afirmação está correta?"
     options:
-      - { id: a, text: "a potência dissipada pelo resistor aquece a água: $P = U i$" }
-      - { id: b, text: "$Q = P \\Delta t$ e $Q = m c \\Delta T$ podem ser combinados" }
+      - { id: a, text: "$Q = P \\Delta t$ e $Q = m c \\Delta T$ podem ser combinados" }
+      - { id: b, text: "a potência dissipada pelo resistor aquece a água: $P = U i$" }
       - { id: c, text: "toda a potência elétrica se converte em calor mesmo sem resistência" }
       - { id: d, text: "fração da energia que efetivamente aquece o sistema" }
-    answer: a
+    answer: b
     explanation: "Aquecimento elétrico: a potência dissipada pelo resistor aquece a água: $P = U i$."
 
-  - id: fis-term-potencia-termica-g07
+  - id: fis-term-potencia-termica-g09
     type: true_false
     difficulty: medium
     skills: [fis-term-potencia-termica]
@@ -1244,39 +1283,18 @@ questions:
     answer: true
     explanation: "Correto. Aquecimento elétrico: a potência dissipada pelo resistor aquece a água: $P = U i$."
 
-  - id: fis-term-potencia-termica-g08
+  - id: fis-term-potencia-termica-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-potencia-termica]
     statement: "Qual conceito corresponde à descrição: a potência dissipada pelo resistor aquece a água: $P = U i$?"
     options:
-      - { id: a, text: "Energia necessária" }
-      - { id: b, text: "Aquecimento elétrico" }
-      - { id: c, text: "Potência térmica" }
-      - { id: d, text: "Rendimento térmico" }
-    answer: b
-    explanation: "A descrição corresponde a Aquecimento elétrico: a potência dissipada pelo resistor aquece a água: $P = U i$."
-
-  - id: fis-term-potencia-termica-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-term-potencia-termica]
-    statement: "Aquecimento elétrico: toda a potência elétrica se converte em calor mesmo sem resistência."
-    answer: false
-    explanation: "Incorreto. Aquecimento elétrico: a potência dissipada pelo resistor aquece a água: $P = U i$. A formulação \"toda a potência elétrica se converte em calor mesmo sem resistência\" é um erro comum."
-
-  - id: fis-term-potencia-termica-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-term-potencia-termica]
-    statement: "Em relação a Energia necessária, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$Q = P \\Delta t$ e $Q = m c \\Delta T$ podem ser combinados" }
-      - { id: b, text: "a energia depende apenas da potência, não do tempo" }
-      - { id: c, text: "$P = Q/\\Delta t$, energia por tempo, em watts" }
-      - { id: d, text: "fração da energia que efetivamente aquece o sistema" }
+      - { id: a, text: "Aquecimento elétrico" }
+      - { id: b, text: "Potência térmica" }
+      - { id: c, text: "Rendimento térmico" }
+      - { id: d, text: "Energia necessária" }
     answer: a
-    explanation: "Energia necessária: $Q = P \\Delta t$ e $Q = m c \\Delta T$ podem ser combinados."
+    explanation: "A descrição corresponde a Aquecimento elétrico: a potência dissipada pelo resistor aquece a água: $P = U i$."
 
   - id: fis-term-isolamento-g01
     type: true_false
@@ -1288,18 +1306,31 @@ questions:
 
   - id: fis-term-isolamento-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-term-isolamento]
+    statement: "Uma garrafa térmica reduz as trocas de calor porque:"
+    options:
+      - { id: a, text: "usa apenas um material que bloqueia a condução" }
+      - { id: b, text: "impede totalmente qualquer troca de calor, por tempo infinito" }
+      - { id: c, text: "combina paredes espelhadas, vácuo e tampa isolante, limitando condução, convecção e radiação" }
+      - { id: d, text: "aquece o líquido internamente para compensar perdas" }
+    answer: c
+    explanation: "O vácuo elimina condução e convecção; as paredes espelhadas reduzem a radiação; a tampa isolante fecha o caminho restante."
+
+  - id: fis-term-isolamento-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-term-isolamento]
     statement: "Em relação a Isolamento térmico, qual afirmação está correta?"
     options:
-      - { id: a, text: "isola o corpo do ambiente, reduzindo a perda de calor" }
-      - { id: b, text: "combina paredes espelhadas, vácuo e tampa isolante para reduzir condução, convecção e radiação" }
+      - { id: a, text: "combina paredes espelhadas, vácuo e tampa isolante para reduzir condução, convecção e radiação" }
+      - { id: b, text: "isola o corpo do ambiente, reduzindo a perda de calor" }
       - { id: c, text: "reduz a transferência de calor usando materiais de baixa condutividade" }
       - { id: d, text: "impede totalmente qualquer troca de calor, mesmo com tempo infinito" }
     answer: c
     explanation: "Isolamento térmico: reduz a transferência de calor usando materiais de baixa condutividade."
 
-  - id: fis-term-isolamento-g03
+  - id: fis-term-isolamento-g04
     type: true_false
     difficulty: medium
     skills: [fis-term-isolamento]
@@ -1307,20 +1338,20 @@ questions:
     answer: true
     explanation: "Correto. Isolamento térmico: reduz a transferência de calor usando materiais de baixa condutividade."
 
-  - id: fis-term-isolamento-g04
+  - id: fis-term-isolamento-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-isolamento]
     statement: "Qual conceito corresponde à descrição: reduz a transferência de calor usando materiais de baixa condutividade?"
     options:
-      - { id: a, text: "Garrafa térmica" }
-      - { id: b, text: "Isolamento térmico" }
-      - { id: c, text: "Casaco de frio" }
-      - { id: d, text: "Janelas duplas" }
-    answer: b
+      - { id: a, text: "Casaco de frio" }
+      - { id: b, text: "Janelas duplas" }
+      - { id: c, text: "Isolamento térmico" }
+      - { id: d, text: "Garrafa térmica" }
+    answer: c
     explanation: "A descrição corresponde a Isolamento térmico: reduz a transferência de calor usando materiais de baixa condutividade."
 
-  - id: fis-term-isolamento-g05
+  - id: fis-term-isolamento-g06
     type: true_false
     difficulty: hard
     skills: [fis-term-isolamento]
@@ -1328,20 +1359,20 @@ questions:
     answer: false
     explanation: "Incorreto. Isolamento térmico: reduz a transferência de calor usando materiais de baixa condutividade. A formulação \"impede totalmente qualquer troca de calor, mesmo com tempo infinito\" é um erro comum."
 
-  - id: fis-term-isolamento-g06
+  - id: fis-term-isolamento-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-isolamento]
     statement: "Em relação a Garrafa térmica, qual afirmação está correta?"
     options:
-      - { id: a, text: "a camada de ar entre vidros reduz a condução e a convecção" }
+      - { id: a, text: "combina paredes espelhadas, vácuo e tampa isolante para reduzir condução, convecção e radiação" }
       - { id: b, text: "isola o corpo do ambiente, reduzindo a perda de calor" }
-      - { id: c, text: "combina paredes espelhadas, vácuo e tampa isolante para reduzir condução, convecção e radiação" }
-      - { id: d, text: "usa um material que impede apenas a condução, mas não a radiação" }
-    answer: c
+      - { id: c, text: "usa um material que impede apenas a condução, mas não a radiação" }
+      - { id: d, text: "a camada de ar entre vidros reduz a condução e a convecção" }
+    answer: a
     explanation: "Garrafa térmica: combina paredes espelhadas, vácuo e tampa isolante para reduzir condução, convecção e radiação."
 
-  - id: fis-term-isolamento-g07
+  - id: fis-term-isolamento-g08
     type: true_false
     difficulty: medium
     skills: [fis-term-isolamento]
@@ -1349,20 +1380,20 @@ questions:
     answer: true
     explanation: "Correto. Garrafa térmica: combina paredes espelhadas, vácuo e tampa isolante para reduzir condução, convecção e radiação."
 
-  - id: fis-term-isolamento-g08
+  - id: fis-term-isolamento-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-isolamento]
     statement: "Qual conceito corresponde à descrição: combina paredes espelhadas, vácuo e tampa isolante para reduzir condução, convecção e radiação?"
     options:
-      - { id: a, text: "Janelas duplas" }
-      - { id: b, text: "Garrafa térmica" }
+      - { id: a, text: "Garrafa térmica" }
+      - { id: b, text: "Casaco de frio" }
       - { id: c, text: "Isolamento térmico" }
-      - { id: d, text: "Casaco de frio" }
-    answer: b
+      - { id: d, text: "Janelas duplas" }
+    answer: a
     explanation: "A descrição corresponde a Garrafa térmica: combina paredes espelhadas, vácuo e tampa isolante para reduzir condução, convecção e radiação."
 
-  - id: fis-term-isolamento-g09
+  - id: fis-term-isolamento-g10
     type: true_false
     difficulty: hard
     skills: [fis-term-isolamento]
@@ -1370,24 +1401,11 @@ questions:
     answer: false
     explanation: "Incorreto. Garrafa térmica: combina paredes espelhadas, vácuo e tampa isolante para reduzir condução, convecção e radiação. A formulação \"usa um material que impede apenas a condução, mas não a radiação\" é um erro comum."
 
-  - id: fis-term-isolamento-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-term-isolamento]
-    statement: "Em relação a Casaco de frio, qual afirmação está correta?"
-    options:
-      - { id: a, text: "aquece o corpo gerando calor próprio" }
-      - { id: b, text: "reduz a transferência de calor usando materiais de baixa condutividade" }
-      - { id: c, text: "a camada de ar entre vidros reduz a condução e a convecção" }
-      - { id: d, text: "isola o corpo do ambiente, reduzindo a perda de calor" }
-    answer: d
-    explanation: "Casaco de frio: isola o corpo do ambiente, reduzindo a perda de calor."
-
   - id: fis-term-aplicacoes-cotidiano-g01
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-aplicacoes-cotidiano]
-    statement: "Por que a panela de pressão cozinha mais rápido?"
+    statement: "O que explica o cozimento mais rápido dos alimentos na panela de pressão?"
     options:
       - { id: a, text: "o vapor impede a transferência de calor" }
       - { id: b, text: "a pressão menor reduz o ponto de ebulição" }
@@ -1398,18 +1416,31 @@ questions:
 
   - id: fis-term-aplicacoes-cotidiano-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-term-aplicacoes-cotidiano]
+    statement: "A geladeira mantém o interior frio porque:"
+    options:
+      - { id: a, text: "apenas isola o interior do ambiente, sem gastar energia" }
+      - { id: b, text: "remove calor do interior e o libera no ambiente externo, consumindo trabalho" }
+      - { id: c, text: "cria frio do nada" }
+      - { id: d, text: "absorve calor sem liberá-lo em lugar nenhum" }
+    answer: b
+    explanation: "A geladeira é uma bomba de calor: retira calor do interior (que esfria) e o descarrega atrás, no ambiente, gastando energia elétrica."
+
+  - id: fis-term-aplicacoes-cotidiano-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-term-aplicacoes-cotidiano]
     statement: "Em relação a Panela de pressão, qual afirmação está correta?"
     options:
-      - { id: a, text: "depende de vento, umidade e radiação, não só da temperatura" }
+      - { id: a, text: "depende de vento, umidade e radiação, não só da temperatura do ar" }
       - { id: b, text: "aumenta a pressão e eleva o ponto de ebulição, acelerando o cozimento" }
       - { id: c, text: "diminui a pressão para ferver mais rápido a temperatura menor" }
       - { id: d, text: "absorve mais radiação e esquenta mais que roupa clara" }
     answer: b
     explanation: "Panela de pressão: aumenta a pressão e eleva o ponto de ebulição, acelerando o cozimento."
 
-  - id: fis-term-aplicacoes-cotidiano-g03
+  - id: fis-term-aplicacoes-cotidiano-g04
     type: true_false
     difficulty: medium
     skills: [fis-term-aplicacoes-cotidiano]
@@ -1417,20 +1448,20 @@ questions:
     answer: true
     explanation: "Correto. Panela de pressão: aumenta a pressão e eleva o ponto de ebulição, acelerando o cozimento."
 
-  - id: fis-term-aplicacoes-cotidiano-g04
+  - id: fis-term-aplicacoes-cotidiano-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-aplicacoes-cotidiano]
     statement: "Qual conceito corresponde à descrição: aumenta a pressão e eleva o ponto de ebulição, acelerando o cozimento?"
     options:
-      - { id: a, text: "Geladeira" }
-      - { id: b, text: "Sensação térmica" }
-      - { id: c, text: "Roupa escura no sol" }
-      - { id: d, text: "Panela de pressão" }
-    answer: d
+      - { id: a, text: "Sensação térmica percebida" }
+      - { id: b, text: "Roupa escura no sol" }
+      - { id: c, text: "Panela de pressão" }
+      - { id: d, text: "Geladeira" }
+    answer: c
     explanation: "A descrição corresponde a Panela de pressão: aumenta a pressão e eleva o ponto de ebulição, acelerando o cozimento."
 
-  - id: fis-term-aplicacoes-cotidiano-g05
+  - id: fis-term-aplicacoes-cotidiano-g06
     type: true_false
     difficulty: hard
     skills: [fis-term-aplicacoes-cotidiano]
@@ -1438,57 +1469,44 @@ questions:
     answer: false
     explanation: "Incorreto. Panela de pressão: aumenta a pressão e eleva o ponto de ebulição, acelerando o cozimento. A formulação \"diminui a pressão para ferver mais rápido a temperatura menor\" é um erro comum."
 
-  - id: fis-term-aplicacoes-cotidiano-g06
+  - id: fis-term-aplicacoes-cotidiano-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-term-aplicacoes-cotidiano]
-    statement: "Em relação a Sensação térmica, qual afirmação está correta?"
+    statement: "Em relação a Sensação térmica percebida, qual afirmação está correta?"
     options:
       - { id: a, text: "remove calor do interior e o libera no ambiente externo, gastando trabalho" }
-      - { id: b, text: "absorve mais radiação e esquenta mais que roupa clara" }
-      - { id: c, text: "é a temperatura real medida pelo termômetro" }
-      - { id: d, text: "depende de vento, umidade e radiação, não só da temperatura" }
-    answer: d
-    explanation: "Sensação térmica: depende de vento, umidade e radiação, não só da temperatura."
+      - { id: b, text: "é a temperatura real medida pelo termômetro" }
+      - { id: c, text: "depende de vento, umidade e radiação, não só da temperatura do ar" }
+      - { id: d, text: "absorve mais radiação e esquenta mais que roupa clara" }
+    answer: c
+    explanation: "Sensação térmica percebida: depende de vento, umidade e radiação, não só da temperatura do ar."
 
-  - id: fis-term-aplicacoes-cotidiano-g07
+  - id: fis-term-aplicacoes-cotidiano-g08
     type: true_false
     difficulty: medium
     skills: [fis-term-aplicacoes-cotidiano]
-    statement: "Sensação térmica: depende de vento, umidade e radiação, não só da temperatura."
+    statement: "Sensação térmica percebida: depende de vento, umidade e radiação, não só da temperatura do ar."
     answer: true
-    explanation: "Correto. Sensação térmica: depende de vento, umidade e radiação, não só da temperatura."
+    explanation: "Correto. Sensação térmica percebida: depende de vento, umidade e radiação, não só da temperatura do ar."
 
-  - id: fis-term-aplicacoes-cotidiano-g08
+  - id: fis-term-aplicacoes-cotidiano-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-term-aplicacoes-cotidiano]
-    statement: "Qual conceito corresponde à descrição: depende de vento, umidade e radiação, não só da temperatura?"
+    statement: "Qual conceito corresponde à descrição: depende de vento, umidade e radiação, não só da temperatura do ar?"
     options:
-      - { id: a, text: "Sensação térmica" }
-      - { id: b, text: "Panela de pressão" }
+      - { id: a, text: "Panela de pressão" }
+      - { id: b, text: "Roupa escura no sol" }
       - { id: c, text: "Geladeira" }
-      - { id: d, text: "Roupa escura no sol" }
-    answer: a
-    explanation: "A descrição corresponde a Sensação térmica: depende de vento, umidade e radiação, não só da temperatura."
+      - { id: d, text: "Sensação térmica percebida" }
+    answer: d
+    explanation: "A descrição corresponde a Sensação térmica percebida: depende de vento, umidade e radiação, não só da temperatura do ar."
 
-  - id: fis-term-aplicacoes-cotidiano-g09
+  - id: fis-term-aplicacoes-cotidiano-g10
     type: true_false
     difficulty: hard
     skills: [fis-term-aplicacoes-cotidiano]
-    statement: "Sensação térmica: é a temperatura real medida pelo termômetro."
+    statement: "Sensação térmica percebida: é a temperatura real medida pelo termômetro."
     answer: false
-    explanation: "Incorreto. Sensação térmica: depende de vento, umidade e radiação, não só da temperatura. A formulação \"é a temperatura real medida pelo termômetro\" é um erro comum."
-
-  - id: fis-term-aplicacoes-cotidiano-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-term-aplicacoes-cotidiano]
-    statement: "Em relação a Roupa escura no sol, qual afirmação está correta?"
-    options:
-      - { id: a, text: "reflete mais radiação e por isso esquenta mais" }
-      - { id: b, text: "aumenta a pressão e eleva o ponto de ebulição, acelerando o cozimento" }
-      - { id: c, text: "remove calor do interior e o libera no ambiente externo, gastando trabalho" }
-      - { id: d, text: "absorve mais radiação e esquenta mais que roupa clara" }
-    answer: d
-    explanation: "Roupa escura no sol: absorve mais radiação e esquenta mais que roupa clara."
+    explanation: "Incorreto. Sensação térmica percebida: depende de vento, umidade e radiação, não só da temperatura do ar. A formulação \"é a temperatura real medida pelo termômetro\" é um erro comum."

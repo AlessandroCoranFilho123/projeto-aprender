@@ -9,7 +9,7 @@ Este tema conecta dados experimentais de velocidade a mecanismos moleculares, pa
 
 ### Conceitos essenciais
 
-- **Complexo ativado** — espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes.
+- **Complexo ativado da TST** — espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes.
 - **Energia de ativação de TST** — diferença de energia entre o complexo ativado e os reagentes, incluindo energia de ponto zero.
 - **Equação de Eyring** — k = (kB T/h) exp(-ΔG‡/RT).
 - **Entropia de ativação** — negativa em mecanismos associativos que organizam o estado de transição.
@@ -20,6 +20,6 @@ Este tema conecta dados experimentais de velocidade a mecanismos moleculares, pa
 
 ### Exemplo
 
-**Pergunta:** Em relação a Complexo ativado, qual afirmação está correta?
+**Pergunta:** Para uma reação a 300 K, ΔH‡ = 40 kJ/mol e ΔS‡ = -50 J/(mol·K). Qual é ΔG‡, em kJ/mol? (responda apenas com o número)
 
-**Resolução:** Complexo ativado: espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes.
+**Resolução:** ΔG‡ = ΔH‡ − TΔS‡ = 40 − 300 × (-50)/1000 = 55 kJ/mol. Resposta: 55.

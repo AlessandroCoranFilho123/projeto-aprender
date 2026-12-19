@@ -15,6 +15,6 @@ Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Bernardo Soares, qual afirmação está correta?
+**Pergunta:** O Livro do Desassossego é atribuído a:
 
-**Resolução:** Bernardo Soares: semi-heterônimo de Pessoa, autor do Livro do Desassossego.
+**Resolução:** Soares tem estilo próximo ao de Pessoa, mas identidade própria, sendo por isso semi-heterônimo.

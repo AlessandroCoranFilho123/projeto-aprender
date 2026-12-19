@@ -15,6 +15,6 @@ Este tema estuda a classificação dos textos literários em gêneros e os conce
 
 ### Exemplo
 
-**Pergunta:** Em relação a Conto, qual afirmação está correta?
+**Pergunta:** Uma narrativa breve, com unidade de ação e poucos personagens, é:
 
-**Resolução:** Conto: narrativa breve com unidade de ação e poucos personagens.
+**Resolução:** O conto condensa uma ação única; o romance expande tramas e personagens.

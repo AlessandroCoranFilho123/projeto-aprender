@@ -9,8 +9,8 @@ As leis dos gases conectam pressão, volume e temperatura; a termodinâmica most
 
 ### Conceitos essenciais
 
-- **Transformação isobárica** — pressão constante, com $W = p \Delta V$.
-- **Transformação isocórica** — volume constante, sem trabalho ($W = 0$).
+- **Transformação isobárica e trabalho** — pressão constante, com $W = p \Delta V$.
+- **Transformação isocórica sem trabalho** — volume constante, sem trabalho ($W = 0$).
 - **Transformação isotérmica** — temperatura constante, com $W = n R T \ln(V_2/V_1)$.
 - **Trabalho do gás** — área sob a curva no gráfico p × V.
 

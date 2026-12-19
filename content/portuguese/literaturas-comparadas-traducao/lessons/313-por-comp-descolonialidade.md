@@ -15,6 +15,6 @@ Este tema conecta a leitura comparada de literaturas às teorias e práticas da 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Descolonialidade, qual afirmação está correta?
+**Pergunta:** Traduzir um mito indígena em parceria com a comunidade, negociando escolhas e legitimando sua voz, é um exemplo de...
 
-**Resolução:** Descolonialidade: crítica às permanências coloniais no saber e no poder.
+**Resolução:** A prática descolonial negocia com a comunidade e questiona assimetrias entre línguas e saberes.

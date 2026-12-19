@@ -10,12 +10,12 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 ### Conceitos essenciais
 
 - **Hibridização** — mistura de orbitais atômicos que gera orbitais equivalentes com geometria definida, como sp3 tetraédrica.
-- **Ressonância** — delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes.
+- **Ressonância de Lewis** — delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes.
 - **Eletronegatividade** — tendência de um átomo em atrair elétrons de uma ligação.
 - **Polarizabilidade** — facilidade com que a nuvem eletrônica se distorce sob um campo elétrico externo.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Hibridização, qual afirmação está correta?
+**Pergunta:** A energia média da ligação C–C no etano é 346 kJ/mol e a da ligação C=C no eteno é 600 kJ/mol. Qual é a energia aproximada da componente pi da dupla, em kJ/mol? (responda apenas com o número)
 
-**Resolução:** Hibridização: mistura de orbitais atômicos que gera orbitais equivalentes com geometria definida, como sp3 tetraédrica.
+**Resolução:** A dupla é uma ligação sigma mais uma pi: E(pi) ≈ E(C=C) − E(C–C) = 600 − 346 = 254 kJ/mol. Resposta: 254.

@@ -15,6 +15,6 @@ Este tema estuda a classificação dos textos literários em gêneros e os conce
 
 ### Exemplo
 
-**Pergunta:** Em relação a Romance, qual afirmação está correta?
+**Pergunta:** Um romance que acompanha o amadurecimento do protagonista desde a juventude é:
 
-**Resolução:** Romance: narrativa longa em prosa com personagens desenvolvidos e tramas amplas.
+**Resolução:** O romance de formação focaliza o desenvolvimento do personagem ao longo do tempo.

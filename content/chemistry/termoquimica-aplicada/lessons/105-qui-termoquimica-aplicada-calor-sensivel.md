@@ -9,7 +9,7 @@ Este tema aplica a energia das reações a cálculos e à previsão de espontane
 
 ### Conceitos essenciais
 
-- **Calor sensível** — calor que altera a temperatura do corpo, Q = mcΔT.
+- **Calor sensível (Q = mcΔT)** — calor que altera a temperatura do corpo, Q = mcΔT.
 - **Calor específico (c)** — quantidade de calor para variar 1 °C em 1 g de substância.
 - **Capacidade térmica (C)** — calor por grau de variação, C = mc, em cal/°C.
 - **Água e calor específico** — tem alto calor específico, cerca de 1 cal/(g·°C).

@@ -19,6 +19,6 @@ Este tema aplica a mecânica quântica a átomos e moléculas, ligando estrutura
 
 ### Exemplo
 
-**Pergunta:** Em relação a Orbital molecular, qual afirmação está correta?
+**Pergunta:** Quatro orbitais atômicos se combinam para formar a estrutura molecular. Quantos orbitais moleculares resultam? (responda apenas com o número)
 
-**Resolução:** Orbital molecular: combinação linear de orbitais atômicos que descreve elétrons na molécula.
+**Resolução:** A combinação linear de $N$ orbitais atômicos gera exatamente $N$ orbitais moleculares. Resposta: 4.

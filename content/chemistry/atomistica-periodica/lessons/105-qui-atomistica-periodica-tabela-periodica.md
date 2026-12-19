@@ -16,6 +16,6 @@ Este tema conecta a estrutura do átomo à organização da tabela periódica e 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Períodos, qual afirmação está correta?
+**Pergunta:** Um elemento neutro tem configuração de valência 2s2. Em que período da tabela periódica ele está? (responda apenas com o número)
 
-**Resolução:** Períodos: linhas horizontais da tabela, que indicam o número de camadas eletrônicas.
+**Resolução:** A camada mais externa é n = 2, portanto o elemento está no 2º período. Resposta: 2.

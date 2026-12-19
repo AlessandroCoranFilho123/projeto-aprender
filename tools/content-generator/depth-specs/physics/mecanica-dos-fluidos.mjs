@@ -30,6 +30,21 @@ export default {
           statement: `Uma amostra de fluido ocupa $V = ${v}$ m³ e tem massa específica $\\rho = ${rho}$ kg/m³. Calcule a massa em kg.`,
           value: rho * v,
           explanation: `$m = \\rho V = ${rho} \\cdot ${v} = ${rho * v}$ kg.`,
+        }, {
+          type: 'numeric',
+          statement: `Para a mesma massa específica $\\rho = ${rho}$ kg/m³, calcule o peso específico $\\gamma = \\rho g$ em N/m³ (use $g = 10$ m/s²).`,
+          value: rho * 10,
+          explanation: `$\\gamma = \\rho g = ${rho} \\cdot 10 = ${rho * 10}$ N/m³.`,
+        }, {
+          type: 'mc',
+          statement: 'A viscosidade cinemática $\\nu$ de um fluido é:',
+          correct: 'a razão entre a viscosidade dinâmica e a massa específica',
+          wrong: [
+            'o produto entre a massa específica e a viscosidade dinâmica',
+            'a tensão de cisalhamento dividida pela velocidade',
+            'a vazão em massa por unidade de área',
+          ],
+          explanation: '$\\nu = \\mu/\\rho$; como é uma razão de difusividade de momento, tem dimensão de área por tempo (m²/s).',
         }];
       },
     },
@@ -54,6 +69,21 @@ export default {
           statement: `Em regime permanente, o campo de velocidade é $v = ${k} x$ m/s. Calcule a aceleração convectiva $v\\frac{dv}{dx}$ em m/s² na posição $x = ${x}$ m.`,
           value: k * k * x,
           explanation: `$v\\frac{dv}{dx} = (${k}x) \\cdot ${k} = ${k}^2 x = ${k * k} \\cdot ${x} = ${k * k * x}$ m/s².`,
+        }, {
+          type: 'numeric',
+          statement: `Se o campo depende do tempo, $v = ${k} x t$ m/s ($x$ em m, $t$ em s), calcule a derivada material $\\frac{Dv}{Dt} = \\frac{\\partial v}{\\partial t} + v\\frac{\\partial v}{\\partial x}$ em $x = ${x}$ m e $t = 1$ s, em m/s².`,
+          value: k * x + k * k * x * x,
+          explanation: `$\\frac{\\partial v}{\\partial t} = ${k}x = ${k * x}$ e $v\\frac{\\partial v}{\\partial x} = (${k}x) \\cdot ${k} = ${k * k * x}$; somando, $${k * x} + ${k * k * x} = ${k * x + k * k * x * x}$ m/s².`,
+        }, {
+          type: 'mc',
+          statement: 'A derivada material difere da derivada parcial no tempo porque:',
+          correct: 'acompanha uma partícula do fluido, somando o termo convectivo',
+          wrong: [
+            'despreza a dependência temporal do campo',
+            'vale apenas em regime permanente',
+            'é independente do campo de velocidade',
+          ],
+          explanation: '$\\frac{D}{Dt} = \\frac{\\partial}{\\partial t} + (\\vec{v}\\cdot\\nabla)$: a derivada material mede a variação vista por quem se move com o fluido.',
         }];
       },
     },
@@ -79,6 +109,21 @@ export default {
           statement: `Um líquido incompressível escoa por um tubo com área $A_1 = ${a1}$ cm² e velocidade $v_1 = ${v1}$ m/s. Na saída a área é $A_2 = ${a2}$ cm². Calcule $v_2$ em m/s.`,
           value: a1 * x,
           explanation: `$A_1 v_1 = A_2 v_2$, logo $v_2 = \\frac{${a1} \\cdot ${v1}}{${a2}} = ${a1 * x}$ m/s.`,
+        }, {
+          type: 'mc',
+          statement: 'Em regime permanente e incompressível, quando a área da seção de um tubo diminui, a velocidade do fluido:',
+          correct: 'aumenta, pois a vazão volumétrica se conserva',
+          wrong: [
+            'diminui na mesma proporção',
+            'permanece igual',
+            'pode aumentar ou diminuir conforme a pressão',
+          ],
+          explanation: '$A v = const$: área menor exige velocidade maior para a mesma vazão.',
+        }, {
+          type: 'tf',
+          statement: 'Em regime permanente e incompressível, a vazão volumétrica é a mesma em qualquer seção do tubo.',
+          answer: true,
+          explanation: 'A equação da continuidade $A_1 v_1 = A_2 v_2$ expressa a conservação de massa com $\\rho$ constante.',
         }];
       },
     },
@@ -102,6 +147,21 @@ export default {
           statement: `Em um líquido em repouso de massa específica $\\rho = ${rho}$ kg/m³, calcule a pressão hidrostática em Pa a $h = ${h}$ m de profundidade (use $g = 10$ m/s²).`,
           value: rho * 10 * h,
           explanation: `$p = \\rho g h = ${rho} \\cdot 10 \\cdot ${h} = ${rho * 10 * h}$ Pa.`,
+        }, {
+          type: 'numeric',
+          statement: `Para o mesmo líquido ($\\rho = ${rho}$ kg/m³), calcule o módulo do gradiente vertical de pressão $|dp/dz| = \\rho g$ em Pa/m (use $g = 10$ m/s²).`,
+          value: rho * 10,
+          explanation: `$|dp/dz| = \\rho g = ${rho} \\cdot 10 = ${rho * 10}$ Pa/m.`,
+        }, {
+          type: 'mc',
+          statement: 'A equação de Euler do movimento de fluidos supõe:',
+          correct: 'fluido ideal, sem viscosidade',
+          wrong: [
+            'fluido com atrito interno dominante',
+            'apenas fluidos em repouso',
+            'apenas escoamentos compressíveis',
+          ],
+          explanation: 'Euler despreza a difusão viscosa de momento; os termos de viscosidade aparecem em Navier–Stokes.',
         }];
       },
     },
@@ -125,6 +185,21 @@ export default {
           statement: `Água escoa por um orifício a $h = ${h}$ m abaixo da superfície livre de um reservatório. Com $g = 10$ m/s², calcule a velocidade de saída em m/s (Torricelli).`,
           value: 10 * s,
           explanation: `$v = \\sqrt{2gh} = \\sqrt{2 \\cdot 10 \\cdot ${h}} = ${10 * s}$ m/s.`,
+        }, {
+          type: 'numeric',
+          statement: `Para essa mesma velocidade de saída ($v = ${10 * s}$ m/s) em água de massa específica $1000$ kg/m³, calcule a pressão dinâmica $\\frac{1}{2}\\rho v^2$ em Pa.`,
+          value: 500 * (10 * s) * (10 * s),
+          explanation: `$\\frac{1}{2}\\rho v^2 = \\frac{1}{2} \\cdot 1000 \\cdot ${10 * s}^2 = ${500 * (10 * s) * (10 * s)}$ Pa.`,
+        }, {
+          type: 'mc',
+          statement: 'Em um estreitamento horizontal de um tubo (efeito Venturi), a pressão no fluido:',
+          correct: 'diminui onde a velocidade aumenta',
+          wrong: [
+            'aumenta onde a velocidade aumenta',
+            'permanece constante ao longo da linha de corrente',
+            'depende apenas da altura do tubo',
+          ],
+          explanation: 'Na linha de corrente, $p + \\frac{1}{2}\\rho v^2 = const$: velocidade maior implica pressão menor.',
         }];
       },
     },
@@ -149,6 +224,21 @@ export default {
           statement: `Um fluido tem viscosidade dinâmica $\\mu = ${mu}$ Pa s e massa específica $\\rho = ${rho}$ kg/m³. Calcule a viscosidade cinemática $\\nu$ em m²/s.`,
           value: nu,
           explanation: `$\\nu = \\frac{\\mu}{\\rho} = \\frac{${mu}}{${rho}} = ${nu}$ m²/s.`,
+        }, {
+          type: 'numeric',
+          statement: `Para o mesmo fluido ($\\mu = ${mu}$ Pa s) escoando com gradiente de velocidade $du/dy = 1$ s⁻¹ junto à parede, calcule a tensão de cisalhamento $\\tau = \\mu\\, du/dy$ em Pa.`,
+          value: mu,
+          explanation: `$\\tau = \\mu \\frac{du}{dy} = ${mu} \\cdot 1 = ${mu}$ Pa.`,
+        }, {
+          type: 'mc',
+          statement: 'A condição de não deslizamento na interface fluido–parede estabelece que:',
+          correct: 'a velocidade do fluido na parede é igual à da parede',
+          wrong: [
+            'a velocidade do fluido é máxima na parede',
+            'a velocidade do fluido é perpendicular à parede',
+            'a velocidade do fluido é sempre nula, mesmo com parede móvel',
+          ],
+          explanation: 'Efeitos de aderência viscosa igualam as velocidades na interface; a parede arrasta o fluido vizinho.',
         }];
       },
     },
@@ -163,6 +253,22 @@ export default {
         ['Escoamento turbulento', 'movimento caótico e tridimensional com mistura e flutuações de velocidade', 'movimento perfeitamente ordenado em camadas'],
         ['Transição de regime', 'mudança de laminar para turbulento quando o número de Reynolds cresce', 'mudança que ocorre apenas quando a temperatura muda'],
       ],
+      apps: () => [{
+        type: 'mc',
+        statement: 'Em dutos, o escoamento laminar ocorre tipicamente para números de Reynolds:',
+        correct: 'baixos, tipicamente abaixo de cerca de 2300',
+        wrong: [
+          'altos, acima de 10000',
+          'exatamente iguais a 1',
+          'irrelevantes, pois não há transição',
+        ],
+        explanation: 'Abaixo do Reynolds crítico a viscosidade estabiliza o escoamento em camadas; acima dele aparecem flutuações e turbulência.',
+      }, {
+        type: 'tf',
+        statement: 'A turbulência se caracteriza por flutuações caóticas de velocidade e mistura entre as camadas do fluido.',
+        answer: true,
+        explanation: 'Vórtices tridimensionais e flutuações de velocidade distinguem o regime turbulento do laminar ordenado.',
+      }],
     },
     {
       id: 'fis-mecanica-dos-fluidos-numero-de-reynolds',
@@ -186,6 +292,21 @@ export default {
           statement: `Um escoamento tem velocidade $v = ${v}$ m/s, diâmetro característico $D = ${d}$ m e viscosidade cinemática $\\nu = ${nu}$ m²/s. Calcule o número de Reynolds.`,
           value: re,
           explanation: `$Re = \\frac{v D}{\\nu} = \\frac{${v} \\cdot ${d}}{${nu}} = ${re}$.`,
+        }, {
+          type: 'numeric',
+          statement: `Se o diâmetro característico fosse o dobro ($D = ${2 * d}$ m), mantendo $v = ${v}$ m/s e $\\nu = ${nu}$ m²/s, qual seria o novo número de Reynolds?`,
+          value: 2 * re,
+          explanation: `$Re' = \\frac{v \\cdot ${2 * d}}{\\nu} = 2 \\cdot \\frac{${v} \\cdot ${d}}{${nu}} = ${2 * re}$.`,
+        }, {
+          type: 'mc',
+          statement: 'O número de Reynolds mede a razão entre:',
+          correct: 'forças inerciais e forças viscosas',
+          wrong: [
+            'forças de pressão e gravitacionais',
+            'velocidade e pressão',
+            'energia e entropia',
+          ],
+          explanation: '$Re = \\rho v D/\\mu$ compara o termo convectivo (inércia) ao termo viscoso de Navier–Stokes.',
         }];
       },
     },
@@ -208,6 +329,21 @@ export default {
           statement: `Um escoamento potencial tem $\\phi = x^2 - y^2$. Calcule a componente $v_x$ em m/s no ponto de coordenada $x = ${x}$ m.`,
           value: 2 * x,
           explanation: `$v_x = \\frac{\\partial \\phi}{\\partial x} = 2x = ${2 * x}$ m/s.`,
+        }, {
+          type: 'numeric',
+          statement: `Ainda com $\\phi = x^2 - y^2$, calcule $v_x$ em m/s no ponto $x = ${2 * x}$ m.`,
+          value: 4 * x,
+          explanation: `$v_x = 2x = 2 \\cdot ${2 * x} = ${4 * x}$ m/s.`,
+        }, {
+          type: 'mc',
+          statement: 'Em um escoamento potencial, a vorticidade é:',
+          correct: 'nula, pois o campo é irrotacional',
+          wrong: [
+            'máxima no centro do escoamento',
+            'igual à divergência da velocidade',
+            'proporcional à velocidade',
+          ],
+          explanation: '$\\vec v = \\nabla\\phi$ implica $\\nabla \\times \\vec v = \\nabla \\times \\nabla\\phi = 0$.',
         }];
       },
     },
@@ -231,6 +367,21 @@ export default {
           statement: `Um fluido gira como corpo rígido com velocidade angular $\\omega = ${w}$ rad/s. Calcule o módulo da vorticidade em rad/s.`,
           value: 2 * w,
           explanation: `Para $\\vec{v} = \\vec{\\omega} \\times \\vec{r}$ a vorticidade vale $2\\vec{\\omega}$, logo $|\\zeta| = 2 \\cdot ${w} = ${2 * w}$ rad/s.`,
+        }, {
+          type: 'numeric',
+          statement: `Para o mesmo fluido ($\\omega = ${w}$ rad/s), calcule a circulação $\\Gamma$ ao longo de um contorno quadrado de área $A = ${w * w}$ m² contido no escoamento, em m²/s.`,
+          value: 2 * w * w * w,
+          explanation: `$\\Gamma = \\int \\vec\\zeta \\cdot d\\vec S = |\\zeta| A = ${2 * w} \\cdot ${w * w} = ${2 * w * w * w}$ m²/s.`,
+        }, {
+          type: 'mc',
+          statement: 'Pelo teorema de Kelvin, em fluido ideal barotrópico a circulação ao longo de um contorno material:',
+          correct: 'se conserva ao longo do tempo',
+          wrong: [
+            'cresce sempre com o tempo',
+            'só se conserva na presença de atrito',
+            'é sempre nula',
+          ],
+          explanation: 'Sem difusão viscosa nem gradientes de densidade cruzados com pressão, $d\\Gamma/dt = 0$.',
         }];
       },
     },
@@ -246,6 +397,32 @@ export default {
         ['Separação da camada limite', 'descolamento da camada quando o gradiente adverso de pressão supera os efeitos inerciais', 'aumento da velocidade junto à parede por efeito viscoso'],
       ],
       formulas: ['$Re_x = \\frac{\\rho U x}{\\mu}$'],
+      apps: ({ randint }) => {
+        const u = 2;
+        const nu = 1;
+        const x = randint(1, 5);
+        return [{
+          type: 'numeric',
+          statement: `Uma placa plana está imersa em escoamento com velocidade externa $U = ${u}$ m/s e viscosidade cinemática $\\nu = ${nu}$ m²/s. Calcule o Reynolds local $Re_x = Ux/\\nu$ em $x = ${x}$ m.`,
+          value: (u * x) / nu,
+          explanation: `$Re_x = \\frac{U x}{\\nu} = \\frac{${u} \\cdot ${x}}{${nu}} = ${(u * x) / nu}$.`,
+        }, {
+          type: 'mc',
+          statement: 'A separação da camada limite ocorre quando:',
+          correct: 'o gradiente adverso de pressão vence os efeitos inerciais junto à parede',
+          wrong: [
+            'a viscosidade se anula no fluido',
+            'a velocidade externa é constante',
+            'o número de Reynolds tende a zero',
+          ],
+          explanation: 'Com $dp/dx > 0$, o fluido próximo à parede desacelera até reverter, descolando da superfície e formando esteira.',
+        }, {
+          type: 'tf',
+          statement: 'Dentro da camada limite o efeito viscoso é relevante e a velocidade vai de zero na parede ao valor externo.',
+          answer: true,
+          explanation: 'É a definição da camada limite: transição da condição de não deslizamento até $U$ em uma espessura $\\delta$.',
+        }];
+      },
     },
     {
       id: 'fis-mecanica-dos-fluidos-perda-de-carga',
@@ -269,6 +446,21 @@ export default {
           statement: `Em um duto com $L/D = ${ratio}$, fator de atrito $f = 0{,}02$ e velocidade $v = ${v}$ m/s, calcule a perda de carga $h_f$ em metros (use $g = 10$ m/s²).`,
           value: decimal(hf),
           explanation: `$h_f = f \\frac{L}{D} \\frac{v^2}{2g} = 0{,}02 \\cdot ${ratio} \\cdot \\frac{${v * v}}{20} = ${decimal(hf)}$ m.`,
+        }, {
+          type: 'numeric',
+          statement: `Para o mesmo duto, se o fator de atrito dobrasse ($f = 0{,}04$), mantendo $L/D = ${ratio}$ e $v = ${v}$ m/s, qual seria a perda de carga em metros?`,
+          value: decimal(2 * hf),
+          explanation: `$h_f$ é proporcional a $f$: $2 \\cdot ${decimal(hf)} = ${decimal(2 * hf)}$ m.`,
+        }, {
+          type: 'mc',
+          statement: 'Na equação de Darcy–Weisbach, a perda de carga $h_f$ é proporcional a:',
+          correct: '$(L/D)$ e ao quadrado da velocidade',
+          wrong: [
+            'à pressão atmosférica local',
+            'à raiz quadrada da velocidade',
+            'apenas à viscosidade do fluido',
+          ],
+          explanation: '$h_f = f \\frac{L}{D}\\frac{v^2}{2g}$: proporcional ao comprimento relativo e a $v^2$ (para $f$ constante).',
         }];
       },
     },
@@ -293,6 +485,21 @@ export default {
           statement: `Uma bolha de sabão tem raio $R = ${r}$ m e a tensão superficial do filme vale $\\gamma = ${g}$ N/m. Calcule a diferença de pressão $\\Delta p$ em Pa.`,
           value: decimal(dp),
           explanation: `$\\Delta p = \\frac{2\\gamma}{R} = \\frac{2 \\cdot ${g}}{${r}} = ${decimal(dp)}$ Pa.`,
+        }, {
+          type: 'numeric',
+          statement: `Uma película líquida de tensão superficial $\\gamma = ${g}$ N/m aumenta sua área em $\\Delta A = ${r}$ m². Calcule a energia superficial $W = \\gamma \\Delta A$ em joules.`,
+          value: g * r,
+          explanation: `$W = \\gamma \\Delta A = ${g} \\cdot ${r} = ${g * r}$ J.`,
+        }, {
+          type: 'mc',
+          statement: 'A tensão superficial tem dimensão de:',
+          correct: 'força por unidade de comprimento (ou energia por área)',
+          wrong: [
+            'pressão por unidade de volume',
+            'massa por unidade de tempo',
+            'aceleração por unidade de comprimento',
+          ],
+          explanation: 'N/m e J/m² são equivalentes: a tensão é a energia necessária para criar nova área de interface.',
         }];
       },
     },
@@ -315,6 +522,21 @@ export default {
           statement: `Um avião voa a $v = ${v}$ m/s. Com velocidade do som $c = 340$ m/s, calcule o número de Mach.`,
           value: decimal(v / 340),
           explanation: `$M = \\frac{v}{c} = \\frac{${v}}{340} = ${decimal(v / 340)}$.`,
+        }, {
+          type: 'numeric',
+          statement: 'Se o avião voasse a Mach 3, com velocidade do som $c = 340$ m/s, qual seria sua velocidade em m/s?',
+          value: 1020,
+          explanation: `$v = M c = 3 \\cdot 340 = 1020$ m/s.`,
+        }, {
+          type: 'mc',
+          statement: 'Uma onda de choque se forma quando:',
+          correct: 'o escoamento é supersônico e há descontinuidade de pressão e temperatura',
+          wrong: [
+            'o escoamento é subsônico e lento',
+            'a velocidade do som se torna infinita',
+            'a massa específica do fluido é constante',
+          ],
+          explanation: 'Perturbações não conseguem se propagar a montante em $M > 1$; elas se acumulam numa descontinuidade (choque).',
         }];
       },
     },
@@ -338,6 +560,21 @@ export default {
           statement: `Um tubo de Pitot mede $\\Delta p = ${dp}$ Pa em água de massa específica $\\rho = 1000$ kg/m³. Calcule a velocidade do escoamento em m/s.`,
           value: s,
           explanation: `$v = \\sqrt{\\frac{2\\Delta p}{\\rho}} = \\sqrt{\\frac{2 \\cdot ${dp}}{1000}} = ${s}$ m/s.`,
+        }, {
+          type: 'numeric',
+          statement: `Se a pressão diferencial quadruplicasse ($\\Delta p = ${4 * dp}$ Pa), mantendo $\\rho = 1000$ kg/m³, qual seria a nova velocidade em m/s?`,
+          value: 2 * s,
+          explanation: `$v = \\sqrt{\\frac{2 \\cdot ${4 * dp}}{1000}} = 2\\sqrt{\\frac{2 \\cdot ${dp}}{1000}} = ${2 * s}$ m/s.`,
+        }, {
+          type: 'mc',
+          statement: 'Um tubo de Pitot mede diretamente:',
+          correct: 'a pressão de estagnação, da qual se obtém a velocidade',
+          wrong: [
+            'a vazão em massa sem usar pressão',
+            'a viscosidade do fluido',
+            'a tensão superficial da interface',
+          ],
+          explanation: 'A pressão de estagnação $p_0 = p + \\frac{1}{2}\\rho v^2$ permite obter $v = \\sqrt{2(p_0 - p)/\\rho}$.',
         }];
       },
     },

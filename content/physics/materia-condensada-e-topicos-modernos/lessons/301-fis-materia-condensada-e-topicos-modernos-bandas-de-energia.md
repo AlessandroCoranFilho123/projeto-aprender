@@ -15,6 +15,6 @@ Este tema final fecha a trilha aplicando a mecânica quântica a sólidos, da es
 
 ### Exemplo
 
-**Pergunta:** Em relação a Estrutura de bandas, qual afirmação está correta?
+**Pergunta:** Um sólido se comporta como isolante quando:
 
-**Resolução:** Estrutura de bandas: faixas permitidas de energia separadas por gaps em sólidos periódicos.
+**Resolução:** Sem portadores parciais e com gap grande, a condução elétrica é desprezível.

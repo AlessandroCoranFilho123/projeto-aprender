@@ -20,6 +20,6 @@ Este tema cobre a relatividade especial de forma covariante e introduz a relativ
 
 ### Exemplo
 
-**Pergunta:** Em relação a Quadripotencial, qual afirmação está correta?
+**Pergunta:** Com $E_x = 300$ V/m e $c = 3 \times 10^8$ m/s, calcule $|F^{01}| = E_x/c$ em microtesla ($\mu$T). (responda apenas com o número)
 
-**Resolução:** Quadripotencial: $A^\mu = (\phi/c, \vec{A})$ reúne os potenciais em um quadrivetor.
+**Resolução:** $|F^{01}| = \frac{300}{3 \times 10^8} = 10^{-6}$ T $= 1$ $\mu$T. Resposta: 1.

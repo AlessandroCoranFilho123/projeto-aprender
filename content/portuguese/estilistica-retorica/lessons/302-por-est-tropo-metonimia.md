@@ -10,11 +10,11 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 ### Conceitos essenciais
 
 - **Tropo** — figura que opera deslocamento de sentido pelo uso de uma expressão fora do seu significado literal.
-- **Ironia** — dizer o contrário do que se pretende comunicar, apoiado em contexto.
+- **Ironia retórica** — dizer o contrário do que se pretende comunicar, apoiado em contexto.
 - **Hipérbole** — exagero intencional que intensifica a expressão.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tropo, qual afirmação está correta?
+**Pergunta:** Dizer "Que dia maravilhoso!" durante uma tempestade é um exemplo de...
 
-**Resolução:** Tropo: figura que opera deslocamento de sentido pelo uso de uma expressão fora do seu significado literal.
+**Resolução:** A contradição entre o dito e a situação sinaliza a inversão irônica do sentido literal.

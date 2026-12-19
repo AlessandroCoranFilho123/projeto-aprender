@@ -16,6 +16,6 @@ Este tema conecta a estrutura eletrônica dos elementos à química de coordena�
 
 ### Exemplo
 
-**Pergunta:** Em relação a Teoria do campo ligante, qual afirmação está correta?
+**Pergunta:** Ao adicionar amônia a uma solução azul de sulfato de cobre(II), a cor muda. Qual é a explicação?
 
-**Resolução:** Teoria do campo ligante: combinação de eletrostática com covalência entre metal e ligante.
+**Resolução:** A cor de complexos de metais d vem de transições d-d (ou transferência de carga): ligantes diferentes desdobram os orbitais d de modo diferente, deslocando a banda absorvida.

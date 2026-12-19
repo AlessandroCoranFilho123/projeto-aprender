@@ -15,6 +15,6 @@ Este tema estuda como se organizam os termos da oração, identificando funçõe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Predicativo do sujeito, qual afirmação está correta?
+**Pergunta:** Em "Considero o projeto viável", o "viável" é:
 
-**Resolução:** Predicativo do sujeito: termo que atribui qualidade ao sujeito, como em ele está cansado.
+**Resolução:** O predicativo do objeto caracteriza o objeto direto, com verbos como considerar, julgar e chamar.

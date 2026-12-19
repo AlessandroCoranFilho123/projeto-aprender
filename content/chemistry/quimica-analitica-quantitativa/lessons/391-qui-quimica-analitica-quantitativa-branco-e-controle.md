@@ -16,6 +16,6 @@ Este tema percorre a base universitária da análise quantitativa, do plano de a
 
 ### Exemplo
 
-**Pergunta:** Em relação a Branco analítico, qual afirmação está correta?
+**Pergunta:** Em um ensaio de recuperação, foram adicionados 2 mg de analito a uma amostra e recuperaram-se 1,9 mg. Qual é a recuperação percentual? (responda apenas com o número)
 
-**Resolução:** Branco analítico: medida obtida com todos os reagentes e etapas, exceto o analito.
+**Resolução:** Recuperação = (recuperado / adicionado) × 100 = (1,9 / 2) × 100 = 95%. Resposta: 95.

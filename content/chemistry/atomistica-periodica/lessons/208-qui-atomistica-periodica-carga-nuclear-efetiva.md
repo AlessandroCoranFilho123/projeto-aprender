@@ -10,7 +10,7 @@ Este tema conecta a estrutura do átomo à organização da tabela periódica e 
 ### Conceitos essenciais
 
 - **Carga nuclear efetiva (Zef)** — carga positiva líquida sentida por um elétron, igual a Z menos a blindagem.
-- **Blindagem** — repulsão dos elétrons internos que reduz a atração do núcleo sobre o elétron externo.
+- **Blindagem eletrônica** — repulsão dos elétrons internos que reduz a atração do núcleo sobre o elétron externo.
 - **Regra de Slater** — método aproximado para estimar a blindagem a partir da configuração eletrônica.
 
 ### Exemplo

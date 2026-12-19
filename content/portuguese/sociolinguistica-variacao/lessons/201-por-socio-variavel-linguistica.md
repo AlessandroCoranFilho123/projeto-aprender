@@ -15,6 +15,6 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Variável linguística, qual afirmação está correta?
+**Pergunta:** No português brasileiro, "tu" e "você" na função de sujeito são...
 
-**Resolução:** Variável linguística: ponto do sistema com formas alternativas de expressão.
+**Resolução:** As duas formas expressam a segunda pessoa: são variantes da mesma variável, condicionadas por região, registro e paradigma.

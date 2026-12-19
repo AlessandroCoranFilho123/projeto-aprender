@@ -15,6 +15,6 @@ Este tema final fecha a trilha aplicando a mecânica quântica a sólidos, da es
 
 ### Exemplo
 
-**Pergunta:** Em relação a Correlações fortes, qual afirmação está correta?
+**Pergunta:** A transição de Mott é:
 
-**Resolução:** Correlações fortes: interações comparáveis à energia cinética que invalidam a imagem de partícula independente.
+**Resolução:** Com repulsão coulombiana forte, elétrons se localizam e abrem gap, transformando metal em isolante.

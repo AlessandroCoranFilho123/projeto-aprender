@@ -3,7 +3,7 @@ questions:
     type: true_false
     difficulty: easy
     skills: [fis-acu-som-producao]
-    statement: "O som não se propaga no vácuo."
+    statement: "O som precisa de um meio material e, por isso, não se propaga no vácuo."
     answer: true
     explanation: "O som é onda mecânica e depende de um meio material para transferir vibração; no vácuo não há partículas."
 
@@ -11,16 +11,29 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-som-producao]
-    statement: "Em relação a Som, qual afirmação está correta?"
+    statement: "Uma campainha toca dentro de um sino de vidro do qual se retira o ar. O que se observa?"
     options:
-      - { id: a, text: "onda eletromagnética que se propaga no vácuo como a luz" }
-      - { id: b, text: "partículas vibram na mesma direção da propagação" }
-      - { id: c, text: "o som precisa de meio material, como ar, água ou sólidos" }
-      - { id: d, text: "onda mecânica longitudinal de compressão e rarefação que precisa de meio material" }
+      - { id: a, text: "o som fica mais forte, pois não há ar atrapalhando" }
+      - { id: b, text: "o som não muda, pois a campainha continua vibrando" }
+      - { id: c, text: "o som se torna mais agudo" }
+      - { id: d, text: "o som enfraquece até deixar de ser ouvido, pois falta meio material" }
     answer: d
-    explanation: "Som: onda mecânica longitudinal de compressão e rarefação que precisa de meio material."
+    explanation: "Sem ar (ou outro meio) não há como a vibração se propagar até o ouvido; a campainha vibra, mas o som não chega."
 
   - id: fis-acu-som-producao-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-acu-som-producao]
+    statement: "Em relação a Som, qual afirmação está correta?"
+    options:
+      - { id: a, text: "onda mecânica longitudinal de compressão e rarefação que precisa de meio material" }
+      - { id: b, text: "o som precisa de meio material, como ar, água ou sólidos" }
+      - { id: c, text: "partículas vibram na mesma direção da propagação" }
+      - { id: d, text: "onda eletromagnética que se propaga no vácuo como a luz" }
+    answer: a
+    explanation: "Som: onda mecânica longitudinal de compressão e rarefação que precisa de meio material."
+
+  - id: fis-acu-som-producao-g04
     type: true_false
     difficulty: easy
     skills: [fis-acu-som-producao]
@@ -28,20 +41,20 @@ questions:
     answer: true
     explanation: "Correto. Som: onda mecânica longitudinal de compressão e rarefação que precisa de meio material."
 
-  - id: fis-acu-som-producao-g04
+  - id: fis-acu-som-producao-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-som-producao]
     statement: "Qual conceito corresponde à descrição: onda mecânica longitudinal de compressão e rarefação que precisa de meio material?"
     options:
-      - { id: a, text: "Onda longitudinal" }
-      - { id: b, text: "Fonte sonora" }
-      - { id: c, text: "Som" }
-      - { id: d, text: "Meio de propagação" }
-    answer: c
+      - { id: a, text: "Fonte sonora" }
+      - { id: b, text: "Onda longitudinal" }
+      - { id: c, text: "Meio de propagação" }
+      - { id: d, text: "Som" }
+    answer: d
     explanation: "A descrição corresponde a Som: onda mecânica longitudinal de compressão e rarefação que precisa de meio material."
 
-  - id: fis-acu-som-producao-g05
+  - id: fis-acu-som-producao-g06
     type: true_false
     difficulty: medium
     skills: [fis-acu-som-producao]
@@ -49,20 +62,20 @@ questions:
     answer: false
     explanation: "Incorreto. Som: onda mecânica longitudinal de compressão e rarefação que precisa de meio material. A formulação \"onda eletromagnética que se propaga no vácuo como a luz\" é um erro comum."
 
-  - id: fis-acu-som-producao-g06
+  - id: fis-acu-som-producao-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-som-producao]
     statement: "Em relação a Onda longitudinal, qual afirmação está correta?"
     options:
-      - { id: a, text: "o som precisa de meio material, como ar, água ou sólidos" }
-      - { id: b, text: "partículas vibram na mesma direção da propagação" }
-      - { id: c, text: "partículas vibram perpendicularmente à propagação, como em cordas" }
-      - { id: d, text: "corpo que vibra e transfere energia ao meio, como cordas vocais ou alto-falante" }
-    answer: b
+      - { id: a, text: "partículas vibram perpendicularmente à propagação, como em cordas" }
+      - { id: b, text: "o som precisa de meio material, como ar, água ou sólidos" }
+      - { id: c, text: "corpo que vibra e transfere energia ao meio, como cordas vocais ou alto-falante" }
+      - { id: d, text: "partículas vibram na mesma direção da propagação" }
+    answer: d
     explanation: "Onda longitudinal: partículas vibram na mesma direção da propagação."
 
-  - id: fis-acu-som-producao-g07
+  - id: fis-acu-som-producao-g08
     type: true_false
     difficulty: easy
     skills: [fis-acu-som-producao]
@@ -70,39 +83,26 @@ questions:
     answer: true
     explanation: "Correto. Onda longitudinal: partículas vibram na mesma direção da propagação."
 
-  - id: fis-acu-som-producao-g08
+  - id: fis-acu-som-producao-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-som-producao]
     statement: "Qual conceito corresponde à descrição: partículas vibram na mesma direção da propagação?"
     options:
-      - { id: a, text: "Meio de propagação" }
-      - { id: b, text: "Fonte sonora" }
-      - { id: c, text: "Onda longitudinal" }
-      - { id: d, text: "Som" }
-    answer: c
+      - { id: a, text: "Som" }
+      - { id: b, text: "Onda longitudinal" }
+      - { id: c, text: "Meio de propagação" }
+      - { id: d, text: "Fonte sonora" }
+    answer: b
     explanation: "A descrição corresponde a Onda longitudinal: partículas vibram na mesma direção da propagação."
 
-  - id: fis-acu-som-producao-g09
+  - id: fis-acu-som-producao-g10
     type: true_false
     difficulty: medium
     skills: [fis-acu-som-producao]
     statement: "Onda longitudinal: partículas vibram perpendicularmente à propagação, como em cordas."
     answer: false
     explanation: "Incorreto. Onda longitudinal: partículas vibram na mesma direção da propagação. A formulação \"partículas vibram perpendicularmente à propagação, como em cordas\" é um erro comum."
-
-  - id: fis-acu-som-producao-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-acu-som-producao]
-    statement: "Em relação a Meio de propagação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "corpo que vibra e transfere energia ao meio, como cordas vocais ou alto-falante" }
-      - { id: b, text: "onda mecânica longitudinal de compressão e rarefação que precisa de meio material" }
-      - { id: c, text: "o som se propaga no vácuo como as ondas de rádio" }
-      - { id: d, text: "o som precisa de meio material, como ar, água ou sólidos" }
-    answer: d
-    explanation: "Meio de propagação: o som precisa de meio material, como ar, água ou sólidos."
 
   - id: fis-acu-velocidade-som-g01
     type: numeric
@@ -115,19 +115,42 @@ questions:
     explanation: "d = v·Δt = 340·9 = 3060 m."
 
   - id: fis-acu-velocidade-som-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-acu-velocidade-som]
+    statement: "O som percorre 680 m no ar, onde v = 340 m/s. Em quanto tempo, em segundos, ele completa esse percurso? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Δt = d/v = 680/340 = 2 s."
+
+  - id: fis-acu-velocidade-som-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-acu-velocidade-som]
+    statement: "O trovão é ouvido depois do relâmpago porque:"
+    options:
+      - { id: a, text: "o som se propaga muito mais devagar que a luz" }
+      - { id: b, text: "a luz demora mais que o som para chegar" }
+      - { id: c, text: "o relâmpago ocorre antes do raio, por definição" }
+      - { id: d, text: "o som vem do chão, enquanto a luz vem do céu" }
+    answer: a
+    explanation: "A luz viaja a ~3×10⁸ m/s e o som a ~340 m/s; para a mesma distância, o som chega muito depois."
+
+  - id: fis-acu-velocidade-som-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-velocidade-som]
     statement: "Em relação a Velocidade do som no ar, qual afirmação está correta?"
     options:
-      - { id: a, text: "aproximadamente 340 m/s a 20 °C" }
-      - { id: b, text: "no ar, a velocidade aumenta com a temperatura" }
-      - { id: c, text: "aproximadamente 3×10⁸ m/s, como a luz" }
-      - { id: d, text: "em geral maior que em gases, pois a elasticidade é maior" }
-    answer: a
+      - { id: a, text: "aproximadamente 3×10⁸ m/s, como a luz" }
+      - { id: b, text: "aproximadamente 340 m/s a 20 °C" }
+      - { id: c, text: "em geral maior que em gases, pois a elasticidade é maior" }
+      - { id: d, text: "no ar, a velocidade aumenta com a temperatura" }
+    answer: b
     explanation: "Velocidade do som no ar: aproximadamente 340 m/s a 20 °C."
 
-  - id: fis-acu-velocidade-som-g03
+  - id: fis-acu-velocidade-som-g05
     type: true_false
     difficulty: easy
     skills: [fis-acu-velocidade-som]
@@ -135,20 +158,20 @@ questions:
     answer: true
     explanation: "Correto. Velocidade do som no ar: aproximadamente 340 m/s a 20 °C."
 
-  - id: fis-acu-velocidade-som-g04
+  - id: fis-acu-velocidade-som-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-velocidade-som]
     statement: "Qual conceito corresponde à descrição: aproximadamente 340 m/s a 20 °C?"
     options:
-      - { id: a, text: "Velocidade do som em sólidos" }
-      - { id: b, text: "Velocidade do som no ar" }
-      - { id: c, text: "Dependência da temperatura" }
-      - { id: d, text: "Som e luz" }
-    answer: b
+      - { id: a, text: "Dependência da temperatura" }
+      - { id: b, text: "Velocidade do som em sólidos" }
+      - { id: c, text: "Som e luz" }
+      - { id: d, text: "Velocidade do som no ar" }
+    answer: d
     explanation: "A descrição corresponde a Velocidade do som no ar: aproximadamente 340 m/s a 20 °C."
 
-  - id: fis-acu-velocidade-som-g05
+  - id: fis-acu-velocidade-som-g07
     type: true_false
     difficulty: medium
     skills: [fis-acu-velocidade-som]
@@ -156,7 +179,7 @@ questions:
     answer: false
     explanation: "Incorreto. Velocidade do som no ar: aproximadamente 340 m/s a 20 °C. A formulação \"aproximadamente 3×10⁸ m/s, como a luz\" é um erro comum."
 
-  - id: fis-acu-velocidade-som-g06
+  - id: fis-acu-velocidade-som-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-velocidade-som]
@@ -169,7 +192,7 @@ questions:
     answer: d
     explanation: "Velocidade do som em sólidos: em geral maior que em gases, pois a elasticidade é maior."
 
-  - id: fis-acu-velocidade-som-g07
+  - id: fis-acu-velocidade-som-g09
     type: true_false
     difficulty: easy
     skills: [fis-acu-velocidade-som]
@@ -177,39 +200,18 @@ questions:
     answer: true
     explanation: "Correto. Velocidade do som em sólidos: em geral maior que em gases, pois a elasticidade é maior."
 
-  - id: fis-acu-velocidade-som-g08
+  - id: fis-acu-velocidade-som-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-velocidade-som]
     statement: "Qual conceito corresponde à descrição: em geral maior que em gases, pois a elasticidade é maior?"
     options:
       - { id: a, text: "Dependência da temperatura" }
-      - { id: b, text: "Velocidade do som no ar" }
+      - { id: b, text: "Velocidade do som em sólidos" }
       - { id: c, text: "Som e luz" }
-      - { id: d, text: "Velocidade do som em sólidos" }
-    answer: d
-    explanation: "A descrição corresponde a Velocidade do som em sólidos: em geral maior que em gases, pois a elasticidade é maior."
-
-  - id: fis-acu-velocidade-som-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-acu-velocidade-som]
-    statement: "Velocidade do som em sólidos: menor que em gases, pois os sólidos são mais rígidos para comprimir."
-    answer: false
-    explanation: "Incorreto. Velocidade do som em sólidos: em geral maior que em gases, pois a elasticidade é maior. A formulação \"menor que em gases, pois os sólidos são mais rígidos para comprimir\" é um erro comum."
-
-  - id: fis-acu-velocidade-som-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-acu-velocidade-som]
-    statement: "Em relação a Dependência da temperatura, qual afirmação está correta?"
-    options:
-      - { id: a, text: "o som é muito mais lento que a luz, por isso o trovão chega depois do relâmpago" }
-      - { id: b, text: "no ar, a velocidade aumenta com a temperatura" }
-      - { id: c, text: "aproximadamente 340 m/s a 20 °C" }
-      - { id: d, text: "no ar, a velocidade diminui quando a temperatura sobe" }
+      - { id: d, text: "Velocidade do som no ar" }
     answer: b
-    explanation: "Dependência da temperatura: no ar, a velocidade aumenta com a temperatura."
+    explanation: "A descrição corresponde a Velocidade do som em sólidos: em geral maior que em gases, pois a elasticidade é maior."
 
   - id: fis-acu-frequencia-altura-g01
     type: numeric
@@ -222,19 +224,42 @@ questions:
     explanation: "f = 1/T = 1/0,5 = 2 Hz."
 
   - id: fis-acu-frequencia-altura-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-acu-frequencia-altura]
+    statement: "Uma onda sonora tem frequência de 10 Hz. Qual é o seu período, em segundos? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,1
+    explanation: "T = 1/f = 1/10 = 0,1 s."
+
+  - id: fis-acu-frequencia-altura-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-acu-frequencia-altura]
+    statement: "A qualidade do som que distingue grave de agudo é:"
+    options:
+      - { id: a, text: "a intensidade, relacionada à amplitude" }
+      - { id: b, text: "a velocidade de propagação no meio" }
+      - { id: c, text: "o timbre, relacionado aos harmônicos" }
+      - { id: d, text: "a altura, relacionada à frequência" }
+    answer: d
+    explanation: "Frequências baixas soam graves e altas soam agudas: é a altura. Timbre distingue instrumentos e intensidade distingue forte de fraco."
+
+  - id: fis-acu-frequencia-altura-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-frequencia-altura]
     statement: "Em relação a Frequência, qual afirmação está correta?"
     options:
-      - { id: a, text: "tempo que uma vibração completa demora, em segundos" }
-      - { id: b, text: "qualidade que distingue grave de agudo e depende da frequência" }
+      - { id: a, text: "qualidade que distingue grave de agudo e depende da frequência" }
+      - { id: b, text: "tempo que uma vibração completa demora, em segundos" }
       - { id: c, text: "tempo de uma vibração completa: $T = 1/f$" }
       - { id: d, text: "número de vibrações por segundo, em hertz" }
     answer: d
     explanation: "Frequência: número de vibrações por segundo, em hertz."
 
-  - id: fis-acu-frequencia-altura-g03
+  - id: fis-acu-frequencia-altura-g05
     type: true_false
     difficulty: easy
     skills: [fis-acu-frequencia-altura]
@@ -242,20 +267,20 @@ questions:
     answer: true
     explanation: "Correto. Frequência: número de vibrações por segundo, em hertz."
 
-  - id: fis-acu-frequencia-altura-g04
+  - id: fis-acu-frequencia-altura-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-frequencia-altura]
     statement: "Qual conceito corresponde à descrição: número de vibrações por segundo, em hertz?"
     options:
-      - { id: a, text: "Período" }
-      - { id: b, text: "Altura do som" }
+      - { id: a, text: "Altura do som" }
+      - { id: b, text: "Frequência" }
       - { id: c, text: "Faixa audível humana" }
-      - { id: d, text: "Frequência" }
-    answer: d
+      - { id: d, text: "Período" }
+    answer: b
     explanation: "A descrição corresponde a Frequência: número de vibrações por segundo, em hertz."
 
-  - id: fis-acu-frequencia-altura-g05
+  - id: fis-acu-frequencia-altura-g07
     type: true_false
     difficulty: medium
     skills: [fis-acu-frequencia-altura]
@@ -263,20 +288,20 @@ questions:
     answer: false
     explanation: "Incorreto. Frequência: número de vibrações por segundo, em hertz. A formulação \"tempo que uma vibração completa demora, em segundos\" é um erro comum."
 
-  - id: fis-acu-frequencia-altura-g06
+  - id: fis-acu-frequencia-altura-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-frequencia-altura]
     statement: "Em relação a Altura do som, qual afirmação está correta?"
     options:
-      - { id: a, text: "intensidade do som, que depende da amplitude" }
-      - { id: b, text: "qualidade que distingue grave de agudo e depende da frequência" }
+      - { id: a, text: "qualidade que distingue grave de agudo e depende da frequência" }
+      - { id: b, text: "intensidade do som, que depende da amplitude" }
       - { id: c, text: "aproximadamente de 20 Hz a 20 kHz" }
       - { id: d, text: "tempo de uma vibração completa: $T = 1/f$" }
-    answer: b
+    answer: a
     explanation: "Altura do som: qualidade que distingue grave de agudo e depende da frequência."
 
-  - id: fis-acu-frequencia-altura-g07
+  - id: fis-acu-frequencia-altura-g09
     type: true_false
     difficulty: easy
     skills: [fis-acu-frequencia-altura]
@@ -284,39 +309,18 @@ questions:
     answer: true
     explanation: "Correto. Altura do som: qualidade que distingue grave de agudo e depende da frequência."
 
-  - id: fis-acu-frequencia-altura-g08
+  - id: fis-acu-frequencia-altura-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-frequencia-altura]
     statement: "Qual conceito corresponde à descrição: qualidade que distingue grave de agudo e depende da frequência?"
     options:
-      - { id: a, text: "Altura do som" }
-      - { id: b, text: "Frequência" }
-      - { id: c, text: "Faixa audível humana" }
-      - { id: d, text: "Período" }
-    answer: a
-    explanation: "A descrição corresponde a Altura do som: qualidade que distingue grave de agudo e depende da frequência."
-
-  - id: fis-acu-frequencia-altura-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-acu-frequencia-altura]
-    statement: "Altura do som: intensidade do som, que depende da amplitude."
-    answer: false
-    explanation: "Incorreto. Altura do som: qualidade que distingue grave de agudo e depende da frequência. A formulação \"intensidade do som, que depende da amplitude\" é um erro comum."
-
-  - id: fis-acu-frequencia-altura-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-acu-frequencia-altura]
-    statement: "Em relação a Período, qual afirmação está correta?"
-    options:
-      - { id: a, text: "número de vibrações por segundo, em hertz" }
-      - { id: b, text: "aproximadamente de 20 Hz a 20 kHz" }
-      - { id: c, text: "tempo de uma vibração completa: $T = 1/f$" }
-      - { id: d, text: "produto entre frequência e comprimento de onda" }
+      - { id: a, text: "Faixa audível humana" }
+      - { id: b, text: "Período" }
+      - { id: c, text: "Altura do som" }
+      - { id: d, text: "Frequência" }
     answer: c
-    explanation: "Período: tempo de uma vibração completa: $T = 1/f$."
+    explanation: "A descrição corresponde a Altura do som: qualidade que distingue grave de agudo e depende da frequência."
 
   - id: fis-acu-intensidade-nivel-g01
     type: true_false
@@ -327,19 +331,42 @@ questions:
     explanation: "ΔL = 10 log(2) ≈ 10·0,301 ≈ 3 dB."
 
   - id: fis-acu-intensidade-nivel-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-acu-intensidade-nivel]
+    statement: "Uma fonte sonora produz um ambiente com intensidade de $10^{-9}$ W/m². Qual é o nível sonoro, em decibéis? (I₀ = 10⁻¹² W/m²) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 90
+    explanation: "L = 10 log(I/I₀) = 10 log(10⁻9/10⁻¹²) = 10·9 = 90 dB."
+
+  - id: fis-acu-intensidade-nivel-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-acu-intensidade-nivel]
+    statement: "Um som de 90 dB tem intensidade quantas vezes maior que um de 60 dB?"
+    options:
+      - { id: a, text: "1000 vezes, pois 30 dB = 3·10 dB e cada 10 dB multiplica por 10" }
+      - { id: b, text: "10 vezes, pois a escala é decimal" }
+      - { id: c, text: "30 vezes, pois a diferença de nível é 30 dB" }
+      - { id: d, text: "2 vezes, pois é o dobro do nível em dB" }
+    answer: a
+    explanation: "ΔL = 10 log(I₂/I₁): 30 = 10 log(r), logo log(r) = 3 e r = 10³ = 1000."
+
+  - id: fis-acu-intensidade-nivel-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-intensidade-nivel]
     statement: "Em relação a Intensidade sonora, qual afirmação está correta?"
     options:
-      - { id: a, text: "potência por área, em W/m², que mede a energia transportada" }
+      - { id: a, text: "$L = 10 \\log_{10}(I/I_0)$, com $I_0 = 10^{-12}$ W/m²" }
       - { id: b, text: "amplitude máxima da onda, em metros" }
-      - { id: c, text: "$L = 10 \\log_{10}(I/I_0)$, com $I_0 = 10^{-12}$ W/m²" }
+      - { id: c, text: "potência por área, em W/m², que mede a energia transportada" }
       - { id: d, text: "intensidade de referência $10^{-12}$ W/m², equivalente a 0 dB" }
-    answer: a
+    answer: c
     explanation: "Intensidade sonora: potência por área, em W/m², que mede a energia transportada."
 
-  - id: fis-acu-intensidade-nivel-g03
+  - id: fis-acu-intensidade-nivel-g05
     type: true_false
     difficulty: easy
     skills: [fis-acu-intensidade-nivel]
@@ -347,7 +374,7 @@ questions:
     answer: true
     explanation: "Correto. Intensidade sonora: potência por área, em W/m², que mede a energia transportada."
 
-  - id: fis-acu-intensidade-nivel-g04
+  - id: fis-acu-intensidade-nivel-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-intensidade-nivel]
@@ -355,12 +382,12 @@ questions:
     options:
       - { id: a, text: "Limiar de audição" }
       - { id: b, text: "Nível sonoro em decibéis" }
-      - { id: c, text: "Intensidade sonora" }
-      - { id: d, text: "Limite de dor" }
-    answer: c
+      - { id: c, text: "Limite de dor" }
+      - { id: d, text: "Intensidade sonora" }
+    answer: d
     explanation: "A descrição corresponde a Intensidade sonora: potência por área, em W/m², que mede a energia transportada."
 
-  - id: fis-acu-intensidade-nivel-g05
+  - id: fis-acu-intensidade-nivel-g07
     type: true_false
     difficulty: medium
     skills: [fis-acu-intensidade-nivel]
@@ -368,20 +395,20 @@ questions:
     answer: false
     explanation: "Incorreto. Intensidade sonora: potência por área, em W/m², que mede a energia transportada. A formulação \"amplitude máxima da onda, em metros\" é um erro comum."
 
-  - id: fis-acu-intensidade-nivel-g06
+  - id: fis-acu-intensidade-nivel-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-intensidade-nivel]
     statement: "Em relação a Nível sonoro em decibéis, qual afirmação está correta?"
     options:
       - { id: a, text: "intensidade de referência $10^{-12}$ W/m², equivalente a 0 dB" }
-      - { id: b, text: "L = 10 log(I₀/I), invertendo a razão" }
-      - { id: c, text: "acima de aproximadamente 120 dB, com risco de dano" }
-      - { id: d, text: "$L = 10 \\log_{10}(I/I_0)$, com $I_0 = 10^{-12}$ W/m²" }
-    answer: d
+      - { id: b, text: "$L = 10 \\log_{10}(I/I_0)$, com $I_0 = 10^{-12}$ W/m²" }
+      - { id: c, text: "L = 10 log(I₀/I), invertendo a razão" }
+      - { id: d, text: "acima de aproximadamente 120 dB, com risco de dano" }
+    answer: b
     explanation: "Nível sonoro em decibéis: $L = 10 \\log_{10}(I/I_0)$, com $I_0 = 10^{-12}$ W/m²."
 
-  - id: fis-acu-intensidade-nivel-g07
+  - id: fis-acu-intensidade-nivel-g09
     type: true_false
     difficulty: easy
     skills: [fis-acu-intensidade-nivel]
@@ -389,39 +416,18 @@ questions:
     answer: true
     explanation: "Correto. Nível sonoro em decibéis: $L = 10 \\log_{10}(I/I_0)$, com $I_0 = 10^{-12}$ W/m²."
 
-  - id: fis-acu-intensidade-nivel-g08
+  - id: fis-acu-intensidade-nivel-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-intensidade-nivel]
     statement: "Qual conceito corresponde à descrição: $L = 10 \\log_{10}(I/I_0)$, com $I_0 = 10^{-12}$ W/m²?"
     options:
       - { id: a, text: "Limiar de audição" }
-      - { id: b, text: "Nível sonoro em decibéis" }
-      - { id: c, text: "Intensidade sonora" }
-      - { id: d, text: "Limite de dor" }
-    answer: b
-    explanation: "A descrição corresponde a Nível sonoro em decibéis: $L = 10 \\log_{10}(I/I_0)$, com $I_0 = 10^{-12}$ W/m²."
-
-  - id: fis-acu-intensidade-nivel-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-acu-intensidade-nivel]
-    statement: "Nível sonoro em decibéis: L = 10 log(I₀/I), invertendo a razão."
-    answer: false
-    explanation: "Incorreto. Nível sonoro em decibéis: $L = 10 \\log_{10}(I/I_0)$, com $I_0 = 10^{-12}$ W/m². A formulação \"L = 10 log(I₀/I), invertendo a razão\" é um erro comum."
-
-  - id: fis-acu-intensidade-nivel-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-acu-intensidade-nivel]
-    statement: "Em relação a Limiar de audição, qual afirmação está correta?"
-    options:
-      - { id: a, text: "acima de aproximadamente 120 dB, com risco de dano" }
-      - { id: b, text: "nível de 100 dB, em que o som começa a ser audível" }
-      - { id: c, text: "potência por área, em W/m², que mede a energia transportada" }
-      - { id: d, text: "intensidade de referência $10^{-12}$ W/m², equivalente a 0 dB" }
+      - { id: b, text: "Intensidade sonora" }
+      - { id: c, text: "Limite de dor" }
+      - { id: d, text: "Nível sonoro em decibéis" }
     answer: d
-    explanation: "Limiar de audição: intensidade de referência $10^{-12}$ W/m², equivalente a 0 dB."
+    explanation: "A descrição corresponde a Nível sonoro em decibéis: $L = 10 \\log_{10}(I/I_0)$, com $I_0 = 10^{-12}$ W/m²."
 
   - id: fis-acu-timbre-harmonicos-g01
     type: numeric
@@ -434,19 +440,42 @@ questions:
     explanation: "f₃ = 3·f₁ = 3·143 = 429 Hz."
 
   - id: fis-acu-timbre-harmonicos-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-acu-timbre-harmonicos]
+    statement: "A frequência fundamental de um som é 143 Hz e um de seus harmônicos tem 715 Hz. Qual é a ordem n desse harmônico? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "f_n = n·f₁, logo n = 715/143 = 5."
+
+  - id: fis-acu-timbre-harmonicos-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-acu-timbre-harmonicos]
+    statement: "Dois instrumentos tocam a mesma nota, com a mesma frequência fundamental. O que os distingue é:"
+    options:
+      - { id: a, text: "o período, que é diferente" }
+      - { id: b, text: "a velocidade do som em cada instrumento" }
+      - { id: c, text: "a altura, pois as fundamentais diferem" }
+      - { id: d, text: "o timbre, dado pela mistura de harmônicos" }
+    answer: d
+    explanation: "Mesma fundamental → mesma altura; a composição em harmônicos (espectro) define o timbre de cada instrumento."
+
+  - id: fis-acu-timbre-harmonicos-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-timbre-harmonicos]
     statement: "Em relação a Timbre, qual afirmação está correta?"
     options:
-      - { id: a, text: "frequência fundamental, que define a altura da nota" }
-      - { id: b, text: "primeiro harmônico, que define a altura percebida" }
-      - { id: c, text: "qualidade que distingue a mesma nota em instrumentos diferentes, dada pelos harmônicos" }
-      - { id: d, text: "múltiplos da frequência fundamental que compõem o som, com $f_n = n f_1$" }
-    answer: c
+      - { id: a, text: "qualidade que distingue a mesma nota em instrumentos diferentes, dada pelos harmônicos" }
+      - { id: b, text: "múltiplos da frequência fundamental que compõem o som, com $f_n = n f_1$" }
+      - { id: c, text: "frequência fundamental, que define a altura da nota" }
+      - { id: d, text: "primeiro harmônico, que define a altura percebida" }
+    answer: a
     explanation: "Timbre: qualidade que distingue a mesma nota em instrumentos diferentes, dada pelos harmônicos."
 
-  - id: fis-acu-timbre-harmonicos-g03
+  - id: fis-acu-timbre-harmonicos-g05
     type: true_false
     difficulty: easy
     skills: [fis-acu-timbre-harmonicos]
@@ -454,20 +483,20 @@ questions:
     answer: true
     explanation: "Correto. Timbre: qualidade que distingue a mesma nota em instrumentos diferentes, dada pelos harmônicos."
 
-  - id: fis-acu-timbre-harmonicos-g04
+  - id: fis-acu-timbre-harmonicos-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-timbre-harmonicos]
     statement: "Qual conceito corresponde à descrição: qualidade que distingue a mesma nota em instrumentos diferentes, dada pelos harmônicos?"
     options:
-      - { id: a, text: "Timbre" }
-      - { id: b, text: "Frequência fundamental" }
-      - { id: c, text: "Harmônicos" }
-      - { id: d, text: "Espectro sonoro" }
-    answer: a
+      - { id: a, text: "Frequência fundamental" }
+      - { id: b, text: "Harmônicos" }
+      - { id: c, text: "Espectro sonoro" }
+      - { id: d, text: "Timbre" }
+    answer: d
     explanation: "A descrição corresponde a Timbre: qualidade que distingue a mesma nota em instrumentos diferentes, dada pelos harmônicos."
 
-  - id: fis-acu-timbre-harmonicos-g05
+  - id: fis-acu-timbre-harmonicos-g07
     type: true_false
     difficulty: medium
     skills: [fis-acu-timbre-harmonicos]
@@ -475,20 +504,20 @@ questions:
     answer: false
     explanation: "Incorreto. Timbre: qualidade que distingue a mesma nota em instrumentos diferentes, dada pelos harmônicos. A formulação \"frequência fundamental, que define a altura da nota\" é um erro comum."
 
-  - id: fis-acu-timbre-harmonicos-g06
+  - id: fis-acu-timbre-harmonicos-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-timbre-harmonicos]
     statement: "Em relação a Harmônicos, qual afirmação está correta?"
     options:
       - { id: a, text: "primeiro harmônico, que define a altura percebida" }
-      - { id: b, text: "submúltiplos da fundamental, com frequências menores que f₁" }
+      - { id: b, text: "múltiplos da frequência fundamental que compõem o som, com $f_n = n f_1$" }
       - { id: c, text: "representação das amplitudes por frequência que caracteriza o timbre" }
-      - { id: d, text: "múltiplos da frequência fundamental que compõem o som, com $f_n = n f_1$" }
-    answer: d
+      - { id: d, text: "submúltiplos da fundamental, com frequências menores que f₁" }
+    answer: b
     explanation: "Harmônicos: múltiplos da frequência fundamental que compõem o som, com $f_n = n f_1$."
 
-  - id: fis-acu-timbre-harmonicos-g07
+  - id: fis-acu-timbre-harmonicos-g09
     type: true_false
     difficulty: easy
     skills: [fis-acu-timbre-harmonicos]
@@ -496,39 +525,18 @@ questions:
     answer: true
     explanation: "Correto. Harmônicos: múltiplos da frequência fundamental que compõem o som, com $f_n = n f_1$."
 
-  - id: fis-acu-timbre-harmonicos-g08
+  - id: fis-acu-timbre-harmonicos-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-timbre-harmonicos]
     statement: "Qual conceito corresponde à descrição: múltiplos da frequência fundamental que compõem o som, com $f_n = n f_1$?"
     options:
-      - { id: a, text: "Frequência fundamental" }
-      - { id: b, text: "Harmônicos" }
-      - { id: c, text: "Espectro sonoro" }
-      - { id: d, text: "Timbre" }
-    answer: b
-    explanation: "A descrição corresponde a Harmônicos: múltiplos da frequência fundamental que compõem o som, com $f_n = n f_1$."
-
-  - id: fis-acu-timbre-harmonicos-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-acu-timbre-harmonicos]
-    statement: "Harmônicos: submúltiplos da fundamental, com frequências menores que f₁."
-    answer: false
-    explanation: "Incorreto. Harmônicos: múltiplos da frequência fundamental que compõem o som, com $f_n = n f_1$. A formulação \"submúltiplos da fundamental, com frequências menores que f₁\" é um erro comum."
-
-  - id: fis-acu-timbre-harmonicos-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-acu-timbre-harmonicos]
-    statement: "Em relação a Frequência fundamental, qual afirmação está correta?"
-    options:
-      - { id: a, text: "primeiro harmônico, que define a altura percebida" }
-      - { id: b, text: "soma de todos os harmônicos do som" }
-      - { id: c, text: "representação das amplitudes por frequência que caracteriza o timbre" }
-      - { id: d, text: "qualidade que distingue a mesma nota em instrumentos diferentes, dada pelos harmônicos" }
+      - { id: a, text: "Harmônicos" }
+      - { id: b, text: "Timbre" }
+      - { id: c, text: "Frequência fundamental" }
+      - { id: d, text: "Espectro sonoro" }
     answer: a
-    explanation: "Frequência fundamental: primeiro harmônico, que define a altura percebida."
+    explanation: "A descrição corresponde a Harmônicos: múltiplos da frequência fundamental que compõem o som, com $f_n = n f_1$."
 
   - id: fis-acu-reflexao-eco-g01
     type: numeric
@@ -541,19 +549,42 @@ questions:
     explanation: "d = vΔt/2 = 340·9/2 = 1530 m."
 
   - id: fis-acu-reflexao-eco-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-acu-reflexao-eco]
+    statement: "Um grito é emitido diante de um obstáculo a 340 m. Com v = 340 m/s, após quantos segundos o eco retorna, em segundos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "O som percorre ida e volta (2d): Δt = 2d/v = 2·340/340 = 2 s."
+
+  - id: fis-acu-reflexao-eco-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-acu-reflexao-eco]
+    statement: "Eco e reverberação diferem porque:"
+    options:
+      - { id: a, text: "o eco é mais grave que o som original" }
+      - { id: b, text: "o eco é o resultado da refração do som" }
+      - { id: c, text: "no eco o som refletido é ouvido separadamente; na reverberação as reflexões se sobrepõem ao som" }
+      - { id: d, text: "a reverberação só ocorre em ambientes abertos" }
+    answer: c
+    explanation: "O eco chega com atraso suficiente para ser distinguido; na reverberação, múltiplas reflexões próximas se fundem e prolongam o som."
+
+  - id: fis-acu-reflexao-eco-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-reflexao-eco]
     statement: "Em relação a Reflexão sonora, qual afirmação está correta?"
     options:
-      - { id: a, text: "o som retorna ao encontrar obstáculo, como em paredes e montanhas" }
-      - { id: b, text: "múltiplas reflexões que prolongam o som após a fonte parar" }
-      - { id: c, text: "som refletido ouvido separadamente do original após um atraso suficiente" }
-      - { id: d, text: "o som atravessa qualquer obstáculo sem mudar de direção" }
-    answer: a
+      - { id: a, text: "som refletido ouvido separadamente do original após um atraso suficiente" }
+      - { id: b, text: "o som atravessa qualquer obstáculo sem mudar de direção" }
+      - { id: c, text: "o som retorna ao encontrar obstáculo, como em paredes e montanhas" }
+      - { id: d, text: "múltiplas reflexões que prolongam o som após a fonte parar" }
+    answer: c
     explanation: "Reflexão sonora: o som retorna ao encontrar obstáculo, como em paredes e montanhas."
 
-  - id: fis-acu-reflexao-eco-g03
+  - id: fis-acu-reflexao-eco-g05
     type: true_false
     difficulty: easy
     skills: [fis-acu-reflexao-eco]
@@ -561,20 +592,20 @@ questions:
     answer: true
     explanation: "Correto. Reflexão sonora: o som retorna ao encontrar obstáculo, como em paredes e montanhas."
 
-  - id: fis-acu-reflexao-eco-g04
+  - id: fis-acu-reflexao-eco-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-reflexao-eco]
     statement: "Qual conceito corresponde à descrição: o som retorna ao encontrar obstáculo, como em paredes e montanhas?"
     options:
-      - { id: a, text: "Reverberação" }
-      - { id: b, text: "Eco" }
-      - { id: c, text: "Reflexão sonora" }
-      - { id: d, text: "Cálculo da distância do eco" }
-    answer: c
+      - { id: a, text: "Cálculo da distância do eco" }
+      - { id: b, text: "Reflexão sonora" }
+      - { id: c, text: "Eco" }
+      - { id: d, text: "Reverberação" }
+    answer: b
     explanation: "A descrição corresponde a Reflexão sonora: o som retorna ao encontrar obstáculo, como em paredes e montanhas."
 
-  - id: fis-acu-reflexao-eco-g05
+  - id: fis-acu-reflexao-eco-g07
     type: true_false
     difficulty: medium
     skills: [fis-acu-reflexao-eco]
@@ -582,20 +613,20 @@ questions:
     answer: false
     explanation: "Incorreto. Reflexão sonora: o som retorna ao encontrar obstáculo, como em paredes e montanhas. A formulação \"o som atravessa qualquer obstáculo sem mudar de direção\" é um erro comum."
 
-  - id: fis-acu-reflexao-eco-g06
+  - id: fis-acu-reflexao-eco-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-reflexao-eco]
     statement: "Em relação a Eco, qual afirmação está correta?"
     options:
-      - { id: a, text: "$d = \\frac{v \\Delta t}{2}$, dividindo o tempo de ida e volta por dois" }
+      - { id: a, text: "múltiplas reflexões que prolongam o som após a fonte parar" }
       - { id: b, text: "som refletido ouvido separadamente do original após um atraso suficiente" }
-      - { id: c, text: "som refletido que sempre se funde ao original, sem atraso perceptível" }
-      - { id: d, text: "múltiplas reflexões que prolongam o som após a fonte parar" }
+      - { id: c, text: "$d = \\frac{v \\Delta t}{2}$, dividindo o tempo de ida e volta por dois" }
+      - { id: d, text: "som refletido que sempre se funde ao original, sem atraso perceptível" }
     answer: b
     explanation: "Eco: som refletido ouvido separadamente do original após um atraso suficiente."
 
-  - id: fis-acu-reflexao-eco-g07
+  - id: fis-acu-reflexao-eco-g09
     type: true_false
     difficulty: easy
     skills: [fis-acu-reflexao-eco]
@@ -603,39 +634,18 @@ questions:
     answer: true
     explanation: "Correto. Eco: som refletido ouvido separadamente do original após um atraso suficiente."
 
-  - id: fis-acu-reflexao-eco-g08
+  - id: fis-acu-reflexao-eco-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-reflexao-eco]
     statement: "Qual conceito corresponde à descrição: som refletido ouvido separadamente do original após um atraso suficiente?"
     options:
-      - { id: a, text: "Reverberação" }
-      - { id: b, text: "Eco" }
-      - { id: c, text: "Cálculo da distância do eco" }
-      - { id: d, text: "Reflexão sonora" }
-    answer: b
-    explanation: "A descrição corresponde a Eco: som refletido ouvido separadamente do original após um atraso suficiente."
-
-  - id: fis-acu-reflexao-eco-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-acu-reflexao-eco]
-    statement: "Eco: som refletido que sempre se funde ao original, sem atraso perceptível."
-    answer: false
-    explanation: "Incorreto. Eco: som refletido ouvido separadamente do original após um atraso suficiente. A formulação \"som refletido que sempre se funde ao original, sem atraso perceptível\" é um erro comum."
-
-  - id: fis-acu-reflexao-eco-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-acu-reflexao-eco]
-    statement: "Em relação a Reverberação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "o som retorna ao encontrar obstáculo, como em paredes e montanhas" }
-      - { id: b, text: "única reflexão do som em obstáculo distante" }
-      - { id: c, text: "múltiplas reflexões que prolongam o som após a fonte parar" }
-      - { id: d, text: "$d = \\frac{v \\Delta t}{2}$, dividindo o tempo de ida e volta por dois" }
+      - { id: a, text: "Cálculo da distância do eco" }
+      - { id: b, text: "Reflexão sonora" }
+      - { id: c, text: "Eco" }
+      - { id: d, text: "Reverberação" }
     answer: c
-    explanation: "Reverberação: múltiplas reflexões que prolongam o som após a fonte parar."
+    explanation: "A descrição corresponde a Eco: som refletido ouvido separadamente do original após um atraso suficiente."
 
   - id: fis-acu-ressonancia-tubos-g01
     type: numeric
@@ -648,19 +658,42 @@ questions:
     explanation: "f₁ = v/(4L) = 340/(4·0,25) = 340 Hz."
 
   - id: fis-acu-ressonancia-tubos-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-acu-ressonancia-tubos]
+    statement: "Qual é a frequência fundamental, em hertz, de um tubo sonoro aberto nas duas extremidades com 2 m de comprimento? (v = 340 m/s) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 85
+    explanation: "f₁ = v/(2L) = 340/(2·2) = 85 Hz."
+
+  - id: fis-acu-ressonancia-tubos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-acu-ressonancia-tubos]
+    statement: "Em um tubo fechado em uma extremidade, só existem harmônicos ímpares porque:"
+    options:
+      - { id: a, text: "a reflexão na extremidade aberta inverte a fase duas vezes" }
+      - { id: b, text: "há um nó na extremidade fechada e um ventre na aberta, o que exige quartos de comprimento de onda ímpares" }
+      - { id: c, text: "o tubo fechado não entra em ressonância" }
+      - { id: d, text: "os harmônicos pares têm frequência acima da audível" }
+    answer: b
+    explanation: "A configuração nó-ventre cabe em L = (2n-1)λ/4, gerando apenas múltiplos ímpares da fundamental; no tubo aberto os harmônicos são todos inteiros."
+
+  - id: fis-acu-ressonancia-tubos-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-ressonancia-tubos]
     statement: "Em relação a Ressonância sonora, qual afirmação está correta?"
     options:
       - { id: a, text: "ressonâncias em $L = (2n-1)\\lambda/4$, só harmônicos ímpares" }
-      - { id: b, text: "amplificação que ocorre em qualquer frequência, sem condição" }
-      - { id: c, text: "amplificação quando a frequência externa coincide com uma frequência natural" }
-      - { id: d, text: "ressonâncias em $L = n \\lambda/2$, com harmônicos múltiplos inteiros" }
-    answer: c
+      - { id: b, text: "amplificação quando a frequência externa coincide com uma frequência natural" }
+      - { id: c, text: "ressonâncias em $L = n \\lambda/2$, com harmônicos múltiplos inteiros" }
+      - { id: d, text: "amplificação que ocorre em qualquer frequência, sem condição" }
+    answer: b
     explanation: "Ressonância sonora: amplificação quando a frequência externa coincide com uma frequência natural."
 
-  - id: fis-acu-ressonancia-tubos-g03
+  - id: fis-acu-ressonancia-tubos-g05
     type: true_false
     difficulty: medium
     skills: [fis-acu-ressonancia-tubos]
@@ -668,20 +701,20 @@ questions:
     answer: true
     explanation: "Correto. Ressonância sonora: amplificação quando a frequência externa coincide com uma frequência natural."
 
-  - id: fis-acu-ressonancia-tubos-g04
+  - id: fis-acu-ressonancia-tubos-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-ressonancia-tubos]
     statement: "Qual conceito corresponde à descrição: amplificação quando a frequência externa coincide com uma frequência natural?"
     options:
-      - { id: a, text: "Nós e ventres" }
+      - { id: a, text: "Tubo fechado" }
       - { id: b, text: "Ressonância sonora" }
-      - { id: c, text: "Tubo fechado" }
-      - { id: d, text: "Tubo aberto" }
+      - { id: c, text: "Tubo aberto" }
+      - { id: d, text: "Nós e ventres" }
     answer: b
     explanation: "A descrição corresponde a Ressonância sonora: amplificação quando a frequência externa coincide com uma frequência natural."
 
-  - id: fis-acu-ressonancia-tubos-g05
+  - id: fis-acu-ressonancia-tubos-g07
     type: true_false
     difficulty: hard
     skills: [fis-acu-ressonancia-tubos]
@@ -689,20 +722,20 @@ questions:
     answer: false
     explanation: "Incorreto. Ressonância sonora: amplificação quando a frequência externa coincide com uma frequência natural. A formulação \"amplificação que ocorre em qualquer frequência, sem condição\" é um erro comum."
 
-  - id: fis-acu-ressonancia-tubos-g06
+  - id: fis-acu-ressonancia-tubos-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-ressonancia-tubos]
     statement: "Em relação a Tubo aberto, qual afirmação está correta?"
     options:
-      - { id: a, text: "ressonâncias em $L = (2n-1)\\lambda/4$, só harmônicos ímpares" }
-      - { id: b, text: "ressonâncias em $L = n \\lambda/2$, com harmônicos múltiplos inteiros" }
-      - { id: c, text: "ressonâncias apenas em múltiplos ímpares de λ/4" }
-      - { id: d, text: "nós são pontos de deslocamento nulo e ventres, de deslocamento máximo" }
-    answer: b
+      - { id: a, text: "nós são pontos de deslocamento nulo e ventres, de deslocamento máximo" }
+      - { id: b, text: "ressonâncias em $L = (2n-1)\\lambda/4$, só harmônicos ímpares" }
+      - { id: c, text: "ressonâncias em $L = n \\lambda/2$, com harmônicos múltiplos inteiros" }
+      - { id: d, text: "ressonâncias apenas em múltiplos ímpares de λ/4" }
+    answer: c
     explanation: "Tubo aberto: ressonâncias em $L = n \\lambda/2$, com harmônicos múltiplos inteiros."
 
-  - id: fis-acu-ressonancia-tubos-g07
+  - id: fis-acu-ressonancia-tubos-g09
     type: true_false
     difficulty: medium
     skills: [fis-acu-ressonancia-tubos]
@@ -710,39 +743,18 @@ questions:
     answer: true
     explanation: "Correto. Tubo aberto: ressonâncias em $L = n \\lambda/2$, com harmônicos múltiplos inteiros."
 
-  - id: fis-acu-ressonancia-tubos-g08
+  - id: fis-acu-ressonancia-tubos-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-ressonancia-tubos]
     statement: "Qual conceito corresponde à descrição: ressonâncias em $L = n \\lambda/2$, com harmônicos múltiplos inteiros?"
     options:
-      - { id: a, text: "Nós e ventres" }
+      - { id: a, text: "Tubo aberto" }
       - { id: b, text: "Tubo fechado" }
-      - { id: c, text: "Tubo aberto" }
+      - { id: c, text: "Nós e ventres" }
       - { id: d, text: "Ressonância sonora" }
-    answer: c
-    explanation: "A descrição corresponde a Tubo aberto: ressonâncias em $L = n \\lambda/2$, com harmônicos múltiplos inteiros."
-
-  - id: fis-acu-ressonancia-tubos-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-acu-ressonancia-tubos]
-    statement: "Tubo aberto: ressonâncias apenas em múltiplos ímpares de λ/4."
-    answer: false
-    explanation: "Incorreto. Tubo aberto: ressonâncias em $L = n \\lambda/2$, com harmônicos múltiplos inteiros. A formulação \"ressonâncias apenas em múltiplos ímpares de λ/4\" é um erro comum."
-
-  - id: fis-acu-ressonancia-tubos-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-acu-ressonancia-tubos]
-    statement: "Em relação a Tubo fechado, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ressonâncias em $L = (2n-1)\\lambda/4$, só harmônicos ímpares" }
-      - { id: b, text: "nós são pontos de deslocamento nulo e ventres, de deslocamento máximo" }
-      - { id: c, text: "amplificação quando a frequência externa coincide com uma frequência natural" }
-      - { id: d, text: "ressonâncias em todos os harmônicos, como no tubo aberto" }
     answer: a
-    explanation: "Tubo fechado: ressonâncias em $L = (2n-1)\\lambda/4$, só harmônicos ímpares."
+    explanation: "A descrição corresponde a Tubo aberto: ressonâncias em $L = n \\lambda/2$, com harmônicos múltiplos inteiros."
 
   - id: fis-acu-cordas-g01
     type: numeric
@@ -755,19 +767,42 @@ questions:
     explanation: "f₁ = v/(2L) = 340/(2·1) = 170 Hz."
 
   - id: fis-acu-cordas-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-acu-cordas]
+    statement: "Uma corda de 1 m, fixa nas duas extremidades, tem velocidade de onda de 200 m/s. Qual é a frequência do segundo harmônico, em hertz? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 200
+    explanation: "f₂ = 2·v/(2L) = v/L = 200/1 = 200 Hz."
+
+  - id: fis-acu-cordas-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-acu-cordas]
+    statement: "A velocidade da onda em uma corda, v = √(T/μ), aumenta quando:"
+    options:
+      - { id: a, text: "a densidade linear aumenta" }
+      - { id: b, text: "a tensão diminui" }
+      - { id: c, text: "o comprimento da corda aumenta" }
+      - { id: d, text: "a tensão aumenta ou a densidade linear diminui" }
+    answer: d
+    explanation: "v depende da tensão T (numerador) e da densidade linear μ (denominador); o comprimento não entra na velocidade."
+
+  - id: fis-acu-cordas-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-cordas]
     statement: "Em relação a Corda vibrante, qual afirmação está correta?"
     options:
-      - { id: a, text: "$v = \\sqrt{\\frac{T}{\\mu}}$, com μ a densidade linear" }
-      - { id: b, text: "frequência dada por $f = \\frac{v}{2L}$ para o modo fundamental" }
-      - { id: c, text: "f = 2L/v, invertendo comprimento e velocidade" }
-      - { id: d, text: "$f_n = n \\frac{v}{2L}$ com nós nas extremidades" }
-    answer: b
+      - { id: a, text: "$f_n = n \\frac{v}{2L}$ com nós nas extremidades" }
+      - { id: b, text: "f = 2L/v, invertendo comprimento e velocidade" }
+      - { id: c, text: "frequência dada por $f = \\frac{v}{2L}$ para o modo fundamental" }
+      - { id: d, text: "$v = \\sqrt{\\frac{T}{\\mu}}$, com μ a densidade linear" }
+    answer: c
     explanation: "Corda vibrante: frequência dada por $f = \\frac{v}{2L}$ para o modo fundamental."
 
-  - id: fis-acu-cordas-g03
+  - id: fis-acu-cordas-g05
     type: true_false
     difficulty: medium
     skills: [fis-acu-cordas]
@@ -775,20 +810,20 @@ questions:
     answer: true
     explanation: "Correto. Corda vibrante: frequência dada por $f = \\frac{v}{2L}$ para o modo fundamental."
 
-  - id: fis-acu-cordas-g04
+  - id: fis-acu-cordas-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-cordas]
     statement: "Qual conceito corresponde à descrição: frequência dada por $f = \\frac{v}{2L}$ para o modo fundamental?"
     options:
       - { id: a, text: "Densidade linear" }
-      - { id: b, text: "Relação com tensão" }
-      - { id: c, text: "Corda vibrante" }
-      - { id: d, text: "Harmônicos na corda" }
-    answer: c
+      - { id: b, text: "Corda vibrante" }
+      - { id: c, text: "Harmônicos na corda" }
+      - { id: d, text: "Relação com tensão" }
+    answer: b
     explanation: "A descrição corresponde a Corda vibrante: frequência dada por $f = \\frac{v}{2L}$ para o modo fundamental."
 
-  - id: fis-acu-cordas-g05
+  - id: fis-acu-cordas-g07
     type: true_false
     difficulty: hard
     skills: [fis-acu-cordas]
@@ -796,20 +831,20 @@ questions:
     answer: false
     explanation: "Incorreto. Corda vibrante: frequência dada por $f = \\frac{v}{2L}$ para o modo fundamental. A formulação \"f = 2L/v, invertendo comprimento e velocidade\" é um erro comum."
 
-  - id: fis-acu-cordas-g06
+  - id: fis-acu-cordas-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-cordas]
     statement: "Em relação a Relação com tensão, qual afirmação está correta?"
     options:
-      - { id: a, text: "massa por unidade de comprimento, em kg/m" }
+      - { id: a, text: "v = T μ, multiplicando tensão por densidade" }
       - { id: b, text: "$v = \\sqrt{\\frac{T}{\\mu}}$, com μ a densidade linear" }
       - { id: c, text: "$f_n = n \\frac{v}{2L}$ com nós nas extremidades" }
-      - { id: d, text: "v = T μ, multiplicando tensão por densidade" }
+      - { id: d, text: "massa por unidade de comprimento, em kg/m" }
     answer: b
     explanation: "Relação com tensão: $v = \\sqrt{\\frac{T}{\\mu}}$, com μ a densidade linear."
 
-  - id: fis-acu-cordas-g07
+  - id: fis-acu-cordas-g09
     type: true_false
     difficulty: medium
     skills: [fis-acu-cordas]
@@ -817,39 +852,18 @@ questions:
     answer: true
     explanation: "Correto. Relação com tensão: $v = \\sqrt{\\frac{T}{\\mu}}$, com μ a densidade linear."
 
-  - id: fis-acu-cordas-g08
+  - id: fis-acu-cordas-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-cordas]
     statement: "Qual conceito corresponde à descrição: $v = \\sqrt{\\frac{T}{\\mu}}$, com μ a densidade linear?"
     options:
       - { id: a, text: "Corda vibrante" }
-      - { id: b, text: "Relação com tensão" }
-      - { id: c, text: "Harmônicos na corda" }
-      - { id: d, text: "Densidade linear" }
-    answer: b
-    explanation: "A descrição corresponde a Relação com tensão: $v = \\sqrt{\\frac{T}{\\mu}}$, com μ a densidade linear."
-
-  - id: fis-acu-cordas-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-acu-cordas]
-    statement: "Relação com tensão: v = T μ, multiplicando tensão por densidade."
-    answer: false
-    explanation: "Incorreto. Relação com tensão: $v = \\sqrt{\\frac{T}{\\mu}}$, com μ a densidade linear. A formulação \"v = T μ, multiplicando tensão por densidade\" é um erro comum."
-
-  - id: fis-acu-cordas-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-acu-cordas]
-    statement: "Em relação a Harmônicos na corda, qual afirmação está correta?"
-    options:
-      - { id: a, text: "harmônicos apenas ímpares, como em tubo fechado" }
-      - { id: b, text: "massa por unidade de comprimento, em kg/m" }
-      - { id: c, text: "frequência dada por $f = \\frac{v}{2L}$ para o modo fundamental" }
-      - { id: d, text: "$f_n = n \\frac{v}{2L}$ com nós nas extremidades" }
+      - { id: b, text: "Harmônicos na corda" }
+      - { id: c, text: "Densidade linear" }
+      - { id: d, text: "Relação com tensão" }
     answer: d
-    explanation: "Harmônicos na corda: $f_n = n \\frac{v}{2L}$ com nós nas extremidades."
+    explanation: "A descrição corresponde a Relação com tensão: $v = \\sqrt{\\frac{T}{\\mu}}$, com μ a densidade linear."
 
   - id: fis-acu-efeito-doppler-g01
     type: true_false
@@ -860,19 +874,42 @@ questions:
     explanation: "Na aproximação o comprimento de onda percebido diminui e a frequência percebida aumenta, deixando o som mais agudo."
 
   - id: fis-acu-efeito-doppler-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-acu-efeito-doppler]
+    statement: "Uma fonte estacionária emite 200 Hz. Um observador se aproxima dela a 34 m/s. Qual é a frequência percebida, em hertz? (v = 340 m/s) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 220
+    explanation: "f_obs = f·(v + v_obs)/v = 200·(340 + 34)/340 = 200·1,1 = 220 Hz."
+
+  - id: fis-acu-efeito-doppler-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-acu-efeito-doppler]
+    statement: "Quando uma ambulância se aproxima com a sirene ligada, o som percebido é:"
+    options:
+      - { id: a, text: "de mesma frequência, apenas mais intenso" }
+      - { id: b, text: "mais agudo, pois a velocidade do som aumenta" }
+      - { id: c, text: "mais grave, pois a fonte se aproxima" }
+      - { id: d, text: "mais agudo, pois o comprimento de onda percebido diminui" }
+    answer: d
+    explanation: "Com a fonte se aproximando, as frentes de onda se comprimem: λ percebido menor e f percebida maior (Doppler)."
+
+  - id: fis-acu-efeito-doppler-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-efeito-doppler]
     statement: "Em relação a Efeito Doppler, qual afirmação está correta?"
     options:
-      - { id: a, text: "frequência percebida maior quando fonte e observador se aproximam" }
-      - { id: b, text: "mudança de intensidade do som, sem alterar a frequência" }
-      - { id: c, text: "frequência percebida menor quando há afastamento relativo" }
-      - { id: d, text: "mudança de frequência percebida por causa do movimento relativo entre fonte e observador" }
-    answer: d
+      - { id: a, text: "mudança de intensidade do som, sem alterar a frequência" }
+      - { id: b, text: "frequência percebida maior quando fonte e observador se aproximam" }
+      - { id: c, text: "mudança de frequência percebida por causa do movimento relativo entre fonte e observador" }
+      - { id: d, text: "frequência percebida menor quando há afastamento relativo" }
+    answer: c
     explanation: "Efeito Doppler: mudança de frequência percebida por causa do movimento relativo entre fonte e observador."
 
-  - id: fis-acu-efeito-doppler-g03
+  - id: fis-acu-efeito-doppler-g05
     type: true_false
     difficulty: medium
     skills: [fis-acu-efeito-doppler]
@@ -880,20 +917,20 @@ questions:
     answer: true
     explanation: "Correto. Efeito Doppler: mudança de frequência percebida por causa do movimento relativo entre fonte e observador."
 
-  - id: fis-acu-efeito-doppler-g04
+  - id: fis-acu-efeito-doppler-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-efeito-doppler]
     statement: "Qual conceito corresponde à descrição: mudança de frequência percebida por causa do movimento relativo entre fonte e observador?"
     options:
-      - { id: a, text: "Aproximação" }
-      - { id: b, text: "Afastamento" }
-      - { id: c, text: "Efeito Doppler" }
-      - { id: d, text: "Velocidade relativa ao meio" }
-    answer: c
+      - { id: a, text: "Afastamento" }
+      - { id: b, text: "Velocidade relativa ao meio" }
+      - { id: c, text: "Aproximação" }
+      - { id: d, text: "Efeito Doppler" }
+    answer: d
     explanation: "A descrição corresponde a Efeito Doppler: mudança de frequência percebida por causa do movimento relativo entre fonte e observador."
 
-  - id: fis-acu-efeito-doppler-g05
+  - id: fis-acu-efeito-doppler-g07
     type: true_false
     difficulty: hard
     skills: [fis-acu-efeito-doppler]
@@ -901,20 +938,20 @@ questions:
     answer: false
     explanation: "Incorreto. Efeito Doppler: mudança de frequência percebida por causa do movimento relativo entre fonte e observador. A formulação \"mudança de intensidade do som, sem alterar a frequência\" é um erro comum."
 
-  - id: fis-acu-efeito-doppler-g06
+  - id: fis-acu-efeito-doppler-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-efeito-doppler]
     statement: "Em relação a Aproximação, qual afirmação está correta?"
     options:
       - { id: a, text: "frequência percebida menor quando há afastamento relativo" }
-      - { id: b, text: "a fórmula depende do movimento em relação ao ar, não apenas entre fonte e observador" }
+      - { id: b, text: "frequência percebida maior quando fonte e observador se aproximam" }
       - { id: c, text: "frequência percebida menor quando se aproximam" }
-      - { id: d, text: "frequência percebida maior quando fonte e observador se aproximam" }
-    answer: d
+      - { id: d, text: "a fórmula depende do movimento em relação ao ar, não apenas entre fonte e observador" }
+    answer: b
     explanation: "Aproximação: frequência percebida maior quando fonte e observador se aproximam."
 
-  - id: fis-acu-efeito-doppler-g07
+  - id: fis-acu-efeito-doppler-g09
     type: true_false
     difficulty: medium
     skills: [fis-acu-efeito-doppler]
@@ -922,39 +959,18 @@ questions:
     answer: true
     explanation: "Correto. Aproximação: frequência percebida maior quando fonte e observador se aproximam."
 
-  - id: fis-acu-efeito-doppler-g08
+  - id: fis-acu-efeito-doppler-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-efeito-doppler]
     statement: "Qual conceito corresponde à descrição: frequência percebida maior quando fonte e observador se aproximam?"
     options:
-      - { id: a, text: "Afastamento" }
-      - { id: b, text: "Aproximação" }
-      - { id: c, text: "Efeito Doppler" }
-      - { id: d, text: "Velocidade relativa ao meio" }
-    answer: b
-    explanation: "A descrição corresponde a Aproximação: frequência percebida maior quando fonte e observador se aproximam."
-
-  - id: fis-acu-efeito-doppler-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-acu-efeito-doppler]
-    statement: "Aproximação: frequência percebida menor quando se aproximam."
-    answer: false
-    explanation: "Incorreto. Aproximação: frequência percebida maior quando fonte e observador se aproximam. A formulação \"frequência percebida menor quando se aproximam\" é um erro comum."
-
-  - id: fis-acu-efeito-doppler-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-acu-efeito-doppler]
-    statement: "Em relação a Afastamento, qual afirmação está correta?"
-    options:
-      - { id: a, text: "frequência percebida menor quando há afastamento relativo" }
-      - { id: b, text: "frequência percebida maior quando se afastam" }
-      - { id: c, text: "mudança de frequência percebida por causa do movimento relativo entre fonte e observador" }
-      - { id: d, text: "a fórmula depende do movimento em relação ao ar, não apenas entre fonte e observador" }
+      - { id: a, text: "Aproximação" }
+      - { id: b, text: "Efeito Doppler" }
+      - { id: c, text: "Velocidade relativa ao meio" }
+      - { id: d, text: "Afastamento" }
     answer: a
-    explanation: "Afastamento: frequência percebida menor quando há afastamento relativo."
+    explanation: "A descrição corresponde a Aproximação: frequência percebida maior quando fonte e observador se aproximam."
 
   - id: fis-acu-difracao-interferencia-g01
     type: true_false
@@ -965,6 +981,29 @@ questions:
     explanation: "Quanto mais próxima do comprimento de onda for a abertura, mais o som se espalha para além da fenda."
 
   - id: fis-acu-difracao-interferencia-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-acu-difracao-interferencia]
+    statement: "Duas fontes sonoras emitem em fase, com comprimento de onda de 2 m. Para um reforço de ordem n = 2, qual deve ser a diferença de caminho, em metros? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Interferência construtiva: Δx = nλ = 2·2 = 4 m."
+
+  - id: fis-acu-difracao-interferencia-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-acu-difracao-interferencia]
+    statement: "O som contorna cantos e obstáculos com mais facilidade que a luz porque:"
+    options:
+      - { id: a, text: "o som é uma onda transversal" }
+      - { id: b, text: "o som tem frequência maior que a luz" }
+      - { id: c, text: "a velocidade do som é menor" }
+      - { id: d, text: "o comprimento de onda do som é muito maior, favorecendo a difração" }
+    answer: d
+    explanation: "A difração é perceptível quando o obstáculo tem dimensão da ordem de λ; com λ do som em metros, ele contorna o que a luz (λ ~ 10⁻⁷ m) não contorna."
+
+  - id: fis-acu-difracao-interferencia-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-difracao-interferencia]
@@ -972,12 +1011,12 @@ questions:
     options:
       - { id: a, text: "somas de amplitudes em fase geram reforço, com diferença de caminho $n\\lambda$" }
       - { id: b, text: "desvio das ondas ao contornar obstáculos ou passar por fendas" }
-      - { id: c, text: "reflexão da onda em superfícies planas, sem desvio" }
-      - { id: d, text: "somas fora de fase geram anulação, com diferença de $\\lambda/2$" }
+      - { id: c, text: "somas fora de fase geram anulação, com diferença de $\\lambda/2$" }
+      - { id: d, text: "reflexão da onda em superfícies planas, sem desvio" }
     answer: b
     explanation: "Difração: desvio das ondas ao contornar obstáculos ou passar por fendas."
 
-  - id: fis-acu-difracao-interferencia-g03
+  - id: fis-acu-difracao-interferencia-g05
     type: true_false
     difficulty: medium
     skills: [fis-acu-difracao-interferencia]
@@ -985,20 +1024,20 @@ questions:
     answer: true
     explanation: "Correto. Difração: desvio das ondas ao contornar obstáculos ou passar por fendas."
 
-  - id: fis-acu-difracao-interferencia-g04
+  - id: fis-acu-difracao-interferencia-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-difracao-interferencia]
     statement: "Qual conceito corresponde à descrição: desvio das ondas ao contornar obstáculos ou passar por fendas?"
     options:
-      - { id: a, text: "Interferência destrutiva" }
+      - { id: a, text: "Interferência construtiva" }
       - { id: b, text: "Difração" }
-      - { id: c, text: "Condição para difração audível" }
-      - { id: d, text: "Interferência construtiva" }
+      - { id: c, text: "Interferência destrutiva" }
+      - { id: d, text: "Condição para difração audível" }
     answer: b
     explanation: "A descrição corresponde a Difração: desvio das ondas ao contornar obstáculos ou passar por fendas."
 
-  - id: fis-acu-difracao-interferencia-g05
+  - id: fis-acu-difracao-interferencia-g07
     type: true_false
     difficulty: hard
     skills: [fis-acu-difracao-interferencia]
@@ -1006,20 +1045,20 @@ questions:
     answer: false
     explanation: "Incorreto. Difração: desvio das ondas ao contornar obstáculos ou passar por fendas. A formulação \"reflexão da onda em superfícies planas, sem desvio\" é um erro comum."
 
-  - id: fis-acu-difracao-interferencia-g06
+  - id: fis-acu-difracao-interferencia-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-difracao-interferencia]
     statement: "Em relação a Interferência construtiva, qual afirmação está correta?"
     options:
-      - { id: a, text: "gera anulação quando caminhos diferem por λ/2" }
-      - { id: b, text: "somas de amplitudes em fase geram reforço, com diferença de caminho $n\\lambda$" }
-      - { id: c, text: "somas fora de fase geram anulação, com diferença de $\\lambda/2$" }
-      - { id: d, text: "fendas e obstáculos da ordem do comprimento de onda produzem difração perceptível" }
-    answer: b
+      - { id: a, text: "somas fora de fase geram anulação, com diferença de $\\lambda/2$" }
+      - { id: b, text: "fendas e obstáculos da ordem do comprimento de onda produzem difração perceptível" }
+      - { id: c, text: "gera anulação quando caminhos diferem por λ/2" }
+      - { id: d, text: "somas de amplitudes em fase geram reforço, com diferença de caminho $n\\lambda$" }
+    answer: d
     explanation: "Interferência construtiva: somas de amplitudes em fase geram reforço, com diferença de caminho $n\\lambda$."
 
-  - id: fis-acu-difracao-interferencia-g07
+  - id: fis-acu-difracao-interferencia-g09
     type: true_false
     difficulty: medium
     skills: [fis-acu-difracao-interferencia]
@@ -1027,39 +1066,18 @@ questions:
     answer: true
     explanation: "Correto. Interferência construtiva: somas de amplitudes em fase geram reforço, com diferença de caminho $n\\lambda$."
 
-  - id: fis-acu-difracao-interferencia-g08
+  - id: fis-acu-difracao-interferencia-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-difracao-interferencia]
     statement: "Qual conceito corresponde à descrição: somas de amplitudes em fase geram reforço, com diferença de caminho $n\\lambda$?"
     options:
-      - { id: a, text: "Interferência destrutiva" }
-      - { id: b, text: "Condição para difração audível" }
-      - { id: c, text: "Difração" }
-      - { id: d, text: "Interferência construtiva" }
-    answer: d
-    explanation: "A descrição corresponde a Interferência construtiva: somas de amplitudes em fase geram reforço, com diferença de caminho $n\\lambda$."
-
-  - id: fis-acu-difracao-interferencia-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-acu-difracao-interferencia]
-    statement: "Interferência construtiva: gera anulação quando caminhos diferem por λ/2."
-    answer: false
-    explanation: "Incorreto. Interferência construtiva: somas de amplitudes em fase geram reforço, com diferença de caminho $n\\lambda$. A formulação \"gera anulação quando caminhos diferem por λ/2\" é um erro comum."
-
-  - id: fis-acu-difracao-interferencia-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-acu-difracao-interferencia]
-    statement: "Em relação a Interferência destrutiva, qual afirmação está correta?"
-    options:
-      - { id: a, text: "desvio das ondas ao contornar obstáculos ou passar por fendas" }
-      - { id: b, text: "fendas e obstáculos da ordem do comprimento de onda produzem difração perceptível" }
-      - { id: c, text: "somas fora de fase geram anulação, com diferença de $\\lambda/2$" }
-      - { id: d, text: "reforça o som quando os caminhos são iguais" }
+      - { id: a, text: "Condição para difração audível" }
+      - { id: b, text: "Interferência destrutiva" }
+      - { id: c, text: "Interferência construtiva" }
+      - { id: d, text: "Difração" }
     answer: c
-    explanation: "Interferência destrutiva: somas fora de fase geram anulação, com diferença de $\\lambda/2$."
+    explanation: "A descrição corresponde a Interferência construtiva: somas de amplitudes em fase geram reforço, com diferença de caminho $n\\lambda$."
 
   - id: fis-acu-batimentos-g01
     type: numeric
@@ -1072,19 +1090,42 @@ questions:
     explanation: "f_bat = |f₂ - f₁| = |425 - 422| = 3 Hz."
 
   - id: fis-acu-batimentos-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-acu-batimentos]
+    statement: "Um instrumento deveria emitir 440 Hz, mas está em 447 Hz. Qual é a frequência de batimento percebida, em hertz? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "f_bat = |447 - 440| = 7 Hz."
+
+  - id: fis-acu-batimentos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-acu-batimentos]
+    statement: "A afinação de um instrumento por batimentos busca:"
+    options:
+      - { id: a, text: "aumentar a intensidade do som" }
+      - { id: b, text: "ajustar o timbre, sem mexer na frequência" }
+      - { id: c, text: "maximizar o batimento para reforçar o som" }
+      - { id: d, text: "igualar as frequências, até o batimento desaparecer" }
+    answer: d
+    explanation: "O batimento é a pulsação da diferença de frequências; quando ela tende a zero, a pulsação some e as notas coincidem."
+
+  - id: fis-acu-batimentos-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-batimentos]
     statement: "Em relação a Batimento, qual afirmação está correta?"
     options:
-      - { id: a, text: "superposição de duas frequências próximas gera amplitude modulada" }
+      - { id: a, text: "soma de frequências que gera uma única frequência média constante" }
       - { id: b, text: "$f_{bat} = |f_1 - f_2|$, a diferença entre as frequências" }
-      - { id: c, text: "soma de frequências que gera uma única frequência média constante" }
-      - { id: d, text: "ouvido percebe pulsação quando a diferença é pequena, tipicamente abaixo de dezenas de hertz" }
-    answer: a
+      - { id: c, text: "ouvido percebe pulsação quando a diferença é pequena, tipicamente abaixo de dezenas de hertz" }
+      - { id: d, text: "superposição de duas frequências próximas gera amplitude modulada" }
+    answer: d
     explanation: "Batimento: superposição de duas frequências próximas gera amplitude modulada."
 
-  - id: fis-acu-batimentos-g03
+  - id: fis-acu-batimentos-g05
     type: true_false
     difficulty: medium
     skills: [fis-acu-batimentos]
@@ -1092,20 +1133,20 @@ questions:
     answer: true
     explanation: "Correto. Batimento: superposição de duas frequências próximas gera amplitude modulada."
 
-  - id: fis-acu-batimentos-g04
+  - id: fis-acu-batimentos-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-batimentos]
     statement: "Qual conceito corresponde à descrição: superposição de duas frequências próximas gera amplitude modulada?"
     options:
-      - { id: a, text: "Frequência do batimento" }
-      - { id: b, text: "Percepção do batimento" }
+      - { id: a, text: "Percepção do batimento" }
+      - { id: b, text: "Frequência do batimento" }
       - { id: c, text: "Afinação de instrumentos" }
       - { id: d, text: "Batimento" }
     answer: d
     explanation: "A descrição corresponde a Batimento: superposição de duas frequências próximas gera amplitude modulada."
 
-  - id: fis-acu-batimentos-g05
+  - id: fis-acu-batimentos-g07
     type: true_false
     difficulty: hard
     skills: [fis-acu-batimentos]
@@ -1113,7 +1154,7 @@ questions:
     answer: false
     explanation: "Incorreto. Batimento: superposição de duas frequências próximas gera amplitude modulada. A formulação \"soma de frequências que gera uma única frequência média constante\" é um erro comum."
 
-  - id: fis-acu-batimentos-g06
+  - id: fis-acu-batimentos-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-batimentos]
@@ -1126,7 +1167,7 @@ questions:
     answer: d
     explanation: "Frequência do batimento: $f_{bat} = |f_1 - f_2|$, a diferença entre as frequências."
 
-  - id: fis-acu-batimentos-g07
+  - id: fis-acu-batimentos-g09
     type: true_false
     difficulty: medium
     skills: [fis-acu-batimentos]
@@ -1134,7 +1175,7 @@ questions:
     answer: true
     explanation: "Correto. Frequência do batimento: $f_{bat} = |f_1 - f_2|$, a diferença entre as frequências."
 
-  - id: fis-acu-batimentos-g08
+  - id: fis-acu-batimentos-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-batimentos]
@@ -1147,27 +1188,6 @@ questions:
     answer: d
     explanation: "A descrição corresponde a Frequência do batimento: $f_{bat} = |f_1 - f_2|$, a diferença entre as frequências."
 
-  - id: fis-acu-batimentos-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-acu-batimentos]
-    statement: "Frequência do batimento: $f_{bat} = f_1 + f_2$, a soma das frequências."
-    answer: false
-    explanation: "Incorreto. Frequência do batimento: $f_{bat} = |f_1 - f_2|$, a diferença entre as frequências. A formulação \"$f_{bat} = f_1 + f_2$, a soma das frequências\" é um erro comum."
-
-  - id: fis-acu-batimentos-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-acu-batimentos]
-    statement: "Em relação a Percepção do batimento, qual afirmação está correta?"
-    options:
-      - { id: a, text: "o ajuste busca a coincidência de frequências e o desaparecimento do batimento" }
-      - { id: b, text: "percebe-se batimento para qualquer diferença de frequência, mesmo milhares de hertz" }
-      - { id: c, text: "superposição de duas frequências próximas gera amplitude modulada" }
-      - { id: d, text: "ouvido percebe pulsação quando a diferença é pequena, tipicamente abaixo de dezenas de hertz" }
-    answer: d
-    explanation: "Percepção do batimento: ouvido percebe pulsação quando a diferença é pequena, tipicamente abaixo de dezenas de hertz."
-
   - id: fis-acu-absorcao-isolamento-g01
     type: true_false
     difficulty: medium
@@ -1178,18 +1198,31 @@ questions:
 
   - id: fis-acu-absorcao-isolamento-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-acu-absorcao-isolamento]
+    statement: "Tratamento acústico e isolamento acústico diferem porque:"
+    options:
+      - { id: a, text: "o isolamento é feito com materiais macios, e o tratamento, com paredes pesadas" }
+      - { id: b, text: "o tratamento reduz o ruído externo, e o isolamento, a reverberação" }
+      - { id: c, text: "o tratamento controla a reverberação interna com absorvedores; o isolamento reduz a transmissão entre ambientes com massa e vedação" }
+      - { id: d, text: "são sinônimos: ambos aumentam a reflexão" }
+    answer: c
+    explanation: "Absorção trata o som dentro do ambiente (reverberação); isolamento bloqueia a passagem do som entre ambientes (massa e vedações)."
+
+  - id: fis-acu-absorcao-isolamento-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-acu-absorcao-isolamento]
     statement: "Em relação a Absorção sonora, qual afirmação está correta?"
     options:
       - { id: a, text: "paredes mais massivas isolam melhor, segundo a lei de massa" }
-      - { id: b, text: "reduz a transmissão do som entre ambientes com massa e vedações" }
-      - { id: c, text: "conversão de energia sonora em calor dentro do material" }
-      - { id: d, text: "reflexão total do som em qualquer material macio" }
-    answer: c
+      - { id: b, text: "reflexão total do som em qualquer material macio" }
+      - { id: c, text: "reduz a transmissão do som entre ambientes com massa e vedações" }
+      - { id: d, text: "conversão de energia sonora em calor dentro do material" }
+    answer: d
     explanation: "Absorção sonora: conversão de energia sonora em calor dentro do material."
 
-  - id: fis-acu-absorcao-isolamento-g03
+  - id: fis-acu-absorcao-isolamento-g04
     type: true_false
     difficulty: medium
     skills: [fis-acu-absorcao-isolamento]
@@ -1197,20 +1230,20 @@ questions:
     answer: true
     explanation: "Correto. Absorção sonora: conversão de energia sonora em calor dentro do material."
 
-  - id: fis-acu-absorcao-isolamento-g04
+  - id: fis-acu-absorcao-isolamento-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-absorcao-isolamento]
     statement: "Qual conceito corresponde à descrição: conversão de energia sonora em calor dentro do material?"
     options:
       - { id: a, text: "Absorção sonora" }
-      - { id: b, text: "Tratamento acústico" }
-      - { id: c, text: "Isolamento acústico" }
-      - { id: d, text: "Massa e isolamento" }
+      - { id: b, text: "Massa e isolamento" }
+      - { id: c, text: "Tratamento acústico" }
+      - { id: d, text: "Isolamento acústico" }
     answer: a
     explanation: "A descrição corresponde a Absorção sonora: conversão de energia sonora em calor dentro do material."
 
-  - id: fis-acu-absorcao-isolamento-g05
+  - id: fis-acu-absorcao-isolamento-g06
     type: true_false
     difficulty: hard
     skills: [fis-acu-absorcao-isolamento]
@@ -1218,20 +1251,20 @@ questions:
     answer: false
     explanation: "Incorreto. Absorção sonora: conversão de energia sonora em calor dentro do material. A formulação \"reflexão total do som em qualquer material macio\" é um erro comum."
 
-  - id: fis-acu-absorcao-isolamento-g06
+  - id: fis-acu-absorcao-isolamento-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-absorcao-isolamento]
     statement: "Em relação a Isolamento acústico, qual afirmação está correta?"
     options:
-      - { id: a, text: "aumenta a potência da fonte sonora para cobrir o ruído" }
-      - { id: b, text: "paredes mais massivas isolam melhor, segundo a lei de massa" }
+      - { id: a, text: "paredes mais massivas isolam melhor, segundo a lei de massa" }
+      - { id: b, text: "aumenta a potência da fonte sonora para cobrir o ruído" }
       - { id: c, text: "reduz a transmissão do som entre ambientes com massa e vedações" }
       - { id: d, text: "controla reverberação interna com painéis absorventes" }
     answer: c
     explanation: "Isolamento acústico: reduz a transmissão do som entre ambientes com massa e vedações."
 
-  - id: fis-acu-absorcao-isolamento-g07
+  - id: fis-acu-absorcao-isolamento-g08
     type: true_false
     difficulty: medium
     skills: [fis-acu-absorcao-isolamento]
@@ -1239,39 +1272,26 @@ questions:
     answer: true
     explanation: "Correto. Isolamento acústico: reduz a transmissão do som entre ambientes com massa e vedações."
 
-  - id: fis-acu-absorcao-isolamento-g08
+  - id: fis-acu-absorcao-isolamento-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-absorcao-isolamento]
     statement: "Qual conceito corresponde à descrição: reduz a transmissão do som entre ambientes com massa e vedações?"
     options:
-      - { id: a, text: "Massa e isolamento" }
-      - { id: b, text: "Absorção sonora" }
-      - { id: c, text: "Tratamento acústico" }
+      - { id: a, text: "Absorção sonora" }
+      - { id: b, text: "Tratamento acústico" }
+      - { id: c, text: "Massa e isolamento" }
       - { id: d, text: "Isolamento acústico" }
     answer: d
     explanation: "A descrição corresponde a Isolamento acústico: reduz a transmissão do som entre ambientes com massa e vedações."
 
-  - id: fis-acu-absorcao-isolamento-g09
+  - id: fis-acu-absorcao-isolamento-g10
     type: true_false
     difficulty: hard
     skills: [fis-acu-absorcao-isolamento]
     statement: "Isolamento acústico: aumenta a potência da fonte sonora para cobrir o ruído."
     answer: false
     explanation: "Incorreto. Isolamento acústico: reduz a transmissão do som entre ambientes com massa e vedações. A formulação \"aumenta a potência da fonte sonora para cobrir o ruído\" é um erro comum."
-
-  - id: fis-acu-absorcao-isolamento-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-acu-absorcao-isolamento]
-    statement: "Em relação a Massa e isolamento, qual afirmação está correta?"
-    options:
-      - { id: a, text: "paredes mais massivas isolam melhor, segundo a lei de massa" }
-      - { id: b, text: "conversão de energia sonora em calor dentro do material" }
-      - { id: c, text: "controla reverberação interna com painéis absorventes" }
-      - { id: d, text: "paredes mais leves isolam melhor porque refletem mais" }
-    answer: a
-    explanation: "Massa e isolamento: paredes mais massivas isolam melhor, segundo a lei de massa."
 
   - id: fis-acu-ultrassom-g01
     type: numeric
@@ -1284,19 +1304,42 @@ questions:
     explanation: "d = vΔt/2 = 1500·2/2 = 1500 m."
 
   - id: fis-acu-ultrassom-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-acu-ultrassom]
+    statement: "Um sonar emite um pulso na água (v = 1500 m/s) e o eco retorna de um obstáculo a 3000 m. Qual é o tempo total entre emissão e recepção, em segundos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "O pulso percorre ida e volta (2d): Δt = 2d/v = 2·3000/1500 = 4 s."
+
+  - id: fis-acu-ultrassom-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-acu-ultrassom]
+    statement: "A ecografia médica usa ultrassom porque:"
+    options:
+      - { id: a, text: "usa radiação ionizante de baixa energia" }
+      - { id: b, text: "as reflexões dos pulsos em interfaces de tecidos permitem formar imagens sem radiação ionizante" }
+      - { id: c, text: "as ondas eletromagnéticas são mais lentas nos tecidos" }
+      - { id: d, text: "o ultrassom atravessa qualquer material sem refletir" }
+    answer: b
+    explanation: "Pulsos de ultrassom refletem em interfaces de impedância diferente entre tecidos; o tempo dos ecos gera a imagem, sem radiação ionizante."
+
+  - id: fis-acu-ultrassom-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-ultrassom]
     statement: "Em relação a Ultrassom, qual afirmação está correta?"
     options:
-      - { id: a, text: "som abaixo de 20 Hz, grave e inaudível" }
-      - { id: b, text: "ecografia usa reflexões de pulsos para imagear tecidos" }
-      - { id: c, text: "mede distâncias por tempo de eco com $d = \\frac{v \\Delta t}{2}$" }
-      - { id: d, text: "som acima de 20 kHz, inaudível para humanos" }
-    answer: d
+      - { id: a, text: "mede distâncias por tempo de eco com $d = \\frac{v \\Delta t}{2}$" }
+      - { id: b, text: "som abaixo de 20 Hz, grave e inaudível" }
+      - { id: c, text: "som acima de 20 kHz, inaudível para humanos" }
+      - { id: d, text: "ecografia usa reflexões de pulsos para imagear tecidos" }
+    answer: c
     explanation: "Ultrassom: som acima de 20 kHz, inaudível para humanos."
 
-  - id: fis-acu-ultrassom-g03
+  - id: fis-acu-ultrassom-g05
     type: true_false
     difficulty: medium
     skills: [fis-acu-ultrassom]
@@ -1304,20 +1347,20 @@ questions:
     answer: true
     explanation: "Correto. Ultrassom: som acima de 20 kHz, inaudível para humanos."
 
-  - id: fis-acu-ultrassom-g04
+  - id: fis-acu-ultrassom-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-ultrassom]
     statement: "Qual conceito corresponde à descrição: som acima de 20 kHz, inaudível para humanos?"
     options:
-      - { id: a, text: "Limpeza por ultrassom" }
+      - { id: a, text: "Sonar" }
       - { id: b, text: "Aplicações médicas" }
       - { id: c, text: "Ultrassom" }
-      - { id: d, text: "Sonar" }
+      - { id: d, text: "Limpeza por ultrassom" }
     answer: c
     explanation: "A descrição corresponde a Ultrassom: som acima de 20 kHz, inaudível para humanos."
 
-  - id: fis-acu-ultrassom-g05
+  - id: fis-acu-ultrassom-g07
     type: true_false
     difficulty: hard
     skills: [fis-acu-ultrassom]
@@ -1325,20 +1368,20 @@ questions:
     answer: false
     explanation: "Incorreto. Ultrassom: som acima de 20 kHz, inaudível para humanos. A formulação \"som abaixo de 20 Hz, grave e inaudível\" é um erro comum."
 
-  - id: fis-acu-ultrassom-g06
+  - id: fis-acu-ultrassom-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-ultrassom]
     statement: "Em relação a Aplicações médicas, qual afirmação está correta?"
     options:
-      - { id: a, text: "mede distâncias por tempo de eco com $d = \\frac{v \\Delta t}{2}$" }
-      - { id: b, text: "usa ondas eletromagnéticas de alta energia para queimar tecidos" }
-      - { id: c, text: "ecografia usa reflexões de pulsos para imagear tecidos" }
+      - { id: a, text: "ecografia usa reflexões de pulsos para imagear tecidos" }
+      - { id: b, text: "mede distâncias por tempo de eco com $d = \\frac{v \\Delta t}{2}$" }
+      - { id: c, text: "usa ondas eletromagnéticas de alta energia para queimar tecidos" }
       - { id: d, text: "usa cavitação para remover resíduos em peças e instrumentos" }
-    answer: c
+    answer: a
     explanation: "Aplicações médicas: ecografia usa reflexões de pulsos para imagear tecidos."
 
-  - id: fis-acu-ultrassom-g07
+  - id: fis-acu-ultrassom-g09
     type: true_false
     difficulty: medium
     skills: [fis-acu-ultrassom]
@@ -1346,39 +1389,18 @@ questions:
     answer: true
     explanation: "Correto. Aplicações médicas: ecografia usa reflexões de pulsos para imagear tecidos."
 
-  - id: fis-acu-ultrassom-g08
+  - id: fis-acu-ultrassom-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-ultrassom]
     statement: "Qual conceito corresponde à descrição: ecografia usa reflexões de pulsos para imagear tecidos?"
     options:
-      - { id: a, text: "Aplicações médicas" }
-      - { id: b, text: "Sonar" }
-      - { id: c, text: "Ultrassom" }
-      - { id: d, text: "Limpeza por ultrassom" }
-    answer: a
-    explanation: "A descrição corresponde a Aplicações médicas: ecografia usa reflexões de pulsos para imagear tecidos."
-
-  - id: fis-acu-ultrassom-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-acu-ultrassom]
-    statement: "Aplicações médicas: usa ondas eletromagnéticas de alta energia para queimar tecidos."
-    answer: false
-    explanation: "Incorreto. Aplicações médicas: ecografia usa reflexões de pulsos para imagear tecidos. A formulação \"usa ondas eletromagnéticas de alta energia para queimar tecidos\" é um erro comum."
-
-  - id: fis-acu-ultrassom-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-acu-ultrassom]
-    statement: "Em relação a Sonar, qual afirmação está correta?"
-    options:
-      - { id: a, text: "som acima de 20 kHz, inaudível para humanos" }
-      - { id: b, text: "mede distâncias pela intensidade do som, sem tempo de eco" }
-      - { id: c, text: "usa cavitação para remover resíduos em peças e instrumentos" }
-      - { id: d, text: "mede distâncias por tempo de eco com $d = \\frac{v \\Delta t}{2}$" }
+      - { id: a, text: "Limpeza por ultrassom" }
+      - { id: b, text: "Ultrassom" }
+      - { id: c, text: "Sonar" }
+      - { id: d, text: "Aplicações médicas" }
     answer: d
-    explanation: "Sonar: mede distâncias por tempo de eco com $d = \\frac{v \\Delta t}{2}$."
+    explanation: "A descrição corresponde a Aplicações médicas: ecografia usa reflexões de pulsos para imagear tecidos."
 
   - id: fis-acu-audicao-g01
     type: true_false
@@ -1390,18 +1412,31 @@ questions:
 
   - id: fis-acu-audicao-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-acu-audicao]
+    statement: "A cóclea, no ouvido interno, é responsável por:"
+    options:
+      - { id: a, text: "amplificar o som como o ouvido externo" }
+      - { id: b, text: "detectar apenas sons acima de 20 kHz" }
+      - { id: c, text: "equilibrar a pressão do ar com o ambiente" }
+      - { id: d, text: "converter vibrações em sinais nervosos por meio das células ciliadas" }
+    answer: d
+    explanation: "As células ciliadas da cóclea transformam a vibração mecânica em impulsos elétricos enviados ao nervo auditivo."
+
+  - id: fis-acu-audicao-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-acu-audicao]
     statement: "Em relação a Ouvido externo, qual afirmação está correta?"
     options:
-      - { id: a, text: "amplifica o som por ressonância magnética" }
-      - { id: b, text: "no ouvido interno, converte vibrações em sinais nervosos por células ciliadas" }
-      - { id: c, text: "ossículos transmitem vibrações e adaptam impedâncias" }
-      - { id: d, text: "capta e canaliza o som até a membrana timpânica" }
-    answer: d
+      - { id: a, text: "no ouvido interno, converte vibrações em sinais nervosos por células ciliadas" }
+      - { id: b, text: "capta e canaliza o som até a membrana timpânica" }
+      - { id: c, text: "amplifica o som por ressonância magnética" }
+      - { id: d, text: "ossículos transmitem vibrações e adaptam impedâncias" }
+    answer: b
     explanation: "Ouvido externo: capta e canaliza o som até a membrana timpânica."
 
-  - id: fis-acu-audicao-g03
+  - id: fis-acu-audicao-g04
     type: true_false
     difficulty: medium
     skills: [fis-acu-audicao]
@@ -1409,20 +1444,20 @@ questions:
     answer: true
     explanation: "Correto. Ouvido externo: capta e canaliza o som até a membrana timpânica."
 
-  - id: fis-acu-audicao-g04
+  - id: fis-acu-audicao-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-audicao]
     statement: "Qual conceito corresponde à descrição: capta e canaliza o som até a membrana timpânica?"
     options:
-      - { id: a, text: "Ouvido externo" }
-      - { id: b, text: "Ouvido médio" }
+      - { id: a, text: "Ouvido médio" }
+      - { id: b, text: "Ouvido externo" }
       - { id: c, text: "Perda auditiva" }
       - { id: d, text: "Cóclea" }
-    answer: a
+    answer: b
     explanation: "A descrição corresponde a Ouvido externo: capta e canaliza o som até a membrana timpânica."
 
-  - id: fis-acu-audicao-g05
+  - id: fis-acu-audicao-g06
     type: true_false
     difficulty: hard
     skills: [fis-acu-audicao]
@@ -1430,20 +1465,20 @@ questions:
     answer: false
     explanation: "Incorreto. Ouvido externo: capta e canaliza o som até a membrana timpânica. A formulação \"amplifica o som por ressonância magnética\" é um erro comum."
 
-  - id: fis-acu-audicao-g06
+  - id: fis-acu-audicao-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-acu-audicao]
     statement: "Em relação a Ouvido médio, qual afirmação está correta?"
     options:
-      - { id: a, text: "pode ser causada por exposição prolongada a sons muito intensos" }
-      - { id: b, text: "no ouvido interno, converte vibrações em sinais nervosos por células ciliadas" }
-      - { id: c, text: "detecta a direção do som pela cóclea" }
-      - { id: d, text: "ossículos transmitem vibrações e adaptam impedâncias" }
-    answer: d
+      - { id: a, text: "ossículos transmitem vibrações e adaptam impedâncias" }
+      - { id: b, text: "detecta a direção do som pela cóclea" }
+      - { id: c, text: "pode ser causada por exposição prolongada a sons muito intensos" }
+      - { id: d, text: "no ouvido interno, converte vibrações em sinais nervosos por células ciliadas" }
+    answer: a
     explanation: "Ouvido médio: ossículos transmitem vibrações e adaptam impedâncias."
 
-  - id: fis-acu-audicao-g07
+  - id: fis-acu-audicao-g08
     type: true_false
     difficulty: medium
     skills: [fis-acu-audicao]
@@ -1451,7 +1486,7 @@ questions:
     answer: true
     explanation: "Correto. Ouvido médio: ossículos transmitem vibrações e adaptam impedâncias."
 
-  - id: fis-acu-audicao-g08
+  - id: fis-acu-audicao-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-acu-audicao]
@@ -1459,28 +1494,15 @@ questions:
     options:
       - { id: a, text: "Perda auditiva" }
       - { id: b, text: "Cóclea" }
-      - { id: c, text: "Ouvido médio" }
-      - { id: d, text: "Ouvido externo" }
-    answer: c
+      - { id: c, text: "Ouvido externo" }
+      - { id: d, text: "Ouvido médio" }
+    answer: d
     explanation: "A descrição corresponde a Ouvido médio: ossículos transmitem vibrações e adaptam impedâncias."
 
-  - id: fis-acu-audicao-g09
+  - id: fis-acu-audicao-g10
     type: true_false
     difficulty: hard
     skills: [fis-acu-audicao]
     statement: "Ouvido médio: detecta a direção do som pela cóclea."
     answer: false
     explanation: "Incorreto. Ouvido médio: ossículos transmitem vibrações e adaptam impedâncias. A formulação \"detecta a direção do som pela cóclea\" é um erro comum."
-
-  - id: fis-acu-audicao-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-acu-audicao]
-    statement: "Em relação a Cóclea, qual afirmação está correta?"
-    options:
-      - { id: a, text: "pode ser causada por exposição prolongada a sons muito intensos" }
-      - { id: b, text: "equilibra a pressão do ar e nada tem a ver com audição" }
-      - { id: c, text: "no ouvido interno, converte vibrações em sinais nervosos por células ciliadas" }
-      - { id: d, text: "capta e canaliza o som até a membrana timpânica" }
-    answer: c
-    explanation: "Cóclea: no ouvido interno, converte vibrações em sinais nervosos por células ciliadas."

@@ -9,12 +9,12 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Conceitos essenciais
 
-- **Dialeto** — variedade linguística associada a uma região ou grupo, com diferenças sistemáticas.
+- **Variedade dialetal** — variedade linguística associada a uma região ou grupo, com diferenças sistemáticas.
 - **Isoglossa** — linha que delimita a fronteira de um traço linguístico.
 - **Atlas linguístico** — conjunto de mapas que registram a distribuição de formas.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Dialeto, qual afirmação está correta?
+**Pergunta:** A linha que separa, em um mapa, o uso de "tu" do uso de "você" é...
 
-**Resolução:** Dialeto: variedade linguística associada a uma região ou grupo, com diferenças sistemáticas.
+**Resolução:** Isoglossas delimitam onde um traço (como "tu") começa e termina; coincidem às vezes, mas não necessariamente, com divisas políticas.

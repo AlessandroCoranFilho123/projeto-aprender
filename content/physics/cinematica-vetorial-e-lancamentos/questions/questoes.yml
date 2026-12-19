@@ -10,19 +10,42 @@ questions:
     explanation: "O deslocamento vetorial tem módulo 40 m: v = 40/5 = 8 m/s."
 
   - id: fis-cin-vetorial-posicao-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-cin-vetorial-posicao]
+    statement: "Um móvel parte da posição 15 m, vai até 45 m e retorna à posição 35 m. Qual é o módulo do deslocamento vetorial resultante, em metros? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "O deslocamento vetorial depende só das posições inicial e final: |s₂ - s₀| = |35 - 15| = 20 m. A distância percorrida, que depende da trajetória, seria 40 m."
+
+  - id: fis-cin-vetorial-posicao-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-cin-vetorial-posicao]
+    statement: "Uma partícula percorre uma semicircunferência de raio 10 m e para no ponto diametralmente oposto ao de partida. Qual é o módulo do deslocamento vetorial?"
+    options:
+      - { id: a, text: "0 m, pois a partícula percorreu um arco fechado" }
+      - { id: b, text: "20 m, que é o diâmetro" }
+      - { id: c, text: "31,416 m, que é o comprimento da semicircunferência" }
+      - { id: d, text: "10 m, que é o raio" }
+    answer: b
+    explanation: "O deslocamento vetorial liga o ponto inicial ao final; para pontos diametralmente opostos, essa distância é o diâmetro 2R = 20 m. O valor 31,416 m é a distância percorrida ao longo do arco."
+
+  - id: fis-cin-vetorial-posicao-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-vetorial-posicao]
     statement: "Em relação a Vetor posição, qual afirmação está correta?"
     options:
       - { id: a, text: "diferença entre os vetores posição final e inicial, independente da trajetória" }
-      - { id: b, text: "razão entre o deslocamento vetorial e o intervalo de tempo" }
-      - { id: c, text: "número escalar igual à distância percorrida desde o início do movimento" }
-      - { id: d, text: "vetor que liga a origem do referencial ao ponto ocupado pela partícula" }
-    answer: d
+      - { id: b, text: "número escalar igual à distância percorrida desde o início do movimento" }
+      - { id: c, text: "vetor que liga a origem do referencial ao ponto ocupado pela partícula" }
+      - { id: d, text: "razão entre o deslocamento vetorial e o intervalo de tempo" }
+    answer: c
     explanation: "Vetor posição: vetor que liga a origem do referencial ao ponto ocupado pela partícula."
 
-  - id: fis-cin-vetorial-posicao-g03
+  - id: fis-cin-vetorial-posicao-g05
     type: true_false
     difficulty: easy
     skills: [fis-cin-vetorial-posicao]
@@ -30,20 +53,20 @@ questions:
     answer: true
     explanation: "Correto. Vetor posição: vetor que liga a origem do referencial ao ponto ocupado pela partícula."
 
-  - id: fis-cin-vetorial-posicao-g04
+  - id: fis-cin-vetorial-posicao-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-vetorial-posicao]
     statement: "Qual conceito corresponde à descrição: vetor que liga a origem do referencial ao ponto ocupado pela partícula?"
     options:
-      - { id: a, text: "Velocidade vetorial média" }
-      - { id: b, text: "Deslocamento vetorial" }
+      - { id: a, text: "Deslocamento vetorial" }
+      - { id: b, text: "Velocidade vetorial média" }
       - { id: c, text: "Vetor posição" }
       - { id: d, text: "Aceleração vetorial média" }
     answer: c
     explanation: "A descrição corresponde a Vetor posição: vetor que liga a origem do referencial ao ponto ocupado pela partícula."
 
-  - id: fis-cin-vetorial-posicao-g05
+  - id: fis-cin-vetorial-posicao-g07
     type: true_false
     difficulty: medium
     skills: [fis-cin-vetorial-posicao]
@@ -51,20 +74,20 @@ questions:
     answer: false
     explanation: "Incorreto. Vetor posição: vetor que liga a origem do referencial ao ponto ocupado pela partícula. A formulação \"número escalar igual à distância percorrida desde o início do movimento\" é um erro comum."
 
-  - id: fis-cin-vetorial-posicao-g06
+  - id: fis-cin-vetorial-posicao-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-vetorial-posicao]
     statement: "Em relação a Deslocamento vetorial, qual afirmação está correta?"
     options:
-      - { id: a, text: "distância total percorrida ao longo da trajetória, que depende do caminho" }
-      - { id: b, text: "razão entre o deslocamento vetorial e o intervalo de tempo" }
-      - { id: c, text: "diferença entre os vetores posição final e inicial, independente da trajetória" }
-      - { id: d, text: "vetor que liga a origem do referencial ao ponto ocupado pela partícula" }
-    answer: c
+      - { id: a, text: "razão entre o deslocamento vetorial e o intervalo de tempo" }
+      - { id: b, text: "vetor que liga a origem do referencial ao ponto ocupado pela partícula" }
+      - { id: c, text: "distância total percorrida ao longo da trajetória, que depende do caminho" }
+      - { id: d, text: "diferença entre os vetores posição final e inicial, independente da trajetória" }
+    answer: d
     explanation: "Deslocamento vetorial: diferença entre os vetores posição final e inicial, independente da trajetória."
 
-  - id: fis-cin-vetorial-posicao-g07
+  - id: fis-cin-vetorial-posicao-g09
     type: true_false
     difficulty: easy
     skills: [fis-cin-vetorial-posicao]
@@ -72,39 +95,18 @@ questions:
     answer: true
     explanation: "Correto. Deslocamento vetorial: diferença entre os vetores posição final e inicial, independente da trajetória."
 
-  - id: fis-cin-vetorial-posicao-g08
+  - id: fis-cin-vetorial-posicao-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-vetorial-posicao]
     statement: "Qual conceito corresponde à descrição: diferença entre os vetores posição final e inicial, independente da trajetória?"
     options:
       - { id: a, text: "Velocidade vetorial média" }
-      - { id: b, text: "Aceleração vetorial média" }
-      - { id: c, text: "Vetor posição" }
-      - { id: d, text: "Deslocamento vetorial" }
-    answer: d
-    explanation: "A descrição corresponde a Deslocamento vetorial: diferença entre os vetores posição final e inicial, independente da trajetória."
-
-  - id: fis-cin-vetorial-posicao-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-cin-vetorial-posicao]
-    statement: "Deslocamento vetorial: distância total percorrida ao longo da trajetória, que depende do caminho."
-    answer: false
-    explanation: "Incorreto. Deslocamento vetorial: diferença entre os vetores posição final e inicial, independente da trajetória. A formulação \"distância total percorrida ao longo da trajetória, que depende do caminho\" é um erro comum."
-
-  - id: fis-cin-vetorial-posicao-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-cin-vetorial-posicao]
-    statement: "Em relação a Velocidade vetorial média, qual afirmação está correta?"
-    options:
-      - { id: a, text: "vetor que liga a origem do referencial ao ponto ocupado pela partícula" }
-      - { id: b, text: "razão entre a distância percorrida e o tempo, sempre igual à velocidade escalar média" }
-      - { id: c, text: "razão entre o deslocamento vetorial e o intervalo de tempo" }
-      - { id: d, text: "diferença entre os vetores posição final e inicial, independente da trajetória" }
+      - { id: b, text: "Vetor posição" }
+      - { id: c, text: "Deslocamento vetorial" }
+      - { id: d, text: "Aceleração vetorial média" }
     answer: c
-    explanation: "Velocidade vetorial média: razão entre o deslocamento vetorial e o intervalo de tempo."
+    explanation: "A descrição corresponde a Deslocamento vetorial: diferença entre os vetores posição final e inicial, independente da trajetória."
 
   - id: fis-cin-vetorial-aceleracao-g01
     type: numeric
@@ -117,19 +119,42 @@ questions:
     explanation: "a_c = v²/R = 20²/10 = 400/10 = 40 m/s²."
 
   - id: fis-cin-vetorial-aceleracao-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-cin-vetorial-aceleracao]
+    statement: "Um carro em linha reta acelera de 20 m/s para 30 m/s em 2 s. Qual é o módulo da aceleração tangencial média, em m/s²? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "a_t = Δv/Δt = (30 - 20)/2 = 5 m/s²."
+
+  - id: fis-cin-vetorial-aceleracao-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-cin-vetorial-aceleracao]
+    statement: "Em um movimento circular uniforme, o vetor aceleração:"
+    options:
+      - { id: a, text: "é perpendicular à velocidade e aponta para o centro da trajetória" }
+      - { id: b, text: "é nulo, pois o módulo da velocidade é constante" }
+      - { id: c, text: "é paralelo à velocidade e altera seu módulo" }
+      - { id: d, text: "aponta no sentido oposto ao centro, por causa da inércia" }
+    answer: a
+    explanation: "No MCU o módulo de v é constante, mas a direção muda continuamente; a aceleração resultante é centrípeta, com a_c = v²/R."
+
+  - id: fis-cin-vetorial-aceleracao-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-vetorial-aceleracao]
     statement: "Em relação a Aceleração vetorial média, qual afirmação está correta?"
     options:
-      - { id: a, text: "componente da aceleração paralela à velocidade, que altera o módulo da velocidade" }
-      - { id: b, text: "componente perpendicular à velocidade, dirigida ao centro da trajetória curva" }
+      - { id: a, text: "razão entre a variação do módulo da velocidade e o tempo, mesmo quando a direção muda" }
+      - { id: b, text: "componente da aceleração paralela à velocidade, que altera o módulo da velocidade" }
       - { id: c, text: "razão entre a variação do vetor velocidade e o intervalo de tempo" }
-      - { id: d, text: "razão entre a variação do módulo da velocidade e o tempo, mesmo quando a direção muda" }
+      - { id: d, text: "componente perpendicular à velocidade, dirigida ao centro da trajetória curva" }
     answer: c
     explanation: "Aceleração vetorial média: razão entre a variação do vetor velocidade e o intervalo de tempo."
 
-  - id: fis-cin-vetorial-aceleracao-g03
+  - id: fis-cin-vetorial-aceleracao-g05
     type: true_false
     difficulty: easy
     skills: [fis-cin-vetorial-aceleracao]
@@ -137,20 +162,20 @@ questions:
     answer: true
     explanation: "Correto. Aceleração vetorial média: razão entre a variação do vetor velocidade e o intervalo de tempo."
 
-  - id: fis-cin-vetorial-aceleracao-g04
+  - id: fis-cin-vetorial-aceleracao-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-vetorial-aceleracao]
     statement: "Qual conceito corresponde à descrição: razão entre a variação do vetor velocidade e o intervalo de tempo?"
     options:
       - { id: a, text: "Aceleração tangencial" }
-      - { id: b, text: "Aceleração centrípeta" }
-      - { id: c, text: "Aceleração vetorial média" }
-      - { id: d, text: "Vetor posição" }
-    answer: c
+      - { id: b, text: "Vetor posição" }
+      - { id: c, text: "Aceleração centrípeta" }
+      - { id: d, text: "Aceleração vetorial média" }
+    answer: d
     explanation: "A descrição corresponde a Aceleração vetorial média: razão entre a variação do vetor velocidade e o intervalo de tempo."
 
-  - id: fis-cin-vetorial-aceleracao-g05
+  - id: fis-cin-vetorial-aceleracao-g07
     type: true_false
     difficulty: medium
     skills: [fis-cin-vetorial-aceleracao]
@@ -158,20 +183,20 @@ questions:
     answer: false
     explanation: "Incorreto. Aceleração vetorial média: razão entre a variação do vetor velocidade e o intervalo de tempo. A formulação \"razão entre a variação do módulo da velocidade e o tempo, mesmo quando a direção muda\" é um erro comum."
 
-  - id: fis-cin-vetorial-aceleracao-g06
+  - id: fis-cin-vetorial-aceleracao-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-vetorial-aceleracao]
     statement: "Em relação a Aceleração tangencial, qual afirmação está correta?"
     options:
-      - { id: a, text: "componente perpendicular à velocidade, responsável por mudar apenas a direção" }
-      - { id: b, text: "razão entre a variação do vetor velocidade e o intervalo de tempo" }
+      - { id: a, text: "componente da aceleração paralela à velocidade, que altera o módulo da velocidade" }
+      - { id: b, text: "componente perpendicular à velocidade, responsável por mudar apenas a direção" }
       - { id: c, text: "componente perpendicular à velocidade, dirigida ao centro da trajetória curva" }
-      - { id: d, text: "componente da aceleração paralela à velocidade, que altera o módulo da velocidade" }
-    answer: d
+      - { id: d, text: "razão entre a variação do vetor velocidade e o intervalo de tempo" }
+    answer: a
     explanation: "Aceleração tangencial: componente da aceleração paralela à velocidade, que altera o módulo da velocidade."
 
-  - id: fis-cin-vetorial-aceleracao-g07
+  - id: fis-cin-vetorial-aceleracao-g09
     type: true_false
     difficulty: easy
     skills: [fis-cin-vetorial-aceleracao]
@@ -179,39 +204,18 @@ questions:
     answer: true
     explanation: "Correto. Aceleração tangencial: componente da aceleração paralela à velocidade, que altera o módulo da velocidade."
 
-  - id: fis-cin-vetorial-aceleracao-g08
+  - id: fis-cin-vetorial-aceleracao-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-vetorial-aceleracao]
     statement: "Qual conceito corresponde à descrição: componente da aceleração paralela à velocidade, que altera o módulo da velocidade?"
     options:
       - { id: a, text: "Aceleração tangencial" }
-      - { id: b, text: "Aceleração vetorial média" }
+      - { id: b, text: "Vetor posição" }
       - { id: c, text: "Aceleração centrípeta" }
-      - { id: d, text: "Vetor posição" }
+      - { id: d, text: "Aceleração vetorial média" }
     answer: a
     explanation: "A descrição corresponde a Aceleração tangencial: componente da aceleração paralela à velocidade, que altera o módulo da velocidade."
-
-  - id: fis-cin-vetorial-aceleracao-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-cin-vetorial-aceleracao]
-    statement: "Aceleração tangencial: componente perpendicular à velocidade, responsável por mudar apenas a direção."
-    answer: false
-    explanation: "Incorreto. Aceleração tangencial: componente da aceleração paralela à velocidade, que altera o módulo da velocidade. A formulação \"componente perpendicular à velocidade, responsável por mudar apenas a direção\" é um erro comum."
-
-  - id: fis-cin-vetorial-aceleracao-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-cin-vetorial-aceleracao]
-    statement: "Em relação a Aceleração centrípeta, qual afirmação está correta?"
-    options:
-      - { id: a, text: "componente perpendicular à velocidade, dirigida ao centro da trajetória curva" }
-      - { id: b, text: "componente da aceleração paralela à velocidade, que altera o módulo da velocidade" }
-      - { id: c, text: "razão entre a variação do vetor velocidade e o intervalo de tempo" }
-      - { id: d, text: "aceleração nula em movimentos curvilíneos uniformes, pois o módulo da velocidade é constante" }
-    answer: a
-    explanation: "Aceleração centrípeta: componente perpendicular à velocidade, dirigida ao centro da trajetória curva."
 
   - id: fis-cin-mru-vetorial-g01
     type: numeric
@@ -224,19 +228,42 @@ questions:
     explanation: "s = s₀ + v t = 4 + 23·2 = 50 m."
 
   - id: fis-cin-mru-vetorial-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-cin-mru-vetorial]
+    statement: "Dois móveis percorrem a mesma estrada no mesmo sentido: o mais veloz, a 16 m/s, persegue o outro, a 14 m/s, que está 8 m à frente. Em quantos segundos o mais veloz alcança o outro? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "A velocidade relativa é 16 - 14 = 2 m/s; t = d/v_rel = 8/2 = 4 s."
+
+  - id: fis-cin-mru-vetorial-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-cin-mru-vetorial]
+    statement: "Um móvel descreve um MRU vetorial. Qual afirmação é correta?"
+    options:
+      - { id: a, text: "a aceleração vetorial é nula e o vetor posição varia linearmente com o tempo" }
+      - { id: b, text: "o deslocamento vetorial é sempre nulo, pois a velocidade é constante" }
+      - { id: c, text: "a velocidade muda de direção a cada instante, mantendo o módulo" }
+      - { id: d, text: "a aceleração cresce proporcionalmente ao tempo" }
+    answer: a
+    explanation: "No MRU a velocidade vetorial é constante, então a aceleração é nula e r = r₀ + v t é linear no tempo."
+
+  - id: fis-cin-mru-vetorial-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-mru-vetorial]
     statement: "Em relação a MRU vetorial, qual afirmação está correta?"
     options:
-      - { id: a, text: "movimento com aceleração constante diferente de zero" }
-      - { id: b, text: "posição descrita por $\\vec{r} = \\vec{r}_0 + \\vec{v} t$" }
-      - { id: c, text: "componentes do movimento independentes, cada uma com velocidade constante" }
-      - { id: d, text: "movimento retilíneo com velocidade vetorial constante" }
-    answer: d
+      - { id: a, text: "movimento retilíneo com velocidade vetorial constante" }
+      - { id: b, text: "componentes do movimento independentes, cada uma com velocidade constante" }
+      - { id: c, text: "movimento com aceleração constante diferente de zero" }
+      - { id: d, text: "posição descrita por $\\vec{r} = \\vec{r}_0 + \\vec{v} t$" }
+    answer: a
     explanation: "MRU vetorial: movimento retilíneo com velocidade vetorial constante."
 
-  - id: fis-cin-mru-vetorial-g03
+  - id: fis-cin-mru-vetorial-g05
     type: true_false
     difficulty: easy
     skills: [fis-cin-mru-vetorial]
@@ -244,20 +271,20 @@ questions:
     answer: true
     explanation: "Correto. MRU vetorial: movimento retilíneo com velocidade vetorial constante."
 
-  - id: fis-cin-mru-vetorial-g04
+  - id: fis-cin-mru-vetorial-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-mru-vetorial]
     statement: "Qual conceito corresponde à descrição: movimento retilíneo com velocidade vetorial constante?"
     options:
-      - { id: a, text: "MRU vetorial" }
-      - { id: b, text: "Vetor posição" }
-      - { id: c, text: "Equação horária vetorial" }
-      - { id: d, text: "Movimento uniforme em duas dimensões" }
-    answer: a
+      - { id: a, text: "Vetor posição" }
+      - { id: b, text: "Movimento uniforme em duas dimensões" }
+      - { id: c, text: "MRU vetorial" }
+      - { id: d, text: "Equação horária vetorial" }
+    answer: c
     explanation: "A descrição corresponde a MRU vetorial: movimento retilíneo com velocidade vetorial constante."
 
-  - id: fis-cin-mru-vetorial-g05
+  - id: fis-cin-mru-vetorial-g07
     type: true_false
     difficulty: medium
     skills: [fis-cin-mru-vetorial]
@@ -265,20 +292,20 @@ questions:
     answer: false
     explanation: "Incorreto. MRU vetorial: movimento retilíneo com velocidade vetorial constante. A formulação \"movimento com aceleração constante diferente de zero\" é um erro comum."
 
-  - id: fis-cin-mru-vetorial-g06
+  - id: fis-cin-mru-vetorial-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-mru-vetorial]
     statement: "Em relação a Equação horária vetorial, qual afirmação está correta?"
     options:
-      - { id: a, text: "movimento retilíneo com velocidade vetorial constante" }
-      - { id: b, text: "componentes do movimento independentes, cada uma com velocidade constante" }
-      - { id: c, text: "posição descrita por $\\vec{r} = \\vec{r}_0 + \\vec{v} t$" }
-      - { id: d, text: "posição descrita por $\\vec{r} = \\vec{r}_0 + \\frac{1}{2}\\vec{a}t^2$ mesmo sem aceleração" }
-    answer: c
+      - { id: a, text: "componentes do movimento independentes, cada uma com velocidade constante" }
+      - { id: b, text: "posição descrita por $\\vec{r} = \\vec{r}_0 + \\vec{v} t$" }
+      - { id: c, text: "posição descrita por $\\vec{r} = \\vec{r}_0 + \\frac{1}{2}\\vec{a}t^2$ mesmo sem aceleração" }
+      - { id: d, text: "movimento retilíneo com velocidade vetorial constante" }
+    answer: b
     explanation: "Equação horária vetorial: posição descrita por $\\vec{r} = \\vec{r}_0 + \\vec{v} t$."
 
-  - id: fis-cin-mru-vetorial-g07
+  - id: fis-cin-mru-vetorial-g09
     type: true_false
     difficulty: easy
     skills: [fis-cin-mru-vetorial]
@@ -286,39 +313,18 @@ questions:
     answer: true
     explanation: "Correto. Equação horária vetorial: posição descrita por $\\vec{r} = \\vec{r}_0 + \\vec{v} t$."
 
-  - id: fis-cin-mru-vetorial-g08
+  - id: fis-cin-mru-vetorial-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-mru-vetorial]
     statement: "Qual conceito corresponde à descrição: posição descrita por $\\vec{r} = \\vec{r}_0 + \\vec{v} t$?"
     options:
       - { id: a, text: "Movimento uniforme em duas dimensões" }
-      - { id: b, text: "Equação horária vetorial" }
-      - { id: c, text: "MRU vetorial" }
-      - { id: d, text: "Vetor posição" }
-    answer: b
-    explanation: "A descrição corresponde a Equação horária vetorial: posição descrita por $\\vec{r} = \\vec{r}_0 + \\vec{v} t$."
-
-  - id: fis-cin-mru-vetorial-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-cin-mru-vetorial]
-    statement: "Equação horária vetorial: posição descrita por $\\vec{r} = \\vec{r}_0 + \\frac{1}{2}\\vec{a}t^2$ mesmo sem aceleração."
-    answer: false
-    explanation: "Incorreto. Equação horária vetorial: posição descrita por $\\vec{r} = \\vec{r}_0 + \\vec{v} t$. A formulação \"posição descrita por $\\vec{r} = \\vec{r}_0 + \\frac{1}{2}\\vec{a}t^2$ mesmo sem aceleração\" é um erro comum."
-
-  - id: fis-cin-mru-vetorial-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-cin-mru-vetorial]
-    statement: "Em relação a Movimento uniforme em duas dimensões, qual afirmação está correta?"
-    options:
-      - { id: a, text: "movimento retilíneo com velocidade vetorial constante" }
-      - { id: b, text: "posição descrita por $\\vec{r} = \\vec{r}_0 + \\vec{v} t$" }
-      - { id: c, text: "componentes do movimento independentes, cada uma com velocidade constante" }
-      - { id: d, text: "trajetória sempre circular quando as componentes são constantes" }
+      - { id: b, text: "Vetor posição" }
+      - { id: c, text: "Equação horária vetorial" }
+      - { id: d, text: "MRU vetorial" }
     answer: c
-    explanation: "Movimento uniforme em duas dimensões: componentes do movimento independentes, cada uma com velocidade constante."
+    explanation: "A descrição corresponde a Equação horária vetorial: posição descrita por $\\vec{r} = \\vec{r}_0 + \\vec{v} t$."
 
   - id: fis-cin-muv-vetorial-g01
     type: numeric
@@ -331,19 +337,39 @@ questions:
     explanation: "s = s₀ + v₀t + at²/2 = 2 + 2·3 + 6·3²/2 = 35 m."
 
   - id: fis-cin-muv-vetorial-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-cin-muv-vetorial]
+    statement: "Um móvel parte com 8 m/s e mantém aceleração constante de 2 m/s² por 3 s. Qual é a velocidade final, em m/s? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 14
+    explanation: "v = v₀ + a t = 8 + 2·3 = 14 m/s."
+
+  - id: fis-cin-muv-vetorial-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-cin-muv-vetorial]
+    statement: "Um móvel parte com 8 m/s, percorre 33 m com aceleração constante de 2 m/s². Qual é a velocidade final, em m/s? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 14
+    explanation: "Torricelli: v² = v₀² + 2aΔs = 8² + 2·2·33 = 196; v = 14 m/s."
+
+  - id: fis-cin-muv-vetorial-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-muv-vetorial]
     statement: "Em relação a MUV vetorial, qual afirmação está correta?"
     options:
-      - { id: a, text: "movimento com aceleração vetorial constante" }
-      - { id: b, text: "$v = v_0 + a t$ para a componente ao longo da trajetória" }
+      - { id: a, text: "$v = v_0 + a t$ para a componente ao longo da trajetória" }
+      - { id: b, text: "movimento com aceleração vetorial constante" }
       - { id: c, text: "movimento em que a velocidade muda de direção mas nunca de módulo" }
       - { id: d, text: "$s = s_0 + v_0 t + \\frac{1}{2} a t^2$" }
-    answer: a
+    answer: b
     explanation: "MUV vetorial: movimento com aceleração vetorial constante."
 
-  - id: fis-cin-muv-vetorial-g03
+  - id: fis-cin-muv-vetorial-g05
     type: true_false
     difficulty: easy
     skills: [fis-cin-muv-vetorial]
@@ -351,20 +377,20 @@ questions:
     answer: true
     explanation: "Correto. MUV vetorial: movimento com aceleração vetorial constante."
 
-  - id: fis-cin-muv-vetorial-g04
+  - id: fis-cin-muv-vetorial-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-muv-vetorial]
     statement: "Qual conceito corresponde à descrição: movimento com aceleração vetorial constante?"
     options:
-      - { id: a, text: "Equação do espaço" }
+      - { id: a, text: "Equação de velocidade" }
       - { id: b, text: "MUV vetorial" }
-      - { id: c, text: "Equação de velocidade" }
+      - { id: c, text: "Equação do espaço" }
       - { id: d, text: "Equação de Torricelli" }
     answer: b
     explanation: "A descrição corresponde a MUV vetorial: movimento com aceleração vetorial constante."
 
-  - id: fis-cin-muv-vetorial-g05
+  - id: fis-cin-muv-vetorial-g07
     type: true_false
     difficulty: medium
     skills: [fis-cin-muv-vetorial]
@@ -372,20 +398,20 @@ questions:
     answer: false
     explanation: "Incorreto. MUV vetorial: movimento com aceleração vetorial constante. A formulação \"movimento em que a velocidade muda de direção mas nunca de módulo\" é um erro comum."
 
-  - id: fis-cin-muv-vetorial-g06
+  - id: fis-cin-muv-vetorial-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-muv-vetorial]
     statement: "Em relação a Equação de velocidade, qual afirmação está correta?"
     options:
-      - { id: a, text: "$v = v_0 t + a$ trocando multiplicação por soma" }
-      - { id: b, text: "$v = v_0 + a t$ para a componente ao longo da trajetória" }
-      - { id: c, text: "$s = s_0 + v_0 t + \\frac{1}{2} a t^2$" }
+      - { id: a, text: "$v = v_0 + a t$ para a componente ao longo da trajetória" }
+      - { id: b, text: "$s = s_0 + v_0 t + \\frac{1}{2} a t^2$" }
+      - { id: c, text: "$v = v_0 t + a$ trocando multiplicação por soma" }
       - { id: d, text: "$v^2 = v_0^2 + 2 a \\Delta s$" }
-    answer: b
+    answer: a
     explanation: "Equação de velocidade: $v = v_0 + a t$ para a componente ao longo da trajetória."
 
-  - id: fis-cin-muv-vetorial-g07
+  - id: fis-cin-muv-vetorial-g09
     type: true_false
     difficulty: easy
     skills: [fis-cin-muv-vetorial]
@@ -393,39 +419,18 @@ questions:
     answer: true
     explanation: "Correto. Equação de velocidade: $v = v_0 + a t$ para a componente ao longo da trajetória."
 
-  - id: fis-cin-muv-vetorial-g08
+  - id: fis-cin-muv-vetorial-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-muv-vetorial]
     statement: "Qual conceito corresponde à descrição: $v = v_0 + a t$ para a componente ao longo da trajetória?"
     options:
-      - { id: a, text: "Equação de velocidade" }
-      - { id: b, text: "Equação do espaço" }
-      - { id: c, text: "MUV vetorial" }
-      - { id: d, text: "Equação de Torricelli" }
-    answer: a
-    explanation: "A descrição corresponde a Equação de velocidade: $v = v_0 + a t$ para a componente ao longo da trajetória."
-
-  - id: fis-cin-muv-vetorial-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-cin-muv-vetorial]
-    statement: "Equação de velocidade: $v = v_0 t + a$ trocando multiplicação por soma."
-    answer: false
-    explanation: "Incorreto. Equação de velocidade: $v = v_0 + a t$ para a componente ao longo da trajetória. A formulação \"$v = v_0 t + a$ trocando multiplicação por soma\" é um erro comum."
-
-  - id: fis-cin-muv-vetorial-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-cin-muv-vetorial]
-    statement: "Em relação a Equação do espaço, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$v^2 = v_0^2 + 2 a \\Delta s$" }
-      - { id: b, text: "$s = s_0 + v_0 t + \\frac{1}{2} a t^2$" }
-      - { id: c, text: "movimento com aceleração vetorial constante" }
-      - { id: d, text: "$s = s_0 + v_0 t + a t^2$ esquecendo o fator meio" }
+      - { id: a, text: "Equação do espaço" }
+      - { id: b, text: "Equação de velocidade" }
+      - { id: c, text: "Equação de Torricelli" }
+      - { id: d, text: "MUV vetorial" }
     answer: b
-    explanation: "Equação do espaço: $s = s_0 + v_0 t + \\frac{1}{2} a t^2$."
+    explanation: "A descrição corresponde a Equação de velocidade: $v = v_0 + a t$ para a componente ao longo da trajetória."
 
   - id: fis-cin-queda-livre-g01
     type: numeric
@@ -438,19 +443,39 @@ questions:
     explanation: "h = ½ g t² = ½·10·1² = 5·1 = 5 m."
 
   - id: fis-cin-queda-livre-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-cin-queda-livre]
+    statement: "Uma pedra cai livremente a partir do repouso por 2 s. Com g = 10 m/s², qual é a velocidade ao final desse intervalo, em m/s? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "v = g t = 10·2 = 20 m/s."
+
+  - id: fis-cin-queda-livre-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-cin-queda-livre]
+    statement: "Um objeto é abandonado do repouso de uma altura de 20 m. Desprezando a resistência do ar e com g = 10 m/s², quanto tempo, em segundos, ele leva para atingir o solo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "h = ½gt², logo t = √(2h/g) = √(2·20/10) = 2 s."
+
+  - id: fis-cin-queda-livre-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-queda-livre]
     statement: "Em relação a Queda livre, qual afirmação está correta?"
     options:
-      - { id: a, text: "movimento vertical sob apenas a ação da gravidade, com aceleração constante de módulo g" }
+      - { id: a, text: "aceleração dirigida para o centro da Terra, de módulo próximo a 9,8 m/s² na superfície" }
       - { id: b, text: "movimento em que a velocidade é proporcional à altura, como se a gravidade diminuísse ao descer" }
-      - { id: c, text: "aceleração dirigida para o centro da Terra, de módulo próximo a 9,8 m/s² na superfície" }
+      - { id: c, text: "movimento vertical sob apenas a ação da gravidade, com aceleração constante de módulo g" }
       - { id: d, text: "movimento vertical com velocidade inicial não nula e aceleração g para baixo" }
-    answer: a
+    answer: c
     explanation: "Queda livre: movimento vertical sob apenas a ação da gravidade, com aceleração constante de módulo g."
 
-  - id: fis-cin-queda-livre-g03
+  - id: fis-cin-queda-livre-g05
     type: true_false
     difficulty: easy
     skills: [fis-cin-queda-livre]
@@ -458,20 +483,20 @@ questions:
     answer: true
     explanation: "Correto. Queda livre: movimento vertical sob apenas a ação da gravidade, com aceleração constante de módulo g."
 
-  - id: fis-cin-queda-livre-g04
+  - id: fis-cin-queda-livre-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-queda-livre]
     statement: "Qual conceito corresponde à descrição: movimento vertical sob apenas a ação da gravidade, com aceleração constante de módulo g?"
     options:
-      - { id: a, text: "Lançamento vertical" }
-      - { id: b, text: "Aceleração da gravidade" }
-      - { id: c, text: "Queda livre" }
-      - { id: d, text: "Tempo de subida" }
-    answer: c
+      - { id: a, text: "Tempo de subida" }
+      - { id: b, text: "Queda livre" }
+      - { id: c, text: "Aceleração da gravidade" }
+      - { id: d, text: "Lançamento vertical" }
+    answer: b
     explanation: "A descrição corresponde a Queda livre: movimento vertical sob apenas a ação da gravidade, com aceleração constante de módulo g."
 
-  - id: fis-cin-queda-livre-g05
+  - id: fis-cin-queda-livre-g07
     type: true_false
     difficulty: medium
     skills: [fis-cin-queda-livre]
@@ -479,20 +504,20 @@ questions:
     answer: false
     explanation: "Incorreto. Queda livre: movimento vertical sob apenas a ação da gravidade, com aceleração constante de módulo g. A formulação \"movimento em que a velocidade é proporcional à altura, como se a gravidade diminuísse ao descer\" é um erro comum."
 
-  - id: fis-cin-queda-livre-g06
+  - id: fis-cin-queda-livre-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-queda-livre]
     statement: "Em relação a Aceleração da gravidade, qual afirmação está correta?"
     options:
-      - { id: a, text: "tempo para a velocidade vertical se anular, igual a $v_0/g$" }
-      - { id: b, text: "aceleração dirigida para o centro da Terra, de módulo próximo a 9,8 m/s² na superfície" }
-      - { id: c, text: "força que empurra o corpo para baixo, somando-se ao peso" }
+      - { id: a, text: "aceleração dirigida para o centro da Terra, de módulo próximo a 9,8 m/s² na superfície" }
+      - { id: b, text: "força que empurra o corpo para baixo, somando-se ao peso" }
+      - { id: c, text: "tempo para a velocidade vertical se anular, igual a $v_0/g$" }
       - { id: d, text: "movimento vertical com velocidade inicial não nula e aceleração g para baixo" }
-    answer: b
+    answer: a
     explanation: "Aceleração da gravidade: aceleração dirigida para o centro da Terra, de módulo próximo a 9,8 m/s² na superfície."
 
-  - id: fis-cin-queda-livre-g07
+  - id: fis-cin-queda-livre-g09
     type: true_false
     difficulty: easy
     skills: [fis-cin-queda-livre]
@@ -500,39 +525,18 @@ questions:
     answer: true
     explanation: "Correto. Aceleração da gravidade: aceleração dirigida para o centro da Terra, de módulo próximo a 9,8 m/s² na superfície."
 
-  - id: fis-cin-queda-livre-g08
+  - id: fis-cin-queda-livre-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-queda-livre]
     statement: "Qual conceito corresponde à descrição: aceleração dirigida para o centro da Terra, de módulo próximo a 9,8 m/s² na superfície?"
     options:
-      - { id: a, text: "Aceleração da gravidade" }
-      - { id: b, text: "Queda livre" }
-      - { id: c, text: "Tempo de subida" }
-      - { id: d, text: "Lançamento vertical" }
-    answer: a
-    explanation: "A descrição corresponde a Aceleração da gravidade: aceleração dirigida para o centro da Terra, de módulo próximo a 9,8 m/s² na superfície."
-
-  - id: fis-cin-queda-livre-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-cin-queda-livre]
-    statement: "Aceleração da gravidade: força que empurra o corpo para baixo, somando-se ao peso."
-    answer: false
-    explanation: "Incorreto. Aceleração da gravidade: aceleração dirigida para o centro da Terra, de módulo próximo a 9,8 m/s² na superfície. A formulação \"força que empurra o corpo para baixo, somando-se ao peso\" é um erro comum."
-
-  - id: fis-cin-queda-livre-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-cin-queda-livre]
-    statement: "Em relação a Lançamento vertical, qual afirmação está correta?"
-    options:
-      - { id: a, text: "movimento em que a aceleração muda de sinal no ponto mais alto" }
-      - { id: b, text: "tempo para a velocidade vertical se anular, igual a $v_0/g$" }
-      - { id: c, text: "movimento vertical com velocidade inicial não nula e aceleração g para baixo" }
-      - { id: d, text: "movimento vertical sob apenas a ação da gravidade, com aceleração constante de módulo g" }
+      - { id: a, text: "Queda livre" }
+      - { id: b, text: "Lançamento vertical" }
+      - { id: c, text: "Aceleração da gravidade" }
+      - { id: d, text: "Tempo de subida" }
     answer: c
-    explanation: "Lançamento vertical: movimento vertical com velocidade inicial não nula e aceleração g para baixo."
+    explanation: "A descrição corresponde a Aceleração da gravidade: aceleração dirigida para o centro da Terra, de módulo próximo a 9,8 m/s² na superfície."
 
   - id: fis-cin-lancamento-horizontal-g01
     type: numeric
@@ -545,19 +549,42 @@ questions:
     explanation: "t = √(2h/g) = √(2·20/10) = 2 s; x = v₀t = 17·2 = 34 m."
 
   - id: fis-cin-lancamento-horizontal-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-cin-lancamento-horizontal]
+    statement: "Um objeto é lançado horizontalmente de uma altura de 45 m. Com g = 10 m/s² e sem resistência do ar, quanto tempo, em segundos, ele permanece no ar? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Na vertical o movimento é queda livre: h = ½gt², logo t = √(2h/g) = √(2·45/10) = 3 s; a velocidade horizontal não interfere."
+
+  - id: fis-cin-lancamento-horizontal-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-cin-lancamento-horizontal]
+    statement: "No lançamento horizontal, se a velocidade horizontal inicial for dobrada mantendo a altura, então:"
+    options:
+      - { id: a, text: "o tempo de queda não muda e o alcance horizontal dobra" }
+      - { id: b, text: "o tempo de queda e o alcance horizontal permanecem iguais" }
+      - { id: c, text: "o tempo de queda dobra e o alcance horizontal dobra" }
+      - { id: d, text: "o tempo de queda cai pela metade e o alcance horizontal dobra" }
+    answer: a
+    explanation: "O tempo de queda depende só da altura, t = √(2h/g); com t fixo, x = v₀t dobra quando v₀ dobra."
+
+  - id: fis-cin-lancamento-horizontal-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-lancamento-horizontal]
     statement: "Em relação a Lançamento horizontal, qual afirmação está correta?"
     options:
-      - { id: a, text: "distância horizontal dada por $x = v_0 t$ com t o tempo de queda" }
-      - { id: b, text: "movimento em que a velocidade horizontal diminui enquanto o corpo cai" }
-      - { id: c, text: "tempo depende apenas da altura: $t = \\sqrt{2h/g}$" }
-      - { id: d, text: "composição de MRU na horizontal e queda livre na vertical" }
-    answer: d
+      - { id: a, text: "composição de MRU na horizontal e queda livre na vertical" }
+      - { id: b, text: "distância horizontal dada por $x = v_0 t$ com t o tempo de queda" }
+      - { id: c, text: "movimento em que a velocidade horizontal diminui enquanto o corpo cai" }
+      - { id: d, text: "tempo depende apenas da altura: $t = \\sqrt{2h/g}$" }
+    answer: a
     explanation: "Lançamento horizontal: composição de MRU na horizontal e queda livre na vertical."
 
-  - id: fis-cin-lancamento-horizontal-g03
+  - id: fis-cin-lancamento-horizontal-g05
     type: true_false
     difficulty: easy
     skills: [fis-cin-lancamento-horizontal]
@@ -565,20 +592,20 @@ questions:
     answer: true
     explanation: "Correto. Lançamento horizontal: composição de MRU na horizontal e queda livre na vertical."
 
-  - id: fis-cin-lancamento-horizontal-g04
+  - id: fis-cin-lancamento-horizontal-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-lancamento-horizontal]
     statement: "Qual conceito corresponde à descrição: composição de MRU na horizontal e queda livre na vertical?"
     options:
-      - { id: a, text: "Lançamento horizontal" }
-      - { id: b, text: "Independência dos movimentos" }
+      - { id: a, text: "Alcance horizontal" }
+      - { id: b, text: "Lançamento horizontal" }
       - { id: c, text: "Tempo de queda" }
-      - { id: d, text: "Alcance horizontal" }
-    answer: a
+      - { id: d, text: "Independência dos movimentos" }
+    answer: b
     explanation: "A descrição corresponde a Lançamento horizontal: composição de MRU na horizontal e queda livre na vertical."
 
-  - id: fis-cin-lancamento-horizontal-g05
+  - id: fis-cin-lancamento-horizontal-g07
     type: true_false
     difficulty: medium
     skills: [fis-cin-lancamento-horizontal]
@@ -586,20 +613,20 @@ questions:
     answer: false
     explanation: "Incorreto. Lançamento horizontal: composição de MRU na horizontal e queda livre na vertical. A formulação \"movimento em que a velocidade horizontal diminui enquanto o corpo cai\" é um erro comum."
 
-  - id: fis-cin-lancamento-horizontal-g06
+  - id: fis-cin-lancamento-horizontal-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-lancamento-horizontal]
     statement: "Em relação a Tempo de queda, qual afirmação está correta?"
     options:
       - { id: a, text: "distância horizontal dada por $x = v_0 t$ com t o tempo de queda" }
-      - { id: b, text: "tempo depende apenas da altura: $t = \\sqrt{2h/g}$" }
-      - { id: c, text: "tempo que depende da velocidade horizontal inicial" }
-      - { id: d, text: "as componentes horizontal e vertical podem ser analisadas separadamente" }
-    answer: b
+      - { id: b, text: "tempo que depende da velocidade horizontal inicial" }
+      - { id: c, text: "as componentes horizontal e vertical podem ser analisadas separadamente" }
+      - { id: d, text: "tempo depende apenas da altura: $t = \\sqrt{2h/g}$" }
+    answer: d
     explanation: "Tempo de queda: tempo depende apenas da altura: $t = \\sqrt{2h/g}$."
 
-  - id: fis-cin-lancamento-horizontal-g07
+  - id: fis-cin-lancamento-horizontal-g09
     type: true_false
     difficulty: easy
     skills: [fis-cin-lancamento-horizontal]
@@ -607,39 +634,18 @@ questions:
     answer: true
     explanation: "Correto. Tempo de queda: tempo depende apenas da altura: $t = \\sqrt{2h/g}$."
 
-  - id: fis-cin-lancamento-horizontal-g08
+  - id: fis-cin-lancamento-horizontal-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-lancamento-horizontal]
     statement: "Qual conceito corresponde à descrição: tempo depende apenas da altura: $t = \\sqrt{2h/g}$?"
     options:
       - { id: a, text: "Alcance horizontal" }
-      - { id: b, text: "Lançamento horizontal" }
+      - { id: b, text: "Tempo de queda" }
       - { id: c, text: "Independência dos movimentos" }
-      - { id: d, text: "Tempo de queda" }
-    answer: d
-    explanation: "A descrição corresponde a Tempo de queda: tempo depende apenas da altura: $t = \\sqrt{2h/g}$."
-
-  - id: fis-cin-lancamento-horizontal-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-cin-lancamento-horizontal]
-    statement: "Tempo de queda: tempo que depende da velocidade horizontal inicial."
-    answer: false
-    explanation: "Incorreto. Tempo de queda: tempo depende apenas da altura: $t = \\sqrt{2h/g}$. A formulação \"tempo que depende da velocidade horizontal inicial\" é um erro comum."
-
-  - id: fis-cin-lancamento-horizontal-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-cin-lancamento-horizontal]
-    statement: "Em relação a Alcance horizontal, qual afirmação está correta?"
-    options:
-      - { id: a, text: "as componentes horizontal e vertical podem ser analisadas separadamente" }
-      - { id: b, text: "distância horizontal dada por $x = v_0 t$ com t o tempo de queda" }
-      - { id: c, text: "composição de MRU na horizontal e queda livre na vertical" }
-      - { id: d, text: "distância vertical percorrida pelo corpo até o chão" }
+      - { id: d, text: "Lançamento horizontal" }
     answer: b
-    explanation: "Alcance horizontal: distância horizontal dada por $x = v_0 t$ com t o tempo de queda."
+    explanation: "A descrição corresponde a Tempo de queda: tempo depende apenas da altura: $t = \\sqrt{2h/g}$."
 
   - id: fis-cin-lancamento-obliquo-g01
     type: numeric
@@ -652,19 +658,42 @@ questions:
     explanation: "T = 2 v₀ sen30°/g = 2·60·0,5/10 = 60/10 = 6 s."
 
   - id: fis-cin-lancamento-obliquo-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-cin-lancamento-obliquo]
+    statement: "Uma bola é lançada a 30° acima da horizontal com 40 m/s. Qual é o módulo da componente vertical da velocidade inicial, em m/s? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "v_{0y} = v₀ sen30° = 40·0,5 = 20 m/s."
+
+  - id: fis-cin-lancamento-obliquo-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-cin-lancamento-obliquo]
+    statement: "No ponto mais alto da trajetória de um lançamento oblíquo, sem resistência do ar:"
+    options:
+      - { id: a, text: "a aceleração se anula, pois a velocidade vertical é nula" }
+      - { id: b, text: "a componente vertical da velocidade é nula e resta a horizontal v₀ cosθ" }
+      - { id: c, text: "a velocidade total é nula" }
+      - { id: d, text: "a velocidade é vertical e vale v₀ senθ" }
+    answer: b
+    explanation: "A componente vertical segue v_y = v₀ senθ - g t e zera no topo; a horizontal v₀ cosθ permanece constante. A aceleração continua sendo g, para baixo."
+
+  - id: fis-cin-lancamento-obliquo-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-lancamento-obliquo]
     statement: "Em relação a Lançamento oblíquo, qual afirmação está correta?"
     options:
-      - { id: a, text: "movimento em duas dimensões com velocidade inicial inclinada e aceleração vertical g" }
-      - { id: b, text: "tempo total $T = \\frac{2 v_0 \\sin\\theta}{g}$ quando parte e chega ao mesmo nível" }
+      - { id: a, text: "tempo total $T = \\frac{2 v_0 \\sin\\theta}{g}$ quando parte e chega ao mesmo nível" }
+      - { id: b, text: "movimento em duas dimensões com velocidade inicial inclinada e aceleração vertical g" }
       - { id: c, text: "$v_{0x} = v_0 \\cos\\theta$ e $v_{0y} = v_0 \\sin\\theta$" }
       - { id: d, text: "movimento em que a aceleração tem a mesma direção da velocidade inicial" }
-    answer: a
+    answer: b
     explanation: "Lançamento oblíquo: movimento em duas dimensões com velocidade inicial inclinada e aceleração vertical g."
 
-  - id: fis-cin-lancamento-obliquo-g03
+  - id: fis-cin-lancamento-obliquo-g05
     type: true_false
     difficulty: medium
     skills: [fis-cin-lancamento-obliquo]
@@ -672,20 +701,20 @@ questions:
     answer: true
     explanation: "Correto. Lançamento oblíquo: movimento em duas dimensões com velocidade inicial inclinada e aceleração vertical g."
 
-  - id: fis-cin-lancamento-obliquo-g04
+  - id: fis-cin-lancamento-obliquo-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-lancamento-obliquo]
     statement: "Qual conceito corresponde à descrição: movimento em duas dimensões com velocidade inicial inclinada e aceleração vertical g?"
     options:
-      - { id: a, text: "Alcance máximo" }
-      - { id: b, text: "Lançamento oblíquo" }
-      - { id: c, text: "Tempo de voo" }
+      - { id: a, text: "Tempo de voo" }
+      - { id: b, text: "Alcance máximo" }
+      - { id: c, text: "Lançamento oblíquo" }
       - { id: d, text: "Componentes da velocidade inicial" }
-    answer: b
+    answer: c
     explanation: "A descrição corresponde a Lançamento oblíquo: movimento em duas dimensões com velocidade inicial inclinada e aceleração vertical g."
 
-  - id: fis-cin-lancamento-obliquo-g05
+  - id: fis-cin-lancamento-obliquo-g07
     type: true_false
     difficulty: hard
     skills: [fis-cin-lancamento-obliquo]
@@ -693,20 +722,20 @@ questions:
     answer: false
     explanation: "Incorreto. Lançamento oblíquo: movimento em duas dimensões com velocidade inicial inclinada e aceleração vertical g. A formulação \"movimento em que a aceleração tem a mesma direção da velocidade inicial\" é um erro comum."
 
-  - id: fis-cin-lancamento-obliquo-g06
+  - id: fis-cin-lancamento-obliquo-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-lancamento-obliquo]
     statement: "Em relação a Componentes da velocidade inicial, qual afirmação está correta?"
     options:
       - { id: a, text: "tempo total $T = \\frac{2 v_0 \\sin\\theta}{g}$ quando parte e chega ao mesmo nível" }
-      - { id: b, text: "ocorre para ângulos complementares com mesmo alcance e máximo em 45° sem resistência do ar" }
-      - { id: c, text: "$v_{0x} = v_0 \\cos\\theta$ e $v_{0y} = v_0 \\sin\\theta$" }
-      - { id: d, text: "trocar seno e cosseno entre as componentes horizontal e vertical" }
-    answer: c
+      - { id: b, text: "trocar seno e cosseno entre as componentes horizontal e vertical" }
+      - { id: c, text: "ocorre para ângulos complementares com mesmo alcance e máximo em 45° sem resistência do ar" }
+      - { id: d, text: "$v_{0x} = v_0 \\cos\\theta$ e $v_{0y} = v_0 \\sin\\theta$" }
+    answer: d
     explanation: "Componentes da velocidade inicial: $v_{0x} = v_0 \\cos\\theta$ e $v_{0y} = v_0 \\sin\\theta$."
 
-  - id: fis-cin-lancamento-obliquo-g07
+  - id: fis-cin-lancamento-obliquo-g09
     type: true_false
     difficulty: medium
     skills: [fis-cin-lancamento-obliquo]
@@ -714,39 +743,18 @@ questions:
     answer: true
     explanation: "Correto. Componentes da velocidade inicial: $v_{0x} = v_0 \\cos\\theta$ e $v_{0y} = v_0 \\sin\\theta$."
 
-  - id: fis-cin-lancamento-obliquo-g08
+  - id: fis-cin-lancamento-obliquo-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-lancamento-obliquo]
     statement: "Qual conceito corresponde à descrição: $v_{0x} = v_0 \\cos\\theta$ e $v_{0y} = v_0 \\sin\\theta$?"
     options:
       - { id: a, text: "Tempo de voo" }
-      - { id: b, text: "Lançamento oblíquo" }
+      - { id: b, text: "Componentes da velocidade inicial" }
       - { id: c, text: "Alcance máximo" }
-      - { id: d, text: "Componentes da velocidade inicial" }
-    answer: d
-    explanation: "A descrição corresponde a Componentes da velocidade inicial: $v_{0x} = v_0 \\cos\\theta$ e $v_{0y} = v_0 \\sin\\theta$."
-
-  - id: fis-cin-lancamento-obliquo-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-cin-lancamento-obliquo]
-    statement: "Componentes da velocidade inicial: trocar seno e cosseno entre as componentes horizontal e vertical."
-    answer: false
-    explanation: "Incorreto. Componentes da velocidade inicial: $v_{0x} = v_0 \\cos\\theta$ e $v_{0y} = v_0 \\sin\\theta$. A formulação \"trocar seno e cosseno entre as componentes horizontal e vertical\" é um erro comum."
-
-  - id: fis-cin-lancamento-obliquo-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-cin-lancamento-obliquo]
-    statement: "Em relação a Tempo de voo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ocorre para ângulos complementares com mesmo alcance e máximo em 45° sem resistência do ar" }
-      - { id: b, text: "tempo total $T = \\frac{2 v_0 \\sin\\theta}{g}$ quando parte e chega ao mesmo nível" }
-      - { id: c, text: "movimento em duas dimensões com velocidade inicial inclinada e aceleração vertical g" }
-      - { id: d, text: "tempo de subida $v_0 \\sin\\theta/g$ usado como tempo total" }
+      - { id: d, text: "Lançamento oblíquo" }
     answer: b
-    explanation: "Tempo de voo: tempo total $T = \\frac{2 v_0 \\sin\\theta}{g}$ quando parte e chega ao mesmo nível."
+    explanation: "A descrição corresponde a Componentes da velocidade inicial: $v_{0x} = v_0 \\cos\\theta$ e $v_{0y} = v_0 \\sin\\theta$."
 
   - id: fis-cin-movimento-relativo-g01
     type: numeric
@@ -759,19 +767,42 @@ questions:
     explanation: "Em sentidos opostos os módulos se somam: 64 + 40 = 104 km/h."
 
   - id: fis-cin-movimento-relativo-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-cin-movimento-relativo]
+    statement: "Um trem A viaja a 73 km/h e outro trem B, no mesmo sentido, a 18 km/h. Qual é o módulo da velocidade de A em relação a B, em km/h? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 55
+    explanation: "No mesmo sentido, subtraem-se os módulos: 73 - 18 = 55 km/h."
+
+  - id: fis-cin-movimento-relativo-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-cin-movimento-relativo]
+    statement: "Um barco cruza um rio apontando perpendicularmente à margem, enquanto a correnteza o arrasta rio abaixo. A velocidade do barco em relação à margem é:"
+    options:
+      - { id: a, text: "igual à velocidade da correnteza, pois ela domina a travessia" }
+      - { id: b, text: "igual à velocidade do barco em relação à água, pois a correnteza é perpendicular" }
+      - { id: c, text: "a soma escalar das velocidades, independentemente das direções" }
+      - { id: d, text: "a soma vetorial da velocidade do barco em relação à água com a velocidade da correnteza" }
+    answer: d
+    explanation: "Velocidades medidas em referenciais diferentes se compõem vetorialmente: v_margem = v_barco/água + v_água/margem."
+
+  - id: fis-cin-movimento-relativo-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-movimento-relativo]
     statement: "Em relação a Velocidade relativa, qual afirmação está correta?"
     options:
-      - { id: a, text: "soma das velocidades sem considerar a direção de cada uma" }
+      - { id: a, text: "diferença vetorial entre as velocidades medidas em referenciais diferentes" }
       - { id: b, text: "referencial em que a primeira lei de Newton vale" }
-      - { id: c, text: "$\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B$ para velocidades medidas em relação ao mesmo referencial" }
-      - { id: d, text: "diferença vetorial entre as velocidades medidas em referenciais diferentes" }
-    answer: d
+      - { id: c, text: "soma das velocidades sem considerar a direção de cada uma" }
+      - { id: d, text: "$\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B$ para velocidades medidas em relação ao mesmo referencial" }
+    answer: a
     explanation: "Velocidade relativa: diferença vetorial entre as velocidades medidas em referenciais diferentes."
 
-  - id: fis-cin-movimento-relativo-g03
+  - id: fis-cin-movimento-relativo-g05
     type: true_false
     difficulty: medium
     skills: [fis-cin-movimento-relativo]
@@ -779,7 +810,7 @@ questions:
     answer: true
     explanation: "Correto. Velocidade relativa: diferença vetorial entre as velocidades medidas em referenciais diferentes."
 
-  - id: fis-cin-movimento-relativo-g04
+  - id: fis-cin-movimento-relativo-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-movimento-relativo]
@@ -787,12 +818,12 @@ questions:
     options:
       - { id: a, text: "Velocidade relativa" }
       - { id: b, text: "Composição de velocidades" }
-      - { id: c, text: "Referencial inercial" }
-      - { id: d, text: "Vetor posição" }
+      - { id: c, text: "Vetor posição" }
+      - { id: d, text: "Referencial inercial" }
     answer: a
     explanation: "A descrição corresponde a Velocidade relativa: diferença vetorial entre as velocidades medidas em referenciais diferentes."
 
-  - id: fis-cin-movimento-relativo-g05
+  - id: fis-cin-movimento-relativo-g07
     type: true_false
     difficulty: hard
     skills: [fis-cin-movimento-relativo]
@@ -800,7 +831,7 @@ questions:
     answer: false
     explanation: "Incorreto. Velocidade relativa: diferença vetorial entre as velocidades medidas em referenciais diferentes. A formulação \"soma das velocidades sem considerar a direção de cada uma\" é um erro comum."
 
-  - id: fis-cin-movimento-relativo-g06
+  - id: fis-cin-movimento-relativo-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-movimento-relativo]
@@ -808,12 +839,12 @@ questions:
     options:
       - { id: a, text: "referencial em que a primeira lei de Newton vale" }
       - { id: b, text: "$\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B$ para velocidades medidas em relação ao mesmo referencial" }
-      - { id: c, text: "diferença vetorial entre as velocidades medidas em referenciais diferentes" }
-      - { id: d, text: "qualquer referencial em repouso em relação à Terra" }
+      - { id: c, text: "qualquer referencial em repouso em relação à Terra" }
+      - { id: d, text: "diferença vetorial entre as velocidades medidas em referenciais diferentes" }
     answer: a
     explanation: "Referencial inercial: referencial em que a primeira lei de Newton vale."
 
-  - id: fis-cin-movimento-relativo-g07
+  - id: fis-cin-movimento-relativo-g09
     type: true_false
     difficulty: medium
     skills: [fis-cin-movimento-relativo]
@@ -821,39 +852,18 @@ questions:
     answer: true
     explanation: "Correto. Referencial inercial: referencial em que a primeira lei de Newton vale."
 
-  - id: fis-cin-movimento-relativo-g08
+  - id: fis-cin-movimento-relativo-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-movimento-relativo]
     statement: "Qual conceito corresponde à descrição: referencial em que a primeira lei de Newton vale?"
     options:
-      - { id: a, text: "Referencial inercial" }
-      - { id: b, text: "Composição de velocidades" }
+      - { id: a, text: "Composição de velocidades" }
+      - { id: b, text: "Vetor posição" }
       - { id: c, text: "Velocidade relativa" }
-      - { id: d, text: "Vetor posição" }
-    answer: a
-    explanation: "A descrição corresponde a Referencial inercial: referencial em que a primeira lei de Newton vale."
-
-  - id: fis-cin-movimento-relativo-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-cin-movimento-relativo]
-    statement: "Referencial inercial: qualquer referencial em repouso em relação à Terra."
-    answer: false
-    explanation: "Incorreto. Referencial inercial: referencial em que a primeira lei de Newton vale. A formulação \"qualquer referencial em repouso em relação à Terra\" é um erro comum."
-
-  - id: fis-cin-movimento-relativo-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-cin-movimento-relativo]
-    statement: "Em relação a Composição de velocidades, qual afirmação está correta?"
-    options:
-      - { id: a, text: "diferença vetorial entre as velocidades medidas em referenciais diferentes" }
-      - { id: b, text: "referencial em que a primeira lei de Newton vale" }
-      - { id: c, text: "$\\vec{v}_{AB} = \\vec{v}_A + \\vec{v}_B$ independentemente dos sentidos" }
-      - { id: d, text: "$\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B$ para velocidades medidas em relação ao mesmo referencial" }
+      - { id: d, text: "Referencial inercial" }
     answer: d
-    explanation: "Composição de velocidades: $\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B$ para velocidades medidas em relação ao mesmo referencial."
+    explanation: "A descrição corresponde a Referencial inercial: referencial em que a primeira lei de Newton vale."
 
   - id: fis-cin-mcu-vetorial-g01
     type: numeric
@@ -866,19 +876,42 @@ questions:
     explanation: "a_c = v²/R = 20²/20 = 20 m/s². O período vale T = 2πR/v ≈ 6,283 s."
 
   - id: fis-cin-mcu-vetorial-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-cin-mcu-vetorial]
+    statement: "Uma roda gira em MCU com frequência de 2 Hz. Qual é o período do movimento, em segundos? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,5
+    explanation: "T = 1/f = 1/2 = 0,5 s."
+
+  - id: fis-cin-mcu-vetorial-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-cin-mcu-vetorial]
+    statement: "Um ponto material em MCU tem velocidade de módulo constante. Por que existe aceleração?"
+    options:
+      - { id: a, text: "porque o módulo da velocidade aumenta a cada volta" }
+      - { id: b, text: "porque a direção da velocidade muda continuamente, exigindo aceleração centrípeta" }
+      - { id: c, text: "não existe aceleração no MCU, apenas no movimento variado" }
+      - { id: d, text: "porque a aceleração tangencial é máxima e gera a mudança de direção" }
+    answer: b
+    explanation: "Aceleração mede a variação do vetor velocidade; no MCU o módulo não muda, mas a direção sim, e a aceleração responsável é a centrípeta, de módulo v²/R."
+
+  - id: fis-cin-mcu-vetorial-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-mcu-vetorial]
     statement: "Em relação a MCU, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$" }
-      - { id: b, text: "$a_c = v^2/R = \\omega^2 R$" }
+      - { id: a, text: "$a_c = v^2/R = \\omega^2 R$" }
+      - { id: b, text: "$\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$, medida em rad/s" }
       - { id: c, text: "movimento circular com módulo da velocidade constante" }
       - { id: d, text: "movimento circular com aceleração total nula" }
     answer: c
     explanation: "MCU: movimento circular com módulo da velocidade constante."
 
-  - id: fis-cin-mcu-vetorial-g03
+  - id: fis-cin-mcu-vetorial-g05
     type: true_false
     difficulty: medium
     skills: [fis-cin-mcu-vetorial]
@@ -886,20 +919,20 @@ questions:
     answer: true
     explanation: "Correto. MCU: movimento circular com módulo da velocidade constante."
 
-  - id: fis-cin-mcu-vetorial-g04
+  - id: fis-cin-mcu-vetorial-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-mcu-vetorial]
     statement: "Qual conceito corresponde à descrição: movimento circular com módulo da velocidade constante?"
     options:
-      - { id: a, text: "Período e frequência" }
-      - { id: b, text: "Aceleração centrípeta" }
-      - { id: c, text: "MCU" }
-      - { id: d, text: "Velocidade angular" }
-    answer: c
+      - { id: a, text: "Aceleração centrípeta" }
+      - { id: b, text: "Período e frequência" }
+      - { id: c, text: "Velocidade angular no MCU" }
+      - { id: d, text: "MCU" }
+    answer: d
     explanation: "A descrição corresponde a MCU: movimento circular com módulo da velocidade constante."
 
-  - id: fis-cin-mcu-vetorial-g05
+  - id: fis-cin-mcu-vetorial-g07
     type: true_false
     difficulty: hard
     skills: [fis-cin-mcu-vetorial]
@@ -907,60 +940,39 @@ questions:
     answer: false
     explanation: "Incorreto. MCU: movimento circular com módulo da velocidade constante. A formulação \"movimento circular com aceleração total nula\" é um erro comum."
 
-  - id: fis-cin-mcu-vetorial-g06
+  - id: fis-cin-mcu-vetorial-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-mcu-vetorial]
-    statement: "Em relação a Velocidade angular, qual afirmação está correta?"
+    statement: "Em relação a Velocidade angular no MCU, qual afirmação está correta?"
     options:
-      - { id: a, text: "$a_c = v^2/R = \\omega^2 R$" }
-      - { id: b, text: "período é o tempo de uma volta e a frequência é $f = 1/T$" }
-      - { id: c, text: "número de voltas por segundo, igual a $1/T$" }
-      - { id: d, text: "$\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$" }
-    answer: d
-    explanation: "Velocidade angular: $\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$."
-
-  - id: fis-cin-mcu-vetorial-g07
-    type: true_false
-    difficulty: medium
-    skills: [fis-cin-mcu-vetorial]
-    statement: "Velocidade angular: $\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$."
-    answer: true
-    explanation: "Correto. Velocidade angular: $\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$."
-
-  - id: fis-cin-mcu-vetorial-g08
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-cin-mcu-vetorial]
-    statement: "Qual conceito corresponde à descrição: $\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$?"
-    options:
-      - { id: a, text: "MCU" }
-      - { id: b, text: "Velocidade angular" }
-      - { id: c, text: "Aceleração centrípeta" }
-      - { id: d, text: "Período e frequência" }
+      - { id: a, text: "número de voltas por segundo, igual a $1/T$" }
+      - { id: b, text: "$\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$, medida em rad/s" }
+      - { id: c, text: "$a_c = v^2/R = \\omega^2 R$" }
+      - { id: d, text: "período é o tempo de uma volta e a frequência é $f = 1/T$" }
     answer: b
-    explanation: "A descrição corresponde a Velocidade angular: $\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$."
+    explanation: "Velocidade angular no MCU: $\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$, medida em rad/s."
 
   - id: fis-cin-mcu-vetorial-g09
     type: true_false
-    difficulty: hard
+    difficulty: medium
     skills: [fis-cin-mcu-vetorial]
-    statement: "Velocidade angular: número de voltas por segundo, igual a $1/T$."
-    answer: false
-    explanation: "Incorreto. Velocidade angular: $\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$. A formulação \"número de voltas por segundo, igual a $1/T$\" é um erro comum."
+    statement: "Velocidade angular no MCU: $\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$, medida em rad/s."
+    answer: true
+    explanation: "Correto. Velocidade angular no MCU: $\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$, medida em rad/s."
 
   - id: fis-cin-mcu-vetorial-g10
     type: multiple_choice
-    difficulty: easy
+    difficulty: medium
     skills: [fis-cin-mcu-vetorial]
-    statement: "Em relação a Aceleração centrípeta, qual afirmação está correta?"
+    statement: "Qual conceito corresponde à descrição: $\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$, medida em rad/s?"
     options:
-      - { id: a, text: "aceleração tangencial responsável por manter o módulo da velocidade constante" }
-      - { id: b, text: "período é o tempo de uma volta e a frequência é $f = 1/T$" }
-      - { id: c, text: "$a_c = v^2/R = \\omega^2 R$" }
-      - { id: d, text: "movimento circular com módulo da velocidade constante" }
+      - { id: a, text: "MCU" }
+      - { id: b, text: "Aceleração centrípeta" }
+      - { id: c, text: "Velocidade angular no MCU" }
+      - { id: d, text: "Período e frequência" }
     answer: c
-    explanation: "Aceleração centrípeta: $a_c = v^2/R = \\omega^2 R$."
+    explanation: "A descrição corresponde a Velocidade angular no MCU: $\\omega = \\frac{\\Delta\\theta}{\\Delta t} = \\frac{2\\pi}{T}$, medida em rad/s."
 
   - id: fis-cin-graficos-movimento-g01
     type: numeric
@@ -974,18 +986,31 @@ questions:
 
   - id: fis-cin-graficos-movimento-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-cin-graficos-movimento]
+    statement: "Em um gráfico s × t, a reta horizontal indica que o móvel:"
+    options:
+      - { id: a, text: "tem velocidade que cresce linearmente com o tempo" }
+      - { id: b, text: "se move com velocidade constante não nula" }
+      - { id: c, text: "está em repouso, pois a posição não muda com o tempo" }
+      - { id: d, text: "se move com aceleração constante não nula" }
+    answer: c
+    explanation: "A inclinação do gráfico s × t é a velocidade; inclinação nula significa v = 0, ou seja, repouso."
+
+  - id: fis-cin-graficos-movimento-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-cin-graficos-movimento]
     statement: "Em relação a Gráfico s × t, qual afirmação está correta?"
     options:
       - { id: a, text: "a área sob a curva representa a variação da velocidade" }
-      - { id: b, text: "a área sob a curva representa o deslocamento" }
-      - { id: c, text: "a inclinação da reta tangente representa a velocidade" }
-      - { id: d, text: "a inclinação representa a aceleração e a área sob a curva o deslocamento" }
-    answer: c
+      - { id: b, text: "a inclinação da reta tangente representa a velocidade" }
+      - { id: c, text: "a inclinação representa a aceleração e a área sob a curva o deslocamento" }
+      - { id: d, text: "a área sob a curva representa o deslocamento" }
+    answer: b
     explanation: "Gráfico s × t: a inclinação da reta tangente representa a velocidade."
 
-  - id: fis-cin-graficos-movimento-g03
+  - id: fis-cin-graficos-movimento-g04
     type: true_false
     difficulty: medium
     skills: [fis-cin-graficos-movimento]
@@ -993,20 +1018,20 @@ questions:
     answer: true
     explanation: "Correto. Gráfico s × t: a inclinação da reta tangente representa a velocidade."
 
-  - id: fis-cin-graficos-movimento-g04
+  - id: fis-cin-graficos-movimento-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-graficos-movimento]
     statement: "Qual conceito corresponde à descrição: a inclinação da reta tangente representa a velocidade?"
     options:
       - { id: a, text: "Gráfico s × t" }
-      - { id: b, text: "Gráfico a × t" }
-      - { id: c, text: "Gráfico v × t" }
+      - { id: b, text: "Gráfico v × t do movimento" }
+      - { id: c, text: "Gráfico a × t" }
       - { id: d, text: "Vetor posição" }
     answer: a
     explanation: "A descrição corresponde a Gráfico s × t: a inclinação da reta tangente representa a velocidade."
 
-  - id: fis-cin-graficos-movimento-g05
+  - id: fis-cin-graficos-movimento-g06
     type: true_false
     difficulty: hard
     skills: [fis-cin-graficos-movimento]
@@ -1014,60 +1039,47 @@ questions:
     answer: false
     explanation: "Incorreto. Gráfico s × t: a inclinação da reta tangente representa a velocidade. A formulação \"a área sob a curva representa o deslocamento\" é um erro comum."
 
-  - id: fis-cin-graficos-movimento-g06
+  - id: fis-cin-graficos-movimento-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-graficos-movimento]
-    statement: "Em relação a Gráfico v × t, qual afirmação está correta?"
+    statement: "Em relação a Gráfico v × t do movimento, qual afirmação está correta?"
     options:
-      - { id: a, text: "a inclinação representa a aceleração e a área sob a curva o deslocamento" }
-      - { id: b, text: "a inclinação representa o deslocamento e a área a aceleração" }
+      - { id: a, text: "a inclinação representa o deslocamento e a área a aceleração" }
+      - { id: b, text: "a inclinação representa a aceleração e a área sob a curva o deslocamento" }
       - { id: c, text: "a inclinação da reta tangente representa a velocidade" }
       - { id: d, text: "a área sob a curva representa a variação da velocidade" }
-    answer: a
-    explanation: "Gráfico v × t: a inclinação representa a aceleração e a área sob a curva o deslocamento."
+    answer: b
+    explanation: "Gráfico v × t do movimento: a inclinação representa a aceleração e a área sob a curva o deslocamento."
 
-  - id: fis-cin-graficos-movimento-g07
+  - id: fis-cin-graficos-movimento-g08
     type: true_false
     difficulty: medium
     skills: [fis-cin-graficos-movimento]
-    statement: "Gráfico v × t: a inclinação representa a aceleração e a área sob a curva o deslocamento."
+    statement: "Gráfico v × t do movimento: a inclinação representa a aceleração e a área sob a curva o deslocamento."
     answer: true
-    explanation: "Correto. Gráfico v × t: a inclinação representa a aceleração e a área sob a curva o deslocamento."
+    explanation: "Correto. Gráfico v × t do movimento: a inclinação representa a aceleração e a área sob a curva o deslocamento."
 
-  - id: fis-cin-graficos-movimento-g08
+  - id: fis-cin-graficos-movimento-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-graficos-movimento]
     statement: "Qual conceito corresponde à descrição: a inclinação representa a aceleração e a área sob a curva o deslocamento?"
     options:
-      - { id: a, text: "Gráfico s × t" }
-      - { id: b, text: "Gráfico v × t" }
-      - { id: c, text: "Vetor posição" }
-      - { id: d, text: "Gráfico a × t" }
-    answer: b
-    explanation: "A descrição corresponde a Gráfico v × t: a inclinação representa a aceleração e a área sob a curva o deslocamento."
+      - { id: a, text: "Gráfico v × t do movimento" }
+      - { id: b, text: "Gráfico s × t" }
+      - { id: c, text: "Gráfico a × t" }
+      - { id: d, text: "Vetor posição" }
+    answer: a
+    explanation: "A descrição corresponde a Gráfico v × t do movimento: a inclinação representa a aceleração e a área sob a curva o deslocamento."
 
-  - id: fis-cin-graficos-movimento-g09
+  - id: fis-cin-graficos-movimento-g10
     type: true_false
     difficulty: hard
     skills: [fis-cin-graficos-movimento]
-    statement: "Gráfico v × t: a inclinação representa o deslocamento e a área a aceleração."
+    statement: "Gráfico v × t do movimento: a inclinação representa o deslocamento e a área a aceleração."
     answer: false
-    explanation: "Incorreto. Gráfico v × t: a inclinação representa a aceleração e a área sob a curva o deslocamento. A formulação \"a inclinação representa o deslocamento e a área a aceleração\" é um erro comum."
-
-  - id: fis-cin-graficos-movimento-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-cin-graficos-movimento]
-    statement: "Em relação a Gráfico a × t, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a inclinação da reta tangente representa a velocidade" }
-      - { id: b, text: "a área sob a curva representa a variação da velocidade" }
-      - { id: c, text: "a área sob a curva representa a aceleração média" }
-      - { id: d, text: "a inclinação representa a aceleração e a área sob a curva o deslocamento" }
-    answer: b
-    explanation: "Gráfico a × t: a área sob a curva representa a variação da velocidade."
+    explanation: "Incorreto. Gráfico v × t do movimento: a inclinação representa a aceleração e a área sob a curva o deslocamento. A formulação \"a inclinação representa o deslocamento e a área a aceleração\" é um erro comum."
 
   - id: fis-cin-equacao-trajetoria-g01
     type: multiple_choice
@@ -1083,19 +1095,42 @@ questions:
     explanation: "x(t) é linear e y(t) é quadrático em t; ao eliminar t, y é uma função quadrática de x com coeficiente negativo, ou seja, uma parábola de concavidade para baixo."
 
   - id: fis-cin-equacao-trajetoria-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-cin-equacao-trajetoria]
+    statement: "Um projétil é lançado horizontalmente de 125 m de altura com 20 m/s. Sua trajetória obedece a y = h - gx²/(2v₀²). Com g = 10 m/s², qual é a altura y, em metros, quando x = 40 m? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 105
+    explanation: "y = 125 - 10·40²/(2·20²) = 125 - 16000/800 = 125 - 20 = 105 m."
+
+  - id: fis-cin-equacao-trajetoria-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-cin-equacao-trajetoria]
+    statement: "A forma da trajetória parabólica de um projétil, sem resistência do ar, é determinada por:"
+    options:
+      - { id: a, text: "apenas pela velocidade inicial v₀" }
+      - { id: b, text: "apenas pelo ângulo de lançamento θ" }
+      - { id: c, text: "v₀, θ e g, além do referencial adotado" }
+      - { id: d, text: "pela massa do projétil, que altera a curvatura da parábola" }
+    answer: c
+    explanation: "Eliminando t em x = v₀cosθ·t e y = v₀senθ·t - ½gt², restam apenas v₀, θ e g; a massa não aparece porque a aceleração da gravidade não depende dela."
+
+  - id: fis-cin-equacao-trajetoria-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-equacao-trajetoria]
     statement: "Em relação a Equação da trajetória, qual afirmação está correta?"
     options:
-      - { id: a, text: "curva descrita por uma parábola quando a aceleração é constante e vertical" }
-      - { id: b, text: "relação entre x e y obtida eliminando o tempo: $y = x \\tan\\theta - \\frac{g x^2}{2 v_0^2 \\cos^2\\theta}$" }
-      - { id: c, text: "voltada para baixo porque a aceleração vertical aponta para baixo" }
-      - { id: d, text: "equação linear entre x e y porque o movimento é uniforme" }
-    answer: b
+      - { id: a, text: "relação entre x e y obtida eliminando o tempo: $y = x \\tan\\theta - \\frac{g x^2}{2 v_0^2 \\cos^2\\theta}$" }
+      - { id: b, text: "equação linear entre x e y porque o movimento é uniforme" }
+      - { id: c, text: "curva descrita por uma parábola quando a aceleração é constante e vertical" }
+      - { id: d, text: "voltada para baixo porque a aceleração vertical aponta para baixo" }
+    answer: a
     explanation: "Equação da trajetória: relação entre x e y obtida eliminando o tempo: $y = x \\tan\\theta - \\frac{g x^2}{2 v_0^2 \\cos^2\\theta}$."
 
-  - id: fis-cin-equacao-trajetoria-g03
+  - id: fis-cin-equacao-trajetoria-g05
     type: true_false
     difficulty: medium
     skills: [fis-cin-equacao-trajetoria]
@@ -1103,20 +1138,20 @@ questions:
     answer: true
     explanation: "Correto. Equação da trajetória: relação entre x e y obtida eliminando o tempo: $y = x \\tan\\theta - \\frac{g x^2}{2 v_0^2 \\cos^2\\theta}$."
 
-  - id: fis-cin-equacao-trajetoria-g04
+  - id: fis-cin-equacao-trajetoria-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-equacao-trajetoria]
     statement: "Qual conceito corresponde à descrição: relação entre x e y obtida eliminando o tempo: $y = x \\tan\\theta - \\frac{g x^2}{2 v_0^2 \\cos^2\\theta}$?"
     options:
-      - { id: a, text: "Equação da trajetória" }
-      - { id: b, text: "Trajetória parabólica" }
-      - { id: c, text: "Concavidade da parábola" }
-      - { id: d, text: "Vetor posição" }
-    answer: a
+      - { id: a, text: "Trajetória parabólica" }
+      - { id: b, text: "Concavidade da parábola" }
+      - { id: c, text: "Vetor posição" }
+      - { id: d, text: "Equação da trajetória" }
+    answer: d
     explanation: "A descrição corresponde a Equação da trajetória: relação entre x e y obtida eliminando o tempo: $y = x \\tan\\theta - \\frac{g x^2}{2 v_0^2 \\cos^2\\theta}$."
 
-  - id: fis-cin-equacao-trajetoria-g05
+  - id: fis-cin-equacao-trajetoria-g07
     type: true_false
     difficulty: hard
     skills: [fis-cin-equacao-trajetoria]
@@ -1124,20 +1159,20 @@ questions:
     answer: false
     explanation: "Incorreto. Equação da trajetória: relação entre x e y obtida eliminando o tempo: $y = x \\tan\\theta - \\frac{g x^2}{2 v_0^2 \\cos^2\\theta}$. A formulação \"equação linear entre x e y porque o movimento é uniforme\" é um erro comum."
 
-  - id: fis-cin-equacao-trajetoria-g06
+  - id: fis-cin-equacao-trajetoria-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-equacao-trajetoria]
     statement: "Em relação a Trajetória parabólica, qual afirmação está correta?"
     options:
-      - { id: a, text: "circunferência de raio constante igual ao alcance" }
+      - { id: a, text: "relação entre x e y obtida eliminando o tempo: $y = x \\tan\\theta - \\frac{g x^2}{2 v_0^2 \\cos^2\\theta}$" }
       - { id: b, text: "voltada para baixo porque a aceleração vertical aponta para baixo" }
-      - { id: c, text: "relação entre x e y obtida eliminando o tempo: $y = x \\tan\\theta - \\frac{g x^2}{2 v_0^2 \\cos^2\\theta}$" }
+      - { id: c, text: "circunferência de raio constante igual ao alcance" }
       - { id: d, text: "curva descrita por uma parábola quando a aceleração é constante e vertical" }
     answer: d
     explanation: "Trajetória parabólica: curva descrita por uma parábola quando a aceleração é constante e vertical."
 
-  - id: fis-cin-equacao-trajetoria-g07
+  - id: fis-cin-equacao-trajetoria-g09
     type: true_false
     difficulty: medium
     skills: [fis-cin-equacao-trajetoria]
@@ -1145,39 +1180,18 @@ questions:
     answer: true
     explanation: "Correto. Trajetória parabólica: curva descrita por uma parábola quando a aceleração é constante e vertical."
 
-  - id: fis-cin-equacao-trajetoria-g08
+  - id: fis-cin-equacao-trajetoria-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-equacao-trajetoria]
     statement: "Qual conceito corresponde à descrição: curva descrita por uma parábola quando a aceleração é constante e vertical?"
     options:
-      - { id: a, text: "Vetor posição" }
-      - { id: b, text: "Concavidade da parábola" }
-      - { id: c, text: "Equação da trajetória" }
-      - { id: d, text: "Trajetória parabólica" }
-    answer: d
-    explanation: "A descrição corresponde a Trajetória parabólica: curva descrita por uma parábola quando a aceleração é constante e vertical."
-
-  - id: fis-cin-equacao-trajetoria-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-cin-equacao-trajetoria]
-    statement: "Trajetória parabólica: circunferência de raio constante igual ao alcance."
-    answer: false
-    explanation: "Incorreto. Trajetória parabólica: curva descrita por uma parábola quando a aceleração é constante e vertical. A formulação \"circunferência de raio constante igual ao alcance\" é um erro comum."
-
-  - id: fis-cin-equacao-trajetoria-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-cin-equacao-trajetoria]
-    statement: "Em relação a Concavidade da parábola, qual afirmação está correta?"
-    options:
-      - { id: a, text: "voltada para cima porque a velocidade vertical cresce" }
-      - { id: b, text: "voltada para baixo porque a aceleração vertical aponta para baixo" }
-      - { id: c, text: "relação entre x e y obtida eliminando o tempo: $y = x \\tan\\theta - \\frac{g x^2}{2 v_0^2 \\cos^2\\theta}$" }
-      - { id: d, text: "curva descrita por uma parábola quando a aceleração é constante e vertical" }
+      - { id: a, text: "Equação da trajetória" }
+      - { id: b, text: "Trajetória parabólica" }
+      - { id: c, text: "Concavidade da parábola" }
+      - { id: d, text: "Vetor posição" }
     answer: b
-    explanation: "Concavidade da parábola: voltada para baixo porque a aceleração vertical aponta para baixo."
+    explanation: "A descrição corresponde a Trajetória parabólica: curva descrita por uma parábola quando a aceleração é constante e vertical."
 
   - id: fis-cin-altura-maxima-g01
     type: numeric
@@ -1190,19 +1204,42 @@ questions:
     explanation: "h = v₀² sen²θ/(2g) = 20²·(√2/2)²/20 = 20²·0,5/20 = 10 m."
 
   - id: fis-cin-altura-maxima-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-cin-altura-maxima]
+    statement: "Uma bola é lançada a 30° acima da horizontal com 40 m/s. Com g = 10 m/s², qual é o tempo de subida, em segundos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "t_s = v₀ senθ/g = 40·0,5/10 = 2 s."
+
+  - id: fis-cin-altura-maxima-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-cin-altura-maxima]
+    statement: "Para uma velocidade inicial fixa, a altura máxima de um lançamento oblíquo (sem resistência do ar) é maior quando o ângulo de lançamento é:"
+    options:
+      - { id: a, text: "0°, pois toda a velocidade fica na horizontal" }
+      - { id: b, text: "30°, pois sen30° vale metade" }
+      - { id: c, text: "90°, pois h = v₀² sen²θ/(2g) é máxima com senθ = 1" }
+      - { id: d, text: "45°, pois é o ângulo que maximiza o alcance" }
+    answer: c
+    explanation: "A altura máxima depende de sen²θ, que é máximo em 90° (lançamento vertical). O ângulo de 45° maximiza o alcance, não a altura."
+
+  - id: fis-cin-altura-maxima-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-altura-maxima]
     statement: "Em relação a Altura máxima, qual afirmação está correta?"
     options:
       - { id: a, text: "$h_{max} = \\frac{v_0^2 \\sin^2\\theta}{2g}$" }
-      - { id: b, text: "$t_s = \\frac{v_0 \\sin\\theta}{g}$" }
-      - { id: c, text: "a componente vertical se anula e resta a horizontal $v_0 \\cos\\theta$" }
-      - { id: d, text: "altura em que a velocidade total se anula" }
+      - { id: b, text: "altura em que a velocidade total se anula" }
+      - { id: c, text: "$t_s = \\frac{v_0 \\sin\\theta}{g}$" }
+      - { id: d, text: "a componente vertical se anula e resta a horizontal $v_0 \\cos\\theta$" }
     answer: a
     explanation: "Altura máxima: $h_{max} = \\frac{v_0^2 \\sin^2\\theta}{2g}$."
 
-  - id: fis-cin-altura-maxima-g03
+  - id: fis-cin-altura-maxima-g05
     type: true_false
     difficulty: medium
     skills: [fis-cin-altura-maxima]
@@ -1210,20 +1247,20 @@ questions:
     answer: true
     explanation: "Correto. Altura máxima: $h_{max} = \\frac{v_0^2 \\sin^2\\theta}{2g}$."
 
-  - id: fis-cin-altura-maxima-g04
+  - id: fis-cin-altura-maxima-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-altura-maxima]
     statement: "Qual conceito corresponde à descrição: $h_{max} = \\frac{v_0^2 \\sin^2\\theta}{2g}$?"
     options:
-      - { id: a, text: "Altura máxima" }
-      - { id: b, text: "Velocidade no ponto mais alto" }
-      - { id: c, text: "Vetor posição" }
+      - { id: a, text: "Vetor posição" }
+      - { id: b, text: "Altura máxima" }
+      - { id: c, text: "Velocidade no ponto mais alto" }
       - { id: d, text: "Tempo de subida" }
-    answer: a
+    answer: b
     explanation: "A descrição corresponde a Altura máxima: $h_{max} = \\frac{v_0^2 \\sin^2\\theta}{2g}$."
 
-  - id: fis-cin-altura-maxima-g05
+  - id: fis-cin-altura-maxima-g07
     type: true_false
     difficulty: hard
     skills: [fis-cin-altura-maxima]
@@ -1231,20 +1268,20 @@ questions:
     answer: false
     explanation: "Incorreto. Altura máxima: $h_{max} = \\frac{v_0^2 \\sin^2\\theta}{2g}$. A formulação \"altura em que a velocidade total se anula\" é um erro comum."
 
-  - id: fis-cin-altura-maxima-g06
+  - id: fis-cin-altura-maxima-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-altura-maxima]
     statement: "Em relação a Velocidade no ponto mais alto, qual afirmação está correta?"
     options:
-      - { id: a, text: "$h_{max} = \\frac{v_0^2 \\sin^2\\theta}{2g}$" }
+      - { id: a, text: "$t_s = \\frac{v_0 \\sin\\theta}{g}$" }
       - { id: b, text: "a componente vertical se anula e resta a horizontal $v_0 \\cos\\theta$" }
-      - { id: c, text: "a velocidade total se anula, mesmo no lançamento oblíquo" }
-      - { id: d, text: "$t_s = \\frac{v_0 \\sin\\theta}{g}$" }
+      - { id: c, text: "$h_{max} = \\frac{v_0^2 \\sin^2\\theta}{2g}$" }
+      - { id: d, text: "a velocidade total se anula, mesmo no lançamento oblíquo" }
     answer: b
     explanation: "Velocidade no ponto mais alto: a componente vertical se anula e resta a horizontal $v_0 \\cos\\theta$."
 
-  - id: fis-cin-altura-maxima-g07
+  - id: fis-cin-altura-maxima-g09
     type: true_false
     difficulty: medium
     skills: [fis-cin-altura-maxima]
@@ -1252,39 +1289,18 @@ questions:
     answer: true
     explanation: "Correto. Velocidade no ponto mais alto: a componente vertical se anula e resta a horizontal $v_0 \\cos\\theta$."
 
-  - id: fis-cin-altura-maxima-g08
+  - id: fis-cin-altura-maxima-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-altura-maxima]
     statement: "Qual conceito corresponde à descrição: a componente vertical se anula e resta a horizontal $v_0 \\cos\\theta$?"
     options:
-      - { id: a, text: "Tempo de subida" }
-      - { id: b, text: "Velocidade no ponto mais alto" }
-      - { id: c, text: "Vetor posição" }
+      - { id: a, text: "Velocidade no ponto mais alto" }
+      - { id: b, text: "Vetor posição" }
+      - { id: c, text: "Tempo de subida" }
       - { id: d, text: "Altura máxima" }
-    answer: b
-    explanation: "A descrição corresponde a Velocidade no ponto mais alto: a componente vertical se anula e resta a horizontal $v_0 \\cos\\theta$."
-
-  - id: fis-cin-altura-maxima-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-cin-altura-maxima]
-    statement: "Velocidade no ponto mais alto: a velocidade total se anula, mesmo no lançamento oblíquo."
-    answer: false
-    explanation: "Incorreto. Velocidade no ponto mais alto: a componente vertical se anula e resta a horizontal $v_0 \\cos\\theta$. A formulação \"a velocidade total se anula, mesmo no lançamento oblíquo\" é um erro comum."
-
-  - id: fis-cin-altura-maxima-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-cin-altura-maxima]
-    statement: "Em relação a Tempo de subida, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$t_s = \\frac{v_0 \\sin\\theta}{g}$" }
-      - { id: b, text: "a componente vertical se anula e resta a horizontal $v_0 \\cos\\theta$" }
-      - { id: c, text: "$h_{max} = \\frac{v_0^2 \\sin^2\\theta}{2g}$" }
-      - { id: d, text: "$t_s = \\frac{v_0 \\cos\\theta}{g}$" }
     answer: a
-    explanation: "Tempo de subida: $t_s = \\frac{v_0 \\sin\\theta}{g}$."
+    explanation: "A descrição corresponde a Velocidade no ponto mais alto: a componente vertical se anula e resta a horizontal $v_0 \\cos\\theta$."
 
   - id: fis-cin-alcance-g01
     type: numeric
@@ -1298,18 +1314,44 @@ questions:
 
   - id: fis-cin-alcance-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-cin-alcance]
+    statement: "Dois lançamentos partem com a mesma v₀, um a 30° e outro a 60°, caindo no mesmo nível. Comparando os alcances:"
+    options:
+      - { id: a, text: "o de 45° seria menor que ambos" }
+      - { id: b, text: "o de 60° é maior, pois a bola fica mais tempo no ar" }
+      - { id: c, text: "são iguais, pois sen(2·30°) = sen(2·60°)" }
+      - { id: d, text: "o de 30° é maior, pois a componente horizontal é maior" }
+    answer: c
+    explanation: "A = v₀² sen(2θ)/g; os ângulos 60° e 120° têm o mesmo seno. O alcance máximo ocorre em 45°, não menor que os complementares."
+
+  - id: fis-cin-alcance-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-cin-alcance]
+    statement: "O alcance de um projétil no mesmo nível é máximo em 45° porque:"
+    options:
+      - { id: a, text: "a altura máxima também é máxima em 45°" }
+      - { id: b, text: "sen(2θ) atinge o valor máximo 1 quando 2θ = 90°" }
+      - { id: c, text: "o tempo de voo é máximo em 45°" }
+      - { id: d, text: "as componentes horizontal e vertical se anulam nesse ângulo" }
+    answer: b
+    explanation: "A = v₀² sen(2θ)/g é máxima quando sen(2θ) = 1, isto é, θ = 45°. A altura máxima ocorre em 90° e o tempo de voo cresce com senθ."
+
+  - id: fis-cin-alcance-g04
+    type: multiple_choice
     difficulty: easy
     skills: [fis-cin-alcance]
     statement: "Em relação a Alcance horizontal no mesmo nível, qual afirmação está correta?"
     options:
       - { id: a, text: "é o máximo quando não há resistência do ar" }
-      - { id: b, text: "$A = \\frac{v_0 \\sin\\theta}{g}$" }
-      - { id: c, text: "$A = \\frac{v_0^2 \\sin(2\\theta)}{g}$" }
-      - { id: d, text: "pares que somam 90° têm o mesmo alcance, como 30° e 60°" }
-    answer: c
+      - { id: b, text: "pares que somam 90° têm o mesmo alcance, como 30° e 60°" }
+      - { id: c, text: "$A = \\frac{v_0 \\sin\\theta}{g}$" }
+      - { id: d, text: "$A = \\frac{v_0^2 \\sin(2\\theta)}{g}$" }
+    answer: d
     explanation: "Alcance horizontal no mesmo nível: $A = \\frac{v_0^2 \\sin(2\\theta)}{g}$."
 
-  - id: fis-cin-alcance-g03
+  - id: fis-cin-alcance-g05
     type: true_false
     difficulty: medium
     skills: [fis-cin-alcance]
@@ -1317,20 +1359,20 @@ questions:
     answer: true
     explanation: "Correto. Alcance horizontal no mesmo nível: $A = \\frac{v_0^2 \\sin(2\\theta)}{g}$."
 
-  - id: fis-cin-alcance-g04
+  - id: fis-cin-alcance-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-alcance]
     statement: "Qual conceito corresponde à descrição: $A = \\frac{v_0^2 \\sin(2\\theta)}{g}$?"
     options:
       - { id: a, text: "Vetor posição" }
-      - { id: b, text: "Alcance de 45°" }
-      - { id: c, text: "Ângulos complementares" }
-      - { id: d, text: "Alcance horizontal no mesmo nível" }
-    answer: d
+      - { id: b, text: "Alcance horizontal no mesmo nível" }
+      - { id: c, text: "Alcance de 45°" }
+      - { id: d, text: "Ângulos complementares" }
+    answer: b
     explanation: "A descrição corresponde a Alcance horizontal no mesmo nível: $A = \\frac{v_0^2 \\sin(2\\theta)}{g}$."
 
-  - id: fis-cin-alcance-g05
+  - id: fis-cin-alcance-g07
     type: true_false
     difficulty: hard
     skills: [fis-cin-alcance]
@@ -1338,20 +1380,20 @@ questions:
     answer: false
     explanation: "Incorreto. Alcance horizontal no mesmo nível: $A = \\frac{v_0^2 \\sin(2\\theta)}{g}$. A formulação \"$A = \\frac{v_0 \\sin\\theta}{g}$\" é um erro comum."
 
-  - id: fis-cin-alcance-g06
+  - id: fis-cin-alcance-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-alcance]
     statement: "Em relação a Ângulos complementares, qual afirmação está correta?"
     options:
-      - { id: a, text: "$A = \\frac{v_0^2 \\sin(2\\theta)}{g}$" }
-      - { id: b, text: "pares que somam 90° têm o mesmo alcance, como 30° e 60°" }
-      - { id: c, text: "é o máximo quando não há resistência do ar" }
-      - { id: d, text: "pares que somam 180° têm o mesmo alcance" }
-    answer: b
+      - { id: a, text: "é o máximo quando não há resistência do ar" }
+      - { id: b, text: "pares que somam 180° têm o mesmo alcance" }
+      - { id: c, text: "pares que somam 90° têm o mesmo alcance, como 30° e 60°" }
+      - { id: d, text: "$A = \\frac{v_0^2 \\sin(2\\theta)}{g}$" }
+    answer: c
     explanation: "Ângulos complementares: pares que somam 90° têm o mesmo alcance, como 30° e 60°."
 
-  - id: fis-cin-alcance-g07
+  - id: fis-cin-alcance-g09
     type: true_false
     difficulty: medium
     skills: [fis-cin-alcance]
@@ -1359,39 +1401,18 @@ questions:
     answer: true
     explanation: "Correto. Ângulos complementares: pares que somam 90° têm o mesmo alcance, como 30° e 60°."
 
-  - id: fis-cin-alcance-g08
+  - id: fis-cin-alcance-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-alcance]
     statement: "Qual conceito corresponde à descrição: pares que somam 90° têm o mesmo alcance, como 30° e 60°?"
     options:
-      - { id: a, text: "Alcance de 45°" }
-      - { id: b, text: "Alcance horizontal no mesmo nível" }
-      - { id: c, text: "Ângulos complementares" }
-      - { id: d, text: "Vetor posição" }
-    answer: c
-    explanation: "A descrição corresponde a Ângulos complementares: pares que somam 90° têm o mesmo alcance, como 30° e 60°."
-
-  - id: fis-cin-alcance-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-cin-alcance]
-    statement: "Ângulos complementares: pares que somam 180° têm o mesmo alcance."
-    answer: false
-    explanation: "Incorreto. Ângulos complementares: pares que somam 90° têm o mesmo alcance, como 30° e 60°. A formulação \"pares que somam 180° têm o mesmo alcance\" é um erro comum."
-
-  - id: fis-cin-alcance-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-cin-alcance]
-    statement: "Em relação a Alcance de 45°, qual afirmação está correta?"
-    options:
-      - { id: a, text: "é o máximo quando não há resistência do ar" }
-      - { id: b, text: "$A = \\frac{v_0^2 \\sin(2\\theta)}{g}$" }
-      - { id: c, text: "pares que somam 90° têm o mesmo alcance, como 30° e 60°" }
-      - { id: d, text: "é mínimo porque divide a velocidade igualmente entre as componentes" }
+      - { id: a, text: "Ângulos complementares" }
+      - { id: b, text: "Alcance de 45°" }
+      - { id: c, text: "Vetor posição" }
+      - { id: d, text: "Alcance horizontal no mesmo nível" }
     answer: a
-    explanation: "Alcance de 45°: é o máximo quando não há resistência do ar."
+    explanation: "A descrição corresponde a Ângulos complementares: pares que somam 90° têm o mesmo alcance, como 30° e 60°."
 
   - id: fis-cin-aplicacoes-esporte-g01
     type: multiple_choice
@@ -1407,19 +1428,29 @@ questions:
     explanation: "O alcance A = v₀² sen(2θ)/g é máximo quando sen(2θ) = 1, isto é, 2θ = 90° e θ = 45°."
 
   - id: fis-cin-aplicacoes-esporte-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-cin-aplicacoes-esporte]
+    statement: "Um jogador chuta a bola verticalmente com 15 m/s. Com g = 10 m/s² e desprezando a resistência do ar, quanto tempo a bola permanece no ar, em segundos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Somando subida e descida: t = 2v₀/g = 2·15/10 = 3 s."
+
+  - id: fis-cin-aplicacoes-esporte-g03
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-aplicacoes-esporte]
     statement: "Em relação a Trajetória em esportes, qual afirmação está correta?"
     options:
-      - { id: a, text: "ângulo próximo de 45° maximiza o alcance em chão plano sem resistência" }
+      - { id: a, text: "rotação da bola gera desvio lateral por diferença de pressão no ar" }
       - { id: b, text: "a bola descreve parábola aproximada quando a resistência do ar é desprezível" }
-      - { id: c, text: "a bola segue reta porque a velocidade inicial é grande" }
-      - { id: d, text: "rotação da bola gera desvio lateral por diferença de pressão no ar" }
+      - { id: c, text: "ângulo próximo de 45° maximiza o alcance em chão plano sem resistência" }
+      - { id: d, text: "a bola segue reta porque a velocidade inicial é grande" }
     answer: b
     explanation: "Trajetória em esportes: a bola descreve parábola aproximada quando a resistência do ar é desprezível."
 
-  - id: fis-cin-aplicacoes-esporte-g03
+  - id: fis-cin-aplicacoes-esporte-g04
     type: true_false
     difficulty: medium
     skills: [fis-cin-aplicacoes-esporte]
@@ -1427,7 +1458,7 @@ questions:
     answer: true
     explanation: "Correto. Trajetória em esportes: a bola descreve parábola aproximada quando a resistência do ar é desprezível."
 
-  - id: fis-cin-aplicacoes-esporte-g04
+  - id: fis-cin-aplicacoes-esporte-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-aplicacoes-esporte]
@@ -1440,7 +1471,7 @@ questions:
     answer: b
     explanation: "A descrição corresponde a Trajetória em esportes: a bola descreve parábola aproximada quando a resistência do ar é desprezível."
 
-  - id: fis-cin-aplicacoes-esporte-g05
+  - id: fis-cin-aplicacoes-esporte-g06
     type: true_false
     difficulty: hard
     skills: [fis-cin-aplicacoes-esporte]
@@ -1448,20 +1479,20 @@ questions:
     answer: false
     explanation: "Incorreto. Trajetória em esportes: a bola descreve parábola aproximada quando a resistência do ar é desprezível. A formulação \"a bola segue reta porque a velocidade inicial é grande\" é um erro comum."
 
-  - id: fis-cin-aplicacoes-esporte-g06
+  - id: fis-cin-aplicacoes-esporte-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-cin-aplicacoes-esporte]
     statement: "Em relação a Efeito Magnus, qual afirmação está correta?"
     options:
-      - { id: a, text: "a distância depende da velocidade de decolagem, do ângulo e da gravidade" }
-      - { id: b, text: "é o nome dado ao atrito entre a bola e o solo" }
+      - { id: a, text: "ângulo próximo de 45° maximiza o alcance em chão plano sem resistência" }
+      - { id: b, text: "a distância depende da velocidade de decolagem, do ângulo e da gravidade" }
       - { id: c, text: "rotação da bola gera desvio lateral por diferença de pressão no ar" }
-      - { id: d, text: "ângulo próximo de 45° maximiza o alcance em chão plano sem resistência" }
+      - { id: d, text: "é o nome dado ao atrito entre a bola e o solo" }
     answer: c
     explanation: "Efeito Magnus: rotação da bola gera desvio lateral por diferença de pressão no ar."
 
-  - id: fis-cin-aplicacoes-esporte-g07
+  - id: fis-cin-aplicacoes-esporte-g08
     type: true_false
     difficulty: medium
     skills: [fis-cin-aplicacoes-esporte]
@@ -1469,36 +1500,23 @@ questions:
     answer: true
     explanation: "Correto. Efeito Magnus: rotação da bola gera desvio lateral por diferença de pressão no ar."
 
-  - id: fis-cin-aplicacoes-esporte-g08
+  - id: fis-cin-aplicacoes-esporte-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-cin-aplicacoes-esporte]
     statement: "Qual conceito corresponde à descrição: rotação da bola gera desvio lateral por diferença de pressão no ar?"
     options:
       - { id: a, text: "Chute ideal" }
-      - { id: b, text: "Salto em distância" }
+      - { id: b, text: "Efeito Magnus" }
       - { id: c, text: "Trajetória em esportes" }
-      - { id: d, text: "Efeito Magnus" }
-    answer: d
+      - { id: d, text: "Salto em distância" }
+    answer: b
     explanation: "A descrição corresponde a Efeito Magnus: rotação da bola gera desvio lateral por diferença de pressão no ar."
 
-  - id: fis-cin-aplicacoes-esporte-g09
+  - id: fis-cin-aplicacoes-esporte-g10
     type: true_false
     difficulty: hard
     skills: [fis-cin-aplicacoes-esporte]
     statement: "Efeito Magnus: é o nome dado ao atrito entre a bola e o solo."
     answer: false
     explanation: "Incorreto. Efeito Magnus: rotação da bola gera desvio lateral por diferença de pressão no ar. A formulação \"é o nome dado ao atrito entre a bola e o solo\" é um erro comum."
-
-  - id: fis-cin-aplicacoes-esporte-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-cin-aplicacoes-esporte]
-    statement: "Em relação a Chute ideal, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a bola descreve parábola aproximada quando a resistência do ar é desprezível" }
-      - { id: b, text: "ângulo de 90° maximiza o alcance porque dá altura máxima" }
-      - { id: c, text: "a distância depende da velocidade de decolagem, do ângulo e da gravidade" }
-      - { id: d, text: "ângulo próximo de 45° maximiza o alcance em chão plano sem resistência" }
-    answer: d
-    explanation: "Chute ideal: ângulo próximo de 45° maximiza o alcance em chão plano sem resistência."

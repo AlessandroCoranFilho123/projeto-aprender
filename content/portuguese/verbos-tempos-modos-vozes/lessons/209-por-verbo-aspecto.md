@@ -15,6 +15,6 @@ Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Aspecto perfectivo, qual afirmação está correta?
+**Pergunta:** A diferença entre "acordei às seis" e "acordava às seis" é que:
 
-**Resolução:** Aspecto perfectivo: visão do processo como fechado ou concluído.
+**Resolução:** O aspecto distingue a visão do processo: fechado no perfeito, em desenvolvimento ou repetido no imperfeito.

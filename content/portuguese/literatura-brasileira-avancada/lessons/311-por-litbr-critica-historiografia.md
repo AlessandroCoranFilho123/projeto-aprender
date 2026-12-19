@@ -15,6 +15,6 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Crítica impressionista, qual afirmação está correta?
+**Pergunta:** "Formação da literatura brasileira", de Antonio Candido, organiza obras em sistema e tradição. É um exemplo de...
 
-**Resolução:** Crítica impressionista: avaliação baseada em gosto pessoal sem critérios explícitos.
+**Resolução:** A obra de Candido é um projeto historiográfico que pensa a literatura como sistema em formação, com seleções e hierarquias.

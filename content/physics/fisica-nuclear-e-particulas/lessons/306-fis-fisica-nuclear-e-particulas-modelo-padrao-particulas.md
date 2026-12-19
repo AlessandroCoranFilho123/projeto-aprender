@@ -15,6 +15,6 @@ Este tema conecta a estrutura do núcleo atômico às partículas elementares, c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Modelo Padrão, qual afirmação está correta?
+**Pergunta:** Os léptons se distinguem dos quarks por:
 
-**Resolução:** Modelo Padrão: teoria que descreve quarks, léptons e as interações eletrofraca e forte.
+**Resolução:** Léptons são singletes de cor; quarks carregam cor e sentem a interação forte.

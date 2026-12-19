@@ -16,6 +16,6 @@ Este tema parte das origens da teoria quântica e chega aos métodos computacion
 
 ### Exemplo
 
-**Pergunta:** Em relação a Quantização de Planck, qual afirmação está correta?
+**Pergunta:** Luz de 400 nm incide sobre um metal com função trabalho de 1,5 eV. Qual é a energia cinética máxima dos fotoelétrons, em eV? (Use hc = 1240 eV·nm.) (responda apenas com o número)
 
-**Resolução:** Quantização de Planck: energia trocada em múltiplos de hν.
+**Resolução:** E_fóton = hc/λ = 1240/400 = 3,1 eV; E_cin,máx = E_fóton − W = 3,1 − 1,5 = 1,6 eV. Resposta: 1,6.

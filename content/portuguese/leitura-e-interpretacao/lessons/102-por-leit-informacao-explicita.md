@@ -15,6 +15,6 @@ Este tema estuda como localizar informações, inferir sentidos, reconhecer inte
 
 ### Exemplo
 
-**Pergunta:** Em relação a Informação explícita, qual afirmação está correta?
+**Pergunta:** Leia: "A biblioteca abre de segunda a sexta, das 8h às 18h, e fecha aos sábados." Qual informação está explícita?
 
-**Resolução:** Informação explícita: informação declarada literalmente no texto.
+**Resolução:** Apenas a primeira informação está declarada literalmente; as demais não aparecem no texto.

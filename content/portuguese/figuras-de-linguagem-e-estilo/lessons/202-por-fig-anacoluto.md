@@ -15,6 +15,6 @@ Este tema estuda os recursos expressivos que desviam do uso literal e produzem e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Anacoluto, qual afirmação está correta?
+**Pergunta:** Em "Eu, isso não me diz respeito", ocorre:
 
-**Resolução:** Anacoluto: quebra da estrutura sintática em que um termo fica solto, como em eu, isso não me diz respeito.
+**Resolução:** No anacoluto, a estrutura sintática se quebra: o termo inicial fica suspenso e é retomado por outro.

@@ -1,18 +1,41 @@
 questions:
   - id: qui-quimica-quantica-origens-g01
+    type: numeric
+    difficulty: medium
+    skills: [qui-quimica-quantica-origens]
+    statement: "Luz de 400 nm incide sobre um metal com função trabalho de 1,5 eV. Qual é a energia cinética máxima dos fotoelétrons, em eV? (Use hc = 1240 eV·nm.) (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 1,6
+    explanation: "E_fóton = hc/λ = 1240/400 = 3,1 eV; E_cin,máx = E_fóton − W = 3,1 − 1,5 = 1,6 eV."
+
+  - id: qui-quimica-quantica-origens-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-quimica-quantica-origens]
+    statement: "No modelo de Bohr, o que ocorre quando o elétron do hidrogênio passa de n = 2 para n = 1?"
+    options:
+      - { id: a, text: "absorve um fóton de energia igual à diferença entre os níveis" }
+      - { id: b, text: "emite um elétron e ioniza o átomo" }
+      - { id: c, text: "permanece no mesmo nível, apenas mudando de orbital" }
+      - { id: d, text: "emite um fóton de energia igual à diferença entre os níveis" }
+    answer: d
+    explanation: "A energia do átomo é quantizada; na descida para um nível mais baixo a diferença é emitida como fóton de energia hν = E2 − E1, origem das linhas espectrais."
+
+  - id: qui-quimica-quantica-origens-g03
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-quantica-origens]
     statement: "Em relação a Quantização de Planck, qual afirmação está correta?"
     options:
-      - { id: a, text: "espectro explicado pela distribuição de Planck, sem a catástrofe ultravioleta" }
-      - { id: b, text: "energia contínua emitida por osciladores clássicos" }
+      - { id: a, text: "energia contínua emitida por osciladores clássicos" }
+      - { id: b, text: "energia trocada em múltiplos de hν" }
       - { id: c, text: "elétrons ejetados quando fótons têm energia acima da função trabalho" }
-      - { id: d, text: "energia trocada em múltiplos de hν" }
-    answer: d
+      - { id: d, text: "espectro explicado pela distribuição de Planck, sem a catástrofe ultravioleta" }
+    answer: b
     explanation: "Quantização de Planck: energia trocada em múltiplos de hν."
 
-  - id: qui-quimica-quantica-origens-g02
+  - id: qui-quimica-quantica-origens-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-origens]
@@ -20,20 +43,20 @@ questions:
     answer: true
     explanation: "Correto. Quantização de Planck: energia trocada em múltiplos de hν."
 
-  - id: qui-quimica-quantica-origens-g03
+  - id: qui-quimica-quantica-origens-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-origens]
     statement: "Qual conceito corresponde à descrição: energia trocada em múltiplos de hν?"
     options:
-      - { id: a, text: "Efeito fotoelétrico" }
+      - { id: a, text: "Modelo de Bohr" }
       - { id: b, text: "Quantização de Planck" }
-      - { id: c, text: "Radiação de corpo negro" }
-      - { id: d, text: "Modelo de Bohr" }
+      - { id: c, text: "Efeito fotoelétrico" }
+      - { id: d, text: "Radiação de corpo negro" }
     answer: b
     explanation: "A descrição corresponde a Quantização de Planck: energia trocada em múltiplos de hν."
 
-  - id: qui-quimica-quantica-origens-g04
+  - id: qui-quimica-quantica-origens-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-origens]
@@ -41,20 +64,20 @@ questions:
     answer: false
     explanation: "Incorreto. Quantização de Planck: energia trocada em múltiplos de hν. A formulação \"energia contínua emitida por osciladores clássicos\" é um erro comum."
 
-  - id: qui-quimica-quantica-origens-g05
+  - id: qui-quimica-quantica-origens-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-quantica-origens]
     statement: "Em relação a Efeito fotoelétrico, qual afirmação está correta?"
     options:
-      - { id: a, text: "órbitas quantizadas com momento angular múltiplo de ħ e níveis discretos" }
-      - { id: b, text: "elétrons ejetados quando fótons têm energia acima da função trabalho" }
-      - { id: c, text: "ejeção que depende só da intensidade, não da frequência" }
-      - { id: d, text: "espectro explicado pela distribuição de Planck, sem a catástrofe ultravioleta" }
-    answer: b
+      - { id: a, text: "elétrons ejetados quando fótons têm energia acima da função trabalho" }
+      - { id: b, text: "ejeção que depende só da intensidade, não da frequência" }
+      - { id: c, text: "espectro explicado pela distribuição de Planck, sem a catástrofe ultravioleta" }
+      - { id: d, text: "órbitas quantizadas com momento angular múltiplo de ħ e níveis discretos" }
+    answer: a
     explanation: "Efeito fotoelétrico: elétrons ejetados quando fótons têm energia acima da função trabalho."
 
-  - id: qui-quimica-quantica-origens-g06
+  - id: qui-quimica-quantica-origens-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-origens]
@@ -62,47 +85,26 @@ questions:
     answer: true
     explanation: "Correto. Efeito fotoelétrico: elétrons ejetados quando fótons têm energia acima da função trabalho."
 
-  - id: qui-quimica-quantica-origens-g07
+  - id: qui-quimica-quantica-origens-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-origens]
     statement: "Qual conceito corresponde à descrição: elétrons ejetados quando fótons têm energia acima da função trabalho?"
     options:
-      - { id: a, text: "Efeito fotoelétrico" }
-      - { id: b, text: "Quantização de Planck" }
-      - { id: c, text: "Radiação de corpo negro" }
-      - { id: d, text: "Modelo de Bohr" }
-    answer: a
+      - { id: a, text: "Modelo de Bohr" }
+      - { id: b, text: "Radiação de corpo negro" }
+      - { id: c, text: "Efeito fotoelétrico" }
+      - { id: d, text: "Quantização de Planck" }
+    answer: c
     explanation: "A descrição corresponde a Efeito fotoelétrico: elétrons ejetados quando fótons têm energia acima da função trabalho."
 
-  - id: qui-quimica-quantica-origens-g08
+  - id: qui-quimica-quantica-origens-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-origens]
     statement: "Efeito fotoelétrico: ejeção que depende só da intensidade, não da frequência."
     answer: false
     explanation: "Incorreto. Efeito fotoelétrico: elétrons ejetados quando fótons têm energia acima da função trabalho. A formulação \"ejeção que depende só da intensidade, não da frequência\" é um erro comum."
-
-  - id: qui-quimica-quantica-origens-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-quimica-quantica-origens]
-    statement: "Em relação a Radiação de corpo negro, qual afirmação está correta?"
-    options:
-      - { id: a, text: "energia trocada em múltiplos de hν" }
-      - { id: b, text: "órbitas quantizadas com momento angular múltiplo de ħ e níveis discretos" }
-      - { id: c, text: "espectro explicado pela distribuição de Planck, sem a catástrofe ultravioleta" }
-      - { id: d, text: "espectro explicado pela equipartição clássica em todas as frequências" }
-    answer: c
-    explanation: "Radiação de corpo negro: espectro explicado pela distribuição de Planck, sem a catástrofe ultravioleta."
-
-  - id: qui-quimica-quantica-origens-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-quantica-origens]
-    statement: "Radiação de corpo negro: espectro explicado pela distribuição de Planck, sem a catástrofe ultravioleta."
-    answer: true
-    explanation: "Correto. Radiação de corpo negro: espectro explicado pela distribuição de Planck, sem a catástrofe ultravioleta."
 
   - id: qui-quimica-quantica-dualidade-g01
     type: numeric
@@ -115,19 +117,42 @@ questions:
     explanation: "E = hc/λ = 1240/248 = 5 eV."
 
   - id: qui-quimica-quantica-dualidade-g02
+    type: numeric
+    difficulty: medium
+    skills: [qui-quimica-quantica-dualidade]
+    statement: "Uma partícula tem momento p = 1 × 10^−24 kg·m/s. Qual é o comprimento de onda de de Broglie, em pm? (h = 6,626 × 10^−34 J·s) (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 662,6
+    explanation: "λ = h/p = 6,626 × 10^−34 / (1 × 10^−24) = 662,6 × 10^−12 m = 662,6 pm."
+
+  - id: qui-quimica-quantica-dualidade-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-quimica-quantica-dualidade]
+    statement: "O que o princípio da incerteza implica para um elétron confinado em uma região muito pequena?"
+    options:
+      - { id: a, text: "seu momento passa a ser exatamente conhecido" }
+      - { id: b, text: "sua massa diminui porque está localizado" }
+      - { id: c, text: "a incerteza mínima do momento (e da energia cinética) aumenta" }
+      - { id: d, text: "sua carga elétrica deixa de ser definida" }
+    answer: c
+    explanation: "Δx Δp ≥ ħ/2: quanto menor Δx, maior o mínimo de Δp. É a razão da energia de ponto zero na caixa, que cresce quando L diminui."
+
+  - id: qui-quimica-quantica-dualidade-g04
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-quantica-dualidade]
     statement: "Em relação a Hipótese de de Broglie, qual afirmação está correta?"
     options:
-      - { id: a, text: "onda apenas para a luz, sem relação com a matéria" }
-      - { id: b, text: "amplitude complexa cujo módulo ao quadrado dá a densidade de probabilidade" }
+      - { id: a, text: "amplitude complexa cujo módulo ao quadrado dá a densidade de probabilidade" }
+      - { id: b, text: "onda apenas para a luz, sem relação com a matéria" }
       - { id: c, text: "Δx Δp ≥ ħ/2 limita o conhecimento simultâneo de posição e momento" }
       - { id: d, text: "λ = h/p para toda partícula" }
     answer: d
     explanation: "Hipótese de de Broglie: λ = h/p para toda partícula."
 
-  - id: qui-quimica-quantica-dualidade-g03
+  - id: qui-quimica-quantica-dualidade-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-dualidade]
@@ -135,20 +160,20 @@ questions:
     answer: true
     explanation: "Correto. Hipótese de de Broglie: λ = h/p para toda partícula."
 
-  - id: qui-quimica-quantica-dualidade-g04
+  - id: qui-quimica-quantica-dualidade-g06
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-dualidade]
     statement: "Qual conceito corresponde à descrição: λ = h/p para toda partícula?"
     options:
-      - { id: a, text: "Difração de elétrons" }
-      - { id: b, text: "Princípio da incerteza" }
-      - { id: c, text: "Função de onda" }
-      - { id: d, text: "Hipótese de de Broglie" }
-    answer: d
+      - { id: a, text: "Princípio da incerteza" }
+      - { id: b, text: "Difração de elétrons" }
+      - { id: c, text: "Hipótese de de Broglie" }
+      - { id: d, text: "Função de onda" }
+    answer: c
     explanation: "A descrição corresponde a Hipótese de de Broglie: λ = h/p para toda partícula."
 
-  - id: qui-quimica-quantica-dualidade-g05
+  - id: qui-quimica-quantica-dualidade-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-dualidade]
@@ -156,20 +181,20 @@ questions:
     answer: false
     explanation: "Incorreto. Hipótese de de Broglie: λ = h/p para toda partícula. A formulação \"onda apenas para a luz, sem relação com a matéria\" é um erro comum."
 
-  - id: qui-quimica-quantica-dualidade-g06
+  - id: qui-quimica-quantica-dualidade-g08
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-quantica-dualidade]
     statement: "Em relação a Princípio da incerteza, qual afirmação está correta?"
     options:
-      - { id: a, text: "incerteza causada apenas por limitação dos instrumentos" }
-      - { id: b, text: "evidência experimental do comportamento ondulatório da matéria" }
-      - { id: c, text: "Δx Δp ≥ ħ/2 limita o conhecimento simultâneo de posição e momento" }
-      - { id: d, text: "amplitude complexa cujo módulo ao quadrado dá a densidade de probabilidade" }
-    answer: c
+      - { id: a, text: "amplitude complexa cujo módulo ao quadrado dá a densidade de probabilidade" }
+      - { id: b, text: "incerteza causada apenas por limitação dos instrumentos" }
+      - { id: c, text: "evidência experimental do comportamento ondulatório da matéria" }
+      - { id: d, text: "Δx Δp ≥ ħ/2 limita o conhecimento simultâneo de posição e momento" }
+    answer: d
     explanation: "Princípio da incerteza: Δx Δp ≥ ħ/2 limita o conhecimento simultâneo de posição e momento."
 
-  - id: qui-quimica-quantica-dualidade-g07
+  - id: qui-quimica-quantica-dualidade-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-dualidade]
@@ -177,96 +202,106 @@ questions:
     answer: true
     explanation: "Correto. Princípio da incerteza: Δx Δp ≥ ħ/2 limita o conhecimento simultâneo de posição e momento."
 
-  - id: qui-quimica-quantica-dualidade-g08
+  - id: qui-quimica-quantica-dualidade-g10
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-dualidade]
     statement: "Qual conceito corresponde à descrição: Δx Δp ≥ ħ/2 limita o conhecimento simultâneo de posição e momento?"
     options:
-      - { id: a, text: "Função de onda" }
+      - { id: a, text: "Princípio da incerteza" }
       - { id: b, text: "Hipótese de de Broglie" }
-      - { id: c, text: "Difração de elétrons" }
-      - { id: d, text: "Princípio da incerteza" }
-    answer: d
+      - { id: c, text: "Função de onda" }
+      - { id: d, text: "Difração de elétrons" }
+    answer: a
     explanation: "A descrição corresponde a Princípio da incerteza: Δx Δp ≥ ħ/2 limita o conhecimento simultâneo de posição e momento."
 
-  - id: qui-quimica-quantica-dualidade-g09
+  - id: qui-quimica-quantica-schrodinger-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-quantica-schrodinger]
+    statement: "Uma função de onda constante, ψ = c, vale em uma caixa unidimensional de comprimento L = 4 (unidades arbitrárias) e é zero fora dela. Qual é o valor de c para que ψ esteja normalizada? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,5
+    explanation: "Normalização: ∫0^L c² dx = c² L = 1 → c = 1/√L = 1/√4 = 0,5."
+
+  - id: qui-quimica-quantica-schrodinger-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-quantica-schrodinger]
+    statement: "O que significa um autovalor do hamiltoniano?"
+    options:
+      - { id: a, text: "uma energia possível do estado estacionário correspondente" }
+      - { id: b, text: "o número de elétrons do sistema" }
+      - { id: c, text: "a fase complexa da função de onda" }
+      - { id: d, text: "a posição mais provável da partícula" }
+    answer: a
+    explanation: "Hψ = Eψ: autofunções de H são estados estacionários e os autovalores são as energias permitidas. Posição e fase não são autovalores do hamiltoniano."
+
+  - id: qui-quimica-quantica-schrodinger-g03
     type: true_false
     difficulty: hard
-    skills: [qui-quimica-quantica-dualidade]
-    statement: "Princípio da incerteza: incerteza causada apenas por limitação dos instrumentos."
-    answer: false
-    explanation: "Incorreto. Princípio da incerteza: Δx Δp ≥ ħ/2 limita o conhecimento simultâneo de posição e momento. A formulação \"incerteza causada apenas por limitação dos instrumentos\" é um erro comum."
+    skills: [qui-quimica-quantica-schrodinger]
+    statement: "Para representar um estado ligado físico, a função de onda deve ser normalizável e contínua."
+    answer: true
+    explanation: "A interpretação de Born exige ∫|ψ|² dτ finito (normalizável) e a continuidade (com derivada contínua onde o potencial é finito) para que a densidade de probabilidade e o fluxo façam sentido."
 
-  - id: qui-quimica-quantica-dualidade-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-quimica-quantica-dualidade]
-    statement: "Em relação a Função de onda, qual afirmação está correta?"
-    options:
-      - { id: a, text: "amplitude complexa cujo módulo ao quadrado dá a densidade de probabilidade" }
-      - { id: b, text: "trajetória clássica exata da partícula" }
-      - { id: c, text: "evidência experimental do comportamento ondulatório da matéria" }
-      - { id: d, text: "λ = h/p para toda partícula" }
-    answer: a
-    explanation: "Função de onda: amplitude complexa cujo módulo ao quadrado dá a densidade de probabilidade."
-
-  - id: qui-quimica-quantica-schrodinger-g01
+  - id: qui-quimica-quantica-schrodinger-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-schrodinger]
-    statement: "Em relação a Equação de Schrödinger, qual afirmação está correta?"
+    statement: "Em relação a Equação de Schrödinger independente do tempo, qual afirmação está correta?"
     options:
       - { id: a, text: "soma dos operadores de energia cinética e potencial" }
       - { id: b, text: "equação de autovalor Hψ = Eψ que determina estados estacionários" }
       - { id: c, text: "equação que fornece posição e velocidade simultâneas da partícula" }
       - { id: d, text: "função que, sob o operador, retorna ela mesma multiplicada pela energia" }
     answer: b
-    explanation: "Equação de Schrödinger: equação de autovalor Hψ = Eψ que determina estados estacionários."
+    explanation: "Equação de Schrödinger independente do tempo: equação de autovalor Hψ = Eψ que determina estados estacionários."
 
-  - id: qui-quimica-quantica-schrodinger-g02
+  - id: qui-quimica-quantica-schrodinger-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-schrodinger]
-    statement: "Equação de Schrödinger: equação de autovalor Hψ = Eψ que determina estados estacionários."
+    statement: "Equação de Schrödinger independente do tempo: equação de autovalor Hψ = Eψ que determina estados estacionários."
     answer: true
-    explanation: "Correto. Equação de Schrödinger: equação de autovalor Hψ = Eψ que determina estados estacionários."
+    explanation: "Correto. Equação de Schrödinger independente do tempo: equação de autovalor Hψ = Eψ que determina estados estacionários."
 
-  - id: qui-quimica-quantica-schrodinger-g03
+  - id: qui-quimica-quantica-schrodinger-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-schrodinger]
     statement: "Qual conceito corresponde à descrição: equação de autovalor Hψ = Eψ que determina estados estacionários?"
     options:
-      - { id: a, text: "Autofunção e autovalor" }
-      - { id: b, text: "Operador hamiltoniano" }
-      - { id: c, text: "Interpretação de Born" }
-      - { id: d, text: "Equação de Schrödinger" }
+      - { id: a, text: "Operador hamiltoniano" }
+      - { id: b, text: "Interpretação de Born" }
+      - { id: c, text: "Autofunção e autovalor" }
+      - { id: d, text: "Equação de Schrödinger independente do tempo" }
     answer: d
-    explanation: "A descrição corresponde a Equação de Schrödinger: equação de autovalor Hψ = Eψ que determina estados estacionários."
+    explanation: "A descrição corresponde a Equação de Schrödinger independente do tempo: equação de autovalor Hψ = Eψ que determina estados estacionários."
 
-  - id: qui-quimica-quantica-schrodinger-g04
+  - id: qui-quimica-quantica-schrodinger-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-schrodinger]
-    statement: "Equação de Schrödinger: equação que fornece posição e velocidade simultâneas da partícula."
+    statement: "Equação de Schrödinger independente do tempo: equação que fornece posição e velocidade simultâneas da partícula."
     answer: false
-    explanation: "Incorreto. Equação de Schrödinger: equação de autovalor Hψ = Eψ que determina estados estacionários. A formulação \"equação que fornece posição e velocidade simultâneas da partícula\" é um erro comum."
+    explanation: "Incorreto. Equação de Schrödinger independente do tempo: equação de autovalor Hψ = Eψ que determina estados estacionários. A formulação \"equação que fornece posição e velocidade simultâneas da partícula\" é um erro comum."
 
-  - id: qui-quimica-quantica-schrodinger-g05
+  - id: qui-quimica-quantica-schrodinger-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-schrodinger]
     statement: "Em relação a Operador hamiltoniano, qual afirmação está correta?"
     options:
-      - { id: a, text: "função que, sob o operador, retorna ela mesma multiplicada pela energia" }
-      - { id: b, text: "soma dos operadores de energia cinética e potencial" }
-      - { id: c, text: "|ψ|² é a densidade de probabilidade de encontrar a partícula" }
-      - { id: d, text: "matriz de todas as posições possíveis da partícula" }
-    answer: b
+      - { id: a, text: "|ψ|² é a densidade de probabilidade de encontrar a partícula" }
+      - { id: b, text: "matriz de todas as posições possíveis da partícula" }
+      - { id: c, text: "soma dos operadores de energia cinética e potencial" }
+      - { id: d, text: "função que, sob o operador, retorna ela mesma multiplicada pela energia" }
+    answer: c
     explanation: "Operador hamiltoniano: soma dos operadores de energia cinética e potencial."
 
-  - id: qui-quimica-quantica-schrodinger-g06
+  - id: qui-quimica-quantica-schrodinger-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-schrodinger]
@@ -274,47 +309,18 @@ questions:
     answer: true
     explanation: "Correto. Operador hamiltoniano: soma dos operadores de energia cinética e potencial."
 
-  - id: qui-quimica-quantica-schrodinger-g07
+  - id: qui-quimica-quantica-schrodinger-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-schrodinger]
     statement: "Qual conceito corresponde à descrição: soma dos operadores de energia cinética e potencial?"
     options:
       - { id: a, text: "Autofunção e autovalor" }
-      - { id: b, text: "Equação de Schrödinger" }
-      - { id: c, text: "Operador hamiltoniano" }
-      - { id: d, text: "Interpretação de Born" }
-    answer: c
-    explanation: "A descrição corresponde a Operador hamiltoniano: soma dos operadores de energia cinética e potencial."
-
-  - id: qui-quimica-quantica-schrodinger-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-quantica-schrodinger]
-    statement: "Operador hamiltoniano: matriz de todas as posições possíveis da partícula."
-    answer: false
-    explanation: "Incorreto. Operador hamiltoniano: soma dos operadores de energia cinética e potencial. A formulação \"matriz de todas as posições possíveis da partícula\" é um erro comum."
-
-  - id: qui-quimica-quantica-schrodinger-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-schrodinger]
-    statement: "Em relação a Autofunção e autovalor, qual afirmação está correta?"
-    options:
-      - { id: a, text: "|ψ|² é a densidade de probabilidade de encontrar a partícula" }
-      - { id: b, text: "função arbitrária que nunca é alterada pelo operador" }
-      - { id: c, text: "equação de autovalor Hψ = Eψ que determina estados estacionários" }
-      - { id: d, text: "função que, sob o operador, retorna ela mesma multiplicada pela energia" }
+      - { id: b, text: "Interpretação de Born" }
+      - { id: c, text: "Equação de Schrödinger independente do tempo" }
+      - { id: d, text: "Operador hamiltoniano" }
     answer: d
-    explanation: "Autofunção e autovalor: função que, sob o operador, retorna ela mesma multiplicada pela energia."
-
-  - id: qui-quimica-quantica-schrodinger-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-quantica-schrodinger]
-    statement: "Autofunção e autovalor: função que, sob o operador, retorna ela mesma multiplicada pela energia."
-    answer: true
-    explanation: "Correto. Autofunção e autovalor: função que, sob o operador, retorna ela mesma multiplicada pela energia."
+    explanation: "A descrição corresponde a Operador hamiltoniano: soma dos operadores de energia cinética e potencial."
 
   - id: qui-quimica-quantica-particula-caixa-g01
     type: numeric
@@ -327,19 +333,42 @@ questions:
     explanation: "E_n = n²h²/(8mL²), logo ΔE = (2² - 1²) = 3 unidades."
 
   - id: qui-quimica-quantica-particula-caixa-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-quantica-particula-caixa]
+    statement: "Na caixa unidimensional, quantos nós internos tem a função de onda do estado n = 3? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "O número de nós internos é n − 1 = 3 − 1 = 2 (além dos nós nas paredes em x = 0 e x = L)."
+
+  - id: qui-quimica-quantica-particula-caixa-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-quantica-particula-caixa]
+    statement: "O que acontece com os níveis de energia da partícula na caixa quando o comprimento L diminui?"
+    options:
+      - { id: a, text: "eles se tornam contínuos" }
+      - { id: b, text: "eles se afastam, pois E_n é proporcional a 1/L²" }
+      - { id: c, text: "eles se aproximam, pois E_n é proporcional a L²" }
+      - { id: d, text: "eles permanecem iguais, pois dependem apenas de n" }
+    answer: b
+    explanation: "E_n = n²h²/(8mL²): reduzir L aumenta a energia e a separação entre níveis, consequência da incerteza de momento maior no confinamento."
+
+  - id: qui-quimica-quantica-particula-caixa-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-particula-caixa]
     statement: "Em relação a Níveis de energia, qual afirmação está correta?"
     options:
-      - { id: a, text: "o número de nós internos é n - 1" }
+      - { id: a, text: "a menor energia, n = 1, é maior que zero" }
       - { id: b, text: "E_n = n²h²/(8mL²), crescendo com n" }
-      - { id: c, text: "energia contínua porque a partícula é livre" }
-      - { id: d, text: "a menor energia, n = 1, é maior que zero" }
+      - { id: c, text: "o número de nós internos é n - 1" }
+      - { id: d, text: "energia contínua porque a partícula é livre" }
     answer: b
     explanation: "Níveis de energia: E_n = n²h²/(8mL²), crescendo com n."
 
-  - id: qui-quimica-quantica-particula-caixa-g03
+  - id: qui-quimica-quantica-particula-caixa-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-particula-caixa]
@@ -347,20 +376,20 @@ questions:
     answer: true
     explanation: "Correto. Níveis de energia: E_n = n²h²/(8mL²), crescendo com n."
 
-  - id: qui-quimica-quantica-particula-caixa-g04
+  - id: qui-quimica-quantica-particula-caixa-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-particula-caixa]
     statement: "Qual conceito corresponde à descrição: E_n = n²h²/(8mL²), crescendo com n?"
     options:
-      - { id: a, text: "Nós da função de onda" }
-      - { id: b, text: "Níveis de energia" }
-      - { id: c, text: "Efeito do tamanho da caixa" }
-      - { id: d, text: "Energia de ponto zero" }
-    answer: b
+      - { id: a, text: "Efeito do tamanho da caixa" }
+      - { id: b, text: "Energia de ponto zero na caixa" }
+      - { id: c, text: "Níveis de energia" }
+      - { id: d, text: "Nós da função de onda" }
+    answer: c
     explanation: "A descrição corresponde a Níveis de energia: E_n = n²h²/(8mL²), crescendo com n."
 
-  - id: qui-quimica-quantica-particula-caixa-g05
+  - id: qui-quimica-quantica-particula-caixa-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-particula-caixa]
@@ -368,60 +397,39 @@ questions:
     answer: false
     explanation: "Incorreto. Níveis de energia: E_n = n²h²/(8mL²), crescendo com n. A formulação \"energia contínua porque a partícula é livre\" é um erro comum."
 
-  - id: qui-quimica-quantica-particula-caixa-g06
+  - id: qui-quimica-quantica-particula-caixa-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-particula-caixa]
-    statement: "Em relação a Energia de ponto zero, qual afirmação está correta?"
+    statement: "Em relação a Energia de ponto zero na caixa, qual afirmação está correta?"
     options:
-      - { id: a, text: "quanto maior L, mais próximos os níveis" }
-      - { id: b, text: "a menor energia é zero, com a partícula em repouso" }
+      - { id: a, text: "a menor energia é zero, com a partícula em repouso" }
+      - { id: b, text: "quanto maior L, mais próximos os níveis" }
       - { id: c, text: "a menor energia, n = 1, é maior que zero" }
       - { id: d, text: "o número de nós internos é n - 1" }
     answer: c
-    explanation: "Energia de ponto zero: a menor energia, n = 1, é maior que zero."
+    explanation: "Energia de ponto zero na caixa: a menor energia, n = 1, é maior que zero."
 
-  - id: qui-quimica-quantica-particula-caixa-g07
+  - id: qui-quimica-quantica-particula-caixa-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-particula-caixa]
-    statement: "Energia de ponto zero: a menor energia, n = 1, é maior que zero."
+    statement: "Energia de ponto zero na caixa: a menor energia, n = 1, é maior que zero."
     answer: true
-    explanation: "Correto. Energia de ponto zero: a menor energia, n = 1, é maior que zero."
+    explanation: "Correto. Energia de ponto zero na caixa: a menor energia, n = 1, é maior que zero."
 
-  - id: qui-quimica-quantica-particula-caixa-g08
+  - id: qui-quimica-quantica-particula-caixa-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-particula-caixa]
     statement: "Qual conceito corresponde à descrição: a menor energia, n = 1, é maior que zero?"
     options:
-      - { id: a, text: "Níveis de energia" }
-      - { id: b, text: "Efeito do tamanho da caixa" }
-      - { id: c, text: "Energia de ponto zero" }
+      - { id: a, text: "Efeito do tamanho da caixa" }
+      - { id: b, text: "Energia de ponto zero na caixa" }
+      - { id: c, text: "Níveis de energia" }
       - { id: d, text: "Nós da função de onda" }
-    answer: c
-    explanation: "A descrição corresponde a Energia de ponto zero: a menor energia, n = 1, é maior que zero."
-
-  - id: qui-quimica-quantica-particula-caixa-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-quantica-particula-caixa]
-    statement: "Energia de ponto zero: a menor energia é zero, com a partícula em repouso."
-    answer: false
-    explanation: "Incorreto. Energia de ponto zero: a menor energia, n = 1, é maior que zero. A formulação \"a menor energia é zero, com a partícula em repouso\" é um erro comum."
-
-  - id: qui-quimica-quantica-particula-caixa-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-particula-caixa]
-    statement: "Em relação a Nós da função de onda, qual afirmação está correta?"
-    options:
-      - { id: a, text: "E_n = n²h²/(8mL²), crescendo com n" }
-      - { id: b, text: "o número de nós internos é n - 1" }
-      - { id: c, text: "o número de nós internos é n²" }
-      - { id: d, text: "quanto maior L, mais próximos os níveis" }
     answer: b
-    explanation: "Nós da função de onda: o número de nós internos é n - 1."
+    explanation: "A descrição corresponde a Energia de ponto zero na caixa: a menor energia, n = 1, é maior que zero."
 
   - id: qui-quimica-quantica-oscilador-g01
     type: numeric
@@ -434,101 +442,103 @@ questions:
     explanation: "E = (v + 1/2)hν = (3 + 1/2)hν = 3,5 hν."
 
   - id: qui-quimica-quantica-oscilador-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-quantica-oscilador]
+    statement: "Considerando apenas a excitação vibracional do oscilador harmônico, quantos quanta hν são absorvidos na transição v = 0 → v = 5? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "E_v = (v + 1/2)hν, logo E_5 − E_0 = (5 + 1/2)hν − (1/2)hν = 5 hν."
+
+  - id: qui-quimica-quantica-oscilador-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-quantica-oscilador]
+    statement: "Qual transição vibracional é permitida pela regra de seleção dipolar do oscilador harmônico?"
+    options:
+      - { id: a, text: "v = 0 → v = 4" }
+      - { id: b, text: "v = 0 → v = 2" }
+      - { id: c, text: "v = 1 → v = 3" }
+      - { id: d, text: "v = 0 → v = 1" }
+    answer: d
+    explanation: "No oscilador harmônico a regra é Δv = ±1, pois o momento de transição dipolar só é não nulo entre níveis vizinhos; sobressons aparecem apenas no potencial anarmônico real."
+
+  - id: qui-quimica-quantica-oscilador-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-oscilador]
-    statement: "Em relação a Níveis do oscilador, qual afirmação está correta?"
+    statement: "Em relação a Níveis do oscilador harmônico, qual afirmação está correta?"
     options:
-      - { id: a, text: "hν/2 residual no estado fundamental" }
-      - { id: b, text: "E_v = (v + 1/2)hν, equidistantes" }
-      - { id: c, text: "níveis quadráticos como no átomo de hidrogênio" }
-      - { id: d, text: "a função do estado fundamental decai gaussianamente longe do centro" }
-    answer: b
-    explanation: "Níveis do oscilador: E_v = (v + 1/2)hν, equidistantes."
+      - { id: a, text: "E_v = (v + 1/2)hν, equidistantes" }
+      - { id: b, text: "hν/2 residual no estado fundamental" }
+      - { id: c, text: "a função do estado fundamental decai gaussianamente longe do centro" }
+      - { id: d, text: "níveis quadráticos como no átomo de hidrogênio" }
+    answer: a
+    explanation: "Níveis do oscilador harmônico: E_v = (v + 1/2)hν, equidistantes."
 
-  - id: qui-quimica-quantica-oscilador-g03
+  - id: qui-quimica-quantica-oscilador-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-oscilador]
-    statement: "Níveis do oscilador: E_v = (v + 1/2)hν, equidistantes."
+    statement: "Níveis do oscilador harmônico: E_v = (v + 1/2)hν, equidistantes."
     answer: true
-    explanation: "Correto. Níveis do oscilador: E_v = (v + 1/2)hν, equidistantes."
+    explanation: "Correto. Níveis do oscilador harmônico: E_v = (v + 1/2)hν, equidistantes."
 
-  - id: qui-quimica-quantica-oscilador-g04
+  - id: qui-quimica-quantica-oscilador-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-oscilador]
     statement: "Qual conceito corresponde à descrição: E_v = (v + 1/2)hν, equidistantes?"
     options:
-      - { id: a, text: "Níveis do oscilador" }
+      - { id: a, text: "Regra de seleção" }
       - { id: b, text: "Forma gaussiana" }
-      - { id: c, text: "Regra de seleção" }
-      - { id: d, text: "Energia de ponto zero" }
-    answer: a
-    explanation: "A descrição corresponde a Níveis do oscilador: E_v = (v + 1/2)hν, equidistantes."
-
-  - id: qui-quimica-quantica-oscilador-g05
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-quantica-oscilador]
-    statement: "Níveis do oscilador: níveis quadráticos como no átomo de hidrogênio."
-    answer: false
-    explanation: "Incorreto. Níveis do oscilador: E_v = (v + 1/2)hν, equidistantes. A formulação \"níveis quadráticos como no átomo de hidrogênio\" é um erro comum."
-
-  - id: qui-quimica-quantica-oscilador-g06
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-oscilador]
-    statement: "Em relação a Energia de ponto zero, qual afirmação está correta?"
-    options:
-      - { id: a, text: "Δv = ±1 para transições dipolares no oscilador harmônico" }
-      - { id: b, text: "a função do estado fundamental decai gaussianamente longe do centro" }
-      - { id: c, text: "hν/2 residual no estado fundamental" }
-      - { id: d, text: "energia nula no estado fundamental" }
+      - { id: c, text: "Níveis do oscilador harmônico" }
+      - { id: d, text: "Ponto zero vibracional do oscilador" }
     answer: c
-    explanation: "Energia de ponto zero: hν/2 residual no estado fundamental."
+    explanation: "A descrição corresponde a Níveis do oscilador harmônico: E_v = (v + 1/2)hν, equidistantes."
 
   - id: qui-quimica-quantica-oscilador-g07
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-quimica-quantica-oscilador]
-    statement: "Energia de ponto zero: hν/2 residual no estado fundamental."
-    answer: true
-    explanation: "Correto. Energia de ponto zero: hν/2 residual no estado fundamental."
+    statement: "Níveis do oscilador harmônico: níveis quadráticos como no átomo de hidrogênio."
+    answer: false
+    explanation: "Incorreto. Níveis do oscilador harmônico: E_v = (v + 1/2)hν, equidistantes. A formulação \"níveis quadráticos como no átomo de hidrogênio\" é um erro comum."
 
   - id: qui-quimica-quantica-oscilador-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-quimica-quantica-oscilador]
+    statement: "Em relação a Ponto zero vibracional do oscilador, qual afirmação está correta?"
+    options:
+      - { id: a, text: "hν/2 residual no estado fundamental" }
+      - { id: b, text: "energia nula no estado fundamental" }
+      - { id: c, text: "Δv = ±1 para transições dipolares no oscilador harmônico" }
+      - { id: d, text: "a função do estado fundamental decai gaussianamente longe do centro" }
+    answer: a
+    explanation: "Ponto zero vibracional do oscilador: hν/2 residual no estado fundamental."
+
+  - id: qui-quimica-quantica-oscilador-g09
+    type: true_false
+    difficulty: medium
+    skills: [qui-quimica-quantica-oscilador]
+    statement: "Ponto zero vibracional do oscilador: hν/2 residual no estado fundamental."
+    answer: true
+    explanation: "Correto. Ponto zero vibracional do oscilador: hν/2 residual no estado fundamental."
+
+  - id: qui-quimica-quantica-oscilador-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-oscilador]
     statement: "Qual conceito corresponde à descrição: hν/2 residual no estado fundamental?"
     options:
-      - { id: a, text: "Energia de ponto zero" }
-      - { id: b, text: "Níveis do oscilador" }
-      - { id: c, text: "Regra de seleção" }
-      - { id: d, text: "Forma gaussiana" }
-    answer: a
-    explanation: "A descrição corresponde a Energia de ponto zero: hν/2 residual no estado fundamental."
-
-  - id: qui-quimica-quantica-oscilador-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-quantica-oscilador]
-    statement: "Energia de ponto zero: energia nula no estado fundamental."
-    answer: false
-    explanation: "Incorreto. Energia de ponto zero: hν/2 residual no estado fundamental. A formulação \"energia nula no estado fundamental\" é um erro comum."
-
-  - id: qui-quimica-quantica-oscilador-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-oscilador]
-    statement: "Em relação a Forma gaussiana, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a função do estado fundamental é constante em todo o espaço" }
-      - { id: b, text: "E_v = (v + 1/2)hν, equidistantes" }
-      - { id: c, text: "Δv = ±1 para transições dipolares no oscilador harmônico" }
-      - { id: d, text: "a função do estado fundamental decai gaussianamente longe do centro" }
+      - { id: a, text: "Níveis do oscilador harmônico" }
+      - { id: b, text: "Regra de seleção" }
+      - { id: c, text: "Forma gaussiana" }
+      - { id: d, text: "Ponto zero vibracional do oscilador" }
     answer: d
-    explanation: "Forma gaussiana: a função do estado fundamental decai gaussianamente longe do centro."
+    explanation: "A descrição corresponde a Ponto zero vibracional do oscilador: hν/2 residual no estado fundamental."
 
   - id: qui-quimica-quantica-atomo-hidrogenio-g01
     type: numeric
@@ -541,61 +551,84 @@ questions:
     explanation: "E_n = -13,6/n² = -13,6/1² = -13,6 eV."
 
   - id: qui-quimica-quantica-atomo-hidrogenio-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-quantica-atomo-hidrogenio]
+    statement: "No átomo de hidrogênio, quantos orbitais (pares l, m permitidos) existem no nível n = 4, desconsiderando o spin? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "Para cada l de 0 a 3 há 2l + 1 orbitais; a soma é n² = 4² = 16."
+
+  - id: qui-quimica-quantica-atomo-hidrogenio-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-quantica-atomo-hidrogenio]
+    statement: "No átomo de hidrogênio, como se comparam as energias dos orbitais 2s e 2p?"
+    options:
+      - { id: a, text: "são iguais, pois a energia depende apenas de n no hidrogênio" }
+      - { id: b, text: "2s é mais estável porque penetra mais o núcleo" }
+      - { id: c, text: "2p é mais estável porque tem momento angular menor" }
+      - { id: d, text: "2s é mais energético porque tem um nó radial" }
+    answer: a
+    explanation: "No hidrogênio (um elétron), a energia vale −13,6/n² eV e é degenerada em l. Em átomos multieletrônicos a blindagem e a penetração separam 2s e 2p."
+
+  - id: qui-quimica-quantica-atomo-hidrogenio-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-atomo-hidrogenio]
-    statement: "Em relação a Número quântico principal, qual afirmação está correta?"
+    statement: "Em relação a Número quântico principal n, qual afirmação está correta?"
     options:
-      - { id: a, text: "define a orientação do orbital no espaço" }
-      - { id: b, text: "define o módulo do momento angular e o tipo de orbital" }
-      - { id: c, text: "define a energia -13,6/n² eV no hidrogênio" }
-      - { id: d, text: "projeção do momento angular no eixo z" }
-    answer: c
-    explanation: "Número quântico principal: define a energia -13,6/n² eV no hidrogênio."
+      - { id: a, text: "define a energia -13,6/n² eV no hidrogênio" }
+      - { id: b, text: "define a orientação do orbital no espaço" }
+      - { id: c, text: "projeção do momento angular no eixo z" }
+      - { id: d, text: "define o módulo do momento angular e o tipo de orbital" }
+    answer: a
+    explanation: "Número quântico principal n: define a energia -13,6/n² eV no hidrogênio."
 
-  - id: qui-quimica-quantica-atomo-hidrogenio-g03
+  - id: qui-quimica-quantica-atomo-hidrogenio-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-atomo-hidrogenio]
-    statement: "Número quântico principal: define a energia -13,6/n² eV no hidrogênio."
+    statement: "Número quântico principal n: define a energia -13,6/n² eV no hidrogênio."
     answer: true
-    explanation: "Correto. Número quântico principal: define a energia -13,6/n² eV no hidrogênio."
+    explanation: "Correto. Número quântico principal n: define a energia -13,6/n² eV no hidrogênio."
 
-  - id: qui-quimica-quantica-atomo-hidrogenio-g04
+  - id: qui-quimica-quantica-atomo-hidrogenio-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-atomo-hidrogenio]
     statement: "Qual conceito corresponde à descrição: define a energia -13,6/n² eV no hidrogênio?"
     options:
-      - { id: a, text: "Número quântico principal" }
-      - { id: b, text: "Número quântico l" }
-      - { id: c, text: "Densidade de probabilidade radial" }
-      - { id: d, text: "Número quântico m" }
-    answer: a
-    explanation: "A descrição corresponde a Número quântico principal: define a energia -13,6/n² eV no hidrogênio."
+      - { id: a, text: "Densidade de probabilidade radial" }
+      - { id: b, text: "Número quântico m" }
+      - { id: c, text: "Número quântico principal n" }
+      - { id: d, text: "Número quântico l" }
+    answer: c
+    explanation: "A descrição corresponde a Número quântico principal n: define a energia -13,6/n² eV no hidrogênio."
 
-  - id: qui-quimica-quantica-atomo-hidrogenio-g05
+  - id: qui-quimica-quantica-atomo-hidrogenio-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-atomo-hidrogenio]
-    statement: "Número quântico principal: define a orientação do orbital no espaço."
+    statement: "Número quântico principal n: define a orientação do orbital no espaço."
     answer: false
-    explanation: "Incorreto. Número quântico principal: define a energia -13,6/n² eV no hidrogênio. A formulação \"define a orientação do orbital no espaço\" é um erro comum."
+    explanation: "Incorreto. Número quântico principal n: define a energia -13,6/n² eV no hidrogênio. A formulação \"define a orientação do orbital no espaço\" é um erro comum."
 
-  - id: qui-quimica-quantica-atomo-hidrogenio-g06
+  - id: qui-quimica-quantica-atomo-hidrogenio-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-atomo-hidrogenio]
     statement: "Em relação a Número quântico l, qual afirmação está correta?"
     options:
-      - { id: a, text: "probabilidade de encontrar o elétron em uma casca radial" }
-      - { id: b, text: "projeção do momento angular no eixo z" }
-      - { id: c, text: "define o módulo do momento angular e o tipo de orbital" }
-      - { id: d, text: "define a energia mesmo em átomos multieletrônicos" }
-    answer: c
+      - { id: a, text: "define o módulo do momento angular e o tipo de orbital" }
+      - { id: b, text: "probabilidade de encontrar o elétron em uma casca radial" }
+      - { id: c, text: "define a energia mesmo em átomos multieletrônicos" }
+      - { id: d, text: "projeção do momento angular no eixo z" }
+    answer: a
     explanation: "Número quântico l: define o módulo do momento angular e o tipo de orbital."
 
-  - id: qui-quimica-quantica-atomo-hidrogenio-g07
+  - id: qui-quimica-quantica-atomo-hidrogenio-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-atomo-hidrogenio]
@@ -603,96 +636,93 @@ questions:
     answer: true
     explanation: "Correto. Número quântico l: define o módulo do momento angular e o tipo de orbital."
 
-  - id: qui-quimica-quantica-atomo-hidrogenio-g08
+  - id: qui-quimica-quantica-atomo-hidrogenio-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-atomo-hidrogenio]
     statement: "Qual conceito corresponde à descrição: define o módulo do momento angular e o tipo de orbital?"
     options:
-      - { id: a, text: "Número quântico l" }
-      - { id: b, text: "Densidade de probabilidade radial" }
-      - { id: c, text: "Número quântico principal" }
-      - { id: d, text: "Número quântico m" }
-    answer: a
+      - { id: a, text: "Número quântico m" }
+      - { id: b, text: "Número quântico principal n" }
+      - { id: c, text: "Densidade de probabilidade radial" }
+      - { id: d, text: "Número quântico l" }
+    answer: d
     explanation: "A descrição corresponde a Número quântico l: define o módulo do momento angular e o tipo de orbital."
 
-  - id: qui-quimica-quantica-atomo-hidrogenio-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-quantica-atomo-hidrogenio]
-    statement: "Número quântico l: define a energia mesmo em átomos multieletrônicos."
-    answer: false
-    explanation: "Incorreto. Número quântico l: define o módulo do momento angular e o tipo de orbital. A formulação \"define a energia mesmo em átomos multieletrônicos\" é um erro comum."
-
-  - id: qui-quimica-quantica-atomo-hidrogenio-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-atomo-hidrogenio]
-    statement: "Em relação a Número quântico m, qual afirmação está correta?"
-    options:
-      - { id: a, text: "probabilidade de encontrar o elétron em uma casca radial" }
-      - { id: b, text: "número de elétrons no orbital" }
-      - { id: c, text: "define a energia -13,6/n² eV no hidrogênio" }
-      - { id: d, text: "projeção do momento angular no eixo z" }
-    answer: d
-    explanation: "Número quântico m: projeção do momento angular no eixo z."
-
   - id: qui-quimica-quantica-momento-angular-spin-g01
-    type: multiple_choice
-    difficulty: medium
+    type: numeric
+    difficulty: hard
     skills: [qui-quimica-quantica-momento-angular-spin]
-    statement: "Em relação a Momento angular orbital, qual afirmação está correta?"
-    options:
-      - { id: a, text: "dois elétrons não podem ter todos os números quânticos iguais" }
-      - { id: b, text: "quantizado com |L| = sqrt(l(l+1)) ħ" }
-      - { id: c, text: "momento angular intrínseco s = 1/2 com projeções ±ħ/2" }
-      - { id: d, text: "igual a l ħ sem o fator de raiz" }
-    answer: b
-    explanation: "Momento angular orbital: quantizado com |L| = sqrt(l(l+1)) ħ."
+    statement: "Para um elétron com número quântico l = 3, qual é o módulo do momento angular orbital |L|, em unidades de ħ? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 3,464
+    explanation: "|L| = √(l(l+1)) ħ = √(3 × 4) ħ = √12 ħ = 3,464 ħ."
 
   - id: qui-quimica-quantica-momento-angular-spin-g02
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-quimica-quantica-momento-angular-spin]
-    statement: "Momento angular orbital: quantizado com |L| = sqrt(l(l+1)) ħ."
+    statement: "Dois elétrons com spins opostos podem ocupar o mesmo orbital."
     answer: true
-    explanation: "Correto. Momento angular orbital: quantizado com |L| = sqrt(l(l+1)) ħ."
+    explanation: "O princípio de exclusão proíbe conjuntos idênticos de números quânticos; com spins ±1/2 diferentes, os quatro números quânticos diferem e o par é permitido."
 
   - id: qui-quimica-quantica-momento-angular-spin-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-quimica-quantica-momento-angular-spin]
+    statement: "Em relação a Momento angular orbital quantizado, qual afirmação está correta?"
+    options:
+      - { id: a, text: "igual a l ħ sem o fator de raiz" }
+      - { id: b, text: "dois elétrons não podem ter todos os números quânticos iguais" }
+      - { id: c, text: "momento angular intrínseco s = 1/2 com projeções ±ħ/2" }
+      - { id: d, text: "quantizado com |L| = sqrt(l(l+1)) ħ" }
+    answer: d
+    explanation: "Momento angular orbital quantizado: quantizado com |L| = sqrt(l(l+1)) ħ."
+
+  - id: qui-quimica-quantica-momento-angular-spin-g04
+    type: true_false
+    difficulty: medium
+    skills: [qui-quimica-quantica-momento-angular-spin]
+    statement: "Momento angular orbital quantizado: quantizado com |L| = sqrt(l(l+1)) ħ."
+    answer: true
+    explanation: "Correto. Momento angular orbital quantizado: quantizado com |L| = sqrt(l(l+1)) ħ."
+
+  - id: qui-quimica-quantica-momento-angular-spin-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-momento-angular-spin]
     statement: "Qual conceito corresponde à descrição: quantizado com |L| = sqrt(l(l+1)) ħ?"
     options:
-      - { id: a, text: "Spin do elétron" }
-      - { id: b, text: "Multiplicidade de spin" }
-      - { id: c, text: "Princípio de exclusão" }
-      - { id: d, text: "Momento angular orbital" }
-    answer: d
-    explanation: "A descrição corresponde a Momento angular orbital: quantizado com |L| = sqrt(l(l+1)) ħ."
+      - { id: a, text: "Multiplicidade de spin" }
+      - { id: b, text: "Princípio de exclusão" }
+      - { id: c, text: "Momento angular orbital quantizado" }
+      - { id: d, text: "Spin do elétron" }
+    answer: c
+    explanation: "A descrição corresponde a Momento angular orbital quantizado: quantizado com |L| = sqrt(l(l+1)) ħ."
 
-  - id: qui-quimica-quantica-momento-angular-spin-g04
+  - id: qui-quimica-quantica-momento-angular-spin-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-momento-angular-spin]
-    statement: "Momento angular orbital: igual a l ħ sem o fator de raiz."
+    statement: "Momento angular orbital quantizado: igual a l ħ sem o fator de raiz."
     answer: false
-    explanation: "Incorreto. Momento angular orbital: quantizado com |L| = sqrt(l(l+1)) ħ. A formulação \"igual a l ħ sem o fator de raiz\" é um erro comum."
+    explanation: "Incorreto. Momento angular orbital quantizado: quantizado com |L| = sqrt(l(l+1)) ħ. A formulação \"igual a l ħ sem o fator de raiz\" é um erro comum."
 
-  - id: qui-quimica-quantica-momento-angular-spin-g05
+  - id: qui-quimica-quantica-momento-angular-spin-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-momento-angular-spin]
     statement: "Em relação a Spin do elétron, qual afirmação está correta?"
     options:
-      - { id: a, text: "2S + 1 estados possíveis de spin total" }
-      - { id: b, text: "dois elétrons não podem ter todos os números quânticos iguais" }
+      - { id: a, text: "dois elétrons não podem ter todos os números quânticos iguais" }
+      - { id: b, text: "rotação clássica de uma esfera eletrônica com velocidade definida" }
       - { id: c, text: "momento angular intrínseco s = 1/2 com projeções ±ħ/2" }
-      - { id: d, text: "rotação clássica de uma esfera eletrônica com velocidade definida" }
+      - { id: d, text: "2S + 1 estados possíveis de spin total" }
     answer: c
     explanation: "Spin do elétron: momento angular intrínseco s = 1/2 com projeções ±ħ/2."
 
-  - id: qui-quimica-quantica-momento-angular-spin-g06
+  - id: qui-quimica-quantica-momento-angular-spin-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-momento-angular-spin]
@@ -700,20 +730,20 @@ questions:
     answer: true
     explanation: "Correto. Spin do elétron: momento angular intrínseco s = 1/2 com projeções ±ħ/2."
 
-  - id: qui-quimica-quantica-momento-angular-spin-g07
+  - id: qui-quimica-quantica-momento-angular-spin-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-momento-angular-spin]
     statement: "Qual conceito corresponde à descrição: momento angular intrínseco s = 1/2 com projeções ±ħ/2?"
     options:
       - { id: a, text: "Princípio de exclusão" }
-      - { id: b, text: "Momento angular orbital" }
+      - { id: b, text: "Momento angular orbital quantizado" }
       - { id: c, text: "Spin do elétron" }
       - { id: d, text: "Multiplicidade de spin" }
     answer: c
     explanation: "A descrição corresponde a Spin do elétron: momento angular intrínseco s = 1/2 com projeções ±ħ/2."
 
-  - id: qui-quimica-quantica-momento-angular-spin-g08
+  - id: qui-quimica-quantica-momento-angular-spin-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-momento-angular-spin]
@@ -721,41 +751,43 @@ questions:
     answer: false
     explanation: "Incorreto. Spin do elétron: momento angular intrínseco s = 1/2 com projeções ±ħ/2. A formulação \"rotação clássica de uma esfera eletrônica com velocidade definida\" é um erro comum."
 
-  - id: qui-quimica-quantica-momento-angular-spin-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-momento-angular-spin]
-    statement: "Em relação a Princípio de exclusão, qual afirmação está correta?"
-    options:
-      - { id: a, text: "2S + 1 estados possíveis de spin total" }
-      - { id: b, text: "dois elétrons nunca podem ocupar o mesmo orbital" }
-      - { id: c, text: "dois elétrons não podem ter todos os números quânticos iguais" }
-      - { id: d, text: "quantizado com |L| = sqrt(l(l+1)) ħ" }
-    answer: c
-    explanation: "Princípio de exclusão: dois elétrons não podem ter todos os números quânticos iguais."
-
-  - id: qui-quimica-quantica-momento-angular-spin-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-quantica-momento-angular-spin]
-    statement: "Princípio de exclusão: dois elétrons não podem ter todos os números quânticos iguais."
-    answer: true
-    explanation: "Correto. Princípio de exclusão: dois elétrons não podem ter todos os números quânticos iguais."
-
   - id: qui-quimica-quantica-variacional-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-quantica-variacional]
+    statement: "Uma função de teste normalizada é ψ = c1 φ1 + c2 φ2, com φ1 e φ2 ortonormais e c2 positivo. Para c1 = 0,28, qual é c2? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,96
+    explanation: "Normalização: c1² + c2² = 1 → c2 = √(1 − 0,28²) = √0,922 = 0,96."
+
+  - id: qui-quimica-quantica-variacional-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-quantica-variacional]
+    statement: "O que o princípio variacional garante sobre a energia calculada com uma função de teste?"
+    options:
+      - { id: a, text: "ela é sempre menor que a exata, aproximando por baixo" }
+      - { id: b, text: "ela é exata se a função de teste for normalizada" }
+      - { id: c, text: "ela depende apenas do número de parâmetros, não da função" }
+      - { id: d, text: "ela nunca é menor que a energia exata do estado fundamental" }
+    answer: d
+    explanation: "O quociente de Rayleigh é um limite superior para E0; minimizar os parâmetros aproxima a energia exata por cima, nunca por baixo."
+
+  - id: qui-quimica-quantica-variacional-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-variacional]
     statement: "Em relação a Princípio variacional, qual afirmação está correta?"
     options:
-      - { id: a, text: "função normalizada parametrizada usada na minimização" }
-      - { id: b, text: "a energia de qualquer função de teste é maior ou igual à do estado fundamental" }
-      - { id: c, text: "a energia de teste é sempre menor que a exata" }
-      - { id: d, text: "minimização da energia em relação aos parâmetros variacionais" }
-    answer: b
+      - { id: a, text: "a energia de teste é sempre menor que a exata" }
+      - { id: b, text: "minimização da energia em relação aos parâmetros variacionais" }
+      - { id: c, text: "função normalizada parametrizada usada na minimização" }
+      - { id: d, text: "a energia de qualquer função de teste é maior ou igual à do estado fundamental" }
+    answer: d
     explanation: "Princípio variacional: a energia de qualquer função de teste é maior ou igual à do estado fundamental."
 
-  - id: qui-quimica-quantica-variacional-g02
+  - id: qui-quimica-quantica-variacional-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-variacional]
@@ -763,20 +795,20 @@ questions:
     answer: true
     explanation: "Correto. Princípio variacional: a energia de qualquer função de teste é maior ou igual à do estado fundamental."
 
-  - id: qui-quimica-quantica-variacional-g03
+  - id: qui-quimica-quantica-variacional-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-variacional]
     statement: "Qual conceito corresponde à descrição: a energia de qualquer função de teste é maior ou igual à do estado fundamental?"
     options:
-      - { id: a, text: "Função de teste" }
-      - { id: b, text: "Combinação linear de orbitais atômicos" }
+      - { id: a, text: "Combinação linear de orbitais atômicos" }
+      - { id: b, text: "Função de teste" }
       - { id: c, text: "Método de Rayleigh-Ritz" }
       - { id: d, text: "Princípio variacional" }
     answer: d
     explanation: "A descrição corresponde a Princípio variacional: a energia de qualquer função de teste é maior ou igual à do estado fundamental."
 
-  - id: qui-quimica-quantica-variacional-g04
+  - id: qui-quimica-quantica-variacional-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-variacional]
@@ -784,20 +816,20 @@ questions:
     answer: false
     explanation: "Incorreto. Princípio variacional: a energia de qualquer função de teste é maior ou igual à do estado fundamental. A formulação \"a energia de teste é sempre menor que a exata\" é um erro comum."
 
-  - id: qui-quimica-quantica-variacional-g05
+  - id: qui-quimica-quantica-variacional-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-variacional]
     statement: "Em relação a Função de teste, qual afirmação está correta?"
     options:
-      - { id: a, text: "expansão da função molecular em uma base atômica" }
-      - { id: b, text: "solução exata do hamiltoniano, sem parâmetros" }
-      - { id: c, text: "minimização da energia em relação aos parâmetros variacionais" }
-      - { id: d, text: "função normalizada parametrizada usada na minimização" }
-    answer: d
+      - { id: a, text: "função normalizada parametrizada usada na minimização" }
+      - { id: b, text: "minimização da energia em relação aos parâmetros variacionais" }
+      - { id: c, text: "solução exata do hamiltoniano, sem parâmetros" }
+      - { id: d, text: "expansão da função molecular em uma base atômica" }
+    answer: a
     explanation: "Função de teste: função normalizada parametrizada usada na minimização."
 
-  - id: qui-quimica-quantica-variacional-g06
+  - id: qui-quimica-quantica-variacional-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-variacional]
@@ -805,20 +837,20 @@ questions:
     answer: true
     explanation: "Correto. Função de teste: função normalizada parametrizada usada na minimização."
 
-  - id: qui-quimica-quantica-variacional-g07
+  - id: qui-quimica-quantica-variacional-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-variacional]
     statement: "Qual conceito corresponde à descrição: função normalizada parametrizada usada na minimização?"
     options:
-      - { id: a, text: "Função de teste" }
+      - { id: a, text: "Princípio variacional" }
       - { id: b, text: "Método de Rayleigh-Ritz" }
-      - { id: c, text: "Princípio variacional" }
-      - { id: d, text: "Combinação linear de orbitais atômicos" }
-    answer: a
+      - { id: c, text: "Combinação linear de orbitais atômicos" }
+      - { id: d, text: "Função de teste" }
+    answer: d
     explanation: "A descrição corresponde a Função de teste: função normalizada parametrizada usada na minimização."
 
-  - id: qui-quimica-quantica-variacional-g08
+  - id: qui-quimica-quantica-variacional-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-variacional]
@@ -826,41 +858,51 @@ questions:
     answer: false
     explanation: "Incorreto. Função de teste: função normalizada parametrizada usada na minimização. A formulação \"solução exata do hamiltoniano, sem parâmetros\" é um erro comum."
 
-  - id: qui-quimica-quantica-variacional-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-variacional]
-    statement: "Em relação a Método de Rayleigh-Ritz, qual afirmação está correta?"
-    options:
-      - { id: a, text: "maximização da energia para obter o estado fundamental" }
-      - { id: b, text: "expansão da função molecular em uma base atômica" }
-      - { id: c, text: "a energia de qualquer função de teste é maior ou igual à do estado fundamental" }
-      - { id: d, text: "minimização da energia em relação aos parâmetros variacionais" }
-    answer: d
-    explanation: "Método de Rayleigh-Ritz: minimização da energia em relação aos parâmetros variacionais."
-
-  - id: qui-quimica-quantica-variacional-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-quantica-variacional]
-    statement: "Método de Rayleigh-Ritz: minimização da energia em relação aos parâmetros variacionais."
-    answer: true
-    explanation: "Correto. Método de Rayleigh-Ritz: minimização da energia em relação aos parâmetros variacionais."
-
   - id: qui-quimica-quantica-hartree-fock-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-quantica-hartree-fock]
+    statement: "Para uma molécula, E_HF = -76 u.a. e a energia não relativística exata é -76,5 u.a. Qual é a energia de correlação, em u.a.? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: -0,5
+    explanation: "E_corr = E_exata − E_HF = -76,5 − (-76) = -0,5 u.a. (valor negativo, como esperado)."
+
+  - id: qui-quimica-quantica-hartree-fock-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-quantica-hartree-fock]
+    statement: "O que a aproximação de Born-Oppenheimer permite ao resolver a estrutura eletrônica?"
+    options:
+      - { id: a, text: "eliminar a necessidade de funções de onda antissimétricas" }
+      - { id: b, text: "tratar os núcleos como fixos e resolver apenas o movimento dos elétrons" }
+      - { id: c, text: "ignorar a repulsão elétron-elétron no hamiltoniano" }
+      - { id: d, text: "tratar núcleos e elétrons com a mesma massa efetiva" }
+    answer: b
+    explanation: "Como os núcleos são muito mais pesados, seus movimentos são separados: fixa-se a geometria nuclear e resolve-se o problema eletrônico para cada configuração."
+
+  - id: qui-quimica-quantica-hartree-fock-g03
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-quantica-hartree-fock]
+    statement: "O determinante de Slater garante antissimetria da função de onda e obedece ao princípio de exclusão."
+    answer: true
+    explanation: "Trocar dois elétrons troca duas linhas do determinante, mudando o sinal; se dois elétrons tivessem os mesmos números quânticos, duas linhas seriam iguais e o determinante se anularia."
+
+  - id: qui-quimica-quantica-hartree-fock-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-hartree-fock]
     statement: "Em relação a Aproximação de Born-Oppenheimer, qual afirmação está correta?"
     options:
-      - { id: a, text: "aproximação que trata núcleos e elétrons com a mesma massa" }
-      - { id: b, text: "cada elétron sente o campo médio dos demais até convergir" }
-      - { id: c, text: "separa movimento nuclear e eletrônico porque os núcleos são muito mais pesados" }
-      - { id: d, text: "antissimetriza a função de onda respeitando o princípio de exclusão" }
-    answer: c
+      - { id: a, text: "antissimetriza a função de onda respeitando o princípio de exclusão" }
+      - { id: b, text: "separa movimento nuclear e eletrônico porque os núcleos são muito mais pesados" }
+      - { id: c, text: "aproximação que trata núcleos e elétrons com a mesma massa" }
+      - { id: d, text: "cada elétron sente o campo médio dos demais até convergir" }
+    answer: b
     explanation: "Aproximação de Born-Oppenheimer: separa movimento nuclear e eletrônico porque os núcleos são muito mais pesados."
 
-  - id: qui-quimica-quantica-hartree-fock-g02
+  - id: qui-quimica-quantica-hartree-fock-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-hartree-fock]
@@ -868,20 +910,20 @@ questions:
     answer: true
     explanation: "Correto. Aproximação de Born-Oppenheimer: separa movimento nuclear e eletrônico porque os núcleos são muito mais pesados."
 
-  - id: qui-quimica-quantica-hartree-fock-g03
+  - id: qui-quimica-quantica-hartree-fock-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-hartree-fock]
     statement: "Qual conceito corresponde à descrição: separa movimento nuclear e eletrônico porque os núcleos são muito mais pesados?"
     options:
-      - { id: a, text: "Aproximação de Born-Oppenheimer" }
-      - { id: b, text: "Determinante de Slater" }
-      - { id: c, text: "Campo autoconsistente" }
-      - { id: d, text: "Energia de correlação" }
-    answer: a
+      - { id: a, text: "Energia de correlação" }
+      - { id: b, text: "Campo autoconsistente" }
+      - { id: c, text: "Determinante de Slater" }
+      - { id: d, text: "Aproximação de Born-Oppenheimer" }
+    answer: d
     explanation: "A descrição corresponde a Aproximação de Born-Oppenheimer: separa movimento nuclear e eletrônico porque os núcleos são muito mais pesados."
 
-  - id: qui-quimica-quantica-hartree-fock-g04
+  - id: qui-quimica-quantica-hartree-fock-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-hartree-fock]
@@ -889,20 +931,20 @@ questions:
     answer: false
     explanation: "Incorreto. Aproximação de Born-Oppenheimer: separa movimento nuclear e eletrônico porque os núcleos são muito mais pesados. A formulação \"aproximação que trata núcleos e elétrons com a mesma massa\" é um erro comum."
 
-  - id: qui-quimica-quantica-hartree-fock-g05
+  - id: qui-quimica-quantica-hartree-fock-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-hartree-fock]
     statement: "Em relação a Determinante de Slater, qual afirmação está correta?"
     options:
-      - { id: a, text: "antissimetriza a função de onda respeitando o princípio de exclusão" }
+      - { id: a, text: "produto simples de orbitais que já obedece à antissimetria" }
       - { id: b, text: "diferença entre a energia exata e a de Hartree-Fock" }
-      - { id: c, text: "produto simples de orbitais que já obedece à antissimetria" }
+      - { id: c, text: "antissimetriza a função de onda respeitando o princípio de exclusão" }
       - { id: d, text: "cada elétron sente o campo médio dos demais até convergir" }
-    answer: a
+    answer: c
     explanation: "Determinante de Slater: antissimetriza a função de onda respeitando o princípio de exclusão."
 
-  - id: qui-quimica-quantica-hartree-fock-g06
+  - id: qui-quimica-quantica-hartree-fock-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-hartree-fock]
@@ -910,7 +952,7 @@ questions:
     answer: true
     explanation: "Correto. Determinante de Slater: antissimetriza a função de onda respeitando o princípio de exclusão."
 
-  - id: qui-quimica-quantica-hartree-fock-g07
+  - id: qui-quimica-quantica-hartree-fock-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-hartree-fock]
@@ -918,54 +960,48 @@ questions:
     options:
       - { id: a, text: "Aproximação de Born-Oppenheimer" }
       - { id: b, text: "Determinante de Slater" }
-      - { id: c, text: "Energia de correlação" }
-      - { id: d, text: "Campo autoconsistente" }
+      - { id: c, text: "Campo autoconsistente" }
+      - { id: d, text: "Energia de correlação" }
     answer: b
     explanation: "A descrição corresponde a Determinante de Slater: antissimetriza a função de onda respeitando o princípio de exclusão."
 
-  - id: qui-quimica-quantica-hartree-fock-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-quantica-hartree-fock]
-    statement: "Determinante de Slater: produto simples de orbitais que já obedece à antissimetria."
-    answer: false
-    explanation: "Incorreto. Determinante de Slater: antissimetriza a função de onda respeitando o princípio de exclusão. A formulação \"produto simples de orbitais que já obedece à antissimetria\" é um erro comum."
-
-  - id: qui-quimica-quantica-hartree-fock-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-hartree-fock]
-    statement: "Em relação a Campo autoconsistente, qual afirmação está correta?"
-    options:
-      - { id: a, text: "cada elétron sente o campo médio dos demais até convergir" }
-      - { id: b, text: "campo instantâneo individual de cada elétron, sem média" }
-      - { id: c, text: "diferença entre a energia exata e a de Hartree-Fock" }
-      - { id: d, text: "separa movimento nuclear e eletrônico porque os núcleos são muito mais pesados" }
-    answer: a
-    explanation: "Campo autoconsistente: cada elétron sente o campo médio dos demais até convergir."
-
-  - id: qui-quimica-quantica-hartree-fock-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-quantica-hartree-fock]
-    statement: "Campo autoconsistente: cada elétron sente o campo médio dos demais até convergir."
-    answer: true
-    explanation: "Correto. Campo autoconsistente: cada elétron sente o campo médio dos demais até convergir."
-
   - id: qui-quimica-quantica-pos-hartree-fock-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-quantica-pos-hartree-fock]
+    statement: "Em um cálculo, E_HF = -76,026 u.a. e a energia MP2 é -76,026 − 0,35 u.a. Qual é a energia de correlação recuperada pela MP2, em u.a.? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: -0,35
+    explanation: "E_corr(MP2) = E(MP2) − E(HF) = (−76,026 − 0,35) − (−76,026) = -0,35 u.a."
+
+  - id: qui-quimica-quantica-pos-hartree-fock-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-quantica-pos-hartree-fock]
+    statement: "O que a notação CCSD(T) indica?"
+    options:
+      - { id: a, text: "densidade funcional com correção de dispersão empírica" }
+      - { id: b, text: "coupled cluster com excitações simples e duplas mais uma correção perturbativa de triplas" }
+      - { id: c, text: "interação de configurações com simples e duplas apenas" }
+      - { id: d, text: "método de campo autoconsistente com três bases diferentes" }
+    answer: b
+    explanation: "CCSD = coupled cluster singles and doubles; (T) = correção perturbativa para triplas conectadas, que torna o método custoso, porém muito preciso para energia de ponto único."
+
+  - id: qui-quimica-quantica-pos-hartree-fock-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-pos-hartree-fock]
     statement: "Em relação a Interação de configurações, qual afirmação está correta?"
     options:
-      - { id: a, text: "exponencial de excitações que garante consistência de tamanho" }
-      - { id: b, text: "correção perturbativa de segunda ordem" }
-      - { id: c, text: "uso de uma única configuração que já inclui toda a correlação" }
-      - { id: d, text: "expansão da função em determinantes excitados para recuperar correlação" }
-    answer: d
+      - { id: a, text: "uso de uma única configuração que já inclui toda a correlação" }
+      - { id: b, text: "expansão da função em determinantes excitados para recuperar correlação" }
+      - { id: c, text: "exponencial de excitações que garante consistência de tamanho" }
+      - { id: d, text: "correção perturbativa de segunda ordem" }
+    answer: b
     explanation: "Interação de configurações: expansão da função em determinantes excitados para recuperar correlação."
 
-  - id: qui-quimica-quantica-pos-hartree-fock-g02
+  - id: qui-quimica-quantica-pos-hartree-fock-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-pos-hartree-fock]
@@ -973,20 +1009,20 @@ questions:
     answer: true
     explanation: "Correto. Interação de configurações: expansão da função em determinantes excitados para recuperar correlação."
 
-  - id: qui-quimica-quantica-pos-hartree-fock-g03
+  - id: qui-quimica-quantica-pos-hartree-fock-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-pos-hartree-fock]
     statement: "Qual conceito corresponde à descrição: expansão da função em determinantes excitados para recuperar correlação?"
     options:
       - { id: a, text: "MP2" }
-      - { id: b, text: "Interação de configurações" }
-      - { id: c, text: "Tamanho-consistência" }
+      - { id: b, text: "Tamanho-consistência" }
+      - { id: c, text: "Interação de configurações" }
       - { id: d, text: "Coupled cluster" }
-    answer: b
+    answer: c
     explanation: "A descrição corresponde a Interação de configurações: expansão da função em determinantes excitados para recuperar correlação."
 
-  - id: qui-quimica-quantica-pos-hartree-fock-g04
+  - id: qui-quimica-quantica-pos-hartree-fock-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-pos-hartree-fock]
@@ -994,20 +1030,20 @@ questions:
     answer: false
     explanation: "Incorreto. Interação de configurações: expansão da função em determinantes excitados para recuperar correlação. A formulação \"uso de uma única configuração que já inclui toda a correlação\" é um erro comum."
 
-  - id: qui-quimica-quantica-pos-hartree-fock-g05
+  - id: qui-quimica-quantica-pos-hartree-fock-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-pos-hartree-fock]
     statement: "Em relação a MP2, qual afirmação está correta?"
     options:
-      - { id: a, text: "método variacional exato em segunda ordem" }
-      - { id: b, text: "a energia de dois fragmentos separados é a soma das energias isoladas" }
-      - { id: c, text: "correção perturbativa de segunda ordem" }
+      - { id: a, text: "correção perturbativa de segunda ordem" }
+      - { id: b, text: "método variacional exato em segunda ordem" }
+      - { id: c, text: "a energia de dois fragmentos separados é a soma das energias isoladas" }
       - { id: d, text: "exponencial de excitações que garante consistência de tamanho" }
-    answer: c
+    answer: a
     explanation: "MP2: correção perturbativa de segunda ordem."
 
-  - id: qui-quimica-quantica-pos-hartree-fock-g06
+  - id: qui-quimica-quantica-pos-hartree-fock-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-pos-hartree-fock]
@@ -1015,20 +1051,20 @@ questions:
     answer: true
     explanation: "Correto. MP2: correção perturbativa de segunda ordem."
 
-  - id: qui-quimica-quantica-pos-hartree-fock-g07
+  - id: qui-quimica-quantica-pos-hartree-fock-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-pos-hartree-fock]
     statement: "Qual conceito corresponde à descrição: correção perturbativa de segunda ordem?"
     options:
-      - { id: a, text: "MP2" }
-      - { id: b, text: "Interação de configurações" }
-      - { id: c, text: "Tamanho-consistência" }
-      - { id: d, text: "Coupled cluster" }
-    answer: a
+      - { id: a, text: "Tamanho-consistência" }
+      - { id: b, text: "MP2" }
+      - { id: c, text: "Coupled cluster" }
+      - { id: d, text: "Interação de configurações" }
+    answer: b
     explanation: "A descrição corresponde a MP2: correção perturbativa de segunda ordem."
 
-  - id: qui-quimica-quantica-pos-hartree-fock-g08
+  - id: qui-quimica-quantica-pos-hartree-fock-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-pos-hartree-fock]
@@ -1036,41 +1072,51 @@ questions:
     answer: false
     explanation: "Incorreto. MP2: correção perturbativa de segunda ordem. A formulação \"método variacional exato em segunda ordem\" é um erro comum."
 
-  - id: qui-quimica-quantica-pos-hartree-fock-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-pos-hartree-fock]
-    statement: "Em relação a Coupled cluster, qual afirmação está correta?"
-    options:
-      - { id: a, text: "expansão da função em determinantes excitados para recuperar correlação" }
-      - { id: b, text: "exponencial de excitações que garante consistência de tamanho" }
-      - { id: c, text: "a energia de dois fragmentos separados é a soma das energias isoladas" }
-      - { id: d, text: "produto linear apenas de excitações simples" }
-    answer: b
-    explanation: "Coupled cluster: exponencial de excitações que garante consistência de tamanho."
-
-  - id: qui-quimica-quantica-pos-hartree-fock-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-quantica-pos-hartree-fock]
-    statement: "Coupled cluster: exponencial de excitações que garante consistência de tamanho."
-    answer: true
-    explanation: "Correto. Coupled cluster: exponencial de excitações que garante consistência de tamanho."
-
   - id: qui-quimica-quantica-dft-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-quantica-dft]
+    statement: "Em um cálculo DFT, a energia total é -100 u.a., a energia cinética é 40 u.a., a atração núcleo-elétron é -160 u.a. e a repulsão coulômbica é 35 u.a. Qual é a energia de troca e correlação E_xc, em u.a.? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -15
+    explanation: "E = T + V_ne + J + E_xc → E_xc = -100 − (40 + (-160) + 35) = -15 u.a."
+
+  - id: qui-quimica-quantica-dft-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-quantica-dft]
+    statement: "O que a aproximação LDA utiliza para estimar a energia de troca e correlação?"
+    options:
+      - { id: a, text: "uma combinação de funcionais de troca exatos de Kohn-Sham" }
+      - { id: b, text: "a densidade local, como se o sistema fosse um gás uniforme de elétrons com a densidade de cada ponto" }
+      - { id: c, text: "a função de onda de 3N coordenadas obtida de Hartree-Fock" }
+      - { id: d, text: "o gradiente da densidade em cada ponto" }
+    answer: b
+    explanation: "Na LDA, E_xc = ∫ ρ(r) ε_xc(ρ) dr, com ε_xc do gás uniforme. A GGA acrescenta o gradiente, e os híbridos misturam troca exata de Hartree-Fock."
+
+  - id: qui-quimica-quantica-dft-g03
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-quantica-dft]
+    statement: "Os teoremas de Hohenberg-Kohn garantem que a densidade do estado fundamental determina a energia de forma exata em princípio."
+    answer: true
+    explanation: "A densidade determina o potencial externo (a menos de constante) e, portanto, o hamiltoniano e a energia. Na prática, porém, E_xc precisa ser aproximado."
+
+  - id: qui-quimica-quantica-dft-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-dft]
     statement: "Em relação a Funcional de densidade, qual afirmação está correta?"
     options:
-      - { id: a, text: "a densidade do estado fundamental determina o potencial e a energia" }
-      - { id: b, text: "energia expressa em termos da densidade eletrônica" }
+      - { id: a, text: "energia expressa em termos da densidade eletrônica" }
+      - { id: b, text: "parte desconhecida exata, aproximada em LDA, GGA e híbridos" }
       - { id: c, text: "função de onda de 3N coordenadas usada como variável básica" }
-      - { id: d, text: "parte desconhecida exata, aproximada em LDA, GGA e híbridos" }
-    answer: b
+      - { id: d, text: "a densidade do estado fundamental determina o potencial e a energia" }
+    answer: a
     explanation: "Funcional de densidade: energia expressa em termos da densidade eletrônica."
 
-  - id: qui-quimica-quantica-dft-g02
+  - id: qui-quimica-quantica-dft-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-dft]
@@ -1078,20 +1124,20 @@ questions:
     answer: true
     explanation: "Correto. Funcional de densidade: energia expressa em termos da densidade eletrônica."
 
-  - id: qui-quimica-quantica-dft-g03
+  - id: qui-quimica-quantica-dft-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-dft]
     statement: "Qual conceito corresponde à descrição: energia expressa em termos da densidade eletrônica?"
     options:
       - { id: a, text: "Funcional de troca e correlação" }
-      - { id: b, text: "Teoremas de Hohenberg-Kohn" }
-      - { id: c, text: "LDA" }
-      - { id: d, text: "Funcional de densidade" }
-    answer: d
+      - { id: b, text: "Funcional de densidade" }
+      - { id: c, text: "Teoremas de Hohenberg-Kohn" }
+      - { id: d, text: "LDA" }
+    answer: b
     explanation: "A descrição corresponde a Funcional de densidade: energia expressa em termos da densidade eletrônica."
 
-  - id: qui-quimica-quantica-dft-g04
+  - id: qui-quimica-quantica-dft-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-dft]
@@ -1099,20 +1145,20 @@ questions:
     answer: false
     explanation: "Incorreto. Funcional de densidade: energia expressa em termos da densidade eletrônica. A formulação \"função de onda de 3N coordenadas usada como variável básica\" é um erro comum."
 
-  - id: qui-quimica-quantica-dft-g05
+  - id: qui-quimica-quantica-dft-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-dft]
     statement: "Em relação a Teoremas de Hohenberg-Kohn, qual afirmação está correta?"
     options:
-      - { id: a, text: "parte desconhecida exata, aproximada em LDA, GGA e híbridos" }
-      - { id: b, text: "aproxima a energia usando a densidade local como em um gás uniforme" }
-      - { id: c, text: "a energia determina a densidade de qualquer estado excitado obrigatoriamente" }
-      - { id: d, text: "a densidade do estado fundamental determina o potencial e a energia" }
-    answer: d
+      - { id: a, text: "a densidade do estado fundamental determina o potencial e a energia" }
+      - { id: b, text: "parte desconhecida exata, aproximada em LDA, GGA e híbridos" }
+      - { id: c, text: "aproxima a energia usando a densidade local como em um gás uniforme" }
+      - { id: d, text: "a energia determina a densidade de qualquer estado excitado obrigatoriamente" }
+    answer: a
     explanation: "Teoremas de Hohenberg-Kohn: a densidade do estado fundamental determina o potencial e a energia."
 
-  - id: qui-quimica-quantica-dft-g06
+  - id: qui-quimica-quantica-dft-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-dft]
@@ -1120,62 +1166,56 @@ questions:
     answer: true
     explanation: "Correto. Teoremas de Hohenberg-Kohn: a densidade do estado fundamental determina o potencial e a energia."
 
-  - id: qui-quimica-quantica-dft-g07
+  - id: qui-quimica-quantica-dft-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-dft]
     statement: "Qual conceito corresponde à descrição: a densidade do estado fundamental determina o potencial e a energia?"
     options:
       - { id: a, text: "Funcional de troca e correlação" }
-      - { id: b, text: "Funcional de densidade" }
+      - { id: b, text: "LDA" }
       - { id: c, text: "Teoremas de Hohenberg-Kohn" }
-      - { id: d, text: "LDA" }
+      - { id: d, text: "Funcional de densidade" }
     answer: c
     explanation: "A descrição corresponde a Teoremas de Hohenberg-Kohn: a densidade do estado fundamental determina o potencial e a energia."
 
-  - id: qui-quimica-quantica-dft-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-quantica-dft]
-    statement: "Teoremas de Hohenberg-Kohn: a energia determina a densidade de qualquer estado excitado obrigatoriamente."
-    answer: false
-    explanation: "Incorreto. Teoremas de Hohenberg-Kohn: a densidade do estado fundamental determina o potencial e a energia. A formulação \"a energia determina a densidade de qualquer estado excitado obrigatoriamente\" é um erro comum."
-
-  - id: qui-quimica-quantica-dft-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-dft]
-    statement: "Em relação a Funcional de troca e correlação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "energia expressa em termos da densidade eletrônica" }
-      - { id: b, text: "parte desconhecida exata, aproximada em LDA, GGA e híbridos" }
-      - { id: c, text: "aproxima a energia usando a densidade local como em um gás uniforme" }
-      - { id: d, text: "termo que já é calculado exatamente na prática" }
-    answer: b
-    explanation: "Funcional de troca e correlação: parte desconhecida exata, aproximada em LDA, GGA e híbridos."
-
-  - id: qui-quimica-quantica-dft-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-quantica-dft]
-    statement: "Funcional de troca e correlação: parte desconhecida exata, aproximada em LDA, GGA e híbridos."
-    answer: true
-    explanation: "Correto. Funcional de troca e correlação: parte desconhecida exata, aproximada em LDA, GGA e híbridos."
-
   - id: qui-quimica-quantica-ligacao-quantica-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-quantica-ligacao-quantica]
+    statement: "Para a molécula de H2−, com 2 elétrons em orbitais ligantes e 1 em antiligantes, qual é a ordem de ligação? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,5
+    explanation: "Ordem de ligação = (ligantes − antiligantes)/2 = (2 − 1)/2 = 0,5."
+
+  - id: qui-quimica-quantica-ligacao-quantica-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-quantica-ligacao-quantica]
+    statement: "Por que H2 é uma molécula estável e He2 não é, na teoria de orbitais moleculares?"
+    options:
+      - { id: a, text: "no He2, os dois elétrons antiligantes anulam os dois ligantes, resultando em ordem de ligação zero" }
+      - { id: b, text: "no He2, os elétrons ocupam apenas orbitais ligantes, mas o núcleo é repelido" }
+      - { id: c, text: "no He2, a energia de repulsão nuclear é maior que a atração dos elétrons ligantes em qualquer distância" }
+      - { id: d, text: "no H2, os elétrons ocupam o orbital antiligante, que é mais estável" }
+    answer: a
+    explanation: "H2: ordem (2−0)/2 = 1, ligação estável. He2: ordem (2−2)/2 = 0, sem ganho líquido de ligação, e a repulsão domina."
+
+  - id: qui-quimica-quantica-ligacao-quantica-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-ligacao-quantica]
     statement: "Em relação a Orbital molecular ligante, qual afirmação está correta?"
     options:
-      - { id: a, text: "combinação em fase que concentra densidade entre os núcleos" }
+      - { id: a, text: "metade da diferença entre elétrons ligantes e antiligantes" }
       - { id: b, text: "combinação antiligante que estabiliza a molécula" }
-      - { id: c, text: "metade da diferença entre elétrons ligantes e antiligantes" }
-      - { id: d, text: "combinação fora de fase com nó entre os núcleos e energia maior" }
-    answer: a
+      - { id: c, text: "combinação fora de fase com nó entre os núcleos e energia maior" }
+      - { id: d, text: "combinação em fase que concentra densidade entre os núcleos" }
+    answer: d
     explanation: "Orbital molecular ligante: combinação em fase que concentra densidade entre os núcleos."
 
-  - id: qui-quimica-quantica-ligacao-quantica-g02
+  - id: qui-quimica-quantica-ligacao-quantica-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-ligacao-quantica]
@@ -1183,20 +1223,20 @@ questions:
     answer: true
     explanation: "Correto. Orbital molecular ligante: combinação em fase que concentra densidade entre os núcleos."
 
-  - id: qui-quimica-quantica-ligacao-quantica-g03
+  - id: qui-quimica-quantica-ligacao-quantica-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-ligacao-quantica]
     statement: "Qual conceito corresponde à descrição: combinação em fase que concentra densidade entre os núcleos?"
     options:
-      - { id: a, text: "Molécula de H2" }
-      - { id: b, text: "Orbital antiligante" }
-      - { id: c, text: "Ordem de ligação" }
+      - { id: a, text: "Ordem de ligação" }
+      - { id: b, text: "Orbital antiligante com nó internuclear" }
+      - { id: c, text: "Molécula de H2" }
       - { id: d, text: "Orbital molecular ligante" }
     answer: d
     explanation: "A descrição corresponde a Orbital molecular ligante: combinação em fase que concentra densidade entre os núcleos."
 
-  - id: qui-quimica-quantica-ligacao-quantica-g04
+  - id: qui-quimica-quantica-ligacao-quantica-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-ligacao-quantica]
@@ -1204,83 +1244,83 @@ questions:
     answer: false
     explanation: "Incorreto. Orbital molecular ligante: combinação em fase que concentra densidade entre os núcleos. A formulação \"combinação antiligante que estabiliza a molécula\" é um erro comum."
 
-  - id: qui-quimica-quantica-ligacao-quantica-g05
+  - id: qui-quimica-quantica-ligacao-quantica-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-ligacao-quantica]
-    statement: "Em relação a Orbital antiligante, qual afirmação está correta?"
+    statement: "Em relação a Orbital antiligante com nó internuclear, qual afirmação está correta?"
     options:
-      - { id: a, text: "metade da diferença entre elétrons ligantes e antiligantes" }
-      - { id: b, text: "orbital que sempre reduz a energia do sistema" }
+      - { id: a, text: "combinação fora de fase com nó entre os núcleos e energia maior" }
+      - { id: b, text: "metade da diferença entre elétrons ligantes e antiligantes" }
       - { id: c, text: "dois elétrons no orbital sigma ligante geram uma ligação" }
-      - { id: d, text: "combinação fora de fase com nó entre os núcleos e energia maior" }
-    answer: d
-    explanation: "Orbital antiligante: combinação fora de fase com nó entre os núcleos e energia maior."
+      - { id: d, text: "orbital que sempre reduz a energia do sistema" }
+    answer: a
+    explanation: "Orbital antiligante com nó internuclear: combinação fora de fase com nó entre os núcleos e energia maior."
 
-  - id: qui-quimica-quantica-ligacao-quantica-g06
+  - id: qui-quimica-quantica-ligacao-quantica-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-ligacao-quantica]
-    statement: "Orbital antiligante: combinação fora de fase com nó entre os núcleos e energia maior."
+    statement: "Orbital antiligante com nó internuclear: combinação fora de fase com nó entre os núcleos e energia maior."
     answer: true
-    explanation: "Correto. Orbital antiligante: combinação fora de fase com nó entre os núcleos e energia maior."
+    explanation: "Correto. Orbital antiligante com nó internuclear: combinação fora de fase com nó entre os núcleos e energia maior."
 
-  - id: qui-quimica-quantica-ligacao-quantica-g07
+  - id: qui-quimica-quantica-ligacao-quantica-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-ligacao-quantica]
     statement: "Qual conceito corresponde à descrição: combinação fora de fase com nó entre os núcleos e energia maior?"
     options:
-      - { id: a, text: "Orbital antiligante" }
+      - { id: a, text: "Molécula de H2" }
       - { id: b, text: "Ordem de ligação" }
-      - { id: c, text: "Molécula de H2" }
-      - { id: d, text: "Orbital molecular ligante" }
-    answer: a
-    explanation: "A descrição corresponde a Orbital antiligante: combinação fora de fase com nó entre os núcleos e energia maior."
-
-  - id: qui-quimica-quantica-ligacao-quantica-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-quantica-ligacao-quantica]
-    statement: "Orbital antiligante: orbital que sempre reduz a energia do sistema."
-    answer: false
-    explanation: "Incorreto. Orbital antiligante: combinação fora de fase com nó entre os núcleos e energia maior. A formulação \"orbital que sempre reduz a energia do sistema\" é um erro comum."
-
-  - id: qui-quimica-quantica-ligacao-quantica-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-ligacao-quantica]
-    statement: "Em relação a Ordem de ligação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "combinação em fase que concentra densidade entre os núcleos" }
-      - { id: b, text: "dois elétrons no orbital sigma ligante geram uma ligação" }
-      - { id: c, text: "número total de elétrons ligantes" }
-      - { id: d, text: "metade da diferença entre elétrons ligantes e antiligantes" }
+      - { id: c, text: "Orbital molecular ligante" }
+      - { id: d, text: "Orbital antiligante com nó internuclear" }
     answer: d
-    explanation: "Ordem de ligação: metade da diferença entre elétrons ligantes e antiligantes."
+    explanation: "A descrição corresponde a Orbital antiligante com nó internuclear: combinação fora de fase com nó entre os núcleos e energia maior."
 
   - id: qui-quimica-quantica-ligacao-quantica-g10
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-quimica-quantica-ligacao-quantica]
-    statement: "Ordem de ligação: metade da diferença entre elétrons ligantes e antiligantes."
-    answer: true
-    explanation: "Correto. Ordem de ligação: metade da diferença entre elétrons ligantes e antiligantes."
+    statement: "Orbital antiligante com nó internuclear: orbital que sempre reduz a energia do sistema."
+    answer: false
+    explanation: "Incorreto. Orbital antiligante com nó internuclear: combinação fora de fase com nó entre os núcleos e energia maior. A formulação \"orbital que sempre reduz a energia do sistema\" é um erro comum."
 
   - id: qui-quimica-quantica-orbitais-moleculares-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-quantica-orbitais-moleculares]
+    statement: "Segundo o diagrama de orbitais moleculares, quantos elétrons desemparelhados tem a molécula de O2?"
+    options:
+      - { id: a, text: "2 elétrons, nos orbitais pi*" }
+      - { id: b, text: "1 elétron, no orbital sigma*" }
+      - { id: c, text: "4 elétrons, todos nos orbitais pi*" }
+      - { id: d, text: "0 elétrons, pois todos estão emparelhados" }
+    answer: a
+    explanation: "O2 (12 elétrons de valência) tem dois elétrons nos orbitais π* degenerados, desemparelhados por Hund em estados tripleto, o que explica o paramagnetismo."
+
+  - id: qui-quimica-quantica-orbitais-moleculares-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-quantica-orbitais-moleculares]
+    statement: "O orbital molecular sigma* possui um plano nodal entre os núcleos."
+    answer: true
+    explanation: "A combinação antiligante subtrai as funções atômicas, gerando um plano nodal perpendicular ao eixo da ligação onde a densidade eletrônica se anula."
+
+  - id: qui-quimica-quantica-orbitais-moleculares-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-orbitais-moleculares]
     statement: "Em relação a Teoria dos orbitais moleculares, qual afirmação está correta?"
     options:
       - { id: a, text: "os elétrons ocupam orbitais delocalizados por toda a molécula" }
-      - { id: b, text: "ordenação por energia dos orbitais ligantes e antiligantes" }
+      - { id: b, text: "elétrons confinados em ligações localizadas, sem delocalização" }
       - { id: c, text: "energia igual à do orbital atômico de origem, sem caráter ligante" }
-      - { id: d, text: "elétrons confinados em ligações localizadas, sem delocalização" }
+      - { id: d, text: "ordenação por energia dos orbitais ligantes e antiligantes" }
     answer: a
     explanation: "Teoria dos orbitais moleculares: os elétrons ocupam orbitais delocalizados por toda a molécula."
 
-  - id: qui-quimica-quantica-orbitais-moleculares-g02
+  - id: qui-quimica-quantica-orbitais-moleculares-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-orbitais-moleculares]
@@ -1288,20 +1328,20 @@ questions:
     answer: true
     explanation: "Correto. Teoria dos orbitais moleculares: os elétrons ocupam orbitais delocalizados por toda a molécula."
 
-  - id: qui-quimica-quantica-orbitais-moleculares-g03
+  - id: qui-quimica-quantica-orbitais-moleculares-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-orbitais-moleculares]
     statement: "Qual conceito corresponde à descrição: os elétrons ocupam orbitais delocalizados por toda a molécula?"
     options:
-      - { id: a, text: "Teoria dos orbitais moleculares" }
-      - { id: b, text: "Diagrama de orbitais" }
+      - { id: a, text: "Orbital não ligante" }
+      - { id: b, text: "Teoria dos orbitais moleculares" }
       - { id: c, text: "Paramagnetismo do O2" }
-      - { id: d, text: "Orbital não ligante" }
-    answer: a
+      - { id: d, text: "Diagrama de orbitais" }
+    answer: b
     explanation: "A descrição corresponde a Teoria dos orbitais moleculares: os elétrons ocupam orbitais delocalizados por toda a molécula."
 
-  - id: qui-quimica-quantica-orbitais-moleculares-g04
+  - id: qui-quimica-quantica-orbitais-moleculares-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-orbitais-moleculares]
@@ -1309,20 +1349,20 @@ questions:
     answer: false
     explanation: "Incorreto. Teoria dos orbitais moleculares: os elétrons ocupam orbitais delocalizados por toda a molécula. A formulação \"elétrons confinados em ligações localizadas, sem delocalização\" é um erro comum."
 
-  - id: qui-quimica-quantica-orbitais-moleculares-g05
+  - id: qui-quimica-quantica-orbitais-moleculares-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-orbitais-moleculares]
     statement: "Em relação a Diagrama de orbitais, qual afirmação está correta?"
     options:
       - { id: a, text: "energia igual à do orbital atômico de origem, sem caráter ligante" }
-      - { id: b, text: "ordenação por energia dos orbitais ligantes e antiligantes" }
-      - { id: c, text: "dois elétrons desemparelhados em orbitais pi* explicam o magnetismo" }
-      - { id: d, text: "esquema que mostra apenas a massa dos átomos" }
-    answer: b
+      - { id: b, text: "dois elétrons desemparelhados em orbitais pi* explicam o magnetismo" }
+      - { id: c, text: "esquema que mostra apenas a massa dos átomos" }
+      - { id: d, text: "ordenação por energia dos orbitais ligantes e antiligantes" }
+    answer: d
     explanation: "Diagrama de orbitais: ordenação por energia dos orbitais ligantes e antiligantes."
 
-  - id: qui-quimica-quantica-orbitais-moleculares-g06
+  - id: qui-quimica-quantica-orbitais-moleculares-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-orbitais-moleculares]
@@ -1330,20 +1370,20 @@ questions:
     answer: true
     explanation: "Correto. Diagrama de orbitais: ordenação por energia dos orbitais ligantes e antiligantes."
 
-  - id: qui-quimica-quantica-orbitais-moleculares-g07
+  - id: qui-quimica-quantica-orbitais-moleculares-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-orbitais-moleculares]
     statement: "Qual conceito corresponde à descrição: ordenação por energia dos orbitais ligantes e antiligantes?"
     options:
-      - { id: a, text: "Orbital não ligante" }
-      - { id: b, text: "Paramagnetismo do O2" }
+      - { id: a, text: "Paramagnetismo do O2" }
+      - { id: b, text: "Diagrama de orbitais" }
       - { id: c, text: "Teoria dos orbitais moleculares" }
-      - { id: d, text: "Diagrama de orbitais" }
-    answer: d
+      - { id: d, text: "Orbital não ligante" }
+    answer: b
     explanation: "A descrição corresponde a Diagrama de orbitais: ordenação por energia dos orbitais ligantes e antiligantes."
 
-  - id: qui-quimica-quantica-orbitais-moleculares-g08
+  - id: qui-quimica-quantica-orbitais-moleculares-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-orbitais-moleculares]
@@ -1351,28 +1391,30 @@ questions:
     answer: false
     explanation: "Incorreto. Diagrama de orbitais: ordenação por energia dos orbitais ligantes e antiligantes. A formulação \"esquema que mostra apenas a massa dos átomos\" é um erro comum."
 
-  - id: qui-quimica-quantica-orbitais-moleculares-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-orbitais-moleculares]
-    statement: "Em relação a Orbital não ligante, qual afirmação está correta?"
-    options:
-      - { id: a, text: "os elétrons ocupam orbitais delocalizados por toda a molécula" }
-      - { id: b, text: "energia igual à do orbital atômico de origem, sem caráter ligante" }
-      - { id: c, text: "orbital que sempre estabiliza a molécula" }
-      - { id: d, text: "dois elétrons desemparelhados em orbitais pi* explicam o magnetismo" }
-    answer: b
-    explanation: "Orbital não ligante: energia igual à do orbital atômico de origem, sem caráter ligante."
-
-  - id: qui-quimica-quantica-orbitais-moleculares-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-quantica-orbitais-moleculares]
-    statement: "Orbital não ligante: energia igual à do orbital atômico de origem, sem caráter ligante."
-    answer: true
-    explanation: "Correto. Orbital não ligante: energia igual à do orbital atômico de origem, sem caráter ligante."
-
   - id: qui-quimica-quantica-espectroscopia-quantica-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-quantica-espectroscopia-quantica]
+    statement: "Um rotor rígido tem constante rotacional B = 3 cm−1. Qual é a energia da transição J = 0 → J = 1, em cm−1? (ΔE = 2B(J + 1)) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "E_J = B J(J + 1) → ΔE = B[(J+1)(J+2) − J(J+1)] = 2B(J + 1) = 2 × 3 × 1 = 6 cm−1."
+
+  - id: qui-quimica-quantica-espectroscopia-quantica-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-quantica-espectroscopia-quantica]
+    statement: "Qual técnica de espectroscopia exige uma molécula com dipolo elétrico permanente?"
+    options:
+      - { id: a, text: "espectroscopia rotacional de micro-ondas" }
+      - { id: b, text: "ressonância magnética nuclear de 1H" }
+      - { id: c, text: "espectroscopia eletrônica UV-Vis de um complexo" }
+      - { id: d, text: "espectroscopia Raman rotacional" }
+    answer: a
+    explanation: "Transições rotacionais dipolares dependem de variação do dipolo com a rotação, o que requer momento dipolar permanente. A atividade Raman depende de variação de polarizabilidade."
+
+  - id: qui-quimica-quantica-espectroscopia-quantica-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-espectroscopia-quantica]
@@ -1380,12 +1422,12 @@ questions:
     options:
       - { id: a, text: "transições vibracionais que alteram o dipolo" }
       - { id: b, text: "toda transição entre estados é permitida só por existir" }
-      - { id: c, text: "transição permitida quando o momento de transição é não nulo" }
-      - { id: d, text: "transições rotacionais em moléculas polares" }
-    answer: c
+      - { id: c, text: "transições rotacionais em moléculas polares" }
+      - { id: d, text: "transição permitida quando o momento de transição é não nulo" }
+    answer: d
     explanation: "Regra de seleção dipolar: transição permitida quando o momento de transição é não nulo."
 
-  - id: qui-quimica-quantica-espectroscopia-quantica-g02
+  - id: qui-quimica-quantica-espectroscopia-quantica-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-espectroscopia-quantica]
@@ -1393,7 +1435,7 @@ questions:
     answer: true
     explanation: "Correto. Regra de seleção dipolar: transição permitida quando o momento de transição é não nulo."
 
-  - id: qui-quimica-quantica-espectroscopia-quantica-g03
+  - id: qui-quimica-quantica-espectroscopia-quantica-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-espectroscopia-quantica]
@@ -1401,12 +1443,12 @@ questions:
     options:
       - { id: a, text: "Efeito Raman" }
       - { id: b, text: "Espectroscopia de micro-ondas" }
-      - { id: c, text: "Espectroscopia de infravermelho" }
-      - { id: d, text: "Regra de seleção dipolar" }
-    answer: d
+      - { id: c, text: "Regra de seleção dipolar" }
+      - { id: d, text: "Espectroscopia de infravermelho" }
+    answer: c
     explanation: "A descrição corresponde a Regra de seleção dipolar: transição permitida quando o momento de transição é não nulo."
 
-  - id: qui-quimica-quantica-espectroscopia-quantica-g04
+  - id: qui-quimica-quantica-espectroscopia-quantica-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-espectroscopia-quantica]
@@ -1414,20 +1456,20 @@ questions:
     answer: false
     explanation: "Incorreto. Regra de seleção dipolar: transição permitida quando o momento de transição é não nulo. A formulação \"toda transição entre estados é permitida só por existir\" é um erro comum."
 
-  - id: qui-quimica-quantica-espectroscopia-quantica-g05
+  - id: qui-quimica-quantica-espectroscopia-quantica-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-espectroscopia-quantica]
     statement: "Em relação a Espectroscopia de micro-ondas, qual afirmação está correta?"
     options:
-      - { id: a, text: "transições com mudança de polarizabilidade" }
+      - { id: a, text: "transições vibracionais que alteram o dipolo" }
       - { id: b, text: "transições vibracionais em moléculas apolares" }
       - { id: c, text: "transições rotacionais em moléculas polares" }
-      - { id: d, text: "transições vibracionais que alteram o dipolo" }
+      - { id: d, text: "transições com mudança de polarizabilidade" }
     answer: c
     explanation: "Espectroscopia de micro-ondas: transições rotacionais em moléculas polares."
 
-  - id: qui-quimica-quantica-espectroscopia-quantica-g06
+  - id: qui-quimica-quantica-espectroscopia-quantica-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-espectroscopia-quantica]
@@ -1435,20 +1477,20 @@ questions:
     answer: true
     explanation: "Correto. Espectroscopia de micro-ondas: transições rotacionais em moléculas polares."
 
-  - id: qui-quimica-quantica-espectroscopia-quantica-g07
+  - id: qui-quimica-quantica-espectroscopia-quantica-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-espectroscopia-quantica]
     statement: "Qual conceito corresponde à descrição: transições rotacionais em moléculas polares?"
     options:
       - { id: a, text: "Espectroscopia de infravermelho" }
-      - { id: b, text: "Regra de seleção dipolar" }
-      - { id: c, text: "Espectroscopia de micro-ondas" }
+      - { id: b, text: "Espectroscopia de micro-ondas" }
+      - { id: c, text: "Regra de seleção dipolar" }
       - { id: d, text: "Efeito Raman" }
-    answer: c
+    answer: b
     explanation: "A descrição corresponde a Espectroscopia de micro-ondas: transições rotacionais em moléculas polares."
 
-  - id: qui-quimica-quantica-espectroscopia-quantica-g08
+  - id: qui-quimica-quantica-espectroscopia-quantica-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-espectroscopia-quantica]
@@ -1456,28 +1498,30 @@ questions:
     answer: false
     explanation: "Incorreto. Espectroscopia de micro-ondas: transições rotacionais em moléculas polares. A formulação \"transições vibracionais em moléculas apolares\" é um erro comum."
 
-  - id: qui-quimica-quantica-espectroscopia-quantica-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-espectroscopia-quantica]
-    statement: "Em relação a Espectroscopia de infravermelho, qual afirmação está correta?"
-    options:
-      - { id: a, text: "transições com mudança de polarizabilidade" }
-      - { id: b, text: "transições vibracionais que alteram o dipolo" }
-      - { id: c, text: "transições em que o dipolo permanece constante" }
-      - { id: d, text: "transição permitida quando o momento de transição é não nulo" }
-    answer: b
-    explanation: "Espectroscopia de infravermelho: transições vibracionais que alteram o dipolo."
-
-  - id: qui-quimica-quantica-espectroscopia-quantica-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-quantica-espectroscopia-quantica]
-    statement: "Espectroscopia de infravermelho: transições vibracionais que alteram o dipolo."
-    answer: true
-    explanation: "Correto. Espectroscopia de infravermelho: transições vibracionais que alteram o dipolo."
-
   - id: qui-quimica-quantica-computacional-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-quantica-computacional]
+    statement: "Em um cálculo de estrutura eletrônica, a energia eletrônica é -400 kJ/mol, a ZPE vale 10 kJ/mol e a correção térmica restante vale 5 kJ/mol. Qual é a entalpia calculada, em kJ/mol? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -385
+    explanation: "H = E_eletrônica + ZPE + correção térmica = -400 + 10 + 5 = -385 kJ/mol."
+
+  - id: qui-quimica-quantica-computacional-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-quantica-computacional]
+    statement: "O que uma frequência vibracional imaginária indica em uma otimização de geometria?"
+    options:
+      - { id: a, text: "que a geometria é o mínimo global da superfície de energia" }
+      - { id: b, text: "que a estrutura está em um ponto de sela (estado de transição), não em um mínimo" }
+      - { id: c, text: "que o cálculo convergiu para uma molécula dissociada" }
+      - { id: d, text: "que a base utilizada é pequena demais para o sistema" }
+    answer: b
+    explanation: "A segunda derivada (hessiana) negativa ao longo de um modo gera frequência imaginária: máximo em uma direção e mínimo nas demais, isto é, estado de transição."
+
+  - id: qui-quimica-quantica-computacional-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-computacional]
@@ -1490,7 +1534,7 @@ questions:
     answer: c
     explanation: "Geometria de equilíbrio: estrutura de energia mínima na superfície de potencial."
 
-  - id: qui-quimica-quantica-computacional-g02
+  - id: qui-quimica-quantica-computacional-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-computacional]
@@ -1498,20 +1542,20 @@ questions:
     answer: true
     explanation: "Correto. Geometria de equilíbrio: estrutura de energia mínima na superfície de potencial."
 
-  - id: qui-quimica-quantica-computacional-g03
+  - id: qui-quimica-quantica-computacional-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-computacional]
     statement: "Qual conceito corresponde à descrição: estrutura de energia mínima na superfície de potencial?"
     options:
       - { id: a, text: "Termoquímica computacional" }
-      - { id: b, text: "Frequência vibracional" }
+      - { id: b, text: "Base balanceada" }
       - { id: c, text: "Geometria de equilíbrio" }
-      - { id: d, text: "Base balanceada" }
+      - { id: d, text: "Frequência vibracional" }
     answer: c
     explanation: "A descrição corresponde a Geometria de equilíbrio: estrutura de energia mínima na superfície de potencial."
 
-  - id: qui-quimica-quantica-computacional-g04
+  - id: qui-quimica-quantica-computacional-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-computacional]
@@ -1519,20 +1563,20 @@ questions:
     answer: false
     explanation: "Incorreto. Geometria de equilíbrio: estrutura de energia mínima na superfície de potencial. A formulação \"último ponto calculado, sem otimização\" é um erro comum."
 
-  - id: qui-quimica-quantica-computacional-g05
+  - id: qui-quimica-quantica-computacional-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-computacional]
     statement: "Em relação a Frequência vibracional, qual afirmação está correta?"
     options:
-      - { id: a, text: "energias corrigidas por ponto zero e térmicas para obter ΔH e ΔG" }
-      - { id: b, text: "conjunto de funções adequado ao método e ao sistema estudado" }
-      - { id: c, text: "autovalores da matriz hessiana, em que frequências imaginárias indicam estado de transição" }
-      - { id: d, text: "energia total da molécula sem relação com a curvatura" }
-    answer: c
+      - { id: a, text: "autovalores da matriz hessiana, em que frequências imaginárias indicam estado de transição" }
+      - { id: b, text: "energias corrigidas por ponto zero e térmicas para obter ΔH e ΔG" }
+      - { id: c, text: "energia total da molécula sem relação com a curvatura" }
+      - { id: d, text: "conjunto de funções adequado ao método e ao sistema estudado" }
+    answer: a
     explanation: "Frequência vibracional: autovalores da matriz hessiana, em que frequências imaginárias indicam estado de transição."
 
-  - id: qui-quimica-quantica-computacional-g06
+  - id: qui-quimica-quantica-computacional-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-computacional]
@@ -1540,7 +1584,7 @@ questions:
     answer: true
     explanation: "Correto. Frequência vibracional: autovalores da matriz hessiana, em que frequências imaginárias indicam estado de transição."
 
-  - id: qui-quimica-quantica-computacional-g07
+  - id: qui-quimica-quantica-computacional-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-computacional]
@@ -1553,7 +1597,7 @@ questions:
     answer: a
     explanation: "A descrição corresponde a Frequência vibracional: autovalores da matriz hessiana, em que frequências imaginárias indicam estado de transição."
 
-  - id: qui-quimica-quantica-computacional-g08
+  - id: qui-quimica-quantica-computacional-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-computacional]
@@ -1561,41 +1605,41 @@ questions:
     answer: false
     explanation: "Incorreto. Frequência vibracional: autovalores da matriz hessiana, em que frequências imaginárias indicam estado de transição. A formulação \"energia total da molécula sem relação com a curvatura\" é um erro comum."
 
-  - id: qui-quimica-quantica-computacional-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-computacional]
-    statement: "Em relação a Base balanceada, qual afirmação está correta?"
-    options:
-      - { id: a, text: "conjunto de funções adequado ao método e ao sistema estudado" }
-      - { id: b, text: "estrutura de energia mínima na superfície de potencial" }
-      - { id: c, text: "base menor é sempre melhor porque reduz o custo" }
-      - { id: d, text: "energias corrigidas por ponto zero e térmicas para obter ΔH e ΔG" }
-    answer: a
-    explanation: "Base balanceada: conjunto de funções adequado ao método e ao sistema estudado."
-
-  - id: qui-quimica-quantica-computacional-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-quantica-computacional]
-    statement: "Base balanceada: conjunto de funções adequado ao método e ao sistema estudado."
-    answer: true
-    explanation: "Correto. Base balanceada: conjunto de funções adequado ao método e ao sistema estudado."
-
   - id: qui-quimica-quantica-relativisticos-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-quantica-relativisticos]
+    statement: "O que a contração relativística faz com os orbitais s de elementos pesados?"
+    options:
+      - { id: a, text: "expande-os, porque o número atômico aumenta" }
+      - { id: b, text: "contrai-os, porque a massa efetiva maior reduz o raio médio do orbital" }
+      - { id: c, text: "divide-os em orbitais moleculares ligantes e antiligantes" }
+      - { id: d, text: "não os afeta, pois somente orbitais d são relativísticos" }
+    answer: b
+    explanation: "Elétrons penetrantes em núcleos pesados atingem velocidades próximas de c; a massa relativística maior diminui o raio de Bohr efetivo, contraindo s (e p) e estabilizando-os."
+
+  - id: qui-quimica-quantica-relativisticos-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-quantica-relativisticos]
+    statement: "O efeito do par inerte estabiliza os elétrons 6s em Tl, Pb e Bi."
+    answer: true
+    explanation: "A contração relativística dos 6s os torna menos disponíveis para ionização, de modo que Tl, Pb e Bi tendem a perder um elétron menos que o esperado pelo grupo."
+
+  - id: qui-quimica-quantica-relativisticos-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-relativisticos]
     statement: "Em relação a Contração relativística, qual afirmação está correta?"
     options:
       - { id: a, text: "expansão de todos os orbitais pelo aumento da massa relativística" }
-      - { id: b, text: "orbitais s e p penetrantes se contraem quando a velocidade dos elétrons se aproxima de c" }
-      - { id: c, text: "estabilização dos elétrons 6s que reduz a tendência de oxidação de Tl, Pb e Bi" }
-      - { id: d, text: "interação entre momento angular orbital e spin que separa níveis" }
-    answer: b
+      - { id: b, text: "estabilização dos elétrons 6s que reduz a tendência de oxidação de Tl, Pb e Bi" }
+      - { id: c, text: "interação entre momento angular orbital e spin que separa níveis" }
+      - { id: d, text: "orbitais s e p penetrantes se contraem quando a velocidade dos elétrons se aproxima de c" }
+    answer: d
     explanation: "Contração relativística: orbitais s e p penetrantes se contraem quando a velocidade dos elétrons se aproxima de c."
 
-  - id: qui-quimica-quantica-relativisticos-g02
+  - id: qui-quimica-quantica-relativisticos-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-relativisticos]
@@ -1603,20 +1647,20 @@ questions:
     answer: true
     explanation: "Correto. Contração relativística: orbitais s e p penetrantes se contraem quando a velocidade dos elétrons se aproxima de c."
 
-  - id: qui-quimica-quantica-relativisticos-g03
+  - id: qui-quimica-quantica-relativisticos-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-relativisticos]
     statement: "Qual conceito corresponde à descrição: orbitais s e p penetrantes se contraem quando a velocidade dos elétrons se aproxima de c?"
     options:
-      - { id: a, text: "Acoplamento spin-órbita" }
-      - { id: b, text: "Funcionais relativísticos" }
-      - { id: c, text: "Efeito do par inerte" }
-      - { id: d, text: "Contração relativística" }
-    answer: d
+      - { id: a, text: "Contração relativística" }
+      - { id: b, text: "Acoplamento spin-órbita" }
+      - { id: c, text: "Funcionais relativísticos" }
+      - { id: d, text: "Efeito do par inerte" }
+    answer: a
     explanation: "A descrição corresponde a Contração relativística: orbitais s e p penetrantes se contraem quando a velocidade dos elétrons se aproxima de c."
 
-  - id: qui-quimica-quantica-relativisticos-g04
+  - id: qui-quimica-quantica-relativisticos-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-relativisticos]
@@ -1624,20 +1668,20 @@ questions:
     answer: false
     explanation: "Incorreto. Contração relativística: orbitais s e p penetrantes se contraem quando a velocidade dos elétrons se aproxima de c. A formulação \"expansão de todos os orbitais pelo aumento da massa relativística\" é um erro comum."
 
-  - id: qui-quimica-quantica-relativisticos-g05
+  - id: qui-quimica-quantica-relativisticos-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-quantica-relativisticos]
     statement: "Em relação a Acoplamento spin-órbita, qual afirmação está correta?"
     options:
-      - { id: a, text: "interação entre momento angular orbital e spin que separa níveis" }
-      - { id: b, text: "interação entre spin nuclear e carga elétrica total" }
+      - { id: a, text: "estabilização dos elétrons 6s que reduz a tendência de oxidação de Tl, Pb e Bi" }
+      - { id: b, text: "interação entre momento angular orbital e spin que separa níveis" }
       - { id: c, text: "pseudopotenciais ou bases que incorporam correções relativísticas" }
-      - { id: d, text: "estabilização dos elétrons 6s que reduz a tendência de oxidação de Tl, Pb e Bi" }
-    answer: a
+      - { id: d, text: "interação entre spin nuclear e carga elétrica total" }
+    answer: b
     explanation: "Acoplamento spin-órbita: interação entre momento angular orbital e spin que separa níveis."
 
-  - id: qui-quimica-quantica-relativisticos-g06
+  - id: qui-quimica-quantica-relativisticos-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-quantica-relativisticos]
@@ -1645,44 +1689,23 @@ questions:
     answer: true
     explanation: "Correto. Acoplamento spin-órbita: interação entre momento angular orbital e spin que separa níveis."
 
-  - id: qui-quimica-quantica-relativisticos-g07
+  - id: qui-quimica-quantica-relativisticos-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-quantica-relativisticos]
     statement: "Qual conceito corresponde à descrição: interação entre momento angular orbital e spin que separa níveis?"
     options:
-      - { id: a, text: "Efeito do par inerte" }
-      - { id: b, text: "Acoplamento spin-órbita" }
-      - { id: c, text: "Funcionais relativísticos" }
-      - { id: d, text: "Contração relativística" }
-    answer: b
+      - { id: a, text: "Acoplamento spin-órbita" }
+      - { id: b, text: "Funcionais relativísticos" }
+      - { id: c, text: "Contração relativística" }
+      - { id: d, text: "Efeito do par inerte" }
+    answer: a
     explanation: "A descrição corresponde a Acoplamento spin-órbita: interação entre momento angular orbital e spin que separa níveis."
 
-  - id: qui-quimica-quantica-relativisticos-g08
+  - id: qui-quimica-quantica-relativisticos-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-quantica-relativisticos]
     statement: "Acoplamento spin-órbita: interação entre spin nuclear e carga elétrica total."
     answer: false
     explanation: "Incorreto. Acoplamento spin-órbita: interação entre momento angular orbital e spin que separa níveis. A formulação \"interação entre spin nuclear e carga elétrica total\" é um erro comum."
-
-  - id: qui-quimica-quantica-relativisticos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-quantica-relativisticos]
-    statement: "Em relação a Efeito do par inerte, qual afirmação está correta?"
-    options:
-      - { id: a, text: "estabilização dos elétrons 6s que reduz a tendência de oxidação de Tl, Pb e Bi" }
-      - { id: b, text: "orbitais s e p penetrantes se contraem quando a velocidade dos elétrons se aproxima de c" }
-      - { id: c, text: "aumento da reatividade porque os orbitais 6s sobem de energia" }
-      - { id: d, text: "pseudopotenciais ou bases que incorporam correções relativísticas" }
-    answer: a
-    explanation: "Efeito do par inerte: estabilização dos elétrons 6s que reduz a tendência de oxidação de Tl, Pb e Bi."
-
-  - id: qui-quimica-quantica-relativisticos-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-quantica-relativisticos]
-    statement: "Efeito do par inerte: estabilização dos elétrons 6s que reduz a tendência de oxidação de Tl, Pb e Bi."
-    answer: true
-    explanation: "Correto. Efeito do par inerte: estabilização dos elétrons 6s que reduz a tendência de oxidação de Tl, Pb e Bi."

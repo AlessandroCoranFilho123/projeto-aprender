@@ -15,6 +15,6 @@ Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pretérito imperfeito, qual afirmação está correta?
+**Pergunta:** Em "Quando criança, eu caminhava todos os dias", o pretérito imperfeito expressa:
 
-**Resolução:** Pretérito imperfeito: tempo que apresenta a ação passada como durativa, habitual ou inconclusa.
+**Resolução:** O imperfeito apresenta o processo como durativo ou habitual, sem foco no término.

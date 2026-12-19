@@ -15,6 +15,6 @@ Este tema articula a análise estrutural da oração a modelos gerativos e funci
 
 ### Exemplo
 
-**Pergunta:** Em relação a Variável sintática, qual afirmação está correta?
+**Pergunta:** A alternância entre "Eu vi ele" e "Eu o vi" em variedades do português é...
 
-**Resolução:** Variável sintática: alternância entre construções que expressam função análoga.
+**Resolução:** As duas construções expressam o mesmo objeto por meios sintáticos distintos, com distribuição social e estilística: variável sintática.

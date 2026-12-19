@@ -5,7 +5,7 @@ const S = (id, name, description, order, prerequisites, concepts, extra = {}) =>
 
 const P = 'qui-quimica-industrial-e-tecnologica';
 
-export default {
+const spec = {
   discipline: 'chemistry',
   subject: 'quimica-industrial-e-tecnologica',
   orderIndex: 34,
@@ -176,3 +176,328 @@ export default {
       ]),
   ],
 };
+
+// Aplicações autorais adicionais por skill (as declaradas acima são preservadas).
+const EXTRA_APPS = {
+  'qui-quimica-industrial-e-tecnologica-balancos': ({ pick, decimal }) => {
+    const X = pick([0.5, 0.8]);
+    const Sel = pick([0.75, 0.9]);
+    const R = Math.round(X * Sel * 100 * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Um reator opera com conversão de ${decimal(X * 100)}% e seletividade de ${decimal(Sel * 100)}% para o produto desejado. Qual é o rendimento em relação ao reagente alimentado, em %?`,
+        value: R,
+        explanation: `Rendimento = conversão × seletividade = ${decimal(X * 100)}% × ${decimal(Sel * 100)}% = ${decimal(R)}%.`,
+      },
+    ];
+  },
+  'qui-quimica-industrial-e-tecnologica-reatores': () => [
+    {
+      type: 'mc',
+      statement: 'Para uma reação de ordem positiva que se quer em alta conversão, qual reator tende a exigir menor volume?',
+      correct: 'PFR, pois mantém a concentração alta ao longo do caminho',
+      wrong: [
+        'CSTR, pois opera em concentração uniforme e baixa',
+        'batelada, pois não tem escoamento',
+        'os dois exigem sempre o mesmo volume',
+      ],
+      explanation: 'A velocidade cresce com a concentração dos reagentes. No PFR a concentração cai gradualmente (média mais alta), resultando em menor volume para a mesma conversão; no CSTR a mistura opera na concentração de saída, a menor do sistema.',
+    },
+  ],
+  'qui-quimica-industrial-e-tecnologica-haber-bosch': ({ pick, decimal }) => {
+    const nH2 = pick([3, 6, 9]);
+    const nh3 = Math.round(((2 / 3) * nH2) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `No reator de síntese de amônia (N2 + 3H2 ⇌ 2NH3), há ${nH2} mol de H2 com N2 em excesso. Qual é o número máximo de mol de NH3 formados?`,
+        value: nh3,
+        explanation: `3 mol de H2 rendem 2 mol de NH3: n(NH3) = (2/3) × ${nH2} = ${decimal(nh3)} mol.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Por que o processo Haber-Bosch não opera na menor temperatura possível, que favoreceria o equilíbrio?',
+        correct: 'a baixa temperatura reduziria muito a velocidade, então se usa um compromisso com catalisador de ferro',
+        wrong: [
+          'porque a menor temperatura favorece a decomposição da amônia',
+          'porque o catalisador de ferro só funciona acima de 1000 °C',
+          'porque a reação é endotérmica e precisa de calor',
+        ],
+        explanation: 'A síntese é exotérmica (ΔH < 0), e o equilíbrio favorece baixas temperaturas. Porém a cinética exige temperatura maior; cerca de 400–500 °C com 150–300 bar e catalisador de ferro equilibram velocidade e conversão, com reciclo por condensação da amônia.',
+      },
+    ];
+  },
+  'qui-quimica-industrial-e-tecnologica-contato': ({ pick, decimal }) => {
+    const n = pick([1, 2, 5]);
+    const conv = pick([0.9, 0.95]);
+    const massa = Math.round(n * conv * 98 * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Em um processo de contato, ${n} mol de SO2 são convertidos com ${decimal(conv * 100)}% de conversão até H2SO4 (1 SO2 → 1 H2SO4, MM = 98 g/mol). Qual é a massa de ácido obtida, em g?`,
+        value: massa,
+        explanation: `n(SO2 convertido) = ${n} × ${decimal(conv)} = ${decimal(n * conv)} mol; m(H2SO4) = ${decimal(n * conv)} × 98 = ${decimal(massa)} g.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Por que o SO3 é absorvido em H2SO4 concentrado em vez de água?',
+        correct: 'em água forma névoa de ácido difícil de condensar; no ácido concentrado forma oleum, que é diluído controladamente',
+        wrong: [
+          'porque o SO3 não reage com água',
+          'porque a água congelaria na torre de absorção',
+          'porque o oleum é um produto sem uso posterior',
+        ],
+        explanation: 'A hidratação direta do SO3 é muito exotérmica e gera gotículas de névoa que escapam da torre. Absorver em H2SO4 concentrado forma H2S2O7 (oleum), que depois é diluído com controle.',
+      },
+    ];
+  },
+  'qui-quimica-industrial-e-tecnologica-petroleo': ({ pick, decimal }) => {
+    const carga = pick([1000, 2000]);
+    const rend = pick([0.2, 0.25, 0.3]);
+    const massa = Math.round(carga * rend * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Uma refinaria processa ${carga} kg de petróleo e obtém ${decimal(rend * 100)}% de gasolina. Qual é a massa de gasolina produzida, em kg?`,
+        value: massa,
+        explanation: `m = ${carga} × ${decimal(rend)} = ${decimal(massa)} kg.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Qual processo converte frações pesadas do petróleo em frações mais leves e valiosas?',
+        correct: 'craqueamento',
+        wrong: [
+          'destilação fracionada',
+          'hidrotratamento',
+          'reforma catalítica',
+        ],
+        explanation: 'O craqueamento quebra moléculas grandes em menores (mais leves). A destilação apenas separa; o hidrotratamento remove S/N; a reforma rearranja nafta para aumentar a octanagem.',
+      },
+    ];
+  },
+  'qui-quimica-industrial-e-tecnologica-petroquimica': ({ randint }) => {
+    const n = randint(1, 5);
+    const h2 = 3 * n;
+    return [
+      {
+        type: 'numeric',
+        statement: `Na reforma a vapor CH4 + H2O → CO + 3H2, ${n} mol de CH4 reagem completamente. Quantos mol de H2 são produzidos?`,
+        value: h2,
+        explanation: `Pela estequiometria, 1 mol de CH4 gera 3 mol de H2: ${n} × 3 = ${h2} mol.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Quais são produtos típicos obtidos a partir do eteno na petroquímica?',
+        correct: 'polietileno, óxido de eteno e etilenoglicol',
+        wrong: [
+          'polipropileno, acetona e fenol',
+          'amônia e ureia',
+          'ácido sulfúrico e oleum',
+        ],
+        explanation: 'O eteno é o monômero central das poliolefinas e precursor do óxido de eteno/etilenoglicol. Propeno dá polipropileno, acetona e fenol; amônia vem de N2/H2; H2SO4 vem do enxofre.',
+      },
+      {
+        type: 'tf',
+        statement: 'O craqueamento a vapor de nafta produz eteno e propeno como intermediários petroquímicos centrais.',
+        answer: true,
+        explanation: 'Nafta aquecida com vapor quebra hidrocarbonetos em alcenos leves, base das cadeias de polímeros e outros derivados.',
+      },
+    ];
+  },
+  'qui-quimica-industrial-e-tecnologica-polimeros-industriais': () => [
+    {
+      type: 'mc',
+      statement: 'Qual aplicação é típica dos catalisadores Ziegler-Natta na indústria?',
+      correct: 'produzir PEAD e polipropileno isotático com estereocontrole',
+      wrong: [
+        'oxidar SO2 a SO3 no processo de contato',
+        'hidrotratar frações de petróleo',
+        'sintetizar amônia a partir de N2 e H2',
+      ],
+      explanation: 'Ziegler-Natta polimeriza olefinas de forma coordenativa, controlando taticidade e distribuição, diferente dos catalisadores de outros processos citados.',
+    },
+    {
+      type: 'tf',
+      statement: 'O PEBD é mais ramificado e menos cristalino que o PEAD.',
+      answer: true,
+      explanation: 'As ramificações do PEBD (polimerização radicalar de alta pressão) impedem o empacotamento cristalino, tornando-o menos denso e mais flexível; o PEAD, mais linear, cristaliza mais.',
+    },
+  ],
+  'qui-quimica-industrial-e-tecnologica-farmacos': () => [
+    {
+      type: 'mc',
+      statement: 'Por que a talidomida é um exemplo clássico da importância da quiralidade em fármacos?',
+      correct: 'um enantiômero tem efeito sedativo e o outro é teratogênico',
+      wrong: [
+        'os dois enantiômeros são inativos por igual',
+        'o fármaco não tem centro estereogênico',
+        'a quiralidade afeta apenas a cor do comprimido',
+      ],
+      explanation: 'Enantiômeros têm interações diferentes com alvos biológicos quirais; no caso da talidomida, um é sedativo e o outro causou malformações.',
+    },
+    {
+      type: 'tf',
+      statement: 'As boas práticas de fabricação (GMP) exigem rastreabilidade e validação dos processos farmacêuticos.',
+      answer: true,
+      explanation: 'GMP garante identidade, pureza, potência e segurança por documentação, validação, controle de qualidade e rastreabilidade de lotes.',
+    },
+  ],
+  'qui-quimica-industrial-e-tecnologica-catalise-industrial': () => [
+    {
+      type: 'mc',
+      statement: 'Como se regenera normalmente um catalisador desativado por deposição de coque?',
+      correct: 'queimando o carbono depositado com ar controlado',
+      wrong: [
+        'lavando com água destilada a frio',
+        'dissolvendo o catalisador em ácido forte',
+        'adicionando mais coque para estabilizar os sítios',
+      ],
+      explanation: 'A queima controlada do coque remove o carbono dos poros e restaura a área ativa; temperaturas excessivas podem sinterizar o catalisador.',
+    },
+    {
+      type: 'tf',
+      statement: 'Leitos fluidizados melhoram a transferência de calor e permitem regeneração contínua do catalisador em processos como o craqueamento catalítico.',
+      answer: true,
+      explanation: 'As partículas suspensas circulam entre reator e regenerador, mantendo temperatura uniforme e permitindo queimar coque continuamente.',
+    },
+  ],
+  'qui-quimica-industrial-e-tecnologica-separacao': ({ pick, decimal }) => {
+    const carga = 100;
+    const xf = pick([0.4, 0.5]);
+    const dist = pick([50, 60]);
+    const xd = pick([0.7, 0.8]);
+    const rec = Math.round(((dist * xd) / (carga * xf)) * 100 * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Uma coluna recebe ${carga} kg de alimentação com ${decimal(xf * 100)}% de A e produz ${dist} kg de destilado com ${decimal(xd * 100)}% de A. Qual é a recuperação de A no destilado, em %?`,
+        value: rec,
+        explanation: `Recuperação = A no destilado / A na alimentação × 100 = (${dist} × ${decimal(xd)}) / (${carga} × ${decimal(xf)}) × 100 = ${decimal(rec)}%.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Quando a extração líquido-líquido é preferível à destilação?',
+        correct: 'quando os componentes têm volatilidades próximas ou formam azeótropo',
+        wrong: [
+          'quando os componentes são gases permanentes',
+          'quando se deseja apenas aquecer a mistura',
+          'quando há uma única fase homogênea impossível de separar',
+        ],
+        explanation: 'A destilação depende de diferença de volatilidade; se ela é pequena ou há azeótropo, um solvente extrator seletivo pode separar o soluto por partição entre fases imiscíveis.',
+      },
+    ];
+  },
+  'qui-quimica-industrial-e-tecnologica-seguranca': () => [
+    {
+      type: 'mc',
+      statement: 'Qual é o objetivo do LOPA em análise de risco?',
+      correct: 'verificar se as camadas de proteção reduzem o risco de um cenário a nível tolerável',
+      wrong: [
+        'listar todos os equipamentos da planta por ordem de preço',
+        'calcular a rentabilidade do projeto de segurança',
+        'substituir o HAZOP por uma lista de acidentes históricos',
+      ],
+      explanation: 'O LOPA quantifica frequência de iniciação e probabilidades de falha das camadas independentes de proteção, comparando o risco final com o critério tolerável.',
+    },
+    {
+      type: 'tf',
+      statement: 'Zonas classificadas exigem equipamentos elétricos adequados para atmosferas potencialmente explosivas.',
+      answer: true,
+      explanation: 'A classificação de áreas define zonas (0, 1, 2 para gases) em que equipamentos com certificação Ex apropriada evitam fontes de ignição.',
+    },
+  ],
+  'qui-quimica-industrial-e-tecnologica-hazop': () => [
+    {
+      type: 'mc',
+      statement: 'Em um nó de estudo, a palavra-guia “nenhum” aplicada à variável vazão descreve qual desvio?',
+      correct: 'ausência de vazão no trecho',
+      wrong: [
+        'vazão maior que a de projeto',
+        'pressão invertida no trecho',
+        'temperatura acima da especificada',
+      ],
+      explanation: '“Nenhum” indica ausência da variável; “mais” e “menos” indicam valores acima ou abaixo do projeto, e “inverso” indica sentido contrário.',
+    },
+    {
+      type: 'tf',
+      statement: 'O HAZOP exige equipe multidisciplinar e limites claros para cada nó de estudo.',
+      answer: true,
+      explanation: 'Engenheiros de processo, operação e segurança discutem sistematicamente desvios em trechos bem definidos, com causa, consequência e salvaguardas documentadas.',
+    },
+  ],
+  'qui-quimica-industrial-e-tecnologica-controle': () => [
+    {
+      type: 'mc',
+      statement: 'Qual ação do controlador PID elimina o offset em regime permanente?',
+      correct: 'a ação integral',
+      wrong: [
+        'a ação proporcional',
+        'a ação derivativa',
+        'o ajuste do setpoint',
+      ],
+      explanation: 'A ação integral acumula o erro ao longo do tempo e move a saída até o erro ser nulo; a proporcional deixa erro residual e a derivativa só antecipa tendências.',
+    },
+    {
+      type: 'tf',
+      statement: 'A ação derivativa antecipa tendências do erro, mas pode amplificar ruído de medição.',
+      answer: true,
+      explanation: 'A derivada reage à taxa de variação do erro; como o ruído é rápido, sua diferenciação é amplificada, exigindo filtragem ou ganho derivativo moderado.',
+    },
+  ],
+  'qui-quimica-industrial-e-tecnologica-economia': ({ pick, decimal }) => {
+    const produto = pick([1000, 2000]);
+    const residuo = pick([50, 100]);
+    const fatorE = Math.round((residuo / produto) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Uma planta produz ${produto} kg/dia de produto e gera ${residuo} kg/dia de resíduos. Qual é o fator E (massa de resíduos por massa de produto)?`,
+        value: fatorE,
+        explanation: `Fator E = resíduos/produto = ${residuo}/${produto} = ${decimal(fatorE)}.`,
+      },
+      {
+        type: 'mc',
+        statement: 'O que um payback de 2 anos indica?',
+        correct: 'que o investimento inicial é recuperado em 2 anos pelo fluxo de caixa do projeto',
+        wrong: [
+          'que o lucro total do projeto em toda a vida útil é 2 anos',
+          'que o projeto dura apenas 2 anos',
+          'que a taxa de desconto do projeto é 2% ao ano',
+        ],
+        explanation: 'Payback é o tempo até o fluxo de caixa acumulado igualar o investimento. Não mede a lucratividade total nem a vida do projeto, mas a rapidez de retorno.',
+      },
+    ];
+  },
+  'qui-quimica-industrial-e-tecnologica-alimentos': () => [
+    {
+      type: 'mc',
+      statement: 'Por que reduzir a atividade de água conserva alimentos?',
+      correct: 'a água disponível para reações e micro-organismos diminui, retardando deterioração',
+      wrong: [
+        'o teor total de água aumenta e mata bactérias',
+        'a atividade de água mede apenas o sabor do alimento',
+        'a redução de água elimina todos os nutrientes',
+      ],
+      explanation: 'Atividade de água é a fração de água disponível, diferente do teor total. Secagem, salga e adição de açúcar reduzem aw e inibem crescimento microbiano e reações.',
+    },
+    {
+      type: 'tf',
+      statement: 'A reação de Maillard ocorre entre açúcares redutores e grupos amino, sendo favorecida pelo calor.',
+      answer: true,
+      explanation: 'O grupo carbonila do açúcar redutor reage com aminoácidos/peptídeos, gerando produtos de escurecimento e aromas; temperatura, pH e atividade de água influenciam.',
+    },
+  ],
+};
+const skillById = new Map(spec.skills.map((skill) => [skill.id, skill]));
+for (const [id, extra] of Object.entries(EXTRA_APPS)) {
+  const skill = skillById.get(id);
+  if (!skill) throw new Error(`EXTRA_APPS: skill inexistente ${id}`);
+  const base = skill.apps;
+  skill.apps = (ctx) => [
+    ...(typeof base === 'function' ? base(ctx) : (base ?? [])),
+    ...extra(ctx),
+  ];
+}
+
+export default spec;

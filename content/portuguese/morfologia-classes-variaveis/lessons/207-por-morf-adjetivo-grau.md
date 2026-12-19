@@ -15,6 +15,6 @@ Este tema estuda as classes de palavras que flexionam em gênero, número, pesso
 
 ### Exemplo
 
-**Pergunta:** Em relação a Grau comparativo, qual afirmação está correta?
+**Pergunta:** Em "Este livro é mais interessante que aquele", o adjetivo está no:
 
-**Resolução:** Grau comparativo: grau do adjetivo que confronta qualidades, como mais alto que.
+**Resolução:** O comparativo confronta qualidades (mais interessante que); o superlativo intensifica uma delas.

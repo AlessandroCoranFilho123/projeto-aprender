@@ -20,6 +20,6 @@ Este tema estuda a rotação de corpos extensos e a descrição do movimento em 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ângulos de Euler, qual afirmação está correta?
+**Pergunta:** Um corpo gira em torno do eixo fixo com $\dot\phi = 4$ rad/s e em torno do próprio eixo de simetria com $\dot\psi = 3$ rad/s, com os eixos alinhados. Calcule o módulo da velocidade angular total em rad/s. (responda apenas com o número)
 
-**Resolução:** Ângulos de Euler: três parâmetros que descrevem a orientação de um corpo rígido.
+**Resolução:** Com os eixos alinhados, $\omega = \dot\phi + \dot\psi = 4 + 3 = 7$ rad/s. Resposta: 7.

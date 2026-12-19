@@ -15,6 +15,6 @@ Este tema estuda o planejamento, a escrita e a revisão de textos, com atenção
 
 ### Exemplo
 
-**Pergunta:** Em relação a Parágrafo, qual afirmação está correta?
+**Pergunta:** Em "A leitura é essencial. Primeiro, amplia o vocabulário. Além disso, desenvolve a empatia. Por fim, melhora a escrita.", o tópico frasal é:
 
-**Resolução:** Parágrafo: bloco de texto organizado em torno de uma ideia principal.
+**Resolução:** O tópico frasal anuncia a ideia central que os demais períodos desenvolvem.

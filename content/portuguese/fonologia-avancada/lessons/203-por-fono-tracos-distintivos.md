@@ -15,6 +15,6 @@ Este tema conecta a fonologia clássica aos modelos formais contemporâneos e ao
 
 ### Exemplo
 
-**Pergunta:** Em relação a Traço distintivo, qual afirmação está correta?
+**Pergunta:** Em português, /p/ e /b/ ("pala" e "bala") opõem-se por qual traço distintivo?
 
-**Resolução:** Traço distintivo: propriedade articulatória ou acústica binária que caracteriza fonemas.
+**Resolução:** /p/ e /b/ compartilham o ponto labial e diferem pela vibração das cordas vocais: um traço binário de sonoridade que opõe significados.

@@ -16,6 +16,6 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 
 ### Exemplo
 
-**Pergunta:** Em relação a Grupo protetor, qual afirmação está correta?
+**Pergunta:** Como remover um acetal de metila usado para proteger um carbonilo?
 
-**Resolução:** Grupo protetor: derivado temporário que mascara uma função reativa e pode ser removido depois.
+**Resolução:** Acetais são estáveis em base e em nucleófilos, mas são clivados em meio ácido aquoso, regenerando o carbonilo.

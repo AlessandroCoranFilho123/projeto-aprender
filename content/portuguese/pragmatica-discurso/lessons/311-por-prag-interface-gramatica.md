@@ -15,6 +15,6 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 
 ### Exemplo
 
-**Pergunta:** Em relação a Marcador discursivo, qual afirmação está correta?
+**Pergunta:** No início da fala "Olha, eu acho que vai chover", a palavra "olha" funciona como...
 
-**Resolução:** Marcador discursivo: item que orienta a organização e a interpretação do discurso.
+**Resolução:** Esvaziado do sentido visual, "olha" virou recurso de organização interacional: um marcador discursivo.

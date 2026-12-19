@@ -15,6 +15,6 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 
 ### Exemplo
 
-**Pergunta:** Em relação a Gramática universal, qual afirmação está correta?
+**Pergunta:** Uma criança diz "fazi" em vez de "fiz", generalizando um padrão regular que raramente ouviu assim. Esse dado é invocado como evidência de...
 
-**Resolução:** Gramática universal: conjunto de princípios inatos que restringe as gramáticas possíveis das línguas naturais.
+**Resolução:** O erro revela que a criança aplica uma regra regular a formas irregulares: generaliza além do input, o que sustenta restrições inatas da gramática universal.

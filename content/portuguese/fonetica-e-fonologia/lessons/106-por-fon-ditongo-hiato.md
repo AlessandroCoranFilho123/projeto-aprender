@@ -15,6 +15,6 @@ Este tema estuda os sons da fala e o modo como o português os organiza em fonem
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ditongo, qual afirmação está correta?
+**Pergunta:** Em qual palavra ocorre hiato?
 
-**Resolução:** Ditongo: encontro de uma vogal com uma semivogal na mesma sílaba.
+**Resolução:** Em "sa-í-da", o [a] e o [i] pertencem a sílabas diferentes, o que caracteriza o hiato; em "pai" há ditongo.

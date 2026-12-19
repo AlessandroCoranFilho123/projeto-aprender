@@ -15,6 +15,6 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Periodização literária, qual afirmação está correta?
+**Pergunta:** Dizer que o Romantismo "vai de 1836 a 1881" é útil, mas problemático porque...
 
-**Resolução:** Periodização literária: divisão didática da produção em períodos por critérios estéticos e históricos.
+**Resolução:** Periodizar é um instrumento didático e interpretativo: fronteiras são convenções discutíveis, não fatos naturais.

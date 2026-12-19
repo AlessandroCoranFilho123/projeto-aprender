@@ -15,6 +15,6 @@ Este tema contrasta a semântica formal, baseada em condições de verdade, com 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Mundo possível, qual afirmação está correta?
+**Pergunta:** "Se eu tivesse nascido em Lisboa, teria outra variedade de português" é um exemplo de...
 
-**Resolução:** Mundo possível: maneira completa de como as coisas poderiam ser.
+**Resolução:** O antecedente é contrário ao fato (não nasci em Lisboa), e a frase avalia o que seria o caso na alternativa: um contrafactual.

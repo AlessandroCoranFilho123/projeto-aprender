@@ -15,6 +15,6 @@ Este tema cobre a relatividade especial de forma covariante e introduz a relativ
 
 ### Exemplo
 
-**Pergunta:** Em relação a Princípio da equivalência, qual afirmação está correta?
+**Pergunta:** O princípio da equivalência afirma que, localmente:
 
-**Resolução:** Princípio da equivalência: localmente um referencial acelerado é indistinguível de um campo gravitacional uniforme.
+**Resolução:** Localmente, a aceleração do referencial e o campo gravitacional têm o mesmo efeito sobre a matéria.

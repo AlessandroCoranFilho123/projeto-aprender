@@ -15,6 +15,6 @@ Este tema conecta a estrutura do núcleo atômico às partículas elementares, c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Matéria escura de partículas, qual afirmação está correta?
+**Pergunta:** A supersimetria relaciona:
 
-**Resolução:** Matéria escura de partículas: componente não luminosa que interage gravitacionalmente e talvez fracamente.
+**Resolução:** SUSY transforma bósons em férmions e vice-versa, prevendo parceiros supersimétricos para cada partícula.

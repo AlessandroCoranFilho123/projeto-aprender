@@ -17,6 +17,6 @@ Este tema consolida a linguagem da química orgânica, das cadeias às reações
 
 ### Exemplo
 
-**Pergunta:** Em relação a Isomeria geométrica (cis-trans), qual afirmação está correta?
+**Pergunta:** Qual requisito é necessário para haver isomeria cis-trans em um alceno?
 
-**Resolução:** Isomeria geométrica (cis-trans): depende de dupla ligação ou anel com ligantes diferentes em cada carbono.
+**Resolução:** Cada carbono da dupla precisa ter dois ligantes distintos; senão, as trocas de lado não geram isômeros diferentes.

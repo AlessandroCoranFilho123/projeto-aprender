@@ -15,6 +15,6 @@ Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Verbo irregular, qual afirmação está correta?
+**Pergunta:** Qual verbo é defectivo, pois não possui todas as formas de conjugação?
 
-**Resolução:** Verbo irregular: verbo cujo radical ou desinências se alteram em relação ao modelo, como fazer.
+**Resolução:** Defectivos não têm todas as formas; falir carece de algumas, como "eu falo" no presente do indicativo.

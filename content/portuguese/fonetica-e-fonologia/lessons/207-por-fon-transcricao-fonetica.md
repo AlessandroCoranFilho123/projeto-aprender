@@ -15,6 +15,6 @@ Este tema estuda os sons da fala e o modo como o português os organiza em fonem
 
 ### Exemplo
 
-**Pergunta:** Em relação a Transcrição fonética, qual afirmação está correta?
+**Pergunta:** Na transcrição /ˈkaza/, o símbolo ˈ indica:
 
-**Resolução:** Transcrição fonética: representação escrita dos sons produzidos, geralmente entre colchetes.
+**Resolução:** O diacrítico ˈ marca o acento primário antes da sílaba tônica; o restante representa os fonemas da palavra.

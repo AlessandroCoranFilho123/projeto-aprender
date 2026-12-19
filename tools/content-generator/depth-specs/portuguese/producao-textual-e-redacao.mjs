@@ -1,4 +1,4 @@
-export default {
+const spec = {
   discipline: 'portuguese',
   subject: 'producao-textual-e-redacao',
   orderIndex: 16,
@@ -180,3 +180,224 @@ export default {
     },
   ],
 };
+
+const APPS = {
+  'por-red-plano-texto': [
+    {
+      type: 'mc',
+      statement: 'Qual sequência corresponde à estrutura básica da dissertação escolar?',
+      correct: 'introdução, desenvolvimento e conclusão',
+      wrong: ['conclusão, introdução e desenvolvimento', 'narrador, personagens e enredo', 'título, epígrafe e bibliografia'],
+      explanation: 'A dissertação se organiza em introdução (tema e tese), desenvolvimento (argumentos) e conclusão (fechamento).',
+    },
+    {
+      type: 'tf',
+      statement: 'A introdução situa o tema e anuncia a tese; a conclusão retoma a discussão e fecha o raciocínio.',
+      answer: true,
+      explanation: 'São funções complementares: abertura com posição e fechamento que retoma o percurso.',
+    },
+  ],
+  'por-red-paragrafo': [
+    {
+      type: 'mc',
+      statement: 'Em "A leitura é essencial. Primeiro, amplia o vocabulário. Além disso, desenvolve a empatia. Por fim, melhora a escrita.", o tópico frasal é:',
+      correct: '"A leitura é essencial."',
+      wrong: ['"Primeiro, amplia o vocabulário."', '"Além disso, desenvolve a empatia."', '"Por fim, melhora a escrita."'],
+      explanation: 'O tópico frasal anuncia a ideia central que os demais períodos desenvolvem.',
+    },
+    {
+      type: 'tf',
+      statement: 'Um parágrafo bem construído gira em torno de uma ideia principal e progride com informações que a sustentam.',
+      answer: true,
+      explanation: 'Unidade de ideia e progressão são as marcas do parágrafo eficiente.',
+    },
+  ],
+  'por-red-tese': [
+    {
+      type: 'mc',
+      statement: 'Em um texto que defende o transporte público gratuito, a tese é:',
+      correct: 'a posição central de que o transporte deve ser gratuito',
+      wrong: ['o dado isolado de que um ônibus leva 80 pessoas', 'a citação de um especialista sobre mobilidade', 'o exemplo de uma cidade que já testou o modelo'],
+      explanation: 'A tese é a posição defendida; dados, citações e exemplos são argumentos que a sustentam.',
+    },
+    {
+      type: 'tf',
+      statement: 'O argumento é a razão ou evidência usada para sustentar a tese.',
+      answer: true,
+      explanation: 'Tese é o que se defende; argumento é o que se usa para justificar essa defesa.',
+    },
+  ],
+  'por-red-resumo': [
+    {
+      type: 'mc',
+      statement: 'Um bom resumo informativo deve:',
+      correct: 'conservar as ideias principais do original, sem comentários pessoais',
+      wrong: ['acrescentar críticas ao texto original', 'copiar integralmente o original com outras palavras', 'trocar as conclusões do autor pelas do leitor'],
+      explanation: 'O resumo reduz o texto-fonte preservando suas ideias centrais, sem avaliação do resumidor.',
+    },
+    {
+      type: 'tf',
+      statement: 'A fidelidade ao original exige manter o sentido do texto-fonte, sem distorcer dados e conclusões.',
+      answer: true,
+      explanation: 'Resumir é condensar, não alterar: dados e conclusões do autor devem ser preservados.',
+    },
+  ],
+  'por-red-carta': [
+    {
+      type: 'mc',
+      statement: 'Em uma carta formal dirigida a uma instituição, é adequado o início:',
+      correct: '"Prezados senhores," com tratamento cerimonioso',
+      wrong: ['"Oi, gente!" com gírias', '"Querido amigo," com intimidade', '"Fala, diretor!" com tom coloquial'],
+      explanation: 'A carta formal exige tratamento cerimonioso e fórmulas de saudação adequadas ao destinatário institucional.',
+    },
+    {
+      type: 'tf',
+      statement: 'A carta pessoal costuma ter tom informal e marcas de subjetividade, ao contrário da carta formal.',
+      answer: true,
+      explanation: 'O registro se ajusta ao destinatário: próximo e afetivo na pessoal, cerimonioso na formal.',
+    },
+  ],
+  'por-red-resenha': [
+    {
+      type: 'mc',
+      statement: 'Uma resenha se distingue de um resumo porque:',
+      correct: 'apresenta a obra e a comenta criticamente, com posição fundamentada',
+      wrong: ['apenas reduz o texto original sem avaliação', 'copia trechos da obra sem qualquer referência', 'é sempre escrita em primeira pessoa do plural'],
+      explanation: 'A resenha descreve e avalia; o resumo apenas condensa.',
+    },
+    {
+      type: 'tf',
+      statement: 'A referência da obra resenhada identifica autor, título e contexto, e é diferente da opinião do resenhista.',
+      answer: true,
+      explanation: 'Referência é informação objetiva; posição do resenhista é a avaliação fundamentada.',
+    },
+  ],
+  'por-red-dissertativo-argumentativo': [
+    {
+      type: 'mc',
+      statement: 'Qual parágrafo funciona melhor como introdução com tese?',
+      correct: '"O uso excessivo de telas por crianças é um problema de saúde pública que exige limites familiares e escolares."',
+      wrong: ['"As telas existiram em vários tamanhos e modelos."', '"Primeiro, falarei de alguns exemplos; depois, de outros."', '"Conclui-se, portanto, que o tema é polêmico."'],
+      explanation: 'A introdução com tese contextualiza o tema e expõe a posição que será defendida.',
+    },
+    {
+      type: 'tf',
+      statement: 'A defesa da tese se faz no desenvolvimento, com razões e evidências que sustentam a posição.',
+      answer: true,
+      explanation: 'O desenvolvimento explora argumentos; a introdução apenas anuncia a tese.',
+    },
+  ],
+  'por-red-enem-estrutura': [
+    {
+      type: 'mc',
+      statement: 'A proposta de intervenção completa na redação do ENEM deve conter:',
+      correct: 'agente, ação, meio ou modo e finalidade, ligados ao problema discutido',
+      wrong: ['apenas a repetição da tese inicial', 'somente uma citação de autor famoso', 'uma narrativa pessoal sem relação com o tema'],
+      explanation: 'A intervenção propõe uma solução articulada ao tema, com elementos que a tornem viável e concreta.',
+    },
+    {
+      type: 'tf',
+      statement: 'As competências do ENEM avaliam, entre outros, domínio da norma, repertório e proposta de intervenção.',
+      answer: true,
+      explanation: 'As competências cobrem norma culta, compreensão do tema, argumentação, coesão e proposta de intervenção.',
+    },
+  ],
+  'por-red-argumentacao': [
+    {
+      type: 'mc',
+      statement: 'Ao citar um estudo de pesquisadores para sustentar uma opinião, usa-se:',
+      correct: 'argumento de autoridade',
+      wrong: ['contra-argumento refutado', 'exemplificação sem dados', 'eufemismo'],
+      explanation: 'O argumento de autoridade se apoia em fonte reconhecida ou especialista.',
+    },
+    {
+      type: 'tf',
+      statement: 'No contra-argumento, o autor levanta uma objeção à própria posição e em seguida a refuta.',
+      answer: true,
+      explanation: 'Antecipar e refutar objeções fortalece a argumentação, mostrando que ela considerou o outro lado.',
+    },
+  ],
+  'por-red-repertorio': [
+    {
+      type: 'mc',
+      statement: 'Qual uso de repertório é mais produtivo em uma redação sobre mobilidade urbana?',
+      correct: 'citar dados do IBGE sobre tempo de deslocamento e explicar como sustentam a tese',
+      wrong: ['citar uma frase famosa sem relação com o tema', 'decorar uma lista de filósofos sem explicar', 'contar uma história pessoal sem vínculo com o problema'],
+      explanation: 'O repertório legitimado é pertinente ao tema e está associado à argumentação, explicado pelo autor.',
+    },
+    {
+      type: 'tf',
+      statement: 'O repertório legitimado é pertinente ao tema e está associado à argumentação, em vez de apenas decorado.',
+      answer: true,
+      explanation: 'Não basta citar: é preciso integrar o conhecimento externo ao raciocínio do texto.',
+    },
+  ],
+  'por-red-conectivos': [
+    {
+      type: 'mc',
+      statement: 'Em "O projeto economiza água; ____, muitos ainda o ignoram", o conectivo adequado é:',
+      correct: '"contudo", de oposição',
+      wrong: ['"portanto", de conclusão', '"além disso", de adição', '"por exemplo", de exemplificação'],
+      explanation: 'A relação entre economizar água e ser ignorado é de contraste, expressa por "contudo".',
+    },
+    {
+      type: 'tf',
+      statement: 'A coesão referencial retoma termos por pronomes, sinônimos ou elipse, evitando repetições desnecessárias.',
+      answer: true,
+      explanation: 'A retomada por diferentes recursos mantém o texto ligado e evita repetição.',
+    },
+  ],
+  'por-red-relatorio': [
+    {
+      type: 'mc',
+      statement: 'Um relatório de estágio deve conter, sobretudo:',
+      correct: 'descrição objetiva das atividades, resultados e conclusões',
+      wrong: ['poema lírico sobre as emoções do estagiário', 'opiniões sem registro do que foi feito', 'diálogo ficcional entre personagens'],
+      explanation: 'O relatório organiza o que foi realizado, os resultados e as conclusões, com linguagem objetiva.',
+    },
+    {
+      type: 'tf',
+      statement: 'A objetividade, com linguagem impessoal e factual, é uma marca dos relatórios.',
+      answer: true,
+      explanation: 'Relatórios descrevem atividades e dados, não emoções; por isso evitam exclamações e adjetivos emotivos.',
+    },
+  ],
+  'por-red-revisao': [
+    {
+      type: 'mc',
+      statement: 'Na revisão de "Os aluno que estudou passaram", a correção adequada é:',
+      correct: '"Os alunos que estudaram passaram"',
+      wrong: ['"Os aluno que estudou passou"', '"Os alunos que estudou passaram"', '"O alunos que estudaram passou"'],
+      explanation: 'Há concordância do artigo e do verbo com "alunos" (plural) e da oração relativa com "os alunos": estudaram.',
+    },
+    {
+      type: 'tf',
+      statement: 'A adequação da linguagem consiste em ajustar o registro ao gênero, ao público e à situação.',
+      answer: true,
+      explanation: 'O mesmo conteúdo pede registros diferentes em um ofício, uma crônica ou uma mensagem íntima.',
+    },
+  ],
+  'por-red-citacao': [
+    {
+      type: 'mc',
+      statement: 'Em "Como afirma Freire (1996, p. 25), "ensinar não é transferir conhecimento"", usa-se:',
+      correct: 'citação direta, literal e entre aspas, com referência',
+      wrong: ['citação indireta, parafraseada', 'plágio, por não indicar fonte', 'resenha crítica da obra'],
+      explanation: 'A citação direta transcreve as palavras do autor entre aspas e indica a fonte.',
+    },
+    {
+      type: 'tf',
+      statement: 'A citação indireta reformula a ideia do autor com nossas palavras, mantendo o sentido original e indicando a fonte.',
+      answer: true,
+      explanation: 'A paráfrase fiel, com referência, distingue-se do plágio pela atribuição da ideia ao autor.',
+    },
+  ],
+};
+
+for (const skill of spec.skills) {
+  const apps = APPS[skill.id];
+  if (!apps) throw new Error(`apps ausentes para ${skill.id}`);
+  skill.apps = apps;
+}
+
+export default spec;

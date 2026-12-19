@@ -16,6 +16,6 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Voltametria, qual afirmação está correta?
+**Pergunta:** Em uma célula voltamétrica de três eletrodos, qual é a função do contra-eletrodo?
 
-**Resolução:** Voltametria: medida da corrente em função do potencial aplicado.
+**Resolução:** A corrente flui entre trabalho e contra-eletrodo; a referência apenas fixa o potencial do trabalho. Assim o contra-eletrodo pode ser polarizado sem afetar a referência.

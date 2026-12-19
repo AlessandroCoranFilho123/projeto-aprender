@@ -16,6 +16,6 @@ Este tema parte das origens da teoria quântica e chega aos métodos computacion
 
 ### Exemplo
 
-**Pergunta:** Em relação a Geometria de equilíbrio, qual afirmação está correta?
+**Pergunta:** Em um cálculo de estrutura eletrônica, a energia eletrônica é -400 kJ/mol, a ZPE vale 10 kJ/mol e a correção térmica restante vale 5 kJ/mol. Qual é a entalpia calculada, em kJ/mol? (responda apenas com o número)
 
-**Resolução:** Geometria de equilíbrio: estrutura de energia mínima na superfície de potencial.
+**Resolução:** H = E_eletrônica + ZPE + correção térmica = -400 + 10 + 5 = -385 kJ/mol. Resposta: -385.

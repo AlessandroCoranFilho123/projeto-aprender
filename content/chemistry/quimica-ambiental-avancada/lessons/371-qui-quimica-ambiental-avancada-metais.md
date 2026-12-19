@@ -16,6 +16,6 @@ Este tema aplica princípios físico-químicos ao destino, ao transporte e ao tr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Metal traço, qual afirmação está correta?
+**Pergunta:** Em lagos anóxicos e sedimentos, por que o metilmercúrio preocupa mais que o Hg2+?
 
-**Resolução:** Metal traço: elemento em baixa concentração que pode ser essencial ou tóxico.
+**Resolução:** Bactérias metiladoras convertem Hg2+ em CH3Hg+, que atravessa membranas, acumula em tecidos e sobe a cadeia alimentar, chegando aos consumidores de peixe.

@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Materialismo cultural, qual afirmação está correta?
+**Pergunta:** Analisar como um romance do século XIX inscreve contradições da sociedade vitoriana em sua forma narrativa é...
 
-**Resolução:** Materialismo cultural: abordagem que relaciona obras a condições sociais e históricas de produção.
+**Resolução:** O materialismo cultural articula condições sociais e forma literária, sem reduzir a obra a mensagem ou biografia.

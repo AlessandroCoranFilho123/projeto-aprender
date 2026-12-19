@@ -20,6 +20,6 @@ Trabalho transfere energia entre sistemas; quantidade de movimento e energia ori
 
 ### Exemplo
 
-**Pergunta:** Um bloco desce por uma rampa com atrito. O que acontece com a energia mecânica do bloco?
+**Pergunta:** Um bloco desliza 3 m sob uma força de atrito constante de 5 N. Quanta energia mecânica é dissipada, em joules? (responda apenas com o número)
 
-**Resolução:** O atrito realiza trabalho negativo e dissipa energia mecânica em energia térmica; a energia total do universo se conserva, mas a mecânica diminui.
+**Resolução:** O trabalho do atrito vale W_at = -f·d = -15 J; a energia mecânica dissipada é |W_at| = 5·3 = 15 J. Resposta: 15.

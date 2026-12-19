@@ -20,6 +20,6 @@ Fluidos em repouso exercem pressão e empuxo; em movimento, vazão e energia exp
 
 ### Exemplo
 
-**Pergunta:** Se o raio de um tubo dobra, mantendo a mesma pressão e o mesmo comprimento, a vazão pela lei de Poiseuille:
+**Pergunta:** Um tubo conduz 32 L/s. Reduzindo o raio à metade, com a mesma pressão e o mesmo comprimento, qual é a nova vazão, em L/s? (responda apenas com o número)
 
-**Resolução:** A vazão é proporcional a R⁴; com 2R, o fator é 2⁴ = 16.
+**Resolução:** Z ∝ R⁴; com R/2, o fator é (1/2)⁴ = 1/16, logo Z' = 32/16 = 2 L/s. Resposta: 2.

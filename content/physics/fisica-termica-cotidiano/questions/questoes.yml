@@ -11,16 +11,29 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-mudancas-estado]
-    statement: "Em relação a Fusão, qual afirmação está correta?"
+    statement: "O orvalho nas plantas, no início da manhã, se forma pela:"
     options:
-      - { id: a, text: "passagem do líquido para o sólido, com liberação de calor" }
-      - { id: b, text: "transformação que libera calor, como quando a água vira gelo" }
-      - { id: c, text: "passagem do sólido para o líquido, com absorção de calor" }
-      - { id: d, text: "passagem do líquido para o vapor, por evaporação ou ebulição" }
+      - { id: a, text: "sublimação do vapor direto em gelo" }
+      - { id: b, text: "fusão do gelo da atmosfera sobre a folha" }
+      - { id: c, text: "condensação do vapor de água ao resfriar a superfície" }
+      - { id: d, text: "solidificação da água líquida em cristais" }
     answer: c
-    explanation: "Fusão: passagem do sólido para o líquido, com absorção de calor."
+    explanation: "A superfície fria reduz a temperatura do ar junto a ela abaixo do ponto de orvalho, e o vapor condensa em gotículas."
 
   - id: fis-tcot-mudancas-estado-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-tcot-mudancas-estado]
+    statement: "Em relação a Fusão, qual afirmação está correta?"
+    options:
+      - { id: a, text: "transformação que libera calor, como quando a água vira gelo" }
+      - { id: b, text: "passagem do líquido para o sólido, com liberação de calor" }
+      - { id: c, text: "passagem do líquido para o vapor, por evaporação ou ebulição" }
+      - { id: d, text: "passagem do sólido para o líquido, com absorção de calor" }
+    answer: d
+    explanation: "Fusão: passagem do sólido para o líquido, com absorção de calor."
+
+  - id: fis-tcot-mudancas-estado-g04
     type: true_false
     difficulty: easy
     skills: [fis-tcot-mudancas-estado]
@@ -28,20 +41,20 @@ questions:
     answer: true
     explanation: "Correto. Fusão: passagem do sólido para o líquido, com absorção de calor."
 
-  - id: fis-tcot-mudancas-estado-g04
+  - id: fis-tcot-mudancas-estado-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-mudancas-estado]
     statement: "Qual conceito corresponde à descrição: passagem do sólido para o líquido, com absorção de calor?"
     options:
       - { id: a, text: "Solidificação" }
-      - { id: b, text: "Sublimação" }
-      - { id: c, text: "Vaporização" }
-      - { id: d, text: "Fusão" }
-    answer: d
+      - { id: b, text: "Fusão" }
+      - { id: c, text: "Sublimação" }
+      - { id: d, text: "Vaporização" }
+    answer: b
     explanation: "A descrição corresponde a Fusão: passagem do sólido para o líquido, com absorção de calor."
 
-  - id: fis-tcot-mudancas-estado-g05
+  - id: fis-tcot-mudancas-estado-g06
     type: true_false
     difficulty: medium
     skills: [fis-tcot-mudancas-estado]
@@ -49,20 +62,20 @@ questions:
     answer: false
     explanation: "Incorreto. Fusão: passagem do sólido para o líquido, com absorção de calor. A formulação \"transformação que libera calor, como quando a água vira gelo\" é um erro comum."
 
-  - id: fis-tcot-mudancas-estado-g06
+  - id: fis-tcot-mudancas-estado-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-mudancas-estado]
     statement: "Em relação a Vaporização, qual afirmação está correta?"
     options:
-      - { id: a, text: "passagem do líquido para o vapor, por evaporação ou ebulição" }
+      - { id: a, text: "passagem do líquido para o sólido, com liberação de calor" }
       - { id: b, text: "passagem do vapor para o líquido, chamada condensação" }
-      - { id: c, text: "passagem do líquido para o sólido, com liberação de calor" }
+      - { id: c, text: "passagem do líquido para o vapor, por evaporação ou ebulição" }
       - { id: d, text: "passagem direta entre sólido e vapor" }
-    answer: a
+    answer: c
     explanation: "Vaporização: passagem do líquido para o vapor, por evaporação ou ebulição."
 
-  - id: fis-tcot-mudancas-estado-g07
+  - id: fis-tcot-mudancas-estado-g08
     type: true_false
     difficulty: easy
     skills: [fis-tcot-mudancas-estado]
@@ -70,39 +83,26 @@ questions:
     answer: true
     explanation: "Correto. Vaporização: passagem do líquido para o vapor, por evaporação ou ebulição."
 
-  - id: fis-tcot-mudancas-estado-g08
+  - id: fis-tcot-mudancas-estado-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-mudancas-estado]
     statement: "Qual conceito corresponde à descrição: passagem do líquido para o vapor, por evaporação ou ebulição?"
     options:
       - { id: a, text: "Sublimação" }
-      - { id: b, text: "Solidificação" }
-      - { id: c, text: "Vaporização" }
-      - { id: d, text: "Fusão" }
-    answer: c
+      - { id: b, text: "Vaporização" }
+      - { id: c, text: "Fusão" }
+      - { id: d, text: "Solidificação" }
+    answer: b
     explanation: "A descrição corresponde a Vaporização: passagem do líquido para o vapor, por evaporação ou ebulição."
 
-  - id: fis-tcot-mudancas-estado-g09
+  - id: fis-tcot-mudancas-estado-g10
     type: true_false
     difficulty: medium
     skills: [fis-tcot-mudancas-estado]
     statement: "Vaporização: passagem do vapor para o líquido, chamada condensação."
     answer: false
     explanation: "Incorreto. Vaporização: passagem do líquido para o vapor, por evaporação ou ebulição. A formulação \"passagem do vapor para o líquido, chamada condensação\" é um erro comum."
-
-  - id: fis-tcot-mudancas-estado-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-tcot-mudancas-estado]
-    statement: "Em relação a Solidificação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "passagem do sólido para o líquido, com absorção de calor" }
-      - { id: b, text: "passagem direta entre sólido e vapor" }
-      - { id: c, text: "transformação que absorve calor, como quando o gelo derrete" }
-      - { id: d, text: "passagem do líquido para o sólido, com liberação de calor" }
-    answer: d
-    explanation: "Solidificação: passagem do líquido para o sólido, com liberação de calor."
 
   - id: fis-tcot-pressao-vapor-g01
     type: true_false
@@ -116,16 +116,29 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-pressao-vapor]
-    statement: "Em relação a Pressão de vapor, qual afirmação está correta?"
+    statement: "Em um recipiente fechado com líquido e vapor, a evaporação:"
     options:
-      - { id: a, text: "atinge equilíbrio dinâmico entre evaporação e condensação" }
-      - { id: b, text: "aumenta com a temperatura, pois mais moléculas escapam do líquido" }
-      - { id: c, text: "pressão exercida pelo vapor em equilíbrio com o líquido a certa temperatura" }
-      - { id: d, text: "pressão total do ar úmido, incluindo os gases secos" }
+      - { id: a, text: "inverte-se em congelamento quando a pressão aumenta" }
+      - { id: b, text: "só ocorre se o recipiente estiver aberto" }
+      - { id: c, text: "continua, mas é compensada pela condensação até o equilíbrio dinâmico" }
+      - { id: d, text: "cessa assim que o vapor se forma" }
     answer: c
-    explanation: "Pressão de vapor: pressão exercida pelo vapor em equilíbrio com o líquido a certa temperatura."
+    explanation: "O equilíbrio é dinâmico: moléculas continuam saindo e voltando do líquido na mesma taxa, com pressão de vapor constante."
 
   - id: fis-tcot-pressao-vapor-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-tcot-pressao-vapor]
+    statement: "Em relação a Pressão de vapor, qual afirmação está correta?"
+    options:
+      - { id: a, text: "pressão exercida pelo vapor em equilíbrio com o líquido a certa temperatura" }
+      - { id: b, text: "atinge equilíbrio dinâmico entre evaporação e condensação" }
+      - { id: c, text: "aumenta com a temperatura, pois mais moléculas escapam do líquido" }
+      - { id: d, text: "pressão total do ar úmido, incluindo os gases secos" }
+    answer: a
+    explanation: "Pressão de vapor: pressão exercida pelo vapor em equilíbrio com o líquido a certa temperatura."
+
+  - id: fis-tcot-pressao-vapor-g04
     type: true_false
     difficulty: easy
     skills: [fis-tcot-pressao-vapor]
@@ -133,20 +146,20 @@ questions:
     answer: true
     explanation: "Correto. Pressão de vapor: pressão exercida pelo vapor em equilíbrio com o líquido a certa temperatura."
 
-  - id: fis-tcot-pressao-vapor-g04
+  - id: fis-tcot-pressao-vapor-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-pressao-vapor]
     statement: "Qual conceito corresponde à descrição: pressão exercida pelo vapor em equilíbrio com o líquido a certa temperatura?"
     options:
       - { id: a, text: "Líquido em recipiente fechado" }
-      - { id: b, text: "Volatilidade" }
-      - { id: c, text: "Pressão de vapor" }
-      - { id: d, text: "Dependência da temperatura" }
-    answer: c
+      - { id: b, text: "Pressão de vapor" }
+      - { id: c, text: "Dependência da temperatura" }
+      - { id: d, text: "Volatilidade" }
+    answer: b
     explanation: "A descrição corresponde a Pressão de vapor: pressão exercida pelo vapor em equilíbrio com o líquido a certa temperatura."
 
-  - id: fis-tcot-pressao-vapor-g05
+  - id: fis-tcot-pressao-vapor-g06
     type: true_false
     difficulty: medium
     skills: [fis-tcot-pressao-vapor]
@@ -154,7 +167,7 @@ questions:
     answer: false
     explanation: "Incorreto. Pressão de vapor: pressão exercida pelo vapor em equilíbrio com o líquido a certa temperatura. A formulação \"pressão total do ar úmido, incluindo os gases secos\" é um erro comum."
 
-  - id: fis-tcot-pressao-vapor-g06
+  - id: fis-tcot-pressao-vapor-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-pressao-vapor]
@@ -167,7 +180,7 @@ questions:
     answer: d
     explanation: "Dependência da temperatura: aumenta com a temperatura, pois mais moléculas escapam do líquido."
 
-  - id: fis-tcot-pressao-vapor-g07
+  - id: fis-tcot-pressao-vapor-g08
     type: true_false
     difficulty: easy
     skills: [fis-tcot-pressao-vapor]
@@ -175,39 +188,26 @@ questions:
     answer: true
     explanation: "Correto. Dependência da temperatura: aumenta com a temperatura, pois mais moléculas escapam do líquido."
 
-  - id: fis-tcot-pressao-vapor-g08
+  - id: fis-tcot-pressao-vapor-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-pressao-vapor]
     statement: "Qual conceito corresponde à descrição: aumenta com a temperatura, pois mais moléculas escapam do líquido?"
     options:
-      - { id: a, text: "Líquido em recipiente fechado" }
-      - { id: b, text: "Pressão de vapor" }
+      - { id: a, text: "Pressão de vapor" }
+      - { id: b, text: "Dependência da temperatura" }
       - { id: c, text: "Volatilidade" }
-      - { id: d, text: "Dependência da temperatura" }
-    answer: d
+      - { id: d, text: "Líquido em recipiente fechado" }
+    answer: b
     explanation: "A descrição corresponde a Dependência da temperatura: aumenta com a temperatura, pois mais moléculas escapam do líquido."
 
-  - id: fis-tcot-pressao-vapor-g09
+  - id: fis-tcot-pressao-vapor-g10
     type: true_false
     difficulty: medium
     skills: [fis-tcot-pressao-vapor]
     statement: "Dependência da temperatura: diminui com a temperatura, pois o líquido fica mais denso."
     answer: false
     explanation: "Incorreto. Dependência da temperatura: aumenta com a temperatura, pois mais moléculas escapam do líquido. A formulação \"diminui com a temperatura, pois o líquido fica mais denso\" é um erro comum."
-
-  - id: fis-tcot-pressao-vapor-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-tcot-pressao-vapor]
-    statement: "Em relação a Líquido em recipiente fechado, qual afirmação está correta?"
-    options:
-      - { id: a, text: "atinge equilíbrio dinâmico entre evaporação e condensação" }
-      - { id: b, text: "cessa a evaporação quando o vapor se forma" }
-      - { id: c, text: "pressão exercida pelo vapor em equilíbrio com o líquido a certa temperatura" }
-      - { id: d, text: "líquidos com maior pressão de vapor evaporam mais facilmente, como o álcool" }
-    answer: a
-    explanation: "Líquido em recipiente fechado: atinge equilíbrio dinâmico entre evaporação e condensação."
 
   - id: fis-tcot-ebulicao-g01
     type: true_false
@@ -221,16 +221,29 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-ebulicao]
-    statement: "Em relação a Ebulição, qual afirmação está correta?"
+    statement: "No topo de uma montanha, o alimento cozinha mais devagar em água fervente porque:"
     options:
-      - { id: a, text: "ocorre para a água apenas na pressão de 1 atm" }
-      - { id: b, text: "passagem para vapor em toda a massa do líquido, com pressão de vapor igual à externa" }
-      - { id: c, text: "quanto maior a pressão externa, maior o ponto de ebulição" }
-      - { id: d, text: "evaporação que ocorre só na superfície, em qualquer temperatura" }
+      - { id: a, text: "a água fica mais densa e demora a aquecer" }
+      - { id: b, text: "a pressão menor reduz o ponto de ebulição da água" }
+      - { id: c, text: "o fogo queima com menos oxigênio, produzindo menos calor sempre" }
+      - { id: d, text: "a água não ferve acima de 1000 m de altitude" }
     answer: b
-    explanation: "Ebulição: passagem para vapor em toda a massa do líquido, com pressão de vapor igual à externa."
+    explanation: "Com pressão externa menor, a água ferve abaixo de 100 °C, e a temperatura do banho-maria é menor, atrasando o cozimento."
 
   - id: fis-tcot-ebulicao-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-tcot-ebulicao]
+    statement: "Em relação a Ebulição, qual afirmação está correta?"
+    options:
+      - { id: a, text: "quanto maior a pressão externa, maior o ponto de ebulição" }
+      - { id: b, text: "evaporação que ocorre só na superfície, em qualquer temperatura" }
+      - { id: c, text: "passagem para vapor em toda a massa do líquido, com pressão de vapor igual à externa" }
+      - { id: d, text: "ocorre para a água apenas na pressão de 1 atm" }
+    answer: c
+    explanation: "Ebulição: passagem para vapor em toda a massa do líquido, com pressão de vapor igual à externa."
+
+  - id: fis-tcot-ebulicao-g04
     type: true_false
     difficulty: easy
     skills: [fis-tcot-ebulicao]
@@ -238,20 +251,20 @@ questions:
     answer: true
     explanation: "Correto. Ebulição: passagem para vapor em toda a massa do líquido, com pressão de vapor igual à externa."
 
-  - id: fis-tcot-ebulicao-g04
+  - id: fis-tcot-ebulicao-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-ebulicao]
     statement: "Qual conceito corresponde à descrição: passagem para vapor em toda a massa do líquido, com pressão de vapor igual à externa?"
     options:
       - { id: a, text: "Ebulição a 100 °C" }
-      - { id: b, text: "Ebulição" }
-      - { id: c, text: "Altitude e cozimento" }
+      - { id: b, text: "Altitude e cozimento" }
+      - { id: c, text: "Ebulição" }
       - { id: d, text: "Influência da pressão" }
-    answer: b
+    answer: c
     explanation: "A descrição corresponde a Ebulição: passagem para vapor em toda a massa do líquido, com pressão de vapor igual à externa."
 
-  - id: fis-tcot-ebulicao-g05
+  - id: fis-tcot-ebulicao-g06
     type: true_false
     difficulty: medium
     skills: [fis-tcot-ebulicao]
@@ -259,20 +272,20 @@ questions:
     answer: false
     explanation: "Incorreto. Ebulição: passagem para vapor em toda a massa do líquido, com pressão de vapor igual à externa. A formulação \"evaporação que ocorre só na superfície, em qualquer temperatura\" é um erro comum."
 
-  - id: fis-tcot-ebulicao-g06
+  - id: fis-tcot-ebulicao-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-ebulicao]
     statement: "Em relação a Influência da pressão, qual afirmação está correta?"
     options:
       - { id: a, text: "em grandes altitudes a água ferve abaixo de 100 °C e o alimento cozinha mais devagar" }
-      - { id: b, text: "quanto maior a pressão, menor o ponto de ebulição" }
+      - { id: b, text: "quanto maior a pressão externa, maior o ponto de ebulição" }
       - { id: c, text: "ocorre para a água apenas na pressão de 1 atm" }
-      - { id: d, text: "quanto maior a pressão externa, maior o ponto de ebulição" }
-    answer: d
+      - { id: d, text: "quanto maior a pressão, menor o ponto de ebulição" }
+    answer: b
     explanation: "Influência da pressão: quanto maior a pressão externa, maior o ponto de ebulição."
 
-  - id: fis-tcot-ebulicao-g07
+  - id: fis-tcot-ebulicao-g08
     type: true_false
     difficulty: easy
     skills: [fis-tcot-ebulicao]
@@ -280,39 +293,26 @@ questions:
     answer: true
     explanation: "Correto. Influência da pressão: quanto maior a pressão externa, maior o ponto de ebulição."
 
-  - id: fis-tcot-ebulicao-g08
+  - id: fis-tcot-ebulicao-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-ebulicao]
     statement: "Qual conceito corresponde à descrição: quanto maior a pressão externa, maior o ponto de ebulição?"
     options:
-      - { id: a, text: "Altitude e cozimento" }
+      - { id: a, text: "Ebulição a 100 °C" }
       - { id: b, text: "Ebulição" }
-      - { id: c, text: "Ebulição a 100 °C" }
-      - { id: d, text: "Influência da pressão" }
-    answer: d
+      - { id: c, text: "Influência da pressão" }
+      - { id: d, text: "Altitude e cozimento" }
+    answer: c
     explanation: "A descrição corresponde a Influência da pressão: quanto maior a pressão externa, maior o ponto de ebulição."
 
-  - id: fis-tcot-ebulicao-g09
+  - id: fis-tcot-ebulicao-g10
     type: true_false
     difficulty: medium
     skills: [fis-tcot-ebulicao]
     statement: "Influência da pressão: quanto maior a pressão, menor o ponto de ebulição."
     answer: false
     explanation: "Incorreto. Influência da pressão: quanto maior a pressão externa, maior o ponto de ebulição. A formulação \"quanto maior a pressão, menor o ponto de ebulição\" é um erro comum."
-
-  - id: fis-tcot-ebulicao-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-tcot-ebulicao]
-    statement: "Em relação a Ebulição a 100 °C, qual afirmação está correta?"
-    options:
-      - { id: a, text: "em grandes altitudes a água ferve abaixo de 100 °C e o alimento cozinha mais devagar" }
-      - { id: b, text: "ocorre para a água apenas na pressão de 1 atm" }
-      - { id: c, text: "passagem para vapor em toda a massa do líquido, com pressão de vapor igual à externa" }
-      - { id: d, text: "ocorre para a água em qualquer pressão, pois é propriedade do líquido" }
-    answer: b
-    explanation: "Ebulição a 100 °C: ocorre para a água apenas na pressão de 1 atm."
 
   - id: fis-tcot-umidade-g01
     type: true_false
@@ -323,19 +323,42 @@ questions:
     explanation: "No ponto de orvalho o ar está saturado; abaixo dele, o excesso de vapor condensa em gotículas."
 
   - id: fis-tcot-umidade-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-tcot-umidade]
+    statement: "A pressão de vapor atual do ar é 10 hPa e a de saturação, na mesma temperatura, é 40 hPa. Qual é a umidade relativa, em porcentagem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "UR = 100·e/e_s = 100·10/40 = 25%."
+
+  - id: fis-tcot-umidade-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-tcot-umidade]
+    statement: "Em um dia quente e muito úmido, a sensação de abafamento ocorre porque:"
+    options:
+      - { id: a, text: "o ar úmido conduz mais calor para o corpo do que o seco" }
+      - { id: b, text: "a umidade aumenta a temperatura do ar em vários graus" }
+      - { id: c, text: "o vapor de água aquece o corpo por radiação" }
+      - { id: d, text: "a alta umidade relativa reduz a evaporação do suor e a perda de calor pelo corpo" }
+    answer: d
+    explanation: "O suor resfria o corpo ao evaporar; com o ar saturado, a evaporação fica lenta e o corpo perde menos calor."
+
+  - id: fis-tcot-umidade-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-umidade]
     statement: "Em relação a Umidade absoluta, qual afirmação está correta?"
     options:
-      - { id: a, text: "razão percentual entre pressão de vapor atual e a de saturação na temperatura" }
-      - { id: b, text: "razão entre massa de ar seco e vapor, sem unidade" }
-      - { id: c, text: "temperatura em que o vapor começa a condensar, com umidade relativa de 100%" }
-      - { id: d, text: "massa de vapor por volume de ar, em g/m³" }
-    answer: d
+      - { id: a, text: "razão entre massa de ar seco e vapor, sem unidade" }
+      - { id: b, text: "temperatura em que o vapor começa a condensar, com umidade relativa de 100%" }
+      - { id: c, text: "massa de vapor por volume de ar, em g/m³" }
+      - { id: d, text: "razão percentual entre pressão de vapor atual e a de saturação na temperatura" }
+    answer: c
     explanation: "Umidade absoluta: massa de vapor por volume de ar, em g/m³."
 
-  - id: fis-tcot-umidade-g03
+  - id: fis-tcot-umidade-g05
     type: true_false
     difficulty: easy
     skills: [fis-tcot-umidade]
@@ -343,20 +366,20 @@ questions:
     answer: true
     explanation: "Correto. Umidade absoluta: massa de vapor por volume de ar, em g/m³."
 
-  - id: fis-tcot-umidade-g04
+  - id: fis-tcot-umidade-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-umidade]
     statement: "Qual conceito corresponde à descrição: massa de vapor por volume de ar, em g/m³?"
     options:
-      - { id: a, text: "Umidade relativa" }
+      - { id: a, text: "Umidade absoluta" }
       - { id: b, text: "Saturação" }
-      - { id: c, text: "Umidade absoluta" }
-      - { id: d, text: "Ponto de orvalho" }
-    answer: c
+      - { id: c, text: "Ponto de orvalho" }
+      - { id: d, text: "Umidade relativa" }
+    answer: a
     explanation: "A descrição corresponde a Umidade absoluta: massa de vapor por volume de ar, em g/m³."
 
-  - id: fis-tcot-umidade-g05
+  - id: fis-tcot-umidade-g07
     type: true_false
     difficulty: medium
     skills: [fis-tcot-umidade]
@@ -364,7 +387,7 @@ questions:
     answer: false
     explanation: "Incorreto. Umidade absoluta: massa de vapor por volume de ar, em g/m³. A formulação \"razão entre massa de ar seco e vapor, sem unidade\" é um erro comum."
 
-  - id: fis-tcot-umidade-g06
+  - id: fis-tcot-umidade-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-umidade]
@@ -377,7 +400,7 @@ questions:
     answer: a
     explanation: "Umidade relativa: razão percentual entre pressão de vapor atual e a de saturação na temperatura."
 
-  - id: fis-tcot-umidade-g07
+  - id: fis-tcot-umidade-g09
     type: true_false
     difficulty: easy
     skills: [fis-tcot-umidade]
@@ -385,39 +408,18 @@ questions:
     answer: true
     explanation: "Correto. Umidade relativa: razão percentual entre pressão de vapor atual e a de saturação na temperatura."
 
-  - id: fis-tcot-umidade-g08
+  - id: fis-tcot-umidade-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-umidade]
     statement: "Qual conceito corresponde à descrição: razão percentual entre pressão de vapor atual e a de saturação na temperatura?"
     options:
-      - { id: a, text: "Umidade relativa" }
-      - { id: b, text: "Saturação" }
-      - { id: c, text: "Ponto de orvalho" }
-      - { id: d, text: "Umidade absoluta" }
-    answer: a
-    explanation: "A descrição corresponde a Umidade relativa: razão percentual entre pressão de vapor atual e a de saturação na temperatura."
-
-  - id: fis-tcot-umidade-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-tcot-umidade]
-    statement: "Umidade relativa: quantidade total de água líquida presente no ar."
-    answer: false
-    explanation: "Incorreto. Umidade relativa: razão percentual entre pressão de vapor atual e a de saturação na temperatura. A formulação \"quantidade total de água líquida presente no ar\" é um erro comum."
-
-  - id: fis-tcot-umidade-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-tcot-umidade]
-    statement: "Em relação a Ponto de orvalho, qual afirmação está correta?"
-    options:
-      - { id: a, text: "massa de vapor por volume de ar, em g/m³" }
-      - { id: b, text: "temperatura máxima do dia, quando a umidade é mínima" }
-      - { id: c, text: "temperatura em que o vapor começa a condensar, com umidade relativa de 100%" }
-      - { id: d, text: "limite de vapor que o ar pode conter a dada temperatura" }
+      - { id: a, text: "Saturação" }
+      - { id: b, text: "Umidade absoluta" }
+      - { id: c, text: "Umidade relativa" }
+      - { id: d, text: "Ponto de orvalho" }
     answer: c
-    explanation: "Ponto de orvalho: temperatura em que o vapor começa a condensar, com umidade relativa de 100%."
+    explanation: "A descrição corresponde a Umidade relativa: razão percentual entre pressão de vapor atual e a de saturação na temperatura."
 
   - id: fis-tcot-geladeira-g01
     type: true_false
@@ -431,16 +433,29 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-geladeira]
-    statement: "Em relação a Geladeira, qual afirmação está correta?"
+    statement: "Com a porta da geladeira aberta em uma cozinha fechada, a temperatura média da cozinha:"
     options:
-      - { id: a, text: "remove calor do interior e o libera no ambiente, gastando trabalho" }
-      - { id: b, text: "evaporação absorve calor no interior; condensação libera calor na serpentina externa" }
-      - { id: c, text: "aumenta a pressão do fluido, permitindo que ele condense liberando calor" }
-      - { id: d, text: "cria frio do nada, sem transferir calor para fora" }
+      - { id: a, text: "não cai: o calor retirado do interior é liberado no ambiente, além da energia do compressor" }
+      - { id: b, text: "permanece exatamente igual, pois a geladeira apenas circula o ar" }
+      - { id: c, text: "cai pela metade, pois a geladeira desumidifica o ar" }
+      - { id: d, text: "cai, pois o frio escapa da geladeira" }
     answer: a
-    explanation: "Geladeira: remove calor do interior e o libera no ambiente, gastando trabalho."
+    explanation: "A geladeira é bomba de calor: retira Q_fria de dentro, mas libera Q_fria + W atrás; com a porta aberta, o saldo é aquecimento."
 
   - id: fis-tcot-geladeira-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-tcot-geladeira]
+    statement: "Em relação a Geladeira, qual afirmação está correta?"
+    options:
+      - { id: a, text: "cria frio do nada, sem transferir calor para fora" }
+      - { id: b, text: "evaporação absorve calor no interior; condensação libera calor na serpentina externa" }
+      - { id: c, text: "aumenta a pressão do fluido, permitindo que ele condense liberando calor" }
+      - { id: d, text: "remove calor do interior e o libera no ambiente, gastando trabalho" }
+    answer: d
+    explanation: "Geladeira: remove calor do interior e o libera no ambiente, gastando trabalho."
+
+  - id: fis-tcot-geladeira-g04
     type: true_false
     difficulty: easy
     skills: [fis-tcot-geladeira]
@@ -448,7 +463,7 @@ questions:
     answer: true
     explanation: "Correto. Geladeira: remove calor do interior e o libera no ambiente, gastando trabalho."
 
-  - id: fis-tcot-geladeira-g04
+  - id: fis-tcot-geladeira-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-geladeira]
@@ -461,7 +476,7 @@ questions:
     answer: a
     explanation: "A descrição corresponde a Geladeira: remove calor do interior e o libera no ambiente, gastando trabalho."
 
-  - id: fis-tcot-geladeira-g05
+  - id: fis-tcot-geladeira-g06
     type: true_false
     difficulty: medium
     skills: [fis-tcot-geladeira]
@@ -469,20 +484,20 @@ questions:
     answer: false
     explanation: "Incorreto. Geladeira: remove calor do interior e o libera no ambiente, gastando trabalho. A formulação \"cria frio do nada, sem transferir calor para fora\" é um erro comum."
 
-  - id: fis-tcot-geladeira-g06
+  - id: fis-tcot-geladeira-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-geladeira]
     statement: "Em relação a Ciclo de refrigeração, qual afirmação está correta?"
     options:
-      - { id: a, text: "evaporação absorve calor no interior; condensação libera calor na serpentina externa" }
-      - { id: b, text: "aumenta a pressão do fluido, permitindo que ele condense liberando calor" }
-      - { id: c, text: "compressão do líquido no congelador para retirar calor" }
-      - { id: d, text: "o calor flui do frio para o quente apenas com trabalho externo" }
-    answer: a
+      - { id: a, text: "o calor flui do frio para o quente apenas com trabalho externo" }
+      - { id: b, text: "evaporação absorve calor no interior; condensação libera calor na serpentina externa" }
+      - { id: c, text: "aumenta a pressão do fluido, permitindo que ele condense liberando calor" }
+      - { id: d, text: "compressão do líquido no congelador para retirar calor" }
+    answer: b
     explanation: "Ciclo de refrigeração: evaporação absorve calor no interior; condensação libera calor na serpentina externa."
 
-  - id: fis-tcot-geladeira-g07
+  - id: fis-tcot-geladeira-g08
     type: true_false
     difficulty: easy
     skills: [fis-tcot-geladeira]
@@ -490,39 +505,26 @@ questions:
     answer: true
     explanation: "Correto. Ciclo de refrigeração: evaporação absorve calor no interior; condensação libera calor na serpentina externa."
 
-  - id: fis-tcot-geladeira-g08
+  - id: fis-tcot-geladeira-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-geladeira]
     statement: "Qual conceito corresponde à descrição: evaporação absorve calor no interior; condensação libera calor na serpentina externa?"
     options:
       - { id: a, text: "Geladeira" }
-      - { id: b, text: "Ciclo de refrigeração" }
-      - { id: c, text: "Papel do compressor" }
-      - { id: d, text: "Segunda lei" }
-    answer: b
+      - { id: b, text: "Segunda lei" }
+      - { id: c, text: "Ciclo de refrigeração" }
+      - { id: d, text: "Papel do compressor" }
+    answer: c
     explanation: "A descrição corresponde a Ciclo de refrigeração: evaporação absorve calor no interior; condensação libera calor na serpentina externa."
 
-  - id: fis-tcot-geladeira-g09
+  - id: fis-tcot-geladeira-g10
     type: true_false
     difficulty: medium
     skills: [fis-tcot-geladeira]
     statement: "Ciclo de refrigeração: compressão do líquido no congelador para retirar calor."
     answer: false
     explanation: "Incorreto. Ciclo de refrigeração: evaporação absorve calor no interior; condensação libera calor na serpentina externa. A formulação \"compressão do líquido no congelador para retirar calor\" é um erro comum."
-
-  - id: fis-tcot-geladeira-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-tcot-geladeira]
-    statement: "Em relação a Papel do compressor, qual afirmação está correta?"
-    options:
-      - { id: a, text: "remove calor do interior e o libera no ambiente, gastando trabalho" }
-      - { id: b, text: "aumenta a pressão do fluido, permitindo que ele condense liberando calor" }
-      - { id: c, text: "só empurra o ar frio para dentro da geladeira" }
-      - { id: d, text: "o calor flui do frio para o quente apenas com trabalho externo" }
-    answer: b
-    explanation: "Papel do compressor: aumenta a pressão do fluido, permitindo que ele condense liberando calor."
 
   - id: fis-tcot-maquina-termica-g01
     type: numeric
@@ -535,19 +537,42 @@ questions:
     explanation: "η = 1 - Q_fria/Q_quente = 1 - 600/1000 = 0.4, ou 40%."
 
   - id: fis-tcot-maquina-termica-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-tcot-maquina-termica]
+    statement: "Uma máquina térmica recebe 1000 J da fonte quente e cede 600 J à fonte fria. Qual é o trabalho realizado, em joules? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 400
+    explanation: "W = Q_quente - Q_fria = 1000 - 600 = 400 J."
+
+  - id: fis-tcot-maquina-termica-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-tcot-maquina-termica]
+    statement: "Nenhuma máquina térmica em ciclo tem rendimento de 100% porque:"
+    options:
+      - { id: a, text: "o atrito sempre aquece a fonte quente" }
+      - { id: b, text: "precisa ceder calor à fonte fria, como exige a segunda lei" }
+      - { id: c, text: "o trabalho é sempre maior que o calor recebido" }
+      - { id: d, text: "a energia não se conserva nas máquinas" }
+    answer: b
+    explanation: "Para converter calor em trabalho continuamente em ciclo, parte do calor deve ir à fonte fria: só uma máquina de uma fonte (100%) violaria a segunda lei."
+
+  - id: fis-tcot-maquina-termica-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-maquina-termica]
     statement: "Em relação a Máquina térmica, qual afirmação está correta?"
     options:
-      - { id: a, text: "a máquina recebe calor da quente, realiza trabalho e cede calor à fria" }
-      - { id: b, text: "$\\eta = 1 - \\frac{Q_{fria}}{Q_{quente}}$" }
-      - { id: c, text: "converte trabalho em calor sem fonte fria" }
-      - { id: d, text: "converte calor em trabalho entre fonte quente e fria" }
-    answer: d
+      - { id: a, text: "$\\eta = 1 - \\frac{Q_{fria}}{Q_{quente}}$" }
+      - { id: b, text: "converte calor em trabalho entre fonte quente e fria" }
+      - { id: c, text: "a máquina recebe calor da quente, realiza trabalho e cede calor à fria" }
+      - { id: d, text: "converte trabalho em calor sem fonte fria" }
+    answer: b
     explanation: "Máquina térmica: converte calor em trabalho entre fonte quente e fria."
 
-  - id: fis-tcot-maquina-termica-g03
+  - id: fis-tcot-maquina-termica-g05
     type: true_false
     difficulty: easy
     skills: [fis-tcot-maquina-termica]
@@ -555,20 +580,20 @@ questions:
     answer: true
     explanation: "Correto. Máquina térmica: converte calor em trabalho entre fonte quente e fria."
 
-  - id: fis-tcot-maquina-termica-g04
+  - id: fis-tcot-maquina-termica-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-maquina-termica]
     statement: "Qual conceito corresponde à descrição: converte calor em trabalho entre fonte quente e fria?"
     options:
-      - { id: a, text: "Fonte quente e fria" }
-      - { id: b, text: "Máquina térmica" }
-      - { id: c, text: "Segunda lei e rendimento" }
-      - { id: d, text: "Rendimento da máquina" }
-    answer: b
+      - { id: a, text: "Segunda lei e rendimento" }
+      - { id: b, text: "Rendimento da máquina" }
+      - { id: c, text: "Máquina térmica" }
+      - { id: d, text: "Fonte quente e fria" }
+    answer: c
     explanation: "A descrição corresponde a Máquina térmica: converte calor em trabalho entre fonte quente e fria."
 
-  - id: fis-tcot-maquina-termica-g05
+  - id: fis-tcot-maquina-termica-g07
     type: true_false
     difficulty: medium
     skills: [fis-tcot-maquina-termica]
@@ -576,20 +601,20 @@ questions:
     answer: false
     explanation: "Incorreto. Máquina térmica: converte calor em trabalho entre fonte quente e fria. A formulação \"converte trabalho em calor sem fonte fria\" é um erro comum."
 
-  - id: fis-tcot-maquina-termica-g06
+  - id: fis-tcot-maquina-termica-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-maquina-termica]
     statement: "Em relação a Rendimento da máquina, qual afirmação está correta?"
     options:
-      - { id: a, text: "nenhuma máquina tem rendimento 100% operando em ciclo" }
-      - { id: b, text: "$\\eta = \\frac{Q_{quente}}{Q_{fria}}$, que passaria de 1" }
-      - { id: c, text: "$\\eta = 1 - \\frac{Q_{fria}}{Q_{quente}}$" }
-      - { id: d, text: "a máquina recebe calor da quente, realiza trabalho e cede calor à fria" }
-    answer: c
+      - { id: a, text: "a máquina recebe calor da quente, realiza trabalho e cede calor à fria" }
+      - { id: b, text: "$\\eta = 1 - \\frac{Q_{fria}}{Q_{quente}}$" }
+      - { id: c, text: "nenhuma máquina tem rendimento 100% operando em ciclo" }
+      - { id: d, text: "$\\eta = \\frac{Q_{quente}}{Q_{fria}}$, que passaria de 1" }
+    answer: b
     explanation: "Rendimento da máquina: $\\eta = 1 - \\frac{Q_{fria}}{Q_{quente}}$."
 
-  - id: fis-tcot-maquina-termica-g07
+  - id: fis-tcot-maquina-termica-g09
     type: true_false
     difficulty: easy
     skills: [fis-tcot-maquina-termica]
@@ -597,39 +622,18 @@ questions:
     answer: true
     explanation: "Correto. Rendimento da máquina: $\\eta = 1 - \\frac{Q_{fria}}{Q_{quente}}$."
 
-  - id: fis-tcot-maquina-termica-g08
+  - id: fis-tcot-maquina-termica-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-maquina-termica]
     statement: "Qual conceito corresponde à descrição: $\\eta = 1 - \\frac{Q_{fria}}{Q_{quente}}$?"
     options:
-      - { id: a, text: "Fonte quente e fria" }
+      - { id: a, text: "Segunda lei e rendimento" }
       - { id: b, text: "Rendimento da máquina" }
-      - { id: c, text: "Segunda lei e rendimento" }
+      - { id: c, text: "Fonte quente e fria" }
       - { id: d, text: "Máquina térmica" }
     answer: b
     explanation: "A descrição corresponde a Rendimento da máquina: $\\eta = 1 - \\frac{Q_{fria}}{Q_{quente}}$."
-
-  - id: fis-tcot-maquina-termica-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-tcot-maquina-termica]
-    statement: "Rendimento da máquina: $\\eta = \\frac{Q_{quente}}{Q_{fria}}$, que passaria de 1."
-    answer: false
-    explanation: "Incorreto. Rendimento da máquina: $\\eta = 1 - \\frac{Q_{fria}}{Q_{quente}}$. A formulação \"$\\eta = \\frac{Q_{quente}}{Q_{fria}}$, que passaria de 1\" é um erro comum."
-
-  - id: fis-tcot-maquina-termica-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-tcot-maquina-termica]
-    statement: "Em relação a Fonte quente e fria, qual afirmação está correta?"
-    options:
-      - { id: a, text: "converte calor em trabalho entre fonte quente e fria" }
-      - { id: b, text: "a máquina recebe calor da quente, realiza trabalho e cede calor à fria" }
-      - { id: c, text: "nenhuma máquina tem rendimento 100% operando em ciclo" }
-      - { id: d, text: "a máquina só precisa da fonte quente, pois a fria é opcional" }
-    answer: b
-    explanation: "Fonte quente e fria: a máquina recebe calor da quente, realiza trabalho e cede calor à fria."
 
   - id: fis-tcot-ciclo-carnot-g01
     type: numeric
@@ -642,19 +646,42 @@ questions:
     explanation: "η = 1 - T_fria/T_quente = 1 - 300/400 = 0.25, ou 25%."
 
   - id: fis-tcot-ciclo-carnot-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-tcot-ciclo-carnot]
+    statement: "Uma máquina de Carnot opera entre 400 K e uma fonte fria, com rendimento de 25%. Qual é a temperatura da fonte fria, em K? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 300
+    explanation: "η = 1 - T_f/T_q, logo T_f = T_q·(1 - η) = 400·(1 - 0.25) = 300 K."
+
+  - id: fis-tcot-ciclo-carnot-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-tcot-ciclo-carnot]
+    statement: "O ciclo de Carnot é composto por:"
+    options:
+      - { id: a, text: "duas isobáricas e duas isocóricas" }
+      - { id: b, text: "duas isotérmicas e duas isocóricas" }
+      - { id: c, text: "duas isotérmicas e duas adiabáticas reversíveis" }
+      - { id: d, text: "quatro adiabáticas" }
+    answer: c
+    explanation: "Alternam-se trocas de calor reversíveis (isotérmicas) com expansões e compressões sem troca de calor (adiabáticas), o que maximiza o rendimento."
+
+  - id: fis-tcot-ciclo-carnot-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-ciclo-carnot]
     statement: "Em relação a Ciclo de Carnot, qual afirmação está correta?"
     options:
-      - { id: a, text: "obrigatórias na fórmula de Carnot" }
-      - { id: b, text: "duas isotérmicas e duas adiabáticas reversíveis, com rendimento máximo" }
-      - { id: c, text: "$\\eta = 1 - \\frac{T_{fria}}{T_{quente}}$, temperaturas em kelvin" }
-      - { id: d, text: "ciclo com duas isocóricas, que teria rendimento máximo" }
-    answer: b
+      - { id: a, text: "$\\eta = 1 - \\frac{T_{fria}}{T_{quente}}$, temperaturas em kelvin" }
+      - { id: b, text: "obrigatórias na fórmula de Carnot" }
+      - { id: c, text: "ciclo com duas isocóricas, que teria rendimento máximo" }
+      - { id: d, text: "duas isotérmicas e duas adiabáticas reversíveis, com rendimento máximo" }
+    answer: d
     explanation: "Ciclo de Carnot: duas isotérmicas e duas adiabáticas reversíveis, com rendimento máximo."
 
-  - id: fis-tcot-ciclo-carnot-g03
+  - id: fis-tcot-ciclo-carnot-g05
     type: true_false
     difficulty: medium
     skills: [fis-tcot-ciclo-carnot]
@@ -662,20 +689,20 @@ questions:
     answer: true
     explanation: "Correto. Ciclo de Carnot: duas isotérmicas e duas adiabáticas reversíveis, com rendimento máximo."
 
-  - id: fis-tcot-ciclo-carnot-g04
+  - id: fis-tcot-ciclo-carnot-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-ciclo-carnot]
     statement: "Qual conceito corresponde à descrição: duas isotérmicas e duas adiabáticas reversíveis, com rendimento máximo?"
     options:
-      - { id: a, text: "Temperaturas em kelvin" }
-      - { id: b, text: "Teorema de Carnot" }
-      - { id: c, text: "Rendimento de Carnot" }
-      - { id: d, text: "Ciclo de Carnot" }
-    answer: d
+      - { id: a, text: "Ciclo de Carnot" }
+      - { id: b, text: "Rendimento de Carnot" }
+      - { id: c, text: "Teorema de Carnot" }
+      - { id: d, text: "Temperaturas em kelvin" }
+    answer: a
     explanation: "A descrição corresponde a Ciclo de Carnot: duas isotérmicas e duas adiabáticas reversíveis, com rendimento máximo."
 
-  - id: fis-tcot-ciclo-carnot-g05
+  - id: fis-tcot-ciclo-carnot-g07
     type: true_false
     difficulty: hard
     skills: [fis-tcot-ciclo-carnot]
@@ -683,20 +710,20 @@ questions:
     answer: false
     explanation: "Incorreto. Ciclo de Carnot: duas isotérmicas e duas adiabáticas reversíveis, com rendimento máximo. A formulação \"ciclo com duas isocóricas, que teria rendimento máximo\" é um erro comum."
 
-  - id: fis-tcot-ciclo-carnot-g06
+  - id: fis-tcot-ciclo-carnot-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-ciclo-carnot]
     statement: "Em relação a Rendimento de Carnot, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\eta = 1 - \\frac{T_{fria}}{T_{quente}}$, temperaturas em kelvin" }
+      - { id: a, text: "obrigatórias na fórmula de Carnot" }
       - { id: b, text: "$\\eta = 1 - \\frac{T_{quente}}{T_{fria}}$, invertendo as temperaturas" }
       - { id: c, text: "nenhuma máquina entre as mesmas temperaturas supera o rendimento de Carnot" }
-      - { id: d, text: "obrigatórias na fórmula de Carnot" }
-    answer: a
+      - { id: d, text: "$\\eta = 1 - \\frac{T_{fria}}{T_{quente}}$, temperaturas em kelvin" }
+    answer: d
     explanation: "Rendimento de Carnot: $\\eta = 1 - \\frac{T_{fria}}{T_{quente}}$, temperaturas em kelvin."
 
-  - id: fis-tcot-ciclo-carnot-g07
+  - id: fis-tcot-ciclo-carnot-g09
     type: true_false
     difficulty: medium
     skills: [fis-tcot-ciclo-carnot]
@@ -704,39 +731,18 @@ questions:
     answer: true
     explanation: "Correto. Rendimento de Carnot: $\\eta = 1 - \\frac{T_{fria}}{T_{quente}}$, temperaturas em kelvin."
 
-  - id: fis-tcot-ciclo-carnot-g08
+  - id: fis-tcot-ciclo-carnot-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-ciclo-carnot]
     statement: "Qual conceito corresponde à descrição: $\\eta = 1 - \\frac{T_{fria}}{T_{quente}}$, temperaturas em kelvin?"
     options:
-      - { id: a, text: "Temperaturas em kelvin" }
-      - { id: b, text: "Ciclo de Carnot" }
-      - { id: c, text: "Teorema de Carnot" }
+      - { id: a, text: "Teorema de Carnot" }
+      - { id: b, text: "Temperaturas em kelvin" }
+      - { id: c, text: "Ciclo de Carnot" }
       - { id: d, text: "Rendimento de Carnot" }
     answer: d
     explanation: "A descrição corresponde a Rendimento de Carnot: $\\eta = 1 - \\frac{T_{fria}}{T_{quente}}$, temperaturas em kelvin."
-
-  - id: fis-tcot-ciclo-carnot-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-tcot-ciclo-carnot]
-    statement: "Rendimento de Carnot: $\\eta = 1 - \\frac{T_{quente}}{T_{fria}}$, invertendo as temperaturas."
-    answer: false
-    explanation: "Incorreto. Rendimento de Carnot: $\\eta = 1 - \\frac{T_{fria}}{T_{quente}}$, temperaturas em kelvin. A formulação \"$\\eta = 1 - \\frac{T_{quente}}{T_{fria}}$, invertendo as temperaturas\" é um erro comum."
-
-  - id: fis-tcot-ciclo-carnot-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-tcot-ciclo-carnot]
-    statement: "Em relação a Temperaturas em kelvin, qual afirmação está correta?"
-    options:
-      - { id: a, text: "duas isotérmicas e duas adiabáticas reversíveis, com rendimento máximo" }
-      - { id: b, text: "nenhuma máquina entre as mesmas temperaturas supera o rendimento de Carnot" }
-      - { id: c, text: "podem ser em Celsius, pois a razão não muda" }
-      - { id: d, text: "obrigatórias na fórmula de Carnot" }
-    answer: d
-    explanation: "Temperaturas em kelvin: obrigatórias na fórmula de Carnot."
 
   - id: fis-tcot-entropia-g01
     type: true_false
@@ -747,19 +753,42 @@ questions:
     explanation: "A segunda lei garante ΔS ≥ 0 para o universo; em sistema isolado, a entropia só cresce ou se mantém em processos reversíveis."
 
   - id: fis-tcot-entropia-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-tcot-entropia]
+    statement: "Um sistema recebe 200 J de calor de forma reversível a 400 K. Qual é a variação de entropia, em J/K? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,5
+    explanation: "ΔS = Q/T = 200/400 = 0,5 J/K."
+
+  - id: fis-tcot-entropia-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-tcot-entropia]
+    statement: "A segunda lei da termodinâmica afirma que, em processos espontâneos:"
+    options:
+      - { id: a, text: "a energia total do universo aumenta" }
+      - { id: b, text: "a entropia total sempre diminui" }
+      - { id: c, text: "a entropia total do universo aumenta (ou se mantém, em processos reversíveis)" }
+      - { id: d, text: "a entropia se conserva em qualquer processo" }
+    answer: c
+    explanation: "Processos reais são irreversíveis e geram entropia: ΔS_universo ≥ 0, com igualdade apenas no limite reversível."
+
+  - id: fis-tcot-entropia-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-entropia]
     statement: "Em relação a Entropia, qual afirmação está correta?"
     options:
-      - { id: a, text: "medida da dispersão de energia, que cresce em processos irreversíveis" }
+      - { id: a, text: "a entropia do universo não diminui em processos espontâneos" }
       - { id: b, text: "tem variação de entropia nula no universo, com $\\Delta S = Q/T$ nos caminhos" }
       - { id: c, text: "energia total do sistema, que se conserva sempre" }
-      - { id: d, text: "a entropia do universo não diminui em processos espontâneos" }
-    answer: a
+      - { id: d, text: "medida da dispersão de energia, que cresce em processos irreversíveis" }
+    answer: d
     explanation: "Entropia: medida da dispersão de energia, que cresce em processos irreversíveis."
 
-  - id: fis-tcot-entropia-g03
+  - id: fis-tcot-entropia-g05
     type: true_false
     difficulty: medium
     skills: [fis-tcot-entropia]
@@ -767,20 +796,20 @@ questions:
     answer: true
     explanation: "Correto. Entropia: medida da dispersão de energia, que cresce em processos irreversíveis."
 
-  - id: fis-tcot-entropia-g04
+  - id: fis-tcot-entropia-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-entropia]
     statement: "Qual conceito corresponde à descrição: medida da dispersão de energia, que cresce em processos irreversíveis?"
     options:
-      - { id: a, text: "Processo reversível" }
-      - { id: b, text: "Morte térmica" }
-      - { id: c, text: "Segunda lei da termodinâmica" }
+      - { id: a, text: "Morte térmica" }
+      - { id: b, text: "Segunda lei da termodinâmica" }
+      - { id: c, text: "Processo reversível" }
       - { id: d, text: "Entropia" }
     answer: d
     explanation: "A descrição corresponde a Entropia: medida da dispersão de energia, que cresce em processos irreversíveis."
 
-  - id: fis-tcot-entropia-g05
+  - id: fis-tcot-entropia-g07
     type: true_false
     difficulty: hard
     skills: [fis-tcot-entropia]
@@ -788,7 +817,7 @@ questions:
     answer: false
     explanation: "Incorreto. Entropia: medida da dispersão de energia, que cresce em processos irreversíveis. A formulação \"energia total do sistema, que se conserva sempre\" é um erro comum."
 
-  - id: fis-tcot-entropia-g06
+  - id: fis-tcot-entropia-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-entropia]
@@ -801,7 +830,7 @@ questions:
     answer: d
     explanation: "Segunda lei da termodinâmica: a entropia do universo não diminui em processos espontâneos."
 
-  - id: fis-tcot-entropia-g07
+  - id: fis-tcot-entropia-g09
     type: true_false
     difficulty: medium
     skills: [fis-tcot-entropia]
@@ -809,39 +838,18 @@ questions:
     answer: true
     explanation: "Correto. Segunda lei da termodinâmica: a entropia do universo não diminui em processos espontâneos."
 
-  - id: fis-tcot-entropia-g08
+  - id: fis-tcot-entropia-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-entropia]
     statement: "Qual conceito corresponde à descrição: a entropia do universo não diminui em processos espontâneos?"
     options:
-      - { id: a, text: "Morte térmica" }
-      - { id: b, text: "Entropia" }
-      - { id: c, text: "Processo reversível" }
-      - { id: d, text: "Segunda lei da termodinâmica" }
-    answer: d
-    explanation: "A descrição corresponde a Segunda lei da termodinâmica: a entropia do universo não diminui em processos espontâneos."
-
-  - id: fis-tcot-entropia-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-tcot-entropia]
-    statement: "Segunda lei da termodinâmica: a entropia do universo sempre diminui nos processos espontâneos."
-    answer: false
-    explanation: "Incorreto. Segunda lei da termodinâmica: a entropia do universo não diminui em processos espontâneos. A formulação \"a entropia do universo sempre diminui nos processos espontâneos\" é um erro comum."
-
-  - id: fis-tcot-entropia-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-tcot-entropia]
-    statement: "Em relação a Processo reversível, qual afirmação está correta?"
-    options:
-      - { id: a, text: "tem entropia sempre crescente, pois não pode ser desfeito" }
-      - { id: b, text: "medida da dispersão de energia, que cresce em processos irreversíveis" }
-      - { id: c, text: "tem variação de entropia nula no universo, com $\\Delta S = Q/T$ nos caminhos" }
-      - { id: d, text: "idealização de equilíbrio máximo em que não há mais trabalho útil disponível" }
+      - { id: a, text: "Entropia" }
+      - { id: b, text: "Morte térmica" }
+      - { id: c, text: "Segunda lei da termodinâmica" }
+      - { id: d, text: "Processo reversível" }
     answer: c
-    explanation: "Processo reversível: tem variação de entropia nula no universo, com $\\Delta S = Q/T$ nos caminhos."
+    explanation: "A descrição corresponde a Segunda lei da termodinâmica: a entropia do universo não diminui em processos espontâneos."
 
   - id: fis-tcot-conducao-casa-g01
     type: numeric
@@ -854,6 +862,29 @@ questions:
     explanation: "Φ = kAΔT/L = 0,5·2·26/0,1 = 260 W."
 
   - id: fis-tcot-conducao-casa-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-tcot-conducao-casa]
+    statement: "Uma parede de 2 m² e 0,1 m de espessura, com condutividade 0,5 W/(m·K), separa ambientes com diferença de 26 °C. Qual é o fluxo de calor, em watts? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 260
+    explanation: "Φ = kAΔT/L = 0,5·2·26/0,1 = 260 W."
+
+  - id: fis-tcot-conducao-casa-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-tcot-conducao-casa]
+    statement: "Para reduzir a perda de calor de uma casa no inverno, o mais eficaz é:"
+    options:
+      - { id: a, text: "aumentar a área de vidro simples nas janelas" }
+      - { id: b, text: "usar isolantes de baixa condutividade e vedar frestas, reduzindo condução e convecção" }
+      - { id: c, text: "pintar as paredes de preto para absorver mais calor" }
+      - { id: d, text: "deixar janelas abertas para o ar circular" }
+    answer: b
+    explanation: "A perda ocorre por condução nas paredes e por convecção nas frestas; isolamento e vedação atacam as duas vias."
+
+  - id: fis-tcot-conducao-casa-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-conducao-casa]
@@ -866,7 +897,7 @@ questions:
     answer: d
     explanation: "Isolamento de paredes: reduz o fluxo de calor por condução com materiais de baixa condutividade."
 
-  - id: fis-tcot-conducao-casa-g03
+  - id: fis-tcot-conducao-casa-g05
     type: true_false
     difficulty: medium
     skills: [fis-tcot-conducao-casa]
@@ -874,7 +905,7 @@ questions:
     answer: true
     explanation: "Correto. Isolamento de paredes: reduz o fluxo de calor por condução com materiais de baixa condutividade."
 
-  - id: fis-tcot-conducao-casa-g04
+  - id: fis-tcot-conducao-casa-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-conducao-casa]
@@ -882,12 +913,12 @@ questions:
     options:
       - { id: a, text: "Condução em uma parede" }
       - { id: b, text: "Roupas de inverno" }
-      - { id: c, text: "Vidro duplo" }
-      - { id: d, text: "Isolamento de paredes" }
-    answer: d
+      - { id: c, text: "Isolamento de paredes" }
+      - { id: d, text: "Vidro duplo" }
+    answer: c
     explanation: "A descrição corresponde a Isolamento de paredes: reduz o fluxo de calor por condução com materiais de baixa condutividade."
 
-  - id: fis-tcot-conducao-casa-g05
+  - id: fis-tcot-conducao-casa-g07
     type: true_false
     difficulty: hard
     skills: [fis-tcot-conducao-casa]
@@ -895,20 +926,20 @@ questions:
     answer: false
     explanation: "Incorreto. Isolamento de paredes: reduz o fluxo de calor por condução com materiais de baixa condutividade. A formulação \"aumenta a condução para equilibrar a temperatura mais rápido\" é um erro comum."
 
-  - id: fis-tcot-conducao-casa-g06
+  - id: fis-tcot-conducao-casa-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-conducao-casa]
     statement: "Em relação a Roupas de inverno, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\Phi = \\frac{k A \\Delta T}{L}$, maior com maior área e menor espessura" }
-      - { id: b, text: "produzem calor para aquecer o corpo" }
-      - { id: c, text: "isolam o corpo e reduzem a perda de calor" }
-      - { id: d, text: "a camada de ar reduz condução e convecção entre ambientes" }
-    answer: c
+      - { id: a, text: "produzem calor para aquecer o corpo" }
+      - { id: b, text: "$\\Phi = \\frac{k A \\Delta T}{L}$, maior com maior área e menor espessura" }
+      - { id: c, text: "a camada de ar reduz condução e convecção entre ambientes" }
+      - { id: d, text: "isolam o corpo e reduzem a perda de calor" }
+    answer: d
     explanation: "Roupas de inverno: isolam o corpo e reduzem a perda de calor."
 
-  - id: fis-tcot-conducao-casa-g07
+  - id: fis-tcot-conducao-casa-g09
     type: true_false
     difficulty: medium
     skills: [fis-tcot-conducao-casa]
@@ -916,39 +947,18 @@ questions:
     answer: true
     explanation: "Correto. Roupas de inverno: isolam o corpo e reduzem a perda de calor."
 
-  - id: fis-tcot-conducao-casa-g08
+  - id: fis-tcot-conducao-casa-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-conducao-casa]
     statement: "Qual conceito corresponde à descrição: isolam o corpo e reduzem a perda de calor?"
     options:
-      - { id: a, text: "Isolamento de paredes" }
+      - { id: a, text: "Vidro duplo" }
       - { id: b, text: "Condução em uma parede" }
-      - { id: c, text: "Vidro duplo" }
-      - { id: d, text: "Roupas de inverno" }
-    answer: d
-    explanation: "A descrição corresponde a Roupas de inverno: isolam o corpo e reduzem a perda de calor."
-
-  - id: fis-tcot-conducao-casa-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-tcot-conducao-casa]
-    statement: "Roupas de inverno: produzem calor para aquecer o corpo."
-    answer: false
-    explanation: "Incorreto. Roupas de inverno: isolam o corpo e reduzem a perda de calor. A formulação \"produzem calor para aquecer o corpo\" é um erro comum."
-
-  - id: fis-tcot-conducao-casa-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-tcot-conducao-casa]
-    statement: "Em relação a Vidro duplo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$\\Phi = \\frac{k A \\Delta T}{L}$, maior com maior área e menor espessura" }
-      - { id: b, text: "reduz o fluxo de calor por condução com materiais de baixa condutividade" }
-      - { id: c, text: "a camada de ar reduz condução e convecção entre ambientes" }
-      - { id: d, text: "aumenta a perda de calor por ter duas superfícies" }
+      - { id: c, text: "Roupas de inverno" }
+      - { id: d, text: "Isolamento de paredes" }
     answer: c
-    explanation: "Vidro duplo: a camada de ar reduz condução e convecção entre ambientes."
+    explanation: "A descrição corresponde a Roupas de inverno: isolam o corpo e reduzem a perda de calor."
 
   - id: fis-tcot-efeito-estufa-g01
     type: true_false
@@ -960,18 +970,31 @@ questions:
 
   - id: fis-tcot-efeito-estufa-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-tcot-efeito-estufa]
+    statement: "Os gases de efeito estufa atuam principalmente:"
+    options:
+      - { id: a, text: "impedindo a entrada de qualquer radiação solar" }
+      - { id: b, text: "bloqueando o oxigênio da atmosfera" }
+      - { id: c, text: "refletindo toda a luz solar de volta ao espaço" }
+      - { id: d, text: "absorvendo e reemitindo radiação infravermelha emitida pela superfície" }
+    answer: d
+    explanation: "A superfície emite infravermelho, que é absorvido por CO₂, vapor de água e metano; parte dessa energia é reemitida para baixo, aquecendo a baixa atmosfera."
+
+  - id: fis-tcot-efeito-estufa-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-efeito-estufa]
     statement: "Em relação a Efeito estufa, qual afirmação está correta?"
     options:
       - { id: a, text: "equilíbrio entre energia solar absorvida e energia emitida pela Terra" }
-      - { id: b, text: "absorvem e reemitem radiação infravermelha emitida pela superfície" }
-      - { id: c, text: "reflexão de toda a luz solar de volta ao espaço pelos gases" }
-      - { id: d, text: "retenção de radiação infravermelha por gases como CO₂ e vapor de água" }
-    answer: d
+      - { id: b, text: "retenção de radiação infravermelha por gases como CO₂ e vapor de água" }
+      - { id: c, text: "absorvem e reemitem radiação infravermelha emitida pela superfície" }
+      - { id: d, text: "reflexão de toda a luz solar de volta ao espaço pelos gases" }
+    answer: b
     explanation: "Efeito estufa: retenção de radiação infravermelha por gases como CO₂ e vapor de água."
 
-  - id: fis-tcot-efeito-estufa-g03
+  - id: fis-tcot-efeito-estufa-g04
     type: true_false
     difficulty: medium
     skills: [fis-tcot-efeito-estufa]
@@ -979,7 +1002,7 @@ questions:
     answer: true
     explanation: "Correto. Efeito estufa: retenção de radiação infravermelha por gases como CO₂ e vapor de água."
 
-  - id: fis-tcot-efeito-estufa-g04
+  - id: fis-tcot-efeito-estufa-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-efeito-estufa]
@@ -992,7 +1015,7 @@ questions:
     answer: c
     explanation: "A descrição corresponde a Efeito estufa: retenção de radiação infravermelha por gases como CO₂ e vapor de água."
 
-  - id: fis-tcot-efeito-estufa-g05
+  - id: fis-tcot-efeito-estufa-g06
     type: true_false
     difficulty: hard
     skills: [fis-tcot-efeito-estufa]
@@ -1000,20 +1023,20 @@ questions:
     answer: false
     explanation: "Incorreto. Efeito estufa: retenção de radiação infravermelha por gases como CO₂ e vapor de água. A formulação \"reflexão de toda a luz solar de volta ao espaço pelos gases\" é um erro comum."
 
-  - id: fis-tcot-efeito-estufa-g06
+  - id: fis-tcot-efeito-estufa-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-efeito-estufa]
     statement: "Em relação a Balanço radiativo, qual afirmação está correta?"
     options:
-      - { id: a, text: "o aumento de concentração de gases pela queima de combustíveis fósseis eleva a temperatura média" }
-      - { id: b, text: "equilíbrio entre energia solar absorvida e energia emitida pela Terra" }
-      - { id: c, text: "absorvem e reemitem radiação infravermelha emitida pela superfície" }
-      - { id: d, text: "equilíbrio entre calor interno da Terra e radiação solar" }
-    answer: b
+      - { id: a, text: "equilíbrio entre calor interno da Terra e radiação solar" }
+      - { id: b, text: "o aumento de concentração de gases pela queima de combustíveis fósseis eleva a temperatura média" }
+      - { id: c, text: "equilíbrio entre energia solar absorvida e energia emitida pela Terra" }
+      - { id: d, text: "absorvem e reemitem radiação infravermelha emitida pela superfície" }
+    answer: c
     explanation: "Balanço radiativo: equilíbrio entre energia solar absorvida e energia emitida pela Terra."
 
-  - id: fis-tcot-efeito-estufa-g07
+  - id: fis-tcot-efeito-estufa-g08
     type: true_false
     difficulty: medium
     skills: [fis-tcot-efeito-estufa]
@@ -1021,39 +1044,26 @@ questions:
     answer: true
     explanation: "Correto. Balanço radiativo: equilíbrio entre energia solar absorvida e energia emitida pela Terra."
 
-  - id: fis-tcot-efeito-estufa-g08
+  - id: fis-tcot-efeito-estufa-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-efeito-estufa]
     statement: "Qual conceito corresponde à descrição: equilíbrio entre energia solar absorvida e energia emitida pela Terra?"
     options:
-      - { id: a, text: "Intensificação antrópica" }
-      - { id: b, text: "Gases de efeito estufa" }
-      - { id: c, text: "Efeito estufa" }
+      - { id: a, text: "Gases de efeito estufa" }
+      - { id: b, text: "Efeito estufa" }
+      - { id: c, text: "Intensificação antrópica" }
       - { id: d, text: "Balanço radiativo" }
     answer: d
     explanation: "A descrição corresponde a Balanço radiativo: equilíbrio entre energia solar absorvida e energia emitida pela Terra."
 
-  - id: fis-tcot-efeito-estufa-g09
+  - id: fis-tcot-efeito-estufa-g10
     type: true_false
     difficulty: hard
     skills: [fis-tcot-efeito-estufa]
     statement: "Balanço radiativo: equilíbrio entre calor interno da Terra e radiação solar."
     answer: false
     explanation: "Incorreto. Balanço radiativo: equilíbrio entre energia solar absorvida e energia emitida pela Terra. A formulação \"equilíbrio entre calor interno da Terra e radiação solar\" é um erro comum."
-
-  - id: fis-tcot-efeito-estufa-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-tcot-efeito-estufa]
-    statement: "Em relação a Gases de efeito estufa, qual afirmação está correta?"
-    options:
-      - { id: a, text: "retenção de radiação infravermelha por gases como CO₂ e vapor de água" }
-      - { id: b, text: "absorvem e reemitem radiação infravermelha emitida pela superfície" }
-      - { id: c, text: "absorvem apenas a luz visível e por isso aquecem a atmosfera" }
-      - { id: d, text: "o aumento de concentração de gases pela queima de combustíveis fósseis eleva a temperatura média" }
-    answer: b
-    explanation: "Gases de efeito estufa: absorvem e reemitem radiação infravermelha emitida pela superfície."
 
   - id: fis-tcot-vapor-agua-g01
     type: true_false
@@ -1065,18 +1075,31 @@ questions:
 
   - id: fis-tcot-vapor-agua-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-tcot-vapor-agua]
+    statement: "Tapar a panela acelera o aquecimento da água porque:"
+    options:
+      - { id: a, text: "retém o vapor, reduzindo a perda de calor por evaporação" }
+      - { id: b, text: "impede a troca de calor e por isso atrasa o cozimento" }
+      - { id: c, text: "duplica a pressão interna em qualquer panela" }
+      - { id: d, text: "aumenta o calor específico da água" }
+    answer: a
+    explanation: "Sem tampa, parte da energia sai com o vapor; com tampa, o vapor condensa de volta e conserva energia no sistema, aquecendo mais rápido."
+
+  - id: fis-tcot-vapor-agua-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-vapor-agua]
     statement: "Em relação a Vapor de água na cozinha, qual afirmação está correta?"
     options:
-      - { id: a, text: "condensa nas superfícies frias liberando calor latente" }
-      - { id: b, text: "é mais grave que por água fervente porque libera calor latente na condensação" }
-      - { id: c, text: "não transfere calor, pois já é água" }
-      - { id: d, text: "retém vapor e reduz a perda de calor, acelerando o aquecimento" }
-    answer: a
+      - { id: a, text: "não transfere calor, pois já é água" }
+      - { id: b, text: "condensa nas superfícies frias liberando calor latente" }
+      - { id: c, text: "retém vapor e reduz a perda de calor, acelerando o aquecimento" }
+      - { id: d, text: "é mais grave que por água fervente porque libera calor latente na condensação" }
+    answer: b
     explanation: "Vapor de água na cozinha: condensa nas superfícies frias liberando calor latente."
 
-  - id: fis-tcot-vapor-agua-g03
+  - id: fis-tcot-vapor-agua-g04
     type: true_false
     difficulty: medium
     skills: [fis-tcot-vapor-agua]
@@ -1084,20 +1107,20 @@ questions:
     answer: true
     explanation: "Correto. Vapor de água na cozinha: condensa nas superfícies frias liberando calor latente."
 
-  - id: fis-tcot-vapor-agua-g04
+  - id: fis-tcot-vapor-agua-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-vapor-agua]
     statement: "Qual conceito corresponde à descrição: condensa nas superfícies frias liberando calor latente?"
     options:
       - { id: a, text: "Vapor de água na cozinha" }
-      - { id: b, text: "Vapor em recipiente fechado" }
-      - { id: c, text: "Panela tampada" }
-      - { id: d, text: "Queimadura por vapor" }
+      - { id: b, text: "Queimadura por vapor" }
+      - { id: c, text: "Vapor em recipiente fechado" }
+      - { id: d, text: "Panela tampada" }
     answer: a
     explanation: "A descrição corresponde a Vapor de água na cozinha: condensa nas superfícies frias liberando calor latente."
 
-  - id: fis-tcot-vapor-agua-g05
+  - id: fis-tcot-vapor-agua-g06
     type: true_false
     difficulty: hard
     skills: [fis-tcot-vapor-agua]
@@ -1105,20 +1128,20 @@ questions:
     answer: false
     explanation: "Incorreto. Vapor de água na cozinha: condensa nas superfícies frias liberando calor latente. A formulação \"não transfere calor, pois já é água\" é um erro comum."
 
-  - id: fis-tcot-vapor-agua-g06
+  - id: fis-tcot-vapor-agua-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-vapor-agua]
     statement: "Em relação a Queimadura por vapor, qual afirmação está correta?"
     options:
-      - { id: a, text: "retém vapor e reduz a perda de calor, acelerando o aquecimento" }
+      - { id: a, text: "é menos grave, pois o vapor tem menor densidade" }
       - { id: b, text: "aumenta a pressão com a temperatura, como na panela de pressão" }
       - { id: c, text: "é mais grave que por água fervente porque libera calor latente na condensação" }
-      - { id: d, text: "é menos grave, pois o vapor tem menor densidade" }
+      - { id: d, text: "retém vapor e reduz a perda de calor, acelerando o aquecimento" }
     answer: c
     explanation: "Queimadura por vapor: é mais grave que por água fervente porque libera calor latente na condensação."
 
-  - id: fis-tcot-vapor-agua-g07
+  - id: fis-tcot-vapor-agua-g08
     type: true_false
     difficulty: medium
     skills: [fis-tcot-vapor-agua]
@@ -1126,39 +1149,26 @@ questions:
     answer: true
     explanation: "Correto. Queimadura por vapor: é mais grave que por água fervente porque libera calor latente na condensação."
 
-  - id: fis-tcot-vapor-agua-g08
+  - id: fis-tcot-vapor-agua-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-vapor-agua]
     statement: "Qual conceito corresponde à descrição: é mais grave que por água fervente porque libera calor latente na condensação?"
     options:
-      - { id: a, text: "Panela tampada" }
-      - { id: b, text: "Queimadura por vapor" }
-      - { id: c, text: "Vapor em recipiente fechado" }
-      - { id: d, text: "Vapor de água na cozinha" }
-    answer: b
+      - { id: a, text: "Queimadura por vapor" }
+      - { id: b, text: "Vapor de água na cozinha" }
+      - { id: c, text: "Panela tampada" }
+      - { id: d, text: "Vapor em recipiente fechado" }
+    answer: a
     explanation: "A descrição corresponde a Queimadura por vapor: é mais grave que por água fervente porque libera calor latente na condensação."
 
-  - id: fis-tcot-vapor-agua-g09
+  - id: fis-tcot-vapor-agua-g10
     type: true_false
     difficulty: hard
     skills: [fis-tcot-vapor-agua]
     statement: "Queimadura por vapor: é menos grave, pois o vapor tem menor densidade."
     answer: false
     explanation: "Incorreto. Queimadura por vapor: é mais grave que por água fervente porque libera calor latente na condensação. A formulação \"é menos grave, pois o vapor tem menor densidade\" é um erro comum."
-
-  - id: fis-tcot-vapor-agua-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-tcot-vapor-agua]
-    statement: "Em relação a Panela tampada, qual afirmação está correta?"
-    options:
-      - { id: a, text: "condensa nas superfícies frias liberando calor latente" }
-      - { id: b, text: "retém vapor e reduz a perda de calor, acelerando o aquecimento" }
-      - { id: c, text: "aumenta a pressão com a temperatura, como na panela de pressão" }
-      - { id: d, text: "impede a troca de calor e por isso atrasa o cozimento" }
-    answer: b
-    explanation: "Panela tampada: retém vapor e reduz a perda de calor, acelerando o aquecimento."
 
   - id: fis-tcot-motores-g01
     type: true_false
@@ -1170,18 +1180,31 @@ questions:
 
   - id: fis-tcot-motores-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-tcot-motores]
+    statement: "O catalisador instalado no escapamento de um carro:"
+    options:
+      - { id: a, text: "aumenta o rendimento do motor em 50%" }
+      - { id: b, text: "elimina todo o CO₂ produzido pelo motor" }
+      - { id: c, text: "reduz a temperatura da explosão a zero" }
+      - { id: d, text: "converte poluentes em gases menos nocivos, mas não elimina o CO₂" }
+    answer: d
+    explanation: "O catalisador acelera reações que transformam CO, NOₓ e hidrocarbonetos em CO₂, N₂ e água; o CO₂ continua sendo emitido."
+
+  - id: fis-tcot-motores-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-motores]
     statement: "Em relação a Motor a combustão, qual afirmação está correta?"
     options:
       - { id: a, text: "admissão, compressão, explosão e escape em motor a gasolina" }
       - { id: b, text: "usa a expansão magnética do combustível para girar o eixo" }
-      - { id: c, text: "menor que o de Carnot, por perdas de calor, atrito e processos irreversíveis" }
-      - { id: d, text: "queima combustível para gerar gases a alta pressão que realizam trabalho" }
-    answer: d
+      - { id: c, text: "queima combustível para gerar gases a alta pressão que realizam trabalho" }
+      - { id: d, text: "menor que o de Carnot, por perdas de calor, atrito e processos irreversíveis" }
+    answer: c
     explanation: "Motor a combustão: queima combustível para gerar gases a alta pressão que realizam trabalho."
 
-  - id: fis-tcot-motores-g03
+  - id: fis-tcot-motores-g04
     type: true_false
     difficulty: medium
     skills: [fis-tcot-motores]
@@ -1189,20 +1212,20 @@ questions:
     answer: true
     explanation: "Correto. Motor a combustão: queima combustível para gerar gases a alta pressão que realizam trabalho."
 
-  - id: fis-tcot-motores-g04
+  - id: fis-tcot-motores-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-motores]
     statement: "Qual conceito corresponde à descrição: queima combustível para gerar gases a alta pressão que realizam trabalho?"
     options:
-      - { id: a, text: "Motor a combustão" }
-      - { id: b, text: "Ciclo Otto" }
-      - { id: c, text: "Escape e poluição" }
-      - { id: d, text: "Rendimento real" }
-    answer: a
+      - { id: a, text: "Rendimento real" }
+      - { id: b, text: "Motor a combustão" }
+      - { id: c, text: "Ciclo Otto" }
+      - { id: d, text: "Escape e poluição" }
+    answer: b
     explanation: "A descrição corresponde a Motor a combustão: queima combustível para gerar gases a alta pressão que realizam trabalho."
 
-  - id: fis-tcot-motores-g05
+  - id: fis-tcot-motores-g06
     type: true_false
     difficulty: hard
     skills: [fis-tcot-motores]
@@ -1210,20 +1233,20 @@ questions:
     answer: false
     explanation: "Incorreto. Motor a combustão: queima combustível para gerar gases a alta pressão que realizam trabalho. A formulação \"usa a expansão magnética do combustível para girar o eixo\" é um erro comum."
 
-  - id: fis-tcot-motores-g06
+  - id: fis-tcot-motores-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-motores]
     statement: "Em relação a Ciclo Otto, qual afirmação está correta?"
     options:
-      - { id: a, text: "ciclo de quatro tempos com dois tempos de compressão consecutivos" }
+      - { id: a, text: "admissão, compressão, explosão e escape em motor a gasolina" }
       - { id: b, text: "menor que o de Carnot, por perdas de calor, atrito e processos irreversíveis" }
-      - { id: c, text: "admissão, compressão, explosão e escape em motor a gasolina" }
+      - { id: c, text: "ciclo de quatro tempos com dois tempos de compressão consecutivos" }
       - { id: d, text: "gases queimados liberam CO₂ e poluentes, reduzíveis com catalisador" }
-    answer: c
+    answer: a
     explanation: "Ciclo Otto: admissão, compressão, explosão e escape em motor a gasolina."
 
-  - id: fis-tcot-motores-g07
+  - id: fis-tcot-motores-g08
     type: true_false
     difficulty: medium
     skills: [fis-tcot-motores]
@@ -1231,39 +1254,26 @@ questions:
     answer: true
     explanation: "Correto. Ciclo Otto: admissão, compressão, explosão e escape em motor a gasolina."
 
-  - id: fis-tcot-motores-g08
+  - id: fis-tcot-motores-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-motores]
     statement: "Qual conceito corresponde à descrição: admissão, compressão, explosão e escape em motor a gasolina?"
     options:
-      - { id: a, text: "Motor a combustão" }
-      - { id: b, text: "Escape e poluição" }
-      - { id: c, text: "Rendimento real" }
-      - { id: d, text: "Ciclo Otto" }
-    answer: d
+      - { id: a, text: "Escape e poluição" }
+      - { id: b, text: "Rendimento real" }
+      - { id: c, text: "Ciclo Otto" }
+      - { id: d, text: "Motor a combustão" }
+    answer: c
     explanation: "A descrição corresponde a Ciclo Otto: admissão, compressão, explosão e escape em motor a gasolina."
 
-  - id: fis-tcot-motores-g09
+  - id: fis-tcot-motores-g10
     type: true_false
     difficulty: hard
     skills: [fis-tcot-motores]
     statement: "Ciclo Otto: ciclo de quatro tempos com dois tempos de compressão consecutivos."
     answer: false
     explanation: "Incorreto. Ciclo Otto: admissão, compressão, explosão e escape em motor a gasolina. A formulação \"ciclo de quatro tempos com dois tempos de compressão consecutivos\" é um erro comum."
-
-  - id: fis-tcot-motores-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-tcot-motores]
-    statement: "Em relação a Rendimento real, qual afirmação está correta?"
-    options:
-      - { id: a, text: "queima combustível para gerar gases a alta pressão que realizam trabalho" }
-      - { id: b, text: "maior que o de Carnot, pois usa explosões mais energéticas" }
-      - { id: c, text: "menor que o de Carnot, por perdas de calor, atrito e processos irreversíveis" }
-      - { id: d, text: "gases queimados liberam CO₂ e poluentes, reduzíveis com catalisador" }
-    answer: c
-    explanation: "Rendimento real: menor que o de Carnot, por perdas de calor, atrito e processos irreversíveis."
 
   - id: fis-tcot-refrigeracao-g01
     type: numeric
@@ -1276,19 +1286,42 @@ questions:
     explanation: "COP = Q_fria/W = 200/100 = 2."
 
   - id: fis-tcot-refrigeracao-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-tcot-refrigeracao]
+    statement: "Um refrigerador ideal opera entre 250 K (fonte fria) e 450 K (fonte quente). Qual é o COP máximo? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 1,25
+    explanation: "COP_max = T_f/(T_q - T_f) = 250/(450 - 250) = 1,25."
+
+  - id: fis-tcot-refrigeracao-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-tcot-refrigeracao]
+    statement: "Uma bomba de calor pode aquecer mais do que consome em trabalho porque:"
+    options:
+      - { id: a, text: "viola a primeira lei para aquecer mais" }
+      - { id: b, text: "tem COP sempre menor que 1" }
+      - { id: c, text: "cria energia térmica do nada" }
+      - { id: d, text: "transfere calor do ambiente frio para o quente, somando-o ao trabalho" }
+    answer: d
+    explanation: "A bomba de calor move Q_fria do lado frio e entrega Q_quente = Q_fria + W no lado quente: o calor útil é maior que o trabalho consumido."
+
+  - id: fis-tcot-refrigeracao-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-refrigeracao]
     statement: "Em relação a Coeficiente de desempenho, qual afirmação está correta?"
     options:
       - { id: a, text: "transfere calor do ambiente frio para o quente, podendo aquecer mais do que consome em trabalho" }
-      - { id: b, text: "$COP = \\frac{Q_{fria}}{W}$, calor removido por trabalho" }
-      - { id: c, text: "$COP = \\frac{W}{Q_{fria}}$, invertendo a razão" }
-      - { id: d, text: "compressor, condensador, válvula e evaporador movem o fluido" }
-    answer: b
+      - { id: b, text: "compressor, condensador, válvula e evaporador movem o fluido" }
+      - { id: c, text: "$COP = \\frac{Q_{fria}}{W}$, calor removido por trabalho" }
+      - { id: d, text: "$COP = \\frac{W}{Q_{fria}}$, invertendo a razão" }
+    answer: c
     explanation: "Coeficiente de desempenho: $COP = \\frac{Q_{fria}}{W}$, calor removido por trabalho."
 
-  - id: fis-tcot-refrigeracao-g03
+  - id: fis-tcot-refrigeracao-g05
     type: true_false
     difficulty: medium
     skills: [fis-tcot-refrigeracao]
@@ -1296,20 +1329,20 @@ questions:
     answer: true
     explanation: "Correto. Coeficiente de desempenho: $COP = \\frac{Q_{fria}}{W}$, calor removido por trabalho."
 
-  - id: fis-tcot-refrigeracao-g04
+  - id: fis-tcot-refrigeracao-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-refrigeracao]
     statement: "Qual conceito corresponde à descrição: $COP = \\frac{Q_{fria}}{W}$, calor removido por trabalho?"
     options:
       - { id: a, text: "Ciclo de refrigeração por compressão" }
-      - { id: b, text: "Relação COP e rendimento" }
-      - { id: c, text: "Coeficiente de desempenho" }
-      - { id: d, text: "Bomba de calor" }
-    answer: c
+      - { id: b, text: "Bomba de calor" }
+      - { id: c, text: "Relação COP e rendimento" }
+      - { id: d, text: "Coeficiente de desempenho" }
+    answer: d
     explanation: "A descrição corresponde a Coeficiente de desempenho: $COP = \\frac{Q_{fria}}{W}$, calor removido por trabalho."
 
-  - id: fis-tcot-refrigeracao-g05
+  - id: fis-tcot-refrigeracao-g07
     type: true_false
     difficulty: hard
     skills: [fis-tcot-refrigeracao]
@@ -1317,20 +1350,20 @@ questions:
     answer: false
     explanation: "Incorreto. Coeficiente de desempenho: $COP = \\frac{Q_{fria}}{W}$, calor removido por trabalho. A formulação \"$COP = \\frac{W}{Q_{fria}}$, invertendo a razão\" é um erro comum."
 
-  - id: fis-tcot-refrigeracao-g06
+  - id: fis-tcot-refrigeracao-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-refrigeracao]
     statement: "Em relação a Bomba de calor, qual afirmação está correta?"
     options:
-      - { id: a, text: "compressor, condensador, válvula e evaporador movem o fluido" }
-      - { id: b, text: "cria energia térmica do nada, violando a primeira lei" }
-      - { id: c, text: "para refrigerador entre Tf e Tq, $COP_{max} = \\frac{T_f}{T_q - T_f}$" }
-      - { id: d, text: "transfere calor do ambiente frio para o quente, podendo aquecer mais do que consome em trabalho" }
-    answer: d
+      - { id: a, text: "transfere calor do ambiente frio para o quente, podendo aquecer mais do que consome em trabalho" }
+      - { id: b, text: "para refrigerador entre Tf e Tq, $COP_{max} = \\frac{T_f}{T_q - T_f}$" }
+      - { id: c, text: "compressor, condensador, válvula e evaporador movem o fluido" }
+      - { id: d, text: "cria energia térmica do nada, violando a primeira lei" }
+    answer: a
     explanation: "Bomba de calor: transfere calor do ambiente frio para o quente, podendo aquecer mais do que consome em trabalho."
 
-  - id: fis-tcot-refrigeracao-g07
+  - id: fis-tcot-refrigeracao-g09
     type: true_false
     difficulty: medium
     skills: [fis-tcot-refrigeracao]
@@ -1338,39 +1371,18 @@ questions:
     answer: true
     explanation: "Correto. Bomba de calor: transfere calor do ambiente frio para o quente, podendo aquecer mais do que consome em trabalho."
 
-  - id: fis-tcot-refrigeracao-g08
+  - id: fis-tcot-refrigeracao-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-refrigeracao]
     statement: "Qual conceito corresponde à descrição: transfere calor do ambiente frio para o quente, podendo aquecer mais do que consome em trabalho?"
     options:
-      - { id: a, text: "Bomba de calor" }
-      - { id: b, text: "Relação COP e rendimento" }
+      - { id: a, text: "Relação COP e rendimento" }
+      - { id: b, text: "Coeficiente de desempenho" }
       - { id: c, text: "Ciclo de refrigeração por compressão" }
-      - { id: d, text: "Coeficiente de desempenho" }
-    answer: a
-    explanation: "A descrição corresponde a Bomba de calor: transfere calor do ambiente frio para o quente, podendo aquecer mais do que consome em trabalho."
-
-  - id: fis-tcot-refrigeracao-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-tcot-refrigeracao]
-    statement: "Bomba de calor: cria energia térmica do nada, violando a primeira lei."
-    answer: false
-    explanation: "Incorreto. Bomba de calor: transfere calor do ambiente frio para o quente, podendo aquecer mais do que consome em trabalho. A formulação \"cria energia térmica do nada, violando a primeira lei\" é um erro comum."
-
-  - id: fis-tcot-refrigeracao-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-tcot-refrigeracao]
-    statement: "Em relação a Ciclo de refrigeração por compressão, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$COP = \\frac{Q_{fria}}{W}$, calor removido por trabalho" }
-      - { id: b, text: "ciclo que dispensa trabalho, movido apenas pelo calor ambiente" }
-      - { id: c, text: "para refrigerador entre Tf e Tq, $COP_{max} = \\frac{T_f}{T_q - T_f}$" }
-      - { id: d, text: "compressor, condensador, válvula e evaporador movem o fluido" }
+      - { id: d, text: "Bomba de calor" }
     answer: d
-    explanation: "Ciclo de refrigeração por compressão: compressor, condensador, válvula e evaporador movem o fluido."
+    explanation: "A descrição corresponde a Bomba de calor: transfere calor do ambiente frio para o quente, podendo aquecer mais do que consome em trabalho."
 
   - id: fis-tcot-aplicacoes-g01
     type: multiple_choice
@@ -1387,18 +1399,31 @@ questions:
 
   - id: fis-tcot-aplicacoes-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-tcot-aplicacoes]
+    statement: "Um ar-condicionado com a unidade condensadora instalada dentro do próprio quarto tende a:"
+    options:
+      - { id: a, text: "resfriar o quarto, pois produz frio" }
+      - { id: b, text: "desligar automaticamente por segurança" }
+      - { id: c, text: "não alterar a temperatura, apenas a umidade" }
+      - { id: d, text: "aquecer o quarto, pois libera no ar o calor retirado mais o trabalho do compressor" }
+    answer: d
+    explanation: "Bomba de calor: Q_quente = Q_fria + W é liberado atrás da unidade; dentro do quarto, o saldo é aquecimento."
+
+  - id: fis-tcot-aplicacoes-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-aplicacoes]
     statement: "Em relação a Cozimento em panela de pressão, qual afirmação está correta?"
     options:
       - { id: a, text: "a pressão menor reduz a temperatura e acelera a cocção" }
       - { id: b, text: "o ar-condicionado retira calor e umidade do ambiente interno" }
-      - { id: c, text: "depende de vento, umidade e radiação, não só da temperatura do ar" }
+      - { id: c, text: "depende de vento, umidade e radiação, não apenas da temperatura medida pelo termômetro" }
       - { id: d, text: "a pressão maior eleva a temperatura de ebulição e acelera a cocção" }
     answer: d
     explanation: "Cozimento em panela de pressão: a pressão maior eleva a temperatura de ebulição e acelera a cocção."
 
-  - id: fis-tcot-aplicacoes-g03
+  - id: fis-tcot-aplicacoes-g04
     type: true_false
     difficulty: medium
     skills: [fis-tcot-aplicacoes]
@@ -1406,20 +1431,20 @@ questions:
     answer: true
     explanation: "Correto. Cozimento em panela de pressão: a pressão maior eleva a temperatura de ebulição e acelera a cocção."
 
-  - id: fis-tcot-aplicacoes-g04
+  - id: fis-tcot-aplicacoes-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-aplicacoes]
     statement: "Qual conceito corresponde à descrição: a pressão maior eleva a temperatura de ebulição e acelera a cocção?"
     options:
-      - { id: a, text: "Climatização" }
-      - { id: b, text: "Coleta de energia solar" }
-      - { id: c, text: "Cozimento em panela de pressão" }
-      - { id: d, text: "Sensação térmica" }
-    answer: c
+      - { id: a, text: "Cozimento em panela de pressão" }
+      - { id: b, text: "Climatização" }
+      - { id: c, text: "Sensação térmica corporal" }
+      - { id: d, text: "Coleta de energia solar" }
+    answer: a
     explanation: "A descrição corresponde a Cozimento em panela de pressão: a pressão maior eleva a temperatura de ebulição e acelera a cocção."
 
-  - id: fis-tcot-aplicacoes-g05
+  - id: fis-tcot-aplicacoes-g06
     type: true_false
     difficulty: hard
     skills: [fis-tcot-aplicacoes]
@@ -1427,57 +1452,44 @@ questions:
     answer: false
     explanation: "Incorreto. Cozimento em panela de pressão: a pressão maior eleva a temperatura de ebulição e acelera a cocção. A formulação \"a pressão menor reduz a temperatura e acelera a cocção\" é um erro comum."
 
-  - id: fis-tcot-aplicacoes-g06
+  - id: fis-tcot-aplicacoes-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-tcot-aplicacoes]
-    statement: "Em relação a Sensação térmica, qual afirmação está correta?"
+    statement: "Em relação a Sensação térmica corporal, qual afirmação está correta?"
     options:
-      - { id: a, text: "depende de vento, umidade e radiação, não só da temperatura do ar" }
-      - { id: b, text: "o ar-condicionado retira calor e umidade do ambiente interno" }
-      - { id: c, text: "é medida diretamente por um termômetro comum" }
+      - { id: a, text: "é medida diretamente por um termômetro comum" }
+      - { id: b, text: "depende de vento, umidade e radiação, não apenas da temperatura medida pelo termômetro" }
+      - { id: c, text: "o ar-condicionado retira calor e umidade do ambiente interno" }
       - { id: d, text: "painéis absorvem radiação e a convertem em calor ou eletricidade" }
-    answer: a
-    explanation: "Sensação térmica: depende de vento, umidade e radiação, não só da temperatura do ar."
+    answer: b
+    explanation: "Sensação térmica corporal: depende de vento, umidade e radiação, não apenas da temperatura medida pelo termômetro."
 
-  - id: fis-tcot-aplicacoes-g07
+  - id: fis-tcot-aplicacoes-g08
     type: true_false
     difficulty: medium
     skills: [fis-tcot-aplicacoes]
-    statement: "Sensação térmica: depende de vento, umidade e radiação, não só da temperatura do ar."
+    statement: "Sensação térmica corporal: depende de vento, umidade e radiação, não apenas da temperatura medida pelo termômetro."
     answer: true
-    explanation: "Correto. Sensação térmica: depende de vento, umidade e radiação, não só da temperatura do ar."
+    explanation: "Correto. Sensação térmica corporal: depende de vento, umidade e radiação, não apenas da temperatura medida pelo termômetro."
 
-  - id: fis-tcot-aplicacoes-g08
+  - id: fis-tcot-aplicacoes-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-tcot-aplicacoes]
-    statement: "Qual conceito corresponde à descrição: depende de vento, umidade e radiação, não só da temperatura do ar?"
+    statement: "Qual conceito corresponde à descrição: depende de vento, umidade e radiação, não apenas da temperatura medida pelo termômetro?"
     options:
-      - { id: a, text: "Sensação térmica" }
-      - { id: b, text: "Cozimento em panela de pressão" }
-      - { id: c, text: "Coleta de energia solar" }
-      - { id: d, text: "Climatização" }
-    answer: a
-    explanation: "A descrição corresponde a Sensação térmica: depende de vento, umidade e radiação, não só da temperatura do ar."
+      - { id: a, text: "Coleta de energia solar" }
+      - { id: b, text: "Climatização" }
+      - { id: c, text: "Cozimento em panela de pressão" }
+      - { id: d, text: "Sensação térmica corporal" }
+    answer: d
+    explanation: "A descrição corresponde a Sensação térmica corporal: depende de vento, umidade e radiação, não apenas da temperatura medida pelo termômetro."
 
-  - id: fis-tcot-aplicacoes-g09
+  - id: fis-tcot-aplicacoes-g10
     type: true_false
     difficulty: hard
     skills: [fis-tcot-aplicacoes]
-    statement: "Sensação térmica: é medida diretamente por um termômetro comum."
+    statement: "Sensação térmica corporal: é medida diretamente por um termômetro comum."
     answer: false
-    explanation: "Incorreto. Sensação térmica: depende de vento, umidade e radiação, não só da temperatura do ar. A formulação \"é medida diretamente por um termômetro comum\" é um erro comum."
-
-  - id: fis-tcot-aplicacoes-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-tcot-aplicacoes]
-    statement: "Em relação a Climatização, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a pressão maior eleva a temperatura de ebulição e acelera a cocção" }
-      - { id: b, text: "o ar-condicionado retira calor e umidade do ambiente interno" }
-      - { id: c, text: "painéis absorvem radiação e a convertem em calor ou eletricidade" }
-      - { id: d, text: "o ar-condicionado aquece o ambiente interno enquanto desumidifica" }
-    answer: b
-    explanation: "Climatização: o ar-condicionado retira calor e umidade do ambiente interno."
+    explanation: "Incorreto. Sensação térmica corporal: depende de vento, umidade e radiação, não apenas da temperatura medida pelo termômetro. A formulação \"é medida diretamente por um termômetro comum\" é um erro comum."

@@ -15,6 +15,6 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Determinismo, qual afirmação está correta?
+**Pergunta:** Em "O cortiço", de Aluísio Azevedo, o ambiente e a herança parecem explicar o destino dos personagens. Isso é típico do...
 
-**Resolução:** Determinismo: explicação do comportamento por meio, raça e hereditariedade.
+**Resolução:** Meio, raça e hereditariedade determinam as personagens no projeto científico-naturalista, que se quer observação experimental.

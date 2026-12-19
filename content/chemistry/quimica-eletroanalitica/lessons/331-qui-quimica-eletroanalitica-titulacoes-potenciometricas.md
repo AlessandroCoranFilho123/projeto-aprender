@@ -16,6 +16,6 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Curva E versus volume, qual afirmação está correta?
+**Pergunta:** Na padronização de um pHmetro com tampão de pH 4,00, a leitura foi 4,08. Qual é o erro de calibração, em unidades de pH, considerando leitura − valor nominal? (responda apenas com o número)
 
-**Resolução:** Curva E versus volume: o ponto final é o ponto de inflexão da curva.
+**Resolução:** Erro = leitura − nominal = 4,08 − 4,00 = +0,08 unidades de pH (desvio sistemático que desloca toda a curva). Resposta: 0,08.

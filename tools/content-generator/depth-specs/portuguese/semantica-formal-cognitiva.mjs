@@ -17,9 +17,13 @@ export default {
       order: 201,
       prerequisites: [],
       concepts: [
-        ['Sentido', 'modo de apresentação do referente, que distingue expressões de mesma referência', 'objeto do mundo ao qual a expressão aponta'],
+        ['Sentido fregeano', 'modo de apresentação do referente, que distingue expressões de mesma referência', 'objeto do mundo ao qual a expressão aponta'],
         ['Referência', 'objeto ou conjunto de objetos do mundo aos quais a expressão se aplica', 'significado interno independente do mundo'],
         ['Sinonímia', 'relação entre expressões de mesmo sentido, ainda que contextos de uso variem', 'identidade de referência que garante substituição em todos os contextos'],
+      ],
+      apps: [
+        { type: 'mc', statement: '"Estrela da manhã" e "estrela da tarde" designam o mesmo planeta Vênus, mas têm sentidos diferentes. Isso mostra...', correct: 'a distinção entre sentido e referência: mesma referência, modos de apresentação distintos', wrong: ['que as duas expressões são sinônimas', 'que a referência determina o sentido', 'que expressões referenciais não têm relação com o mundo'], explanation: 'A referência é a mesma (Vênus), mas o sentido (modo de apresentação) difere: é o argumento clássico de Frege.' },
+        { type: 'tf', statement: 'Duas expressões podem ter a mesma referência e sentidos diferentes, como "Vênus" e "a estrela da manhã".', answer: true, explanation: 'A distinção sentido/referência permite mesma referência com modos de apresentação distintos.' },
       ],
     },
     {
@@ -29,9 +33,13 @@ export default {
       order: 203,
       prerequisites: ['por-sem-sentido-referencia'],
       concepts: [
-        ['Proposição', 'conteúdo declarativo que pode ser verdadeiro ou falso', 'frase imperativa sem valor de verdade'],
+        ['Proposição declarativa', 'conteúdo declarativo que pode ser verdadeiro ou falso', 'frase imperativa sem valor de verdade'],
         ['Valor de verdade', 'verdadeiro ou falso atribuído a uma proposição em uma situação', 'grau de beleza ou adequação estilística'],
         ['Condição de verdade', 'especificação das situações em que a proposição é verdadeira', 'lista de palavras que compõem a sentença'],
+      ],
+      apps: [
+        { type: 'mc', statement: '"A porta está aberta" e "A porta está aberta?" têm em comum...', correct: 'as mesmas palavras, mas só a primeira expressa uma proposição com valor de verdade', wrong: ['ambas expressam proposições verdadeiras', 'ambas são imperativas', 'nenhuma tem condições de verdade'], explanation: 'A interrogativa não declara um conteúdo verdadeiro ou falso: só a declarativa expressa proposição.' },
+        { type: 'tf', statement: 'O valor de verdade depende da situação: "Chove em São Paulo" pode ser verdadeiro hoje e falso amanhã.', answer: true, explanation: 'O valor de verdade é atribuído a uma proposição em uma situação particular, podendo variar com ela.' },
       ],
     },
     {
@@ -45,6 +53,10 @@ export default {
         ['Quantificador universal', 'operador que afirma que o predicado vale para todos os elementos do domínio', 'operador que afirma existência de ao menos um elemento'],
         ['Variável ligada', 'ocorrência de variável sob o escopo de um quantificador que a governa', 'variável livre sem qualquer ligação'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Na fórmula ∀x (Homem(x) → Mortal(x)), o escopo do quantificador universal...', correct: 'abrange toda a fórmula, ligando a variável x nas duas ocorrências', wrong: ['limita-se ao predicado Homem', 'não liga nenhuma variável', 'aplica-se apenas ao conectivo de implicação'], explanation: 'O quantificador ∀x tem escopo sobre a fórmula inteira entre parênteses, ligando as ocorrências de x em Homem(x) e Mortal(x).' },
+        { type: 'tf', statement: 'Uma variável sob o escopo de um quantificador que a governa é ligada; fora desse escopo, é livre.', answer: true, explanation: 'Essa é a definição de variável ligada versus livre na lógica de predicados.' },
+      ],
     },
     {
       id: 'por-sem-composicionalidade',
@@ -56,6 +68,10 @@ export default {
         ['Princípio da composicionalidade', 'o significado da expressão complexa é função do significado das partes e da estrutura sintática', 'o significado global independe das partes'],
         ['Contexto intensional', 'ambiente em que a substituição de termos de mesma referência pode alterar o valor de verdade', 'contexto em que sinônimos são sempre intercambiáveis'],
         ['Opacidade referencial', 'fenômeno em que a referência de um termo não é transparente para substituição', 'transparência total em qualquer oração subordinada'],
+      ],
+      apps: [
+        { type: 'mc', statement: '"Pedro acredita que a estrela da manhã é Vênus" pode ser falso mesmo que "a estrela da manhã" e "Vênus" sejam correferentes. Isso motiva...', correct: 'contextos intensionais, em que a substituição de termos correferentes pode alterar o valor de verdade', wrong: ['o princípio de que sinônimos são sempre intercambiáveis', 'a ideia de que o significado global independe das partes', 'a ausência de opacidade referencial'], explanation: 'Sob verbos de atitude proposicional, a substituição salva veritate falha: é a opacidade referencial típica de contextos intensionais.' },
+        { type: 'tf', statement: 'O princípio da composicionalidade afirma que o significado da expressão complexa é função do significado das partes e da estrutura sintática.', answer: true, explanation: 'Essa é a formulação clássica do princípio: o todo é calculado a partir das partes e de sua combinação.' },
       ],
     },
     {
@@ -69,6 +85,10 @@ export default {
         ['Intensão', 'função que associa cada situação possível à extensão da expressão', 'lista concreta dos objetos existentes'],
         ['Necessidade', 'verdade em todas as situações possíveis relevantes', 'verdade apenas na situação atual'],
       ],
+      apps: [
+        { type: 'mc', statement: 'A expressão "o atual rei da França" não tem referente no mundo atual, mas ainda é compreensível. Isso mostra...', correct: 'que a intensão (modo de apresentação) não se reduz à extensão atual', wrong: ['que toda expressão sem referente é agramatical', 'que extensão e intensão são idênticas', 'que a expressão não tem condições de verdade'], explanation: 'A extensão pode ser vazia numa situação sem que se perca o sentido: a intensão é a função que dá a extensão em cada situação possível.' },
+        { type: 'tf', statement: 'Na semântica de mundos possíveis, necessidade é verdade em todas as situações possíveis relevantes.', answer: true, explanation: 'Necessário é o que vale em todos os mundos possíveis; contingente, apenas em alguns.' },
+      ],
     },
     {
       id: 'por-sem-mundos-possiveis',
@@ -80,6 +100,10 @@ export default {
         ['Mundo possível', 'maneira completa de como as coisas poderiam ser', 'planeta habitado distinto do nosso'],
         ['Contrafactual', 'condicional que descreve situação alternativa à real', 'frase condicional que só trata do futuro real'],
         ['Propriedade modal', 'propriedade expressa por operadores como necessário e possível', 'propriedade física medida no mundo atual'],
+      ],
+      apps: [
+        { type: 'mc', statement: '"Se eu tivesse nascido em Lisboa, teria outra variedade de português" é um exemplo de...', correct: 'contrafactual: descreve uma situação alternativa à real', wrong: ['condicional que só trata do futuro real', 'enunciado sem qualquer interpretação modal', 'proposição necessária verdadeira em todos os mundos'], explanation: 'O antecedente é contrário ao fato (não nasci em Lisboa), e a frase avalia o que seria o caso na alternativa: um contrafactual.' },
+        { type: 'tf', statement: 'Um mundo possível, na semântica formal, é uma maneira completa de como as coisas poderiam ser, não um planeta distinto.', answer: true, explanation: 'Mundo possível é uma situação total alternativa, um dispositivo de avaliação de modalidade, não um lugar físico.' },
       ],
     },
     {
@@ -93,6 +117,10 @@ export default {
         ['Esquema imagético', 'estrutura recorrente derivada da experiência sensório-motora', 'regra sintática sem conteúdo conceptual'],
         ['Perfil e base', 'parte focalizada de um conceito sobre o domínio de fundo que a sustenta', 'lista de sinônimos de uma palavra'],
       ],
+      apps: [
+        { type: 'mc', statement: '"Ele está dentro da dívida" usa a experiência corporal de contenção para um domínio abstrato. Isso ilustra...', correct: 'a projeção de esquemas imagéticos da experiência sensório-motora para domínios abstratos', wrong: ['a arbitrariedade total, sem base experiencial', 'uma regra puramente formal sem conteúdo', 'a sinonímia entre "dentro" e "fora"'], explanation: 'Esquemas como recipiente/contenção derivam da experiência corpórea e são projetados metaforicamente para domínios abstratos.' },
+        { type: 'tf', statement: 'Na semântica cognitiva, o significado é conceptualização ligada à experiência, e não apenas condições de verdade objetivas.', answer: true, explanation: 'A semântica cognitiva trata o sentido como conceptualização corporificada, contrastando com a semântica vericondicional.' },
+      ],
     },
     {
       id: 'por-sem-frames-prototipos',
@@ -104,6 +132,10 @@ export default {
         ['Frame semântico', 'estrutura de conhecimento que organiza os participantes de uma cena', 'moldura física usada em exposições'],
         ['Protótipo', 'membro mais representativo de uma categoria', 'regra necessária e suficiente que define a categoria'],
         ['Efeitos de tipicalidade', 'graus de pertencimento a uma categoria avaliados por falantes', 'julgamento binário de pertencimento sem qualquer gradação'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'A palavra "aposentar" evoca uma cena com trabalhador, emprego, tempo de serviço e benefício. Esse conjunto organizado de participantes é um...', correct: 'frame semântico', wrong: ['moldura física usada em exposições', 'esquema sintático sem conteúdo', 'valor de verdade da proposição'], explanation: 'O frame é a estrutura de conhecimento que organiza os participantes da cena evocada pela palavra.' },
+        { type: 'tf', statement: 'Protótipo é o membro mais representativo de uma categoria, e não a regra necessária e suficiente que a define.', answer: true, explanation: 'A categorização por protótipos admite graus, em contraste com a definição por condições necessárias e suficientes.' },
       ],
     },
     {
@@ -117,6 +149,10 @@ export default {
         ['Domínio-fonte e alvo', 'domínio concreto que fornece a estrutura e domínio abstrato que a recebe', 'som e escrita de uma palavra'],
         ['Metáfora orientacional', 'metáfora baseada em orientação espacial, como mais é para cima', 'metáfora que só troca nomes próprios'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "Ele defendeu suas ideias", a metáfora conceptual subjacente é...', correct: 'argumentar é guerrear: a argumentação é estruturada como combate', wrong: ['mais é para cima: quantidade como altura', 'tempo é espaço: duração como distância', 'palavras são objetos: o enunciado como coisa física'], explanation: '"Defender" traz o domínio-fonte da guerra para o alvo da argumentação: a metáfora conceptual ARGUMENTAR É GUERREAR.' },
+        { type: 'tf', statement: 'Na metáfora conceptual, o domínio-fonte, concreto, fornece estrutura ao domínio-alvo, abstrato.', answer: true, explanation: 'O mapeamento vai do domínio concreto (fonte) ao abstrato (alvo), preservando a estrutura inferencial.' },
+      ],
     },
     {
       id: 'por-sem-implicacao-pressuposicao',
@@ -126,8 +162,12 @@ export default {
       prerequisites: ['por-sem-metafora-conceptual'],
       concepts: [
         ['Implicação lógica', 'relação em que sempre que uma proposição é verdadeira a outra também é', 'sugestão cancelável pelo contexto'],
-        ['Pressuposição', 'conteúdo tomado como dado que sobrevive à negação do enunciado', 'informação que desaparece sob negação'],
+        ['Pressuposição semântica', 'conteúdo tomado como dado que sobrevive à negação do enunciado', 'informação que desaparece sob negação'],
         ['Acarretamento lexical', 'relação de sentido entre palavras, como entre solteiro e não casado', 'coincidência ortográfica entre termos'],
+      ],
+      apps: [
+        { type: 'mc', statement: '"O rei da França é calvo" pressupõe que existe um rei da França. Se negarmos a frase ("O rei da França não é calvo"), a pressuposição...', correct: 'sobrevive à negação, diferentemente da asserção' , wrong: ['desaparece totalmente sob negação', 'transforma-se em implicação lógica inevitável', 'torna a frase automaticamente verdadeira'], explanation: 'A pressuposição é projetada pela negação: tanto a afirmativa quanto a negativa mantêm o pressuposto de existência.' },
+        { type: 'tf', statement: '"João parou de fumar" pressupõe que João já fumou; esse conteúdo sobrevive à negação da frase.', answer: true, explanation: 'A pressuposição de que fumava permanece em "João não parou de fumar": é conteúdo pressuposto, não asserido.' },
       ],
     },
     {
@@ -141,6 +181,10 @@ export default {
         ['Telicidade', 'propriedade de eventos com ponto final intrínseco', 'duração indefinida de qualquer evento'],
         ['Perfectivo e imperfectivo', 'distinção entre visão global do evento e visão de seu desenvolvimento interno', 'distinção entre presente e futuro'],
       ],
+      apps: [
+        { type: 'mc', statement: '"Ele leu o livro" tem ponto final intrínseco, enquanto "Ele caminhou" pode durar indefinidamente. A diferença está...', correct: 'na telicidade: o evento com objeto definido é télico, com fim intrínseco', wrong: ['no tempo verbal, pois ambos estão no pretérito', 'na pessoa do verbo', 'na modalidade da frase'], explanation: 'A telicidade é propriedade do evento: "ler o livro" culmina quando o livro termina; "caminhar" é atélico.' },
+        { type: 'tf', statement: 'O aspecto lexical distingue estados, atividades e realizações pela propriedade interna do evento, não pela marca de tempo.', answer: true, explanation: 'O aspecto lexical (Aktionsart) está no conteúdo do predicado; o tempo verbal é outra categoria.' },
+      ],
     },
     {
       id: 'por-sem-quantificadores-generalizados',
@@ -152,6 +196,10 @@ export default {
         ['Quantificador generalizado', 'função de conjuntos que denota a relação entre conjuntos', 'palavra que só indica número cardinal'],
         ['Determinante monotônico', 'quantificador cujo comportamento inferencial se preserva sob inclusão de conjuntos', 'quantificador sem qualquer propriedade inferencial'],
         ['Escopo quantificacional', 'domínio em que o quantificador opera e afeta outros operadores', 'posição física do número na frase'],
+      ],
+      apps: [
+        { type: 'mc', statement: '"Todos os alunos passaram" equivale a dizer que o conjunto dos alunos está contido no conjunto dos que passaram. Isso ilustra o quantificador generalizado como...', correct: 'função de conjuntos que relaciona o conjunto restritivo e o conjunto nuclear', wrong: ['palavra que só indica número cardinal', 'conectivo que nega proposições', 'variável livre sem escopo'], explanation: 'O determinante "todos" denota uma relação entre dois conjuntos: restrição (alunos) e escopo nuclear (passaram).' },
+        { type: 'tf', statement: 'Se "todos os alunos passaram" é verdadeiro e todo aprovado recebe diploma, então "todos os alunos receberam diploma" também é verdadeiro.', answer: true, explanation: 'Monotonicidade ascendente: a inclusão "aprovados ⊆ diplomados" preserva a inferência do quantificador "todos".' },
       ],
     },
     {
@@ -165,6 +213,10 @@ export default {
         ['Escala', 'ordenação de graus em relação a uma dimensão', 'lista alfabética de adjetivos'],
         ['Termo de limiar', 'predicado cuja verdade depende de um padrão mínimo na escala', 'predicado que só pode ser verdadeiro ou falso sem escala'],
       ],
+      apps: [
+        { type: 'mc', statement: '"Esta torre é alta" é avaliado de modo diferente de "Esta formiga é alta". Isso mostra...', correct: 'que adjetivos graduáveis dependem de um limiar contextual na escala', wrong: ['que o adjetivo é absoluto e dispensa escala', 'que a verdade não admite graus', 'que há uma lista alfabética de adjetivos'], explanation: 'O padrão de comparação varia com a classe do sujeito: o limiar de "alta" é contextual, não fixo.' },
+        { type: 'tf', statement: 'Um predicado graduável admite intensificação ("muito alto") e comparação ("mais alto que"), ao contrário de um absoluto como "solteiro".', answer: true, explanation: 'Graduáveis operam em escalas; absolutos como "solteiro" não admitem graus do mesmo modo.' },
+      ],
     },
     {
       id: 'por-sem-dinamica-discurso',
@@ -174,8 +226,12 @@ export default {
       prerequisites: ['por-sem-escalas-graduaveis'],
       concepts: [
         ['Semântica dinâmica', 'abordagem em que o significado é função de atualização de informação no contexto', 'semântica que ignora o contexto e só atribui valores fixos'],
-        ['Anáfora', 'retomada de referente introduzido anteriormente', 'nome próprio sem antecedente'],
+        ['Retomada anafórica', 'retomada de referente introduzido anteriormente', 'nome próprio sem antecedente'],
         ['Estado de informação', 'conjunto de possibilidades compatível com o que foi dito até o momento', 'lista de palavras do dicionário mental'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em "Um homem entrou. Ele estava cansado.", a interpretação de "ele"...', correct: 'retoma o referente introduzido antes, atualizando o estado de informação do discurso', wrong: ['é a de um nome próprio sem antecedente', 'independe do contexto anterior', 'refere-se sempre ao falante'], explanation: 'O pronome anafórico busca seu antecedente no discurso já processado: a semântica dinâmica modela essa atualização.' },
+        { type: 'tf', statement: 'Na semântica dinâmica, o significado de uma sentença é a função que ela cumpre sobre o estado de informação do contexto.', answer: true, explanation: 'Sentenças são instruções de atualização: seu significado é o efeito sobre as possibilidades em aberto.' },
       ],
     },
     {
@@ -188,6 +244,10 @@ export default {
         ['Semântica experimental', 'teste de hipóteses semânticas com dados de julgamento e tempo de resposta', 'estudo de campo sem qualquer controle'],
         ['Julgamento de aceitabilidade', 'avaliação de falantes sobre a naturalidade de uma expressão', 'medida de frequência em corpus apenas'],
         ['Tempo de leitura', 'medida on-line que infere esforço de processamento', 'número de sílabas de uma palavra'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um experimento compara tempos de leitura de frases ambíguas e não ambíguas. O tempo de leitura é usado como...', correct: 'medida on-line para inferir esforço de processamento', wrong: ['contagem de sílabas da palavra', 'frequência no corpus apenas', 'julgamento de aceitabilidade estático'], explanation: 'O tempo de leitura é uma medida on-line: maior esforço de processamento se reflete em leitura mais lenta.' },
+        { type: 'tf', statement: 'O julgamento de aceitabilidade é uma avaliação de falantes sobre a naturalidade de uma expressão.', answer: true, explanation: 'É uma tarefa metalinguística de avaliação, complementar a medidas on-line como tempo de leitura.' },
       ],
     },
   ],

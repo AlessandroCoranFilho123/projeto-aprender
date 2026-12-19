@@ -15,6 +15,6 @@ Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Imperativo afirmativo, qual afirmação está correta?
+**Pergunta:** Em "Não fale alto", a forma "não fale" é:
 
-**Resolução:** Imperativo afirmativo: forma usada para ordens, pedidos ou conselhos, como fale e venha.
+**Resolução:** O imperativo negativo usa as formas do presente do subjuntivo, por isso "não fale" e não "não fala".

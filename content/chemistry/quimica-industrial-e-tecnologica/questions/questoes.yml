@@ -10,19 +10,29 @@ questions:
     explanation: "n_reagido = n0 × X = 200 × 0,6 = 120 mol."
 
   - id: qui-quimica-industrial-e-tecnologica-balancos-g02
+    type: numeric
+    difficulty: medium
+    skills: [qui-quimica-industrial-e-tecnologica-balancos]
+    statement: "Um reator opera com conversão de 50% e seletividade de 75% para o produto desejado. Qual é o rendimento em relação ao reagente alimentado, em %? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 37,5
+    explanation: "Rendimento = conversão × seletividade = 50% × 75% = 37,5%."
+
+  - id: qui-quimica-industrial-e-tecnologica-balancos-g03
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-industrial-e-tecnologica-balancos]
     statement: "Em relação a Balanço de massa, qual afirmação está correta?"
     options:
       - { id: a, text: "fração do reagente convertido que vai para o produto desejado" }
-      - { id: b, text: "acúmulo = entrada - saída + geração - consumo" }
-      - { id: c, text: "fração do reagente limitante convertida em produto" }
-      - { id: d, text: "entrada sempre igual à saída, mesmo com reação" }
-    answer: b
+      - { id: b, text: "entrada sempre igual à saída, mesmo com reação" }
+      - { id: c, text: "acúmulo = entrada - saída + geração - consumo" }
+      - { id: d, text: "fração do reagente limitante convertida em produto" }
+    answer: c
     explanation: "Balanço de massa: acúmulo = entrada - saída + geração - consumo."
 
-  - id: qui-quimica-industrial-e-tecnologica-balancos-g03
+  - id: qui-quimica-industrial-e-tecnologica-balancos-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-balancos]
@@ -30,20 +40,20 @@ questions:
     answer: true
     explanation: "Correto. Balanço de massa: acúmulo = entrada - saída + geração - consumo."
 
-  - id: qui-quimica-industrial-e-tecnologica-balancos-g04
+  - id: qui-quimica-industrial-e-tecnologica-balancos-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-balancos]
     statement: "Qual conceito corresponde à descrição: acúmulo = entrada - saída + geração - consumo?"
     options:
-      - { id: a, text: "Seletividade" }
-      - { id: b, text: "Conversão" }
-      - { id: c, text: "Rendimento global" }
-      - { id: d, text: "Balanço de massa" }
-    answer: d
+      - { id: a, text: "Balanço de massa" }
+      - { id: b, text: "Rendimento global" }
+      - { id: c, text: "Conversão" }
+      - { id: d, text: "Seletividade" }
+    answer: a
     explanation: "A descrição corresponde a Balanço de massa: acúmulo = entrada - saída + geração - consumo."
 
-  - id: qui-quimica-industrial-e-tecnologica-balancos-g05
+  - id: qui-quimica-industrial-e-tecnologica-balancos-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-balancos]
@@ -51,20 +61,20 @@ questions:
     answer: false
     explanation: "Incorreto. Balanço de massa: acúmulo = entrada - saída + geração - consumo. A formulação \"entrada sempre igual à saída, mesmo com reação\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-balancos-g06
+  - id: qui-quimica-industrial-e-tecnologica-balancos-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-industrial-e-tecnologica-balancos]
     statement: "Em relação a Conversão, qual afirmação está correta?"
     options:
-      - { id: a, text: "produto obtido em relação ao máximo teórico, incluindo separação e reciclo" }
-      - { id: b, text: "fração do reagente limitante convertida em produto" }
-      - { id: c, text: "fração de produto recuperada após a separação" }
-      - { id: d, text: "fração do reagente convertido que vai para o produto desejado" }
-    answer: b
+      - { id: a, text: "fração de produto recuperada após a separação" }
+      - { id: b, text: "fração do reagente convertido que vai para o produto desejado" }
+      - { id: c, text: "produto obtido em relação ao máximo teórico, incluindo separação e reciclo" }
+      - { id: d, text: "fração do reagente limitante convertida em produto" }
+    answer: d
     explanation: "Conversão: fração do reagente limitante convertida em produto."
 
-  - id: qui-quimica-industrial-e-tecnologica-balancos-g07
+  - id: qui-quimica-industrial-e-tecnologica-balancos-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-balancos]
@@ -72,7 +82,7 @@ questions:
     answer: true
     explanation: "Correto. Conversão: fração do reagente limitante convertida em produto."
 
-  - id: qui-quimica-industrial-e-tecnologica-balancos-g08
+  - id: qui-quimica-industrial-e-tecnologica-balancos-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-balancos]
@@ -80,31 +90,18 @@ questions:
     options:
       - { id: a, text: "Balanço de massa" }
       - { id: b, text: "Conversão" }
-      - { id: c, text: "Rendimento global" }
-      - { id: d, text: "Seletividade" }
+      - { id: c, text: "Seletividade" }
+      - { id: d, text: "Rendimento global" }
     answer: b
     explanation: "A descrição corresponde a Conversão: fração do reagente limitante convertida em produto."
 
-  - id: qui-quimica-industrial-e-tecnologica-balancos-g09
+  - id: qui-quimica-industrial-e-tecnologica-balancos-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-balancos]
     statement: "Conversão: fração de produto recuperada após a separação."
     answer: false
     explanation: "Incorreto. Conversão: fração do reagente limitante convertida em produto. A formulação \"fração de produto recuperada após a separação\" é um erro comum."
-
-  - id: qui-quimica-industrial-e-tecnologica-balancos-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-quimica-industrial-e-tecnologica-balancos]
-    statement: "Em relação a Seletividade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "produto obtido em relação ao máximo teórico, incluindo separação e reciclo" }
-      - { id: b, text: "fração do reagente convertido que vai para o produto desejado" }
-      - { id: c, text: "acúmulo = entrada - saída + geração - consumo" }
-      - { id: d, text: "fração de reagente não convertido" }
-    answer: b
-    explanation: "Seletividade: fração do reagente convertido que vai para o produto desejado."
 
   - id: qui-quimica-industrial-e-tecnologica-reatores-g01
     type: numeric
@@ -118,18 +115,31 @@ questions:
 
   - id: qui-quimica-industrial-e-tecnologica-reatores-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [qui-quimica-industrial-e-tecnologica-reatores]
+    statement: "Para uma reação de ordem positiva que se quer em alta conversão, qual reator tende a exigir menor volume?"
+    options:
+      - { id: a, text: "batelada, pois não tem escoamento" }
+      - { id: b, text: "os dois exigem sempre o mesmo volume" }
+      - { id: c, text: "PFR, pois mantém a concentração alta ao longo do caminho" }
+      - { id: d, text: "CSTR, pois opera em concentração uniforme e baixa" }
+    answer: c
+    explanation: "A velocidade cresce com a concentração dos reagentes. No PFR a concentração cai gradualmente (média mais alta), resultando em menor volume para a mesma conversão; no CSTR a mistura opera na concentração de saída, a menor do sistema."
+
+  - id: qui-quimica-industrial-e-tecnologica-reatores-g03
+    type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-industrial-e-tecnologica-reatores]
     statement: "Em relação a Reator batelada, qual afirmação está correta?"
     options:
       - { id: a, text: "mistura perfeita com saída de composição igual à do tanque" }
-      - { id: b, text: "fluxo em pistão com gradiente axial de concentração" }
+      - { id: b, text: "reator com fluxo contínuo permanente" }
       - { id: c, text: "sem entrada ou saída durante a reação, operação descontínua" }
-      - { id: d, text: "reator com fluxo contínuo permanente" }
+      - { id: d, text: "fluxo em pistão com gradiente axial de concentração" }
     answer: c
     explanation: "Reator batelada: sem entrada ou saída durante a reação, operação descontínua."
 
-  - id: qui-quimica-industrial-e-tecnologica-reatores-g03
+  - id: qui-quimica-industrial-e-tecnologica-reatores-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-reatores]
@@ -137,20 +147,20 @@ questions:
     answer: true
     explanation: "Correto. Reator batelada: sem entrada ou saída durante a reação, operação descontínua."
 
-  - id: qui-quimica-industrial-e-tecnologica-reatores-g04
+  - id: qui-quimica-industrial-e-tecnologica-reatores-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-reatores]
     statement: "Qual conceito corresponde à descrição: sem entrada ou saída durante a reação, operação descontínua?"
     options:
-      - { id: a, text: "PFR" }
-      - { id: b, text: "Tempo de residência" }
-      - { id: c, text: "Reator batelada" }
-      - { id: d, text: "CSTR" }
-    answer: c
+      - { id: a, text: "CSTR" }
+      - { id: b, text: "Reator batelada" }
+      - { id: c, text: "Tempo de residência" }
+      - { id: d, text: "PFR" }
+    answer: b
     explanation: "A descrição corresponde a Reator batelada: sem entrada ou saída durante a reação, operação descontínua."
 
-  - id: qui-quimica-industrial-e-tecnologica-reatores-g05
+  - id: qui-quimica-industrial-e-tecnologica-reatores-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-reatores]
@@ -158,7 +168,7 @@ questions:
     answer: false
     explanation: "Incorreto. Reator batelada: sem entrada ou saída durante a reação, operação descontínua. A formulação \"reator com fluxo contínuo permanente\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-reatores-g06
+  - id: qui-quimica-industrial-e-tecnologica-reatores-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-industrial-e-tecnologica-reatores]
@@ -166,12 +176,12 @@ questions:
     options:
       - { id: a, text: "reator sem mistura, com gradiente de concentração ao longo do volume" }
       - { id: b, text: "mistura perfeita com saída de composição igual à do tanque" }
-      - { id: c, text: "volume do reator dividido pela vazão volumétrica" }
-      - { id: d, text: "fluxo em pistão com gradiente axial de concentração" }
+      - { id: c, text: "fluxo em pistão com gradiente axial de concentração" }
+      - { id: d, text: "volume do reator dividido pela vazão volumétrica" }
     answer: b
     explanation: "CSTR: mistura perfeita com saída de composição igual à do tanque."
 
-  - id: qui-quimica-industrial-e-tecnologica-reatores-g07
+  - id: qui-quimica-industrial-e-tecnologica-reatores-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-reatores]
@@ -179,39 +189,26 @@ questions:
     answer: true
     explanation: "Correto. CSTR: mistura perfeita com saída de composição igual à do tanque."
 
-  - id: qui-quimica-industrial-e-tecnologica-reatores-g08
+  - id: qui-quimica-industrial-e-tecnologica-reatores-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-reatores]
     statement: "Qual conceito corresponde à descrição: mistura perfeita com saída de composição igual à do tanque?"
     options:
-      - { id: a, text: "PFR" }
-      - { id: b, text: "Reator batelada" }
-      - { id: c, text: "CSTR" }
-      - { id: d, text: "Tempo de residência" }
-    answer: c
+      - { id: a, text: "Tempo de residência" }
+      - { id: b, text: "CSTR" }
+      - { id: c, text: "PFR" }
+      - { id: d, text: "Reator batelada" }
+    answer: b
     explanation: "A descrição corresponde a CSTR: mistura perfeita com saída de composição igual à do tanque."
 
-  - id: qui-quimica-industrial-e-tecnologica-reatores-g09
+  - id: qui-quimica-industrial-e-tecnologica-reatores-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-reatores]
     statement: "CSTR: reator sem mistura, com gradiente de concentração ao longo do volume."
     answer: false
     explanation: "Incorreto. CSTR: mistura perfeita com saída de composição igual à do tanque. A formulação \"reator sem mistura, com gradiente de concentração ao longo do volume\" é um erro comum."
-
-  - id: qui-quimica-industrial-e-tecnologica-reatores-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-quimica-industrial-e-tecnologica-reatores]
-    statement: "Em relação a PFR, qual afirmação está correta?"
-    options:
-      - { id: a, text: "volume do reator dividido pela vazão volumétrica" }
-      - { id: b, text: "sem entrada ou saída durante a reação, operação descontínua" }
-      - { id: c, text: "reator perfeitamente misturado com composição uniforme" }
-      - { id: d, text: "fluxo em pistão com gradiente axial de concentração" }
-    answer: d
-    explanation: "PFR: fluxo em pistão com gradiente axial de concentração."
 
   - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g01
     type: numeric
@@ -224,19 +221,42 @@ questions:
     explanation: "Pela estequiometria N2 + 3H2 -> 2NH3, 1 mol de N2 rendem 2 × 1 = 2 mol de NH3."
 
   - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-haber-bosch]
+    statement: "No reator de síntese de amônia (N2 + 3H2 ⇌ 2NH3), há 9 mol de H2 com N2 em excesso. Qual é o número máximo de mol de NH3 formados? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "3 mol de H2 rendem 2 mol de NH3: n(NH3) = (2/3) × 9 = 6 mol."
+
+  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-haber-bosch]
+    statement: "Por que o processo Haber-Bosch não opera na menor temperatura possível, que favoreceria o equilíbrio?"
+    options:
+      - { id: a, text: "porque o catalisador de ferro só funciona acima de 1000 °C" }
+      - { id: b, text: "a baixa temperatura reduziria muito a velocidade, então se usa um compromisso com catalisador de ferro" }
+      - { id: c, text: "porque a menor temperatura favorece a decomposição da amônia" }
+      - { id: d, text: "porque a reação é endotérmica e precisa de calor" }
+    answer: b
+    explanation: "A síntese é exotérmica (ΔH < 0), e o equilíbrio favorece baixas temperaturas. Porém a cinética exige temperatura maior; cerca de 400–500 °C com 150–300 bar e catalisador de ferro equilibram velocidade e conversão, com reciclo por condensação da amônia."
+
+  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-haber-bosch]
     statement: "Em relação a Síntese de amônia, qual afirmação está correta?"
     options:
-      - { id: a, text: "N2 + 3H2 -> 2NH3, exotérmica e com redução do número de mols" }
+      - { id: a, text: "Fe com promotores como K2O e Al2O3 acelera a aproximação do equilíbrio" }
       - { id: b, text: "temperatura moderada e pressão alta favorecem o rendimento sem congelar a cinética" }
       - { id: c, text: "N2 + H2 -> NH3, endotérmica e sem variação de volume" }
-      - { id: d, text: "Fe com promotores como K2O e Al2O3 acelera a aproximação do equilíbrio" }
-    answer: a
+      - { id: d, text: "N2 + 3H2 -> 2NH3, exotérmica e com redução do número de mols" }
+    answer: d
     explanation: "Síntese de amônia: N2 + 3H2 -> 2NH3, exotérmica e com redução do número de mols."
 
-  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g03
+  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-haber-bosch]
@@ -244,20 +264,20 @@ questions:
     answer: true
     explanation: "Correto. Síntese de amônia: N2 + 3H2 -> 2NH3, exotérmica e com redução do número de mols."
 
-  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g04
+  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-haber-bosch]
     statement: "Qual conceito corresponde à descrição: N2 + 3H2 -> 2NH3, exotérmica e com redução do número de mols?"
     options:
-      - { id: a, text: "Le Chatelier aplicado" }
-      - { id: b, text: "Catalisador de ferro" }
+      - { id: a, text: "Catalisador de ferro" }
+      - { id: b, text: "Le Chatelier aplicado" }
       - { id: c, text: "Compromisso cinética-equilíbrio" }
       - { id: d, text: "Síntese de amônia" }
     answer: d
     explanation: "A descrição corresponde a Síntese de amônia: N2 + 3H2 -> 2NH3, exotérmica e com redução do número de mols."
 
-  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g05
+  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-haber-bosch]
@@ -265,20 +285,20 @@ questions:
     answer: false
     explanation: "Incorreto. Síntese de amônia: N2 + 3H2 -> 2NH3, exotérmica e com redução do número de mols. A formulação \"N2 + H2 -> NH3, endotérmica e sem variação de volume\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g06
+  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-haber-bosch]
     statement: "Em relação a Compromisso cinética-equilíbrio, qual afirmação está correta?"
     options:
       - { id: a, text: "Fe com promotores como K2O e Al2O3 acelera a aproximação do equilíbrio" }
-      - { id: b, text: "aumentar a pressão e retirar NH3 deslocam para os produtos" }
-      - { id: c, text: "temperatura altíssima favorece tanto a cinética quanto o equilíbrio" }
-      - { id: d, text: "temperatura moderada e pressão alta favorecem o rendimento sem congelar a cinética" }
-    answer: d
+      - { id: b, text: "temperatura moderada e pressão alta favorecem o rendimento sem congelar a cinética" }
+      - { id: c, text: "aumentar a pressão e retirar NH3 deslocam para os produtos" }
+      - { id: d, text: "temperatura altíssima favorece tanto a cinética quanto o equilíbrio" }
+    answer: b
     explanation: "Compromisso cinética-equilíbrio: temperatura moderada e pressão alta favorecem o rendimento sem congelar a cinética."
 
-  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g07
+  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-haber-bosch]
@@ -286,54 +306,56 @@ questions:
     answer: true
     explanation: "Correto. Compromisso cinética-equilíbrio: temperatura moderada e pressão alta favorecem o rendimento sem congelar a cinética."
 
-  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g08
+  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-haber-bosch]
     statement: "Qual conceito corresponde à descrição: temperatura moderada e pressão alta favorecem o rendimento sem congelar a cinética?"
     options:
-      - { id: a, text: "Catalisador de ferro" }
-      - { id: b, text: "Compromisso cinética-equilíbrio" }
-      - { id: c, text: "Le Chatelier aplicado" }
-      - { id: d, text: "Síntese de amônia" }
-    answer: b
+      - { id: a, text: "Compromisso cinética-equilíbrio" }
+      - { id: b, text: "Le Chatelier aplicado" }
+      - { id: c, text: "Síntese de amônia" }
+      - { id: d, text: "Catalisador de ferro" }
+    answer: a
     explanation: "A descrição corresponde a Compromisso cinética-equilíbrio: temperatura moderada e pressão alta favorecem o rendimento sem congelar a cinética."
 
-  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-industrial-e-tecnologica-haber-bosch]
-    statement: "Compromisso cinética-equilíbrio: temperatura altíssima favorece tanto a cinética quanto o equilíbrio."
-    answer: false
-    explanation: "Incorreto. Compromisso cinética-equilíbrio: temperatura moderada e pressão alta favorecem o rendimento sem congelar a cinética. A formulação \"temperatura altíssima favorece tanto a cinética quanto o equilíbrio\" é um erro comum."
-
-  - id: qui-quimica-industrial-e-tecnologica-haber-bosch-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-haber-bosch]
-    statement: "Em relação a Catalisador de ferro, qual afirmação está correta?"
-    options:
-      - { id: a, text: "Fe com promotores como K2O e Al2O3 acelera a aproximação do equilíbrio" }
-      - { id: b, text: "N2 + 3H2 -> 2NH3, exotérmica e com redução do número de mols" }
-      - { id: c, text: "catalisador que desloca o equilíbrio para mais amônia" }
-      - { id: d, text: "aumentar a pressão e retirar NH3 deslocam para os produtos" }
-    answer: a
-    explanation: "Catalisador de ferro: Fe com promotores como K2O e Al2O3 acelera a aproximação do equilíbrio."
-
   - id: qui-quimica-industrial-e-tecnologica-contato-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-contato]
+    statement: "Em um processo de contato, 2 mol de SO2 são convertidos com 90% de conversão até H2SO4 (1 SO2 → 1 H2SO4, MM = 98 g/mol). Qual é a massa de ácido obtida, em g? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 176,4
+    explanation: "n(SO2 convertido) = 2 × 0,9 = 1,8 mol; m(H2SO4) = 1,8 × 98 = 176,4 g."
+
+  - id: qui-quimica-industrial-e-tecnologica-contato-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-contato]
+    statement: "Por que o SO3 é absorvido em H2SO4 concentrado em vez de água?"
+    options:
+      - { id: a, text: "porque a água congelaria na torre de absorção" }
+      - { id: b, text: "porque o SO3 não reage com água" }
+      - { id: c, text: "em água forma névoa de ácido difícil de condensar; no ácido concentrado forma oleum, que é diluído controladamente" }
+      - { id: d, text: "porque o oleum é um produto sem uso posterior" }
+    answer: c
+    explanation: "A hidratação direta do SO3 é muito exotérmica e gera gotículas de névoa que escapam da torre. Absorver em H2SO4 concentrado forma H2S2O7 (oleum), que depois é diluído com controle."
+
+  - id: qui-quimica-industrial-e-tecnologica-contato-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-contato]
     statement: "Em relação a Oxidação de SO2, qual afirmação está correta?"
     options:
-      - { id: a, text: "a hidratação direta do SO3 com água gera névoa difícil de condensar" }
-      - { id: b, text: "SO2 + H2O -> H2SO4 em uma única etapa sem catalisador" }
-      - { id: c, text: "SO3 é absorvido em ácido sulfúrico concentrado formando oleum, depois diluído" }
-      - { id: d, text: "2 SO2 + O2 -> 2 SO3, exotérmica e catalisada por V2O5" }
-    answer: d
+      - { id: a, text: "SO3 é absorvido em ácido sulfúrico concentrado formando oleum, depois diluído" }
+      - { id: b, text: "2 SO2 + O2 -> 2 SO3, exotérmica e catalisada por V2O5" }
+      - { id: c, text: "a hidratação direta do SO3 com água gera névoa difícil de condensar" }
+      - { id: d, text: "SO2 + H2O -> H2SO4 em uma única etapa sem catalisador" }
+    answer: b
     explanation: "Oxidação de SO2: 2 SO2 + O2 -> 2 SO3, exotérmica e catalisada por V2O5."
 
-  - id: qui-quimica-industrial-e-tecnologica-contato-g02
+  - id: qui-quimica-industrial-e-tecnologica-contato-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-contato]
@@ -341,20 +363,20 @@ questions:
     answer: true
     explanation: "Correto. Oxidação de SO2: 2 SO2 + O2 -> 2 SO3, exotérmica e catalisada por V2O5."
 
-  - id: qui-quimica-industrial-e-tecnologica-contato-g03
+  - id: qui-quimica-industrial-e-tecnologica-contato-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-contato]
     statement: "Qual conceito corresponde à descrição: 2 SO2 + O2 -> 2 SO3, exotérmica e catalisada por V2O5?"
     options:
-      - { id: a, text: "Névoa de ácido" }
+      - { id: a, text: "Leitos catalíticos" }
       - { id: b, text: "Oxidação de SO2" }
-      - { id: c, text: "Leitos catalíticos" }
+      - { id: c, text: "Névoa de ácido" }
       - { id: d, text: "Absorção em H2SO4" }
     answer: b
     explanation: "A descrição corresponde a Oxidação de SO2: 2 SO2 + O2 -> 2 SO3, exotérmica e catalisada por V2O5."
 
-  - id: qui-quimica-industrial-e-tecnologica-contato-g04
+  - id: qui-quimica-industrial-e-tecnologica-contato-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-contato]
@@ -362,20 +384,20 @@ questions:
     answer: false
     explanation: "Incorreto. Oxidação de SO2: 2 SO2 + O2 -> 2 SO3, exotérmica e catalisada por V2O5. A formulação \"SO2 + H2O -> H2SO4 em uma única etapa sem catalisador\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-contato-g05
+  - id: qui-quimica-industrial-e-tecnologica-contato-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-contato]
     statement: "Em relação a Absorção em H2SO4, qual afirmação está correta?"
     options:
-      - { id: a, text: "múltiplos leitos com troca de calor entre eles para controlar a temperatura" }
-      - { id: b, text: "SO3 é absorvido em ácido sulfúrico concentrado formando oleum, depois diluído" }
-      - { id: c, text: "a hidratação direta do SO3 com água gera névoa difícil de condensar" }
-      - { id: d, text: "SO3 hidratado diretamente com água sem formar névoa" }
-    answer: b
+      - { id: a, text: "a hidratação direta do SO3 com água gera névoa difícil de condensar" }
+      - { id: b, text: "SO3 hidratado diretamente com água sem formar névoa" }
+      - { id: c, text: "SO3 é absorvido em ácido sulfúrico concentrado formando oleum, depois diluído" }
+      - { id: d, text: "múltiplos leitos com troca de calor entre eles para controlar a temperatura" }
+    answer: c
     explanation: "Absorção em H2SO4: SO3 é absorvido em ácido sulfúrico concentrado formando oleum, depois diluído."
 
-  - id: qui-quimica-industrial-e-tecnologica-contato-g06
+  - id: qui-quimica-industrial-e-tecnologica-contato-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-contato]
@@ -383,20 +405,20 @@ questions:
     answer: true
     explanation: "Correto. Absorção em H2SO4: SO3 é absorvido em ácido sulfúrico concentrado formando oleum, depois diluído."
 
-  - id: qui-quimica-industrial-e-tecnologica-contato-g07
+  - id: qui-quimica-industrial-e-tecnologica-contato-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-contato]
     statement: "Qual conceito corresponde à descrição: SO3 é absorvido em ácido sulfúrico concentrado formando oleum, depois diluído?"
     options:
-      - { id: a, text: "Névoa de ácido" }
-      - { id: b, text: "Oxidação de SO2" }
-      - { id: c, text: "Absorção em H2SO4" }
-      - { id: d, text: "Leitos catalíticos" }
-    answer: c
+      - { id: a, text: "Oxidação de SO2" }
+      - { id: b, text: "Leitos catalíticos" }
+      - { id: c, text: "Névoa de ácido" }
+      - { id: d, text: "Absorção em H2SO4" }
+    answer: d
     explanation: "A descrição corresponde a Absorção em H2SO4: SO3 é absorvido em ácido sulfúrico concentrado formando oleum, depois diluído."
 
-  - id: qui-quimica-industrial-e-tecnologica-contato-g08
+  - id: qui-quimica-industrial-e-tecnologica-contato-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-contato]
@@ -404,41 +426,43 @@ questions:
     answer: false
     explanation: "Incorreto. Absorção em H2SO4: SO3 é absorvido em ácido sulfúrico concentrado formando oleum, depois diluído. A formulação \"SO3 hidratado diretamente com água sem formar névoa\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-contato-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-contato]
-    statement: "Em relação a Névoa de ácido, qual afirmação está correta?"
-    options:
-      - { id: a, text: "produto desejado que sempre aumenta o rendimento" }
-      - { id: b, text: "2 SO2 + O2 -> 2 SO3, exotérmica e catalisada por V2O5" }
-      - { id: c, text: "múltiplos leitos com troca de calor entre eles para controlar a temperatura" }
-      - { id: d, text: "a hidratação direta do SO3 com água gera névoa difícil de condensar" }
-    answer: d
-    explanation: "Névoa de ácido: a hidratação direta do SO3 com água gera névoa difícil de condensar."
-
-  - id: qui-quimica-industrial-e-tecnologica-contato-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-contato]
-    statement: "Névoa de ácido: a hidratação direta do SO3 com água gera névoa difícil de condensar."
-    answer: true
-    explanation: "Correto. Névoa de ácido: a hidratação direta do SO3 com água gera névoa difícil de condensar."
-
   - id: qui-quimica-industrial-e-tecnologica-petroleo-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-petroleo]
+    statement: "Uma refinaria processa 1000 kg de petróleo e obtém 25% de gasolina. Qual é a massa de gasolina produzida, em kg? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 250
+    explanation: "m = 1000 × 0,25 = 250 kg."
+
+  - id: qui-quimica-industrial-e-tecnologica-petroleo-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-petroleo]
+    statement: "Qual processo converte frações pesadas do petróleo em frações mais leves e valiosas?"
+    options:
+      - { id: a, text: "craqueamento" }
+      - { id: b, text: "destilação fracionada" }
+      - { id: c, text: "reforma catalítica" }
+      - { id: d, text: "hidrotratamento" }
+    answer: a
+    explanation: "O craqueamento quebra moléculas grandes em menores (mais leves). A destilação apenas separa; o hidrotratamento remove S/N; a reforma rearranja nafta para aumentar a octanagem."
+
+  - id: qui-quimica-industrial-e-tecnologica-petroleo-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-petroleo]
     statement: "Em relação a Destilação fracionada, qual afirmação está correta?"
     options:
       - { id: a, text: "separa frações por faixa de ebulição e massa molar" }
-      - { id: b, text: "melhora a octanagem por isomerização, ciclização e desidrogenação" }
+      - { id: b, text: "quebra de moléculas grandes em menores de maior valor" }
       - { id: c, text: "separa por densidade em um único tanque" }
-      - { id: d, text: "quebra de moléculas grandes em menores de maior valor" }
+      - { id: d, text: "melhora a octanagem por isomerização, ciclização e desidrogenação" }
     answer: a
     explanation: "Destilação fracionada: separa frações por faixa de ebulição e massa molar."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroleo-g02
+  - id: qui-quimica-industrial-e-tecnologica-petroleo-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-petroleo]
@@ -446,20 +470,20 @@ questions:
     answer: true
     explanation: "Correto. Destilação fracionada: separa frações por faixa de ebulição e massa molar."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroleo-g03
+  - id: qui-quimica-industrial-e-tecnologica-petroleo-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-petroleo]
     statement: "Qual conceito corresponde à descrição: separa frações por faixa de ebulição e massa molar?"
     options:
-      - { id: a, text: "Destilação fracionada" }
+      - { id: a, text: "Hidrotratamento" }
       - { id: b, text: "Reforma catalítica" }
-      - { id: c, text: "Craqueamento" }
-      - { id: d, text: "Hidrotratamento" }
-    answer: a
+      - { id: c, text: "Destilação fracionada" }
+      - { id: d, text: "Craqueamento" }
+    answer: c
     explanation: "A descrição corresponde a Destilação fracionada: separa frações por faixa de ebulição e massa molar."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroleo-g04
+  - id: qui-quimica-industrial-e-tecnologica-petroleo-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-petroleo]
@@ -467,20 +491,20 @@ questions:
     answer: false
     explanation: "Incorreto. Destilação fracionada: separa frações por faixa de ebulição e massa molar. A formulação \"separa por densidade em um único tanque\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroleo-g05
+  - id: qui-quimica-industrial-e-tecnologica-petroleo-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-petroleo]
     statement: "Em relação a Craqueamento, qual afirmação está correta?"
     options:
       - { id: a, text: "remove enxofre e nitrogênio com H2 e catalisador" }
-      - { id: b, text: "melhora a octanagem por isomerização, ciclização e desidrogenação" }
-      - { id: c, text: "quebra de moléculas grandes em menores de maior valor" }
-      - { id: d, text: "união de moléculas pequenas em cadeias maiores" }
-    answer: c
+      - { id: b, text: "união de moléculas pequenas em cadeias maiores" }
+      - { id: c, text: "melhora a octanagem por isomerização, ciclização e desidrogenação" }
+      - { id: d, text: "quebra de moléculas grandes em menores de maior valor" }
+    answer: d
     explanation: "Craqueamento: quebra de moléculas grandes em menores de maior valor."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroleo-g06
+  - id: qui-quimica-industrial-e-tecnologica-petroleo-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-petroleo]
@@ -488,20 +512,20 @@ questions:
     answer: true
     explanation: "Correto. Craqueamento: quebra de moléculas grandes em menores de maior valor."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroleo-g07
+  - id: qui-quimica-industrial-e-tecnologica-petroleo-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-petroleo]
     statement: "Qual conceito corresponde à descrição: quebra de moléculas grandes em menores de maior valor?"
     options:
-      - { id: a, text: "Hidrotratamento" }
-      - { id: b, text: "Destilação fracionada" }
-      - { id: c, text: "Reforma catalítica" }
-      - { id: d, text: "Craqueamento" }
-    answer: d
+      - { id: a, text: "Destilação fracionada" }
+      - { id: b, text: "Hidrotratamento" }
+      - { id: c, text: "Craqueamento" }
+      - { id: d, text: "Reforma catalítica" }
+    answer: c
     explanation: "A descrição corresponde a Craqueamento: quebra de moléculas grandes em menores de maior valor."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroleo-g08
+  - id: qui-quimica-industrial-e-tecnologica-petroleo-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-petroleo]
@@ -509,28 +533,38 @@ questions:
     answer: false
     explanation: "Incorreto. Craqueamento: quebra de moléculas grandes em menores de maior valor. A formulação \"união de moléculas pequenas em cadeias maiores\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroleo-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-petroleo]
-    statement: "Em relação a Reforma catalítica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "remoção de enxofre com hidrogênio" }
-      - { id: b, text: "separa frações por faixa de ebulição e massa molar" }
-      - { id: c, text: "melhora a octanagem por isomerização, ciclização e desidrogenação" }
-      - { id: d, text: "remove enxofre e nitrogênio com H2 e catalisador" }
-    answer: c
-    explanation: "Reforma catalítica: melhora a octanagem por isomerização, ciclização e desidrogenação."
-
-  - id: qui-quimica-industrial-e-tecnologica-petroleo-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-petroleo]
-    statement: "Reforma catalítica: melhora a octanagem por isomerização, ciclização e desidrogenação."
-    answer: true
-    explanation: "Correto. Reforma catalítica: melhora a octanagem por isomerização, ciclização e desidrogenação."
-
   - id: qui-quimica-industrial-e-tecnologica-petroquimica-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-petroquimica]
+    statement: "Na reforma a vapor CH4 + H2O → CO + 3H2, 3 mol de CH4 reagem completamente. Quantos mol de H2 são produzidos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 9
+    explanation: "Pela estequiometria, 1 mol de CH4 gera 3 mol de H2: 3 × 3 = 9 mol."
+
+  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-petroquimica]
+    statement: "Quais são produtos típicos obtidos a partir do eteno na petroquímica?"
+    options:
+      - { id: a, text: "ácido sulfúrico e oleum" }
+      - { id: b, text: "amônia e ureia" }
+      - { id: c, text: "polipropileno, acetona e fenol" }
+      - { id: d, text: "polietileno, óxido de eteno e etilenoglicol" }
+    answer: d
+    explanation: "O eteno é o monômero central das poliolefinas e precursor do óxido de eteno/etilenoglicol. Propeno dá polipropileno, acetona e fenol; amônia vem de N2/H2; H2SO4 vem do enxofre."
+
+  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g03
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-petroquimica]
+    statement: "O craqueamento a vapor de nafta produz eteno e propeno como intermediários petroquímicos centrais."
+    answer: true
+    explanation: "Nafta aquecida com vapor quebra hidrocarbonetos em alcenos leves, base das cadeias de polímeros e outros derivados."
+
+  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-petroquimica]
@@ -538,12 +572,12 @@ questions:
     options:
       - { id: a, text: "monômero central para polietileno e outros derivados" }
       - { id: b, text: "resíduo sem valor que só se queima" }
-      - { id: c, text: "fração usada para produzir eteno e propeno por craqueamento a vapor" }
-      - { id: d, text: "CH4 + H2O -> CO + 3H2 gera gás de síntese" }
-    answer: c
+      - { id: c, text: "CH4 + H2O -> CO + 3H2 gera gás de síntese" }
+      - { id: d, text: "fração usada para produzir eteno e propeno por craqueamento a vapor" }
+    answer: d
     explanation: "Nafta como matéria-prima: fração usada para produzir eteno e propeno por craqueamento a vapor."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g02
+  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-petroquimica]
@@ -551,20 +585,20 @@ questions:
     answer: true
     explanation: "Correto. Nafta como matéria-prima: fração usada para produzir eteno e propeno por craqueamento a vapor."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g03
+  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-petroquimica]
     statement: "Qual conceito corresponde à descrição: fração usada para produzir eteno e propeno por craqueamento a vapor?"
     options:
-      - { id: a, text: "Eteno" }
-      - { id: b, text: "Nafta como matéria-prima" }
-      - { id: c, text: "Reforma de metano" }
-      - { id: d, text: "Gás de síntese" }
-    answer: b
+      - { id: a, text: "Reforma de metano" }
+      - { id: b, text: "Gás de síntese" }
+      - { id: c, text: "Nafta como matéria-prima" }
+      - { id: d, text: "Eteno" }
+    answer: c
     explanation: "A descrição corresponde a Nafta como matéria-prima: fração usada para produzir eteno e propeno por craqueamento a vapor."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g04
+  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-petroquimica]
@@ -572,20 +606,20 @@ questions:
     answer: false
     explanation: "Incorreto. Nafta como matéria-prima: fração usada para produzir eteno e propeno por craqueamento a vapor. A formulação \"resíduo sem valor que só se queima\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g05
+  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-petroquimica]
     statement: "Em relação a Eteno, qual afirmação está correta?"
     options:
-      - { id: a, text: "CH4 + H2O -> CO + 3H2 gera gás de síntese" }
-      - { id: b, text: "produto final que não se polimeriza" }
-      - { id: c, text: "monômero central para polietileno e outros derivados" }
-      - { id: d, text: "mistura de CO e H2 usada em metanol e Fischer-Tropsch" }
-    answer: c
+      - { id: a, text: "monômero central para polietileno e outros derivados" }
+      - { id: b, text: "CH4 + H2O -> CO + 3H2 gera gás de síntese" }
+      - { id: c, text: "mistura de CO e H2 usada em metanol e Fischer-Tropsch" }
+      - { id: d, text: "produto final que não se polimeriza" }
+    answer: a
     explanation: "Eteno: monômero central para polietileno e outros derivados."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g06
+  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-petroquimica]
@@ -593,62 +627,54 @@ questions:
     answer: true
     explanation: "Correto. Eteno: monômero central para polietileno e outros derivados."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g07
+  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-petroquimica]
     statement: "Qual conceito corresponde à descrição: monômero central para polietileno e outros derivados?"
     options:
-      - { id: a, text: "Eteno" }
-      - { id: b, text: "Reforma de metano" }
-      - { id: c, text: "Gás de síntese" }
-      - { id: d, text: "Nafta como matéria-prima" }
-    answer: a
+      - { id: a, text: "Nafta como matéria-prima" }
+      - { id: b, text: "Gás de síntese" }
+      - { id: c, text: "Reforma de metano" }
+      - { id: d, text: "Eteno" }
+    answer: d
     explanation: "A descrição corresponde a Eteno: monômero central para polietileno e outros derivados."
 
-  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g08
+  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-polimeros-industriais]
+    statement: "Qual aplicação é típica dos catalisadores Ziegler-Natta na indústria?"
+    options:
+      - { id: a, text: "hidrotratar frações de petróleo" }
+      - { id: b, text: "sintetizar amônia a partir de N2 e H2" }
+      - { id: c, text: "oxidar SO2 a SO3 no processo de contato" }
+      - { id: d, text: "produzir PEAD e polipropileno isotático com estereocontrole" }
+    answer: d
+    explanation: "Ziegler-Natta polimeriza olefinas de forma coordenativa, controlando taticidade e distribuição, diferente dos catalisadores de outros processos citados."
+
+  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g02
     type: true_false
     difficulty: hard
-    skills: [qui-quimica-industrial-e-tecnologica-petroquimica]
-    statement: "Eteno: produto final que não se polimeriza."
-    answer: false
-    explanation: "Incorreto. Eteno: monômero central para polietileno e outros derivados. A formulação \"produto final que não se polimeriza\" é um erro comum."
-
-  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-petroquimica]
-    statement: "Em relação a Reforma de metano, qual afirmação está correta?"
-    options:
-      - { id: a, text: "CH4 + O2 -> CO2 + H2O é o único processo de síntese" }
-      - { id: b, text: "CH4 + H2O -> CO + 3H2 gera gás de síntese" }
-      - { id: c, text: "mistura de CO e H2 usada em metanol e Fischer-Tropsch" }
-      - { id: d, text: "fração usada para produzir eteno e propeno por craqueamento a vapor" }
-    answer: b
-    explanation: "Reforma de metano: CH4 + H2O -> CO + 3H2 gera gás de síntese."
-
-  - id: qui-quimica-industrial-e-tecnologica-petroquimica-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-petroquimica]
-    statement: "Reforma de metano: CH4 + H2O -> CO + 3H2 gera gás de síntese."
+    skills: [qui-quimica-industrial-e-tecnologica-polimeros-industriais]
+    statement: "O PEBD é mais ramificado e menos cristalino que o PEAD."
     answer: true
-    explanation: "Correto. Reforma de metano: CH4 + H2O -> CO + 3H2 gera gás de síntese."
+    explanation: "As ramificações do PEBD (polimerização radicalar de alta pressão) impedem o empacotamento cristalino, tornando-o menos denso e mais flexível; o PEAD, mais linear, cristaliza mais."
 
-  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g01
+  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-polimeros-industriais]
     statement: "Em relação a PEAD, qual afirmação está correta?"
     options:
-      - { id: a, text: "polietileno ramificado, menos cristalino e mais flexível" }
-      - { id: b, text: "controla a estereoquímica e a distribuição das poliolefinas" }
-      - { id: c, text: "polietileno amorfo e muito flexível" }
-      - { id: d, text: "polietileno de alta densidade, semicristalino e rígido" }
-    answer: d
+      - { id: a, text: "controla a estereoquímica e a distribuição das poliolefinas" }
+      - { id: b, text: "polietileno ramificado, menos cristalino e mais flexível" }
+      - { id: c, text: "polietileno de alta densidade, semicristalino e rígido" }
+      - { id: d, text: "polietileno amorfo e muito flexível" }
+    answer: c
     explanation: "PEAD: polietileno de alta densidade, semicristalino e rígido."
 
-  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g02
+  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-polimeros-industriais]
@@ -656,20 +682,20 @@ questions:
     answer: true
     explanation: "Correto. PEAD: polietileno de alta densidade, semicristalino e rígido."
 
-  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g03
+  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-polimeros-industriais]
     statement: "Qual conceito corresponde à descrição: polietileno de alta densidade, semicristalino e rígido?"
     options:
-      - { id: a, text: "PVC" }
-      - { id: b, text: "Catalisador de Ziegler-Natta" }
+      - { id: a, text: "Catalisador de Ziegler-Natta" }
+      - { id: b, text: "PVC" }
       - { id: c, text: "PEAD" }
       - { id: d, text: "PEBD" }
     answer: c
     explanation: "A descrição corresponde a PEAD: polietileno de alta densidade, semicristalino e rígido."
 
-  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g04
+  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-polimeros-industriais]
@@ -677,7 +703,7 @@ questions:
     answer: false
     explanation: "Incorreto. PEAD: polietileno de alta densidade, semicristalino e rígido. A formulação \"polietileno amorfo e muito flexível\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g05
+  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-polimeros-industriais]
@@ -685,12 +711,12 @@ questions:
     options:
       - { id: a, text: "controla a estereoquímica e a distribuição das poliolefinas" }
       - { id: b, text: "policloreto de vinila obtido por polimerização radicalar do cloreto de vinila" }
-      - { id: c, text: "polietileno ramificado, menos cristalino e mais flexível" }
-      - { id: d, text: "polietileno linear de alta cristalinidade" }
-    answer: c
+      - { id: c, text: "polietileno linear de alta cristalinidade" }
+      - { id: d, text: "polietileno ramificado, menos cristalino e mais flexível" }
+    answer: d
     explanation: "PEBD: polietileno ramificado, menos cristalino e mais flexível."
 
-  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g06
+  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-polimeros-industriais]
@@ -698,20 +724,20 @@ questions:
     answer: true
     explanation: "Correto. PEBD: polietileno ramificado, menos cristalino e mais flexível."
 
-  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g07
+  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-polimeros-industriais]
     statement: "Qual conceito corresponde à descrição: polietileno ramificado, menos cristalino e mais flexível?"
     options:
-      - { id: a, text: "Catalisador de Ziegler-Natta" }
-      - { id: b, text: "PVC" }
-      - { id: c, text: "PEAD" }
-      - { id: d, text: "PEBD" }
-    answer: d
+      - { id: a, text: "PEAD" }
+      - { id: b, text: "PEBD" }
+      - { id: c, text: "Catalisador de Ziegler-Natta" }
+      - { id: d, text: "PVC" }
+    answer: b
     explanation: "A descrição corresponde a PEBD: polietileno ramificado, menos cristalino e mais flexível."
 
-  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g08
+  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-polimeros-industriais]
@@ -719,41 +745,41 @@ questions:
     answer: false
     explanation: "Incorreto. PEBD: polietileno ramificado, menos cristalino e mais flexível. A formulação \"polietileno linear de alta cristalinidade\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-polimeros-industriais]
-    statement: "Em relação a Catalisador de Ziegler-Natta, qual afirmação está correta?"
-    options:
-      - { id: a, text: "catalisador ácido que degrada o monômero" }
-      - { id: b, text: "controla a estereoquímica e a distribuição das poliolefinas" }
-      - { id: c, text: "policloreto de vinila obtido por polimerização radicalar do cloreto de vinila" }
-      - { id: d, text: "polietileno de alta densidade, semicristalino e rígido" }
-    answer: b
-    explanation: "Catalisador de Ziegler-Natta: controla a estereoquímica e a distribuição das poliolefinas."
-
-  - id: qui-quimica-industrial-e-tecnologica-polimeros-industriais-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-polimeros-industriais]
-    statement: "Catalisador de Ziegler-Natta: controla a estereoquímica e a distribuição das poliolefinas."
-    answer: true
-    explanation: "Correto. Catalisador de Ziegler-Natta: controla a estereoquímica e a distribuição das poliolefinas."
-
   - id: qui-quimica-industrial-e-tecnologica-farmacos-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-farmacos]
+    statement: "Por que a talidomida é um exemplo clássico da importância da quiralidade em fármacos?"
+    options:
+      - { id: a, text: "um enantiômero tem efeito sedativo e o outro é teratogênico" }
+      - { id: b, text: "o fármaco não tem centro estereogênico" }
+      - { id: c, text: "a quiralidade afeta apenas a cor do comprimido" }
+      - { id: d, text: "os dois enantiômeros são inativos por igual" }
+    answer: a
+    explanation: "Enantiômeros têm interações diferentes com alvos biológicos quirais; no caso da talidomida, um é sedativo e o outro causou malformações."
+
+  - id: qui-quimica-industrial-e-tecnologica-farmacos-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-farmacos]
+    statement: "As boas práticas de fabricação (GMP) exigem rastreabilidade e validação dos processos farmacêuticos."
+    answer: true
+    explanation: "GMP garante identidade, pureza, potência e segurança por documentação, validação, controle de qualidade e rastreabilidade de lotes."
+
+  - id: qui-quimica-industrial-e-tecnologica-farmacos-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-farmacos]
     statement: "Em relação a Intermediário avançado, qual afirmação está correta?"
     options:
-      - { id: a, text: "molécula próxima do princípio ativo no esquema sintético" }
-      - { id: b, text: "enantiômeros podem ter atividades farmacológicas distintas" }
-      - { id: c, text: "boas práticas de fabricação com rastreabilidade e validação" }
-      - { id: d, text: "produto final já formulado em comprimidos" }
-    answer: a
+      - { id: a, text: "enantiômeros podem ter atividades farmacológicas distintas" }
+      - { id: b, text: "boas práticas de fabricação com rastreabilidade e validação" }
+      - { id: c, text: "produto final já formulado em comprimidos" }
+      - { id: d, text: "molécula próxima do princípio ativo no esquema sintético" }
+    answer: d
     explanation: "Intermediário avançado: molécula próxima do princípio ativo no esquema sintético."
 
-  - id: qui-quimica-industrial-e-tecnologica-farmacos-g02
+  - id: qui-quimica-industrial-e-tecnologica-farmacos-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-farmacos]
@@ -761,20 +787,20 @@ questions:
     answer: true
     explanation: "Correto. Intermediário avançado: molécula próxima do princípio ativo no esquema sintético."
 
-  - id: qui-quimica-industrial-e-tecnologica-farmacos-g03
+  - id: qui-quimica-industrial-e-tecnologica-farmacos-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-farmacos]
     statement: "Qual conceito corresponde à descrição: molécula próxima do princípio ativo no esquema sintético?"
     options:
-      - { id: a, text: "GMP" }
-      - { id: b, text: "Química medicinal" }
-      - { id: c, text: "Quiralidade do fármaco" }
-      - { id: d, text: "Intermediário avançado" }
-    answer: d
+      - { id: a, text: "Intermediário avançado" }
+      - { id: b, text: "Quiralidade do fármaco" }
+      - { id: c, text: "GMP" }
+      - { id: d, text: "Química medicinal" }
+    answer: a
     explanation: "A descrição corresponde a Intermediário avançado: molécula próxima do princípio ativo no esquema sintético."
 
-  - id: qui-quimica-industrial-e-tecnologica-farmacos-g04
+  - id: qui-quimica-industrial-e-tecnologica-farmacos-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-farmacos]
@@ -782,20 +808,20 @@ questions:
     answer: false
     explanation: "Incorreto. Intermediário avançado: molécula próxima do princípio ativo no esquema sintético. A formulação \"produto final já formulado em comprimidos\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-farmacos-g05
+  - id: qui-quimica-industrial-e-tecnologica-farmacos-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-farmacos]
     statement: "Em relação a Quiralidade do fármaco, qual afirmação está correta?"
     options:
-      - { id: a, text: "enantiômeros podem ter atividades farmacológicas distintas" }
-      - { id: b, text: "enantiômeros sempre têm a mesma atividade" }
-      - { id: c, text: "boas práticas de fabricação com rastreabilidade e validação" }
+      - { id: a, text: "enantiômeros sempre têm a mesma atividade" }
+      - { id: b, text: "boas práticas de fabricação com rastreabilidade e validação" }
+      - { id: c, text: "enantiômeros podem ter atividades farmacológicas distintas" }
       - { id: d, text: "otimiza potência, seletividade, ADME e toxicidade" }
-    answer: a
+    answer: c
     explanation: "Quiralidade do fármaco: enantiômeros podem ter atividades farmacológicas distintas."
 
-  - id: qui-quimica-industrial-e-tecnologica-farmacos-g06
+  - id: qui-quimica-industrial-e-tecnologica-farmacos-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-farmacos]
@@ -803,20 +829,20 @@ questions:
     answer: true
     explanation: "Correto. Quiralidade do fármaco: enantiômeros podem ter atividades farmacológicas distintas."
 
-  - id: qui-quimica-industrial-e-tecnologica-farmacos-g07
+  - id: qui-quimica-industrial-e-tecnologica-farmacos-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-farmacos]
     statement: "Qual conceito corresponde à descrição: enantiômeros podem ter atividades farmacológicas distintas?"
     options:
-      - { id: a, text: "Intermediário avançado" }
-      - { id: b, text: "GMP" }
+      - { id: a, text: "GMP" }
+      - { id: b, text: "Intermediário avançado" }
       - { id: c, text: "Quiralidade do fármaco" }
       - { id: d, text: "Química medicinal" }
     answer: c
     explanation: "A descrição corresponde a Quiralidade do fármaco: enantiômeros podem ter atividades farmacológicas distintas."
 
-  - id: qui-quimica-industrial-e-tecnologica-farmacos-g08
+  - id: qui-quimica-industrial-e-tecnologica-farmacos-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-farmacos]
@@ -824,41 +850,41 @@ questions:
     answer: false
     explanation: "Incorreto. Quiralidade do fármaco: enantiômeros podem ter atividades farmacológicas distintas. A formulação \"enantiômeros sempre têm a mesma atividade\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-farmacos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-farmacos]
-    statement: "Em relação a GMP, qual afirmação está correta?"
-    options:
-      - { id: a, text: "otimiza potência, seletividade, ADME e toxicidade" }
-      - { id: b, text: "regras opcionais que não afetam a qualidade" }
-      - { id: c, text: "boas práticas de fabricação com rastreabilidade e validação" }
-      - { id: d, text: "molécula próxima do princípio ativo no esquema sintético" }
-    answer: c
-    explanation: "GMP: boas práticas de fabricação com rastreabilidade e validação."
-
-  - id: qui-quimica-industrial-e-tecnologica-farmacos-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-farmacos]
-    statement: "GMP: boas práticas de fabricação com rastreabilidade e validação."
-    answer: true
-    explanation: "Correto. GMP: boas práticas de fabricação com rastreabilidade e validação."
-
   - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-catalise-industrial]
+    statement: "Como se regenera normalmente um catalisador desativado por deposição de coque?"
+    options:
+      - { id: a, text: "dissolvendo o catalisador em ácido forte" }
+      - { id: b, text: "adicionando mais coque para estabilizar os sítios" }
+      - { id: c, text: "lavando com água destilada a frio" }
+      - { id: d, text: "queimando o carbono depositado com ar controlado" }
+    answer: d
+    explanation: "A queima controlada do coque remove o carbono dos poros e restaura a área ativa; temperaturas excessivas podem sinterizar o catalisador."
+
+  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-catalise-industrial]
+    statement: "Leitos fluidizados melhoram a transferência de calor e permitem regeneração contínua do catalisador em processos como o craqueamento catalítico."
+    answer: true
+    explanation: "As partículas suspensas circulam entre reator e regenerador, mantendo temperatura uniforme e permitindo queimar coque continuamente."
+
+  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-catalise-industrial]
     statement: "Em relação a Catalisador heterogêneo industrial, qual afirmação está correta?"
     options:
-      - { id: a, text: "deposição de carbono que bloqueia sítios ativos" }
-      - { id: b, text: "queima do coque ou tratamento que restaura a atividade" }
-      - { id: c, text: "gás dissolvido que não pode ser separado da mistura" }
-      - { id: d, text: "sólido poroso que permite separação fácil e regeneração" }
-    answer: d
+      - { id: a, text: "queima do coque ou tratamento que restaura a atividade" }
+      - { id: b, text: "deposição de carbono que bloqueia sítios ativos" }
+      - { id: c, text: "sólido poroso que permite separação fácil e regeneração" }
+      - { id: d, text: "gás dissolvido que não pode ser separado da mistura" }
+    answer: c
     explanation: "Catalisador heterogêneo industrial: sólido poroso que permite separação fácil e regeneração."
 
-  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g02
+  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-catalise-industrial]
@@ -866,20 +892,20 @@ questions:
     answer: true
     explanation: "Correto. Catalisador heterogêneo industrial: sólido poroso que permite separação fácil e regeneração."
 
-  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g03
+  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-catalise-industrial]
     statement: "Qual conceito corresponde à descrição: sólido poroso que permite separação fácil e regeneração?"
     options:
-      - { id: a, text: "Leito fluidizado" }
+      - { id: a, text: "Desativação por coque" }
       - { id: b, text: "Regeneração" }
-      - { id: c, text: "Catalisador heterogêneo industrial" }
-      - { id: d, text: "Desativação por coque" }
-    answer: c
+      - { id: c, text: "Leito fluidizado" }
+      - { id: d, text: "Catalisador heterogêneo industrial" }
+    answer: d
     explanation: "A descrição corresponde a Catalisador heterogêneo industrial: sólido poroso que permite separação fácil e regeneração."
 
-  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g04
+  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-catalise-industrial]
@@ -887,7 +913,7 @@ questions:
     answer: false
     explanation: "Incorreto. Catalisador heterogêneo industrial: sólido poroso que permite separação fácil e regeneração. A formulação \"gás dissolvido que não pode ser separado da mistura\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g05
+  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-catalise-industrial]
@@ -900,7 +926,7 @@ questions:
     answer: d
     explanation: "Desativação por coque: deposição de carbono que bloqueia sítios ativos."
 
-  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g06
+  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-catalise-industrial]
@@ -908,20 +934,20 @@ questions:
     answer: true
     explanation: "Correto. Desativação por coque: deposição de carbono que bloqueia sítios ativos."
 
-  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g07
+  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-catalise-industrial]
     statement: "Qual conceito corresponde à descrição: deposição de carbono que bloqueia sítios ativos?"
     options:
-      - { id: a, text: "Catalisador heterogêneo industrial" }
-      - { id: b, text: "Regeneração" }
-      - { id: c, text: "Leito fluidizado" }
-      - { id: d, text: "Desativação por coque" }
-    answer: d
+      - { id: a, text: "Desativação por coque" }
+      - { id: b, text: "Leito fluidizado" }
+      - { id: c, text: "Catalisador heterogêneo industrial" }
+      - { id: d, text: "Regeneração" }
+    answer: a
     explanation: "A descrição corresponde a Desativação por coque: deposição de carbono que bloqueia sítios ativos."
 
-  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g08
+  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-catalise-industrial]
@@ -929,28 +955,30 @@ questions:
     answer: false
     explanation: "Incorreto. Desativação por coque: deposição de carbono que bloqueia sítios ativos. A formulação \"ganho de área ativa pela queima do carbono\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-catalise-industrial]
-    statement: "Em relação a Regeneração, qual afirmação está correta?"
-    options:
-      - { id: a, text: "queima do coque ou tratamento que restaura a atividade" }
-      - { id: b, text: "sólido poroso que permite separação fácil e regeneração" }
-      - { id: c, text: "descarte imediato do catalisador após cada ciclo" }
-      - { id: d, text: "partículas em suspensão com melhor transferência de calor" }
-    answer: a
-    explanation: "Regeneração: queima do coque ou tratamento que restaura a atividade."
-
-  - id: qui-quimica-industrial-e-tecnologica-catalise-industrial-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-catalise-industrial]
-    statement: "Regeneração: queima do coque ou tratamento que restaura a atividade."
-    answer: true
-    explanation: "Correto. Regeneração: queima do coque ou tratamento que restaura a atividade."
-
   - id: qui-quimica-industrial-e-tecnologica-separacao-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-separacao]
+    statement: "Uma coluna recebe 100 kg de alimentação com 50% de A e produz 60 kg de destilado com 80% de A. Qual é a recuperação de A no destilado, em %? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 96
+    explanation: "Recuperação = A no destilado / A na alimentação × 100 = (60 × 0,8) / (100 × 0,5) × 100 = 96%."
+
+  - id: qui-quimica-industrial-e-tecnologica-separacao-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-separacao]
+    statement: "Quando a extração líquido-líquido é preferível à destilação?"
+    options:
+      - { id: a, text: "quando há uma única fase homogênea impossível de separar" }
+      - { id: b, text: "quando se deseja apenas aquecer a mistura" }
+      - { id: c, text: "quando os componentes são gases permanentes" }
+      - { id: d, text: "quando os componentes têm volatilidades próximas ou formam azeótropo" }
+    answer: d
+    explanation: "A destilação depende de diferença de volatilidade; se ela é pequena ou há azeótropo, um solvente extrator seletivo pode separar o soluto por partição entre fases imiscíveis."
+
+  - id: qui-quimica-industrial-e-tecnologica-separacao-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-separacao]
@@ -958,12 +986,12 @@ questions:
     options:
       - { id: a, text: "separação por volatilidade relativa em pratos ou recheios" }
       - { id: b, text: "separação apenas por tamanho de partícula" }
-      - { id: c, text: "purificação por formação de cristais com exclusão de impurezas" }
-      - { id: d, text: "transferência de soluto entre solventes imiscíveis" }
+      - { id: c, text: "transferência de soluto entre solventes imiscíveis" }
+      - { id: d, text: "purificação por formação de cristais com exclusão de impurezas" }
     answer: a
     explanation: "Destilação industrial: separação por volatilidade relativa em pratos ou recheios."
 
-  - id: qui-quimica-industrial-e-tecnologica-separacao-g02
+  - id: qui-quimica-industrial-e-tecnologica-separacao-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-separacao]
@@ -971,20 +999,20 @@ questions:
     answer: true
     explanation: "Correto. Destilação industrial: separação por volatilidade relativa em pratos ou recheios."
 
-  - id: qui-quimica-industrial-e-tecnologica-separacao-g03
+  - id: qui-quimica-industrial-e-tecnologica-separacao-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-separacao]
     statement: "Qual conceito corresponde à descrição: separação por volatilidade relativa em pratos ou recheios?"
     options:
       - { id: a, text: "Destilação industrial" }
-      - { id: b, text: "Extração líquido-líquido" }
-      - { id: c, text: "Cristalização" }
+      - { id: b, text: "Cristalização" }
+      - { id: c, text: "Extração líquido-líquido" }
       - { id: d, text: "Razão de refluxo" }
     answer: a
     explanation: "A descrição corresponde a Destilação industrial: separação por volatilidade relativa em pratos ou recheios."
 
-  - id: qui-quimica-industrial-e-tecnologica-separacao-g04
+  - id: qui-quimica-industrial-e-tecnologica-separacao-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-separacao]
@@ -992,20 +1020,20 @@ questions:
     answer: false
     explanation: "Incorreto. Destilação industrial: separação por volatilidade relativa em pratos ou recheios. A formulação \"separação apenas por tamanho de partícula\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-separacao-g05
+  - id: qui-quimica-industrial-e-tecnologica-separacao-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-separacao]
     statement: "Em relação a Extração líquido-líquido, qual afirmação está correta?"
     options:
       - { id: a, text: "transferência de soluto entre solventes imiscíveis" }
-      - { id: b, text: "purificação por formação de cristais com exclusão de impurezas" }
-      - { id: c, text: "separação de gases por membranas apenas" }
+      - { id: b, text: "separação de gases por membranas apenas" }
+      - { id: c, text: "purificação por formação de cristais com exclusão de impurezas" }
       - { id: d, text: "afeta a pureza e o consumo de energia na destilação" }
     answer: a
     explanation: "Extração líquido-líquido: transferência de soluto entre solventes imiscíveis."
 
-  - id: qui-quimica-industrial-e-tecnologica-separacao-g06
+  - id: qui-quimica-industrial-e-tecnologica-separacao-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-separacao]
@@ -1013,20 +1041,20 @@ questions:
     answer: true
     explanation: "Correto. Extração líquido-líquido: transferência de soluto entre solventes imiscíveis."
 
-  - id: qui-quimica-industrial-e-tecnologica-separacao-g07
+  - id: qui-quimica-industrial-e-tecnologica-separacao-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-separacao]
     statement: "Qual conceito corresponde à descrição: transferência de soluto entre solventes imiscíveis?"
     options:
       - { id: a, text: "Extração líquido-líquido" }
-      - { id: b, text: "Destilação industrial" }
-      - { id: c, text: "Cristalização" }
-      - { id: d, text: "Razão de refluxo" }
+      - { id: b, text: "Cristalização" }
+      - { id: c, text: "Razão de refluxo" }
+      - { id: d, text: "Destilação industrial" }
     answer: a
     explanation: "A descrição corresponde a Extração líquido-líquido: transferência de soluto entre solventes imiscíveis."
 
-  - id: qui-quimica-industrial-e-tecnologica-separacao-g08
+  - id: qui-quimica-industrial-e-tecnologica-separacao-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-separacao]
@@ -1034,41 +1062,41 @@ questions:
     answer: false
     explanation: "Incorreto. Extração líquido-líquido: transferência de soluto entre solventes imiscíveis. A formulação \"separação de gases por membranas apenas\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-separacao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-separacao]
-    statement: "Em relação a Cristalização, qual afirmação está correta?"
-    options:
-      - { id: a, text: "purificação por formação de cristais com exclusão de impurezas" }
-      - { id: b, text: "afeta a pureza e o consumo de energia na destilação" }
-      - { id: c, text: "separação por volatilidade relativa em pratos ou recheios" }
-      - { id: d, text: "dissolução completa com impurezas no produto" }
-    answer: a
-    explanation: "Cristalização: purificação por formação de cristais com exclusão de impurezas."
-
-  - id: qui-quimica-industrial-e-tecnologica-separacao-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-separacao]
-    statement: "Cristalização: purificação por formação de cristais com exclusão de impurezas."
-    answer: true
-    explanation: "Correto. Cristalização: purificação por formação de cristais com exclusão de impurezas."
-
   - id: qui-quimica-industrial-e-tecnologica-seguranca-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-seguranca]
+    statement: "Qual é o objetivo do LOPA em análise de risco?"
+    options:
+      - { id: a, text: "calcular a rentabilidade do projeto de segurança" }
+      - { id: b, text: "listar todos os equipamentos da planta por ordem de preço" }
+      - { id: c, text: "substituir o HAZOP por uma lista de acidentes históricos" }
+      - { id: d, text: "verificar se as camadas de proteção reduzem o risco de um cenário a nível tolerável" }
+    answer: d
+    explanation: "O LOPA quantifica frequência de iniciação e probabilidades de falha das camadas independentes de proteção, comparando o risco final com o critério tolerável."
+
+  - id: qui-quimica-industrial-e-tecnologica-seguranca-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-seguranca]
+    statement: "Zonas classificadas exigem equipamentos elétricos adequados para atmosferas potencialmente explosivas."
+    answer: true
+    explanation: "A classificação de áreas define zonas (0, 1, 2 para gases) em que equipamentos com certificação Ex apropriada evitam fontes de ignição."
+
+  - id: qui-quimica-industrial-e-tecnologica-seguranca-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-seguranca]
     statement: "Em relação a Matriz de risco, qual afirmação está correta?"
     options:
-      - { id: a, text: "ficha com perigos, primeiros socorros e orientações de manuseio" }
-      - { id: b, text: "mitigação calculada apenas pela frequência" }
-      - { id: c, text: "camadas de proteção que reduzem o risco a níveis toleráveis" }
-      - { id: d, text: "probabilidade vezes severidade de um cenário" }
-    answer: d
+      - { id: a, text: "mitigação calculada apenas pela frequência" }
+      - { id: b, text: "ficha com perigos, primeiros socorros e orientações de manuseio" }
+      - { id: c, text: "probabilidade vezes severidade de um cenário" }
+      - { id: d, text: "camadas de proteção que reduzem o risco a níveis toleráveis" }
+    answer: c
     explanation: "Matriz de risco: probabilidade vezes severidade de um cenário."
 
-  - id: qui-quimica-industrial-e-tecnologica-seguranca-g02
+  - id: qui-quimica-industrial-e-tecnologica-seguranca-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-seguranca]
@@ -1076,20 +1104,20 @@ questions:
     answer: true
     explanation: "Correto. Matriz de risco: probabilidade vezes severidade de um cenário."
 
-  - id: qui-quimica-industrial-e-tecnologica-seguranca-g03
+  - id: qui-quimica-industrial-e-tecnologica-seguranca-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-seguranca]
     statement: "Qual conceito corresponde à descrição: probabilidade vezes severidade de um cenário?"
     options:
-      - { id: a, text: "FISPQ" }
-      - { id: b, text: "LOPA" }
-      - { id: c, text: "Matriz de risco" }
-      - { id: d, text: "Zona classificada" }
-    answer: c
+      - { id: a, text: "LOPA" }
+      - { id: b, text: "Matriz de risco" }
+      - { id: c, text: "Zona classificada" }
+      - { id: d, text: "FISPQ" }
+    answer: b
     explanation: "A descrição corresponde a Matriz de risco: probabilidade vezes severidade de um cenário."
 
-  - id: qui-quimica-industrial-e-tecnologica-seguranca-g04
+  - id: qui-quimica-industrial-e-tecnologica-seguranca-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-seguranca]
@@ -1097,20 +1125,20 @@ questions:
     answer: false
     explanation: "Incorreto. Matriz de risco: probabilidade vezes severidade de um cenário. A formulação \"mitigação calculada apenas pela frequência\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-seguranca-g05
+  - id: qui-quimica-industrial-e-tecnologica-seguranca-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-seguranca]
     statement: "Em relação a FISPQ, qual afirmação está correta?"
     options:
       - { id: a, text: "camadas de proteção que reduzem o risco a níveis toleráveis" }
-      - { id: b, text: "ficha com perigos, primeiros socorros e orientações de manuseio" }
-      - { id: c, text: "área com risco de atmosfera explosiva" }
-      - { id: d, text: "certificado de qualidade do lote produzido" }
-    answer: b
+      - { id: b, text: "área com risco de atmosfera explosiva" }
+      - { id: c, text: "certificado de qualidade do lote produzido" }
+      - { id: d, text: "ficha com perigos, primeiros socorros e orientações de manuseio" }
+    answer: d
     explanation: "FISPQ: ficha com perigos, primeiros socorros e orientações de manuseio."
 
-  - id: qui-quimica-industrial-e-tecnologica-seguranca-g06
+  - id: qui-quimica-industrial-e-tecnologica-seguranca-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-seguranca]
@@ -1118,20 +1146,20 @@ questions:
     answer: true
     explanation: "Correto. FISPQ: ficha com perigos, primeiros socorros e orientações de manuseio."
 
-  - id: qui-quimica-industrial-e-tecnologica-seguranca-g07
+  - id: qui-quimica-industrial-e-tecnologica-seguranca-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-seguranca]
     statement: "Qual conceito corresponde à descrição: ficha com perigos, primeiros socorros e orientações de manuseio?"
     options:
-      - { id: a, text: "LOPA" }
-      - { id: b, text: "Zona classificada" }
-      - { id: c, text: "Matriz de risco" }
-      - { id: d, text: "FISPQ" }
-    answer: d
+      - { id: a, text: "Zona classificada" }
+      - { id: b, text: "FISPQ" }
+      - { id: c, text: "LOPA" }
+      - { id: d, text: "Matriz de risco" }
+    answer: b
     explanation: "A descrição corresponde a FISPQ: ficha com perigos, primeiros socorros e orientações de manuseio."
 
-  - id: qui-quimica-industrial-e-tecnologica-seguranca-g08
+  - id: qui-quimica-industrial-e-tecnologica-seguranca-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-seguranca]
@@ -1139,28 +1167,28 @@ questions:
     answer: false
     explanation: "Incorreto. FISPQ: ficha com perigos, primeiros socorros e orientações de manuseio. A formulação \"certificado de qualidade do lote produzido\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-seguranca-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-seguranca]
-    statement: "Em relação a LOPA, qual afirmação está correta?"
-    options:
-      - { id: a, text: "probabilidade vezes severidade de um cenário" }
-      - { id: b, text: "camadas de proteção que reduzem o risco a níveis toleráveis" }
-      - { id: c, text: "área com risco de atmosfera explosiva" }
-      - { id: d, text: "lista de equipamentos sem avaliação de risco" }
-    answer: b
-    explanation: "LOPA: camadas de proteção que reduzem o risco a níveis toleráveis."
-
-  - id: qui-quimica-industrial-e-tecnologica-seguranca-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-seguranca]
-    statement: "LOPA: camadas de proteção que reduzem o risco a níveis toleráveis."
-    answer: true
-    explanation: "Correto. LOPA: camadas de proteção que reduzem o risco a níveis toleráveis."
-
   - id: qui-quimica-industrial-e-tecnologica-hazop-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-hazop]
+    statement: "Em um nó de estudo, a palavra-guia “nenhum” aplicada à variável vazão descreve qual desvio?"
+    options:
+      - { id: a, text: "ausência de vazão no trecho" }
+      - { id: b, text: "pressão invertida no trecho" }
+      - { id: c, text: "vazão maior que a de projeto" }
+      - { id: d, text: "temperatura acima da especificada" }
+    answer: a
+    explanation: "“Nenhum” indica ausência da variável; “mais” e “menos” indicam valores acima ou abaixo do projeto, e “inverso” indica sentido contrário."
+
+  - id: qui-quimica-industrial-e-tecnologica-hazop-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-hazop]
+    statement: "O HAZOP exige equipe multidisciplinar e limites claros para cada nó de estudo."
+    answer: true
+    explanation: "Engenheiros de processo, operação e segurança discutem sistematicamente desvios em trechos bem definidos, com causa, consequência e salvaguardas documentadas."
+
+  - id: qui-quimica-industrial-e-tecnologica-hazop-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-hazop]
@@ -1173,7 +1201,7 @@ questions:
     answer: a
     explanation: "HAZOP: análise sistemática de desvios por palavras-guia nas variáveis de processo."
 
-  - id: qui-quimica-industrial-e-tecnologica-hazop-g02
+  - id: qui-quimica-industrial-e-tecnologica-hazop-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-hazop]
@@ -1181,20 +1209,20 @@ questions:
     answer: true
     explanation: "Correto. HAZOP: análise sistemática de desvios por palavras-guia nas variáveis de processo."
 
-  - id: qui-quimica-industrial-e-tecnologica-hazop-g03
+  - id: qui-quimica-industrial-e-tecnologica-hazop-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-hazop]
     statement: "Qual conceito corresponde à descrição: análise sistemática de desvios por palavras-guia nas variáveis de processo?"
     options:
-      - { id: a, text: "HAZOP" }
+      - { id: a, text: "Causa-consequência-salvaguarda" }
       - { id: b, text: "Nó de estudo" }
       - { id: c, text: "Palavra-guia" }
-      - { id: d, text: "Causa-consequência-salvaguarda" }
-    answer: a
+      - { id: d, text: "HAZOP" }
+    answer: d
     explanation: "A descrição corresponde a HAZOP: análise sistemática de desvios por palavras-guia nas variáveis de processo."
 
-  - id: qui-quimica-industrial-e-tecnologica-hazop-g04
+  - id: qui-quimica-industrial-e-tecnologica-hazop-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-hazop]
@@ -1202,20 +1230,20 @@ questions:
     answer: false
     explanation: "Incorreto. HAZOP: análise sistemática de desvios por palavras-guia nas variáveis de processo. A formulação \"lista de acidentes históricos sem análise do processo\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-hazop-g05
+  - id: qui-quimica-industrial-e-tecnologica-hazop-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-hazop]
     statement: "Em relação a Palavra-guia, qual afirmação está correta?"
     options:
       - { id: a, text: "cada desvio é avaliado com causas, consequências e proteções existentes" }
-      - { id: b, text: "trecho definido da planta com limites claros" }
+      - { id: b, text: "termo como mais, menos ou inverso aplicado a parâmetros do processo" }
       - { id: c, text: "nome do equipamento analisado" }
-      - { id: d, text: "termo como mais, menos ou inverso aplicado a parâmetros do processo" }
-    answer: d
+      - { id: d, text: "trecho definido da planta com limites claros" }
+    answer: b
     explanation: "Palavra-guia: termo como mais, menos ou inverso aplicado a parâmetros do processo."
 
-  - id: qui-quimica-industrial-e-tecnologica-hazop-g06
+  - id: qui-quimica-industrial-e-tecnologica-hazop-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-hazop]
@@ -1223,20 +1251,20 @@ questions:
     answer: true
     explanation: "Correto. Palavra-guia: termo como mais, menos ou inverso aplicado a parâmetros do processo."
 
-  - id: qui-quimica-industrial-e-tecnologica-hazop-g07
+  - id: qui-quimica-industrial-e-tecnologica-hazop-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-hazop]
     statement: "Qual conceito corresponde à descrição: termo como mais, menos ou inverso aplicado a parâmetros do processo?"
     options:
-      - { id: a, text: "Causa-consequência-salvaguarda" }
-      - { id: b, text: "Palavra-guia" }
-      - { id: c, text: "HAZOP" }
-      - { id: d, text: "Nó de estudo" }
-    answer: b
+      - { id: a, text: "Palavra-guia" }
+      - { id: b, text: "Nó de estudo" }
+      - { id: c, text: "Causa-consequência-salvaguarda" }
+      - { id: d, text: "HAZOP" }
+    answer: a
     explanation: "A descrição corresponde a Palavra-guia: termo como mais, menos ou inverso aplicado a parâmetros do processo."
 
-  - id: qui-quimica-industrial-e-tecnologica-hazop-g08
+  - id: qui-quimica-industrial-e-tecnologica-hazop-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-hazop]
@@ -1244,41 +1272,41 @@ questions:
     answer: false
     explanation: "Incorreto. Palavra-guia: termo como mais, menos ou inverso aplicado a parâmetros do processo. A formulação \"nome do equipamento analisado\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-hazop-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-hazop]
-    statement: "Em relação a Nó de estudo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "trecho definido da planta com limites claros" }
-      - { id: b, text: "cada desvio é avaliado com causas, consequências e proteções existentes" }
-      - { id: c, text: "análise sistemática de desvios por palavras-guia nas variáveis de processo" }
-      - { id: d, text: "produto final da análise de risco" }
-    answer: a
-    explanation: "Nó de estudo: trecho definido da planta com limites claros."
-
-  - id: qui-quimica-industrial-e-tecnologica-hazop-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-hazop]
-    statement: "Nó de estudo: trecho definido da planta com limites claros."
-    answer: true
-    explanation: "Correto. Nó de estudo: trecho definido da planta com limites claros."
-
   - id: qui-quimica-industrial-e-tecnologica-controle-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-controle]
+    statement: "Qual ação do controlador PID elimina o offset em regime permanente?"
+    options:
+      - { id: a, text: "a ação integral" }
+      - { id: b, text: "a ação derivativa" }
+      - { id: c, text: "o ajuste do setpoint" }
+      - { id: d, text: "a ação proporcional" }
+    answer: a
+    explanation: "A ação integral acumula o erro ao longo do tempo e move a saída até o erro ser nulo; a proporcional deixa erro residual e a derivativa só antecipa tendências."
+
+  - id: qui-quimica-industrial-e-tecnologica-controle-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-controle]
+    statement: "A ação derivativa antecipa tendências do erro, mas pode amplificar ruído de medição."
+    answer: true
+    explanation: "A derivada reage à taxa de variação do erro; como o ruído é rápido, sua diferenciação é amplificada, exigindo filtragem ou ganho derivativo moderado."
+
+  - id: qui-quimica-industrial-e-tecnologica-controle-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-controle]
     statement: "Em relação a Malha de controle, qual afirmação está correta?"
     options:
       - { id: a, text: "sensor, controlador e elemento final em ciclo fechado" }
-      - { id: b, text: "proporcional corrige o erro, integral elimina o offset e derivativo antecipa tendências" }
-      - { id: c, text: "valor desejado da variável controlada" }
-      - { id: d, text: "apenas o operador ajustando manualmente" }
+      - { id: b, text: "valor desejado da variável controlada" }
+      - { id: c, text: "apenas o operador ajustando manualmente" }
+      - { id: d, text: "proporcional corrige o erro, integral elimina o offset e derivativo antecipa tendências" }
     answer: a
     explanation: "Malha de controle: sensor, controlador e elemento final em ciclo fechado."
 
-  - id: qui-quimica-industrial-e-tecnologica-controle-g02
+  - id: qui-quimica-industrial-e-tecnologica-controle-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-controle]
@@ -1286,20 +1314,20 @@ questions:
     answer: true
     explanation: "Correto. Malha de controle: sensor, controlador e elemento final em ciclo fechado."
 
-  - id: qui-quimica-industrial-e-tecnologica-controle-g03
+  - id: qui-quimica-industrial-e-tecnologica-controle-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-controle]
     statement: "Qual conceito corresponde à descrição: sensor, controlador e elemento final em ciclo fechado?"
     options:
-      - { id: a, text: "Malha de controle" }
-      - { id: b, text: "Malha aberta" }
-      - { id: c, text: "PID" }
-      - { id: d, text: "Setpoint" }
-    answer: a
+      - { id: a, text: "PID" }
+      - { id: b, text: "Setpoint" }
+      - { id: c, text: "Malha aberta" }
+      - { id: d, text: "Malha de controle" }
+    answer: d
     explanation: "A descrição corresponde a Malha de controle: sensor, controlador e elemento final em ciclo fechado."
 
-  - id: qui-quimica-industrial-e-tecnologica-controle-g04
+  - id: qui-quimica-industrial-e-tecnologica-controle-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-controle]
@@ -1307,20 +1335,20 @@ questions:
     answer: false
     explanation: "Incorreto. Malha de controle: sensor, controlador e elemento final em ciclo fechado. A formulação \"apenas o operador ajustando manualmente\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-controle-g05
+  - id: qui-quimica-industrial-e-tecnologica-controle-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-controle]
     statement: "Em relação a PID, qual afirmação está correta?"
     options:
-      - { id: a, text: "integral que elimina a ação proporcional" }
-      - { id: b, text: "valor desejado da variável controlada" }
-      - { id: c, text: "ação de controle sem realimentação" }
-      - { id: d, text: "proporcional corrige o erro, integral elimina o offset e derivativo antecipa tendências" }
-    answer: d
+      - { id: a, text: "valor desejado da variável controlada" }
+      - { id: b, text: "ação de controle sem realimentação" }
+      - { id: c, text: "proporcional corrige o erro, integral elimina o offset e derivativo antecipa tendências" }
+      - { id: d, text: "integral que elimina a ação proporcional" }
+    answer: c
     explanation: "PID: proporcional corrige o erro, integral elimina o offset e derivativo antecipa tendências."
 
-  - id: qui-quimica-industrial-e-tecnologica-controle-g06
+  - id: qui-quimica-industrial-e-tecnologica-controle-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-controle]
@@ -1328,20 +1356,20 @@ questions:
     answer: true
     explanation: "Correto. PID: proporcional corrige o erro, integral elimina o offset e derivativo antecipa tendências."
 
-  - id: qui-quimica-industrial-e-tecnologica-controle-g07
+  - id: qui-quimica-industrial-e-tecnologica-controle-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-controle]
     statement: "Qual conceito corresponde à descrição: proporcional corrige o erro, integral elimina o offset e derivativo antecipa tendências?"
     options:
-      - { id: a, text: "Setpoint" }
-      - { id: b, text: "Malha aberta" }
+      - { id: a, text: "Malha aberta" }
+      - { id: b, text: "Setpoint" }
       - { id: c, text: "PID" }
       - { id: d, text: "Malha de controle" }
     answer: c
     explanation: "A descrição corresponde a PID: proporcional corrige o erro, integral elimina o offset e derivativo antecipa tendências."
 
-  - id: qui-quimica-industrial-e-tecnologica-controle-g08
+  - id: qui-quimica-industrial-e-tecnologica-controle-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-controle]
@@ -1349,41 +1377,43 @@ questions:
     answer: false
     explanation: "Incorreto. PID: proporcional corrige o erro, integral elimina o offset e derivativo antecipa tendências. A formulação \"integral que elimina a ação proporcional\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-controle-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-controle]
-    statement: "Em relação a Setpoint, qual afirmação está correta?"
-    options:
-      - { id: a, text: "sensor, controlador e elemento final em ciclo fechado" }
-      - { id: b, text: "ação de controle sem realimentação" }
-      - { id: c, text: "valor desejado da variável controlada" }
-      - { id: d, text: "medida instantânea do sensor" }
-    answer: c
-    explanation: "Setpoint: valor desejado da variável controlada."
-
-  - id: qui-quimica-industrial-e-tecnologica-controle-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-controle]
-    statement: "Setpoint: valor desejado da variável controlada."
-    answer: true
-    explanation: "Correto. Setpoint: valor desejado da variável controlada."
-
   - id: qui-quimica-industrial-e-tecnologica-economia-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-economia]
+    statement: "Uma planta produz 2000 kg/dia de produto e gera 50 kg/dia de resíduos. Qual é o fator E (massa de resíduos por massa de produto)? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,025
+    explanation: "Fator E = resíduos/produto = 50/2000 = 0,025."
+
+  - id: qui-quimica-industrial-e-tecnologica-economia-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-economia]
+    statement: "O que um payback de 2 anos indica?"
+    options:
+      - { id: a, text: "que a taxa de desconto do projeto é 2% ao ano" }
+      - { id: b, text: "que o projeto dura apenas 2 anos" }
+      - { id: c, text: "que o investimento inicial é recuperado em 2 anos pelo fluxo de caixa do projeto" }
+      - { id: d, text: "que o lucro total do projeto em toda a vida útil é 2 anos" }
+    answer: c
+    explanation: "Payback é o tempo até o fluxo de caixa acumulado igualar o investimento. Não mede a lucratividade total nem a vida do projeto, mas a rapidez de retorno."
+
+  - id: qui-quimica-industrial-e-tecnologica-economia-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-economia]
     statement: "Em relação a Custo de utilidades, qual afirmação está correta?"
     options:
-      - { id: a, text: "custos que não afetam o processo" }
-      - { id: b, text: "reduzir equipamentos e resíduos aumentando a eficiência" }
-      - { id: c, text: "massa de resíduos dividida pela massa de produto" }
+      - { id: a, text: "reduzir equipamentos e resíduos aumentando a eficiência" }
+      - { id: b, text: "massa de resíduos dividida pela massa de produto" }
+      - { id: c, text: "custos que não afetam o processo" }
       - { id: d, text: "vapor, eletricidade e água pesam na operação" }
     answer: d
     explanation: "Custo de utilidades: vapor, eletricidade e água pesam na operação."
 
-  - id: qui-quimica-industrial-e-tecnologica-economia-g02
+  - id: qui-quimica-industrial-e-tecnologica-economia-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-economia]
@@ -1391,20 +1421,20 @@ questions:
     answer: true
     explanation: "Correto. Custo de utilidades: vapor, eletricidade e água pesam na operação."
 
-  - id: qui-quimica-industrial-e-tecnologica-economia-g03
+  - id: qui-quimica-industrial-e-tecnologica-economia-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-economia]
     statement: "Qual conceito corresponde à descrição: vapor, eletricidade e água pesam na operação?"
     options:
-      - { id: a, text: "Fator E" }
-      - { id: b, text: "Payback" }
-      - { id: c, text: "Intensificação de processos" }
-      - { id: d, text: "Custo de utilidades" }
-    answer: d
+      - { id: a, text: "Intensificação de processos" }
+      - { id: b, text: "Custo de utilidades" }
+      - { id: c, text: "Payback" }
+      - { id: d, text: "Fator E" }
+    answer: b
     explanation: "A descrição corresponde a Custo de utilidades: vapor, eletricidade e água pesam na operação."
 
-  - id: qui-quimica-industrial-e-tecnologica-economia-g04
+  - id: qui-quimica-industrial-e-tecnologica-economia-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-economia]
@@ -1412,20 +1442,20 @@ questions:
     answer: false
     explanation: "Incorreto. Custo de utilidades: vapor, eletricidade e água pesam na operação. A formulação \"custos que não afetam o processo\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-economia-g05
+  - id: qui-quimica-industrial-e-tecnologica-economia-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-economia]
     statement: "Em relação a Intensificação de processos, qual afirmação está correta?"
     options:
-      - { id: a, text: "aumento do tamanho dos equipamentos sem ganho de eficiência" }
-      - { id: b, text: "reduzir equipamentos e resíduos aumentando a eficiência" }
-      - { id: c, text: "tempo de retorno do investimento" }
-      - { id: d, text: "massa de resíduos dividida pela massa de produto" }
-    answer: b
+      - { id: a, text: "massa de resíduos dividida pela massa de produto" }
+      - { id: b, text: "tempo de retorno do investimento" }
+      - { id: c, text: "aumento do tamanho dos equipamentos sem ganho de eficiência" }
+      - { id: d, text: "reduzir equipamentos e resíduos aumentando a eficiência" }
+    answer: d
     explanation: "Intensificação de processos: reduzir equipamentos e resíduos aumentando a eficiência."
 
-  - id: qui-quimica-industrial-e-tecnologica-economia-g06
+  - id: qui-quimica-industrial-e-tecnologica-economia-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-economia]
@@ -1433,7 +1463,7 @@ questions:
     answer: true
     explanation: "Correto. Intensificação de processos: reduzir equipamentos e resíduos aumentando a eficiência."
 
-  - id: qui-quimica-industrial-e-tecnologica-economia-g07
+  - id: qui-quimica-industrial-e-tecnologica-economia-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-economia]
@@ -1446,7 +1476,7 @@ questions:
     answer: d
     explanation: "A descrição corresponde a Intensificação de processos: reduzir equipamentos e resíduos aumentando a eficiência."
 
-  - id: qui-quimica-industrial-e-tecnologica-economia-g08
+  - id: qui-quimica-industrial-e-tecnologica-economia-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-economia]
@@ -1454,41 +1484,41 @@ questions:
     answer: false
     explanation: "Incorreto. Intensificação de processos: reduzir equipamentos e resíduos aumentando a eficiência. A formulação \"aumento do tamanho dos equipamentos sem ganho de eficiência\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-economia-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-economia]
-    statement: "Em relação a Fator E, qual afirmação está correta?"
-    options:
-      - { id: a, text: "tempo de retorno do investimento" }
-      - { id: b, text: "vapor, eletricidade e água pesam na operação" }
-      - { id: c, text: "massa de produto dividida pela massa de reagentes" }
-      - { id: d, text: "massa de resíduos dividida pela massa de produto" }
-    answer: d
-    explanation: "Fator E: massa de resíduos dividida pela massa de produto."
-
-  - id: qui-quimica-industrial-e-tecnologica-economia-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-economia]
-    statement: "Fator E: massa de resíduos dividida pela massa de produto."
-    answer: true
-    explanation: "Correto. Fator E: massa de resíduos dividida pela massa de produto."
-
   - id: qui-quimica-industrial-e-tecnologica-alimentos-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-alimentos]
+    statement: "Por que reduzir a atividade de água conserva alimentos?"
+    options:
+      - { id: a, text: "o teor total de água aumenta e mata bactérias" }
+      - { id: b, text: "a redução de água elimina todos os nutrientes" }
+      - { id: c, text: "a água disponível para reações e micro-organismos diminui, retardando deterioração" }
+      - { id: d, text: "a atividade de água mede apenas o sabor do alimento" }
+    answer: c
+    explanation: "Atividade de água é a fração de água disponível, diferente do teor total. Secagem, salga e adição de açúcar reduzem aw e inibem crescimento microbiano e reações."
+
+  - id: qui-quimica-industrial-e-tecnologica-alimentos-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-industrial-e-tecnologica-alimentos]
+    statement: "A reação de Maillard ocorre entre açúcares redutores e grupos amino, sendo favorecida pelo calor."
+    answer: true
+    explanation: "O grupo carbonila do açúcar redutor reage com aminoácidos/peptídeos, gerando produtos de escurecimento e aromas; temperatura, pH e atividade de água influenciam."
+
+  - id: qui-quimica-industrial-e-tecnologica-alimentos-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-alimentos]
     statement: "Em relação a Conservação de alimentos, qual afirmação está correta?"
     options:
-      - { id: a, text: "apenas a embalagem define a validade" }
-      - { id: b, text: "função tecnológica definida e regulada, como conservantes e emulsificantes" }
-      - { id: c, text: "controle de atividade de água, pH, temperatura e oxigênio" }
-      - { id: d, text: "disponibilidade de água para reações e micro-organismos, diferente do teor total" }
-    answer: c
+      - { id: a, text: "controle de atividade de água, pH, temperatura e oxigênio" }
+      - { id: b, text: "apenas a embalagem define a validade" }
+      - { id: c, text: "disponibilidade de água para reações e micro-organismos, diferente do teor total" }
+      - { id: d, text: "função tecnológica definida e regulada, como conservantes e emulsificantes" }
+    answer: a
     explanation: "Conservação de alimentos: controle de atividade de água, pH, temperatura e oxigênio."
 
-  - id: qui-quimica-industrial-e-tecnologica-alimentos-g02
+  - id: qui-quimica-industrial-e-tecnologica-alimentos-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-alimentos]
@@ -1496,20 +1526,20 @@ questions:
     answer: true
     explanation: "Correto. Conservação de alimentos: controle de atividade de água, pH, temperatura e oxigênio."
 
-  - id: qui-quimica-industrial-e-tecnologica-alimentos-g03
+  - id: qui-quimica-industrial-e-tecnologica-alimentos-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-alimentos]
     statement: "Qual conceito corresponde à descrição: controle de atividade de água, pH, temperatura e oxigênio?"
     options:
-      - { id: a, text: "Conservação de alimentos" }
-      - { id: b, text: "Atividade de água" }
-      - { id: c, text: "Aditivos alimentares" }
-      - { id: d, text: "Reação de Maillard" }
-    answer: a
+      - { id: a, text: "Atividade de água" }
+      - { id: b, text: "Aditivos alimentares" }
+      - { id: c, text: "Reação de Maillard" }
+      - { id: d, text: "Conservação de alimentos" }
+    answer: d
     explanation: "A descrição corresponde a Conservação de alimentos: controle de atividade de água, pH, temperatura e oxigênio."
 
-  - id: qui-quimica-industrial-e-tecnologica-alimentos-g04
+  - id: qui-quimica-industrial-e-tecnologica-alimentos-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-alimentos]
@@ -1517,20 +1547,20 @@ questions:
     answer: false
     explanation: "Incorreto. Conservação de alimentos: controle de atividade de água, pH, temperatura e oxigênio. A formulação \"apenas a embalagem define a validade\" é um erro comum."
 
-  - id: qui-quimica-industrial-e-tecnologica-alimentos-g05
+  - id: qui-quimica-industrial-e-tecnologica-alimentos-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-alimentos]
     statement: "Em relação a Atividade de água, qual afirmação está correta?"
     options:
-      - { id: a, text: "teor total de água do alimento" }
-      - { id: b, text: "função tecnológica definida e regulada, como conservantes e emulsificantes" }
-      - { id: c, text: "escurecimento não enzimático entre açúcares redutores e aminoácidos" }
-      - { id: d, text: "disponibilidade de água para reações e micro-organismos, diferente do teor total" }
-    answer: d
+      - { id: a, text: "disponibilidade de água para reações e micro-organismos, diferente do teor total" }
+      - { id: b, text: "escurecimento não enzimático entre açúcares redutores e aminoácidos" }
+      - { id: c, text: "função tecnológica definida e regulada, como conservantes e emulsificantes" }
+      - { id: d, text: "teor total de água do alimento" }
+    answer: a
     explanation: "Atividade de água: disponibilidade de água para reações e micro-organismos, diferente do teor total."
 
-  - id: qui-quimica-industrial-e-tecnologica-alimentos-g06
+  - id: qui-quimica-industrial-e-tecnologica-alimentos-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-industrial-e-tecnologica-alimentos]
@@ -1538,44 +1568,23 @@ questions:
     answer: true
     explanation: "Correto. Atividade de água: disponibilidade de água para reações e micro-organismos, diferente do teor total."
 
-  - id: qui-quimica-industrial-e-tecnologica-alimentos-g07
+  - id: qui-quimica-industrial-e-tecnologica-alimentos-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-alimentos]
     statement: "Qual conceito corresponde à descrição: disponibilidade de água para reações e micro-organismos, diferente do teor total?"
     options:
       - { id: a, text: "Atividade de água" }
-      - { id: b, text: "Reação de Maillard" }
-      - { id: c, text: "Aditivos alimentares" }
-      - { id: d, text: "Conservação de alimentos" }
+      - { id: b, text: "Conservação de alimentos" }
+      - { id: c, text: "Reação de Maillard" }
+      - { id: d, text: "Aditivos alimentares" }
     answer: a
     explanation: "A descrição corresponde a Atividade de água: disponibilidade de água para reações e micro-organismos, diferente do teor total."
 
-  - id: qui-quimica-industrial-e-tecnologica-alimentos-g08
+  - id: qui-quimica-industrial-e-tecnologica-alimentos-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-industrial-e-tecnologica-alimentos]
     statement: "Atividade de água: teor total de água do alimento."
     answer: false
     explanation: "Incorreto. Atividade de água: disponibilidade de água para reações e micro-organismos, diferente do teor total. A formulação \"teor total de água do alimento\" é um erro comum."
-
-  - id: qui-quimica-industrial-e-tecnologica-alimentos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-alimentos]
-    statement: "Em relação a Aditivos alimentares, qual afirmação está correta?"
-    options:
-      - { id: a, text: "função tecnológica definida e regulada, como conservantes e emulsificantes" }
-      - { id: b, text: "substâncias sem função tecnológica" }
-      - { id: c, text: "controle de atividade de água, pH, temperatura e oxigênio" }
-      - { id: d, text: "escurecimento não enzimático entre açúcares redutores e aminoácidos" }
-    answer: a
-    explanation: "Aditivos alimentares: função tecnológica definida e regulada, como conservantes e emulsificantes."
-
-  - id: qui-quimica-industrial-e-tecnologica-alimentos-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-industrial-e-tecnologica-alimentos]
-    statement: "Aditivos alimentares: função tecnológica definida e regulada, como conservantes e emulsificantes."
-    answer: true
-    explanation: "Correto. Aditivos alimentares: função tecnológica definida e regulada, como conservantes e emulsificantes."

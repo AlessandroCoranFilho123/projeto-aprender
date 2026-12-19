@@ -16,6 +16,6 @@ Este tema leva a química ao laboratório e à vida diária, com práticas, medi
 
 ### Exemplo
 
-**Pergunta:** Em relação a Objetivo do relatório, qual afirmação está correta?
+**Pergunta:** Qual seção do relatório descreve o que foi usado e como o experimento foi feito?
 
-**Resolução:** Objetivo do relatório: declara o que será investigado no experimento.
+**Resolução:** Materiais e métodos detalham os recursos e o procedimento; resultados trazem os dados e a conclusão os interpreta.

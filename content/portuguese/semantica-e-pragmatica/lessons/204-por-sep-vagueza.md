@@ -15,6 +15,6 @@ Este tema estuda o significado das palavras e dos enunciados e o modo como o con
 
 ### Exemplo
 
-**Pergunta:** Em relação a Vagueza, qual afirmação está correta?
+**Pergunta:** A palavra "jovem" em "ela é jovem" é:
 
-**Resolução:** Vagueza: falta de limites precisos do sentido, como em alto ou jovem.
+**Resolução:** A vagueza é a falta de fronteira nítida, não a multiplicidade de sentidos bem definidos.

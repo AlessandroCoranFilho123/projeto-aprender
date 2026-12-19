@@ -15,6 +15,6 @@ Este tema contrasta a semântica formal, baseada em condições de verdade, com 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Adjetivo graduável, qual afirmação está correta?
+**Pergunta:** "Esta torre é alta" é avaliado de modo diferente de "Esta formiga é alta". Isso mostra...
 
-**Resolução:** Adjetivo graduável: predicado cuja aplicação admite graus ao longo de uma escala.
+**Resolução:** O padrão de comparação varia com a classe do sujeito: o limiar de "alta" é contextual, não fixo.

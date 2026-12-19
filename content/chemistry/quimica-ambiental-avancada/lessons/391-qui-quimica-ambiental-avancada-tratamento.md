@@ -16,6 +16,6 @@ Este tema aplica princípios físico-químicos ao destino, ao transporte e ao tr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Coagulação-floculação, qual afirmação está correta?
+**Pergunta:** Qual é o objetivo da coagulação com sulfato de alumínio na potabilização?
 
-**Resolução:** Coagulação-floculação: desestabilização de coloides e agregação para remoção.
+**Resolução:** O coagulante neutraliza a carga superficial das partículas coloidais, que se agregam em flocos maiores (floculação) e podem ser removidos por sedimentação e filtração.

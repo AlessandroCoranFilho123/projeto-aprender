@@ -15,6 +15,6 @@ Este tema final fecha a trilha aplicando a mecânica quântica a sólidos, da es
 
 ### Exemplo
 
-**Pergunta:** Em relação a Grafeno, qual afirmação está correta?
+**Pergunta:** No grafeno, os elétrons de baixa energia comportam-se como:
 
-**Resolução:** Grafeno: monocamada de carbono em rede hexagonal com elétrons tipo Dirac.
+**Resolução:** Os cones de Dirac dão $E \propto |\vec k|$, com velocidade de Fermi constante.

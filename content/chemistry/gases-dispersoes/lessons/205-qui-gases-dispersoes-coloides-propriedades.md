@@ -16,6 +16,6 @@ Este tema liga o comportamento dos gases ao das dispersões, do ar atmosférico 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Efeito Tyndall, qual afirmação está correta?
+**Pergunta:** O feixe de luz visível ao atravessar um copo de leite é explicado pelo...
 
-**Resolução:** Efeito Tyndall: dispersão da luz pelas partículas coloidais, tornando o feixe visível.
+**Resolução:** As partículas coloidais espalham a luz, tornando o feixe visível; o movimento browniano é o deslocamento aleatório, não o espalhamento.

@@ -15,6 +15,6 @@ Este tema estuda as classes de palavras que flexionam em gênero, número, pesso
 
 ### Exemplo
 
-**Pergunta:** Em relação a Substantivo concreto, qual afirmação está correta?
+**Pergunta:** "Matilha" é substantivo coletivo porque:
 
-**Resolução:** Substantivo concreto: substantivo que nomeia seres com existência própria, real ou imaginária.
+**Resolução:** Coletivos, como matilha (cães), enxame (abelhas) e cardume (peixes), são singulares de forma e plurais de sentido.

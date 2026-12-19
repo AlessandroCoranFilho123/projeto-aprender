@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Desconstrução, qual afirmação está correta?
+**Pergunta:** Uma leitura derridiana de um texto procura...
 
-**Resolução:** Desconstrução: estratégia de leitura que expõe hierarquias e instabilidades do texto.
+**Resolução:** A desconstrução mostra como o texto depende do que exclui, desestabilizando suas oposições hierárquicas.

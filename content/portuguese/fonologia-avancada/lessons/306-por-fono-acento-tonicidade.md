@@ -15,6 +15,6 @@ Este tema conecta a fonologia clássica aos modelos formais contemporâneos e ao
 
 ### Exemplo
 
-**Pergunta:** Em relação a Acento lexical, qual afirmação está correta?
+**Pergunta:** A distinção entre "sábia" e "sabiá" mostra que...
 
-**Resolução:** Acento lexical: proeminência relativa de uma sílaba fixada no léxico.
+**Resolução:** O acento é uma proeminência fixada no léxico: deslocá-lo muda a palavra e o significado, como em "sábia" e "sabiá".

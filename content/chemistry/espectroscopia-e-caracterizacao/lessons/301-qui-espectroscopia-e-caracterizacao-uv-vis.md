@@ -16,6 +16,6 @@ Este tema reúne as principais técnicas espectroscópicas e de difração usada
 
 ### Exemplo
 
-**Pergunta:** Em relação a Transições eletrônicas, qual afirmação está correta?
+**Pergunta:** Uma solução tem absorbância 0,6. Ao diluí-la 2 vezes (mesmo caminho óptico), qual é a nova absorbância? (responda apenas com o número)
 
-**Resolução:** Transições eletrônicas: absorções de elétrons pi, n ou d entre orbitais.
+**Resolução:** Pela lei de Beer, A é proporcional a c: A' = A/2 = 0,6/2 = 0,3. Resposta: 0,3.

@@ -15,6 +15,6 @@ Este tema aplica a cinética e o equilíbrio a situações concretas e a cálcul
 
 ### Exemplo
 
-**Pergunta:** Em relação a Velocidade instantânea, qual afirmação está correta?
+**Pergunta:** No gráfico concentração × tempo de um reagente, a inclinação da tangente em um instante representa...
 
-**Resolução:** Velocidade instantânea: taxa de variação em um instante, dada pela inclinação da tangente ao gráfico.
+**Resolução:** A tangente mede a taxa de variação instantânea da concentração, com sinal negativo para reagentes.

@@ -10,7 +10,7 @@ Da esfera celeste às galáxias distantes, a astronomia aplica gravitação, óp
 ### Conceitos essenciais
 
 - **Refrator e refletor** — refrator usa lentes; refletor usa espelho como objetiva.
-- **Aumento do telescópio** — $A = \frac{f_{ob}}{f_{oc}}$.
+- **Aumento angular da luneta** — $A = \frac{f_{ob}}{f_{oc}}$, quanto a luneta amplia o ângulo aparente de objetos distantes.
 - **Limite de resolução** — depende do diâmetro da objetiva e do comprimento de onda.
 - **Céu escuro** — observações melhores longe de luz artificial, com pouca poluição luminosa.
 
@@ -22,4 +22,4 @@ Da esfera celeste às galáxias distantes, a astronomia aplica gravitação, óp
 
 **Pergunta:** Um telescópio tem objetiva de 600 mm de focal e ocular de 20 mm. Qual é o aumento angular? (use A = f_ob/f_oc) (responda apenas com o número)
 
-**Resolução:** A = 600/20 = 30. Resposta: 30.
+**Resolução:** Aumento do telescópio: A = f_objetiva/f_ocular = 600/20 = 30 vezes. Resposta: 30.

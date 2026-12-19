@@ -15,6 +15,6 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 
 ### Exemplo
 
-**Pergunta:** Em relação a Estilo, qual afirmação está correta?
+**Pergunta:** No verso "Vou-me embora pra Pasárgada", a escolha de "pra" em vez de "para" pode ser analisada como...
 
-**Resolução:** Estilo: conjunto de escolhas expressivas que caracterizam um enunciado ou autor.
+**Resolução:** O desvio da norma culta é produtivo: o coloquialismo cria o tom afetivo e descontraído do poema, não um erro acidental.

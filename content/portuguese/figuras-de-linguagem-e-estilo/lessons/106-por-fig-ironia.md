@@ -9,12 +9,12 @@ Este tema estuda os recursos expressivos que desviam do uso literal e produzem e
 
 ### Conceitos essenciais
 
-- **Ironia** — uso de expressão que diz o contrário do que se quer comunicar, com efeito crítico ou humorístico.
+- **Ironia como figura** — uso de expressão que diz o contrário do que se quer comunicar, com efeito crítico ou humorístico.
 - **Antífrase** — ironia que usa palavra de sentido oposto, como chamar de belo o que é feio.
 - **Efeito de sentido** — interpretação pretendida que depende de contexto e entonação.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ironia, qual afirmação está correta?
+**Pergunta:** Em "Que belo trabalho!", dito diante de uma tarefa malfeita, ocorre:
 
-**Resolução:** Ironia: uso de expressão que diz o contrário do que se quer comunicar, com efeito crítico ou humorístico.
+**Resolução:** A ironia depende do contexto: o elogio aparente expressa crítica.

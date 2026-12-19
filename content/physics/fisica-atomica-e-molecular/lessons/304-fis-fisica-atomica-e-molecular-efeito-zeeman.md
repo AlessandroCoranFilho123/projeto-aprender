@@ -20,6 +20,6 @@ Este tema aplica a mecânica quântica a átomos e moléculas, ligando estrutura
 
 ### Exemplo
 
-**Pergunta:** Em relação a Efeito Zeeman, qual afirmação está correta?
+**Pergunta:** Com $m_J = 2$, $g_J = 1$ e $B = 1$ T, calcule o desdobramento Zeeman $\Delta E = m_J g_J \mu_B B$ em $\mu$eV (use $\mu_B = 57{,}9$ $\mu$eV/T). (responda apenas com o número)
 
-**Resolução:** Efeito Zeeman: desdobramento de níveis por campo magnético externo.
+**Resolução:** $\Delta E = 2 \cdot 1 \cdot 57{,}9 \cdot 1 = 115{,}8$ $\mu$eV. Resposta: 115,8.

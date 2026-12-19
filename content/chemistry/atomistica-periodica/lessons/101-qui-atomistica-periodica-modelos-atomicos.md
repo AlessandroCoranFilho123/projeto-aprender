@@ -16,6 +16,6 @@ Este tema conecta a estrutura do átomo à organização da tabela periódica e 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Modelo de Dalton, qual afirmação está correta?
+**Pergunta:** No experimento de Rutherford, partículas alfa atravessavam uma fina folha de ouro e a maioria passava sem desvio. Qual conclusão foi tirada?
 
-**Resolução:** Modelo de Dalton: o átomo é uma esfera maciça, indivisível e indestrutível, e cada elemento tem átomos iguais entre si.
+**Resolução:** A maioria das partículas atravessava o vazio da eletrosfera; as poucas desviadas indicavam um núcleo pequeno, denso e positivo. A esfera maciça é o modelo de Dalton e a esfera com elétrons incrustados é o de Thomson.

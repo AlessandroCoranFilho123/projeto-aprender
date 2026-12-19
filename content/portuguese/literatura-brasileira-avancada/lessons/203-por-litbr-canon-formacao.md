@@ -15,6 +15,6 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Cânone literário, qual afirmação está correta?
+**Pergunta:** Um romance esquecido por décadas é reeditado, entra em programas escolares e passa a ser estudado. Isso mostra que...
 
-**Resolução:** Cânone literário: conjunto de obras legitimadas por instituições, crítica e ensino.
+**Resolução:** Instituições, crítica e ensino legitimam obras: o cânone é processo histórico disputável, não lista definitiva.

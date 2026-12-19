@@ -5,7 +5,7 @@ const S = (id, name, description, order, prerequisites, concepts, extra = {}) =>
 
 const P = 'qui-quimica-ambiental-avancada';
 
-export default {
+const spec = {
   discipline: 'chemistry',
   subject: 'quimica-ambiental-avancada',
   orderIndex: 33,
@@ -125,7 +125,7 @@ export default {
     S(`${P}-destino`, 'Destino e transporte de poluentes',
       'Aplicar fugacidade, partição e sorção entre compartimentos.',
       381, [`${P}-metais`], [
-        ['Fugacidade', 'tendência de escape que prediz a partição entre compartimentos', 'velocidade de sedimentação das partículas'],
+        ['Fugacidade de partição ambiental', 'tendência de escape que prediz a partição entre compartimentos', 'velocidade de sedimentação das partículas'],
         ['Constante de Henry', 'descreve a tendência de volatilização entre água e ar', 'solubilidade em gordura dividida pelo pH'],
         ['Advecção', 'transporte com o fluxo médio do meio', 'movimento apenas por gradiente de concentração'],
         ['Sorção', 'associação a sólidos que reduz a mobilidade', 'processo que sempre aumenta a mobilidade'],
@@ -166,3 +166,347 @@ export default {
       ]),
   ],
 };
+
+// Aplicações autorais adicionais por skill (as declaradas acima são preservadas).
+const EXTRA_APPS = {
+  'qui-quimica-ambiental-avancada-atmosfera': () => [
+    {
+      type: 'mc',
+      statement: 'Por que a temperatura aumenta na estratosfera, criando uma inversão térmica?',
+      correct: 'o ozônio absorve radiação UV, aquecendo essa camada e inibindo a convecção',
+      wrong: [
+        'a pressão é maior que na superfície, comprimindo e aquecendo o ar',
+        'a superfície terrestre irradia calor diretamente para a estratosfera',
+        'os gases de efeito estufa se concentram apenas nessa camada',
+      ],
+      explanation: 'A absorção de UV pelo O3 libera energia como calor, fazendo a temperatura subir com a altitude. A inversão estabiliza a estratosfera e limita a mistura vertical.',
+    },
+  ],
+  'qui-quimica-ambiental-avancada-aguas': ({ randint, pick, decimal }) => {
+    const odi = randint(7, 9);
+    const odf = randint(1, 4);
+    const fator = pick([2, 5, 10]);
+    const dbo = (odi - odf) * fator;
+    return [
+      {
+        type: 'numeric',
+        statement: `Uma amostra de esgoto diluída ${fator} vezes tinha ${odi} mg/L de oxigênio dissolvido e ${odf} mg/L após cinco dias. Qual é a DBO5 da amostra original, em mg/L?`,
+        value: dbo,
+        explanation: `Consumo na diluída = ${odi} − ${odf} = ${odi - odf} mg/L; na original, DBO5 = ${odi - odf} × ${fator} = ${dbo} mg/L.`,
+      },
+    ];
+  },
+  'qui-quimica-ambiental-avancada-fotoquimica': ({ pick, decimal }) => {
+    const kf = pick([1, 2]) * 1e8;
+    const knr = pick([8, 9]) * 1e8;
+    const phi = Math.round((kf / (kf + knr)) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Um fluoróforo tem constante radiativa kf = ${decimal(kf / 1e8)} × 10^8 s−1 e constante não radiativa knr = ${decimal(knr / 1e8)} × 10^8 s−1. Qual é o rendimento quântico de fluorescência?`,
+        value: phi,
+        explanation: `Φf = kf/(kf + knr) = ${decimal(kf / 1e8)}/(${decimal(kf / 1e8)} + ${decimal(knr / 1e8)}) = ${decimal(phi)}.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Por que a fosforescência costuma ser mais lenta que a fluorescência?',
+        correct: 'ela parte do estado tripleto, cuja emissão é proibida por spin e, portanto, lenta',
+        wrong: [
+          'ela envolve transições vibracionais de maior energia',
+          'ela ocorre apenas no estado fundamental',
+          'ela depende de absorção de dois fótons simultâneos',
+        ],
+        explanation: 'Após cruzamento entre sistemas, o tripleto decai para o singleto fundamental com mudança de multiplicidade, transição proibida que resulta em tempos de vida de micro a milissegundos (ou mais), contra nanossegundos da fluorescência.',
+      },
+    ];
+  },
+  'qui-quimica-ambiental-avancada-ozonio': ({ pick }) => {
+    const nCl = 3;
+    const ciclos = pick([100000, 50000]);
+    const total = nCl * ciclos;
+    return [
+      {
+        type: 'numeric',
+        statement: `Um CFC libera ${nCl} átomos de cloro na estratosfera e cada átomo de cloro participa de cerca de ${ciclos} ciclos de destruição de O3 antes de ser removido. Quantas moléculas de O3 podem ser destruídas por um CFC, aproximadamente?`,
+        value: total,
+        explanation: `Total ≈ ${nCl} × ${ciclos} = ${total} moléculas de O3 por molécula de CFC.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Por que a formação de ozônio significativa ocorre na estratosfera?',
+        correct: 'é lá que o UV-C solar é absorvido pelo O2, gerando átomos de O que se combinam com O2',
+        wrong: [
+          'é lá que a pressão é maior, favorecendo colisões entre O2 e N2',
+          'é lá que os CFCs fornecem oxigênio para formar O3',
+          'é lá que a temperatura é baixa o suficiente para o O3 condensar'
+        ],
+        explanation: 'A fotólise O2 + hν (UV-C) → 2 O ocorre onde o UV penetra e a densidade de O2 é suficiente; o O reage com O2 (+ M) formando O3. A troposfera recebe pouco UV-C, já filtrado.',
+      },
+    ];
+  },
+  'qui-quimica-ambiental-avancada-smog': ({ randint, decimal }) => {
+    const v1 = randint(40, 60);
+    const taxa = randint(10, 30);
+    const horas = 3;
+    const v3 = v1 + taxa * horas;
+    return [
+      {
+        type: 'numeric',
+        statement: `Em uma manhã ensolarada, o O3 troposférico passou de ${v1} ppb para ${v3} ppb em ${horas} horas. Qual foi a taxa média de formação de O3, em ppb/h?`,
+        value: taxa,
+        explanation: `Taxa = (${v3} − ${v1})/${horas} = ${taxa * horas}/${horas} = ${taxa} ppb/h.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Por que o ozônio troposférico costuma ser maior à tarde em dias ensolarados?',
+        correct: 'a luz solar acelera a fotólise de NO2 e a oxidação de VOC, que geram O3',
+        wrong: [
+          'o O3 se acumula porque a temperatura cai à tarde',
+          'à tarde o NO titula mais O3, aumentando sua concentração',
+          'o ozônio é emitido diretamente pelos escapamentos',
+        ],
+        explanation: 'NO2 + hν → NO + O e O + O2 → O3; radicais de VOC convertem NO em NO2 sem consumir O3, permitindo acúmulo. Ao longo do dia, com sol alta e mistura de poluentes, o pico ocorre à tarde.',
+      },
+      {
+        type: 'tf',
+        statement: 'Em regiões de tráfego muito intenso, o ozônio pode ser menor que no campo porque o NO titula o O3.',
+        answer: true,
+        explanation: 'NO + O3 → NO2 + O2 consome ozônio perto das fontes veiculares; em seguida, a fotólise de NO2 e a oxidação de VOC regeneram O3 a favor do vento. Por isso o pico de O3 aparece longe do tráfego imediato.',
+      },
+    ];
+  },
+  'qui-quimica-ambiental-avancada-particulas': () => [
+    {
+      type: 'mc',
+      statement: 'Qual fração do material particulado penetra mais profundamente nos alvéolos?',
+      correct: 'PM2,5, por ter diâmetro aerodinâmico menor que 2,5 µm',
+      wrong: [
+        'PM10, por ser maior e retida na garganta',
+        'PM100, por sedimentar mais rápido',
+        'as partículas de 50 µm, por difusão browniana',
+      ],
+      explanation: 'Partículas finas (PM2,5) escapam do filtro nasal e alcançam os alvéolos, podendo entrar na circulação; as maiores são retidas nas vias superiores.',
+    },
+    {
+      type: 'tf',
+      statement: 'A deposição úmida remove partículas pela chuva, enquanto a seca atua por sedimentação e impacção.',
+      answer: true,
+      explanation: 'Gotas de chuva capturam partículas (deposição úmida); sem precipitação, elas se depositam por gravidade, turbulência e impacção em superfícies (deposição seca).',
+    },
+  ],
+  'qui-quimica-ambiental-avancada-chuvas-acidas': ({ pick, decimal }) => {
+    const pH = pick([3.5, 4.0, 4.5]);
+    const fator = Math.round(Math.pow(10, 5.6 - pH) * 10) / 10;
+    return [
+      {
+        type: 'numeric',
+        statement: `Uma chuva ácida tem pH ${decimal(pH)}, enquanto a chuva natural tem pH 5,6. Por qual fator aproximado a concentração de H+ aumentou?`,
+        value: fator,
+        explanation: `[H+] = 10^(−pH); a razão é 10^(5,6 − ${decimal(pH)}) = 10^${decimal(5.6 - pH)} = ${decimal(fator)}.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Qual é o efeito da chuva ácida em lagos de baixa alcalinidade?',
+        correct: 'reduz o pH e mobiliza alumínio, prejudicando peixes e outras formas de vida',
+        wrong: [
+          'aumenta o pH porque os ácidos neutralizam o alumínio',
+          'não afeta a biota, pois o pH da água não muda',
+          'eleva a alcalinidade, tamponando o lago contra qualquer ácido',
+        ],
+        explanation: 'Sem carbonato suficiente para tamponar, a entrada de H2SO4/HNO3 acidifica o lago e dissolve Al3+ do solo, que é tóxico para peixes.',
+      },
+    ];
+  },
+  'qui-quimica-ambiental-avancada-solos': ({ pick, decimal }) => {
+    const CTC = pick([10, 15, 20]);
+    const sat = pick([20, 30, 40]);
+    const Al = Math.round(((CTC * sat) / 100) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Um solo tem CTC = ${CTC} cmolc/kg e saturação por Al3+ de ${sat}%. Qual é o teor de Al3+ trocável, em cmolc/kg?`,
+        value: Al,
+        explanation: `Al3+ = CTC × saturação/100 = ${CTC} × ${sat}/100 = ${decimal(Al)} cmolc/kg.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Por que a calagem de um solo ácido reduz a toxidez de alumínio?',
+        correct: 'o carbonato neutraliza H+ e o alumínio precipita como Al(OH)3 pouco solúvel',
+        wrong: [
+          'o cálcio substitui o alumínio nos tecidos das plantas',
+          'o calcário acidifica mais o solo, dissolvendo o alumínio',
+          'o alumínio é oxidado a Al metálico e sedimenta'
+        ],
+        explanation: 'Ao elevar o pH, o Al3+ hidrolisado precipita como hidróxido, saindo da solução do solo; além disso, o Ca2+ ocupa os sítios de troca e melhora a estrutura.',
+      },
+    ];
+  },
+  'qui-quimica-ambiental-avancada-pops': ({ pick, decimal }) => {
+    const presa = pick([0.1, 0.5]);
+    const bmf = pick([10, 20]);
+    const predador = Math.round(presa * bmf * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Um peixe tem ${decimal(presa)} mg/kg de um POP e o fator de biomagnificação para o predador de topo é ${bmf}. Qual é a concentração esperada no predador, em mg/kg?`,
+        value: predador,
+        explanation: `C_predador = C_presa × BMF = ${decimal(presa)} × ${bmf} = ${decimal(predador)} mg/kg.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Por que os POPs se acumulam em tecidos adiposos?',
+        correct: 'são muito lipofílicos (log Kow alto) e pouco metabolizados/excretados',
+        wrong: [
+          'são hidrofílicos e se dissolvem nos fluidos corporais',
+          'são degradados rapidamente e por isso persistem',
+          'ligam-se preferencialmente a minerais ósseos'
+        ],
+        explanation: 'A lipofilia favorece a partição para a gordura, e a resistência à degradação metabólica reduz a eliminação, resultando em bioacumulação e biomagnificação na cadeia alimentar.',
+      },
+    ];
+  },
+  'qui-quimica-ambiental-avancada-metais': () => [
+    {
+      type: 'mc',
+      statement: 'Em lagos anóxicos e sedimentos, por que o metilmercúrio preocupa mais que o Hg2+?',
+      correct: 'é lipofílico, biomagnifica na cadeia alimentar e é neurotóxico',
+      wrong: [
+        'é menos tóxico, mas mais abundante',
+        'precipita rapidamente e se concentra no fundo',
+        'é excretado rapidamente pelos peixes'
+      ],
+      explanation: 'Bactérias metiladoras convertem Hg2+ em CH3Hg+, que atravessa membranas, acumula em tecidos e sobe a cadeia alimentar, chegando aos consumidores de peixe.',
+    },
+    {
+      type: 'tf',
+      statement: 'A toxicidade de um metal depende da sua especiação, e não apenas da concentração total.',
+      answer: true,
+      explanation: 'Cr(III) é essencial enquanto Cr(VI) é carcinogênico; Hg metálico, Hg2+ e metilmercúrio têm toxidades e destinos muito diferentes. Por isso a especiação é central em química ambiental.',
+    },
+  ],
+  'qui-quimica-ambiental-avancada-destino': ({ pick, decimal }) => {
+    const p = pick([0.005, 0.01]);
+    const c = pick([0.001, 0.002]);
+    const KH = Math.round((p / c) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Para um composto volátil, a pressão parcial no ar é ${decimal(p)} atm e a concentração na água é ${decimal(c)} mol/m³. Qual é a constante de Henry KH = p/c, em atm·m³/mol?`,
+        value: KH,
+        explanation: `KH = p/c = ${decimal(p)} / ${decimal(c)} = ${decimal(KH)} atm·m³/mol.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Um composto com log Kow alto tende a particionar para qual compartimento?',
+        correct: 'matéria orgânica, gordura e sedimentos',
+        wrong: [
+          'água intersticial',
+          'fase gasosa da atmosfera',
+          'minerais inorgânicos polares'
+        ],
+        explanation: 'Kow alto indica lipofilia: o composto prefere fases orgânicas apolares, sorvendo-se em sedimentos e tecidos gordurosos e reduzindo sua mobilidade aquosa.',
+      },
+      {
+        type: 'tf',
+        statement: 'A sorção em matéria orgânica reduz a mobilidade e a biodisponibilidade de compostos hidrofóbicos no solo.',
+        answer: true,
+        explanation: 'Ligados à matéria orgânica, os hidrofóbicos ficam menos disponíveis na solução do solo para transporte e absorção por organismos, embora possam ser remobilizados.',
+      },
+    ];
+  },
+  'qui-quimica-ambiental-avancada-tratamento': () => [
+    {
+      type: 'mc',
+      statement: 'Qual é o objetivo da coagulação com sulfato de alumínio na potabilização?',
+      correct: 'desestabilizar coloides e formar flocos que sedimentem ou sejam filtrados',
+      wrong: [
+        'desinfetar a água por oxidação de bactérias',
+        'remover metais pesados por precipitação sulfídrica',
+        'corrigir o pH para a faixa ácida ideal'
+      ],
+      explanation: 'O coagulante neutraliza a carga superficial das partículas coloidais, que se agregam em flocos maiores (floculação) e podem ser removidos por sedimentação e filtração.',
+    },
+    {
+      type: 'tf',
+      statement: 'A desinfecção com cloro inativa micro-organismos, mas pode formar subprodutos halogenados a partir de matéria orgânica.',
+      answer: true,
+      explanation: 'O cloro reage com matéria orgânica dissolvida gerando trihalometanos e outros subprodutos controlados; por isso se otimiza dose e se remove precursores antes.',
+    },
+  ],
+  'qui-quimica-ambiental-avancada-remediacao': () => [
+    {
+      type: 'mc',
+      statement: 'Qual estratégia costuma ser mais adequada para um contaminante volátil em subsolo permeável?',
+      correct: 'extração de vapor do solo combinada com oxidação in situ',
+      wrong: [
+        'fitorremediação isolada de árvores de raiz profunda',
+        'sedimentação gravitacional do vapor',
+        'incineração in situ do subsolo contaminado'
+      ],
+      explanation: 'O composto volátil pode ser arrastado por vácuo (SVE) e oxidado no subsolo; fitorremediação é lenta e superficial, e incineração in situ não é prática para solo.',
+    },
+    {
+      type: 'tf',
+      statement: 'A biorremediação pode exigir adição de nutrientes e aceptores de elétrons, como O2 ou nitrato, para acelerar a degradação.',
+      answer: true,
+      explanation: 'Micro-organismos degradam contaminantes, mas sua atividade é limitada por nutrientes e aceptores de elétrons; a bioestimulação fornece esses fatores.',
+    },
+  ],
+  'qui-quimica-ambiental-avancada-verde': ({ pick, decimal }) => {
+    const MA = pick([100, 120]);
+    const MB = pick([50, 80]);
+    const perda = pick([10, 20]);
+    const MC = MA + MB - perda;
+    const EA = Math.round((MC / (MA + MB)) * 100 * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Na reação A + B → C, as massas molares são ${MA} g/mol (A) e ${MB} g/mol (B), e a massa de subprodutos descartados é ${perda} g por mol de C. Qual é a economia atômica, em %?`,
+        value: EA,
+        explanation: `M(C) = ${MA} + ${MB} − ${perda} = ${MC} g/mol; EA = ${MC}/(${MA} + ${MB}) × 100 = ${decimal(EA)}%.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Qual princípio da química verde trata diretamente da geração de resíduos?',
+        correct: 'prevenir resíduos em vez de tratá-los depois',
+        wrong: [
+          'usar sempre o solvente mais volátil',
+          'aumentar a temperatura para acelerar a reação',
+          'priorizar reagentes estequiométricos em vez de catalisadores'
+        ],
+        explanation: 'O primeiro princípio da química verde é a prevenção: evitar a formação de resíduos é melhor que tratá-los ou descartá-los ao final.',
+      },
+    ];
+  },
+  'qui-quimica-ambiental-avancada-acv': () => [
+    {
+      type: 'mc',
+      statement: 'Para que serve a unidade funcional em uma avaliação de ciclo de vida?',
+      correct: 'definir o serviço entregue pelo sistema e permitir comparação justa entre alternativas',
+      wrong: [
+        'fixar o preço do produto final',
+        'determinar a massa total de resíduos gerados',
+        'garantir que todos os impactos sejam iguais entre sistemas'
+      ],
+      explanation: 'A unidade funcional (por exemplo, “lavar 1 kg de roupa”) expressa a função, não o produto, de modo que sistemas diferentes possam ser comparados com base no mesmo serviço.',
+    },
+    {
+      type: 'tf',
+      statement: 'A fronteira do sistema em ACV sempre inclui todos os processos possíveis, sem escolha metodológica.',
+      answer: false,
+      explanation: 'A fronteira é uma escolha metodológica explícita (berço ao portão, berço ao túmulo etc.) que define o que entra no estudo; ela deve ser declarada para interpretar os resultados.'
+    },
+  ],
+};
+const skillById = new Map(spec.skills.map((skill) => [skill.id, skill]));
+for (const [id, extra] of Object.entries(EXTRA_APPS)) {
+  const skill = skillById.get(id);
+  if (!skill) throw new Error(`EXTRA_APPS: skill inexistente ${id}`);
+  const base = skill.apps;
+  skill.apps = (ctx) => [
+    ...(typeof base === 'function' ? base(ctx) : (base ?? [])),
+    ...extra(ctx),
+  ];
+}
+
+export default spec;

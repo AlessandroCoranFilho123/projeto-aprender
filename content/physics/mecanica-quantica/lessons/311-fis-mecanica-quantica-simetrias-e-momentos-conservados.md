@@ -19,6 +19,6 @@ Este tema constrói a mecânica quântica de forma axiomática e resolve os sist
 
 ### Exemplo
 
-**Pergunta:** Em relação a Operador de simetria, qual afirmação está correta?
+**Pergunta:** Em um potencial central, quantas componentes do momento angular ($L_x$, $L_y$, $L_z$) comutam com a hamiltoniana? (responda apenas com o número)
 
-**Resolução:** Operador de simetria: comuta com a hamiltoniana e gera quantidade conservada.
+**Resolução:** Para $V = V(r)$, $[H, L_i] = 0$ para $i = x, y, z$: as três componentes se conservam individualmente. Resposta: 3.

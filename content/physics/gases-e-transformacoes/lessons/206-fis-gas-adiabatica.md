@@ -21,6 +21,6 @@ As leis dos gases conectam pressão, volume e temperatura; a termodinâmica most
 
 ### Exemplo
 
-**Pergunta:** Uma expansão adiabática de gás ideal, com realização de trabalho, provoca:
+**Pergunta:** Um gás ideal se expande adiabaticamente realizando 103 J de trabalho. Qual é a variação da energia interna, em joules? (responda apenas com o número)
 
-**Resolução:** Com Q = 0, ΔU = -W; na expansão W > 0, então ΔU < 0 e a temperatura cai.
+**Resolução:** Q = 0, então ΔU = -W = -103 J: a energia interna diminui. Resposta: -103.

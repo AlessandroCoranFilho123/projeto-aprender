@@ -15,6 +15,6 @@ Este tema estuda como se organizam os termos da oração, identificando funçõe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Verbo intransitivo, qual afirmação está correta?
+**Pergunta:** Em "Ele comprou pão", o verbo "comprar" é:
 
-**Resolução:** Verbo intransitivo: verbo que não exige complemento objeto, como dormir e chegar.
+**Resolução:** O verbo transitivo direto se liga ao objeto direto pão sem preposição obrigatória.

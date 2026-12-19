@@ -16,6 +16,6 @@ Este tema ensina a reconhecer, representar e balancear reações químicas corre
 
 ### Exemplo
 
-**Pergunta:** Em relação a Reação de precipitação, qual afirmação está correta?
+**Pergunta:** Ao misturar soluções de AgNO3 e NaCl, qual é o precipitado formado?
 
-**Resolução:** Reação de precipitação: formação de sólido insolúvel ao misturar soluções, como AgCl.
+**Resolução:** A dupla troca gera AgCl, insolúvel, que precipita; NaNO3 permanece dissolvido. Os íons espectadores são Na+ e NO3-.

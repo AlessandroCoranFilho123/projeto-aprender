@@ -16,6 +16,6 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Eletrólise, qual afirmação está correta?
+**Pergunta:** Em uma solução, as mobilidades iônicas relativas são u(cátion) = 7 e u(ânion) = 1 (unidades arbitrárias). Qual é o número de transporte do cátion? (responda apenas com o número)
 
-**Resolução:** Eletrólise: reação não espontânea forçada por corrente externa.
+**Resolução:** t+ = u+/(u+ + u−) = 7/(7 + 1) = 0,875 (e t− = 1 − t+ = 0,125). Resposta: 0,875.

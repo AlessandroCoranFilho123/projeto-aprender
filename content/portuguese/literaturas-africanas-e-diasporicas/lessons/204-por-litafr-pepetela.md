@@ -15,6 +15,6 @@ Este tema estuda autores e obras de Angola, Moçambique, Cabo Verde, Guiné-Biss
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pepetela, qual afirmação está correta?
+**Pergunta:** Mayombe, de Pepetela, tem como ambientação:
 
-**Resolução:** Pepetela: escritor angolano, pseudônimo de Artur Carlos Maurício Pestana dos Santos.
+**Resolução:** O romance se passa em um acampamento guerrilheiro na fase da luta pela independência angolana.

@@ -15,6 +15,6 @@ Este tema explica por que soluções fervem mais alto, congelam mais baixo e exe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Sal em estradas no inverno, qual afirmação está correta?
+**Pergunta:** Por que a salmoura conserva carne e outros alimentos?
 
-**Resolução:** Sal em estradas no inverno: abaixa o ponto de congelamento da água e derrete o gelo.
+**Resolução:** Ambientes hipertônicos desidratam as células dos microrganismos, dificultando sua reprodução.

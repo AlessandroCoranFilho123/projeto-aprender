@@ -15,6 +15,6 @@ Este tema estuda autores e obras de Angola, Moçambique, Cabo Verde, Guiné-Biss
 
 ### Exemplo
 
-**Pergunta:** Em relação a Guerra colonial, qual afirmação está correta?
+**Pergunta:** A guerra colonial envolveu:
 
-**Resolução:** Guerra colonial: conflitos entre movimentos de libertação e potência colonial, encerrados na década de 1970.
+**Resolução:** Os conflitos de libertação contra Portugal se encerraram após 1974, com as independências em 1975.

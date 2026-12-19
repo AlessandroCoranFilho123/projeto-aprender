@@ -1,4 +1,4 @@
-export default {
+const spec = {
   discipline: 'portuguese',
   subject: 'figuras-de-linguagem-e-estilo',
   orderIndex: 15,
@@ -18,7 +18,7 @@ export default {
       prerequisites: [],
       concepts: [
         ['Metáfora', 'comparação implícita, sem conectivo, em que um termo é transferido para outro campo de sentido', 'comparação explícita com conectivo como, tal qual ou parecido'],
-        ['Comparação', 'aproximação explícita de dois termos por meio de conectivo comparativo', 'substituição de um termo pelo seu hiperônimo'],
+        ['Comparação explícita', 'aproximação explícita de dois termos por meio de conectivo comparativo', 'substituição de um termo pelo seu hiperônimo'],
         ['Comparação implícita', 'sentido figurado que depende do contexto sem marca formal de comparação', 'uso literal em que os dois termos pertencem ao mesmo campo'],
       ],
     },
@@ -30,7 +30,7 @@ export default {
       prerequisites: ['por-fig-metafora-comparacao'],
       concepts: [
         ['Personificação', 'atribuição de traços humanos a seres inanimados ou a animais', 'representação de pessoas por meio de seu nome próprio'],
-        ['Hipérbole', 'exagero intencional de uma ideia, como em chorei rios de lágrimas', 'atenuação de uma ideia para não ferir o interlocutor'],
+        ['Hipérbole (exagero)', 'exagero intencional de uma ideia, como em chorei rios de lágrimas', 'atenuação de uma ideia para não ferir o interlocutor'],
         ['Eufemismo', 'suavização de uma expressão considerada desagradável, como em ele nos deixou', 'repetição de uma mesma palavra no início de versos'],
       ],
     },
@@ -53,7 +53,7 @@ export default {
       order: 104,
       prerequisites: ['por-fig-antitese-paradoxo'],
       concepts: [
-        ['Hipérbole', 'exagero expressivo que amplia a ideia', 'redução que diminui a ideia ao mínimo'],
+        ['Hipérbole expressiva', 'exagero expressivo que amplia a ideia', 'redução que diminui a ideia ao mínimo'],
         ['Eufemismo', 'expressão atenuada que substitui outra mais dura', 'expressão exagerada que torna a ideia mais forte'],
         ['Litote', 'atenuação que afirma algo por meio da negação do contrário, como em não é inocente', 'afirmação direta sem qualquer recurso expressivo'],
       ],
@@ -65,7 +65,7 @@ export default {
       order: 105,
       prerequisites: ['por-fig-hiperbole-eufemismo'],
       concepts: [
-        ['Metonímia', 'substituição por proximidade de sentido, como autor pela obra', 'substituição apenas por relação de parte e todo'],
+        ['Metonímia por contiguidade', 'substituição por proximidade de sentido, como autor pela obra', 'substituição apenas por relação de parte e todo'],
         ['Sinédoque', 'substituição por relação de inclusão, como a parte pelo todo', 'substituição por causa e consequência em qualquer caso'],
         ['Relação parte-todo', 'um termo mais específico ou mais amplo substitui o outro', 'dois termos opostos que se anulam no enunciado'],
       ],
@@ -77,7 +77,7 @@ export default {
       order: 106,
       prerequisites: ['por-fig-metonimia-sinedoque'],
       concepts: [
-        ['Ironia', 'uso de expressão que diz o contrário do que se quer comunicar, com efeito crítico ou humorístico', 'afirmação literal reforçada por exclamação'],
+        ['Ironia como figura', 'uso de expressão que diz o contrário do que se quer comunicar, com efeito crítico ou humorístico', 'afirmação literal reforçada por exclamação'],
         ['Antífrase', 'ironia que usa palavra de sentido oposto, como chamar de belo o que é feio', 'repetição de sons semelhantes em palavras vizinhas'],
         ['Efeito de sentido', 'interpretação pretendida que depende de contexto e entonação', 'sentido fixo que independe de contexto'],
       ],
@@ -180,3 +180,224 @@ export default {
     },
   ],
 };
+
+const APPS = {
+  'por-fig-metafora-comparacao': [
+    {
+      type: 'mc',
+      statement: 'Em "Meu coração é um deserto", ocorre:',
+      correct: 'metáfora, pois a comparação é implícita, sem conectivo',
+      wrong: ['comparação explícita, por causa do verbo ser', 'metonímia, pois há relação de parte e todo', 'hipérbole, pois há exagero explícito'],
+      explanation: 'A metáfora transfere um termo para outro campo de sentido sem conectivo comparativo; a comparação exigiria "como".',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "Ele é forte como um touro", há comparação explícita, marcada pelo conectivo "como".',
+      answer: true,
+      explanation: 'A comparação aproxima dois termos por um conectivo comparativo, como como, tal qual ou parecido com.',
+    },
+  ],
+  'por-fig-personificacao': [
+    {
+      type: 'mc',
+      statement: 'Em "Chorei rios de lágrimas", ocorre:',
+      correct: 'hipérbole, exagero intencional da ideia',
+      wrong: ['eufemismo, atenuação da ideia', 'personificação, atribuição de traços humanos', 'antítese, oposição de ideias'],
+      explanation: 'A hipérbole amplia a ideia para intensificar a expressão; "rios de lágrimas" é exagero figurado.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "O vento sussurrava segredos", há personificação, pois se atribuem traços humanos ao vento.',
+      answer: true,
+      explanation: 'A personificação dá características humanas a seres inanimados ou animais.',
+    },
+  ],
+  'por-fig-antitese-paradoxo': [
+    {
+      type: 'mc',
+      statement: 'Em "É uma mentira verdadeira", ocorre:',
+      correct: 'paradoxo, união de termos que se contradizem no mesmo enunciado',
+      wrong: ['antítese, oposição de termos em campos distintos', 'gradação, sequência crescente de ideias', 'pleonasmo, repetição redundante'],
+      explanation: 'No paradoxo, os termos se contradizem internamente; na antítese, apenas se opõem sem contradição lógica.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "O amor e o ódio caminham juntos", há antítese, com a aproximação de ideias opostas.',
+      answer: true,
+      explanation: 'A antítese aproxima termos de sentidos contrários, como amor e ódio.',
+    },
+  ],
+  'por-fig-hiperbole-eufemismo': [
+    {
+      type: 'mc',
+      statement: 'Em "Ele não é nada inocente", a figura que afirma pela negação do contrário é:',
+      correct: 'litote',
+      wrong: ['hipérbole', 'eufemismo', 'gradação'],
+      explanation: 'A litote atenua negando o contrário: "não é nada inocente" equivale a "é bastante astuto".',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "Ele nos deixou" para dizer que alguém morreu, há eufemismo.',
+      answer: true,
+      explanation: 'O eufemismo suaviza uma expressão considerada desagradável ou dolorosa.',
+    },
+  ],
+  'por-fig-metonimia-sinedoque': [
+    {
+      type: 'mc',
+      statement: 'Em "Li Machado de Assis", a substituição do autor pela obra é:',
+      correct: 'metonímia',
+      wrong: ['sinédoque de parte pelo todo', 'metáfora explícita', 'anáfora'],
+      explanation: 'A metonímia substitui por proximidade de sentido, como o autor pela obra.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "Preciso de uma mão para carregar as caixas", "uma mão" substitui "uma pessoa ajudante" por relação parte-todo, o que é sinédoque.',
+      answer: true,
+      explanation: 'A sinédoque substitui por inclusão: a parte (mão) pelo todo (pessoa).',
+    },
+  ],
+  'por-fig-ironia': [
+    {
+      type: 'mc',
+      statement: 'Em "Que belo trabalho!", dito diante de uma tarefa malfeita, ocorre:',
+      correct: 'ironia, pois se diz o contrário do que se quer comunicar',
+      wrong: ['afirmação literal de elogio', 'eufemismo, pois se atenua a crítica', 'hipérbole, pois se exagera a qualidade'],
+      explanation: 'A ironia depende do contexto: o elogio aparente expressa crítica.',
+    },
+    {
+      type: 'tf',
+      statement: 'A ironia depende do contexto e da entonação para ser interpretada.',
+      answer: true,
+      explanation: 'Sem marcas contextuais, o enunciado irônico pode ser lido literalmente; a entonação e a situação orientam o sentido.',
+    },
+  ],
+  'por-fig-anafora': [
+    {
+      type: 'mc',
+      statement: 'Em "Tudo é escuro, tudo é frio, tudo é triste", a repetição de "tudo" no início dos segmentos é:',
+      correct: 'anáfora',
+      wrong: ['epífora', 'zeugma', 'anacoluto'],
+      explanation: 'A anáfora repete um termo no início de versos, frases ou segmentos, enfatizando a ideia.',
+    },
+    {
+      type: 'tf',
+      statement: 'A epífora é a repetição de um termo no fim de versos ou enunciados.',
+      answer: true,
+      explanation: 'Enquanto a anáfora repete no início, a epífora repete no fim.',
+    },
+  ],
+  'por-fig-anacoluto': [
+    {
+      type: 'mc',
+      statement: 'Em "Eu, isso não me diz respeito", ocorre:',
+      correct: 'anacoluto, com "eu" solto e retomado por "me"',
+      wrong: ['zeugma, omissão de termo já mencionado', 'elipse, omissão de termo subentendido', 'hipérbato, inversão de termos'],
+      explanation: 'No anacoluto, a estrutura sintática se quebra: o termo inicial fica suspenso e é retomado por outro.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "subir para cima", há pleonasmo vicioso, redundância desnecessária.',
+      answer: true,
+      explanation: 'O pleonasmo vicioso repete uma informação já contida no termo anterior, prejudicando o texto.',
+    },
+  ],
+  'por-fig-elipse-zeugma': [
+    {
+      type: 'mc',
+      statement: 'Em "Ele prefere cinema; ela, teatro", a omissão do verbo "prefere" na segunda parte é:',
+      correct: 'zeugma, omissão de termo já mencionado',
+      wrong: ['elipse de termo nunca expresso', 'anacoluto, quebra da estrutura', 'pleonasmo, repetição expressiva'],
+      explanation: 'O zeugma omite um termo que já apareceu antes; a elipse omite algo não expresso previamente.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "Chegou tarde", o sujeito omitido é uma elipse, pois o termo não foi dito antes.',
+      answer: true,
+      explanation: 'A elipse suprime um termo facilmente subentendido pelo contexto ou pela desinência verbal.',
+    },
+  ],
+  'por-fig-hiperbato': [
+    {
+      type: 'mc',
+      statement: 'Em "Do que ele viu, nada disse", a ordem dos termos está:',
+      correct: 'invertida (hipérbato), com o objeto deslocado para o início',
+      wrong: ['direta, com sujeito, verbo e objeto', 'em anacoluto, com termo solto e retomado', 'em zeugma, com omissão de termo'],
+      explanation: 'O hipérbato desloca termos em relação à ordem direta, muitas vezes com efeito expressivo.',
+    },
+    {
+      type: 'tf',
+      statement: 'A inversão expressiva pode ter função poética ou de ênfase, como em "Bateu o sino a meia-noite".',
+      answer: true,
+      explanation: 'A inversão não é erro: é recurso de estilo, ritmo ou destaque.',
+    },
+  ],
+  'por-fig-aliteracao-assonancia': [
+    {
+      type: 'mc',
+      statement: 'Em "O rato roeu a roupa do rei de Roma", predomina:',
+      correct: 'aliteração, repetição da consoante r',
+      wrong: ['assonância, repetição de vogais', 'anáfora, repetição no início', 'onomatopeia, imitação de som'],
+      explanation: 'A aliteração repete sons consonantais; aqui o r se repete em quase todas as palavras.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "Sou um sonhador de sonhos", a repetição do som vocálico [o] exemplifica assonância.',
+      answer: true,
+      explanation: 'A assonância é a repetição de sons vocálicos predominantes no enunciado.',
+    },
+  ],
+  'por-estilo-concisao': [
+    {
+      type: 'mc',
+      statement: 'Qual reescrita é mais concisa para "Devido ao fato de que chovia, ele decidiu que não iria sair de casa"?',
+      correct: 'Como chovia, decidiu não sair de casa.',
+      wrong: ['Devido ao fato de que chovia, ele decidiu que não iria sair de casa mesmo assim.', 'Ele decidiu, por causa da chuva, que não sairia, mas saiu.', 'Ele não saiu porque chovia muito forte e decidiu ficar em casa.'],
+      explanation: 'A concisão expressa a mesma ideia com menos palavras e sem redundâncias, como "devido ao fato de que".',
+    },
+    {
+      type: 'tf',
+      statement: 'A prolixidade é o excesso de palavras que pode dificultar a clareza do texto.',
+      answer: true,
+      explanation: 'Prolixidade alonga o texto sem acrescentar informação, prejudicando a leitura.',
+    },
+  ],
+  'por-fig-gradacao': [
+    {
+      type: 'mc',
+      statement: 'Em "Ficou surpreso, depois indignado, por fim furioso", ocorre:',
+      correct: 'gradação ascendente, com clímax em "furioso"',
+      wrong: ['antítese entre termos opostos', 'eufemismo que atenua a ideia', 'anáfora pela repetição inicial'],
+      explanation: 'A gradação encadeia termos em intensidade crescente, culminando no clímax.',
+    },
+    {
+      type: 'tf',
+      statement: 'O anticlímax é a queda brusca de intensidade, muitas vezes com efeito humorístico.',
+      answer: true,
+      explanation: 'O anticlímax interrompe uma sequência intensa com um termo fraco ou inesperado, gerando contraste expressivo.',
+    },
+  ],
+  'por-estilo-figuras-funcao': [
+    {
+      type: 'mc',
+      statement: 'Em uma campanha contra o desperdício: "A água é o ouro invisível que escoa pelo ralo", a metáfora cumpre função:',
+      correct: 'argumentativa, pois persuade ao valorizar o recurso perdido',
+      wrong: ['apenas decorativa, sem relação com a mensagem', 'ortográfica, pois corrige a grafia das palavras', 'narrativa, pois conta um episódio completo'],
+      explanation: 'A figura orienta a interpretação do leitor e reforça o argumento da campanha.',
+    },
+    {
+      type: 'tf',
+      statement: 'A figura de estilo é um desvio expressivo do uso neutro da língua, com função de produzir efeitos de sentido.',
+      answer: true,
+      explanation: 'As figuras exploram a expressividade da língua, com funções estéticas, argumentativas ou emotivas.',
+    },
+  ],
+};
+
+for (const skill of spec.skills) {
+  const apps = APPS[skill.id];
+  if (!apps) throw new Error(`apps ausentes para ${skill.id}`);
+  skill.apps = apps;
+}
+
+export default spec;

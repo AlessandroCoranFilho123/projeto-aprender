@@ -16,6 +16,6 @@ Este tema conecta dados experimentais de velocidade a mecanismos moleculares, pa
 
 ### Exemplo
 
-**Pergunta:** Em relação a Superfície de energia potencial, qual afirmação está correta?
+**Pergunta:** Em uma simulação de dinâmica molecular com passo de integração de 0,5 fs, quantos ps correspondem a 1000000 passos? (responda apenas com o número)
 
-**Resolução:** Superfície de energia potencial: função da energia em relação às coordenadas nucleares.
+**Resolução:** Tempo total = 0,5 fs × 1000000 = 500 ps, pois 1 ps = 1000 fs. Resposta: 500.

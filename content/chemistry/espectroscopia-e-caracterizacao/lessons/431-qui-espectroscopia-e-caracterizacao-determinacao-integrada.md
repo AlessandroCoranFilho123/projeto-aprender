@@ -16,6 +16,6 @@ Este tema reúne as principais técnicas espectroscópicas e de difração usada
 
 ### Exemplo
 
-**Pergunta:** Em relação a Integração de dados, qual afirmação está correta?
+**Pergunta:** Qual é a massa nominal do íon molecular de um composto de fórmula C10H13N? (Considere 12C, 1H e 14N.) (responda apenas com o número)
 
-**Resolução:** Integração de dados: combinar massa, IV, UV-Vis e RMN 1D/2D para propor a estrutura.
+**Resolução:** m/z = 12 × 10 + 1 × 13 + 14 × 1 = 120 + 13 + 14 = 147. Resposta: 147.

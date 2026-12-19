@@ -15,6 +15,6 @@ Este tema liga o comportamento dos gases ao das dispersões, do ar atmosférico 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Gás real, qual afirmação está correta?
+**Pergunta:** Em quais condições um gás real mais se desvia do comportamento ideal?
 
-**Resolução:** Gás real: apresenta volume próprio das moléculas e interações entre elas.
+**Resolução:** Aproximando as moléculas (alta pressão) e reduzindo sua energia cinética (baixa temperatura), o volume próprio e as interações pesam mais.

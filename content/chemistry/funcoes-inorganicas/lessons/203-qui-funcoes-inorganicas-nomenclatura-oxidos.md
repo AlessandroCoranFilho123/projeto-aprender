@@ -16,6 +16,6 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Nomenclatura de óxidos, qual afirmação está correta?
+**Pergunta:** Qual é o nome do Fe2O3?
 
-**Resolução:** Nomenclatura de óxidos: óxido + nome do elemento: CaO = óxido de cálcio.
+**Resolução:** O ferro está com carga +3 (2 × 3 = 6 para 3 oxigênios de carga -2): óxido de ferro III. FeO é o ferro II.

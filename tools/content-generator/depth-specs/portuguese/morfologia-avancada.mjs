@@ -16,9 +16,13 @@ export default {
       order: 201,
       prerequisites: [],
       concepts: [
-        ['Morfema', 'unidade mínima portadora de significado ou função gramatical', 'qualquer sequência de sons sem relação com o sentido'],
+        ['Morfema como unidade mínima', 'unidade mínima portadora de significado ou função gramatical', 'qualquer sequência de sons sem relação com o sentido'],
         ['Alomorfe', 'variante formal de um mesmo morfema em contextos distintos', 'morfema diferente com significado incompatível'],
         ['Morfema zero', 'ausência de forma material que ainda assim veicula um significado gramatical', 'erro de escrita que apaga uma letra do radical'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em português, o plural aparece como -s em "casas" e como -es em "flores". Essas formas são...', correct: 'alomorfes do mesmo morfema de plural, condicionados pela terminação da base', wrong: ['morfemas diferentes, com significados incompatíveis', 'o mesmo morfema em contextos idênticos', 'formas de singular que perderam o sentido'], explanation: '-s e -es expressam o mesmo plural em contextos fonológicos distintos: são alomorfes de um único morfema.' },
+        { type: 'tf', statement: 'O morfema zero ocorre quando uma categoria gramatical é expressa pela ausência de forma material, como no singular não marcado de "casa".', answer: true, explanation: 'A ausência de marca pode ser significativa: o singular de "casa" não tem desinência, mas a oposição com "casas" lhe confere valor gramatical.' },
       ],
     },
     {
@@ -32,6 +36,10 @@ export default {
         ['Derivação', 'processo que forma palavras novas a partir de radicais e afixos', 'variação de número e gênero de um substantivo'],
         ['Lema', 'forma convencional que representa o conjunto de formas flexionadas de uma palavra', 'sufixo derivacional que muda a classe da palavra'],
       ],
+      apps: [
+        { type: 'mc', statement: 'A passagem de "livro" para "livraria" é um caso de...', correct: 'derivação, pois forma uma palavra nova com outro sentido e classe', wrong: ['flexão, pois seria forma do mesmo lema', 'flexão de gênero do substantivo', 'morfema zero aplicado ao radical'], explanation: '"Livraria" não é forma de "livro": é palavra nova formada por sufixo derivacional, típico da derivação.' },
+        { type: 'tf', statement: '"Menino/menina" pertence à flexão de gênero, enquanto "menino/meninice" envolve derivação.', answer: true, explanation: 'A flexão gera formas do mesmo lema; a derivação cria palavras novas, como o substantivo "meninice".' },
+      ],
     },
     {
       id: 'por-morfo-estrutura-lexical',
@@ -43,6 +51,10 @@ export default {
         ['Palavra complexa', 'forma composta por radical e um ou mais afixos, organizados hierarquicamente', 'lista de sílabas sem qualquer estrutura interna'],
         ['Raiz', 'elemento portador do significado lexical básico, comum a uma família de palavras', 'afixo que só marca tempo verbal'],
         ['Ordem de afixos', 'restrições de encaixe entre derivação e flexão na estrutura da palavra', 'sequência livre de qualquer morfema em qualquer posição'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em "inutilmente" (in- + útil + -mente), a estrutura mostra que...', correct: 'os afixos se encaixam hierarquicamente: primeiro in- forma "inútil", depois -mente deriva o advérbio', wrong: ['os afixos se combinam em ordem livre', 'a flexão precede obrigatoriamente a derivação', 'a palavra não tem estrutura interna'], explanation: 'A interpretação compositional exige o encaixe [[in-[útil]]-mente]: a ordem dos afixos reflete a hierarquia da estrutura lexical.' },
+        { type: 'tf', statement: 'A ordem dos afixos na palavra complexa não é livre: ela reflete o encaixe hierárquico da estrutura lexical.', answer: true, explanation: 'Restrições de encaixe entre derivação e flexão organizam a palavra em camadas, e não em sequência arbitrária.' },
       ],
     },
     {
@@ -56,6 +68,10 @@ export default {
         ['Inserção tardia', 'escolha de itens fonológicos no final da derivação, depois de traços abstratos', 'formação de palavras antes de qualquer operação sintática'],
         ['Raiz e categorizador', 'combinação de uma raiz acategórica com um nó funcional que define sua classe', 'palavra pronta que nunca muda de classe gramatical'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Na morfologia distribuída, palavras como "rapidamente" são montadas por operações sintáticas, e os itens fonológicos entram...', correct: 'ao final da derivação, depois da estrutura abstrata', wrong: ['no início, antes de qualquer sintaxe', 'apenas no léxico dicionarizado', 'pela ordem alfabética dos morfemas'], explanation: 'A inserção tardia escolhe os itens fonológicos somente depois de a estrutura abstrata (sintática) estar montada.' },
+        { type: 'tf', statement: 'A inserção tardia escolhe itens fonológicos depois que a estrutura abstrata foi construída.', answer: true, explanation: 'Essa é a tese central da morfologia distribuída: a sintaxe constrói a palavra e o vocabulário entra tarde.' },
+      ],
     },
     {
       id: 'por-morfo-composicao',
@@ -67,6 +83,10 @@ export default {
         ['Composição', 'formação de palavra por combinação de dois ou mais radicais ou bases', 'acréscimo de um sufixo diminutivo'],
         ['Composto endocêntrico', 'composto cujo núcleo semântico está dentro da própria estrutura', 'composto cujo referente fica fora da palavra'],
         ['Composto exocêntrico', 'composto cujo referente não está expresso por um dos elementos internos', 'composto formado apenas por afixos sem radical'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em "porta-aviões", o referente é um navio, que não está expresso na estrutura. Trata-se de um composto...', correct: 'exocêntrico, pois o núcleo semântico está fora da palavra', wrong: ['endocêntrico, pois o núcleo é "porta"', 'sintagmático livre, não lexicalizado', 'derivado por sufixação'], explanation: 'Como o referente (navio) não é "porta" nem "aviões", o composto tem núcleo externo: é exocêntrico.' },
+        { type: 'tf', statement: '"Guarda-roupa" é um composto: combina duas bases em uma palavra lexicalizada.', answer: true, explanation: 'A combinação de bases em uma unidade lexical nova, com sentido próprio, caracteriza a composição.' },
       ],
     },
     {
@@ -80,6 +100,10 @@ export default {
         ['Prefixação', 'adição de afixo antes da base, em geral preservando a classe original', 'supressão da vogal temática no fim da palavra'],
         ['Regressão', 'formação de palavra pela redução de uma forma já existente', 'ampliação de uma palavra por acréscimo de sufixo'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Na série "feliz" → "infeliz" → "infelizmente", qual análise é correta?', correct: 'a prefixação preserva a classe (adjetivo) e a sufixação -mente forma o advérbio', wrong: ['a prefixação muda a classe para advérbio', 'a sufixação -mente forma um substantivo', 'os dois afixos são flexionais'], explanation: 'In- é prefixo sobre adjetivo (inútil continua adjetivo); -mente é sufixo que deriva advérbio a partir do adjetivo.' },
+        { type: 'tf', statement: 'Em "entristecer", o sufixo -ecer forma um verbo a partir do adjetivo "triste".', answer: true, explanation: 'A sufixação pode mudar a classe: de adjetivo a verbo, como em triste → entristecer.' },
+      ],
     },
     {
       id: 'por-morfo-produtividade',
@@ -91,6 +115,10 @@ export default {
         ['Produtividade morfológica', 'capacidade de um processo formar novas palavras atestadas e aceitáveis', 'número absoluto de palavras já dicionarizadas'],
         ['Bloqueio', 'impedimento de uma forma pela existência de outra já consagrada', 'proibição de qualquer neologismo por definição'],
         ['Semiproductividade', 'aplicação limitada de um processo a subconjuntos da base', 'aplicação ilimitada a qualquer base imaginável'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'O sufixo -mente forma "rapidamente" e "felizmente" e aceita bases novas ("chatamente"). Isso mostra que ele é...', correct: 'produtivo, pois gera formas novas aceitáveis', wrong: ['bloqueado, pois já existem formas consagradas', 'improdutivo, pois só aparece em palavras dicionarizadas', 'flexional, pois não muda a classe'], explanation: 'Produtividade é a capacidade de gerar formas novas e aceitáveis, e não o número absoluto de palavras já dicionarizadas.' },
+        { type: 'tf', statement: 'O bloqueio só atua quando já existe uma forma consagrada com o mesmo sentido: "dedinho" não é bloqueado por "dedo".', answer: true, explanation: 'O bloqueio impede uma forma regular quando outra já preenche aquele sentido; sem concorrente consagrado, a forma regular surge normalmente.' },
       ],
     },
     {
@@ -104,6 +132,10 @@ export default {
         ['Sincretismo', 'coincidência formal entre formas que expressam valores distintos', 'mudança de significado sem alteração de forma'],
         ['Supletismo', 'fornecimento de formas de um paradigma por radicais diferentes', 'regularidade completa na base de todas as formas'],
       ],
+      apps: [
+        { type: 'mc', statement: 'No verbo "ser", formas como "fui", "é" e "era" vêm de radicais diferentes. Isso é um caso de...', correct: 'supletismo', wrong: ['sincretismo', 'alomorfia condicionada apenas por fonologia', 'morfema zero'], explanation: 'Supletismo é o fornecimento de formas do paradigma por radicais distintos, como no verbo "ser".' },
+        { type: 'tf', statement: 'No português, "cantava" (1ª e 3ª pessoas do singular) mostra sincretismo: mesma forma para valores distintos.', answer: true, explanation: 'Sincretismo é a coincidência formal entre formas que expressam valores gramaticais diferentes, como as duas pessoas de "cantava".' },
+      ],
     },
     {
       id: 'por-morfo-morfofonologia',
@@ -115,6 +147,10 @@ export default {
         ['Morfofonologia', 'interface em que a combinação de morfemas desencadeia mudanças fonológicas', 'estudo exclusivo da ordenação de frases'],
         ['Alternância morfofonológica', 'troca sistemática de fonemas na forma do morfema em contexto', 'variação livre de pronúncia sem relação com a morfologia'],
         ['Condicionamento lexical', 'restrição fonológica que se aplica a certos morfemas por sua história no léxico', 'regra fonética puramente automática e universal'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em "fazer" ~ "faço", a troca de z por ç diante de o final ilustra...', correct: 'alternância morfofonológica condicionada pela terminação', wrong: ['variação livre de pronúncia', 'empréstimo de outra língua', 'regra puramente ortográfica'], explanation: 'A consoante do radical muda sistematicamente conforme o contexto morfológico: é uma alternância morfofonológica.' },
+        { type: 'tf', statement: 'A alternância morfofonológica é uma troca sistemática de fonemas na forma do morfema em determinado contexto.', answer: true, explanation: 'A forma fônica do morfema varia regularmente em função do contexto fonológico e morfológico.' },
       ],
     },
     {
@@ -128,6 +164,10 @@ export default {
         ['Língua aglutinante', 'língua em que afixos tendem a expressar um único sentido e se encadeiam de modo transparente', 'língua em que um afixo acumula muitos sentidos de forma opaca'],
         ['Língua fusionante', 'língua em que morfemas se combinam fusionando significados em um único afixo', 'língua em que cada afixo tem exatamente um significado'],
       ],
+      apps: [
+        { type: 'mc', statement: 'O turco encadeia afixos transparentes, cada um tendendo a um único sentido. Morfologicamente, ele é uma língua...', correct: 'aglutinante', wrong: ['isolante, pois não teria afixos', 'fusionante, pois acumularia sentidos em um afixo', 'incorporante, pois integraria nomes ao verbo'], explanation: 'A transparência e o encadeamento de afixos com sentidos únicos são o perfil aglutinante; no português, "-s" de "casas" acumula número, por exemplo.' },
+        { type: 'tf', statement: 'Em uma língua isolante, morfemas tendem a ser livres e a flexão é reduzida.', answer: true, explanation: 'A língua isolante tem pouca ou nenhuma flexão, com morfemas majoritariamente livres, como no chinês.' },
+      ],
     },
     {
       id: 'por-morfo-incorporacao',
@@ -140,6 +180,10 @@ export default {
         ['Nome incorporado', 'argumento que perde autonomia sintática ao entrar no verbo', 'afixo puramente flexional de pessoa'],
         ['Função discursiva', 'efeito de definitude e saliência associado à incorporação', 'mudança obrigatória do tempo verbal'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em uma língua que incorpora o objeto: "comer-carne" como palavra verbal. O nome "carne" incorporado...', correct: 'perde autonomia sintática, deixando de ser argumento livre' , wrong: ['ganha autonomia e pode ser movido livremente', 'vira afixo flexional de pessoa', 'muda obrigatoriamente o tempo do verbo'], explanation: 'A incorporação integra o nominal à palavra verbal: ele deixa de se comportar como argumento independente.' },
+        { type: 'tf', statement: 'A incorporação pode ter função discursiva, associada à definitude ou à saliência do referente.', answer: true, explanation: 'Além da mudança de valência, a incorporação costuma correlacionar-se com definitude e saliência discursiva do referente.' },
+      ],
     },
     {
       id: 'por-morfo-neologia',
@@ -148,9 +192,13 @@ export default {
       order: 310,
       prerequisites: ['por-morfo-incorporacao'],
       concepts: [
-        ['Neologismo', 'palavra ou sentido novo introduzido e em circulação em uma comunidade', 'erro ortográfico corrigido pela norma'],
+        ['Neologismo em circulação', 'palavra ou sentido novo introduzido e em circulação em uma comunidade', 'erro ortográfico corrigido pela norma'],
         ['Neologismo formal', 'nova palavra criada por derivação, composição ou empréstimo', 'uso figurado de uma palavra já existente'],
         ['Neologismo semântico', 'sentido novo atribuído a uma palavra já existente', 'criação de uma palavra inédita por sufixação'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'O verbo "deletar", tomado do inglês "delete", é um exemplo de...', correct: 'neologismo formal, criado por empréstimo', wrong: ['neologismo semântico, pois muda o sentido de palavra existente', 'flexão, pois é forma do mesmo lema', 'morfema zero aplicado ao radical'], explanation: 'Um empréstimo cria uma palavra nova (forma nova), o que caracteriza o neologismo formal; o semântico atribui sentido novo a palavra já existente.' },
+        { type: 'tf', statement: '"Mesa" passando a designar um órgão administrativo é um exemplo de neologismo semântico.', answer: true, explanation: 'A forma é antiga, mas o sentido novo caracteriza o neologismo semântico.' },
       ],
     },
     {
@@ -164,6 +212,10 @@ export default {
         ['Token e tipo', 'ocorrência efetiva de uma palavra no texto e forma distinta no vocabulário', 'sílaba e fonema de uma palavra'],
         ['Frequência de afixos', 'medida de uso de um morfema que informa sobre sua produtividade', 'ordem alfabética dos morfemas no dicionário'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em um corpus, "casa" ocorre 500 vezes e "casas" 200. Essas contagens de ocorrências são...', correct: 'tokens; os tipos são as formas distintas do vocabulário', wrong: ['tipos; os tokens são as formas distintas', 'sílabas e fonemas da palavra', 'flexões e derivações do paradigma'], explanation: 'Cada ocorrência no texto é um token; o tipo é a forma distinta. "Casa" repetida 500 vezes é um tipo com 500 tokens.' },
+        { type: 'tf', statement: 'A frequência de um afixo no corpus pode informar sobre sua produtividade.', answer: true, explanation: 'Uso frequente e distribuído em bases variadas é indício de produtividade morfológica.' },
+      ],
     },
     {
       id: 'por-morfo-morfologia-portuguesa',
@@ -176,6 +228,10 @@ export default {
         ['Tema e desinência', 'estrutura em que o tema reúne raiz e vogal temática, e a desinência marca flexão', 'ordem em que a desinência precede a raiz'],
         ['Flexão de gênero', 'marcação nominal em masculino e feminino com mecanismos variados', 'categoria que só se aplica a verbos no português'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "cantávamos", a vogal temática a e a desinência -mos evidenciam que...', correct: 'o tema reúne raiz e vogal temática, e a desinência expressa a flexão' , wrong: ['a desinência precede a raiz na estrutura', 'a vogal temática marca o tempo, não a classe', 'a palavra não tem estrutura interna'], explanation: 'Na estrutura do verbo, tema = raiz + vogal temática (a, 1ª conjugação); a desinência -mos marca 1ª pessoa do plural.' },
+        { type: 'tf', statement: 'No português, a vogal temática marca a classe flexional de nomes e verbos.', answer: true, explanation: 'A vogal temática identifica a conjugação verbal (a, e, i) e participa da flexão nominal (o/a).' },
+      ],
     },
     {
       id: 'por-morfo-variacao-morfologica',
@@ -187,6 +243,10 @@ export default {
         ['Variação morfológica', 'alternância de formas de flexão ou derivação entre grupos e contextos', 'imutabilidade total de toda regra de formação de palavras'],
         ['Analogia morfológica', 'extensão de um padrão produtivo a formas que antes seguiam outro modelo', 'cópia literal de empréstimos sem adaptação'],
         ['Simplificação de paradigma', 'redução de distinções formais ao longo do tempo', 'aumento obrigatório de distinções a cada geração'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'A alternância entre "nós vamos" e "nós vai" em diferentes grupos sociais exemplifica...', correct: 'variação morfológica na concordância verbal', wrong: ['imutabilidade total da regra de concordância', 'empréstimo sem adaptação morfológica', 'supletismo obrigatório no paradigma'], explanation: 'Formas distintas de flexão convivem, distribuídas por grupos e contextos: variação morfológica.' },
+        { type: 'tf', statement: 'A analogia morfológica estende um padrão produtivo a formas que antes seguiam outro modelo.', answer: true, explanation: 'A analogia regulariza paradigmas ao propagar um padrão produtivo, como em formas infantis "fazi" por "fiz".' },
       ],
     },
   ],

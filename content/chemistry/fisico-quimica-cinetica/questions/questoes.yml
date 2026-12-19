@@ -1,108 +1,110 @@
 questions:
   - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g01
-    type: multiple_choice
-    difficulty: easy
+    type: numeric
+    difficulty: medium
     skills: [qui-fisico-quimica-cinetica-lei-de-velocidade]
-    statement: "Em relação a Lei de velocidade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "relação experimental entre a velocidade e as concentrações, v = k[A]^m[B]^n" }
-      - { id: b, text: "fator de proporcionalidade k que depende da temperatura" }
-      - { id: c, text: "relação deduzida apenas pela estequiometria da reação global" }
-      - { id: d, text: "expoente da concentração na lei de velocidade experimental" }
-    answer: a
-    explanation: "Lei de velocidade: relação experimental entre a velocidade e as concentrações, v = k[A]^m[B]^n."
+    statement: "Para uma reação de segunda ordem em A, com k = 0,01 L/(mol·s) e [A] = 0,2 mol/L, qual é a velocidade inicial, em mol/(L·s)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "v = k[A]² = 0,01 × (0,2)² = 0,01 × 0,04 = 0 mol/(L·s)."
 
   - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-fisico-quimica-cinetica-lei-de-velocidade]
+    statement: "Qual é a unidade de k para uma lei de velocidade de segunda ordem global?"
+    options:
+      - { id: a, text: "mol·L−1·s−1" }
+      - { id: b, text: "s−1" }
+      - { id: c, text: "L·mol−1·s−1" }
+      - { id: d, text: "L²·mol−2·s−1" }
+    answer: c
+    explanation: "v (mol·L−1·s−1) = k × (mol·L−1)², então k tem unidade L·mol−1·s−1. Para primeira ordem seria s−1; para terceira, L²·mol−2·s−1."
+
+  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g03
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-lei-de-velocidade]
-    statement: "Lei de velocidade: relação experimental entre a velocidade e as concentrações, v = k[A]^m[B]^n."
+    statement: "Em uma etapa elementar, a molecularidade coincide com a soma dos expoentes de sua lei de velocidade."
     answer: true
-    explanation: "Correto. Lei de velocidade: relação experimental entre a velocidade e as concentrações, v = k[A]^m[B]^n."
+    explanation: "Numa etapa elementar a lei de velocidade é deduzida da estequiometria do evento molecular: expoentes iguais ao número de espécies que colidem. Na reação global isso não vale."
 
-  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g03
+  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [qui-fisico-quimica-cinetica-lei-de-velocidade]
+    statement: "Em relação a Lei de velocidade experimental, qual afirmação está correta?"
+    options:
+      - { id: a, text: "relação deduzida apenas pela estequiometria da reação global" }
+      - { id: b, text: "fator de proporcionalidade k que depende da temperatura" }
+      - { id: c, text: "relação experimental entre a velocidade e as concentrações, v = k[A]^m[B]^n" }
+      - { id: d, text: "expoente da concentração na lei de velocidade experimental" }
+    answer: c
+    explanation: "Lei de velocidade experimental: relação experimental entre a velocidade e as concentrações, v = k[A]^m[B]^n."
+
+  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g05
+    type: true_false
+    difficulty: medium
+    skills: [qui-fisico-quimica-cinetica-lei-de-velocidade]
+    statement: "Lei de velocidade experimental: relação experimental entre a velocidade e as concentrações, v = k[A]^m[B]^n."
+    answer: true
+    explanation: "Correto. Lei de velocidade experimental: relação experimental entre a velocidade e as concentrações, v = k[A]^m[B]^n."
+
+  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g06
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-lei-de-velocidade]
     statement: "Qual conceito corresponde à descrição: relação experimental entre a velocidade e as concentrações, v = k[A]^m[B]^n?"
     options:
-      - { id: a, text: "Molecularidade" }
-      - { id: b, text: "Ordem de reação" }
-      - { id: c, text: "Lei de velocidade" }
-      - { id: d, text: "Constante de velocidade" }
+      - { id: a, text: "Ordem de reação experimental" }
+      - { id: b, text: "Constante de velocidade" }
+      - { id: c, text: "Lei de velocidade experimental" }
+      - { id: d, text: "Molecularidade" }
     answer: c
-    explanation: "A descrição corresponde a Lei de velocidade: relação experimental entre a velocidade e as concentrações, v = k[A]^m[B]^n."
+    explanation: "A descrição corresponde a Lei de velocidade experimental: relação experimental entre a velocidade e as concentrações, v = k[A]^m[B]^n."
 
-  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g04
+  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g07
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-lei-de-velocidade]
-    statement: "Lei de velocidade: relação deduzida apenas pela estequiometria da reação global."
+    statement: "Lei de velocidade experimental: relação deduzida apenas pela estequiometria da reação global."
     answer: false
-    explanation: "Incorreto. Lei de velocidade: relação experimental entre a velocidade e as concentrações, v = k[A]^m[B]^n. A formulação \"relação deduzida apenas pela estequiometria da reação global\" é um erro comum."
+    explanation: "Incorreto. Lei de velocidade experimental: relação experimental entre a velocidade e as concentrações, v = k[A]^m[B]^n. A formulação \"relação deduzida apenas pela estequiometria da reação global\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g05
+  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g08
     type: multiple_choice
     difficulty: easy
     skills: [qui-fisico-quimica-cinetica-lei-de-velocidade]
-    statement: "Em relação a Ordem de reação, qual afirmação está correta?"
+    statement: "Em relação a Ordem de reação experimental, qual afirmação está correta?"
     options:
       - { id: a, text: "número de espécies que colidem em uma etapa elementar" }
-      - { id: b, text: "fator de proporcionalidade k que depende da temperatura" }
+      - { id: b, text: "expoente da concentração na lei de velocidade experimental" }
       - { id: c, text: "coeficiente estequiométrico da equação balanceada" }
-      - { id: d, text: "expoente da concentração na lei de velocidade experimental" }
-    answer: d
-    explanation: "Ordem de reação: expoente da concentração na lei de velocidade experimental."
+      - { id: d, text: "fator de proporcionalidade k que depende da temperatura" }
+    answer: b
+    explanation: "Ordem de reação experimental: expoente da concentração na lei de velocidade experimental."
 
-  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g06
+  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g09
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-lei-de-velocidade]
-    statement: "Ordem de reação: expoente da concentração na lei de velocidade experimental."
+    statement: "Ordem de reação experimental: expoente da concentração na lei de velocidade experimental."
     answer: true
-    explanation: "Correto. Ordem de reação: expoente da concentração na lei de velocidade experimental."
+    explanation: "Correto. Ordem de reação experimental: expoente da concentração na lei de velocidade experimental."
 
-  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g07
+  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g10
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-lei-de-velocidade]
     statement: "Qual conceito corresponde à descrição: expoente da concentração na lei de velocidade experimental?"
     options:
       - { id: a, text: "Constante de velocidade" }
-      - { id: b, text: "Lei de velocidade" }
-      - { id: c, text: "Ordem de reação" }
+      - { id: b, text: "Ordem de reação experimental" }
+      - { id: c, text: "Lei de velocidade experimental" }
       - { id: d, text: "Molecularidade" }
-    answer: c
-    explanation: "A descrição corresponde a Ordem de reação: expoente da concentração na lei de velocidade experimental."
-
-  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-cinetica-lei-de-velocidade]
-    statement: "Ordem de reação: coeficiente estequiométrico da equação balanceada."
-    answer: false
-    explanation: "Incorreto. Ordem de reação: expoente da concentração na lei de velocidade experimental. A formulação \"coeficiente estequiométrico da equação balanceada\" é um erro comum."
-
-  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-fisico-quimica-cinetica-lei-de-velocidade]
-    statement: "Em relação a Constante de velocidade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "concentração inicial dos reagentes" }
-      - { id: b, text: "relação experimental entre a velocidade e as concentrações, v = k[A]^m[B]^n" }
-      - { id: c, text: "fator de proporcionalidade k que depende da temperatura" }
-      - { id: d, text: "número de espécies que colidem em uma etapa elementar" }
-    answer: c
-    explanation: "Constante de velocidade: fator de proporcionalidade k que depende da temperatura."
-
-  - id: qui-fisico-quimica-cinetica-lei-de-velocidade-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-lei-de-velocidade]
-    statement: "Constante de velocidade: fator de proporcionalidade k que depende da temperatura."
-    answer: true
-    explanation: "Correto. Constante de velocidade: fator de proporcionalidade k que depende da temperatura."
+    answer: b
+    explanation: "A descrição corresponde a Ordem de reação experimental: expoente da concentração na lei de velocidade experimental."
 
   - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g01
     type: numeric
@@ -115,19 +117,29 @@ questions:
     explanation: "A cada meia-vida resta metade: (1/2)^1 = 0,5, ou seja, 50%."
 
   - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g02
+    type: numeric
+    difficulty: medium
+    skills: [qui-fisico-quimica-cinetica-ordem-meia-vida]
+    statement: "Uma reação de primeira ordem tem k = 0,01 s−1. Qual é a meia-vida, em s? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 69,315
+    explanation: "Para primeira ordem, t1/2 = ln 2 / k = 0,693 / 0,01 = 69,315 s."
+
+  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g03
     type: multiple_choice
     difficulty: easy
     skills: [qui-fisico-quimica-cinetica-ordem-meia-vida]
     statement: "Em relação a Ordem zero, qual afirmação está correta?"
     options:
-      - { id: a, text: "1/[A] varia linearmente com o tempo" }
-      - { id: b, text: "meia-vida constante, independente da concentração inicial" }
-      - { id: c, text: "ln[A] varia linearmente com o tempo e a meia-vida é constante" }
-      - { id: d, text: "a concentração diminui linearmente com o tempo e a meia-vida depende da concentração inicial" }
-    answer: d
+      - { id: a, text: "meia-vida constante, independente da concentração inicial" }
+      - { id: b, text: "a concentração diminui linearmente com o tempo e a meia-vida depende da concentração inicial" }
+      - { id: c, text: "1/[A] varia linearmente com o tempo" }
+      - { id: d, text: "ln[A] varia linearmente com o tempo e a meia-vida é constante" }
+    answer: b
     explanation: "Ordem zero: a concentração diminui linearmente com o tempo e a meia-vida depende da concentração inicial."
 
-  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g03
+  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g04
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-ordem-meia-vida]
@@ -135,20 +147,20 @@ questions:
     answer: true
     explanation: "Correto. Ordem zero: a concentração diminui linearmente com o tempo e a meia-vida depende da concentração inicial."
 
-  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g04
+  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-ordem-meia-vida]
     statement: "Qual conceito corresponde à descrição: a concentração diminui linearmente com o tempo e a meia-vida depende da concentração inicial?"
     options:
-      - { id: a, text: "Ordem zero" }
-      - { id: b, text: "Primeira ordem" }
-      - { id: c, text: "Meia-vida" }
-      - { id: d, text: "Segunda ordem" }
-    answer: a
+      - { id: a, text: "Primeira ordem" }
+      - { id: b, text: "Meia-vida" }
+      - { id: c, text: "Segunda ordem" }
+      - { id: d, text: "Ordem zero" }
+    answer: d
     explanation: "A descrição corresponde a Ordem zero: a concentração diminui linearmente com o tempo e a meia-vida depende da concentração inicial."
 
-  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g05
+  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g06
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-ordem-meia-vida]
@@ -156,20 +168,20 @@ questions:
     answer: false
     explanation: "Incorreto. Ordem zero: a concentração diminui linearmente com o tempo e a meia-vida depende da concentração inicial. A formulação \"meia-vida constante, independente da concentração inicial\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g06
+  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-fisico-quimica-cinetica-ordem-meia-vida]
     statement: "Em relação a Primeira ordem, qual afirmação está correta?"
     options:
-      - { id: a, text: "ln[A] varia linearmente com o tempo e a meia-vida é constante" }
-      - { id: b, text: "1/[A] varia linearmente com o tempo" }
-      - { id: c, text: "a concentração varia linearmente com o tempo" }
-      - { id: d, text: "tempo para a concentração cair à metade" }
-    answer: a
+      - { id: a, text: "tempo para a concentração cair à metade" }
+      - { id: b, text: "a concentração varia linearmente com o tempo" }
+      - { id: c, text: "1/[A] varia linearmente com o tempo" }
+      - { id: d, text: "ln[A] varia linearmente com o tempo e a meia-vida é constante" }
+    answer: d
     explanation: "Primeira ordem: ln[A] varia linearmente com o tempo e a meia-vida é constante."
 
-  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g07
+  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g08
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-ordem-meia-vida]
@@ -177,39 +189,26 @@ questions:
     answer: true
     explanation: "Correto. Primeira ordem: ln[A] varia linearmente com o tempo e a meia-vida é constante."
 
-  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g08
+  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-ordem-meia-vida]
     statement: "Qual conceito corresponde à descrição: ln[A] varia linearmente com o tempo e a meia-vida é constante?"
     options:
-      - { id: a, text: "Ordem zero" }
-      - { id: b, text: "Segunda ordem" }
-      - { id: c, text: "Meia-vida" }
-      - { id: d, text: "Primeira ordem" }
-    answer: d
+      - { id: a, text: "Segunda ordem" }
+      - { id: b, text: "Meia-vida" }
+      - { id: c, text: "Primeira ordem" }
+      - { id: d, text: "Ordem zero" }
+    answer: c
     explanation: "A descrição corresponde a Primeira ordem: ln[A] varia linearmente com o tempo e a meia-vida é constante."
 
-  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g09
+  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g10
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-ordem-meia-vida]
     statement: "Primeira ordem: a concentração varia linearmente com o tempo."
     answer: false
     explanation: "Incorreto. Primeira ordem: ln[A] varia linearmente com o tempo e a meia-vida é constante. A formulação \"a concentração varia linearmente com o tempo\" é um erro comum."
-
-  - id: qui-fisico-quimica-cinetica-ordem-meia-vida-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-fisico-quimica-cinetica-ordem-meia-vida]
-    statement: "Em relação a Segunda ordem, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a concentração diminui linearmente com o tempo e a meia-vida depende da concentração inicial" }
-      - { id: b, text: "1/[A] varia linearmente com o tempo" }
-      - { id: c, text: "tempo para a concentração cair à metade" }
-      - { id: d, text: "meia-vida constante, independente da concentração inicial" }
-    answer: b
-    explanation: "Segunda ordem: 1/[A] varia linearmente com o tempo."
 
   - id: qui-fisico-quimica-cinetica-metodos-experimentais-g01
     type: numeric
@@ -223,18 +222,31 @@ questions:
 
   - id: qui-fisico-quimica-cinetica-metodos-experimentais-g02
     type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-metodos-experimentais]
+    statement: "No método do isolamento, por que se coloca um reagente em grande excesso?"
+    options:
+      - { id: a, text: "para garantir que a reação atinja o equilíbrio antes da medida" }
+      - { id: b, text: "para aumentar a temperatura do meio sem termostato" }
+      - { id: c, text: "para saturar o detector e eliminar o ruído" }
+      - { id: d, text: "para manter sua concentração praticamente constante e isolar a ordem dos demais" }
+    answer: d
+    explanation: "Com excesso, [B] ≈ [B]0, então a lei v = k[A]^m[B]^n vira v = k_obs[A]^m com k_obs = k[B]0^n; varia-se A e determina-se m."
+
+  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g03
+    type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-metodos-experimentais]
     statement: "Em relação a Método diferencial, qual afirmação está correta?"
     options:
       - { id: a, text: "variação sistemática de concentrações para isolar ordens" }
-      - { id: b, text: "ajuste de v contra t para obter a ordem diretamente" }
-      - { id: c, text: "comparação da curva de concentração com as funções integradas de cada ordem" }
+      - { id: b, text: "comparação da curva de concentração com as funções integradas de cada ordem" }
+      - { id: c, text: "ajuste de v contra t para obter a ordem diretamente" }
       - { id: d, text: "ajuste de ln v contra ln [A] para obter a ordem" }
     answer: d
     explanation: "Método diferencial: ajuste de ln v contra ln [A] para obter a ordem."
 
-  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g03
+  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g04
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-metodos-experimentais]
@@ -242,20 +254,20 @@ questions:
     answer: true
     explanation: "Correto. Método diferencial: ajuste de ln v contra ln [A] para obter a ordem."
 
-  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g04
+  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-metodos-experimentais]
     statement: "Qual conceito corresponde à descrição: ajuste de ln v contra ln [A] para obter a ordem?"
     options:
-      - { id: a, text: "Método do isolamento (excesso)" }
+      - { id: a, text: "Método das velocidades iniciais" }
       - { id: b, text: "Método diferencial" }
       - { id: c, text: "Método integral" }
-      - { id: d, text: "Método das velocidades iniciais" }
+      - { id: d, text: "Método do isolamento (excesso)" }
     answer: b
     explanation: "A descrição corresponde a Método diferencial: ajuste de ln v contra ln [A] para obter a ordem."
 
-  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g05
+  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g06
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-metodos-experimentais]
@@ -263,20 +275,20 @@ questions:
     answer: false
     explanation: "Incorreto. Método diferencial: ajuste de ln v contra ln [A] para obter a ordem. A formulação \"ajuste de v contra t para obter a ordem diretamente\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g06
+  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-metodos-experimentais]
     statement: "Em relação a Método integral, qual afirmação está correta?"
     options:
-      - { id: a, text: "um reagente em grande excesso mantém concentração quase constante" }
-      - { id: b, text: "comparação da curva de concentração com as funções integradas de cada ordem" }
-      - { id: c, text: "integração numérica da lei sem comparar modelos" }
-      - { id: d, text: "variação sistemática de concentrações para isolar ordens" }
-    answer: b
+      - { id: a, text: "variação sistemática de concentrações para isolar ordens" }
+      - { id: b, text: "um reagente em grande excesso mantém concentração quase constante" }
+      - { id: c, text: "comparação da curva de concentração com as funções integradas de cada ordem" }
+      - { id: d, text: "integração numérica da lei sem comparar modelos" }
+    answer: c
     explanation: "Método integral: comparação da curva de concentração com as funções integradas de cada ordem."
 
-  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g07
+  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g08
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-metodos-experimentais]
@@ -284,39 +296,26 @@ questions:
     answer: true
     explanation: "Correto. Método integral: comparação da curva de concentração com as funções integradas de cada ordem."
 
-  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g08
+  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-metodos-experimentais]
     statement: "Qual conceito corresponde à descrição: comparação da curva de concentração com as funções integradas de cada ordem?"
     options:
-      - { id: a, text: "Método do isolamento (excesso)" }
-      - { id: b, text: "Método integral" }
+      - { id: a, text: "Método das velocidades iniciais" }
+      - { id: b, text: "Método do isolamento (excesso)" }
       - { id: c, text: "Método diferencial" }
-      - { id: d, text: "Método das velocidades iniciais" }
-    answer: b
+      - { id: d, text: "Método integral" }
+    answer: d
     explanation: "A descrição corresponde a Método integral: comparação da curva de concentração com as funções integradas de cada ordem."
 
-  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g09
+  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g10
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-metodos-experimentais]
     statement: "Método integral: integração numérica da lei sem comparar modelos."
     answer: false
     explanation: "Incorreto. Método integral: comparação da curva de concentração com as funções integradas de cada ordem. A formulação \"integração numérica da lei sem comparar modelos\" é um erro comum."
-
-  - id: qui-fisico-quimica-cinetica-metodos-experimentais-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-metodos-experimentais]
-    statement: "Em relação a Método das velocidades iniciais, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ajuste de ln v contra ln [A] para obter a ordem" }
-      - { id: b, text: "um reagente em grande excesso mantém concentração quase constante" }
-      - { id: c, text: "variação sistemática de concentrações para isolar ordens" }
-      - { id: d, text: "uso de concentrações medidas no equilíbrio final" }
-    answer: c
-    explanation: "Método das velocidades iniciais: variação sistemática de concentrações para isolar ordens."
 
   - id: qui-fisico-quimica-cinetica-arrhenius-g01
     type: numeric
@@ -329,116 +328,141 @@ questions:
     explanation: "De ln k = ln A - Ea/(RT), a inclinação é -Ea/R = -16628/8,314 = -2000 K."
 
   - id: qui-fisico-quimica-cinetica-arrhenius-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-arrhenius]
+    statement: "Uma reação tem Ea = 50 kJ/mol. Qual é ln(k2/k1) quando a temperatura passa de 300 K para 310 K? (R = 8,314 J/(mol·K)) (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,647
+    explanation: "ln(k2/k1) = −(Ea/R)(1/T2 − 1/T1) = −(50000/8,314) × (1/310 − 1/300) = 0,647."
+
+  - id: qui-fisico-quimica-cinetica-arrhenius-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-arrhenius]
+    statement: "Duas reações têm o mesmo A, mas Ea de 40 kJ/mol e 80 kJ/mol a 300 K. Qual é mais rápida e por quê?"
+    options:
+      - { id: a, text: "a de 80 kJ/mol, porque o expoente fica maior em módulo" }
+      - { id: b, text: "a de 40 kJ/mol, porque k = A exp(−Ea/RT) diminui quando Ea aumenta" }
+      - { id: c, text: "a de 80 kJ/mol, porque libera mais energia ao reagir" }
+      - { id: d, text: "as duas têm a mesma velocidade, pois A é igual" }
+    answer: b
+    explanation: "A exponencial decai com Ea: menor barreira significa maior fração de colisões efetivas e maior k. A igualdade de A fixa o fator pré-exponencial, não a velocidade."
+
+  - id: qui-fisico-quimica-cinetica-arrhenius-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-arrhenius]
-    statement: "Em relação a Equação de Arrhenius, qual afirmação está correta?"
+    statement: "Em relação a Equação de Arrhenius para k(T), qual afirmação está correta?"
     options:
-      - { id: a, text: "k = A exp(-Ea/RT)" }
-      - { id: b, text: "k = A + Ea T porque a velocidade cresce linearmente" }
+      - { id: a, text: "ln k contra 1/T é reta com inclinação -Ea/R" }
+      - { id: b, text: "k = A exp(-Ea/RT)" }
       - { id: c, text: "barreira mínima para a reação ocorrer" }
-      - { id: d, text: "ln k contra 1/T é reta com inclinação -Ea/R" }
-    answer: a
-    explanation: "Equação de Arrhenius: k = A exp(-Ea/RT)."
+      - { id: d, text: "k = A + Ea T porque a velocidade cresce linearmente" }
+    answer: b
+    explanation: "Equação de Arrhenius para k(T): k = A exp(-Ea/RT)."
 
-  - id: qui-fisico-quimica-cinetica-arrhenius-g03
+  - id: qui-fisico-quimica-cinetica-arrhenius-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-arrhenius]
-    statement: "Equação de Arrhenius: k = A exp(-Ea/RT)."
+    statement: "Equação de Arrhenius para k(T): k = A exp(-Ea/RT)."
     answer: true
-    explanation: "Correto. Equação de Arrhenius: k = A exp(-Ea/RT)."
+    explanation: "Correto. Equação de Arrhenius para k(T): k = A exp(-Ea/RT)."
 
-  - id: qui-fisico-quimica-cinetica-arrhenius-g04
+  - id: qui-fisico-quimica-cinetica-arrhenius-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-arrhenius]
     statement: "Qual conceito corresponde à descrição: k = A exp(-Ea/RT)?"
     options:
-      - { id: a, text: "Fator pré-exponencial" }
-      - { id: b, text: "Equação de Arrhenius" }
-      - { id: c, text: "Gráfico de Arrhenius" }
-      - { id: d, text: "Energia de ativação" }
+      - { id: a, text: "Gráfico de Arrhenius" }
+      - { id: b, text: "Equação de Arrhenius para k(T)" }
+      - { id: c, text: "Fator pré-exponencial" }
+      - { id: d, text: "Energia de ativação de Arrhenius" }
     answer: b
-    explanation: "A descrição corresponde a Equação de Arrhenius: k = A exp(-Ea/RT)."
-
-  - id: qui-fisico-quimica-cinetica-arrhenius-g05
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-cinetica-arrhenius]
-    statement: "Equação de Arrhenius: k = A + Ea T porque a velocidade cresce linearmente."
-    answer: false
-    explanation: "Incorreto. Equação de Arrhenius: k = A exp(-Ea/RT). A formulação \"k = A + Ea T porque a velocidade cresce linearmente\" é um erro comum."
-
-  - id: qui-fisico-quimica-cinetica-arrhenius-g06
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-arrhenius]
-    statement: "Em relação a Energia de ativação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ln k contra 1/T é reta com inclinação -Ea/R" }
-      - { id: b, text: "barreira mínima para a reação ocorrer" }
-      - { id: c, text: "frequência efetiva de colisões com orientação adequada" }
-      - { id: d, text: "energia total liberada pela reação" }
-    answer: b
-    explanation: "Energia de ativação: barreira mínima para a reação ocorrer."
+    explanation: "A descrição corresponde a Equação de Arrhenius para k(T): k = A exp(-Ea/RT)."
 
   - id: qui-fisico-quimica-cinetica-arrhenius-g07
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-fisico-quimica-cinetica-arrhenius]
-    statement: "Energia de ativação: barreira mínima para a reação ocorrer."
-    answer: true
-    explanation: "Correto. Energia de ativação: barreira mínima para a reação ocorrer."
+    statement: "Equação de Arrhenius para k(T): k = A + Ea T porque a velocidade cresce linearmente."
+    answer: false
+    explanation: "Incorreto. Equação de Arrhenius para k(T): k = A exp(-Ea/RT). A formulação \"k = A + Ea T porque a velocidade cresce linearmente\" é um erro comum."
 
   - id: qui-fisico-quimica-cinetica-arrhenius-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-fisico-quimica-cinetica-arrhenius]
+    statement: "Em relação a Energia de ativação de Arrhenius, qual afirmação está correta?"
+    options:
+      - { id: a, text: "frequência efetiva de colisões com orientação adequada" }
+      - { id: b, text: "ln k contra 1/T é reta com inclinação -Ea/R" }
+      - { id: c, text: "energia total liberada pela reação" }
+      - { id: d, text: "barreira mínima para a reação ocorrer" }
+    answer: d
+    explanation: "Energia de ativação de Arrhenius: barreira mínima para a reação ocorrer."
+
+  - id: qui-fisico-quimica-cinetica-arrhenius-g09
+    type: true_false
+    difficulty: medium
+    skills: [qui-fisico-quimica-cinetica-arrhenius]
+    statement: "Energia de ativação de Arrhenius: barreira mínima para a reação ocorrer."
+    answer: true
+    explanation: "Correto. Energia de ativação de Arrhenius: barreira mínima para a reação ocorrer."
+
+  - id: qui-fisico-quimica-cinetica-arrhenius-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-arrhenius]
     statement: "Qual conceito corresponde à descrição: barreira mínima para a reação ocorrer?"
     options:
-      - { id: a, text: "Fator pré-exponencial" }
-      - { id: b, text: "Gráfico de Arrhenius" }
-      - { id: c, text: "Equação de Arrhenius" }
-      - { id: d, text: "Energia de ativação" }
-    answer: d
-    explanation: "A descrição corresponde a Energia de ativação: barreira mínima para a reação ocorrer."
-
-  - id: qui-fisico-quimica-cinetica-arrhenius-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-cinetica-arrhenius]
-    statement: "Energia de ativação: energia total liberada pela reação."
-    answer: false
-    explanation: "Incorreto. Energia de ativação: barreira mínima para a reação ocorrer. A formulação \"energia total liberada pela reação\" é um erro comum."
-
-  - id: qui-fisico-quimica-cinetica-arrhenius-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-arrhenius]
-    statement: "Em relação a Gráfico de Arrhenius, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ln k contra 1/T é reta com inclinação -Ea/R" }
-      - { id: b, text: "ln k contra T é reta com inclinação Ea" }
-      - { id: c, text: "k = A exp(-Ea/RT)" }
-      - { id: d, text: "frequência efetiva de colisões com orientação adequada" }
+      - { id: a, text: "Energia de ativação de Arrhenius" }
+      - { id: b, text: "Equação de Arrhenius para k(T)" }
+      - { id: c, text: "Fator pré-exponencial" }
+      - { id: d, text: "Gráfico de Arrhenius" }
     answer: a
-    explanation: "Gráfico de Arrhenius: ln k contra 1/T é reta com inclinação -Ea/R."
+    explanation: "A descrição corresponde a Energia de ativação de Arrhenius: barreira mínima para a reação ocorrer."
 
   - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-teoria-de-colisoes]
+    statement: "Para uma reação com Ea = 80 kJ/mol, por qual fator aproximado a fração de colisões com energia suficiente cresce ao passar de 300 K para 310 K? (R = 8,314 J/(mol·K)) (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 2,814
+    explanation: "A fração é proporcional a exp(−Ea/RT); a razão entre 310 K e 300 K é exp((Ea/R)(1/300 − 1/310)) = exp(1,035) = 2,814."
+
+  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-teoria-de-colisoes]
+    statement: "Por que muitas reações são mais lentas do que a frequência de colisões sugeriria?"
+    options:
+      - { id: a, text: "porque as moléculas praticamente não colidem em fase gasosa" }
+      - { id: b, text: "porque só colisões com orientação adequada e energia acima da barreira geram produto" }
+      - { id: c, text: "porque a constante de velocidade independe da energia de ativação" }
+      - { id: d, text: "porque a temperatura não influencia a energia das colisões" }
+    answer: b
+    explanation: "A teoria de colisões corrige o número de choques pelo fator estérico e pelo fator de Boltzmann exp(−Ea/RT); ambos reduzem a fração efetiva de colisões."
+
+  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-teoria-de-colisoes]
     statement: "Em relação a Teoria de colisões, qual afirmação está correta?"
     options:
-      - { id: a, text: "número de encontros por unidade de tempo e volume" }
-      - { id: b, text: "probabilidade de orientação favorável no choque" }
-      - { id: c, text: "toda colisão gera produto porque as moléculas se tocam" }
+      - { id: a, text: "toda colisão gera produto porque as moléculas se tocam" }
+      - { id: b, text: "número de encontros por unidade de tempo e volume" }
+      - { id: c, text: "probabilidade de orientação favorável no choque" }
       - { id: d, text: "a velocidade é proporcional às colisões com energia suficiente" }
     answer: d
     explanation: "Teoria de colisões: a velocidade é proporcional às colisões com energia suficiente."
 
-  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g02
+  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g04
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-teoria-de-colisoes]
@@ -446,20 +470,20 @@ questions:
     answer: true
     explanation: "Correto. Teoria de colisões: a velocidade é proporcional às colisões com energia suficiente."
 
-  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g03
+  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-teoria-de-colisoes]
     statement: "Qual conceito corresponde à descrição: a velocidade é proporcional às colisões com energia suficiente?"
     options:
-      - { id: a, text: "Fator estérico" }
-      - { id: b, text: "Distribuição de Maxwell-Boltzmann" }
-      - { id: c, text: "Frequência de colisões" }
-      - { id: d, text: "Teoria de colisões" }
-    answer: d
+      - { id: a, text: "Teoria de colisões" }
+      - { id: b, text: "Fator estérico" }
+      - { id: c, text: "Distribuição de Maxwell-Boltzmann" }
+      - { id: d, text: "Frequência de colisões" }
+    answer: a
     explanation: "A descrição corresponde a Teoria de colisões: a velocidade é proporcional às colisões com energia suficiente."
 
-  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g04
+  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g06
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-teoria-de-colisoes]
@@ -467,20 +491,20 @@ questions:
     answer: false
     explanation: "Incorreto. Teoria de colisões: a velocidade é proporcional às colisões com energia suficiente. A formulação \"toda colisão gera produto porque as moléculas se tocam\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g05
+  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-teoria-de-colisoes]
     statement: "Em relação a Fator estérico, qual afirmação está correta?"
     options:
-      - { id: a, text: "probabilidade de orientação favorável no choque" }
-      - { id: b, text: "energia extra necessária para as moléculas colidirem" }
-      - { id: c, text: "a fração de moléculas acima de Ea cresce com a temperatura" }
+      - { id: a, text: "a fração de moléculas acima de Ea cresce com a temperatura" }
+      - { id: b, text: "probabilidade de orientação favorável no choque" }
+      - { id: c, text: "energia extra necessária para as moléculas colidirem" }
       - { id: d, text: "número de encontros por unidade de tempo e volume" }
-    answer: a
+    answer: b
     explanation: "Fator estérico: probabilidade de orientação favorável no choque."
 
-  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g06
+  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g08
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-teoria-de-colisoes]
@@ -488,20 +512,20 @@ questions:
     answer: true
     explanation: "Correto. Fator estérico: probabilidade de orientação favorável no choque."
 
-  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g07
+  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-teoria-de-colisoes]
     statement: "Qual conceito corresponde à descrição: probabilidade de orientação favorável no choque?"
     options:
-      - { id: a, text: "Distribuição de Maxwell-Boltzmann" }
-      - { id: b, text: "Fator estérico" }
-      - { id: c, text: "Teoria de colisões" }
-      - { id: d, text: "Frequência de colisões" }
-    answer: b
+      - { id: a, text: "Teoria de colisões" }
+      - { id: b, text: "Distribuição de Maxwell-Boltzmann" }
+      - { id: c, text: "Frequência de colisões" }
+      - { id: d, text: "Fator estérico" }
+    answer: d
     explanation: "A descrição corresponde a Fator estérico: probabilidade de orientação favorável no choque."
 
-  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g08
+  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g10
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-teoria-de-colisoes]
@@ -509,83 +533,93 @@ questions:
     answer: false
     explanation: "Incorreto. Fator estérico: probabilidade de orientação favorável no choque. A formulação \"energia extra necessária para as moléculas colidirem\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-teoria-de-colisoes]
-    statement: "Em relação a Frequência de colisões, qual afirmação está correta?"
-    options:
-      - { id: a, text: "energia média das moléculas que colidem" }
-      - { id: b, text: "a velocidade é proporcional às colisões com energia suficiente" }
-      - { id: c, text: "a fração de moléculas acima de Ea cresce com a temperatura" }
-      - { id: d, text: "número de encontros por unidade de tempo e volume" }
-    answer: d
-    explanation: "Frequência de colisões: número de encontros por unidade de tempo e volume."
-
-  - id: qui-fisico-quimica-cinetica-teoria-de-colisoes-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-teoria-de-colisoes]
-    statement: "Frequência de colisões: número de encontros por unidade de tempo e volume."
-    answer: true
-    explanation: "Correto. Frequência de colisões: número de encontros por unidade de tempo e volume."
-
   - id: qui-fisico-quimica-cinetica-estado-de-transicao-g01
-    type: multiple_choice
-    difficulty: medium
+    type: numeric
+    difficulty: hard
     skills: [qui-fisico-quimica-cinetica-estado-de-transicao]
-    statement: "Em relação a Complexo ativado, qual afirmação está correta?"
-    options:
-      - { id: a, text: "produto final isolado após a reação" }
-      - { id: b, text: "diferença de energia entre o complexo ativado e os reagentes, incluindo energia de ponto zero" }
-      - { id: c, text: "k = (kB T/h) exp(-ΔG‡/RT)" }
-      - { id: d, text: "espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes" }
-    answer: d
-    explanation: "Complexo ativado: espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes."
+    statement: "Para uma reação a 300 K, ΔH‡ = 40 kJ/mol e ΔS‡ = -50 J/(mol·K). Qual é ΔG‡, em kJ/mol? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 55
+    explanation: "ΔG‡ = ΔH‡ − TΔS‡ = 40 − 300 × (-50)/1000 = 55 kJ/mol."
 
   - id: qui-fisico-quimica-cinetica-estado-de-transicao-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-estado-de-transicao]
+    statement: "O que um valor negativo de ΔS‡ indica sobre o estado de transição?"
+    options:
+      - { id: a, text: "que a energia de ativação é nula" }
+      - { id: b, text: "que o estado de transição tem mais graus de liberdade que os reagentes" }
+      - { id: c, text: "que a reação é sempre espontânea" }
+      - { id: d, text: "que ele é mais ordenado que os reagentes, típico de mecanismos associativos" }
+    answer: d
+    explanation: "ΔS‡ mede a diferença de entropia entre o complexo ativado e os reagentes; valor negativo indica perda de liberdade (duas espécies se unindo ou orientação rígida), como em mecanismos associativos."
+
+  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g03
+    type: true_false
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-estado-de-transicao]
+    statement: "Na equação de Eyring, k é proporcional a T além do termo exponencial."
+    answer: true
+    explanation: "k = (kB T/h) exp(−ΔG‡/RT): o pré-fator kB T/h cresce linearmente com a temperatura, somando-se ao efeito exponencial."
+
+  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-fisico-quimica-cinetica-estado-de-transicao]
+    statement: "Em relação a Complexo ativado da TST, qual afirmação está correta?"
+    options:
+      - { id: a, text: "diferença de energia entre o complexo ativado e os reagentes, incluindo energia de ponto zero" }
+      - { id: b, text: "k = (kB T/h) exp(-ΔG‡/RT)" }
+      - { id: c, text: "produto final isolado após a reação" }
+      - { id: d, text: "espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes" }
+    answer: d
+    explanation: "Complexo ativado da TST: espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes."
+
+  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-estado-de-transicao]
-    statement: "Complexo ativado: espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes."
+    statement: "Complexo ativado da TST: espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes."
     answer: true
-    explanation: "Correto. Complexo ativado: espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes."
+    explanation: "Correto. Complexo ativado da TST: espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes."
 
-  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g03
+  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-estado-de-transicao]
     statement: "Qual conceito corresponde à descrição: espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes?"
     options:
-      - { id: a, text: "Complexo ativado" }
+      - { id: a, text: "Complexo ativado da TST" }
       - { id: b, text: "Entropia de ativação" }
       - { id: c, text: "Equação de Eyring" }
       - { id: d, text: "Energia de ativação de TST" }
     answer: a
-    explanation: "A descrição corresponde a Complexo ativado: espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes."
+    explanation: "A descrição corresponde a Complexo ativado da TST: espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes."
 
-  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g04
+  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g07
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-estado-de-transicao]
-    statement: "Complexo ativado: produto final isolado após a reação."
+    statement: "Complexo ativado da TST: produto final isolado após a reação."
     answer: false
-    explanation: "Incorreto. Complexo ativado: espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes. A formulação \"produto final isolado após a reação\" é um erro comum."
+    explanation: "Incorreto. Complexo ativado da TST: espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes. A formulação \"produto final isolado após a reação\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g05
+  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-estado-de-transicao]
     statement: "Em relação a Energia de ativação de TST, qual afirmação está correta?"
     options:
-      - { id: a, text: "energia total dos produtos menos a dos reagentes" }
-      - { id: b, text: "negativa em mecanismos associativos que organizam o estado de transição" }
-      - { id: c, text: "diferença de energia entre o complexo ativado e os reagentes, incluindo energia de ponto zero" }
-      - { id: d, text: "k = (kB T/h) exp(-ΔG‡/RT)" }
-    answer: c
+      - { id: a, text: "k = (kB T/h) exp(-ΔG‡/RT)" }
+      - { id: b, text: "diferença de energia entre o complexo ativado e os reagentes, incluindo energia de ponto zero" }
+      - { id: c, text: "negativa em mecanismos associativos que organizam o estado de transição" }
+      - { id: d, text: "energia total dos produtos menos a dos reagentes" }
+    answer: b
     explanation: "Energia de ativação de TST: diferença de energia entre o complexo ativado e os reagentes, incluindo energia de ponto zero."
 
-  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g06
+  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g09
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-estado-de-transicao]
@@ -593,104 +627,98 @@ questions:
     answer: true
     explanation: "Correto. Energia de ativação de TST: diferença de energia entre o complexo ativado e os reagentes, incluindo energia de ponto zero."
 
-  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g07
+  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-estado-de-transicao]
     statement: "Qual conceito corresponde à descrição: diferença de energia entre o complexo ativado e os reagentes, incluindo energia de ponto zero?"
     options:
-      - { id: a, text: "Complexo ativado" }
+      - { id: a, text: "Energia de ativação de TST" }
       - { id: b, text: "Entropia de ativação" }
-      - { id: c, text: "Energia de ativação de TST" }
+      - { id: c, text: "Complexo ativado da TST" }
       - { id: d, text: "Equação de Eyring" }
-    answer: c
+    answer: a
     explanation: "A descrição corresponde a Energia de ativação de TST: diferença de energia entre o complexo ativado e os reagentes, incluindo energia de ponto zero."
 
-  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-cinetica-estado-de-transicao]
-    statement: "Energia de ativação de TST: energia total dos produtos menos a dos reagentes."
-    answer: false
-    explanation: "Incorreto. Energia de ativação de TST: diferença de energia entre o complexo ativado e os reagentes, incluindo energia de ponto zero. A formulação \"energia total dos produtos menos a dos reagentes\" é um erro comum."
-
-  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-estado-de-transicao]
-    statement: "Em relação a Equação de Eyring, qual afirmação está correta?"
-    options:
-      - { id: a, text: "espécie no topo da superfície de energia potencial, em equilíbrio com os reagentes" }
-      - { id: b, text: "negativa em mecanismos associativos que organizam o estado de transição" }
-      - { id: c, text: "k = A exp(Ea/RT) com sinal positivo no expoente" }
-      - { id: d, text: "k = (kB T/h) exp(-ΔG‡/RT)" }
-    answer: d
-    explanation: "Equação de Eyring: k = (kB T/h) exp(-ΔG‡/RT)."
-
-  - id: qui-fisico-quimica-cinetica-estado-de-transicao-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-estado-de-transicao]
-    statement: "Equação de Eyring: k = (kB T/h) exp(-ΔG‡/RT)."
-    answer: true
-    explanation: "Correto. Equação de Eyring: k = (kB T/h) exp(-ΔG‡/RT)."
-
   - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g01
-    type: multiple_choice
-    difficulty: medium
+    type: numeric
+    difficulty: hard
     skills: [qui-fisico-quimica-cinetica-mecanismos-etapa-lenta]
-    statement: "Em relação a Etapa determinante, qual afirmação está correta?"
-    options:
-      - { id: a, text: "etapa mais lenta que controla a velocidade global" }
-      - { id: b, text: "evento molecular único cuja lei de velocidade deriva da molecularidade" }
-      - { id: c, text: "obtida substituindo intermediários por pré-equilíbrio ou estado estacionário" }
-      - { id: d, text: "etapa com maior energia dos produtos" }
-    answer: a
-    explanation: "Etapa determinante: etapa mais lenta que controla a velocidade global."
+    statement: "Um mecanismo tem pré-equilíbrio A + B ⇌ C com K = 20 e etapa lenta C → D com k = 0,01 s−1. Com [A] = [B] = 0,2 mol/L (no caso de B, 0,1 mol/L), qual é a velocidade inicial v = k·K·[A][B], em mol/(L·s)? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,004
+    explanation: "[C] = K[A][B], então v = k[C] = k K [A][B] = 0,01 × 20 × 0,2 × 0,1 = 0,004 mol/(L·s)."
 
   - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-mecanismos-etapa-lenta]
+    statement: "Em um mecanismo em etapas, qual etapa controla a velocidade global?"
+    options:
+      - { id: a, text: "a mais rápida, por gerar mais intermediários" }
+      - { id: b, text: "a mais lenta, isto é, a de maior barreira no caminho reacional" }
+      - { id: c, text: "a última etapa, pois forma o produto final" }
+      - { id: d, text: "a primeira etapa, em qualquer mecanismo" }
+    answer: b
+    explanation: "A etapa determinante é a mais lenta: ela limita o fluxo global e sua lei de velocidade domina a expressão observada."
+
+  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-fisico-quimica-cinetica-mecanismos-etapa-lenta]
+    statement: "Em relação a Etapa determinante do mecanismo, qual afirmação está correta?"
+    options:
+      - { id: a, text: "evento molecular único cuja lei de velocidade deriva da molecularidade" }
+      - { id: b, text: "obtida substituindo intermediários por pré-equilíbrio ou estado estacionário" }
+      - { id: c, text: "etapa com maior energia dos produtos" }
+      - { id: d, text: "etapa mais lenta que controla a velocidade global" }
+    answer: d
+    explanation: "Etapa determinante do mecanismo: etapa mais lenta que controla a velocidade global."
+
+  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g04
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-mecanismos-etapa-lenta]
-    statement: "Etapa determinante: etapa mais lenta que controla a velocidade global."
+    statement: "Etapa determinante do mecanismo: etapa mais lenta que controla a velocidade global."
     answer: true
-    explanation: "Correto. Etapa determinante: etapa mais lenta que controla a velocidade global."
+    explanation: "Correto. Etapa determinante do mecanismo: etapa mais lenta que controla a velocidade global."
 
-  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g03
+  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-mecanismos-etapa-lenta]
     statement: "Qual conceito corresponde à descrição: etapa mais lenta que controla a velocidade global?"
     options:
-      - { id: a, text: "Lei de velocidade do mecanismo" }
-      - { id: b, text: "Pré-equilíbrio rápido" }
+      - { id: a, text: "Pré-equilíbrio rápido" }
+      - { id: b, text: "Etapa determinante do mecanismo" }
       - { id: c, text: "Reação elementar" }
-      - { id: d, text: "Etapa determinante" }
-    answer: d
-    explanation: "A descrição corresponde a Etapa determinante: etapa mais lenta que controla a velocidade global."
+      - { id: d, text: "Lei de velocidade do mecanismo" }
+    answer: b
+    explanation: "A descrição corresponde a Etapa determinante do mecanismo: etapa mais lenta que controla a velocidade global."
 
-  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g04
+  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g06
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-mecanismos-etapa-lenta]
-    statement: "Etapa determinante: etapa com maior energia dos produtos."
+    statement: "Etapa determinante do mecanismo: etapa com maior energia dos produtos."
     answer: false
-    explanation: "Incorreto. Etapa determinante: etapa mais lenta que controla a velocidade global. A formulação \"etapa com maior energia dos produtos\" é um erro comum."
+    explanation: "Incorreto. Etapa determinante do mecanismo: etapa mais lenta que controla a velocidade global. A formulação \"etapa com maior energia dos produtos\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g05
+  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-mecanismos-etapa-lenta]
     statement: "Em relação a Reação elementar, qual afirmação está correta?"
     options:
-      - { id: a, text: "etapa reversível rápida antes da etapa lenta" }
+      - { id: a, text: "etapa global balanceada que nunca ocorre em um só evento" }
       - { id: b, text: "evento molecular único cuja lei de velocidade deriva da molecularidade" }
-      - { id: c, text: "etapa global balanceada que nunca ocorre em um só evento" }
-      - { id: d, text: "obtida substituindo intermediários por pré-equilíbrio ou estado estacionário" }
+      - { id: c, text: "obtida substituindo intermediários por pré-equilíbrio ou estado estacionário" }
+      - { id: d, text: "etapa reversível rápida antes da etapa lenta" }
     answer: b
     explanation: "Reação elementar: evento molecular único cuja lei de velocidade deriva da molecularidade."
 
-  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g06
+  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g08
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-mecanismos-etapa-lenta]
@@ -698,20 +726,20 @@ questions:
     answer: true
     explanation: "Correto. Reação elementar: evento molecular único cuja lei de velocidade deriva da molecularidade."
 
-  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g07
+  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-mecanismos-etapa-lenta]
     statement: "Qual conceito corresponde à descrição: evento molecular único cuja lei de velocidade deriva da molecularidade?"
     options:
-      - { id: a, text: "Etapa determinante" }
-      - { id: b, text: "Reação elementar" }
-      - { id: c, text: "Lei de velocidade do mecanismo" }
-      - { id: d, text: "Pré-equilíbrio rápido" }
-    answer: b
+      - { id: a, text: "Lei de velocidade do mecanismo" }
+      - { id: b, text: "Pré-equilíbrio rápido" }
+      - { id: c, text: "Reação elementar" }
+      - { id: d, text: "Etapa determinante do mecanismo" }
+    answer: c
     explanation: "A descrição corresponde a Reação elementar: evento molecular único cuja lei de velocidade deriva da molecularidade."
 
-  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g08
+  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g10
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-mecanismos-etapa-lenta]
@@ -719,41 +747,43 @@ questions:
     answer: false
     explanation: "Incorreto. Reação elementar: evento molecular único cuja lei de velocidade deriva da molecularidade. A formulação \"etapa global balanceada que nunca ocorre em um só evento\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-mecanismos-etapa-lenta]
-    statement: "Em relação a Lei de velocidade do mecanismo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "etapa reversível rápida antes da etapa lenta" }
-      - { id: b, text: "etapa mais lenta que controla a velocidade global" }
-      - { id: c, text: "obtida substituindo intermediários por pré-equilíbrio ou estado estacionário" }
-      - { id: d, text: "obtida diretamente pela soma das equações globais" }
-    answer: c
-    explanation: "Lei de velocidade do mecanismo: obtida substituindo intermediários por pré-equilíbrio ou estado estacionário."
-
-  - id: qui-fisico-quimica-cinetica-mecanismos-etapa-lenta-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-mecanismos-etapa-lenta]
-    statement: "Lei de velocidade do mecanismo: obtida substituindo intermediários por pré-equilíbrio ou estado estacionário."
-    answer: true
-    explanation: "Correto. Lei de velocidade do mecanismo: obtida substituindo intermediários por pré-equilíbrio ou estado estacionário."
-
   - id: qui-fisico-quimica-cinetica-estado-estacionario-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-estado-estacionario]
+    statement: "No mecanismo A → I (k1 = 0,05 s−1) e I → P (k2 = 0,5 s−1), qual é [I] no estado estacionário com [A] = 0,1 mol/L? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,01
+    explanation: "No estado estacionário, d[I]/dt = k1[A] − k2[I] ≈ 0 → [I] = k1[A]/k2 = 0,05 × 0,1 / 0,5 = 0,01 mol/L."
+
+  - id: qui-fisico-quimica-cinetica-estado-estacionario-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-estado-estacionario]
+    statement: "Por que a aproximação do estado estacionário costuma valer para intermediários reativos?"
+    options:
+      - { id: a, text: "porque a etapa que os forma é sempre a mais lenta" }
+      - { id: b, text: "porque eles são consumidos quase tão rápido quanto formados, mantendo concentração baixa e quase constante" }
+      - { id: c, text: "porque sua concentração é igual à dos reagentes" }
+      - { id: d, text: "porque atingem o equilíbrio termodinâmico com os produtos" }
+    answer: b
+    explanation: "Intermediários reativos não se acumulam: após um curto período de indução, d[I]/dt ≈ 0, o que permite eliminá-los da expressão de velocidade."
+
+  - id: qui-fisico-quimica-cinetica-estado-estacionario-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-estado-estacionario]
     statement: "Em relação a Aproximação do estado estacionário, qual afirmação está correta?"
     options:
-      - { id: a, text: "intermediário que se acumula na mesma concentração dos reagentes" }
-      - { id: b, text: "espécie formada e consumida no mecanismo" }
+      - { id: a, text: "d[I]/dt é aproximadamente zero porque o intermediário é consumido tão rápido quanto formado" }
+      - { id: b, text: "intermediário que se acumula na mesma concentração dos reagentes" }
       - { id: c, text: "etapa que controla a concentração estacionária dos radicais" }
-      - { id: d, text: "d[I]/dt é aproximadamente zero porque o intermediário é consumido tão rápido quanto formado" }
-    answer: d
+      - { id: d, text: "espécie formada e consumida no mecanismo" }
+    answer: a
     explanation: "Aproximação do estado estacionário: d[I]/dt é aproximadamente zero porque o intermediário é consumido tão rápido quanto formado."
 
-  - id: qui-fisico-quimica-cinetica-estado-estacionario-g02
+  - id: qui-fisico-quimica-cinetica-estado-estacionario-g04
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-estado-estacionario]
@@ -761,20 +791,20 @@ questions:
     answer: true
     explanation: "Correto. Aproximação do estado estacionário: d[I]/dt é aproximadamente zero porque o intermediário é consumido tão rápido quanto formado."
 
-  - id: qui-fisico-quimica-cinetica-estado-estacionario-g03
+  - id: qui-fisico-quimica-cinetica-estado-estacionario-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-estado-estacionario]
     statement: "Qual conceito corresponde à descrição: d[I]/dt é aproximadamente zero porque o intermediário é consumido tão rápido quanto formado?"
     options:
-      - { id: a, text: "Aproximação do estado estacionário" }
+      - { id: a, text: "Expressão de velocidade derivada" }
       - { id: b, text: "Intermediário de reação" }
-      - { id: c, text: "Expressão de velocidade derivada" }
-      - { id: d, text: "Etapa limitante em cadeia" }
-    answer: a
+      - { id: c, text: "Etapa limitante em cadeia" }
+      - { id: d, text: "Aproximação do estado estacionário" }
+    answer: d
     explanation: "A descrição corresponde a Aproximação do estado estacionário: d[I]/dt é aproximadamente zero porque o intermediário é consumido tão rápido quanto formado."
 
-  - id: qui-fisico-quimica-cinetica-estado-estacionario-g04
+  - id: qui-fisico-quimica-cinetica-estado-estacionario-g06
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-estado-estacionario]
@@ -782,20 +812,20 @@ questions:
     answer: false
     explanation: "Incorreto. Aproximação do estado estacionário: d[I]/dt é aproximadamente zero porque o intermediário é consumido tão rápido quanto formado. A formulação \"intermediário que se acumula na mesma concentração dos reagentes\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-estado-estacionario-g05
+  - id: qui-fisico-quimica-cinetica-estado-estacionario-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-estado-estacionario]
     statement: "Em relação a Intermediário de reação, qual afirmação está correta?"
     options:
       - { id: a, text: "lei obtida eliminando a concentração do intermediário da expressão" }
-      - { id: b, text: "reagente inicial que permanece até o fim" }
-      - { id: c, text: "etapa que controla a concentração estacionária dos radicais" }
-      - { id: d, text: "espécie formada e consumida no mecanismo" }
-    answer: d
+      - { id: b, text: "etapa que controla a concentração estacionária dos radicais" }
+      - { id: c, text: "espécie formada e consumida no mecanismo" }
+      - { id: d, text: "reagente inicial que permanece até o fim" }
+    answer: c
     explanation: "Intermediário de reação: espécie formada e consumida no mecanismo."
 
-  - id: qui-fisico-quimica-cinetica-estado-estacionario-g06
+  - id: qui-fisico-quimica-cinetica-estado-estacionario-g08
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-estado-estacionario]
@@ -803,20 +833,20 @@ questions:
     answer: true
     explanation: "Correto. Intermediário de reação: espécie formada e consumida no mecanismo."
 
-  - id: qui-fisico-quimica-cinetica-estado-estacionario-g07
+  - id: qui-fisico-quimica-cinetica-estado-estacionario-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-estado-estacionario]
     statement: "Qual conceito corresponde à descrição: espécie formada e consumida no mecanismo?"
     options:
       - { id: a, text: "Expressão de velocidade derivada" }
-      - { id: b, text: "Etapa limitante em cadeia" }
-      - { id: c, text: "Intermediário de reação" }
-      - { id: d, text: "Aproximação do estado estacionário" }
-    answer: c
+      - { id: b, text: "Aproximação do estado estacionário" }
+      - { id: c, text: "Etapa limitante em cadeia" }
+      - { id: d, text: "Intermediário de reação" }
+    answer: d
     explanation: "A descrição corresponde a Intermediário de reação: espécie formada e consumida no mecanismo."
 
-  - id: qui-fisico-quimica-cinetica-estado-estacionario-g08
+  - id: qui-fisico-quimica-cinetica-estado-estacionario-g10
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-estado-estacionario]
@@ -824,41 +854,43 @@ questions:
     answer: false
     explanation: "Incorreto. Intermediário de reação: espécie formada e consumida no mecanismo. A formulação \"reagente inicial que permanece até o fim\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-estado-estacionario-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-estado-estacionario]
-    statement: "Em relação a Etapa limitante em cadeia, qual afirmação está correta?"
-    options:
-      - { id: a, text: "d[I]/dt é aproximadamente zero porque o intermediário é consumido tão rápido quanto formado" }
-      - { id: b, text: "etapa que gera o produto final sem afetar radicais" }
-      - { id: c, text: "lei obtida eliminando a concentração do intermediário da expressão" }
-      - { id: d, text: "etapa que controla a concentração estacionária dos radicais" }
-    answer: d
-    explanation: "Etapa limitante em cadeia: etapa que controla a concentração estacionária dos radicais."
-
-  - id: qui-fisico-quimica-cinetica-estado-estacionario-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-estado-estacionario]
-    statement: "Etapa limitante em cadeia: etapa que controla a concentração estacionária dos radicais."
-    answer: true
-    explanation: "Correto. Etapa limitante em cadeia: etapa que controla a concentração estacionária dos radicais."
-
   - id: qui-fisico-quimica-cinetica-catalise-homogenea-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-catalise-homogenea]
+    statement: "Em um ciclo catalítico, 0,005 mol de produto foram obtidos com 0 mol de catalisador. Qual é o número de turnover (TON)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 500
+    explanation: "TON = n(produto)/n(catalisador) = 0,005 / 0 = 500."
+
+  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-catalise-homogenea]
+    statement: "Um catalisador ácido geral acelera a reação sem deslocar a constante de equilíbrio. Por quê?"
+    options:
+      - { id: a, text: "ele aumenta a energia dos produtos, deslocando o equilíbrio" }
+      - { id: b, text: "ele é consumido, reduzindo a concentração dos reagentes" }
+      - { id: c, text: "ele altera a estequiometria da reação global" }
+      - { id: d, text: "ele estabiliza o estado de transição e reduz ΔG‡, mas ΔG° entre reagentes e produtos não muda" }
+    answer: d
+    explanation: "Catálise muda o caminho cinético (menor barreira), não os estados inicial e final: K = exp(−ΔG°/RT) permanece a mesma, e o equilíbrio é atingido mais rápido."
+
+  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-catalise-homogenea]
     statement: "Em relação a Catalisador homogêneo, qual afirmação está correta?"
     options:
-      - { id: a, text: "espécie dissolvida que abre caminho de menor energia e é regenerada" }
-      - { id: b, text: "reagente consumido que desloca o equilíbrio pela remoção de produto" }
-      - { id: c, text: "a transferência de próton para a base participa da etapa determinante" }
+      - { id: a, text: "reagente consumido que desloca o equilíbrio pela remoção de produto" }
+      - { id: b, text: "a transferência de próton para a base participa da etapa determinante" }
+      - { id: c, text: "espécie dissolvida que abre caminho de menor energia e é regenerada" }
       - { id: d, text: "a transferência de próton do ácido participa da etapa lenta" }
-    answer: a
+    answer: c
     explanation: "Catalisador homogêneo: espécie dissolvida que abre caminho de menor energia e é regenerada."
 
-  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g02
+  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g04
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-catalise-homogenea]
@@ -866,20 +898,20 @@ questions:
     answer: true
     explanation: "Correto. Catalisador homogêneo: espécie dissolvida que abre caminho de menor energia e é regenerada."
 
-  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g03
+  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-catalise-homogenea]
     statement: "Qual conceito corresponde à descrição: espécie dissolvida que abre caminho de menor energia e é regenerada?"
     options:
-      - { id: a, text: "Catálise ácida geral" }
-      - { id: b, text: "Efeito do catalisador no equilíbrio" }
+      - { id: a, text: "Catálise básica geral" }
+      - { id: b, text: "Catálise ácida geral" }
       - { id: c, text: "Catalisador homogêneo" }
-      - { id: d, text: "Catálise básica geral" }
+      - { id: d, text: "Efeito do catalisador no equilíbrio" }
     answer: c
     explanation: "A descrição corresponde a Catalisador homogêneo: espécie dissolvida que abre caminho de menor energia e é regenerada."
 
-  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g04
+  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g06
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-catalise-homogenea]
@@ -887,20 +919,20 @@ questions:
     answer: false
     explanation: "Incorreto. Catalisador homogêneo: espécie dissolvida que abre caminho de menor energia e é regenerada. A formulação \"reagente consumido que desloca o equilíbrio pela remoção de produto\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g05
+  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-catalise-homogenea]
     statement: "Em relação a Catálise ácida geral, qual afirmação está correta?"
     options:
-      - { id: a, text: "a transferência de próton para a base participa da etapa determinante" }
-      - { id: b, text: "apenas o pH controla a velocidade, sem transferência de próton" }
+      - { id: a, text: "não altera K nem ΔG, apenas reduz a barreira cinética" }
+      - { id: b, text: "a transferência de próton para a base participa da etapa determinante" }
       - { id: c, text: "a transferência de próton do ácido participa da etapa lenta" }
-      - { id: d, text: "não altera K nem ΔG, apenas reduz a barreira cinética" }
+      - { id: d, text: "apenas o pH controla a velocidade, sem transferência de próton" }
     answer: c
     explanation: "Catálise ácida geral: a transferência de próton do ácido participa da etapa lenta."
 
-  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g06
+  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g08
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-catalise-homogenea]
@@ -908,20 +940,20 @@ questions:
     answer: true
     explanation: "Correto. Catálise ácida geral: a transferência de próton do ácido participa da etapa lenta."
 
-  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g07
+  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-catalise-homogenea]
     statement: "Qual conceito corresponde à descrição: a transferência de próton do ácido participa da etapa lenta?"
     options:
-      - { id: a, text: "Efeito do catalisador no equilíbrio" }
-      - { id: b, text: "Catálise básica geral" }
-      - { id: c, text: "Catálise ácida geral" }
-      - { id: d, text: "Catalisador homogêneo" }
-    answer: c
+      - { id: a, text: "Catálise ácida geral" }
+      - { id: b, text: "Efeito do catalisador no equilíbrio" }
+      - { id: c, text: "Catalisador homogêneo" }
+      - { id: d, text: "Catálise básica geral" }
+    answer: a
     explanation: "A descrição corresponde a Catálise ácida geral: a transferência de próton do ácido participa da etapa lenta."
 
-  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g08
+  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g10
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-catalise-homogenea]
@@ -929,41 +961,43 @@ questions:
     answer: false
     explanation: "Incorreto. Catálise ácida geral: a transferência de próton do ácido participa da etapa lenta. A formulação \"apenas o pH controla a velocidade, sem transferência de próton\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-catalise-homogenea]
-    statement: "Em relação a Catálise básica geral, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a transferência de próton para a base participa da etapa determinante" }
-      - { id: b, text: "espécie dissolvida que abre caminho de menor energia e é regenerada" }
-      - { id: c, text: "apenas o pOH controla a velocidade, sem a base atuando" }
-      - { id: d, text: "não altera K nem ΔG, apenas reduz a barreira cinética" }
-    answer: a
-    explanation: "Catálise básica geral: a transferência de próton para a base participa da etapa determinante."
-
-  - id: qui-fisico-quimica-cinetica-catalise-homogenea-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-catalise-homogenea]
-    statement: "Catálise básica geral: a transferência de próton para a base participa da etapa determinante."
-    answer: true
-    explanation: "Correto. Catálise básica geral: a transferência de próton para a base participa da etapa determinante."
-
   - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-catalise-heterogenea]
+    statement: "Na isoterma de Langmuir, a cobertura é θ = Kp/(1 + Kp). Para K = 0,5 atm−1 e p = 1 atm, qual é θ? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,333
+    explanation: "θ = 0,5 × 1 / (1 + 0,5 × 1) = 0,5 / 1,5 = 0,333."
+
+  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-catalise-heterogenea]
+    statement: "O que provoca o envenenamento de um catalisador heterogêneo?"
+    options:
+      - { id: a, text: "adsorção forte de impurezas nos sítios ativos, bloqueando os reagentes" }
+      - { id: b, text: "elevação da temperatura que dessorve todos os reagentes" }
+      - { id: c, text: "aumento da área superficial por remoção de depósitos" }
+      - { id: d, text: "formação de novos sítios ativos por recristalização" }
+    answer: a
+    explanation: "Espécies como enxofre, CO ou metais pesados se adsorvem irreversivelmente nos sítios ativos, reduzindo a atividade catalítica."
+
+  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-catalise-heterogenea]
     statement: "Em relação a Adsorção em catalisador, qual afirmação está correta?"
     options:
-      - { id: a, text: "reação que ocorre apenas no seio da fase gasosa" }
-      - { id: b, text: "ligação do reagente à superfície ativa antes da reação" }
-      - { id: c, text: "velocidade proporcional à cobertura dos reagentes adsorvidos" }
-      - { id: d, text: "regiões da superfície com energia e geometria favoráveis" }
-    answer: b
+      - { id: a, text: "regiões da superfície com energia e geometria favoráveis" }
+      - { id: b, text: "velocidade proporcional à cobertura dos reagentes adsorvidos" }
+      - { id: c, text: "ligação do reagente à superfície ativa antes da reação" }
+      - { id: d, text: "reação que ocorre apenas no seio da fase gasosa" }
+    answer: c
     explanation: "Adsorção em catalisador: ligação do reagente à superfície ativa antes da reação."
 
-  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g02
+  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g04
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-catalise-heterogenea]
@@ -971,20 +1005,20 @@ questions:
     answer: true
     explanation: "Correto. Adsorção em catalisador: ligação do reagente à superfície ativa antes da reação."
 
-  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g03
+  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-catalise-heterogenea]
     statement: "Qual conceito corresponde à descrição: ligação do reagente à superfície ativa antes da reação?"
     options:
-      - { id: a, text: "Modelo de Langmuir-Hinshelwood" }
-      - { id: b, text: "Envenenamento do catalisador" }
-      - { id: c, text: "Adsorção em catalisador" }
-      - { id: d, text: "Sítios ativos" }
-    answer: c
+      - { id: a, text: "Envenenamento do catalisador" }
+      - { id: b, text: "Sítios ativos" }
+      - { id: c, text: "Modelo de Langmuir-Hinshelwood" }
+      - { id: d, text: "Adsorção em catalisador" }
+    answer: d
     explanation: "A descrição corresponde a Adsorção em catalisador: ligação do reagente à superfície ativa antes da reação."
 
-  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g04
+  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g06
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-catalise-heterogenea]
@@ -992,20 +1026,20 @@ questions:
     answer: false
     explanation: "Incorreto. Adsorção em catalisador: ligação do reagente à superfície ativa antes da reação. A formulação \"reação que ocorre apenas no seio da fase gasosa\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g05
+  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-catalise-heterogenea]
     statement: "Em relação a Sítios ativos, qual afirmação está correta?"
     options:
-      - { id: a, text: "perda de sítios por adsorção forte de impurezas" }
-      - { id: b, text: "toda a área superficial com igual eficiência em qualquer material" }
-      - { id: c, text: "velocidade proporcional à cobertura dos reagentes adsorvidos" }
-      - { id: d, text: "regiões da superfície com energia e geometria favoráveis" }
-    answer: d
+      - { id: a, text: "regiões da superfície com energia e geometria favoráveis" }
+      - { id: b, text: "perda de sítios por adsorção forte de impurezas" }
+      - { id: c, text: "toda a área superficial com igual eficiência em qualquer material" }
+      - { id: d, text: "velocidade proporcional à cobertura dos reagentes adsorvidos" }
+    answer: a
     explanation: "Sítios ativos: regiões da superfície com energia e geometria favoráveis."
 
-  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g06
+  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g08
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-catalise-heterogenea]
@@ -1013,47 +1047,26 @@ questions:
     answer: true
     explanation: "Correto. Sítios ativos: regiões da superfície com energia e geometria favoráveis."
 
-  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g07
+  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-catalise-heterogenea]
     statement: "Qual conceito corresponde à descrição: regiões da superfície com energia e geometria favoráveis?"
     options:
-      - { id: a, text: "Sítios ativos" }
+      - { id: a, text: "Modelo de Langmuir-Hinshelwood" }
       - { id: b, text: "Envenenamento do catalisador" }
       - { id: c, text: "Adsorção em catalisador" }
-      - { id: d, text: "Modelo de Langmuir-Hinshelwood" }
-    answer: a
+      - { id: d, text: "Sítios ativos" }
+    answer: d
     explanation: "A descrição corresponde a Sítios ativos: regiões da superfície com energia e geometria favoráveis."
 
-  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g08
+  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g10
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-catalise-heterogenea]
     statement: "Sítios ativos: toda a área superficial com igual eficiência em qualquer material."
     answer: false
     explanation: "Incorreto. Sítios ativos: regiões da superfície com energia e geometria favoráveis. A formulação \"toda a área superficial com igual eficiência em qualquer material\" é um erro comum."
-
-  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-catalise-heterogenea]
-    statement: "Em relação a Modelo de Langmuir-Hinshelwood, qual afirmação está correta?"
-    options:
-      - { id: a, text: "perda de sítios por adsorção forte de impurezas" }
-      - { id: b, text: "ligação do reagente à superfície ativa antes da reação" }
-      - { id: c, text: "velocidade independente da cobertura porque a superfície é grande" }
-      - { id: d, text: "velocidade proporcional à cobertura dos reagentes adsorvidos" }
-    answer: d
-    explanation: "Modelo de Langmuir-Hinshelwood: velocidade proporcional à cobertura dos reagentes adsorvidos."
-
-  - id: qui-fisico-quimica-cinetica-catalise-heterogenea-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-catalise-heterogenea]
-    statement: "Modelo de Langmuir-Hinshelwood: velocidade proporcional à cobertura dos reagentes adsorvidos."
-    answer: true
-    explanation: "Correto. Modelo de Langmuir-Hinshelwood: velocidade proporcional à cobertura dos reagentes adsorvidos."
 
   - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g01
     type: numeric
@@ -1066,19 +1079,42 @@ questions:
     explanation: "v = Vmax[S]/(Km + [S]) = 60 × 2/(2 + 2) = 30 µmol/min."
 
   - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-catalise-enzimatica]
+    statement: "Uma enzima segue Michaelis-Menten. Para que a velocidade atinja 80% de Vmax, quantas vezes Km deve valer [S]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "v/Vmax = [S]/(Km + [S]) = 0,8 → [S] = 0,8/(1 − 0,8) × Km = 4 Km."
+
+  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-catalise-enzimatica]
+    statement: "Em um gráfico de Lineweaver-Burk (1/v contra 1/[S]), o que caracteriza a inibição competitiva?"
+    options:
+      - { id: a, text: "a mesma inclinação com interseção em y maior" }
+      - { id: b, text: "retas com a mesma interseção no eixo y (1/Vmax) e inclinação maior" }
+      - { id: c, text: "retas paralelas, sem interseção comum" }
+      - { id: d, text: "uma reta única, pois o inibidor não altera os parâmetros" }
+    answer: b
+    explanation: "Na competitiva, Vmax não muda (mesma 1/Vmax no eixo y), mas Km aparente aumenta, elevando a inclinação Km/Vmax. Na não competitiva, a interseção em y muda."
+
+  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-catalise-enzimatica]
     statement: "Em relação a Equação de Michaelis-Menten, qual afirmação está correta?"
     options:
-      - { id: a, text: "v = Vmax[S]/(Km + [S]) para o mecanismo com complexo ES" }
+      - { id: a, text: "concentração de substrato que dá metade de Vmax, indicando afinidade inversa" }
       - { id: b, text: "v = Km[S]/(Vmax + [S]), que inverte os papéis das constantes" }
-      - { id: c, text: "aumenta o Km aparente e mantém o Vmax" }
-      - { id: d, text: "concentração de substrato que dá metade de Vmax, indicando afinidade inversa" }
-    answer: a
+      - { id: c, text: "v = Vmax[S]/(Km + [S]) para o mecanismo com complexo ES" }
+      - { id: d, text: "aumenta o Km aparente e mantém o Vmax" }
+    answer: c
     explanation: "Equação de Michaelis-Menten: v = Vmax[S]/(Km + [S]) para o mecanismo com complexo ES."
 
-  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g03
+  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-catalise-enzimatica]
@@ -1086,20 +1122,20 @@ questions:
     answer: true
     explanation: "Correto. Equação de Michaelis-Menten: v = Vmax[S]/(Km + [S]) para o mecanismo com complexo ES."
 
-  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g04
+  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-catalise-enzimatica]
     statement: "Qual conceito corresponde à descrição: v = Vmax[S]/(Km + [S]) para o mecanismo com complexo ES?"
     options:
-      - { id: a, text: "Inibição competitiva" }
+      - { id: a, text: "Inibição não competitiva" }
       - { id: b, text: "Km" }
       - { id: c, text: "Equação de Michaelis-Menten" }
-      - { id: d, text: "Inibição não competitiva" }
+      - { id: d, text: "Inibição competitiva" }
     answer: c
     explanation: "A descrição corresponde a Equação de Michaelis-Menten: v = Vmax[S]/(Km + [S]) para o mecanismo com complexo ES."
 
-  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g05
+  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g07
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-catalise-enzimatica]
@@ -1107,20 +1143,20 @@ questions:
     answer: false
     explanation: "Incorreto. Equação de Michaelis-Menten: v = Vmax[S]/(Km + [S]) para o mecanismo com complexo ES. A formulação \"v = Km[S]/(Vmax + [S]), que inverte os papéis das constantes\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g06
+  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-catalise-enzimatica]
     statement: "Em relação a Km, qual afirmação está correta?"
     options:
-      - { id: a, text: "diminui o Vmax sem alterar o Km" }
+      - { id: a, text: "aumenta o Km aparente e mantém o Vmax" }
       - { id: b, text: "velocidade máxima da enzima saturada" }
-      - { id: c, text: "concentração de substrato que dá metade de Vmax, indicando afinidade inversa" }
-      - { id: d, text: "aumenta o Km aparente e mantém o Vmax" }
-    answer: c
+      - { id: c, text: "diminui o Vmax sem alterar o Km" }
+      - { id: d, text: "concentração de substrato que dá metade de Vmax, indicando afinidade inversa" }
+    answer: d
     explanation: "Km: concentração de substrato que dá metade de Vmax, indicando afinidade inversa."
 
-  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g07
+  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g09
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-catalise-enzimatica]
@@ -1128,159 +1164,163 @@ questions:
     answer: true
     explanation: "Correto. Km: concentração de substrato que dá metade de Vmax, indicando afinidade inversa."
 
-  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g08
+  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-catalise-enzimatica]
     statement: "Qual conceito corresponde à descrição: concentração de substrato que dá metade de Vmax, indicando afinidade inversa?"
     options:
-      - { id: a, text: "Inibição competitiva" }
-      - { id: b, text: "Equação de Michaelis-Menten" }
-      - { id: c, text: "Inibição não competitiva" }
-      - { id: d, text: "Km" }
-    answer: d
+      - { id: a, text: "Km" }
+      - { id: b, text: "Inibição não competitiva" }
+      - { id: c, text: "Equação de Michaelis-Menten" }
+      - { id: d, text: "Inibição competitiva" }
+    answer: a
     explanation: "A descrição corresponde a Km: concentração de substrato que dá metade de Vmax, indicando afinidade inversa."
 
-  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-cinetica-catalise-enzimatica]
-    statement: "Km: velocidade máxima da enzima saturada."
-    answer: false
-    explanation: "Incorreto. Km: concentração de substrato que dá metade de Vmax, indicando afinidade inversa. A formulação \"velocidade máxima da enzima saturada\" é um erro comum."
-
-  - id: qui-fisico-quimica-cinetica-catalise-enzimatica-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-catalise-enzimatica]
-    statement: "Em relação a Inibição competitiva, qual afirmação está correta?"
-    options:
-      - { id: a, text: "aumenta o Km aparente e mantém o Vmax" }
-      - { id: b, text: "v = Vmax[S]/(Km + [S]) para o mecanismo com complexo ES" }
-      - { id: c, text: "diminui o Vmax e mantém o Km" }
-      - { id: d, text: "diminui o Vmax sem alterar o Km" }
-    answer: a
-    explanation: "Inibição competitiva: aumenta o Km aparente e mantém o Vmax."
-
   - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g01
-    type: multiple_choice
-    difficulty: medium
+    type: numeric
+    difficulty: hard
     skills: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
-    statement: "Em relação a Iniciação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "etapas que regeneram radicais e formam produto" }
-      - { id: b, text: "formação de radicais por quebra de ligação ou transferência de elétron" }
-      - { id: c, text: "combinação de radicais que os remove da cadeia" }
-      - { id: d, text: "etapa em que radicais se combinam" }
-    answer: b
-    explanation: "Iniciação: formação de radicais por quebra de ligação ou transferência de elétron."
+    statement: "Em uma reação radicalar, a velocidade de iniciação é 0 mol/(L·s) e a de propagação é 0,001 mol/(L·s). Qual é o comprimento de cadeia cinético aproximado? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 100000
+    explanation: "Comprimento de cadeia ≈ v(propagação)/v(iniciação) = 0,001 / 0 = 100000."
 
   - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
+    statement: "Na terminação por combinação de dois radicais, como a velocidade de terminação depende da concentração de radicais?"
+    options:
+      - { id: a, text: "é proporcional ao quadrado da concentração de radicais" }
+      - { id: b, text: "é independente da concentração de radicais" }
+      - { id: c, text: "é proporcional à concentração de radicais" }
+      - { id: d, text: "é inversamente proporcional à concentração de radicais" }
+    answer: a
+    explanation: "Dois radicais precisam se encontrar: v_t = 2 k_t [R·]². Isso leva à dependência de √(I0) na velocidade da cadeia em regime estacionário."
+
+  - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
+    statement: "Em relação a Iniciação radicalar, qual afirmação está correta?"
+    options:
+      - { id: a, text: "etapas que regeneram radicais e formam produto" }
+      - { id: b, text: "etapa em que radicais se combinam" }
+      - { id: c, text: "formação de radicais por quebra de ligação ou transferência de elétron" }
+      - { id: d, text: "combinação de radicais que os remove da cadeia" }
+    answer: c
+    explanation: "Iniciação radicalar: formação de radicais por quebra de ligação ou transferência de elétron."
+
+  - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g04
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
-    statement: "Iniciação: formação de radicais por quebra de ligação ou transferência de elétron."
+    statement: "Iniciação radicalar: formação de radicais por quebra de ligação ou transferência de elétron."
     answer: true
-    explanation: "Correto. Iniciação: formação de radicais por quebra de ligação ou transferência de elétron."
+    explanation: "Correto. Iniciação radicalar: formação de radicais por quebra de ligação ou transferência de elétron."
 
-  - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g03
+  - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
     statement: "Qual conceito corresponde à descrição: formação de radicais por quebra de ligação ou transferência de elétron?"
     options:
       - { id: a, text: "Terminação" }
-      - { id: b, text: "Propagação" }
-      - { id: c, text: "Iniciação" }
-      - { id: d, text: "Comprimento de cadeia cinético" }
-    answer: c
-    explanation: "A descrição corresponde a Iniciação: formação de radicais por quebra de ligação ou transferência de elétron."
-
-  - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g04
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
-    statement: "Iniciação: etapa em que radicais se combinam."
-    answer: false
-    explanation: "Incorreto. Iniciação: formação de radicais por quebra de ligação ou transferência de elétron. A formulação \"etapa em que radicais se combinam\" é um erro comum."
-
-  - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g05
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
-    statement: "Em relação a Propagação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "combinação de radicais que os remove da cadeia" }
-      - { id: b, text: "etapa que consome radicais sem regenerá-los" }
-      - { id: c, text: "número médio de eventos de propagação por radical iniciado" }
-      - { id: d, text: "etapas que regeneram radicais e formam produto" }
+      - { id: b, text: "Propagação radicalar" }
+      - { id: c, text: "Comprimento de cadeia cinético" }
+      - { id: d, text: "Iniciação radicalar" }
     answer: d
-    explanation: "Propagação: etapas que regeneram radicais e formam produto."
+    explanation: "A descrição corresponde a Iniciação radicalar: formação de radicais por quebra de ligação ou transferência de elétron."
 
   - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g06
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
-    statement: "Propagação: etapas que regeneram radicais e formam produto."
-    answer: true
-    explanation: "Correto. Propagação: etapas que regeneram radicais e formam produto."
+    statement: "Iniciação radicalar: etapa em que radicais se combinam."
+    answer: false
+    explanation: "Incorreto. Iniciação radicalar: formação de radicais por quebra de ligação ou transferência de elétron. A formulação \"etapa em que radicais se combinam\" é um erro comum."
 
   - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
+    statement: "Em relação a Propagação radicalar, qual afirmação está correta?"
+    options:
+      - { id: a, text: "combinação de radicais que os remove da cadeia" }
+      - { id: b, text: "etapas que regeneram radicais e formam produto" }
+      - { id: c, text: "etapa que consome radicais sem regenerá-los" }
+      - { id: d, text: "número médio de eventos de propagação por radical iniciado" }
+    answer: b
+    explanation: "Propagação radicalar: etapas que regeneram radicais e formam produto."
+
+  - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g08
+    type: true_false
+    difficulty: medium
+    skills: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
+    statement: "Propagação radicalar: etapas que regeneram radicais e formam produto."
+    answer: true
+    explanation: "Correto. Propagação radicalar: etapas que regeneram radicais e formam produto."
+
+  - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
     statement: "Qual conceito corresponde à descrição: etapas que regeneram radicais e formam produto?"
     options:
-      - { id: a, text: "Terminação" }
-      - { id: b, text: "Propagação" }
-      - { id: c, text: "Iniciação" }
+      - { id: a, text: "Iniciação radicalar" }
+      - { id: b, text: "Terminação" }
+      - { id: c, text: "Propagação radicalar" }
       - { id: d, text: "Comprimento de cadeia cinético" }
-    answer: b
-    explanation: "A descrição corresponde a Propagação: etapas que regeneram radicais e formam produto."
-
-  - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
-    statement: "Propagação: etapa que consome radicais sem regenerá-los."
-    answer: false
-    explanation: "Incorreto. Propagação: etapas que regeneram radicais e formam produto. A formulação \"etapa que consome radicais sem regenerá-los\" é um erro comum."
-
-  - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
-    statement: "Em relação a Terminação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "etapa que multiplica o número de radicais" }
-      - { id: b, text: "número médio de eventos de propagação por radical iniciado" }
-      - { id: c, text: "combinação de radicais que os remove da cadeia" }
-      - { id: d, text: "formação de radicais por quebra de ligação ou transferência de elétron" }
     answer: c
-    explanation: "Terminação: combinação de radicais que os remove da cadeia."
+    explanation: "A descrição corresponde a Propagação radicalar: etapas que regeneram radicais e formam produto."
 
   - id: qui-fisico-quimica-cinetica-reacoes-em-cadeia-g10
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-fisico-quimica-cinetica-reacoes-em-cadeia]
-    statement: "Terminação: combinação de radicais que os remove da cadeia."
-    answer: true
-    explanation: "Correto. Terminação: combinação de radicais que os remove da cadeia."
+    statement: "Propagação radicalar: etapa que consome radicais sem regenerá-los."
+    answer: false
+    explanation: "Incorreto. Propagação radicalar: etapas que regeneram radicais e formam produto. A formulação \"etapa que consome radicais sem regenerá-los\" é um erro comum."
 
   - id: qui-fisico-quimica-cinetica-polimerizacao-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-polimerizacao]
+    statement: "Um polímero tem massa molar numérica média de 100 kg/mol e o monômero tem massa molar de 100 g/mol. Qual é o grau de polimerização médio? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1000
+    explanation: "Convertendo: Mn = 100000 g/mol; DP = Mn/M0 = 100000 / 100 = 1000."
+
+  - id: qui-fisico-quimica-cinetica-polimerizacao-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-polimerizacao]
+    statement: "Qual característica distingue a polimerização por etapas da polimerização em cadeia?"
+    options:
+      - { id: a, text: "em etapas, o monômero é consumido cedo e o grau de polimerização cresce lentamente; em cadeia, cada centro ativo cresce rápido" }
+      - { id: b, text: "em etapas, a conversão alta não aumenta a massa molar" }
+      - { id: c, text: "em cadeia, não há terminação e o polímero cresce indefinidamente" }
+      - { id: d, text: "em etapas, apenas monômeros com dupla ligação podem reagir" }
+    answer: a
+    explanation: "Na policondensação, grupos funcionais reagem entre si e dímeros, trímeros etc. coexistem, com massa molar subindo só em conversão alta. Na polimerização em cadeia, cadeias crescem por adição rápida a centros ativos."
+
+  - id: qui-fisico-quimica-cinetica-polimerizacao-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-polimerizacao]
     statement: "Em relação a Polimerização em cadeia, qual afirmação está correta?"
     options:
-      - { id: a, text: "reação entre grupos funcionais com grau de polimerização crescente" }
-      - { id: b, text: "crescimento por reação entre monômeros aleatórios sem centro ativo" }
-      - { id: c, text: "número médio de unidades monoméricas por cadeia" }
-      - { id: d, text: "centro ativo que cresce por adição rápida de monômeros" }
-    answer: d
+      - { id: a, text: "número médio de unidades monoméricas por cadeia" }
+      - { id: b, text: "centro ativo que cresce por adição rápida de monômeros" }
+      - { id: c, text: "reação entre grupos funcionais com grau de polimerização crescente" }
+      - { id: d, text: "crescimento por reação entre monômeros aleatórios sem centro ativo" }
+    answer: b
     explanation: "Polimerização em cadeia: centro ativo que cresce por adição rápida de monômeros."
 
-  - id: qui-fisico-quimica-cinetica-polimerizacao-g02
+  - id: qui-fisico-quimica-cinetica-polimerizacao-g04
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-polimerizacao]
@@ -1288,20 +1328,20 @@ questions:
     answer: true
     explanation: "Correto. Polimerização em cadeia: centro ativo que cresce por adição rápida de monômeros."
 
-  - id: qui-fisico-quimica-cinetica-polimerizacao-g03
+  - id: qui-fisico-quimica-cinetica-polimerizacao-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-polimerizacao]
     statement: "Qual conceito corresponde à descrição: centro ativo que cresce por adição rápida de monômeros?"
     options:
-      - { id: a, text: "Transferência de cadeia" }
-      - { id: b, text: "Polimerização em cadeia" }
-      - { id: c, text: "Grau de polimerização médio" }
-      - { id: d, text: "Polimerização por etapas" }
-    answer: b
+      - { id: a, text: "Polimerização por etapas" }
+      - { id: b, text: "Grau de polimerização médio" }
+      - { id: c, text: "Polimerização em cadeia" }
+      - { id: d, text: "Transferência de cadeia" }
+    answer: c
     explanation: "A descrição corresponde a Polimerização em cadeia: centro ativo que cresce por adição rápida de monômeros."
 
-  - id: qui-fisico-quimica-cinetica-polimerizacao-g04
+  - id: qui-fisico-quimica-cinetica-polimerizacao-g06
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-polimerizacao]
@@ -1309,20 +1349,20 @@ questions:
     answer: false
     explanation: "Incorreto. Polimerização em cadeia: centro ativo que cresce por adição rápida de monômeros. A formulação \"crescimento por reação entre monômeros aleatórios sem centro ativo\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-polimerizacao-g05
+  - id: qui-fisico-quimica-cinetica-polimerizacao-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-polimerizacao]
     statement: "Em relação a Polimerização por etapas, qual afirmação está correta?"
     options:
-      - { id: a, text: "adição em cadeia de monômeros a um radical" }
+      - { id: a, text: "reação entre grupos funcionais com grau de polimerização crescente" }
       - { id: b, text: "número médio de unidades monoméricas por cadeia" }
-      - { id: c, text: "reação entre grupos funcionais com grau de polimerização crescente" }
-      - { id: d, text: "reação que encerra uma cadeia e inicia outra, controlando a massa molar" }
-    answer: c
+      - { id: c, text: "reação que encerra uma cadeia e inicia outra, controlando a massa molar" }
+      - { id: d, text: "adição em cadeia de monômeros a um radical" }
+    answer: a
     explanation: "Polimerização por etapas: reação entre grupos funcionais com grau de polimerização crescente."
 
-  - id: qui-fisico-quimica-cinetica-polimerizacao-g06
+  - id: qui-fisico-quimica-cinetica-polimerizacao-g08
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-polimerizacao]
@@ -1330,20 +1370,20 @@ questions:
     answer: true
     explanation: "Correto. Polimerização por etapas: reação entre grupos funcionais com grau de polimerização crescente."
 
-  - id: qui-fisico-quimica-cinetica-polimerizacao-g07
+  - id: qui-fisico-quimica-cinetica-polimerizacao-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-polimerizacao]
     statement: "Qual conceito corresponde à descrição: reação entre grupos funcionais com grau de polimerização crescente?"
     options:
-      - { id: a, text: "Polimerização por etapas" }
-      - { id: b, text: "Grau de polimerização médio" }
-      - { id: c, text: "Transferência de cadeia" }
-      - { id: d, text: "Polimerização em cadeia" }
-    answer: a
+      - { id: a, text: "Polimerização em cadeia" }
+      - { id: b, text: "Transferência de cadeia" }
+      - { id: c, text: "Grau de polimerização médio" }
+      - { id: d, text: "Polimerização por etapas" }
+    answer: d
     explanation: "A descrição corresponde a Polimerização por etapas: reação entre grupos funcionais com grau de polimerização crescente."
 
-  - id: qui-fisico-quimica-cinetica-polimerizacao-g08
+  - id: qui-fisico-quimica-cinetica-polimerizacao-g10
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-polimerizacao]
@@ -1351,41 +1391,43 @@ questions:
     answer: false
     explanation: "Incorreto. Polimerização por etapas: reação entre grupos funcionais com grau de polimerização crescente. A formulação \"adição em cadeia de monômeros a um radical\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-polimerizacao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-polimerizacao]
-    statement: "Em relação a Grau de polimerização médio, qual afirmação está correta?"
-    options:
-      - { id: a, text: "massa molar do monômero isolado" }
-      - { id: b, text: "centro ativo que cresce por adição rápida de monômeros" }
-      - { id: c, text: "reação que encerra uma cadeia e inicia outra, controlando a massa molar" }
-      - { id: d, text: "número médio de unidades monoméricas por cadeia" }
-    answer: d
-    explanation: "Grau de polimerização médio: número médio de unidades monoméricas por cadeia."
-
-  - id: qui-fisico-quimica-cinetica-polimerizacao-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-polimerizacao]
-    statement: "Grau de polimerização médio: número médio de unidades monoméricas por cadeia."
-    answer: true
-    explanation: "Correto. Grau de polimerização médio: número médio de unidades monoméricas por cadeia."
-
   - id: qui-fisico-quimica-cinetica-dinamica-molecular-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-dinamica-molecular]
+    statement: "Em uma simulação de dinâmica molecular com passo de integração de 0,5 fs, quantos ps correspondem a 1000000 passos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 500
+    explanation: "Tempo total = 0,5 fs × 1000000 = 500 ps, pois 1 ps = 1000 fs."
+
+  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-dinamica-molecular]
+    statement: "O que um termostato faz em uma simulação no ensemble NVT?"
+    options:
+      - { id: a, text: "fixa as posições dos átomos para impedir vibrações" }
+      - { id: b, text: "conserva a energia total exatamente como no NVE" }
+      - { id: c, text: "mantém a temperatura média impondo troca de calor com um reservatório fictício" }
+      - { id: d, text: "altera o número de partículas para ajustar a pressão" }
+    answer: c
+    explanation: "No NVT, N, V e T são fixos; o termostato (Langevin, Nosé-Hoover etc.) remove ou injeta energia para manter T, diferentemente do NVE, que conserva a energia total."
+
+  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-dinamica-molecular]
     statement: "Em relação a Superfície de energia potencial, qual afirmação está correta?"
     options:
-      - { id: a, text: "função da energia em relação às coordenadas nucleares" }
-      - { id: b, text: "energia total do sistema independente da geometria" }
-      - { id: c, text: "integração das equações de movimento com um campo de força" }
-      - { id: d, text: "caminho no espaço de fases obtido pela integração temporal" }
-    answer: a
+      - { id: a, text: "energia total do sistema independente da geometria" }
+      - { id: b, text: "caminho no espaço de fases obtido pela integração temporal" }
+      - { id: c, text: "função da energia em relação às coordenadas nucleares" }
+      - { id: d, text: "integração das equações de movimento com um campo de força" }
+    answer: c
     explanation: "Superfície de energia potencial: função da energia em relação às coordenadas nucleares."
 
-  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g02
+  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g04
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-dinamica-molecular]
@@ -1393,7 +1435,7 @@ questions:
     answer: true
     explanation: "Correto. Superfície de energia potencial: função da energia em relação às coordenadas nucleares."
 
-  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g03
+  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-dinamica-molecular]
@@ -1406,7 +1448,7 @@ questions:
     answer: c
     explanation: "A descrição corresponde a Superfície de energia potencial: função da energia em relação às coordenadas nucleares."
 
-  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g04
+  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g06
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-dinamica-molecular]
@@ -1414,20 +1456,20 @@ questions:
     answer: false
     explanation: "Incorreto. Superfície de energia potencial: função da energia em relação às coordenadas nucleares. A formulação \"energia total do sistema independente da geometria\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g05
+  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-dinamica-molecular]
     statement: "Em relação a Dinâmica molecular, qual afirmação está correta?"
     options:
-      - { id: a, text: "cálculo apenas da energia mínima estática, sem movimento" }
-      - { id: b, text: "conjunto de cópias do sistema com condições termodinâmicas definidas (NVE, NVT, NPT)" }
-      - { id: c, text: "integração das equações de movimento com um campo de força" }
-      - { id: d, text: "caminho no espaço de fases obtido pela integração temporal" }
-    answer: c
+      - { id: a, text: "caminho no espaço de fases obtido pela integração temporal" }
+      - { id: b, text: "integração das equações de movimento com um campo de força" }
+      - { id: c, text: "cálculo apenas da energia mínima estática, sem movimento" }
+      - { id: d, text: "conjunto de cópias do sistema com condições termodinâmicas definidas (NVE, NVT, NPT)" }
+    answer: b
     explanation: "Dinâmica molecular: integração das equações de movimento com um campo de força."
 
-  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g06
+  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g08
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-dinamica-molecular]
@@ -1435,47 +1477,26 @@ questions:
     answer: true
     explanation: "Correto. Dinâmica molecular: integração das equações de movimento com um campo de força."
 
-  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g07
+  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-dinamica-molecular]
     statement: "Qual conceito corresponde à descrição: integração das equações de movimento com um campo de força?"
     options:
       - { id: a, text: "Trajetória" }
-      - { id: b, text: "Dinâmica molecular" }
-      - { id: c, text: "Superfície de energia potencial" }
-      - { id: d, text: "Ensemble estatístico" }
-    answer: b
+      - { id: b, text: "Ensemble estatístico" }
+      - { id: c, text: "Dinâmica molecular" }
+      - { id: d, text: "Superfície de energia potencial" }
+    answer: c
     explanation: "A descrição corresponde a Dinâmica molecular: integração das equações de movimento com um campo de força."
 
-  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g08
+  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g10
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-dinamica-molecular]
     statement: "Dinâmica molecular: cálculo apenas da energia mínima estática, sem movimento."
     answer: false
     explanation: "Incorreto. Dinâmica molecular: integração das equações de movimento com um campo de força. A formulação \"cálculo apenas da energia mínima estática, sem movimento\" é um erro comum."
-
-  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-dinamica-molecular]
-    statement: "Em relação a Trajetória, qual afirmação está correta?"
-    options:
-      - { id: a, text: "conjunto de cópias do sistema com condições termodinâmicas definidas (NVE, NVT, NPT)" }
-      - { id: b, text: "função da energia em relação às coordenadas nucleares" }
-      - { id: c, text: "caminho no espaço de fases obtido pela integração temporal" }
-      - { id: d, text: "energia de ativação obtida por mínimos quadrados" }
-    answer: c
-    explanation: "Trajetória: caminho no espaço de fases obtido pela integração temporal."
-
-  - id: qui-fisico-quimica-cinetica-dinamica-molecular-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-dinamica-molecular]
-    statement: "Trajetória: caminho no espaço de fases obtido pela integração temporal."
-    answer: true
-    explanation: "Correto. Trajetória: caminho no espaço de fases obtido pela integração temporal."
 
   - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g01
     type: numeric
@@ -1488,19 +1509,42 @@ questions:
     explanation: "η = E - E_eq = -0,3 - (-0,7) = 0,4 V = 400 mV."
 
   - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-cinetica-eletroquimica]
+    statement: "Em uma curva de Tafel com inclinação de 120 mV por década, a densidade de corrente cresce por um fator de 10. Qual é a variação do sobrepotencial, em mV? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "η = a + b log|j| → Δη = b × log10(10) = 120 × 1 = 120 mV."
+
+  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-cinetica-cinetica-eletroquimica]
+    statement: "No equilíbrio eletroquímico (η = 0), o que ocorre com as correntes anódica e catódica?"
+    options:
+      - { id: a, text: "ambas são nulas porque a reação para no equilíbrio" }
+      - { id: b, text: "têm o mesmo módulo e se cancelam, restando a corrente líquida zero" }
+      - { id: c, text: "a anódica domina e a corrente líquida é positiva" }
+      - { id: d, text: "a catódica domina e a corrente líquida é negativa" }
+    answer: b
+    explanation: "O equilíbrio é dinâmico: as velocidades de oxidação e redução são iguais, com densidade de corrente de troca j0. A corrente líquida medida é zero, não porque não há reação."
+
+  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-cinetica-eletroquimica]
     statement: "Em relação a Sobrepotencial, qual afirmação está correta?"
     options:
-      - { id: a, text: "diferença entre o potencial aplicado e o potencial de equilíbrio" }
-      - { id: b, text: "relação entre corrente e sobrepotencial com termos anódico e catódico" }
-      - { id: c, text: "região de alto sobrepotencial em que log|j| é linear com η" }
-      - { id: d, text: "corrente que atravessa o eletrodo" }
-    answer: a
+      - { id: a, text: "relação entre corrente e sobrepotencial com termos anódico e catódico" }
+      - { id: b, text: "região de alto sobrepotencial em que log|j| é linear com η" }
+      - { id: c, text: "corrente que atravessa o eletrodo" }
+      - { id: d, text: "diferença entre o potencial aplicado e o potencial de equilíbrio" }
+    answer: d
     explanation: "Sobrepotencial: diferença entre o potencial aplicado e o potencial de equilíbrio."
 
-  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g03
+  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-cinetica-eletroquimica]
@@ -1508,20 +1552,20 @@ questions:
     answer: true
     explanation: "Correto. Sobrepotencial: diferença entre o potencial aplicado e o potencial de equilíbrio."
 
-  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g04
+  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-cinetica-eletroquimica]
     statement: "Qual conceito corresponde à descrição: diferença entre o potencial aplicado e o potencial de equilíbrio?"
     options:
       - { id: a, text: "Equação de Tafel" }
-      - { id: b, text: "Densidade de corrente de troca" }
-      - { id: c, text: "Equação de Butler-Volmer" }
-      - { id: d, text: "Sobrepotencial" }
-    answer: d
+      - { id: b, text: "Sobrepotencial" }
+      - { id: c, text: "Densidade de corrente de troca" }
+      - { id: d, text: "Equação de Butler-Volmer" }
+    answer: b
     explanation: "A descrição corresponde a Sobrepotencial: diferença entre o potencial aplicado e o potencial de equilíbrio."
 
-  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g05
+  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g07
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-cinetica-eletroquimica]
@@ -1529,20 +1573,20 @@ questions:
     answer: false
     explanation: "Incorreto. Sobrepotencial: diferença entre o potencial aplicado e o potencial de equilíbrio. A formulação \"corrente que atravessa o eletrodo\" é um erro comum."
 
-  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g06
+  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-cinetica-eletroquimica]
     statement: "Em relação a Equação de Butler-Volmer, qual afirmação está correta?"
     options:
-      - { id: a, text: "região de alto sobrepotencial em que log|j| é linear com η" }
+      - { id: a, text: "relação entre potencial e concentração no equilíbrio" }
       - { id: b, text: "relação entre corrente e sobrepotencial com termos anódico e catódico" }
       - { id: c, text: "j0 mede a atividade intrínseca do eletrodo no equilíbrio" }
-      - { id: d, text: "relação entre potencial e concentração no equilíbrio" }
+      - { id: d, text: "região de alto sobrepotencial em que log|j| é linear com η" }
     answer: b
     explanation: "Equação de Butler-Volmer: relação entre corrente e sobrepotencial com termos anódico e catódico."
 
-  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g07
+  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g09
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-cinetica-cinetica-eletroquimica]
@@ -1550,36 +1594,15 @@ questions:
     answer: true
     explanation: "Correto. Equação de Butler-Volmer: relação entre corrente e sobrepotencial com termos anódico e catódico."
 
-  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g08
+  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-cinetica-cinetica-eletroquimica]
     statement: "Qual conceito corresponde à descrição: relação entre corrente e sobrepotencial com termos anódico e catódico?"
     options:
       - { id: a, text: "Sobrepotencial" }
-      - { id: b, text: "Equação de Butler-Volmer" }
-      - { id: c, text: "Densidade de corrente de troca" }
-      - { id: d, text: "Equação de Tafel" }
-    answer: b
-    explanation: "A descrição corresponde a Equação de Butler-Volmer: relação entre corrente e sobrepotencial com termos anódico e catódico."
-
-  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-cinetica-cinetica-eletroquimica]
-    statement: "Equação de Butler-Volmer: relação entre potencial e concentração no equilíbrio."
-    answer: false
-    explanation: "Incorreto. Equação de Butler-Volmer: relação entre corrente e sobrepotencial com termos anódico e catódico. A formulação \"relação entre potencial e concentração no equilíbrio\" é um erro comum."
-
-  - id: qui-fisico-quimica-cinetica-cinetica-eletroquimica-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-cinetica-cinetica-eletroquimica]
-    statement: "Em relação a Equação de Tafel, qual afirmação está correta?"
-    options:
-      - { id: a, text: "região em que a corrente independe do potencial" }
-      - { id: b, text: "j0 mede a atividade intrínseca do eletrodo no equilíbrio" }
-      - { id: c, text: "região de alto sobrepotencial em que log|j| é linear com η" }
-      - { id: d, text: "diferença entre o potencial aplicado e o potencial de equilíbrio" }
+      - { id: b, text: "Equação de Tafel" }
+      - { id: c, text: "Equação de Butler-Volmer" }
+      - { id: d, text: "Densidade de corrente de troca" }
     answer: c
-    explanation: "Equação de Tafel: região de alto sobrepotencial em que log|j| é linear com η."
+    explanation: "A descrição corresponde a Equação de Butler-Volmer: relação entre corrente e sobrepotencial com termos anódico e catódico."

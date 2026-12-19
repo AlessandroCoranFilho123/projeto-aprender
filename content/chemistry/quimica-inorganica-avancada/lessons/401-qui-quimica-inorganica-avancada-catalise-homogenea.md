@@ -16,6 +16,6 @@ Este tema conecta a estrutura eletrônica dos elementos à química de coordena�
 
 ### Exemplo
 
-**Pergunta:** Em relação a Hidrogenação de Wilkinson, qual afirmação está correta?
+**Pergunta:** Na hidrogenação catalítica de Wilkinson, qual etapa incorpora o alceno ao ciclo do ródio?
 
-**Resolução:** Hidrogenação de Wilkinson: ciclo Rh(I) com adição oxidativa de H2 e inserção do alceno.
+**Resolução:** O Rh(I) coordena H2 (adição oxidativa), o alceno entra na esfera e se insere no Rh–H; a eliminação redutiva libera o alcano e regenera o catalisador.

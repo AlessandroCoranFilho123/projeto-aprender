@@ -15,6 +15,6 @@ Este tema estuda como se organizam os termos da oração, identificando funçõe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Aposto, qual afirmação está correta?
+**Pergunta:** Em "Pedro, meu vizinho, chegou cedo", o termo "meu vizinho" é:
 
-**Resolução:** Aposto: termo que explica, enumera ou resume outro termo, como em Pedro, meu vizinho, chegou.
+**Resolução:** O aposto explica ou identifica outro termo; aqui detalha quem é Pedro.

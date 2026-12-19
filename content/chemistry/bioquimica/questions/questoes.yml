@@ -1,18 +1,41 @@
 questions:
   - id: qui-bioquimica-aminoacidos-g01
+    type: numeric
+    difficulty: medium
+    skills: [qui-bioquimica-aminoacidos]
+    statement: "Um aminoácido neutro tem pKa1 = 2,34 (carboxila) e pKa2 = 9,11 (amino). Qual é o ponto isoelétrico aproximado, pI = (pKa1 + pKa2)/2? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 5,725
+    explanation: "pI ≈ (2,34 + 9,11)/2 = 5,725."
+
+  - id: qui-bioquimica-aminoacidos-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-bioquimica-aminoacidos]
+    statement: "Em uma solução com pH bem abaixo do pI de um aminoácido neutro, qual é a carga líquida predominante?"
+    options:
+      - { id: a, text: "zero, pois pH ácido neutraliza todas as cargas" }
+      - { id: b, text: "depende apenas da cadeia lateral apolar, que é neutra" }
+      - { id: c, text: "negativa, pois a carboxila perdeu o próton" }
+      - { id: d, text: "positiva, pois a carboxila é protonada e o grupo amino também está protonado" }
+    answer: d
+    explanation: "Em pH baixo o equilíbrio está deslocado para as formas protonadas: COOH (neutra) e NH3+ (positiva), resultando em carga líquida positiva. Acima do pI a carga se torna negativa."
+
+  - id: qui-bioquimica-aminoacidos-g03
     type: multiple_choice
     difficulty: easy
     skills: [qui-bioquimica-aminoacidos]
     statement: "Em relação a Aminoácido, qual afirmação está correta?"
     options:
-      - { id: a, text: "amida entre a carboxila de um aminoácido e o amino de outro, com perda de água" }
-      - { id: b, text: "exceto na glicina, é quiral e define a configuração L dos aminoácidos proteicos" }
-      - { id: c, text: "molécula com grupo amino e carboxila ligados ao mesmo carbono alfa, com cadeia lateral própria" }
+      - { id: a, text: "exceto na glicina, é quiral e define a configuração L dos aminoácidos proteicos" }
+      - { id: b, text: "molécula com grupo amino e carboxila ligados ao mesmo carbono alfa, com cadeia lateral própria" }
+      - { id: c, text: "amida entre a carboxila de um aminoácido e o amino de outro, com perda de água" }
       - { id: d, text: "molécula em que amino e carboxila ocupam carbonos sem relação" }
-    answer: c
+    answer: b
     explanation: "Aminoácido: molécula com grupo amino e carboxila ligados ao mesmo carbono alfa, com cadeia lateral própria."
 
-  - id: qui-bioquimica-aminoacidos-g02
+  - id: qui-bioquimica-aminoacidos-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-aminoacidos]
@@ -20,20 +43,20 @@ questions:
     answer: true
     explanation: "Correto. Aminoácido: molécula com grupo amino e carboxila ligados ao mesmo carbono alfa, com cadeia lateral própria."
 
-  - id: qui-bioquimica-aminoacidos-g03
+  - id: qui-bioquimica-aminoacidos-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-aminoacidos]
     statement: "Qual conceito corresponde à descrição: molécula com grupo amino e carboxila ligados ao mesmo carbono alfa, com cadeia lateral própria?"
     options:
-      - { id: a, text: "Ligação peptídica" }
-      - { id: b, text: "Aminoácido" }
+      - { id: a, text: "Carbono alfa quiral" }
+      - { id: b, text: "Ligação peptídica" }
       - { id: c, text: "Ponto isoelétrico" }
-      - { id: d, text: "Carbono alfa quiral" }
-    answer: b
+      - { id: d, text: "Aminoácido" }
+    answer: d
     explanation: "A descrição corresponde a Aminoácido: molécula com grupo amino e carboxila ligados ao mesmo carbono alfa, com cadeia lateral própria."
 
-  - id: qui-bioquimica-aminoacidos-g04
+  - id: qui-bioquimica-aminoacidos-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-aminoacidos]
@@ -41,20 +64,20 @@ questions:
     answer: false
     explanation: "Incorreto. Aminoácido: molécula com grupo amino e carboxila ligados ao mesmo carbono alfa, com cadeia lateral própria. A formulação \"molécula em que amino e carboxila ocupam carbonos sem relação\" é um erro comum."
 
-  - id: qui-bioquimica-aminoacidos-g05
+  - id: qui-bioquimica-aminoacidos-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-bioquimica-aminoacidos]
     statement: "Em relação a Carbono alfa quiral, qual afirmação está correta?"
     options:
       - { id: a, text: "todos os aminoácidos são aquirais porque têm hidrogênio" }
-      - { id: b, text: "amida entre a carboxila de um aminoácido e o amino de outro, com perda de água" }
-      - { id: c, text: "pH em que a carga líquida do aminoácido é zero" }
-      - { id: d, text: "exceto na glicina, é quiral e define a configuração L dos aminoácidos proteicos" }
-    answer: d
+      - { id: b, text: "pH em que a carga líquida do aminoácido é zero" }
+      - { id: c, text: "exceto na glicina, é quiral e define a configuração L dos aminoácidos proteicos" }
+      - { id: d, text: "amida entre a carboxila de um aminoácido e o amino de outro, com perda de água" }
+    answer: c
     explanation: "Carbono alfa quiral: exceto na glicina, é quiral e define a configuração L dos aminoácidos proteicos."
 
-  - id: qui-bioquimica-aminoacidos-g06
+  - id: qui-bioquimica-aminoacidos-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-aminoacidos]
@@ -62,20 +85,20 @@ questions:
     answer: true
     explanation: "Correto. Carbono alfa quiral: exceto na glicina, é quiral e define a configuração L dos aminoácidos proteicos."
 
-  - id: qui-bioquimica-aminoacidos-g07
+  - id: qui-bioquimica-aminoacidos-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-aminoacidos]
     statement: "Qual conceito corresponde à descrição: exceto na glicina, é quiral e define a configuração L dos aminoácidos proteicos?"
     options:
-      - { id: a, text: "Aminoácido" }
-      - { id: b, text: "Ponto isoelétrico" }
+      - { id: a, text: "Ligação peptídica" }
+      - { id: b, text: "Aminoácido" }
       - { id: c, text: "Carbono alfa quiral" }
-      - { id: d, text: "Ligação peptídica" }
+      - { id: d, text: "Ponto isoelétrico" }
     answer: c
     explanation: "A descrição corresponde a Carbono alfa quiral: exceto na glicina, é quiral e define a configuração L dos aminoácidos proteicos."
 
-  - id: qui-bioquimica-aminoacidos-g08
+  - id: qui-bioquimica-aminoacidos-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-aminoacidos]
@@ -83,41 +106,41 @@ questions:
     answer: false
     explanation: "Incorreto. Carbono alfa quiral: exceto na glicina, é quiral e define a configuração L dos aminoácidos proteicos. A formulação \"todos os aminoácidos são aquirais porque têm hidrogênio\" é um erro comum."
 
-  - id: qui-bioquimica-aminoacidos-g09
+  - id: qui-bioquimica-proteinas-g01
     type: multiple_choice
-    difficulty: easy
-    skills: [qui-bioquimica-aminoacidos]
-    statement: "Em relação a Ligação peptídica, qual afirmação está correta?"
+    difficulty: medium
+    skills: [qui-bioquimica-proteinas]
+    statement: "Qual agente rompe pontes dissulfeto de uma proteína?"
     options:
-      - { id: a, text: "pH em que a carga líquida do aminoácido é zero" }
-      - { id: b, text: "éster formado entre carboxila e hidroxila da cadeia lateral" }
-      - { id: c, text: "amida entre a carboxila de um aminoácido e o amino de outro, com perda de água" }
-      - { id: d, text: "molécula com grupo amino e carboxila ligados ao mesmo carbono alfa, com cadeia lateral própria" }
-    answer: c
-    explanation: "Ligação peptídica: amida entre a carboxila de um aminoácido e o amino de outro, com perda de água."
+      - { id: a, text: "um redutor como β-mercaptoetanol ou DTT" }
+      - { id: b, text: "ureia em concentração elevada" }
+      - { id: c, text: "detergente SDS" }
+      - { id: d, text: "aquecimento moderado" }
+    answer: a
+    explanation: "Redutores convertem S–S em dois grupos tiol (–SH). Ureia e SDS desnaturam por romper pontes de hidrogênio e interações hidrofóbicas, mas não clivam ligações dissulfeto."
 
-  - id: qui-bioquimica-aminoacidos-g10
+  - id: qui-bioquimica-proteinas-g02
     type: true_false
     difficulty: medium
-    skills: [qui-bioquimica-aminoacidos]
-    statement: "Ligação peptídica: amida entre a carboxila de um aminoácido e o amino de outro, com perda de água."
+    skills: [qui-bioquimica-proteinas]
+    statement: "A folha beta antiparalela é estabilizada por ligações de hidrogênio entre o esqueleto de cadeias adjacentes."
     answer: true
-    explanation: "Correto. Ligação peptídica: amida entre a carboxila de um aminoácido e o amino de outro, com perda de água."
+    explanation: "Os grupos N–H e C=O do esqueleto se emparelham entre fitas vizinhas, com arranjo estendido. Na forma antiparalela as pontes são mais diretas e a fita é mais estável."
 
-  - id: qui-bioquimica-proteinas-g01
+  - id: qui-bioquimica-proteinas-g03
     type: multiple_choice
     difficulty: easy
     skills: [qui-bioquimica-proteinas]
     statement: "Em relação a Estrutura primária, qual afirmação está correta?"
     options:
-      - { id: a, text: "sequência de resíduos de aminoácidos" }
-      - { id: b, text: "arranjo tridimensional final da cadeia" }
+      - { id: a, text: "conformação estendida com ligações de hidrogênio entre cadeias adjacentes" }
+      - { id: b, text: "sequência de resíduos de aminoácidos" }
       - { id: c, text: "hélice estabilizada por ligações de hidrogênio entre N-H e C=O do esqueleto" }
-      - { id: d, text: "conformação estendida com ligações de hidrogênio entre cadeias adjacentes" }
-    answer: a
+      - { id: d, text: "arranjo tridimensional final da cadeia" }
+    answer: b
     explanation: "Estrutura primária: sequência de resíduos de aminoácidos."
 
-  - id: qui-bioquimica-proteinas-g02
+  - id: qui-bioquimica-proteinas-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-proteinas]
@@ -125,20 +148,20 @@ questions:
     answer: true
     explanation: "Correto. Estrutura primária: sequência de resíduos de aminoácidos."
 
-  - id: qui-bioquimica-proteinas-g03
+  - id: qui-bioquimica-proteinas-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-proteinas]
     statement: "Qual conceito corresponde à descrição: sequência de resíduos de aminoácidos?"
     options:
-      - { id: a, text: "Estrutura terciária" }
-      - { id: b, text: "Estrutura primária" }
+      - { id: a, text: "Estrutura primária" }
+      - { id: b, text: "Alfa-hélice" }
       - { id: c, text: "Folha beta" }
-      - { id: d, text: "Alfa-hélice" }
-    answer: b
+      - { id: d, text: "Estrutura terciária" }
+    answer: a
     explanation: "A descrição corresponde a Estrutura primária: sequência de resíduos de aminoácidos."
 
-  - id: qui-bioquimica-proteinas-g04
+  - id: qui-bioquimica-proteinas-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-proteinas]
@@ -146,20 +169,20 @@ questions:
     answer: false
     explanation: "Incorreto. Estrutura primária: sequência de resíduos de aminoácidos. A formulação \"arranjo tridimensional final da cadeia\" é um erro comum."
 
-  - id: qui-bioquimica-proteinas-g05
+  - id: qui-bioquimica-proteinas-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-bioquimica-proteinas]
     statement: "Em relação a Alfa-hélice, qual afirmação está correta?"
     options:
-      - { id: a, text: "hélice estabilizada por ligações de hidrogênio entre N-H e C=O do esqueleto" }
+      - { id: a, text: "arranjo tridimensional completo de uma cadeia polipeptídica" }
       - { id: b, text: "folha plana estabilizada por pontes dissulfeto" }
-      - { id: c, text: "conformação estendida com ligações de hidrogênio entre cadeias adjacentes" }
-      - { id: d, text: "arranjo tridimensional completo de uma cadeia polipeptídica" }
-    answer: a
+      - { id: c, text: "hélice estabilizada por ligações de hidrogênio entre N-H e C=O do esqueleto" }
+      - { id: d, text: "conformação estendida com ligações de hidrogênio entre cadeias adjacentes" }
+    answer: c
     explanation: "Alfa-hélice: hélice estabilizada por ligações de hidrogênio entre N-H e C=O do esqueleto."
 
-  - id: qui-bioquimica-proteinas-g06
+  - id: qui-bioquimica-proteinas-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-proteinas]
@@ -167,7 +190,7 @@ questions:
     answer: true
     explanation: "Correto. Alfa-hélice: hélice estabilizada por ligações de hidrogênio entre N-H e C=O do esqueleto."
 
-  - id: qui-bioquimica-proteinas-g07
+  - id: qui-bioquimica-proteinas-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-proteinas]
@@ -180,7 +203,7 @@ questions:
     answer: c
     explanation: "A descrição corresponde a Alfa-hélice: hélice estabilizada por ligações de hidrogênio entre N-H e C=O do esqueleto."
 
-  - id: qui-bioquimica-proteinas-g08
+  - id: qui-bioquimica-proteinas-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-proteinas]
@@ -188,41 +211,43 @@ questions:
     answer: false
     explanation: "Incorreto. Alfa-hélice: hélice estabilizada por ligações de hidrogênio entre N-H e C=O do esqueleto. A formulação \"folha plana estabilizada por pontes dissulfeto\" é um erro comum."
 
-  - id: qui-bioquimica-proteinas-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-bioquimica-proteinas]
-    statement: "Em relação a Folha beta, qual afirmação está correta?"
-    options:
-      - { id: a, text: "sequência de resíduos de aminoácidos" }
-      - { id: b, text: "hélice estabilizada por interações hidrofóbicas" }
-      - { id: c, text: "conformação estendida com ligações de hidrogênio entre cadeias adjacentes" }
-      - { id: d, text: "arranjo tridimensional completo de uma cadeia polipeptídica" }
-    answer: c
-    explanation: "Folha beta: conformação estendida com ligações de hidrogênio entre cadeias adjacentes."
-
-  - id: qui-bioquimica-proteinas-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-bioquimica-proteinas]
-    statement: "Folha beta: conformação estendida com ligações de hidrogênio entre cadeias adjacentes."
-    answer: true
-    explanation: "Correto. Folha beta: conformação estendida com ligações de hidrogênio entre cadeias adjacentes."
-
   - id: qui-bioquimica-dobramento-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-bioquimica-dobramento]
+    statement: "Para o dobramento de uma proteína a 300 K, ΔH = -300 kJ/mol e ΔS = -0,6 kJ/(mol·K). Qual é ΔG de dobramento, em kJ/mol? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -120
+    explanation: "ΔG = ΔH − TΔS = -300 − 300 × (-0,6) = -120 kJ/mol (negativo: dobramento espontâneo nas condições dadas)."
+
+  - id: qui-bioquimica-dobramento-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-bioquimica-dobramento]
+    statement: "Por que ureia e cloridrato de guanidina desnaturam proteínas?"
+    options:
+      - { id: a, text: "clivam as ligações peptídicas em aminoácidos livres" }
+      - { id: b, text: "aumentam a temperatura a ponto de fundir a proteína" }
+      - { id: c, text: "competem por pontes de hidrogênio e interferem nas interações hidrofóbicas, desestabilizando a estrutura nativa" }
+      - { id: d, text: "oxidam as pontes dissulfeto a ácidos sulfônicos" }
+    answer: c
+    explanation: "Esses agentes caotrópicos solvatam bem grupos polares e apolares, reduzindo a força motriz do dobramento; a cadeia se desenrola sem quebra das ligações peptídicas."
+
+  - id: qui-bioquimica-dobramento-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-dobramento]
     statement: "Em relação a Dobramento, qual afirmação está correta?"
     options:
       - { id: a, text: "processo que maximiza a entropia conformacional sem interações" }
-      - { id: b, text: "aglomeração de cadeias apolares no interior da proteína" }
+      - { id: b, text: "busca conformacional guiada pela minimização da energia livre" }
       - { id: c, text: "ligação covalente entre cisteínas que estabiliza a estrutura" }
-      - { id: d, text: "busca conformacional guiada pela minimização da energia livre" }
-    answer: d
+      - { id: d, text: "aglomeração de cadeias apolares no interior da proteína" }
+    answer: b
     explanation: "Dobramento: busca conformacional guiada pela minimização da energia livre."
 
-  - id: qui-bioquimica-dobramento-g02
+  - id: qui-bioquimica-dobramento-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-dobramento]
@@ -230,20 +255,20 @@ questions:
     answer: true
     explanation: "Correto. Dobramento: busca conformacional guiada pela minimização da energia livre."
 
-  - id: qui-bioquimica-dobramento-g03
+  - id: qui-bioquimica-dobramento-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-dobramento]
     statement: "Qual conceito corresponde à descrição: busca conformacional guiada pela minimização da energia livre?"
     options:
-      - { id: a, text: "Interações hidrofóbicas" }
+      - { id: a, text: "Desnaturação" }
       - { id: b, text: "Dobramento" }
-      - { id: c, text: "Desnaturação" }
-      - { id: d, text: "Ponte dissulfeto" }
+      - { id: c, text: "Ponte dissulfeto" }
+      - { id: d, text: "Interações hidrofóbicas" }
     answer: b
     explanation: "A descrição corresponde a Dobramento: busca conformacional guiada pela minimização da energia livre."
 
-  - id: qui-bioquimica-dobramento-g04
+  - id: qui-bioquimica-dobramento-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-dobramento]
@@ -251,20 +276,20 @@ questions:
     answer: false
     explanation: "Incorreto. Dobramento: busca conformacional guiada pela minimização da energia livre. A formulação \"processo que maximiza a entropia conformacional sem interações\" é um erro comum."
 
-  - id: qui-bioquimica-dobramento-g05
+  - id: qui-bioquimica-dobramento-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-dobramento]
     statement: "Em relação a Interações hidrofóbicas, qual afirmação está correta?"
     options:
-      - { id: a, text: "perda da estrutura nativa sem romper a cadeia peptídica" }
-      - { id: b, text: "aglomeração de cadeias apolares no interior da proteína" }
-      - { id: c, text: "ligação covalente entre cisteínas que estabiliza a estrutura" }
-      - { id: d, text: "ligações covalentes entre cadeias polares na superfície" }
-    answer: b
+      - { id: a, text: "ligação covalente entre cisteínas que estabiliza a estrutura" }
+      - { id: b, text: "perda da estrutura nativa sem romper a cadeia peptídica" }
+      - { id: c, text: "ligações covalentes entre cadeias polares na superfície" }
+      - { id: d, text: "aglomeração de cadeias apolares no interior da proteína" }
+    answer: d
     explanation: "Interações hidrofóbicas: aglomeração de cadeias apolares no interior da proteína."
 
-  - id: qui-bioquimica-dobramento-g06
+  - id: qui-bioquimica-dobramento-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-dobramento]
@@ -272,20 +297,20 @@ questions:
     answer: true
     explanation: "Correto. Interações hidrofóbicas: aglomeração de cadeias apolares no interior da proteína."
 
-  - id: qui-bioquimica-dobramento-g07
+  - id: qui-bioquimica-dobramento-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-dobramento]
     statement: "Qual conceito corresponde à descrição: aglomeração de cadeias apolares no interior da proteína?"
     options:
       - { id: a, text: "Ponte dissulfeto" }
-      - { id: b, text: "Desnaturação" }
-      - { id: c, text: "Dobramento" }
+      - { id: b, text: "Dobramento" }
+      - { id: c, text: "Desnaturação" }
       - { id: d, text: "Interações hidrofóbicas" }
     answer: d
     explanation: "A descrição corresponde a Interações hidrofóbicas: aglomeração de cadeias apolares no interior da proteína."
 
-  - id: qui-bioquimica-dobramento-g08
+  - id: qui-bioquimica-dobramento-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-dobramento]
@@ -293,41 +318,43 @@ questions:
     answer: false
     explanation: "Incorreto. Interações hidrofóbicas: aglomeração de cadeias apolares no interior da proteína. A formulação \"ligações covalentes entre cadeias polares na superfície\" é um erro comum."
 
-  - id: qui-bioquimica-dobramento-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-bioquimica-dobramento]
-    statement: "Em relação a Ponte dissulfeto, qual afirmação está correta?"
-    options:
-      - { id: a, text: "perda da estrutura nativa sem romper a cadeia peptídica" }
-      - { id: b, text: "ligação de hidrogênio entre serinas" }
-      - { id: c, text: "busca conformacional guiada pela minimização da energia livre" }
-      - { id: d, text: "ligação covalente entre cisteínas que estabiliza a estrutura" }
-    answer: d
-    explanation: "Ponte dissulfeto: ligação covalente entre cisteínas que estabiliza a estrutura."
-
-  - id: qui-bioquimica-dobramento-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-bioquimica-dobramento]
-    statement: "Ponte dissulfeto: ligação covalente entre cisteínas que estabiliza a estrutura."
-    answer: true
-    explanation: "Correto. Ponte dissulfeto: ligação covalente entre cisteínas que estabiliza a estrutura."
-
   - id: qui-bioquimica-enzimas-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-bioquimica-enzimas]
+    statement: "Uma enzima tem kcat = 100 s−1 e Km = 2 mmol/L. Qual é a eficiência catalítica kcat/Km, em s−1·(mmol/L)−1? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "kcat/Km = 100 / 2 = 50 s−1·(mmol/L)−1; quanto maior, mais eficiente a enzima em baixa [S]."
+
+  - id: qui-bioquimica-enzimas-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-bioquimica-enzimas]
+    statement: "Um valor alto de Km indica o quê?"
+    options:
+      - { id: a, text: "menor afinidade aparente da enzima pelo substrato" }
+      - { id: b, text: "maior velocidade máxima da reação" }
+      - { id: c, text: "maior afinidade da enzima pelo substrato" }
+      - { id: d, text: "inibição irreversível da enzima" }
+    answer: a
+    explanation: "Km é a concentração de substrato que dá Vmax/2: quanto maior, mais substrato é necessário para saturar, indicando menor afinidade aparente (Km baixo → alta afinidade)."
+
+  - id: qui-bioquimica-enzimas-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-enzimas]
     statement: "Em relação a Enzima, qual afirmação está correta?"
     options:
-      - { id: a, text: "região que liga o substrato e estabiliza o estado de transição" }
+      - { id: a, text: "medida antes de a concentração de substrato variar significativamente" }
       - { id: b, text: "reagente consumido que desloca o equilíbrio da reação" }
-      - { id: c, text: "medida antes de a concentração de substrato variar significativamente" }
+      - { id: c, text: "região que liga o substrato e estabiliza o estado de transição" }
       - { id: d, text: "catalisador biológico que acelera a reação sem ser consumido" }
     answer: d
     explanation: "Enzima: catalisador biológico que acelera a reação sem ser consumido."
 
-  - id: qui-bioquimica-enzimas-g02
+  - id: qui-bioquimica-enzimas-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-enzimas]
@@ -335,20 +362,20 @@ questions:
     answer: true
     explanation: "Correto. Enzima: catalisador biológico que acelera a reação sem ser consumido."
 
-  - id: qui-bioquimica-enzimas-g03
+  - id: qui-bioquimica-enzimas-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-enzimas]
     statement: "Qual conceito corresponde à descrição: catalisador biológico que acelera a reação sem ser consumido?"
     options:
-      - { id: a, text: "Turnover" }
+      - { id: a, text: "Enzima" }
       - { id: b, text: "Sítio ativo" }
-      - { id: c, text: "Velocidade inicial" }
-      - { id: d, text: "Enzima" }
-    answer: d
+      - { id: c, text: "Turnover" }
+      - { id: d, text: "Velocidade inicial" }
+    answer: a
     explanation: "A descrição corresponde a Enzima: catalisador biológico que acelera a reação sem ser consumido."
 
-  - id: qui-bioquimica-enzimas-g04
+  - id: qui-bioquimica-enzimas-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-enzimas]
@@ -356,7 +383,7 @@ questions:
     answer: false
     explanation: "Incorreto. Enzima: catalisador biológico que acelera a reação sem ser consumido. A formulação \"reagente consumido que desloca o equilíbrio da reação\" é um erro comum."
 
-  - id: qui-bioquimica-enzimas-g05
+  - id: qui-bioquimica-enzimas-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-enzimas]
@@ -369,7 +396,7 @@ questions:
     answer: a
     explanation: "Sítio ativo: região que liga o substrato e estabiliza o estado de transição."
 
-  - id: qui-bioquimica-enzimas-g06
+  - id: qui-bioquimica-enzimas-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-enzimas]
@@ -377,20 +404,20 @@ questions:
     answer: true
     explanation: "Correto. Sítio ativo: região que liga o substrato e estabiliza o estado de transição."
 
-  - id: qui-bioquimica-enzimas-g07
+  - id: qui-bioquimica-enzimas-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-enzimas]
     statement: "Qual conceito corresponde à descrição: região que liga o substrato e estabiliza o estado de transição?"
     options:
-      - { id: a, text: "Sítio ativo" }
-      - { id: b, text: "Enzima" }
-      - { id: c, text: "Turnover" }
-      - { id: d, text: "Velocidade inicial" }
-    answer: a
+      - { id: a, text: "Turnover" }
+      - { id: b, text: "Velocidade inicial" }
+      - { id: c, text: "Enzima" }
+      - { id: d, text: "Sítio ativo" }
+    answer: d
     explanation: "A descrição corresponde a Sítio ativo: região que liga o substrato e estabiliza o estado de transição."
 
-  - id: qui-bioquimica-enzimas-g08
+  - id: qui-bioquimica-enzimas-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-enzimas]
@@ -398,41 +425,41 @@ questions:
     answer: false
     explanation: "Incorreto. Sítio ativo: região que liga o substrato e estabiliza o estado de transição. A formulação \"parte da enzima que apenas mantém a estrutura rígida\" é um erro comum."
 
-  - id: qui-bioquimica-enzimas-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-bioquimica-enzimas]
-    statement: "Em relação a Velocidade inicial, qual afirmação está correta?"
-    options:
-      - { id: a, text: "catalisador biológico que acelera a reação sem ser consumido" }
-      - { id: b, text: "moléculas de substrato convertidas por sítio ativo por unidade de tempo" }
-      - { id: c, text: "velocidade medida no equilíbrio final da reação" }
-      - { id: d, text: "medida antes de a concentração de substrato variar significativamente" }
-    answer: d
-    explanation: "Velocidade inicial: medida antes de a concentração de substrato variar significativamente."
-
-  - id: qui-bioquimica-enzimas-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-bioquimica-enzimas]
-    statement: "Velocidade inicial: medida antes de a concentração de substrato variar significativamente."
-    answer: true
-    explanation: "Correto. Velocidade inicial: medida antes de a concentração de substrato variar significativamente."
-
   - id: qui-bioquimica-inibicao-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-bioquimica-inibicao]
+    statement: "Onde um inibidor acompetitivo se liga?"
+    options:
+      - { id: a, text: "ao sítio ativo, competindo diretamente com o substrato" }
+      - { id: b, text: "ao substrato, impedindo que ele se aproxime da enzima" }
+      - { id: c, text: "apenas ao complexo enzima-substrato, em um sítio que surge com a ligação do substrato" }
+      - { id: d, text: "a um sítio alostérico da enzima livre, sem relação com o substrato" }
+    answer: c
+    explanation: "O inibidor acompetitivo (uncompetitive) liga-se exclusivamente ao ES, estabilizando o complexo; isso reduz Vmax e Km aparentes."
+
+  - id: qui-bioquimica-inibicao-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-bioquimica-inibicao]
+    statement: "Na inibição competitiva, aumentar a concentração de substrato pode restaurar a velocidade máxima."
+    answer: true
+    explanation: "Inibidor e substrato disputam o mesmo sítio: com muito substrato, ele desloca o inibidor e Vmax é recuperado, embora Km aparente permaneça maior."
+
+  - id: qui-bioquimica-inibicao-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-inibicao]
     statement: "Em relação a Inibição competitiva, qual afirmação está correta?"
     options:
-      - { id: a, text: "reduz o Vmax e mantém o Km" }
-      - { id: b, text: "o inibidor liga apenas ao complexo ES, reduzindo Vmax e Km" }
+      - { id: a, text: "o inibidor liga apenas ao complexo ES, reduzindo Vmax e Km" }
+      - { id: b, text: "diminui o Vmax sem alterar o Km" }
       - { id: c, text: "substrato e inibidor disputam o sítio ativo, com Km aparente maior e Vmax mantido" }
-      - { id: d, text: "diminui o Vmax sem alterar o Km" }
+      - { id: d, text: "reduz o Vmax e mantém o Km" }
     answer: c
     explanation: "Inibição competitiva: substrato e inibidor disputam o sítio ativo, com Km aparente maior e Vmax mantido."
 
-  - id: qui-bioquimica-inibicao-g02
+  - id: qui-bioquimica-inibicao-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-inibicao]
@@ -440,20 +467,20 @@ questions:
     answer: true
     explanation: "Correto. Inibição competitiva: substrato e inibidor disputam o sítio ativo, com Km aparente maior e Vmax mantido."
 
-  - id: qui-bioquimica-inibicao-g03
+  - id: qui-bioquimica-inibicao-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-inibicao]
     statement: "Qual conceito corresponde à descrição: substrato e inibidor disputam o sítio ativo, com Km aparente maior e Vmax mantido?"
     options:
-      - { id: a, text: "Inibidor irreversível" }
-      - { id: b, text: "Inibição acompetitiva" }
-      - { id: c, text: "Inibição competitiva" }
-      - { id: d, text: "Inibição não competitiva" }
-    answer: c
+      - { id: a, text: "Inibição acompetitiva" }
+      - { id: b, text: "Inibidor irreversível" }
+      - { id: c, text: "Inibição não competitiva" }
+      - { id: d, text: "Inibição competitiva" }
+    answer: d
     explanation: "A descrição corresponde a Inibição competitiva: substrato e inibidor disputam o sítio ativo, com Km aparente maior e Vmax mantido."
 
-  - id: qui-bioquimica-inibicao-g04
+  - id: qui-bioquimica-inibicao-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-inibicao]
@@ -461,7 +488,7 @@ questions:
     answer: false
     explanation: "Incorreto. Inibição competitiva: substrato e inibidor disputam o sítio ativo, com Km aparente maior e Vmax mantido. A formulação \"reduz o Vmax e mantém o Km\" é um erro comum."
 
-  - id: qui-bioquimica-inibicao-g05
+  - id: qui-bioquimica-inibicao-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-inibicao]
@@ -474,7 +501,7 @@ questions:
     answer: d
     explanation: "Inibição não competitiva: diminui o Vmax sem alterar o Km."
 
-  - id: qui-bioquimica-inibicao-g06
+  - id: qui-bioquimica-inibicao-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-inibicao]
@@ -482,20 +509,20 @@ questions:
     answer: true
     explanation: "Correto. Inibição não competitiva: diminui o Vmax sem alterar o Km."
 
-  - id: qui-bioquimica-inibicao-g07
+  - id: qui-bioquimica-inibicao-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-inibicao]
     statement: "Qual conceito corresponde à descrição: diminui o Vmax sem alterar o Km?"
     options:
       - { id: a, text: "Inibição acompetitiva" }
-      - { id: b, text: "Inibidor irreversível" }
-      - { id: c, text: "Inibição competitiva" }
-      - { id: d, text: "Inibição não competitiva" }
-    answer: d
+      - { id: b, text: "Inibição competitiva" }
+      - { id: c, text: "Inibição não competitiva" }
+      - { id: d, text: "Inibidor irreversível" }
+    answer: c
     explanation: "A descrição corresponde a Inibição não competitiva: diminui o Vmax sem alterar o Km."
 
-  - id: qui-bioquimica-inibicao-g08
+  - id: qui-bioquimica-inibicao-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-inibicao]
@@ -503,41 +530,41 @@ questions:
     answer: false
     explanation: "Incorreto. Inibição não competitiva: diminui o Vmax sem alterar o Km. A formulação \"aumenta o Vmax sem alterar o Km\" é um erro comum."
 
-  - id: qui-bioquimica-inibicao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-bioquimica-inibicao]
-    statement: "Em relação a Inibição acompetitiva, qual afirmação está correta?"
-    options:
-      - { id: a, text: "modificação covalente da enzima que reduz a quantidade ativa" }
-      - { id: b, text: "o inibidor liga apenas ao substrato livre" }
-      - { id: c, text: "o inibidor liga apenas ao complexo ES, reduzindo Vmax e Km" }
-      - { id: d, text: "substrato e inibidor disputam o sítio ativo, com Km aparente maior e Vmax mantido" }
-    answer: c
-    explanation: "Inibição acompetitiva: o inibidor liga apenas ao complexo ES, reduzindo Vmax e Km."
-
-  - id: qui-bioquimica-inibicao-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-bioquimica-inibicao]
-    statement: "Inibição acompetitiva: o inibidor liga apenas ao complexo ES, reduzindo Vmax e Km."
-    answer: true
-    explanation: "Correto. Inibição acompetitiva: o inibidor liga apenas ao complexo ES, reduzindo Vmax e Km."
-
   - id: qui-bioquimica-carboidratos-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-bioquimica-carboidratos]
+    statement: "Qual dissacarídeo é formado por duas unidades de glicose ligadas α-1,4?"
+    options:
+      - { id: a, text: "trealose" }
+      - { id: b, text: "maltose" }
+      - { id: c, text: "lactose" }
+      - { id: d, text: "sacarose" }
+    answer: b
+    explanation: "Maltose = glicose + glicose (α-1,4). Sacarose = glicose + frutose; lactose = galactose + glicose (β-1,4); trealose = glicose + glicose (α-1,1)."
+
+  - id: qui-bioquimica-carboidratos-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-bioquimica-carboidratos]
+    statement: "A celulose é um polímero de glicose com ligações β-1,4 e não é digerida por humanos por falta de celulase."
+    answer: true
+    explanation: "As ligações β-1,4 dão cadeias rígidas e planas; as enzimas humanas clivam α-glicosídeos, e a microbiota intestinal é que aproveita parte da celulose."
+
+  - id: qui-bioquimica-carboidratos-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-carboidratos]
     statement: "Em relação a Monossacarídeo, qual afirmação está correta?"
     options:
-      - { id: a, text: "classificação pelo grupo carbonila terminal ou interno" }
+      - { id: a, text: "polímero de aminoácidos com ligação peptídica" }
       - { id: b, text: "unidade simples de polihidroxialdeído ou cetona, como a glicose" }
       - { id: c, text: "ligação entre hemiacetais com perda de água" }
-      - { id: d, text: "polímero de aminoácidos com ligação peptídica" }
+      - { id: d, text: "classificação pelo grupo carbonila terminal ou interno" }
     answer: b
     explanation: "Monossacarídeo: unidade simples de polihidroxialdeído ou cetona, como a glicose."
 
-  - id: qui-bioquimica-carboidratos-g02
+  - id: qui-bioquimica-carboidratos-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-carboidratos]
@@ -545,7 +572,7 @@ questions:
     answer: true
     explanation: "Correto. Monossacarídeo: unidade simples de polihidroxialdeído ou cetona, como a glicose."
 
-  - id: qui-bioquimica-carboidratos-g03
+  - id: qui-bioquimica-carboidratos-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-carboidratos]
@@ -558,7 +585,7 @@ questions:
     answer: b
     explanation: "A descrição corresponde a Monossacarídeo: unidade simples de polihidroxialdeído ou cetona, como a glicose."
 
-  - id: qui-bioquimica-carboidratos-g04
+  - id: qui-bioquimica-carboidratos-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-carboidratos]
@@ -566,20 +593,20 @@ questions:
     answer: false
     explanation: "Incorreto. Monossacarídeo: unidade simples de polihidroxialdeído ou cetona, como a glicose. A formulação \"polímero de aminoácidos com ligação peptídica\" é um erro comum."
 
-  - id: qui-bioquimica-carboidratos-g05
+  - id: qui-bioquimica-carboidratos-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-carboidratos]
     statement: "Em relação a Ligação glicosídica, qual afirmação está correta?"
     options:
-      - { id: a, text: "ligação amida entre açúcar e base nitrogenada" }
-      - { id: b, text: "ligação entre hemiacetais com perda de água" }
-      - { id: c, text: "classificação pelo grupo carbonila terminal ou interno" }
-      - { id: d, text: "formas alfa e beta geradas pelo carbono anomérico" }
-    answer: b
+      - { id: a, text: "formas alfa e beta geradas pelo carbono anomérico" }
+      - { id: b, text: "classificação pelo grupo carbonila terminal ou interno" }
+      - { id: c, text: "ligação entre hemiacetais com perda de água" }
+      - { id: d, text: "ligação amida entre açúcar e base nitrogenada" }
+    answer: c
     explanation: "Ligação glicosídica: ligação entre hemiacetais com perda de água."
 
-  - id: qui-bioquimica-carboidratos-g06
+  - id: qui-bioquimica-carboidratos-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-carboidratos]
@@ -587,20 +614,20 @@ questions:
     answer: true
     explanation: "Correto. Ligação glicosídica: ligação entre hemiacetais com perda de água."
 
-  - id: qui-bioquimica-carboidratos-g07
+  - id: qui-bioquimica-carboidratos-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-carboidratos]
     statement: "Qual conceito corresponde à descrição: ligação entre hemiacetais com perda de água?"
     options:
-      - { id: a, text: "Anômeros" }
+      - { id: a, text: "Monossacarídeo" }
       - { id: b, text: "Aldose e cetose" }
       - { id: c, text: "Ligação glicosídica" }
-      - { id: d, text: "Monossacarídeo" }
+      - { id: d, text: "Anômeros" }
     answer: c
     explanation: "A descrição corresponde a Ligação glicosídica: ligação entre hemiacetais com perda de água."
 
-  - id: qui-bioquimica-carboidratos-g08
+  - id: qui-bioquimica-carboidratos-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-carboidratos]
@@ -608,41 +635,41 @@ questions:
     answer: false
     explanation: "Incorreto. Ligação glicosídica: ligação entre hemiacetais com perda de água. A formulação \"ligação amida entre açúcar e base nitrogenada\" é um erro comum."
 
-  - id: qui-bioquimica-carboidratos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-bioquimica-carboidratos]
-    statement: "Em relação a Aldose e cetose, qual afirmação está correta?"
-    options:
-      - { id: a, text: "classificação pela presença de nitrogênio no anel" }
-      - { id: b, text: "formas alfa e beta geradas pelo carbono anomérico" }
-      - { id: c, text: "classificação pelo grupo carbonila terminal ou interno" }
-      - { id: d, text: "unidade simples de polihidroxialdeído ou cetona, como a glicose" }
-    answer: c
-    explanation: "Aldose e cetose: classificação pelo grupo carbonila terminal ou interno."
-
-  - id: qui-bioquimica-carboidratos-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-bioquimica-carboidratos]
-    statement: "Aldose e cetose: classificação pelo grupo carbonila terminal ou interno."
-    answer: true
-    explanation: "Correto. Aldose e cetose: classificação pelo grupo carbonila terminal ou interno."
-
   - id: qui-bioquimica-lipideos-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-bioquimica-lipideos]
+    statement: "O que tende a aumentar a fluidez de uma membrana lipídica?"
+    options:
+      - { id: a, text: "mais insaturações cis nas caudas e temperatura mais alta" }
+      - { id: b, text: "redução da temperatura abaixo da transição de fase" }
+      - { id: c, text: "cadeias mais longas e totalmente saturadas" }
+      - { id: d, text: "remoção das cabeças polares dos fosfolipídios" }
+    answer: a
+    explanation: "Duplas cis encurvam as caudas e dificultam o empacotamento; a temperatura aumenta o movimento. Cadeias longas e saturadas e baixas temperaturas reduzem a fluidez."
+
+  - id: qui-bioquimica-lipideos-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-bioquimica-lipideos]
+    statement: "Fosfolipídios são anfipáticos e formam bicamadas quando dispersos em água."
+    answer: true
+    explanation: "A cabeça polar interage com a água enquanto as caudas apolares se segregam no interior, formando espontaneamente bicamadas e vesículas."
+
+  - id: qui-bioquimica-lipideos-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-lipideos]
     statement: "Em relação a Ácido graxo, qual afirmação está correta?"
     options:
-      - { id: a, text: "cadeia carbônica com carboxila, saturada ou insaturada" }
-      - { id: b, text: "glicerol ou esfingosina com duas caudas apolares e cabeça polar com fosfato" }
-      - { id: c, text: "cadeia com grupo amino em uma das extremidades" }
-      - { id: d, text: "organização com caudas apolares no interior e cabeças polares nas superfícies" }
-    answer: a
+      - { id: a, text: "cadeia com grupo amino em uma das extremidades" }
+      - { id: b, text: "organização com caudas apolares no interior e cabeças polares nas superfícies" }
+      - { id: c, text: "cadeia carbônica com carboxila, saturada ou insaturada" }
+      - { id: d, text: "glicerol ou esfingosina com duas caudas apolares e cabeça polar com fosfato" }
+    answer: c
     explanation: "Ácido graxo: cadeia carbônica com carboxila, saturada ou insaturada."
 
-  - id: qui-bioquimica-lipideos-g02
+  - id: qui-bioquimica-lipideos-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-lipideos]
@@ -650,20 +677,20 @@ questions:
     answer: true
     explanation: "Correto. Ácido graxo: cadeia carbônica com carboxila, saturada ou insaturada."
 
-  - id: qui-bioquimica-lipideos-g03
+  - id: qui-bioquimica-lipideos-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-lipideos]
     statement: "Qual conceito corresponde à descrição: cadeia carbônica com carboxila, saturada ou insaturada?"
     options:
-      - { id: a, text: "Fosfolipídio" }
-      - { id: b, text: "Colesterol" }
-      - { id: c, text: "Ácido graxo" }
-      - { id: d, text: "Bicamada lipídica" }
-    answer: c
+      - { id: a, text: "Colesterol" }
+      - { id: b, text: "Bicamada lipídica" }
+      - { id: c, text: "Fosfolipídio" }
+      - { id: d, text: "Ácido graxo" }
+    answer: d
     explanation: "A descrição corresponde a Ácido graxo: cadeia carbônica com carboxila, saturada ou insaturada."
 
-  - id: qui-bioquimica-lipideos-g04
+  - id: qui-bioquimica-lipideos-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-lipideos]
@@ -671,20 +698,20 @@ questions:
     answer: false
     explanation: "Incorreto. Ácido graxo: cadeia carbônica com carboxila, saturada ou insaturada. A formulação \"cadeia com grupo amino em uma das extremidades\" é um erro comum."
 
-  - id: qui-bioquimica-lipideos-g05
+  - id: qui-bioquimica-lipideos-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-lipideos]
     statement: "Em relação a Fosfolipídio, qual afirmação está correta?"
     options:
-      - { id: a, text: "modula a fluidez e a permeabilidade da membrana animal" }
-      - { id: b, text: "organização com caudas apolares no interior e cabeças polares nas superfícies" }
+      - { id: a, text: "glicerol ou esfingosina com duas caudas apolares e cabeça polar com fosfato" }
+      - { id: b, text: "modula a fluidez e a permeabilidade da membrana animal" }
       - { id: c, text: "molécula totalmente apolar que não forma membranas" }
-      - { id: d, text: "glicerol ou esfingosina com duas caudas apolares e cabeça polar com fosfato" }
-    answer: d
+      - { id: d, text: "organização com caudas apolares no interior e cabeças polares nas superfícies" }
+    answer: a
     explanation: "Fosfolipídio: glicerol ou esfingosina com duas caudas apolares e cabeça polar com fosfato."
 
-  - id: qui-bioquimica-lipideos-g06
+  - id: qui-bioquimica-lipideos-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-lipideos]
@@ -692,7 +719,7 @@ questions:
     answer: true
     explanation: "Correto. Fosfolipídio: glicerol ou esfingosina com duas caudas apolares e cabeça polar com fosfato."
 
-  - id: qui-bioquimica-lipideos-g07
+  - id: qui-bioquimica-lipideos-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-lipideos]
@@ -705,7 +732,7 @@ questions:
     answer: a
     explanation: "A descrição corresponde a Fosfolipídio: glicerol ou esfingosina com duas caudas apolares e cabeça polar com fosfato."
 
-  - id: qui-bioquimica-lipideos-g08
+  - id: qui-bioquimica-lipideos-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-lipideos]
@@ -713,41 +740,43 @@ questions:
     answer: false
     explanation: "Incorreto. Fosfolipídio: glicerol ou esfingosina com duas caudas apolares e cabeça polar com fosfato. A formulação \"molécula totalmente apolar que não forma membranas\" é um erro comum."
 
-  - id: qui-bioquimica-lipideos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-bioquimica-lipideos]
-    statement: "Em relação a Bicamada lipídica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "organização com caudas apolares no interior e cabeças polares nas superfícies" }
-      - { id: b, text: "cadeia carbônica com carboxila, saturada ou insaturada" }
-      - { id: c, text: "arranjo em que as cabeças polares ficam no interior" }
-      - { id: d, text: "modula a fluidez e a permeabilidade da membrana animal" }
-    answer: a
-    explanation: "Bicamada lipídica: organização com caudas apolares no interior e cabeças polares nas superfícies."
-
-  - id: qui-bioquimica-lipideos-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-bioquimica-lipideos]
-    statement: "Bicamada lipídica: organização com caudas apolares no interior e cabeças polares nas superfícies."
-    answer: true
-    explanation: "Correto. Bicamada lipídica: organização com caudas apolares no interior e cabeças polares nas superfícies."
-
   - id: qui-bioquimica-nucleotideos-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-bioquimica-nucleotideos]
+    statement: "Em um DNA de fita dupla, a adenina corresponde a 30% das bases. Pela regra de Chargaff, qual é a porcentagem de guanina? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "A = T = 30%, logo A + T = 60% e G + C = 40%; como G = C, G = 20%."
+
+  - id: qui-bioquimica-nucleotideos-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-bioquimica-nucleotideos]
+    statement: "Por que um DNA com maior teor de G-C é termicamente mais estável?"
+    options:
+      - { id: a, text: "o par G-C forma ligações covalentes entre as fitas" }
+      - { id: b, text: "o par G-C é apolar e se orienta no interior da hélice" }
+      - { id: c, text: "a guanina é maior e empacota melhor no sulco menor" }
+      - { id: d, text: "cada par G-C tem três pontes de hidrogênio, contra duas do A-T" }
+    answer: d
+    explanation: "Mais pontes de hidrogênio por par (3 vs 2) aumentam a estabilidade da dupla hélice, elevando a temperatura de fusão (Tm) do DNA."
+
+  - id: qui-bioquimica-nucleotideos-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-nucleotideos]
     statement: "Em relação a Nucleotídeo, qual afirmação está correta?"
     options:
-      - { id: a, text: "polímero de aminoácidos com ligação peptídica" }
-      - { id: b, text: "duas fitas antiparalelas enroladas com pares de bases no interior" }
+      - { id: a, text: "duas fitas antiparalelas enroladas com pares de bases no interior" }
+      - { id: b, text: "A-T com duas pontes de hidrogênio e G-C com três no DNA" }
       - { id: c, text: "base nitrogenada ligada a açúcar e a um ou mais fosfatos" }
-      - { id: d, text: "A-T com duas pontes de hidrogênio e G-C com três no DNA" }
+      - { id: d, text: "polímero de aminoácidos com ligação peptídica" }
     answer: c
     explanation: "Nucleotídeo: base nitrogenada ligada a açúcar e a um ou mais fosfatos."
 
-  - id: qui-bioquimica-nucleotideos-g02
+  - id: qui-bioquimica-nucleotideos-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-nucleotideos]
@@ -755,7 +784,7 @@ questions:
     answer: true
     explanation: "Correto. Nucleotídeo: base nitrogenada ligada a açúcar e a um ou mais fosfatos."
 
-  - id: qui-bioquimica-nucleotideos-g03
+  - id: qui-bioquimica-nucleotideos-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-nucleotideos]
@@ -763,12 +792,12 @@ questions:
     options:
       - { id: a, text: "Ligação fosfodiéster" }
       - { id: b, text: "Dupla hélice" }
-      - { id: c, text: "Nucleotídeo" }
-      - { id: d, text: "Pareamento de bases" }
-    answer: c
+      - { id: c, text: "Pareamento de bases" }
+      - { id: d, text: "Nucleotídeo" }
+    answer: d
     explanation: "A descrição corresponde a Nucleotídeo: base nitrogenada ligada a açúcar e a um ou mais fosfatos."
 
-  - id: qui-bioquimica-nucleotideos-g04
+  - id: qui-bioquimica-nucleotideos-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-nucleotideos]
@@ -776,20 +805,20 @@ questions:
     answer: false
     explanation: "Incorreto. Nucleotídeo: base nitrogenada ligada a açúcar e a um ou mais fosfatos. A formulação \"polímero de aminoácidos com ligação peptídica\" é um erro comum."
 
-  - id: qui-bioquimica-nucleotideos-g05
+  - id: qui-bioquimica-nucleotideos-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-nucleotideos]
     statement: "Em relação a Pareamento de bases, qual afirmação está correta?"
     options:
-      - { id: a, text: "liga o fosfato ao carbono 3' de um açúcar e ao 5' do seguinte" }
+      - { id: a, text: "A-T com duas pontes de hidrogênio e G-C com três no DNA" }
       - { id: b, text: "duas fitas antiparalelas enroladas com pares de bases no interior" }
       - { id: c, text: "A-G e C-T emparelham pela forma do anel" }
-      - { id: d, text: "A-T com duas pontes de hidrogênio e G-C com três no DNA" }
-    answer: d
+      - { id: d, text: "liga o fosfato ao carbono 3' de um açúcar e ao 5' do seguinte" }
+    answer: a
     explanation: "Pareamento de bases: A-T com duas pontes de hidrogênio e G-C com três no DNA."
 
-  - id: qui-bioquimica-nucleotideos-g06
+  - id: qui-bioquimica-nucleotideos-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-nucleotideos]
@@ -797,20 +826,20 @@ questions:
     answer: true
     explanation: "Correto. Pareamento de bases: A-T com duas pontes de hidrogênio e G-C com três no DNA."
 
-  - id: qui-bioquimica-nucleotideos-g07
+  - id: qui-bioquimica-nucleotideos-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-nucleotideos]
     statement: "Qual conceito corresponde à descrição: A-T com duas pontes de hidrogênio e G-C com três no DNA?"
     options:
-      - { id: a, text: "Pareamento de bases" }
-      - { id: b, text: "Dupla hélice" }
-      - { id: c, text: "Nucleotídeo" }
-      - { id: d, text: "Ligação fosfodiéster" }
-    answer: a
+      - { id: a, text: "Nucleotídeo" }
+      - { id: b, text: "Ligação fosfodiéster" }
+      - { id: c, text: "Pareamento de bases" }
+      - { id: d, text: "Dupla hélice" }
+    answer: c
     explanation: "A descrição corresponde a Pareamento de bases: A-T com duas pontes de hidrogênio e G-C com três no DNA."
 
-  - id: qui-bioquimica-nucleotideos-g08
+  - id: qui-bioquimica-nucleotideos-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-nucleotideos]
@@ -818,41 +847,43 @@ questions:
     answer: false
     explanation: "Incorreto. Pareamento de bases: A-T com duas pontes de hidrogênio e G-C com três no DNA. A formulação \"A-G e C-T emparelham pela forma do anel\" é um erro comum."
 
-  - id: qui-bioquimica-nucleotideos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-bioquimica-nucleotideos]
-    statement: "Em relação a Dupla hélice, qual afirmação está correta?"
-    options:
-      - { id: a, text: "fita simples com bases sempre expostas ao solvente" }
-      - { id: b, text: "base nitrogenada ligada a açúcar e a um ou mais fosfatos" }
-      - { id: c, text: "duas fitas antiparalelas enroladas com pares de bases no interior" }
-      - { id: d, text: "liga o fosfato ao carbono 3' de um açúcar e ao 5' do seguinte" }
-    answer: c
-    explanation: "Dupla hélice: duas fitas antiparalelas enroladas com pares de bases no interior."
-
-  - id: qui-bioquimica-nucleotideos-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-bioquimica-nucleotideos]
-    statement: "Dupla hélice: duas fitas antiparalelas enroladas com pares de bases no interior."
-    answer: true
-    explanation: "Correto. Dupla hélice: duas fitas antiparalelas enroladas com pares de bases no interior."
-
   - id: qui-bioquimica-sintese-proteinas-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-bioquimica-sintese-proteinas]
+    statement: "Um RNAm sem sinal de parada tem 174 nucleotídeos na região codificadora. Quantos aminoácidos são traduzidos, considerando códons de três bases? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 58
+    explanation: "Cada códon tem 3 bases: 174/3 = 58 códons, portanto 58 aminoácidos."
+
+  - id: qui-bioquimica-sintese-proteinas-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-bioquimica-sintese-proteinas]
+    statement: "Em que direção o ribossomo lê o RNAm?"
+    options:
+      - { id: a, text: "de 3' para 5', no sentido inverso da síntese de RNA" }
+      - { id: b, text: "em ambos os sentidos, dependendo da enzima" }
+      - { id: c, text: "de 5' para 3', pareando o anticódon do RNAt pelo códon" }
+      - { id: d, text: "pela extremidade da cauda poli-A até o cap 5'" }
+    answer: c
+    explanation: "O RNAm é lido 5'→3'; os RNAt trazem anticódons antiparalelos e entregam aminoácidos na ordem dos códons."
+
+  - id: qui-bioquimica-sintese-proteinas-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-sintese-proteinas]
     statement: "Em relação a Códon, qual afirmação está correta?"
     options:
-      - { id: a, text: "síntese de RNA a partir do molde de DNA pela RNA polimerase" }
-      - { id: b, text: "trinca do RNAt que pareia com o códon" }
-      - { id: c, text: "trinca de nucleotídeos do RNAm que especifica um aminoácido ou sinal de parada" }
-      - { id: d, text: "aminoácido ligado ao RNAt sem relação com a trinca" }
-    answer: c
+      - { id: a, text: "aminoácido ligado ao RNAt sem relação com a trinca" }
+      - { id: b, text: "trinca de nucleotídeos do RNAm que especifica um aminoácido ou sinal de parada" }
+      - { id: c, text: "síntese de RNA a partir do molde de DNA pela RNA polimerase" }
+      - { id: d, text: "trinca do RNAt que pareia com o códon" }
+    answer: b
     explanation: "Códon: trinca de nucleotídeos do RNAm que especifica um aminoácido ou sinal de parada."
 
-  - id: qui-bioquimica-sintese-proteinas-g02
+  - id: qui-bioquimica-sintese-proteinas-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-sintese-proteinas]
@@ -860,20 +891,20 @@ questions:
     answer: true
     explanation: "Correto. Códon: trinca de nucleotídeos do RNAm que especifica um aminoácido ou sinal de parada."
 
-  - id: qui-bioquimica-sintese-proteinas-g03
+  - id: qui-bioquimica-sintese-proteinas-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-sintese-proteinas]
     statement: "Qual conceito corresponde à descrição: trinca de nucleotídeos do RNAm que especifica um aminoácido ou sinal de parada?"
     options:
-      - { id: a, text: "Anticódon" }
-      - { id: b, text: "Códon" }
-      - { id: c, text: "Tradução" }
+      - { id: a, text: "Códon" }
+      - { id: b, text: "Tradução" }
+      - { id: c, text: "Anticódon" }
       - { id: d, text: "Transcrição" }
-    answer: b
+    answer: a
     explanation: "A descrição corresponde a Códon: trinca de nucleotídeos do RNAm que especifica um aminoácido ou sinal de parada."
 
-  - id: qui-bioquimica-sintese-proteinas-g04
+  - id: qui-bioquimica-sintese-proteinas-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-sintese-proteinas]
@@ -881,20 +912,20 @@ questions:
     answer: false
     explanation: "Incorreto. Códon: trinca de nucleotídeos do RNAm que especifica um aminoácido ou sinal de parada. A formulação \"aminoácido ligado ao RNAt sem relação com a trinca\" é um erro comum."
 
-  - id: qui-bioquimica-sintese-proteinas-g05
+  - id: qui-bioquimica-sintese-proteinas-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-sintese-proteinas]
     statement: "Em relação a Anticódon, qual afirmação está correta?"
     options:
-      - { id: a, text: "trinca do RNAt que pareia com o códon" }
-      - { id: b, text: "leitura dos códons pelos ribossomos com RNAt e peptidiltransferase" }
-      - { id: c, text: "sequência do RNAm que codifica a proteína inteira" }
-      - { id: d, text: "síntese de RNA a partir do molde de DNA pela RNA polimerase" }
-    answer: a
+      - { id: a, text: "leitura dos códons pelos ribossomos com RNAt e peptidiltransferase" }
+      - { id: b, text: "trinca do RNAt que pareia com o códon" }
+      - { id: c, text: "síntese de RNA a partir do molde de DNA pela RNA polimerase" }
+      - { id: d, text: "sequência do RNAm que codifica a proteína inteira" }
+    answer: b
     explanation: "Anticódon: trinca do RNAt que pareia com o códon."
 
-  - id: qui-bioquimica-sintese-proteinas-g06
+  - id: qui-bioquimica-sintese-proteinas-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-sintese-proteinas]
@@ -902,7 +933,7 @@ questions:
     answer: true
     explanation: "Correto. Anticódon: trinca do RNAt que pareia com o códon."
 
-  - id: qui-bioquimica-sintese-proteinas-g07
+  - id: qui-bioquimica-sintese-proteinas-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-sintese-proteinas]
@@ -915,34 +946,13 @@ questions:
     answer: b
     explanation: "A descrição corresponde a Anticódon: trinca do RNAt que pareia com o códon."
 
-  - id: qui-bioquimica-sintese-proteinas-g08
+  - id: qui-bioquimica-sintese-proteinas-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-sintese-proteinas]
     statement: "Anticódon: sequência do RNAm que codifica a proteína inteira."
     answer: false
     explanation: "Incorreto. Anticódon: trinca do RNAt que pareia com o códon. A formulação \"sequência do RNAm que codifica a proteína inteira\" é um erro comum."
-
-  - id: qui-bioquimica-sintese-proteinas-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-bioquimica-sintese-proteinas]
-    statement: "Em relação a Transcrição, qual afirmação está correta?"
-    options:
-      - { id: a, text: "trinca de nucleotídeos do RNAm que especifica um aminoácido ou sinal de parada" }
-      - { id: b, text: "síntese de RNA a partir do molde de DNA pela RNA polimerase" }
-      - { id: c, text: "leitura dos códons pelos ribossomos com RNAt e peptidiltransferase" }
-      - { id: d, text: "síntese de proteína no ribossomo" }
-    answer: b
-    explanation: "Transcrição: síntese de RNA a partir do molde de DNA pela RNA polimerase."
-
-  - id: qui-bioquimica-sintese-proteinas-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-bioquimica-sintese-proteinas]
-    statement: "Transcrição: síntese de RNA a partir do molde de DNA pela RNA polimerase."
-    answer: true
-    explanation: "Correto. Transcrição: síntese de RNA a partir do molde de DNA pela RNA polimerase."
 
   - id: qui-bioquimica-glicolise-g01
     type: numeric
@@ -956,18 +966,31 @@ questions:
 
   - id: qui-bioquimica-glicolise-g02
     type: multiple_choice
+    difficulty: hard
+    skills: [qui-bioquimica-glicolise]
+    statement: "Na fermentação láctica, qual é o aceptor de elétrons do NADH?"
+    options:
+      - { id: a, text: "o piruvato, que é reduzido a lactato" }
+      - { id: b, text: "o acetil-CoA, que forma citrato" }
+      - { id: c, text: "o FAD, que se reduz a FADH2" }
+      - { id: d, text: "o oxigênio molecular, que forma água" }
+    answer: a
+    explanation: "Sem O2, a lactato desidrogenase transfere os elétrons do NADH ao piruvato, formando lactato e regenerando NAD+ para a glicólise continuar."
+
+  - id: qui-bioquimica-glicolise-g03
+    type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-glicolise]
     statement: "Em relação a Glicólise, qual afirmação está correta?"
     options:
-      - { id: a, text: "conversão de glicose em piruvato com saldo de ATP e NADH" }
-      - { id: b, text: "etapas que consomem ATP antes da clivagem da glicose" }
-      - { id: c, text: "enzima regulatória que catalisa a etapa comprometida da glicólise" }
-      - { id: d, text: "oxidação completa do piruvato a CO2 e água" }
-    answer: a
+      - { id: a, text: "oxidação completa do piruvato a CO2 e água" }
+      - { id: b, text: "enzima regulatória que catalisa a etapa comprometida da glicólise" }
+      - { id: c, text: "conversão de glicose em piruvato com saldo de ATP e NADH" }
+      - { id: d, text: "etapas que consomem ATP antes da clivagem da glicose" }
+    answer: c
     explanation: "Glicólise: conversão de glicose em piruvato com saldo de ATP e NADH."
 
-  - id: qui-bioquimica-glicolise-g03
+  - id: qui-bioquimica-glicolise-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-glicolise]
@@ -975,20 +998,20 @@ questions:
     answer: true
     explanation: "Correto. Glicólise: conversão de glicose em piruvato com saldo de ATP e NADH."
 
-  - id: qui-bioquimica-glicolise-g04
+  - id: qui-bioquimica-glicolise-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-glicolise]
     statement: "Qual conceito corresponde à descrição: conversão de glicose em piruvato com saldo de ATP e NADH?"
     options:
-      - { id: a, text: "Fermentação" }
-      - { id: b, text: "Glicólise" }
-      - { id: c, text: "Fosfofrutoquinase" }
-      - { id: d, text: "Fase de investimento" }
-    answer: b
+      - { id: a, text: "Glicólise" }
+      - { id: b, text: "Fosfofrutoquinase" }
+      - { id: c, text: "Fase de investimento" }
+      - { id: d, text: "Fermentação" }
+    answer: a
     explanation: "A descrição corresponde a Glicólise: conversão de glicose em piruvato com saldo de ATP e NADH."
 
-  - id: qui-bioquimica-glicolise-g05
+  - id: qui-bioquimica-glicolise-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-glicolise]
@@ -996,20 +1019,20 @@ questions:
     answer: false
     explanation: "Incorreto. Glicólise: conversão de glicose em piruvato com saldo de ATP e NADH. A formulação \"oxidação completa do piruvato a CO2 e água\" é um erro comum."
 
-  - id: qui-bioquimica-glicolise-g06
+  - id: qui-bioquimica-glicolise-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-glicolise]
     statement: "Em relação a Fase de investimento, qual afirmação está correta?"
     options:
-      - { id: a, text: "enzima regulatória que catalisa a etapa comprometida da glicólise" }
-      - { id: b, text: "etapas que produzem ATP líquido no início" }
-      - { id: c, text: "etapas que consomem ATP antes da clivagem da glicose" }
-      - { id: d, text: "regenera NAD+ a partir de NADH na ausência de O2" }
-    answer: c
+      - { id: a, text: "etapas que produzem ATP líquido no início" }
+      - { id: b, text: "enzima regulatória que catalisa a etapa comprometida da glicólise" }
+      - { id: c, text: "regenera NAD+ a partir de NADH na ausência de O2" }
+      - { id: d, text: "etapas que consomem ATP antes da clivagem da glicose" }
+    answer: d
     explanation: "Fase de investimento: etapas que consomem ATP antes da clivagem da glicose."
 
-  - id: qui-bioquimica-glicolise-g07
+  - id: qui-bioquimica-glicolise-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-glicolise]
@@ -1017,39 +1040,26 @@ questions:
     answer: true
     explanation: "Correto. Fase de investimento: etapas que consomem ATP antes da clivagem da glicose."
 
-  - id: qui-bioquimica-glicolise-g08
+  - id: qui-bioquimica-glicolise-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-glicolise]
     statement: "Qual conceito corresponde à descrição: etapas que consomem ATP antes da clivagem da glicose?"
     options:
-      - { id: a, text: "Fermentação" }
-      - { id: b, text: "Glicólise" }
-      - { id: c, text: "Fase de investimento" }
-      - { id: d, text: "Fosfofrutoquinase" }
-    answer: c
+      - { id: a, text: "Fase de investimento" }
+      - { id: b, text: "Fermentação" }
+      - { id: c, text: "Fosfofrutoquinase" }
+      - { id: d, text: "Glicólise" }
+    answer: a
     explanation: "A descrição corresponde a Fase de investimento: etapas que consomem ATP antes da clivagem da glicose."
 
-  - id: qui-bioquimica-glicolise-g09
+  - id: qui-bioquimica-glicolise-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-glicolise]
     statement: "Fase de investimento: etapas que produzem ATP líquido no início."
     answer: false
     explanation: "Incorreto. Fase de investimento: etapas que consomem ATP antes da clivagem da glicose. A formulação \"etapas que produzem ATP líquido no início\" é um erro comum."
-
-  - id: qui-bioquimica-glicolise-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-bioquimica-glicolise]
-    statement: "Em relação a Fosfofrutoquinase, qual afirmação está correta?"
-    options:
-      - { id: a, text: "conversão de glicose em piruvato com saldo de ATP e NADH" }
-      - { id: b, text: "enzima que converte piruvato em acetil-CoA" }
-      - { id: c, text: "enzima regulatória que catalisa a etapa comprometida da glicólise" }
-      - { id: d, text: "regenera NAD+ a partir de NADH na ausência de O2" }
-    answer: c
-    explanation: "Fosfofrutoquinase: enzima regulatória que catalisa a etapa comprometida da glicólise."
 
   - id: qui-bioquimica-krebs-g01
     type: numeric
@@ -1063,18 +1073,31 @@ questions:
 
   - id: qui-bioquimica-krebs-g02
     type: multiple_choice
+    difficulty: hard
+    skills: [qui-bioquimica-krebs]
+    statement: "O que significa dizer que o ciclo de Krebs é anfibólico?"
+    options:
+      - { id: a, text: "ele só funciona em anaerobiose, alternando com a fermentação" }
+      - { id: b, text: "ele serve tanto ao catabolismo oxidativo quanto à biossíntese, com intermediários repostos por anaplerose" }
+      - { id: c, text: "ele produz duas vezes mais ATP do que a glicólise" }
+      - { id: d, text: "ele ocorre em duas células diferentes, mitocôndria e citosol" }
+    answer: b
+    explanation: "Intermediários como oxaloacetato e α-cetoglutarato são precursores de aminoácidos e outros compostos; reações anapleróticas repõem o que é desviado."
+
+  - id: qui-bioquimica-krebs-g03
+    type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-krebs]
     statement: "Em relação a Ciclo de Krebs, qual afirmação está correta?"
     options:
-      - { id: a, text: "piruvato desidrogenase converte piruvato em acetil-CoA com NADH e CO2" }
-      - { id: b, text: "oxidação de acetil-CoA a CO2 com produção de NADH, FADH2 e GTP" }
-      - { id: c, text: "enzima que condensa acetil-CoA e oxaloacetato em citrato" }
-      - { id: d, text: "conversão de glicose em piruvato sem descarboxilação" }
-    answer: b
+      - { id: a, text: "oxidação de acetil-CoA a CO2 com produção de NADH, FADH2 e GTP" }
+      - { id: b, text: "conversão de glicose em piruvato sem descarboxilação" }
+      - { id: c, text: "piruvato desidrogenase converte piruvato em acetil-CoA com NADH e CO2" }
+      - { id: d, text: "enzima que condensa acetil-CoA e oxaloacetato em citrato" }
+    answer: a
     explanation: "Ciclo de Krebs: oxidação de acetil-CoA a CO2 com produção de NADH, FADH2 e GTP."
 
-  - id: qui-bioquimica-krebs-g03
+  - id: qui-bioquimica-krebs-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-krebs]
@@ -1082,20 +1105,20 @@ questions:
     answer: true
     explanation: "Correto. Ciclo de Krebs: oxidação de acetil-CoA a CO2 com produção de NADH, FADH2 e GTP."
 
-  - id: qui-bioquimica-krebs-g04
+  - id: qui-bioquimica-krebs-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-krebs]
     statement: "Qual conceito corresponde à descrição: oxidação de acetil-CoA a CO2 com produção de NADH, FADH2 e GTP?"
     options:
-      - { id: a, text: "Ciclo de Krebs" }
+      - { id: a, text: "Descarboxilação oxidativa" }
       - { id: b, text: "Anaplerose" }
-      - { id: c, text: "Descarboxilação oxidativa" }
+      - { id: c, text: "Ciclo de Krebs" }
       - { id: d, text: "Citrato sintase" }
-    answer: a
+    answer: c
     explanation: "A descrição corresponde a Ciclo de Krebs: oxidação de acetil-CoA a CO2 com produção de NADH, FADH2 e GTP."
 
-  - id: qui-bioquimica-krebs-g05
+  - id: qui-bioquimica-krebs-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-krebs]
@@ -1103,20 +1126,20 @@ questions:
     answer: false
     explanation: "Incorreto. Ciclo de Krebs: oxidação de acetil-CoA a CO2 com produção de NADH, FADH2 e GTP. A formulação \"conversão de glicose em piruvato sem descarboxilação\" é um erro comum."
 
-  - id: qui-bioquimica-krebs-g06
+  - id: qui-bioquimica-krebs-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-krebs]
     statement: "Em relação a Citrato sintase, qual afirmação está correta?"
     options:
-      - { id: a, text: "reação que repõe intermediários do ciclo usados em biossíntese" }
-      - { id: b, text: "enzima que condensa acetil-CoA e oxaloacetato em citrato" }
+      - { id: a, text: "enzima que condensa acetil-CoA e oxaloacetato em citrato" }
+      - { id: b, text: "reação que repõe intermediários do ciclo usados em biossíntese" }
       - { id: c, text: "piruvato desidrogenase converte piruvato em acetil-CoA com NADH e CO2" }
       - { id: d, text: "enzima que converte piruvato em lactato" }
-    answer: b
+    answer: a
     explanation: "Citrato sintase: enzima que condensa acetil-CoA e oxaloacetato em citrato."
 
-  - id: qui-bioquimica-krebs-g07
+  - id: qui-bioquimica-krebs-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-krebs]
@@ -1124,39 +1147,26 @@ questions:
     answer: true
     explanation: "Correto. Citrato sintase: enzima que condensa acetil-CoA e oxaloacetato em citrato."
 
-  - id: qui-bioquimica-krebs-g08
+  - id: qui-bioquimica-krebs-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-krebs]
     statement: "Qual conceito corresponde à descrição: enzima que condensa acetil-CoA e oxaloacetato em citrato?"
     options:
-      - { id: a, text: "Ciclo de Krebs" }
-      - { id: b, text: "Anaplerose" }
-      - { id: c, text: "Citrato sintase" }
-      - { id: d, text: "Descarboxilação oxidativa" }
-    answer: c
+      - { id: a, text: "Anaplerose" }
+      - { id: b, text: "Descarboxilação oxidativa" }
+      - { id: c, text: "Ciclo de Krebs" }
+      - { id: d, text: "Citrato sintase" }
+    answer: d
     explanation: "A descrição corresponde a Citrato sintase: enzima que condensa acetil-CoA e oxaloacetato em citrato."
 
-  - id: qui-bioquimica-krebs-g09
+  - id: qui-bioquimica-krebs-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-krebs]
     statement: "Citrato sintase: enzima que converte piruvato em lactato."
     answer: false
     explanation: "Incorreto. Citrato sintase: enzima que condensa acetil-CoA e oxaloacetato em citrato. A formulação \"enzima que converte piruvato em lactato\" é um erro comum."
-
-  - id: qui-bioquimica-krebs-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-bioquimica-krebs]
-    statement: "Em relação a Descarboxilação oxidativa, qual afirmação está correta?"
-    options:
-      - { id: a, text: "conversão de acetil-CoA em glicose no ciclo" }
-      - { id: b, text: "oxidação de acetil-CoA a CO2 com produção de NADH, FADH2 e GTP" }
-      - { id: c, text: "piruvato desidrogenase converte piruvato em acetil-CoA com NADH e CO2" }
-      - { id: d, text: "reação que repõe intermediários do ciclo usados em biossíntese" }
-    answer: c
-    explanation: "Descarboxilação oxidativa: piruvato desidrogenase converte piruvato em acetil-CoA com NADH e CO2."
 
   - id: qui-bioquimica-fosforilacao-oxidativa-g01
     type: numeric
@@ -1170,18 +1180,31 @@ questions:
 
   - id: qui-bioquimica-fosforilacao-oxidativa-g02
     type: multiple_choice
+    difficulty: hard
+    skills: [qui-bioquimica-fosforilacao-oxidativa]
+    statement: "O que um desacoplador como o 2,4-dinitrofenol causa à mitocôndria?"
+    options:
+      - { id: a, text: "aumenta o gradiente de prótons e a síntese de ATP" }
+      - { id: b, text: "inibe a beta-oxidação no citosol" }
+      - { id: c, text: "bloqueia a cadeia respiratória por completo, parando o transporte de elétrons" }
+      - { id: d, text: "os prótons retornam sem passar pela ATP sintase, reduzindo o ATP e liberando a energia como calor" }
+    answer: d
+    explanation: "O desacoplador transporta H+ pela membrana interna, dissipando o gradiente quimiosmótico; a cadeia continua oxidando substratos, mas menos ATP é sintetizado e o restante vira calor."
+
+  - id: qui-bioquimica-fosforilacao-oxidativa-g03
+    type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-fosforilacao-oxidativa]
     statement: "Em relação a Cadeia respiratória, qual afirmação está correta?"
     options:
-      - { id: a, text: "síntese de ATP sem transferência de elétrons" }
-      - { id: b, text: "enzima F0F1 que converte o gradiente de prótons em ATP" }
-      - { id: c, text: "gradiente de prótons que impulsiona a ATP sintase" }
-      - { id: d, text: "transferência de elétrons do NADH e FADH2 ao O2 com bombeamento de prótons" }
-    answer: d
+      - { id: a, text: "gradiente de prótons que impulsiona a ATP sintase" }
+      - { id: b, text: "síntese de ATP sem transferência de elétrons" }
+      - { id: c, text: "transferência de elétrons do NADH e FADH2 ao O2 com bombeamento de prótons" }
+      - { id: d, text: "enzima F0F1 que converte o gradiente de prótons em ATP" }
+    answer: c
     explanation: "Cadeia respiratória: transferência de elétrons do NADH e FADH2 ao O2 com bombeamento de prótons."
 
-  - id: qui-bioquimica-fosforilacao-oxidativa-g03
+  - id: qui-bioquimica-fosforilacao-oxidativa-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-fosforilacao-oxidativa]
@@ -1189,20 +1212,20 @@ questions:
     answer: true
     explanation: "Correto. Cadeia respiratória: transferência de elétrons do NADH e FADH2 ao O2 com bombeamento de prótons."
 
-  - id: qui-bioquimica-fosforilacao-oxidativa-g04
+  - id: qui-bioquimica-fosforilacao-oxidativa-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-fosforilacao-oxidativa]
     statement: "Qual conceito corresponde à descrição: transferência de elétrons do NADH e FADH2 ao O2 com bombeamento de prótons?"
     options:
-      - { id: a, text: "Desacoplador" }
-      - { id: b, text: "Cadeia respiratória" }
-      - { id: c, text: "ATP sintase" }
-      - { id: d, text: "Quimiosmose" }
-    answer: b
+      - { id: a, text: "ATP sintase" }
+      - { id: b, text: "Quimiosmose" }
+      - { id: c, text: "Desacoplador" }
+      - { id: d, text: "Cadeia respiratória" }
+    answer: d
     explanation: "A descrição corresponde a Cadeia respiratória: transferência de elétrons do NADH e FADH2 ao O2 com bombeamento de prótons."
 
-  - id: qui-bioquimica-fosforilacao-oxidativa-g05
+  - id: qui-bioquimica-fosforilacao-oxidativa-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-fosforilacao-oxidativa]
@@ -1210,20 +1233,20 @@ questions:
     answer: false
     explanation: "Incorreto. Cadeia respiratória: transferência de elétrons do NADH e FADH2 ao O2 com bombeamento de prótons. A formulação \"síntese de ATP sem transferência de elétrons\" é um erro comum."
 
-  - id: qui-bioquimica-fosforilacao-oxidativa-g06
+  - id: qui-bioquimica-fosforilacao-oxidativa-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-fosforilacao-oxidativa]
     statement: "Em relação a Quimiosmose, qual afirmação está correta?"
     options:
-      - { id: a, text: "gradiente de prótons que impulsiona a ATP sintase" }
-      - { id: b, text: "permite o retorno de prótons sem sintetizar ATP, dissipando energia como calor" }
-      - { id: c, text: "gradiente de sódio que impulsiona a bomba de ATP" }
-      - { id: d, text: "enzima F0F1 que converte o gradiente de prótons em ATP" }
-    answer: a
+      - { id: a, text: "enzima F0F1 que converte o gradiente de prótons em ATP" }
+      - { id: b, text: "gradiente de sódio que impulsiona a bomba de ATP" }
+      - { id: c, text: "permite o retorno de prótons sem sintetizar ATP, dissipando energia como calor" }
+      - { id: d, text: "gradiente de prótons que impulsiona a ATP sintase" }
+    answer: d
     explanation: "Quimiosmose: gradiente de prótons que impulsiona a ATP sintase."
 
-  - id: qui-bioquimica-fosforilacao-oxidativa-g07
+  - id: qui-bioquimica-fosforilacao-oxidativa-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-fosforilacao-oxidativa]
@@ -1231,20 +1254,20 @@ questions:
     answer: true
     explanation: "Correto. Quimiosmose: gradiente de prótons que impulsiona a ATP sintase."
 
-  - id: qui-bioquimica-fosforilacao-oxidativa-g08
+  - id: qui-bioquimica-fosforilacao-oxidativa-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-fosforilacao-oxidativa]
     statement: "Qual conceito corresponde à descrição: gradiente de prótons que impulsiona a ATP sintase?"
     options:
-      - { id: a, text: "Quimiosmose" }
-      - { id: b, text: "ATP sintase" }
-      - { id: c, text: "Cadeia respiratória" }
+      - { id: a, text: "Cadeia respiratória" }
+      - { id: b, text: "Quimiosmose" }
+      - { id: c, text: "ATP sintase" }
       - { id: d, text: "Desacoplador" }
-    answer: a
+    answer: b
     explanation: "A descrição corresponde a Quimiosmose: gradiente de prótons que impulsiona a ATP sintase."
 
-  - id: qui-bioquimica-fosforilacao-oxidativa-g09
+  - id: qui-bioquimica-fosforilacao-oxidativa-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-fosforilacao-oxidativa]
@@ -1252,33 +1275,43 @@ questions:
     answer: false
     explanation: "Incorreto. Quimiosmose: gradiente de prótons que impulsiona a ATP sintase. A formulação \"gradiente de sódio que impulsiona a bomba de ATP\" é um erro comum."
 
-  - id: qui-bioquimica-fosforilacao-oxidativa-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-bioquimica-fosforilacao-oxidativa]
-    statement: "Em relação a ATP sintase, qual afirmação está correta?"
-    options:
-      - { id: a, text: "permite o retorno de prótons sem sintetizar ATP, dissipando energia como calor" }
-      - { id: b, text: "transferência de elétrons do NADH e FADH2 ao O2 com bombeamento de prótons" }
-      - { id: c, text: "enzima F0F1 que converte o gradiente de prótons em ATP" }
-      - { id: d, text: "complexo que apenas hidrolisa ATP em todas as condições" }
-    answer: c
-    explanation: "ATP sintase: enzima F0F1 que converte o gradiente de prótons em ATP."
-
   - id: qui-bioquimica-lipideos-metabolismo-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-bioquimica-lipideos-metabolismo]
+    statement: "Um ácido graxo saturado de 18 carbonos, com número par de carbonos, sofre quantas voltas completas de beta-oxidação? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Cada volta remove 2 carbonos (acetil-CoA): voltas = C/2 − 1 = 18/2 − 1 = 8 (a última libera 2 acetil-CoA)."
+
+  - id: qui-bioquimica-lipideos-metabolismo-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-bioquimica-lipideos-metabolismo]
+    statement: "Em jejum prolongado, qual é a origem dos corpos cetônicos?"
+    options:
+      - { id: a, text: "a glicólise anaeróbia nos músculos, que os libera no sangue" }
+      - { id: b, text: "a síntese de glicose a partir de acetil-CoA no fígado" }
+      - { id: c, text: "a degradação de aminoácidos no intestino" }
+      - { id: d, text: "a oxidação de ácidos graxos no fígado, que os exporta como combustível para outros tecidos" }
+    answer: d
+    explanation: "Com baixa disponibilidade de glicose, a beta-oxidação hepática produz acetil-CoA em excesso, convertido em acetoacetato e β-hidroxibutirato, usados por cérebro, músculo e rins."
+
+  - id: qui-bioquimica-lipideos-metabolismo-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-lipideos-metabolismo]
     statement: "Em relação a Beta-oxidação, qual afirmação está correta?"
     options:
-      - { id: a, text: "síntese de ácido graxo a partir de acetil-CoA no mesmo sentido" }
-      - { id: b, text: "remove acetil-CoA da cadeia graxa gerando NADH e FADH2" }
-      - { id: c, text: "formação de corpos cetônicos no fígado em jejum" }
-      - { id: d, text: "transporta ácidos graxos ativados para a matriz mitocondrial" }
-    answer: b
+      - { id: a, text: "transporta ácidos graxos ativados para a matriz mitocondrial" }
+      - { id: b, text: "síntese de ácido graxo a partir de acetil-CoA no mesmo sentido" }
+      - { id: c, text: "remove acetil-CoA da cadeia graxa gerando NADH e FADH2" }
+      - { id: d, text: "formação de corpos cetônicos no fígado em jejum" }
+    answer: c
     explanation: "Beta-oxidação: remove acetil-CoA da cadeia graxa gerando NADH e FADH2."
 
-  - id: qui-bioquimica-lipideos-metabolismo-g02
+  - id: qui-bioquimica-lipideos-metabolismo-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-lipideos-metabolismo]
@@ -1286,20 +1319,20 @@ questions:
     answer: true
     explanation: "Correto. Beta-oxidação: remove acetil-CoA da cadeia graxa gerando NADH e FADH2."
 
-  - id: qui-bioquimica-lipideos-metabolismo-g03
+  - id: qui-bioquimica-lipideos-metabolismo-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-lipideos-metabolismo]
     statement: "Qual conceito corresponde à descrição: remove acetil-CoA da cadeia graxa gerando NADH e FADH2?"
     options:
-      - { id: a, text: "Lipólise" }
-      - { id: b, text: "Cetogênese" }
-      - { id: c, text: "Beta-oxidação" }
+      - { id: a, text: "Cetogênese" }
+      - { id: b, text: "Beta-oxidação" }
+      - { id: c, text: "Lipólise" }
       - { id: d, text: "Carnitina" }
-    answer: c
+    answer: b
     explanation: "A descrição corresponde a Beta-oxidação: remove acetil-CoA da cadeia graxa gerando NADH e FADH2."
 
-  - id: qui-bioquimica-lipideos-metabolismo-g04
+  - id: qui-bioquimica-lipideos-metabolismo-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-lipideos-metabolismo]
@@ -1307,7 +1340,7 @@ questions:
     answer: false
     explanation: "Incorreto. Beta-oxidação: remove acetil-CoA da cadeia graxa gerando NADH e FADH2. A formulação \"síntese de ácido graxo a partir de acetil-CoA no mesmo sentido\" é um erro comum."
 
-  - id: qui-bioquimica-lipideos-metabolismo-g05
+  - id: qui-bioquimica-lipideos-metabolismo-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-lipideos-metabolismo]
@@ -1320,7 +1353,7 @@ questions:
     answer: b
     explanation: "Cetogênese: formação de corpos cetônicos no fígado em jejum."
 
-  - id: qui-bioquimica-lipideos-metabolismo-g06
+  - id: qui-bioquimica-lipideos-metabolismo-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-lipideos-metabolismo]
@@ -1328,20 +1361,20 @@ questions:
     answer: true
     explanation: "Correto. Cetogênese: formação de corpos cetônicos no fígado em jejum."
 
-  - id: qui-bioquimica-lipideos-metabolismo-g07
+  - id: qui-bioquimica-lipideos-metabolismo-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-lipideos-metabolismo]
     statement: "Qual conceito corresponde à descrição: formação de corpos cetônicos no fígado em jejum?"
     options:
-      - { id: a, text: "Beta-oxidação" }
-      - { id: b, text: "Cetogênese" }
-      - { id: c, text: "Lipólise" }
-      - { id: d, text: "Carnitina" }
-    answer: b
+      - { id: a, text: "Lipólise" }
+      - { id: b, text: "Beta-oxidação" }
+      - { id: c, text: "Carnitina" }
+      - { id: d, text: "Cetogênese" }
+    answer: d
     explanation: "A descrição corresponde a Cetogênese: formação de corpos cetônicos no fígado em jejum."
 
-  - id: qui-bioquimica-lipideos-metabolismo-g08
+  - id: qui-bioquimica-lipideos-metabolismo-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-lipideos-metabolismo]
@@ -1349,41 +1382,41 @@ questions:
     answer: false
     explanation: "Incorreto. Cetogênese: formação de corpos cetônicos no fígado em jejum. A formulação \"síntese de glicose a partir de corpos cetônicos no fígado\" é um erro comum."
 
-  - id: qui-bioquimica-lipideos-metabolismo-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-bioquimica-lipideos-metabolismo]
-    statement: "Em relação a Carnitina, qual afirmação está correta?"
-    options:
-      - { id: a, text: "remove acetil-CoA da cadeia graxa gerando NADH e FADH2" }
-      - { id: b, text: "enzima que hidrolisa triglicerídeos no citosol" }
-      - { id: c, text: "hidrólise de triglicerídeos liberando ácidos graxos e glicerol" }
-      - { id: d, text: "transporta ácidos graxos ativados para a matriz mitocondrial" }
-    answer: d
-    explanation: "Carnitina: transporta ácidos graxos ativados para a matriz mitocondrial."
-
-  - id: qui-bioquimica-lipideos-metabolismo-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-bioquimica-lipideos-metabolismo]
-    statement: "Carnitina: transporta ácidos graxos ativados para a matriz mitocondrial."
-    answer: true
-    explanation: "Correto. Carnitina: transporta ácidos graxos ativados para a matriz mitocondrial."
-
   - id: qui-bioquimica-regulacao-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-bioquimica-regulacao]
+    statement: "Como o glucagon afeta a glicemia?"
+    options:
+      - { id: a, text: "estimula a captação de glicose e a glicogênese, reduzindo a glicemia" }
+      - { id: b, text: "inibe a beta-oxidação, forçando o uso de glicose" }
+      - { id: c, text: "atua como segundo mensageiro dentro da célula, sem receptor" }
+      - { id: d, text: "estimula glicogenólise e gliconeogênese no fígado, elevando a glicose" }
+    answer: d
+    explanation: "O glucagon, hormônio do jejum, via cAMP ativa quinases que mobilizam glicose hepática; a insulina tem efeito oposto no estado alimentado."
+
+  - id: qui-bioquimica-regulacao-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-bioquimica-regulacao]
+    statement: "A fosforilação por quinases pode ativar ou inibir uma enzima, dependendo do alvo."
+    answer: true
+    explanation: "A modificação covalente muda a conformação: algumas enzimas são ativadas pela fosforilação, outras inibidas. O efeito depende da enzima e do sítio modificado."
+
+  - id: qui-bioquimica-regulacao-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-regulacao]
     statement: "Em relação a Retroalimentação negativa, qual afirmação está correta?"
     options:
-      - { id: a, text: "o produto ativa a etapa inicial aumentando o fluxo" }
-      - { id: b, text: "o regulador se liga a sítio distinto e altera a atividade" }
-      - { id: c, text: "fosforilação reversível que altera a atividade enzimática" }
-      - { id: d, text: "o produto inibe uma etapa inicial da via" }
-    answer: d
+      - { id: a, text: "o produto inibe uma etapa inicial da via" }
+      - { id: b, text: "fosforilação reversível que altera a atividade enzimática" }
+      - { id: c, text: "o regulador se liga a sítio distinto e altera a atividade" }
+      - { id: d, text: "o produto ativa a etapa inicial aumentando o fluxo" }
+    answer: a
     explanation: "Retroalimentação negativa: o produto inibe uma etapa inicial da via."
 
-  - id: qui-bioquimica-regulacao-g02
+  - id: qui-bioquimica-regulacao-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-regulacao]
@@ -1391,20 +1424,20 @@ questions:
     answer: true
     explanation: "Correto. Retroalimentação negativa: o produto inibe uma etapa inicial da via."
 
-  - id: qui-bioquimica-regulacao-g03
+  - id: qui-bioquimica-regulacao-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-regulacao]
     statement: "Qual conceito corresponde à descrição: o produto inibe uma etapa inicial da via?"
     options:
-      - { id: a, text: "Retroalimentação negativa" }
+      - { id: a, text: "Modificação covalente" }
       - { id: b, text: "Insulina e glucagon" }
-      - { id: c, text: "Modificação covalente" }
-      - { id: d, text: "Controle alostérico" }
-    answer: a
+      - { id: c, text: "Controle alostérico" }
+      - { id: d, text: "Retroalimentação negativa" }
+    answer: d
     explanation: "A descrição corresponde a Retroalimentação negativa: o produto inibe uma etapa inicial da via."
 
-  - id: qui-bioquimica-regulacao-g04
+  - id: qui-bioquimica-regulacao-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-regulacao]
@@ -1412,20 +1445,20 @@ questions:
     answer: false
     explanation: "Incorreto. Retroalimentação negativa: o produto inibe uma etapa inicial da via. A formulação \"o produto ativa a etapa inicial aumentando o fluxo\" é um erro comum."
 
-  - id: qui-bioquimica-regulacao-g05
+  - id: qui-bioquimica-regulacao-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-regulacao]
     statement: "Em relação a Controle alostérico, qual afirmação está correta?"
     options:
-      - { id: a, text: "fosforilação reversível que altera a atividade enzimática" }
-      - { id: b, text: "insulina sinaliza abundância e glucagon sinaliza jejum" }
-      - { id: c, text: "o regulador se liga ao sítio ativo como substrato" }
+      - { id: a, text: "o regulador se liga ao sítio ativo como substrato" }
+      - { id: b, text: "fosforilação reversível que altera a atividade enzimática" }
+      - { id: c, text: "insulina sinaliza abundância e glucagon sinaliza jejum" }
       - { id: d, text: "o regulador se liga a sítio distinto e altera a atividade" }
     answer: d
     explanation: "Controle alostérico: o regulador se liga a sítio distinto e altera a atividade."
 
-  - id: qui-bioquimica-regulacao-g06
+  - id: qui-bioquimica-regulacao-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-regulacao]
@@ -1433,20 +1466,20 @@ questions:
     answer: true
     explanation: "Correto. Controle alostérico: o regulador se liga a sítio distinto e altera a atividade."
 
-  - id: qui-bioquimica-regulacao-g07
+  - id: qui-bioquimica-regulacao-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-regulacao]
     statement: "Qual conceito corresponde à descrição: o regulador se liga a sítio distinto e altera a atividade?"
     options:
-      - { id: a, text: "Retroalimentação negativa" }
+      - { id: a, text: "Insulina e glucagon" }
       - { id: b, text: "Modificação covalente" }
-      - { id: c, text: "Insulina e glucagon" }
+      - { id: c, text: "Retroalimentação negativa" }
       - { id: d, text: "Controle alostérico" }
     answer: d
     explanation: "A descrição corresponde a Controle alostérico: o regulador se liga a sítio distinto e altera a atividade."
 
-  - id: qui-bioquimica-regulacao-g08
+  - id: qui-bioquimica-regulacao-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-regulacao]
@@ -1454,41 +1487,41 @@ questions:
     answer: false
     explanation: "Incorreto. Controle alostérico: o regulador se liga a sítio distinto e altera a atividade. A formulação \"o regulador se liga ao sítio ativo como substrato\" é um erro comum."
 
-  - id: qui-bioquimica-regulacao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-bioquimica-regulacao]
-    statement: "Em relação a Modificação covalente, qual afirmação está correta?"
-    options:
-      - { id: a, text: "o produto inibe uma etapa inicial da via" }
-      - { id: b, text: "insulina sinaliza abundância e glucagon sinaliza jejum" }
-      - { id: c, text: "mudança permanente da sequência de aminoácidos" }
-      - { id: d, text: "fosforilação reversível que altera a atividade enzimática" }
-    answer: d
-    explanation: "Modificação covalente: fosforilação reversível que altera a atividade enzimática."
-
-  - id: qui-bioquimica-regulacao-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-bioquimica-regulacao]
-    statement: "Modificação covalente: fosforilação reversível que altera a atividade enzimática."
-    answer: true
-    explanation: "Correto. Modificação covalente: fosforilação reversível que altera a atividade enzimática."
-
   - id: qui-bioquimica-sinalizacao-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-bioquimica-sinalizacao]
+    statement: "Como a toxina da cólera altera a sinalização por proteína Gs?"
+    options:
+      - { id: a, text: "bloqueia o receptor, impedindo a troca de GDP por GTP" }
+      - { id: b, text: "fosforila o ligante, tornando-o incapaz de se ligar" }
+      - { id: c, text: "por ADP-ribosilação, mantém Gs ativa e eleva o cAMP, causando secreção de íons e água" }
+      - { id: d, text: "inibe a adenilil ciclase e reduz o cAMP" }
+    answer: c
+    explanation: "A toxina ADP-ribosila a subunidade alfa de Gs, inibindo sua atividade GTPásica; Gs permanece ativa e a adenilil ciclase produz cAMP contínuo, levando à diarreia secretória."
+
+  - id: qui-bioquimica-sinalizacao-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-bioquimica-sinalizacao]
+    statement: "A ligação do ligante a um receptor acoplado à proteína G promove troca de GDP por GTP na subunidade alfa."
+    answer: true
+    explanation: "A ativação do receptor troca GDP por GTP em Gα, que se dissocia de Gβγ e modula efetores como a adenilil ciclase; a hidrólise de GTP encerra o sinal."
+
+  - id: qui-bioquimica-sinalizacao-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-sinalizacao]
     statement: "Em relação a Receptor de membrana, qual afirmação está correta?"
     options:
-      - { id: a, text: "enzima que degrada o ligante sem transmitir sinal" }
-      - { id: b, text: "molécula como cAMP que amplifica o sinal intracelular" }
-      - { id: c, text: "proteína que reconhece o ligante e inicia a transdução" }
-      - { id: d, text: "interruptor que troca GDP por GTP quando é ativado" }
-    answer: c
+      - { id: a, text: "molécula como cAMP que amplifica o sinal intracelular" }
+      - { id: b, text: "proteína que reconhece o ligante e inicia a transdução" }
+      - { id: c, text: "interruptor que troca GDP por GTP quando é ativado" }
+      - { id: d, text: "enzima que degrada o ligante sem transmitir sinal" }
+    answer: b
     explanation: "Receptor de membrana: proteína que reconhece o ligante e inicia a transdução."
 
-  - id: qui-bioquimica-sinalizacao-g02
+  - id: qui-bioquimica-sinalizacao-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-sinalizacao]
@@ -1496,7 +1529,7 @@ questions:
     answer: true
     explanation: "Correto. Receptor de membrana: proteína que reconhece o ligante e inicia a transdução."
 
-  - id: qui-bioquimica-sinalizacao-g03
+  - id: qui-bioquimica-sinalizacao-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-sinalizacao]
@@ -1504,12 +1537,12 @@ questions:
     options:
       - { id: a, text: "Cascata de quinases" }
       - { id: b, text: "Receptor de membrana" }
-      - { id: c, text: "Segundo mensageiro" }
-      - { id: d, text: "Proteína G" }
+      - { id: c, text: "Proteína G" }
+      - { id: d, text: "Segundo mensageiro" }
     answer: b
     explanation: "A descrição corresponde a Receptor de membrana: proteína que reconhece o ligante e inicia a transdução."
 
-  - id: qui-bioquimica-sinalizacao-g04
+  - id: qui-bioquimica-sinalizacao-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-sinalizacao]
@@ -1517,20 +1550,20 @@ questions:
     answer: false
     explanation: "Incorreto. Receptor de membrana: proteína que reconhece o ligante e inicia a transdução. A formulação \"enzima que degrada o ligante sem transmitir sinal\" é um erro comum."
 
-  - id: qui-bioquimica-sinalizacao-g05
+  - id: qui-bioquimica-sinalizacao-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-sinalizacao]
     statement: "Em relação a Proteína G, qual afirmação está correta?"
     options:
-      - { id: a, text: "fosforilações sequenciais que amplificam e especificam o sinal" }
+      - { id: a, text: "segundo mensageiro iônico que atravessa a membrana" }
       - { id: b, text: "interruptor que troca GDP por GTP quando é ativado" }
-      - { id: c, text: "segundo mensageiro iônico que atravessa a membrana" }
+      - { id: c, text: "fosforilações sequenciais que amplificam e especificam o sinal" }
       - { id: d, text: "molécula como cAMP que amplifica o sinal intracelular" }
     answer: b
     explanation: "Proteína G: interruptor que troca GDP por GTP quando é ativado."
 
-  - id: qui-bioquimica-sinalizacao-g06
+  - id: qui-bioquimica-sinalizacao-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-sinalizacao]
@@ -1538,20 +1571,20 @@ questions:
     answer: true
     explanation: "Correto. Proteína G: interruptor que troca GDP por GTP quando é ativado."
 
-  - id: qui-bioquimica-sinalizacao-g07
+  - id: qui-bioquimica-sinalizacao-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-sinalizacao]
     statement: "Qual conceito corresponde à descrição: interruptor que troca GDP por GTP quando é ativado?"
     options:
-      - { id: a, text: "Receptor de membrana" }
-      - { id: b, text: "Proteína G" }
-      - { id: c, text: "Cascata de quinases" }
-      - { id: d, text: "Segundo mensageiro" }
-    answer: b
+      - { id: a, text: "Proteína G" }
+      - { id: b, text: "Segundo mensageiro" }
+      - { id: c, text: "Receptor de membrana" }
+      - { id: d, text: "Cascata de quinases" }
+    answer: a
     explanation: "A descrição corresponde a Proteína G: interruptor que troca GDP por GTP quando é ativado."
 
-  - id: qui-bioquimica-sinalizacao-g08
+  - id: qui-bioquimica-sinalizacao-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-sinalizacao]
@@ -1559,41 +1592,43 @@ questions:
     answer: false
     explanation: "Incorreto. Proteína G: interruptor que troca GDP por GTP quando é ativado. A formulação \"segundo mensageiro iônico que atravessa a membrana\" é um erro comum."
 
-  - id: qui-bioquimica-sinalizacao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-bioquimica-sinalizacao]
-    statement: "Em relação a Segundo mensageiro, qual afirmação está correta?"
-    options:
-      - { id: a, text: "molécula como cAMP que amplifica o sinal intracelular" }
-      - { id: b, text: "fosforilações sequenciais que amplificam e especificam o sinal" }
-      - { id: c, text: "ligante externo que se liga ao receptor" }
-      - { id: d, text: "proteína que reconhece o ligante e inicia a transdução" }
-    answer: a
-    explanation: "Segundo mensageiro: molécula como cAMP que amplifica o sinal intracelular."
-
-  - id: qui-bioquimica-sinalizacao-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-bioquimica-sinalizacao]
-    statement: "Segundo mensageiro: molécula como cAMP que amplifica o sinal intracelular."
-    answer: true
-    explanation: "Correto. Segundo mensageiro: molécula como cAMP que amplifica o sinal intracelular."
-
   - id: qui-bioquimica-clinica-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-bioquimica-clinica]
+    statement: "Um teste foi positivo em 45 de 50 pessoas doentes. Qual é a sensibilidade, em %? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 90
+    explanation: "Sensibilidade = positivos verdadeiros / doentes × 100 = 45/50 × 100 = 90%."
+
+  - id: qui-bioquimica-clinica-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-bioquimica-clinica]
+    statement: "Por que a hemoglobina glicada não serve para avaliar a glicose do momento da coleta?"
+    options:
+      - { id: a, text: "ela depende apenas da glicose da urina" }
+      - { id: b, text: "ela reflete a glicemia média das semanas anteriores, pela glicação lenta da hemoglobina" }
+      - { id: c, text: "ela só se altera depois de uma refeição específica" }
+      - { id: d, text: "ela mede a insulina circulante, não a glicose" }
+    answer: b
+    explanation: "A HbA1c integra a exposição à glicose ao longo da vida do eritrócito (cerca de 120 dias, com média útil de 6–8 semanas); para glicemia aguda usa-se glicose plasmática ou capilar."
+
+  - id: qui-bioquimica-clinica-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-clinica]
     statement: "Em relação a Biomarcador, qual afirmação está correta?"
     options:
-      - { id: a, text: "reflete a glicemia média das semanas anteriores" }
-      - { id: b, text: "marcador de lesão do miocárdio" }
-      - { id: c, text: "enzima sempre presente em qualquer tecido, sem significado diagnóstico" }
-      - { id: d, text: "molécula medida que indica estado fisiológico ou patológico" }
-    answer: d
+      - { id: a, text: "marcador de lesão do miocárdio" }
+      - { id: b, text: "enzima sempre presente em qualquer tecido, sem significado diagnóstico" }
+      - { id: c, text: "molécula medida que indica estado fisiológico ou patológico" }
+      - { id: d, text: "reflete a glicemia média das semanas anteriores" }
+    answer: c
     explanation: "Biomarcador: molécula medida que indica estado fisiológico ou patológico."
 
-  - id: qui-bioquimica-clinica-g02
+  - id: qui-bioquimica-clinica-g04
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-clinica]
@@ -1601,20 +1636,20 @@ questions:
     answer: true
     explanation: "Correto. Biomarcador: molécula medida que indica estado fisiológico ou patológico."
 
-  - id: qui-bioquimica-clinica-g03
+  - id: qui-bioquimica-clinica-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-clinica]
     statement: "Qual conceito corresponde à descrição: molécula medida que indica estado fisiológico ou patológico?"
     options:
-      - { id: a, text: "Hemoglobina glicada" }
-      - { id: b, text: "Troponina" }
-      - { id: c, text: "Biomarcador" }
-      - { id: d, text: "Falso positivo" }
-    answer: c
+      - { id: a, text: "Biomarcador" }
+      - { id: b, text: "Falso positivo" }
+      - { id: c, text: "Troponina" }
+      - { id: d, text: "Hemoglobina glicada" }
+    answer: a
     explanation: "A descrição corresponde a Biomarcador: molécula medida que indica estado fisiológico ou patológico."
 
-  - id: qui-bioquimica-clinica-g04
+  - id: qui-bioquimica-clinica-g06
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-clinica]
@@ -1622,20 +1657,20 @@ questions:
     answer: false
     explanation: "Incorreto. Biomarcador: molécula medida que indica estado fisiológico ou patológico. A formulação \"enzima sempre presente em qualquer tecido, sem significado diagnóstico\" é um erro comum."
 
-  - id: qui-bioquimica-clinica-g05
+  - id: qui-bioquimica-clinica-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-bioquimica-clinica]
     statement: "Em relação a Troponina, qual afirmação está correta?"
     options:
-      - { id: a, text: "marcador de lesão do miocárdio" }
-      - { id: b, text: "resultado alterado em quem não tem a condição" }
-      - { id: c, text: "marcador exclusivo de função hepática" }
-      - { id: d, text: "reflete a glicemia média das semanas anteriores" }
-    answer: a
+      - { id: a, text: "marcador exclusivo de função hepática" }
+      - { id: b, text: "reflete a glicemia média das semanas anteriores" }
+      - { id: c, text: "marcador de lesão do miocárdio" }
+      - { id: d, text: "resultado alterado em quem não tem a condição" }
+    answer: c
     explanation: "Troponina: marcador de lesão do miocárdio."
 
-  - id: qui-bioquimica-clinica-g06
+  - id: qui-bioquimica-clinica-g08
     type: true_false
     difficulty: medium
     skills: [qui-bioquimica-clinica]
@@ -1643,44 +1678,23 @@ questions:
     answer: true
     explanation: "Correto. Troponina: marcador de lesão do miocárdio."
 
-  - id: qui-bioquimica-clinica-g07
+  - id: qui-bioquimica-clinica-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-bioquimica-clinica]
     statement: "Qual conceito corresponde à descrição: marcador de lesão do miocárdio?"
     options:
       - { id: a, text: "Biomarcador" }
-      - { id: b, text: "Hemoglobina glicada" }
-      - { id: c, text: "Troponina" }
+      - { id: b, text: "Troponina" }
+      - { id: c, text: "Hemoglobina glicada" }
       - { id: d, text: "Falso positivo" }
-    answer: c
+    answer: b
     explanation: "A descrição corresponde a Troponina: marcador de lesão do miocárdio."
 
-  - id: qui-bioquimica-clinica-g08
+  - id: qui-bioquimica-clinica-g10
     type: true_false
     difficulty: hard
     skills: [qui-bioquimica-clinica]
     statement: "Troponina: marcador exclusivo de função hepática."
     answer: false
     explanation: "Incorreto. Troponina: marcador de lesão do miocárdio. A formulação \"marcador exclusivo de função hepática\" é um erro comum."
-
-  - id: qui-bioquimica-clinica-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-bioquimica-clinica]
-    statement: "Em relação a Hemoglobina glicada, qual afirmação está correta?"
-    options:
-      - { id: a, text: "mede a glicose do momento da coleta" }
-      - { id: b, text: "reflete a glicemia média das semanas anteriores" }
-      - { id: c, text: "resultado alterado em quem não tem a condição" }
-      - { id: d, text: "molécula medida que indica estado fisiológico ou patológico" }
-    answer: b
-    explanation: "Hemoglobina glicada: reflete a glicemia média das semanas anteriores."
-
-  - id: qui-bioquimica-clinica-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-bioquimica-clinica]
-    statement: "Hemoglobina glicada: reflete a glicemia média das semanas anteriores."
-    answer: true
-    explanation: "Correto. Hemoglobina glicada: reflete a glicemia média das semanas anteriores."

@@ -15,6 +15,6 @@ Este tema estuda o planejamento, a escrita e a revisão de textos, com atenção
 
 ### Exemplo
 
-**Pergunta:** Em relação a Repertório sociocultural, qual afirmação está correta?
+**Pergunta:** Qual uso de repertório é mais produtivo em uma redação sobre mobilidade urbana?
 
-**Resolução:** Repertório sociocultural: conhecimento externo, como dados, obras e fatos históricos, usado no texto.
+**Resolução:** O repertório legitimado é pertinente ao tema e está associado à argumentação, explicado pelo autor.

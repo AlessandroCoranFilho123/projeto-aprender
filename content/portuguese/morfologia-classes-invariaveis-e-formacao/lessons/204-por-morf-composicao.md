@@ -15,6 +15,6 @@ Este tema estuda advérbios, preposições, conjunções e interjeições, além
 
 ### Exemplo
 
-**Pergunta:** Em relação a Composição por justaposição, qual afirmação está correta?
+**Pergunta:** Qual par de palavras exemplifica, respectivamente, justaposição e aglutinação?
 
-**Resolução:** Composição por justaposição: os elementos se unem sem perda de som, como em guarda-roupa.
+**Resolução:** Na justaposição os elementos mantêm sua integridade sonora (guarda-roupa); na aglutinação há fusão com alteração fonética (plano alto → planalto).

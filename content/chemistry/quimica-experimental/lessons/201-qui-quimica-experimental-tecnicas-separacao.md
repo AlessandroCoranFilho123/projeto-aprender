@@ -17,6 +17,6 @@ Este tema leva a química ao laboratório e à vida diária, com práticas, medi
 
 ### Exemplo
 
-**Pergunta:** Em relação a Filtração simples, qual afirmação está correta?
+**Pergunta:** Para separar areia de água, a técnica mais simples é...
 
-**Resolução:** Filtração simples: separa sólido insolúvel de líquido com funil e papel.
+**Resolução:** A areia é sólido insolúvel: o funil com papel retém o sólido e a água passa como filtrado.

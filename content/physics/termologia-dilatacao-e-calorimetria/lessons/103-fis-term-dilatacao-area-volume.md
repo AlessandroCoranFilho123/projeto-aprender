@@ -21,6 +21,6 @@ Temperatura mede a agitação térmica; dilatação e trocas de calor explicam d
 
 ### Exemplo
 
-**Pergunta:** Para um mesmo sólido isotrópico, o coeficiente volumétrico é o triplo do linear.
+**Pergunta:** Um corpo de volume inicial 500 cm³, com coeficiente de dilatação volumétrica $3\times10^{-5}$ °C⁻¹, sofre variação de 50 °C. Qual é a variação de volume, em cm³? (responda apenas com o número)
 
-**Resolução:** As três dimensões dilatem com α, então o volume varia com γ = 3α (e a área com β = 2α).
+**Resolução:** ΔV = V₀γΔT = 500·3×10⁻⁵·50 = 0,75 cm³. Resposta: 0,75.

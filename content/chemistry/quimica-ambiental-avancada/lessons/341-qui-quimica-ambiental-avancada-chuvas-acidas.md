@@ -16,6 +16,6 @@ Este tema aplica princípios físico-químicos ao destino, ao transporte e ao tr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Chuva ácida, qual afirmação está correta?
+**Pergunta:** Uma chuva ácida tem pH 4, enquanto a chuva natural tem pH 5,6. Por qual fator aproximado a concentração de H+ aumentou? (responda apenas com o número)
 
-**Resolução:** Chuva ácida: precipitação com pH abaixo do natural (cerca de 5,6) por ácidos fortes.
+**Resolução:** [H+] = 10^(−pH); a razão é 10^(5,6 − 4) = 10^1,6 = 39,8. Resposta: 39,8.

@@ -16,6 +16,6 @@ Este tema aplica a cinética e o equilíbrio a situações concretas e a cálcul
 
 ### Exemplo
 
-**Pergunta:** Em relação a Colisão eficaz, qual afirmação está correta?
+**Pergunta:** Para que uma colisão seja eficaz e gere produtos, ela precisa...
 
-**Resolução:** Colisão eficaz: colisão com energia suficiente e orientação adequada para reagir.
+**Resolução:** A teoria das colisões exige simultaneamente energia acima da barreira de ativação e geometria favorável.

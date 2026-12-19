@@ -20,6 +20,6 @@ Este tema cobre a relatividade especial de forma covariante e introduz a relativ
 
 ### Exemplo
 
-**Pergunta:** Em relação a Métrica de Schwarzschild, qual afirmação está correta?
+**Pergunta:** O raio de Schwarzschild é proporcional à massa. Se a massa de um buraco negro dobra, por qual fator o raio do horizonte se multiplica? (responda apenas com o número)
 
-**Resolução:** Métrica de Schwarzschild: solução esférica no vácuo que descreve o exterior de corpos e buracos negros.
+**Resolução:** $r_s = 2GM/c^2$ é linear em $M$: dobrando $M$, dobra $r_s$. Resposta: 2.

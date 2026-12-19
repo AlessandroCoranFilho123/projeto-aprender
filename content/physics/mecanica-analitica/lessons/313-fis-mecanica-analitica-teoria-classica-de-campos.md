@@ -20,6 +20,6 @@ Este tema aprofunda a formulação analítica da mecânica clássica: em vez de 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Densidade lagrangiana, qual afirmação está correta?
+**Pergunta:** Um campo tem densidade lagrangiana uniforme $\mathcal{L} = 8$ J/m³ em um volume $V = 1$ m³. Calcule a lagrangiana total $L = \int \mathcal{L}\, d^3x$ em joules. (responda apenas com o número)
 
-**Resolução:** Densidade lagrangiana: função cuja integral no espaço e no tempo define a ação de um campo.
+**Resolução:** Com $\mathcal{L}$ uniforme, $L = \mathcal{L} V = 8 \cdot 1 = 8$ J. Resposta: 8.

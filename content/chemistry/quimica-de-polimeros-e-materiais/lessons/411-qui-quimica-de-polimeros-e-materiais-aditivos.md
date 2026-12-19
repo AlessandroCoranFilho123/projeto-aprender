@@ -16,6 +16,6 @@ Este tema conecta a síntese e a estrutura macromolecular às propriedades térm
 
 ### Exemplo
 
-**Pergunta:** Em relação a Plastificante, qual afirmação está correta?
+**Pergunta:** Qual é o efeito de um plastificante na temperatura de transição vítrea?
 
-**Resolução:** Plastificante: aumenta a mobilidade e reduz a Tg.
+**Resolução:** Moléculas pequenas se acomodam entre cadeias e reduzem as interações entre elas, aumentando o volume livre e a mobilidade: a Tg cai.

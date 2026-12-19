@@ -16,6 +16,6 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Óxidos anfóteros, qual afirmação está correta?
+**Pergunta:** O óxido de zinco (ZnO) reage tanto com ácido quanto com base. Ele é classificado como...
 
-**Resolução:** Óxidos anfóteros: reagem com ácidos e com bases, como ZnO e Al2O3.
+**Resolução:** Óxidos anfóteros, como ZnO e Al2O3, reagem com ácidos e com bases; óxidos neutros, como CO, não reagem com nenhum dos dois.

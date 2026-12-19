@@ -16,6 +16,6 @@ Este tema conecta a química das biomoléculas às vias metabólicas e aos mecan
 
 ### Exemplo
 
-**Pergunta:** Em relação a Biomarcador, qual afirmação está correta?
+**Pergunta:** Um teste foi positivo em 45 de 50 pessoas doentes. Qual é a sensibilidade, em %? (responda apenas com o número)
 
-**Resolução:** Biomarcador: molécula medida que indica estado fisiológico ou patológico.
+**Resolução:** Sensibilidade = positivos verdadeiros / doentes × 100 = 45/50 × 100 = 90%. Resposta: 90.

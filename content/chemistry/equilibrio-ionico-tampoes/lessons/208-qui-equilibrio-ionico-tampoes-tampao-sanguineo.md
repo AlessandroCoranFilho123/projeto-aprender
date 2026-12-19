@@ -16,6 +16,6 @@ Este tema aprofunda o comportamento ácido-base em solução e os métodos de me
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tampão bicarbonato, qual afirmação está correta?
+**Pergunta:** Qual par é o principal tampão do sangue?
 
-**Resolução:** Tampão bicarbonato: o par H2CO3/HCO3- mantém o pH sanguíneo em torno de 7,4.
+**Resolução:** O equilíbrio CO2 + H2O <-> H2CO3 <-> H+ + HCO3- mantém o pH sanguíneo em torno de 7,4.

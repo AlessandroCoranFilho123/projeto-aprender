@@ -15,6 +15,6 @@ Este tema contrasta a semântica formal, baseada em condições de verdade, com 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Princípio da composicionalidade, qual afirmação está correta?
+**Pergunta:** "Pedro acredita que a estrela da manhã é Vênus" pode ser falso mesmo que "a estrela da manhã" e "Vênus" sejam correferentes. Isso motiva...
 
-**Resolução:** Princípio da composicionalidade: o significado da expressão complexa é função do significado das partes e da estrutura sintática.
+**Resolução:** Sob verbos de atitude proposicional, a substituição salva veritate falha: é a opacidade referencial típica de contextos intensionais.

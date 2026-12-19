@@ -10,7 +10,7 @@ Este tema parte das origens da teoria quântica e chega aos métodos computacion
 ### Conceitos essenciais
 
 - **Níveis de energia** — E_n = n²h²/(8mL²), crescendo com n.
-- **Energia de ponto zero** — a menor energia, n = 1, é maior que zero.
+- **Energia de ponto zero na caixa** — a menor energia, n = 1, é maior que zero.
 - **Nós da função de onda** — o número de nós internos é n - 1.
 - **Efeito do tamanho da caixa** — quanto maior L, mais próximos os níveis.
 

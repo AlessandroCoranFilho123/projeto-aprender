@@ -15,6 +15,6 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Filologia, qual afirmação está correta?
+**Pergunta:** Comparar manuscritos de um poema para estabelecer a melhor versão possível do texto é tarefa da...
 
-**Resolução:** Filologia: estudo dos textos a partir de documentos, língua e história.
+**Resolução:** A crítica textual reconstrói o texto a partir dos documentos; a interpretação e a opinião vêm depois.

@@ -15,6 +15,6 @@ Este tema estuda como se organizam os termos da oração, identificando funçõe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Complemento nominal, qual afirmação está correta?
+**Pergunta:** Em "O medo do escuro afligia a criança", "do escuro" é:
 
-**Resolução:** Complemento nominal: termo preposicionado que completa um nome, como em medo do escuro.
+**Resolução:** O complemento nominal completa um nome (medo de algo); o objeto indireto completa um verbo.

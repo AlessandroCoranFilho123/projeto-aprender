@@ -15,6 +15,6 @@ Este tema conecta a fonologia clássica aos modelos formais contemporâneos e ao
 
 ### Exemplo
 
-**Pergunta:** Em relação a Representação subjacente, qual afirmação está correta?
+**Pergunta:** Se a forma subjacente de "cama" é /kama/ e a de superfície é [ˈkɐ̃mɐ], a fonologia gerativa descreve a diferença como...
 
-**Resolução:** Representação subjacente: forma abstrata armazenada, antes da aplicação de regras fonológicas.
+**Resolução:** A representação subjacente armazena a forma abstrata; regras fonológicas derivam a forma de superfície com nasalização e redução vocálica.

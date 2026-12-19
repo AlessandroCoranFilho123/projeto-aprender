@@ -19,6 +19,6 @@ Este tema conecta a mecânica estatística de equilíbrio à termodinâmica, pas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ensemble microcanônico, qual afirmação está correta?
+**Pergunta:** Um sistema isolado tem $\Omega = e^{3}$ microestados acessíveis. Calcule $S/k_B = \ln \Omega$. (responda apenas com o número)
 
-**Resolução:** Ensemble microcanônico: conjunto de sistemas isolados com energia, volume e número de partículas fixos.
+**Resolução:** $\ln\Omega = \ln(e^{3}) = 3$. Resposta: 3.

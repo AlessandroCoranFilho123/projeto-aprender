@@ -15,6 +15,6 @@ Este tema examina a palavra como construção estruturada, articulando modelos c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Morfologia distribuída, qual afirmação está correta?
+**Pergunta:** Na morfologia distribuída, palavras como "rapidamente" são montadas por operações sintáticas, e os itens fonológicos entram...
 
-**Resolução:** Morfologia distribuída: modelo em que a sintaxe constrói palavras e a inserção de vocabulário é tardia.
+**Resolução:** A inserção tardia escolhe os itens fonológicos somente depois de a estrutura abstrata (sintática) estar montada.

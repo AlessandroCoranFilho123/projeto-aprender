@@ -9,7 +9,7 @@ Trabalho transfere energia entre sistemas; quantidade de movimento e energia ori
 
 ### Conceitos essenciais
 
-- **Centro de massa** — ponto que se move como se toda a massa estivesse concentrada nele.
+- **Centro de massa de um sistema** — ponto que se move como se toda a massa estivesse concentrada nele.
 - **Centro de massa de duas partículas** — $x_{cm} = \frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}$.
 - **Movimento do centro de massa** — segue a resultante das forças externas: $F_{ext} = M a_{cm}$.
 - **Centro de massa e equilíbrio** — um corpo se apoia de forma estável quando a vertical do centro de massa cai dentro da base.

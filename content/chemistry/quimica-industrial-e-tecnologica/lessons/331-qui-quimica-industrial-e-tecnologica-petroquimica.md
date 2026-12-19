@@ -20,6 +20,6 @@ Este tema percorre a cadeia industrial química, dos balanços e reatores aos pr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Nafta como matéria-prima, qual afirmação está correta?
+**Pergunta:** Na reforma a vapor CH4 + H2O → CO + 3H2, 3 mol de CH4 reagem completamente. Quantos mol de H2 são produzidos? (responda apenas com o número)
 
-**Resolução:** Nafta como matéria-prima: fração usada para produzir eteno e propeno por craqueamento a vapor.
+**Resolução:** Pela estequiometria, 1 mol de CH4 gera 3 mol de H2: 3 × 3 = 9 mol. Resposta: 9.

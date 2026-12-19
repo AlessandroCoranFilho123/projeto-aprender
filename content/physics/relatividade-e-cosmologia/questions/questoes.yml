@@ -11,18 +11,39 @@ questions:
 
   - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-relatividade-e-cosmologia-postulados-e-transformacoes]
+    statement: "Dois eventos simultâneos em um referencial inercial:"
+    options:
+      - { id: a, text: "podem não ser simultâneos em outro referencial" }
+      - { id: b, text: "só são simultâneos se tiverem a mesma posição" }
+      - { id: c, text: "são sempre simultâneos em qualquer referencial" }
+      - { id: d, text: "nunca podem ser simultâneos" }
+    answer: a
+    explanation: "A simultaneidade é relativa para eventos com separação espacial: $t' = \\gamma(t - vx/c^2)$ mistura tempo e posição."
+
+  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-relatividade-e-cosmologia-postulados-e-transformacoes]
+    statement: "O fator de Lorentz $\\gamma$ é maior ou igual a 1 para velocidades sublumínicas."
+    answer: true
+    explanation: "$\\gamma = 1/\\sqrt{1 - v^2/c^2} \\ge 1$, com igualdade apenas em repouso."
+
+  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g04
+    type: multiple_choice
     difficulty: easy
     skills: [fis-relatividade-e-cosmologia-postulados-e-transformacoes]
     statement: "Em relação a Postulado da relatividade, qual afirmação está correta?"
     options:
-      - { id: a, text: "as leis físicas são as mesmas em todos os referenciais inerciais" }
+      - { id: a, text: "as leis da mecânica valem em todos os referenciais, mas as do eletromagnetismo só no éter" }
       - { id: b, text: "transformações que preservam o intervalo espaço-tempo entre referenciais inerciais" }
-      - { id: c, text: "as leis da mecânica valem em todos os referenciais, mas as do eletromagnetismo só no éter" }
-      - { id: d, text: "a velocidade da luz no vácuo é a mesma para todos os observadores inerciais" }
-    answer: a
+      - { id: c, text: "a velocidade da luz no vácuo é a mesma para todos os observadores inerciais" }
+      - { id: d, text: "as leis físicas são as mesmas em todos os referenciais inerciais" }
+    answer: d
     explanation: "Postulado da relatividade: as leis físicas são as mesmas em todos os referenciais inerciais."
 
-  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g03
+  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g05
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-postulados-e-transformacoes]
@@ -30,20 +51,20 @@ questions:
     answer: true
     explanation: "Correto. Postulado da relatividade: as leis físicas são as mesmas em todos os referenciais inerciais."
 
-  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g04
+  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-postulados-e-transformacoes]
     statement: "Qual conceito corresponde à descrição: as leis físicas são as mesmas em todos os referenciais inerciais?"
     options:
-      - { id: a, text: "Postulado da velocidade da luz" }
-      - { id: b, text: "Simultaneidade relativa" }
-      - { id: c, text: "Transformações de Lorentz" }
+      - { id: a, text: "Transformações de Lorentz" }
+      - { id: b, text: "Postulado da velocidade da luz" }
+      - { id: c, text: "Simultaneidade relativa" }
       - { id: d, text: "Postulado da relatividade" }
     answer: d
     explanation: "A descrição corresponde a Postulado da relatividade: as leis físicas são as mesmas em todos os referenciais inerciais."
 
-  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g05
+  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g07
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-postulados-e-transformacoes]
@@ -51,20 +72,20 @@ questions:
     answer: false
     explanation: "Incorreto. Postulado da relatividade: as leis físicas são as mesmas em todos os referenciais inerciais. A formulação \"as leis da mecânica valem em todos os referenciais, mas as do eletromagnetismo só no éter\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g06
+  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-relatividade-e-cosmologia-postulados-e-transformacoes]
     statement: "Em relação a Postulado da velocidade da luz, qual afirmação está correta?"
     options:
-      - { id: a, text: "transformações que preservam o intervalo espaço-tempo entre referenciais inerciais" }
-      - { id: b, text: "a velocidade da luz depende da velocidade da fonte e do observador" }
-      - { id: c, text: "eventos simultâneos em um referencial podem não ser em outro" }
-      - { id: d, text: "a velocidade da luz no vácuo é a mesma para todos os observadores inerciais" }
-    answer: d
+      - { id: a, text: "eventos simultâneos em um referencial podem não ser em outro" }
+      - { id: b, text: "a velocidade da luz no vácuo é a mesma para todos os observadores inerciais" }
+      - { id: c, text: "transformações que preservam o intervalo espaço-tempo entre referenciais inerciais" }
+      - { id: d, text: "a velocidade da luz depende da velocidade da fonte e do observador" }
+    answer: b
     explanation: "Postulado da velocidade da luz: a velocidade da luz no vácuo é a mesma para todos os observadores inerciais."
 
-  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g07
+  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g09
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-postulados-e-transformacoes]
@@ -72,39 +93,18 @@ questions:
     answer: true
     explanation: "Correto. Postulado da velocidade da luz: a velocidade da luz no vácuo é a mesma para todos os observadores inerciais."
 
-  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g08
+  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-postulados-e-transformacoes]
     statement: "Qual conceito corresponde à descrição: a velocidade da luz no vácuo é a mesma para todos os observadores inerciais?"
     options:
-      - { id: a, text: "Simultaneidade relativa" }
-      - { id: b, text: "Postulado da velocidade da luz" }
-      - { id: c, text: "Transformações de Lorentz" }
-      - { id: d, text: "Postulado da relatividade" }
-    answer: b
-    explanation: "A descrição corresponde a Postulado da velocidade da luz: a velocidade da luz no vácuo é a mesma para todos os observadores inerciais."
-
-  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-postulados-e-transformacoes]
-    statement: "Postulado da velocidade da luz: a velocidade da luz depende da velocidade da fonte e do observador."
-    answer: false
-    explanation: "Incorreto. Postulado da velocidade da luz: a velocidade da luz no vácuo é a mesma para todos os observadores inerciais. A formulação \"a velocidade da luz depende da velocidade da fonte e do observador\" é um erro comum."
-
-  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-relatividade-e-cosmologia-postulados-e-transformacoes]
-    statement: "Em relação a Transformações de Lorentz, qual afirmação está correta?"
-    options:
-      - { id: a, text: "transformações de Galileu que somam velocidades linearmente" }
-      - { id: b, text: "eventos simultâneos em um referencial podem não ser em outro" }
-      - { id: c, text: "as leis físicas são as mesmas em todos os referenciais inerciais" }
-      - { id: d, text: "transformações que preservam o intervalo espaço-tempo entre referenciais inerciais" }
+      - { id: a, text: "Postulado da relatividade" }
+      - { id: b, text: "Transformações de Lorentz" }
+      - { id: c, text: "Simultaneidade relativa" }
+      - { id: d, text: "Postulado da velocidade da luz" }
     answer: d
-    explanation: "Transformações de Lorentz: transformações que preservam o intervalo espaço-tempo entre referenciais inerciais."
+    explanation: "A descrição corresponde a Postulado da velocidade da luz: a velocidade da luz no vácuo é a mesma para todos os observadores inerciais."
 
   - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g01
     type: numeric
@@ -117,19 +117,42 @@ questions:
     explanation: "$\\Delta t = \\gamma \\tau = 4 \\cdot 2 = 8$ $\\mu$s."
 
   - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-relatividade-e-cosmologia-cinematica-relativistica]
+    statement: "Uma haste tem comprimento próprio $L_0 = 8$ m e se move com fator de Lorentz $\\gamma = 4$. Calcule o comprimento medido no laboratório, $L = L_0/\\gamma$, em metros. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$L = \\frac{L_0}{\\gamma} = \\frac{8}{4} = 2$ m."
+
+  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-relatividade-e-cosmologia-cinematica-relativistica]
+    statement: "A composição relativística de velocidades garante que a velocidade resultante:"
+    options:
+      - { id: a, text: "nunca excede $c$" }
+      - { id: b, text: "é a soma aritmética das velocidades" }
+      - { id: c, text: "pode exceder $c$ para velocidades altas" }
+      - { id: d, text: "independe do valor de $c$" }
+    answer: a
+    explanation: "O denominador $1 - uv/c^2$ comprime a soma de modo que o resultado fique abaixo de $c$."
+
+  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-relatividade-e-cosmologia-cinematica-relativistica]
     statement: "Em relação a Dilatação do tempo, qual afirmação está correta?"
     options:
-      - { id: a, text: "o comprimento medido em movimento é menor que o comprimento próprio" }
-      - { id: b, text: "o intervalo de tempo medido no referencial de repouso do evento (tempo próprio) é o menor possível" }
-      - { id: c, text: "tempo medido por um relógio que acompanha a trajetória entre dois eventos" }
-      - { id: d, text: "o tempo passa mais devagar para quem está em repouso" }
-    answer: b
+      - { id: a, text: "o intervalo de tempo medido no referencial de repouso do evento (tempo próprio) é o menor possível" }
+      - { id: b, text: "o comprimento medido em movimento é menor que o comprimento próprio" }
+      - { id: c, text: "o tempo passa mais devagar para quem está em repouso" }
+      - { id: d, text: "tempo medido por um relógio que acompanha a trajetória entre dois eventos" }
+    answer: a
     explanation: "Dilatação do tempo: o intervalo de tempo medido no referencial de repouso do evento (tempo próprio) é o menor possível."
 
-  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g03
+  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g05
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-cinematica-relativistica]
@@ -137,20 +160,20 @@ questions:
     answer: true
     explanation: "Correto. Dilatação do tempo: o intervalo de tempo medido no referencial de repouso do evento (tempo próprio) é o menor possível."
 
-  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g04
+  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-cinematica-relativistica]
     statement: "Qual conceito corresponde à descrição: o intervalo de tempo medido no referencial de repouso do evento (tempo próprio) é o menor possível?"
     options:
-      - { id: a, text: "Dilatação do tempo" }
+      - { id: a, text: "Contração do comprimento" }
       - { id: b, text: "Tempo próprio" }
-      - { id: c, text: "Contração do comprimento" }
+      - { id: c, text: "Dilatação do tempo" }
       - { id: d, text: "Adição relativística de velocidades" }
-    answer: a
+    answer: c
     explanation: "A descrição corresponde a Dilatação do tempo: o intervalo de tempo medido no referencial de repouso do evento (tempo próprio) é o menor possível."
 
-  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g05
+  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g07
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-cinematica-relativistica]
@@ -158,20 +181,20 @@ questions:
     answer: false
     explanation: "Incorreto. Dilatação do tempo: o intervalo de tempo medido no referencial de repouso do evento (tempo próprio) é o menor possível. A formulação \"o tempo passa mais devagar para quem está em repouso\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g06
+  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-relatividade-e-cosmologia-cinematica-relativistica]
     statement: "Em relação a Contração do comprimento, qual afirmação está correta?"
     options:
-      - { id: a, text: "o comprimento aumenta com a velocidade relativa" }
-      - { id: b, text: "tempo medido por um relógio que acompanha a trajetória entre dois eventos" }
-      - { id: c, text: "o comprimento medido em movimento é menor que o comprimento próprio" }
-      - { id: d, text: "velocidades se compõem de forma que o resultado nunca excede $c$" }
-    answer: c
+      - { id: a, text: "tempo medido por um relógio que acompanha a trajetória entre dois eventos" }
+      - { id: b, text: "o comprimento medido em movimento é menor que o comprimento próprio" }
+      - { id: c, text: "velocidades se compõem de forma que o resultado nunca excede $c$" }
+      - { id: d, text: "o comprimento aumenta com a velocidade relativa" }
+    answer: b
     explanation: "Contração do comprimento: o comprimento medido em movimento é menor que o comprimento próprio."
 
-  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g07
+  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g09
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-cinematica-relativistica]
@@ -179,39 +202,18 @@ questions:
     answer: true
     explanation: "Correto. Contração do comprimento: o comprimento medido em movimento é menor que o comprimento próprio."
 
-  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g08
+  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-cinematica-relativistica]
     statement: "Qual conceito corresponde à descrição: o comprimento medido em movimento é menor que o comprimento próprio?"
     options:
-      - { id: a, text: "Tempo próprio" }
-      - { id: b, text: "Contração do comprimento" }
-      - { id: c, text: "Adição relativística de velocidades" }
-      - { id: d, text: "Dilatação do tempo" }
-    answer: b
-    explanation: "A descrição corresponde a Contração do comprimento: o comprimento medido em movimento é menor que o comprimento próprio."
-
-  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-cinematica-relativistica]
-    statement: "Contração do comprimento: o comprimento aumenta com a velocidade relativa."
-    answer: false
-    explanation: "Incorreto. Contração do comprimento: o comprimento medido em movimento é menor que o comprimento próprio. A formulação \"o comprimento aumenta com a velocidade relativa\" é um erro comum."
-
-  - id: fis-relatividade-e-cosmologia-cinematica-relativistica-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-relatividade-e-cosmologia-cinematica-relativistica]
-    statement: "Em relação a Tempo próprio, qual afirmação está correta?"
-    options:
-      - { id: a, text: "tempo coordenado medido por qualquer observador" }
-      - { id: b, text: "o intervalo de tempo medido no referencial de repouso do evento (tempo próprio) é o menor possível" }
-      - { id: c, text: "velocidades se compõem de forma que o resultado nunca excede $c$" }
-      - { id: d, text: "tempo medido por um relógio que acompanha a trajetória entre dois eventos" }
+      - { id: a, text: "Dilatação do tempo" }
+      - { id: b, text: "Adição relativística de velocidades" }
+      - { id: c, text: "Tempo próprio" }
+      - { id: d, text: "Contração do comprimento" }
     answer: d
-    explanation: "Tempo próprio: tempo medido por um relógio que acompanha a trajetória entre dois eventos."
+    explanation: "A descrição corresponde a Contração do comprimento: o comprimento medido em movimento é menor que o comprimento próprio."
 
   - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g01
     type: numeric
@@ -224,19 +226,42 @@ questions:
     explanation: "$\\Delta s^2 = \\Delta t^2 - \\Delta x^2 = 6^2 - 3^2 = 27$."
 
   - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-intervalo-e-causalidade]
+    statement: "Ainda com $c = 1$ e $\\Delta t = 6$, se a separação espacial aumentasse em 1 unidade ($\\Delta x = 4$), qual seria o novo $\\Delta s^2$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "$\\Delta s^2 = 6^2 - 4^2 = 20$."
+
+  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-intervalo-e-causalidade]
+    statement: "Dois eventos com separação tipo espaço:"
+    options:
+      - { id: a, text: "podem se influenciar com um sinal subluminal" }
+      - { id: b, text: "são sempre simultâneos em qualquer referencial" }
+      - { id: c, text: "têm $\\Delta s^2 > 0$" }
+      - { id: d, text: "não podem ser conectados causalmente" }
+    answer: d
+    explanation: "Com $\\Delta x > c\\Delta t$, nenhum sinal (mesmo luminoso) vai de um evento ao outro; a ordem temporal pode inverter entre referenciais."
+
+  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-intervalo-e-causalidade]
     statement: "Em relação a Intervalo espaço-tempo, qual afirmação está correta?"
     options:
       - { id: a, text: "distância euclidiana entre os eventos, dependente do referencial" }
-      - { id: b, text: "separação dominada pelo tempo, permitindo conexão causal entre os eventos" }
-      - { id: c, text: "$\\Delta s^2 = c^2\\Delta t^2 - \\Delta x^2$ é invariante sob Lorentz" }
+      - { id: b, text: "$\\Delta s^2 = c^2\\Delta t^2 - \\Delta x^2$ é invariante sob Lorentz" }
+      - { id: c, text: "separação dominada pelo tempo, permitindo conexão causal entre os eventos" }
       - { id: d, text: "separação dominada pelo espaço, sem relação causal possível" }
-    answer: c
+    answer: b
     explanation: "Intervalo espaço-tempo: $\\Delta s^2 = c^2\\Delta t^2 - \\Delta x^2$ é invariante sob Lorentz."
 
-  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g03
+  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g05
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-intervalo-e-causalidade]
@@ -244,20 +269,20 @@ questions:
     answer: true
     explanation: "Correto. Intervalo espaço-tempo: $\\Delta s^2 = c^2\\Delta t^2 - \\Delta x^2$ é invariante sob Lorentz."
 
-  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g04
+  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-intervalo-e-causalidade]
     statement: "Qual conceito corresponde à descrição: $\\Delta s^2 = c^2\\Delta t^2 - \\Delta x^2$ é invariante sob Lorentz?"
     options:
-      - { id: a, text: "Intervalo tipo tempo" }
-      - { id: b, text: "Intervalo espaço-tempo" }
-      - { id: c, text: "Intervalo tipo espaço" }
-      - { id: d, text: "Cone de luz" }
-    answer: b
+      - { id: a, text: "Intervalo tipo espaço" }
+      - { id: b, text: "Cone de luz" }
+      - { id: c, text: "Intervalo espaço-tempo" }
+      - { id: d, text: "Intervalo tipo tempo" }
+    answer: c
     explanation: "A descrição corresponde a Intervalo espaço-tempo: $\\Delta s^2 = c^2\\Delta t^2 - \\Delta x^2$ é invariante sob Lorentz."
 
-  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g05
+  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g07
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-intervalo-e-causalidade]
@@ -265,7 +290,7 @@ questions:
     answer: false
     explanation: "Incorreto. Intervalo espaço-tempo: $\\Delta s^2 = c^2\\Delta t^2 - \\Delta x^2$ é invariante sob Lorentz. A formulação \"distância euclidiana entre os eventos, dependente do referencial\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g06
+  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-intervalo-e-causalidade]
@@ -278,7 +303,7 @@ questions:
     answer: c
     explanation: "Intervalo tipo tempo: separação dominada pelo tempo, permitindo conexão causal entre os eventos."
 
-  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g07
+  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g09
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-intervalo-e-causalidade]
@@ -286,39 +311,18 @@ questions:
     answer: true
     explanation: "Correto. Intervalo tipo tempo: separação dominada pelo tempo, permitindo conexão causal entre os eventos."
 
-  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g08
+  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-intervalo-e-causalidade]
     statement: "Qual conceito corresponde à descrição: separação dominada pelo tempo, permitindo conexão causal entre os eventos?"
     options:
-      - { id: a, text: "Intervalo tipo espaço" }
-      - { id: b, text: "Cone de luz" }
-      - { id: c, text: "Intervalo tipo tempo" }
-      - { id: d, text: "Intervalo espaço-tempo" }
-    answer: c
-    explanation: "A descrição corresponde a Intervalo tipo tempo: separação dominada pelo tempo, permitindo conexão causal entre os eventos."
-
-  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-intervalo-e-causalidade]
-    statement: "Intervalo tipo tempo: separação em que a luz não pode ligar os eventos."
-    answer: false
-    explanation: "Incorreto. Intervalo tipo tempo: separação dominada pelo tempo, permitindo conexão causal entre os eventos. A formulação \"separação em que a luz não pode ligar os eventos\" é um erro comum."
-
-  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-intervalo-e-causalidade]
-    statement: "Em relação a Intervalo tipo espaço, qual afirmação está correta?"
-    options:
-      - { id: a, text: "separação em que um sinal subluminal liga os eventos" }
-      - { id: b, text: "separação dominada pelo espaço, sem relação causal possível" }
-      - { id: c, text: "conjunto de eventos que podem ser conectados por sinais luminosos" }
-      - { id: d, text: "$\\Delta s^2 = c^2\\Delta t^2 - \\Delta x^2$ é invariante sob Lorentz" }
+      - { id: a, text: "Intervalo espaço-tempo" }
+      - { id: b, text: "Intervalo tipo tempo" }
+      - { id: c, text: "Intervalo tipo espaço" }
+      - { id: d, text: "Cone de luz" }
     answer: b
-    explanation: "Intervalo tipo espaço: separação dominada pelo espaço, sem relação causal possível."
+    explanation: "A descrição corresponde a Intervalo tipo tempo: separação dominada pelo tempo, permitindo conexão causal entre os eventos."
 
   - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g01
     type: numeric
@@ -331,19 +335,50 @@ questions:
     explanation: "$mc^2 = \\sqrt{E^2 - (pc)^2} = \\sqrt{5^2 - 4^2} = 3$ GeV."
 
   - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-quadrivetores-e-covariancia]
+    statement: "Para a mesma partícula ($E = 5$ GeV, $pc = 4$ GeV), calcule $\\beta = v/c = pc/E$ com três casas decimais. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,8
+    explanation: "$\\beta = \\frac{pc}{E} = \\frac{4}{5} \\approx 0,8$."
+
+  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-quadrivetores-e-covariancia]
+    statement: "Com a métrica de Minkowski $(+,-,-,-)$, o produto escalar de um quadrivetor tipo tempo consigo mesmo é:"
+    options:
+      - { id: a, text: "sempre nulo" }
+      - { id: b, text: "negativo" }
+      - { id: c, text: "positivo" }
+      - { id: d, text: "igual à soma das componentes" }
+    answer: c
+    explanation: "$a \\cdot a = (a^0)^2 - |\\vec a|^2 > 0$ caracteriza vetores tipo tempo (dentro do cone de luz)."
+
+  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-quadrivetores-e-covariancia]
+    statement: "O tempo próprio é invariante sob transformações de Lorentz."
+    answer: true
+    explanation: "É o intervalo tipo tempo $d\\tau = ds/c$, e $ds^2$ não muda entre referenciais inerciais."
+
+  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-quadrivetores-e-covariancia]
     statement: "Em relação a Quadrivetor, qual afirmação está correta?"
     options:
-      - { id: a, text: "parâmetro escalar invariante ao longo da linha de mundo" }
-      - { id: b, text: "par de vetores tridimensionais independentes do referencial" }
-      - { id: c, text: "produto invariante $a^0 b^0 - \\vec{a}\\cdot\\vec{b}$ com métrica $\\eta$" }
-      - { id: d, text: "objeto com quatro componentes que se transforma como o espaço-tempo sob Lorentz" }
-    answer: d
+      - { id: a, text: "produto invariante $a^0 b^0 - \\vec{a}\\cdot\\vec{b}$ com métrica $\\eta$" }
+      - { id: b, text: "objeto com quatro componentes que se transforma como o espaço-tempo sob Lorentz" }
+      - { id: c, text: "parâmetro escalar invariante ao longo da linha de mundo" }
+      - { id: d, text: "par de vetores tridimensionais independentes do referencial" }
+    answer: b
     explanation: "Quadrivetor: objeto com quatro componentes que se transforma como o espaço-tempo sob Lorentz."
 
-  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g03
+  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g06
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-quadrivetores-e-covariancia]
@@ -351,20 +386,20 @@ questions:
     answer: true
     explanation: "Correto. Quadrivetor: objeto com quatro componentes que se transforma como o espaço-tempo sob Lorentz."
 
-  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g04
+  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g07
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-quadrivetores-e-covariancia]
     statement: "Qual conceito corresponde à descrição: objeto com quatro componentes que se transforma como o espaço-tempo sob Lorentz?"
     options:
-      - { id: a, text: "Quadrivetor" }
-      - { id: b, text: "Produto escalar de Minkowski" }
-      - { id: c, text: "Tempo próprio como parâmetro" }
-      - { id: d, text: "Postulado da relatividade" }
-    answer: a
+      - { id: a, text: "Produto escalar de Minkowski" }
+      - { id: b, text: "Postulado da relatividade" }
+      - { id: c, text: "Quadrivetor" }
+      - { id: d, text: "Tempo próprio como parâmetro" }
+    answer: c
     explanation: "A descrição corresponde a Quadrivetor: objeto com quatro componentes que se transforma como o espaço-tempo sob Lorentz."
 
-  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g05
+  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g08
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-quadrivetores-e-covariancia]
@@ -372,60 +407,26 @@ questions:
     answer: false
     explanation: "Incorreto. Quadrivetor: objeto com quatro componentes que se transforma como o espaço-tempo sob Lorentz. A formulação \"par de vetores tridimensionais independentes do referencial\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g06
+  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-quadrivetores-e-covariancia]
     statement: "Em relação a Produto escalar de Minkowski, qual afirmação está correta?"
     options:
-      - { id: a, text: "parâmetro escalar invariante ao longo da linha de mundo" }
-      - { id: b, text: "produto invariante $a^0 b^0 - \\vec{a}\\cdot\\vec{b}$ com métrica $\\eta$" }
-      - { id: c, text: "produto que soma as quatro componentes com sinal positivo" }
+      - { id: a, text: "produto que soma as quatro componentes com sinal positivo" }
+      - { id: b, text: "parâmetro escalar invariante ao longo da linha de mundo" }
+      - { id: c, text: "produto invariante $a^0 b^0 - \\vec{a}\\cdot\\vec{b}$ com métrica $\\eta$" }
       - { id: d, text: "objeto com quatro componentes que se transforma como o espaço-tempo sob Lorentz" }
-    answer: b
+    answer: c
     explanation: "Produto escalar de Minkowski: produto invariante $a^0 b^0 - \\vec{a}\\cdot\\vec{b}$ com métrica $\\eta$."
 
-  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g07
+  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g10
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-quadrivetores-e-covariancia]
     statement: "Produto escalar de Minkowski: produto invariante $a^0 b^0 - \\vec{a}\\cdot\\vec{b}$ com métrica $\\eta$."
     answer: true
     explanation: "Correto. Produto escalar de Minkowski: produto invariante $a^0 b^0 - \\vec{a}\\cdot\\vec{b}$ com métrica $\\eta$."
-
-  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g08
-    type: multiple_choice
-    difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-quadrivetores-e-covariancia]
-    statement: "Qual conceito corresponde à descrição: produto invariante $a^0 b^0 - \\vec{a}\\cdot\\vec{b}$ com métrica $\\eta$?"
-    options:
-      - { id: a, text: "Produto escalar de Minkowski" }
-      - { id: b, text: "Tempo próprio como parâmetro" }
-      - { id: c, text: "Postulado da relatividade" }
-      - { id: d, text: "Quadrivetor" }
-    answer: a
-    explanation: "A descrição corresponde a Produto escalar de Minkowski: produto invariante $a^0 b^0 - \\vec{a}\\cdot\\vec{b}$ com métrica $\\eta$."
-
-  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-quadrivetores-e-covariancia]
-    statement: "Produto escalar de Minkowski: produto que soma as quatro componentes com sinal positivo."
-    answer: false
-    explanation: "Incorreto. Produto escalar de Minkowski: produto invariante $a^0 b^0 - \\vec{a}\\cdot\\vec{b}$ com métrica $\\eta$. A formulação \"produto que soma as quatro componentes com sinal positivo\" é um erro comum."
-
-  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-quadrivetores-e-covariancia]
-    statement: "Em relação a Tempo próprio como parâmetro, qual afirmação está correta?"
-    options:
-      - { id: a, text: "produto invariante $a^0 b^0 - \\vec{a}\\cdot\\vec{b}$ com métrica $\\eta$" }
-      - { id: b, text: "parâmetro escalar invariante ao longo da linha de mundo" }
-      - { id: c, text: "coordenada temporal do referencial do laboratório" }
-      - { id: d, text: "objeto com quatro componentes que se transforma como o espaço-tempo sob Lorentz" }
-    answer: b
-    explanation: "Tempo próprio como parâmetro: parâmetro escalar invariante ao longo da linha de mundo."
 
   - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g01
     type: numeric
@@ -438,19 +439,42 @@ questions:
     explanation: "$\\frac{E}{mc^2} = \\gamma = \\frac{1}{\\sqrt{1 - 0,8^2}} = 5/3$."
 
   - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-dinamica-relativistica]
+    statement: "Para a mesma partícula ($v = 0,8c$), calcule $p/(mc) = \\gamma \\frac{v}{c}$ como fração irredutível. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 4/3
+    explanation: "$\\frac{p}{mc} = \\gamma \\beta = 5/3 \\cdot 0,8 = 4/3$."
+
+  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-dinamica-relativistica]
+    statement: "Para uma partícula massiva, a relação $E = pc$ vale:"
+    options:
+      - { id: a, text: "apenas em repouso" }
+      - { id: b, text: "para qualquer velocidade" }
+      - { id: c, text: "apenas no limite ultra-relativístico, aproximadamente" }
+      - { id: d, text: "nunca, pois $E = mc^2$ sempre" }
+    answer: c
+    explanation: "De $E^2 = (pc)^2 + (mc^2)^2$, $E \\approx pc$ só quando $pc \\gg mc^2$."
+
+  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-dinamica-relativistica]
     statement: "Em relação a Momento relativístico, qual afirmação está correta?"
     options:
-      - { id: a, text: "produto $m\\vec{v}$ independente da velocidade" }
-      - { id: b, text: "$\\vec{p} = \\gamma m \\vec{v}$" }
-      - { id: c, text: "$E_0 = mc^2$" }
+      - { id: a, text: "$\\vec{p} = \\gamma m \\vec{v}$" }
+      - { id: b, text: "$E_0 = mc^2$" }
+      - { id: c, text: "produto $m\\vec{v}$ independente da velocidade" }
       - { id: d, text: "$E = \\gamma m c^2$ inclui repouso e movimento" }
-    answer: b
+    answer: a
     explanation: "Momento relativístico: $\\vec{p} = \\gamma m \\vec{v}$."
 
-  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g03
+  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g05
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-dinamica-relativistica]
@@ -458,20 +482,20 @@ questions:
     answer: true
     explanation: "Correto. Momento relativístico: $\\vec{p} = \\gamma m \\vec{v}$."
 
-  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g04
+  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-dinamica-relativistica]
     statement: "Qual conceito corresponde à descrição: $\\vec{p} = \\gamma m \\vec{v}$?"
     options:
-      - { id: a, text: "Momento relativístico" }
+      - { id: a, text: "Energia relativística" }
       - { id: b, text: "Relação energia–momento" }
-      - { id: c, text: "Energia relativística" }
-      - { id: d, text: "Energia de repouso" }
-    answer: a
+      - { id: c, text: "Energia de repouso" }
+      - { id: d, text: "Momento relativístico" }
+    answer: d
     explanation: "A descrição corresponde a Momento relativístico: $\\vec{p} = \\gamma m \\vec{v}$."
 
-  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g05
+  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g07
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-dinamica-relativistica]
@@ -479,20 +503,20 @@ questions:
     answer: false
     explanation: "Incorreto. Momento relativístico: $\\vec{p} = \\gamma m \\vec{v}$. A formulação \"produto $m\\vec{v}$ independente da velocidade\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g06
+  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-dinamica-relativistica]
     statement: "Em relação a Energia relativística, qual afirmação está correta?"
     options:
-      - { id: a, text: "energia cinética $\\frac{1}{2}mv^2$ exata em qualquer velocidade" }
+      - { id: a, text: "$E = \\gamma m c^2$ inclui repouso e movimento" }
       - { id: b, text: "$E^2 = p^2c^2 + m^2c^4$" }
       - { id: c, text: "$E_0 = mc^2$" }
-      - { id: d, text: "$E = \\gamma m c^2$ inclui repouso e movimento" }
-    answer: d
+      - { id: d, text: "energia cinética $\\frac{1}{2}mv^2$ exata em qualquer velocidade" }
+    answer: a
     explanation: "Energia relativística: $E = \\gamma m c^2$ inclui repouso e movimento."
 
-  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g07
+  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g09
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-dinamica-relativistica]
@@ -500,54 +524,64 @@ questions:
     answer: true
     explanation: "Correto. Energia relativística: $E = \\gamma m c^2$ inclui repouso e movimento."
 
-  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g08
+  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-dinamica-relativistica]
     statement: "Qual conceito corresponde à descrição: $E = \\gamma m c^2$ inclui repouso e movimento?"
     options:
-      - { id: a, text: "Energia relativística" }
+      - { id: a, text: "Momento relativístico" }
       - { id: b, text: "Relação energia–momento" }
-      - { id: c, text: "Energia de repouso" }
-      - { id: d, text: "Momento relativístico" }
-    answer: a
+      - { id: c, text: "Energia relativística" }
+      - { id: d, text: "Energia de repouso" }
+    answer: c
     explanation: "A descrição corresponde a Energia relativística: $E = \\gamma m c^2$ inclui repouso e movimento."
 
-  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g09
+  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-eletromagnetismo-covariante]
+    statement: "Com $E_x = 300$ V/m e $c = 3 \\times 10^8$ m/s, calcule $|F^{01}| = E_x/c$ em microtesla ($\\mu$T). (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "$|F^{01}| = \\frac{300}{3 \\times 10^8} = 10^{-6}$ T $= 1$ $\\mu$T."
+
+  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-eletromagnetismo-covariante]
+    statement: "Sob uma transformação de Lorentz, os campos $\\vec{E}$ e $\\vec{B}$:"
+    options:
+      - { id: a, text: "são sempre perpendiculares entre si" }
+      - { id: b, text: "se anulam mutuamente" }
+      - { id: c, text: "se misturam: um campo elétrico em um referencial pode ter componente magnética em outro" }
+      - { id: d, text: "são invariantes separadamente" }
+    answer: c
+    explanation: "Eles são componentes do mesmo tensor $F^{\\mu\\nu}$; o que é elétrico em um referencial pode ser magnético em outro."
+
+  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g03
     type: true_false
     difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-dinamica-relativistica]
-    statement: "Energia relativística: energia cinética $\\frac{1}{2}mv^2$ exata em qualquer velocidade."
-    answer: false
-    explanation: "Incorreto. Energia relativística: $E = \\gamma m c^2$ inclui repouso e movimento. A formulação \"energia cinética $\\frac{1}{2}mv^2$ exata em qualquer velocidade\" é um erro comum."
+    skills: [fis-relatividade-e-cosmologia-eletromagnetismo-covariante]
+    statement: "O quadripotencial reúne o potencial escalar e o potencial vetor em um único quadrivetor."
+    answer: true
+    explanation: "$A^\\mu = (\\phi/c, \\vec A)$ se transforma como quadrivetor sob Lorentz."
 
-  - id: fis-relatividade-e-cosmologia-dinamica-relativistica-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-dinamica-relativistica]
-    statement: "Em relação a Energia de repouso, qual afirmação está correta?"
-    options:
-      - { id: a, text: "energia nula para partícula em repouso" }
-      - { id: b, text: "$\\vec{p} = \\gamma m \\vec{v}$" }
-      - { id: c, text: "$E_0 = mc^2$" }
-      - { id: d, text: "$E^2 = p^2c^2 + m^2c^4$" }
-    answer: c
-    explanation: "Energia de repouso: $E_0 = mc^2$."
-
-  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g01
+  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-eletromagnetismo-covariante]
     statement: "Em relação a Quadripotencial, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\vec{E}$ e $\\vec{B}$ se misturam sob mudança de referencial" }
-      - { id: b, text: "par de campos elétricos independentes do referencial" }
-      - { id: c, text: "$A^\\mu = (\\phi/c, \\vec{A})$ reúne os potenciais em um quadrivetor" }
-      - { id: d, text: "$F^{\\mu\\nu} = \\partial^\\mu A^\\nu - \\partial^\\nu A^\\mu$ contém $\\vec{E}$ e $\\vec{B}$" }
-    answer: c
+      - { id: a, text: "par de campos elétricos independentes do referencial" }
+      - { id: b, text: "$F^{\\mu\\nu} = \\partial^\\mu A^\\nu - \\partial^\\nu A^\\mu$ contém $\\vec{E}$ e $\\vec{B}$" }
+      - { id: c, text: "$\\vec{E}$ e $\\vec{B}$ se misturam sob mudança de referencial" }
+      - { id: d, text: "$A^\\mu = (\\phi/c, \\vec{A})$ reúne os potenciais em um quadrivetor" }
+    answer: d
     explanation: "Quadripotencial: $A^\\mu = (\\phi/c, \\vec{A})$ reúne os potenciais em um quadrivetor."
 
-  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g02
+  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g05
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-eletromagnetismo-covariante]
@@ -555,20 +589,20 @@ questions:
     answer: true
     explanation: "Correto. Quadripotencial: $A^\\mu = (\\phi/c, \\vec{A})$ reúne os potenciais em um quadrivetor."
 
-  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g03
+  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-eletromagnetismo-covariante]
     statement: "Qual conceito corresponde à descrição: $A^\\mu = (\\phi/c, \\vec{A})$ reúne os potenciais em um quadrivetor?"
     options:
       - { id: a, text: "Postulado da relatividade" }
-      - { id: b, text: "Quadripotencial" }
+      - { id: b, text: "Tensor de campo" }
       - { id: c, text: "Transformação de campos" }
-      - { id: d, text: "Tensor de campo" }
-    answer: b
+      - { id: d, text: "Quadripotencial" }
+    answer: d
     explanation: "A descrição corresponde a Quadripotencial: $A^\\mu = (\\phi/c, \\vec{A})$ reúne os potenciais em um quadrivetor."
 
-  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g04
+  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g07
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-eletromagnetismo-covariante]
@@ -576,20 +610,20 @@ questions:
     answer: false
     explanation: "Incorreto. Quadripotencial: $A^\\mu = (\\phi/c, \\vec{A})$ reúne os potenciais em um quadrivetor. A formulação \"par de campos elétricos independentes do referencial\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g05
+  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-eletromagnetismo-covariante]
     statement: "Em relação a Tensor de campo, qual afirmação está correta?"
     options:
-      - { id: a, text: "tensor que contém apenas o campo elétrico" }
-      - { id: b, text: "$A^\\mu = (\\phi/c, \\vec{A})$ reúne os potenciais em um quadrivetor" }
-      - { id: c, text: "$F^{\\mu\\nu} = \\partial^\\mu A^\\nu - \\partial^\\nu A^\\mu$ contém $\\vec{E}$ e $\\vec{B}$" }
-      - { id: d, text: "$\\vec{E}$ e $\\vec{B}$ se misturam sob mudança de referencial" }
-    answer: c
+      - { id: a, text: "$F^{\\mu\\nu} = \\partial^\\mu A^\\nu - \\partial^\\nu A^\\mu$ contém $\\vec{E}$ e $\\vec{B}$" }
+      - { id: b, text: "$\\vec{E}$ e $\\vec{B}$ se misturam sob mudança de referencial" }
+      - { id: c, text: "$A^\\mu = (\\phi/c, \\vec{A})$ reúne os potenciais em um quadrivetor" }
+      - { id: d, text: "tensor que contém apenas o campo elétrico" }
+    answer: a
     explanation: "Tensor de campo: $F^{\\mu\\nu} = \\partial^\\mu A^\\nu - \\partial^\\nu A^\\mu$ contém $\\vec{E}$ e $\\vec{B}$."
 
-  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g06
+  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g09
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-eletromagnetismo-covariante]
@@ -597,62 +631,54 @@ questions:
     answer: true
     explanation: "Correto. Tensor de campo: $F^{\\mu\\nu} = \\partial^\\mu A^\\nu - \\partial^\\nu A^\\mu$ contém $\\vec{E}$ e $\\vec{B}$."
 
-  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g07
+  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-eletromagnetismo-covariante]
     statement: "Qual conceito corresponde à descrição: $F^{\\mu\\nu} = \\partial^\\mu A^\\nu - \\partial^\\nu A^\\mu$ contém $\\vec{E}$ e $\\vec{B}$?"
     options:
-      - { id: a, text: "Tensor de campo" }
-      - { id: b, text: "Transformação de campos" }
-      - { id: c, text: "Postulado da relatividade" }
-      - { id: d, text: "Quadripotencial" }
-    answer: a
+      - { id: a, text: "Transformação de campos" }
+      - { id: b, text: "Quadripotencial" }
+      - { id: c, text: "Tensor de campo" }
+      - { id: d, text: "Postulado da relatividade" }
+    answer: c
     explanation: "A descrição corresponde a Tensor de campo: $F^{\\mu\\nu} = \\partial^\\mu A^\\nu - \\partial^\\nu A^\\mu$ contém $\\vec{E}$ e $\\vec{B}$."
 
-  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g08
+  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-principio-equivalencia]
+    statement: "O princípio da equivalência afirma que, localmente:"
+    options:
+      - { id: a, text: "um referencial acelerado é indistinguível de um campo gravitacional uniforme" }
+      - { id: b, text: "a luz não sente gravidade" }
+      - { id: c, text: "a gravidade é uma força newtoniana em todo o espaço-tempo" }
+      - { id: d, text: "massa inercial e massa gravitacional são diferentes" }
+    answer: a
+    explanation: "Localmente, a aceleração do referencial e o campo gravitacional têm o mesmo efeito sobre a matéria."
+
+  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g02
     type: true_false
     difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-eletromagnetismo-covariante]
-    statement: "Tensor de campo: tensor que contém apenas o campo elétrico."
-    answer: false
-    explanation: "Incorreto. Tensor de campo: $F^{\\mu\\nu} = \\partial^\\mu A^\\nu - \\partial^\\nu A^\\mu$ contém $\\vec{E}$ e $\\vec{B}$. A formulação \"tensor que contém apenas o campo elétrico\" é um erro comum."
-
-  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-eletromagnetismo-covariante]
-    statement: "Em relação a Transformação de campos, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$A^\\mu = (\\phi/c, \\vec{A})$ reúne os potenciais em um quadrivetor" }
-      - { id: b, text: "$F^{\\mu\\nu} = \\partial^\\mu A^\\nu - \\partial^\\nu A^\\mu$ contém $\\vec{E}$ e $\\vec{B}$" }
-      - { id: c, text: "$\\vec{E}$ e $\\vec{B}$ são invariantes sob transformações de Lorentz" }
-      - { id: d, text: "$\\vec{E}$ e $\\vec{B}$ se misturam sob mudança de referencial" }
-    answer: d
-    explanation: "Transformação de campos: $\\vec{E}$ e $\\vec{B}$ se misturam sob mudança de referencial."
-
-  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-eletromagnetismo-covariante]
-    statement: "Transformação de campos: $\\vec{E}$ e $\\vec{B}$ se misturam sob mudança de referencial."
+    skills: [fis-relatividade-e-cosmologia-principio-equivalencia]
+    statement: "A igualdade entre massa inercial e massa gravitacional sustenta o princípio da equivalência."
     answer: true
-    explanation: "Correto. Transformação de campos: $\\vec{E}$ e $\\vec{B}$ se misturam sob mudança de referencial."
+    explanation: "Se $m_i = m_g$, a aceleração em queda livre independe da massa e é equivalente a um referencial acelerado."
 
-  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g01
+  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g03
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-principio-equivalencia]
     statement: "Em relação a Princípio da equivalência, qual afirmação está correta?"
     options:
-      - { id: a, text: "localmente um referencial acelerado é indistinguível de um campo gravitacional uniforme" }
-      - { id: b, text: "elevador acelerado e elevador em repouso num campo gravitacional produzem efeitos locais iguais" }
+      - { id: a, text: "elevador acelerado e elevador em repouso num campo gravitacional produzem efeitos locais iguais" }
+      - { id: b, text: "localmente um referencial acelerado é indistinguível de um campo gravitacional uniforme" }
       - { id: c, text: "gravidade é uma força como qualquer outra em todo o espaço-tempo" }
       - { id: d, text: "as duas são iguais, o que sustenta a equivalência" }
-    answer: a
+    answer: b
     explanation: "Princípio da equivalência: localmente um referencial acelerado é indistinguível de um campo gravitacional uniforme."
 
-  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g02
+  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g04
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-principio-equivalencia]
@@ -660,20 +686,20 @@ questions:
     answer: true
     explanation: "Correto. Princípio da equivalência: localmente um referencial acelerado é indistinguível de um campo gravitacional uniforme."
 
-  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g03
+  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g05
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-principio-equivalencia]
     statement: "Qual conceito corresponde à descrição: localmente um referencial acelerado é indistinguível de um campo gravitacional uniforme?"
     options:
-      - { id: a, text: "Postulado da relatividade" }
-      - { id: b, text: "Princípio da equivalência" }
-      - { id: c, text: "Massa inercial e gravitacional" }
-      - { id: d, text: "Experimento mental do elevador" }
-    answer: b
+      - { id: a, text: "Experimento mental do elevador" }
+      - { id: b, text: "Massa inercial e gravitacional" }
+      - { id: c, text: "Postulado da relatividade" }
+      - { id: d, text: "Princípio da equivalência" }
+    answer: d
     explanation: "A descrição corresponde a Princípio da equivalência: localmente um referencial acelerado é indistinguível de um campo gravitacional uniforme."
 
-  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g04
+  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g06
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-principio-equivalencia]
@@ -681,20 +707,20 @@ questions:
     answer: false
     explanation: "Incorreto. Princípio da equivalência: localmente um referencial acelerado é indistinguível de um campo gravitacional uniforme. A formulação \"gravidade é uma força como qualquer outra em todo o espaço-tempo\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g05
+  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g07
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-principio-equivalencia]
     statement: "Em relação a Massa inercial e gravitacional, qual afirmação está correta?"
     options:
       - { id: a, text: "elevador acelerado e elevador em repouso num campo gravitacional produzem efeitos locais iguais" }
-      - { id: b, text: "as duas são diferentes e isso explica a queda dos corpos" }
-      - { id: c, text: "localmente um referencial acelerado é indistinguível de um campo gravitacional uniforme" }
+      - { id: b, text: "localmente um referencial acelerado é indistinguível de um campo gravitacional uniforme" }
+      - { id: c, text: "as duas são diferentes e isso explica a queda dos corpos" }
       - { id: d, text: "as duas são iguais, o que sustenta a equivalência" }
     answer: d
     explanation: "Massa inercial e gravitacional: as duas são iguais, o que sustenta a equivalência."
 
-  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g06
+  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g08
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-principio-equivalencia]
@@ -702,20 +728,20 @@ questions:
     answer: true
     explanation: "Correto. Massa inercial e gravitacional: as duas são iguais, o que sustenta a equivalência."
 
-  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g07
+  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g09
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-principio-equivalencia]
     statement: "Qual conceito corresponde à descrição: as duas são iguais, o que sustenta a equivalência?"
     options:
       - { id: a, text: "Experimento mental do elevador" }
-      - { id: b, text: "Postulado da relatividade" }
+      - { id: b, text: "Massa inercial e gravitacional" }
       - { id: c, text: "Princípio da equivalência" }
-      - { id: d, text: "Massa inercial e gravitacional" }
-    answer: d
+      - { id: d, text: "Postulado da relatividade" }
+    answer: b
     explanation: "A descrição corresponde a Massa inercial e gravitacional: as duas são iguais, o que sustenta a equivalência."
 
-  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g08
+  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g10
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-principio-equivalencia]
@@ -723,41 +749,51 @@ questions:
     answer: false
     explanation: "Incorreto. Massa inercial e gravitacional: as duas são iguais, o que sustenta a equivalência. A formulação \"as duas são diferentes e isso explica a queda dos corpos\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-principio-equivalencia]
-    statement: "Em relação a Experimento mental do elevador, qual afirmação está correta?"
-    options:
-      - { id: a, text: "localmente um referencial acelerado é indistinguível de um campo gravitacional uniforme" }
-      - { id: b, text: "elevador acelerado e elevador em repouso num campo gravitacional produzem efeitos locais iguais" }
-      - { id: c, text: "elevador acelerado pode ser distinguido localmente de um campo gravitacional" }
-      - { id: d, text: "as duas são iguais, o que sustenta a equivalência" }
-    answer: b
-    explanation: "Experimento mental do elevador: elevador acelerado e elevador em repouso num campo gravitacional produzem efeitos locais iguais."
-
-  - id: fis-relatividade-e-cosmologia-principio-equivalencia-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-principio-equivalencia]
-    statement: "Experimento mental do elevador: elevador acelerado e elevador em repouso num campo gravitacional produzem efeitos locais iguais."
-    answer: true
-    explanation: "Correto. Experimento mental do elevador: elevador acelerado e elevador em repouso num campo gravitacional produzem efeitos locais iguais."
-
   - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-metrica-e-geometria-curva]
+    statement: "Na métrica de Schwarzschild, $g_{00} = -(1 - r_s/r)$. Para $r = 2r_s$, calcule $|g_{00}|$. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,5
+    explanation: "$|g_{00}| = 1 - \\frac{r_s}{2r_s} = 1 - \\frac{1}{2} = 0{,}5$."
+
+  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-metrica-e-geometria-curva]
+    statement: "Uma geodésica no espaço-tempo representa:"
+    options:
+      - { id: a, text: "o caminho mais curto euclidiano" }
+      - { id: b, text: "a trajetória de maior aceleração" }
+      - { id: c, text: "a trajetória de queda livre, que extremiza o tempo próprio" }
+      - { id: d, text: "a linha de força do campo gravitacional" }
+    answer: c
+    explanation: "Partículas livres seguem geodésicas: curvas que extremizam $\\int ds$, generalizando a linha reta em espaço curvo."
+
+  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g03
+    type: true_false
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-metrica-e-geometria-curva]
+    statement: "Em espaço-tempo curvo, o intervalo entre eventos próximos é $ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu$."
+    answer: true
+    explanation: "A métrica $g_{\\mu\\nu}$ generaliza o produto de Minkowski para coordenadas curvas."
+
+  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-metrica-e-geometria-curva]
     statement: "Em relação a Métrica, qual afirmação está correta?"
     options:
-      - { id: a, text: "$g_{\\mu\\nu}$ define a distância entre eventos do espaço-tempo" }
-      - { id: b, text: "$ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu$" }
+      - { id: a, text: "matriz de transformação de Lorentz entre referenciais" }
+      - { id: b, text: "$g_{\\mu\\nu}$ define a distância entre eventos do espaço-tempo" }
       - { id: c, text: "curva de extremo comprimento próprio que representa queda livre" }
-      - { id: d, text: "matriz de transformação de Lorentz entre referenciais" }
-    answer: a
+      - { id: d, text: "$ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu$" }
+    answer: b
     explanation: "Métrica: $g_{\\mu\\nu}$ define a distância entre eventos do espaço-tempo."
 
-  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g02
+  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g05
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-metrica-e-geometria-curva]
@@ -765,20 +801,20 @@ questions:
     answer: true
     explanation: "Correto. Métrica: $g_{\\mu\\nu}$ define a distância entre eventos do espaço-tempo."
 
-  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g03
+  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-metrica-e-geometria-curva]
     statement: "Qual conceito corresponde à descrição: $g_{\\mu\\nu}$ define a distância entre eventos do espaço-tempo?"
     options:
-      - { id: a, text: "Métrica" }
+      - { id: a, text: "Geodésica" }
       - { id: b, text: "Intervalo em espaço curvo" }
-      - { id: c, text: "Postulado da relatividade" }
-      - { id: d, text: "Geodésica" }
-    answer: a
+      - { id: c, text: "Métrica" }
+      - { id: d, text: "Postulado da relatividade" }
+    answer: c
     explanation: "A descrição corresponde a Métrica: $g_{\\mu\\nu}$ define a distância entre eventos do espaço-tempo."
 
-  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g04
+  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g07
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-metrica-e-geometria-curva]
@@ -786,20 +822,20 @@ questions:
     answer: false
     explanation: "Incorreto. Métrica: $g_{\\mu\\nu}$ define a distância entre eventos do espaço-tempo. A formulação \"matriz de transformação de Lorentz entre referenciais\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g05
+  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-metrica-e-geometria-curva]
     statement: "Em relação a Intervalo em espaço curvo, qual afirmação está correta?"
     options:
-      - { id: a, text: "$ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu$" }
-      - { id: b, text: "curva de extremo comprimento próprio que representa queda livre" }
-      - { id: c, text: "$g_{\\mu\\nu}$ define a distância entre eventos do espaço-tempo" }
-      - { id: d, text: "soma euclidiana das coordenadas" }
-    answer: a
+      - { id: a, text: "curva de extremo comprimento próprio que representa queda livre" }
+      - { id: b, text: "$g_{\\mu\\nu}$ define a distância entre eventos do espaço-tempo" }
+      - { id: c, text: "soma euclidiana das coordenadas" }
+      - { id: d, text: "$ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu$" }
+    answer: d
     explanation: "Intervalo em espaço curvo: $ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu$."
 
-  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g06
+  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g09
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-metrica-e-geometria-curva]
@@ -807,49 +843,51 @@ questions:
     answer: true
     explanation: "Correto. Intervalo em espaço curvo: $ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu$."
 
-  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g07
+  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-metrica-e-geometria-curva]
     statement: "Qual conceito corresponde à descrição: $ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu$?"
     options:
-      - { id: a, text: "Postulado da relatividade" }
-      - { id: b, text: "Métrica" }
-      - { id: c, text: "Intervalo em espaço curvo" }
+      - { id: a, text: "Métrica" }
+      - { id: b, text: "Intervalo em espaço curvo" }
+      - { id: c, text: "Postulado da relatividade" }
       - { id: d, text: "Geodésica" }
-    answer: c
+    answer: b
     explanation: "A descrição corresponde a Intervalo em espaço curvo: $ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu$."
 
-  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g08
+  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann]
+    statement: "Em quatro dimensões, quantas componentes independentes tem o tensor de Riemann (com as simetrias de $R_{\\rho\\sigma\\mu\\nu}$)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "$\\frac{n^2(n^2-1)}{12}$ com $n = 4$: $\\frac{16 \\cdot 15}{12} = 20$."
+
+  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann]
+    statement: "O tensor de Riemann mede:"
+    options:
+      - { id: a, text: "apenas a expansão do universo" }
+      - { id: b, text: "a massa total do espaço-tempo" }
+      - { id: c, text: "a curvatura pela não comutatividade das derivadas covariantes" }
+      - { id: d, text: "o determinante da métrica" }
+    answer: c
+    explanation: "$[\\nabla_\\mu, \\nabla_\\nu] V^\\rho = R^\\rho{}_{\\sigma\\mu\\nu} V^\\sigma$: a falha de comutação das derivadas covariantes é a curvatura."
+
+  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g03
     type: true_false
     difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-metrica-e-geometria-curva]
-    statement: "Intervalo em espaço curvo: soma euclidiana das coordenadas."
-    answer: false
-    explanation: "Incorreto. Intervalo em espaço curvo: $ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu$. A formulação \"soma euclidiana das coordenadas\" é um erro comum."
-
-  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-metrica-e-geometria-curva]
-    statement: "Em relação a Geodésica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$g_{\\mu\\nu}$ define a distância entre eventos do espaço-tempo" }
-      - { id: b, text: "curva de extremo comprimento próprio que representa queda livre" }
-      - { id: c, text: "$ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu$" }
-      - { id: d, text: "linha de força do campo gravitacional" }
-    answer: b
-    explanation: "Geodésica: curva de extremo comprimento próprio que representa queda livre."
-
-  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-metrica-e-geometria-curva]
-    statement: "Geodésica: curva de extremo comprimento próprio que representa queda livre."
+    skills: [fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann]
+    statement: "Se o tensor de Riemann é nulo em uma região, o espaço-tempo é localmente plano ali."
     answer: true
-    explanation: "Correto. Geodésica: curva de extremo comprimento próprio que representa queda livre."
+    explanation: "Riemann nulo significa que existe um referencial local em que a métrica vira Minkowski (coordenadas normais de Riemann)."
 
-  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g01
+  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann]
@@ -857,12 +895,12 @@ questions:
     options:
       - { id: a, text: "mede a curvatura pela não comutação de derivadas covariantes" }
       - { id: b, text: "traço do tensor de Ricci" }
-      - { id: c, text: "contração do Riemann que entra na equação de Einstein" }
-      - { id: d, text: "tensor que mede apenas a expansão do universo" }
+      - { id: c, text: "tensor que mede apenas a expansão do universo" }
+      - { id: d, text: "contração do Riemann que entra na equação de Einstein" }
     answer: a
     explanation: "Tensor de Riemann: mede a curvatura pela não comutação de derivadas covariantes."
 
-  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g02
+  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g05
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann]
@@ -870,7 +908,7 @@ questions:
     answer: true
     explanation: "Correto. Tensor de Riemann: mede a curvatura pela não comutação de derivadas covariantes."
 
-  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g03
+  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann]
@@ -883,7 +921,7 @@ questions:
     answer: d
     explanation: "A descrição corresponde a Tensor de Riemann: mede a curvatura pela não comutação de derivadas covariantes."
 
-  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g04
+  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g07
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann]
@@ -891,20 +929,20 @@ questions:
     answer: false
     explanation: "Incorreto. Tensor de Riemann: mede a curvatura pela não comutação de derivadas covariantes. A formulação \"tensor que mede apenas a expansão do universo\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g05
+  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann]
     statement: "Em relação a Tensor de Ricci, qual afirmação está correta?"
     options:
-      - { id: a, text: "tensor que mede a massa total do espaço-tempo" }
-      - { id: b, text: "mede a curvatura pela não comutação de derivadas covariantes" }
-      - { id: c, text: "contração do Riemann que entra na equação de Einstein" }
-      - { id: d, text: "traço do tensor de Ricci" }
-    answer: c
+      - { id: a, text: "traço do tensor de Ricci" }
+      - { id: b, text: "contração do Riemann que entra na equação de Einstein" }
+      - { id: c, text: "tensor que mede a massa total do espaço-tempo" }
+      - { id: d, text: "mede a curvatura pela não comutação de derivadas covariantes" }
+    answer: b
     explanation: "Tensor de Ricci: contração do Riemann que entra na equação de Einstein."
 
-  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g06
+  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g09
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann]
@@ -912,62 +950,64 @@ questions:
     answer: true
     explanation: "Correto. Tensor de Ricci: contração do Riemann que entra na equação de Einstein."
 
-  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g07
+  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann]
     statement: "Qual conceito corresponde à descrição: contração do Riemann que entra na equação de Einstein?"
     options:
-      - { id: a, text: "Postulado da relatividade" }
-      - { id: b, text: "Escalar de curvatura" }
+      - { id: a, text: "Tensor de Riemann" }
+      - { id: b, text: "Postulado da relatividade" }
       - { id: c, text: "Tensor de Ricci" }
-      - { id: d, text: "Tensor de Riemann" }
+      - { id: d, text: "Escalar de curvatura" }
     answer: c
     explanation: "A descrição corresponde a Tensor de Ricci: contração do Riemann que entra na equação de Einstein."
 
-  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g08
+  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-equacao-de-einstein]
+    statement: "Com $\\Lambda = 0$, se o tensor energia-momento $T_{\\mu\\nu}$ de um fluido dobra, por qual fator o tensor de Einstein $G_{\\mu\\nu}$ se multiplica? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "A equação é linear em $T_{\\mu\\nu}$: $G_{\\mu\\nu} = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$ dobra quando $T_{\\mu\\nu}$ dobra."
+
+  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-equacao-de-einstein]
+    statement: "A constante cosmológica $\\Lambda > 0$ produz:"
+    options:
+      - { id: a, text: "freada da expansão" }
+      - { id: b, text: "mudança no valor da velocidade da luz" }
+      - { id: c, text: "criação de carga elétrica" }
+      - { id: d, text: "aceleração da expansão, por ter pressão efetiva negativa" }
+    answer: d
+    explanation: "O termo $\\Lambda g_{\\mu\\nu}$ age como energia do vácuo com pressão negativa, acelerando a expansão."
+
+  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g03
     type: true_false
     difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann]
-    statement: "Tensor de Ricci: tensor que mede a massa total do espaço-tempo."
-    answer: false
-    explanation: "Incorreto. Tensor de Ricci: contração do Riemann que entra na equação de Einstein. A formulação \"tensor que mede a massa total do espaço-tempo\" é um erro comum."
-
-  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann]
-    statement: "Em relação a Escalar de curvatura, qual afirmação está correta?"
-    options:
-      - { id: a, text: "contração do Riemann que entra na equação de Einstein" }
-      - { id: b, text: "mede a curvatura pela não comutação de derivadas covariantes" }
-      - { id: c, text: "determinante da métrica" }
-      - { id: d, text: "traço do tensor de Ricci" }
-    answer: d
-    explanation: "Escalar de curvatura: traço do tensor de Ricci."
-
-  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann]
-    statement: "Escalar de curvatura: traço do tensor de Ricci."
+    skills: [fis-relatividade-e-cosmologia-equacao-de-einstein]
+    statement: "A equação de Einstein relaciona a geometria ($G_{\\mu\\nu}$) ao conteúdo de energia-momento ($T_{\\mu\\nu}$)."
     answer: true
-    explanation: "Correto. Escalar de curvatura: traço do tensor de Ricci."
+    explanation: "É exatamente a estrutura da equação: geometria do lado esquerdo, matéria-energia do lado direito."
 
-  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g01
+  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-equacao-de-einstein]
     statement: "Em relação a Equação de Einstein, qual afirmação está correta?"
     options:
-      - { id: a, text: "$G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$ relaciona geometria e energia" }
-      - { id: b, text: "equação que determina a força gravitacional newtoniana local" }
-      - { id: c, text: "$G_{\\mu\\nu} = R_{\\mu\\nu} - \\frac{1}{2}R\\, g_{\\mu\\nu}$" }
-      - { id: d, text: "termo $\\Lambda$ que representa energia do vácuo e acelera a expansão" }
-    answer: a
+      - { id: a, text: "termo $\\Lambda$ que representa energia do vácuo e acelera a expansão" }
+      - { id: b, text: "$G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$ relaciona geometria e energia" }
+      - { id: c, text: "equação que determina a força gravitacional newtoniana local" }
+      - { id: d, text: "$G_{\\mu\\nu} = R_{\\mu\\nu} - \\frac{1}{2}R\\, g_{\\mu\\nu}$" }
+    answer: b
     explanation: "Equação de Einstein: $G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$ relaciona geometria e energia."
 
-  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g02
+  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g05
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-equacao-de-einstein]
@@ -975,20 +1015,20 @@ questions:
     answer: true
     explanation: "Correto. Equação de Einstein: $G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$ relaciona geometria e energia."
 
-  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g03
+  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-equacao-de-einstein]
     statement: "Qual conceito corresponde à descrição: $G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$ relaciona geometria e energia?"
     options:
-      - { id: a, text: "Tensor de Einstein" }
-      - { id: b, text: "Postulado da relatividade" }
-      - { id: c, text: "Equação de Einstein" }
-      - { id: d, text: "Constante cosmológica" }
-    answer: c
+      - { id: a, text: "Equação de Einstein" }
+      - { id: b, text: "Constante cosmológica" }
+      - { id: c, text: "Tensor de Einstein" }
+      - { id: d, text: "Postulado da relatividade" }
+    answer: a
     explanation: "A descrição corresponde a Equação de Einstein: $G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$ relaciona geometria e energia."
 
-  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g04
+  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g07
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-equacao-de-einstein]
@@ -996,20 +1036,20 @@ questions:
     answer: false
     explanation: "Incorreto. Equação de Einstein: $G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$ relaciona geometria e energia. A formulação \"equação que determina a força gravitacional newtoniana local\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g05
+  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-equacao-de-einstein]
     statement: "Em relação a Tensor de Einstein, qual afirmação está correta?"
     options:
-      - { id: a, text: "termo $\\Lambda$ que representa energia do vácuo e acelera a expansão" }
-      - { id: b, text: "tensor que contém apenas a energia do campo eletromagnético" }
-      - { id: c, text: "$G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$ relaciona geometria e energia" }
-      - { id: d, text: "$G_{\\mu\\nu} = R_{\\mu\\nu} - \\frac{1}{2}R\\, g_{\\mu\\nu}$" }
-    answer: d
+      - { id: a, text: "tensor que contém apenas a energia do campo eletromagnético" }
+      - { id: b, text: "$G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$ relaciona geometria e energia" }
+      - { id: c, text: "$G_{\\mu\\nu} = R_{\\mu\\nu} - \\frac{1}{2}R\\, g_{\\mu\\nu}$" }
+      - { id: d, text: "termo $\\Lambda$ que representa energia do vácuo e acelera a expansão" }
+    answer: c
     explanation: "Tensor de Einstein: $G_{\\mu\\nu} = R_{\\mu\\nu} - \\frac{1}{2}R\\, g_{\\mu\\nu}$."
 
-  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g06
+  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g09
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-equacao-de-einstein]
@@ -1017,62 +1057,64 @@ questions:
     answer: true
     explanation: "Correto. Tensor de Einstein: $G_{\\mu\\nu} = R_{\\mu\\nu} - \\frac{1}{2}R\\, g_{\\mu\\nu}$."
 
-  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g07
+  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-equacao-de-einstein]
     statement: "Qual conceito corresponde à descrição: $G_{\\mu\\nu} = R_{\\mu\\nu} - \\frac{1}{2}R\\, g_{\\mu\\nu}$?"
     options:
-      - { id: a, text: "Constante cosmológica" }
+      - { id: a, text: "Postulado da relatividade" }
       - { id: b, text: "Tensor de Einstein" }
-      - { id: c, text: "Postulado da relatividade" }
+      - { id: c, text: "Constante cosmológica" }
       - { id: d, text: "Equação de Einstein" }
     answer: b
     explanation: "A descrição corresponde a Tensor de Einstein: $G_{\\mu\\nu} = R_{\\mu\\nu} - \\frac{1}{2}R\\, g_{\\mu\\nu}$."
 
-  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g08
+  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros]
+    statement: "O raio de Schwarzschild é proporcional à massa. Se a massa de um buraco negro dobra, por qual fator o raio do horizonte se multiplica? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$r_s = 2GM/c^2$ é linear em $M$: dobrando $M$, dobra $r_s$."
+
+  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros]
+    statement: "No horizonte de eventos de Schwarzschild:"
+    options:
+      - { id: a, text: "a métrica é plana" }
+      - { id: b, text: "nenhum sinal do interior escapa para fora" }
+      - { id: c, text: "a gravidade se anula" }
+      - { id: d, text: "o tempo coordenado é infinito para $r$ grande" }
+    answer: b
+    explanation: "Em $r = r_s$, o cone de luz se fecha: o horizonte é uma superfície de mão única para sinais."
+
+  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g03
     type: true_false
     difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-equacao-de-einstein]
-    statement: "Tensor de Einstein: tensor que contém apenas a energia do campo eletromagnético."
-    answer: false
-    explanation: "Incorreto. Tensor de Einstein: $G_{\\mu\\nu} = R_{\\mu\\nu} - \\frac{1}{2}R\\, g_{\\mu\\nu}$. A formulação \"tensor que contém apenas a energia do campo eletromagnético\" é um erro comum."
-
-  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-equacao-de-einstein]
-    statement: "Em relação a Constante cosmológica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$G_{\\mu\\nu} = R_{\\mu\\nu} - \\frac{1}{2}R\\, g_{\\mu\\nu}$" }
-      - { id: b, text: "$G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$ relaciona geometria e energia" }
-      - { id: c, text: "constante que fixa a velocidade da luz" }
-      - { id: d, text: "termo $\\Lambda$ que representa energia do vácuo e acelera a expansão" }
-    answer: d
-    explanation: "Constante cosmológica: termo $\\Lambda$ que representa energia do vácuo e acelera a expansão."
-
-  - id: fis-relatividade-e-cosmologia-equacao-de-einstein-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-equacao-de-einstein]
-    statement: "Constante cosmológica: termo $\\Lambda$ que representa energia do vácuo e acelera a expansão."
+    skills: [fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros]
+    statement: "Para a massa do Sol, o raio de Schwarzschild seria de poucos quilômetros."
     answer: true
-    explanation: "Correto. Constante cosmológica: termo $\\Lambda$ que representa energia do vácuo e acelera a expansão."
+    explanation: "$r_s = \\frac{2GM}{c^2} \\approx \\frac{2 \\cdot 6{,}67 \\times 10^{-11} \\cdot 2 \\times 10^{30}}{9 \\times 10^{16}} \\approx 3$ km."
 
-  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g01
+  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros]
     statement: "Em relação a Métrica de Schwarzschild, qual afirmação está correta?"
     options:
-      - { id: a, text: "$r_s = \\frac{2GM}{c^2}$ define o horizonte de eventos" }
+      - { id: a, text: "superfície a partir da qual nenhum sinal escapa" }
       - { id: b, text: "solução esférica no vácuo que descreve o exterior de corpos e buracos negros" }
-      - { id: c, text: "solução que descreve o interior de uma estrela em equilíbrio" }
-      - { id: d, text: "superfície a partir da qual nenhum sinal escapa" }
+      - { id: c, text: "$r_s = \\frac{2GM}{c^2}$ define o horizonte de eventos" }
+      - { id: d, text: "solução que descreve o interior de uma estrela em equilíbrio" }
     answer: b
     explanation: "Métrica de Schwarzschild: solução esférica no vácuo que descreve o exterior de corpos e buracos negros."
 
-  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g02
+  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g05
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros]
@@ -1080,20 +1122,20 @@ questions:
     answer: true
     explanation: "Correto. Métrica de Schwarzschild: solução esférica no vácuo que descreve o exterior de corpos e buracos negros."
 
-  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g03
+  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros]
     statement: "Qual conceito corresponde à descrição: solução esférica no vácuo que descreve o exterior de corpos e buracos negros?"
     options:
-      - { id: a, text: "Horizonte de eventos" }
-      - { id: b, text: "Métrica de Schwarzschild" }
-      - { id: c, text: "Postulado da relatividade" }
-      - { id: d, text: "Raio de Schwarzschild" }
-    answer: b
+      - { id: a, text: "Métrica de Schwarzschild" }
+      - { id: b, text: "Postulado da relatividade" }
+      - { id: c, text: "Raio de Schwarzschild" }
+      - { id: d, text: "Horizonte de eventos" }
+    answer: a
     explanation: "A descrição corresponde a Métrica de Schwarzschild: solução esférica no vácuo que descreve o exterior de corpos e buracos negros."
 
-  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g04
+  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g07
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros]
@@ -1101,20 +1143,20 @@ questions:
     answer: false
     explanation: "Incorreto. Métrica de Schwarzschild: solução esférica no vácuo que descreve o exterior de corpos e buracos negros. A formulação \"solução que descreve o interior de uma estrela em equilíbrio\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g05
+  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros]
     statement: "Em relação a Raio de Schwarzschild, qual afirmação está correta?"
     options:
-      - { id: a, text: "$r_s = \\frac{2GM}{c^2}$ define o horizonte de eventos" }
-      - { id: b, text: "raio em que a densidade do buraco negro se torna infinita" }
+      - { id: a, text: "raio em que a densidade do buraco negro se torna infinita" }
+      - { id: b, text: "superfície a partir da qual nenhum sinal escapa" }
       - { id: c, text: "solução esférica no vácuo que descreve o exterior de corpos e buracos negros" }
-      - { id: d, text: "superfície a partir da qual nenhum sinal escapa" }
-    answer: a
+      - { id: d, text: "$r_s = \\frac{2GM}{c^2}$ define o horizonte de eventos" }
+    answer: d
     explanation: "Raio de Schwarzschild: $r_s = \\frac{2GM}{c^2}$ define o horizonte de eventos."
 
-  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g06
+  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g09
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros]
@@ -1122,62 +1164,64 @@ questions:
     answer: true
     explanation: "Correto. Raio de Schwarzschild: $r_s = \\frac{2GM}{c^2}$ define o horizonte de eventos."
 
-  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g07
+  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros]
     statement: "Qual conceito corresponde à descrição: $r_s = \\frac{2GM}{c^2}$ define o horizonte de eventos?"
     options:
-      - { id: a, text: "Horizonte de eventos" }
-      - { id: b, text: "Raio de Schwarzschild" }
-      - { id: c, text: "Postulado da relatividade" }
-      - { id: d, text: "Métrica de Schwarzschild" }
-    answer: b
+      - { id: a, text: "Raio de Schwarzschild" }
+      - { id: b, text: "Horizonte de eventos" }
+      - { id: c, text: "Métrica de Schwarzschild" }
+      - { id: d, text: "Postulado da relatividade" }
+    answer: a
     explanation: "A descrição corresponde a Raio de Schwarzschild: $r_s = \\frac{2GM}{c^2}$ define o horizonte de eventos."
 
-  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g08
+  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-ondas-gravitacionais]
+    statement: "A amplitude de uma onda gravitacional decai com $1/r$. Se a distância à fonte dobra, por qual fator a amplitude $h$ se multiplica? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,5
+    explanation: "$h \\propto 1/r$: dobrando $r$, a amplitude cai pela metade."
+
+  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-ondas-gravitacionais]
+    statement: "Na relatividade geral, as ondas gravitacionais têm quantos modos de polarização?"
+    options:
+      - { id: a, text: "dois modos tensoriais (“mais” e “cruz”)" }
+      - { id: b, text: "um modo escalar" }
+      - { id: c, text: "três modos vetoriais" }
+      - { id: d, text: "quatro modos tensoriais" }
+    answer: a
+    explanation: "Os dois modos tensoriais deformam anéis de forma quadrupolar, alternando alongamento e compressão em direções ortogonais."
+
+  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g03
     type: true_false
     difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros]
-    statement: "Raio de Schwarzschild: raio em que a densidade do buraco negro se torna infinita."
-    answer: false
-    explanation: "Incorreto. Raio de Schwarzschild: $r_s = \\frac{2GM}{c^2}$ define o horizonte de eventos. A formulação \"raio em que a densidade do buraco negro se torna infinita\" é um erro comum."
-
-  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros]
-    statement: "Em relação a Horizonte de eventos, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$r_s = \\frac{2GM}{c^2}$ define o horizonte de eventos" }
-      - { id: b, text: "superfície a partir da qual nenhum sinal escapa" }
-      - { id: c, text: "superfície onde a gravidade se anula" }
-      - { id: d, text: "solução esférica no vácuo que descreve o exterior de corpos e buracos negros" }
-    answer: b
-    explanation: "Horizonte de eventos: superfície a partir da qual nenhum sinal escapa."
-
-  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros]
-    statement: "Horizonte de eventos: superfície a partir da qual nenhum sinal escapa."
+    skills: [fis-relatividade-e-cosmologia-ondas-gravitacionais]
+    statement: "Sistemas binários em órbita emitem ondas gravitacionais e perdem energia orbital."
     answer: true
-    explanation: "Correto. Horizonte de eventos: superfície a partir da qual nenhum sinal escapa."
+    explanation: "A variação do quadrupolo de massa irradia ondas gravitacionais; a órbita encolhe - efeito confirmado, por exemplo, no binário Hulse–Taylor."
 
-  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g01
+  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-ondas-gravitacionais]
     statement: "Em relação a Onda gravitacional, qual afirmação está correta?"
     options:
-      - { id: a, text: "onda de pressão sonora no meio intergaláctico" }
-      - { id: b, text: "dois modos tensoriais (mais e cruz) deformam anéis de forma quadrupolar" }
+      - { id: a, text: "dois modos tensoriais (mais e cruz) deformam anéis de forma quadrupolar" }
+      - { id: b, text: "perturbação transversal da métrica que se propaga à velocidade da luz" }
       - { id: c, text: "sistemas ligados emitem ondas gravitacionais e perdem energia orbital" }
-      - { id: d, text: "perturbação transversal da métrica que se propaga à velocidade da luz" }
-    answer: d
+      - { id: d, text: "onda de pressão sonora no meio intergaláctico" }
+    answer: b
     explanation: "Onda gravitacional: perturbação transversal da métrica que se propaga à velocidade da luz."
 
-  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g02
+  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g05
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-ondas-gravitacionais]
@@ -1185,20 +1229,20 @@ questions:
     answer: true
     explanation: "Correto. Onda gravitacional: perturbação transversal da métrica que se propaga à velocidade da luz."
 
-  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g03
+  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-ondas-gravitacionais]
     statement: "Qual conceito corresponde à descrição: perturbação transversal da métrica que se propaga à velocidade da luz?"
     options:
-      - { id: a, text: "Perda de energia por radiação" }
+      - { id: a, text: "Onda gravitacional" }
       - { id: b, text: "Postulado da relatividade" }
       - { id: c, text: "Polarização de ondas gravitacionais" }
-      - { id: d, text: "Onda gravitacional" }
-    answer: d
+      - { id: d, text: "Perda de energia por radiação" }
+    answer: a
     explanation: "A descrição corresponde a Onda gravitacional: perturbação transversal da métrica que se propaga à velocidade da luz."
 
-  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g04
+  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g07
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-ondas-gravitacionais]
@@ -1206,20 +1250,20 @@ questions:
     answer: false
     explanation: "Incorreto. Onda gravitacional: perturbação transversal da métrica que se propaga à velocidade da luz. A formulação \"onda de pressão sonora no meio intergaláctico\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g05
+  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-ondas-gravitacionais]
     statement: "Em relação a Polarização de ondas gravitacionais, qual afirmação está correta?"
     options:
-      - { id: a, text: "modo escalar de compressão que altera o volume do anel" }
-      - { id: b, text: "dois modos tensoriais (mais e cruz) deformam anéis de forma quadrupolar" }
-      - { id: c, text: "sistemas ligados emitem ondas gravitacionais e perdem energia orbital" }
-      - { id: d, text: "perturbação transversal da métrica que se propaga à velocidade da luz" }
-    answer: b
+      - { id: a, text: "perturbação transversal da métrica que se propaga à velocidade da luz" }
+      - { id: b, text: "sistemas ligados emitem ondas gravitacionais e perdem energia orbital" }
+      - { id: c, text: "modo escalar de compressão que altera o volume do anel" }
+      - { id: d, text: "dois modos tensoriais (mais e cruz) deformam anéis de forma quadrupolar" }
+    answer: d
     explanation: "Polarização de ondas gravitacionais: dois modos tensoriais (mais e cruz) deformam anéis de forma quadrupolar."
 
-  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g06
+  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g09
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-ondas-gravitacionais]
@@ -1227,47 +1271,18 @@ questions:
     answer: true
     explanation: "Correto. Polarização de ondas gravitacionais: dois modos tensoriais (mais e cruz) deformam anéis de forma quadrupolar."
 
-  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g07
+  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-ondas-gravitacionais]
     statement: "Qual conceito corresponde à descrição: dois modos tensoriais (mais e cruz) deformam anéis de forma quadrupolar?"
     options:
-      - { id: a, text: "Polarização de ondas gravitacionais" }
-      - { id: b, text: "Onda gravitacional" }
-      - { id: c, text: "Perda de energia por radiação" }
-      - { id: d, text: "Postulado da relatividade" }
-    answer: a
+      - { id: a, text: "Onda gravitacional" }
+      - { id: b, text: "Polarização de ondas gravitacionais" }
+      - { id: c, text: "Postulado da relatividade" }
+      - { id: d, text: "Perda de energia por radiação" }
+    answer: b
     explanation: "A descrição corresponde a Polarização de ondas gravitacionais: dois modos tensoriais (mais e cruz) deformam anéis de forma quadrupolar."
-
-  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-ondas-gravitacionais]
-    statement: "Polarização de ondas gravitacionais: modo escalar de compressão que altera o volume do anel."
-    answer: false
-    explanation: "Incorreto. Polarização de ondas gravitacionais: dois modos tensoriais (mais e cruz) deformam anéis de forma quadrupolar. A formulação \"modo escalar de compressão que altera o volume do anel\" é um erro comum."
-
-  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-ondas-gravitacionais]
-    statement: "Em relação a Perda de energia por radiação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "sistemas ligados ganham energia por emissão gravitacional" }
-      - { id: b, text: "dois modos tensoriais (mais e cruz) deformam anéis de forma quadrupolar" }
-      - { id: c, text: "sistemas ligados emitem ondas gravitacionais e perdem energia orbital" }
-      - { id: d, text: "perturbação transversal da métrica que se propaga à velocidade da luz" }
-    answer: c
-    explanation: "Perda de energia por radiação: sistemas ligados emitem ondas gravitacionais e perdem energia orbital."
-
-  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-ondas-gravitacionais]
-    statement: "Perda de energia por radiação: sistemas ligados emitem ondas gravitacionais e perdem energia orbital."
-    answer: true
-    explanation: "Correto. Perda de energia por radiação: sistemas ligados emitem ondas gravitacionais e perdem energia orbital."
 
   - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g01
     type: numeric
@@ -1280,6 +1295,29 @@ questions:
     explanation: "$1 + z = \\frac{a_0}{a} = 2$, logo $z = 2 - 1 = 1$."
 
   - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-cosmologia-relativistica-frw]
+    statement: "Com o fator de escala atual normalizado em $a_0 = 1$, calcule o fator de escala $a = a_0/(1+z)$ para um desvio para o vermelho $z = 1$. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,5
+    explanation: "$a = \\frac{1}{1 + 1} = \\frac{1}{2} \\approx 0,5$."
+
+  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-cosmologia-relativistica-frw]
+    statement: "A métrica FRW supõe, em larga escala:"
+    options:
+      - { id: a, text: "a geometria estática do sistema solar" }
+      - { id: b, text: "anisotropia em todas as escalas" }
+      - { id: c, text: "um éter em escoamento turbulento" }
+      - { id: d, text: "homogeneidade e isotropia do universo" }
+    answer: d
+    explanation: "O princípio cosmológico (homogeneidade e isotropia média) leva à forma de Friedmann–Lemaître–Robertson–Walker."
+
+  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-cosmologia-relativistica-frw]
@@ -1287,12 +1325,12 @@ questions:
     options:
       - { id: a, text: "alongamento do comprimento de onda proporcional ao fator de escala" }
       - { id: b, text: "métrica estática do sistema solar" }
-      - { id: c, text: "métrica homogênea e isotrópica que descreve o universo em expansão" }
-      - { id: d, text: "$a(t)$ escalona distâncias com a expansão" }
-    answer: c
+      - { id: c, text: "$a(t)$ escalona distâncias com a expansão" }
+      - { id: d, text: "métrica homogênea e isotrópica que descreve o universo em expansão" }
+    answer: d
     explanation: "Métrica de Friedmann–Lemaître–Robertson–Walker: métrica homogênea e isotrópica que descreve o universo em expansão."
 
-  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g03
+  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g05
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-cosmologia-relativistica-frw]
@@ -1300,20 +1338,20 @@ questions:
     answer: true
     explanation: "Correto. Métrica de Friedmann–Lemaître–Robertson–Walker: métrica homogênea e isotrópica que descreve o universo em expansão."
 
-  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g04
+  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-cosmologia-relativistica-frw]
     statement: "Qual conceito corresponde à descrição: métrica homogênea e isotrópica que descreve o universo em expansão?"
     options:
-      - { id: a, text: "Postulado da relatividade" }
-      - { id: b, text: "Fator de escala" }
-      - { id: c, text: "Desvio para o vermelho cosmológico" }
-      - { id: d, text: "Métrica de Friedmann–Lemaître–Robertson–Walker" }
-    answer: d
+      - { id: a, text: "Métrica de Friedmann–Lemaître–Robertson–Walker" }
+      - { id: b, text: "Desvio para o vermelho cosmológico" }
+      - { id: c, text: "Fator de escala" }
+      - { id: d, text: "Postulado da relatividade" }
+    answer: a
     explanation: "A descrição corresponde a Métrica de Friedmann–Lemaître–Robertson–Walker: métrica homogênea e isotrópica que descreve o universo em expansão."
 
-  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g05
+  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g07
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-cosmologia-relativistica-frw]
@@ -1321,20 +1359,20 @@ questions:
     answer: false
     explanation: "Incorreto. Métrica de Friedmann–Lemaître–Robertson–Walker: métrica homogênea e isotrópica que descreve o universo em expansão. A formulação \"métrica estática do sistema solar\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g06
+  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-cosmologia-relativistica-frw]
     statement: "Em relação a Fator de escala, qual afirmação está correta?"
     options:
-      - { id: a, text: "$a(t)$ escalona distâncias com a expansão" }
-      - { id: b, text: "alongamento do comprimento de onda proporcional ao fator de escala" }
-      - { id: c, text: "coordenada que mede a posição absoluta das galáxias" }
-      - { id: d, text: "métrica homogênea e isotrópica que descreve o universo em expansão" }
-    answer: a
+      - { id: a, text: "métrica homogênea e isotrópica que descreve o universo em expansão" }
+      - { id: b, text: "coordenada que mede a posição absoluta das galáxias" }
+      - { id: c, text: "$a(t)$ escalona distâncias com a expansão" }
+      - { id: d, text: "alongamento do comprimento de onda proporcional ao fator de escala" }
+    answer: c
     explanation: "Fator de escala: $a(t)$ escalona distâncias com a expansão."
 
-  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g07
+  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g09
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-cosmologia-relativistica-frw]
@@ -1342,39 +1380,18 @@ questions:
     answer: true
     explanation: "Correto. Fator de escala: $a(t)$ escalona distâncias com a expansão."
 
-  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g08
+  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-cosmologia-relativistica-frw]
     statement: "Qual conceito corresponde à descrição: $a(t)$ escalona distâncias com a expansão?"
     options:
-      - { id: a, text: "Postulado da relatividade" }
+      - { id: a, text: "Fator de escala" }
       - { id: b, text: "Métrica de Friedmann–Lemaître–Robertson–Walker" }
-      - { id: c, text: "Fator de escala" }
+      - { id: c, text: "Postulado da relatividade" }
       - { id: d, text: "Desvio para o vermelho cosmológico" }
-    answer: c
-    explanation: "A descrição corresponde a Fator de escala: $a(t)$ escalona distâncias com a expansão."
-
-  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-cosmologia-relativistica-frw]
-    statement: "Fator de escala: coordenada que mede a posição absoluta das galáxias."
-    answer: false
-    explanation: "Incorreto. Fator de escala: $a(t)$ escalona distâncias com a expansão. A formulação \"coordenada que mede a posição absoluta das galáxias\" é um erro comum."
-
-  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-cosmologia-relativistica-frw]
-    statement: "Em relação a Desvio para o vermelho cosmológico, qual afirmação está correta?"
-    options:
-      - { id: a, text: "alongamento do comprimento de onda proporcional ao fator de escala" }
-      - { id: b, text: "mudança de cor causada apenas por poeira interestelar" }
-      - { id: c, text: "$a(t)$ escalona distâncias com a expansão" }
-      - { id: d, text: "métrica homogênea e isotrópica que descreve o universo em expansão" }
     answer: a
-    explanation: "Desvio para o vermelho cosmológico: alongamento do comprimento de onda proporcional ao fator de escala."
+    explanation: "A descrição corresponde a Fator de escala: $a(t)$ escalona distâncias com a expansão."
 
   - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g01
     type: numeric
@@ -1387,19 +1404,42 @@ questions:
     explanation: "$v = H_0 d = 70 \\cdot 7 = 490$ km/s."
 
   - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-big-bang-e-expansao]
+    statement: "Se a galáxia estivesse ao dobro da distância ($d = 14$ Mpc), qual seria a velocidade de recessão em km/s, com $H_0 = 70$ km/s/Mpc? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 980
+    explanation: "$v = 70 \\cdot 14 = 980$ km/s."
+
+  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-big-bang-e-expansao]
+    statement: "A radiação cósmica de fundo é:"
+    options:
+      - { id: a, text: "radiação emitida apenas por estrelas atuais" }
+      - { id: b, text: "radiação relicta do universo quente e denso, hoje desviada para micro-ondas" }
+      - { id: c, text: "a luz das galáxias mais próximas" }
+      - { id: d, text: "radiação de buracos negros supermassivos" }
+    answer: b
+    explanation: "Ela é o resquício da era em que o universo se tornou transparente, resfriada pela expansão até ~2,7 K."
+
+  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-big-bang-e-expansao]
     statement: "Em relação a Lei de Hubble–Lemaître, qual afirmação está correta?"
     options:
-      - { id: a, text: "$v = H_0 d$ para galáxias distantes" }
-      - { id: b, text: "velocidade da luz depende da distância da galáxia" }
-      - { id: c, text: "radiação relicta do universo quente e denso, hoje em micro-ondas" }
-      - { id: d, text: "da ordem de $1/H_0$ em modelos simples" }
-    answer: a
+      - { id: a, text: "da ordem de $1/H_0$ em modelos simples" }
+      - { id: b, text: "radiação relicta do universo quente e denso, hoje em micro-ondas" }
+      - { id: c, text: "$v = H_0 d$ para galáxias distantes" }
+      - { id: d, text: "velocidade da luz depende da distância da galáxia" }
+    answer: c
     explanation: "Lei de Hubble–Lemaître: $v = H_0 d$ para galáxias distantes."
 
-  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g03
+  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g05
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-big-bang-e-expansao]
@@ -1407,20 +1447,20 @@ questions:
     answer: true
     explanation: "Correto. Lei de Hubble–Lemaître: $v = H_0 d$ para galáxias distantes."
 
-  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g04
+  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-big-bang-e-expansao]
     statement: "Qual conceito corresponde à descrição: $v = H_0 d$ para galáxias distantes?"
     options:
-      - { id: a, text: "Radiação cósmica de fundo" }
-      - { id: b, text: "Postulado da relatividade" }
+      - { id: a, text: "Postulado da relatividade" }
+      - { id: b, text: "Idade do universo" }
       - { id: c, text: "Lei de Hubble–Lemaître" }
-      - { id: d, text: "Idade do universo" }
+      - { id: d, text: "Radiação cósmica de fundo" }
     answer: c
     explanation: "A descrição corresponde a Lei de Hubble–Lemaître: $v = H_0 d$ para galáxias distantes."
 
-  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g05
+  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g07
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-big-bang-e-expansao]
@@ -1428,20 +1468,20 @@ questions:
     answer: false
     explanation: "Incorreto. Lei de Hubble–Lemaître: $v = H_0 d$ para galáxias distantes. A formulação \"velocidade da luz depende da distância da galáxia\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g06
+  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-big-bang-e-expansao]
     statement: "Em relação a Idade do universo, qual afirmação está correta?"
     options:
-      - { id: a, text: "$v = H_0 d$ para galáxias distantes" }
-      - { id: b, text: "infinita em qualquer modelo cosmológico" }
-      - { id: c, text: "da ordem de $1/H_0$ em modelos simples" }
-      - { id: d, text: "radiação relicta do universo quente e denso, hoje em micro-ondas" }
-    answer: c
+      - { id: a, text: "da ordem de $1/H_0$ em modelos simples" }
+      - { id: b, text: "$v = H_0 d$ para galáxias distantes" }
+      - { id: c, text: "radiação relicta do universo quente e denso, hoje em micro-ondas" }
+      - { id: d, text: "infinita em qualquer modelo cosmológico" }
+    answer: a
     explanation: "Idade do universo: da ordem de $1/H_0$ em modelos simples."
 
-  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g07
+  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g09
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-big-bang-e-expansao]
@@ -1449,54 +1489,64 @@ questions:
     answer: true
     explanation: "Correto. Idade do universo: da ordem de $1/H_0$ em modelos simples."
 
-  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g08
+  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-big-bang-e-expansao]
     statement: "Qual conceito corresponde à descrição: da ordem de $1/H_0$ em modelos simples?"
     options:
-      - { id: a, text: "Idade do universo" }
+      - { id: a, text: "Radiação cósmica de fundo" }
       - { id: b, text: "Postulado da relatividade" }
-      - { id: c, text: "Radiação cósmica de fundo" }
-      - { id: d, text: "Lei de Hubble–Lemaître" }
-    answer: a
+      - { id: c, text: "Lei de Hubble–Lemaître" }
+      - { id: d, text: "Idade do universo" }
+    answer: d
     explanation: "A descrição corresponde a Idade do universo: da ordem de $1/H_0$ em modelos simples."
 
-  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g09
+  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-energia-escura-e-materia-escura]
+    statement: "Se a densidade de matéria é 30% da densidade crítica, calcule o parâmetro de densidade $\\Omega_m$. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,3
+    explanation: "$\\Omega_m = \\rho_m/\\rho_c = 0{,}3$."
+
+  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-relatividade-e-cosmologia-energia-escura-e-materia-escura]
+    statement: "A energia escura se distingue da matéria escura principalmente por:"
+    options:
+      - { id: a, text: "ter pressão negativa e acelerar a expansão" }
+      - { id: b, text: "interagir fortemente com a luz" }
+      - { id: c, text: "brilhar mais que as estrelas" }
+      - { id: d, text: "ter massa muito maior" }
+    answer: a
+    explanation: "Ambas são “escuras”, mas a energia escura age como vácuo com pressão negativa ($w \\approx -1$), acelerando a expansão; a matéria escura atrai."
+
+  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g03
     type: true_false
     difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-big-bang-e-expansao]
-    statement: "Idade do universo: infinita em qualquer modelo cosmológico."
-    answer: false
-    explanation: "Incorreto. Idade do universo: da ordem de $1/H_0$ em modelos simples. A formulação \"infinita em qualquer modelo cosmológico\" é um erro comum."
+    skills: [fis-relatividade-e-cosmologia-energia-escura-e-materia-escura]
+    statement: "A matéria escura não emite luz, mas contribui gravitacionalmente."
+    answer: true
+    explanation: "Curvas de rotação de galáxias e lentes gravitacionais evidenciam massa que não brilha."
 
-  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-big-bang-e-expansao]
-    statement: "Em relação a Radiação cósmica de fundo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$v = H_0 d$ para galáxias distantes" }
-      - { id: b, text: "da ordem de $1/H_0$ em modelos simples" }
-      - { id: c, text: "radiação emitida apenas por estrelas atuais" }
-      - { id: d, text: "radiação relicta do universo quente e denso, hoje em micro-ondas" }
-    answer: d
-    explanation: "Radiação cósmica de fundo: radiação relicta do universo quente e denso, hoje em micro-ondas."
-
-  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g01
+  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-energia-escura-e-materia-escura]
     statement: "Em relação a Matéria escura, qual afirmação está correta?"
     options:
-      - { id: a, text: "componente não luminosa que explica curvas de rotação e lentes gravitacionais" }
-      - { id: b, text: "poeira interestelar que absorve a luz de estrelas distantes" }
-      - { id: c, text: "$\\Omega = \\rho/\\rho_c$ mede a fração da densidade crítica" }
-      - { id: d, text: "componente com pressão negativa que acelera a expansão" }
-    answer: a
+      - { id: a, text: "$\\Omega = \\rho/\\rho_c$ mede a fração da densidade crítica" }
+      - { id: b, text: "componente com pressão negativa que acelera a expansão" }
+      - { id: c, text: "componente não luminosa que explica curvas de rotação e lentes gravitacionais" }
+      - { id: d, text: "poeira interestelar que absorve a luz de estrelas distantes" }
+    answer: c
     explanation: "Matéria escura: componente não luminosa que explica curvas de rotação e lentes gravitacionais."
 
-  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g02
+  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g05
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-energia-escura-e-materia-escura]
@@ -1504,20 +1554,20 @@ questions:
     answer: true
     explanation: "Correto. Matéria escura: componente não luminosa que explica curvas de rotação e lentes gravitacionais."
 
-  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g03
+  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-energia-escura-e-materia-escura]
     statement: "Qual conceito corresponde à descrição: componente não luminosa que explica curvas de rotação e lentes gravitacionais?"
     options:
-      - { id: a, text: "Parâmetro de densidade" }
-      - { id: b, text: "Matéria escura" }
+      - { id: a, text: "Matéria escura" }
+      - { id: b, text: "Parâmetro de densidade" }
       - { id: c, text: "Postulado da relatividade" }
       - { id: d, text: "Energia escura" }
-    answer: b
+    answer: a
     explanation: "A descrição corresponde a Matéria escura: componente não luminosa que explica curvas de rotação e lentes gravitacionais."
 
-  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g04
+  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g07
     type: true_false
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-energia-escura-e-materia-escura]
@@ -1525,20 +1575,20 @@ questions:
     answer: false
     explanation: "Incorreto. Matéria escura: componente não luminosa que explica curvas de rotação e lentes gravitacionais. A formulação \"poeira interestelar que absorve a luz de estrelas distantes\" é um erro comum."
 
-  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g05
+  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-energia-escura-e-materia-escura]
     statement: "Em relação a Energia escura, qual afirmação está correta?"
     options:
       - { id: a, text: "componente não luminosa que explica curvas de rotação e lentes gravitacionais" }
-      - { id: b, text: "componente com pressão negativa que acelera a expansão" }
+      - { id: b, text: "energia produzida pela fusão das estrelas" }
       - { id: c, text: "$\\Omega = \\rho/\\rho_c$ mede a fração da densidade crítica" }
-      - { id: d, text: "energia produzida pela fusão das estrelas" }
-    answer: b
+      - { id: d, text: "componente com pressão negativa que acelera a expansão" }
+    answer: d
     explanation: "Energia escura: componente com pressão negativa que acelera a expansão."
 
-  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g06
+  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g09
     type: true_false
     difficulty: medium
     skills: [fis-relatividade-e-cosmologia-energia-escura-e-materia-escura]
@@ -1546,44 +1596,15 @@ questions:
     answer: true
     explanation: "Correto. Energia escura: componente com pressão negativa que acelera a expansão."
 
-  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g07
+  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-relatividade-e-cosmologia-energia-escura-e-materia-escura]
     statement: "Qual conceito corresponde à descrição: componente com pressão negativa que acelera a expansão?"
     options:
-      - { id: a, text: "Matéria escura" }
-      - { id: b, text: "Postulado da relatividade" }
-      - { id: c, text: "Energia escura" }
-      - { id: d, text: "Parâmetro de densidade" }
-    answer: c
+      - { id: a, text: "Energia escura" }
+      - { id: b, text: "Parâmetro de densidade" }
+      - { id: c, text: "Matéria escura" }
+      - { id: d, text: "Postulado da relatividade" }
+    answer: a
     explanation: "A descrição corresponde a Energia escura: componente com pressão negativa que acelera a expansão."
-
-  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-relatividade-e-cosmologia-energia-escura-e-materia-escura]
-    statement: "Energia escura: energia produzida pela fusão das estrelas."
-    answer: false
-    explanation: "Incorreto. Energia escura: componente com pressão negativa que acelera a expansão. A formulação \"energia produzida pela fusão das estrelas\" é um erro comum."
-
-  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-energia-escura-e-materia-escura]
-    statement: "Em relação a Parâmetro de densidade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "componente com pressão negativa que acelera a expansão" }
-      - { id: b, text: "componente não luminosa que explica curvas de rotação e lentes gravitacionais" }
-      - { id: c, text: "$\\Omega = \\rho/\\rho_c$ mede a fração da densidade crítica" }
-      - { id: d, text: "fração da massa total convertida em energia" }
-    answer: c
-    explanation: "Parâmetro de densidade: $\\Omega = \\rho/\\rho_c$ mede a fração da densidade crítica."
-
-  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-relatividade-e-cosmologia-energia-escura-e-materia-escura]
-    statement: "Parâmetro de densidade: $\\Omega = \\rho/\\rho_c$ mede a fração da densidade crítica."
-    answer: true
-    explanation: "Correto. Parâmetro de densidade: $\\Omega = \\rho/\\rho_c$ mede a fração da densidade crítica."

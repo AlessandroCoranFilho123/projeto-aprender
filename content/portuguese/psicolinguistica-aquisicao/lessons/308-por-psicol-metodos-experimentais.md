@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tempo de leitura, qual afirmação está correta?
+**Pergunta:** Ao registrar fixações e sacadas durante a leitura, o pesquisador utiliza...
 
-**Resolução:** Tempo de leitura: medida on-line do esforço de processamento por segmento.
+**Resolução:** Fixações e sacadas são rastreadas por eye-tracking: pausas longas ou regressões indicam custo de processamento.

@@ -15,6 +15,6 @@ Este tema estuda as classes de palavras que flexionam em gênero, número, pesso
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pronome possessivo, qual afirmação está correta?
+**Pergunta:** Na frase "Minha mãe chegou; ela está na sala", a retomada de "minha mãe" por "ela" exemplifica:
 
-**Resolução:** Pronome possessivo: pronome que indica posse em relação às pessoas do discurso, como meu e teu.
+**Resolução:** A anáfora retoma um termo já mencionado; a catáfora faria o contrário, antecipando o termo.
