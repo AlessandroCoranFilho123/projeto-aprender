@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: optica-instrumentos
+order_index: 20
+title: "Óptica geométrica e instrumentos"
+description: "Trilha completa de óptica geométrica e instrumentos, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Óptica geométrica"
+    url: "https://pt.wikipedia.org/wiki/%C3%93ptica_geom%C3%A9trica"
+    kind: article
+  - title: "Wikipédia — Lente"
+    url: "https://pt.wikipedia.org/wiki/Lente"
+    kind: article
+  - title: "Wikipédia — Espelho"
+    url: "https://pt.wikipedia.org/wiki/Espelho"
+    kind: article
+
+skills:
+  - id: fis-opti-reflexao-espelhos-planos
+    name: "Reflexão e espelhos planos"
+    description: "Aplicar a lei da reflexão e caracterizar imagens em espelhos planos."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-opti-refracao
+    name: "Refração e índice de refração"
+    description: "Aplicar Snell e relacionar índice, velocidade e desvio da luz."
+    order_index: 102
+    prerequisites: [fis-opti-reflexao-espelhos-planos]
+
+  - id: fis-opti-lentes-convergentes
+    name: "Lentes convergentes"
+    description: "Caracterizar a imagem formada por lentes convergentes em cada posição do objeto."
+    order_index: 103
+    prerequisites: [fis-opti-refracao]
+
+  - id: fis-opti-lentes-divergentes
+    name: "Lentes divergentes"
+    description: "Caracterizar a imagem virtual de lentes divergentes e o sinal da focal."
+    order_index: 104
+    prerequisites: [fis-opti-lentes-convergentes]
+
+  - id: fis-opti-equacao-lentes
+    name: "Equação das lentes e aumento"
+    description: "Calcular posição e tamanho de imagens com a equação de Gauss."
+    order_index: 105
+    prerequisites: [fis-opti-lentes-divergentes]
+
+  - id: fis-opti-olho
+    name: "O olho humano e defeitos de visão"
+    description: "Entender a formação da imagem e corrigir miopia e hipermetropia."
+    order_index: 106
+    prerequisites: [fis-opti-equacao-lentes]
+
+  - id: fis-opti-espelhos-esfericos
+    name: "Espelhos esféricos"
+    description: "Distinguir espelhos côncavos e convexos, foco e usos."
+    order_index: 201
+    prerequisites: [fis-opti-olho]
+
+  - id: fis-opti-equacao-espelhos
+    name: "Equação dos espelhos esféricos"
+    description: "Calcular imagem em espelhos côncavos e convexos com sinais."
+    order_index: 202
+    prerequisites: [fis-opti-espelhos-esfericos]
+
+  - id: fis-opti-prismas
+    name: "Prismas e dispersão"
+    description: "Explicar a separação da luz branca e a ordem das cores."
+    order_index: 203
+    prerequisites: [fis-opti-equacao-espelhos]
+
+  - id: fis-opti-lupa
+    name: "Lupa e microscópio"
+    description: "Calcular aumento de lupa e entender o microscópio composto."
+    order_index: 204
+    prerequisites: [fis-opti-prismas]
+
+  - id: fis-opti-telescopio
+    name: "Telescópios e lunetas"
+    description: "Calcular aumento e comparar telescopes refratores e refletores."
+    order_index: 205
+    prerequisites: [fis-opti-lupa]
+
+  - id: fis-opti-fibra
+    name: "Fibra óptica e reflexão total"
+    description: "Explicar o ângulo limite e a transmissão de luz na fibra."
+    order_index: 206
+    prerequisites: [fis-opti-telescopio]
+
+  - id: fis-opti-camera
+    name: "Máquina fotográfica e projeção"
+    description: "Entender foco, diafragma e formação de imagem em câmeras e projetores."
+    order_index: 207
+    prerequisites: [fis-opti-fibra]
+
+  - id: fis-opti-instrumentos-aplicacoes
+    name: "Aplicações dos instrumentos ópticos"
+    description: "Escolher o instrumento adequado e entender óculos e binóculos."
+    order_index: 208
+    prerequisites: [fis-opti-camera]

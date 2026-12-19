@@ -193,7 +193,7 @@ Origens permitidas vêm de `APP_CORS_ORIGINS` (padrão `http://localhost:3000,ht
 
 ## 8. Limites e decisões
 
-- **Sem paginação:** o catálogo é limitado na importação (até 100 subjects, 5.000 skills e 50.000 questões) e o `/roadmap` é servido em uma resposta para evitar N+1 no frontend.
+- **Sem paginação:** o catálogo é limitado na importação (até 400 subjects, 5.000 skills e 50.000 questões) e o `/roadmap` é servido em uma resposta para evitar N+1 no frontend.
 - **Sem autenticação:** não envie dados pessoais. O histórico de tentativas fica no `localStorage` do navegador.
 - **Sem escrita de conteúdo pela API:** o banco é derivado de `content/` pelo importador (ver [`CONTENT.md`](CONTENT.md)).
 - **Compatibilidade:** mudanças incompatíveis exigem nova versão (`/api/v2`) ou transição documentada; o prefixo `/api/v1` não muda de significado.

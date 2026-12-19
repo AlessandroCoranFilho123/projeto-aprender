@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: atomistica-periodica
+order_index: 12
+title: "Atomística e propriedades periódicas"
+description: "Do modelo atômico à tabela periódica: partículas subatômicas, distribuição eletrônica, números quânticos e tendências periódicas como raio, ionização, afinidade eletrônica e eletronegatividade."
+
+resources:
+  - title: "Wikipédia — Átomo"
+    url: "https://pt.wikipedia.org/wiki/%C3%81tomo"
+    kind: article
+  - title: "Wikipédia — Tabela periódica"
+    url: "https://pt.wikipedia.org/wiki/Tabela_peri%C3%B3dica"
+    kind: article
+
+skills:
+  - id: qui-atomistica-periodica-modelos-atomicos
+    name: "Modelos atômicos"
+    description: "Reconhecer a evolução histórica dos modelos de Dalton, Thomson, Rutherford e Bohr e o que cada um explica."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-atomistica-periodica-particulas-subatomicas
+    name: "Partículas subatômicas"
+    description: "Identificar prótons, nêutrons e elétrons, suas cargas, massas e localização no átomo."
+    order_index: 102
+    prerequisites: [qui-atomistica-periodica-modelos-atomicos]
+
+  - id: qui-atomistica-periodica-numero-atomico-massa
+    name: "Número atômico, massa e íons"
+    description: "Relacionar número atômico, número de massa, nêutrons, isótopos e carga de íons."
+    order_index: 103
+    prerequisites: [qui-atomistica-periodica-particulas-subatomicas]
+
+  - id: qui-atomistica-periodica-distribuicao-eletronica
+    name: "Distribuição eletrônica"
+    description: "Distribuir elétrons em subníveis pelo diagrama de Pauling usando Aufbau, Pauli e Hund."
+    order_index: 104
+    prerequisites: [qui-atomistica-periodica-numero-atomico-massa]
+
+  - id: qui-atomistica-periodica-tabela-periodica
+    name: "Organização da tabela periódica"
+    description: "Interpretar períodos, grupos, metais, não metais e gases nobres na tabela."
+    order_index: 105
+    prerequisites: [qui-atomistica-periodica-distribuicao-eletronica]
+
+  - id: qui-atomistica-periodica-raio-atomico
+    name: "Raio atômico e raio iônico"
+    description: "Comparar raios de átomos e íons e reconhecer as tendências no grupo e no período."
+    order_index: 106
+    prerequisites: [qui-atomistica-periodica-tabela-periodica]
+
+  - id: qui-atomistica-periodica-energia-ionizacao
+    name: "Energia de ionização"
+    description: "Definir energia de ionização e comparar primeiras e segundas ionizações e suas tendências."
+    order_index: 201
+    prerequisites: [qui-atomistica-periodica-raio-atomico]
+
+  - id: qui-atomistica-periodica-afinidade-eletronegatividade
+    name: "Afinidade eletrônica e eletronegatividade"
+    description: "Distinguir afinidade eletrônica de eletronegatividade e reconhecer suas tendências."
+    order_index: 202
+    prerequisites: [qui-atomistica-periodica-energia-ionizacao]
+
+  - id: qui-atomistica-periodica-numeros-quanticos
+    name: "Números quânticos e orbitais"
+    description: "Relacionar os quatro números quânticos à posição, forma, orientação e spin do elétron."
+    order_index: 203
+    prerequisites: [qui-atomistica-periodica-afinidade-eletronegatividade]
+
+  - id: qui-atomistica-periodica-configuracao-ions
+    name: "Configuração eletrônica de íons"
+    description: "Escrever a configuração de cátions e ânions e identificar a camada de valência."
+    order_index: 204
+    prerequisites: [qui-atomistica-periodica-numeros-quanticos]
+
+  - id: qui-atomistica-periodica-carater-metalico
+    name: "Caráter metálico e semimetais"
+    description: "Comparar metais, não metais e semimetais e a tendência de perda de elétrons."
+    order_index: 205
+    prerequisites: [qui-atomistica-periodica-configuracao-ions]
+
+  - id: qui-atomistica-periodica-massa-atomica-media
+    name: "Massa atômica média"
+    description: "Calcular a massa atômica média a partir das massas e abundâncias dos isótopos."
+    order_index: 206
+    prerequisites: [qui-atomistica-periodica-carater-metalico]
+
+  - id: qui-atomistica-periodica-espectros
+    name: "Espectros de emissão e absorção"
+    description: "Relacionar as linhas espectrais às transições de energia entre níveis atômicos."
+    order_index: 207
+    prerequisites: [qui-atomistica-periodica-massa-atomica-media]
+
+  - id: qui-atomistica-periodica-carga-nuclear-efetiva
+    name: "Carga nuclear efetiva"
+    description: "Estimar a carga nuclear efetiva a partir do número atômico e da blindagem."
+    order_index: 208
+    prerequisites: [qui-atomistica-periodica-espectros]
+
+  - id: qui-atomistica-periodica-excecoes-configuracao
+    name: "Exceções da configuração eletrônica"
+    description: "Explicar as configurações especiais do cromo e do cobre pela estabilidade de subníveis d."
+    order_index: 209
+    prerequisites: [qui-atomistica-periodica-carga-nuclear-efetiva]

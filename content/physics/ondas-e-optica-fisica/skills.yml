@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: ondas-e-optica-fisica
+order_index: 29
+title: "Ondas e óptica física"
+description: "Trilha universitária de ondas e óptica física: superposição, equação de onda, polarização, meios anisotrópicos, coerência, difração de Fraunhofer e Fresnel, redes, lasers, feixes gaussianos, interferômetros, dispersão, óptica não linear, espalhamento e óptica de Fourier."
+
+resources:
+  - title: "Wikipédia — Óptica"
+    url: "https://pt.wikipedia.org/wiki/%C3%93ptica"
+    kind: article
+
+skills:
+  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia
+    name: "Superposição e interferência"
+    description: "Calcular interferência de duas ondas e diferenças de fase."
+    order_index: 201
+    prerequisites: []
+
+  - id: fis-ondas-e-optica-fisica-equacao-de-onda
+    name: "Equação de onda"
+    description: "Resolver ondas harmônicas e usar velocidade de fase."
+    order_index: 202
+    prerequisites: [fis-ondas-e-optica-fisica-superposicao-e-interferencia]
+
+  - id: fis-ondas-e-optica-fisica-polarizacao
+    name: "Polarização"
+    description: "Analisar polarização linear e circular e aplicar a lei de Malus."
+    order_index: 301
+    prerequisites: [fis-ondas-e-optica-fisica-equacao-de-onda]
+
+  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia
+    name: "Meios anisotrópicos e birrefringência"
+    description: "Interpretar eixo óptico, birrefringência e lâminas de retardo."
+    order_index: 302
+    prerequisites: [fis-ondas-e-optica-fisica-polarizacao]
+
+  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia
+    name: "Interferência e coerência"
+    description: "Relacionar coerência temporal e espacial à visibilidade das franjas."
+    order_index: 303
+    prerequisites: [fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia]
+
+  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer
+    name: "Difração de Fraunhofer"
+    description: "Aplicar a difração de campo distante a fendas simples e aberturas."
+    order_index: 304
+    prerequisites: [fis-ondas-e-optica-fisica-interferencia-e-coerencia]
+
+  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel
+    name: "Difração de Fresnel"
+    description: "Descrever difração de campo próximo e zonas de Fresnel."
+    order_index: 305
+    prerequisites: [fis-ondas-e-optica-fisica-difracao-de-fraunhofer]
+
+  - id: fis-ondas-e-optica-fisica-redes-de-difracao
+    name: "Redes de difração"
+    description: "Calcular máximos e poder resolvente de redes."
+    order_index: 306
+    prerequisites: [fis-ondas-e-optica-fisica-difracao-de-fresnel]
+
+  - id: fis-ondas-e-optica-fisica-lasers
+    name: "Lasers"
+    description: "Explicar emissão estimulada, inversão de população e cavidade ressonante."
+    order_index: 307
+    prerequisites: [fis-ondas-e-optica-fisica-redes-de-difracao]
+
+  - id: fis-ondas-e-optica-fisica-feixes-gaussianos
+    name: "Feixes gaussianos"
+    description: "Caracterizar cintura, divergência e propagação de feixes gaussianos."
+    order_index: 308
+    prerequisites: [fis-ondas-e-optica-fisica-lasers]
+
+  - id: fis-ondas-e-optica-fisica-interferometros
+    name: "Interferômetros"
+    description: "Interpretar Michelson e Mach–Zehnder e contar franjas."
+    order_index: 309
+    prerequisites: [fis-ondas-e-optica-fisica-feixes-gaussianos]
+
+  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao
+    name: "Velocidade de grupo e dispersão"
+    description: "Distinguir velocidade de fase e de grupo a partir da relação de dispersão."
+    order_index: 310
+    prerequisites: [fis-ondas-e-optica-fisica-interferometros]
+
+  - id: fis-ondas-e-optica-fisica-optica-nao-linear
+    name: "Óptica não linear"
+    description: "Interpretar susceptibilidade não linear, segundo harmônico e efeito Kerr."
+    order_index: 311
+    prerequisites: [fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao]
+
+  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz
+    name: "Espalhamento de luz"
+    description: "Distinguir espalhamento Rayleigh, Raman e Compton."
+    order_index: 312
+    prerequisites: [fis-ondas-e-optica-fisica-optica-nao-linear]
+
+  - id: fis-ondas-e-optica-fisica-optica-de-fourier
+    name: "Óptica de Fourier"
+    description: "Relacionar lentes, plano focal e filtragem espacial à transformada de Fourier."
+    order_index: 313
+    prerequisites: [fis-ondas-e-optica-fisica-espalhamento-de-luz]

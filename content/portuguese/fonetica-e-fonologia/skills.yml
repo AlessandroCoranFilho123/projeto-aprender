@@ -1,0 +1,99 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: fonetica-e-fonologia
+order_index: 9
+title: "Fonética e fonologia"
+description: "Trilha completa de fonética e fonologia do português, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Fonologia"
+    url: "https://pt.wikipedia.org/wiki/Fonologia"
+    kind: article
+  - title: "Wikipédia — Fonética"
+    url: "https://pt.wikipedia.org/wiki/Fon%C3%A9tica"
+    kind: article
+
+skills:
+  - id: por-fon-fonetica-fonologia
+    name: "Fonética e fonologia"
+    description: "Distinguir o estudo dos sons concretos da fala do estudo dos fonemas de uma língua."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-fon-fonema-alofone
+    name: "Fonema e alofone"
+    description: "Reconhecer fonemas, alofones e pares mínimos em exemplos do português."
+    order_index: 102
+    prerequisites: [por-fon-fonetica-fonologia]
+
+  - id: por-fon-aparelho-fonador
+    name: "Aparelho fonador"
+    description: "Identificar os órgãos que produzem e moldam os sons da fala."
+    order_index: 103
+    prerequisites: [por-fon-fonema-alofone]
+
+  - id: por-fon-vogais-consoantes
+    name: "Vogais, consoantes e semivogais"
+    description: "Classificar os segmentos sonoros do português pelo tipo de passagem do ar."
+    order_index: 104
+    prerequisites: [por-fon-aparelho-fonador]
+
+  - id: por-fon-silaba
+    name: "Sílaba"
+    description: "Reconhecer a estrutura interna da sílaba e seus constituintes obrigatórios."
+    order_index: 105
+    prerequisites: [por-fon-vogais-consoantes]
+
+  - id: por-fon-ditongo-hiato
+    name: "Ditongo, hiato e tritongo"
+    description: "Diferenciar encontros vocálicos pelo modo como se distribuem nas sílabas."
+    order_index: 106
+    prerequisites: [por-fon-silaba]
+
+  - id: por-fon-articulacao-consoantes
+    name: "Articulação das consoantes"
+    description: "Classificar consoantes quanto ao modo, ao ponto de articulação e à sonoridade."
+    order_index: 201
+    prerequisites: [por-fon-ditongo-hiato]
+
+  - id: por-fon-nasalidade
+    name: "Nasalidade"
+    description: "Explicar como as vogais e consoantes nasais são produzidas no português."
+    order_index: 202
+    prerequisites: [por-fon-articulacao-consoantes]
+
+  - id: por-fon-acento-tonico
+    name: "Acento tônico"
+    description: "Localizar a sílaba tônica e classificar palavras em oxítonas, paroxítonas e proparoxítonas."
+    order_index: 203
+    prerequisites: [por-fon-nasalidade]
+
+  - id: por-fon-acentuacao-grafica
+    name: "Acentuação gráfica"
+    description: "Aplicar as regras que decidem quando o acento tônico recebe marca escrita."
+    order_index: 204
+    prerequisites: [por-fon-acento-tonico]
+
+  - id: por-fon-processos-fonologicos
+    name: "Processos fonológicos"
+    description: "Reconhecer assimilação, elisão e epêntese em fenômenos de pronúncia."
+    order_index: 205
+    prerequisites: [por-fon-acentuacao-grafica]
+
+  - id: por-fon-prosodia-entoacao
+    name: "Prosódia e entoação"
+    description: "Perceber como a melodia e o ritmo da fala distinguem enunciados."
+    order_index: 206
+    prerequisites: [por-fon-processos-fonologicos]
+
+  - id: por-fon-transcricao-fonetica
+    name: "Transcrição fonética"
+    description: "Ler e usar notações que representam os sons efetivamente pronunciados."
+    order_index: 207
+    prerequisites: [por-fon-prosodia-entoacao]
+
+  - id: por-fon-letra-som
+    name: "Relação entre letra e som"
+    description: "Explicar por que a escrita do português não corresponde sempre à pronúncia."
+    order_index: 208
+    prerequisites: [por-fon-transcricao-fonetica]

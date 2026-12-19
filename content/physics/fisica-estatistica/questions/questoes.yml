@@ -1,0 +1,1589 @@
+questions:
+  - id: fis-fisica-estatistica-probabilidade-e-distribuicoes-g01
+    type: numeric
+    difficulty: medium
+    skills: [fis-fisica-estatistica-probabilidade-e-distribuicoes]
+    statement: "Uma variável aleatória assume com igual probabilidade os inteiros de 1 a 7. Calcule o valor esperado. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "A média de uma sequência uniforme de inteiros é $\\frac{n+1}{2} = \\frac{7+1}{2} = 4$."
+
+  - id: fis-fisica-estatistica-probabilidade-e-distribuicoes-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-fisica-estatistica-probabilidade-e-distribuicoes]
+    statement: "Em relação a Variável aleatória, qual afirmação está correta?"
+    options:
+      - { id: a, text: "valor esperado do quadrado do desvio em relação à média" }
+      - { id: b, text: "valor fixo obtido em toda repetição do experimento" }
+      - { id: c, text: "função que associa um número real a cada resultado de um experimento" }
+      - { id: d, text: "média ponderada pelos valores da distribuição de probabilidade" }
+    answer: c
+    explanation: "Variável aleatória: função que associa um número real a cada resultado de um experimento."
+
+  - id: fis-fisica-estatistica-probabilidade-e-distribuicoes-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-probabilidade-e-distribuicoes]
+    statement: "Variável aleatória: função que associa um número real a cada resultado de um experimento."
+    answer: true
+    explanation: "Correto. Variável aleatória: função que associa um número real a cada resultado de um experimento."
+
+  - id: fis-fisica-estatistica-probabilidade-e-distribuicoes-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-probabilidade-e-distribuicoes]
+    statement: "Qual conceito corresponde à descrição: função que associa um número real a cada resultado de um experimento?"
+    options:
+      - { id: a, text: "Variável aleatória" }
+      - { id: b, text: "Valor esperado" }
+      - { id: c, text: "Variância" }
+      - { id: d, text: "Distribuição gaussiana" }
+    answer: a
+    explanation: "A descrição corresponde a Variável aleatória: função que associa um número real a cada resultado de um experimento."
+
+  - id: fis-fisica-estatistica-probabilidade-e-distribuicoes-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-probabilidade-e-distribuicoes]
+    statement: "Variável aleatória: valor fixo obtido em toda repetição do experimento."
+    answer: false
+    explanation: "Incorreto. Variável aleatória: função que associa um número real a cada resultado de um experimento. A formulação \"valor fixo obtido em toda repetição do experimento\" é um erro comum."
+
+  - id: fis-fisica-estatistica-probabilidade-e-distribuicoes-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-fisica-estatistica-probabilidade-e-distribuicoes]
+    statement: "Em relação a Valor esperado, qual afirmação está correta?"
+    options:
+      - { id: a, text: "valor mais frequente da distribuição, sempre igual à média" }
+      - { id: b, text: "média ponderada pelos valores da distribuição de probabilidade" }
+      - { id: c, text: "distribuição contínua simétrica definida por média e variância" }
+      - { id: d, text: "valor esperado do quadrado do desvio em relação à média" }
+    answer: b
+    explanation: "Valor esperado: média ponderada pelos valores da distribuição de probabilidade."
+
+  - id: fis-fisica-estatistica-probabilidade-e-distribuicoes-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-probabilidade-e-distribuicoes]
+    statement: "Valor esperado: média ponderada pelos valores da distribuição de probabilidade."
+    answer: true
+    explanation: "Correto. Valor esperado: média ponderada pelos valores da distribuição de probabilidade."
+
+  - id: fis-fisica-estatistica-probabilidade-e-distribuicoes-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-probabilidade-e-distribuicoes]
+    statement: "Qual conceito corresponde à descrição: média ponderada pelos valores da distribuição de probabilidade?"
+    options:
+      - { id: a, text: "Distribuição gaussiana" }
+      - { id: b, text: "Variância" }
+      - { id: c, text: "Variável aleatória" }
+      - { id: d, text: "Valor esperado" }
+    answer: d
+    explanation: "A descrição corresponde a Valor esperado: média ponderada pelos valores da distribuição de probabilidade."
+
+  - id: fis-fisica-estatistica-probabilidade-e-distribuicoes-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-probabilidade-e-distribuicoes]
+    statement: "Valor esperado: valor mais frequente da distribuição, sempre igual à média."
+    answer: false
+    explanation: "Incorreto. Valor esperado: média ponderada pelos valores da distribuição de probabilidade. A formulação \"valor mais frequente da distribuição, sempre igual à média\" é um erro comum."
+
+  - id: fis-fisica-estatistica-probabilidade-e-distribuicoes-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-fisica-estatistica-probabilidade-e-distribuicoes]
+    statement: "Em relação a Variância, qual afirmação está correta?"
+    options:
+      - { id: a, text: "distribuição contínua simétrica definida por média e variância" }
+      - { id: b, text: "desvio padrão elevado ao cubo" }
+      - { id: c, text: "valor esperado do quadrado do desvio em relação à média" }
+      - { id: d, text: "função que associa um número real a cada resultado de um experimento" }
+    answer: c
+    explanation: "Variância: valor esperado do quadrado do desvio em relação à média."
+
+  - id: fis-fisica-estatistica-ensembles-e-microestados-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-fisica-estatistica-ensembles-e-microestados]
+    statement: "Em relação a Microestado, qual afirmação está correta?"
+    options:
+      - { id: a, text: "especificação completa do estado microscópico de um sistema" }
+      - { id: b, text: "estado macroscópico descrito por pressão e temperatura" }
+      - { id: c, text: "descrição por variáveis macroscópicas como energia, volume e número de partículas" }
+      - { id: d, text: "conjunto de cópias do sistema com condições macroscópicas fixas" }
+    answer: a
+    explanation: "Microestado: especificação completa do estado microscópico de um sistema."
+
+  - id: fis-fisica-estatistica-ensembles-e-microestados-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensembles-e-microestados]
+    statement: "Microestado: especificação completa do estado microscópico de um sistema."
+    answer: true
+    explanation: "Correto. Microestado: especificação completa do estado microscópico de um sistema."
+
+  - id: fis-fisica-estatistica-ensembles-e-microestados-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensembles-e-microestados]
+    statement: "Qual conceito corresponde à descrição: especificação completa do estado microscópico de um sistema?"
+    options:
+      - { id: a, text: "Ensemble estatístico" }
+      - { id: b, text: "Macroestado" }
+      - { id: c, text: "Hipótese ergódica" }
+      - { id: d, text: "Microestado" }
+    answer: d
+    explanation: "A descrição corresponde a Microestado: especificação completa do estado microscópico de um sistema."
+
+  - id: fis-fisica-estatistica-ensembles-e-microestados-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-ensembles-e-microestados]
+    statement: "Microestado: estado macroscópico descrito por pressão e temperatura."
+    answer: false
+    explanation: "Incorreto. Microestado: especificação completa do estado microscópico de um sistema. A formulação \"estado macroscópico descrito por pressão e temperatura\" é um erro comum."
+
+  - id: fis-fisica-estatistica-ensembles-e-microestados-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-fisica-estatistica-ensembles-e-microestados]
+    statement: "Em relação a Macroestado, qual afirmação está correta?"
+    options:
+      - { id: a, text: "descrição por variáveis macroscópicas como energia, volume e número de partículas" }
+      - { id: b, text: "configuração microscópica exata de cada partícula" }
+      - { id: c, text: "média temporal de uma observável igual à média sobre o ensemble" }
+      - { id: d, text: "conjunto de cópias do sistema com condições macroscópicas fixas" }
+    answer: a
+    explanation: "Macroestado: descrição por variáveis macroscópicas como energia, volume e número de partículas."
+
+  - id: fis-fisica-estatistica-ensembles-e-microestados-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensembles-e-microestados]
+    statement: "Macroestado: descrição por variáveis macroscópicas como energia, volume e número de partículas."
+    answer: true
+    explanation: "Correto. Macroestado: descrição por variáveis macroscópicas como energia, volume e número de partículas."
+
+  - id: fis-fisica-estatistica-ensembles-e-microestados-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensembles-e-microestados]
+    statement: "Qual conceito corresponde à descrição: descrição por variáveis macroscópicas como energia, volume e número de partículas?"
+    options:
+      - { id: a, text: "Hipótese ergódica" }
+      - { id: b, text: "Macroestado" }
+      - { id: c, text: "Microestado" }
+      - { id: d, text: "Ensemble estatístico" }
+    answer: b
+    explanation: "A descrição corresponde a Macroestado: descrição por variáveis macroscópicas como energia, volume e número de partículas."
+
+  - id: fis-fisica-estatistica-ensembles-e-microestados-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-ensembles-e-microestados]
+    statement: "Macroestado: configuração microscópica exata de cada partícula."
+    answer: false
+    explanation: "Incorreto. Macroestado: descrição por variáveis macroscópicas como energia, volume e número de partículas. A formulação \"configuração microscópica exata de cada partícula\" é um erro comum."
+
+  - id: fis-fisica-estatistica-ensembles-e-microestados-g09
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-fisica-estatistica-ensembles-e-microestados]
+    statement: "Em relação a Ensemble estatístico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "média temporal de uma observável igual à média sobre o ensemble" }
+      - { id: b, text: "conjunto de cópias do sistema com condições macroscópicas fixas" }
+      - { id: c, text: "especificação completa do estado microscópico de um sistema" }
+      - { id: d, text: "uma única realização microscópica observada em laboratório" }
+    answer: b
+    explanation: "Ensemble estatístico: conjunto de cópias do sistema com condições macroscópicas fixas."
+
+  - id: fis-fisica-estatistica-ensembles-e-microestados-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensembles-e-microestados]
+    statement: "Ensemble estatístico: conjunto de cópias do sistema com condições macroscópicas fixas."
+    answer: true
+    explanation: "Correto. Ensemble estatístico: conjunto de cópias do sistema com condições macroscópicas fixas."
+
+  - id: fis-fisica-estatistica-espaco-de-fases-e-ergodicidade-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-espaco-de-fases-e-ergodicidade]
+    statement: "Em relação a Espaço de fase estatístico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "conjunto de microestados com energia fixa em sistema isolado" }
+      - { id: b, text: "propriedade de o sistema visitar todos os estados acessíveis em tempos suficientemente longos" }
+      - { id: c, text: "espaço das posições e momentos de todas as partículas do sistema" }
+      - { id: d, text: "espaço das variáveis macroscópicas do sistema" }
+    answer: c
+    explanation: "Espaço de fase estatístico: espaço das posições e momentos de todas as partículas do sistema."
+
+  - id: fis-fisica-estatistica-espaco-de-fases-e-ergodicidade-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-espaco-de-fases-e-ergodicidade]
+    statement: "Espaço de fase estatístico: espaço das posições e momentos de todas as partículas do sistema."
+    answer: true
+    explanation: "Correto. Espaço de fase estatístico: espaço das posições e momentos de todas as partículas do sistema."
+
+  - id: fis-fisica-estatistica-espaco-de-fases-e-ergodicidade-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-espaco-de-fases-e-ergodicidade]
+    statement: "Qual conceito corresponde à descrição: espaço das posições e momentos de todas as partículas do sistema?"
+    options:
+      - { id: a, text: "Variável aleatória" }
+      - { id: b, text: "Espaço de fase estatístico" }
+      - { id: c, text: "Ergodicidade" }
+      - { id: d, text: "Superfície de energia" }
+    answer: b
+    explanation: "A descrição corresponde a Espaço de fase estatístico: espaço das posições e momentos de todas as partículas do sistema."
+
+  - id: fis-fisica-estatistica-espaco-de-fases-e-ergodicidade-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-espaco-de-fases-e-ergodicidade]
+    statement: "Espaço de fase estatístico: espaço das variáveis macroscópicas do sistema."
+    answer: false
+    explanation: "Incorreto. Espaço de fase estatístico: espaço das posições e momentos de todas as partículas do sistema. A formulação \"espaço das variáveis macroscópicas do sistema\" é um erro comum."
+
+  - id: fis-fisica-estatistica-espaco-de-fases-e-ergodicidade-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-espaco-de-fases-e-ergodicidade]
+    statement: "Em relação a Ergodicidade, qual afirmação está correta?"
+    options:
+      - { id: a, text: "propriedade de o sistema permanecer sempre no estado inicial" }
+      - { id: b, text: "conjunto de microestados com energia fixa em sistema isolado" }
+      - { id: c, text: "propriedade de o sistema visitar todos os estados acessíveis em tempos suficientemente longos" }
+      - { id: d, text: "espaço das posições e momentos de todas as partículas do sistema" }
+    answer: c
+    explanation: "Ergodicidade: propriedade de o sistema visitar todos os estados acessíveis em tempos suficientemente longos."
+
+  - id: fis-fisica-estatistica-espaco-de-fases-e-ergodicidade-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-espaco-de-fases-e-ergodicidade]
+    statement: "Ergodicidade: propriedade de o sistema visitar todos os estados acessíveis em tempos suficientemente longos."
+    answer: true
+    explanation: "Correto. Ergodicidade: propriedade de o sistema visitar todos os estados acessíveis em tempos suficientemente longos."
+
+  - id: fis-fisica-estatistica-espaco-de-fases-e-ergodicidade-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-espaco-de-fases-e-ergodicidade]
+    statement: "Qual conceito corresponde à descrição: propriedade de o sistema visitar todos os estados acessíveis em tempos suficientemente longos?"
+    options:
+      - { id: a, text: "Ergodicidade" }
+      - { id: b, text: "Superfície de energia" }
+      - { id: c, text: "Variável aleatória" }
+      - { id: d, text: "Espaço de fase estatístico" }
+    answer: a
+    explanation: "A descrição corresponde a Ergodicidade: propriedade de o sistema visitar todos os estados acessíveis em tempos suficientemente longos."
+
+  - id: fis-fisica-estatistica-espaco-de-fases-e-ergodicidade-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-espaco-de-fases-e-ergodicidade]
+    statement: "Ergodicidade: propriedade de o sistema permanecer sempre no estado inicial."
+    answer: false
+    explanation: "Incorreto. Ergodicidade: propriedade de o sistema visitar todos os estados acessíveis em tempos suficientemente longos. A formulação \"propriedade de o sistema permanecer sempre no estado inicial\" é um erro comum."
+
+  - id: fis-fisica-estatistica-espaco-de-fases-e-ergodicidade-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-espaco-de-fases-e-ergodicidade]
+    statement: "Em relação a Superfície de energia, qual afirmação está correta?"
+    options:
+      - { id: a, text: "propriedade de o sistema visitar todos os estados acessíveis em tempos suficientemente longos" }
+      - { id: b, text: "conjunto de microestados com energia fixa em sistema isolado" }
+      - { id: c, text: "espaço das posições e momentos de todas as partículas do sistema" }
+      - { id: d, text: "conjunto de estados com pressão fixa" }
+    answer: b
+    explanation: "Superfície de energia: conjunto de microestados com energia fixa em sistema isolado."
+
+  - id: fis-fisica-estatistica-espaco-de-fases-e-ergodicidade-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-espaco-de-fases-e-ergodicidade]
+    statement: "Superfície de energia: conjunto de microestados com energia fixa em sistema isolado."
+    answer: true
+    explanation: "Correto. Superfície de energia: conjunto de microestados com energia fixa em sistema isolado."
+
+  - id: fis-fisica-estatistica-ensemble-microcanonico-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-microcanonico]
+    statement: "Em relação a Ensemble microcanônico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "conjunto de sistemas em contato com reservatório térmico" }
+      - { id: b, text: "microestados acessíveis com a mesma energia são equiprováveis" }
+      - { id: c, text: "$S = k_B \\ln \\Omega$ com $\\Omega$ o número de microestados acessíveis" }
+      - { id: d, text: "conjunto de sistemas isolados com energia, volume e número de partículas fixos" }
+    answer: d
+    explanation: "Ensemble microcanônico: conjunto de sistemas isolados com energia, volume e número de partículas fixos."
+
+  - id: fis-fisica-estatistica-ensemble-microcanonico-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-microcanonico]
+    statement: "Ensemble microcanônico: conjunto de sistemas isolados com energia, volume e número de partículas fixos."
+    answer: true
+    explanation: "Correto. Ensemble microcanônico: conjunto de sistemas isolados com energia, volume e número de partículas fixos."
+
+  - id: fis-fisica-estatistica-ensemble-microcanonico-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-ensemble-microcanonico]
+    statement: "Qual conceito corresponde à descrição: conjunto de sistemas isolados com energia, volume e número de partículas fixos?"
+    options:
+      - { id: a, text: "Postulado de probabilidades iguais" }
+      - { id: b, text: "Variável aleatória" }
+      - { id: c, text: "Ensemble microcanônico" }
+      - { id: d, text: "Entropia microcanônica" }
+    answer: c
+    explanation: "A descrição corresponde a Ensemble microcanônico: conjunto de sistemas isolados com energia, volume e número de partículas fixos."
+
+  - id: fis-fisica-estatistica-ensemble-microcanonico-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-ensemble-microcanonico]
+    statement: "Ensemble microcanônico: conjunto de sistemas em contato com reservatório térmico."
+    answer: false
+    explanation: "Incorreto. Ensemble microcanônico: conjunto de sistemas isolados com energia, volume e número de partículas fixos. A formulação \"conjunto de sistemas em contato com reservatório térmico\" é um erro comum."
+
+  - id: fis-fisica-estatistica-ensemble-microcanonico-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-microcanonico]
+    statement: "Em relação a Postulado de probabilidades iguais, qual afirmação está correta?"
+    options:
+      - { id: a, text: "microestados acessíveis com a mesma energia são equiprováveis" }
+      - { id: b, text: "conjunto de sistemas isolados com energia, volume e número de partículas fixos" }
+      - { id: c, text: "microestados de menor energia são sempre mais prováveis" }
+      - { id: d, text: "$S = k_B \\ln \\Omega$ com $\\Omega$ o número de microestados acessíveis" }
+    answer: a
+    explanation: "Postulado de probabilidades iguais: microestados acessíveis com a mesma energia são equiprováveis."
+
+  - id: fis-fisica-estatistica-ensemble-microcanonico-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-microcanonico]
+    statement: "Postulado de probabilidades iguais: microestados acessíveis com a mesma energia são equiprováveis."
+    answer: true
+    explanation: "Correto. Postulado de probabilidades iguais: microestados acessíveis com a mesma energia são equiprováveis."
+
+  - id: fis-fisica-estatistica-ensemble-microcanonico-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-ensemble-microcanonico]
+    statement: "Qual conceito corresponde à descrição: microestados acessíveis com a mesma energia são equiprováveis?"
+    options:
+      - { id: a, text: "Entropia microcanônica" }
+      - { id: b, text: "Ensemble microcanônico" }
+      - { id: c, text: "Postulado de probabilidades iguais" }
+      - { id: d, text: "Variável aleatória" }
+    answer: c
+    explanation: "A descrição corresponde a Postulado de probabilidades iguais: microestados acessíveis com a mesma energia são equiprováveis."
+
+  - id: fis-fisica-estatistica-ensemble-microcanonico-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-ensemble-microcanonico]
+    statement: "Postulado de probabilidades iguais: microestados de menor energia são sempre mais prováveis."
+    answer: false
+    explanation: "Incorreto. Postulado de probabilidades iguais: microestados acessíveis com a mesma energia são equiprováveis. A formulação \"microestados de menor energia são sempre mais prováveis\" é um erro comum."
+
+  - id: fis-fisica-estatistica-ensemble-microcanonico-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-microcanonico]
+    statement: "Em relação a Entropia microcanônica, qual afirmação está correta?"
+    options:
+      - { id: a, text: "entropia igual ao número de partículas do sistema" }
+      - { id: b, text: "microestados acessíveis com a mesma energia são equiprováveis" }
+      - { id: c, text: "conjunto de sistemas isolados com energia, volume e número de partículas fixos" }
+      - { id: d, text: "$S = k_B \\ln \\Omega$ com $\\Omega$ o número de microestados acessíveis" }
+    answer: d
+    explanation: "Entropia microcanônica: $S = k_B \\ln \\Omega$ com $\\Omega$ o número de microestados acessíveis."
+
+  - id: fis-fisica-estatistica-ensemble-microcanonico-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-microcanonico]
+    statement: "Entropia microcanônica: $S = k_B \\ln \\Omega$ com $\\Omega$ o número de microestados acessíveis."
+    answer: true
+    explanation: "Correto. Entropia microcanônica: $S = k_B \\ln \\Omega$ com $\\Omega$ o número de microestados acessíveis."
+
+  - id: fis-fisica-estatistica-ensemble-canonico-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-canonico]
+    statement: "Em relação a Ensemble canônico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "$Z = \\sum_i e^{-E_i/k_B T}$ normaliza as probabilidades" }
+      - { id: b, text: "peso $e^{-E/k_B T}$ de um microestado no ensemble canônico" }
+      - { id: c, text: "conjunto de sistemas em contato com reservatório térmico com temperatura, volume e número de partículas fixos" }
+      - { id: d, text: "conjunto de sistemas isolados com energia fixa" }
+    answer: c
+    explanation: "Ensemble canônico: conjunto de sistemas em contato com reservatório térmico com temperatura, volume e número de partículas fixos."
+
+  - id: fis-fisica-estatistica-ensemble-canonico-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-canonico]
+    statement: "Ensemble canônico: conjunto de sistemas em contato com reservatório térmico com temperatura, volume e número de partículas fixos."
+    answer: true
+    explanation: "Correto. Ensemble canônico: conjunto de sistemas em contato com reservatório térmico com temperatura, volume e número de partículas fixos."
+
+  - id: fis-fisica-estatistica-ensemble-canonico-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-ensemble-canonico]
+    statement: "Qual conceito corresponde à descrição: conjunto de sistemas em contato com reservatório térmico com temperatura, volume e número de partículas fixos?"
+    options:
+      - { id: a, text: "Variável aleatória" }
+      - { id: b, text: "Fator de Boltzmann" }
+      - { id: c, text: "Ensemble canônico" }
+      - { id: d, text: "Função de partição canônica" }
+    answer: c
+    explanation: "A descrição corresponde a Ensemble canônico: conjunto de sistemas em contato com reservatório térmico com temperatura, volume e número de partículas fixos."
+
+  - id: fis-fisica-estatistica-ensemble-canonico-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-ensemble-canonico]
+    statement: "Ensemble canônico: conjunto de sistemas isolados com energia fixa."
+    answer: false
+    explanation: "Incorreto. Ensemble canônico: conjunto de sistemas em contato com reservatório térmico com temperatura, volume e número de partículas fixos. A formulação \"conjunto de sistemas isolados com energia fixa\" é um erro comum."
+
+  - id: fis-fisica-estatistica-ensemble-canonico-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-canonico]
+    statement: "Em relação a Fator de Boltzmann, qual afirmação está correta?"
+    options:
+      - { id: a, text: "conjunto de sistemas em contato com reservatório térmico com temperatura, volume e número de partículas fixos" }
+      - { id: b, text: "$Z = \\sum_i e^{-E_i/k_B T}$ normaliza as probabilidades" }
+      - { id: c, text: "peso $e^{-E/k_B T}$ de um microestado no ensemble canônico" }
+      - { id: d, text: "probabilidade igual para todos os microestados, independente da energia" }
+    answer: c
+    explanation: "Fator de Boltzmann: peso $e^{-E/k_B T}$ de um microestado no ensemble canônico."
+
+  - id: fis-fisica-estatistica-ensemble-canonico-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-canonico]
+    statement: "Fator de Boltzmann: peso $e^{-E/k_B T}$ de um microestado no ensemble canônico."
+    answer: true
+    explanation: "Correto. Fator de Boltzmann: peso $e^{-E/k_B T}$ de um microestado no ensemble canônico."
+
+  - id: fis-fisica-estatistica-ensemble-canonico-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-ensemble-canonico]
+    statement: "Qual conceito corresponde à descrição: peso $e^{-E/k_B T}$ de um microestado no ensemble canônico?"
+    options:
+      - { id: a, text: "Ensemble canônico" }
+      - { id: b, text: "Função de partição canônica" }
+      - { id: c, text: "Variável aleatória" }
+      - { id: d, text: "Fator de Boltzmann" }
+    answer: d
+    explanation: "A descrição corresponde a Fator de Boltzmann: peso $e^{-E/k_B T}$ de um microestado no ensemble canônico."
+
+  - id: fis-fisica-estatistica-ensemble-canonico-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-ensemble-canonico]
+    statement: "Fator de Boltzmann: probabilidade igual para todos os microestados, independente da energia."
+    answer: false
+    explanation: "Incorreto. Fator de Boltzmann: peso $e^{-E/k_B T}$ de um microestado no ensemble canônico. A formulação \"probabilidade igual para todos os microestados, independente da energia\" é um erro comum."
+
+  - id: fis-fisica-estatistica-ensemble-canonico-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-canonico]
+    statement: "Em relação a Função de partição canônica, qual afirmação está correta?"
+    options:
+      - { id: a, text: "peso $e^{-E/k_B T}$ de um microestado no ensemble canônico" }
+      - { id: b, text: "conjunto de sistemas em contato com reservatório térmico com temperatura, volume e número de partículas fixos" }
+      - { id: c, text: "$Z = \\sum_i e^{-E_i/k_B T}$ normaliza as probabilidades" }
+      - { id: d, text: "soma das energias dividida pela temperatura" }
+    answer: c
+    explanation: "Função de partição canônica: $Z = \\sum_i e^{-E_i/k_B T}$ normaliza as probabilidades."
+
+  - id: fis-fisica-estatistica-ensemble-canonico-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-canonico]
+    statement: "Função de partição canônica: $Z = \\sum_i e^{-E_i/k_B T}$ normaliza as probabilidades."
+    answer: true
+    explanation: "Correto. Função de partição canônica: $Z = \\sum_i e^{-E_i/k_B T}$ normaliza as probabilidades."
+
+  - id: fis-fisica-estatistica-funcao-de-particao-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-estatistica-funcao-de-particao]
+    statement: "Dois subsistemas independentes têm funções de partição $Z_1 = 2$ e $Z_2 = 4$. Calcule a função de partição do sistema composto. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "Para subsistemas independentes $Z = Z_1 Z_2 = 2 \\cdot 4 = 8$."
+
+  - id: fis-fisica-estatistica-funcao-de-particao-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-funcao-de-particao]
+    statement: "Em relação a Função de partição, qual afirmação está correta?"
+    options:
+      - { id: a, text: "$F = -k_B T \\ln Z$" }
+      - { id: b, text: "soma dos pesos de Boltzmann que gera todas as grandezas termodinâmicas" }
+      - { id: c, text: "número total de partículas do sistema" }
+      - { id: d, text: "para subsistemas independentes a função de partição é o produto das funções de partição" }
+    answer: b
+    explanation: "Função de partição: soma dos pesos de Boltzmann que gera todas as grandezas termodinâmicas."
+
+  - id: fis-fisica-estatistica-funcao-de-particao-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-funcao-de-particao]
+    statement: "Função de partição: soma dos pesos de Boltzmann que gera todas as grandezas termodinâmicas."
+    answer: true
+    explanation: "Correto. Função de partição: soma dos pesos de Boltzmann que gera todas as grandezas termodinâmicas."
+
+  - id: fis-fisica-estatistica-funcao-de-particao-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-funcao-de-particao]
+    statement: "Qual conceito corresponde à descrição: soma dos pesos de Boltzmann que gera todas as grandezas termodinâmicas?"
+    options:
+      - { id: a, text: "Fatoração da função de partição" }
+      - { id: b, text: "Energia livre de Helmholtz" }
+      - { id: c, text: "Função de partição" }
+      - { id: d, text: "Variável aleatória" }
+    answer: c
+    explanation: "A descrição corresponde a Função de partição: soma dos pesos de Boltzmann que gera todas as grandezas termodinâmicas."
+
+  - id: fis-fisica-estatistica-funcao-de-particao-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-funcao-de-particao]
+    statement: "Função de partição: número total de partículas do sistema."
+    answer: false
+    explanation: "Incorreto. Função de partição: soma dos pesos de Boltzmann que gera todas as grandezas termodinâmicas. A formulação \"número total de partículas do sistema\" é um erro comum."
+
+  - id: fis-fisica-estatistica-funcao-de-particao-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-funcao-de-particao]
+    statement: "Em relação a Energia livre de Helmholtz, qual afirmação está correta?"
+    options:
+      - { id: a, text: "energia total igual a $k_B T Z$" }
+      - { id: b, text: "soma dos pesos de Boltzmann que gera todas as grandezas termodinâmicas" }
+      - { id: c, text: "para subsistemas independentes a função de partição é o produto das funções de partição" }
+      - { id: d, text: "$F = -k_B T \\ln Z$" }
+    answer: d
+    explanation: "Energia livre de Helmholtz: $F = -k_B T \\ln Z$."
+
+  - id: fis-fisica-estatistica-funcao-de-particao-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-funcao-de-particao]
+    statement: "Energia livre de Helmholtz: $F = -k_B T \\ln Z$."
+    answer: true
+    explanation: "Correto. Energia livre de Helmholtz: $F = -k_B T \\ln Z$."
+
+  - id: fis-fisica-estatistica-funcao-de-particao-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-funcao-de-particao]
+    statement: "Qual conceito corresponde à descrição: $F = -k_B T \\ln Z$?"
+    options:
+      - { id: a, text: "Função de partição" }
+      - { id: b, text: "Energia livre de Helmholtz" }
+      - { id: c, text: "Variável aleatória" }
+      - { id: d, text: "Fatoração da função de partição" }
+    answer: b
+    explanation: "A descrição corresponde a Energia livre de Helmholtz: $F = -k_B T \\ln Z$."
+
+  - id: fis-fisica-estatistica-funcao-de-particao-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-funcao-de-particao]
+    statement: "Energia livre de Helmholtz: energia total igual a $k_B T Z$."
+    answer: false
+    explanation: "Incorreto. Energia livre de Helmholtz: $F = -k_B T \\ln Z$. A formulação \"energia total igual a $k_B T Z$\" é um erro comum."
+
+  - id: fis-fisica-estatistica-funcao-de-particao-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-funcao-de-particao]
+    statement: "Em relação a Fatoração da função de partição, qual afirmação está correta?"
+    options:
+      - { id: a, text: "$F = -k_B T \\ln Z$" }
+      - { id: b, text: "soma dos pesos de Boltzmann que gera todas as grandezas termodinâmicas" }
+      - { id: c, text: "a função de partição de dois sistemas independentes é a soma das duas" }
+      - { id: d, text: "para subsistemas independentes a função de partição é o produto das funções de partição" }
+    answer: d
+    explanation: "Fatoração da função de partição: para subsistemas independentes a função de partição é o produto das funções de partição."
+
+  - id: fis-fisica-estatistica-ensemble-grande-canonico-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-grande-canonico]
+    statement: "Em relação a Ensemble grande canônico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "$\\Omega = -k_B T \\ln \\Xi$" }
+      - { id: b, text: "$z = e^{\\mu/k_B T}$ pondera estados de diferente número de partículas" }
+      - { id: c, text: "conjunto com número de partículas fixo e energia fixa" }
+      - { id: d, text: "conjunto com temperatura, volume e potencial químico fixos e número de partículas variável" }
+    answer: d
+    explanation: "Ensemble grande canônico: conjunto com temperatura, volume e potencial químico fixos e número de partículas variável."
+
+  - id: fis-fisica-estatistica-ensemble-grande-canonico-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-grande-canonico]
+    statement: "Ensemble grande canônico: conjunto com temperatura, volume e potencial químico fixos e número de partículas variável."
+    answer: true
+    explanation: "Correto. Ensemble grande canônico: conjunto com temperatura, volume e potencial químico fixos e número de partículas variável."
+
+  - id: fis-fisica-estatistica-ensemble-grande-canonico-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-ensemble-grande-canonico]
+    statement: "Qual conceito corresponde à descrição: conjunto com temperatura, volume e potencial químico fixos e número de partículas variável?"
+    options:
+      - { id: a, text: "Potencial grande" }
+      - { id: b, text: "Ensemble grande canônico" }
+      - { id: c, text: "Fugacidade" }
+      - { id: d, text: "Variável aleatória" }
+    answer: b
+    explanation: "A descrição corresponde a Ensemble grande canônico: conjunto com temperatura, volume e potencial químico fixos e número de partículas variável."
+
+  - id: fis-fisica-estatistica-ensemble-grande-canonico-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-ensemble-grande-canonico]
+    statement: "Ensemble grande canônico: conjunto com número de partículas fixo e energia fixa."
+    answer: false
+    explanation: "Incorreto. Ensemble grande canônico: conjunto com temperatura, volume e potencial químico fixos e número de partículas variável. A formulação \"conjunto com número de partículas fixo e energia fixa\" é um erro comum."
+
+  - id: fis-fisica-estatistica-ensemble-grande-canonico-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-grande-canonico]
+    statement: "Em relação a Fugacidade, qual afirmação está correta?"
+    options:
+      - { id: a, text: "conjunto com temperatura, volume e potencial químico fixos e número de partículas variável" }
+      - { id: b, text: "temperatura efetiva do reservatório de partículas" }
+      - { id: c, text: "$\\Omega = -k_B T \\ln \\Xi$" }
+      - { id: d, text: "$z = e^{\\mu/k_B T}$ pondera estados de diferente número de partículas" }
+    answer: d
+    explanation: "Fugacidade: $z = e^{\\mu/k_B T}$ pondera estados de diferente número de partículas."
+
+  - id: fis-fisica-estatistica-ensemble-grande-canonico-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-grande-canonico]
+    statement: "Fugacidade: $z = e^{\\mu/k_B T}$ pondera estados de diferente número de partículas."
+    answer: true
+    explanation: "Correto. Fugacidade: $z = e^{\\mu/k_B T}$ pondera estados de diferente número de partículas."
+
+  - id: fis-fisica-estatistica-ensemble-grande-canonico-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-ensemble-grande-canonico]
+    statement: "Qual conceito corresponde à descrição: $z = e^{\\mu/k_B T}$ pondera estados de diferente número de partículas?"
+    options:
+      - { id: a, text: "Fugacidade" }
+      - { id: b, text: "Potencial grande" }
+      - { id: c, text: "Ensemble grande canônico" }
+      - { id: d, text: "Variável aleatória" }
+    answer: a
+    explanation: "A descrição corresponde a Fugacidade: $z = e^{\\mu/k_B T}$ pondera estados de diferente número de partículas."
+
+  - id: fis-fisica-estatistica-ensemble-grande-canonico-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-ensemble-grande-canonico]
+    statement: "Fugacidade: temperatura efetiva do reservatório de partículas."
+    answer: false
+    explanation: "Incorreto. Fugacidade: $z = e^{\\mu/k_B T}$ pondera estados de diferente número de partículas. A formulação \"temperatura efetiva do reservatório de partículas\" é um erro comum."
+
+  - id: fis-fisica-estatistica-ensemble-grande-canonico-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-grande-canonico]
+    statement: "Em relação a Potencial grande, qual afirmação está correta?"
+    options:
+      - { id: a, text: "energia interna do sistema aberto" }
+      - { id: b, text: "$\\Omega = -k_B T \\ln \\Xi$" }
+      - { id: c, text: "$z = e^{\\mu/k_B T}$ pondera estados de diferente número de partículas" }
+      - { id: d, text: "conjunto com temperatura, volume e potencial químico fixos e número de partículas variável" }
+    answer: b
+    explanation: "Potencial grande: $\\Omega = -k_B T \\ln \\Xi$."
+
+  - id: fis-fisica-estatistica-ensemble-grande-canonico-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-ensemble-grande-canonico]
+    statement: "Potencial grande: $\\Omega = -k_B T \\ln \\Xi$."
+    answer: true
+    explanation: "Correto. Potencial grande: $\\Omega = -k_B T \\ln \\Xi$."
+
+  - id: fis-fisica-estatistica-estatisticas-quanticas-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-estatisticas-quanticas]
+    statement: "Em relação a Estatística de Fermi–Dirac, qual afirmação está correta?"
+    options:
+      - { id: a, text: "altas temperaturas e baixas densidades levam à distribuição de Maxwell–Boltzmann" }
+      - { id: b, text: "ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}-1}$ para bósons sem limite de ocupação" }
+      - { id: c, text: "distribuição clássica em que férmions podem ocupar o mesmo estado" }
+      - { id: d, text: "ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}+1}$ para férmions com exclusão" }
+    answer: d
+    explanation: "Estatística de Fermi–Dirac: ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}+1}$ para férmions com exclusão."
+
+  - id: fis-fisica-estatistica-estatisticas-quanticas-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-estatisticas-quanticas]
+    statement: "Estatística de Fermi–Dirac: ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}+1}$ para férmions com exclusão."
+    answer: true
+    explanation: "Correto. Estatística de Fermi–Dirac: ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}+1}$ para férmions com exclusão."
+
+  - id: fis-fisica-estatistica-estatisticas-quanticas-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-estatisticas-quanticas]
+    statement: "Qual conceito corresponde à descrição: ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}+1}$ para férmions com exclusão?"
+    options:
+      - { id: a, text: "Variável aleatória" }
+      - { id: b, text: "Estatística de Bose–Einstein" }
+      - { id: c, text: "Estatística de Fermi–Dirac" }
+      - { id: d, text: "Limite clássico" }
+    answer: c
+    explanation: "A descrição corresponde a Estatística de Fermi–Dirac: ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}+1}$ para férmions com exclusão."
+
+  - id: fis-fisica-estatistica-estatisticas-quanticas-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-estatisticas-quanticas]
+    statement: "Estatística de Fermi–Dirac: distribuição clássica em que férmions podem ocupar o mesmo estado."
+    answer: false
+    explanation: "Incorreto. Estatística de Fermi–Dirac: ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}+1}$ para férmions com exclusão. A formulação \"distribuição clássica em que férmions podem ocupar o mesmo estado\" é um erro comum."
+
+  - id: fis-fisica-estatistica-estatisticas-quanticas-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-estatisticas-quanticas]
+    statement: "Em relação a Estatística de Bose–Einstein, qual afirmação está correta?"
+    options:
+      - { id: a, text: "ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}-1}$ para bósons sem limite de ocupação" }
+      - { id: b, text: "ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}+1}$ para férmions com exclusão" }
+      - { id: c, text: "altas temperaturas e baixas densidades levam à distribuição de Maxwell–Boltzmann" }
+      - { id: d, text: "distribuição que proíbe dois bósons no mesmo estado" }
+    answer: a
+    explanation: "Estatística de Bose–Einstein: ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}-1}$ para bósons sem limite de ocupação."
+
+  - id: fis-fisica-estatistica-estatisticas-quanticas-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-estatisticas-quanticas]
+    statement: "Estatística de Bose–Einstein: ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}-1}$ para bósons sem limite de ocupação."
+    answer: true
+    explanation: "Correto. Estatística de Bose–Einstein: ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}-1}$ para bósons sem limite de ocupação."
+
+  - id: fis-fisica-estatistica-estatisticas-quanticas-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-estatisticas-quanticas]
+    statement: "Qual conceito corresponde à descrição: ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}-1}$ para bósons sem limite de ocupação?"
+    options:
+      - { id: a, text: "Estatística de Fermi–Dirac" }
+      - { id: b, text: "Estatística de Bose–Einstein" }
+      - { id: c, text: "Limite clássico" }
+      - { id: d, text: "Variável aleatória" }
+    answer: b
+    explanation: "A descrição corresponde a Estatística de Bose–Einstein: ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}-1}$ para bósons sem limite de ocupação."
+
+  - id: fis-fisica-estatistica-estatisticas-quanticas-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-estatisticas-quanticas]
+    statement: "Estatística de Bose–Einstein: distribuição que proíbe dois bósons no mesmo estado."
+    answer: false
+    explanation: "Incorreto. Estatística de Bose–Einstein: ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}-1}$ para bósons sem limite de ocupação. A formulação \"distribuição que proíbe dois bósons no mesmo estado\" é um erro comum."
+
+  - id: fis-fisica-estatistica-estatisticas-quanticas-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-estatisticas-quanticas]
+    statement: "Em relação a Limite clássico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}+1}$ para férmions com exclusão" }
+      - { id: b, text: "altas temperaturas e baixas densidades levam à distribuição de Maxwell–Boltzmann" }
+      - { id: c, text: "as estatísticas quânticas se aplicam igualmente em qualquer temperatura" }
+      - { id: d, text: "ocupação $\\frac{1}{e^{(\\epsilon-\\mu)/k_BT}-1}$ para bósons sem limite de ocupação" }
+    answer: b
+    explanation: "Limite clássico: altas temperaturas e baixas densidades levam à distribuição de Maxwell–Boltzmann."
+
+  - id: fis-fisica-estatistica-estatisticas-quanticas-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-estatisticas-quanticas]
+    statement: "Limite clássico: altas temperaturas e baixas densidades levam à distribuição de Maxwell–Boltzmann."
+    answer: true
+    explanation: "Correto. Limite clássico: altas temperaturas e baixas densidades levam à distribuição de Maxwell–Boltzmann."
+
+  - id: fis-fisica-estatistica-gases-ideais-quanticos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-gases-ideais-quanticos]
+    statement: "Em relação a Gás de Fermi, qual afirmação está correta?"
+    options:
+      - { id: a, text: "gás de férmions não interagentes em que a energia de Fermi separa estados ocupados" }
+      - { id: b, text: "ocupação macroscópica do estado fundamental de bósons abaixo da temperatura crítica" }
+      - { id: c, text: "energia do nível mais alto ocupado a temperatura zero" }
+      - { id: d, text: "gás de bósons com ocupação ilimitada do estado fundamental" }
+    answer: a
+    explanation: "Gás de Fermi: gás de férmions não interagentes em que a energia de Fermi separa estados ocupados."
+
+  - id: fis-fisica-estatistica-gases-ideais-quanticos-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-gases-ideais-quanticos]
+    statement: "Gás de Fermi: gás de férmions não interagentes em que a energia de Fermi separa estados ocupados."
+    answer: true
+    explanation: "Correto. Gás de Fermi: gás de férmions não interagentes em que a energia de Fermi separa estados ocupados."
+
+  - id: fis-fisica-estatistica-gases-ideais-quanticos-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-gases-ideais-quanticos]
+    statement: "Qual conceito corresponde à descrição: gás de férmions não interagentes em que a energia de Fermi separa estados ocupados?"
+    options:
+      - { id: a, text: "Gás de Fermi" }
+      - { id: b, text: "Condensado de Bose–Einstein" }
+      - { id: c, text: "Variável aleatória" }
+      - { id: d, text: "Energia de Fermi" }
+    answer: a
+    explanation: "A descrição corresponde a Gás de Fermi: gás de férmions não interagentes em que a energia de Fermi separa estados ocupados."
+
+  - id: fis-fisica-estatistica-gases-ideais-quanticos-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-gases-ideais-quanticos]
+    statement: "Gás de Fermi: gás de bósons com ocupação ilimitada do estado fundamental."
+    answer: false
+    explanation: "Incorreto. Gás de Fermi: gás de férmions não interagentes em que a energia de Fermi separa estados ocupados. A formulação \"gás de bósons com ocupação ilimitada do estado fundamental\" é um erro comum."
+
+  - id: fis-fisica-estatistica-gases-ideais-quanticos-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-gases-ideais-quanticos]
+    statement: "Em relação a Condensado de Bose–Einstein, qual afirmação está correta?"
+    options:
+      - { id: a, text: "ocupação macroscópica do estado fundamental de bósons abaixo da temperatura crítica" }
+      - { id: b, text: "gás de férmions não interagentes em que a energia de Fermi separa estados ocupados" }
+      - { id: c, text: "energia do nível mais alto ocupado a temperatura zero" }
+      - { id: d, text: "gás de férmions que ocupam o mesmo estado quântico" }
+    answer: a
+    explanation: "Condensado de Bose–Einstein: ocupação macroscópica do estado fundamental de bósons abaixo da temperatura crítica."
+
+  - id: fis-fisica-estatistica-gases-ideais-quanticos-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-gases-ideais-quanticos]
+    statement: "Condensado de Bose–Einstein: ocupação macroscópica do estado fundamental de bósons abaixo da temperatura crítica."
+    answer: true
+    explanation: "Correto. Condensado de Bose–Einstein: ocupação macroscópica do estado fundamental de bósons abaixo da temperatura crítica."
+
+  - id: fis-fisica-estatistica-gases-ideais-quanticos-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-gases-ideais-quanticos]
+    statement: "Qual conceito corresponde à descrição: ocupação macroscópica do estado fundamental de bósons abaixo da temperatura crítica?"
+    options:
+      - { id: a, text: "Condensado de Bose–Einstein" }
+      - { id: b, text: "Variável aleatória" }
+      - { id: c, text: "Gás de Fermi" }
+      - { id: d, text: "Energia de Fermi" }
+    answer: a
+    explanation: "A descrição corresponde a Condensado de Bose–Einstein: ocupação macroscópica do estado fundamental de bósons abaixo da temperatura crítica."
+
+  - id: fis-fisica-estatistica-gases-ideais-quanticos-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-gases-ideais-quanticos]
+    statement: "Condensado de Bose–Einstein: gás de férmions que ocupam o mesmo estado quântico."
+    answer: false
+    explanation: "Incorreto. Condensado de Bose–Einstein: ocupação macroscópica do estado fundamental de bósons abaixo da temperatura crítica. A formulação \"gás de férmions que ocupam o mesmo estado quântico\" é um erro comum."
+
+  - id: fis-fisica-estatistica-gases-ideais-quanticos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-gases-ideais-quanticos]
+    statement: "Em relação a Energia de Fermi, qual afirmação está correta?"
+    options:
+      - { id: a, text: "gás de férmions não interagentes em que a energia de Fermi separa estados ocupados" }
+      - { id: b, text: "energia média de todas as partículas em temperatura ambiente" }
+      - { id: c, text: "energia do nível mais alto ocupado a temperatura zero" }
+      - { id: d, text: "ocupação macroscópica do estado fundamental de bósons abaixo da temperatura crítica" }
+    answer: c
+    explanation: "Energia de Fermi: energia do nível mais alto ocupado a temperatura zero."
+
+  - id: fis-fisica-estatistica-gases-ideais-quanticos-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-gases-ideais-quanticos]
+    statement: "Energia de Fermi: energia do nível mais alto ocupado a temperatura zero."
+    answer: true
+    explanation: "Correto. Energia de Fermi: energia do nível mais alto ocupado a temperatura zero."
+
+  - id: fis-fisica-estatistica-teoria-cinetica-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-estatistica-teoria-cinetica]
+    statement: "Calcule a energia cinética média por molécula de um gás ideal monoatômico em unidades de $k_BT$. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 3/2
+    explanation: "$\\langle E_c \\rangle = \\frac{3}{2}k_BT$, logo o valor em unidades de $k_BT$ é $3/2$."
+
+  - id: fis-fisica-estatistica-teoria-cinetica-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-teoria-cinetica]
+    statement: "Em relação a Teoria cinética, qual afirmação está correta?"
+    options:
+      - { id: a, text: "distância média percorrida entre colisões sucessivas" }
+      - { id: b, text: "estudo de fluidos apenas por equações empíricas de pressão" }
+      - { id: c, text: "descrição macroscópica a partir de colisões e movimento de moléculas" }
+      - { id: d, text: "distribuição de velocidades proporcional a $v^2 e^{-mv^2/2k_BT}$" }
+    answer: c
+    explanation: "Teoria cinética: descrição macroscópica a partir de colisões e movimento de moléculas."
+
+  - id: fis-fisica-estatistica-teoria-cinetica-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-teoria-cinetica]
+    statement: "Teoria cinética: descrição macroscópica a partir de colisões e movimento de moléculas."
+    answer: true
+    explanation: "Correto. Teoria cinética: descrição macroscópica a partir de colisões e movimento de moléculas."
+
+  - id: fis-fisica-estatistica-teoria-cinetica-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-teoria-cinetica]
+    statement: "Qual conceito corresponde à descrição: descrição macroscópica a partir de colisões e movimento de moléculas?"
+    options:
+      - { id: a, text: "Distribuição de Maxwell–Boltzmann" }
+      - { id: b, text: "Livre caminho médio" }
+      - { id: c, text: "Teoria cinética" }
+      - { id: d, text: "Variável aleatória" }
+    answer: c
+    explanation: "A descrição corresponde a Teoria cinética: descrição macroscópica a partir de colisões e movimento de moléculas."
+
+  - id: fis-fisica-estatistica-teoria-cinetica-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-teoria-cinetica]
+    statement: "Teoria cinética: estudo de fluidos apenas por equações empíricas de pressão."
+    answer: false
+    explanation: "Incorreto. Teoria cinética: descrição macroscópica a partir de colisões e movimento de moléculas. A formulação \"estudo de fluidos apenas por equações empíricas de pressão\" é um erro comum."
+
+  - id: fis-fisica-estatistica-teoria-cinetica-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-teoria-cinetica]
+    statement: "Em relação a Distribuição de Maxwell–Boltzmann, qual afirmação está correta?"
+    options:
+      - { id: a, text: "distribuição de velocidades proporcional a $v^2 e^{-mv^2/2k_BT}$" }
+      - { id: b, text: "distribuição uniforme de velocidades entre zero e infinito" }
+      - { id: c, text: "descrição macroscópica a partir de colisões e movimento de moléculas" }
+      - { id: d, text: "distância média percorrida entre colisões sucessivas" }
+    answer: a
+    explanation: "Distribuição de Maxwell–Boltzmann: distribuição de velocidades proporcional a $v^2 e^{-mv^2/2k_BT}$."
+
+  - id: fis-fisica-estatistica-teoria-cinetica-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-teoria-cinetica]
+    statement: "Distribuição de Maxwell–Boltzmann: distribuição de velocidades proporcional a $v^2 e^{-mv^2/2k_BT}$."
+    answer: true
+    explanation: "Correto. Distribuição de Maxwell–Boltzmann: distribuição de velocidades proporcional a $v^2 e^{-mv^2/2k_BT}$."
+
+  - id: fis-fisica-estatistica-teoria-cinetica-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-teoria-cinetica]
+    statement: "Qual conceito corresponde à descrição: distribuição de velocidades proporcional a $v^2 e^{-mv^2/2k_BT}$?"
+    options:
+      - { id: a, text: "Variável aleatória" }
+      - { id: b, text: "Distribuição de Maxwell–Boltzmann" }
+      - { id: c, text: "Livre caminho médio" }
+      - { id: d, text: "Teoria cinética" }
+    answer: b
+    explanation: "A descrição corresponde a Distribuição de Maxwell–Boltzmann: distribuição de velocidades proporcional a $v^2 e^{-mv^2/2k_BT}$."
+
+  - id: fis-fisica-estatistica-teoria-cinetica-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-teoria-cinetica]
+    statement: "Distribuição de Maxwell–Boltzmann: distribuição uniforme de velocidades entre zero e infinito."
+    answer: false
+    explanation: "Incorreto. Distribuição de Maxwell–Boltzmann: distribuição de velocidades proporcional a $v^2 e^{-mv^2/2k_BT}$. A formulação \"distribuição uniforme de velocidades entre zero e infinito\" é um erro comum."
+
+  - id: fis-fisica-estatistica-teoria-cinetica-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-teoria-cinetica]
+    statement: "Em relação a Livre caminho médio, qual afirmação está correta?"
+    options:
+      - { id: a, text: "distribuição de velocidades proporcional a $v^2 e^{-mv^2/2k_BT}$" }
+      - { id: b, text: "tempo médio entre colisões sucessivas" }
+      - { id: c, text: "descrição macroscópica a partir de colisões e movimento de moléculas" }
+      - { id: d, text: "distância média percorrida entre colisões sucessivas" }
+    answer: d
+    explanation: "Livre caminho médio: distância média percorrida entre colisões sucessivas."
+
+  - id: fis-fisica-estatistica-caminhada-aleatoria-e-difusao-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-estatistica-caminhada-aleatoria-e-difusao]
+    statement: "Uma partícula faz uma caminhada aleatória unidimensional com $N = 6$ passos independentes de comprimento $\\ell = 2$ m. Calcule o deslocamento quadrático médio $\\langle x^2 \\rangle$ em m². (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "$\\langle x^2 \\rangle = N \\ell^2 = 6 \\cdot 2^2 = 24$ m²."
+
+  - id: fis-fisica-estatistica-caminhada-aleatoria-e-difusao-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-caminhada-aleatoria-e-difusao]
+    statement: "Em relação a Caminhada aleatória, qual afirmação está correta?"
+    options:
+      - { id: a, text: "transporte de partículas do local de maior para o de menor concentração" }
+      - { id: b, text: "trajetória determinística com velocidade constante" }
+      - { id: c, text: "valor esperado do quadrado da distância cresce linearmente com o tempo em difusão" }
+      - { id: d, text: "sequência de passos independentes com direções aleatórias" }
+    answer: d
+    explanation: "Caminhada aleatória: sequência de passos independentes com direções aleatórias."
+
+  - id: fis-fisica-estatistica-caminhada-aleatoria-e-difusao-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-caminhada-aleatoria-e-difusao]
+    statement: "Caminhada aleatória: sequência de passos independentes com direções aleatórias."
+    answer: true
+    explanation: "Correto. Caminhada aleatória: sequência de passos independentes com direções aleatórias."
+
+  - id: fis-fisica-estatistica-caminhada-aleatoria-e-difusao-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-caminhada-aleatoria-e-difusao]
+    statement: "Qual conceito corresponde à descrição: sequência de passos independentes com direções aleatórias?"
+    options:
+      - { id: a, text: "Deslocamento quadrático médio" }
+      - { id: b, text: "Difusão" }
+      - { id: c, text: "Variável aleatória" }
+      - { id: d, text: "Caminhada aleatória" }
+    answer: d
+    explanation: "A descrição corresponde a Caminhada aleatória: sequência de passos independentes com direções aleatórias."
+
+  - id: fis-fisica-estatistica-caminhada-aleatoria-e-difusao-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-caminhada-aleatoria-e-difusao]
+    statement: "Caminhada aleatória: trajetória determinística com velocidade constante."
+    answer: false
+    explanation: "Incorreto. Caminhada aleatória: sequência de passos independentes com direções aleatórias. A formulação \"trajetória determinística com velocidade constante\" é um erro comum."
+
+  - id: fis-fisica-estatistica-caminhada-aleatoria-e-difusao-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-caminhada-aleatoria-e-difusao]
+    statement: "Em relação a Deslocamento quadrático médio, qual afirmação está correta?"
+    options:
+      - { id: a, text: "distância média que cresce linearmente com o tempo" }
+      - { id: b, text: "transporte de partículas do local de maior para o de menor concentração" }
+      - { id: c, text: "valor esperado do quadrado da distância cresce linearmente com o tempo em difusão" }
+      - { id: d, text: "sequência de passos independentes com direções aleatórias" }
+    answer: c
+    explanation: "Deslocamento quadrático médio: valor esperado do quadrado da distância cresce linearmente com o tempo em difusão."
+
+  - id: fis-fisica-estatistica-caminhada-aleatoria-e-difusao-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-caminhada-aleatoria-e-difusao]
+    statement: "Deslocamento quadrático médio: valor esperado do quadrado da distância cresce linearmente com o tempo em difusão."
+    answer: true
+    explanation: "Correto. Deslocamento quadrático médio: valor esperado do quadrado da distância cresce linearmente com o tempo em difusão."
+
+  - id: fis-fisica-estatistica-caminhada-aleatoria-e-difusao-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-caminhada-aleatoria-e-difusao]
+    statement: "Qual conceito corresponde à descrição: valor esperado do quadrado da distância cresce linearmente com o tempo em difusão?"
+    options:
+      - { id: a, text: "Caminhada aleatória" }
+      - { id: b, text: "Deslocamento quadrático médio" }
+      - { id: c, text: "Variável aleatória" }
+      - { id: d, text: "Difusão" }
+    answer: b
+    explanation: "A descrição corresponde a Deslocamento quadrático médio: valor esperado do quadrado da distância cresce linearmente com o tempo em difusão."
+
+  - id: fis-fisica-estatistica-caminhada-aleatoria-e-difusao-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-caminhada-aleatoria-e-difusao]
+    statement: "Deslocamento quadrático médio: distância média que cresce linearmente com o tempo."
+    answer: false
+    explanation: "Incorreto. Deslocamento quadrático médio: valor esperado do quadrado da distância cresce linearmente com o tempo em difusão. A formulação \"distância média que cresce linearmente com o tempo\" é um erro comum."
+
+  - id: fis-fisica-estatistica-caminhada-aleatoria-e-difusao-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-caminhada-aleatoria-e-difusao]
+    statement: "Em relação a Difusão, qual afirmação está correta?"
+    options:
+      - { id: a, text: "transporte de partículas do local de maior para o de menor concentração" }
+      - { id: b, text: "sequência de passos independentes com direções aleatórias" }
+      - { id: c, text: "transporte que sempre aumenta a concentração local" }
+      - { id: d, text: "valor esperado do quadrado da distância cresce linearmente com o tempo em difusão" }
+    answer: a
+    explanation: "Difusão: transporte de partículas do local de maior para o de menor concentração."
+
+  - id: fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra]
+    statement: "Uma cadeia de Markov de dois estados tem probabilidade de transição do estado 1 para o 2 igual a $0{,}3$ e do estado 2 para o 1 igual a $0{,}1$. Calcule a probabilidade estacionária do estado 1. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,25
+    explanation: "No equilíbrio $\\pi_1 \\cdot 0{,}3 = \\pi_2 \\cdot 0{,}1$, com $\\pi_1 + \\pi_2 = 1$, logo $\\pi_1 = \\frac{1}{3+1} = 0,25$."
+
+  - id: fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra]
+    statement: "Em relação a Cadeia de Markov, qual afirmação está correta?"
+    options:
+      - { id: a, text: "processo em que o próximo estado depende de todo o histórico" }
+      - { id: b, text: "equação de balanço que descreve a evolução das probabilidades entre estados" }
+      - { id: c, text: "distribuição de probabilidades que não muda sob a dinâmica de transição" }
+      - { id: d, text: "processo em que o próximo estado depende apenas do estado atual" }
+    answer: d
+    explanation: "Cadeia de Markov: processo em que o próximo estado depende apenas do estado atual."
+
+  - id: fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra]
+    statement: "Cadeia de Markov: processo em que o próximo estado depende apenas do estado atual."
+    answer: true
+    explanation: "Correto. Cadeia de Markov: processo em que o próximo estado depende apenas do estado atual."
+
+  - id: fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra]
+    statement: "Qual conceito corresponde à descrição: processo em que o próximo estado depende apenas do estado atual?"
+    options:
+      - { id: a, text: "Cadeia de Markov" }
+      - { id: b, text: "Variável aleatória" }
+      - { id: c, text: "Equação mestra" }
+      - { id: d, text: "Distribuição estacionária" }
+    answer: a
+    explanation: "A descrição corresponde a Cadeia de Markov: processo em que o próximo estado depende apenas do estado atual."
+
+  - id: fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra]
+    statement: "Cadeia de Markov: processo em que o próximo estado depende de todo o histórico."
+    answer: false
+    explanation: "Incorreto. Cadeia de Markov: processo em que o próximo estado depende apenas do estado atual. A formulação \"processo em que o próximo estado depende de todo o histórico\" é um erro comum."
+
+  - id: fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra]
+    statement: "Em relação a Equação mestra, qual afirmação está correta?"
+    options:
+      - { id: a, text: "equação que descreve apenas a energia média do sistema" }
+      - { id: b, text: "processo em que o próximo estado depende apenas do estado atual" }
+      - { id: c, text: "equação de balanço que descreve a evolução das probabilidades entre estados" }
+      - { id: d, text: "distribuição de probabilidades que não muda sob a dinâmica de transição" }
+    answer: c
+    explanation: "Equação mestra: equação de balanço que descreve a evolução das probabilidades entre estados."
+
+  - id: fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra]
+    statement: "Equação mestra: equação de balanço que descreve a evolução das probabilidades entre estados."
+    answer: true
+    explanation: "Correto. Equação mestra: equação de balanço que descreve a evolução das probabilidades entre estados."
+
+  - id: fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra]
+    statement: "Qual conceito corresponde à descrição: equação de balanço que descreve a evolução das probabilidades entre estados?"
+    options:
+      - { id: a, text: "Cadeia de Markov" }
+      - { id: b, text: "Distribuição estacionária" }
+      - { id: c, text: "Variável aleatória" }
+      - { id: d, text: "Equação mestra" }
+    answer: d
+    explanation: "A descrição corresponde a Equação mestra: equação de balanço que descreve a evolução das probabilidades entre estados."
+
+  - id: fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra]
+    statement: "Equação mestra: equação que descreve apenas a energia média do sistema."
+    answer: false
+    explanation: "Incorreto. Equação mestra: equação de balanço que descreve a evolução das probabilidades entre estados. A formulação \"equação que descreve apenas a energia média do sistema\" é um erro comum."
+
+  - id: fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-cadeias-de-markov-e-equacao-mestra]
+    statement: "Em relação a Distribuição estacionária, qual afirmação está correta?"
+    options:
+      - { id: a, text: "processo em que o próximo estado depende apenas do estado atual" }
+      - { id: b, text: "equação de balanço que descreve a evolução das probabilidades entre estados" }
+      - { id: c, text: "distribuição que sempre se concentra em um único estado" }
+      - { id: d, text: "distribuição de probabilidades que não muda sob a dinâmica de transição" }
+    answer: d
+    explanation: "Distribuição estacionária: distribuição de probabilidades que não muda sob a dinâmica de transição."
+
+  - id: fis-fisica-estatistica-entropia-de-gibbs-e-informacao-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-estatistica-entropia-de-gibbs-e-informacao]
+    statement: "Uma mensagem escolhe com igual probabilidade um entre $2^{3}$ símbolos. Calcule a entropia de Shannon em bits. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "$H = \\log_2(2^{3}) = 3$ bits."
+
+  - id: fis-fisica-estatistica-entropia-de-gibbs-e-informacao-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-entropia-de-gibbs-e-informacao]
+    statement: "Em relação a Entropia de Gibbs, qual afirmação está correta?"
+    options:
+      - { id: a, text: "soma das probabilidades dos microestados" }
+      - { id: b, text: "medida de incerteza $H = -\\sum_i p_i \\log_2 p_i$ em bits" }
+      - { id: c, text: "redução da incerteza de uma variável ao conhecer outra" }
+      - { id: d, text: "$S = -k_B \\sum_i p_i \\ln p_i$" }
+    answer: d
+    explanation: "Entropia de Gibbs: $S = -k_B \\sum_i p_i \\ln p_i$."
+
+  - id: fis-fisica-estatistica-entropia-de-gibbs-e-informacao-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-entropia-de-gibbs-e-informacao]
+    statement: "Entropia de Gibbs: $S = -k_B \\sum_i p_i \\ln p_i$."
+    answer: true
+    explanation: "Correto. Entropia de Gibbs: $S = -k_B \\sum_i p_i \\ln p_i$."
+
+  - id: fis-fisica-estatistica-entropia-de-gibbs-e-informacao-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-entropia-de-gibbs-e-informacao]
+    statement: "Qual conceito corresponde à descrição: $S = -k_B \\sum_i p_i \\ln p_i$?"
+    options:
+      - { id: a, text: "Informação mútua" }
+      - { id: b, text: "Entropia de Gibbs" }
+      - { id: c, text: "Entropia de Shannon" }
+      - { id: d, text: "Variável aleatória" }
+    answer: b
+    explanation: "A descrição corresponde a Entropia de Gibbs: $S = -k_B \\sum_i p_i \\ln p_i$."
+
+  - id: fis-fisica-estatistica-entropia-de-gibbs-e-informacao-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-entropia-de-gibbs-e-informacao]
+    statement: "Entropia de Gibbs: soma das probabilidades dos microestados."
+    answer: false
+    explanation: "Incorreto. Entropia de Gibbs: $S = -k_B \\sum_i p_i \\ln p_i$. A formulação \"soma das probabilidades dos microestados\" é um erro comum."
+
+  - id: fis-fisica-estatistica-entropia-de-gibbs-e-informacao-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-entropia-de-gibbs-e-informacao]
+    statement: "Em relação a Entropia de Shannon, qual afirmação está correta?"
+    options:
+      - { id: a, text: "$S = -k_B \\sum_i p_i \\ln p_i$" }
+      - { id: b, text: "número de resultados possíveis do experimento" }
+      - { id: c, text: "medida de incerteza $H = -\\sum_i p_i \\log_2 p_i$ em bits" }
+      - { id: d, text: "redução da incerteza de uma variável ao conhecer outra" }
+    answer: c
+    explanation: "Entropia de Shannon: medida de incerteza $H = -\\sum_i p_i \\log_2 p_i$ em bits."
+
+  - id: fis-fisica-estatistica-entropia-de-gibbs-e-informacao-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-entropia-de-gibbs-e-informacao]
+    statement: "Entropia de Shannon: medida de incerteza $H = -\\sum_i p_i \\log_2 p_i$ em bits."
+    answer: true
+    explanation: "Correto. Entropia de Shannon: medida de incerteza $H = -\\sum_i p_i \\log_2 p_i$ em bits."
+
+  - id: fis-fisica-estatistica-entropia-de-gibbs-e-informacao-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-entropia-de-gibbs-e-informacao]
+    statement: "Qual conceito corresponde à descrição: medida de incerteza $H = -\\sum_i p_i \\log_2 p_i$ em bits?"
+    options:
+      - { id: a, text: "Entropia de Shannon" }
+      - { id: b, text: "Variável aleatória" }
+      - { id: c, text: "Informação mútua" }
+      - { id: d, text: "Entropia de Gibbs" }
+    answer: a
+    explanation: "A descrição corresponde a Entropia de Shannon: medida de incerteza $H = -\\sum_i p_i \\log_2 p_i$ em bits."
+
+  - id: fis-fisica-estatistica-entropia-de-gibbs-e-informacao-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-entropia-de-gibbs-e-informacao]
+    statement: "Entropia de Shannon: número de resultados possíveis do experimento."
+    answer: false
+    explanation: "Incorreto. Entropia de Shannon: medida de incerteza $H = -\\sum_i p_i \\log_2 p_i$ em bits. A formulação \"número de resultados possíveis do experimento\" é um erro comum."
+
+  - id: fis-fisica-estatistica-entropia-de-gibbs-e-informacao-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-entropia-de-gibbs-e-informacao]
+    statement: "Em relação a Informação mútua, qual afirmação está correta?"
+    options:
+      - { id: a, text: "medida de incerteza $H = -\\sum_i p_i \\log_2 p_i$ em bits" }
+      - { id: b, text: "probabilidade condicional de um evento" }
+      - { id: c, text: "$S = -k_B \\sum_i p_i \\ln p_i$" }
+      - { id: d, text: "redução da incerteza de uma variável ao conhecer outra" }
+    answer: d
+    explanation: "Informação mútua: redução da incerteza de uma variável ao conhecer outra."
+
+  - id: fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising]
+    statement: "Quantas configurações de spin tem uma cadeia de Ising com 4 sítios, cada um com spin $\\pm 1$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "Cada sítio tem 2 escolhas, logo $2^{4} = 16$ configurações."
+
+  - id: fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising]
+    statement: "Em relação a Modelo de Ising, qual afirmação está correta?"
+    options:
+      - { id: a, text: "grandeza que se anula na fase desordenada e é não nula na ordenada" }
+      - { id: b, text: "rede de spins com interação de vizinhos e campo externo" }
+      - { id: c, text: "rede de partículas sem interação entre si" }
+      - { id: d, text: "temperatura em que a magnetização espontânea desaparece" }
+    answer: b
+    explanation: "Modelo de Ising: rede de spins com interação de vizinhos e campo externo."
+
+  - id: fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising]
+    statement: "Modelo de Ising: rede de spins com interação de vizinhos e campo externo."
+    answer: true
+    explanation: "Correto. Modelo de Ising: rede de spins com interação de vizinhos e campo externo."
+
+  - id: fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising]
+    statement: "Qual conceito corresponde à descrição: rede de spins com interação de vizinhos e campo externo?"
+    options:
+      - { id: a, text: "Variável aleatória" }
+      - { id: b, text: "Parâmetro de ordem" }
+      - { id: c, text: "Modelo de Ising" }
+      - { id: d, text: "Temperatura crítica" }
+    answer: c
+    explanation: "A descrição corresponde a Modelo de Ising: rede de spins com interação de vizinhos e campo externo."
+
+  - id: fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising]
+    statement: "Modelo de Ising: rede de partículas sem interação entre si."
+    answer: false
+    explanation: "Incorreto. Modelo de Ising: rede de spins com interação de vizinhos e campo externo. A formulação \"rede de partículas sem interação entre si\" é um erro comum."
+
+  - id: fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising]
+    statement: "Em relação a Parâmetro de ordem, qual afirmação está correta?"
+    options:
+      - { id: a, text: "grandeza que se anula na fase desordenada e é não nula na ordenada" }
+      - { id: b, text: "energia total do sistema, que cresce sempre com a temperatura" }
+      - { id: c, text: "rede de spins com interação de vizinhos e campo externo" }
+      - { id: d, text: "temperatura em que a magnetização espontânea desaparece" }
+    answer: a
+    explanation: "Parâmetro de ordem: grandeza que se anula na fase desordenada e é não nula na ordenada."
+
+  - id: fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising]
+    statement: "Parâmetro de ordem: grandeza que se anula na fase desordenada e é não nula na ordenada."
+    answer: true
+    explanation: "Correto. Parâmetro de ordem: grandeza que se anula na fase desordenada e é não nula na ordenada."
+
+  - id: fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising]
+    statement: "Qual conceito corresponde à descrição: grandeza que se anula na fase desordenada e é não nula na ordenada?"
+    options:
+      - { id: a, text: "Temperatura crítica" }
+      - { id: b, text: "Parâmetro de ordem" }
+      - { id: c, text: "Variável aleatória" }
+      - { id: d, text: "Modelo de Ising" }
+    answer: b
+    explanation: "A descrição corresponde a Parâmetro de ordem: grandeza que se anula na fase desordenada e é não nula na ordenada."
+
+  - id: fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising]
+    statement: "Parâmetro de ordem: energia total do sistema, que cresce sempre com a temperatura."
+    answer: false
+    explanation: "Incorreto. Parâmetro de ordem: grandeza que se anula na fase desordenada e é não nula na ordenada. A formulação \"energia total do sistema, que cresce sempre com a temperatura\" é um erro comum."
+
+  - id: fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-transicoes-de-fase-e-modelo-de-ising]
+    statement: "Em relação a Temperatura crítica, qual afirmação está correta?"
+    options:
+      - { id: a, text: "rede de spins com interação de vizinhos e campo externo" }
+      - { id: b, text: "temperatura em que o sistema atinge o zero absoluto" }
+      - { id: c, text: "grandeza que se anula na fase desordenada e é não nula na ordenada" }
+      - { id: d, text: "temperatura em que a magnetização espontânea desaparece" }
+    answer: d
+    explanation: "Temperatura crítica: temperatura em que a magnetização espontânea desaparece."
+
+  - id: fis-fisica-estatistica-teorema-de-flutuacao-dissipacao-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-teorema-de-flutuacao-dissipacao]
+    statement: "Em relação a Teorema de flutuação–dissipação, qual afirmação está correta?"
+    options:
+      - { id: a, text: "coeficientes de transporte expressos como integrais de funções de correlação" }
+      - { id: b, text: "média do produto de uma variável em dois instantes ao longo do tempo" }
+      - { id: c, text: "relaciona correlações espontâneas ao coeficiente de resposta a perturbações externas" }
+      - { id: d, text: "afirma que sistemas em equilíbrio não têm flutuações" }
+    answer: c
+    explanation: "Teorema de flutuação–dissipação: relaciona correlações espontâneas ao coeficiente de resposta a perturbações externas."
+
+  - id: fis-fisica-estatistica-teorema-de-flutuacao-dissipacao-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-teorema-de-flutuacao-dissipacao]
+    statement: "Teorema de flutuação–dissipação: relaciona correlações espontâneas ao coeficiente de resposta a perturbações externas."
+    answer: true
+    explanation: "Correto. Teorema de flutuação–dissipação: relaciona correlações espontâneas ao coeficiente de resposta a perturbações externas."
+
+  - id: fis-fisica-estatistica-teorema-de-flutuacao-dissipacao-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-teorema-de-flutuacao-dissipacao]
+    statement: "Qual conceito corresponde à descrição: relaciona correlações espontâneas ao coeficiente de resposta a perturbações externas?"
+    options:
+      - { id: a, text: "Teorema de flutuação–dissipação" }
+      - { id: b, text: "Variável aleatória" }
+      - { id: c, text: "Função de correlação" }
+      - { id: d, text: "Relação de Green–Kubo" }
+    answer: a
+    explanation: "A descrição corresponde a Teorema de flutuação–dissipação: relaciona correlações espontâneas ao coeficiente de resposta a perturbações externas."
+
+  - id: fis-fisica-estatistica-teorema-de-flutuacao-dissipacao-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-teorema-de-flutuacao-dissipacao]
+    statement: "Teorema de flutuação–dissipação: afirma que sistemas em equilíbrio não têm flutuações."
+    answer: false
+    explanation: "Incorreto. Teorema de flutuação–dissipação: relaciona correlações espontâneas ao coeficiente de resposta a perturbações externas. A formulação \"afirma que sistemas em equilíbrio não têm flutuações\" é um erro comum."
+
+  - id: fis-fisica-estatistica-teorema-de-flutuacao-dissipacao-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-teorema-de-flutuacao-dissipacao]
+    statement: "Em relação a Função de correlação, qual afirmação está correta?"
+    options:
+      - { id: a, text: "coeficientes de transporte expressos como integrais de funções de correlação" }
+      - { id: b, text: "relaciona correlações espontâneas ao coeficiente de resposta a perturbações externas" }
+      - { id: c, text: "média do produto de uma variável em dois instantes ao longo do tempo" }
+      - { id: d, text: "produto das médias das variáveis em instantes independentes" }
+    answer: c
+    explanation: "Função de correlação: média do produto de uma variável em dois instantes ao longo do tempo."
+
+  - id: fis-fisica-estatistica-teorema-de-flutuacao-dissipacao-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-teorema-de-flutuacao-dissipacao]
+    statement: "Função de correlação: média do produto de uma variável em dois instantes ao longo do tempo."
+    answer: true
+    explanation: "Correto. Função de correlação: média do produto de uma variável em dois instantes ao longo do tempo."
+
+  - id: fis-fisica-estatistica-teorema-de-flutuacao-dissipacao-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-estatistica-teorema-de-flutuacao-dissipacao]
+    statement: "Qual conceito corresponde à descrição: média do produto de uma variável em dois instantes ao longo do tempo?"
+    options:
+      - { id: a, text: "Variável aleatória" }
+      - { id: b, text: "Relação de Green–Kubo" }
+      - { id: c, text: "Teorema de flutuação–dissipação" }
+      - { id: d, text: "Função de correlação" }
+    answer: d
+    explanation: "A descrição corresponde a Função de correlação: média do produto de uma variável em dois instantes ao longo do tempo."
+
+  - id: fis-fisica-estatistica-teorema-de-flutuacao-dissipacao-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-estatistica-teorema-de-flutuacao-dissipacao]
+    statement: "Função de correlação: produto das médias das variáveis em instantes independentes."
+    answer: false
+    explanation: "Incorreto. Função de correlação: média do produto de uma variável em dois instantes ao longo do tempo. A formulação \"produto das médias das variáveis em instantes independentes\" é um erro comum."
+
+  - id: fis-fisica-estatistica-teorema-de-flutuacao-dissipacao-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-estatistica-teorema-de-flutuacao-dissipacao]
+    statement: "Em relação a Relação de Green–Kubo, qual afirmação está correta?"
+    options:
+      - { id: a, text: "média do produto de uma variável em dois instantes ao longo do tempo" }
+      - { id: b, text: "equação que liga pressão a volume sem correlações" }
+      - { id: c, text: "coeficientes de transporte expressos como integrais de funções de correlação" }
+      - { id: d, text: "relaciona correlações espontâneas ao coeficiente de resposta a perturbações externas" }
+    answer: c
+    explanation: "Relação de Green–Kubo: coeficientes de transporte expressos como integrais de funções de correlação."
+
+  - id: fis-fisica-estatistica-teorema-de-flutuacao-dissipacao-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-estatistica-teorema-de-flutuacao-dissipacao]
+    statement: "Relação de Green–Kubo: coeficientes de transporte expressos como integrais de funções de correlação."
+    answer: true
+    explanation: "Correto. Relação de Green–Kubo: coeficientes de transporte expressos como integrais de funções de correlação."

@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: equilibrio-ionico-tampoes
+order_index: 18
+title: "Equilíbrio iônico, tampões e titulações"
+description: "Ionização e dissociação, Ka, Kb e Kw, pH de ácidos e bases fracos, hidrólise de sais, indicadores, soluções tampão, titulações ácido-base, curvas de titulação e produto de solubilidade."
+
+resources:
+  - title: "Wikipédia — Equilíbrio químico"
+    url: "https://pt.wikipedia.org/wiki/Equil%C3%ADbrio_qu%C3%ADmico"
+    kind: article
+  - title: "Wikipédia — Titulação"
+    url: "https://pt.wikipedia.org/wiki/Titula%C3%A7%C3%A3o"
+    kind: article
+
+skills:
+  - id: qui-equilibrio-ionico-tampoes-ionizacao
+    name: "Ionização e dissociação"
+    description: "Distinguir ionização de dissociação e interpretar grau de ionização e eletrólitos fortes."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-equilibrio-ionico-tampoes-ka-kb-kw
+    name: "Ka, Kb e Kw"
+    description: "Escrever e relacionar as constantes de ionização de ácidos, bases e água."
+    order_index: 102
+    prerequisites: [qui-equilibrio-ionico-tampoes-ionizacao]
+
+  - id: qui-equilibrio-ionico-tampoes-ph-poh
+    name: "pH e pOH"
+    description: "Calcular pH, pOH e concentrações de H+ e OH- em soluções aquosas."
+    order_index: 103
+    prerequisites: [qui-equilibrio-ionico-tampoes-ka-kb-kw]
+
+  - id: qui-equilibrio-ionico-tampoes-ph-fracos
+    name: "pH de ácidos e bases fracos"
+    description: "Aplicar aproximações para calcular o pH de ácidos e bases fracos."
+    order_index: 104
+    prerequisites: [qui-equilibrio-ionico-tampoes-ph-poh]
+
+  - id: qui-equilibrio-ionico-tampoes-hidrolise-sais
+    name: "Hidrólise de sais"
+    description: "Prever o caráter ácido, básico ou neutro de soluções salinas."
+    order_index: 105
+    prerequisites: [qui-equilibrio-ionico-tampoes-ph-fracos]
+
+  - id: qui-equilibrio-ionico-tampoes-indicadores
+    name: "Indicadores ácido-base"
+    description: "Interpretar indicadores como fenolftaleína e tornassol e suas faixas de viragem."
+    order_index: 106
+    prerequisites: [qui-equilibrio-ionico-tampoes-hidrolise-sais]
+
+  - id: qui-equilibrio-ionico-tampoes-solucao-tampao
+    name: "Solução tampão"
+    description: "Explicar composição, funcionamento, capacidade e faixa de uma solução tampão."
+    order_index: 201
+    prerequisites: [qui-equilibrio-ionico-tampoes-indicadores]
+
+  - id: qui-equilibrio-ionico-tampoes-calculo-tampao
+    name: "Cálculo de tampão"
+    description: "Aplicar a equação de Henderson-Hasselbalch ao pH de tampões."
+    order_index: 202
+    prerequisites: [qui-equilibrio-ionico-tampoes-solucao-tampao]
+
+  - id: qui-equilibrio-ionico-tampoes-titulacao-conceito
+    name: "Titulação: conceito"
+    description: "Descrever a titulação, seus componentes e a diferença entre ponto final e equivalência."
+    order_index: 203
+    prerequisites: [qui-equilibrio-ionico-tampoes-calculo-tampao]
+
+  - id: qui-equilibrio-ionico-tampoes-titulacao-calculos
+    name: "Cálculos de titulação"
+    description: "Usar C1V1 = C2V2 e proporções estequiométricas em titulações."
+    order_index: 204
+    prerequisites: [qui-equilibrio-ionico-tampoes-titulacao-conceito]
+
+  - id: qui-equilibrio-ionico-tampoes-curvas-titulacao
+    name: "Curvas de titulação"
+    description: "Interpretar regiões, salto de pH e ponto de equivalência nas curvas de titulação."
+    order_index: 205
+    prerequisites: [qui-equilibrio-ionico-tampoes-titulacao-calculos]
+
+  - id: qui-equilibrio-ionico-tampoes-ponto-equivalencia
+    name: "Ponto de equivalência e indicadores"
+    description: "Escolher indicador adequado e prever o pH no ponto de equivalência."
+    order_index: 206
+    prerequisites: [qui-equilibrio-ionico-tampoes-curvas-titulacao]
+
+  - id: qui-equilibrio-ionico-tampoes-kps
+    name: "Produto de solubilidade (Kps)"
+    description: "Escrever a expressão de Kps, calcular solubilidade e prever precipitação."
+    order_index: 207
+    prerequisites: [qui-equilibrio-ionico-tampoes-ponto-equivalencia]
+
+  - id: qui-equilibrio-ionico-tampoes-tampao-sanguineo
+    name: "Tampão sanguíneo"
+    description: "Explicar o tampão bicarbonato, acidose, alcalose e regulação respiratória."
+    order_index: 208
+    prerequisites: [qui-equilibrio-ionico-tampoes-kps]
+
+  - id: qui-equilibrio-ionico-tampoes-problemas-sais
+    name: "Problemas com sais"
+    description: "Justificar o pH de soluções salinas e comparar soluções pela força do ácido formador."
+    order_index: 209
+    prerequisites: [qui-equilibrio-ionico-tampoes-tampao-sanguineo]

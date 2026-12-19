@@ -1,0 +1,108 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: espectroscopia-e-caracterizacao
+order_index: 30
+title: "Espectroscopia e caracterização de moléculas e materiais"
+description: "Trilha completa de caracterização: interação radiação-matéria, UV-Vis, IV, Raman, fluorescência, RMN 1D e 2D, massas, DRX, XPS e métodos atômicos."
+
+resources:
+  - title: "Wikipédia — Espectroscopia"
+    url: "https://pt.wikipedia.org/wiki/Espectroscopia"
+    kind: article
+
+skills:
+  - id: qui-espectroscopia-e-caracterizacao-interacao-radiacao
+    name: "Interação radiação-matéria"
+    description: "Relacionar absorção, emissão e energia do fóton."
+    order_index: 201
+    prerequisites: []
+
+  - id: qui-espectroscopia-e-caracterizacao-beer-lambert
+    name: "Lei de Beer-Lambert"
+    description: "Aplicar absorbância, transmitância e absortividade."
+    order_index: 211
+    prerequisites: [qui-espectroscopia-e-caracterizacao-interacao-radiacao]
+
+  - id: qui-espectroscopia-e-caracterizacao-uv-vis
+    name: "Espectroscopia UV-Vis"
+    description: "Interpretar transições eletrônicas e cromóforos."
+    order_index: 301
+    prerequisites: [qui-espectroscopia-e-caracterizacao-beer-lambert]
+
+  - id: qui-espectroscopia-e-caracterizacao-infravermelho
+    name: "Espectroscopia no infravermelho"
+    description: "Identificar grupos funcionais e modos vibracionais."
+    order_index: 311
+    prerequisites: [qui-espectroscopia-e-caracterizacao-uv-vis]
+
+  - id: qui-espectroscopia-e-caracterizacao-raman
+    name: "Espalhamento Raman"
+    description: "Distinguir espalhamento Stokes, anti-Stokes e regras de seleção."
+    order_index: 321
+    prerequisites: [qui-espectroscopia-e-caracterizacao-infravermelho]
+
+  - id: qui-espectroscopia-e-caracterizacao-fluorescencia
+    name: "Fluorescência e luminescência molecular"
+    description: "Diferenciar fluorescência, fosforescência e rendimento quântico."
+    order_index: 331
+    prerequisites: [qui-espectroscopia-e-caracterizacao-raman]
+
+  - id: qui-espectroscopia-e-caracterizacao-rmn-fundamentos
+    name: "Fundamentos de RMN"
+    description: "Explicar spin nuclear, campo magnético e relaxação."
+    order_index: 341
+    prerequisites: [qui-espectroscopia-e-caracterizacao-fluorescencia]
+
+  - id: qui-espectroscopia-e-caracterizacao-rmn-deslocamento
+    name: "Deslocamento químico"
+    description: "Relacionar blindagem e ambiente químico ao espectro de RMN."
+    order_index: 351
+    prerequisites: [qui-espectroscopia-e-caracterizacao-rmn-fundamentos]
+
+  - id: qui-espectroscopia-e-caracterizacao-rmn-acoplamento
+    name: "Acoplamento spin-spin"
+    description: "Interpretar multiplicidade e constantes de acoplamento."
+    order_index: 361
+    prerequisites: [qui-espectroscopia-e-caracterizacao-rmn-deslocamento]
+
+  - id: qui-espectroscopia-e-caracterizacao-rmn-2d
+    name: "RMN bidimensional"
+    description: "Reconhecer as correlações dos experimentos 2D."
+    order_index: 371
+    prerequisites: [qui-espectroscopia-e-caracterizacao-rmn-acoplamento]
+
+  - id: qui-espectroscopia-e-caracterizacao-espectrometria-massa
+    name: "Espectrometria de massa"
+    description: "Interpretar ionização, íon molecular e fragmentação."
+    order_index: 381
+    prerequisites: [qui-espectroscopia-e-caracterizacao-rmn-2d]
+
+  - id: qui-espectroscopia-e-caracterizacao-massas-tandem
+    name: "Espectrometria de massas em tandem"
+    description: "Aplicar MS/MS a identificação e quantificação."
+    order_index: 391
+    prerequisites: [qui-espectroscopia-e-caracterizacao-espectrometria-massa]
+
+  - id: qui-espectroscopia-e-caracterizacao-drx
+    name: "Difração de raios X"
+    description: "Aplicar a lei de Bragg e interpretar difratogramas."
+    order_index: 401
+    prerequisites: [qui-espectroscopia-e-caracterizacao-massas-tandem]
+
+  - id: qui-espectroscopia-e-caracterizacao-espectroscopias-eletrons
+    name: "Espectroscopias de elétrons (XPS e Auger)"
+    description: "Interpretar composição e estado de oxidação de superfícies."
+    order_index: 411
+    prerequisites: [qui-espectroscopia-e-caracterizacao-drx]
+
+  - id: qui-espectroscopia-e-caracterizacao-aas-icp
+    name: "Métodos atômicos (AAS e ICP)"
+    description: "Diferenciar absorção atômica, emissão e massa com plasma."
+    order_index: 421
+    prerequisites: [qui-espectroscopia-e-caracterizacao-espectroscopias-eletrons]
+
+  - id: qui-espectroscopia-e-caracterizacao-determinacao-integrada
+    name: "Determinação estrutural integrada"
+    description: "Combinar múltiplas técnicas para propor estruturas."
+    order_index: 431
+    prerequisites: [qui-espectroscopia-e-caracterizacao-aas-icp]

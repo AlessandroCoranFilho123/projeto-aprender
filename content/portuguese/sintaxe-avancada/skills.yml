@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: sintaxe-avancada
+order_index: 25
+title: "Sintaxe avançada — constituição, movimento e modelos formais"
+description: "Trilha universitária de sintaxe: constituintes e árvores, teoria X-barra, movimento, minimalismo, caso e concordância, vinculação, estrutura argumental e interfaces."
+
+resources:
+  - title: "Wikipédia — Sintaxe"
+    url: "https://pt.wikipedia.org/wiki/Sintaxe"
+    kind: article
+  - title: "Wikipédia — Gramática gerativa"
+    url: "https://pt.wikipedia.org/wiki/Gram%C3%A1tica_gerativa"
+    kind: article
+
+skills:
+  - id: por-sint-constituintes
+    name: "Constituintes sintáticos"
+    description: "Identificar agrupamentos por testes de constituência."
+    order_index: 201
+    prerequisites: []
+
+  - id: por-sint-arvore-dominancia
+    name: "Árvores e relações estruturais"
+    description: "Ler árvores e reconhecer dominância e c-comando."
+    order_index: 203
+    prerequisites: [por-sint-constituintes]
+
+  - id: por-sint-teoria-x-barra
+    name: "Teoria X-barra"
+    description: "Aplicar o esquema núcleo, projeção e especificador."
+    order_index: 301
+    prerequisites: [por-sint-arvore-dominancia]
+
+  - id: por-sint-movimento
+    name: "Movimento sintático"
+    description: "Explicar deslocamentos, cópias e ilhas."
+    order_index: 302
+    prerequisites: [por-sint-teoria-x-barra]
+
+  - id: por-sint-minimalismo
+    name: "Programa minimalista"
+    description: "Relacionar economia, cópia e interfaces."
+    order_index: 303
+    prerequisites: [por-sint-movimento]
+
+  - id: por-sint-caso-abstrato
+    name: "Caso abstrato"
+    description: "Distinguir nominativo, acusativo e sua atribuição."
+    order_index: 304
+    prerequisites: [por-sint-minimalismo]
+
+  - id: por-sint-concordancia
+    name: "Concordância"
+    description: "Descrever covariação de traços e a operação de sondagem."
+    order_index: 305
+    prerequisites: [por-sint-caso-abstrato]
+
+  - id: por-sint-binding
+    name: "Teoria da vinculação"
+    description: "Aplicar os princípios A, B e C a anáforas, pronomes e nomes."
+    order_index: 306
+    prerequisites: [por-sint-concordancia]
+
+  - id: por-sint-estrutura-argumental
+    name: "Estrutura argumental"
+    description: "Relacionar argumentos, papéis temáticos e predicados."
+    order_index: 307
+    prerequisites: [por-sint-binding]
+
+  - id: por-sint-verbos-leves
+    name: "Verbos leves e estruturas complexas"
+    description: "Analisar auxiliares, verbos leves e causativas."
+    order_index: 308
+    prerequisites: [por-sint-estrutura-argumental]
+
+  - id: por-sint-gramatica-construcoes
+    name: "Gramática de construções"
+    description: "Entender construções, herança e esquemas de estrutura argumental."
+    order_index: 309
+    prerequisites: [por-sint-verbos-leves]
+
+  - id: por-sint-interface-semantica
+    name: "Interface sintaxe-semântica"
+    description: "Relacionar estrutura, composição de sentido e escopo."
+    order_index: 310
+    prerequisites: [por-sint-gramatica-construcoes]
+
+  - id: por-sint-ergatividade
+    name: "Transitividade e ergatividade"
+    description: "Diferenciar verbos inergativos, inacusativos e sistemas de caso."
+    order_index: 311
+    prerequisites: [por-sint-interface-semantica]
+
+  - id: por-sint-parsing
+    name: "Parsing sintático"
+    description: "Interpretar ambiguidade e estratégias de análise automática."
+    order_index: 312
+    prerequisites: [por-sint-ergatividade]
+
+  - id: por-sint-variacao-sintatica
+    name: "Variação sintática"
+    description: "Estudar alternâncias de construção e mudança em progresso."
+    order_index: 313
+    prerequisites: [por-sint-parsing]

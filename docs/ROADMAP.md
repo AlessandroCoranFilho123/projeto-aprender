@@ -22,8 +22,8 @@ O **MVP de estudo e prática** está entregue e a **remediação das auditorias 
 
 O que o produto faz hoje:
 
-- trilha completa de Matemática (34 temas, 434 habilidades, 434 lições);
-- três novas disciplinas iniciadas — **Língua Portuguesa, Química e Física** — com o tema Fundamentos cadastrado (36 habilidades e 36 lições de teoria; o banco de questões dessas skills segue o fluxo contínuo de conteúdo, como o FUN-01);
+- quatro trilhas completas — **Matemática, Física, Química e Língua Portuguesa** — com 34 temas e 434–445 habilidades por disciplina (1.767 no total) e a mesma quantidade de lições, do básico ao avançado (escolar e universitário);
+- 17.670 questões, exatamente 10 por habilidade em todo o catálogo;
 - lições em Markdown/LaTeX renderizadas com KaTeX;
 - prática com correção no servidor para múltipla escolha, verdadeiro/falso e resposta numérica;
 - progresso local por skill (domínio, em andamento, revisar, pré-requisito fraco);
@@ -33,7 +33,7 @@ O que o produto faz hoje:
 - API pública v1 com contrato OpenAPI, cache/ETag, rate limit e erros tipados;
 - deploy contínuo de conteúdo: merge na master com CI verde importa o catálogo no Neon automaticamente (workflow `Deploy Content (Neon)`).
 
-**Lacuna conhecida (FUN-01):** a teoria cobre todo o currículo. O banco de questões cobre 37 das 434 habilidades — **Fundamentos** (160 questões), **Frações** (110) e **Porcentagem** (100), com 10 questões por habilidade nesses temas — e os demais temas ainda não têm questões (meta: 10 por habilidade; o validador emite aviso). A UI declara "Prática em breve" e a contagem por habilidade; ampliar as questões é trabalho contínuo de conteúdo, não uma pendência de engenharia das fases concluídas.
+**Profundidade garantida:** toda disciplina do catálogo cobre os três níveis (básico, intermediário e avançado). A política é verificada no CI por `tools/quality/check-depth.mjs` (pisos por disciplina) e por `depth-build.mjs --check` (conteúdo em dia com os specs determinísticos em `tools/content-generator/depth-specs/`).
 
 ---
 
@@ -64,7 +64,7 @@ O currículo completo está em `content/mathematics/`; a ordem e os pré-requisi
 
 ### 3.1 Conteúdo (prioridade de produto)
 
-- Ampliar o banco de questões: Fundamentos, Frações e Porcentagem estão completos (370 questões, 10 por habilidade); faltam 397 habilidades em 31 temas — começar pelos que têm mais habilidades dependentes (meta: 10 por habilidade, FUN-01).
+- Manter a política de profundidade em toda disciplina nova ou ampliada: básico, intermediário e avançado com os pisos de `tools/quality/check-depth.mjs`.
 - Revisar gabaritos e explicações com revisão humana antes de publicar.
 
 ### 3.2 Revisão espaçada e recomendações
@@ -75,7 +75,7 @@ O currículo completo está em `content/mathematics/`; a ordem e os pré-requisi
 
 ### 3.3 Expansão
 
-- Novas disciplinas (Português, História, Física etc.) apenas cadastrando conteúdo.
+- Novas disciplinas (por exemplo História) seguindo a política de profundidade e o fluxo de specs em `tools/content-generator/depth-specs/`.
 - Novos tipos de questão (associação, preenchimento de lacunas, resposta aberta).
 - Questões paramétricas com template.
 - Teste diagnóstico.

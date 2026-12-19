@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: ondas-acustica
+order_index: 19
+title: "Ondas, som e acústica"
+description: "Trilha completa de acústica, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Som"
+    url: "https://pt.wikipedia.org/wiki/Som"
+    kind: article
+  - title: "Wikipédia — Acústica"
+    url: "https://pt.wikipedia.org/wiki/Ac%C3%BAstica"
+    kind: article
+  - title: "Wikipédia — Efeito Doppler"
+    url: "https://pt.wikipedia.org/wiki/Efeito_Doppler"
+    kind: article
+
+skills:
+  - id: fis-acu-som-producao
+    name: "Produção e propagação do som"
+    description: "Reconhecer o som como onda mecânica longitudinal e suas fontes."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-acu-velocidade-som
+    name: "Velocidade do som nos meios"
+    description: "Comparar velocidades do som em ar, água e sólidos."
+    order_index: 102
+    prerequisites: [fis-acu-som-producao]
+
+  - id: fis-acu-frequencia-altura
+    name: "Frequência, altura e período"
+    description: "Relacionar frequência, período, altura e faixa audível."
+    order_index: 103
+    prerequisites: [fis-acu-velocidade-som]
+
+  - id: fis-acu-intensidade-nivel
+    name: "Intensidade sonora e decibéis"
+    description: "Calcular intensidade e nível sonoro em dB."
+    order_index: 104
+    prerequisites: [fis-acu-frequencia-altura]
+
+  - id: fis-acu-timbre-harmonicos
+    name: "Timbre e harmônicos"
+    description: "Relacionar harmônicos, espectro e timbre dos instrumentos."
+    order_index: 105
+    prerequisites: [fis-acu-intensidade-nivel]
+
+  - id: fis-acu-reflexao-eco
+    name: "Reflexão, eco e reverberação"
+    description: "Distinguir eco de reverberação e calcular distâncias por tempo de eco."
+    order_index: 106
+    prerequisites: [fis-acu-timbre-harmonicos]
+
+  - id: fis-acu-ressonancia-tubos
+    name: "Ressonância e tubos sonoros"
+    description: "Identificar harmônicos em tubos abertos e fechados."
+    order_index: 201
+    prerequisites: [fis-acu-reflexao-eco]
+
+  - id: fis-acu-cordas
+    name: "Cordas vibrantes"
+    description: "Calcular frequências de cordas e relacionar tensão e densidade linear."
+    order_index: 202
+    prerequisites: [fis-acu-ressonancia-tubos]
+
+  - id: fis-acu-efeito-doppler
+    name: "Efeito Doppler"
+    description: "Prever mudanças de frequência percebida por movimento relativo."
+    order_index: 203
+    prerequisites: [fis-acu-cordas]
+
+  - id: fis-acu-difracao-interferencia
+    name: "Difração e interferência sonora"
+    description: "Prever reforços e anulações e entender por que o som contorna obstáculos."
+    order_index: 204
+    prerequisites: [fis-acu-efeito-doppler]
+
+  - id: fis-acu-batimentos
+    name: "Batimentos"
+    description: "Calcular a frequência de batimento e sua utilidade na afinação."
+    order_index: 205
+    prerequisites: [fis-acu-difracao-interferencia]
+
+  - id: fis-acu-absorcao-isolamento
+    name: "Absorção e isolamento acústico"
+    description: "Distinguir tratamento acústico de isolamento e o papel da massa."
+    order_index: 206
+    prerequisites: [fis-acu-batimentos]
+
+  - id: fis-acu-ultrassom
+    name: "Ultrassom e aplicações"
+    description: "Aplicar ultrassom em sonar, medicina e limpeza."
+    order_index: 207
+    prerequisites: [fis-acu-absorcao-isolamento]
+
+  - id: fis-acu-audicao
+    name: "Audição e faixa audível"
+    description: "Descrever o caminho do som no ouvido e a prevenção de perdas."
+    order_index: 208
+    prerequisites: [fis-acu-ultrassom]

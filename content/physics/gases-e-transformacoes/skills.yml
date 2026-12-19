@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: gases-e-transformacoes
+order_index: 16
+title: "Gases e transformações"
+description: "Trilha completa de gases e transformações, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Gás ideal"
+    url: "https://pt.wikipedia.org/wiki/G%C3%A1s_ideal"
+    kind: article
+  - title: "Wikipédia — Transformação termodinâmica"
+    url: "https://pt.wikipedia.org/wiki/Transforma%C3%A7%C3%A3o_termodin%C3%A2mica"
+    kind: article
+  - title: "Wikipédia — Lei dos gases ideais"
+    url: "https://pt.wikipedia.org/wiki/Lei_dos_gases_ideais"
+    kind: article
+
+skills:
+  - id: fis-gas-conceitos
+    name: "Modelo de gás ideal"
+    description: "Reconhecer as variáveis de estado e as hipóteses do gás ideal."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-gas-boyle
+    name: "Lei de Boyle"
+    description: "Aplicar a transformação isotérmica de um gás ideal."
+    order_index: 102
+    prerequisites: [fis-gas-conceitos]
+
+  - id: fis-gas-charles
+    name: "Lei de Charles"
+    description: "Aplicar a transformação isobárica e ler o gráfico V × T."
+    order_index: 103
+    prerequisites: [fis-gas-boyle]
+
+  - id: fis-gas-gay-lussac
+    name: "Lei de Gay-Lussac"
+    description: "Aplicar a transformação isocórica e relacionar pressão e temperatura."
+    order_index: 104
+    prerequisites: [fis-gas-charles]
+
+  - id: fis-gas-equacao-geral
+    name: "Equação geral dos gases"
+    description: "Combinar as leis dos gases em transformações com massa fixa."
+    order_index: 105
+    prerequisites: [fis-gas-gay-lussac]
+
+  - id: fis-gas-clapeyron
+    name: "Equação de Clapeyron"
+    description: "Usar pV = nRT e relacionar mols, massa molar e densidade."
+    order_index: 106
+    prerequisites: [fis-gas-equacao-geral]
+
+  - id: fis-gas-transformacoes
+    name: "Transformações e trabalho do gás"
+    description: "Calcular o trabalho em transformações isobáricas, isocóricas e isotérmicas."
+    order_index: 201
+    prerequisites: [fis-gas-clapeyron]
+
+  - id: fis-gas-primeira-lei
+    name: "Primeira lei da termodinâmica para gases"
+    description: "Aplicar ΔU = Q - W e a convenção de sinais."
+    order_index: 202
+    prerequisites: [fis-gas-transformacoes]
+
+  - id: fis-gas-molar
+    name: "Massa molar e número de Avogadro"
+    description: "Relacionar mol, massa molar, número de Avogadro e volume molar."
+    order_index: 203
+    prerequisites: [fis-gas-primeira-lei]
+
+  - id: fis-gas-teoria-cinetica
+    name: "Teoria cinética dos gases"
+    description: "Interpretar pressão e temperatura no modelo microscópico."
+    order_index: 204
+    prerequisites: [fis-gas-molar]
+
+  - id: fis-gas-energia-interna
+    name: "Energia interna e graus de liberdade"
+    description: "Relacionar energia interna, calor específico molar e graus de liberdade."
+    order_index: 205
+    prerequisites: [fis-gas-teoria-cinetica]
+
+  - id: fis-gas-adiabatica
+    name: "Transformação adiabática"
+    description: "Analisar processos sem troca de calor e a lei de Poisson."
+    order_index: 206
+    prerequisites: [fis-gas-energia-interna]
+
+  - id: fis-gas-ciclos
+    name: "Ciclos termodinâmicos"
+    description: "Calcular trabalho e rendimento em ciclos no gráfico p × V."
+    order_index: 207
+    prerequisites: [fis-gas-adiabatica]
+
+  - id: fis-gas-aplicacoes
+    name: "Aplicações: motores, pneus e respiração"
+    description: "Explicar situações cotidianas com as leis dos gases."
+    order_index: 208
+    prerequisites: [fis-gas-ciclos]

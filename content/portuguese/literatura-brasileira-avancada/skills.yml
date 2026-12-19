@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: literatura-brasileira-avancada
+order_index: 32
+title: "Literatura brasileira avançada — períodos, autores e análise"
+description: "Trilha universitária de literatura brasileira: periodização e cânone, indianismo, Machado, naturalismo, modernismo, romance de 1930, poesia experimental, literatura contemporânea, autorias negra, feminina e indígena, crítica e dramaturgia."
+
+resources:
+  - title: "Wikipédia — Literatura brasileira"
+    url: "https://pt.wikipedia.org/wiki/Literatura_brasileira"
+    kind: article
+  - title: "Wikipédia — Modernismo no Brasil"
+    url: "https://pt.wikipedia.org/wiki/Modernismo_no_Brasil"
+    kind: article
+
+skills:
+  - id: por-litbr-periodizacao
+    name: "Periodização literária"
+    description: "Situar movimentos e questionar divisões históricas."
+    order_index: 201
+    prerequisites: []
+
+  - id: por-litbr-canon-formacao
+    name: "Cânone e formação"
+    description: "Discutir cânone, públicos e historiografia."
+    order_index: 203
+    prerequisites: [por-litbr-periodizacao]
+
+  - id: por-litbr-indianismo
+    name: "Indianismo romântico"
+    description: "Analisar o indígena como símbolo nacional oitocentista."
+    order_index: 301
+    prerequisites: [por-litbr-canon-formacao]
+
+  - id: por-litbr-machado-maduro
+    name: "Machado de Assis"
+    description: "Reconhecer ironia, análise psicológica e interpelação ao leitor."
+    order_index: 302
+    prerequisites: [por-litbr-indianismo]
+
+  - id: por-litbr-naturalismo
+    name: "Naturalismo brasileiro"
+    description: "Examinar determinismo, romance experimental e patologia social."
+    order_index: 303
+    prerequisites: [por-litbr-machado-maduro]
+
+  - id: por-litbr-modernismo-mario
+    name: "Modernismo e Mário de Andrade"
+    description: "Analisar pesquisa da brasilidade, poema-piada e vanguardas."
+    order_index: 304
+    prerequisites: [por-litbr-naturalismo]
+
+  - id: por-litbr-romance-1930
+    name: "Romance de 1930"
+    description: "Caracterizar realismo social e regionalismo crítico."
+    order_index: 305
+    prerequisites: [por-litbr-modernismo-mario]
+
+  - id: por-litbr-poesia-experimental
+    name: "Poesia experimental brasileira"
+    description: "Diferenciar geração de 45, concretismo e poema-processo."
+    order_index: 306
+    prerequisites: [por-litbr-romance-1930]
+
+  - id: por-litbr-contemporanea
+    name: "Literatura contemporânea brasileira"
+    description: "Reconhecer metaficção e fragmentação na produção recente."
+    order_index: 307
+    prerequisites: [por-litbr-poesia-experimental]
+
+  - id: por-litbr-literatura-afro-brasileira
+    name: "Literatura afro-brasileira"
+    description: "Analisar autoria negra, oralidade e resistência."
+    order_index: 308
+    prerequisites: [por-litbr-contemporanea]
+
+  - id: por-litbr-autoria-feminina
+    name: "Escrita de autoria feminina"
+    description: "Discutir tradição, marginalização e interseccionalidade."
+    order_index: 309
+    prerequisites: [por-litbr-literatura-afro-brasileira]
+
+  - id: por-litbr-literatura-indigena
+    name: "Literaturas indígenas"
+    description: "Analisar autoria indígena, tradução e coletividade."
+    order_index: 310
+    prerequisites: [por-litbr-autoria-feminina]
+
+  - id: por-litbr-critica-historiografia
+    name: "Crítica e historiografia no Brasil"
+    description: "Discutir impressões, formação de sistema e dependência cultural."
+    order_index: 311
+    prerequisites: [por-litbr-literatura-indigena]
+
+  - id: por-litbr-dramaturgia
+    name: "Dramaturgia brasileira"
+    description: "Ler texto dramático, rubricas e teatro de protesto."
+    order_index: 312
+    prerequisites: [por-litbr-critica-historiografia]
+
+  - id: por-litbr-regionalismo
+    name: "Regionalismo em debate"
+    description: "Diferenciar exotismo e regionalismo crítico."
+    order_index: 313
+    prerequisites: [por-litbr-dramaturgia]

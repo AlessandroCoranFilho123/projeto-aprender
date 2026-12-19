@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: literatura-portuguesa
+order_index: 20
+title: "Literatura portuguesa"
+description: "Trilha completa de autores e obras da literatura portuguesa, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Literatura portuguesa"
+    url: "https://pt.wikipedia.org/wiki/Literatura_portuguesa"
+    kind: article
+  - title: "Wikipédia — Fernando Pessoa"
+    url: "https://pt.wikipedia.org/wiki/Fernando_Pessoa"
+    kind: article
+  - title: "Wikipédia — José Saramago"
+    url: "https://pt.wikipedia.org/wiki/Jos%C3%A9_Saramago"
+    kind: article
+
+skills:
+  - id: por-litpt-gil-vicente
+    name: "Gil Vicente"
+    description: "Reconhecer autos, farsas e a sátira de Gil Vicente."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-litpt-camoes
+    name: "Luís de Camões"
+    description: "Reconhecer a obra épica e lírica de Camões."
+    order_index: 102
+    prerequisites: [por-litpt-gil-vicente]
+
+  - id: por-litpt-bocage
+    name: "Bocage"
+    description: "Reconhecer a poesia satírica e lírica de Bocage."
+    order_index: 103
+    prerequisites: [por-litpt-camoes]
+
+  - id: por-litpt-eca
+    name: "Eça de Queirós"
+    description: "Reconhecer o realismo de Eça de Queirós."
+    order_index: 104
+    prerequisites: [por-litpt-bocage]
+
+  - id: por-litpt-fernando-pessoa
+    name: "Fernando Pessoa"
+    description: "Diferenciar ortônimo e heterônimos de Fernando Pessoa."
+    order_index: 105
+    prerequisites: [por-litpt-eca]
+
+  - id: por-litpt-florbela
+    name: "Florbela Espanca"
+    description: "Reconhecer a poesia intimista e os sonetos de Florbela."
+    order_index: 106
+    prerequisites: [por-litpt-fernando-pessoa]
+
+  - id: por-litpt-alberto-caeiro
+    name: "Alberto Caeiro"
+    description: "Reconhecer o sensacionismo e o mestre dos heterônimos."
+    order_index: 201
+    prerequisites: [por-litpt-florbela]
+
+  - id: por-litpt-ricardo-reis
+    name: "Ricardo Reis"
+    description: "Reconhecer o classicismo e as odes de Ricardo Reis."
+    order_index: 202
+    prerequisites: [por-litpt-alberto-caeiro]
+
+  - id: por-litpt-bernardo-soares
+    name: "Bernardo Soares"
+    description: "Reconhecer o Livro do Desassossego e o semi-heterônimo."
+    order_index: 203
+    prerequisites: [por-litpt-ricardo-reis]
+
+  - id: por-litpt-saramago
+    name: "José Saramago"
+    description: "Reconhecer o estilo e os temas de Saramago."
+    order_index: 204
+    prerequisites: [por-litpt-bernardo-soares]
+
+  - id: por-litpt-camoes-epopeia
+    name: "Os Lusíadas e a epopeia"
+    description: "Analisar elementos da epopeia camoniana."
+    order_index: 205
+    prerequisites: [por-litpt-saramago]
+
+  - id: por-litpt-garrett
+    name: "Almeida Garrett"
+    description: "Reconhecer o romantismo português e Viagens na Minha Terra."
+    order_index: 206
+    prerequisites: [por-litpt-camoes-epopeia]
+
+  - id: por-litpt-pessoa-mensagem
+    name: "Mensagem"
+    description: "Interpretar o sebastianismo e o mito nacional em Mensagem."
+    order_index: 207
+    prerequisites: [por-litpt-garrett]
+
+  - id: por-litpt-prosa-contemporanea
+    name: "Prosa portuguesa contemporânea"
+    description: "Reconhecer nomes e tendências da ficção portuguesa atual."
+    order_index: 208
+    prerequisites: [por-litpt-pessoa-mensagem]

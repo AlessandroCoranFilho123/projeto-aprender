@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: hidrostatica-e-hidrodinamica
+order_index: 14
+title: "Hidrostática e hidrodinâmica"
+description: "Trilha completa de hidrostática e hidrodinâmica, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Hidrostática"
+    url: "https://pt.wikipedia.org/wiki/Hidrost%C3%A1tica"
+    kind: article
+  - title: "Wikipédia — Princípio de Arquimedes"
+    url: "https://pt.wikipedia.org/wiki/Princ%C3%ADpio_de_Arquimedes"
+    kind: article
+  - title: "Wikipédia — Princípio de Bernoulli"
+    url: "https://pt.wikipedia.org/wiki/Princ%C3%ADpio_de_Bernoulli"
+    kind: article
+
+skills:
+  - id: fis-hid-densidade-pressao
+    name: "Densidade e pressão"
+    description: "Calcular densidade, densidade relativa e pressão em sólidos."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-hid-pressao-coluna
+    name: "Pressão hidrostática e teorema de Stevin"
+    description: "Calcular pressão em colunas de líquido e distinguir pressão absoluta e relativa."
+    order_index: 102
+    prerequisites: [fis-hid-densidade-pressao]
+
+  - id: fis-hid-empuxo
+    name: "Empuxo e princípio de Arquimedes"
+    description: "Calcular empuxo a partir do volume submerso e da densidade do fluido."
+    order_index: 103
+    prerequisites: [fis-hid-pressao-coluna]
+
+  - id: fis-hid-flutuacao
+    name: "Flutuação e equilíbrio dos corpos"
+    description: "Decidir se um corpo flutua, afunda ou fica em equilíbrio e calcular a fração submersa."
+    order_index: 104
+    prerequisites: [fis-hid-empuxo]
+
+  - id: fis-hid-pascal
+    name: "Princípio de Pascal e prensa hidráulica"
+    description: "Aplicar Pascal a prensas, macacos e freios hidráulicos."
+    order_index: 105
+    prerequisites: [fis-hid-flutuacao]
+
+  - id: fis-hid-vazao
+    name: "Vazão e equação da continuidade"
+    description: "Calcular vazão e aplicar a continuidade em tubos de seção variável."
+    order_index: 106
+    prerequisites: [fis-hid-pascal]
+
+  - id: fis-hid-bernoulli
+    name: "Equação de Bernoulli"
+    description: "Aplicar a conservação de energia em escoamentos ideais."
+    order_index: 201
+    prerequisites: [fis-hid-vazao]
+
+  - id: fis-hid-manometro
+    name: "Manômetros e pressão atmosférica"
+    description: "Usar barômetros e manômetros em U e interpretar a pressão atmosférica."
+    order_index: 202
+    prerequisites: [fis-hid-bernoulli]
+
+  - id: fis-hid-baloes
+    name: "Empuxo em gases e balões"
+    description: "Explicar a sustentação de balões e dirigíveis pelo empuxo do ar."
+    order_index: 203
+    prerequisites: [fis-hid-manometro]
+
+  - id: fis-hid-viscosidade
+    name: "Viscosidade e lei de Poiseuille"
+    description: "Entender a resistência interna do fluido e a dependência da vazão com o raio."
+    order_index: 204
+    prerequisites: [fis-hid-baloes]
+
+  - id: fis-hid-regimes
+    name: "Escoamento laminar e turbulento"
+    description: "Classificar escoamentos pelo número de Reynolds e suas características."
+    order_index: 205
+    prerequisites: [fis-hid-viscosidade]
+
+  - id: fis-hid-venturi
+    name: "Tubo de Venturi e pressão dinâmica"
+    description: "Relacionar velocidade e pressão em um estreitamento e calcular vazão."
+    order_index: 206
+    prerequisites: [fis-hid-regimes]
+
+  - id: fis-hid-aplicacoes
+    name: "Aplicações: barragens, sifões e aspiradores"
+    description: "Explicar fenômenos cotidianos com hidrostática e hidrodinâmica."
+    order_index: 207
+    prerequisites: [fis-hid-venturi]
+
+  - id: fis-hid-hidrometro
+    name: "Densímetros e densidade relativa"
+    description: "Interpretar a leitura de densímetros e sua aplicação em líquidos."
+    order_index: 208
+    prerequisites: [fis-hid-aplicacoes]

@@ -1,0 +1,99 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: semantica-e-pragmatica
+order_index: 18
+title: "Semântica e pragmática"
+description: "Trilha completa de semântica e pragmática do português, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Semântica"
+    url: "https://pt.wikipedia.org/wiki/Sem%C3%A2ntica"
+    kind: article
+  - title: "Wikipédia — Pragmática"
+    url: "https://pt.wikipedia.org/wiki/Pragm%C3%A1tica"
+    kind: article
+
+skills:
+  - id: por-sep-significado
+    name: "Significado literal e figurado"
+    description: "Distinguir sentido literal de sentido figurado pelo contexto."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-sep-hiponimia
+    name: "Relações de sentido entre palavras"
+    description: "Reconhecer hiperônimos, hipônimos e cohipônimos."
+    order_index: 102
+    prerequisites: [por-sep-significado]
+
+  - id: por-sep-deixis
+    name: "Dêixis"
+    description: "Identificar elementos que só se explicam pela situação da fala."
+    order_index: 103
+    prerequisites: [por-sep-hiponimia]
+
+  - id: por-sep-atos-de-fala
+    name: "Atos de fala"
+    description: "Diferenciar o que se diz, o que se faz e o efeito produzido."
+    order_index: 104
+    prerequisites: [por-sep-deixis]
+
+  - id: por-sep-implicatura
+    name: "Implicatura"
+    description: "Distinguir implicaturas, pressuposições e subentendidos."
+    order_index: 105
+    prerequisites: [por-sep-atos-de-fala]
+
+  - id: por-sep-relacoes-sentido
+    name: "Paráfrase, contradição e acarretamento"
+    description: "Relacionar enunciados por equivalência, contradição ou consequência."
+    order_index: 106
+    prerequisites: [por-sep-implicatura]
+
+  - id: por-sep-maximas-grice
+    name: "Máximas conversacionais"
+    description: "Reconhecer as máximas de Grice em diálogos."
+    order_index: 201
+    prerequisites: [por-sep-relacoes-sentido]
+
+  - id: por-sep-principio-cooperacao
+    name: "Princípio da cooperação"
+    description: "Interpretar quebras intencionais das máximas."
+    order_index: 202
+    prerequisites: [por-sep-maximas-grice]
+
+  - id: por-sep-referencia
+    name: "Referência e sentido"
+    description: "Diferenciar sentido, referente e expressão referencial."
+    order_index: 203
+    prerequisites: [por-sep-principio-cooperacao]
+
+  - id: por-sep-vagueza
+    name: "Vagueza e ambiguidade"
+    description: "Distinguir vagueza de ambiguidade lexical e polissemia."
+    order_index: 204
+    prerequisites: [por-sep-referencia]
+
+  - id: por-sep-variedade
+    name: "Registro, dialeto e socioleto"
+    description: "Relacionar usos linguísticos a grupos e situações."
+    order_index: 205
+    prerequisites: [por-sep-vagueza]
+
+  - id: por-sep-signo
+    name: "Signo linguístico"
+    description: "Explicar significante, significado e arbitrariedade."
+    order_index: 206
+    prerequisites: [por-sep-variedade]
+
+  - id: por-sep-lingua-linguagem
+    name: "Língua, linguagem e discurso"
+    description: "Diferenciar capacidade de linguagem, sistema e uso."
+    order_index: 207
+    prerequisites: [por-sep-signo]
+
+  - id: por-sep-uso-mudanca
+    name: "Mudança de sentido"
+    description: "Reconhecer mudanças semânticas e neologias de sentido."
+    order_index: 208
+    prerequisites: [por-sep-lingua-linguagem]

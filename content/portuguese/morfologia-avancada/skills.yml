@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: morfologia-avancada
+order_index: 24
+title: "Morfologia avançada — estrutura da palavra e modelos teóricos"
+description: "Trilha universitária de morfologia: morfemas e alomorfes, flexão e derivação, estrutura lexical, morfologia distribuída, composição, produtividade e interfaces com fonologia e sintaxe."
+
+resources:
+  - title: "Wikipédia — Morfema"
+    url: "https://pt.wikipedia.org/wiki/Morfema"
+    kind: article
+
+skills:
+  - id: por-morfo-morfema-alomorfe
+    name: "Morfema e alomorfe"
+    description: "Distinguir unidades morfológicas abstratas de suas variantes."
+    order_index: 201
+    prerequisites: []
+
+  - id: por-morfo-flexao-derivacao
+    name: "Flexão e derivação"
+    description: "Separar formas da mesma palavra de palavras novas."
+    order_index: 203
+    prerequisites: [por-morfo-morfema-alomorfe]
+
+  - id: por-morfo-estrutura-lexical
+    name: "Estrutura lexical"
+    description: "Analisar a hierarquia interna da palavra complexa."
+    order_index: 301
+    prerequisites: [por-morfo-flexao-derivacao]
+
+  - id: por-morfo-morfologia-distribuida
+    name: "Morfologia distribuída"
+    description: "Situar a formação de palavras na sintaxe com inserção tardia."
+    order_index: 302
+    prerequisites: [por-morfo-estrutura-lexical]
+
+  - id: por-morfo-composicao
+    name: "Composição"
+    description: "Classificar compostos pela posição do núcleo semântico."
+    order_index: 303
+    prerequisites: [por-morfo-morfologia-distribuida]
+
+  - id: por-morfo-derivacao-afixal
+    name: "Derivação sufixal e prefixal"
+    description: "Relacionar posição do afixo e mudança de classe."
+    order_index: 304
+    prerequisites: [por-morfo-composicao]
+
+  - id: por-morfo-produtividade
+    name: "Produtividade"
+    description: "Avaliar a capacidade de um processo gerar formas novas."
+    order_index: 305
+    prerequisites: [por-morfo-derivacao-afixal]
+
+  - id: por-morfo-paradigmas-flexionais
+    name: "Paradigmas flexionais"
+    description: "Reconhecer sincretismo e supletismo nos paradigmas."
+    order_index: 306
+    prerequisites: [por-morfo-produtividade]
+
+  - id: por-morfo-morfofonologia
+    name: "Morfofonologia"
+    description: "Explicar alternâncias entre morfologia e fonologia."
+    order_index: 307
+    prerequisites: [por-morfo-paradigmas-flexionais]
+
+  - id: por-morfo-tipologia-morfologica
+    name: "Tipologia morfológica"
+    description: "Comparar línguas isolantes, aglutinantes e fusionantes."
+    order_index: 308
+    prerequisites: [por-morfo-morfofonologia]
+
+  - id: por-morfo-incorporacao
+    name: "Incorporação nominal"
+    description: "Analisar a integração de nomes ao verbo."
+    order_index: 309
+    prerequisites: [por-morfo-tipologia-morfologica]
+
+  - id: por-morfo-neologia
+    name: "Neologia"
+    description: "Distinguir neologismos formais e semânticos."
+    order_index: 310
+    prerequisites: [por-morfo-incorporacao]
+
+  - id: por-morfo-morfologia-corpus
+    name: "Morfologia e dados de corpus"
+    description: "Interpretar anotação e frequência morfológica."
+    order_index: 311
+    prerequisites: [por-morfo-neologia]
+
+  - id: por-morfo-morfologia-portuguesa
+    name: "Morfologia do português"
+    description: "Aplicar a análise morfológica à estrutura do português."
+    order_index: 312
+    prerequisites: [por-morfo-morfologia-corpus]
+
+  - id: por-morfo-variacao-morfologica
+    name: "Variação morfológica"
+    description: "Relacionar analogia, simplificação e variação social."
+    order_index: 313
+    prerequisites: [por-morfo-morfologia-portuguesa]

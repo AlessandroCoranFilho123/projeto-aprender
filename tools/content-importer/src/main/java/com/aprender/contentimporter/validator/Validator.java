@@ -23,7 +23,7 @@ import java.util.Set;
  */
 public class Validator {
 
-    static final int MAX_SUBJECTS = 100;
+    static final int MAX_SUBJECTS = 400;
     static final int MAX_SKILLS = 5_000;
     static final int MAX_QUESTIONS = 50_000;
 

@@ -1,0 +1,108 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: magnetismo-e-inducao-aplicada
+order_index: 18
+title: "Magnetismo e indução aplicados"
+description: "Trilha completa de magnetismo e indução eletromagnética aplicados, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Magnetismo"
+    url: "https://pt.wikipedia.org/wiki/Magnetismo"
+    kind: article
+  - title: "Wikipédia — Indução eletromagnética"
+    url: "https://pt.wikipedia.org/wiki/Indu%C3%A7%C3%A3o_eletromagn%C3%A9tica"
+    kind: article
+  - title: "Wikipédia — Lei de Faraday"
+    url: "https://pt.wikipedia.org/wiki/Lei_de_Faraday"
+    kind: article
+
+skills:
+  - id: fis-mag-ima-campo
+    name: "Ímãs e campo magnético"
+    description: "Reconhecer polos, linhas de campo e a inseparabilidade dos polos."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-mag-campo-condutor
+    name: "Campo de condutores e bobinas"
+    description: "Determinar o campo gerado por fio reto, espira e solenoide."
+    order_index: 102
+    prerequisites: [fis-mag-ima-campo]
+
+  - id: fis-mag-forca-carga
+    name: "Força magnética sobre cargas"
+    description: "Calcular e orientar a força sobre cargas em movimento."
+    order_index: 103
+    prerequisites: [fis-mag-campo-condutor]
+
+  - id: fis-mag-forca-condutor
+    name: "Força sobre condutores"
+    description: "Calcular a força em fios percorridos por corrente dentro de campo magnético."
+    order_index: 104
+    prerequisites: [fis-mag-forca-carga]
+
+  - id: fis-mag-fluxo
+    name: "Fluxo magnético"
+    description: "Calcular fluxo magnético e identificar situações de fluxo máximo e nulo."
+    order_index: 105
+    prerequisites: [fis-mag-forca-condutor]
+
+  - id: fis-mag-inducao-conceitos
+    name: "Indução eletromagnética"
+    description: "Reconhecer quando surge corrente induzida e de que depende."
+    order_index: 106
+    prerequisites: [fis-mag-fluxo]
+
+  - id: fis-mag-lei-faraday
+    name: "Lei de Faraday"
+    description: "Calcular f.e.m. induzida pela variação de fluxo."
+    order_index: 201
+    prerequisites: [fis-mag-inducao-conceitos]
+
+  - id: fis-mag-lei-lenz
+    name: "Lei de Lenz"
+    description: "Determinar o sentido da corrente induzida e aplicar o freio magnético."
+    order_index: 202
+    prerequisites: [fis-mag-lei-faraday]
+
+  - id: fis-mag-transformadores
+    name: "Transformadores"
+    description: "Aplicar a relação de espiras e distinguir elevador de abaixador."
+    order_index: 203
+    prerequisites: [fis-mag-lei-lenz]
+
+  - id: fis-mag-geradores-motores
+    name: "Geradores e motores elétricos"
+    description: "Distinguir os dois sentidos de conversão de energia."
+    order_index: 204
+    prerequisites: [fis-mag-transformadores]
+
+  - id: fis-mag-particulas
+    name: "Movimento de cargas em campo magnético"
+    description: "Calcular o raio da trajetória circular e interpretar aceleradores."
+    order_index: 205
+    prerequisites: [fis-mag-geradores-motores]
+
+  - id: fis-mag-espectrometro
+    name: "Espectrômetro de massa"
+    description: "Explicar a separação de íons por carga/massa."
+    order_index: 206
+    prerequisites: [fis-mag-particulas]
+
+  - id: fis-mag-aplicacoes-cotidianas
+    name: "Aplicações cotidianas do magnetismo"
+    description: "Reconhecer magnetismo em alto-falantes, cartões, maglev e bússola."
+    order_index: 207
+    prerequisites: [fis-mag-espectrometro]
+
+  - id: fis-mag-motor-dc
+    name: "Motor de corrente contínua"
+    description: "Entender comutador, torque e a força em espiras."
+    order_index: 208
+    prerequisites: [fis-mag-aplicacoes-cotidianas]
+
+  - id: fis-mag-eletroima
+    name: "Eletroímãs e aplicações industriais"
+    description: "Explicar o funcionamento e o controle de eletroímãs."
+    order_index: 209
+    prerequisites: [fis-mag-motor-dc]

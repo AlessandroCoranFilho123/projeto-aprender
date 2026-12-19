@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: organica-basica
+order_index: 21
+title: "Química orgânica básica"
+description: "O carbono e suas cadeias, hidrocarbonetos e nomenclatura, funções oxigenadas, nitrogenadas, halogenadas e sulfuradas, isomeria plana e espacial, radicais, reações de substituição, adição e eliminação, ésteres e aromáticos."
+
+resources:
+  - title: "Wikipédia — Química orgânica"
+    url: "https://pt.wikipedia.org/wiki/Qu%C3%ADmica_org%C3%A2nica"
+    kind: article
+  - title: "Wikipédia — Hidrocarboneto"
+    url: "https://pt.wikipedia.org/wiki/Hidrocarboneto"
+    kind: article
+
+skills:
+  - id: qui-organica-basica-carbono
+    name: "O carbono"
+    description: "Justificar tetravalência, sp3, sp2 e sp e as formas do carbono."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-organica-basica-cadeias
+    name: "Cadeias carbônicas"
+    description: "Classificar cadeias em aberta, fechada, saturada, insaturada e homogênea."
+    order_index: 102
+    prerequisites: [qui-organica-basica-carbono]
+
+  - id: qui-organica-basica-hidrocarbonetos
+    name: "Hidrocarbonetos"
+    description: "Distinguir alcanos, alcenos, alcinos e arenos."
+    order_index: 103
+    prerequisites: [qui-organica-basica-cadeias]
+
+  - id: qui-organica-basica-nomenclatura-hidrocarbonetos
+    name: "Nomenclatura de hidrocarbonetos"
+    description: "Montar nomes com prefixo, infixo e sufixo e numerar a cadeia corretamente."
+    order_index: 104
+    prerequisites: [qui-organica-basica-hidrocarbonetos]
+
+  - id: qui-organica-basica-funcoes-oxigenadas
+    name: "Funções oxigenadas"
+    description: "Identificar álcool, fenol, aldeído, cetona, ácido carboxílico e éster."
+    order_index: 105
+    prerequisites: [qui-organica-basica-nomenclatura-hidrocarbonetos]
+
+  - id: qui-organica-basica-funcoes-nitrogenadas
+    name: "Funções nitrogenadas"
+    description: "Identificar amina, amida, nitrilo e nitrocomposto."
+    order_index: 106
+    prerequisites: [qui-organica-basica-funcoes-oxigenadas]
+
+  - id: qui-organica-basica-funcoes-halogenadas-sulfuradas
+    name: "Funções halogenadas e sulfuradas"
+    description: "Reconhecer haletos, tióis, tioéteres e derivados sulfurados."
+    order_index: 201
+    prerequisites: [qui-organica-basica-funcoes-nitrogenadas]
+
+  - id: qui-organica-basica-isomeria-plana
+    name: "Isomeria plana"
+    description: "Diferenciar isomeria de cadeia, posição, função, metameria e tautomeria."
+    order_index: 202
+    prerequisites: [qui-organica-basica-funcoes-halogenadas-sulfuradas]
+
+  - id: qui-organica-basica-isomeria-espacial
+    name: "Isomeria espacial"
+    description: "Reconhecer isomeria cis-trans e óptica com carbono quiral."
+    order_index: 203
+    prerequisites: [qui-organica-basica-isomeria-plana]
+
+  - id: qui-organica-basica-radicais
+    name: "Radicais orgânicos"
+    description: "Nomear grupos substituintes como metila, etila e isopropila."
+    order_index: 204
+    prerequisites: [qui-organica-basica-isomeria-espacial]
+
+  - id: qui-organica-basica-reacoes-substituicao
+    name: "Reações de substituição"
+    description: "Reconhecer substituição em alcanos e aromáticos com halogenação, nitração e sulfonação."
+    order_index: 205
+    prerequisites: [qui-organica-basica-radicais]
+
+  - id: qui-organica-basica-reacoes-adicao
+    name: "Reações de adição"
+    description: "Aplicar adição em alcenos e alcinos: hidrogenação, halogenação e hidratação."
+    order_index: 206
+    prerequisites: [qui-organica-basica-reacoes-substituicao]
+
+  - id: qui-organica-basica-reacoes-eliminacao
+    name: "Reações de eliminação"
+    description: "Reconhecer desidratação e desidro-halogenação e a regra de Zaitsev."
+    order_index: 207
+    prerequisites: [qui-organica-basica-reacoes-adicao]
+
+  - id: qui-organica-basica-esteres-saponificacao
+    name: "Ésteres e saponificação"
+    description: "Reconhecer esterificação, hidrólise de ésteres e a química do sabão."
+    order_index: 208
+    prerequisites: [qui-organica-basica-reacoes-eliminacao]
+
+  - id: qui-organica-basica-aromaticos
+    name: "Compostos aromáticos"
+    description: "Explicar benzeno, aromaticidade e a regra de Hückel."
+    order_index: 209
+    prerequisites: [qui-organica-basica-esteres-saponificacao]

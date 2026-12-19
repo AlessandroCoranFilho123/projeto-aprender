@@ -1,0 +1,21 @@
+---
+skill: qui-quimica-de-polimeros-e-materiais-processamento
+title: "Processamento de polímeros"
+---
+
+Este tema conecta a síntese e a estrutura macromolecular às propriedades térmicas, mecânicas e funcionais dos materiais poliméricos.
+
+**Neste tópico:** Reconhecer extrusão, injeção e sopro. Este tópico pertence ao tema **Química de polímeros e materiais** e está no nível **avançado**.
+
+### Conceitos essenciais
+
+- **Extrusão** — forçar o polímero fundido através de uma matriz.
+- **Injeção** — fundir e injetar o polímero em um molde.
+- **Sopro** — inflar um parison contra as paredes do molde.
+- **Viscosidade de fusão** — depende da massa molar e da temperatura durante o processamento.
+
+### Exemplo
+
+**Pergunta:** Em relação a Extrusão, qual afirmação está correta?
+
+**Resolução:** Extrusão: forçar o polímero fundido através de uma matriz.

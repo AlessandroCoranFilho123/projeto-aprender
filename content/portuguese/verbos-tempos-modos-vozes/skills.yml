@@ -1,0 +1,99 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: verbos-tempos-modos-vozes
+order_index: 12
+title: "Verbos — tempos, modos e vozes"
+description: "Trilha completa do estudo do verbo em português, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Verbo"
+    url: "https://pt.wikipedia.org/wiki/Verbo"
+    kind: article
+  - title: "Wikipédia — Conjugação"
+    url: "https://pt.wikipedia.org/wiki/Conjuga%C3%A7%C3%A3o"
+    kind: article
+
+skills:
+  - id: por-verbo-estrutura
+    name: "Estrutura do verbo"
+    description: "Reconhecer radical, vogal temática e desinências na forma verbal."
+    order_index: 101
+    prerequisites: []
+
+  - id: por-verbo-presente
+    name: "Presente"
+    description: "Diferenciar presente habitual, presente histórico e presente atemporal."
+    order_index: 102
+    prerequisites: [por-verbo-estrutura]
+
+  - id: por-verbo-preterito-perfeito
+    name: "Pretérito perfeito"
+    description: "Interpretar o pretérito perfeito como ação concluída."
+    order_index: 103
+    prerequisites: [por-verbo-presente]
+
+  - id: por-verbo-preterito-imperfeito
+    name: "Pretérito imperfeito"
+    description: "Reconhecer hábito passado e duração no pretérito imperfeito."
+    order_index: 104
+    prerequisites: [por-verbo-preterito-perfeito]
+
+  - id: por-verbo-futuro
+    name: "Futuro"
+    description: "Diferenciar futuro do presente, futuro do pretérito e futuro perifrástico."
+    order_index: 105
+    prerequisites: [por-verbo-preterito-imperfeito]
+
+  - id: por-verbo-indicativo
+    name: "Modo indicativo"
+    description: "Interpretar o indicativo como modo do fato apresentado como real."
+    order_index: 201
+    prerequisites: [por-verbo-futuro]
+
+  - id: por-verbo-subjuntivo
+    name: "Modo subjuntivo"
+    description: "Reconhecer hipótese, desejo e dependência no subjuntivo."
+    order_index: 202
+    prerequisites: [por-verbo-indicativo]
+
+  - id: por-verbo-imperativo
+    name: "Modo imperativo"
+    description: "Formar e interpretar o imperativo afirmativo e negativo."
+    order_index: 203
+    prerequisites: [por-verbo-subjuntivo]
+
+  - id: por-verbo-formas-nominais
+    name: "Formas nominais"
+    description: "Distinguir infinitivo, gerúndio e particípio em seus usos."
+    order_index: 204
+    prerequisites: [por-verbo-imperativo]
+
+  - id: por-verbo-voz-ativa-passiva
+    name: "Voz ativa e passiva"
+    description: "Converter enunciados entre voz ativa e passiva identificando papéis."
+    order_index: 205
+    prerequisites: [por-verbo-formas-nominais]
+
+  - id: por-verbo-voz-reflexiva
+    name: "Voz reflexiva e recíproca"
+    description: "Diferenciar ações reflexivas, recíprocas e passivas com pronome."
+    order_index: 206
+    prerequisites: [por-verbo-voz-ativa-passiva]
+
+  - id: por-verbo-locucao-verbal
+    name: "Locução verbal"
+    description: "Reconhecer auxiliares e verbos principais em locuções verbais."
+    order_index: 207
+    prerequisites: [por-verbo-voz-reflexiva]
+
+  - id: por-verbo-irregularidades
+    name: "Irregularidades verbais"
+    description: "Identificar verbos irregulares, defectivos e abundantes."
+    order_index: 208
+    prerequisites: [por-verbo-locucao-verbal]
+
+  - id: por-verbo-aspecto
+    name: "Aspecto verbal"
+    description: "Interpretar aspecto perfectivo, imperfectivo e iterativo."
+    order_index: 209
+    prerequisites: [por-verbo-irregularidades]

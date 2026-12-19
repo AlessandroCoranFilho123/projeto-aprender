@@ -1,0 +1,1599 @@
+questions:
+  - id: fis-mecanica-analitica-coordenadas-generalizadas-g01
+    type: numeric
+    difficulty: medium
+    skills: [fis-mecanica-analitica-coordenadas-generalizadas]
+    statement: "Um sistema de 4 partículas no plano, com 2 coordenadas cartesianas por partícula, está sujeito a 7 vínculos holonômicos independentes. Quantos graus de liberdade restam? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "Cada partícula no plano tem 2 coordenadas, total 8. Cada vínculo independente remove um grau de liberdade: 8 - 7 = 1."
+
+  - id: fis-mecanica-analitica-coordenadas-generalizadas-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mecanica-analitica-coordenadas-generalizadas]
+    statement: "Em relação a Coordenadas generalizadas, qual afirmação está correta?"
+    options:
+      - { id: a, text: "número de coordenadas independentes necessárias para descrever a configuração" }
+      - { id: b, text: "variáveis independentes que descrevem a configuração de um sistema respeitando seus vínculos" }
+      - { id: c, text: "restrição que pode ser escrita como equação entre coordenadas e tempo" }
+      - { id: d, text: "coordenadas cartesianas fixas que ignoram os vínculos do sistema" }
+    answer: b
+    explanation: "Coordenadas generalizadas: variáveis independentes que descrevem a configuração de um sistema respeitando seus vínculos."
+
+  - id: fis-mecanica-analitica-coordenadas-generalizadas-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-coordenadas-generalizadas]
+    statement: "Coordenadas generalizadas: variáveis independentes que descrevem a configuração de um sistema respeitando seus vínculos."
+    answer: true
+    explanation: "Correto. Coordenadas generalizadas: variáveis independentes que descrevem a configuração de um sistema respeitando seus vínculos."
+
+  - id: fis-mecanica-analitica-coordenadas-generalizadas-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-coordenadas-generalizadas]
+    statement: "Qual conceito corresponde à descrição: variáveis independentes que descrevem a configuração de um sistema respeitando seus vínculos?"
+    options:
+      - { id: a, text: "Vínculo holonômico" }
+      - { id: b, text: "Princípio dos trabalhos virtuais" }
+      - { id: c, text: "Graus de liberdade" }
+      - { id: d, text: "Coordenadas generalizadas" }
+    answer: d
+    explanation: "A descrição corresponde a Coordenadas generalizadas: variáveis independentes que descrevem a configuração de um sistema respeitando seus vínculos."
+
+  - id: fis-mecanica-analitica-coordenadas-generalizadas-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-coordenadas-generalizadas]
+    statement: "Coordenadas generalizadas: coordenadas cartesianas fixas que ignoram os vínculos do sistema."
+    answer: false
+    explanation: "Incorreto. Coordenadas generalizadas: variáveis independentes que descrevem a configuração de um sistema respeitando seus vínculos. A formulação \"coordenadas cartesianas fixas que ignoram os vínculos do sistema\" é um erro comum."
+
+  - id: fis-mecanica-analitica-coordenadas-generalizadas-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mecanica-analitica-coordenadas-generalizadas]
+    statement: "Em relação a Graus de liberdade, qual afirmação está correta?"
+    options:
+      - { id: a, text: "número de coordenadas independentes necessárias para descrever a configuração" }
+      - { id: b, text: "restrição que pode ser escrita como equação entre coordenadas e tempo" }
+      - { id: c, text: "número total de partículas do sistema, mesmo com vínculos" }
+      - { id: d, text: "variáveis independentes que descrevem a configuração de um sistema respeitando seus vínculos" }
+    answer: a
+    explanation: "Graus de liberdade: número de coordenadas independentes necessárias para descrever a configuração."
+
+  - id: fis-mecanica-analitica-coordenadas-generalizadas-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-coordenadas-generalizadas]
+    statement: "Graus de liberdade: número de coordenadas independentes necessárias para descrever a configuração."
+    answer: true
+    explanation: "Correto. Graus de liberdade: número de coordenadas independentes necessárias para descrever a configuração."
+
+  - id: fis-mecanica-analitica-coordenadas-generalizadas-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-coordenadas-generalizadas]
+    statement: "Qual conceito corresponde à descrição: número de coordenadas independentes necessárias para descrever a configuração?"
+    options:
+      - { id: a, text: "Vínculo holonômico" }
+      - { id: b, text: "Coordenadas generalizadas" }
+      - { id: c, text: "Princípio dos trabalhos virtuais" }
+      - { id: d, text: "Graus de liberdade" }
+    answer: d
+    explanation: "A descrição corresponde a Graus de liberdade: número de coordenadas independentes necessárias para descrever a configuração."
+
+  - id: fis-mecanica-analitica-coordenadas-generalizadas-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-coordenadas-generalizadas]
+    statement: "Graus de liberdade: número total de partículas do sistema, mesmo com vínculos."
+    answer: false
+    explanation: "Incorreto. Graus de liberdade: número de coordenadas independentes necessárias para descrever a configuração. A formulação \"número total de partículas do sistema, mesmo com vínculos\" é um erro comum."
+
+  - id: fis-mecanica-analitica-coordenadas-generalizadas-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mecanica-analitica-coordenadas-generalizadas]
+    statement: "Em relação a Vínculo holonômico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "restrição que pode ser escrita como equação entre coordenadas e tempo" }
+      - { id: b, text: "restrição que depende apenas das velocidades generalizadas" }
+      - { id: c, text: "número de coordenadas independentes necessárias para descrever a configuração" }
+      - { id: d, text: "variáveis independentes que descrevem a configuração de um sistema respeitando seus vínculos" }
+    answer: a
+    explanation: "Vínculo holonômico: restrição que pode ser escrita como equação entre coordenadas e tempo."
+
+  - id: fis-mecanica-analitica-principio-trabalho-virtual-g01
+    type: numeric
+    difficulty: medium
+    skills: [fis-mecanica-analitica-principio-trabalho-virtual]
+    statement: "Uma força generalizada vale $Q = 6$ N e o deslocamento virtual da coordenada é $\\delta q = 3$ m. Qual é o trabalho virtual $\\delta W$ em joules? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 18
+    explanation: "$\\delta W = Q \\, \\delta q = 6 \\cdot 3 = 18$ J."
+
+  - id: fis-mecanica-analitica-principio-trabalho-virtual-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mecanica-analitica-principio-trabalho-virtual]
+    statement: "Em relação a Princípio dos trabalhos virtuais, qual afirmação está correta?"
+    options:
+      - { id: a, text: "um sistema em equilíbrio tem trabalho real nulo em qualquer deslocamento ao longo do tempo" }
+      - { id: b, text: "vínculo sem atrito cuja força de reação não realiza trabalho virtual" }
+      - { id: c, text: "um sistema em equilíbrio tem trabalho virtual nulo para todo deslocamento compatível com os vínculos" }
+      - { id: d, text: "coeficiente da variação de uma coordenada generalizada no trabalho virtual" }
+    answer: c
+    explanation: "Princípio dos trabalhos virtuais: um sistema em equilíbrio tem trabalho virtual nulo para todo deslocamento compatível com os vínculos."
+
+  - id: fis-mecanica-analitica-principio-trabalho-virtual-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-principio-trabalho-virtual]
+    statement: "Princípio dos trabalhos virtuais: um sistema em equilíbrio tem trabalho virtual nulo para todo deslocamento compatível com os vínculos."
+    answer: true
+    explanation: "Correto. Princípio dos trabalhos virtuais: um sistema em equilíbrio tem trabalho virtual nulo para todo deslocamento compatível com os vínculos."
+
+  - id: fis-mecanica-analitica-principio-trabalho-virtual-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-principio-trabalho-virtual]
+    statement: "Qual conceito corresponde à descrição: um sistema em equilíbrio tem trabalho virtual nulo para todo deslocamento compatível com os vínculos?"
+    options:
+      - { id: a, text: "Força generalizada" }
+      - { id: b, text: "Princípio dos trabalhos virtuais" }
+      - { id: c, text: "Coordenadas generalizadas" }
+      - { id: d, text: "Vínculo ideal" }
+    answer: b
+    explanation: "A descrição corresponde a Princípio dos trabalhos virtuais: um sistema em equilíbrio tem trabalho virtual nulo para todo deslocamento compatível com os vínculos."
+
+  - id: fis-mecanica-analitica-principio-trabalho-virtual-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-principio-trabalho-virtual]
+    statement: "Princípio dos trabalhos virtuais: um sistema em equilíbrio tem trabalho real nulo em qualquer deslocamento ao longo do tempo."
+    answer: false
+    explanation: "Incorreto. Princípio dos trabalhos virtuais: um sistema em equilíbrio tem trabalho virtual nulo para todo deslocamento compatível com os vínculos. A formulação \"um sistema em equilíbrio tem trabalho real nulo em qualquer deslocamento ao longo do tempo\" é um erro comum."
+
+  - id: fis-mecanica-analitica-principio-trabalho-virtual-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mecanica-analitica-principio-trabalho-virtual]
+    statement: "Em relação a Força generalizada, qual afirmação está correta?"
+    options:
+      - { id: a, text: "componente cartesiana da força projetada em um eixo fixo" }
+      - { id: b, text: "vínculo sem atrito cuja força de reação não realiza trabalho virtual" }
+      - { id: c, text: "coeficiente da variação de uma coordenada generalizada no trabalho virtual" }
+      - { id: d, text: "um sistema em equilíbrio tem trabalho virtual nulo para todo deslocamento compatível com os vínculos" }
+    answer: c
+    explanation: "Força generalizada: coeficiente da variação de uma coordenada generalizada no trabalho virtual."
+
+  - id: fis-mecanica-analitica-principio-trabalho-virtual-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-principio-trabalho-virtual]
+    statement: "Força generalizada: coeficiente da variação de uma coordenada generalizada no trabalho virtual."
+    answer: true
+    explanation: "Correto. Força generalizada: coeficiente da variação de uma coordenada generalizada no trabalho virtual."
+
+  - id: fis-mecanica-analitica-principio-trabalho-virtual-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-principio-trabalho-virtual]
+    statement: "Qual conceito corresponde à descrição: coeficiente da variação de uma coordenada generalizada no trabalho virtual?"
+    options:
+      - { id: a, text: "Vínculo ideal" }
+      - { id: b, text: "Força generalizada" }
+      - { id: c, text: "Coordenadas generalizadas" }
+      - { id: d, text: "Princípio dos trabalhos virtuais" }
+    answer: b
+    explanation: "A descrição corresponde a Força generalizada: coeficiente da variação de uma coordenada generalizada no trabalho virtual."
+
+  - id: fis-mecanica-analitica-principio-trabalho-virtual-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-principio-trabalho-virtual]
+    statement: "Força generalizada: componente cartesiana da força projetada em um eixo fixo."
+    answer: false
+    explanation: "Incorreto. Força generalizada: coeficiente da variação de uma coordenada generalizada no trabalho virtual. A formulação \"componente cartesiana da força projetada em um eixo fixo\" é um erro comum."
+
+  - id: fis-mecanica-analitica-principio-trabalho-virtual-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mecanica-analitica-principio-trabalho-virtual]
+    statement: "Em relação a Vínculo ideal, qual afirmação está correta?"
+    options:
+      - { id: a, text: "vínculo sem atrito cuja força de reação não realiza trabalho virtual" }
+      - { id: b, text: "um sistema em equilíbrio tem trabalho virtual nulo para todo deslocamento compatível com os vínculos" }
+      - { id: c, text: "vínculo cuja reação sempre se opõe ao movimento realizando trabalho negativo" }
+      - { id: d, text: "coeficiente da variação de uma coordenada generalizada no trabalho virtual" }
+    answer: a
+    explanation: "Vínculo ideal: vínculo sem atrito cuja força de reação não realiza trabalho virtual."
+
+  - id: fis-mecanica-analitica-equacoes-lagrange-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-analitica-equacoes-lagrange]
+    statement: "Para $L = \\frac{1}{2} m \\dot{q}^2 - V(q)$, com $m = 2$ kg e $\\dot{q} = 6$ m/s, calcule o momento conjugado $p = \\frac{\\partial L}{\\partial \\dot{q}}$ em kg m/s. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "$p = \\frac{\\partial L}{\\partial \\dot{q}} = m \\dot{q} = 2 \\cdot 6 = 12$ kg m/s."
+
+  - id: fis-mecanica-analitica-equacoes-lagrange-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacoes-lagrange]
+    statement: "Em relação a Lagrangiana, qual afirmação está correta?"
+    options:
+      - { id: a, text: "condição de estacionariedade da ação que gera as equações de movimento" }
+      - { id: b, text: "soma $T + V$ das energias cinética e potencial" }
+      - { id: c, text: "integral da lagrangiana entre dois instantes e duas configurações" }
+      - { id: d, text: "função $L = T - V$ que resume a dinâmica de um sistema conservativo" }
+    answer: d
+    explanation: "Lagrangiana: função $L = T - V$ que resume a dinâmica de um sistema conservativo."
+
+  - id: fis-mecanica-analitica-equacoes-lagrange-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacoes-lagrange]
+    statement: "Lagrangiana: função $L = T - V$ que resume a dinâmica de um sistema conservativo."
+    answer: true
+    explanation: "Correto. Lagrangiana: função $L = T - V$ que resume a dinâmica de um sistema conservativo."
+
+  - id: fis-mecanica-analitica-equacoes-lagrange-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-equacoes-lagrange]
+    statement: "Qual conceito corresponde à descrição: função $L = T - V$ que resume a dinâmica de um sistema conservativo?"
+    options:
+      - { id: a, text: "Equação de Euler–Lagrange" }
+      - { id: b, text: "Lagrangiana" }
+      - { id: c, text: "Ação" }
+      - { id: d, text: "Coordenada cíclica" }
+    answer: b
+    explanation: "A descrição corresponde a Lagrangiana: função $L = T - V$ que resume a dinâmica de um sistema conservativo."
+
+  - id: fis-mecanica-analitica-equacoes-lagrange-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-equacoes-lagrange]
+    statement: "Lagrangiana: soma $T + V$ das energias cinética e potencial."
+    answer: false
+    explanation: "Incorreto. Lagrangiana: função $L = T - V$ que resume a dinâmica de um sistema conservativo. A formulação \"soma $T + V$ das energias cinética e potencial\" é um erro comum."
+
+  - id: fis-mecanica-analitica-equacoes-lagrange-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacoes-lagrange]
+    statement: "Em relação a Equação de Euler–Lagrange, qual afirmação está correta?"
+    options:
+      - { id: a, text: "equação de Newton aplicada apenas a coordenadas cartesianas" }
+      - { id: b, text: "coordenada ausente da lagrangiana cujo momento conjugado se conserva" }
+      - { id: c, text: "integral da lagrangiana entre dois instantes e duas configurações" }
+      - { id: d, text: "condição de estacionariedade da ação que gera as equações de movimento" }
+    answer: d
+    explanation: "Equação de Euler–Lagrange: condição de estacionariedade da ação que gera as equações de movimento."
+
+  - id: fis-mecanica-analitica-equacoes-lagrange-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacoes-lagrange]
+    statement: "Equação de Euler–Lagrange: condição de estacionariedade da ação que gera as equações de movimento."
+    answer: true
+    explanation: "Correto. Equação de Euler–Lagrange: condição de estacionariedade da ação que gera as equações de movimento."
+
+  - id: fis-mecanica-analitica-equacoes-lagrange-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-equacoes-lagrange]
+    statement: "Qual conceito corresponde à descrição: condição de estacionariedade da ação que gera as equações de movimento?"
+    options:
+      - { id: a, text: "Ação" }
+      - { id: b, text: "Coordenada cíclica" }
+      - { id: c, text: "Lagrangiana" }
+      - { id: d, text: "Equação de Euler–Lagrange" }
+    answer: d
+    explanation: "A descrição corresponde a Equação de Euler–Lagrange: condição de estacionariedade da ação que gera as equações de movimento."
+
+  - id: fis-mecanica-analitica-equacoes-lagrange-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-equacoes-lagrange]
+    statement: "Equação de Euler–Lagrange: equação de Newton aplicada apenas a coordenadas cartesianas."
+    answer: false
+    explanation: "Incorreto. Equação de Euler–Lagrange: condição de estacionariedade da ação que gera as equações de movimento. A formulação \"equação de Newton aplicada apenas a coordenadas cartesianas\" é um erro comum."
+
+  - id: fis-mecanica-analitica-equacoes-lagrange-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacoes-lagrange]
+    statement: "Em relação a Ação, qual afirmação está correta?"
+    options:
+      - { id: a, text: "coordenada ausente da lagrangiana cujo momento conjugado se conserva" }
+      - { id: b, text: "função $L = T - V$ que resume a dinâmica de um sistema conservativo" }
+      - { id: c, text: "integral da lagrangiana entre dois instantes e duas configurações" }
+      - { id: d, text: "energia total acumulada ao longo do movimento" }
+    answer: c
+    explanation: "Ação: integral da lagrangiana entre dois instantes e duas configurações."
+
+  - id: fis-mecanica-analitica-momento-generalizado-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-analitica-momento-generalizado]
+    statement: "Uma partícula de massa $m = 1$ kg se move em coordenadas polares com $r = 4$ m e $\\dot{\\theta} = 3$ rad/s. Sabendo que $L = \\frac{1}{2}m(\\dot{r}^2 + r^2\\dot{\\theta}^2) - V(r)$, calcule o momento angular conjugado $p_\\theta = \\frac{\\partial L}{\\partial \\dot{\\theta}}$. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 48
+    explanation: "$p_\\theta = m r^2 \\dot{\\theta} = 1 \\cdot 4^2 \\cdot 3 = 48$ kg m²/s."
+
+  - id: fis-mecanica-analitica-momento-generalizado-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-momento-generalizado]
+    statement: "Em relação a Momento conjugado, qual afirmação está correta?"
+    options:
+      - { id: a, text: "momento conjugado associado a uma coordenada angular" }
+      - { id: b, text: "momento conjugado associado a uma coordenada de translação" }
+      - { id: c, text: "derivada parcial da lagrangiana em relação à velocidade generalizada" }
+      - { id: d, text: "produto da massa pela velocidade em qualquer sistema de coordenadas" }
+    answer: c
+    explanation: "Momento conjugado: derivada parcial da lagrangiana em relação à velocidade generalizada."
+
+  - id: fis-mecanica-analitica-momento-generalizado-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-momento-generalizado]
+    statement: "Momento conjugado: derivada parcial da lagrangiana em relação à velocidade generalizada."
+    answer: true
+    explanation: "Correto. Momento conjugado: derivada parcial da lagrangiana em relação à velocidade generalizada."
+
+  - id: fis-mecanica-analitica-momento-generalizado-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-momento-generalizado]
+    statement: "Qual conceito corresponde à descrição: derivada parcial da lagrangiana em relação à velocidade generalizada?"
+    options:
+      - { id: a, text: "Coordenadas generalizadas" }
+      - { id: b, text: "Momento conjugado" }
+      - { id: c, text: "Momento angular" }
+      - { id: d, text: "Momento linear" }
+    answer: b
+    explanation: "A descrição corresponde a Momento conjugado: derivada parcial da lagrangiana em relação à velocidade generalizada."
+
+  - id: fis-mecanica-analitica-momento-generalizado-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-momento-generalizado]
+    statement: "Momento conjugado: produto da massa pela velocidade em qualquer sistema de coordenadas."
+    answer: false
+    explanation: "Incorreto. Momento conjugado: derivada parcial da lagrangiana em relação à velocidade generalizada. A formulação \"produto da massa pela velocidade em qualquer sistema de coordenadas\" é um erro comum."
+
+  - id: fis-mecanica-analitica-momento-generalizado-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-momento-generalizado]
+    statement: "Em relação a Momento linear, qual afirmação está correta?"
+    options:
+      - { id: a, text: "taxa de variação da energia cinética com a posição" }
+      - { id: b, text: "momento conjugado associado a uma coordenada angular" }
+      - { id: c, text: "derivada parcial da lagrangiana em relação à velocidade generalizada" }
+      - { id: d, text: "momento conjugado associado a uma coordenada de translação" }
+    answer: d
+    explanation: "Momento linear: momento conjugado associado a uma coordenada de translação."
+
+  - id: fis-mecanica-analitica-momento-generalizado-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-momento-generalizado]
+    statement: "Momento linear: momento conjugado associado a uma coordenada de translação."
+    answer: true
+    explanation: "Correto. Momento linear: momento conjugado associado a uma coordenada de translação."
+
+  - id: fis-mecanica-analitica-momento-generalizado-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-momento-generalizado]
+    statement: "Qual conceito corresponde à descrição: momento conjugado associado a uma coordenada de translação?"
+    options:
+      - { id: a, text: "Momento conjugado" }
+      - { id: b, text: "Coordenadas generalizadas" }
+      - { id: c, text: "Momento angular" }
+      - { id: d, text: "Momento linear" }
+    answer: d
+    explanation: "A descrição corresponde a Momento linear: momento conjugado associado a uma coordenada de translação."
+
+  - id: fis-mecanica-analitica-momento-generalizado-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-momento-generalizado]
+    statement: "Momento linear: taxa de variação da energia cinética com a posição."
+    answer: false
+    explanation: "Incorreto. Momento linear: momento conjugado associado a uma coordenada de translação. A formulação \"taxa de variação da energia cinética com a posição\" é um erro comum."
+
+  - id: fis-mecanica-analitica-momento-generalizado-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-momento-generalizado]
+    statement: "Em relação a Momento angular, qual afirmação está correta?"
+    options:
+      - { id: a, text: "derivada parcial da lagrangiana em relação à velocidade generalizada" }
+      - { id: b, text: "momento conjugado associado a uma coordenada angular" }
+      - { id: c, text: "momento conjugado associado a uma coordenada de translação" }
+      - { id: d, text: "produto do momento linear pelo tempo de percurso" }
+    answer: b
+    explanation: "Momento angular: momento conjugado associado a uma coordenada angular."
+
+  - id: fis-mecanica-analitica-funcao-dissipacao-rayleigh-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-analitica-funcao-dissipacao-rayleigh]
+    statement: "Um oscilador viscoso tem função de dissipação $\\mathcal{F} = \\frac{1}{2} c \\dot{q}^2$ com $c = 8$ kg/s. Para a velocidade $\\dot{q} = 1$ m/s, qual é o módulo da força dissipativa em newtons? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "$F = \\frac{\\partial \\mathcal{F}}{\\partial \\dot{q}} = c \\dot{q} = 8 \\cdot 1 = 8$ N."
+
+  - id: fis-mecanica-analitica-funcao-dissipacao-rayleigh-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-funcao-dissipacao-rayleigh]
+    statement: "Em relação a Função de dissipação de Rayleigh, qual afirmação está correta?"
+    options:
+      - { id: a, text: "energia potencial armazenada em molas amortecedoras" }
+      - { id: b, text: "equação de movimento em que a derivada da função de Rayleigh acrescenta o termo de atrito" }
+      - { id: c, text: "função quadrática nas velocidades que descreve forças de atrito viscoso" }
+      - { id: d, text: "força proporcional à velocidade e oposta ao movimento" }
+    answer: c
+    explanation: "Função de dissipação de Rayleigh: função quadrática nas velocidades que descreve forças de atrito viscoso."
+
+  - id: fis-mecanica-analitica-funcao-dissipacao-rayleigh-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-funcao-dissipacao-rayleigh]
+    statement: "Função de dissipação de Rayleigh: função quadrática nas velocidades que descreve forças de atrito viscoso."
+    answer: true
+    explanation: "Correto. Função de dissipação de Rayleigh: função quadrática nas velocidades que descreve forças de atrito viscoso."
+
+  - id: fis-mecanica-analitica-funcao-dissipacao-rayleigh-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-funcao-dissipacao-rayleigh]
+    statement: "Qual conceito corresponde à descrição: função quadrática nas velocidades que descreve forças de atrito viscoso?"
+    options:
+      - { id: a, text: "Força dissipativa viscosa" }
+      - { id: b, text: "Função de dissipação de Rayleigh" }
+      - { id: c, text: "Lagrangiana com dissipação" }
+      - { id: d, text: "Coordenadas generalizadas" }
+    answer: b
+    explanation: "A descrição corresponde a Função de dissipação de Rayleigh: função quadrática nas velocidades que descreve forças de atrito viscoso."
+
+  - id: fis-mecanica-analitica-funcao-dissipacao-rayleigh-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-funcao-dissipacao-rayleigh]
+    statement: "Função de dissipação de Rayleigh: energia potencial armazenada em molas amortecedoras."
+    answer: false
+    explanation: "Incorreto. Função de dissipação de Rayleigh: função quadrática nas velocidades que descreve forças de atrito viscoso. A formulação \"energia potencial armazenada em molas amortecedoras\" é um erro comum."
+
+  - id: fis-mecanica-analitica-funcao-dissipacao-rayleigh-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-funcao-dissipacao-rayleigh]
+    statement: "Em relação a Força dissipativa viscosa, qual afirmação está correta?"
+    options:
+      - { id: a, text: "função quadrática nas velocidades que descreve forças de atrito viscoso" }
+      - { id: b, text: "força constante independente da velocidade do fluido" }
+      - { id: c, text: "equação de movimento em que a derivada da função de Rayleigh acrescenta o termo de atrito" }
+      - { id: d, text: "força proporcional à velocidade e oposta ao movimento" }
+    answer: d
+    explanation: "Força dissipativa viscosa: força proporcional à velocidade e oposta ao movimento."
+
+  - id: fis-mecanica-analitica-funcao-dissipacao-rayleigh-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-funcao-dissipacao-rayleigh]
+    statement: "Força dissipativa viscosa: força proporcional à velocidade e oposta ao movimento."
+    answer: true
+    explanation: "Correto. Força dissipativa viscosa: força proporcional à velocidade e oposta ao movimento."
+
+  - id: fis-mecanica-analitica-funcao-dissipacao-rayleigh-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-funcao-dissipacao-rayleigh]
+    statement: "Qual conceito corresponde à descrição: força proporcional à velocidade e oposta ao movimento?"
+    options:
+      - { id: a, text: "Força dissipativa viscosa" }
+      - { id: b, text: "Lagrangiana com dissipação" }
+      - { id: c, text: "Coordenadas generalizadas" }
+      - { id: d, text: "Função de dissipação de Rayleigh" }
+    answer: a
+    explanation: "A descrição corresponde a Força dissipativa viscosa: força proporcional à velocidade e oposta ao movimento."
+
+  - id: fis-mecanica-analitica-funcao-dissipacao-rayleigh-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-funcao-dissipacao-rayleigh]
+    statement: "Força dissipativa viscosa: força constante independente da velocidade do fluido."
+    answer: false
+    explanation: "Incorreto. Força dissipativa viscosa: força proporcional à velocidade e oposta ao movimento. A formulação \"força constante independente da velocidade do fluido\" é um erro comum."
+
+  - id: fis-mecanica-analitica-funcao-dissipacao-rayleigh-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-funcao-dissipacao-rayleigh]
+    statement: "Em relação a Lagrangiana com dissipação, qual afirmação está correta?"
+    options:
+      - { id: a, text: "equação de Hamilton sem qualquer termo adicional de perda" }
+      - { id: b, text: "função quadrática nas velocidades que descreve forças de atrito viscoso" }
+      - { id: c, text: "força proporcional à velocidade e oposta ao movimento" }
+      - { id: d, text: "equação de movimento em que a derivada da função de Rayleigh acrescenta o termo de atrito" }
+    answer: d
+    explanation: "Lagrangiana com dissipação: equação de movimento em que a derivada da função de Rayleigh acrescenta o termo de atrito."
+
+  - id: fis-mecanica-analitica-hamiltoniano-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-analitica-hamiltoniano]
+    statement: "Um oscilador harmônico tem $H = \\frac{p^2}{2m} + \\frac{1}{2}kq^2$, com $m = 2$ kg, $k = 6$ N/m, $q = 3$ m e $p = 12$ kg m/s. Calcule a hamiltoniana $H$ em joules. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 63
+    explanation: "$H = \\frac{12^2}{2 \\cdot 2} + \\frac{1}{2} \\cdot 6 \\cdot 3^2 = 36 + 27 = 63$ J."
+
+  - id: fis-mecanica-analitica-hamiltoniano-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-hamiltoniano]
+    statement: "Em relação a Hamiltoniana, qual afirmação está correta?"
+    options:
+      - { id: a, text: "operação que troca velocidades pelos momentos conjugados mantendo a informação dinâmica" }
+      - { id: b, text: "hamiltoniana igual à energia total quando $L$ não depende do tempo e $V$ não depende das velocidades" }
+      - { id: c, text: "a própria lagrangiana escrita em outras variáveis, sem troca de variáveis" }
+      - { id: d, text: "transformada de Legendre da lagrangiana em relação às velocidades generalizadas" }
+    answer: d
+    explanation: "Hamiltoniana: transformada de Legendre da lagrangiana em relação às velocidades generalizadas."
+
+  - id: fis-mecanica-analitica-hamiltoniano-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-hamiltoniano]
+    statement: "Hamiltoniana: transformada de Legendre da lagrangiana em relação às velocidades generalizadas."
+    answer: true
+    explanation: "Correto. Hamiltoniana: transformada de Legendre da lagrangiana em relação às velocidades generalizadas."
+
+  - id: fis-mecanica-analitica-hamiltoniano-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-hamiltoniano]
+    statement: "Qual conceito corresponde à descrição: transformada de Legendre da lagrangiana em relação às velocidades generalizadas?"
+    options:
+      - { id: a, text: "Hamiltoniana" }
+      - { id: b, text: "Coordenadas generalizadas" }
+      - { id: c, text: "Transformada de Legendre" }
+      - { id: d, text: "Energia conservada" }
+    answer: a
+    explanation: "A descrição corresponde a Hamiltoniana: transformada de Legendre da lagrangiana em relação às velocidades generalizadas."
+
+  - id: fis-mecanica-analitica-hamiltoniano-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-hamiltoniano]
+    statement: "Hamiltoniana: a própria lagrangiana escrita em outras variáveis, sem troca de variáveis."
+    answer: false
+    explanation: "Incorreto. Hamiltoniana: transformada de Legendre da lagrangiana em relação às velocidades generalizadas. A formulação \"a própria lagrangiana escrita em outras variáveis, sem troca de variáveis\" é um erro comum."
+
+  - id: fis-mecanica-analitica-hamiltoniano-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-hamiltoniano]
+    statement: "Em relação a Transformada de Legendre, qual afirmação está correta?"
+    options:
+      - { id: a, text: "transformada de Legendre da lagrangiana em relação às velocidades generalizadas" }
+      - { id: b, text: "hamiltoniana igual à energia total quando $L$ não depende do tempo e $V$ não depende das velocidades" }
+      - { id: c, text: "operação que troca velocidades pelos momentos conjugados mantendo a informação dinâmica" }
+      - { id: d, text: "mudança de sinal da energia cinética" }
+    answer: c
+    explanation: "Transformada de Legendre: operação que troca velocidades pelos momentos conjugados mantendo a informação dinâmica."
+
+  - id: fis-mecanica-analitica-hamiltoniano-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-hamiltoniano]
+    statement: "Transformada de Legendre: operação que troca velocidades pelos momentos conjugados mantendo a informação dinâmica."
+    answer: true
+    explanation: "Correto. Transformada de Legendre: operação que troca velocidades pelos momentos conjugados mantendo a informação dinâmica."
+
+  - id: fis-mecanica-analitica-hamiltoniano-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-hamiltoniano]
+    statement: "Qual conceito corresponde à descrição: operação que troca velocidades pelos momentos conjugados mantendo a informação dinâmica?"
+    options:
+      - { id: a, text: "Transformada de Legendre" }
+      - { id: b, text: "Hamiltoniana" }
+      - { id: c, text: "Energia conservada" }
+      - { id: d, text: "Coordenadas generalizadas" }
+    answer: a
+    explanation: "A descrição corresponde a Transformada de Legendre: operação que troca velocidades pelos momentos conjugados mantendo a informação dinâmica."
+
+  - id: fis-mecanica-analitica-hamiltoniano-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-hamiltoniano]
+    statement: "Transformada de Legendre: mudança de sinal da energia cinética."
+    answer: false
+    explanation: "Incorreto. Transformada de Legendre: operação que troca velocidades pelos momentos conjugados mantendo a informação dinâmica. A formulação \"mudança de sinal da energia cinética\" é um erro comum."
+
+  - id: fis-mecanica-analitica-hamiltoniano-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-hamiltoniano]
+    statement: "Em relação a Energia conservada, qual afirmação está correta?"
+    options:
+      - { id: a, text: "hamiltoniana igual à energia total quando $L$ não depende do tempo e $V$ não depende das velocidades" }
+      - { id: b, text: "hamiltoniana sempre igual à energia total, mesmo com vínculos dependentes do tempo" }
+      - { id: c, text: "transformada de Legendre da lagrangiana em relação às velocidades generalizadas" }
+      - { id: d, text: "operação que troca velocidades pelos momentos conjugados mantendo a informação dinâmica" }
+    answer: a
+    explanation: "Energia conservada: hamiltoniana igual à energia total quando $L$ não depende do tempo e $V$ não depende das velocidades."
+
+  - id: fis-mecanica-analitica-equacoes-hamilton-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-analitica-equacoes-hamilton]
+    statement: "Para $H = \\frac{p^2}{2m} + \\frac{1}{2}kq^2$, com $m = 2$ kg e $p = 10$ kg m/s, calcule $\\dot{q} = \\frac{\\partial H}{\\partial p}$ em m/s. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "$\\dot{q} = \\frac{p}{m} = \\frac{10}{2} = 5$ m/s."
+
+  - id: fis-mecanica-analitica-equacoes-hamilton-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacoes-hamilton]
+    statement: "Em relação a Equações de Hamilton, qual afirmação está correta?"
+    options:
+      - { id: a, text: "desenho das trajetórias do sistema no espaço de fase" }
+      - { id: b, text: "sistema de primeira ordem que dá $\\dot{q}$ e $\\dot{p}$ em termos das derivadas parciais de $H$" }
+      - { id: c, text: "espaço cujos pontos são o conjunto de coordenadas e momentos que descreve o estado" }
+      - { id: d, text: "equações de segunda ordem idênticas às de Newton para toda coordenada" }
+    answer: b
+    explanation: "Equações de Hamilton: sistema de primeira ordem que dá $\\dot{q}$ e $\\dot{p}$ em termos das derivadas parciais de $H$."
+
+  - id: fis-mecanica-analitica-equacoes-hamilton-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacoes-hamilton]
+    statement: "Equações de Hamilton: sistema de primeira ordem que dá $\\dot{q}$ e $\\dot{p}$ em termos das derivadas parciais de $H$."
+    answer: true
+    explanation: "Correto. Equações de Hamilton: sistema de primeira ordem que dá $\\dot{q}$ e $\\dot{p}$ em termos das derivadas parciais de $H$."
+
+  - id: fis-mecanica-analitica-equacoes-hamilton-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-equacoes-hamilton]
+    statement: "Qual conceito corresponde à descrição: sistema de primeira ordem que dá $\\dot{q}$ e $\\dot{p}$ em termos das derivadas parciais de $H$?"
+    options:
+      - { id: a, text: "Coordenadas generalizadas" }
+      - { id: b, text: "Espaço de fase" }
+      - { id: c, text: "Equações de Hamilton" }
+      - { id: d, text: "Retrato de fase" }
+    answer: c
+    explanation: "A descrição corresponde a Equações de Hamilton: sistema de primeira ordem que dá $\\dot{q}$ e $\\dot{p}$ em termos das derivadas parciais de $H$."
+
+  - id: fis-mecanica-analitica-equacoes-hamilton-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-equacoes-hamilton]
+    statement: "Equações de Hamilton: equações de segunda ordem idênticas às de Newton para toda coordenada."
+    answer: false
+    explanation: "Incorreto. Equações de Hamilton: sistema de primeira ordem que dá $\\dot{q}$ e $\\dot{p}$ em termos das derivadas parciais de $H$. A formulação \"equações de segunda ordem idênticas às de Newton para toda coordenada\" é um erro comum."
+
+  - id: fis-mecanica-analitica-equacoes-hamilton-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacoes-hamilton]
+    statement: "Em relação a Espaço de fase, qual afirmação está correta?"
+    options:
+      - { id: a, text: "sistema de primeira ordem que dá $\\dot{q}$ e $\\dot{p}$ em termos das derivadas parciais de $H$" }
+      - { id: b, text: "espaço tridimensional das posições ocupadas pela partícula" }
+      - { id: c, text: "espaço cujos pontos são o conjunto de coordenadas e momentos que descreve o estado" }
+      - { id: d, text: "desenho das trajetórias do sistema no espaço de fase" }
+    answer: c
+    explanation: "Espaço de fase: espaço cujos pontos são o conjunto de coordenadas e momentos que descreve o estado."
+
+  - id: fis-mecanica-analitica-equacoes-hamilton-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacoes-hamilton]
+    statement: "Espaço de fase: espaço cujos pontos são o conjunto de coordenadas e momentos que descreve o estado."
+    answer: true
+    explanation: "Correto. Espaço de fase: espaço cujos pontos são o conjunto de coordenadas e momentos que descreve o estado."
+
+  - id: fis-mecanica-analitica-equacoes-hamilton-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-equacoes-hamilton]
+    statement: "Qual conceito corresponde à descrição: espaço cujos pontos são o conjunto de coordenadas e momentos que descreve o estado?"
+    options:
+      - { id: a, text: "Retrato de fase" }
+      - { id: b, text: "Espaço de fase" }
+      - { id: c, text: "Equações de Hamilton" }
+      - { id: d, text: "Coordenadas generalizadas" }
+    answer: b
+    explanation: "A descrição corresponde a Espaço de fase: espaço cujos pontos são o conjunto de coordenadas e momentos que descreve o estado."
+
+  - id: fis-mecanica-analitica-equacoes-hamilton-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-equacoes-hamilton]
+    statement: "Espaço de fase: espaço tridimensional das posições ocupadas pela partícula."
+    answer: false
+    explanation: "Incorreto. Espaço de fase: espaço cujos pontos são o conjunto de coordenadas e momentos que descreve o estado. A formulação \"espaço tridimensional das posições ocupadas pela partícula\" é um erro comum."
+
+  - id: fis-mecanica-analitica-equacoes-hamilton-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacoes-hamilton]
+    statement: "Em relação a Retrato de fase, qual afirmação está correta?"
+    options:
+      - { id: a, text: "desenho das trajetórias do sistema no espaço de fase" }
+      - { id: b, text: "sistema de primeira ordem que dá $\\dot{q}$ e $\\dot{p}$ em termos das derivadas parciais de $H$" }
+      - { id: c, text: "espaço cujos pontos são o conjunto de coordenadas e momentos que descreve o estado" }
+      - { id: d, text: "gráfico da energia em função do tempo" }
+    answer: a
+    explanation: "Retrato de fase: desenho das trajetórias do sistema no espaço de fase."
+
+  - id: fis-mecanica-analitica-parenteses-poisson-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-analitica-parenteses-poisson]
+    statement: "Para $f = 6 q$ e $g = 3 p$, calcule o parêntese de Poisson $\\{f, g\\}$. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 18
+    explanation: "$\\{f, g\\} = \\frac{\\partial f}{\\partial q}\\frac{\\partial g}{\\partial p} - \\frac{\\partial f}{\\partial p}\\frac{\\partial g}{\\partial q} = 6 \\cdot 3 - 0 = 18$."
+
+  - id: fis-mecanica-analitica-parenteses-poisson-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-parenteses-poisson]
+    statement: "Em relação a Parênteses de Poisson, qual afirmação está correta?"
+    options:
+      - { id: a, text: "função cujo parêntese de Poisson com a hamiltoniana se anula e que não depende explicitamente do tempo" }
+      - { id: b, text: "produto escalar entre vetores de força e velocidade" }
+      - { id: c, text: "operação bilinear e antissimétrica entre funções no espaço de fase" }
+      - { id: d, text: "relação cíclica satisfeita pelos parênteses de Poisson que garante consistência da álgebra" }
+    answer: c
+    explanation: "Parênteses de Poisson: operação bilinear e antissimétrica entre funções no espaço de fase."
+
+  - id: fis-mecanica-analitica-parenteses-poisson-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-parenteses-poisson]
+    statement: "Parênteses de Poisson: operação bilinear e antissimétrica entre funções no espaço de fase."
+    answer: true
+    explanation: "Correto. Parênteses de Poisson: operação bilinear e antissimétrica entre funções no espaço de fase."
+
+  - id: fis-mecanica-analitica-parenteses-poisson-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-parenteses-poisson]
+    statement: "Qual conceito corresponde à descrição: operação bilinear e antissimétrica entre funções no espaço de fase?"
+    options:
+      - { id: a, text: "Coordenadas generalizadas" }
+      - { id: b, text: "Constante de movimento" }
+      - { id: c, text: "Parênteses de Poisson" }
+      - { id: d, text: "Identidade de Jacobi" }
+    answer: c
+    explanation: "A descrição corresponde a Parênteses de Poisson: operação bilinear e antissimétrica entre funções no espaço de fase."
+
+  - id: fis-mecanica-analitica-parenteses-poisson-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-parenteses-poisson]
+    statement: "Parênteses de Poisson: produto escalar entre vetores de força e velocidade."
+    answer: false
+    explanation: "Incorreto. Parênteses de Poisson: operação bilinear e antissimétrica entre funções no espaço de fase. A formulação \"produto escalar entre vetores de força e velocidade\" é um erro comum."
+
+  - id: fis-mecanica-analitica-parenteses-poisson-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-parenteses-poisson]
+    statement: "Em relação a Identidade de Jacobi, qual afirmação está correta?"
+    options:
+      - { id: a, text: "igualdade que afirma que todo parêntese é nulo" }
+      - { id: b, text: "operação bilinear e antissimétrica entre funções no espaço de fase" }
+      - { id: c, text: "relação cíclica satisfeita pelos parênteses de Poisson que garante consistência da álgebra" }
+      - { id: d, text: "função cujo parêntese de Poisson com a hamiltoniana se anula e que não depende explicitamente do tempo" }
+    answer: c
+    explanation: "Identidade de Jacobi: relação cíclica satisfeita pelos parênteses de Poisson que garante consistência da álgebra."
+
+  - id: fis-mecanica-analitica-parenteses-poisson-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-parenteses-poisson]
+    statement: "Identidade de Jacobi: relação cíclica satisfeita pelos parênteses de Poisson que garante consistência da álgebra."
+    answer: true
+    explanation: "Correto. Identidade de Jacobi: relação cíclica satisfeita pelos parênteses de Poisson que garante consistência da álgebra."
+
+  - id: fis-mecanica-analitica-parenteses-poisson-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-parenteses-poisson]
+    statement: "Qual conceito corresponde à descrição: relação cíclica satisfeita pelos parênteses de Poisson que garante consistência da álgebra?"
+    options:
+      - { id: a, text: "Constante de movimento" }
+      - { id: b, text: "Identidade de Jacobi" }
+      - { id: c, text: "Parênteses de Poisson" }
+      - { id: d, text: "Coordenadas generalizadas" }
+    answer: b
+    explanation: "A descrição corresponde a Identidade de Jacobi: relação cíclica satisfeita pelos parênteses de Poisson que garante consistência da álgebra."
+
+  - id: fis-mecanica-analitica-parenteses-poisson-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-parenteses-poisson]
+    statement: "Identidade de Jacobi: igualdade que afirma que todo parêntese é nulo."
+    answer: false
+    explanation: "Incorreto. Identidade de Jacobi: relação cíclica satisfeita pelos parênteses de Poisson que garante consistência da álgebra. A formulação \"igualdade que afirma que todo parêntese é nulo\" é um erro comum."
+
+  - id: fis-mecanica-analitica-parenteses-poisson-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-parenteses-poisson]
+    statement: "Em relação a Constante de movimento, qual afirmação está correta?"
+    options:
+      - { id: a, text: "operação bilinear e antissimétrica entre funções no espaço de fase" }
+      - { id: b, text: "função cujo parêntese de Poisson com a hamiltoniana se anula e que não depende explicitamente do tempo" }
+      - { id: c, text: "função que cresce linearmente ao longo das trajetórias hamiltonianas" }
+      - { id: d, text: "relação cíclica satisfeita pelos parênteses de Poisson que garante consistência da álgebra" }
+    answer: b
+    explanation: "Constante de movimento: função cujo parêntese de Poisson com a hamiltoniana se anula e que não depende explicitamente do tempo."
+
+  - id: fis-mecanica-analitica-transformacoes-canonicas-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-analitica-transformacoes-canonicas]
+    statement: "A transformação $Q = 5 q$ e $P = b p$ é canônica quando $\\{Q, P\\} = 1$. Qual é o valor de $b$? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,2
+    explanation: "$\\{Q, P\\} = \\frac{\\partial Q}{\\partial q}\\frac{\\partial P}{\\partial p} = 5 \\cdot b = 1$, logo $b = \\frac{1}{5} = 0,2$."
+
+  - id: fis-mecanica-analitica-transformacoes-canonicas-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-transformacoes-canonicas]
+    statement: "Em relação a Transformação canônica, qual afirmação está correta?"
+    options:
+      - { id: a, text: "relações $\\{Q_i, P_j\\} = \\delta_{ij}$ que testam a canonicidade" }
+      - { id: b, text: "função cujas derivadas parciais definem a transformação canônica" }
+      - { id: c, text: "qualquer mudança de coordenadas que conserva a energia" }
+      - { id: d, text: "mudança de variáveis no espaço de fase que preserva a forma das equações de Hamilton" }
+    answer: d
+    explanation: "Transformação canônica: mudança de variáveis no espaço de fase que preserva a forma das equações de Hamilton."
+
+  - id: fis-mecanica-analitica-transformacoes-canonicas-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-transformacoes-canonicas]
+    statement: "Transformação canônica: mudança de variáveis no espaço de fase que preserva a forma das equações de Hamilton."
+    answer: true
+    explanation: "Correto. Transformação canônica: mudança de variáveis no espaço de fase que preserva a forma das equações de Hamilton."
+
+  - id: fis-mecanica-analitica-transformacoes-canonicas-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-transformacoes-canonicas]
+    statement: "Qual conceito corresponde à descrição: mudança de variáveis no espaço de fase que preserva a forma das equações de Hamilton?"
+    options:
+      - { id: a, text: "Função geradora" }
+      - { id: b, text: "Coordenadas generalizadas" }
+      - { id: c, text: "Transformação canônica" }
+      - { id: d, text: "Parênteses fundamentais" }
+    answer: c
+    explanation: "A descrição corresponde a Transformação canônica: mudança de variáveis no espaço de fase que preserva a forma das equações de Hamilton."
+
+  - id: fis-mecanica-analitica-transformacoes-canonicas-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-transformacoes-canonicas]
+    statement: "Transformação canônica: qualquer mudança de coordenadas que conserva a energia."
+    answer: false
+    explanation: "Incorreto. Transformação canônica: mudança de variáveis no espaço de fase que preserva a forma das equações de Hamilton. A formulação \"qualquer mudança de coordenadas que conserva a energia\" é um erro comum."
+
+  - id: fis-mecanica-analitica-transformacoes-canonicas-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-transformacoes-canonicas]
+    statement: "Em relação a Função geradora, qual afirmação está correta?"
+    options:
+      - { id: a, text: "função cujas derivadas parciais definem a transformação canônica" }
+      - { id: b, text: "função que anula a hamiltoniana na nova base" }
+      - { id: c, text: "mudança de variáveis no espaço de fase que preserva a forma das equações de Hamilton" }
+      - { id: d, text: "relações $\\{Q_i, P_j\\} = \\delta_{ij}$ que testam a canonicidade" }
+    answer: a
+    explanation: "Função geradora: função cujas derivadas parciais definem a transformação canônica."
+
+  - id: fis-mecanica-analitica-transformacoes-canonicas-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-transformacoes-canonicas]
+    statement: "Função geradora: função cujas derivadas parciais definem a transformação canônica."
+    answer: true
+    explanation: "Correto. Função geradora: função cujas derivadas parciais definem a transformação canônica."
+
+  - id: fis-mecanica-analitica-transformacoes-canonicas-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-transformacoes-canonicas]
+    statement: "Qual conceito corresponde à descrição: função cujas derivadas parciais definem a transformação canônica?"
+    options:
+      - { id: a, text: "Coordenadas generalizadas" }
+      - { id: b, text: "Parênteses fundamentais" }
+      - { id: c, text: "Transformação canônica" }
+      - { id: d, text: "Função geradora" }
+    answer: d
+    explanation: "A descrição corresponde a Função geradora: função cujas derivadas parciais definem a transformação canônica."
+
+  - id: fis-mecanica-analitica-transformacoes-canonicas-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-transformacoes-canonicas]
+    statement: "Função geradora: função que anula a hamiltoniana na nova base."
+    answer: false
+    explanation: "Incorreto. Função geradora: função cujas derivadas parciais definem a transformação canônica. A formulação \"função que anula a hamiltoniana na nova base\" é um erro comum."
+
+  - id: fis-mecanica-analitica-transformacoes-canonicas-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-transformacoes-canonicas]
+    statement: "Em relação a Parênteses fundamentais, qual afirmação está correta?"
+    options:
+      - { id: a, text: "relações $\\{Q_i, P_j\\} = \\delta_{ij}$ que testam a canonicidade" }
+      - { id: b, text: "relações $\\{Q_i, Q_j\\} = \\delta_{ij}$ que testam a canonicidade" }
+      - { id: c, text: "função cujas derivadas parciais definem a transformação canônica" }
+      - { id: d, text: "mudança de variáveis no espaço de fase que preserva a forma das equações de Hamilton" }
+    answer: a
+    explanation: "Parênteses fundamentais: relações $\\{Q_i, P_j\\} = \\delta_{ij}$ que testam a canonicidade."
+
+  - id: fis-mecanica-analitica-equacao-hamilton-jacobi-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacao-hamilton-jacobi]
+    statement: "Em relação a Equação de Hamilton–Jacobi, qual afirmação está correta?"
+    options:
+      - { id: a, text: "ação calculada ao longo da trajetória como função das coordenadas finais e do tempo" }
+      - { id: b, text: "equação diferencial parcial para a função principal de Hamilton" }
+      - { id: c, text: "coordenadas canônicas com momento de ação constante e ângulo variando linearmente no tempo" }
+      - { id: d, text: "equação de autovalores da hamiltoniana independente do tempo" }
+    answer: b
+    explanation: "Equação de Hamilton–Jacobi: equação diferencial parcial para a função principal de Hamilton."
+
+  - id: fis-mecanica-analitica-equacao-hamilton-jacobi-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacao-hamilton-jacobi]
+    statement: "Equação de Hamilton–Jacobi: equação diferencial parcial para a função principal de Hamilton."
+    answer: true
+    explanation: "Correto. Equação de Hamilton–Jacobi: equação diferencial parcial para a função principal de Hamilton."
+
+  - id: fis-mecanica-analitica-equacao-hamilton-jacobi-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-equacao-hamilton-jacobi]
+    statement: "Qual conceito corresponde à descrição: equação diferencial parcial para a função principal de Hamilton?"
+    options:
+      - { id: a, text: "Função principal de Hamilton" }
+      - { id: b, text: "Variáveis de ação–ângulo" }
+      - { id: c, text: "Coordenadas generalizadas" }
+      - { id: d, text: "Equação de Hamilton–Jacobi" }
+    answer: d
+    explanation: "A descrição corresponde a Equação de Hamilton–Jacobi: equação diferencial parcial para a função principal de Hamilton."
+
+  - id: fis-mecanica-analitica-equacao-hamilton-jacobi-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-equacao-hamilton-jacobi]
+    statement: "Equação de Hamilton–Jacobi: equação de autovalores da hamiltoniana independente do tempo."
+    answer: false
+    explanation: "Incorreto. Equação de Hamilton–Jacobi: equação diferencial parcial para a função principal de Hamilton. A formulação \"equação de autovalores da hamiltoniana independente do tempo\" é um erro comum."
+
+  - id: fis-mecanica-analitica-equacao-hamilton-jacobi-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacao-hamilton-jacobi]
+    statement: "Em relação a Função principal de Hamilton, qual afirmação está correta?"
+    options:
+      - { id: a, text: "equação diferencial parcial para a função principal de Hamilton" }
+      - { id: b, text: "coordenadas canônicas com momento de ação constante e ângulo variando linearmente no tempo" }
+      - { id: c, text: "ação calculada ao longo da trajetória como função das coordenadas finais e do tempo" }
+      - { id: d, text: "hamiltoniana expressa em função do ângulo" }
+    answer: c
+    explanation: "Função principal de Hamilton: ação calculada ao longo da trajetória como função das coordenadas finais e do tempo."
+
+  - id: fis-mecanica-analitica-equacao-hamilton-jacobi-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacao-hamilton-jacobi]
+    statement: "Função principal de Hamilton: ação calculada ao longo da trajetória como função das coordenadas finais e do tempo."
+    answer: true
+    explanation: "Correto. Função principal de Hamilton: ação calculada ao longo da trajetória como função das coordenadas finais e do tempo."
+
+  - id: fis-mecanica-analitica-equacao-hamilton-jacobi-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-equacao-hamilton-jacobi]
+    statement: "Qual conceito corresponde à descrição: ação calculada ao longo da trajetória como função das coordenadas finais e do tempo?"
+    options:
+      - { id: a, text: "Variáveis de ação–ângulo" }
+      - { id: b, text: "Coordenadas generalizadas" }
+      - { id: c, text: "Equação de Hamilton–Jacobi" }
+      - { id: d, text: "Função principal de Hamilton" }
+    answer: d
+    explanation: "A descrição corresponde a Função principal de Hamilton: ação calculada ao longo da trajetória como função das coordenadas finais e do tempo."
+
+  - id: fis-mecanica-analitica-equacao-hamilton-jacobi-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-equacao-hamilton-jacobi]
+    statement: "Função principal de Hamilton: hamiltoniana expressa em função do ângulo."
+    answer: false
+    explanation: "Incorreto. Função principal de Hamilton: ação calculada ao longo da trajetória como função das coordenadas finais e do tempo. A formulação \"hamiltoniana expressa em função do ângulo\" é um erro comum."
+
+  - id: fis-mecanica-analitica-equacao-hamilton-jacobi-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacao-hamilton-jacobi]
+    statement: "Em relação a Variáveis de ação–ângulo, qual afirmação está correta?"
+    options:
+      - { id: a, text: "equação diferencial parcial para a função principal de Hamilton" }
+      - { id: b, text: "coordenadas canônicas com momento de ação constante e ângulo variando linearmente no tempo" }
+      - { id: c, text: "coordenadas cartesianas de um sistema periódico" }
+      - { id: d, text: "ação calculada ao longo da trajetória como função das coordenadas finais e do tempo" }
+    answer: b
+    explanation: "Variáveis de ação–ângulo: coordenadas canônicas com momento de ação constante e ângulo variando linearmente no tempo."
+
+  - id: fis-mecanica-analitica-equacao-hamilton-jacobi-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-equacao-hamilton-jacobi]
+    statement: "Variáveis de ação–ângulo: coordenadas canônicas com momento de ação constante e ângulo variando linearmente no tempo."
+    answer: true
+    explanation: "Correto. Variáveis de ação–ângulo: coordenadas canônicas com momento de ação constante e ângulo variando linearmente no tempo."
+
+  - id: fis-mecanica-analitica-simetrias-teorema-noether-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-analitica-simetrias-teorema-noether]
+    statement: "Uma partícula de massa $m = 5$ kg se move com velocidade $v = 7$ m/s. Pela simetria de translação espacial, calcule o momento linear conservado em kg m/s. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 35
+    explanation: "$p = m v = 5 \\cdot 7 = 35$ kg m/s."
+
+  - id: fis-mecanica-analitica-simetrias-teorema-noether-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-simetrias-teorema-noether]
+    statement: "Em relação a Teorema de Noether, qual afirmação está correta?"
+    options:
+      - { id: a, text: "família de transformações parametrizadas de forma contínua que deixa a ação invariante" }
+      - { id: b, text: "cada quantidade conservada gera uma força generalizada" }
+      - { id: c, text: "cada simetria contínua da ação gera uma quantidade conservada" }
+      - { id: d, text: "quantidade conservada associada a uma simetria contínua" }
+    answer: c
+    explanation: "Teorema de Noether: cada simetria contínua da ação gera uma quantidade conservada."
+
+  - id: fis-mecanica-analitica-simetrias-teorema-noether-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-simetrias-teorema-noether]
+    statement: "Teorema de Noether: cada simetria contínua da ação gera uma quantidade conservada."
+    answer: true
+    explanation: "Correto. Teorema de Noether: cada simetria contínua da ação gera uma quantidade conservada."
+
+  - id: fis-mecanica-analitica-simetrias-teorema-noether-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-simetrias-teorema-noether]
+    statement: "Qual conceito corresponde à descrição: cada simetria contínua da ação gera uma quantidade conservada?"
+    options:
+      - { id: a, text: "Simetria contínua" }
+      - { id: b, text: "Carga de Noether" }
+      - { id: c, text: "Teorema de Noether" }
+      - { id: d, text: "Translação no tempo" }
+    answer: c
+    explanation: "A descrição corresponde a Teorema de Noether: cada simetria contínua da ação gera uma quantidade conservada."
+
+  - id: fis-mecanica-analitica-simetrias-teorema-noether-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-simetrias-teorema-noether]
+    statement: "Teorema de Noether: cada quantidade conservada gera uma força generalizada."
+    answer: false
+    explanation: "Incorreto. Teorema de Noether: cada simetria contínua da ação gera uma quantidade conservada. A formulação \"cada quantidade conservada gera uma força generalizada\" é um erro comum."
+
+  - id: fis-mecanica-analitica-simetrias-teorema-noether-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-simetrias-teorema-noether]
+    statement: "Em relação a Simetria contínua, qual afirmação está correta?"
+    options:
+      - { id: a, text: "transformação discreta como uma reflexão espacial" }
+      - { id: b, text: "quantidade conservada associada a uma simetria contínua" }
+      - { id: c, text: "simetria que corresponde à conservação da energia" }
+      - { id: d, text: "família de transformações parametrizadas de forma contínua que deixa a ação invariante" }
+    answer: d
+    explanation: "Simetria contínua: família de transformações parametrizadas de forma contínua que deixa a ação invariante."
+
+  - id: fis-mecanica-analitica-simetrias-teorema-noether-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-simetrias-teorema-noether]
+    statement: "Simetria contínua: família de transformações parametrizadas de forma contínua que deixa a ação invariante."
+    answer: true
+    explanation: "Correto. Simetria contínua: família de transformações parametrizadas de forma contínua que deixa a ação invariante."
+
+  - id: fis-mecanica-analitica-simetrias-teorema-noether-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-simetrias-teorema-noether]
+    statement: "Qual conceito corresponde à descrição: família de transformações parametrizadas de forma contínua que deixa a ação invariante?"
+    options:
+      - { id: a, text: "Teorema de Noether" }
+      - { id: b, text: "Carga de Noether" }
+      - { id: c, text: "Translação no tempo" }
+      - { id: d, text: "Simetria contínua" }
+    answer: d
+    explanation: "A descrição corresponde a Simetria contínua: família de transformações parametrizadas de forma contínua que deixa a ação invariante."
+
+  - id: fis-mecanica-analitica-simetrias-teorema-noether-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-simetrias-teorema-noether]
+    statement: "Simetria contínua: transformação discreta como uma reflexão espacial."
+    answer: false
+    explanation: "Incorreto. Simetria contínua: família de transformações parametrizadas de forma contínua que deixa a ação invariante. A formulação \"transformação discreta como uma reflexão espacial\" é um erro comum."
+
+  - id: fis-mecanica-analitica-simetrias-teorema-noether-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-simetrias-teorema-noether]
+    statement: "Em relação a Carga de Noether, qual afirmação está correta?"
+    options:
+      - { id: a, text: "cada simetria contínua da ação gera uma quantidade conservada" }
+      - { id: b, text: "quantidade conservada associada a uma simetria contínua" }
+      - { id: c, text: "simetria que corresponde à conservação da energia" }
+      - { id: d, text: "parâmetro da transformação de simetria" }
+    answer: b
+    explanation: "Carga de Noether: quantidade conservada associada a uma simetria contínua."
+
+  - id: fis-mecanica-analitica-pequenas-oscilacoes-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-analitica-pequenas-oscilacoes]
+    statement: "Um oscilador linearizado tem massa $m = 1$ kg e rigidez $k = 25$ N/m. Calcule a frequência angular $\\omega = \\sqrt{k/m}$ em rad/s. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "$\\omega = \\sqrt{k/m} = \\sqrt{25/1} = 5$ rad/s."
+
+  - id: fis-mecanica-analitica-pequenas-oscilacoes-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-pequenas-oscilacoes]
+    statement: "Em relação a Aproximação harmônica, qual afirmação está correta?"
+    options:
+      - { id: a, text: "ponto em que a força se anula e o hessiano do potencial é definido positivo" }
+      - { id: b, text: "substituição do potencial por uma reta tangente em qualquer ponto" }
+      - { id: c, text: "expansão do potencial até segunda ordem em torno de um equilíbrio estável" }
+      - { id: d, text: "matriz das segundas derivadas do potencial que define as frequências" }
+    answer: c
+    explanation: "Aproximação harmônica: expansão do potencial até segunda ordem em torno de um equilíbrio estável."
+
+  - id: fis-mecanica-analitica-pequenas-oscilacoes-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-pequenas-oscilacoes]
+    statement: "Aproximação harmônica: expansão do potencial até segunda ordem em torno de um equilíbrio estável."
+    answer: true
+    explanation: "Correto. Aproximação harmônica: expansão do potencial até segunda ordem em torno de um equilíbrio estável."
+
+  - id: fis-mecanica-analitica-pequenas-oscilacoes-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-pequenas-oscilacoes]
+    statement: "Qual conceito corresponde à descrição: expansão do potencial até segunda ordem em torno de um equilíbrio estável?"
+    options:
+      - { id: a, text: "Equilíbrio estável" }
+      - { id: b, text: "Coordenadas generalizadas" }
+      - { id: c, text: "Matriz hessiana" }
+      - { id: d, text: "Aproximação harmônica" }
+    answer: d
+    explanation: "A descrição corresponde a Aproximação harmônica: expansão do potencial até segunda ordem em torno de um equilíbrio estável."
+
+  - id: fis-mecanica-analitica-pequenas-oscilacoes-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-pequenas-oscilacoes]
+    statement: "Aproximação harmônica: substituição do potencial por uma reta tangente em qualquer ponto."
+    answer: false
+    explanation: "Incorreto. Aproximação harmônica: expansão do potencial até segunda ordem em torno de um equilíbrio estável. A formulação \"substituição do potencial por uma reta tangente em qualquer ponto\" é um erro comum."
+
+  - id: fis-mecanica-analitica-pequenas-oscilacoes-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-pequenas-oscilacoes]
+    statement: "Em relação a Matriz hessiana, qual afirmação está correta?"
+    options:
+      - { id: a, text: "matriz das primeiras derivadas que define a força" }
+      - { id: b, text: "expansão do potencial até segunda ordem em torno de um equilíbrio estável" }
+      - { id: c, text: "matriz das segundas derivadas do potencial que define as frequências" }
+      - { id: d, text: "ponto em que a força se anula e o hessiano do potencial é definido positivo" }
+    answer: c
+    explanation: "Matriz hessiana: matriz das segundas derivadas do potencial que define as frequências."
+
+  - id: fis-mecanica-analitica-pequenas-oscilacoes-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-pequenas-oscilacoes]
+    statement: "Matriz hessiana: matriz das segundas derivadas do potencial que define as frequências."
+    answer: true
+    explanation: "Correto. Matriz hessiana: matriz das segundas derivadas do potencial que define as frequências."
+
+  - id: fis-mecanica-analitica-pequenas-oscilacoes-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-pequenas-oscilacoes]
+    statement: "Qual conceito corresponde à descrição: matriz das segundas derivadas do potencial que define as frequências?"
+    options:
+      - { id: a, text: "Aproximação harmônica" }
+      - { id: b, text: "Equilíbrio estável" }
+      - { id: c, text: "Matriz hessiana" }
+      - { id: d, text: "Coordenadas generalizadas" }
+    answer: c
+    explanation: "A descrição corresponde a Matriz hessiana: matriz das segundas derivadas do potencial que define as frequências."
+
+  - id: fis-mecanica-analitica-pequenas-oscilacoes-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-pequenas-oscilacoes]
+    statement: "Matriz hessiana: matriz das primeiras derivadas que define a força."
+    answer: false
+    explanation: "Incorreto. Matriz hessiana: matriz das segundas derivadas do potencial que define as frequências. A formulação \"matriz das primeiras derivadas que define a força\" é um erro comum."
+
+  - id: fis-mecanica-analitica-pequenas-oscilacoes-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-pequenas-oscilacoes]
+    statement: "Em relação a Equilíbrio estável, qual afirmação está correta?"
+    options:
+      - { id: a, text: "ponto em que a velocidade do sistema se anula instantaneamente" }
+      - { id: b, text: "matriz das segundas derivadas do potencial que define as frequências" }
+      - { id: c, text: "expansão do potencial até segunda ordem em torno de um equilíbrio estável" }
+      - { id: d, text: "ponto em que a força se anula e o hessiano do potencial é definido positivo" }
+    answer: d
+    explanation: "Equilíbrio estável: ponto em que a força se anula e o hessiano do potencial é definido positivo."
+
+  - id: fis-mecanica-analitica-modos-normais-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-analitica-modos-normais]
+    statement: "Duas massas iguais $m = 2$ kg ligadas por molas de rigidez $k = 8$ N/m apresentam um modo simétrico com $\\omega = \\sqrt{k/m}$. Calcule essa frequência em rad/s. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$\\omega = \\sqrt{8/2} = 2$ rad/s."
+
+  - id: fis-mecanica-analitica-modos-normais-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-modos-normais]
+    statement: "Em relação a Modo normal, qual afirmação está correta?"
+    options:
+      - { id: a, text: "solução harmônica em que todas as coordenadas oscilam com a mesma frequência" }
+      - { id: b, text: "combinação linear de coordenadas que desacopla as equações do movimento" }
+      - { id: c, text: "movimento em que apenas uma coordenada se desloca, com as demais paradas" }
+      - { id: d, text: "raízes do problema de autovalores $\\det(V - \\omega^2 M) = 0$" }
+    answer: a
+    explanation: "Modo normal: solução harmônica em que todas as coordenadas oscilam com a mesma frequência."
+
+  - id: fis-mecanica-analitica-modos-normais-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-modos-normais]
+    statement: "Modo normal: solução harmônica em que todas as coordenadas oscilam com a mesma frequência."
+    answer: true
+    explanation: "Correto. Modo normal: solução harmônica em que todas as coordenadas oscilam com a mesma frequência."
+
+  - id: fis-mecanica-analitica-modos-normais-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-modos-normais]
+    statement: "Qual conceito corresponde à descrição: solução harmônica em que todas as coordenadas oscilam com a mesma frequência?"
+    options:
+      - { id: a, text: "Coordenadas generalizadas" }
+      - { id: b, text: "Frequências normais" }
+      - { id: c, text: "Coordenadas normais" }
+      - { id: d, text: "Modo normal" }
+    answer: d
+    explanation: "A descrição corresponde a Modo normal: solução harmônica em que todas as coordenadas oscilam com a mesma frequência."
+
+  - id: fis-mecanica-analitica-modos-normais-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-modos-normais]
+    statement: "Modo normal: movimento em que apenas uma coordenada se desloca, com as demais paradas."
+    answer: false
+    explanation: "Incorreto. Modo normal: solução harmônica em que todas as coordenadas oscilam com a mesma frequência. A formulação \"movimento em que apenas uma coordenada se desloca, com as demais paradas\" é um erro comum."
+
+  - id: fis-mecanica-analitica-modos-normais-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-modos-normais]
+    statement: "Em relação a Frequências normais, qual afirmação está correta?"
+    options:
+      - { id: a, text: "raízes do problema de autovalores $\\det(V - \\omega^2 M) = 0$" }
+      - { id: b, text: "solução harmônica em que todas as coordenadas oscilam com a mesma frequência" }
+      - { id: c, text: "frequências obtidas apenas do traço da matriz de massa" }
+      - { id: d, text: "combinação linear de coordenadas que desacopla as equações do movimento" }
+    answer: a
+    explanation: "Frequências normais: raízes do problema de autovalores $\\det(V - \\omega^2 M) = 0$."
+
+  - id: fis-mecanica-analitica-modos-normais-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-modos-normais]
+    statement: "Frequências normais: raízes do problema de autovalores $\\det(V - \\omega^2 M) = 0$."
+    answer: true
+    explanation: "Correto. Frequências normais: raízes do problema de autovalores $\\det(V - \\omega^2 M) = 0$."
+
+  - id: fis-mecanica-analitica-modos-normais-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-modos-normais]
+    statement: "Qual conceito corresponde à descrição: raízes do problema de autovalores $\\det(V - \\omega^2 M) = 0$?"
+    options:
+      - { id: a, text: "Coordenadas generalizadas" }
+      - { id: b, text: "Frequências normais" }
+      - { id: c, text: "Modo normal" }
+      - { id: d, text: "Coordenadas normais" }
+    answer: b
+    explanation: "A descrição corresponde a Frequências normais: raízes do problema de autovalores $\\det(V - \\omega^2 M) = 0$."
+
+  - id: fis-mecanica-analitica-modos-normais-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-modos-normais]
+    statement: "Frequências normais: frequências obtidas apenas do traço da matriz de massa."
+    answer: false
+    explanation: "Incorreto. Frequências normais: raízes do problema de autovalores $\\det(V - \\omega^2 M) = 0$. A formulação \"frequências obtidas apenas do traço da matriz de massa\" é um erro comum."
+
+  - id: fis-mecanica-analitica-modos-normais-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-modos-normais]
+    statement: "Em relação a Coordenadas normais, qual afirmação está correta?"
+    options:
+      - { id: a, text: "raízes do problema de autovalores $\\det(V - \\omega^2 M) = 0$" }
+      - { id: b, text: "coordenadas cartesianas originais do problema acoplado" }
+      - { id: c, text: "combinação linear de coordenadas que desacopla as equações do movimento" }
+      - { id: d, text: "solução harmônica em que todas as coordenadas oscilam com a mesma frequência" }
+    answer: c
+    explanation: "Coordenadas normais: combinação linear de coordenadas que desacopla as equações do movimento."
+
+  - id: fis-mecanica-analitica-espaco-de-fases-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-espaco-de-fases]
+    statement: "Em relação a Fluxo hamiltoniano, qual afirmação está correta?"
+    options:
+      - { id: a, text: "movimento de um fluido real nas coordenadas generalizadas" }
+      - { id: b, text: "conjunto de pontos do espaço de fase com a mesma energia acessível a um sistema conservativo" }
+      - { id: c, text: "família de trajetórias no espaço de fase gerada pelas equações de Hamilton" }
+      - { id: d, text: "a densidade de pontos no espaço de fase se conserva ao longo do fluxo hamiltoniano" }
+    answer: c
+    explanation: "Fluxo hamiltoniano: família de trajetórias no espaço de fase gerada pelas equações de Hamilton."
+
+  - id: fis-mecanica-analitica-espaco-de-fases-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-espaco-de-fases]
+    statement: "Fluxo hamiltoniano: família de trajetórias no espaço de fase gerada pelas equações de Hamilton."
+    answer: true
+    explanation: "Correto. Fluxo hamiltoniano: família de trajetórias no espaço de fase gerada pelas equações de Hamilton."
+
+  - id: fis-mecanica-analitica-espaco-de-fases-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-espaco-de-fases]
+    statement: "Qual conceito corresponde à descrição: família de trajetórias no espaço de fase gerada pelas equações de Hamilton?"
+    options:
+      - { id: a, text: "Teorema de Liouville" }
+      - { id: b, text: "Fluxo hamiltoniano" }
+      - { id: c, text: "Coordenadas generalizadas" }
+      - { id: d, text: "Superfície de energia" }
+    answer: b
+    explanation: "A descrição corresponde a Fluxo hamiltoniano: família de trajetórias no espaço de fase gerada pelas equações de Hamilton."
+
+  - id: fis-mecanica-analitica-espaco-de-fases-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-espaco-de-fases]
+    statement: "Fluxo hamiltoniano: movimento de um fluido real nas coordenadas generalizadas."
+    answer: false
+    explanation: "Incorreto. Fluxo hamiltoniano: família de trajetórias no espaço de fase gerada pelas equações de Hamilton. A formulação \"movimento de um fluido real nas coordenadas generalizadas\" é um erro comum."
+
+  - id: fis-mecanica-analitica-espaco-de-fases-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-espaco-de-fases]
+    statement: "Em relação a Teorema de Liouville, qual afirmação está correta?"
+    options:
+      - { id: a, text: "família de trajetórias no espaço de fase gerada pelas equações de Hamilton" }
+      - { id: b, text: "a densidade de pontos no espaço de fase se conserva ao longo do fluxo hamiltoniano" }
+      - { id: c, text: "a energia de um sistema isolado decresce ao longo do fluxo" }
+      - { id: d, text: "conjunto de pontos do espaço de fase com a mesma energia acessível a um sistema conservativo" }
+    answer: b
+    explanation: "Teorema de Liouville: a densidade de pontos no espaço de fase se conserva ao longo do fluxo hamiltoniano."
+
+  - id: fis-mecanica-analitica-espaco-de-fases-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-espaco-de-fases]
+    statement: "Teorema de Liouville: a densidade de pontos no espaço de fase se conserva ao longo do fluxo hamiltoniano."
+    answer: true
+    explanation: "Correto. Teorema de Liouville: a densidade de pontos no espaço de fase se conserva ao longo do fluxo hamiltoniano."
+
+  - id: fis-mecanica-analitica-espaco-de-fases-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-espaco-de-fases]
+    statement: "Qual conceito corresponde à descrição: a densidade de pontos no espaço de fase se conserva ao longo do fluxo hamiltoniano?"
+    options:
+      - { id: a, text: "Superfície de energia" }
+      - { id: b, text: "Fluxo hamiltoniano" }
+      - { id: c, text: "Coordenadas generalizadas" }
+      - { id: d, text: "Teorema de Liouville" }
+    answer: d
+    explanation: "A descrição corresponde a Teorema de Liouville: a densidade de pontos no espaço de fase se conserva ao longo do fluxo hamiltoniano."
+
+  - id: fis-mecanica-analitica-espaco-de-fases-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-espaco-de-fases]
+    statement: "Teorema de Liouville: a energia de um sistema isolado decresce ao longo do fluxo."
+    answer: false
+    explanation: "Incorreto. Teorema de Liouville: a densidade de pontos no espaço de fase se conserva ao longo do fluxo hamiltoniano. A formulação \"a energia de um sistema isolado decresce ao longo do fluxo\" é um erro comum."
+
+  - id: fis-mecanica-analitica-espaco-de-fases-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-espaco-de-fases]
+    statement: "Em relação a Superfície de energia, qual afirmação está correta?"
+    options:
+      - { id: a, text: "curva no espaço de configuração onde o potencial é máximo" }
+      - { id: b, text: "conjunto de pontos do espaço de fase com a mesma energia acessível a um sistema conservativo" }
+      - { id: c, text: "família de trajetórias no espaço de fase gerada pelas equações de Hamilton" }
+      - { id: d, text: "a densidade de pontos no espaço de fase se conserva ao longo do fluxo hamiltoniano" }
+    answer: b
+    explanation: "Superfície de energia: conjunto de pontos do espaço de fase com a mesma energia acessível a um sistema conservativo."
+
+  - id: fis-mecanica-analitica-espaco-de-fases-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-espaco-de-fases]
+    statement: "Superfície de energia: conjunto de pontos do espaço de fase com a mesma energia acessível a um sistema conservativo."
+    answer: true
+    explanation: "Correto. Superfície de energia: conjunto de pontos do espaço de fase com a mesma energia acessível a um sistema conservativo."
+
+  - id: fis-mecanica-analitica-teoria-classica-de-campos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-teoria-classica-de-campos]
+    statement: "Em relação a Densidade lagrangiana, qual afirmação está correta?"
+    options:
+      - { id: a, text: "função cuja integral no espaço e no tempo define a ação de um campo" }
+      - { id: b, text: "equação de movimento obtida variando o campo em cada ponto do espaço-tempo" }
+      - { id: c, text: "quantidade conservada associada à invariância por translações do campo" }
+      - { id: d, text: "energia por unidade de volume de um campo conservativo" }
+    answer: a
+    explanation: "Densidade lagrangiana: função cuja integral no espaço e no tempo define a ação de um campo."
+
+  - id: fis-mecanica-analitica-teoria-classica-de-campos-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-teoria-classica-de-campos]
+    statement: "Densidade lagrangiana: função cuja integral no espaço e no tempo define a ação de um campo."
+    answer: true
+    explanation: "Correto. Densidade lagrangiana: função cuja integral no espaço e no tempo define a ação de um campo."
+
+  - id: fis-mecanica-analitica-teoria-classica-de-campos-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-teoria-classica-de-campos]
+    statement: "Qual conceito corresponde à descrição: função cuja integral no espaço e no tempo define a ação de um campo?"
+    options:
+      - { id: a, text: "Densidade lagrangiana" }
+      - { id: b, text: "Tensor momento–energia" }
+      - { id: c, text: "Equação de Euler–Lagrange para campos" }
+      - { id: d, text: "Coordenadas generalizadas" }
+    answer: a
+    explanation: "A descrição corresponde a Densidade lagrangiana: função cuja integral no espaço e no tempo define a ação de um campo."
+
+  - id: fis-mecanica-analitica-teoria-classica-de-campos-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-teoria-classica-de-campos]
+    statement: "Densidade lagrangiana: energia por unidade de volume de um campo conservativo."
+    answer: false
+    explanation: "Incorreto. Densidade lagrangiana: função cuja integral no espaço e no tempo define a ação de um campo. A formulação \"energia por unidade de volume de um campo conservativo\" é um erro comum."
+
+  - id: fis-mecanica-analitica-teoria-classica-de-campos-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-teoria-classica-de-campos]
+    statement: "Em relação a Equação de Euler–Lagrange para campos, qual afirmação está correta?"
+    options:
+      - { id: a, text: "equação que vale apenas para partículas puntiformes" }
+      - { id: b, text: "função cuja integral no espaço e no tempo define a ação de um campo" }
+      - { id: c, text: "equação de movimento obtida variando o campo em cada ponto do espaço-tempo" }
+      - { id: d, text: "quantidade conservada associada à invariância por translações do campo" }
+    answer: c
+    explanation: "Equação de Euler–Lagrange para campos: equação de movimento obtida variando o campo em cada ponto do espaço-tempo."
+
+  - id: fis-mecanica-analitica-teoria-classica-de-campos-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-teoria-classica-de-campos]
+    statement: "Equação de Euler–Lagrange para campos: equação de movimento obtida variando o campo em cada ponto do espaço-tempo."
+    answer: true
+    explanation: "Correto. Equação de Euler–Lagrange para campos: equação de movimento obtida variando o campo em cada ponto do espaço-tempo."
+
+  - id: fis-mecanica-analitica-teoria-classica-de-campos-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-analitica-teoria-classica-de-campos]
+    statement: "Qual conceito corresponde à descrição: equação de movimento obtida variando o campo em cada ponto do espaço-tempo?"
+    options:
+      - { id: a, text: "Coordenadas generalizadas" }
+      - { id: b, text: "Densidade lagrangiana" }
+      - { id: c, text: "Tensor momento–energia" }
+      - { id: d, text: "Equação de Euler–Lagrange para campos" }
+    answer: d
+    explanation: "A descrição corresponde a Equação de Euler–Lagrange para campos: equação de movimento obtida variando o campo em cada ponto do espaço-tempo."
+
+  - id: fis-mecanica-analitica-teoria-classica-de-campos-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-analitica-teoria-classica-de-campos]
+    statement: "Equação de Euler–Lagrange para campos: equação que vale apenas para partículas puntiformes."
+    answer: false
+    explanation: "Incorreto. Equação de Euler–Lagrange para campos: equação de movimento obtida variando o campo em cada ponto do espaço-tempo. A formulação \"equação que vale apenas para partículas puntiformes\" é um erro comum."
+
+  - id: fis-mecanica-analitica-teoria-classica-de-campos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-analitica-teoria-classica-de-campos]
+    statement: "Em relação a Tensor momento–energia, qual afirmação está correta?"
+    options:
+      - { id: a, text: "quantidade conservada associada à invariância por translações do campo" }
+      - { id: b, text: "função cuja integral no espaço e no tempo define a ação de um campo" }
+      - { id: c, text: "tensor que mede apenas a massa inercial de uma partícula" }
+      - { id: d, text: "equação de movimento obtida variando o campo em cada ponto do espaço-tempo" }
+    answer: a
+    explanation: "Tensor momento–energia: quantidade conservada associada à invariância por translações do campo."
+
+  - id: fis-mecanica-analitica-teoria-classica-de-campos-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-analitica-teoria-classica-de-campos]
+    statement: "Tensor momento–energia: quantidade conservada associada à invariância por translações do campo."
+    answer: true
+    explanation: "Correto. Tensor momento–energia: quantidade conservada associada à invariância por translações do campo."

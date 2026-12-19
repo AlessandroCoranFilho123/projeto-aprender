@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: teoria-literatura-critica
+order_index: 31
+title: "Teoria da literatura e crítica contemporânea"
+description: "Trilha universitária de teoria literária: mimese e gêneros, formalismo russo, estruturalismo, materialismo cultural, psicanálise, pós-estruturalismo, feminismo, pós-colonialismo e estética da recepção."
+
+resources:
+  - title: "Wikipédia — Teoria da literatura"
+    url: "https://pt.wikipedia.org/wiki/Teoria_da_literatura"
+    kind: article
+  - title: "Wikipédia — Crítica literária"
+    url: "https://pt.wikipedia.org/wiki/Cr%C3%ADtica_liter%C3%A1ria"
+    kind: article
+
+skills:
+  - id: por-tlit-mimese
+    name: "Mimese e representação"
+    description: "Distinguir mimese, verossimilhança e ficção."
+    order_index: 201
+    prerequisites: []
+
+  - id: por-tlit-generos-literarios
+    name: "Gêneros literários"
+    description: "Caracterizar modos lírico, épico e dramático."
+    order_index: 203
+    prerequisites: [por-tlit-mimese]
+
+  - id: por-tlit-formalismo-russo
+    name: "Formalismo russo"
+    description: "Explicar literariedade, estranhamento e função construtiva."
+    order_index: 301
+    prerequisites: [por-tlit-generos-literarios]
+
+  - id: por-tlit-estruturalismo-literario
+    name: "Estruturalismo literário"
+    description: "Analisar funções e códigos da narrativa."
+    order_index: 302
+    prerequisites: [por-tlit-formalismo-russo]
+
+  - id: por-tlit-narratologia-estrutural
+    name: "Narratologia estrutural"
+    description: "Distinguir história, discurso, analepse e prolepse."
+    order_index: 303
+    prerequisites: [por-tlit-estruturalismo-literario]
+
+  - id: por-tlit-materialismo-cultural
+    name: "Materialismo cultural"
+    description: "Relacionar obras, hegemonia e contradições sociais."
+    order_index: 304
+    prerequisites: [por-tlit-narratologia-estrutural]
+
+  - id: por-tlit-psicanalise-literaria
+    name: "Psicanálise e literatura"
+    description: "Aplicar noções de inconsciente, sintoma e recalque."
+    order_index: 305
+    prerequisites: [por-tlit-materialismo-cultural]
+
+  - id: por-tlit-pos-estruturalismo
+    name: "Pós-estruturalismo"
+    description: "Compreender desconstrução, suplemento e rede textual."
+    order_index: 306
+    prerequisites: [por-tlit-psicanalise-literaria]
+
+  - id: por-tlit-feminismo-literario
+    name: "Crítica feminista"
+    description: "Examinar gênero, cânone e escrita na literatura."
+    order_index: 307
+    prerequisites: [por-tlit-pos-estruturalismo]
+
+  - id: por-tlit-pos-colonialismo
+    name: "Pós-colonialismo"
+    description: "Estudar legados coloniais, subalternidade e mímica."
+    order_index: 308
+    prerequisites: [por-tlit-feminismo-literario]
+
+  - id: por-tlit-estetica-recepcao
+    name: "Estética da recepção"
+    description: "Analisar horizonte, leitor implícito e concretização."
+    order_index: 309
+    prerequisites: [por-tlit-pos-colonialismo]
+
+  - id: por-tlit-teoria-afetos
+    name: "Teoria dos afetos"
+    description: "Distinguir afeto, circulação e testemunho."
+    order_index: 310
+    prerequisites: [por-tlit-estetica-recepcao]
+
+  - id: por-tlit-ecocritica
+    name: "Ecocrítica"
+    description: "Analisar relações entre literatura e ambiente."
+    order_index: 311
+    prerequisites: [por-tlit-teoria-afetos]
+
+  - id: por-tlit-critica-biografica
+    name: "Crítica biográfica"
+    description: "Discutir autor empírico, ilusão biográfica e pacto."
+    order_index: 312
+    prerequisites: [por-tlit-ecocritica]
+
+  - id: por-tlit-literatura-mundo
+    name: "Literatura-mundo"
+    description: "Pensar circulação, cânone global e tradução."
+    order_index: 313
+    prerequisites: [por-tlit-critica-biografica]

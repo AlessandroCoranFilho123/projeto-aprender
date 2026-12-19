@@ -1,0 +1,24 @@
+---
+skill: fis-fisica-estatistica-gases-ideais-quanticos
+title: "Gases ideais quânticos"
+---
+
+Este tema conecta a mecânica estatística de equilíbrio à termodinâmica, passando por ensembles, funções de partição e distribuições quânticas até transições de fase.
+
+**Neste tópico:** Caracterizar gás de Fermi, gás de Bose e energia de Fermi. Este tópico pertence ao tema **Física estatística** e está no nível **avançado**.
+
+### Conceitos essenciais
+
+- **Gás de Fermi** — gás de férmions não interagentes em que a energia de Fermi separa estados ocupados.
+- **Condensado de Bose–Einstein** — ocupação macroscópica do estado fundamental de bósons abaixo da temperatura crítica.
+- **Energia de Fermi** — energia do nível mais alto ocupado a temperatura zero.
+
+### Fórmulas e propriedades
+
+- $E_F = \frac{\hbar^2 k_F^2}{2m}$.
+
+### Exemplo
+
+**Pergunta:** Em relação a Gás de Fermi, qual afirmação está correta?
+
+**Resolução:** Gás de Fermi: gás de férmions não interagentes em que a energia de Fermi separa estados ocupados.

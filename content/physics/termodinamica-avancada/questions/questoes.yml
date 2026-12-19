@@ -1,0 +1,1595 @@
+questions:
+  - id: fis-termodinamica-avancada-trabalho-e-calor-g01
+    type: numeric
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-trabalho-e-calor]
+    statement: "Um gás se expande a pressão constante $p = 10$ Pa com variação de volume $\\Delta V = 5$ m³. Calcule o trabalho realizado em joules. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "$W = p \\, \\Delta V = 10 \\cdot 5 = 50$ J."
+
+  - id: fis-termodinamica-avancada-trabalho-e-calor-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-termodinamica-avancada-trabalho-e-calor]
+    statement: "Em relação a Trabalho termodinâmico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "variação de entropia do sistema" }
+      - { id: b, text: "transferência de energia devida a diferença de temperatura" }
+      - { id: c, text: "integral de $p \\, dV$ em processos quase estáticos" }
+      - { id: d, text: "a variação da energia interna é o calor recebido menos o trabalho realizado" }
+    answer: c
+    explanation: "Trabalho termodinâmico: integral de $p \\, dV$ em processos quase estáticos."
+
+  - id: fis-termodinamica-avancada-trabalho-e-calor-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-trabalho-e-calor]
+    statement: "Trabalho termodinâmico: integral de $p \\, dV$ em processos quase estáticos."
+    answer: true
+    explanation: "Correto. Trabalho termodinâmico: integral de $p \\, dV$ em processos quase estáticos."
+
+  - id: fis-termodinamica-avancada-trabalho-e-calor-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-trabalho-e-calor]
+    statement: "Qual conceito corresponde à descrição: integral de $p \\, dV$ em processos quase estáticos?"
+    options:
+      - { id: a, text: "Calor" }
+      - { id: b, text: "Primeira lei" }
+      - { id: c, text: "Trabalho termodinâmico" }
+      - { id: d, text: "Processo quase estático" }
+    answer: c
+    explanation: "A descrição corresponde a Trabalho termodinâmico: integral de $p \\, dV$ em processos quase estáticos."
+
+  - id: fis-termodinamica-avancada-trabalho-e-calor-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-trabalho-e-calor]
+    statement: "Trabalho termodinâmico: variação de entropia do sistema."
+    answer: false
+    explanation: "Incorreto. Trabalho termodinâmico: integral de $p \\, dV$ em processos quase estáticos. A formulação \"variação de entropia do sistema\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-trabalho-e-calor-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-termodinamica-avancada-trabalho-e-calor]
+    statement: "Em relação a Calor, qual afirmação está correta?"
+    options:
+      - { id: a, text: "transferência de energia devida a diferença de temperatura" }
+      - { id: b, text: "energia interna total armazenada no sistema" }
+      - { id: c, text: "sequência de estados de equilíbrio infinitamente próximos" }
+      - { id: d, text: "a variação da energia interna é o calor recebido menos o trabalho realizado" }
+    answer: a
+    explanation: "Calor: transferência de energia devida a diferença de temperatura."
+
+  - id: fis-termodinamica-avancada-trabalho-e-calor-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-trabalho-e-calor]
+    statement: "Calor: transferência de energia devida a diferença de temperatura."
+    answer: true
+    explanation: "Correto. Calor: transferência de energia devida a diferença de temperatura."
+
+  - id: fis-termodinamica-avancada-trabalho-e-calor-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-trabalho-e-calor]
+    statement: "Qual conceito corresponde à descrição: transferência de energia devida a diferença de temperatura?"
+    options:
+      - { id: a, text: "Primeira lei" }
+      - { id: b, text: "Processo quase estático" }
+      - { id: c, text: "Trabalho termodinâmico" }
+      - { id: d, text: "Calor" }
+    answer: d
+    explanation: "A descrição corresponde a Calor: transferência de energia devida a diferença de temperatura."
+
+  - id: fis-termodinamica-avancada-trabalho-e-calor-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-trabalho-e-calor]
+    statement: "Calor: energia interna total armazenada no sistema."
+    answer: false
+    explanation: "Incorreto. Calor: transferência de energia devida a diferença de temperatura. A formulação \"energia interna total armazenada no sistema\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-trabalho-e-calor-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-termodinamica-avancada-trabalho-e-calor]
+    statement: "Em relação a Primeira lei, qual afirmação está correta?"
+    options:
+      - { id: a, text: "integral de $p \\, dV$ em processos quase estáticos" }
+      - { id: b, text: "a energia interna de um ciclo fechado sempre aumenta" }
+      - { id: c, text: "sequência de estados de equilíbrio infinitamente próximos" }
+      - { id: d, text: "a variação da energia interna é o calor recebido menos o trabalho realizado" }
+    answer: d
+    explanation: "Primeira lei: a variação da energia interna é o calor recebido menos o trabalho realizado."
+
+  - id: fis-termodinamica-avancada-entropia-e-segunda-lei-g01
+    type: numeric
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-entropia-e-segunda-lei]
+    statement: "Um sistema recebe $Q = 1350$ J de calor de forma reversível e isotérmica a $T = 450$ K. Calcule a variação de entropia em J/K. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "$\\Delta S = \\frac{Q}{T} = \\frac{1350}{450} = 3$ J/K."
+
+  - id: fis-termodinamica-avancada-entropia-e-segunda-lei-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-termodinamica-avancada-entropia-e-segunda-lei]
+    statement: "Em relação a Entropia, qual afirmação está correta?"
+    options:
+      - { id: a, text: "a entropia do universo não diminui em processos reais" }
+      - { id: b, text: "quantidade de calor recebido dividida pela pressão" }
+      - { id: c, text: "função de estado cuja variação em processo reversível é $dS = \\delta Q_{rev}/T$" }
+      - { id: d, text: "processo em que sistema e vizinhança podem ser restaurados ao estado inicial" }
+    answer: c
+    explanation: "Entropia: função de estado cuja variação em processo reversível é $dS = \\delta Q_{rev}/T$."
+
+  - id: fis-termodinamica-avancada-entropia-e-segunda-lei-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-entropia-e-segunda-lei]
+    statement: "Entropia: função de estado cuja variação em processo reversível é $dS = \\delta Q_{rev}/T$."
+    answer: true
+    explanation: "Correto. Entropia: função de estado cuja variação em processo reversível é $dS = \\delta Q_{rev}/T$."
+
+  - id: fis-termodinamica-avancada-entropia-e-segunda-lei-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-entropia-e-segunda-lei]
+    statement: "Qual conceito corresponde à descrição: função de estado cuja variação em processo reversível é $dS = \\delta Q_{rev}/T$?"
+    options:
+      - { id: a, text: "Entropia" }
+      - { id: b, text: "Segunda lei" }
+      - { id: c, text: "Processo reversível" }
+      - { id: d, text: "Processo irreversível" }
+    answer: a
+    explanation: "A descrição corresponde a Entropia: função de estado cuja variação em processo reversível é $dS = \\delta Q_{rev}/T$."
+
+  - id: fis-termodinamica-avancada-entropia-e-segunda-lei-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-entropia-e-segunda-lei]
+    statement: "Entropia: quantidade de calor recebido dividida pela pressão."
+    answer: false
+    explanation: "Incorreto. Entropia: função de estado cuja variação em processo reversível é $dS = \\delta Q_{rev}/T$. A formulação \"quantidade de calor recebido dividida pela pressão\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-entropia-e-segunda-lei-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-termodinamica-avancada-entropia-e-segunda-lei]
+    statement: "Em relação a Segunda lei, qual afirmação está correta?"
+    options:
+      - { id: a, text: "a entropia do universo sempre diminui em processos irreversíveis" }
+      - { id: b, text: "processo em que sistema e vizinhança podem ser restaurados ao estado inicial" }
+      - { id: c, text: "processo que gera entropia e não pode ser revertido sem deixar marca na vizinhança" }
+      - { id: d, text: "a entropia do universo não diminui em processos reais" }
+    answer: d
+    explanation: "Segunda lei: a entropia do universo não diminui em processos reais."
+
+  - id: fis-termodinamica-avancada-entropia-e-segunda-lei-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-entropia-e-segunda-lei]
+    statement: "Segunda lei: a entropia do universo não diminui em processos reais."
+    answer: true
+    explanation: "Correto. Segunda lei: a entropia do universo não diminui em processos reais."
+
+  - id: fis-termodinamica-avancada-entropia-e-segunda-lei-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-entropia-e-segunda-lei]
+    statement: "Qual conceito corresponde à descrição: a entropia do universo não diminui em processos reais?"
+    options:
+      - { id: a, text: "Processo reversível" }
+      - { id: b, text: "Processo irreversível" }
+      - { id: c, text: "Segunda lei" }
+      - { id: d, text: "Entropia" }
+    answer: c
+    explanation: "A descrição corresponde a Segunda lei: a entropia do universo não diminui em processos reais."
+
+  - id: fis-termodinamica-avancada-entropia-e-segunda-lei-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-entropia-e-segunda-lei]
+    statement: "Segunda lei: a entropia do universo sempre diminui em processos irreversíveis."
+    answer: false
+    explanation: "Incorreto. Segunda lei: a entropia do universo não diminui em processos reais. A formulação \"a entropia do universo sempre diminui em processos irreversíveis\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-entropia-e-segunda-lei-g10
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-termodinamica-avancada-entropia-e-segunda-lei]
+    statement: "Em relação a Processo reversível, qual afirmação está correta?"
+    options:
+      - { id: a, text: "processo que gera entropia e não pode ser revertido sem deixar marca na vizinhança" }
+      - { id: b, text: "processo com atrito em que o sistema nunca volta ao estado inicial" }
+      - { id: c, text: "processo em que sistema e vizinhança podem ser restaurados ao estado inicial" }
+      - { id: d, text: "função de estado cuja variação em processo reversível é $dS = \\delta Q_{rev}/T$" }
+    answer: c
+    explanation: "Processo reversível: processo em que sistema e vizinhança podem ser restaurados ao estado inicial."
+
+  - id: fis-termodinamica-avancada-relacoes-de-maxwell-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-relacoes-de-maxwell]
+    statement: "Em relação a Relações de Maxwell, qual afirmação está correta?"
+    options:
+      - { id: a, text: "relações que valem apenas para gases ideais" }
+      - { id: b, text: "$F = U - TS$, cujo diferencial é $-S\\,dT - p\\,dV$" }
+      - { id: c, text: "$G = H - TS$, cujo diferencial é $-S\\,dT + V\\,dp$" }
+      - { id: d, text: "igualdades entre derivadas segundas cruzadas dos potenciais termodinâmicos" }
+    answer: d
+    explanation: "Relações de Maxwell: igualdades entre derivadas segundas cruzadas dos potenciais termodinâmicos."
+
+  - id: fis-termodinamica-avancada-relacoes-de-maxwell-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-relacoes-de-maxwell]
+    statement: "Relações de Maxwell: igualdades entre derivadas segundas cruzadas dos potenciais termodinâmicos."
+    answer: true
+    explanation: "Correto. Relações de Maxwell: igualdades entre derivadas segundas cruzadas dos potenciais termodinâmicos."
+
+  - id: fis-termodinamica-avancada-relacoes-de-maxwell-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-relacoes-de-maxwell]
+    statement: "Qual conceito corresponde à descrição: igualdades entre derivadas segundas cruzadas dos potenciais termodinâmicos?"
+    options:
+      - { id: a, text: "Potencial de Helmholtz" }
+      - { id: b, text: "Trabalho termodinâmico" }
+      - { id: c, text: "Relações de Maxwell" }
+      - { id: d, text: "Potencial de Gibbs" }
+    answer: c
+    explanation: "A descrição corresponde a Relações de Maxwell: igualdades entre derivadas segundas cruzadas dos potenciais termodinâmicos."
+
+  - id: fis-termodinamica-avancada-relacoes-de-maxwell-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-relacoes-de-maxwell]
+    statement: "Relações de Maxwell: relações que valem apenas para gases ideais."
+    answer: false
+    explanation: "Incorreto. Relações de Maxwell: igualdades entre derivadas segundas cruzadas dos potenciais termodinâmicos. A formulação \"relações que valem apenas para gases ideais\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-relacoes-de-maxwell-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-relacoes-de-maxwell]
+    statement: "Em relação a Potencial de Gibbs, qual afirmação está correta?"
+    options:
+      - { id: a, text: "$F = U - TS$, cujo diferencial é $-S\\,dT - p\\,dV$" }
+      - { id: b, text: "energia interna expressa em função de $T$ e $p$" }
+      - { id: c, text: "$G = H - TS$, cujo diferencial é $-S\\,dT + V\\,dp$" }
+      - { id: d, text: "igualdades entre derivadas segundas cruzadas dos potenciais termodinâmicos" }
+    answer: c
+    explanation: "Potencial de Gibbs: $G = H - TS$, cujo diferencial é $-S\\,dT + V\\,dp$."
+
+  - id: fis-termodinamica-avancada-relacoes-de-maxwell-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-relacoes-de-maxwell]
+    statement: "Potencial de Gibbs: $G = H - TS$, cujo diferencial é $-S\\,dT + V\\,dp$."
+    answer: true
+    explanation: "Correto. Potencial de Gibbs: $G = H - TS$, cujo diferencial é $-S\\,dT + V\\,dp$."
+
+  - id: fis-termodinamica-avancada-relacoes-de-maxwell-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-relacoes-de-maxwell]
+    statement: "Qual conceito corresponde à descrição: $G = H - TS$, cujo diferencial é $-S\\,dT + V\\,dp$?"
+    options:
+      - { id: a, text: "Potencial de Helmholtz" }
+      - { id: b, text: "Relações de Maxwell" }
+      - { id: c, text: "Trabalho termodinâmico" }
+      - { id: d, text: "Potencial de Gibbs" }
+    answer: d
+    explanation: "A descrição corresponde a Potencial de Gibbs: $G = H - TS$, cujo diferencial é $-S\\,dT + V\\,dp$."
+
+  - id: fis-termodinamica-avancada-relacoes-de-maxwell-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-relacoes-de-maxwell]
+    statement: "Potencial de Gibbs: energia interna expressa em função de $T$ e $p$."
+    answer: false
+    explanation: "Incorreto. Potencial de Gibbs: $G = H - TS$, cujo diferencial é $-S\\,dT + V\\,dp$. A formulação \"energia interna expressa em função de $T$ e $p$\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-relacoes-de-maxwell-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-relacoes-de-maxwell]
+    statement: "Em relação a Potencial de Helmholtz, qual afirmação está correta?"
+    options:
+      - { id: a, text: "igualdades entre derivadas segundas cruzadas dos potenciais termodinâmicos" }
+      - { id: b, text: "$F = U - TS$, cujo diferencial é $-S\\,dT - p\\,dV$" }
+      - { id: c, text: "$G = H - TS$, cujo diferencial é $-S\\,dT + V\\,dp$" }
+      - { id: d, text: "entalpia expressa em função de $T$ e $S$" }
+    answer: b
+    explanation: "Potencial de Helmholtz: $F = U - TS$, cujo diferencial é $-S\\,dT - p\\,dV$."
+
+  - id: fis-termodinamica-avancada-relacoes-de-maxwell-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-relacoes-de-maxwell]
+    statement: "Potencial de Helmholtz: $F = U - TS$, cujo diferencial é $-S\\,dT - p\\,dV$."
+    answer: true
+    explanation: "Correto. Potencial de Helmholtz: $F = U - TS$, cujo diferencial é $-S\\,dT - p\\,dV$."
+
+  - id: fis-termodinamica-avancada-gases-reais-e-van-der-waals-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-gases-reais-e-van-der-waals]
+    statement: "Um gás real tem $pV = 4$ J e $nRT = 2$ J. Calcule o fator de compressibilidade $Z$. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$Z = \\frac{pV}{nRT} = \\frac{4}{2} = 2$."
+
+  - id: fis-termodinamica-avancada-gases-reais-e-van-der-waals-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-gases-reais-e-van-der-waals]
+    statement: "Em relação a Equação de van der Waals, qual afirmação está correta?"
+    options:
+      - { id: a, text: "$a$ mede a atração e $b$ o volume excluído das moléculas" }
+      - { id: b, text: "$\\left(p + \\frac{a n^2}{V^2}\\right)(V - nb) = nRT$ corrige volume finito e atração molecular" }
+      - { id: c, text: "$Z = \\frac{pV}{nRT}$ mede o desvio do comportamento ideal" }
+      - { id: d, text: "equação do gás ideal com a temperatura absoluta substituída pela pressão" }
+    answer: b
+    explanation: "Equação de van der Waals: $\\left(p + \\frac{a n^2}{V^2}\\right)(V - nb) = nRT$ corrige volume finito e atração molecular."
+
+  - id: fis-termodinamica-avancada-gases-reais-e-van-der-waals-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-gases-reais-e-van-der-waals]
+    statement: "Equação de van der Waals: $\\left(p + \\frac{a n^2}{V^2}\\right)(V - nb) = nRT$ corrige volume finito e atração molecular."
+    answer: true
+    explanation: "Correto. Equação de van der Waals: $\\left(p + \\frac{a n^2}{V^2}\\right)(V - nb) = nRT$ corrige volume finito e atração molecular."
+
+  - id: fis-termodinamica-avancada-gases-reais-e-van-der-waals-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-gases-reais-e-van-der-waals]
+    statement: "Qual conceito corresponde à descrição: $\\left(p + \\frac{a n^2}{V^2}\\right)(V - nb) = nRT$ corrige volume finito e atração molecular?"
+    options:
+      - { id: a, text: "Trabalho termodinâmico" }
+      - { id: b, text: "Constantes de van der Waals" }
+      - { id: c, text: "Equação de van der Waals" }
+      - { id: d, text: "Fator de compressibilidade" }
+    answer: c
+    explanation: "A descrição corresponde a Equação de van der Waals: $\\left(p + \\frac{a n^2}{V^2}\\right)(V - nb) = nRT$ corrige volume finito e atração molecular."
+
+  - id: fis-termodinamica-avancada-gases-reais-e-van-der-waals-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-gases-reais-e-van-der-waals]
+    statement: "Equação de van der Waals: equação do gás ideal com a temperatura absoluta substituída pela pressão."
+    answer: false
+    explanation: "Incorreto. Equação de van der Waals: $\\left(p + \\frac{a n^2}{V^2}\\right)(V - nb) = nRT$ corrige volume finito e atração molecular. A formulação \"equação do gás ideal com a temperatura absoluta substituída pela pressão\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-gases-reais-e-van-der-waals-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-gases-reais-e-van-der-waals]
+    statement: "Em relação a Fator de compressibilidade, qual afirmação está correta?"
+    options:
+      - { id: a, text: "$Z = \\frac{pV}{nRT}$ mede o desvio do comportamento ideal" }
+      - { id: b, text: "razão entre entalpia e energia interna do gás" }
+      - { id: c, text: "$\\left(p + \\frac{a n^2}{V^2}\\right)(V - nb) = nRT$ corrige volume finito e atração molecular" }
+      - { id: d, text: "$a$ mede a atração e $b$ o volume excluído das moléculas" }
+    answer: a
+    explanation: "Fator de compressibilidade: $Z = \\frac{pV}{nRT}$ mede o desvio do comportamento ideal."
+
+  - id: fis-termodinamica-avancada-gases-reais-e-van-der-waals-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-gases-reais-e-van-der-waals]
+    statement: "Fator de compressibilidade: $Z = \\frac{pV}{nRT}$ mede o desvio do comportamento ideal."
+    answer: true
+    explanation: "Correto. Fator de compressibilidade: $Z = \\frac{pV}{nRT}$ mede o desvio do comportamento ideal."
+
+  - id: fis-termodinamica-avancada-gases-reais-e-van-der-waals-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-gases-reais-e-van-der-waals]
+    statement: "Qual conceito corresponde à descrição: $Z = \\frac{pV}{nRT}$ mede o desvio do comportamento ideal?"
+    options:
+      - { id: a, text: "Fator de compressibilidade" }
+      - { id: b, text: "Constantes de van der Waals" }
+      - { id: c, text: "Trabalho termodinâmico" }
+      - { id: d, text: "Equação de van der Waals" }
+    answer: a
+    explanation: "A descrição corresponde a Fator de compressibilidade: $Z = \\frac{pV}{nRT}$ mede o desvio do comportamento ideal."
+
+  - id: fis-termodinamica-avancada-gases-reais-e-van-der-waals-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-gases-reais-e-van-der-waals]
+    statement: "Fator de compressibilidade: razão entre entalpia e energia interna do gás."
+    answer: false
+    explanation: "Incorreto. Fator de compressibilidade: $Z = \\frac{pV}{nRT}$ mede o desvio do comportamento ideal. A formulação \"razão entre entalpia e energia interna do gás\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-gases-reais-e-van-der-waals-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-gases-reais-e-van-der-waals]
+    statement: "Em relação a Constantes de van der Waals, qual afirmação está correta?"
+    options:
+      - { id: a, text: "$a$ mede a atração e $b$ o volume excluído das moléculas" }
+      - { id: b, text: "$a$ mede o volume molecular e $b$ a atração" }
+      - { id: c, text: "$\\left(p + \\frac{a n^2}{V^2}\\right)(V - nb) = nRT$ corrige volume finito e atração molecular" }
+      - { id: d, text: "$Z = \\frac{pV}{nRT}$ mede o desvio do comportamento ideal" }
+    answer: a
+    explanation: "Constantes de van der Waals: $a$ mede a atração e $b$ o volume excluído das moléculas."
+
+  - id: fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron]
+    statement: "Em uma transição de fase, a curva de coexistência tem inclinação $\\frac{dp}{dT} = 20$ Pa/K, $T = 40$ K e $\\Delta V = 1$ m³. Calcule o calor latente $L$ em joules. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 800
+    explanation: "$L = T \\Delta V \\frac{dp}{dT} = 40 \\cdot 1 \\cdot 20 = 800$ J."
+
+  - id: fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron]
+    statement: "Em relação a Equação de Clapeyron, qual afirmação está correta?"
+    options:
+      - { id: a, text: "relaciona a inclinação da curva de coexistência ao calor latente e à variação de volume" }
+      - { id: b, text: "relaciona a temperatura crítica ao volume molar do gás" }
+      - { id: c, text: "energia transferida na mudança de fase a temperatura constante" }
+      - { id: d, text: "lugar geométrico dos pontos em que duas fases estão em equilíbrio" }
+    answer: a
+    explanation: "Equação de Clapeyron: relaciona a inclinação da curva de coexistência ao calor latente e à variação de volume."
+
+  - id: fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron]
+    statement: "Equação de Clapeyron: relaciona a inclinação da curva de coexistência ao calor latente e à variação de volume."
+    answer: true
+    explanation: "Correto. Equação de Clapeyron: relaciona a inclinação da curva de coexistência ao calor latente e à variação de volume."
+
+  - id: fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron]
+    statement: "Qual conceito corresponde à descrição: relaciona a inclinação da curva de coexistência ao calor latente e à variação de volume?"
+    options:
+      - { id: a, text: "Equação de Clapeyron" }
+      - { id: b, text: "Curva de coexistência" }
+      - { id: c, text: "Trabalho termodinâmico" }
+      - { id: d, text: "Calor latente" }
+    answer: a
+    explanation: "A descrição corresponde a Equação de Clapeyron: relaciona a inclinação da curva de coexistência ao calor latente e à variação de volume."
+
+  - id: fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron]
+    statement: "Equação de Clapeyron: relaciona a temperatura crítica ao volume molar do gás."
+    answer: false
+    explanation: "Incorreto. Equação de Clapeyron: relaciona a inclinação da curva de coexistência ao calor latente e à variação de volume. A formulação \"relaciona a temperatura crítica ao volume molar do gás\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron]
+    statement: "Em relação a Calor latente, qual afirmação está correta?"
+    options:
+      - { id: a, text: "relaciona a inclinação da curva de coexistência ao calor latente e à variação de volume" }
+      - { id: b, text: "energia necessária para aquecer uma fase sem mudar de estado" }
+      - { id: c, text: "lugar geométrico dos pontos em que duas fases estão em equilíbrio" }
+      - { id: d, text: "energia transferida na mudança de fase a temperatura constante" }
+    answer: d
+    explanation: "Calor latente: energia transferida na mudança de fase a temperatura constante."
+
+  - id: fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron]
+    statement: "Calor latente: energia transferida na mudança de fase a temperatura constante."
+    answer: true
+    explanation: "Correto. Calor latente: energia transferida na mudança de fase a temperatura constante."
+
+  - id: fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron]
+    statement: "Qual conceito corresponde à descrição: energia transferida na mudança de fase a temperatura constante?"
+    options:
+      - { id: a, text: "Trabalho termodinâmico" }
+      - { id: b, text: "Curva de coexistência" }
+      - { id: c, text: "Equação de Clapeyron" }
+      - { id: d, text: "Calor latente" }
+    answer: d
+    explanation: "A descrição corresponde a Calor latente: energia transferida na mudança de fase a temperatura constante."
+
+  - id: fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron]
+    statement: "Calor latente: energia necessária para aquecer uma fase sem mudar de estado."
+    answer: false
+    explanation: "Incorreto. Calor latente: energia transferida na mudança de fase a temperatura constante. A formulação \"energia necessária para aquecer uma fase sem mudar de estado\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-transicoes-de-fase-e-clapeyron]
+    statement: "Em relação a Curva de coexistência, qual afirmação está correta?"
+    options:
+      - { id: a, text: "lugar geométrico dos pontos em que duas fases estão em equilíbrio" }
+      - { id: b, text: "curva em que uma fase desaparece irreversivelmente" }
+      - { id: c, text: "energia transferida na mudança de fase a temperatura constante" }
+      - { id: d, text: "relaciona a inclinação da curva de coexistência ao calor latente e à variação de volume" }
+    answer: a
+    explanation: "Curva de coexistência: lugar geométrico dos pontos em que duas fases estão em equilíbrio."
+
+  - id: fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos]
+    statement: "Em relação a Ponto crítico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "temperatura máxima em que qualquer substância é sólida" }
+      - { id: b, text: "parâmetro que descreve como uma grandeza diverge perto do ponto crítico" }
+      - { id: c, text: "estado em que as fases líquida e gasosa se tornam indistinguíveis" }
+      - { id: d, text: "substância acima de temperatura e pressão críticas com propriedades intermediárias entre gás e líquido" }
+    answer: c
+    explanation: "Ponto crítico: estado em que as fases líquida e gasosa se tornam indistinguíveis."
+
+  - id: fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos]
+    statement: "Ponto crítico: estado em que as fases líquida e gasosa se tornam indistinguíveis."
+    answer: true
+    explanation: "Correto. Ponto crítico: estado em que as fases líquida e gasosa se tornam indistinguíveis."
+
+  - id: fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos]
+    statement: "Qual conceito corresponde à descrição: estado em que as fases líquida e gasosa se tornam indistinguíveis?"
+    options:
+      - { id: a, text: "Fluido supercrítico" }
+      - { id: b, text: "Expoente crítico" }
+      - { id: c, text: "Ponto crítico" }
+      - { id: d, text: "Trabalho termodinâmico" }
+    answer: c
+    explanation: "A descrição corresponde a Ponto crítico: estado em que as fases líquida e gasosa se tornam indistinguíveis."
+
+  - id: fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos]
+    statement: "Ponto crítico: temperatura máxima em que qualquer substância é sólida."
+    answer: false
+    explanation: "Incorreto. Ponto crítico: estado em que as fases líquida e gasosa se tornam indistinguíveis. A formulação \"temperatura máxima em que qualquer substância é sólida\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos]
+    statement: "Em relação a Fluido supercrítico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "substância acima de temperatura e pressão críticas com propriedades intermediárias entre gás e líquido" }
+      - { id: b, text: "gás perfeito abaixo da temperatura crítica" }
+      - { id: c, text: "parâmetro que descreve como uma grandeza diverge perto do ponto crítico" }
+      - { id: d, text: "estado em que as fases líquida e gasosa se tornam indistinguíveis" }
+    answer: a
+    explanation: "Fluido supercrítico: substância acima de temperatura e pressão críticas com propriedades intermediárias entre gás e líquido."
+
+  - id: fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos]
+    statement: "Fluido supercrítico: substância acima de temperatura e pressão críticas com propriedades intermediárias entre gás e líquido."
+    answer: true
+    explanation: "Correto. Fluido supercrítico: substância acima de temperatura e pressão críticas com propriedades intermediárias entre gás e líquido."
+
+  - id: fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos]
+    statement: "Qual conceito corresponde à descrição: substância acima de temperatura e pressão críticas com propriedades intermediárias entre gás e líquido?"
+    options:
+      - { id: a, text: "Trabalho termodinâmico" }
+      - { id: b, text: "Fluido supercrítico" }
+      - { id: c, text: "Expoente crítico" }
+      - { id: d, text: "Ponto crítico" }
+    answer: b
+    explanation: "A descrição corresponde a Fluido supercrítico: substância acima de temperatura e pressão críticas com propriedades intermediárias entre gás e líquido."
+
+  - id: fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos]
+    statement: "Fluido supercrítico: gás perfeito abaixo da temperatura crítica."
+    answer: false
+    explanation: "Incorreto. Fluido supercrítico: substância acima de temperatura e pressão críticas com propriedades intermediárias entre gás e líquido. A formulação \"gás perfeito abaixo da temperatura crítica\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos]
+    statement: "Em relação a Expoente crítico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "estado em que as fases líquida e gasosa se tornam indistinguíveis" }
+      - { id: b, text: "substância acima de temperatura e pressão críticas com propriedades intermediárias entre gás e líquido" }
+      - { id: c, text: "parâmetro que descreve como uma grandeza diverge perto do ponto crítico" }
+      - { id: d, text: "constante universal igual a 1 em todos os sistemas" }
+    answer: c
+    explanation: "Expoente crítico: parâmetro que descreve como uma grandeza diverge perto do ponto crítico."
+
+  - id: fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-ponto-critico-e-fluidos-supercriticos]
+    statement: "Expoente crítico: parâmetro que descreve como uma grandeza diverge perto do ponto crítico."
+    answer: true
+    explanation: "Correto. Expoente crítico: parâmetro que descreve como uma grandeza diverge perto do ponto crítico."
+
+  - id: fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento]
+    statement: "Uma máquina de Carnot opera entre $T_H = 200$ K e $T_C = 100$ K. Calcule o rendimento em porcentagem. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "$\\eta = 1 - \\frac{T_C}{T_H} = 1 - \\frac{100}{200} = 0.5$, ou seja 50%."
+
+  - id: fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento]
+    statement: "Em relação a Ciclo termodinâmico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "razão entre o trabalho líquido e o calor absorvido da fonte quente" }
+      - { id: b, text: "dois processos isotérmicos e dois adiabáticos reversíveis com rendimento máximo entre duas temperaturas" }
+      - { id: c, text: "sequência de processos que retorna o sistema ao estado inicial" }
+      - { id: d, text: "sequência que termina em estado diferente do inicial" }
+    answer: c
+    explanation: "Ciclo termodinâmico: sequência de processos que retorna o sistema ao estado inicial."
+
+  - id: fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento]
+    statement: "Ciclo termodinâmico: sequência de processos que retorna o sistema ao estado inicial."
+    answer: true
+    explanation: "Correto. Ciclo termodinâmico: sequência de processos que retorna o sistema ao estado inicial."
+
+  - id: fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento]
+    statement: "Qual conceito corresponde à descrição: sequência de processos que retorna o sistema ao estado inicial?"
+    options:
+      - { id: a, text: "Ciclo termodinâmico" }
+      - { id: b, text: "Trabalho termodinâmico" }
+      - { id: c, text: "Rendimento térmico" }
+      - { id: d, text: "Ciclo de Carnot" }
+    answer: a
+    explanation: "A descrição corresponde a Ciclo termodinâmico: sequência de processos que retorna o sistema ao estado inicial."
+
+  - id: fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento]
+    statement: "Ciclo termodinâmico: sequência que termina em estado diferente do inicial."
+    answer: false
+    explanation: "Incorreto. Ciclo termodinâmico: sequência de processos que retorna o sistema ao estado inicial. A formulação \"sequência que termina em estado diferente do inicial\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento]
+    statement: "Em relação a Rendimento térmico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "dois processos isotérmicos e dois adiabáticos reversíveis com rendimento máximo entre duas temperaturas" }
+      - { id: b, text: "razão entre o trabalho líquido e o calor absorvido da fonte quente" }
+      - { id: c, text: "razão entre o calor rejeitado e o calor absorvido" }
+      - { id: d, text: "sequência de processos que retorna o sistema ao estado inicial" }
+    answer: b
+    explanation: "Rendimento térmico: razão entre o trabalho líquido e o calor absorvido da fonte quente."
+
+  - id: fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento]
+    statement: "Rendimento térmico: razão entre o trabalho líquido e o calor absorvido da fonte quente."
+    answer: true
+    explanation: "Correto. Rendimento térmico: razão entre o trabalho líquido e o calor absorvido da fonte quente."
+
+  - id: fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento]
+    statement: "Qual conceito corresponde à descrição: razão entre o trabalho líquido e o calor absorvido da fonte quente?"
+    options:
+      - { id: a, text: "Ciclo termodinâmico" }
+      - { id: b, text: "Trabalho termodinâmico" }
+      - { id: c, text: "Rendimento térmico" }
+      - { id: d, text: "Ciclo de Carnot" }
+    answer: c
+    explanation: "A descrição corresponde a Rendimento térmico: razão entre o trabalho líquido e o calor absorvido da fonte quente."
+
+  - id: fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento]
+    statement: "Rendimento térmico: razão entre o calor rejeitado e o calor absorvido."
+    answer: false
+    explanation: "Incorreto. Rendimento térmico: razão entre o trabalho líquido e o calor absorvido da fonte quente. A formulação \"razão entre o calor rejeitado e o calor absorvido\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-ciclos-termodinamicos-e-rendimento]
+    statement: "Em relação a Ciclo de Carnot, qual afirmação está correta?"
+    options:
+      - { id: a, text: "dois processos isotérmicos e dois adiabáticos reversíveis com rendimento máximo entre duas temperaturas" }
+      - { id: b, text: "ciclo composto apenas por isocóricas com rendimento máximo" }
+      - { id: c, text: "sequência de processos que retorna o sistema ao estado inicial" }
+      - { id: d, text: "razão entre o trabalho líquido e o calor absorvido da fonte quente" }
+    answer: a
+    explanation: "Ciclo de Carnot: dois processos isotérmicos e dois adiabáticos reversíveis com rendimento máximo entre duas temperaturas."
+
+  - id: fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei]
+    statement: "Em relação a Terceira lei, qual afirmação está correta?"
+    options:
+      - { id: a, text: "a entropia de um cristal perfeito tende a zero quando a temperatura tende a zero" }
+      - { id: b, text: "aproxima-se de zero com o decaimento previsto pelo modelo de Debye" }
+      - { id: c, text: "entropia medida a partir do zero no zero absoluto" }
+      - { id: d, text: "a entropia cresce sem limite quando $T$ tende a zero" }
+    answer: a
+    explanation: "Terceira lei: a entropia de um cristal perfeito tende a zero quando a temperatura tende a zero."
+
+  - id: fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei]
+    statement: "Terceira lei: a entropia de um cristal perfeito tende a zero quando a temperatura tende a zero."
+    answer: true
+    explanation: "Correto. Terceira lei: a entropia de um cristal perfeito tende a zero quando a temperatura tende a zero."
+
+  - id: fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei]
+    statement: "Qual conceito corresponde à descrição: a entropia de um cristal perfeito tende a zero quando a temperatura tende a zero?"
+    options:
+      - { id: a, text: "Trabalho termodinâmico" }
+      - { id: b, text: "Terceira lei" }
+      - { id: c, text: "Capacidade térmica a baixa temperatura" }
+      - { id: d, text: "Entropia absoluta" }
+    answer: b
+    explanation: "A descrição corresponde a Terceira lei: a entropia de um cristal perfeito tende a zero quando a temperatura tende a zero."
+
+  - id: fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei]
+    statement: "Terceira lei: a entropia cresce sem limite quando $T$ tende a zero."
+    answer: false
+    explanation: "Incorreto. Terceira lei: a entropia de um cristal perfeito tende a zero quando a temperatura tende a zero. A formulação \"a entropia cresce sem limite quando $T$ tende a zero\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei]
+    statement: "Em relação a Entropia absoluta, qual afirmação está correta?"
+    options:
+      - { id: a, text: "aproxima-se de zero com o decaimento previsto pelo modelo de Debye" }
+      - { id: b, text: "entropia apenas relativa, sem referência possível" }
+      - { id: c, text: "a entropia de um cristal perfeito tende a zero quando a temperatura tende a zero" }
+      - { id: d, text: "entropia medida a partir do zero no zero absoluto" }
+    answer: d
+    explanation: "Entropia absoluta: entropia medida a partir do zero no zero absoluto."
+
+  - id: fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei]
+    statement: "Entropia absoluta: entropia medida a partir do zero no zero absoluto."
+    answer: true
+    explanation: "Correto. Entropia absoluta: entropia medida a partir do zero no zero absoluto."
+
+  - id: fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei]
+    statement: "Qual conceito corresponde à descrição: entropia medida a partir do zero no zero absoluto?"
+    options:
+      - { id: a, text: "Trabalho termodinâmico" }
+      - { id: b, text: "Entropia absoluta" }
+      - { id: c, text: "Terceira lei" }
+      - { id: d, text: "Capacidade térmica a baixa temperatura" }
+    answer: b
+    explanation: "A descrição corresponde a Entropia absoluta: entropia medida a partir do zero no zero absoluto."
+
+  - id: fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei]
+    statement: "Entropia absoluta: entropia apenas relativa, sem referência possível."
+    answer: false
+    explanation: "Incorreto. Entropia absoluta: entropia medida a partir do zero no zero absoluto. A formulação \"entropia apenas relativa, sem referência possível\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei]
+    statement: "Em relação a Capacidade térmica a baixa temperatura, qual afirmação está correta?"
+    options:
+      - { id: a, text: "permanece constante até o zero absoluto" }
+      - { id: b, text: "entropia medida a partir do zero no zero absoluto" }
+      - { id: c, text: "aproxima-se de zero com o decaimento previsto pelo modelo de Debye" }
+      - { id: d, text: "a entropia de um cristal perfeito tende a zero quando a temperatura tende a zero" }
+    answer: c
+    explanation: "Capacidade térmica a baixa temperatura: aproxima-se de zero com o decaimento previsto pelo modelo de Debye."
+
+  - id: fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-entropia-absoluta-e-terceira-lei]
+    statement: "Capacidade térmica a baixa temperatura: aproxima-se de zero com o decaimento previsto pelo modelo de Debye."
+    answer: true
+    explanation: "Correto. Capacidade térmica a baixa temperatura: aproxima-se de zero com o decaimento previsto pelo modelo de Debye."
+
+  - id: fis-termodinamica-avancada-potencial-quimico-e-equilibrio-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-potencial-quimico-e-equilibrio]
+    statement: "Em relação a Potencial químico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "condição em que os potenciais químicos das fases em coexistência são iguais" }
+      - { id: b, text: "energia total de uma partícula do sistema" }
+      - { id: c, text: "potenciais químicos de reagentes e produtos satisfazem a relação estequiométrica" }
+      - { id: d, text: "variação da energia livre por partícula adicionada a temperatura e pressão fixas" }
+    answer: d
+    explanation: "Potencial químico: variação da energia livre por partícula adicionada a temperatura e pressão fixas."
+
+  - id: fis-termodinamica-avancada-potencial-quimico-e-equilibrio-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-potencial-quimico-e-equilibrio]
+    statement: "Potencial químico: variação da energia livre por partícula adicionada a temperatura e pressão fixas."
+    answer: true
+    explanation: "Correto. Potencial químico: variação da energia livre por partícula adicionada a temperatura e pressão fixas."
+
+  - id: fis-termodinamica-avancada-potencial-quimico-e-equilibrio-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-potencial-quimico-e-equilibrio]
+    statement: "Qual conceito corresponde à descrição: variação da energia livre por partícula adicionada a temperatura e pressão fixas?"
+    options:
+      - { id: a, text: "Trabalho termodinâmico" }
+      - { id: b, text: "Equilíbrio químico" }
+      - { id: c, text: "Potencial químico" }
+      - { id: d, text: "Equilíbrio de fases" }
+    answer: c
+    explanation: "A descrição corresponde a Potencial químico: variação da energia livre por partícula adicionada a temperatura e pressão fixas."
+
+  - id: fis-termodinamica-avancada-potencial-quimico-e-equilibrio-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-potencial-quimico-e-equilibrio]
+    statement: "Potencial químico: energia total de uma partícula do sistema."
+    answer: false
+    explanation: "Incorreto. Potencial químico: variação da energia livre por partícula adicionada a temperatura e pressão fixas. A formulação \"energia total de uma partícula do sistema\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-potencial-quimico-e-equilibrio-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-potencial-quimico-e-equilibrio]
+    statement: "Em relação a Equilíbrio de fases, qual afirmação está correta?"
+    options:
+      - { id: a, text: "potenciais químicos de reagentes e produtos satisfazem a relação estequiométrica" }
+      - { id: b, text: "variação da energia livre por partícula adicionada a temperatura e pressão fixas" }
+      - { id: c, text: "condição em que os potenciais químicos das fases em coexistência são iguais" }
+      - { id: d, text: "condição em que as pressões das fases são iguais" }
+    answer: c
+    explanation: "Equilíbrio de fases: condição em que os potenciais químicos das fases em coexistência são iguais."
+
+  - id: fis-termodinamica-avancada-potencial-quimico-e-equilibrio-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-potencial-quimico-e-equilibrio]
+    statement: "Equilíbrio de fases: condição em que os potenciais químicos das fases em coexistência são iguais."
+    answer: true
+    explanation: "Correto. Equilíbrio de fases: condição em que os potenciais químicos das fases em coexistência são iguais."
+
+  - id: fis-termodinamica-avancada-potencial-quimico-e-equilibrio-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-potencial-quimico-e-equilibrio]
+    statement: "Qual conceito corresponde à descrição: condição em que os potenciais químicos das fases em coexistência são iguais?"
+    options:
+      - { id: a, text: "Trabalho termodinâmico" }
+      - { id: b, text: "Equilíbrio de fases" }
+      - { id: c, text: "Equilíbrio químico" }
+      - { id: d, text: "Potencial químico" }
+    answer: b
+    explanation: "A descrição corresponde a Equilíbrio de fases: condição em que os potenciais químicos das fases em coexistência são iguais."
+
+  - id: fis-termodinamica-avancada-potencial-quimico-e-equilibrio-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-potencial-quimico-e-equilibrio]
+    statement: "Equilíbrio de fases: condição em que as pressões das fases são iguais."
+    answer: false
+    explanation: "Incorreto. Equilíbrio de fases: condição em que os potenciais químicos das fases em coexistência são iguais. A formulação \"condição em que as pressões das fases são iguais\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-potencial-quimico-e-equilibrio-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-potencial-quimico-e-equilibrio]
+    statement: "Em relação a Equilíbrio químico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "condição em que os potenciais químicos das fases em coexistência são iguais" }
+      - { id: b, text: "potenciais químicos de reagentes e produtos satisfazem a relação estequiométrica" }
+      - { id: c, text: "variação da energia livre por partícula adicionada a temperatura e pressão fixas" }
+      - { id: d, text: "concentração dos produtos igual à dos reagentes no equilíbrio" }
+    answer: b
+    explanation: "Equilíbrio químico: potenciais químicos de reagentes e produtos satisfazem a relação estequiométrica."
+
+  - id: fis-termodinamica-avancada-potencial-quimico-e-equilibrio-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-potencial-quimico-e-equilibrio]
+    statement: "Equilíbrio químico: potenciais químicos de reagentes e produtos satisfazem a relação estequiométrica."
+    answer: true
+    explanation: "Correto. Equilíbrio químico: potenciais químicos de reagentes e produtos satisfazem a relação estequiométrica."
+
+  - id: fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor]
+    statement: "Um refrigerador consome $W = 20$ J de trabalho e retira $Q_C = 20$ J da fonte fria. Calcule o coeficiente de desempenho ($COP$). (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "$COP = \\frac{Q_C}{W} = \\frac{20}{20} = 1$."
+
+  - id: fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor]
+    statement: "Em relação a Máquina térmica, qual afirmação está correta?"
+    options:
+      - { id: a, text: "dispositivo que converte parte do calor da fonte quente em trabalho" }
+      - { id: b, text: "dispositivo que converte trabalho em calor com rendimento acima de 1" }
+      - { id: c, text: "razão entre o calor útil transferido e o trabalho consumido" }
+      - { id: d, text: "dispositivo que transporta calor da fonte fria para a quente consumindo trabalho" }
+    answer: a
+    explanation: "Máquina térmica: dispositivo que converte parte do calor da fonte quente em trabalho."
+
+  - id: fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor]
+    statement: "Máquina térmica: dispositivo que converte parte do calor da fonte quente em trabalho."
+    answer: true
+    explanation: "Correto. Máquina térmica: dispositivo que converte parte do calor da fonte quente em trabalho."
+
+  - id: fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor]
+    statement: "Qual conceito corresponde à descrição: dispositivo que converte parte do calor da fonte quente em trabalho?"
+    options:
+      - { id: a, text: "Trabalho termodinâmico" }
+      - { id: b, text: "Bomba de calor" }
+      - { id: c, text: "Máquina térmica" }
+      - { id: d, text: "Coeficiente de desempenho" }
+    answer: c
+    explanation: "A descrição corresponde a Máquina térmica: dispositivo que converte parte do calor da fonte quente em trabalho."
+
+  - id: fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor]
+    statement: "Máquina térmica: dispositivo que converte trabalho em calor com rendimento acima de 1."
+    answer: false
+    explanation: "Incorreto. Máquina térmica: dispositivo que converte parte do calor da fonte quente em trabalho. A formulação \"dispositivo que converte trabalho em calor com rendimento acima de 1\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor]
+    statement: "Em relação a Bomba de calor, qual afirmação está correta?"
+    options:
+      - { id: a, text: "dispositivo que cria energia térmica do nada" }
+      - { id: b, text: "dispositivo que converte parte do calor da fonte quente em trabalho" }
+      - { id: c, text: "dispositivo que transporta calor da fonte fria para a quente consumindo trabalho" }
+      - { id: d, text: "razão entre o calor útil transferido e o trabalho consumido" }
+    answer: c
+    explanation: "Bomba de calor: dispositivo que transporta calor da fonte fria para a quente consumindo trabalho."
+
+  - id: fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor]
+    statement: "Bomba de calor: dispositivo que transporta calor da fonte fria para a quente consumindo trabalho."
+    answer: true
+    explanation: "Correto. Bomba de calor: dispositivo que transporta calor da fonte fria para a quente consumindo trabalho."
+
+  - id: fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor]
+    statement: "Qual conceito corresponde à descrição: dispositivo que transporta calor da fonte fria para a quente consumindo trabalho?"
+    options:
+      - { id: a, text: "Máquina térmica" }
+      - { id: b, text: "Coeficiente de desempenho" }
+      - { id: c, text: "Bomba de calor" }
+      - { id: d, text: "Trabalho termodinâmico" }
+    answer: c
+    explanation: "A descrição corresponde a Bomba de calor: dispositivo que transporta calor da fonte fria para a quente consumindo trabalho."
+
+  - id: fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor]
+    statement: "Bomba de calor: dispositivo que cria energia térmica do nada."
+    answer: false
+    explanation: "Incorreto. Bomba de calor: dispositivo que transporta calor da fonte fria para a quente consumindo trabalho. A formulação \"dispositivo que cria energia térmica do nada\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-maquinas-termicas-e-bombas-de-calor]
+    statement: "Em relação a Coeficiente de desempenho, qual afirmação está correta?"
+    options:
+      - { id: a, text: "razão entre o trabalho consumido e o calor útil transferido" }
+      - { id: b, text: "razão entre o calor útil transferido e o trabalho consumido" }
+      - { id: c, text: "dispositivo que transporta calor da fonte fria para a quente consumindo trabalho" }
+      - { id: d, text: "dispositivo que converte parte do calor da fonte quente em trabalho" }
+    answer: b
+    explanation: "Coeficiente de desempenho: razão entre o calor útil transferido e o trabalho consumido."
+
+  - id: fis-termodinamica-avancada-sistemas-abertos-e-entalpia-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-sistemas-abertos-e-entalpia]
+    statement: "Um fluido tem energia interna específica $u = 60$ J/kg, pressão $p = 4$ Pa e volume específico $v = 3$ m³/kg. Calcule a entalpia específica $h$ em J/kg. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 72
+    explanation: "$h = u + pv = 60 + 4 \\cdot 3 = 72$ J/kg."
+
+  - id: fis-termodinamica-avancada-sistemas-abertos-e-entalpia-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-sistemas-abertos-e-entalpia]
+    statement: "Em relação a Entalpia, qual afirmação está correta?"
+    options:
+      - { id: a, text: "a variação de energia do volume de controle inclui fluxos de entalpia e energia cinética" }
+      - { id: b, text: "região fixa no espaço através da qual o fluido escoa" }
+      - { id: c, text: "$H = U + pV$ aparece na primeira lei para processos a pressão constante" }
+      - { id: d, text: "energia interna menos o trabalho de expansão em qualquer processo" }
+    answer: c
+    explanation: "Entalpia: $H = U + pV$ aparece na primeira lei para processos a pressão constante."
+
+  - id: fis-termodinamica-avancada-sistemas-abertos-e-entalpia-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-sistemas-abertos-e-entalpia]
+    statement: "Entalpia: $H = U + pV$ aparece na primeira lei para processos a pressão constante."
+    answer: true
+    explanation: "Correto. Entalpia: $H = U + pV$ aparece na primeira lei para processos a pressão constante."
+
+  - id: fis-termodinamica-avancada-sistemas-abertos-e-entalpia-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-sistemas-abertos-e-entalpia]
+    statement: "Qual conceito corresponde à descrição: $H = U + pV$ aparece na primeira lei para processos a pressão constante?"
+    options:
+      - { id: a, text: "Volume de controle" }
+      - { id: b, text: "Entalpia" }
+      - { id: c, text: "Primeira lei para sistemas abertos" }
+      - { id: d, text: "Trabalho termodinâmico" }
+    answer: b
+    explanation: "A descrição corresponde a Entalpia: $H = U + pV$ aparece na primeira lei para processos a pressão constante."
+
+  - id: fis-termodinamica-avancada-sistemas-abertos-e-entalpia-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-sistemas-abertos-e-entalpia]
+    statement: "Entalpia: energia interna menos o trabalho de expansão em qualquer processo."
+    answer: false
+    explanation: "Incorreto. Entalpia: $H = U + pV$ aparece na primeira lei para processos a pressão constante. A formulação \"energia interna menos o trabalho de expansão em qualquer processo\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-sistemas-abertos-e-entalpia-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-sistemas-abertos-e-entalpia]
+    statement: "Em relação a Volume de controle, qual afirmação está correta?"
+    options:
+      - { id: a, text: "massa fixa que acompanha o fluido" }
+      - { id: b, text: "a variação de energia do volume de controle inclui fluxos de entalpia e energia cinética" }
+      - { id: c, text: "$H = U + pV$ aparece na primeira lei para processos a pressão constante" }
+      - { id: d, text: "região fixa no espaço através da qual o fluido escoa" }
+    answer: d
+    explanation: "Volume de controle: região fixa no espaço através da qual o fluido escoa."
+
+  - id: fis-termodinamica-avancada-sistemas-abertos-e-entalpia-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-sistemas-abertos-e-entalpia]
+    statement: "Volume de controle: região fixa no espaço através da qual o fluido escoa."
+    answer: true
+    explanation: "Correto. Volume de controle: região fixa no espaço através da qual o fluido escoa."
+
+  - id: fis-termodinamica-avancada-sistemas-abertos-e-entalpia-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-sistemas-abertos-e-entalpia]
+    statement: "Qual conceito corresponde à descrição: região fixa no espaço através da qual o fluido escoa?"
+    options:
+      - { id: a, text: "Volume de controle" }
+      - { id: b, text: "Primeira lei para sistemas abertos" }
+      - { id: c, text: "Trabalho termodinâmico" }
+      - { id: d, text: "Entalpia" }
+    answer: a
+    explanation: "A descrição corresponde a Volume de controle: região fixa no espaço através da qual o fluido escoa."
+
+  - id: fis-termodinamica-avancada-sistemas-abertos-e-entalpia-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-sistemas-abertos-e-entalpia]
+    statement: "Volume de controle: massa fixa que acompanha o fluido."
+    answer: false
+    explanation: "Incorreto. Volume de controle: região fixa no espaço através da qual o fluido escoa. A formulação \"massa fixa que acompanha o fluido\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-sistemas-abertos-e-entalpia-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-sistemas-abertos-e-entalpia]
+    statement: "Em relação a Primeira lei para sistemas abertos, qual afirmação está correta?"
+    options:
+      - { id: a, text: "vale a mesma forma da primeira lei para sistemas fechados, sem termos de fluxo" }
+      - { id: b, text: "a variação de energia do volume de controle inclui fluxos de entalpia e energia cinética" }
+      - { id: c, text: "região fixa no espaço através da qual o fluido escoa" }
+      - { id: d, text: "$H = U + pV$ aparece na primeira lei para processos a pressão constante" }
+    answer: b
+    explanation: "Primeira lei para sistemas abertos: a variação de energia do volume de controle inclui fluxos de entalpia e energia cinética."
+
+  - id: fis-termodinamica-avancada-exergia-e-irreversibilidade-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-exergia-e-irreversibilidade]
+    statement: "Um processo gera $\\Delta S_{ger} = 2$ J/K em um ambiente a $T_0 = 20$ K. Calcule a exergia destruída (irreversibilidade) em joules. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 40
+    explanation: "$I = T_0 \\, \\Delta S_{ger} = 20 \\cdot 2 = 40$ J."
+
+  - id: fis-termodinamica-avancada-exergia-e-irreversibilidade-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-exergia-e-irreversibilidade]
+    statement: "Em relação a Exergia, qual afirmação está correta?"
+    options:
+      - { id: a, text: "razão entre a exergia útil obtida e a exergia fornecida" }
+      - { id: b, text: "energia total contida no sistema sem referência" }
+      - { id: c, text: "máximo trabalho útil que pode ser extraído de um sistema em um ambiente de referência" }
+      - { id: d, text: "parte da exergia destruída pela geração de entropia" }
+    answer: c
+    explanation: "Exergia: máximo trabalho útil que pode ser extraído de um sistema em um ambiente de referência."
+
+  - id: fis-termodinamica-avancada-exergia-e-irreversibilidade-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-exergia-e-irreversibilidade]
+    statement: "Exergia: máximo trabalho útil que pode ser extraído de um sistema em um ambiente de referência."
+    answer: true
+    explanation: "Correto. Exergia: máximo trabalho útil que pode ser extraído de um sistema em um ambiente de referência."
+
+  - id: fis-termodinamica-avancada-exergia-e-irreversibilidade-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-exergia-e-irreversibilidade]
+    statement: "Qual conceito corresponde à descrição: máximo trabalho útil que pode ser extraído de um sistema em um ambiente de referência?"
+    options:
+      - { id: a, text: "Exergia" }
+      - { id: b, text: "Eficiência exergética" }
+      - { id: c, text: "Irreversibilidade" }
+      - { id: d, text: "Trabalho termodinâmico" }
+    answer: a
+    explanation: "A descrição corresponde a Exergia: máximo trabalho útil que pode ser extraído de um sistema em um ambiente de referência."
+
+  - id: fis-termodinamica-avancada-exergia-e-irreversibilidade-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-exergia-e-irreversibilidade]
+    statement: "Exergia: energia total contida no sistema sem referência."
+    answer: false
+    explanation: "Incorreto. Exergia: máximo trabalho útil que pode ser extraído de um sistema em um ambiente de referência. A formulação \"energia total contida no sistema sem referência\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-exergia-e-irreversibilidade-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-exergia-e-irreversibilidade]
+    statement: "Em relação a Irreversibilidade, qual afirmação está correta?"
+    options:
+      - { id: a, text: "máximo trabalho útil que pode ser extraído de um sistema em um ambiente de referência" }
+      - { id: b, text: "trabalho líquido produzido pelo sistema" }
+      - { id: c, text: "razão entre a exergia útil obtida e a exergia fornecida" }
+      - { id: d, text: "parte da exergia destruída pela geração de entropia" }
+    answer: d
+    explanation: "Irreversibilidade: parte da exergia destruída pela geração de entropia."
+
+  - id: fis-termodinamica-avancada-exergia-e-irreversibilidade-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-exergia-e-irreversibilidade]
+    statement: "Irreversibilidade: parte da exergia destruída pela geração de entropia."
+    answer: true
+    explanation: "Correto. Irreversibilidade: parte da exergia destruída pela geração de entropia."
+
+  - id: fis-termodinamica-avancada-exergia-e-irreversibilidade-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-exergia-e-irreversibilidade]
+    statement: "Qual conceito corresponde à descrição: parte da exergia destruída pela geração de entropia?"
+    options:
+      - { id: a, text: "Irreversibilidade" }
+      - { id: b, text: "Trabalho termodinâmico" }
+      - { id: c, text: "Eficiência exergética" }
+      - { id: d, text: "Exergia" }
+    answer: a
+    explanation: "A descrição corresponde a Irreversibilidade: parte da exergia destruída pela geração de entropia."
+
+  - id: fis-termodinamica-avancada-exergia-e-irreversibilidade-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-exergia-e-irreversibilidade]
+    statement: "Irreversibilidade: trabalho líquido produzido pelo sistema."
+    answer: false
+    explanation: "Incorreto. Irreversibilidade: parte da exergia destruída pela geração de entropia. A formulação \"trabalho líquido produzido pelo sistema\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-exergia-e-irreversibilidade-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-exergia-e-irreversibilidade]
+    statement: "Em relação a Eficiência exergética, qual afirmação está correta?"
+    options:
+      - { id: a, text: "razão entre o calor rejeitado e o calor fornecido" }
+      - { id: b, text: "razão entre a exergia útil obtida e a exergia fornecida" }
+      - { id: c, text: "máximo trabalho útil que pode ser extraído de um sistema em um ambiente de referência" }
+      - { id: d, text: "parte da exergia destruída pela geração de entropia" }
+    answer: b
+    explanation: "Eficiência exergética: razão entre a exergia útil obtida e a exergia fornecida."
+
+  - id: fis-termodinamica-avancada-dilatacao-e-compressibilidade-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-dilatacao-e-compressibilidade]
+    statement: "Um corpo de volume $V = 10$ L tem coeficiente de expansão $\\alpha = 5 \\times 10^{-3}$ K⁻¹. Para $\\Delta T = 40$ K a pressão constante, calcule $\\Delta V$ em litros. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$\\Delta V = V \\alpha \\Delta T = 10 \\cdot 5 \\times 10^{-3} \\cdot 40 = 2$ L."
+
+  - id: fis-termodinamica-avancada-dilatacao-e-compressibilidade-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-dilatacao-e-compressibilidade]
+    statement: "Em relação a Coeficiente de expansão térmica, qual afirmação está correta?"
+    options:
+      - { id: a, text: "$\\kappa_T = -\\frac{1}{V}\\left(\\frac{\\partial V}{\\partial p}\\right)_T$" }
+      - { id: b, text: "razão entre pressão e temperatura do sistema" }
+      - { id: c, text: "a diferença entre as capacidades térmicas a pressão e a volume depende de $\\alpha$, $\\kappa_T$ e $T$" }
+      - { id: d, text: "$\\alpha = \\frac{1}{V}\\left(\\frac{\\partial V}{\\partial T}\\right)_p$" }
+    answer: d
+    explanation: "Coeficiente de expansão térmica: $\\alpha = \\frac{1}{V}\\left(\\frac{\\partial V}{\\partial T}\\right)_p$."
+
+  - id: fis-termodinamica-avancada-dilatacao-e-compressibilidade-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-dilatacao-e-compressibilidade]
+    statement: "Coeficiente de expansão térmica: $\\alpha = \\frac{1}{V}\\left(\\frac{\\partial V}{\\partial T}\\right)_p$."
+    answer: true
+    explanation: "Correto. Coeficiente de expansão térmica: $\\alpha = \\frac{1}{V}\\left(\\frac{\\partial V}{\\partial T}\\right)_p$."
+
+  - id: fis-termodinamica-avancada-dilatacao-e-compressibilidade-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-dilatacao-e-compressibilidade]
+    statement: "Qual conceito corresponde à descrição: $\\alpha = \\frac{1}{V}\\left(\\frac{\\partial V}{\\partial T}\\right)_p$?"
+    options:
+      - { id: a, text: "Trabalho termodinâmico" }
+      - { id: b, text: "Compressibilidade isotérmica" }
+      - { id: c, text: "Coeficiente de expansão térmica" }
+      - { id: d, text: "Relação entre coeficientes" }
+    answer: c
+    explanation: "A descrição corresponde a Coeficiente de expansão térmica: $\\alpha = \\frac{1}{V}\\left(\\frac{\\partial V}{\\partial T}\\right)_p$."
+
+  - id: fis-termodinamica-avancada-dilatacao-e-compressibilidade-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-dilatacao-e-compressibilidade]
+    statement: "Coeficiente de expansão térmica: razão entre pressão e temperatura do sistema."
+    answer: false
+    explanation: "Incorreto. Coeficiente de expansão térmica: $\\alpha = \\frac{1}{V}\\left(\\frac{\\partial V}{\\partial T}\\right)_p$. A formulação \"razão entre pressão e temperatura do sistema\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-dilatacao-e-compressibilidade-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-dilatacao-e-compressibilidade]
+    statement: "Em relação a Compressibilidade isotérmica, qual afirmação está correta?"
+    options:
+      - { id: a, text: "$\\alpha = \\frac{1}{V}\\left(\\frac{\\partial V}{\\partial T}\\right)_p$" }
+      - { id: b, text: "a diferença entre as capacidades térmicas a pressão e a volume depende de $\\alpha$, $\\kappa_T$ e $T$" }
+      - { id: c, text: "$\\kappa_T = -\\frac{1}{V}\\left(\\frac{\\partial V}{\\partial p}\\right)_T$" }
+      - { id: d, text: "variação da entropia com a pressão" }
+    answer: c
+    explanation: "Compressibilidade isotérmica: $\\kappa_T = -\\frac{1}{V}\\left(\\frac{\\partial V}{\\partial p}\\right)_T$."
+
+  - id: fis-termodinamica-avancada-dilatacao-e-compressibilidade-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-dilatacao-e-compressibilidade]
+    statement: "Compressibilidade isotérmica: $\\kappa_T = -\\frac{1}{V}\\left(\\frac{\\partial V}{\\partial p}\\right)_T$."
+    answer: true
+    explanation: "Correto. Compressibilidade isotérmica: $\\kappa_T = -\\frac{1}{V}\\left(\\frac{\\partial V}{\\partial p}\\right)_T$."
+
+  - id: fis-termodinamica-avancada-dilatacao-e-compressibilidade-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-dilatacao-e-compressibilidade]
+    statement: "Qual conceito corresponde à descrição: $\\kappa_T = -\\frac{1}{V}\\left(\\frac{\\partial V}{\\partial p}\\right)_T$?"
+    options:
+      - { id: a, text: "Coeficiente de expansão térmica" }
+      - { id: b, text: "Trabalho termodinâmico" }
+      - { id: c, text: "Compressibilidade isotérmica" }
+      - { id: d, text: "Relação entre coeficientes" }
+    answer: c
+    explanation: "A descrição corresponde a Compressibilidade isotérmica: $\\kappa_T = -\\frac{1}{V}\\left(\\frac{\\partial V}{\\partial p}\\right)_T$."
+
+  - id: fis-termodinamica-avancada-dilatacao-e-compressibilidade-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-dilatacao-e-compressibilidade]
+    statement: "Compressibilidade isotérmica: variação da entropia com a pressão."
+    answer: false
+    explanation: "Incorreto. Compressibilidade isotérmica: $\\kappa_T = -\\frac{1}{V}\\left(\\frac{\\partial V}{\\partial p}\\right)_T$. A formulação \"variação da entropia com a pressão\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-dilatacao-e-compressibilidade-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-dilatacao-e-compressibilidade]
+    statement: "Em relação a Relação entre coeficientes, qual afirmação está correta?"
+    options:
+      - { id: a, text: "$\\alpha = \\frac{1}{V}\\left(\\frac{\\partial V}{\\partial T}\\right)_p$" }
+      - { id: b, text: "a diferença $C_p - C_V$ é sempre nula para gases" }
+      - { id: c, text: "a diferença entre as capacidades térmicas a pressão e a volume depende de $\\alpha$, $\\kappa_T$ e $T$" }
+      - { id: d, text: "$\\kappa_T = -\\frac{1}{V}\\left(\\frac{\\partial V}{\\partial p}\\right)_T$" }
+    answer: c
+    explanation: "Relação entre coeficientes: a diferença entre as capacidades térmicas a pressão e a volume depende de $\\alpha$, $\\kappa_T$ e $T$."
+
+  - id: fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit]
+    statement: "Uma massa $m = 2$ kg de material com calor específico $c = 100$ J/(kg K) sofre $\\Delta T = 40$ K. Calcule o calor absorvido em joules. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8000
+    explanation: "$Q = m c \\Delta T = 2 \\cdot 100 \\cdot 40 = 8000$ J."
+
+  - id: fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit]
+    statement: "Em relação a Capacidade térmica, qual afirmação está correta?"
+    options:
+      - { id: a, text: "a capacidade térmica molar de sólidos tende a $3R$ em temperaturas altas" }
+      - { id: b, text: "razão entre o calor transferido e a variação de temperatura" }
+      - { id: c, text: "energia interna total independente da temperatura" }
+      - { id: d, text: "capacidade térmica por unidade de massa em processo isobárico" }
+    answer: b
+    explanation: "Capacidade térmica: razão entre o calor transferido e a variação de temperatura."
+
+  - id: fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit]
+    statement: "Capacidade térmica: razão entre o calor transferido e a variação de temperatura."
+    answer: true
+    explanation: "Correto. Capacidade térmica: razão entre o calor transferido e a variação de temperatura."
+
+  - id: fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit-g04
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit]
+    statement: "Qual conceito corresponde à descrição: razão entre o calor transferido e a variação de temperatura?"
+    options:
+      - { id: a, text: "Calor específico a pressão constante" }
+      - { id: b, text: "Lei de Dulong–Petit" }
+      - { id: c, text: "Capacidade térmica" }
+      - { id: d, text: "Trabalho termodinâmico" }
+    answer: c
+    explanation: "A descrição corresponde a Capacidade térmica: razão entre o calor transferido e a variação de temperatura."
+
+  - id: fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit-g05
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit]
+    statement: "Capacidade térmica: energia interna total independente da temperatura."
+    answer: false
+    explanation: "Incorreto. Capacidade térmica: razão entre o calor transferido e a variação de temperatura. A formulação \"energia interna total independente da temperatura\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit]
+    statement: "Em relação a Calor específico a pressão constante, qual afirmação está correta?"
+    options:
+      - { id: a, text: "razão entre o calor transferido e a variação de temperatura" }
+      - { id: b, text: "capacidade térmica por mol em processo isocórico" }
+      - { id: c, text: "a capacidade térmica molar de sólidos tende a $3R$ em temperaturas altas" }
+      - { id: d, text: "capacidade térmica por unidade de massa em processo isobárico" }
+    answer: d
+    explanation: "Calor específico a pressão constante: capacidade térmica por unidade de massa em processo isobárico."
+
+  - id: fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit]
+    statement: "Calor específico a pressão constante: capacidade térmica por unidade de massa em processo isobárico."
+    answer: true
+    explanation: "Correto. Calor específico a pressão constante: capacidade térmica por unidade de massa em processo isobárico."
+
+  - id: fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit]
+    statement: "Qual conceito corresponde à descrição: capacidade térmica por unidade de massa em processo isobárico?"
+    options:
+      - { id: a, text: "Trabalho termodinâmico" }
+      - { id: b, text: "Calor específico a pressão constante" }
+      - { id: c, text: "Capacidade térmica" }
+      - { id: d, text: "Lei de Dulong–Petit" }
+    answer: b
+    explanation: "A descrição corresponde a Calor específico a pressão constante: capacidade térmica por unidade de massa em processo isobárico."
+
+  - id: fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit]
+    statement: "Calor específico a pressão constante: capacidade térmica por mol em processo isocórico."
+    answer: false
+    explanation: "Incorreto. Calor específico a pressão constante: capacidade térmica por unidade de massa em processo isobárico. A formulação \"capacidade térmica por mol em processo isocórico\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-capacidades-calorificas-e-dulong-petit]
+    statement: "Em relação a Lei de Dulong–Petit, qual afirmação está correta?"
+    options:
+      - { id: a, text: "a capacidade térmica molar dos sólidos cresce sem limite com a temperatura" }
+      - { id: b, text: "capacidade térmica por unidade de massa em processo isobárico" }
+      - { id: c, text: "a capacidade térmica molar de sólidos tende a $3R$ em temperaturas altas" }
+      - { id: d, text: "razão entre o calor transferido e a variação de temperatura" }
+    answer: c
+    explanation: "Lei de Dulong–Petit: a capacidade térmica molar de sólidos tende a $3R$ em temperaturas altas."
+
+  - id: fis-termodinamica-avancada-termodinamica-magnetica-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-termodinamica-magnetica]
+    statement: "Em relação a Trabalho magnético, qual afirmação está correta?"
+    options:
+      - { id: a, text: "trabalho realizado apenas por expansão de volume" }
+      - { id: b, text: "relação entre magnetização, campo aplicado e temperatura" }
+      - { id: c, text: "aquecimento ou resfriamento de um material magnético ao variar o campo aplicado" }
+      - { id: d, text: "trabalho realizado variando a magnetização em um campo externo" }
+    answer: d
+    explanation: "Trabalho magnético: trabalho realizado variando a magnetização em um campo externo."
+
+  - id: fis-termodinamica-avancada-termodinamica-magnetica-g02
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-termodinamica-magnetica]
+    statement: "Trabalho magnético: trabalho realizado variando a magnetização em um campo externo."
+    answer: true
+    explanation: "Correto. Trabalho magnético: trabalho realizado variando a magnetização em um campo externo."
+
+  - id: fis-termodinamica-avancada-termodinamica-magnetica-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-termodinamica-magnetica]
+    statement: "Qual conceito corresponde à descrição: trabalho realizado variando a magnetização em um campo externo?"
+    options:
+      - { id: a, text: "Equação de estado magnética" }
+      - { id: b, text: "Trabalho termodinâmico" }
+      - { id: c, text: "Trabalho magnético" }
+      - { id: d, text: "Efeito magnetocalórico" }
+    answer: c
+    explanation: "A descrição corresponde a Trabalho magnético: trabalho realizado variando a magnetização em um campo externo."
+
+  - id: fis-termodinamica-avancada-termodinamica-magnetica-g04
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-termodinamica-magnetica]
+    statement: "Trabalho magnético: trabalho realizado apenas por expansão de volume."
+    answer: false
+    explanation: "Incorreto. Trabalho magnético: trabalho realizado variando a magnetização em um campo externo. A formulação \"trabalho realizado apenas por expansão de volume\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-termodinamica-magnetica-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-termodinamica-magnetica]
+    statement: "Em relação a Equação de estado magnética, qual afirmação está correta?"
+    options:
+      - { id: a, text: "relação entre pressão, volume e entropia" }
+      - { id: b, text: "aquecimento ou resfriamento de um material magnético ao variar o campo aplicado" }
+      - { id: c, text: "relação entre magnetização, campo aplicado e temperatura" }
+      - { id: d, text: "trabalho realizado variando a magnetização em um campo externo" }
+    answer: c
+    explanation: "Equação de estado magnética: relação entre magnetização, campo aplicado e temperatura."
+
+  - id: fis-termodinamica-avancada-termodinamica-magnetica-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-termodinamica-magnetica]
+    statement: "Equação de estado magnética: relação entre magnetização, campo aplicado e temperatura."
+    answer: true
+    explanation: "Correto. Equação de estado magnética: relação entre magnetização, campo aplicado e temperatura."
+
+  - id: fis-termodinamica-avancada-termodinamica-magnetica-g07
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-termodinamica-magnetica]
+    statement: "Qual conceito corresponde à descrição: relação entre magnetização, campo aplicado e temperatura?"
+    options:
+      - { id: a, text: "Trabalho termodinâmico" }
+      - { id: b, text: "Trabalho magnético" }
+      - { id: c, text: "Efeito magnetocalórico" }
+      - { id: d, text: "Equação de estado magnética" }
+    answer: d
+    explanation: "A descrição corresponde a Equação de estado magnética: relação entre magnetização, campo aplicado e temperatura."
+
+  - id: fis-termodinamica-avancada-termodinamica-magnetica-g08
+    type: true_false
+    difficulty: hard
+    skills: [fis-termodinamica-avancada-termodinamica-magnetica]
+    statement: "Equação de estado magnética: relação entre pressão, volume e entropia."
+    answer: false
+    explanation: "Incorreto. Equação de estado magnética: relação entre magnetização, campo aplicado e temperatura. A formulação \"relação entre pressão, volume e entropia\" é um erro comum."
+
+  - id: fis-termodinamica-avancada-termodinamica-magnetica-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-termodinamica-magnetica]
+    statement: "Em relação a Efeito magnetocalórico, qual afirmação está correta?"
+    options:
+      - { id: a, text: "trabalho realizado variando a magnetização em um campo externo" }
+      - { id: b, text: "aumento da magnetização quando a temperatura cresce em todo material" }
+      - { id: c, text: "aquecimento ou resfriamento de um material magnético ao variar o campo aplicado" }
+      - { id: d, text: "relação entre magnetização, campo aplicado e temperatura" }
+    answer: c
+    explanation: "Efeito magnetocalórico: aquecimento ou resfriamento de um material magnético ao variar o campo aplicado."
+
+  - id: fis-termodinamica-avancada-termodinamica-magnetica-g10
+    type: true_false
+    difficulty: medium
+    skills: [fis-termodinamica-avancada-termodinamica-magnetica]
+    statement: "Efeito magnetocalórico: aquecimento ou resfriamento de um material magnético ao variar o campo aplicado."
+    answer: true
+    explanation: "Correto. Efeito magnetocalórico: aquecimento ou resfriamento de um material magnético ao variar o campo aplicado."

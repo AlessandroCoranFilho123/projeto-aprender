@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: dinamica-atrito-e-planos
+order_index: 12
+title: "Dinâmica, atrito e planos inclinados"
+description: "Trilha completa de dinâmica, atrito e planos inclinados, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Atrito"
+    url: "https://pt.wikipedia.org/wiki/Atrito"
+    kind: article
+  - title: "Wikipédia — Plano inclinado"
+    url: "https://pt.wikipedia.org/wiki/Plano_inclinado"
+    kind: article
+  - title: "Wikipédia — Leis de Newton"
+    url: "https://pt.wikipedia.org/wiki/Leis_de_Newton"
+    kind: article
+
+skills:
+  - id: fis-din-forcas-natureza
+    name: "Tipos de forças e diagrama de corpo livre"
+    description: "Reconhecer forças de contato e à distância e montar diagramas de corpo livre."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-din-newton-leis
+    name: "Leis de Newton aplicadas"
+    description: "Aplicar as três leis de Newton à análise de movimentos e ao conceito de inércia."
+    order_index: 102
+    prerequisites: [fis-din-forcas-natureza]
+
+  - id: fis-din-peso-normal
+    name: "Peso, normal e tração"
+    description: "Distinguir massa e peso e identificar normal e tração em situações simples."
+    order_index: 103
+    prerequisites: [fis-din-newton-leis]
+
+  - id: fis-din-plano-inclinado
+    name: "Plano inclinado sem atrito"
+    description: "Decompor o peso em um plano inclinado e calcular a aceleração de descida."
+    order_index: 104
+    prerequisites: [fis-din-peso-normal]
+
+  - id: fis-din-atrito-conceitos
+    name: "Atrito estático e cinético"
+    description: "Distinguir atrito estático e cinético e usar o coeficiente de atrito."
+    order_index: 105
+    prerequisites: [fis-din-plano-inclinado]
+
+  - id: fis-din-equilibrio-corpo
+    name: "Equilíbrio de um corpo"
+    description: "Reconhecer equilíbrio estático e dinâmico e a condição de resultante nula."
+    order_index: 106
+    prerequisites: [fis-din-atrito-conceitos]
+
+  - id: fis-din-atrito-plano-inclinado
+    name: "Plano inclinado com atrito"
+    description: "Determinar quando um corpo escorrega e calcular a aceleração com atrito cinético."
+    order_index: 201
+    prerequisites: [fis-din-equilibrio-corpo]
+
+  - id: fis-din-tensao-polia
+    name: "Tração, polias e sistemas de corpos"
+    description: "Analisar cordas ideais, polias fixas e móveis e corpos ligados."
+    order_index: 202
+    prerequisites: [fis-din-atrito-plano-inclinado]
+
+  - id: fis-din-forca-centripeta
+    name: "Força centrípeta e curvas"
+    description: "Identificar a força centrípeta em curvas planas e inclinadas e calcular a velocidade máxima."
+    order_index: 203
+    prerequisites: [fis-din-tensao-polia]
+
+  - id: fis-din-mola-hooke
+    name: "Força elástica e Lei de Hooke"
+    description: "Aplicar a Lei de Hooke e analisar associações de molas em série e paralelo."
+    order_index: 204
+    prerequisites: [fis-din-forca-centripeta]
+
+  - id: fis-din-peso-aparente
+    name: "Peso aparente e elevadores"
+    description: "Calcular a normal sentida em elevadores com aceleração vertical."
+    order_index: 205
+    prerequisites: [fis-din-mola-hooke]
+
+  - id: fis-din-sistemas-ligados
+    name: "Sistemas de corpos ligados"
+    description: "Resolver sistemas com polias e corpos de massas diferentes."
+    order_index: 206
+    prerequisites: [fis-din-peso-aparente]
+
+  - id: fis-din-velocidade-terminal
+    name: "Resistência do ar e velocidade terminal"
+    description: "Entender a força de arrasto e a velocidade terminal em quedas."
+    order_index: 207
+    prerequisites: [fis-din-sistemas-ligados]
+
+  - id: fis-din-aplicacoes-veiculos
+    name: "Aplicações: freios, curvas e segurança"
+    description: "Aplicar dinâmica a frenagem, tempo de reação e segurança viária."
+    order_index: 208
+    prerequisites: [fis-din-velocidade-terminal]

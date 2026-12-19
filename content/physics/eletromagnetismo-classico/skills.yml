@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: eletromagnetismo-classico
+order_index: 28
+title: "Eletromagnetismo clássico"
+description: "Trilha universitária de eletromagnetismo: campos e potenciais, Gauss e Ampère, equações de Maxwell, ondas eletromagnéticas, gauges, multipolos, dielétricos, meios magnéticos, Poynting, momento do campo, tensor de Maxwell, indutância, condutores, radiação de dipolo e força de Lorentz."
+
+resources:
+  - title: "Wikipédia — Eletromagnetismo"
+    url: "https://pt.wikipedia.org/wiki/Eletromagnetismo"
+    kind: article
+
+skills:
+  - id: fis-eletromagnetismo-classico-campos-e-potenciais
+    name: "Campos e potenciais"
+    description: "Relacionar campos elétrico e magnético aos potenciais escalar e vetor."
+    order_index: 201
+    prerequisites: []
+
+  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere
+    name: "Lei de Gauss e lei de Ampère"
+    description: "Aplicar as leis integrais de Gauss e Ampère–Maxwell com simetria."
+    order_index: 202
+    prerequisites: [fis-eletromagnetismo-classico-campos-e-potenciais]
+
+  - id: fis-eletromagnetismo-classico-leis-de-maxwell
+    name: "Leis de Maxwell"
+    description: "Interpretar as quatro equações de Maxwell e a corrente de deslocamento."
+    order_index: 301
+    prerequisites: [fis-eletromagnetismo-classico-lei-de-gauss-e-ampere]
+
+  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica
+    name: "Equação de onda eletromagnética"
+    description: "Deduzir a equação de onda das equações de Maxwell e interpretar a velocidade da luz."
+    order_index: 302
+    prerequisites: [fis-eletromagnetismo-classico-leis-de-maxwell]
+
+  - id: fis-eletromagnetismo-classico-potenciais-e-gauge
+    name: "Potenciais e transformações de gauge"
+    description: "Usar gauges de Coulomb e Lorentz e a invariância dos campos."
+    order_index: 303
+    prerequisites: [fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica]
+
+  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos
+    name: "Dipolos e multipolos"
+    description: "Expandir potenciais em multipolos e tratar dipolos elétricos."
+    order_index: 304
+    prerequisites: [fis-eletromagnetismo-classico-potenciais-e-gauge]
+
+  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao
+    name: "Dielétricos e polarização"
+    description: "Interpretar polarização, deslocamento elétrico e constante dielétrica."
+    order_index: 305
+    prerequisites: [fis-eletromagnetismo-classico-dipolos-e-multipolos]
+
+  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais
+    name: "Magnetismo em meios materiais"
+    description: "Relacionar magnetização, campo H e materiais ferromagnéticos."
+    order_index: 306
+    prerequisites: [fis-eletromagnetismo-classico-dieletricos-e-polarizacao]
+
+  - id: fis-eletromagnetismo-classico-vetor-de-poynting
+    name: "Vetor de Poynting"
+    description: "Calcular fluxo e densidade de energia do campo eletromagnético."
+    order_index: 307
+    prerequisites: [fis-eletromagnetismo-classico-magnetismo-em-meios-materiais]
+
+  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao
+    name: "Momento do campo e pressão de radiação"
+    description: "Relacionar densidade de momento, pressão de radiação e momento angular do campo."
+    order_index: 308
+    prerequisites: [fis-eletromagnetismo-classico-vetor-de-poynting]
+
+  - id: fis-eletromagnetismo-classico-tensor-de-maxwell
+    name: "Tensor de Maxwell"
+    description: "Reunir campos em forma covariante e reconhecer invariantes."
+    order_index: 309
+    prerequisites: [fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao]
+
+  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados
+    name: "Indutância e circuitos acoplados"
+    description: "Calcular indutância, indutância mútua e energia magnética."
+    order_index: 310
+    prerequisites: [fis-eletromagnetismo-classico-tensor-de-maxwell]
+
+  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno
+    name: "Condutores e condições de contorno"
+    description: "Aplicar condições de contorno em condutores e efeito pelicular."
+    order_index: 311
+    prerequisites: [fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados]
+
+  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo
+    name: "Radiação de dipolo"
+    description: "Relacionar potência irradiada à frequência e ao momento de dipolo."
+    order_index: 312
+    prerequisites: [fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno]
+
+  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento
+    name: "Força de Lorentz e movimento"
+    description: "Analisar movimento de cargas sob campos elétricos e magnéticos."
+    order_index: 313
+    prerequisites: [fis-eletromagnetismo-classico-radiacao-de-dipolo]

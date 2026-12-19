@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: portuguese
+subject: literaturas-comparadas-traducao
+order_index: 33
+title: "Literaturas comparadas e tradução"
+description: "Trilha universitária de estudos comparados: literatura comparada, estudos da tradução, tradução literária, intertextualidade, sistema-mundo, adaptação, lusofonia e tradução audiovisual e descolonial."
+
+resources:
+  - title: "Wikipédia — Literatura comparada"
+    url: "https://pt.wikipedia.org/wiki/Literatura_comparada"
+    kind: article
+  - title: "Wikipédia — Tradução"
+    url: "https://pt.wikipedia.org/wiki/Tradu%C3%A7%C3%A3o"
+    kind: article
+
+skills:
+  - id: por-comp-literatura-comparada
+    name: "Literatura comparada"
+    description: "Definir comparação, influência e analogia."
+    order_index: 201
+    prerequisites: []
+
+  - id: por-comp-traducao-introducao
+    name: "Introdução à tradução"
+    description: "Distinguir fonte, alvo e equivalência."
+    order_index: 203
+    prerequisites: [por-comp-literatura-comparada]
+
+  - id: por-comp-estudos-traducao
+    name: "Estudos da tradução"
+    description: "Descrever normas e práticas tradutórias."
+    order_index: 301
+    prerequisites: [por-comp-traducao-introducao]
+
+  - id: por-comp-traducao-literaria
+    name: "Tradução literária"
+    description: "Negociar forma, voz e efeitos estéticos."
+    order_index: 302
+    prerequisites: [por-comp-estudos-traducao]
+
+  - id: por-comp-intertextualidade
+    name: "Intertextualidade comparada"
+    description: "Analisar palimpsesto, reescrita e influência."
+    order_index: 303
+    prerequisites: [por-comp-traducao-literaria]
+
+  - id: por-comp-sistema-mundo
+    name: "Sistema-mundo literário"
+    description: "Analisar centro, periferia e capital tradutório."
+    order_index: 304
+    prerequisites: [por-comp-intertextualidade]
+
+  - id: por-comp-estudos-adaptacao
+    name: "Estudos de adaptação"
+    description: "Analisar transposição, fidelidade e remidiação."
+    order_index: 305
+    prerequisites: [por-comp-sistema-mundo]
+
+  - id: por-comp-lusofonia
+    name: "Estudos lusófonos"
+    description: "Pensar lusofonia, literaturas nacionais e colonialidade."
+    order_index: 306
+    prerequisites: [por-comp-estudos-adaptacao]
+
+  - id: por-comp-traducao-cultura
+    name: "Tradução e cultura"
+    description: "Contrastar domesticação e estrangeirização."
+    order_index: 307
+    prerequisites: [por-comp-lusofonia]
+
+  - id: por-comp-poetica-comparada
+    name: "Poética comparada"
+    description: "Comparar formas fixas e sistemas prosódicos."
+    order_index: 308
+    prerequisites: [por-comp-traducao-cultura]
+
+  - id: por-comp-recepcao-canone
+    name: "Recepção e cânone"
+    description: "Estudar circulação e mediação editorial."
+    order_index: 309
+    prerequisites: [por-comp-poetica-comparada]
+
+  - id: por-comp-traducao-maquina
+    name: "Tradução automática"
+    description: "Distinguir sistemas neurais e pós-edição."
+    order_index: 310
+    prerequisites: [por-comp-recepcao-canone]
+
+  - id: por-comp-localizacao
+    name: "Localização"
+    description: "Diferenciar localização, memória de tradução e internacionalização."
+    order_index: 311
+    prerequisites: [por-comp-traducao-maquina]
+
+  - id: por-comp-traducao-audiovisual
+    name: "Tradução audiovisual"
+    description: "Comparar legendagem, dublagem e sincronia."
+    order_index: 312
+    prerequisites: [por-comp-localizacao]
+
+  - id: por-comp-descolonialidade
+    name: "Descolonialidade e tradução"
+    description: "Questionar assimetrias entre línguas e saberes."
+    order_index: 313
+    prerequisites: [por-comp-traducao-audiovisual]

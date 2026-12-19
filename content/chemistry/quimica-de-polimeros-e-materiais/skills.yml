@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: quimica-de-polimeros-e-materiais
+order_index: 32
+title: "Química de polímeros e materiais"
+description: "Trilha completa de ciência de polímeros: estrutura e massas molares, polimerizações, copolímeros, cristalinidade, transições, mecânica, processamento, nanocompósitos e caracterização."
+
+resources:
+  - title: "Wikipédia — Polímero"
+    url: "https://pt.wikipedia.org/wiki/Pol%C3%ADmero"
+    kind: article
+
+skills:
+  - id: qui-quimica-de-polimeros-e-materiais-classificacao
+    name: "Classificação e estrutura de polímeros"
+    description: "Reconhecer monômeros, homopolímeros e termoplásticos."
+    order_index: 201
+    prerequisites: []
+
+  - id: qui-quimica-de-polimeros-e-materiais-massas-molares
+    name: "Massas molares médias"
+    description: "Calcular Mn, Mw, polidispersão e grau de polimerização."
+    order_index: 211
+    prerequisites: [qui-quimica-de-polimeros-e-materiais-classificacao]
+
+  - id: qui-quimica-de-polimeros-e-materiais-cadeia
+    name: "Polimerização em cadeia"
+    description: "Descrever as etapas da polimerização por adição."
+    order_index: 301
+    prerequisites: [qui-quimica-de-polimeros-e-materiais-massas-molares]
+
+  - id: qui-quimica-de-polimeros-e-materiais-etapas
+    name: "Polimerização por etapas"
+    description: "Aplicar policondensação e a equação de Carothers."
+    order_index: 311
+    prerequisites: [qui-quimica-de-polimeros-e-materiais-cadeia]
+
+  - id: qui-quimica-de-polimeros-e-materiais-copolimeros
+    name: "Copolímeros"
+    description: "Distinguir arranjos de sequência em copolímeros."
+    order_index: 321
+    prerequisites: [qui-quimica-de-polimeros-e-materiais-etapas]
+
+  - id: qui-quimica-de-polimeros-e-materiais-cristalinidade
+    name: "Cristalinidade e morfologia"
+    description: "Interpretar lamelas, esferulitos e fração amorfa."
+    order_index: 331
+    prerequisites: [qui-quimica-de-polimeros-e-materiais-copolimeros]
+
+  - id: qui-quimica-de-polimeros-e-materiais-transicoes
+    name: "Transições térmicas"
+    description: "Diferenciar Tg e Tm em materiais amorfos e semicristalinos."
+    order_index: 341
+    prerequisites: [qui-quimica-de-polimeros-e-materiais-cristalinidade]
+
+  - id: qui-quimica-de-polimeros-e-materiais-borracha
+    name: "Elasticidade da borracha"
+    description: "Explicar a elasticidade entrópica de redes reticuladas."
+    order_index: 351
+    prerequisites: [qui-quimica-de-polimeros-e-materiais-transicoes]
+
+  - id: qui-quimica-de-polimeros-e-materiais-mecanicas
+    name: "Propriedades mecânicas"
+    description: "Ler curvas tensão-deformação e módulos."
+    order_index: 361
+    prerequisites: [qui-quimica-de-polimeros-e-materiais-borracha]
+
+  - id: qui-quimica-de-polimeros-e-materiais-processamento
+    name: "Processamento de polímeros"
+    description: "Reconhecer extrusão, injeção e sopro."
+    order_index: 371
+    prerequisites: [qui-quimica-de-polimeros-e-materiais-mecanicas]
+
+  - id: qui-quimica-de-polimeros-e-materiais-nanocompositos
+    name: "Nanocompósitos"
+    description: "Descrever cargas nanométricas e esfoliação."
+    order_index: 381
+    prerequisites: [qui-quimica-de-polimeros-e-materiais-processamento]
+
+  - id: qui-quimica-de-polimeros-e-materiais-condutores
+    name: "Polímeros condutores"
+    description: "Explicar conjugação, dopagem e portadores."
+    order_index: 391
+    prerequisites: [qui-quimica-de-polimeros-e-materiais-nanocompositos]
+
+  - id: qui-quimica-de-polimeros-e-materiais-biopolimeros
+    name: "Biopolímeros e degradação"
+    description: "Avaliar bioplásticos, biodegradação e hidrólise."
+    order_index: 401
+    prerequisites: [qui-quimica-de-polimeros-e-materiais-condutores]
+
+  - id: qui-quimica-de-polimeros-e-materiais-aditivos
+    name: "Aditivos e estabilização"
+    description: "Entender plastificantes, antioxidantes e cargas."
+    order_index: 411
+    prerequisites: [qui-quimica-de-polimeros-e-materiais-biopolimeros]
+
+  - id: qui-quimica-de-polimeros-e-materiais-caracterizacao
+    name: "Caracterização de polímeros"
+    description: "Escolher técnicas para massa molar, transições e composição."
+    order_index: 421
+    prerequisites: [qui-quimica-de-polimeros-e-materiais-aditivos]

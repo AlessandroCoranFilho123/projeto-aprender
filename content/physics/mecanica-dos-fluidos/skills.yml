@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: mecanica-dos-fluidos
+order_index: 25
+title: "Mecânica dos fluidos"
+description: "Trilha universitária de mecânica dos fluidos: propriedades, cinemática euleriana, continuidade, Euler, Bernoulli, Navier–Stokes, regimes laminar e turbulento, Reynolds, escoamento potencial, vorticidade, camada limite, perda de carga, capilaridade, escoamento compressível e medidores."
+
+resources:
+  - title: "Wikipédia — Mecânica dos fluidos"
+    url: "https://pt.wikipedia.org/wiki/Mec%C3%A2nica_dos_fluidos"
+    kind: article
+
+skills:
+  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos
+    name: "Propriedades dos fluidos"
+    description: "Caracterizar massa específica, pressão, viscosidade e comportamento newtoniano."
+    order_index: 201
+    prerequisites: []
+
+  - id: fis-mecanica-dos-fluidos-cinematica-fluidica
+    name: "Cinemática dos fluidos"
+    description: "Distinguir descrições euleriana e lagrangiana e interpretar linhas de corrente e derivada material."
+    order_index: 202
+    prerequisites: [fis-mecanica-dos-fluidos-propriedades-dos-fluidos]
+
+  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade
+    name: "Equação da continuidade"
+    description: "Aplicar a conservação de massa a escoamentos compressíveis e incompressíveis."
+    order_index: 301
+    prerequisites: [fis-mecanica-dos-fluidos-cinematica-fluidica]
+
+  - id: fis-mecanica-dos-fluidos-equacao-de-euler
+    name: "Equação de Euler"
+    description: "Aplicar a segunda lei a fluidos ideais com gradiente de pressão e gravidade."
+    order_index: 302
+    prerequisites: [fis-mecanica-dos-fluidos-equacao-da-continuidade]
+
+  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli
+    name: "Equação de Bernoulli"
+    description: "Usar conservação de energia em linhas de corrente de fluidos ideais."
+    order_index: 303
+    prerequisites: [fis-mecanica-dos-fluidos-equacao-de-euler]
+
+  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes
+    name: "Equação de Navier–Stokes"
+    description: "Interpretar os termos viscosos, convectivos e de pressão na equação de Navier–Stokes."
+    order_index: 304
+    prerequisites: [fis-mecanica-dos-fluidos-equacao-de-bernoulli]
+
+  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento
+    name: "Regime laminar e turbulento"
+    description: "Diferenciar escoamentos laminares e turbulentos e reconhecer a transição."
+    order_index: 305
+    prerequisites: [fis-mecanica-dos-fluidos-equacao-de-navier-stokes]
+
+  - id: fis-mecanica-dos-fluidos-numero-de-reynolds
+    name: "Número de Reynolds"
+    description: "Calcular e interpretar o número de Reynolds em dutos e escoamentos externos."
+    order_index: 306
+    prerequisites: [fis-mecanica-dos-fluidos-regime-laminar-e-turbulento]
+
+  - id: fis-mecanica-dos-fluidos-escoamento-potencial
+    name: "Escoamento potencial"
+    description: "Descrever escoamentos irrotacionais e incompressíveis com potencial e função de corrente."
+    order_index: 307
+    prerequisites: [fis-mecanica-dos-fluidos-numero-de-reynolds]
+
+  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao
+    name: "Vorticidade e circulação"
+    description: "Calcular vorticidade e circulação e aplicar os teoremas de Stokes e Kelvin."
+    order_index: 308
+    prerequisites: [fis-mecanica-dos-fluidos-escoamento-potencial]
+
+  - id: fis-mecanica-dos-fluidos-camada-limite
+    name: "Camada limite"
+    description: "Descrever a formação, espessura e separação da camada limite junto a superfícies."
+    order_index: 309
+    prerequisites: [fis-mecanica-dos-fluidos-vorticidade-e-circulacao]
+
+  - id: fis-mecanica-dos-fluidos-perda-de-carga
+    name: "Perda de carga"
+    description: "Calcular a perda de carga por atrito em dutos com Darcy–Weisbach."
+    order_index: 310
+    prerequisites: [fis-mecanica-dos-fluidos-camada-limite]
+
+  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade
+    name: "Tensão superficial e capilaridade"
+    description: "Relacionar tensão superficial, pressão em interfaces curvas e ascensão capilar."
+    order_index: 311
+    prerequisites: [fis-mecanica-dos-fluidos-perda-de-carga]
+
+  - id: fis-mecanica-dos-fluidos-escoamento-compressivel
+    name: "Escoamento compressível"
+    description: "Interpretar número de Mach, regimes subsônico e supersônico e ondas de choque."
+    order_index: 312
+    prerequisites: [fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade]
+
+  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao
+    name: "Medidores de vazão e pressão"
+    description: "Relacionar instrumentos como Pitot, Venturi e rotâmetro às grandezas medidas."
+    order_index: 313
+    prerequisites: [fis-mecanica-dos-fluidos-escoamento-compressivel]

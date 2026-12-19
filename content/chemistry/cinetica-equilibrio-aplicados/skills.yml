@@ -1,0 +1,111 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: cinetica-equilibrio-aplicados
+order_index: 20
+title: "Cinética e equilíbrio aplicados"
+description: "Velocidade de reação, fatores cinéticos, teoria das colisões, equilíbrio dinâmico, Kc, Le Chatelier, lei de velocidade, Arrhenius, catálise, Kp, quociente de reação, Haber-Bosch e cálculos de equilíbrio com tabela ICE."
+
+resources:
+  - title: "Wikipédia — Cinética química"
+    url: "https://pt.wikipedia.org/wiki/Cin%C3%A9tica_qu%C3%ADmica"
+    kind: article
+  - title: "Wikipédia — Equilíbrio químico"
+    url: "https://pt.wikipedia.org/wiki/Equil%C3%ADbrio_qu%C3%ADmico"
+    kind: article
+
+skills:
+  - id: qui-cinetica-equilibrio-aplicados-velocidade-media
+    name: "Velocidade média de reação"
+    description: "Calcular velocidade média a partir de concentrações e tempo."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-cinetica-equilibrio-aplicados-fatores
+    name: "Fatores que afetam a velocidade"
+    description: "Explicar o efeito de temperatura, concentração, superfície de contato e pressão."
+    order_index: 102
+    prerequisites: [qui-cinetica-equilibrio-aplicados-velocidade-media]
+
+  - id: qui-cinetica-equilibrio-aplicados-teoria-colisoes
+    name: "Teoria das colisões"
+    description: "Relacionar colisões eficazes, complexo ativado e energia de ativação."
+    order_index: 103
+    prerequisites: [qui-cinetica-equilibrio-aplicados-fatores]
+
+  - id: qui-cinetica-equilibrio-aplicados-equilibrio-dinamico
+    name: "Equilíbrio dinâmico"
+    description: "Caracterizar o equilíbrio como igualdade de velocidades e concentrações constantes."
+    order_index: 104
+    prerequisites: [qui-cinetica-equilibrio-aplicados-teoria-colisoes]
+
+  - id: qui-cinetica-equilibrio-aplicados-constante-kc
+    name: "Constante de equilíbrio Kc"
+    description: "Escrever e interpretar a expressão de Kc e sua dependência da temperatura."
+    order_index: 105
+    prerequisites: [qui-cinetica-equilibrio-aplicados-equilibrio-dinamico]
+
+  - id: qui-cinetica-equilibrio-aplicados-le-chatelier
+    name: "Princípio de Le Chatelier"
+    description: "Prever deslocamentos por concentração, temperatura, pressão e catalisador."
+    order_index: 106
+    prerequisites: [qui-cinetica-equilibrio-aplicados-constante-kc]
+
+  - id: qui-cinetica-equilibrio-aplicados-velocidade-instantanea
+    name: "Velocidade instantânea"
+    description: "Ler velocidades em gráficos de concentração e interpretar a inclinação."
+    order_index: 201
+    prerequisites: [qui-cinetica-equilibrio-aplicados-le-chatelier]
+
+  - id: qui-cinetica-equilibrio-aplicados-lei-velocidade
+    name: "Lei de velocidade"
+    description: "Interpretar ordens de reação e calcular velocidades com a lei experimental."
+    order_index: 202
+    prerequisites: [qui-cinetica-equilibrio-aplicados-velocidade-instantanea]
+
+  - id: qui-cinetica-equilibrio-aplicados-arrhenius
+    name: "Equação de Arrhenius"
+    description: "Relacionar constante de velocidade, temperatura e energia de ativação."
+    order_index: 203
+    prerequisites: [qui-cinetica-equilibrio-aplicados-lei-velocidade]
+
+  - id: qui-cinetica-equilibrio-aplicados-catalise
+    name: "Catálise"
+    description: "Distinguir catálise homogênea, heterogênea e inibição."
+    order_index: 204
+    prerequisites: [qui-cinetica-equilibrio-aplicados-arrhenius]
+
+  - id: qui-cinetica-equilibrio-aplicados-kp-kc
+    name: "Kp e Kc"
+    description: "Escrever Kp e converter entre Kp e Kc."
+    order_index: 205
+    prerequisites: [qui-cinetica-equilibrio-aplicados-catalise]
+
+  - id: qui-cinetica-equilibrio-aplicados-quociente-q
+    name: "Quociente de reação Q"
+    description: "Comparar Q com Kc para prever o sentido do deslocamento."
+    order_index: 206
+    prerequisites: [qui-cinetica-equilibrio-aplicados-kp-kc]
+
+  - id: qui-cinetica-equilibrio-aplicados-haber-bosch
+    name: "Haber-Bosch"
+    description: "Aplicar Le Chatelier à síntese industrial da amônia."
+    order_index: 207
+    prerequisites: [qui-cinetica-equilibrio-aplicados-quociente-q]
+
+  - id: qui-cinetica-equilibrio-aplicados-mecanismos
+    name: "Mecanismos de reação"
+    description: "Interpretar etapas elementares, intermediários e etapa determinante."
+    order_index: 208
+    prerequisites: [qui-cinetica-equilibrio-aplicados-haber-bosch]
+
+  - id: qui-cinetica-equilibrio-aplicados-problemas-kc
+    name: "Cálculos de equilíbrio"
+    description: "Montar tabela ICE e calcular Kc a partir de dados de equilíbrio."
+    order_index: 209
+    prerequisites: [qui-cinetica-equilibrio-aplicados-mecanismos]
+
+  - id: qui-cinetica-equilibrio-aplicados-pressao-volume
+    name: "Pressão, volume e equilíbrio"
+    description: "Prever o efeito de pressão, volume e gás inerte sobre o equilíbrio gasoso."
+    order_index: 210
+    prerequisites: [qui-cinetica-equilibrio-aplicados-problemas-kc]

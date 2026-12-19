@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: fisica-atomica-e-molecular
+order_index: 32
+title: "Física atômica e molecular"
+description: "Trilha universitária de física atômica e molecular: espectros, momento angular, spin–órbita, estrutura fina e hiperfina, exclusão e configurações, Zeeman, Stark, transições e regras de seleção, largura de linha, espectroscopia laser, ligação química, orbitais moleculares, espectroscopia molecular, Lamb e resfriamento de átomos."
+
+resources:
+  - title: "Wikipédia — Física atômica"
+    url: "https://pt.wikipedia.org/wiki/F%C3%ADsica_at%C3%B4mica"
+    kind: article
+
+skills:
+  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis
+    name: "Espectros e níveis de energia"
+    description: "Relacionar linhas espectrais às transições entre níveis atômicos."
+    order_index: 201
+    prerequisites: []
+
+  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico
+    name: "Momento angular atômico"
+    description: "Combinar momentos orbitais e de spin e usar a notação de termos."
+    order_index: 202
+    prerequisites: [fis-fisica-atomica-e-molecular-espectros-e-niveis]
+
+  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita
+    name: "Acoplamento spin–órbita"
+    description: "Calcular o acoplamento entre spin e momento orbital."
+    order_index: 301
+    prerequisites: [fis-fisica-atomica-e-molecular-momento-angular-atomico]
+
+  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina
+    name: "Estrutura fina e hiperfina"
+    description: "Distinguir correções finas, hiperfinas e o acoplamento com o spin nuclear."
+    order_index: 302
+    prerequisites: [fis-fisica-atomica-e-molecular-acoplamento-spin-orbita]
+
+  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes
+    name: "Princípio de exclusão e configurações"
+    description: "Distribuir elétrons em orbitais com Pauli, Hund e camada de valência."
+    order_index: 303
+    prerequisites: [fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina]
+
+  - id: fis-fisica-atomica-e-molecular-efeito-zeeman
+    name: "Efeito Zeeman"
+    description: "Analisar o desdobramento de níveis em campo magnético."
+    order_index: 304
+    prerequisites: [fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes]
+
+  - id: fis-fisica-atomica-e-molecular-efeito-stark
+    name: "Efeito Stark"
+    description: "Analisar desdobramento de níveis em campo elétrico."
+    order_index: 305
+    prerequisites: [fis-fisica-atomica-e-molecular-efeito-zeeman]
+
+  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao
+    name: "Transições radiativas e regras de seleção"
+    description: "Aplicar regras de seleção e coeficientes de Einstein."
+    order_index: 306
+    prerequisites: [fis-fisica-atomica-e-molecular-efeito-stark]
+
+  - id: fis-fisica-atomica-e-molecular-largura-de-linha
+    name: "Largura de linha"
+    description: "Relacionar vida média e mecanismos de alargamento espectral."
+    order_index: 307
+    prerequisites: [fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao]
+
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser
+    name: "Espectroscopia a laser"
+    description: "Interpretar técnicas laser, saturação e espectroscopia sem Doppler."
+    order_index: 308
+    prerequisites: [fis-fisica-atomica-e-molecular-largura-de-linha]
+
+  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular
+    name: "Ligação química molecular"
+    description: "Distinguir ligações covalente e iônica e calcular ordem de ligação."
+    order_index: 309
+    prerequisites: [fis-fisica-atomica-e-molecular-espectroscopia-laser]
+
+  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares
+    name: "Orbitais moleculares"
+    description: "Construir orbitais moleculares por combinação linear de orbitais atômicos."
+    order_index: 310
+    prerequisites: [fis-fisica-atomica-e-molecular-ligacao-quimica-molecular]
+
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular
+    name: "Espectroscopia molecular"
+    description: "Interpretar níveis rotacionais, vibracionais e transições rovibracionais."
+    order_index: 311
+    prerequisites: [fis-fisica-atomica-e-molecular-orbitais-moleculares]
+
+  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed
+    name: "Deslocamento de Lamb e QED"
+    description: "Explicar como correções de eletrodinâmica quântica removem degenerescências."
+    order_index: 312
+    prerequisites: [fis-fisica-atomica-e-molecular-espectroscopia-molecular]
+
+  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica
+    name: "Resfriamento e armadilhas atômicas"
+    description: "Explicar resfriamento Doppler, armadilha magneto-óptica e condensados."
+    order_index: 313
+    prerequisites: [fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed]

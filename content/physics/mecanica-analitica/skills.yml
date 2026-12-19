@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: mecanica-analitica
+order_index: 23
+title: "Mecânica analítica — Lagrange, Hamilton e Noether"
+description: "Trilha universitária de mecânica analítica: vínculos e coordenadas generalizadas, princípio dos trabalhos virtuais, equações de Lagrange e Hamilton, colchetes de Poisson, transformações canônicas, Hamilton–Jacobi, teorema de Noether, pequenas oscilações, modos normais e teoria clássica de campos."
+
+resources:
+  - title: "Wikipédia — Mecânica clássica"
+    url: "https://pt.wikipedia.org/wiki/Mec%C3%A2nica_cl%C3%A1ssica"
+    kind: article
+
+skills:
+  - id: fis-mecanica-analitica-coordenadas-generalizadas
+    name: "Coordenadas generalizadas e vínculos"
+    description: "Identificar graus de liberdade e escolher coordenadas independentes que já incorporam vínculos holonômicos."
+    order_index: 201
+    prerequisites: []
+
+  - id: fis-mecanica-analitica-principio-trabalho-virtual
+    name: "Princípio dos trabalhos virtuais"
+    description: "Aplicar o princípio dos trabalhos virtuais para obter condições de equilíbrio e forças generalizadas."
+    order_index: 202
+    prerequisites: [fis-mecanica-analitica-coordenadas-generalizadas]
+
+  - id: fis-mecanica-analitica-equacoes-lagrange
+    name: "Equações de Euler–Lagrange"
+    description: "Deduzir e resolver equações de Euler–Lagrange a partir da ação e da lagrangiana."
+    order_index: 301
+    prerequisites: [fis-mecanica-analitica-principio-trabalho-virtual]
+
+  - id: fis-mecanica-analitica-momento-generalizado
+    name: "Momento conjugado e conservação"
+    description: "Calcular momentos conjugados e reconhecer quando eles se conservam."
+    order_index: 302
+    prerequisites: [fis-mecanica-analitica-equacoes-lagrange]
+
+  - id: fis-mecanica-analitica-funcao-dissipacao-rayleigh
+    name: "Função de dissipação de Rayleigh"
+    description: "Incorporar forças dissipativas viscosas à formulação lagrangiana."
+    order_index: 303
+    prerequisites: [fis-mecanica-analitica-momento-generalizado]
+
+  - id: fis-mecanica-analitica-hamiltoniano
+    name: "Hamiltoniana e transformada de Legendre"
+    description: "Construir a hamiltoniana a partir da lagrangiana e interpretá-la como energia."
+    order_index: 304
+    prerequisites: [fis-mecanica-analitica-funcao-dissipacao-rayleigh]
+
+  - id: fis-mecanica-analitica-equacoes-hamilton
+    name: "Equações de Hamilton"
+    description: "Obter as equações de movimento de primeira ordem no espaço de fase."
+    order_index: 305
+    prerequisites: [fis-mecanica-analitica-hamiltoniano]
+
+  - id: fis-mecanica-analitica-parenteses-poisson
+    name: "Parênteses de Poisson"
+    description: "Calcular parênteses de Poisson e usá-los para identificar constantes de movimento."
+    order_index: 306
+    prerequisites: [fis-mecanica-analitica-equacoes-hamilton]
+
+  - id: fis-mecanica-analitica-transformacoes-canonicas
+    name: "Transformações canônicas"
+    description: "Reconhecer e construir transformações que preservam a forma hamiltoniana."
+    order_index: 307
+    prerequisites: [fis-mecanica-analitica-parenteses-poisson]
+
+  - id: fis-mecanica-analitica-equacao-hamilton-jacobi
+    name: "Equação de Hamilton–Jacobi"
+    description: "Formular a dinâmica hamiltoniana como uma equação diferencial parcial."
+    order_index: 308
+    prerequisites: [fis-mecanica-analitica-transformacoes-canonicas]
+
+  - id: fis-mecanica-analitica-simetrias-teorema-noether
+    name: "Simetrias e teorema de Noether"
+    description: "Ligar simetrias contínuas da ação às quantidades conservadas correspondentes."
+    order_index: 309
+    prerequisites: [fis-mecanica-analitica-equacao-hamilton-jacobi]
+
+  - id: fis-mecanica-analitica-pequenas-oscilacoes
+    name: "Pequenas oscilações"
+    description: "Linearizar a dinâmica em torno de equilíbrios estáveis com a aproximação harmônica."
+    order_index: 310
+    prerequisites: [fis-mecanica-analitica-simetrias-teorema-noether]
+
+  - id: fis-mecanica-analitica-modos-normais
+    name: "Modos normais"
+    description: "Diagonalizar sistemas acoplados e interpretar frequências e coordenadas normais."
+    order_index: 311
+    prerequisites: [fis-mecanica-analitica-pequenas-oscilacoes]
+
+  - id: fis-mecanica-analitica-espaco-de-fases
+    name: "Fluxo no espaço de fase"
+    description: "Interpretar trajetórias hamiltonianas, superfícies de energia e invariantes de Liouville."
+    order_index: 312
+    prerequisites: [fis-mecanica-analitica-modos-normais]
+
+  - id: fis-mecanica-analitica-teoria-classica-de-campos
+    name: "Teoria clássica de campos"
+    description: "Generalizar o formalismo lagrangiano para campos contínuos e o tensor momento–energia."
+    order_index: 313
+    prerequisites: [fis-mecanica-analitica-espaco-de-fases]

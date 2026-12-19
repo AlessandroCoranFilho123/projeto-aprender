@@ -155,7 +155,7 @@ npm --prefix frontend run test:mutation
 
 ## 4. Fixtures e dados
 
-- **Conteúdo real:** os testes de integração e o E2E importam `content/` (34 subjects, 434 skills, 434 lições, 370 questões). Não há seed SQL separado.
+- **Conteúdo real:** os testes de integração e o E2E importam `content/` (136 subjects, 1.767 skills, 1.767 lições, 17.670 questões). Não há seed SQL separado.
 - **LaTeX estrito:** `src/lib/content-math.test.ts` valida todos os blocos `$…$`/`$$…$$` de `content/**/*.md` no KaTeX com `strict: 'error'`; LaTeX inválido quebra o `npm test` do frontend.
 - **Banco embutido:** o perfil `local` usa Zonky na porta `5434` e persiste em `backend/.pgdata/dev`; os testes usam instâncias efêmeras; o E2E usa um terceiro banco em `.pgdata/e2e` na porta `5435`.
 - **Frontend:** o `localStorage` é limpo entre testes; os testes de progresso usam chaves e formatos reais (`projeto-aprender:attempts:v2`).
@@ -171,7 +171,7 @@ O workflow `.github/workflows/ci.yml` executa em push e pull request:
 |---|---|
 | `backend` | `mvn verify` + drift do OpenAPI |
 | `importer` | `mvn verify` + `--validate-only` |
-| `frontend` | `format:check`, `check:api`, `lint`, `typecheck`, `test:coverage`, `build`, `audit --audit-level=high` |
+| `frontend` | `format:check`, `check:api`, `lint`, `typecheck`, `test:coverage`, `analyze-questions`, `depth-build --check`, `check-depth`, `build`, `audit --audit-level=high` |
 | `mutation` | `test:mutation` (Stryker, gate de score sobre a lógica central); artefato do relatório HTML em falha |
 | `e2e` | build + Playwright/Chromium; artefatos de falha por 7 dias |
 | `docker` | build das 3 imagens + `docker compose config` |
@@ -203,6 +203,9 @@ npm --prefix frontend run check:api
 npm --prefix frontend run lint
 npm --prefix frontend run typecheck
 npm --prefix frontend run test:coverage
+node tools/quality/analyze-questions.mjs
+node tools/content-generator/depth-build.mjs --check
+node tools/quality/check-depth.mjs
 npm --prefix frontend run build
 npm --prefix frontend audit
 git diff --check

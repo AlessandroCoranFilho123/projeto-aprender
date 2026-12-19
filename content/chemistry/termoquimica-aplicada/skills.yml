@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: termoquimica-aplicada
+order_index: 19
+title: "Termoquímica aplicada e espontaneidade"
+description: "Entalpia, reações exotérmicas e endotérmicas, diagramas de energia, equações termoquímicas, calorimetria, lei de Hess, entalpias de formação e combustão, energia de ligação, entropia, energia de Gibbs e espontaneidade."
+
+resources:
+  - title: "Wikipédia — Termoquímica"
+    url: "https://pt.wikipedia.org/wiki/Termoqu%C3%ADmica"
+    kind: article
+  - title: "Wikipédia — Energia livre de Gibbs"
+    url: "https://pt.wikipedia.org/wiki/Energia_livre_de_Gibbs"
+    kind: article
+
+skills:
+  - id: qui-termoquimica-aplicada-entalpia
+    name: "Entalpia"
+    description: "Definir entalpia, variação de entalpia, estado padrão e unidades."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-termoquimica-aplicada-exotermico-endotermico
+    name: "Reações exotérmicas e endotérmicas"
+    description: "Classificar reações pelo sinal de ΔH e comparar entalpias dos reagentes e produtos."
+    order_index: 102
+    prerequisites: [qui-termoquimica-aplicada-entalpia]
+
+  - id: qui-termoquimica-aplicada-diagramas-energia
+    name: "Diagramas de energia"
+    description: "Ler entalpias e energia de ativação em diagramas de energia."
+    order_index: 103
+    prerequisites: [qui-termoquimica-aplicada-exotermico-endotermico]
+
+  - id: qui-termoquimica-aplicada-equacoes-termoquimicas
+    name: "Equações termoquímicas"
+    description: "Interpretar e manipular equações com ΔH, estados físicos e coeficientes."
+    order_index: 104
+    prerequisites: [qui-termoquimica-aplicada-diagramas-energia]
+
+  - id: qui-termoquimica-aplicada-calor-sensivel
+    name: "Calor sensível"
+    description: "Aplicar Q = mcΔT e interpretar calor específico e capacidade térmica."
+    order_index: 105
+    prerequisites: [qui-termoquimica-aplicada-equacoes-termoquimicas]
+
+  - id: qui-termoquimica-aplicada-calorimetria
+    name: "Calorimetria"
+    description: "Medir calor trocado com calorímetro e equilíbrio térmico."
+    order_index: 106
+    prerequisites: [qui-termoquimica-aplicada-calor-sensivel]
+
+  - id: qui-termoquimica-aplicada-lei-hess
+    name: "Lei de Hess"
+    description: "Somar entalpias de etapas para obter o ΔH da reação global."
+    order_index: 201
+    prerequisites: [qui-termoquimica-aplicada-calorimetria]
+
+  - id: qui-termoquimica-aplicada-entalpia-formacao
+    name: "Entalpia de formação"
+    description: "Usar entalpias de formação padrão para calcular ΔH de reações."
+    order_index: 202
+    prerequisites: [qui-termoquimica-aplicada-lei-hess]
+
+  - id: qui-termoquimica-aplicada-entalpia-combustao
+    name: "Entalpia de combustão"
+    description: "Interpretar entalpias de combustão e poder calorífico."
+    order_index: 203
+    prerequisites: [qui-termoquimica-aplicada-entalpia-formacao]
+
+  - id: qui-termoquimica-aplicada-energia-ligacao
+    name: "Energia de ligação"
+    description: "Estimar ΔH a partir de energias de ligação rompidas e formadas."
+    order_index: 204
+    prerequisites: [qui-termoquimica-aplicada-entalpia-combustao]
+
+  - id: qui-termoquimica-aplicada-entropia
+    name: "Entropia"
+    description: "Interpretar entropia, o sinal de ΔS e a segunda lei da termodinâmica."
+    order_index: 205
+    prerequisites: [qui-termoquimica-aplicada-energia-ligacao]
+
+  - id: qui-termoquimica-aplicada-energia-gibbs
+    name: "Energia livre de Gibbs"
+    description: "Calcular ΔG e usá-lo para prever espontaneidade e equilíbrio."
+    order_index: 206
+    prerequisites: [qui-termoquimica-aplicada-entropia]
+
+  - id: qui-termoquimica-aplicada-espontaneidade
+    name: "Espontaneidade e temperatura"
+    description: "Prever o efeito da temperatura a partir dos sinais de ΔH e ΔS."
+    order_index: 207
+    prerequisites: [qui-termoquimica-aplicada-energia-gibbs]
+
+  - id: qui-termoquimica-aplicada-biocombustiveis-alimentos
+    name: "Biocombustíveis e alimentos"
+    description: "Relacionar poder calorífico, valor energético e respiração celular."
+    order_index: 208
+    prerequisites: [qui-termoquimica-aplicada-espontaneidade]
+
+  - id: qui-termoquimica-aplicada-problemas-hess
+    name: "Problemas de Hess"
+    description: "Combinar etapas invertendo e multiplicando equações com seus ΔH."
+    order_index: 209
+    prerequisites: [qui-termoquimica-aplicada-biocombustiveis-alimentos]

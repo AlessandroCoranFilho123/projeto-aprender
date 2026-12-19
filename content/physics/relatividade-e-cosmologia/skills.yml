@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: relatividade-e-cosmologia
+order_index: 30
+title: "Relatividade especial, geral e cosmologia"
+description: "Trilha universitária de relatividade: postulados de Einstein, cinemática relativística, intervalo e causalidade, quadrivetores, dinâmica, eletromagnetismo covariante, princípio da equivalência, métrica e curvatura, equação de Einstein, Schwarzschild, ondas gravitacionais, FRW, expansão e matéria/energia escura."
+
+resources:
+  - title: "Wikipédia — Relatividade restrita"
+    url: "https://pt.wikipedia.org/wiki/Relatividade_restrita"
+    kind: article
+  - title: "Wikipédia — Relatividade geral"
+    url: "https://pt.wikipedia.org/wiki/Relatividade_geral"
+    kind: article
+
+skills:
+  - id: fis-relatividade-e-cosmologia-postulados-e-transformacoes
+    name: "Postulados e transformações de Lorentz"
+    description: "Aplicar os postulados de Einstein e as transformações de Lorentz."
+    order_index: 201
+    prerequisites: []
+
+  - id: fis-relatividade-e-cosmologia-cinematica-relativistica
+    name: "Cinemática relativística"
+    description: "Calcular dilatação do tempo, contração de comprimentos e composição de velocidades."
+    order_index: 202
+    prerequisites: [fis-relatividade-e-cosmologia-postulados-e-transformacoes]
+
+  - id: fis-relatividade-e-cosmologia-intervalo-e-causalidade
+    name: "Intervalo e causalidade"
+    description: "Classificar intervalos espaço-temporais e analisar conexões causais."
+    order_index: 301
+    prerequisites: [fis-relatividade-e-cosmologia-cinematica-relativistica]
+
+  - id: fis-relatividade-e-cosmologia-quadrivetores-e-covariancia
+    name: "Quadrivetores e covariância"
+    description: "Manipular quadrivetores, produto de Minkowski e quadrivetor velocidade."
+    order_index: 302
+    prerequisites: [fis-relatividade-e-cosmologia-intervalo-e-causalidade]
+
+  - id: fis-relatividade-e-cosmologia-dinamica-relativistica
+    name: "Dinâmica relativística"
+    description: "Usar momento, energia e a relação energia–momento."
+    order_index: 303
+    prerequisites: [fis-relatividade-e-cosmologia-quadrivetores-e-covariancia]
+
+  - id: fis-relatividade-e-cosmologia-eletromagnetismo-covariante
+    name: "Eletromagnetismo covariante"
+    description: "Escrever potenciais e campos eletromagnéticos em forma quadrivetorial."
+    order_index: 304
+    prerequisites: [fis-relatividade-e-cosmologia-dinamica-relativistica]
+
+  - id: fis-relatividade-e-cosmologia-principio-equivalencia
+    name: "Princípio da equivalência"
+    description: "Interpretar a equivalência local entre gravidade e aceleração."
+    order_index: 305
+    prerequisites: [fis-relatividade-e-cosmologia-eletromagnetismo-covariante]
+
+  - id: fis-relatividade-e-cosmologia-metrica-e-geometria-curva
+    name: "Métrica e geometria curva"
+    description: "Usar a métrica para medir intervalos e descrever geodésicas."
+    order_index: 306
+    prerequisites: [fis-relatividade-e-cosmologia-principio-equivalencia]
+
+  - id: fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann
+    name: "Curvatura e tensor de Riemann"
+    description: "Interpretar curvatura via derivadas covariantes e o tensor de Riemann."
+    order_index: 307
+    prerequisites: [fis-relatividade-e-cosmologia-metrica-e-geometria-curva]
+
+  - id: fis-relatividade-e-cosmologia-equacao-de-einstein
+    name: "Equação de Einstein"
+    description: "Relacionar geometria e conteúdo de energia com a equação de Einstein."
+    order_index: 308
+    prerequisites: [fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann]
+
+  - id: fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros
+    name: "Schwarzschild e buracos negros"
+    description: "Interpretar a solução de Schwarzschild, o horizonte e o raio gravitacional."
+    order_index: 309
+    prerequisites: [fis-relatividade-e-cosmologia-equacao-de-einstein]
+
+  - id: fis-relatividade-e-cosmologia-ondas-gravitacionais
+    name: "Ondas gravitacionais"
+    description: "Descrever ondas gravitacionais, seus modos e a perda de energia orbital."
+    order_index: 310
+    prerequisites: [fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros]
+
+  - id: fis-relatividade-e-cosmologia-cosmologia-relativistica-frw
+    name: "Cosmologia relativística (FRW)"
+    description: "Interpretar a métrica FRW, o fator de escala e o desvio para o vermelho."
+    order_index: 311
+    prerequisites: [fis-relatividade-e-cosmologia-ondas-gravitacionais]
+
+  - id: fis-relatividade-e-cosmologia-big-bang-e-expansao
+    name: "Big Bang e expansão"
+    description: "Aplicar a lei de Hubble–Lemaître e interpretar evidências da expansão."
+    order_index: 312
+    prerequisites: [fis-relatividade-e-cosmologia-cosmologia-relativistica-frw]
+
+  - id: fis-relatividade-e-cosmologia-energia-escura-e-materia-escura
+    name: "Matéria escura e energia escura"
+    description: "Distinguir as componentes escuras e seu papel na dinâmica cósmica."
+    order_index: 313
+    prerequisites: [fis-relatividade-e-cosmologia-big-bang-e-expansao]

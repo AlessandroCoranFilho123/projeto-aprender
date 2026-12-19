@@ -1,0 +1,25 @@
+---
+skill: fis-relatividade-e-cosmologia-eletromagnetismo-covariante
+title: "Eletromagnetismo covariante"
+---
+
+Este tema cobre a relatividade especial de forma covariante e introduz a relatividade geral como geometria do espaço-tempo, terminando em cosmologia relativística.
+
+**Neste tópico:** Escrever potenciais e campos eletromagnéticos em forma quadrivetorial. Este tópico pertence ao tema **Relatividade especial, geral e cosmologia** e está no nível **avançado**.
+
+### Conceitos essenciais
+
+- **Quadripotencial** — $A^\mu = (\phi/c, \vec{A})$ reúne os potenciais em um quadrivetor.
+- **Tensor de campo** — $F^{\mu\nu} = \partial^\mu A^\nu - \partial^\nu A^\mu$ contém $\vec{E}$ e $\vec{B}$.
+- **Transformação de campos** — $\vec{E}$ e $\vec{B}$ se misturam sob mudança de referencial.
+
+### Fórmulas e propriedades
+
+- $A^\mu = \left(\frac{\phi}{c}, \vec{A}\right)$.
+- $F^{\mu\nu} = \partial^\mu A^\nu - \partial^\nu A^\mu$.
+
+### Exemplo
+
+**Pergunta:** Em relação a Quadripotencial, qual afirmação está correta?
+
+**Resolução:** Quadripotencial: $A^\mu = (\phi/c, \vec{A})$ reúne os potenciais em um quadrivetor.

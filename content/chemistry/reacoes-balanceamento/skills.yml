@@ -1,0 +1,105 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: reacoes-balanceamento
+order_index: 15
+title: "Reações químicas e balanceamento"
+description: "Evidências de reações, escrita de equações, conservação da massa, tipos de reação, balanceamento por tentativa e por oxirredução, leis ponderais, equações iônicas e previsão de produtos."
+
+resources:
+  - title: "Wikipédia — Reação química"
+    url: "https://pt.wikipedia.org/wiki/Rea%C3%A7%C3%A3o_qu%C3%ADmica"
+    kind: article
+  - title: "Wikipédia — Estequiometria"
+    url: "https://pt.wikipedia.org/wiki/Estequiometria"
+    kind: article
+
+skills:
+  - id: qui-reacoes-balanceamento-evidencias
+    name: "Evidências de reações químicas"
+    description: "Reconhecer sinais observáveis de transformação: gás, precipitado, cor, calor e luz."
+    order_index: 101
+    prerequisites: []
+
+  - id: qui-reacoes-balanceamento-equacoes
+    name: "Escrevendo equações químicas"
+    description: "Montar equações com reagentes, produtos, seta, estados físicos e catalisador."
+    order_index: 102
+    prerequisites: [qui-reacoes-balanceamento-evidencias]
+
+  - id: qui-reacoes-balanceamento-conservacao-massa
+    name: "Conservação da massa"
+    description: "Aplicar a lei de Lavoisier e justificar a massa em sistemas abertos."
+    order_index: 103
+    prerequisites: [qui-reacoes-balanceamento-equacoes]
+
+  - id: qui-reacoes-balanceamento-tipos
+    name: "Tipos de reações"
+    description: "Classificar reações em síntese, decomposição, simples troca e dupla troca."
+    order_index: 104
+    prerequisites: [qui-reacoes-balanceamento-conservacao-massa]
+
+  - id: qui-reacoes-balanceamento-tentativa
+    name: "Balanceamento por tentativa"
+    description: "Ajustar coeficientes pelo método da tentativa e conferir o resultado."
+    order_index: 105
+    prerequisites: [qui-reacoes-balanceamento-tipos]
+
+  - id: qui-reacoes-balanceamento-coeficientes
+    name: "Coeficientes estequiométricos"
+    description: "Interpretar coeficientes como proporções em moléculas, mols e volumes gasosos."
+    order_index: 106
+    prerequisites: [qui-reacoes-balanceamento-tentativa]
+
+  - id: qui-reacoes-balanceamento-oxirreducao
+    name: "Balanceamento por oxirredução"
+    description: "Determinar números de oxidação e balancear igualando a variação total de elétrons."
+    order_index: 201
+    prerequisites: [qui-reacoes-balanceamento-coeficientes]
+
+  - id: qui-reacoes-balanceamento-precipitacao
+    name: "Reações de precipitação"
+    description: "Prever precipitados usando regras de solubilidade e escrever a equação correspondente."
+    order_index: 202
+    prerequisites: [qui-reacoes-balanceamento-oxirreducao]
+
+  - id: qui-reacoes-balanceamento-neutralizacao
+    name: "Reações ácido-base"
+    description: "Prever sais e água na neutralização, incluindo sais ácidos e básicos."
+    order_index: 203
+    prerequisites: [qui-reacoes-balanceamento-precipitacao]
+
+  - id: qui-reacoes-balanceamento-combustao
+    name: "Reações de combustão"
+    description: "Diferenciar combustão completa e incompleta e escrever suas equações."
+    order_index: 204
+    prerequisites: [qui-reacoes-balanceamento-neutralizacao]
+
+  - id: qui-reacoes-balanceamento-leis-ponderais
+    name: "Leis ponderais"
+    description: "Aplicar as leis de Lavoisier, Proust e Dalton e identificar reagente em excesso."
+    order_index: 205
+    prerequisites: [qui-reacoes-balanceamento-combustao]
+
+  - id: qui-reacoes-balanceamento-reversibilidade
+    name: "Reações reversíveis"
+    description: "Distinguir reações reversíveis e irreversíveis e o significado do equilíbrio químico."
+    order_index: 206
+    prerequisites: [qui-reacoes-balanceamento-leis-ponderais]
+
+  - id: qui-reacoes-balanceamento-algebrico
+    name: "Balanceamento algébrico"
+    description: "Resolver coeficientes com incógnitas e sistemas de conservação por elemento."
+    order_index: 207
+    prerequisites: [qui-reacoes-balanceamento-reversibilidade]
+
+  - id: qui-reacoes-balanceamento-equacoes-ionicas
+    name: "Equações iônicas"
+    description: "Escrever equações iônicas completas e simplificadas e identificar íons espectadores."
+    order_index: 208
+    prerequisites: [qui-reacoes-balanceamento-algebrico]
+
+  - id: qui-reacoes-balanceamento-previsao-produtos
+    name: "Previsão de produtos"
+    description: "Prever produtos de dupla troca, deslocamento de metais e de hidrogênio."
+    order_index: 209
+    prerequisites: [qui-reacoes-balanceamento-equacoes-ionicas]

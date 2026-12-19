@@ -1,0 +1,108 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: quimica-quantica
+order_index: 28
+title: "Química quântica — fundamentos, orbitais e métodos computacionais"
+description: "Trilha completa de química quântica: hipóteses da mecânica quântica, equação de Schrödinger, modelos solucionáveis, átomo de hidrogênio, métodos Hartree-Fock, pós-HF, DFT e espectroscopia."
+
+resources:
+  - title: "Wikipédia — Mecânica quântica"
+    url: "https://pt.wikipedia.org/wiki/Mec%C3%A2nica_qu%C3%A2ntica"
+    kind: article
+
+skills:
+  - id: qui-quimica-quantica-origens
+    name: "Origens da teoria quântica"
+    description: "Situar quantização, corpo negro, fotoelétrico e modelo de Bohr."
+    order_index: 201
+    prerequisites: []
+
+  - id: qui-quimica-quantica-dualidade
+    name: "Dualidade onda-partícula"
+    description: "Aplicar de Broglie, Born e o princípio da incerteza."
+    order_index: 211
+    prerequisites: [qui-quimica-quantica-origens]
+
+  - id: qui-quimica-quantica-schrodinger
+    name: "Equação de Schrödinger"
+    description: "Interpretar autofunções, operadores e a interpretação de Born."
+    order_index: 301
+    prerequisites: [qui-quimica-quantica-dualidade]
+
+  - id: qui-quimica-quantica-particula-caixa
+    name: "Partícula na caixa"
+    description: "Resolver o modelo unidimensional e identificar ponto zero e nós."
+    order_index: 311
+    prerequisites: [qui-quimica-quantica-schrodinger]
+
+  - id: qui-quimica-quantica-oscilador
+    name: "Oscilador harmônico"
+    description: "Descrever níveis equidistantes e regras de seleção do oscilador."
+    order_index: 321
+    prerequisites: [qui-quimica-quantica-particula-caixa]
+
+  - id: qui-quimica-quantica-atomo-hidrogenio
+    name: "Átomo de hidrogênio"
+    description: "Relacionar números quânticos, energias e orbitais do hidrogênio."
+    order_index: 331
+    prerequisites: [qui-quimica-quantica-oscilador]
+
+  - id: qui-quimica-quantica-momento-angular-spin
+    name: "Momento angular e spin"
+    description: "Descrever quantização de L, S e o princípio de exclusão."
+    order_index: 341
+    prerequisites: [qui-quimica-quantica-atomo-hidrogenio]
+
+  - id: qui-quimica-quantica-variacional
+    name: "Métodos variacionais"
+    description: "Aplicar o princípio variacional e bases de expansão."
+    order_index: 351
+    prerequisites: [qui-quimica-quantica-momento-angular-spin]
+
+  - id: qui-quimica-quantica-hartree-fock
+    name: "Método de Hartree-Fock"
+    description: "Entender a aproximação orbital, o campo autoconsistente e a correlação."
+    order_index: 361
+    prerequisites: [qui-quimica-quantica-variacional]
+
+  - id: qui-quimica-quantica-pos-hartree-fock
+    name: "Métodos pós-Hartree-Fock"
+    description: "Recuperar correlação eletrônica com CI, MP2 e coupled cluster."
+    order_index: 371
+    prerequisites: [qui-quimica-quantica-hartree-fock]
+
+  - id: qui-quimica-quantica-dft
+    name: "Teoria do funcional de densidade"
+    description: "Interpretar Hohenberg-Kohn, funcionais de troca-correlação e aproximações."
+    order_index: 381
+    prerequisites: [qui-quimica-quantica-pos-hartree-fock]
+
+  - id: qui-quimica-quantica-ligacao-quantica
+    name: "Ligação química quântica"
+    description: "Construir orbitais ligantes e antiligantes e ordem de ligação."
+    order_index: 391
+    prerequisites: [qui-quimica-quantica-dft]
+
+  - id: qui-quimica-quantica-orbitais-moleculares
+    name: "Orbitais moleculares e diagramas"
+    description: "Montar diagramas e explicar propriedades como o paramagnetismo do O2."
+    order_index: 401
+    prerequisites: [qui-quimica-quantica-ligacao-quantica]
+
+  - id: qui-quimica-quantica-espectroscopia-quantica
+    name: "Espectroscopia quântica"
+    description: "Relacionar transições, dipolos e espectros vibracionais e rotacionais."
+    order_index: 411
+    prerequisites: [qui-quimica-quantica-orbitais-moleculares]
+
+  - id: qui-quimica-quantica-computacional
+    name: "Química computacional na prática"
+    description: "Interpretar otimizações, frequências, bases e termoquímica calculada."
+    order_index: 421
+    prerequisites: [qui-quimica-quantica-espectroscopia-quantica]
+
+  - id: qui-quimica-quantica-relativisticos
+    name: "Efeitos relativísticos"
+    description: "Explicar contração, spin-órbita e o par inerte em elementos pesados."
+    order_index: 431
+    prerequisites: [qui-quimica-quantica-computacional]

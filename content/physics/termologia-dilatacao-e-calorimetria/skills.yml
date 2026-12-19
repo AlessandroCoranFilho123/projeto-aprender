@@ -1,0 +1,102 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: physics
+subject: termologia-dilatacao-e-calorimetria
+order_index: 15
+title: "Termologia, dilatação e calorimetria"
+description: "Trilha completa de termologia, dilatação e calorimetria, do básico ao intermediário."
+
+resources:
+  - title: "Wikipédia — Dilatação térmica"
+    url: "https://pt.wikipedia.org/wiki/Dilata%C3%A7%C3%A3o_t%C3%A9rmica"
+    kind: article
+  - title: "Wikipédia — Calorimetria"
+    url: "https://pt.wikipedia.org/wiki/Calorimetria"
+    kind: article
+  - title: "Wikipédia — Calor específico"
+    url: "https://pt.wikipedia.org/wiki/Calor_espec%C3%ADfico"
+    kind: article
+
+skills:
+  - id: fis-term-temperatura-escalas
+    name: "Temperatura e escalas termométricas"
+    description: "Converter entre Celsius, Kelvin e Fahrenheit e reconhecer equilíbrio térmico."
+    order_index: 101
+    prerequisites: []
+
+  - id: fis-term-dilatacao-linear
+    name: "Dilatação linear"
+    description: "Calcular a variação de comprimento de uma barra e dependência do material."
+    order_index: 102
+    prerequisites: [fis-term-temperatura-escalas]
+
+  - id: fis-term-dilatacao-area-volume
+    name: "Dilatação superficial e volumétrica"
+    description: "Relacionar os coeficientes de dilatação e analisar orifícios em chapas."
+    order_index: 103
+    prerequisites: [fis-term-dilatacao-linear]
+
+  - id: fis-term-calor-sensivel
+    name: "Calor sensível e capacidade térmica"
+    description: "Calcular calor sensível, calor específico e capacidade térmica."
+    order_index: 104
+    prerequisites: [fis-term-dilatacao-area-volume]
+
+  - id: fis-term-calor-latente
+    name: "Calor latente e mudanças de fase"
+    description: "Calcular calor de fusão e vaporização e interpretar a mudança de fase."
+    order_index: 105
+    prerequisites: [fis-term-calor-sensivel]
+
+  - id: fis-term-trocas-calor
+    name: "Trocas de calor e equilíbrio térmico"
+    description: "Aplicar a conservação de energia em misturas e calorímetros."
+    order_index: 106
+    prerequisites: [fis-term-calor-latente]
+
+  - id: fis-term-dilatacao-liquidos
+    name: "Dilatação de líquidos"
+    description: "Distinguir dilatação aparente e real de líquidos em recipientes."
+    order_index: 201
+    prerequisites: [fis-term-trocas-calor]
+
+  - id: fis-term-transmissao-calor
+    name: "Condução, convecção e radiação"
+    description: "Identificar os três processos de transferência de calor e suas condições."
+    order_index: 202
+    prerequisites: [fis-term-dilatacao-liquidos]
+
+  - id: fis-term-lei-fourier
+    name: "Lei de Fourier"
+    description: "Calcular o fluxo de calor em uma parede e comparar materiais."
+    order_index: 203
+    prerequisites: [fis-term-transmissao-calor]
+
+  - id: fis-term-calorimetria-experimental
+    name: "Calorimetria experimental"
+    description: "Usar calorímetros e o método das misturas para medir calor específico."
+    order_index: 204
+    prerequisites: [fis-term-lei-fourier]
+
+  - id: fis-term-curvas-aquecimento
+    name: "Curvas de aquecimento"
+    description: "Interpretar gráficos T × Q e patamares de mudança de fase."
+    order_index: 205
+    prerequisites: [fis-term-calorimetria-experimental]
+
+  - id: fis-term-potencia-termica
+    name: "Potência térmica e aquecimento"
+    description: "Relacionar potência, tempo e energia em aquecedores."
+    order_index: 206
+    prerequisites: [fis-term-curvas-aquecimento]
+
+  - id: fis-term-isolamento
+    name: "Isolamento térmico"
+    description: "Explicar a garrafa térmica, roupas e vidros duplos."
+    order_index: 207
+    prerequisites: [fis-term-potencia-termica]
+
+  - id: fis-term-aplicacoes-cotidiano
+    name: "Aplicações no cotidiano"
+    description: "Explicar panela de pressão, sensação térmica, cores e geladeira."
+    order_index: 208
+    prerequisites: [fis-term-isolamento]

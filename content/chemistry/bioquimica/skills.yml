@@ -1,0 +1,108 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: chemistry
+subject: bioquimica
+order_index: 31
+title: "Bioquímica — biomoléculas, enzimas e metabolismo"
+description: "Trilha completa de bioquímica: aminoácidos, proteínas, enzimas, carboidratos, lipídios, ácidos nucleicos, vias metabólicas, regulação e sinalização."
+
+resources:
+  - title: "Wikipédia — Bioquímica"
+    url: "https://pt.wikipedia.org/wiki/Bioqu%C3%ADmica"
+    kind: article
+
+skills:
+  - id: qui-bioquimica-aminoacidos
+    name: "Aminoácidos e peptídeos"
+    description: "Classificar aminoácidos e reconhecer a ligação peptídica."
+    order_index: 201
+    prerequisites: []
+
+  - id: qui-bioquimica-proteinas
+    name: "Estrutura de proteínas"
+    description: "Distinguir níveis de estrutura e motivos secundários."
+    order_index: 211
+    prerequisites: [qui-bioquimica-aminoacidos]
+
+  - id: qui-bioquimica-dobramento
+    name: "Dobramento e estabilidade de proteínas"
+    description: "Explicar forças que estabilizam a estrutura nativa."
+    order_index: 301
+    prerequisites: [qui-bioquimica-proteinas]
+
+  - id: qui-bioquimica-enzimas
+    name: "Enzimas e cinética enzimática"
+    description: "Descrever sítio ativo, saturação e turnover."
+    order_index: 311
+    prerequisites: [qui-bioquimica-dobramento]
+
+  - id: qui-bioquimica-inibicao
+    name: "Inibição enzimática"
+    description: "Diferenciar inibição competitiva, não competitiva e acompetitiva."
+    order_index: 321
+    prerequisites: [qui-bioquimica-enzimas]
+
+  - id: qui-bioquimica-carboidratos
+    name: "Carboidratos"
+    description: "Classificar açúcares e ligações glicosídicas."
+    order_index: 331
+    prerequisites: [qui-bioquimica-inibicao]
+
+  - id: qui-bioquimica-lipideos
+    name: "Lipídios e membranas"
+    description: "Relacionar estrutura lipídica à organização da membrana."
+    order_index: 341
+    prerequisites: [qui-bioquimica-carboidratos]
+
+  - id: qui-bioquimica-nucleotideos
+    name: "Nucleotídeos e DNA"
+    description: "Descrever a estrutura do DNA e o pareamento de bases."
+    order_index: 351
+    prerequisites: [qui-bioquimica-lipideos]
+
+  - id: qui-bioquimica-sintese-proteinas
+    name: "Transcrição e tradução"
+    description: "Relacionar códon, anticódon e ribossomo."
+    order_index: 361
+    prerequisites: [qui-bioquimica-nucleotideos]
+
+  - id: qui-bioquimica-glicolise
+    name: "Glicólise"
+    description: "Acompanhar o balanço energético da degradação da glicose."
+    order_index: 371
+    prerequisites: [qui-bioquimica-sintese-proteinas]
+
+  - id: qui-bioquimica-krebs
+    name: "Ciclo de Krebs"
+    description: "Seguir a oxidação da acetil-CoA no ciclo do ácido cítrico."
+    order_index: 381
+    prerequisites: [qui-bioquimica-glicolise]
+
+  - id: qui-bioquimica-fosforilacao-oxidativa
+    name: "Fosforilação oxidativa"
+    description: "Explicar cadeia respiratória, quimiosmose e ATP sintase."
+    order_index: 391
+    prerequisites: [qui-bioquimica-krebs]
+
+  - id: qui-bioquimica-lipideos-metabolismo
+    name: "Metabolismo de lipídios"
+    description: "Contrastar beta-oxidação, cetogênese e lipólise."
+    order_index: 401
+    prerequisites: [qui-bioquimica-fosforilacao-oxidativa]
+
+  - id: qui-bioquimica-regulacao
+    name: "Regulação metabólica"
+    description: "Comparar alosteria, modificação covalente e controle hormonal."
+    order_index: 411
+    prerequisites: [qui-bioquimica-lipideos-metabolismo]
+
+  - id: qui-bioquimica-sinalizacao
+    name: "Sinalização celular"
+    description: "Seguir receptores, proteínas G e segundos mensageiros."
+    order_index: 421
+    prerequisites: [qui-bioquimica-regulacao]
+
+  - id: qui-bioquimica-clinica
+    name: "Bioquímica clínica"
+    description: "Interpretar biomarcadores e seus limites."
+    order_index: 431
+    prerequisites: [qui-bioquimica-sinalizacao]
