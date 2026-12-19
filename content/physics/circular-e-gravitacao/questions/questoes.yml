@@ -1,0 +1,1064 @@
+questions:
+  - id: fis-movimento-circular-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-movimento-circular]
+    statement: "No movimento circular uniforme (MCU), a velocidade:"
+    options:
+      - { id: b, text: "tem módulo constante, mas direção continuamente mudando" }
+      - { id: a, text: "aumenta com o tempo" }
+      - { id: d, text: "é constante em módulo e direção" }
+      - { id: c, text: "é nula" }
+    answer: b
+    explanation: "Velocidade é vetor: no MCU o módulo (rapidez) é fixo, mas a direção muda em cada ponto; por isso é movimento acelerado."
+
+  - id: fis-movimento-circular-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-movimento-circular]
+    statement: "No MCU, a velocidade do móvel é sempre tangente à trajetória."
+    answer: true
+    explanation: "Sem componente tangencial, o movimento segue a tangente ao círculo em cada ponto."
+
+  - id: fis-movimento-circular-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-movimento-circular]
+    statement: "O período de um movimento circular é:"
+    options:
+      - { id: b, text: "o raio da trajetória" }
+      - { id: a, text: "o número de voltas por segundo" }
+      - { id: c, text: "o tempo de uma volta completa" }
+      - { id: d, text: "a velocidade angular" }
+    answer: c
+    explanation: "T é medido em segundos; a frequência (f = 1/T) conta voltas por segundo."
+
+  - id: fis-movimento-circular-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-movimento-circular]
+    statement: "Um móvel completa 5 voltas em 20 s em trajetória circular. Qual é o seu período, em segundos? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "T = tempo ÷ voltas = 20 ÷ 5 = 4 s."
+
+  - id: fis-movimento-circular-g05
+    type: true_false
+    difficulty: medium
+    skills: [fis-movimento-circular]
+    statement: "No MCU, o módulo da aceleração centrípeta é constante, mas sua direção muda continuamente."
+    answer: true
+    explanation: "A aceleração aponta sempre para o centro e gira junto com o móvel."
+
+  - id: fis-movimento-circular-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-movimento-circular]
+    statement: "Um rotor gira a 20 volta(s) por segundo. Quantas voltas ele dá em 3 s? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "n = f × t = 20 × 3 = 60 voltas."
+
+  - id: fis-movimento-circular-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-movimento-circular]
+    statement: "Após uma volta completa em trajetória circular, o deslocamento é:"
+    options:
+      - { id: c, text: "igual ao dobro do raio" }
+      - { id: a, text: "nulo (posição final igual à inicial)" }
+      - { id: d, text: "igual à circunferência" }
+      - { id: b, text: "igual ao raio" }
+    answer: a
+    explanation: "Deslocamento liga posição inicial e final: voltas completas retornam ao mesmo ponto."
+
+  - id: fis-movimento-circular-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-movimento-circular]
+    statement: "Uma pista circular tem raio de 3 m. Usando π = 3, qual é a sua circunferência, em metros? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 18
+    explanation: "C = 2πR = 2 × 3 × 3 = 18 m."
+
+  - id: fis-movimento-circular-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-movimento-circular]
+    statement: "A rapidez escalar de um móvel em MCU permanece constante."
+    answer: true
+    explanation: "Rapidez é escalar (módulo da velocidade): fixa no MCU; o vetor velocidade muda de direção."
+
+  - id: fis-movimento-circular-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-movimento-circular]
+    statement: "O ponteiro de segundos de um relógio comum tem período de:"
+    options:
+      - { id: c, text: "1 s" }
+      - { id: d, text: "60 s (uma volta por minuto)" }
+      - { id: b, text: "12 h" }
+      - { id: a, text: "3600 s" }
+    answer: d
+    explanation: "A cada minuto completa-se uma volta inteira: T = 60 s; o ponteiro das horas leva 12 h."
+
+  - id: fis-aceleracao-centripeta-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-aceleracao-centripeta]
+    statement: "A aceleração centrípeta de um móvel em MCU é dada por:"
+    options:
+      - { id: a, text: "ac = v/R" }
+      - { id: d, text: "ac = v² × R" }
+      - { id: b, text: "ac = R/v²" }
+      - { id: c, text: "ac = v²/R" }
+    answer: c
+    explanation: "Ela aponta para o centro e muda somente a direção da velocidade."
+
+  - id: fis-aceleracao-centripeta-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-aceleracao-centripeta]
+    statement: "A força centrípeta é sempre perpendicular à velocidade no MCU."
+    answer: true
+    explanation: "Perpendicular ao movimento: só desvia a trajetória, não altera a rapidez."
+
+  - id: fis-aceleracao-centripeta-g03
+    type: numeric
+    difficulty: medium
+    skills: [fis-aceleracao-centripeta]
+    statement: "Um móvel descreve uma curva de raio 5 m a 10 m/s. Qual é a aceleração centrípeta, em m/s²? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "ac = v² ÷ R = 10² ÷ 5 = 20 m/s²."
+
+  - id: fis-aceleracao-centripeta-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-aceleracao-centripeta]
+    statement: "Num carro fazendo curva plana, a força centrípeta é fornecida:"
+    options:
+      - { id: a, text: "pela normal do solo" }
+      - { id: d, text: "pela força do motor" }
+      - { id: b, text: "pelo peso do carro" }
+      - { id: c, text: "pela fricção entre os pneus e a pista" }
+    answer: c
+    explanation: "Sem fricção, o carro seguiria em linha reta (inércia): é a fricção que o curva."
+
+  - id: fis-aceleracao-centripeta-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-aceleracao-centripeta]
+    statement: "Uma força centrípeta mantém um corpo de 10 kg numa curva com aceleração centrípeta de 6 m/s². Qual é o módulo dessa força, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "Fc = m × ac = 10 × 6 = 60 N."
+
+  - id: fis-aceleracao-centripeta-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-aceleracao-centripeta]
+    statement: "Dobrando a rapidez do móvel (mesmo raio), a força centrípeta quadruplica."
+    answer: true
+    explanation: "Fc = m·v²/R: com v dobrado, v² quadruplica e a força quadruplica."
+
+  - id: fis-aceleracao-centripeta-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-aceleracao-centripeta]
+    statement: "A sensação de \"força centrífuga\" empurrando o passageiro para fora da curva é:"
+    options:
+      - { id: c, text: "um efeito da inércia do passageiro, não uma força real de interação" }
+      - { id: d, text: "uma força real que empurra o passageiro para fora da curva" }
+      - { id: a, text: "a gravidade" }
+      - { id: b, text: "a reação da pista sobre o carro" }
+    answer: c
+    explanation: "O corpo tende a seguir em linha reta (inércia); no referencial do carro esse efeito parece uma força para fora."
+
+  - id: fis-aceleracao-centripeta-g08
+    type: numeric
+    difficulty: hard
+    skills: [fis-aceleracao-centripeta]
+    statement: "Um corpo de 3 kg descreve uma curva de raio 5 m a 10 m/s. Qual é a força centrípeta sobre ele, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "Fc = m·v² ÷ R = 3 × 10² ÷ 5 = 60 N."
+
+  - id: fis-aceleracao-centripeta-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-aceleracao-centripeta]
+    statement: "A força centrípeta não realiza trabalho sobre o móvel em MCU."
+    answer: true
+    explanation: "Força perpendicular ao deslocamento: W = F·d·cos 90° = 0."
+
+  - id: fis-aceleracao-centripeta-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-aceleracao-centripeta]
+    statement: "Em uma montanha-russa, no ponto mais alto de um loop, a velocidade mínima para o carro manter contato com a via é aquela em que:"
+    options:
+      - { id: a, text: "o peso fornece toda a força centrípeta necessária" }
+      - { id: c, text: "a aceleração é nula" }
+      - { id: b, text: "a velocidade é nula" }
+      - { id: d, text: "a normal é máxima" }
+    answer: a
+    explanation: "Condição-limite: mg = m·v²/R, logo v = raiz de (gR); abaixo disso a trajetória se rompe."
+
+  - id: fis-gravitacao-universal-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-gravitacao-universal]
+    statement: "A lei da gravitação universal afirma que a força entre duas massas é:"
+    options:
+      - { id: c, text: "constante" }
+      - { id: d, text: "proporcional à soma das massas" }
+      - { id: b, text: "inversamente proporcional à distância" }
+      - { id: a, text: "proporcional ao produto das massas e inversamente proporcional ao quadrado da distância" }
+    answer: a
+    explanation: "F = G·m1·m2/d²: mesma estrutura da lei de Coulomb."
+
+  - id: fis-gravitacao-universal-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-gravitacao-universal]
+    statement: "A força gravitacional é sempre atrativa."
+    answer: true
+    explanation: "Não há massa negativa: a gravidade entre massas é sempre atrativa."
+
+  - id: fis-gravitacao-universal-g03
+    type: numeric
+    difficulty: medium
+    skills: [fis-gravitacao-universal]
+    statement: "Dois corpos atraem-se com força de 32 N. Se a distância entre eles for reduzida à metade, qual passa a ser a força, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 128
+    explanation: "F é proporcional a 1/d²: distância à metade => força × 4 = 128 N."
+
+  - id: fis-gravitacao-universal-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-gravitacao-universal]
+    statement: "A constante universal da gravitação é aproximadamente:"
+    options:
+      - { id: b, text: "9,0 × 10⁹ N·m²/C²" }
+      - { id: c, text: "9,8 N/kg" }
+      - { id: a, text: "6,67 × 10⁻¹¹ N·m²/kg²" }
+      - { id: d, text: "6,02 × 10²³ N" }
+    answer: a
+    explanation: "G = 6,67 × 10⁻¹¹: mínima, o que torna a gravidade fraca entre corpos pequenos."
+
+  - id: fis-gravitacao-universal-g05
+    type: true_false
+    difficulty: medium
+    skills: [fis-gravitacao-universal]
+    statement: "A força gravitacional entre duas pessoas é existente, porém insignificante."
+    answer: true
+    explanation: "Ela existe (toda massa atrai toda massa), mas é da ordem de 10⁻⁷ N entre pessoas: imperceptível."
+
+  - id: fis-gravitacao-universal-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-gravitacao-universal]
+    statement: "Qual é o peso, em newtons, de um corpo de 74 kg na superfície da Terra? Adote g = 10 m/s². (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 740
+    explanation: "P = m × g = 74 × 10 = 740 N."
+
+  - id: fis-gravitacao-universal-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-gravitacao-universal]
+    statement: "Se uma das massas for dobrada e a outra triplicada (distância fixa), a força passa a ser:"
+    options:
+      - { id: c, text: "6 vezes a original" }
+      - { id: a, text: "o triplo" }
+      - { id: d, text: "5 vezes a original" }
+      - { id: b, text: "o dobro" }
+    answer: c
+    explanation: "F é proporcional a m1 × m2: 2 × 3 = 6."
+
+  - id: fis-gravitacao-universal-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-gravitacao-universal]
+    statement: "A gravidade é a mais fraca das quatro interações fundamentais."
+    answer: true
+    explanation: "Entre partículas elementares, a gravidade é várias ordens de magnitude mais fraca que a eletromagnética."
+
+  - id: fis-gravitacao-universal-g09
+    type: numeric
+    difficulty: hard
+    skills: [fis-gravitacao-universal]
+    statement: "Dois corpos atraem-se com força de 32 N. Se uma massa for triplicada, a outra duplicada e a distância dobrada, qual passa a ser a força, em newtons? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 48
+    explanation: "F nova = F × 3 × 2 ÷ 4 = 48 N."
+
+  - id: fis-gravitacao-universal-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-gravitacao-universal]
+    statement: "A queda dos corpos com aceleração g (independente da massa) decorre de:"
+    options:
+      - { id: c, text: "a força gravitacional ser proporcional à massa do corpo (F = m·g)" }
+      - { id: a, text: "o ar anula a gravidade" }
+      - { id: d, text: "a gravidade não age sobre corpos pequenos" }
+      - { id: b, text: "corpos leves caem mais devagar" }
+    answer: c
+    explanation: "F = G·M·m/r² = m·g: a massa do corpo cancela na divisão; a aceleração é a mesma para todos."
+
+  - id: fis-leis-kepler-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-leis-kepler]
+    statement: "A primeira lei de Kepler (lei das órbitas) afirma que os planetas orbitam o Sol segundo trajetórias:"
+    options:
+      - { id: b, text: "circulares perfeitas" }
+      - { id: c, text: "parabólicas" }
+      - { id: a, text: "elípticas, com o Sol em um dos focos" }
+      - { id: d, text: "retilíneas" }
+    answer: a
+    explanation: "Kepler abandonou o círculo perfeito a partir dos dados de Tycho Brahe."
+
+  - id: fis-leis-kepler-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-leis-kepler]
+    statement: "Na segunda lei, o raio Sol-planeta varre áreas iguais em tempos iguais."
+    answer: true
+    explanation: "Consequência: o planeta anda mais rápido no periélio (mais próximo) e mais lento no afélio."
+
+  - id: fis-leis-kepler-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-leis-kepler]
+    statement: "O ponto da órbita mais próximo do Sol chama-se:"
+    options:
+      - { id: d, text: "solstício" }
+      - { id: b, text: "afélio" }
+      - { id: c, text: "periélio" }
+      - { id: a, text: "equinócio" }
+    answer: c
+    explanation: "Periélio: mais rápido; afélio: mais lento (áreas iguais em tempos iguais)."
+
+  - id: fis-leis-kepler-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-leis-kepler]
+    statement: "A terceira lei relaciona o quadrado do período orbital com o cubo do semieixo maior."
+    answer: true
+    explanation: "T² proporcional a a³: mesma constante para todos os corpos do sistema solar."
+
+  - id: fis-leis-kepler-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-leis-kepler]
+    statement: "Um planeta tem semieixo maior 4 vezes o da Terra. Em quantas vezes o período orbital dele é maior que o período da Terra? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "T² proporcional a a³: T = 4 elevado a 3/2 = 8 vezes o período terrestre."
+
+  - id: fis-leis-kepler-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-leis-kepler]
+    statement: "Entre Mercúrio e Netuno, o planeta com menor período orbital é:"
+    options:
+      - { id: c, text: "Netuno (maior gravidade)" }
+      - { id: a, text: "Terra (distância média)" }
+      - { id: d, text: "Mercúrio (menor semieixo maior)" }
+      - { id: b, text: "Vênus (mais quente)" }
+    answer: d
+    explanation: "Quanto menor a órbita, menor o período: Mercúrio completa a volta em 88 dias."
+
+  - id: fis-leis-kepler-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-leis-kepler]
+    statement: "As leis de Kepler descrevem o movimento dos planetas em torno do Sol sem explicar a causa (gravidade)."
+    answer: true
+    explanation: "Quem explicou a causa foi Newton, com a gravitação universal."
+
+  - id: fis-leis-kepler-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-leis-kepler]
+    statement: "Os dados que permitiram a Kepler formular as leis foram as observações de:"
+    options:
+      - { id: d, text: "Galileu Galilei" }
+      - { id: c, text: "Tycho Brahe" }
+      - { id: b, text: "Isaac Newton" }
+      - { id: a, text: "Ptolomeu" }
+    answer: c
+    explanation: "Tycho acumulou posições planetárias de altíssima precisão; Kepler as processou matematicamente."
+
+  - id: fis-leis-kepler-g09
+    type: numeric
+    difficulty: hard
+    skills: [fis-leis-kepler]
+    statement: "Um asteroide tem semieixo maior 25 vezes o da Terra. Em quantas vezes o período orbital dele é maior que o da Terra? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 125
+    explanation: "T² proporcional a a³: T = 25 elevado a 3/2 = 125 vezes o período terrestre."
+
+  - id: fis-leis-kepler-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-leis-kepler]
+    statement: "A segunda lei de Kepler é consequência direta de:"
+    options:
+      - { id: b, text: "aumento da massa do planeta" }
+      - { id: c, text: "atração entre planetas" }
+      - { id: d, text: "conservação do momento angular do planeta-Sol" }
+      - { id: a, text: "resfriamento do Sol" }
+    answer: d
+    explanation: "Sem torque externo, o momento angular se conserva: o raio varre áreas iguais em tempos iguais."
+
+  - id: fis-satelites-e-orbitas-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-satelites-e-orbitas]
+    statement: "Um satélite em órbita circular mantém sua trajetória porque:"
+    options:
+      - { id: d, text: "não sofre gravidade" }
+      - { id: c, text: "motores ligam continuamente" }
+      - { id: a, text: "o ar sustenta o satélite" }
+      - { id: b, text: "a gravidade fornece a força centrípeta necessária" }
+    answer: b
+    explanation: "Órbita é queda livre contínua: a gravidade desvia a trajetória do satélite, que fica caindo ao redor da Terra."
+
+  - id: fis-satelites-e-orbitas-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-satelites-e-orbitas]
+    statement: "Astronautas em órbita ficam em queda livre, o que explica a sensação de ausência de peso."
+    answer: true
+    explanation: "Eles e a estação caem na mesma taxa em torno da Terra: por isso parece que \"não pesam\"."
+
+  - id: fis-satelites-e-orbitas-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-satelites-e-orbitas]
+    statement: "Uma órbita geoestacionária tem período igual a:"
+    options:
+      - { id: c, text: "90 minutos" }
+      - { id: d, text: "12 h" }
+      - { id: a, text: "24 h, acompanhando a rotação da Terra" }
+      - { id: b, text: "48 h" }
+    answer: a
+    explanation: "Com T = 24 h o satélite parece fixo sobre um meridiano: serve para telecomunicações."
+
+  - id: fis-satelites-e-orbitas-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-satelites-e-orbitas]
+    statement: "Quanto mais alta a órbita, menor a velocidade orbital do satélite."
+    answer: true
+    explanation: "v = raiz de (GM/r): r maior implica v menor (e período maior)."
+
+  - id: fis-satelites-e-orbitas-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-satelites-e-orbitas]
+    statement: "Satélites em órbitas mais altas têm períodos orbitais:"
+    options:
+      - { id: d, text: "iguais" }
+      - { id: b, text: "maiores" }
+      - { id: a, text: "nulos" }
+      - { id: c, text: "menores" }
+    answer: b
+    explanation: "Terceira lei de Kepler: T cresce com o semieixo da órbita."
+
+  - id: fis-satelites-e-orbitas-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-satelites-e-orbitas]
+    statement: "Um satélite completa uma volta a cada 6 h. Quantas voltas ele dá em 3 dias (72 h)? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "n = 72 ÷ 6 = 12 voltas."
+
+  - id: fis-satelites-e-orbitas-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-satelites-e-orbitas]
+    statement: "Para manter a órbita no vácuo, não é preciso impulso contínuo dos motores."
+    answer: true
+    explanation: "Sem atrito, o movimento se sustenta; motores só corrigem manobras e alturas."
+
+  - id: fis-satelites-e-orbitas-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-satelites-e-orbitas]
+    statement: "O primeiro satélite artificial lançado (Sputnik 1, 1957) foi:"
+    options:
+      - { id: b, text: "soviético" }
+      - { id: a, text: "americano" }
+      - { id: c, text: "brasileiro" }
+      - { id: d, text: "francês" }
+    answer: b
+    explanation: "A URSS lançou o Sputnik em 4 de outubro de 1957, iniciando a era espacial."
+
+  - id: fis-satelites-e-orbitas-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-satelites-e-orbitas]
+    statement: "Na altitude da Estação Espacial Internacional (cerca de 400 km), a gravidade terrestre ainda é intensa; a ausência de peso é efeito da queda livre."
+    answer: true
+    explanation: "g a 400 km é cerca de 90% do valor superficial; astronautas flutuam porque caem junto com a estação."
+
+  - id: fis-satelites-e-orbitas-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-satelites-e-orbitas]
+    statement: "Satélites de observação climática e previsão do tempo ficam tipicamente em órbitas:"
+    options:
+      - { id: c, text: "elípticas muito excêntricas" }
+      - { id: b, text: "de fuga" }
+      - { id: d, text: "baixas ou geoestacionárias, conforme a missão" }
+      - { id: a, text: "subterrâneas" }
+    answer: d
+    explanation: "Cobertura contínua (geoestacionária) ou varredura global (polares): cada missão escolhe."
+
+  - id: fis-variacoes-da-gravidade-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-variacoes-da-gravidade]
+    statement: "A aceleração da gravidade na superfície de um corpo depende de:"
+    options:
+      - { id: b, text: "apenas do raio" }
+      - { id: c, text: "apenas da massa" }
+      - { id: d, text: "da distância ao Sol" }
+      - { id: a, text: "da massa do corpo e do seu raio (g = G·M/R²)" }
+    answer: a
+    explanation: "Quanto mais massivo e menor o raio, maior g."
+
+  - id: fis-variacoes-da-gravidade-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-variacoes-da-gravidade]
+    statement: "A gravidade diminui com a altitude."
+    answer: true
+    explanation: "g = G·M/r²: afastar-se do centro diminui g."
+
+  - id: fis-variacoes-da-gravidade-g03
+    type: numeric
+    difficulty: medium
+    skills: [fis-variacoes-da-gravidade]
+    statement: "Na superfície da Terra, g vale 10 m/s². A uma distância de 2R do centro da Terra (o dobro do raio), quanto vale g? (ex.: 2,5)"
+    answer:
+      type: exact_value
+      value: 2,5
+    explanation: "g é proporcional a 1/r²: a dobro da distância dá g dividido por 4, ou seja, 2,5 m/s²."
+
+  - id: fis-variacoes-da-gravidade-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-variacoes-da-gravidade]
+    statement: "No equador, g é menor que nos polos porque:"
+    options:
+      - { id: d, text: "o equador está mais longe do Sol" }
+      - { id: c, text: "a Terra é um esferoide achatado e a rotação soma efeito centrífugo no equador" }
+      - { id: b, text: "os polos são mais quentes" }
+      - { id: a, text: "a gravidade não age nos trópicos" }
+    answer: c
+    explanation: "Raio maior no equador e efeito da rotação reduzem g em relação aos polos."
+
+  - id: fis-variacoes-da-gravidade-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-variacoes-da-gravidade]
+    statement: "Uma pessoa pesa 1000 N na superfície da Terra. Quanto ela pesa a uma distância de 2R do centro da Terra? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 250
+    explanation: "Peso proporcional a g, e g cai 4 vezes a 2R: 1000 ÷ 4 = 250 N."
+
+  - id: fis-variacoes-da-gravidade-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-variacoes-da-gravidade]
+    statement: "Um relógio de pêndulo levado do polo ao equador atrasa, pois g é menor ali."
+    answer: true
+    explanation: "T = 2π raiz de (L/g): g menor dá T maior, e o pêndulo bate mais devagar."
+
+  - id: fis-variacoes-da-gravidade-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-variacoes-da-gravidade]
+    statement: "Um planeta tem o dobro da massa da Terra e o mesmo raio. Adotando g = 10 m/s² na Terra, quanto vale g nesse planeta? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "g proporcional a M: massa dobrada e raio igual dão g dobrado = 20 m/s²."
+
+  - id: fis-variacoes-da-gravidade-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-variacoes-da-gravidade]
+    statement: "Dentro de uma esfera homogênea, ao se aproximar do centro:"
+    options:
+      - { id: d, text: "g se anula na superfície" }
+      - { id: c, text: "g permanece constante" }
+      - { id: b, text: "g aumenta até o centro" }
+      - { id: a, text: "g diminui até se anular no centro" }
+    answer: a
+    explanation: "Só a massa \"sob\" o ponto atrai: no centro, g = 0."
+
+  - id: fis-variacoes-da-gravidade-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-variacoes-da-gravidade]
+    statement: "A lei da gravitação universal, combinada com a segunda lei de Newton, explica as variações de g."
+    answer: true
+    explanation: "F = G·M·m/r² e F = m·g dão g = G·M/r²."
+
+  - id: fis-variacoes-da-gravidade-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-variacoes-da-gravidade]
+    statement: "Em uma montanha muito alta, balanças de mola marcariam menos que no nível do mar porque:"
+    options:
+      - { id: a, text: "a gravidade é bloqueada pela rocha" }
+      - { id: d, text: "a massa do corpo diminui" }
+      - { id: b, text: "g é menor lá, e o peso (m·g) diminui" }
+      - { id: c, text: "a mola perde rigidez com o frio" }
+    answer: b
+    explanation: "Massa não muda; o peso muda com g(r)."
+
+  - id: fis-experimento-de-cavendish-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-experimento-de-cavendish]
+    statement: "O experimento de Cavendish (1798) usou uma:"
+    options:
+      - { id: a, text: "máquina de Atwood" }
+      - { id: c, text: "balança de torção" }
+      - { id: d, text: "balança de dois pratos" }
+      - { id: b, text: "rolo inercial" }
+    answer: c
+    explanation: "Uma haste suspensa por fio fino sustentava duas esferas; a atração gravitacional torcia o fio."
+
+  - id: fis-experimento-de-cavendish-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-experimento-de-cavendish]
+    statement: "Com G medido em laboratório, passou-se a \"pesar\" a Terra."
+    answer: true
+    explanation: "De g = G·M/R² e R conhecidos, obtém-se M = g·R²/G: a massa do planeta."
+
+  - id: fis-experimento-de-cavendish-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-experimento-de-cavendish]
+    statement: "A força de atração entre as esferas do experimento era:"
+    options:
+      - { id: c, text: "suficiente para levantar o aparelho" }
+      - { id: b, text: "nula" }
+      - { id: a, text: "maior que o peso das esferas" }
+      - { id: d, text: "extremamente fraca, da ordem de 10⁻⁷ N" }
+    answer: d
+    explanation: "Por isso o fio de torção, sensível a torque mínimo, era indispensável."
+
+  - id: fis-experimento-de-cavendish-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-experimento-de-cavendish]
+    statement: "O aparelho ficava em caixa selada para evitar correntes de ar."
+    answer: true
+    explanation: "Qualquer corrente de ar contaminaria a medida de um torque tão minúsculo."
+
+  - id: fis-experimento-de-cavendish-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-experimento-de-cavendish]
+    statement: "Antes de Cavendish, conhecia-se sobre a Terra apenas:"
+    options:
+      - { id: b, text: "a composição interna" }
+      - { id: d, text: "a densidade média (relativa à água), não a massa absoluta" }
+      - { id: c, text: "a massa exata em quilogramas" }
+      - { id: a, text: "o valor de G" }
+    answer: d
+    explanation: "Newton já sabia g e R; faltava G para obter M."
+
+  - id: fis-experimento-de-cavendish-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-experimento-de-cavendish]
+    statement: "O fio de torção converte torque mínimo em ângulo mensurável."
+    answer: true
+    explanation: "O ângulo de equilíbrio é proporcional ao torque aplicado: um amplificador natural."
+
+  - id: fis-experimento-de-cavendish-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-experimento-de-cavendish]
+    statement: "Mesmo com técnicas modernas, a incerteza relativa de G é:"
+    options:
+      - { id: b, text: "menor que a da velocidade da luz" }
+      - { id: d, text: "igual à de c" }
+      - { id: a, text: "nula" }
+      - { id: c, text: "ainda considerável, a maior entre as constantes fundamentais" }
+    answer: c
+    explanation: "Forças tão fracas são difíceis de isolar: G é a constante menos precisa."
+
+  - id: fis-experimento-de-cavendish-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-experimento-de-cavendish]
+    statement: "O experimento confirmou a lei do inverso do quadrado em escala de laboratório."
+    answer: true
+    explanation: "Medindo a força a várias distâncias, validou-se F proporcional a 1/d² fora do contexto astronômico."
+
+  - id: fis-experimento-de-cavendish-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-experimento-de-cavendish]
+    statement: "A massa da Terra obtida por Cavendish foi da ordem de:"
+    options:
+      - { id: c, text: "6 × 10²⁴ kg" }
+      - { id: d, text: "6 × 10¹⁴ kg" }
+      - { id: a, text: "6 × 10⁹ kg" }
+      - { id: b, text: "6 × 10³⁴ kg" }
+    answer: c
+    explanation: "M = g·R²/G com g = 9,8, R = 6,4 × 10⁶ m e G = 6,67 × 10⁻¹¹ dá cerca de 6 × 10²⁴ kg."
+
+  - id: fis-experimento-de-cavendish-g10
+    type: true_false
+    difficulty: hard
+    skills: [fis-experimento-de-cavendish]
+    statement: "O experimento de Cavendish foi a primeira medição direta da atração gravitacional entre massas laborais."
+    answer: true
+    explanation: "Até então, a gravidade só era medida entre corpos celestes; Cavendish mediu entre esferas de chumbo."
+
+  - id: fis-velocidade-de-fuga-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-velocidade-de-fuga]
+    statement: "A velocidade de fuga (segunda cósmica) é:"
+    options:
+      - { id: a, text: "a velocidade para orbitar rente à superfície" }
+      - { id: c, text: "a velocidade máxima de satélites" }
+      - { id: d, text: "a mínima para que um corpo se libere permanentemente da atração de um planeta" }
+      - { id: b, text: "a velocidade da luz no planeta" }
+    answer: d
+    explanation: "Acima dela, a trajetória não fecha: o corpo se afasta indefinidamente."
+
+  - id: fis-velocidade-de-fuga-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-velocidade-de-fuga]
+    statement: "A velocidade de fuga não depende da massa do corpo lançado."
+    answer: true
+    explanation: "v = raiz de (2GM/R): só a massa e o raio do planeta entram."
+
+  - id: fis-velocidade-de-fuga-g03
+    type: numeric
+    difficulty: medium
+    skills: [fis-velocidade-de-fuga]
+    statement: "Num planeta, a velocidade orbital rente à superfície é de 10 km/s. Usando raiz de 2 igual a 1,4, qual é a velocidade de fuga, em km/s? (ex.: 11,2)"
+    answer:
+      type: exact_value
+      value: 14
+    explanation: "v fuga = 1,4 × v orbital = 1,4 × 10 = 14 km/s."
+
+  - id: fis-velocidade-de-fuga-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-velocidade-de-fuga]
+    statement: "Na Terra, a primeira velocidade cósmica (órbita baixa) vale aproximadamente:"
+    options:
+      - { id: c, text: "25 km/s" }
+      - { id: b, text: "0,34 km/s" }
+      - { id: d, text: "11,2 km/s" }
+      - { id: a, text: "7,9 km/s" }
+    answer: a
+    explanation: "7,9 km/s para orbitar; 11,2 km/s para fugir (razão raiz de 2)."
+
+  - id: fis-velocidade-de-fuga-g05
+    type: true_false
+    difficulty: medium
+    skills: [fis-velocidade-de-fuga]
+    statement: "A velocidade de fuga vale raiz de 2 vezes a velocidade orbital na mesma circunferência."
+    answer: true
+    explanation: "v fuga = raiz de (2GM/R) = raiz de 2 × raiz de (GM/R) = raiz de 2 × v orbital."
+
+  - id: fis-velocidade-de-fuga-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-velocidade-de-fuga]
+    statement: "Foguetes são lançados preferencialmente para leste para:"
+    options:
+      - { id: b, text: "desviar a gravidade" }
+      - { id: a, text: "reduzir a massa do foguete" }
+      - { id: d, text: "aproveitar a velocidade já dada pela rotação da Terra" }
+      - { id: c, text: "evitar a atmosfera" }
+    answer: d
+    explanation: "No equador, a superfície já se move a cerca de 465 m/s para leste: ganho gratuito."
+
+  - id: fis-velocidade-de-fuga-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-velocidade-de-fuga]
+    statement: "A Lua tem velocidade de fuga baixa e por isso não conseguiu reter atmosfera."
+    answer: true
+    explanation: "Moléculas de gás atingem velocidades acima do limite e escapam gradativamente."
+
+  - id: fis-velocidade-de-fuga-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-velocidade-de-fuga]
+    statement: "Em planetas quentes, gases leves como hidrogênio e hélio escapam gradualmente porque:"
+    options:
+      - { id: a, text: "a gravidade é nula" }
+      - { id: b, text: "o movimento térmico molecular pode superar a velocidade de fuga" }
+      - { id: d, text: "a atmosfera congela" }
+      - { id: c, text: "o campo magnético repele os gases" }
+    answer: b
+    explanation: "Uma fração das moléculas passa de v fuga, e a atmosfera se esvazia ao longo de bilhões de anos."
+
+  - id: fis-velocidade-de-fuga-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-velocidade-de-fuga]
+    statement: "Planetas mais massivos (mesmo raio) têm velocidade de fuga maior."
+    answer: true
+    explanation: "v fuga = raiz de (2GM/R): massa maior dá v maior."
+
+  - id: fis-velocidade-de-fuga-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-velocidade-de-fuga]
+    statement: "A fórmula da velocidade de fuga decorre de:"
+    options:
+      - { id: c, text: "energia mecânica nula na chegada ao infinito (½mv² = GMm/R)" }
+      - { id: a, text: "efeito Doppler gravitacional" }
+      - { id: d, text: "conservação do momento angular" }
+      - { id: b, text: "primeira lei de Kepler" }
+    answer: c
+    explanation: "Para escapar sem sobrar energia, a energia cinética iguala o módulo da energia potencial: v = raiz de (2GM/R)."
+
+  - id: fis-mares-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mares]
+    statement: "As marés são causadas principalmente:"
+    options:
+      - { id: d, text: "pela rotação do Sol" }
+      - { id: a, text: "pela diferença de atração gravitacional da Lua ao longo da Terra" }
+      - { id: c, text: "pelo vento sobre o oceano" }
+      - { id: b, text: "por erupções vulcânicas" }
+    answer: a
+    explanation: "A Lua atrai a água com mais intensidade no lado próximo e menos no lado distante, formando duas saliências de água."
+
+  - id: fis-mares-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-mares]
+    statement: "A Lua é a principal causadora das marés terrestres, apesar de o Sol ser muito mais massivo."
+    answer: true
+    explanation: "A atração cai com o quadrado da distância: a proximidade da Lua pesa mais."
+
+  - id: fis-mares-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mares]
+    statement: "Em relação ao Sol, a influência da Lua nas marés é maior porque:"
+    options:
+      - { id: b, text: "a Lua está mais quente" }
+      - { id: d, text: "a Lua é mais massiva" }
+      - { id: c, text: "a Lua gira mais rápido" }
+      - { id: a, text: "a Lua está muito mais perto da Terra" }
+    answer: a
+    explanation: "A distância entra ao quadrado: 384 000 km superam a massa 27 milhões de vezes menor."
+
+  - id: fis-mares-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-mares]
+    statement: "Há duas marés altas aproximadas por dia lunar (intervalo de cerca de 12 h e 25 min)."
+    answer: true
+    explanation: "Cada local passa pelas duas saliências de água em cerca de 24 h e 50 min (dia lunar)."
+
+  - id: fis-mares-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mares]
+    statement: "Marés vivas (sizígia) ocorrem quando:"
+    options:
+      - { id: c, text: "a Lua está no afélio" }
+      - { id: a, text: "Sol e Lua formam ângulo reto" }
+      - { id: b, text: "o Sol está oculto" }
+      - { id: d, text: "Sol, Lua e Terra estão alinhados (lua nova e lua cheia)" }
+    answer: d
+    explanation: "As duas atrações se somam: amplitude máxima."
+
+  - id: fis-mares-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-mares]
+    statement: "Marés mortas (quadratura) ocorrem quando Sol e Lua estão a 90 graus um do outro, visto da Terra."
+    answer: true
+    explanation: "As influências se compensam em parte: amplitude mínima."
+
+  - id: fis-mares-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mares]
+    statement: "O atrito das marés nos fundos oceânicos está provocando:"
+    options:
+      - { id: b, text: "a aproximação da Lua" }
+      - { id: d, text: "o freamento gradual da rotação da Terra" }
+      - { id: c, text: "o resfriamento dos oceanos" }
+      - { id: a, text: "o aumento da massa lunar" }
+    answer: d
+    explanation: "A energia das marés é retirada da rotação: o dia alonga e a Lua se afasta."
+
+  - id: fis-mares-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-mares]
+    statement: "A Lua afasta-se da Terra cerca de 3,8 cm por ano, em reação às trocas de momento angular."
+    answer: true
+    explanation: "O atrito de maré transfere momento angular da rotação terrestre para a órbita lunar."
+
+  - id: fis-mares-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mares]
+    statement: "A energia das marés é considerada renovável porque:"
+    options:
+      - { id: b, text: "é movida pela gravidade Lua-Terra, uma fonte contínua, limpa e previsível" }
+      - { id: d, text: "não pode ser prevista" }
+      - { id: c, text: "depende do clima local" }
+      - { id: a, text: "consome combustível fóssil" }
+    answer: b
+    explanation: "Marés seguem ciclos astronômicos estáveis: previsão de longo prazo confiável."
+
+  - id: fis-mares-g10
+    type: true_false
+    difficulty: hard
+    skills: [fis-mares]
+    statement: "A baía de Fundy, no Canadá, registra algumas das maiores amplitudes de maré do mundo."
+    answer: true
+    explanation: "O formato funil da baía amplifica a entrada da massa de água."
+
+  - id: fis-aplicacoes-centripetas-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-aplicacoes-centripetas]
+    statement: "Na centrífuga de laboratório, a rotação rápida separa os componentes da mistura por:"
+    options:
+      - { id: b, text: "temperatura diferente" }
+      - { id: a, text: "cor diferente" }
+      - { id: d, text: "massa diferente" }
+      - { id: c, text: "densidade diferente" }
+    answer: c
+    explanation: "Partículas mais densas se depositam no fundo dos tubos."
+
+  - id: fis-aplicacoes-centripetas-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-aplicacoes-centripetas]
+    statement: "No ciclo de centrifugação da máquina de lavar, a água é expelida das roupas pela inércia."
+    answer: true
+    explanation: "undefined"
+
+  - id: fis-aplicacoes-centripetas-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-aplicacoes-centripetas]
+    statement: "Pistas de velódromo têm curvas inclinadas (peraltes) para:"
+    options:
+      - { id: d, text: "diminuir a velocidade" }
+      - { id: a, text: "a componente da normal ajudar a fornecer a força centrípeta" }
+      - { id: b, text: "reduzir o peso dos ciclistas" }
+      - { id: c, text: "aumentar a fricção" }
+    answer: a
+    explanation: "Com a inclinação, parte da normal aponta para o centro da curva."
+
+  - id: fis-aplicacoes-centripetas-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-aplicacoes-centripetas]
+    statement: "Motociclistas inclinam a moto nas curvas para que a resultante das forças aponte para o centro da trajetória."
+    answer: true
+    explanation: "undefined"
+
+  - id: fis-aplicacoes-centripetas-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-aplicacoes-centripetas]
+    statement: "Um carro passa por uma curva de raio 4 m a 12 m/s. Qual é a aceleração centrípeta, em m/s²?"
+    answer:
+      type: exact_integer
+      value: 36
+    explanation: "ac = v² ÷ R = 12² ÷ 4 = 36 m/s²."
+
+  - id: fis-aplicacoes-centripetas-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-aplicacoes-centripetas]
+    statement: "Numa curva plana sem inclinação, a força centrípeta que mantém o ciclista na trajetória é fornecida pela:"
+    options:
+      - { id: d, text: "gravidade" }
+      - { id: a, text: "fricção estática entre pneu e pista" }
+      - { id: c, text: "força motriz" }
+      - { id: b, text: "força centrífuga real" }
+    answer: a
+    explanation: "Sem fricção, o ciclista seguiria em linha reta por inércia."
+
+  - id: fis-aplicacoes-centripetas-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-aplicacoes-centripetas]
+    statement: "O regulador centrífugo de James Watt usava esferas girantes para dosar o vapor de máquinas a vapor."
+    answer: true
+    explanation: "undefined"
+
+  - id: fis-aplicacoes-centripetas-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-aplicacoes-centripetas]
+    statement: "O achatamento da Terra nos polos é consequência de:"
+    options:
+      - { id: b, text: "das marés lunares" }
+      - { id: a, text: "das marés solares" }
+      - { id: c, text: "do campo magnético" }
+      - { id: d, text: "da rotação da Terra" }
+    answer: d
+    explanation: "A rotação projeta a massa para o equador: esferoide achatado nos polos."
+
+  - id: fis-aplicacoes-centripetas-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-aplicacoes-centripetas]
+    statement: "Uma estação espacial em anel giratório pode criar gravidade artificial para seus ocupantes."
+    answer: true
+    explanation: "undefined"
+
+  - id: fis-aplicacoes-centripetas-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-aplicacoes-centripetas]
+    statement: "Em uma rodovia molhada, o risco de derrapagem em curvas aumenta porque:"
+    options:
+      - { id: c, text: "a massa do carro diminui" }
+      - { id: b, text: "a fricção disponível diminui" }
+      - { id: a, text: "a gravidade diminui" }
+      - { id: d, text: "a normal diminui" }
+    answer: b
+    explanation: "Menos fricção significa menos força centrípeta disponível na curva."
