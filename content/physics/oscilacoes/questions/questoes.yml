@@ -1,0 +1,959 @@
+questions:
+  - id: fis-movimento-periodico-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-movimento-periodico]
+    statement: "Um movimento é periódico quando:"
+    options:
+      - { id: d, text: "se repete em intervalos iguais de tempo" }
+      - { id: b, text: "tem velocidade constante" }
+      - { id: c, text: "ocorre uma única vez" }
+      - { id: a, text: "é sempre retilíneo" }
+    answer: d
+    explanation: "O corpo retorna ao mesmo estado após um intervalo fixo: o período."
+
+  - id: fis-movimento-periodico-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-movimento-periodico]
+    statement: "O período é o menor tempo para o movimento completar um ciclo."
+    answer: true
+    explanation: "Passado um período, posição, velocidade e aceleração voltam aos mesmos valores."
+
+  - id: fis-movimento-periodico-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-movimento-periodico]
+    statement: "São exemplos de movimentos periódicos:"
+    options:
+      - { id: a, text: "uma bola quicando até parar" }
+      - { id: b, text: "o pêndulo de um relógio e a rotação da Terra" }
+      - { id: c, text: "gotas de chuva caindo" }
+      - { id: d, text: "um carro no trânsito" }
+    answer: b
+    explanation: "Pêndulo e rotação terrestre repetem ciclos em tempos regulares; os demais são aleatórios ou transitórios."
+
+  - id: fis-movimento-periodico-g04
+    type: true_false
+    difficulty: easy
+    skills: [fis-movimento-periodico]
+    statement: "O movimento circular uniforme é periódico."
+    answer: true
+    explanation: "A cada volta (período T) o corpo retorna ao mesmo ponto com a mesma velocidade."
+
+  - id: fis-movimento-periodico-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-movimento-periodico]
+    statement: "A unidade do período no SI é:"
+    options:
+      - { id: d, text: "o metro (m)" }
+      - { id: b, text: "o radiano (rad)" }
+      - { id: a, text: "o segundo (s)" }
+      - { id: c, text: "o hertz (Hz)" }
+    answer: a
+    explanation: "Período é um tempo: medido em segundos; a frequência é que sai em hertz."
+
+  - id: fis-movimento-periodico-g06
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-movimento-periodico]
+    statement: "A unidade de frequência no SI é:"
+    options:
+      - { id: d, text: "o joule (J)" }
+      - { id: c, text: "o newton (N)" }
+      - { id: a, text: "o segundo (s)" }
+      - { id: b, text: "o hertz (Hz)" }
+    answer: b
+    explanation: "1 Hz = 1 ciclo por segundo."
+
+  - id: fis-movimento-periodico-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-movimento-periodico]
+    statement: "O período de rotação da Terra em torno do seu eixo é de aproximadamente 24 horas."
+    answer: true
+    explanation: "Um dia sideral completo dura cerca de 24 h: é o ciclo que define o dia."
+
+  - id: fis-movimento-periodico-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-movimento-periodico]
+    statement: "Um pêndulo completa 25 oscilações em 100 s. Qual é o seu período, em segundos? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "T = tempo total ÷ número de oscilações = 100 ÷ 25 = 4 s."
+
+  - id: fis-movimento-periodico-g09
+    type: numeric
+    difficulty: medium
+    skills: [fis-movimento-periodico]
+    statement: "Uma roda gira a 2 volta por segundo. Quantas voltas ela dá em 1 minuto? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "Em 60 s: 2 × 60 = 120 voltas."
+
+  - id: fis-movimento-periodico-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-movimento-periodico]
+    statement: "A oscilação é definida como:"
+    options:
+      - { id: c, text: "um movimento de queda livre" }
+      - { id: b, text: "um movimento periódico em torno de um ponto de equilíbrio" }
+      - { id: d, text: "qualquer movimento circular" }
+      - { id: a, text: "qualquer movimento retilíneo" }
+    answer: b
+    explanation: "O corpo vai e volta em torno do equilíbrio: pêndulos, molas, cordas vibrantes."
+
+  - id: fis-grandezas-oscilatorias-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-grandezas-oscilatorias]
+    statement: "A amplitude de uma oscilação é:"
+    options:
+      - { id: d, text: "a distância total percorrida em um ciclo" }
+      - { id: a, text: "o valor máximo do deslocamento em relação ao equilíbrio" }
+      - { id: c, text: "o número de ciclos por segundo" }
+      - { id: b, text: "o tempo de um ciclo completo" }
+    answer: a
+    explanation: "Amplitude = deslocamento máximo (A); em um ciclo completo o corpo percorre 4A."
+
+  - id: fis-grandezas-oscilatorias-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-grandezas-oscilatorias]
+    statement: "A frequência é o número de oscilações completas por unidade de tempo."
+    answer: true
+    explanation: "f = 1/T: frequência mede ciclos por segundo (Hz)."
+
+  - id: fis-grandezas-oscilatorias-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-grandezas-oscilatorias]
+    statement: "Uma oscilação tem frequência de 25 Hz. Qual é o seu período, em milissegundos? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 40
+    explanation: "T = 1/f = 1/25 s = 40 ms."
+
+  - id: fis-grandezas-oscilatorias-g04
+    type: numeric
+    difficulty: easy
+    skills: [fis-grandezas-oscilatorias]
+    statement: "Uma oscilação tem período de 4 ms. Qual é a sua frequência, em hertz? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 250
+    explanation: "f = 1/T = 1/0.004 s = 250 Hz."
+
+  - id: fis-grandezas-oscilatorias-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-grandezas-oscilatorias]
+    statement: "Um móvel oscila entre as posições −4 cm e +4 cm. Qual é a amplitude da oscilação, em cm? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Amplitude = deslocamento máximo a partir do equilíbrio: 4 cm."
+
+  - id: fis-grandezas-oscilatorias-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-grandezas-oscilatorias]
+    statement: "A relação entre período e frequência é:"
+    options:
+      - { id: d, text: "f = 1/T" }
+      - { id: b, text: "f = T" }
+      - { id: c, text: "f = 2T" }
+      - { id: a, text: "f = T²" }
+    answer: d
+    explanation: "São inversas: período grande corresponde a frequência pequena."
+
+  - id: fis-grandezas-oscilatorias-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-grandezas-oscilatorias]
+    statement: "A unidade da amplitude depende da grandeza que oscila (metros, graus, volts...)."
+    answer: true
+    explanation: "Pêndulo: graus ou metros; corrente alternada: volts; som: pressão."
+
+  - id: fis-grandezas-oscilatorias-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-grandezas-oscilatorias]
+    statement: "Um oscilador de período 5 s funciona durante 20 s. Quantas oscilações completas ele realiza? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "n = tempo ÷ T = 20 ÷ 5 = 4 oscilações."
+
+  - id: fis-grandezas-oscilatorias-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-grandezas-oscilatorias]
+    statement: "No movimento harmônico simples, o período não depende da amplitude."
+    answer: true
+    explanation: "Galileu e Huygens: pêndulo e mola ideal têm T fixo (pequenas amplitudes); dobrar A não muda T."
+
+  - id: fis-grandezas-oscilatorias-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-grandezas-oscilatorias]
+    statement: "Em um ciclo completo de oscilação, o corpo percorre distância total igual a:"
+    options:
+      - { id: b, text: "4 vezes a amplitude" }
+      - { id: a, text: "8 vezes a amplitude" }
+      - { id: d, text: "a amplitude" }
+      - { id: c, text: "2 vezes a amplitude" }
+    answer: b
+    explanation: "Equilíbrio → extremo → equilíbrio → extremo oposto → equilíbrio: 4A no total."
+
+  - id: fis-mhs-conceito-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mhs-conceito]
+    statement: "No movimento harmônico simples, a força restauradora é:"
+    options:
+      - { id: b, text: "proporcional ao deslocamento e dirigida para o equilíbrio (F = −kx)" }
+      - { id: d, text: "sempre para o lado do movimento" }
+      - { id: a, text: "constante em todo o movimento" }
+      - { id: c, text: "nula em todo o trajeto" }
+    answer: b
+    explanation: "A proporcionalidade com x e o sinal negativo (força sempre para o equilíbrio) definem o MHS."
+
+  - id: fis-mhs-conceito-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-mhs-conceito]
+    statement: "No MHS, a aceleração é sempre dirigida para a posição de equilíbrio."
+    answer: true
+    explanation: "a = F/m com F = −kx: aceleração oposta ao deslocamento, apontando para o equilíbrio."
+
+  - id: fis-mhs-conceito-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mhs-conceito]
+    statement: "Nos extremos da trajetória (x = ±A), a velocidade e a aceleração são, respectivamente:"
+    options:
+      - { id: c, text: "nulas" }
+      - { id: b, text: "máximas" }
+      - { id: d, text: "máxima e nula" }
+      - { id: a, text: "nula e máxima" }
+    answer: a
+    explanation: "No extremo o corpo inverte o movimento (v = 0) e a força restauradora é máxima (a máxima)."
+
+  - id: fis-mhs-conceito-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-mhs-conceito]
+    statement: "Na posição de equilíbrio, a velocidade é máxima e a aceleração é nula."
+    answer: true
+    explanation: "Sem deslocamento não há força restauradora (a = 0); toda a energia é cinética."
+
+  - id: fis-mhs-conceito-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mhs-conceito]
+    statement: "A posição no MHS varia no tempo segundo a função:"
+    options:
+      - { id: d, text: "linear" }
+      - { id: b, text: "seno (ou cosseno)" }
+      - { id: a, text: "quadrática" }
+      - { id: c, text: "exponencial" }
+    answer: b
+    explanation: "x(t) = A·sen(ωt + φ): a curva característica do MHS é sinusoidal."
+
+  - id: fis-mhs-conceito-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-mhs-conceito]
+    statement: "O MHS ideal pressupõe ausência de atrito e de outras dissipações."
+    answer: true
+    explanation: "Sem dissipação a amplitude se mantém; com atrito a oscilação morre (amortecida)."
+
+  - id: fis-mhs-conceito-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mhs-conceito]
+    statement: "A fase de uma oscilação indica:"
+    options:
+      - { id: b, text: "a frequência da oscilação" }
+      - { id: d, text: "o estado do movimento em um instante (posição e sentido)" }
+      - { id: a, text: "apenas a posição máxima" }
+      - { id: c, text: "a amplitude" }
+    answer: d
+    explanation: "φ em x = A·sen(ωt + φ): pontos em fases diferentes estão em estados diferentes."
+
+  - id: fis-mhs-conceito-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-mhs-conceito]
+    statement: "No MHS, a velocidade está adiantada de 90 graus (um quarto de período) em relação ao deslocamento."
+    answer: true
+    explanation: "Se x = A·sen(ωt), v = Aω·cos(ωt): cosseno é seno adiantado em 90°."
+
+  - id: fis-mhs-conceito-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mhs-conceito]
+    statement: "Não é exemplo de MHS:"
+    options:
+      - { id: b, text: "a massa oscilando numa mola ideal" }
+      - { id: d, text: "a carga vibrando num circuito LC ideal" }
+      - { id: c, text: "o pêndulo simples de pequeno ângulo" }
+      - { id: a, text: "a bola quicando no chão, com contato abrupto e não linear" }
+    answer: a
+    explanation: "MHS exige força restauradora proporcional a x; o impacto da bola não satisfaz isso."
+
+  - id: fis-mhs-conceito-g10
+    type: numeric
+    difficulty: hard
+    skills: [fis-mhs-conceito]
+    statement: "Um oscilador de frequência 25 Hz funciona durante 2 s. Quantas oscilações completas ele realiza? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "n = f × t = 25 × 2 = 50 oscilações."
+
+  - id: fis-oscilador-mola-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-oscilador-mola]
+    statement: "A constante elástica de uma mola é medida em:"
+    options:
+      - { id: b, text: "joules por metro (J/m)" }
+      - { id: a, text: "quilogramas (kg)" }
+      - { id: d, text: "newtons por metro (N/m)" }
+      - { id: c, text: "segundos (s)" }
+    answer: d
+    explanation: "Lei de Hooke: F = k·x; k relaciona força e deformação."
+
+  - id: fis-oscilador-mola-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-oscilador-mola]
+    statement: "Quanto maior a massa suspensa na mola, maior o período da oscilação."
+    answer: true
+    explanation: "T = 2π√(m/k): mais massa, mais inércia, oscilação mais lenta."
+
+  - id: fis-oscilador-mola-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-oscilador-mola]
+    statement: "Para encurtar o período de um oscilador massa-mola, deve-se:"
+    options:
+      - { id: d, text: "diminuir k" }
+      - { id: a, text: "aumentar a amplitude" }
+      - { id: c, text: "aumentar a rigidez da mola (k maior)" }
+      - { id: b, text: "aumentar a massa" }
+    answer: c
+    explanation: "T = 2π√(m/k): k maior => T menor; a amplitude não entra."
+
+  - id: fis-oscilador-mola-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-oscilador-mola]
+    statement: "No oscilador massa-mola horizontal ideal, a energia oscila entre elástica e cinética."
+    answer: true
+    explanation: "Nos extremos: tudo elástica (½kA²); no equilíbrio: tudo cinética."
+
+  - id: fis-oscilador-mola-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-oscilador-mola]
+    statement: "Uma massa de 20 kg é presa a uma mola de constante 20 N/m. Usando π = 3, qual é o período da oscilação, em segundos? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "T = 2π√(m/k) = 2 × 3 × √(20/20) = 6 × 1 = 6 s."
+
+  - id: fis-oscilador-mola-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-oscilador-mola]
+    statement: "A energia potencial elástica da mola deformada em x vale:"
+    options:
+      - { id: a, text: "kx ÷ 2" }
+      - { id: b, text: "½kx" }
+      - { id: d, text: "½kx²" }
+      - { id: c, text: "kx²" }
+    answer: d
+    explanation: "Ep = ½kx²: a energia cresce com o quadrado da deformação."
+
+  - id: fis-oscilador-mola-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-oscilador-mola]
+    statement: "No ponto de equilíbrio do oscilador horizontal, a energia potencial elástica da mola é nula."
+    answer: true
+    explanation: "Sem deformação (x = 0 na posição natural): Ep = 0 e toda a energia é cinética."
+
+  - id: fis-oscilador-mola-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-oscilador-mola]
+    statement: "Uma mola de constante 400 N/m é deformada 0,5 m. Qual é a energia potencial elástica armazenada, em joules? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "Ep = ½kx² = ½ × 400 × 0,5² = 50 J."
+
+  - id: fis-oscilador-mola-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-oscilador-mola]
+    statement: "Num oscilador vertical, a nova posição de equilíbrio ocorre quando:"
+    options:
+      - { id: c, text: "a massa para de existir" }
+      - { id: a, text: "a força elástica da mola equilibra o peso (kx = mg)" }
+      - { id: d, text: "a gravidade é anulada" }
+      - { id: b, text: "a mola está na sua extensão natural" }
+    answer: a
+    explanation: "O peso estica a mola até kx = mg; em torno desse ponto a massa oscila como no caso horizontal."
+
+  - id: fis-oscilador-mola-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-oscilador-mola]
+    statement: "Se a massa do oscilador for multiplicada por 4 (mesma mola), o período passa a ser:"
+    options:
+      - { id: d, text: "o quádruplo" }
+      - { id: c, text: "o mesmo" }
+      - { id: a, text: "a metade" }
+      - { id: b, text: "o dobro do original" }
+    answer: b
+    explanation: "T ∝ √m: √4 = 2 => período dobra."
+
+  - id: fis-pendulo-simples-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-pendulo-simples]
+    statement: "O período de um pêndulo simples (oscilações pequenas) depende de:"
+    options:
+      - { id: b, text: "da cor do fio" }
+      - { id: c, text: "da massa do peso" }
+      - { id: a, text: "do comprimento do fio e da aceleração da gravidade" }
+      - { id: d, text: "da amplitude (para ângulos pequenos)" }
+    answer: a
+    explanation: "T = 2π√(L/g): só L e g importam; massa e amplitude (pequena) não entram."
+
+  - id: fis-pendulo-simples-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-pendulo-simples]
+    statement: "O período do pêndulo simples não depende da massa do peso."
+    answer: true
+    explanation: "A gravidade acelera todos os corpos igualmente: T é o mesmo para qualquer massa."
+
+  - id: fis-pendulo-simples-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-pendulo-simples]
+    statement: "A força restauradora de um pêndulo é:"
+    options:
+      - { id: c, text: "a tensão do fio" }
+      - { id: a, text: "a componente do peso tangente ao arco da trajetória" }
+      - { id: d, text: "a força centrífuga" }
+      - { id: b, text: "o atrito no ponto de apoio" }
+    answer: a
+    explanation: "Parte do peso puxa o móvel de volta para o equilíbrio; a tensão do fio apenas o sustenta."
+
+  - id: fis-pendulo-simples-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-pendulo-simples]
+    statement: "Para ângulos pequenos, o período do pêndulo não depende da amplitude."
+    answer: true
+    explanation: "É o isocronismo das oscilações pequenas (aproximação sen θ ≈ θ)."
+
+  - id: fis-pendulo-simples-g05
+    type: numeric
+    difficulty: medium
+    skills: [fis-pendulo-simples]
+    statement: "Um pêndulo simples tem fio de 10 m. Usando π = 3 e g = 10 m/s², qual é o seu período, em segundos? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "T = 2π√(L/g) = 2 × 3 × √(10/10) = 6 × 1 = 6 s."
+
+  - id: fis-pendulo-simples-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-pendulo-simples]
+    statement: "Um pêndulo de período T tem o fio quadruplicado. O novo período passa a ser:"
+    options:
+      - { id: a, text: "T/2" }
+      - { id: b, text: "4T" }
+      - { id: c, text: "T" }
+      - { id: d, text: "2T" }
+    answer: d
+    explanation: "T ∝ √L: √4 = 2 => período dobra."
+
+  - id: fis-pendulo-simples-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-pendulo-simples]
+    statement: "Num pêndulo, a energia cinética é máxima na passagem pelo ponto mais baixo."
+    answer: true
+    explanation: "No ponto mais baixo toda a energia potencial virou cinética; nos extremos, o inverso."
+
+  - id: fis-pendulo-simples-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-pendulo-simples]
+    statement: "Levado à Lua (g cerca de 6 vezes menor), o mesmo pêndulo oscila:"
+    options:
+      - { id: b, text: "mais depressa" }
+      - { id: c, text: "com o mesmo período" }
+      - { id: a, text: "mais lentamente, com período maior" }
+      - { id: d, text: "para de oscilar" }
+    answer: a
+    explanation: "T ∝ 1/√g: g menor => T maior; o relógio de pêndulo atrasa na Lua."
+
+  - id: fis-pendulo-simples-g09
+    type: numeric
+    difficulty: hard
+    skills: [fis-pendulo-simples]
+    statement: "Um pêndulo simples tem período de 6 s. Quantas oscilações completas ele realiza em 1 minuto? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "n = tempo ÷ T = 60 ÷ 6 = 10 oscilações."
+
+  - id: fis-pendulo-simples-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-pendulo-simples]
+    statement: "Pêndulos de mesmo comprimento, mas amplitudes diferentes (pequenas), têm períodos:"
+    options:
+      - { id: d, text: "proporcionais à amplitude" }
+      - { id: c, text: "maiores para amplitude maior" }
+      - { id: a, text: "iguais" }
+      - { id: b, text: "menores para amplitude maior" }
+    answer: a
+    explanation: "Isocronismo: comprimentos iguais => períodos iguais (ângulos pequenos)."
+
+  - id: fis-graficos-mhs-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-graficos-mhs]
+    statement: "O gráfico posição × tempo de um MHS é uma curva:"
+    options:
+      - { id: d, text: "exponencial" }
+      - { id: a, text: "parabólica" }
+      - { id: c, text: "retal" }
+      - { id: b, text: "senoidal" }
+    answer: b
+    explanation: "x(t) = A·sen(ωt + φ): a forma de onda é o seno (ou cosseno)."
+
+  - id: fis-graficos-mhs-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-graficos-mhs]
+    statement: "No gráfico x × t lê-se diretamente a amplitude e o período."
+    answer: true
+    explanation: "A amplitude é o deslocamento máximo; o período é o intervalo entre dois estados iguais (ex.: dois picos)."
+
+  - id: fis-graficos-mhs-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-graficos-mhs]
+    statement: "No MHS, o gráfico velocidade × tempo é:"
+    options:
+      - { id: d, text: "uma senoide adiantada de 90 graus em relação a x" }
+      - { id: c, text: "idêntica ao gráfico de x" }
+      - { id: b, text: "uma reta" }
+      - { id: a, text: "uma parábola" }
+    answer: d
+    explanation: "v = Aω·cos(ωt): cosseno é seno defasado em um quarto de período."
+
+  - id: fis-graficos-mhs-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-graficos-mhs]
+    statement: "Nos picos do gráfico x × t (extremos da trajetória), a velocidade é:"
+    options:
+      - { id: d, text: "nula" }
+      - { id: b, text: "constantemente positiva" }
+      - { id: a, text: "igual à amplitude" }
+      - { id: c, text: "máxima" }
+    answer: d
+    explanation: "O corpo inverte o movimento nos extremos: v = 0 ali (inclinação nula no gráfico)."
+
+  - id: fis-graficos-mhs-g05
+    type: true_false
+    difficulty: medium
+    skills: [fis-graficos-mhs]
+    statement: "A área sob o gráfico velocidade × tempo representa o deslocamento no intervalo."
+    answer: true
+    explanation: "Integral de v dt = Δx: mesma interpretação do gráfico v × t em cinemática."
+
+  - id: fis-graficos-mhs-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-graficos-mhs]
+    statement: "Como é o gráfico aceleração × tempo no MHS, comparado ao de x?"
+    options:
+      - { id: c, text: "deslocado de um quarto de período" }
+      - { id: a, text: "em fase" }
+      - { id: b, text: "em contrafase (a = −ω²x)" }
+      - { id: d, text: "constante" }
+    answer: b
+    explanation: "a = −ω²x: quando x é máximo positivo, a é máxima negativa."
+
+  - id: fis-graficos-mhs-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-graficos-mhs]
+    statement: "No gráfico x × t, a inclinação da curva em um ponto dá a velocidade naquele instante."
+    answer: true
+    explanation: "v = dx/dt: a inclinação local é a velocidade instantânea."
+
+  - id: fis-graficos-mhs-g08
+    type: numeric
+    difficulty: medium
+    skills: [fis-graficos-mhs]
+    statement: "Um oscilador obedece a x = A·sen(ωt), com A = 10 cm. Qual é o deslocamento, em cm, no instante t = T/4? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "Em t = T/4 a fase é 90 graus: sen 90° = 1, logo x = A."
+
+  - id: fis-graficos-mhs-g09
+    type: numeric
+    difficulty: medium
+    skills: [fis-graficos-mhs]
+    statement: "Um oscilador obedece a x = A·sen(ωt). Qual é o deslocamento, em cm, no instante t = T/2? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "Em t = T/2 a fase é 180 graus: sen 180° = 0, logo x = 0."
+
+  - id: fis-graficos-mhs-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-graficos-mhs]
+    statement: "A frequência angular ω relaciona-se com o período por:"
+    options:
+      - { id: b, text: "ω = T/2π" }
+      - { id: c, text: "ω = π/T" }
+      - { id: d, text: "ω = 2πT" }
+      - { id: a, text: "ω = 2π/T" }
+    answer: a
+    explanation: "Um ciclo completo corresponde a 2π radianos: ω = 2π/T."
+
+  - id: fis-energia-mhs-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-energia-mhs]
+    statement: "Num MHS ideal (sem atrito), a energia mecânica total:"
+    options:
+      - { id: c, text: "oscila entre 0 e o máximo" }
+      - { id: d, text: "diminui com o tempo" }
+      - { id: b, text: "permanece constante" }
+      - { id: a, text: "cresce com o tempo" }
+    answer: b
+    explanation: "A energia só se converte entre cinética e potencial: a soma não muda."
+
+  - id: fis-energia-mhs-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-energia-mhs]
+    statement: "A energia cinética é máxima na posição de equilíbrio."
+    answer: true
+    explanation: "Velocidade máxima no equilíbrio: toda a energia potencial elástica virou cinética."
+
+  - id: fis-energia-mhs-g03
+    type: true_false
+    difficulty: easy
+    skills: [fis-energia-mhs]
+    statement: "A energia potencial elástica é máxima nos extremos da trajetória."
+    answer: true
+    explanation: "Em x = ±A a velocidade é nula: toda a energia é potencial (½kA²)."
+
+  - id: fis-energia-mhs-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-energia-mhs]
+    statement: "Um oscilador tem mola de constante 400 N/m e amplitude de 0,2 m. Qual é a sua energia mecânica total, em joules? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "E = ½kA² = ½ × 400 × 0,2² = 8 J."
+
+  - id: fis-energia-mhs-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-energia-mhs]
+    statement: "No ponto em que o deslocamento é a metade da amplitude, a energia potencial vale uma fração do total igual a:"
+    options:
+      - { id: c, text: "1/4" }
+      - { id: a, text: "1/2" }
+      - { id: d, text: "3/4" }
+      - { id: b, text: "1/8" }
+    answer: c
+    explanation: "Ep ∝ x²: (A/2)² = A²/4 => Ep = E/4 (e Ec = 3E/4)."
+
+  - id: fis-energia-mhs-g06
+    type: numeric
+    difficulty: medium
+    skills: [fis-energia-mhs]
+    statement: "Um oscilador de energia total 25 J passa pelo ponto de equilíbrio. Qual é a sua energia cinética nesse instante, em joules? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "No equilíbrio a energia potencial é nula: toda a energia total é cinética."
+
+  - id: fis-energia-mhs-g07
+    type: true_false
+    difficulty: medium
+    skills: [fis-energia-mhs]
+    statement: "A energia cinética do MHS atinge seu valor máximo duas vezes por período."
+    answer: true
+    explanation: "O corpo passa pelo equilíbrio duas vezes a cada ciclo: duas cargas máximas de Ec."
+
+  - id: fis-energia-mhs-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-energia-mhs]
+    statement: "Num oscilador amortecido, a energia mecânica total:"
+    options:
+      - { id: b, text: "diminui progressivamente, dissipada pelo atrito" }
+      - { id: c, text: "permanece constante" }
+      - { id: a, text: "oscila sem perder" }
+      - { id: d, text: "aumenta com a amplitude" }
+    answer: b
+    explanation: "Parte da energia vira calor a cada ciclo: a amplitude decai."
+
+  - id: fis-energia-mhs-g09
+    type: true_false
+    difficulty: hard
+    skills: [fis-energia-mhs]
+    statement: "No MHS, a energia oscila no tempo com o dobro da frequência da oscilação."
+    answer: true
+    explanation: "Ec e Ep variam como seno/quadrado: dois máximos de energia por ciclo completo."
+
+  - id: fis-energia-mhs-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-energia-mhs]
+    statement: "Se a amplitude do MHS dobrar, a energia mecânica total passa a ser:"
+    options:
+      - { id: d, text: "metade" }
+      - { id: c, text: "a mesma" }
+      - { id: a, text: "2 vezes maior" }
+      - { id: b, text: "4 vezes maior" }
+    answer: b
+    explanation: "E = ½kA²: A dobrado => A² quadruplicado => E × 4."
+
+  - id: fis-oscilacao-amortecida-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-oscilacao-amortecida]
+    statement: "A oscilação amortecida é aquela em que:"
+    options:
+      - { id: d, text: "a amplitude diminui com o tempo por dissipação de energia" }
+      - { id: b, text: "a frequência se torna nula" }
+      - { id: a, text: "a amplitude cresce com o tempo" }
+      - { id: c, text: "o período aumenta indefinidamente" }
+    answer: d
+    explanation: "Atrito e resistência do ar retiram energia: o oscilador para aos poucos."
+
+  - id: fis-oscilacao-amortecida-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-oscilacao-amortecida]
+    statement: "Num oscilador amortecido, a amplitude decresce ao longo do tempo."
+    answer: true
+    explanation: "A energia dissipada reduz a amplitude ciclo após ciclo."
+
+  - id: fis-oscilacao-amortecida-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-oscilacao-amortecida]
+    statement: "Regimes de amortecimento são:"
+    options:
+      - { id: c, text: "subamortecido, criticamente amortecido e superamortecido" }
+      - { id: b, text: "linear, quadrático e cúbico" }
+      - { id: d, text: "rápido, médio e lento" }
+      - { id: a, text: "livre, forçado e natural" }
+    answer: c
+    explanation: "Depende da intensidade do atrito: oscila com decaimento, volta sem oscilar, ou volta muito lentamente."
+
+  - id: fis-oscilacao-amortecida-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-oscilacao-amortecida]
+    statement: "No amortecimento crítico, o sistema volta ao equilíbrio no menor tempo possível, sem oscilar."
+    answer: true
+    explanation: "Fronteira entre oscilar e não oscilar: retorno rápido e sem ultrapassar o equilíbrio."
+
+  - id: fis-oscilacao-amortecida-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-oscilacao-amortecida]
+    statement: "Exemplos de sistemas com amortecimento útil no dia a dia:"
+    options:
+      - { id: b, text: "patins sobre gelo liso" }
+      - { id: c, text: "câmara de vácuo" }
+      - { id: a, text: "suspensão do automóvel e fechos de portas" }
+      - { id: d, text: "corpo em queda livre no vácuo" }
+    answer: a
+    explanation: "Amortecedores convertem energia de movimento em calor, evitando oscilações excessivas."
+
+  - id: fis-oscilacao-amortecida-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-oscilacao-amortecida]
+    statement: "Numa oscilação livre não amortecida, a amplitude permanece constante."
+    answer: true
+    explanation: "Sem dissipação, a energia se conserva e o oscilador nunca para."
+
+  - id: fis-oscilacao-amortecida-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-oscilacao-amortecida]
+    statement: "Num oscilador amortecido, a amplitude cai para a metade do valor inicial. Em quantas vezes a energia mecânica diminuiu? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "E ∝ A²: amplitude pela metade => energia 4 vezes menor."
+
+  - id: fis-oscilacao-amortecida-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-oscilacao-amortecida]
+    statement: "Um pêndulo real para de oscilar porque:"
+    options:
+      - { id: b, text: "o atrito no ponto de apoio e a resistência do ar dissiperam energia" }
+      - { id: a, text: "a massa diminui" }
+      - { id: d, text: "a gravidade diminui" }
+      - { id: c, text: "o fio estica" }
+    answer: b
+    explanation: "A energia mecânica vira calor a cada oscilação até o repouso."
+
+  - id: fis-oscilacao-amortecida-g09
+    type: true_false
+    difficulty: medium
+    skills: [fis-oscilacao-amortecida]
+    statement: "A energia dissipada pelo amortecimento se transforma principalmente em calor."
+    answer: true
+    explanation: "Atrito e viscosidade convertem energia mecânica em energia térmica do ambiente."
+
+  - id: fis-oscilacao-amortecida-g10
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-oscilacao-amortecida]
+    statement: "No regime superamortecido, o sistema:"
+    options:
+      - { id: c, text: "oscila com amplitude decrescente" }
+      - { id: a, text: "fica preso longe do equilíbrio" }
+      - { id: d, text: "retorna ao equilíbrio muito lentamente, sem oscilar" }
+      - { id: b, text: "volta ao equilíbrio o mais rápido possível" }
+    answer: d
+    explanation: "Atrito grande demais: o retorno é lento e sem ultrapassar a posição de equilíbrio."
+
+  - id: fis-ressonancia-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-ressonancia]
+    statement: "Ressonância ocorre quando a frequência forçada:"
+    options:
+      - { id: a, text: "muito distante da frequência natural" }
+      - { id: b, text: "é nula" }
+      - { id: c, text: "é sempre maior que a natural" }
+      - { id: d, text: "se aproxima da frequência natural do sistema, e a amplitude cresce muito" }
+    answer: d
+    explanation: "Nessa condição a energia entra no sistema em sincronia com sua vibração: a amplitude cresce muito."
+
+  - id: fis-ressonancia-g02
+    type: true_false
+    difficulty: easy
+    skills: [fis-ressonancia]
+    statement: "Soldados quebram o passo ao atravessar pontes para não provocar ressonância."
+    answer: true
+    explanation: "Passo cadenciado é força periódica: se coincidir com a frequência natural da ponte, as oscilações crescem."
+
+  - id: fis-ressonancia-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-ressonancia]
+    statement: "A ressonância é aproveitada em:"
+    options:
+      - { id: d, text: "isolantes térmicos" }
+      - { id: b, text: "freios de automóveis" }
+      - { id: a, text: "para-raios" }
+      - { id: c, text: "caixas de ressonância de instrumentos musicais" }
+    answer: c
+    explanation: "O corpo e a caixa do instrumento ampliam o som das cordas por ressonância."
+
+  - id: fis-ressonancia-g04
+    type: true_false
+    difficulty: medium
+    skills: [fis-ressonancia]
+    statement: "A frequência natural de um sistema depende de suas propriedades (massa, rigidez, comprimento)."
+    answer: true
+    explanation: "Mola: f ∝ √(k/m); pêndulo: f depende de L e g; cada sistema tem seu tom próprio."
+
+  - id: fis-ressonancia-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-ressonancia]
+    statement: "O sintonizador de um rádio aproveita ressonância de circuitos:"
+    options:
+      - { id: c, text: "mecânicos de mola" }
+      - { id: d, text: "térmicos de bimetal" }
+      - { id: a, text: "LC (indutor-capacitor), ajustados à frequência da estação" }
+      - { id: b, text: "de resistência" }
+    answer: a
+    explanation: "Circuito LC ressoa na estação sintonizada e rejeita as demais."
+
+  - id: fis-ressonancia-g06
+    type: true_false
+    difficulty: medium
+    skills: [fis-ressonancia]
+    statement: "Na ressonância, a transferência de energia da força para o oscilador é máxima."
+    answer: true
+    explanation: "Força em fase com a velocidade: trabalho máximo a cada ciclo."
+
+  - id: fis-ressonancia-g07
+    type: numeric
+    difficulty: medium
+    skills: [fis-ressonancia]
+    statement: "Um sistema tem período natural de 4 ms. Qual é a frequência forçada, em hertz, que provoca ressonância? (responda só o número)"
+    answer:
+      type: exact_integer
+      value: 250
+    explanation: "f = 1/T = 1000 ÷ 4 = 250 Hz."
+
+  - id: fis-ressonancia-g08
+    type: true_false
+    difficulty: medium
+    skills: [fis-ressonancia]
+    statement: "A ressonância acontece quando a frequência forçada é muito diferente da natural."
+    answer: false
+    explanation: "Ressonância exige proximidade entre as frequências; diferenças grandes produzem resposta pequena."
+
+  - id: fis-ressonancia-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ressonancia]
+    statement: "Os amortecedores de um veículo existem para:"
+    options:
+      - { id: a, text: "aumentar a frequência natural do carro" }
+      - { id: c, text: "anular a gravidade" }
+      - { id: b, text: "evitar que a suspensão entre em ressonância e manter o contato dos pneus com o solo" }
+      - { id: d, text: "eliminar completamente a massa" }
+    answer: b
+    explanation: "Sem amortecimento, a suspensão oscilaria por muito tempo após cada irregularidade."
+
+  - id: fis-ressonancia-g10
+    type: true_false
+    difficulty: hard
+    skills: [fis-ressonancia]
+    statement: "Uma taça de cristal pode estilhaçar se exposta a som intenso na sua frequência natural."
+    answer: true
+    explanation: "A ressonância eleva a amplitude das vibrações do vidro além do limite elástico."
