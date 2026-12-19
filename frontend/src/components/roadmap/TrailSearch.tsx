@@ -38,7 +38,7 @@ export default function TrailSearch({
         Pesquisar na trilha
         <input
           type="search"
-          placeholder="Disciplina, tema ou habilidade (ex.: variáveis aleatórias)"
+          placeholder="Disciplina, tema ou habilidade"
           value={query}
           onChange={(event) => setQuery(event.target.value)}
         />
@@ -47,7 +47,7 @@ export default function TrailSearch({
       {!hasQuery ? (
         children
       ) : (
-        <section aria-label="Resultados da pesquisa" className="mt-16">
+        <section aria-label="Resultados da pesquisa">
           <p className="small muted" role="status" aria-live="polite">
             {total === 0
               ? `Nenhum resultado para “${trimmed}”.`
