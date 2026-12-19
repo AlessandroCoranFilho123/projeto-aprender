@@ -38,7 +38,7 @@ CREATE INDEX idx_subject_resource_content_node
 CREATE TABLE skill (
     id UUID PRIMARY KEY,
     content_node_id UUID NOT NULL,
-    code VARCHAR(50) NOT NULL UNIQUE,
+    code VARCHAR(200) NOT NULL UNIQUE,
     name VARCHAR(200) NOT NULL,
     description TEXT,
     order_index INT NOT NULL DEFAULT 0,
