@@ -21,7 +21,7 @@ public class Skill {
     @Column(name = "content_node_id", nullable = false, columnDefinition = "UUID")
     private UUID contentNodeId;
 
-    @Column(name = "code", nullable = false, length = 50, unique = true)
+    @Column(name = "code", nullable = false, length = 200, unique = true)
     private String code;
 
     @Column(name = "name", nullable = false, length = 200)
