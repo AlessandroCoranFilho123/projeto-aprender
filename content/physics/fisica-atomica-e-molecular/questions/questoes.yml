@@ -10,19 +10,42 @@ questions:
     explanation: "$\\Delta E = \\frac{hc}{\\lambda} = \\frac{1240}{248} = 5$ eV."
 
   - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-fisica-atomica-e-molecular-espectros-e-niveis]
+    statement: "Se a diferença de energia entre os níveis dobrasse, qual seria o novo comprimento de onda em nm (use $hc = 1240$ eV nm)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 124
+    explanation: "$\\lambda = \\frac{hc}{\\Delta E}$: dobrando $\\Delta E$, $\\lambda$ cai pela metade: $\\frac{248}{2} = 124$ nm."
+
+  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-atomica-e-molecular-espectros-e-niveis]
+    statement: "Cada linha do espectro atômico corresponde a:"
+    options:
+      - { id: a, text: "a soma de todas as energias do átomo" }
+      - { id: b, text: "a massa do núcleo dividida por $h$" }
+      - { id: c, text: "uma frequência contínua sem relação com níveis" }
+      - { id: d, text: "uma transição entre dois níveis, com $h\\nu = E_i - E_f$" }
+    answer: d
+    explanation: "Os níveis são discretos; as linhas surgem das diferenças de energia entre eles."
+
+  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-fisica-atomica-e-molecular-espectros-e-niveis]
     statement: "Em relação a Espectro atômico, qual afirmação está correta?"
     options:
-      - { id: a, text: "mudança de estado com emissão ou absorção de fóton de energia igual à diferença" }
-      - { id: b, text: "conjunto de frequências emitidas ou absorvidas em transições entre níveis" }
+      - { id: a, text: "autovalor da energia de um estado atômico estacionário" }
+      - { id: b, text: "mudança de estado com emissão ou absorção de fóton de energia igual à diferença" }
       - { id: c, text: "lista contínua de todas as frequências possíveis" }
-      - { id: d, text: "autovalor da energia de um estado atômico estacionário" }
-    answer: b
+      - { id: d, text: "conjunto de frequências emitidas ou absorvidas em transições entre níveis" }
+    answer: d
     explanation: "Espectro atômico: conjunto de frequências emitidas ou absorvidas em transições entre níveis."
 
-  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g03
+  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-espectros-e-niveis]
@@ -30,20 +53,20 @@ questions:
     answer: true
     explanation: "Correto. Espectro atômico: conjunto de frequências emitidas ou absorvidas em transições entre níveis."
 
-  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g04
+  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-espectros-e-niveis]
     statement: "Qual conceito corresponde à descrição: conjunto de frequências emitidas ou absorvidas em transições entre níveis?"
     options:
-      - { id: a, text: "Transição atômica" }
-      - { id: b, text: "Momento angular orbital" }
-      - { id: c, text: "Nível de energia" }
+      - { id: a, text: "Nível de energia" }
+      - { id: b, text: "Transição atômica" }
+      - { id: c, text: "Momento angular orbital" }
       - { id: d, text: "Espectro atômico" }
     answer: d
     explanation: "A descrição corresponde a Espectro atômico: conjunto de frequências emitidas ou absorvidas em transições entre níveis."
 
-  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g05
+  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-espectros-e-niveis]
@@ -51,20 +74,20 @@ questions:
     answer: false
     explanation: "Incorreto. Espectro atômico: conjunto de frequências emitidas ou absorvidas em transições entre níveis. A formulação \"lista contínua de todas as frequências possíveis\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g06
+  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-fisica-atomica-e-molecular-espectros-e-niveis]
     statement: "Em relação a Nível de energia, qual afirmação está correta?"
     options:
-      - { id: a, text: "banda de energia permitida apenas para metais" }
-      - { id: b, text: "mudança de estado com emissão ou absorção de fóton de energia igual à diferença" }
-      - { id: c, text: "conjunto de frequências emitidas ou absorvidas em transições entre níveis" }
+      - { id: a, text: "conjunto de frequências emitidas ou absorvidas em transições entre níveis" }
+      - { id: b, text: "banda de energia permitida apenas para metais" }
+      - { id: c, text: "mudança de estado com emissão ou absorção de fóton de energia igual à diferença" }
       - { id: d, text: "autovalor da energia de um estado atômico estacionário" }
     answer: d
     explanation: "Nível de energia: autovalor da energia de um estado atômico estacionário."
 
-  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g07
+  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-espectros-e-niveis]
@@ -72,39 +95,18 @@ questions:
     answer: true
     explanation: "Correto. Nível de energia: autovalor da energia de um estado atômico estacionário."
 
-  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g08
+  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-espectros-e-niveis]
     statement: "Qual conceito corresponde à descrição: autovalor da energia de um estado atômico estacionário?"
     options:
-      - { id: a, text: "Momento angular orbital" }
+      - { id: a, text: "Transição atômica" }
       - { id: b, text: "Espectro atômico" }
-      - { id: c, text: "Transição atômica" }
-      - { id: d, text: "Nível de energia" }
-    answer: d
-    explanation: "A descrição corresponde a Nível de energia: autovalor da energia de um estado atômico estacionário."
-
-  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-fisica-atomica-e-molecular-espectros-e-niveis]
-    statement: "Nível de energia: banda de energia permitida apenas para metais."
-    answer: false
-    explanation: "Incorreto. Nível de energia: autovalor da energia de um estado atômico estacionário. A formulação \"banda de energia permitida apenas para metais\" é um erro comum."
-
-  - id: fis-fisica-atomica-e-molecular-espectros-e-niveis-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-fisica-atomica-e-molecular-espectros-e-niveis]
-    statement: "Em relação a Transição atômica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "conjunto de frequências emitidas ou absorvidas em transições entre níveis" }
-      - { id: b, text: "qualquer mudança de estado sem conservação de energia" }
-      - { id: c, text: "mudança de estado com emissão ou absorção de fóton de energia igual à diferença" }
-      - { id: d, text: "autovalor da energia de um estado atômico estacionário" }
+      - { id: c, text: "Nível de energia" }
+      - { id: d, text: "Momento angular orbital" }
     answer: c
-    explanation: "Transição atômica: mudança de estado com emissão ou absorção de fóton de energia igual à diferença."
+    explanation: "A descrição corresponde a Nível de energia: autovalor da energia de um estado atômico estacionário."
 
   - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g01
     type: numeric
@@ -117,19 +119,42 @@ questions:
     explanation: "Há $2j + 1 = 2\\left(1 + \\frac{1}{2}\\right) + 1 = 4$ valores de $m_j$."
 
   - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-fisica-atomica-e-molecular-momento-angular-atomico]
+    statement: "Para o mesmo $l = 1$, mas com $j = l - 1/2$, quantos valores de $m_j$ existem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$2j + 1 = 2\\left(1 - \\frac{1}{2}\\right) + 1 = 2$ valores de $m_j$."
+
+  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-atomica-e-molecular-momento-angular-atomico]
+    statement: "No acoplamento LS, o momento angular total $J$ assume:"
+    options:
+      - { id: a, text: "apenas $J = L$" }
+      - { id: b, text: "valores inteiros de $|L - S|$ até $L + S$" }
+      - { id: c, text: "valores de 0 até $L$" }
+      - { id: d, text: "apenas o valor $J = L + S$" }
+    answer: b
+    explanation: "A soma vetorial de $\\vec L$ e $\\vec S$ permite $J = |L-S|, \\dots, L+S$."
+
+  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-fisica-atomica-e-molecular-momento-angular-atomico]
     statement: "Em relação a Momento angular orbital, qual afirmação está correta?"
     options:
-      - { id: a, text: "soma de momentos orbitais e de spin em $J = L + S$" }
-      - { id: b, text: "contínuo como na mecânica clássica" }
-      - { id: c, text: "notação ${}^{2S+1}L_J$ que resume a configuração de momento angular" }
-      - { id: d, text: "quantizado com $L^2 = \\hbar^2 l(l+1)$" }
-    answer: d
+      - { id: a, text: "notação ${}^{2S+1}L_J$ que resume a configuração de momento angular" }
+      - { id: b, text: "quantizado com $L^2 = \\hbar^2 l(l+1)$" }
+      - { id: c, text: "contínuo como na mecânica clássica" }
+      - { id: d, text: "soma de momentos orbitais e de spin em $J = L + S$" }
+    answer: b
     explanation: "Momento angular orbital: quantizado com $L^2 = \\hbar^2 l(l+1)$."
 
-  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g03
+  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-momento-angular-atomico]
@@ -137,7 +162,7 @@ questions:
     answer: true
     explanation: "Correto. Momento angular orbital: quantizado com $L^2 = \\hbar^2 l(l+1)$."
 
-  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g04
+  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-momento-angular-atomico]
@@ -150,7 +175,7 @@ questions:
     answer: b
     explanation: "A descrição corresponde a Momento angular orbital: quantizado com $L^2 = \\hbar^2 l(l+1)$."
 
-  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g05
+  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-momento-angular-atomico]
@@ -158,7 +183,7 @@ questions:
     answer: false
     explanation: "Incorreto. Momento angular orbital: quantizado com $L^2 = \\hbar^2 l(l+1)$. A formulação \"contínuo como na mecânica clássica\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g06
+  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-fisica-atomica-e-molecular-momento-angular-atomico]
@@ -171,7 +196,7 @@ questions:
     answer: b
     explanation: "Acoplamento LS: soma de momentos orbitais e de spin em $J = L + S$."
 
-  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g07
+  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-momento-angular-atomico]
@@ -179,54 +204,64 @@ questions:
     answer: true
     explanation: "Correto. Acoplamento LS: soma de momentos orbitais e de spin em $J = L + S$."
 
-  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g08
+  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-momento-angular-atomico]
     statement: "Qual conceito corresponde à descrição: soma de momentos orbitais e de spin em $J = L + S$?"
     options:
-      - { id: a, text: "Espectro atômico" }
-      - { id: b, text: "Acoplamento LS" }
-      - { id: c, text: "Momento angular orbital" }
-      - { id: d, text: "Termo espectroscópico" }
-    answer: b
+      - { id: a, text: "Termo espectroscópico" }
+      - { id: b, text: "Espectro atômico" }
+      - { id: c, text: "Acoplamento LS" }
+      - { id: d, text: "Momento angular orbital" }
+    answer: c
     explanation: "A descrição corresponde a Acoplamento LS: soma de momentos orbitais e de spin em $J = L + S$."
 
-  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g09
+  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-acoplamento-spin-orbita]
+    statement: "Para $l = 2$ e $s = 1/2$, calcule o valor máximo de $j = l + s$ como fração. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 5/2
+    explanation: "$j_{max} = 2 + \\frac{1}{2} = \\frac{5}{2}$."
+
+  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-acoplamento-spin-orbita]
+    statement: "A estrutura multipleta dos níveis atômicos surge porque:"
+    options:
+      - { id: a, text: "todos os níveis com o mesmo $n$ têm a mesma energia sempre" }
+      - { id: b, text: "a massa do elétron varia com $J$" }
+      - { id: c, text: "a interação spin–órbita faz níveis com $J$ diferentes terem energias diferentes" }
+      - { id: d, text: "o spin nuclear domina a energia eletrônica" }
+    answer: c
+    explanation: "$\\Delta E_{SO} \\propto \\vec L \\cdot \\vec S = \\frac{1}{2}[J(J+1) - L(L+1) - S(S+1)]$, que depende de $J$."
+
+  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g03
     type: true_false
     difficulty: hard
-    skills: [fis-fisica-atomica-e-molecular-momento-angular-atomico]
-    statement: "Acoplamento LS: produto escalar de $L$ e $S$ que nunca depende de $l$."
-    answer: false
-    explanation: "Incorreto. Acoplamento LS: soma de momentos orbitais e de spin em $J = L + S$. A formulação \"produto escalar de $L$ e $S$ que nunca depende de $l$\" é um erro comum."
+    skills: [fis-fisica-atomica-e-molecular-acoplamento-spin-orbita]
+    statement: "O acoplamento spin–órbita vem da interação do momento magnético de spin com o campo magnético associado ao movimento orbital."
+    answer: true
+    explanation: "No referencial do elétron, o núcleo orbitando gera campo magnético que interage com o spin."
 
-  - id: fis-fisica-atomica-e-molecular-momento-angular-atomico-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-fisica-atomica-e-molecular-momento-angular-atomico]
-    statement: "Em relação a Termo espectroscópico, qual afirmação está correta?"
-    options:
-      - { id: a, text: "quantizado com $L^2 = \\hbar^2 l(l+1)$" }
-      - { id: b, text: "soma de momentos orbitais e de spin em $J = L + S$" }
-      - { id: c, text: "notação ${}^{2S+1}L_J$ que resume a configuração de momento angular" }
-      - { id: d, text: "o número de elétrons do átomo dividido por dois" }
-    answer: c
-    explanation: "Termo espectroscópico: notação ${}^{2S+1}L_J$ que resume a configuração de momento angular."
-
-  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g01
+  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-acoplamento-spin-orbita]
     statement: "Em relação a Acoplamento spin–órbita, qual afirmação está correta?"
     options:
-      - { id: a, text: "interação entre o momento magnético de spin e o campo magnético orbital" }
+      - { id: a, text: "efeito da ordem de $\\alpha^2$ que desloca os níveis" }
       - { id: b, text: "interação gravitacional entre o spin e a órbita do elétron" }
-      - { id: c, text: "efeito da ordem de $\\alpha^2$ que desloca os níveis" }
-      - { id: d, text: "separação dos níveis $J$ pela interação spin–órbita" }
-    answer: a
+      - { id: c, text: "separação dos níveis $J$ pela interação spin–órbita" }
+      - { id: d, text: "interação entre o momento magnético de spin e o campo magnético orbital" }
+    answer: d
     explanation: "Acoplamento spin–órbita: interação entre o momento magnético de spin e o campo magnético orbital."
 
-  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g02
+  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-acoplamento-spin-orbita]
@@ -234,7 +269,7 @@ questions:
     answer: true
     explanation: "Correto. Acoplamento spin–órbita: interação entre o momento magnético de spin e o campo magnético orbital."
 
-  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g03
+  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-acoplamento-spin-orbita]
@@ -247,7 +282,7 @@ questions:
     answer: d
     explanation: "A descrição corresponde a Acoplamento spin–órbita: interação entre o momento magnético de spin e o campo magnético orbital."
 
-  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g04
+  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-acoplamento-spin-orbita]
@@ -255,20 +290,20 @@ questions:
     answer: false
     explanation: "Incorreto. Acoplamento spin–órbita: interação entre o momento magnético de spin e o campo magnético orbital. A formulação \"interação gravitacional entre o spin e a órbita do elétron\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g05
+  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-acoplamento-spin-orbita]
     statement: "Em relação a Estrutura multipleta, qual afirmação está correta?"
     options:
       - { id: a, text: "interação entre o momento magnético de spin e o campo magnético orbital" }
-      - { id: b, text: "separação dos níveis $J$ pela interação spin–órbita" }
-      - { id: c, text: "efeito da ordem de $\\alpha^2$ que desloca os níveis" }
-      - { id: d, text: "o nível $J$ é sempre degenerado mesmo com spin–órbita" }
-    answer: b
+      - { id: b, text: "efeito da ordem de $\\alpha^2$ que desloca os níveis" }
+      - { id: c, text: "o nível $J$ é sempre degenerado mesmo com spin–órbita" }
+      - { id: d, text: "separação dos níveis $J$ pela interação spin–órbita" }
+    answer: d
     explanation: "Estrutura multipleta: separação dos níveis $J$ pela interação spin–órbita."
 
-  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g06
+  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-acoplamento-spin-orbita]
@@ -276,62 +311,64 @@ questions:
     answer: true
     explanation: "Correto. Estrutura multipleta: separação dos níveis $J$ pela interação spin–órbita."
 
-  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g07
+  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-acoplamento-spin-orbita]
     statement: "Qual conceito corresponde à descrição: separação dos níveis $J$ pela interação spin–órbita?"
     options:
-      - { id: a, text: "Acoplamento spin–órbita" }
-      - { id: b, text: "Estrutura multipleta" }
-      - { id: c, text: "Correção relativística" }
-      - { id: d, text: "Espectro atômico" }
-    answer: b
+      - { id: a, text: "Correção relativística" }
+      - { id: b, text: "Espectro atômico" }
+      - { id: c, text: "Estrutura multipleta" }
+      - { id: d, text: "Acoplamento spin–órbita" }
+    answer: c
     explanation: "A descrição corresponde a Estrutura multipleta: separação dos níveis $J$ pela interação spin–órbita."
 
-  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g08
+  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina]
+    statement: "Para $J = 1$ e spin nuclear $I = 1/2$, quantos valores distintos de $F$ existem (de $|J-I|$ a $J+I$)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$F$ pode ser $1/2$ ou $3/2$: dois valores, pois $F$ varia de $|J-I|$ a $J+I$ em passos de 1."
+
+  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina]
+    statement: "A estrutura hiperfina é menor que a fina porque:"
+    options:
+      - { id: a, text: "envolve o momento magnético nuclear, cerca de mil vezes menor que o do elétron" }
+      - { id: b, text: "depende apenas da gravidade" }
+      - { id: c, text: "é causada pela massa do elétron apenas" }
+      - { id: d, text: "não envolve spin" }
+    answer: a
+    explanation: "O magneton nuclear é $\\approx m_e/m_p$ vezes menor que o de Bohr, o que reduz a escala de energia hiperfina."
+
+  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g03
     type: true_false
     difficulty: hard
-    skills: [fis-fisica-atomica-e-molecular-acoplamento-spin-orbita]
-    statement: "Estrutura multipleta: o nível $J$ é sempre degenerado mesmo com spin–órbita."
-    answer: false
-    explanation: "Incorreto. Estrutura multipleta: separação dos níveis $J$ pela interação spin–órbita. A formulação \"o nível $J$ é sempre degenerado mesmo com spin–órbita\" é um erro comum."
-
-  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-acoplamento-spin-orbita]
-    statement: "Em relação a Correção relativística, qual afirmação está correta?"
-    options:
-      - { id: a, text: "efeito da ordem de $\\alpha^2$ que desloca os níveis" }
-      - { id: b, text: "separação dos níveis $J$ pela interação spin–órbita" }
-      - { id: c, text: "interação entre o momento magnético de spin e o campo magnético orbital" }
-      - { id: d, text: "efeito dominante da gravidade nuclear" }
-    answer: a
-    explanation: "Correção relativística: efeito da ordem de $\\alpha^2$ que desloca os níveis."
-
-  - id: fis-fisica-atomica-e-molecular-acoplamento-spin-orbita-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-acoplamento-spin-orbita]
-    statement: "Correção relativística: efeito da ordem de $\\alpha^2$ que desloca os níveis."
+    skills: [fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina]
+    statement: "A estrutura fina inclui as correções relativística, spin–órbita e de Darwin."
     answer: true
-    explanation: "Correto. Correção relativística: efeito da ordem de $\\alpha^2$ que desloca os níveis."
+    explanation: "As três correções são da ordem de $\\alpha^2$ em relação à energia de Bohr."
 
-  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g01
+  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina]
     statement: "Em relação a Estrutura fina, qual afirmação está correta?"
     options:
-      - { id: a, text: "interação entre momento magnético nuclear e campo eletrônico" }
-      - { id: b, text: "acoplamento do spin nuclear $I$ com $J$ para formar $F$" }
-      - { id: c, text: "correções relativística, spin–órbita e de Darwin da ordem de $\\alpha^2$" }
-      - { id: d, text: "separação dos níveis devida apenas ao spin nuclear" }
-    answer: c
+      - { id: a, text: "correções relativística, spin–órbita e de Darwin da ordem de $\\alpha^2$" }
+      - { id: b, text: "separação dos níveis devida apenas ao spin nuclear" }
+      - { id: c, text: "interação entre momento magnético nuclear e campo eletrônico" }
+      - { id: d, text: "acoplamento do spin nuclear $I$ com $J$ para formar $F$" }
+    answer: a
     explanation: "Estrutura fina: correções relativística, spin–órbita e de Darwin da ordem de $\\alpha^2$."
 
-  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g02
+  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina]
@@ -339,20 +376,20 @@ questions:
     answer: true
     explanation: "Correto. Estrutura fina: correções relativística, spin–órbita e de Darwin da ordem de $\\alpha^2$."
 
-  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g03
+  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina]
     statement: "Qual conceito corresponde à descrição: correções relativística, spin–órbita e de Darwin da ordem de $\\alpha^2$?"
     options:
-      - { id: a, text: "Estrutura hiperfina" }
-      - { id: b, text: "Interação nuclear" }
-      - { id: c, text: "Espectro atômico" }
-      - { id: d, text: "Estrutura fina" }
-    answer: d
+      - { id: a, text: "Estrutura fina" }
+      - { id: b, text: "Estrutura hiperfina" }
+      - { id: c, text: "Interação nuclear" }
+      - { id: d, text: "Espectro atômico" }
+    answer: a
     explanation: "A descrição corresponde a Estrutura fina: correções relativística, spin–órbita e de Darwin da ordem de $\\alpha^2$."
 
-  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g04
+  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina]
@@ -360,20 +397,20 @@ questions:
     answer: false
     explanation: "Incorreto. Estrutura fina: correções relativística, spin–órbita e de Darwin da ordem de $\\alpha^2$. A formulação \"separação dos níveis devida apenas ao spin nuclear\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g05
+  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina]
     statement: "Em relação a Estrutura hiperfina, qual afirmação está correta?"
     options:
-      - { id: a, text: "separação devida à massa do elétron apenas" }
-      - { id: b, text: "interação entre momento magnético nuclear e campo eletrônico" }
-      - { id: c, text: "correções relativística, spin–órbita e de Darwin da ordem de $\\alpha^2$" }
+      - { id: a, text: "interação entre momento magnético nuclear e campo eletrônico" }
+      - { id: b, text: "correções relativística, spin–órbita e de Darwin da ordem de $\\alpha^2$" }
+      - { id: c, text: "separação devida à massa do elétron apenas" }
       - { id: d, text: "acoplamento do spin nuclear $I$ com $J$ para formar $F$" }
-    answer: b
+    answer: a
     explanation: "Estrutura hiperfina: interação entre momento magnético nuclear e campo eletrônico."
 
-  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g06
+  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina]
@@ -381,47 +418,18 @@ questions:
     answer: true
     explanation: "Correto. Estrutura hiperfina: interação entre momento magnético nuclear e campo eletrônico."
 
-  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g07
+  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina]
     statement: "Qual conceito corresponde à descrição: interação entre momento magnético nuclear e campo eletrônico?"
     options:
-      - { id: a, text: "Estrutura fina" }
-      - { id: b, text: "Espectro atômico" }
-      - { id: c, text: "Interação nuclear" }
-      - { id: d, text: "Estrutura hiperfina" }
-    answer: d
-    explanation: "A descrição corresponde a Estrutura hiperfina: interação entre momento magnético nuclear e campo eletrônico."
-
-  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina]
-    statement: "Estrutura hiperfina: separação devida à massa do elétron apenas."
-    answer: false
-    explanation: "Incorreto. Estrutura hiperfina: interação entre momento magnético nuclear e campo eletrônico. A formulação \"separação devida à massa do elétron apenas\" é um erro comum."
-
-  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina]
-    statement: "Em relação a Interação nuclear, qual afirmação está correta?"
-    options:
-      - { id: a, text: "acoplamento do spin nuclear $I$ com $J$ para formar $F$" }
-      - { id: b, text: "interação entre momento magnético nuclear e campo eletrônico" }
-      - { id: c, text: "momento angular total que ignora o spin nuclear" }
-      - { id: d, text: "correções relativística, spin–órbita e de Darwin da ordem de $\\alpha^2$" }
+      - { id: a, text: "Estrutura hiperfina" }
+      - { id: b, text: "Estrutura fina" }
+      - { id: c, text: "Espectro atômico" }
+      - { id: d, text: "Interação nuclear" }
     answer: a
-    explanation: "Interação nuclear: acoplamento do spin nuclear $I$ com $J$ para formar $F$."
-
-  - id: fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina]
-    statement: "Interação nuclear: acoplamento do spin nuclear $I$ com $J$ para formar $F$."
-    answer: true
-    explanation: "Correto. Interação nuclear: acoplamento do spin nuclear $I$ com $J$ para formar $F$."
+    explanation: "A descrição corresponde a Estrutura hiperfina: interação entre momento magnético nuclear e campo eletrônico."
 
   - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g01
     type: numeric
@@ -434,19 +442,42 @@ questions:
     explanation: "Há $2l + 1 = 3$ orbitais e cada um acomoda 2 elétrons: $2 \\cdot 3 = 6$."
 
   - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes]
+    statement: "Para o nível de número principal $n = 2$, calcule a capacidade máxima da camada, $2n^2$. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "$2n^2 = 2 \\cdot 2^2 = 8$ elétrons."
+
+  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes]
+    statement: "A regra de Hund diz que, ao preencher orbitais degenerados:"
+    options:
+      - { id: a, text: "minimiza-se o spin total" }
+      - { id: b, text: "preenche-se primeiro com pares de spins opostos" }
+      - { id: c, text: "preenche-se em ordem alfabética" }
+      - { id: d, text: "maximiza-se o spin total, colocando elétrons paralelos primeiro" }
+    answer: d
+    explanation: "Elétrons desemparelhados em orbitais distintos minimizam a repulsão coulombiana e maximizam $S$."
+
+  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes]
     statement: "Em relação a Princípio de exclusão de Pauli, qual afirmação está correta?"
     options:
-      - { id: a, text: "qualquer número de elétrons pode ocupar o mesmo orbital atômico" }
-      - { id: b, text: "distribuição dos elétrons nos orbitais respeitando Pauli e energia" }
-      - { id: c, text: "dois férmions idênticos não ocupam o mesmo estado quântico completo" }
-      - { id: d, text: "maximizar o spin total preenchendo orbitais degenerados com elétrons paralelos" }
-    answer: c
+      - { id: a, text: "distribuição dos elétrons nos orbitais respeitando Pauli e energia" }
+      - { id: b, text: "dois férmions idênticos não ocupam o mesmo estado quântico completo" }
+      - { id: c, text: "maximizar o spin total preenchendo orbitais degenerados com elétrons paralelos" }
+      - { id: d, text: "qualquer número de elétrons pode ocupar o mesmo orbital atômico" }
+    answer: b
     explanation: "Princípio de exclusão de Pauli: dois férmions idênticos não ocupam o mesmo estado quântico completo."
 
-  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g03
+  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes]
@@ -454,20 +485,20 @@ questions:
     answer: true
     explanation: "Correto. Princípio de exclusão de Pauli: dois férmions idênticos não ocupam o mesmo estado quântico completo."
 
-  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g04
+  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes]
     statement: "Qual conceito corresponde à descrição: dois férmions idênticos não ocupam o mesmo estado quântico completo?"
     options:
       - { id: a, text: "Regra de Hund" }
-      - { id: b, text: "Princípio de exclusão de Pauli" }
-      - { id: c, text: "Camada de valência" }
-      - { id: d, text: "Configuração eletrônica" }
-    answer: b
+      - { id: b, text: "Configuração eletrônica" }
+      - { id: c, text: "Princípio de exclusão de Pauli" }
+      - { id: d, text: "Camada de valência" }
+    answer: c
     explanation: "A descrição corresponde a Princípio de exclusão de Pauli: dois férmions idênticos não ocupam o mesmo estado quântico completo."
 
-  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g05
+  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes]
@@ -475,20 +506,20 @@ questions:
     answer: false
     explanation: "Incorreto. Princípio de exclusão de Pauli: dois férmions idênticos não ocupam o mesmo estado quântico completo. A formulação \"qualquer número de elétrons pode ocupar o mesmo orbital atômico\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g06
+  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes]
     statement: "Em relação a Configuração eletrônica, qual afirmação está correta?"
     options:
-      - { id: a, text: "maximizar o spin total preenchendo orbitais degenerados com elétrons paralelos" }
-      - { id: b, text: "ordem alfabética dos orbitais ocupados" }
-      - { id: c, text: "distribuição dos elétrons nos orbitais respeitando Pauli e energia" }
-      - { id: d, text: "elétrons mais externos que determinam propriedades químicas" }
-    answer: c
+      - { id: a, text: "elétrons mais externos que determinam propriedades químicas" }
+      - { id: b, text: "distribuição dos elétrons nos orbitais respeitando Pauli e energia" }
+      - { id: c, text: "ordem alfabética dos orbitais ocupados" }
+      - { id: d, text: "maximizar o spin total preenchendo orbitais degenerados com elétrons paralelos" }
+    answer: b
     explanation: "Configuração eletrônica: distribuição dos elétrons nos orbitais respeitando Pauli e energia."
 
-  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g07
+  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes]
@@ -496,54 +527,64 @@ questions:
     answer: true
     explanation: "Correto. Configuração eletrônica: distribuição dos elétrons nos orbitais respeitando Pauli e energia."
 
-  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g08
+  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes]
     statement: "Qual conceito corresponde à descrição: distribuição dos elétrons nos orbitais respeitando Pauli e energia?"
     options:
-      - { id: a, text: "Camada de valência" }
-      - { id: b, text: "Configuração eletrônica" }
-      - { id: c, text: "Princípio de exclusão de Pauli" }
+      - { id: a, text: "Princípio de exclusão de Pauli" }
+      - { id: b, text: "Camada de valência" }
+      - { id: c, text: "Configuração eletrônica" }
       - { id: d, text: "Regra de Hund" }
-    answer: b
+    answer: c
     explanation: "A descrição corresponde a Configuração eletrônica: distribuição dos elétrons nos orbitais respeitando Pauli e energia."
 
-  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g09
+  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-efeito-zeeman]
+    statement: "Com $m_J = 2$, $g_J = 1$ e $B = 1$ T, calcule o desdobramento Zeeman $\\Delta E = m_J g_J \\mu_B B$ em $\\mu$eV (use $\\mu_B = 57{,}9$ $\\mu$eV/T). (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 115,8
+    explanation: "$\\Delta E = 2 \\cdot 1 \\cdot 57{,}9 \\cdot 1 = 115{,}8$ $\\mu$eV."
+
+  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-efeito-zeeman]
+    statement: "O efeito Zeeman anômalo apresenta mais componentes que o previsto classicamente porque:"
+    options:
+      - { id: a, text: "o spin contribui com fator de Landé $g_J$ diferente de 1" }
+      - { id: b, text: "a carga do elétron varia" }
+      - { id: c, text: "não há campo magnético" }
+      - { id: d, text: "o núcleo tem carga negativa" }
+    answer: a
+    explanation: "O acoplamento do spin ao campo magnético (com $g \\approx 2$) gera o padrão anômalo de linhas."
+
+  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g03
     type: true_false
     difficulty: hard
-    skills: [fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes]
-    statement: "Configuração eletrônica: ordem alfabética dos orbitais ocupados."
-    answer: false
-    explanation: "Incorreto. Configuração eletrônica: distribuição dos elétrons nos orbitais respeitando Pauli e energia. A formulação \"ordem alfabética dos orbitais ocupados\" é um erro comum."
+    skills: [fis-fisica-atomica-e-molecular-efeito-zeeman]
+    statement: "O fator de Landé $g_J$ depende de $J$, $L$ e $S$."
+    answer: true
+    explanation: "A fórmula de Landé mostrada na skill depende explicitamente dos três números quânticos."
 
-  - id: fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes]
-    statement: "Em relação a Regra de Hund, qual afirmação está correta?"
-    options:
-      - { id: a, text: "minimizar o spin preenchendo primeiro com pares de spin opostos" }
-      - { id: b, text: "dois férmions idênticos não ocupam o mesmo estado quântico completo" }
-      - { id: c, text: "maximizar o spin total preenchendo orbitais degenerados com elétrons paralelos" }
-      - { id: d, text: "elétrons mais externos que determinam propriedades químicas" }
-    answer: c
-    explanation: "Regra de Hund: maximizar o spin total preenchendo orbitais degenerados com elétrons paralelos."
-
-  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g01
+  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-efeito-zeeman]
     statement: "Em relação a Efeito Zeeman, qual afirmação está correta?"
     options:
       - { id: a, text: "coeficiente $g_J$ que pondera o desdobramento pelo momento angular" }
-      - { id: b, text: "deslocamento de níveis por pressão externa" }
+      - { id: b, text: "desdobramento com mais componentes que o previsto clássico devido ao spin" }
       - { id: c, text: "desdobramento de níveis por campo magnético externo" }
-      - { id: d, text: "desdobramento com mais componentes que o previsto clássico devido ao spin" }
+      - { id: d, text: "deslocamento de níveis por pressão externa" }
     answer: c
     explanation: "Efeito Zeeman: desdobramento de níveis por campo magnético externo."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g02
+  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-efeito-zeeman]
@@ -551,20 +592,20 @@ questions:
     answer: true
     explanation: "Correto. Efeito Zeeman: desdobramento de níveis por campo magnético externo."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g03
+  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-efeito-zeeman]
     statement: "Qual conceito corresponde à descrição: desdobramento de níveis por campo magnético externo?"
     options:
-      - { id: a, text: "Efeito Zeeman anômalo" }
-      - { id: b, text: "Fator de Landé" }
-      - { id: c, text: "Espectro atômico" }
-      - { id: d, text: "Efeito Zeeman" }
-    answer: d
+      - { id: a, text: "Fator de Landé" }
+      - { id: b, text: "Espectro atômico" }
+      - { id: c, text: "Efeito Zeeman" }
+      - { id: d, text: "Efeito Zeeman anômalo" }
+    answer: c
     explanation: "A descrição corresponde a Efeito Zeeman: desdobramento de níveis por campo magnético externo."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g04
+  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-efeito-zeeman]
@@ -572,20 +613,20 @@ questions:
     answer: false
     explanation: "Incorreto. Efeito Zeeman: desdobramento de níveis por campo magnético externo. A formulação \"deslocamento de níveis por pressão externa\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g05
+  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-efeito-zeeman]
     statement: "Em relação a Fator de Landé, qual afirmação está correta?"
     options:
-      - { id: a, text: "desdobramento com mais componentes que o previsto clássico devido ao spin" }
-      - { id: b, text: "constante que independe dos números quânticos" }
-      - { id: c, text: "desdobramento de níveis por campo magnético externo" }
-      - { id: d, text: "coeficiente $g_J$ que pondera o desdobramento pelo momento angular" }
-    answer: d
+      - { id: a, text: "coeficiente $g_J$ que pondera o desdobramento pelo momento angular" }
+      - { id: b, text: "desdobramento com mais componentes que o previsto clássico devido ao spin" }
+      - { id: c, text: "constante que independe dos números quânticos" }
+      - { id: d, text: "desdobramento de níveis por campo magnético externo" }
+    answer: a
     explanation: "Fator de Landé: coeficiente $g_J$ que pondera o desdobramento pelo momento angular."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g06
+  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-efeito-zeeman]
@@ -593,62 +634,64 @@ questions:
     answer: true
     explanation: "Correto. Fator de Landé: coeficiente $g_J$ que pondera o desdobramento pelo momento angular."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g07
+  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-efeito-zeeman]
     statement: "Qual conceito corresponde à descrição: coeficiente $g_J$ que pondera o desdobramento pelo momento angular?"
     options:
-      - { id: a, text: "Fator de Landé" }
-      - { id: b, text: "Efeito Zeeman" }
-      - { id: c, text: "Efeito Zeeman anômalo" }
-      - { id: d, text: "Espectro atômico" }
-    answer: a
+      - { id: a, text: "Espectro atômico" }
+      - { id: b, text: "Efeito Zeeman anômalo" }
+      - { id: c, text: "Efeito Zeeman" }
+      - { id: d, text: "Fator de Landé" }
+    answer: d
     explanation: "A descrição corresponde a Fator de Landé: coeficiente $g_J$ que pondera o desdobramento pelo momento angular."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g08
+  - id: fis-fisica-atomica-e-molecular-efeito-stark-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-efeito-stark]
+    statement: "No efeito Stark quadrático, $\\Delta E \\propto E^2$. Se o campo elétrico dobra, por qual fator o desdobramento se multiplica? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "$(2E)^2 = 4E^2$: o desdobramento quadruplica."
+
+  - id: fis-fisica-atomica-e-molecular-efeito-stark-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-efeito-stark]
+    statement: "O efeito Stark linear aparece em átomos:"
+    options:
+      - { id: a, text: "apenas em núcleos atômicos" }
+      - { id: b, text: "sem nenhuma degenerescência" }
+      - { id: c, text: "apenas em metais" }
+      - { id: d, text: "com degenerescência, como o hidrogênio em $n \\ge 2$" }
+    answer: d
+    explanation: "Sem dipolo permanente (átomos não degenerados), a primeira ordem se anula e sobra o termo quadrático; no hidrogênio a degenerescência permite o linear."
+
+  - id: fis-fisica-atomica-e-molecular-efeito-stark-g03
     type: true_false
     difficulty: hard
-    skills: [fis-fisica-atomica-e-molecular-efeito-zeeman]
-    statement: "Fator de Landé: constante que independe dos números quânticos."
-    answer: false
-    explanation: "Incorreto. Fator de Landé: coeficiente $g_J$ que pondera o desdobramento pelo momento angular. A formulação \"constante que independe dos números quânticos\" é um erro comum."
-
-  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-efeito-zeeman]
-    statement: "Em relação a Efeito Zeeman anômalo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "desdobramento com exatamente três componentes em todo átomo" }
-      - { id: b, text: "coeficiente $g_J$ que pondera o desdobramento pelo momento angular" }
-      - { id: c, text: "desdobramento de níveis por campo magnético externo" }
-      - { id: d, text: "desdobramento com mais componentes que o previsto clássico devido ao spin" }
-    answer: d
-    explanation: "Efeito Zeeman anômalo: desdobramento com mais componentes que o previsto clássico devido ao spin."
-
-  - id: fis-fisica-atomica-e-molecular-efeito-zeeman-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-efeito-zeeman]
-    statement: "Efeito Zeeman anômalo: desdobramento com mais componentes que o previsto clássico devido ao spin."
+    skills: [fis-fisica-atomica-e-molecular-efeito-stark]
+    statement: "O efeito Stark quadrático é proporcional ao quadrado do campo elétrico."
     answer: true
-    explanation: "Correto. Efeito Zeeman anômalo: desdobramento com mais componentes que o previsto clássico devido ao spin."
+    explanation: "$\\Delta E \\approx -\\frac{1}{2}\\alpha_S E^2$: a primeira correção não nula em átomos sem dipolo é quadrática."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-stark-g01
+  - id: fis-fisica-atomica-e-molecular-efeito-stark-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-efeito-stark]
     statement: "Em relação a Efeito Stark, qual afirmação está correta?"
     options:
       - { id: a, text: "desdobramento por campo magnético externo" }
-      - { id: b, text: "desdobramento proporcional ao campo em átomos com degenerescência de hidrogênio" }
+      - { id: b, text: "desdobramento de níveis por campo elétrico externo" }
       - { id: c, text: "desdobramento proporcional ao quadrado do campo em átomos sem dipolo permanente" }
-      - { id: d, text: "desdobramento de níveis por campo elétrico externo" }
-    answer: d
+      - { id: d, text: "desdobramento proporcional ao campo em átomos com degenerescência de hidrogênio" }
+    answer: b
     explanation: "Efeito Stark: desdobramento de níveis por campo elétrico externo."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-stark-g02
+  - id: fis-fisica-atomica-e-molecular-efeito-stark-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-efeito-stark]
@@ -656,20 +699,20 @@ questions:
     answer: true
     explanation: "Correto. Efeito Stark: desdobramento de níveis por campo elétrico externo."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-stark-g03
+  - id: fis-fisica-atomica-e-molecular-efeito-stark-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-efeito-stark]
     statement: "Qual conceito corresponde à descrição: desdobramento de níveis por campo elétrico externo?"
     options:
-      - { id: a, text: "Efeito Stark" }
-      - { id: b, text: "Efeito Stark quadrático" }
+      - { id: a, text: "Efeito Stark quadrático" }
+      - { id: b, text: "Espectro atômico" }
       - { id: c, text: "Efeito Stark linear" }
-      - { id: d, text: "Espectro atômico" }
-    answer: a
+      - { id: d, text: "Efeito Stark" }
+    answer: d
     explanation: "A descrição corresponde a Efeito Stark: desdobramento de níveis por campo elétrico externo."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-stark-g04
+  - id: fis-fisica-atomica-e-molecular-efeito-stark-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-efeito-stark]
@@ -677,20 +720,20 @@ questions:
     answer: false
     explanation: "Incorreto. Efeito Stark: desdobramento de níveis por campo elétrico externo. A formulação \"desdobramento por campo magnético externo\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-stark-g05
+  - id: fis-fisica-atomica-e-molecular-efeito-stark-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-efeito-stark]
     statement: "Em relação a Efeito Stark linear, qual afirmação está correta?"
     options:
       - { id: a, text: "desdobramento de níveis por campo elétrico externo" }
-      - { id: b, text: "desdobramento quadrático em qualquer átomo" }
-      - { id: c, text: "desdobramento proporcional ao campo em átomos com degenerescência de hidrogênio" }
-      - { id: d, text: "desdobramento proporcional ao quadrado do campo em átomos sem dipolo permanente" }
-    answer: c
+      - { id: b, text: "desdobramento proporcional ao quadrado do campo em átomos sem dipolo permanente" }
+      - { id: c, text: "desdobramento quadrático em qualquer átomo" }
+      - { id: d, text: "desdobramento proporcional ao campo em átomos com degenerescência de hidrogênio" }
+    answer: d
     explanation: "Efeito Stark linear: desdobramento proporcional ao campo em átomos com degenerescência de hidrogênio."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-stark-g06
+  - id: fis-fisica-atomica-e-molecular-efeito-stark-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-efeito-stark]
@@ -698,62 +741,64 @@ questions:
     answer: true
     explanation: "Correto. Efeito Stark linear: desdobramento proporcional ao campo em átomos com degenerescência de hidrogênio."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-stark-g07
+  - id: fis-fisica-atomica-e-molecular-efeito-stark-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-efeito-stark]
     statement: "Qual conceito corresponde à descrição: desdobramento proporcional ao campo em átomos com degenerescência de hidrogênio?"
     options:
-      - { id: a, text: "Efeito Stark linear" }
-      - { id: b, text: "Espectro atômico" }
+      - { id: a, text: "Efeito Stark quadrático" }
+      - { id: b, text: "Efeito Stark linear" }
       - { id: c, text: "Efeito Stark" }
-      - { id: d, text: "Efeito Stark quadrático" }
-    answer: a
+      - { id: d, text: "Espectro atômico" }
+    answer: b
     explanation: "A descrição corresponde a Efeito Stark linear: desdobramento proporcional ao campo em átomos com degenerescência de hidrogênio."
 
-  - id: fis-fisica-atomica-e-molecular-efeito-stark-g08
+  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao]
+    statement: "No hidrogênio, a transição $n = 2 \\to n = 1$ tem $h\\nu = E_2 - E_1 = -3{,}4 - (-13{,}6)$ eV. Calcule a energia do fóton emitido em eV. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 10,2
+    explanation: "$h\\nu = -3{,}4 + 13{,}6 = 10{,}2$ eV."
+
+  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao]
+    statement: "A emissão espontânea ocorre:"
+    options:
+      - { id: a, text: "somente com um fóton incidente" }
+      - { id: b, text: "apenas acima de 10 eV" }
+      - { id: c, text: "apenas por colisão atômica" }
+      - { id: d, text: "sem fóton externo estimulando o decaimento" }
+    answer: d
+    explanation: "Flutuações do vácuo do campo eletromagnético induzem a emissão espontânea (coeficiente $A$ de Einstein)."
+
+  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g03
     type: true_false
     difficulty: hard
-    skills: [fis-fisica-atomica-e-molecular-efeito-stark]
-    statement: "Efeito Stark linear: desdobramento quadrático em qualquer átomo."
-    answer: false
-    explanation: "Incorreto. Efeito Stark linear: desdobramento proporcional ao campo em átomos com degenerescência de hidrogênio. A formulação \"desdobramento quadrático em qualquer átomo\" é um erro comum."
-
-  - id: fis-fisica-atomica-e-molecular-efeito-stark-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-efeito-stark]
-    statement: "Em relação a Efeito Stark quadrático, qual afirmação está correta?"
-    options:
-      - { id: a, text: "desdobramento proporcional ao campo em átomos com degenerescência de hidrogênio" }
-      - { id: b, text: "desdobramento de níveis por campo elétrico externo" }
-      - { id: c, text: "desdobramento proporcional ao quadrado do campo em átomos sem dipolo permanente" }
-      - { id: d, text: "deslocamento independente do campo elétrico" }
-    answer: c
-    explanation: "Efeito Stark quadrático: desdobramento proporcional ao quadrado do campo em átomos sem dipolo permanente."
-
-  - id: fis-fisica-atomica-e-molecular-efeito-stark-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-efeito-stark]
-    statement: "Efeito Stark quadrático: desdobramento proporcional ao quadrado do campo em átomos sem dipolo permanente."
+    skills: [fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao]
+    statement: "As regras de seleção de dipolo elétrico exigem $\\Delta l = \\pm 1$."
     answer: true
-    explanation: "Correto. Efeito Stark quadrático: desdobramento proporcional ao quadrado do campo em átomos sem dipolo permanente."
+    explanation: "O elemento de matriz de dipolo é não nulo apenas entre estados com paridade oposta, o que, para um elétron, implica $\\Delta l = \\pm 1$."
 
-  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g01
+  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao]
     statement: "Em relação a Regras de seleção de dipolo, qual afirmação está correta?"
     options:
-      - { id: a, text: "$A$ e $B$ relacionam emissão espontânea, estimulada e absorção" }
-      - { id: b, text: "$\\Delta l = \\pm 1$ e $\\Delta m = 0, \\pm 1$ para transições de dipolo elétrico" }
+      - { id: a, text: "$\\Delta l = \\pm 1$ e $\\Delta m = 0, \\pm 1$ para transições de dipolo elétrico" }
+      - { id: b, text: "$A$ e $B$ relacionam emissão espontânea, estimulada e absorção" }
       - { id: c, text: "$\\Delta l = 0$ permitido para qualquer transição de dipolo" }
       - { id: d, text: "decaimento radiativo sem fóton externo estimulando" }
-    answer: b
+    answer: a
     explanation: "Regras de seleção de dipolo: $\\Delta l = \\pm 1$ e $\\Delta m = 0, \\pm 1$ para transições de dipolo elétrico."
 
-  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g02
+  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao]
@@ -761,20 +806,20 @@ questions:
     answer: true
     explanation: "Correto. Regras de seleção de dipolo: $\\Delta l = \\pm 1$ e $\\Delta m = 0, \\pm 1$ para transições de dipolo elétrico."
 
-  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g03
+  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao]
     statement: "Qual conceito corresponde à descrição: $\\Delta l = \\pm 1$ e $\\Delta m = 0, \\pm 1$ para transições de dipolo elétrico?"
     options:
-      - { id: a, text: "Emissão espontânea" }
-      - { id: b, text: "Regras de seleção de dipolo" }
-      - { id: c, text: "Espectro atômico" }
-      - { id: d, text: "Coeficientes de Einstein" }
-    answer: b
+      - { id: a, text: "Regras de seleção de dipolo" }
+      - { id: b, text: "Coeficientes de Einstein" }
+      - { id: c, text: "Emissão espontânea" }
+      - { id: d, text: "Espectro atômico" }
+    answer: a
     explanation: "A descrição corresponde a Regras de seleção de dipolo: $\\Delta l = \\pm 1$ e $\\Delta m = 0, \\pm 1$ para transições de dipolo elétrico."
 
-  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g04
+  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao]
@@ -782,20 +827,20 @@ questions:
     answer: false
     explanation: "Incorreto. Regras de seleção de dipolo: $\\Delta l = \\pm 1$ e $\\Delta m = 0, \\pm 1$ para transições de dipolo elétrico. A formulação \"$\\Delta l = 0$ permitido para qualquer transição de dipolo\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g05
+  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao]
     statement: "Em relação a Emissão espontânea, qual afirmação está correta?"
     options:
-      - { id: a, text: "emissão que exige um fóton incidente para ocorrer" }
-      - { id: b, text: "decaimento radiativo sem fóton externo estimulando" }
-      - { id: c, text: "$A$ e $B$ relacionam emissão espontânea, estimulada e absorção" }
-      - { id: d, text: "$\\Delta l = \\pm 1$ e $\\Delta m = 0, \\pm 1$ para transições de dipolo elétrico" }
-    answer: b
+      - { id: a, text: "$\\Delta l = \\pm 1$ e $\\Delta m = 0, \\pm 1$ para transições de dipolo elétrico" }
+      - { id: b, text: "$A$ e $B$ relacionam emissão espontânea, estimulada e absorção" }
+      - { id: c, text: "emissão que exige um fóton incidente para ocorrer" }
+      - { id: d, text: "decaimento radiativo sem fóton externo estimulando" }
+    answer: d
     explanation: "Emissão espontânea: decaimento radiativo sem fóton externo estimulando."
 
-  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g06
+  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao]
@@ -803,47 +848,18 @@ questions:
     answer: true
     explanation: "Correto. Emissão espontânea: decaimento radiativo sem fóton externo estimulando."
 
-  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g07
+  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao]
     statement: "Qual conceito corresponde à descrição: decaimento radiativo sem fóton externo estimulando?"
     options:
-      - { id: a, text: "Espectro atômico" }
-      - { id: b, text: "Emissão espontânea" }
-      - { id: c, text: "Regras de seleção de dipolo" }
-      - { id: d, text: "Coeficientes de Einstein" }
-    answer: b
+      - { id: a, text: "Coeficientes de Einstein" }
+      - { id: b, text: "Regras de seleção de dipolo" }
+      - { id: c, text: "Espectro atômico" }
+      - { id: d, text: "Emissão espontânea" }
+    answer: d
     explanation: "A descrição corresponde a Emissão espontânea: decaimento radiativo sem fóton externo estimulando."
-
-  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao]
-    statement: "Emissão espontânea: emissão que exige um fóton incidente para ocorrer."
-    answer: false
-    explanation: "Incorreto. Emissão espontânea: decaimento radiativo sem fóton externo estimulando. A formulação \"emissão que exige um fóton incidente para ocorrer\" é um erro comum."
-
-  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao]
-    statement: "Em relação a Coeficientes de Einstein, qual afirmação está correta?"
-    options:
-      - { id: a, text: "decaimento radiativo sem fóton externo estimulando" }
-      - { id: b, text: "$A$ e $B$ relacionam emissão espontânea, estimulada e absorção" }
-      - { id: c, text: "$\\Delta l = \\pm 1$ e $\\Delta m = 0, \\pm 1$ para transições de dipolo elétrico" }
-      - { id: d, text: "coeficientes que medem apenas a energia do fóton" }
-    answer: b
-    explanation: "Coeficientes de Einstein: $A$ e $B$ relacionam emissão espontânea, estimulada e absorção."
-
-  - id: fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao]
-    statement: "Coeficientes de Einstein: $A$ e $B$ relacionam emissão espontânea, estimulada e absorção."
-    answer: true
-    explanation: "Correto. Coeficientes de Einstein: $A$ e $B$ relacionam emissão espontânea, estimulada e absorção."
 
   - id: fis-fisica-atomica-e-molecular-largura-de-linha-g01
     type: numeric
@@ -856,19 +872,42 @@ questions:
     explanation: "$\\Gamma = \\frac{\\hbar}{\\tau}$, logo em unidades de $\\hbar$/ns vale $\\frac{1}{2}$."
 
   - id: fis-fisica-atomica-e-molecular-largura-de-linha-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-largura-de-linha]
+    statement: "Se a vida média fosse o dobro (4 ns), qual seria a largura natural em unidades de $\\hbar$/ns (fração irredutível)? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 1/4
+    explanation: "$\\Gamma = \\frac{\\hbar}{4\\,ns} = \\frac{1}{4} \\hbar/ns$."
+
+  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-largura-de-linha]
+    statement: "O alargamento Doppler de uma linha espectral vem:"
+    options:
+      - { id: a, text: "dos campos magnéticos externos" }
+      - { id: b, text: "do tamanho finito do átomo" }
+      - { id: c, text: "da distribuição de velocidades dos átomos" }
+      - { id: d, text: "da largura da fenda do espectrômetro" }
+    answer: c
+    explanation: "Átomos com velocidades diferentes veem a frequência deslocada (efeito Doppler), alargando a linha observada."
+
+  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-largura-de-linha]
     statement: "Em relação a Largura natural, qual afirmação está correta?"
     options:
-      - { id: a, text: "alargamento pela vida finita do estado excitado relacionada pela incerteza energia–tempo" }
-      - { id: b, text: "alargamento devido a colisões que interrompem a coerência" }
+      - { id: a, text: "alargamento devido a colisões que interrompem a coerência" }
+      - { id: b, text: "largura devida ao tamanho físico do átomo" }
       - { id: c, text: "alargamento pela distribuição de velocidades dos átomos" }
-      - { id: d, text: "largura devida ao tamanho físico do átomo" }
-    answer: a
+      - { id: d, text: "alargamento pela vida finita do estado excitado relacionada pela incerteza energia–tempo" }
+    answer: d
     explanation: "Largura natural: alargamento pela vida finita do estado excitado relacionada pela incerteza energia–tempo."
 
-  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g03
+  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-largura-de-linha]
@@ -876,20 +915,20 @@ questions:
     answer: true
     explanation: "Correto. Largura natural: alargamento pela vida finita do estado excitado relacionada pela incerteza energia–tempo."
 
-  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g04
+  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-largura-de-linha]
     statement: "Qual conceito corresponde à descrição: alargamento pela vida finita do estado excitado relacionada pela incerteza energia–tempo?"
     options:
       - { id: a, text: "Espectro atômico" }
-      - { id: b, text: "Alargamento Doppler" }
-      - { id: c, text: "Alargamento por colisões" }
+      - { id: b, text: "Alargamento por colisões" }
+      - { id: c, text: "Alargamento Doppler" }
       - { id: d, text: "Largura natural" }
     answer: d
     explanation: "A descrição corresponde a Largura natural: alargamento pela vida finita do estado excitado relacionada pela incerteza energia–tempo."
 
-  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g05
+  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-largura-de-linha]
@@ -897,20 +936,20 @@ questions:
     answer: false
     explanation: "Incorreto. Largura natural: alargamento pela vida finita do estado excitado relacionada pela incerteza energia–tempo. A formulação \"largura devida ao tamanho físico do átomo\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g06
+  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-largura-de-linha]
     statement: "Em relação a Alargamento Doppler, qual afirmação está correta?"
     options:
-      - { id: a, text: "alargamento pela vida finita do estado excitado relacionada pela incerteza energia–tempo" }
+      - { id: a, text: "alargamento causado apenas por campos magnéticos" }
       - { id: b, text: "alargamento devido a colisões que interrompem a coerência" }
-      - { id: c, text: "alargamento causado apenas por campos magnéticos" }
+      - { id: c, text: "alargamento pela vida finita do estado excitado relacionada pela incerteza energia–tempo" }
       - { id: d, text: "alargamento pela distribuição de velocidades dos átomos" }
     answer: d
     explanation: "Alargamento Doppler: alargamento pela distribuição de velocidades dos átomos."
 
-  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g07
+  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-largura-de-linha]
@@ -918,54 +957,54 @@ questions:
     answer: true
     explanation: "Correto. Alargamento Doppler: alargamento pela distribuição de velocidades dos átomos."
 
-  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g08
+  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-largura-de-linha]
     statement: "Qual conceito corresponde à descrição: alargamento pela distribuição de velocidades dos átomos?"
     options:
-      - { id: a, text: "Largura natural" }
-      - { id: b, text: "Alargamento por colisões" }
-      - { id: c, text: "Espectro atômico" }
+      - { id: a, text: "Alargamento por colisões" }
+      - { id: b, text: "Espectro atômico" }
+      - { id: c, text: "Largura natural" }
       - { id: d, text: "Alargamento Doppler" }
     answer: d
     explanation: "A descrição corresponde a Alargamento Doppler: alargamento pela distribuição de velocidades dos átomos."
 
-  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g09
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-espectroscopia-laser]
+    statement: "A espectroscopia de absorção saturada elimina o alargamento Doppler usando:"
+    options:
+      - { id: a, text: "um único feixe contínuo de luz branca" }
+      - { id: b, text: "dois feixes contrapropagantes (bomba e sonda)" }
+      - { id: c, text: "um campo magnético muito forte" }
+      - { id: d, text: "um filtro de cor na saída do laser" }
+    answer: b
+    explanation: "Átomos ressonantes com a bomba têm a velocidade seletada; a sonda contrapropagante mede a linha sem Doppler em primeira ordem."
+
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g02
     type: true_false
     difficulty: hard
-    skills: [fis-fisica-atomica-e-molecular-largura-de-linha]
-    statement: "Alargamento Doppler: alargamento causado apenas por campos magnéticos."
-    answer: false
-    explanation: "Incorreto. Alargamento Doppler: alargamento pela distribuição de velocidades dos átomos. A formulação \"alargamento causado apenas por campos magnéticos\" é um erro comum."
+    skills: [fis-fisica-atomica-e-molecular-espectroscopia-laser]
+    statement: "Na saturação, a intensidade alta iguala as populações dos níveis envolvidos."
+    answer: true
+    explanation: "Com taxa de excitação comparável à de decaimento, $N_2 \\approx N_1$ e a absorção satura."
 
-  - id: fis-fisica-atomica-e-molecular-largura-de-linha-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-largura-de-linha]
-    statement: "Em relação a Alargamento por colisões, qual afirmação está correta?"
-    options:
-      - { id: a, text: "alargamento pela vida finita do estado excitado relacionada pela incerteza energia–tempo" }
-      - { id: b, text: "alargamento pela distribuição de velocidades dos átomos" }
-      - { id: c, text: "alargamento que independe da pressão do gás" }
-      - { id: d, text: "alargamento devido a colisões que interrompem a coerência" }
-    answer: d
-    explanation: "Alargamento por colisões: alargamento devido a colisões que interrompem a coerência."
-
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g01
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g03
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-laser]
     statement: "Em relação a Espectroscopia a laser, qual afirmação está correta?"
     options:
       - { id: a, text: "intensidade alta iguala populações e alarga a linha" }
-      - { id: b, text: "uso de lasers estreitos para resolver transições atômicas" }
-      - { id: c, text: "uso de luz branca para medir cada transição individualmente" }
+      - { id: b, text: "uso de luz branca para medir cada transição individualmente" }
+      - { id: c, text: "uso de lasers estreitos para resolver transições atômicas" }
       - { id: d, text: "técnica que elimina o alargamento Doppler usando feixes contrapropagantes" }
-    answer: b
+    answer: c
     explanation: "Espectroscopia a laser: uso de lasers estreitos para resolver transições atômicas."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g02
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g04
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-laser]
@@ -973,20 +1012,20 @@ questions:
     answer: true
     explanation: "Correto. Espectroscopia a laser: uso de lasers estreitos para resolver transições atômicas."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g03
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g05
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-laser]
     statement: "Qual conceito corresponde à descrição: uso de lasers estreitos para resolver transições atômicas?"
     options:
-      - { id: a, text: "Espectroscopia de absorção saturada" }
-      - { id: b, text: "Saturação de transição" }
-      - { id: c, text: "Espectroscopia a laser" }
-      - { id: d, text: "Espectro atômico" }
-    answer: c
+      - { id: a, text: "Saturação de transição" }
+      - { id: b, text: "Espectroscopia de absorção saturada" }
+      - { id: c, text: "Espectro atômico" }
+      - { id: d, text: "Espectroscopia a laser" }
+    answer: d
     explanation: "A descrição corresponde a Espectroscopia a laser: uso de lasers estreitos para resolver transições atômicas."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g04
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g06
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-laser]
@@ -994,20 +1033,20 @@ questions:
     answer: false
     explanation: "Incorreto. Espectroscopia a laser: uso de lasers estreitos para resolver transições atômicas. A formulação \"uso de luz branca para medir cada transição individualmente\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g05
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g07
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-laser]
     statement: "Em relação a Saturação de transição, qual afirmação está correta?"
     options:
-      - { id: a, text: "intensidade alta aumenta indefinidamente a absorção" }
-      - { id: b, text: "técnica que elimina o alargamento Doppler usando feixes contrapropagantes" }
-      - { id: c, text: "uso de lasers estreitos para resolver transições atômicas" }
-      - { id: d, text: "intensidade alta iguala populações e alarga a linha" }
-    answer: d
+      - { id: a, text: "intensidade alta iguala populações e alarga a linha" }
+      - { id: b, text: "uso de lasers estreitos para resolver transições atômicas" }
+      - { id: c, text: "técnica que elimina o alargamento Doppler usando feixes contrapropagantes" }
+      - { id: d, text: "intensidade alta aumenta indefinidamente a absorção" }
+    answer: a
     explanation: "Saturação de transição: intensidade alta iguala populações e alarga a linha."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g06
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g08
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-laser]
@@ -1015,47 +1054,26 @@ questions:
     answer: true
     explanation: "Correto. Saturação de transição: intensidade alta iguala populações e alarga a linha."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g07
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g09
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-laser]
     statement: "Qual conceito corresponde à descrição: intensidade alta iguala populações e alarga a linha?"
     options:
-      - { id: a, text: "Saturação de transição" }
-      - { id: b, text: "Espectro atômico" }
-      - { id: c, text: "Espectroscopia de absorção saturada" }
-      - { id: d, text: "Espectroscopia a laser" }
-    answer: a
+      - { id: a, text: "Espectroscopia a laser" }
+      - { id: b, text: "Espectroscopia de absorção saturada" }
+      - { id: c, text: "Espectro atômico" }
+      - { id: d, text: "Saturação de transição" }
+    answer: d
     explanation: "A descrição corresponde a Saturação de transição: intensidade alta iguala populações e alarga a linha."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g08
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g10
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-laser]
     statement: "Saturação de transição: intensidade alta aumenta indefinidamente a absorção."
     answer: false
     explanation: "Incorreto. Saturação de transição: intensidade alta iguala populações e alarga a linha. A formulação \"intensidade alta aumenta indefinidamente a absorção\" é um erro comum."
-
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-espectroscopia-laser]
-    statement: "Em relação a Espectroscopia de absorção saturada, qual afirmação está correta?"
-    options:
-      - { id: a, text: "técnica que aumenta o alargamento Doppler para medir melhor" }
-      - { id: b, text: "uso de lasers estreitos para resolver transições atômicas" }
-      - { id: c, text: "intensidade alta iguala populações e alarga a linha" }
-      - { id: d, text: "técnica que elimina o alargamento Doppler usando feixes contrapropagantes" }
-    answer: d
-    explanation: "Espectroscopia de absorção saturada: técnica que elimina o alargamento Doppler usando feixes contrapropagantes."
-
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-laser-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-espectroscopia-laser]
-    statement: "Espectroscopia de absorção saturada: técnica que elimina o alargamento Doppler usando feixes contrapropagantes."
-    answer: true
-    explanation: "Correto. Espectroscopia de absorção saturada: técnica que elimina o alargamento Doppler usando feixes contrapropagantes."
 
   - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g01
     type: numeric
@@ -1068,6 +1086,29 @@ questions:
     explanation: "$BO = \\frac{6 - 2}{2} = 2$."
 
   - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-ligacao-quimica-molecular]
+    statement: "Se dois elétrons fossem adicionados a orbitais ligantes da mesma molécula, qual seria a nova ordem de ligação? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "$BO' = \\frac{(6 + 2) - 2}{2} = 2 + 1 = 3$."
+
+  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-ligacao-quimica-molecular]
+    statement: "Uma ligação covalente se caracteriza por:"
+    options:
+      - { id: a, text: "doação de prótons entre núcleos" }
+      - { id: b, text: "transferência total de elétrons entre os átomos" }
+      - { id: c, text: "compartilhamento de elétrons que reduz a energia do sistema" }
+      - { id: d, text: "atração entre íons de cargas opostas" }
+    answer: c
+    explanation: "Na covalência, os elétrons são compartilhados entre os núcleos, formando densidade eletrônica que os atrai."
+
+  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-ligacao-quimica-molecular]
@@ -1080,7 +1121,7 @@ questions:
     answer: a
     explanation: "Ligação covalente: compartilhamento de elétrons entre núcleos que reduz a energia do sistema."
 
-  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g03
+  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-ligacao-quimica-molecular]
@@ -1088,20 +1129,20 @@ questions:
     answer: true
     explanation: "Correto. Ligação covalente: compartilhamento de elétrons entre núcleos que reduz a energia do sistema."
 
-  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g04
+  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-ligacao-quimica-molecular]
     statement: "Qual conceito corresponde à descrição: compartilhamento de elétrons entre núcleos que reduz a energia do sistema?"
     options:
-      - { id: a, text: "Ligação covalente" }
-      - { id: b, text: "Espectro atômico" }
-      - { id: c, text: "Ordem de ligação" }
-      - { id: d, text: "Ligação iônica" }
-    answer: a
+      - { id: a, text: "Espectro atômico" }
+      - { id: b, text: "Ligação covalente" }
+      - { id: c, text: "Ligação iônica" }
+      - { id: d, text: "Ordem de ligação" }
+    answer: b
     explanation: "A descrição corresponde a Ligação covalente: compartilhamento de elétrons entre núcleos que reduz a energia do sistema."
 
-  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g05
+  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-ligacao-quimica-molecular]
@@ -1109,20 +1150,20 @@ questions:
     answer: false
     explanation: "Incorreto. Ligação covalente: compartilhamento de elétrons entre núcleos que reduz a energia do sistema. A formulação \"transferência total de elétrons com íons sempre formados\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g06
+  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-ligacao-quimica-molecular]
     statement: "Em relação a Ligação iônica, qual afirmação está correta?"
     options:
       - { id: a, text: "compartilhamento de elétrons entre núcleos que reduz a energia do sistema" }
-      - { id: b, text: "atração eletrostática entre íons formados por transferência de carga" }
+      - { id: b, text: "diferença entre elétrons ligantes e antiligantes dividida por dois" }
       - { id: c, text: "compartilhamento igual de elétrons entre dois átomos" }
-      - { id: d, text: "diferença entre elétrons ligantes e antiligantes dividida por dois" }
-    answer: b
+      - { id: d, text: "atração eletrostática entre íons formados por transferência de carga" }
+    answer: d
     explanation: "Ligação iônica: atração eletrostática entre íons formados por transferência de carga."
 
-  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g07
+  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-ligacao-quimica-molecular]
@@ -1130,54 +1171,64 @@ questions:
     answer: true
     explanation: "Correto. Ligação iônica: atração eletrostática entre íons formados por transferência de carga."
 
-  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g08
+  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-ligacao-quimica-molecular]
     statement: "Qual conceito corresponde à descrição: atração eletrostática entre íons formados por transferência de carga?"
     options:
-      - { id: a, text: "Espectro atômico" }
-      - { id: b, text: "Ordem de ligação" }
-      - { id: c, text: "Ligação covalente" }
-      - { id: d, text: "Ligação iônica" }
-    answer: d
+      - { id: a, text: "Ligação iônica" }
+      - { id: b, text: "Espectro atômico" }
+      - { id: c, text: "Ordem de ligação" }
+      - { id: d, text: "Ligação covalente" }
+    answer: a
     explanation: "A descrição corresponde a Ligação iônica: atração eletrostática entre íons formados por transferência de carga."
 
-  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g09
+  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-orbitais-moleculares]
+    statement: "Quatro orbitais atômicos se combinam para formar a estrutura molecular. Quantos orbitais moleculares resultam? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "A combinação linear de $N$ orbitais atômicos gera exatamente $N$ orbitais moleculares."
+
+  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-orbitais-moleculares]
+    statement: "Um orbital antiligante caracteriza-se por:"
+    options:
+      - { id: a, text: "ter a mesma energia do ligante" }
+      - { id: b, text: "concentrar densidade máxima entre os núcleos" }
+      - { id: c, text: "ter energia menor que o ligante" }
+      - { id: d, text: "ter um plano nodal entre os núcleos e energia maior que o ligante" }
+    answer: d
+    explanation: "A subtração de orbitais cria nó entre os núcleos, reduzindo a densidade ligante e elevando a energia."
+
+  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g03
     type: true_false
     difficulty: hard
-    skills: [fis-fisica-atomica-e-molecular-ligacao-quimica-molecular]
-    statement: "Ligação iônica: compartilhamento igual de elétrons entre dois átomos."
-    answer: false
-    explanation: "Incorreto. Ligação iônica: atração eletrostática entre íons formados por transferência de carga. A formulação \"compartilhamento igual de elétrons entre dois átomos\" é um erro comum."
+    skills: [fis-fisica-atomica-e-molecular-orbitais-moleculares]
+    statement: "Na combinação linear de orbitais atômicos, a soma dos quadrados dos coeficientes é fixada pela normalização."
+    answer: true
+    explanation: "$\\langle\\psi|\\psi\\rangle = \\sum_i |c_i|^2 = 1$ para orbitais atômicos ortonormais."
 
-  - id: fis-fisica-atomica-e-molecular-ligacao-quimica-molecular-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-ligacao-quimica-molecular]
-    statement: "Em relação a Ordem de ligação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "diferença entre elétrons ligantes e antiligantes dividida por dois" }
-      - { id: b, text: "atração eletrostática entre íons formados por transferência de carga" }
-      - { id: c, text: "compartilhamento de elétrons entre núcleos que reduz a energia do sistema" }
-      - { id: d, text: "número total de elétrons da molécula" }
-    answer: a
-    explanation: "Ordem de ligação: diferença entre elétrons ligantes e antiligantes dividida por dois."
-
-  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g01
+  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-orbitais-moleculares]
     statement: "Em relação a Orbital molecular, qual afirmação está correta?"
     options:
-      - { id: a, text: "combinação com plano nodal entre os núcleos que eleva a energia" }
-      - { id: b, text: "orbital atômico isolado que não se combina" }
-      - { id: c, text: "método de construção de orbitais moleculares pela soma e subtração de orbitais atômicos" }
-      - { id: d, text: "combinação linear de orbitais atômicos que descreve elétrons na molécula" }
-    answer: d
+      - { id: a, text: "combinação linear de orbitais atômicos que descreve elétrons na molécula" }
+      - { id: b, text: "combinação com plano nodal entre os núcleos que eleva a energia" }
+      - { id: c, text: "orbital atômico isolado que não se combina" }
+      - { id: d, text: "método de construção de orbitais moleculares pela soma e subtração de orbitais atômicos" }
+    answer: a
     explanation: "Orbital molecular: combinação linear de orbitais atômicos que descreve elétrons na molécula."
 
-  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g02
+  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-orbitais-moleculares]
@@ -1185,20 +1236,20 @@ questions:
     answer: true
     explanation: "Correto. Orbital molecular: combinação linear de orbitais atômicos que descreve elétrons na molécula."
 
-  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g03
+  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-orbitais-moleculares]
     statement: "Qual conceito corresponde à descrição: combinação linear de orbitais atômicos que descreve elétrons na molécula?"
     options:
-      - { id: a, text: "Orbital antiligante" }
-      - { id: b, text: "Combinação linear de orbitais atômicos" }
-      - { id: c, text: "Espectro atômico" }
-      - { id: d, text: "Orbital molecular" }
-    answer: d
+      - { id: a, text: "Orbital molecular" }
+      - { id: b, text: "Espectro atômico" }
+      - { id: c, text: "Combinação linear de orbitais atômicos" }
+      - { id: d, text: "Orbital antiligante" }
+    answer: a
     explanation: "A descrição corresponde a Orbital molecular: combinação linear de orbitais atômicos que descreve elétrons na molécula."
 
-  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g04
+  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-orbitais-moleculares]
@@ -1206,20 +1257,20 @@ questions:
     answer: false
     explanation: "Incorreto. Orbital molecular: combinação linear de orbitais atômicos que descreve elétrons na molécula. A formulação \"orbital atômico isolado que não se combina\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g05
+  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-orbitais-moleculares]
     statement: "Em relação a Combinação linear de orbitais atômicos, qual afirmação está correta?"
     options:
       - { id: a, text: "combinação com plano nodal entre os núcleos que eleva a energia" }
-      - { id: b, text: "método de construção de orbitais moleculares pela soma e subtração de orbitais atômicos" }
+      - { id: b, text: "soma de funções de onda que não respeita simetria" }
       - { id: c, text: "combinação linear de orbitais atômicos que descreve elétrons na molécula" }
-      - { id: d, text: "soma de funções de onda que não respeita simetria" }
-    answer: b
+      - { id: d, text: "método de construção de orbitais moleculares pela soma e subtração de orbitais atômicos" }
+    answer: d
     explanation: "Combinação linear de orbitais atômicos: método de construção de orbitais moleculares pela soma e subtração de orbitais atômicos."
 
-  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g06
+  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-orbitais-moleculares]
@@ -1227,47 +1278,18 @@ questions:
     answer: true
     explanation: "Correto. Combinação linear de orbitais atômicos: método de construção de orbitais moleculares pela soma e subtração de orbitais atômicos."
 
-  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g07
+  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-orbitais-moleculares]
     statement: "Qual conceito corresponde à descrição: método de construção de orbitais moleculares pela soma e subtração de orbitais atômicos?"
     options:
-      - { id: a, text: "Espectro atômico" }
+      - { id: a, text: "Orbital molecular" }
       - { id: b, text: "Combinação linear de orbitais atômicos" }
-      - { id: c, text: "Orbital molecular" }
+      - { id: c, text: "Espectro atômico" }
       - { id: d, text: "Orbital antiligante" }
     answer: b
     explanation: "A descrição corresponde a Combinação linear de orbitais atômicos: método de construção de orbitais moleculares pela soma e subtração de orbitais atômicos."
-
-  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-fisica-atomica-e-molecular-orbitais-moleculares]
-    statement: "Combinação linear de orbitais atômicos: soma de funções de onda que não respeita simetria."
-    answer: false
-    explanation: "Incorreto. Combinação linear de orbitais atômicos: método de construção de orbitais moleculares pela soma e subtração de orbitais atômicos. A formulação \"soma de funções de onda que não respeita simetria\" é um erro comum."
-
-  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-orbitais-moleculares]
-    statement: "Em relação a Orbital antiligante, qual afirmação está correta?"
-    options:
-      - { id: a, text: "combinação com plano nodal entre os núcleos que eleva a energia" }
-      - { id: b, text: "combinação que sempre estabiliza a molécula" }
-      - { id: c, text: "combinação linear de orbitais atômicos que descreve elétrons na molécula" }
-      - { id: d, text: "método de construção de orbitais moleculares pela soma e subtração de orbitais atômicos" }
-    answer: a
-    explanation: "Orbital antiligante: combinação com plano nodal entre os núcleos que eleva a energia."
-
-  - id: fis-fisica-atomica-e-molecular-orbitais-moleculares-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-orbitais-moleculares]
-    statement: "Orbital antiligante: combinação com plano nodal entre os núcleos que eleva a energia."
-    answer: true
-    explanation: "Correto. Orbital antiligante: combinação com plano nodal entre os núcleos que eleva a energia."
 
   - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g01
     type: numeric
@@ -1280,19 +1302,42 @@ questions:
     explanation: "$\\Delta E = B[(J+1)(J+2) - J(J+1)] = 2B(J+1) = 2 \\cdot 1 = 2$ em unidades de $B$."
 
   - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-espectroscopia-molecular]
+    statement: "Calcule a energia rotacional $E_J$ em unidades da constante rotacional $B$, isto é, $J(J+1)$, para $J = 0$. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 0
+    explanation: "$E_J/B = J(J+1) = 0 \\cdot 1 = 0$."
+
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-espectroscopia-molecular]
+    statement: "O espectro ro-vibracional de uma molécula diatômica aparece tipicamente:"
+    options:
+      - { id: a, text: "no infravermelho, com ramos P e R em torno da transição vibracional" }
+      - { id: b, text: "no ultravioleta sem estrutura" }
+      - { id: c, text: "em micro-ondas como uma linha única" }
+      - { id: d, text: "no raio X duro apenas" }
+    answer: a
+    explanation: "A transição vibracional carrega a estrutura rotacional: $\\Delta J = \\pm 1$ gera os ramos P e R."
+
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-molecular]
     statement: "Em relação a Rotação molecular, qual afirmação está correta?"
     options:
-      - { id: a, text: "transição que combina mudança vibracional e rotacional" }
-      - { id: b, text: "modos harmônicos com níveis igualmente espaçados" }
+      - { id: a, text: "modos harmônicos com níveis igualmente espaçados" }
+      - { id: b, text: "níveis contínuos de energia de rotação" }
       - { id: c, text: "níveis de energia $E_J = B J(J+1)$ que descrevem a rotação rígida" }
-      - { id: d, text: "níveis contínuos de energia de rotação" }
+      - { id: d, text: "transição que combina mudança vibracional e rotacional" }
     answer: c
     explanation: "Rotação molecular: níveis de energia $E_J = B J(J+1)$ que descrevem a rotação rígida."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g03
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-molecular]
@@ -1300,20 +1345,20 @@ questions:
     answer: true
     explanation: "Correto. Rotação molecular: níveis de energia $E_J = B J(J+1)$ que descrevem a rotação rígida."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g04
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-molecular]
     statement: "Qual conceito corresponde à descrição: níveis de energia $E_J = B J(J+1)$ que descrevem a rotação rígida?"
     options:
-      - { id: a, text: "Transição rovibracional" }
+      - { id: a, text: "Espectro atômico" }
       - { id: b, text: "Vibração molecular" }
       - { id: c, text: "Rotação molecular" }
-      - { id: d, text: "Espectro atômico" }
+      - { id: d, text: "Transição rovibracional" }
     answer: c
     explanation: "A descrição corresponde a Rotação molecular: níveis de energia $E_J = B J(J+1)$ que descrevem a rotação rígida."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g05
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-molecular]
@@ -1321,20 +1366,20 @@ questions:
     answer: false
     explanation: "Incorreto. Rotação molecular: níveis de energia $E_J = B J(J+1)$ que descrevem a rotação rígida. A formulação \"níveis contínuos de energia de rotação\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g06
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-molecular]
     statement: "Em relação a Vibração molecular, qual afirmação está correta?"
     options:
-      - { id: a, text: "níveis de energia $E_J = B J(J+1)$ que descrevem a rotação rígida" }
-      - { id: b, text: "níveis de energia contínuos para qualquer molécula" }
-      - { id: c, text: "modos harmônicos com níveis igualmente espaçados" }
-      - { id: d, text: "transição que combina mudança vibracional e rotacional" }
-    answer: c
+      - { id: a, text: "modos harmônicos com níveis igualmente espaçados" }
+      - { id: b, text: "transição que combina mudança vibracional e rotacional" }
+      - { id: c, text: "níveis de energia $E_J = B J(J+1)$ que descrevem a rotação rígida" }
+      - { id: d, text: "níveis de energia contínuos para qualquer molécula" }
+    answer: a
     explanation: "Vibração molecular: modos harmônicos com níveis igualmente espaçados."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g07
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-molecular]
@@ -1342,54 +1387,64 @@ questions:
     answer: true
     explanation: "Correto. Vibração molecular: modos harmônicos com níveis igualmente espaçados."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g08
+  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-espectroscopia-molecular]
     statement: "Qual conceito corresponde à descrição: modos harmônicos com níveis igualmente espaçados?"
     options:
       - { id: a, text: "Vibração molecular" }
-      - { id: b, text: "Transição rovibracional" }
+      - { id: b, text: "Rotação molecular" }
       - { id: c, text: "Espectro atômico" }
-      - { id: d, text: "Rotação molecular" }
+      - { id: d, text: "Transição rovibracional" }
     answer: a
     explanation: "A descrição corresponde a Vibração molecular: modos harmônicos com níveis igualmente espaçados."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g09
+  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed]
+    statement: "O deslocamento de Lamb do hidrogênio vale cerca de 1058 MHz. Calcule esse valor em GHz. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 1,058
+    explanation: "$1058$ MHz $= 1{,}058$ GHz."
+
+  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed]
+    statement: "O deslocamento de Lamb remove a degenerescência entre:"
+    options:
+      - { id: a, text: "spin up e spin down do elétron no mesmo orbital" }
+      - { id: b, text: "os níveis $2S_{1/2}$ e $2P_{1/2}$" }
+      - { id: c, text: "níveis de $n$ diferentes apenas" }
+      - { id: d, text: "dois estados idênticos $2S_{1/2}$" }
+    answer: b
+    explanation: "Correções de QED deslocam $2S_{1/2}$ em relação a $2P_{1/2}$, que seriam degenerados na teoria de Dirac."
+
+  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g03
     type: true_false
     difficulty: hard
-    skills: [fis-fisica-atomica-e-molecular-espectroscopia-molecular]
-    statement: "Vibração molecular: níveis de energia contínuos para qualquer molécula."
-    answer: false
-    explanation: "Incorreto. Vibração molecular: modos harmônicos com níveis igualmente espaçados. A formulação \"níveis de energia contínuos para qualquer molécula\" é um erro comum."
+    skills: [fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed]
+    statement: "As correções de QED incluem flutuações do vácuo e correções radiativas."
+    answer: true
+    explanation: "O deslocamento de Lamb é um dos efeitos mais diretos dessas correções, medidas com precisão."
 
-  - id: fis-fisica-atomica-e-molecular-espectroscopia-molecular-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-espectroscopia-molecular]
-    statement: "Em relação a Transição rovibracional, qual afirmação está correta?"
-    options:
-      - { id: a, text: "transição que combina mudança vibracional e rotacional" }
-      - { id: b, text: "transição que só muda a orientação nuclear sem energia" }
-      - { id: c, text: "modos harmônicos com níveis igualmente espaçados" }
-      - { id: d, text: "níveis de energia $E_J = B J(J+1)$ que descrevem a rotação rígida" }
-    answer: a
-    explanation: "Transição rovibracional: transição que combina mudança vibracional e rotacional."
-
-  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g01
+  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed]
     statement: "Em relação a Deslocamento de Lamb, qual afirmação está correta?"
     options:
-      - { id: a, text: "deslocamento causado apenas pela gravidade nuclear" }
-      - { id: b, text: "diferença entre os níveis $2S_{1/2}$ e $2P_{1/2}$ devida à QED" }
+      - { id: a, text: "diferença entre os níveis $2S_{1/2}$ e $2P_{1/2}$ devida à QED" }
+      - { id: b, text: "flutuações do vácuo e correções radiativas aos níveis" }
       - { id: c, text: "correções finas, hiperfinas e Lamb removem degenerescências" }
-      - { id: d, text: "flutuações do vácuo e correções radiativas aos níveis" }
-    answer: b
+      - { id: d, text: "deslocamento causado apenas pela gravidade nuclear" }
+    answer: a
     explanation: "Deslocamento de Lamb: diferença entre os níveis $2S_{1/2}$ e $2P_{1/2}$ devida à QED."
 
-  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g02
+  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed]
@@ -1397,7 +1452,7 @@ questions:
     answer: true
     explanation: "Correto. Deslocamento de Lamb: diferença entre os níveis $2S_{1/2}$ e $2P_{1/2}$ devida à QED."
 
-  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g03
+  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed]
@@ -1405,12 +1460,12 @@ questions:
     options:
       - { id: a, text: "Deslocamento de Lamb" }
       - { id: b, text: "Espectro atômico" }
-      - { id: c, text: "Correções de QED" }
-      - { id: d, text: "Estrutura de níveis do hidrogênio" }
+      - { id: c, text: "Estrutura de níveis do hidrogênio" }
+      - { id: d, text: "Correções de QED" }
     answer: a
     explanation: "A descrição corresponde a Deslocamento de Lamb: diferença entre os níveis $2S_{1/2}$ e $2P_{1/2}$ devida à QED."
 
-  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g04
+  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed]
@@ -1418,20 +1473,20 @@ questions:
     answer: false
     explanation: "Incorreto. Deslocamento de Lamb: diferença entre os níveis $2S_{1/2}$ e $2P_{1/2}$ devida à QED. A formulação \"deslocamento causado apenas pela gravidade nuclear\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g05
+  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed]
     statement: "Em relação a Correções de QED, qual afirmação está correta?"
     options:
-      - { id: a, text: "correções finas, hiperfinas e Lamb removem degenerescências" }
-      - { id: b, text: "diferença entre os níveis $2S_{1/2}$ e $2P_{1/2}$ devida à QED" }
-      - { id: c, text: "flutuações do vácuo e correções radiativas aos níveis" }
-      - { id: d, text: "correções clássicas do campo eletrostático sem vácuo" }
-    answer: c
+      - { id: a, text: "correções clássicas do campo eletrostático sem vácuo" }
+      - { id: b, text: "flutuações do vácuo e correções radiativas aos níveis" }
+      - { id: c, text: "correções finas, hiperfinas e Lamb removem degenerescências" }
+      - { id: d, text: "diferença entre os níveis $2S_{1/2}$ e $2P_{1/2}$ devida à QED" }
+    answer: b
     explanation: "Correções de QED: flutuações do vácuo e correções radiativas aos níveis."
 
-  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g06
+  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed]
@@ -1439,62 +1494,54 @@ questions:
     answer: true
     explanation: "Correto. Correções de QED: flutuações do vácuo e correções radiativas aos níveis."
 
-  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g07
+  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed]
     statement: "Qual conceito corresponde à descrição: flutuações do vácuo e correções radiativas aos níveis?"
     options:
       - { id: a, text: "Deslocamento de Lamb" }
-      - { id: b, text: "Espectro atômico" }
-      - { id: c, text: "Estrutura de níveis do hidrogênio" }
-      - { id: d, text: "Correções de QED" }
-    answer: d
+      - { id: b, text: "Correções de QED" }
+      - { id: c, text: "Espectro atômico" }
+      - { id: d, text: "Estrutura de níveis do hidrogênio" }
+    answer: b
     explanation: "A descrição corresponde a Correções de QED: flutuações do vácuo e correções radiativas aos níveis."
 
-  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g08
+  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica]
+    statement: "No resfriamento Doppler, os átomos absorvem luz:"
+    options:
+      - { id: a, text: "com frequência acima da transição sempre" }
+      - { id: b, text: "deslocada para o vermelho em relação à transição, quando se aproximam do feixe" }
+      - { id: c, text: "apenas na direção do movimento" }
+      - { id: d, text: "ressonante em qualquer direção, sempre" }
+    answer: b
+    explanation: "Por efeito Doppler, átomos que se movem contra o feixe veem a luz mais próxima da ressonância e são freados ao absorvê-la."
+
+  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g02
     type: true_false
     difficulty: hard
-    skills: [fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed]
-    statement: "Correções de QED: correções clássicas do campo eletrostático sem vácuo."
-    answer: false
-    explanation: "Incorreto. Correções de QED: flutuações do vácuo e correções radiativas aos níveis. A formulação \"correções clássicas do campo eletrostático sem vácuo\" é um erro comum."
-
-  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed]
-    statement: "Em relação a Estrutura de níveis do hidrogênio, qual afirmação está correta?"
-    options:
-      - { id: a, text: "diferença entre os níveis $2S_{1/2}$ e $2P_{1/2}$ devida à QED" }
-      - { id: b, text: "correções finas, hiperfinas e Lamb removem degenerescências" }
-      - { id: c, text: "todos os níveis de mesmo $n$ com diferentes $l$ têm sempre a mesma energia" }
-      - { id: d, text: "flutuações do vácuo e correções radiativas aos níveis" }
-    answer: b
-    explanation: "Estrutura de níveis do hidrogênio: correções finas, hiperfinas e Lamb removem degenerescências."
-
-  - id: fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-deslocamento-lamb-e-qed]
-    statement: "Estrutura de níveis do hidrogênio: correções finas, hiperfinas e Lamb removem degenerescências."
+    skills: [fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica]
+    statement: "Em uma armadilha magneto-óptica, lasers resfriam e um gradiente de campo magnético confina os átomos."
     answer: true
-    explanation: "Correto. Estrutura de níveis do hidrogênio: correções finas, hiperfinas e Lamb removem degenerescências."
+    explanation: "A combinação de pressão de radiação seletiva com o efeito Zeeman num gradiente de campo produz resfriamento e aprisionamento."
 
-  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g01
+  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g03
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica]
     statement: "Em relação a Resfriamento Doppler, qual afirmação está correta?"
     options:
       - { id: a, text: "combinação de campos magnéticos e lasers que resfria e confina átomos" }
-      - { id: b, text: "resfriamento por absorção de luz deslocada contra átomos que se aproximam" }
-      - { id: c, text: "gás bosônico resfriado abaixo da temperatura crítica em que muitos átomos ocupam o estado fundamental" }
-      - { id: d, text: "aquecimento por luz ressonante que aumenta a velocidade" }
-    answer: b
+      - { id: b, text: "aquecimento por luz ressonante que aumenta a velocidade" }
+      - { id: c, text: "resfriamento por absorção de luz deslocada contra átomos que se aproximam" }
+      - { id: d, text: "gás bosônico resfriado abaixo da temperatura crítica em que muitos átomos ocupam o estado fundamental" }
+    answer: c
     explanation: "Resfriamento Doppler: resfriamento por absorção de luz deslocada contra átomos que se aproximam."
 
-  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g02
+  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g04
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica]
@@ -1502,20 +1549,20 @@ questions:
     answer: true
     explanation: "Correto. Resfriamento Doppler: resfriamento por absorção de luz deslocada contra átomos que se aproximam."
 
-  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g03
+  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g05
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica]
     statement: "Qual conceito corresponde à descrição: resfriamento por absorção de luz deslocada contra átomos que se aproximam?"
     options:
-      - { id: a, text: "Condensado de Bose–Einstein atômico" }
-      - { id: b, text: "Armadilha magneto-óptica" }
+      - { id: a, text: "Armadilha magneto-óptica" }
+      - { id: b, text: "Espectro atômico" }
       - { id: c, text: "Resfriamento Doppler" }
-      - { id: d, text: "Espectro atômico" }
+      - { id: d, text: "Condensado de Bose–Einstein atômico" }
     answer: c
     explanation: "A descrição corresponde a Resfriamento Doppler: resfriamento por absorção de luz deslocada contra átomos que se aproximam."
 
-  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g04
+  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g06
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica]
@@ -1523,7 +1570,7 @@ questions:
     answer: false
     explanation: "Incorreto. Resfriamento Doppler: resfriamento por absorção de luz deslocada contra átomos que se aproximam. A formulação \"aquecimento por luz ressonante que aumenta a velocidade\" é um erro comum."
 
-  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g05
+  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g07
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica]
@@ -1536,7 +1583,7 @@ questions:
     answer: c
     explanation: "Armadilha magneto-óptica: combinação de campos magnéticos e lasers que resfria e confina átomos."
 
-  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g06
+  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g08
     type: true_false
     difficulty: medium
     skills: [fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica]
@@ -1544,44 +1591,23 @@ questions:
     answer: true
     explanation: "Correto. Armadilha magneto-óptica: combinação de campos magnéticos e lasers que resfria e confina átomos."
 
-  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g07
+  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g09
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica]
     statement: "Qual conceito corresponde à descrição: combinação de campos magnéticos e lasers que resfria e confina átomos?"
     options:
-      - { id: a, text: "Resfriamento Doppler" }
-      - { id: b, text: "Espectro atômico" }
+      - { id: a, text: "Espectro atômico" }
+      - { id: b, text: "Condensado de Bose–Einstein atômico" }
       - { id: c, text: "Armadilha magneto-óptica" }
-      - { id: d, text: "Condensado de Bose–Einstein atômico" }
+      - { id: d, text: "Resfriamento Doppler" }
     answer: c
     explanation: "A descrição corresponde a Armadilha magneto-óptica: combinação de campos magnéticos e lasers que resfria e confina átomos."
 
-  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g08
+  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g10
     type: true_false
     difficulty: hard
     skills: [fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica]
     statement: "Armadilha magneto-óptica: campo elétrico estático que acelera os átomos."
     answer: false
     explanation: "Incorreto. Armadilha magneto-óptica: combinação de campos magnéticos e lasers que resfria e confina átomos. A formulação \"campo elétrico estático que acelera os átomos\" é um erro comum."
-
-  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica]
-    statement: "Em relação a Condensado de Bose–Einstein atômico, qual afirmação está correta?"
-    options:
-      - { id: a, text: "combinação de campos magnéticos e lasers que resfria e confina átomos" }
-      - { id: b, text: "resfriamento por absorção de luz deslocada contra átomos que se aproximam" }
-      - { id: c, text: "gás bosônico resfriado abaixo da temperatura crítica em que muitos átomos ocupam o estado fundamental" }
-      - { id: d, text: "átomo único em estado excitado mantido por lasers" }
-    answer: c
-    explanation: "Condensado de Bose–Einstein atômico: gás bosônico resfriado abaixo da temperatura crítica em que muitos átomos ocupam o estado fundamental."
-
-  - id: fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica]
-    statement: "Condensado de Bose–Einstein atômico: gás bosônico resfriado abaixo da temperatura crítica em que muitos átomos ocupam o estado fundamental."
-    answer: true
-    explanation: "Correto. Condensado de Bose–Einstein atômico: gás bosônico resfriado abaixo da temperatura crítica em que muitos átomos ocupam o estado fundamental."

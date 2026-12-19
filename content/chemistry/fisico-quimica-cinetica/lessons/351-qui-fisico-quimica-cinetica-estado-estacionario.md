@@ -16,6 +16,6 @@ Este tema conecta dados experimentais de velocidade a mecanismos moleculares, pa
 
 ### Exemplo
 
-**Pergunta:** Em relação a Aproximação do estado estacionário, qual afirmação está correta?
+**Pergunta:** No mecanismo A → I (k1 = 0,05 s−1) e I → P (k2 = 0,5 s−1), qual é [I] no estado estacionário com [A] = 0,1 mol/L? (responda apenas com o número)
 
-**Resolução:** Aproximação do estado estacionário: d[I]/dt é aproximadamente zero porque o intermediário é consumido tão rápido quanto formado.
+**Resolução:** No estado estacionário, d[I]/dt = k1[A] − k2[I] ≈ 0 → [I] = k1[A]/k2 = 0,05 × 0,1 / 0,5 = 0,01 mol/L. Resposta: 0,01.

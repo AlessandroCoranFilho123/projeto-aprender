@@ -15,6 +15,6 @@ Este tema estuda autores e obras de Angola, Moçambique, Cabo Verde, Guiné-Biss
 
 ### Exemplo
 
-**Pergunta:** Em relação a Literatura moçambicana, qual afirmação está correta?
+**Pergunta:** Qual destes autores é moçambicano?
 
-**Resolução:** Literatura moçambicana: produção literária de Moçambique, marcada por guerra, oralidade e línguas locais.
+**Resolução:** Mia Couto nasceu em Beira, Moçambique; Pepetela é angolano, Carolina é brasileira e Césaire é martinicano.

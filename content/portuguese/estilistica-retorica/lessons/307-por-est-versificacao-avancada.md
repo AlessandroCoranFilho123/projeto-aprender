@@ -15,6 +15,6 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 
 ### Exemplo
 
-**Pergunta:** Em relação a Métrica silábica, qual afirmação está correta?
+**Pergunta:** Contar sílabas poéticas exige ajustes como a elisão entre vogais vizinhas, diferentes da contagem da prosa. Isso caracteriza...
 
-**Resolução:** Métrica silábica: contagem de sílabas poéticas com elisões e ajustes próprios do verso.
+**Resolução:** A contagem métrica do verso tem regras próprias (elisão, acento final), distintas da contagem silábica da prosa.

@@ -16,6 +16,6 @@ Este tema conecta a estrutura do átomo à organização da tabela periódica e 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Raio atômico, qual afirmação está correta?
+**Pergunta:** Qual dos átomos tem o maior raio atômico: Na, Mg, Cl ou Al?
 
-**Resolução:** Raio atômico: distância média entre o núcleo e a camada de valência de um átomo.
+**Resolução:** Os quatro estão no 3º período; o raio diminui da esquerda para a direita porque a carga nuclear efetiva cresce. O Na é o mais à esquerda, logo o maior.

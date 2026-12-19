@@ -16,6 +16,6 @@ Este tema liga o comportamento dos gases ao das dispersões, do ar atmosférico 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Solução, qual afirmação está correta?
+**Pergunta:** O leite é um exemplo de...
 
-**Resolução:** Solução: mistura homogênea com partículas menores que 1 nm, como água com sal.
+**Resolução:** As partículas de gordura e proteína do leite estão na faixa coloidal (1 a 1000 nm), sem sedimentar rapidamente.

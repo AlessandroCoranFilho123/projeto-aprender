@@ -20,6 +20,6 @@ Este tema constrói a mecânica quântica de forma axiomática e resolve os sist
 
 ### Exemplo
 
-**Pergunta:** Em relação a Efeito túnel, qual afirmação está correta?
+**Pergunta:** Para uma barreira com $\kappa = 3$ m⁻¹ e largura $a = 3$ m, calcule o expoente $2\kappa a$ que aparece em $T \approx e^{-2\kappa a}$. (responda apenas com o número)
 
-**Resolução:** Efeito túnel: transmissão por barreira mesmo com energia menor que a altura.
+**Resolução:** $2\kappa a = 2 \cdot 3 \cdot 3 = 18$. Resposta: 18.

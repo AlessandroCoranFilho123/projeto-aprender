@@ -36,6 +36,29 @@ export default {
           ],
           explanation: 'Não existem monopolos magnéticos isolados: cada pedaço formado ganha seus próprios polos norte e sul.',
         },
+        {
+          type: 'mc',
+          statement: 'O polo norte magnético de um ímã é a região em que, fora do ímã:',
+          correct: 'as linhas de campo saem do material',
+          wrong: [
+            'as linhas de campo entram no material',
+            'não existe campo magnético',
+            'há apenas carga elétrica positiva concentrada',
+          ],
+          explanation: 'Por convenção, as linhas de campo magnético saem do polo norte e entram no polo sul, na região externa ao ímã.',
+        },
+        {
+          type: 'tf',
+          statement: 'Dentro de um ímã, as linhas de campo magnético vão do polo sul para o polo norte.',
+          answer: true,
+          explanation: 'As linhas de campo são fechadas: fora do ímã vão do norte ao sul; dentro, completam o laço do sul ao norte.',
+        },
+        {
+          type: 'numeric',
+          statement: 'Um ímã de laboratório produz um campo de 0,5 T, enquanto o campo magnético terrestre local é cerca de 5×10⁻⁵ T. Quantas vezes o campo do ímã é mais intenso que o terrestre?',
+          value: Math.round(0.5 / 5e-5),
+          explanation: `Razão = 0,5/(5×10⁻⁵) = 10⁴ = ${Math.round(0.5 / 5e-5)} vezes.`,
+        },
       ],
     },
     {
@@ -57,6 +80,34 @@ export default {
           statement: 'As linhas de campo magnético de um fio reto percorrido por corrente são círculos ao redor do condutor.',
           answer: true,
           explanation: 'Pela regra da mão direita, o campo é tangente a círculos centrados no fio, em planos perpendiculares a ele.',
+        },
+        {
+          type: 'mc',
+          statement: 'Para uma corrente que sobe em um fio vertical, a regra da mão direita indica que as linhas de campo magnético:',
+          correct: 'formam círculos horizontais ao redor do fio',
+          wrong: [
+            'apontam ao longo do fio, no sentido da corrente',
+            'apontam radialmente para fora do fio',
+            'são nulas fora do fio',
+          ],
+          explanation: 'Com o polegar no sentido da corrente, os dedos giram em torno do fio: o campo é circular, perpendicular ao condutor.',
+        },
+        {
+          type: 'mc',
+          statement: 'No interior de um solenoide percorrido por corrente, o campo magnético é:',
+          correct: 'quase uniforme e ao longo do eixo, como o de um ímã',
+          wrong: [
+            'nulo, pois as espiras se cancelam',
+            'perpendicular ao eixo, saindo pelas paredes',
+            'mais intenso fora da bobina',
+          ],
+          explanation: 'As espiras se somam no interior: B = μ₀ n i ao longo do eixo, com polos norte e sul nas extremidades.',
+        },
+        {
+          type: 'numeric',
+          statement: 'No centro de uma espira, o campo magnético é B para um raio R. Se o raio dobrar, mantendo a corrente, qual é a razão B\'/B entre os campos? (responda apenas com o número)',
+          value: 0.5,
+          explanation: 'B = μ₀i/(2R) é inversamente proporcional ao raio: com 2R, B\' = B/2, então B\'/B = 0,5.',
         },
       ],
     },
@@ -85,6 +136,28 @@ export default {
             value: F,
             explanation: `F = |q| v B sen90° = ${q}·${v}·${B} = ${F} N.`,
           },
+          {
+            type: 'mc',
+            statement: 'Uma carga elétrica em repouso dentro de um campo magnético:',
+            correct: 'não sofre força magnética, pois não há movimento',
+            wrong: [
+              'sofre força magnética máxima',
+              'sofre força elétrica mesmo sem campo elétrico',
+              'é acelerada na direção do campo',
+            ],
+            explanation: 'A força magnética é proporcional à velocidade (F = |q|vB senθ); com v = 0, ela se anula.',
+          },
+          {
+            type: 'mc',
+            statement: 'Trocando uma carga positiva por uma negativa, mantendo a mesma velocidade e o mesmo campo magnético:',
+            correct: 'o sentido da força se inverte, mantendo o módulo',
+            wrong: [
+              'a força se anula',
+              'a força mantém o mesmo sentido',
+              'o campo magnético também se inverte',
+            ],
+            explanation: 'F = q v × B: o sinal da carga inverte o vetor força, mas o módulo |q| v B senθ é o mesmo.',
+          },
         ];
       },
     },
@@ -101,17 +174,36 @@ export default {
         ['Motor de corrente contínua', 'usa a força sobre espiras para gerar torque', 'usa a indução no rotor para gerar o movimento sem corrente'],
       ],
       formulas: ['$F = B i L \\sin\\theta$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, pick }) => {
         const B = randint(1, 5);
         const i = randint(1, 10);
         const L = randint(1, 5);
         const F = B * i * L;
+        const i2 = 2 * randint(1, 5);
+        const F2 = (B * i2 * L) / 2;
         return [
           {
             type: 'numeric',
             statement: `Um condutor de ${L} m percorrido por ${i} A está perpendicular a um campo de ${B} T. Qual é o módulo da força magnética, em newtons?`,
             value: F,
             explanation: `F = B i L sen90° = ${B}·${i}·${L} = ${F} N.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Um condutor de ${L} m percorrido por ${i2} A forma 30° com um campo magnético de ${B} T. Qual é o módulo da força magnética, em newtons?`,
+            value: F2,
+            explanation: `F = B i L sen30° = ${B}·${i2}·${L}·0,5 = ${F2} N.`,
+          },
+          {
+            type: 'mc',
+            statement: 'O motor de corrente contínua funciona porque:',
+            correct: 'a força magnética sobre os lados da espira gera torque que a faz girar',
+            wrong: [
+              'a indução no rotor gera o movimento sem corrente',
+              'o ímã do estator atrai o ferro do rotor, sem corrente',
+              'a espira se aquece e gira por dilatação',
+            ],
+            explanation: 'A corrente na espira, imersa no campo do ímã, produz forças opostas nos lados, gerando torque; o comutador mantém o giro.',
           },
         ];
       },
@@ -129,16 +221,36 @@ export default {
         ['Fluxo nulo', 'ocorre quando o campo é paralelo ao plano da superfície, sem atravessá-la', 'ocorre quando a área é máxima e o campo perpendicular'],
       ],
       formulas: ['$\\Phi = B A \\cos\\theta$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, pick }) => {
         const B = randint(1, 5);
         const A = randint(1, 5);
         const phi = B * A;
+        const B2 = randint(1, 5);
+        const A2 = 2 * randint(1, 5);
+        const phi2 = (B2 * A2) / 2;
         return [
           {
             type: 'numeric',
             statement: `Um campo uniforme de ${B} T atravessa perpendicularmente uma área de ${A} m². Qual é o fluxo magnético, em webers?`,
             value: phi,
             explanation: `Φ = B A cos0° = ${B}·${A} = ${phi} Wb.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Um campo uniforme de ${B2} T atravessa uma área de ${A2} m², formando 60° com a normal à superfície. Qual é o fluxo magnético, em webers?`,
+            value: phi2,
+            explanation: `Φ = B A cos60° = ${B2}·${A2}·0,5 = ${phi2} Wb.`,
+          },
+          {
+            type: 'mc',
+            statement: 'O fluxo magnético através de uma superfície é nulo quando:',
+            correct: 'o campo é paralelo ao plano da superfície, perpendicular à normal',
+            wrong: [
+              'o campo é perpendicular à superfície',
+              'a área da superfície é máxima',
+              'o campo e a normal são paralelos entre si',
+            ],
+            explanation: 'Φ = B A cosθ, com θ entre campo e normal: θ = 90° dá cosθ = 0, ou seja, fluxo nulo.',
           },
         ];
       },
@@ -162,6 +274,28 @@ export default {
           answer: true,
           explanation: 'O movimento altera o fluxo magnético na bobina, induzindo f.e.m. e corrente no circuito fechado.',
         },
+        {
+          type: 'mc',
+          statement: 'Para surgir corrente induzida em uma espira, é necessário:',
+          correct: 'circuito fechado e variação do fluxo magnético através dele',
+          wrong: [
+            'apenas um campo magnético constante',
+            'circuito aberto e ímã parado',
+            'apenas um ímã próximo, mesmo sem movimento',
+          ],
+          explanation: 'A indução exige variação de fluxo (ímã em movimento, corrente variável...) e um caminho fechado para a corrente.',
+        },
+        {
+          type: 'mc',
+          statement: 'Aproximar e afastar um ímã de uma bobina fechada produzem correntes induzidas:',
+          correct: 'de sentidos opostos, pois as variações de fluxo têm sentidos opostos',
+          wrong: [
+            'de mesmo sentido, pois o ímã é o mesmo',
+            'nulas, pois o ímã é permanente',
+            'que dependem apenas da massa do ímã',
+          ],
+          explanation: 'Pela lei de Lenz, a corrente se opõe à variação: aproximar (fluxo crescente) e afastar (fluxo decrescente) geram correntes opostas.',
+        },
       ],
     },
     {
@@ -183,12 +317,33 @@ export default {
         const k = randint(1, 10);
         const dPhi = k * dt;
         const fem = N * k;
+        const A = 2;
+        const dB = pick([2, 4]);
+        const dte = pick([2, 4]);
+        const fem2 = (A * dB) / dte;
         return [
           {
             type: 'numeric',
             statement: `Uma bobina de ${N} espiras sofre variação de fluxo de ${dPhi} Wb em ${dt} s. Qual é a f.e.m. induzida média, em volts?`,
             value: fem,
             explanation: `|ε| = N ΔΦ/Δt = ${N}·${dPhi}/${dt} = ${fem} V.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Uma espira única de área ${A} m² está imersa em um campo perpendicular que varia ${dB} T em ${dte} s. Qual é a f.e.m. induzida média, em volts?`,
+            value: fem2,
+            explanation: `ΔΦ = A·ΔB = ${A}·${dB} = ${A * dB} Wb; |ε| = ΔΦ/Δt = ${A * dB}/${dte} = ${fem2} V.`,
+          },
+          {
+            type: 'mc',
+            statement: 'No gráfico Φ × t de um circuito, a f.e.m. induzida em um instante corresponde:',
+            correct: 'à inclinação da curva Φ × t, em módulo',
+            wrong: [
+              'à área sob a curva',
+              'ao valor de Φ naquele instante',
+              'à curvatura da curva',
+            ],
+            explanation: '|ε| = |dΦ/dt| é a taxa de variação do fluxo, ou seja, a inclinação da tangente ao gráfico Φ × t.',
           },
         ];
       },
@@ -212,6 +367,28 @@ export default {
           answer: true,
           explanation: 'É exatamente o que diz a lei de Lenz, consequência da conservação da energia.',
         },
+        {
+          type: 'mc',
+          statement: 'Um ímã se aproxima de uma espira com o polo norte voltado para ela. A corrente induzida cria, na face voltada ao ímã, um polo:',
+          correct: 'norte, para repelir o ímã e opor-se ao aumento do fluxo',
+          wrong: [
+            'sul, para atrair o ímã',
+            'nulo, pois o fluxo ainda não mudou',
+            'norte apenas se a espira estiver aberta',
+          ],
+          explanation: 'Lenz: a corrente induzida se opõe ao aumento do fluxo, gerando um polo norte defronte ao polo norte que se aproxima.',
+        },
+        {
+          type: 'mc',
+          statement: 'O freio magnético funciona porque as correntes induzidas em uma chapa metálica:',
+          correct: 'dissipam energia e geram força oposta ao movimento relativo',
+          wrong: [
+            'atraem o ímã sempre no sentido do movimento',
+            'não geram força, apenas calor',
+            'só existem quando o ímã está parado',
+          ],
+          explanation: 'O movimento relativo induz correntes (Foucault) cujo campo se opõe à variação de fluxo: surge uma força de frenagem que dissipa energia.',
+        },
       ],
     },
     {
@@ -233,12 +410,31 @@ export default {
         const N2 = N1 * k;
         const U1 = pick([110, 220]);
         const U2 = U1 * k;
+        const i2 = randint(1, 5);
+        const i1 = i2 * k;
         return [
           {
             type: 'numeric',
             statement: `Um transformador tem ${N1} espiras no primário e ${N2} no secundário. Se o primário recebe ${U1} V, qual é a tensão no secundário, em volts?`,
             value: U2,
             explanation: `U₁/U₂ = N₁/N₂, logo U₂ = ${U1}·${N2}/${N1} = ${U2} V.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Um transformador ideal de ${N1} espiras no primário e ${N2} no secundário é percorrido por ${i1} A no primário. Qual é a corrente no secundário, em ampères?`,
+            value: i2,
+            explanation: `P₁ = P₂: U₁i₁ = U₂i₂ e U₁/U₂ = N₁/N₂, logo i₂ = i₁·N₁/N₂ = ${i1}·${N1}/${N2} = ${i2} A.`,
+          },
+          {
+            type: 'mc',
+            statement: 'Um transformador não funciona alimentado por corrente contínua constante porque:',
+            correct: 'sem variação do fluxo no núcleo, não há f.e.m. induzida no secundário',
+            wrong: [
+              'o núcleo de ferro bloqueia a corrente contínua',
+              'a corrente contínua é fraca demais',
+              'o transformador só funciona com ímãs permanentes',
+            ],
+            explanation: 'O transformador depende de indução mútua: só a variação de fluxo (corrente alternada) induz tensão no secundário.',
           },
         ];
       },
@@ -262,6 +458,28 @@ export default {
           answer: true,
           explanation: 'O movimento do rotor em campo magnético induz f.e.m., transformando energia mecânica em elétrica.',
         },
+        {
+          type: 'mc',
+          statement: 'O alternador e o dínamo diferem porque:',
+          correct: 'o alternador gera corrente alternada; o dínamo usa comutador e gera contínua',
+          wrong: [
+            'o dínamo gera alternada e o alternador contínua',
+            'o alternador usa ímã permanente e o dínamo, eletroímã',
+            'os dois geram apenas corrente contínua',
+          ],
+          explanation: 'No dínamo, o comutador retifica a corrente a cada meia volta; no alternador, anéis coletores mantêm a corrente alternada.',
+        },
+        {
+          type: 'mc',
+          statement: 'Em uma usina hidrelétrica, a energia se converte na sequência:',
+          correct: 'potencial gravitacional da água → cinética da turbina → elétrica no gerador',
+          wrong: [
+            'elétrica → cinética → potencial gravitacional',
+            'cinética da água → térmica → elétrica',
+            'potencial da água → elétrica direta, sem turbina',
+          ],
+          explanation: 'A água cai convertendo energia potencial em cinética, move a turbina e o gerador converte o movimento em energia elétrica.',
+        },
       ],
     },
     {
@@ -277,18 +495,40 @@ export default {
         ['Força magnética não realiza trabalho', 'por ser perpendicular à velocidade, só muda a direção', 'aumenta a energia cinética da partícula a cada volta'],
       ],
       formulas: ['$R = \\frac{m v}{|q| B}$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, pick }) => {
         const m = randint(1, 5);
         const v = randint(2, 10);
         const q = 1;
         const B = 1;
         const R = (m * v) / (q * B);
+        const m2 = pick([4, 8]);
+        const v2 = randint(2, 10);
+        const q2 = 2;
+        const B2 = 2;
+        const R2 = (m2 * v2) / (q2 * B2);
         return [
           {
             type: 'numeric',
             statement: `Uma partícula de massa ${m} kg e carga ${q} C entra com velocidade de ${v} m/s perpendicularmente a um campo de ${B} T. Qual é o raio da trajetória circular, em metros?`,
             value: R,
             explanation: `R = m v/(|q| B) = ${m}·${v}/(${q}·${B}) = ${R} m.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Uma partícula de massa ${m2} kg e carga ${q2} C entra com velocidade de ${v2} m/s perpendicularmente a um campo de ${B2} T. Qual é o raio da trajetória circular, em metros?`,
+            value: R2,
+            explanation: `R = m v/(|q| B) = ${m2}·${v2}/(${q2}·${B2}) = ${R2} m.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A força magnética sobre uma carga em movimento não realiza trabalho porque:',
+            correct: 'é perpendicular à velocidade, mudando apenas a direção',
+            wrong: [
+              'seu módulo é sempre nulo',
+              'a carga não se desloca ao longo do círculo',
+              'o campo magnético anula a força resultante',
+            ],
+            explanation: 'Como F é perpendicular a v a cada instante, a potência F·v é nula: a energia cinética não muda, só a direção.',
           },
         ];
       },
@@ -306,14 +546,36 @@ export default {
         ['Aplicações', 'identifica isótopos, analisa amostras e mede massas moleculares', 'mede apenas a temperatura dos íons'],
       ],
       formulas: ['$v = \\frac{E}{B}$', '$R = \\frac{m v}{q B}$'],
-      apps: () => [
-        {
-          type: 'tf',
-          statement: 'No espectrômetro de massa, com a mesma velocidade e carga, um íon mais pesado descreve raio maior.',
-          answer: true,
-          explanation: 'Como R = m v/(qB), o raio é proporcional à massa para v, q e B fixos.',
-        },
-      ],
+      apps: ({ pick }) => {
+        const E = pick([100, 200]);
+        const B = pick([2, 5]);
+        const v = E / B;
+        return [
+          {
+            type: 'tf',
+            statement: 'No espectrômetro de massa, com a mesma velocidade e carga, um íon mais pesado descreve raio maior.',
+            answer: true,
+            explanation: 'Como R = m v/(qB), o raio é proporcional à massa para v, q e B fixos.',
+          },
+          {
+            type: 'numeric',
+            statement: `No selecionador de velocidades de um espectrômetro de massa, o campo elétrico vale ${E} V/m e o magnético ${B} T. Qual é a velocidade selecionada, em m/s?`,
+            value: v,
+            explanation: `Equilíbrio das forças: qE = qvB, logo v = E/B = ${E}/${B} = ${v} m/s.`,
+          },
+          {
+            type: 'mc',
+            statement: 'No espectrômetro de massa, íons com a mesma carga e velocidade são separados porque:',
+            correct: 'o raio da trajetória é proporcional à massa, R = mv/(qB)',
+            wrong: [
+              'a velocidade depende da massa',
+              'o campo elétrico separa os íons pela cor',
+              'íons mais pesados descrevem raio menor',
+            ],
+            explanation: 'Após o selecionador, todos entram com a mesma v: como R ∝ m, cada massa descreve um raio diferente e atinge o detector em posições distintas.',
+          },
+        ];
+      },
     },
     {
       id: 'fis-mag-aplicacoes-cotidianas',
@@ -334,6 +596,28 @@ export default {
           answer: true,
           explanation: 'A agulha imantada gira até se alinhar com o campo magnético da Terra.',
         },
+        {
+          type: 'mc',
+          statement: 'Em um alto-falante, o som é produzido quando:',
+          correct: 'a bobina móvel, percorrida por corrente variável, sofre força e faz o cone vibrar',
+          wrong: [
+            'o ímã induz o som diretamente no ar',
+            'o cone é aquecido e se expande',
+            'uma corrente constante empurra o cone uma única vez',
+          ],
+          explanation: 'A corrente de áudio na bobina, dentro do campo do ímã, gera força oscilante; o cone acoplado vibra e produz ondas sonoras.',
+        },
+        {
+          type: 'mc',
+          statement: 'O trem maglev se move com pouco atrito porque:',
+          correct: 'levita sobre eletroímãs, sem contato com os trilhos',
+          wrong: [
+            'usa rodas de borracha especial',
+            'tem atrito grande, mas compensado pela potência',
+            'usa apenas a gravidade para deslizar',
+          ],
+          explanation: 'A levitação magnética elimina o contato mecânico com os trilhos, reduzindo drasticamente o atrito.',
+        },
       ],
     },
     {
@@ -349,14 +633,37 @@ export default {
         ['Escovas', 'fazem contato elétrico com o comutador girante', 'fixam o ímã do estator ao rotor'],
       ],
       formulas: ['$\\tau = B i A \\sin\\theta$'],
-      apps: () => [
-        {
-          type: 'tf',
-          statement: 'O comutador de um motor de corrente contínua inverte o sentido da corrente na espira a cada meia volta.',
-          answer: true,
-          explanation: 'Sem essa inversão, o torque mudaria de sentido e o rotor apenas oscilaria em torno do equilíbrio.',
-        },
-      ],
+      apps: ({ randint }) => {
+        const B = randint(1, 5);
+        const i = randint(1, 10);
+        const A = randint(1, 5);
+        const tau = B * i * A;
+        return [
+          {
+            type: 'tf',
+            statement: 'O comutador de um motor de corrente contínua inverte o sentido da corrente na espira a cada meia volta.',
+            answer: true,
+            explanation: 'Sem essa inversão, o torque mudaria de sentido e o rotor apenas oscilaria em torno do equilíbrio.',
+          },
+          {
+            type: 'numeric',
+            statement: `Uma espira de área ${A} m² é percorrida por ${i} A e está com o plano paralelo a um campo de ${B} T (θ = 90° entre a normal e o campo). Qual é o módulo do torque magnético, em N·m?`,
+            value: tau,
+            explanation: `τ = B i A sen90° = ${B}·${i}·${A} = ${tau} N·m.`,
+          },
+          {
+            type: 'mc',
+            statement: 'O torque magnético sobre a espira do motor é máximo quando:',
+            correct: 'o plano da espira é paralelo ao campo magnético',
+            wrong: [
+              'o plano da espira é perpendicular ao campo',
+              'a corrente na espira é nula',
+              'a normal da espira é paralela ao campo',
+            ],
+            explanation: 'τ = B i A senθ, com θ entre a normal e B: senθ é máximo quando θ = 90°, isto é, plano da espira paralelo ao campo.',
+          },
+        ];
+      },
     },
     {
       id: 'fis-mag-eletroima',
@@ -371,14 +678,46 @@ export default {
         ['Aplicações industriais', 'usado em guindastes, relés, campainhas e motores', 'usado apenas em bússolas, pois precisa de campo fraco'],
       ],
       formulas: ['$B = \\mu_0 n i$ (com núcleo de ar)'],
-      apps: () => [
-        {
-          type: 'tf',
-          statement: 'Em um eletroímã, desligar a corrente elimina praticamente o campo magnético.',
-          answer: true,
-          explanation: 'Sem corrente não há campo gerado pela bobina; o núcleo de ferro pode reter magnetismo residual, mas ele é pequeno.',
-        },
-      ],
+      apps: ({ pick }) => {
+        const k1 = pick([2, 3]);
+        const k2 = pick([2, 4]);
+        return [
+          {
+            type: 'tf',
+            statement: 'Em um eletroímã, desligar a corrente elimina praticamente o campo magnético.',
+            answer: true,
+            explanation: 'Sem corrente não há campo gerado pela bobina; o núcleo de ferro pode reter magnetismo residual, mas ele é pequeno.',
+          },
+          {
+            type: 'mc',
+            statement: 'O núcleo de ferro em um eletroímã:',
+            correct: 'concentra as linhas de campo e intensifica o magnetismo',
+            wrong: [
+              'isola o campo, reduzindo sua intensidade',
+              'impede o campo de existir fora da bobina',
+              'torna o campo permanente depois de desligar a corrente',
+            ],
+            explanation: 'O ferro tem alta permeabilidade magnética: as linhas de campo se concentram nele, aumentando B para a mesma corrente.',
+          },
+          {
+            type: 'mc',
+            statement: 'A intensidade do campo de um eletroímã aumenta quando:',
+            correct: 'aumentam a corrente, o número de espiras ou a permeabilidade do núcleo',
+            wrong: [
+              'aumenta a resistência da bobina',
+              'diminui a corrente',
+              'se retira o núcleo de ferro',
+            ],
+            explanation: 'B = μ n i: campo proporcional à corrente, à densidade de espiras e à permeabilidade do material do núcleo.',
+          },
+          {
+            type: 'numeric',
+            statement: `Em um eletroímã, a corrente é multiplicada por ${k1} e a densidade de espiras por ${k2}. Por qual fator o campo magnético se multiplica? (responda apenas com o número)`,
+            value: k1 * k2,
+            explanation: `B = μ₀ n i é proporcional ao produto n·i: fator = ${k1}·${k2} = ${k1 * k2}.`,
+          },
+        ];
+      },
     },
   ],
 };

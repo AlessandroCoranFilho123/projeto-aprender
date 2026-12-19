@@ -16,6 +16,6 @@ Este tema mostra como os elétrons explicam as ligações, as formas das molécu
 
 ### Exemplo
 
-**Pergunta:** Em relação a Geometria piramidal, qual afirmação está correta?
+**Pergunta:** Qual é a geometria molecular da amônia (NH3)?
 
-**Resolução:** Geometria piramidal: três ligantes e um par livre no central, ângulo menor que 109,5°, como na NH3.
+**Resolução:** O nitrogênio tem três pares ligantes e um par livre; a geometria dos átomos é piramidal, com ângulo um pouco menor que 109,5°.

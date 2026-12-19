@@ -15,6 +15,6 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 
 ### Exemplo
 
-**Pergunta:** Em relação a Princípio da relevância, qual afirmação está correta?
+**Pergunta:** "Já é tarde." dita em resposta a "Podemos continuar a reunião?" é interpretada como "não continuemos". Segundo a teoria da relevância, essa interpretação maximiza...
 
-**Resolução:** Princípio da relevância: estímulo ostensivo leva o ouvinte a buscar o máximo de efeitos com mínimo de esforço.
+**Resolução:** O ouvinte busca a interpretação mais relevante: o maior efeito interpretativo com o menor custo de processamento.

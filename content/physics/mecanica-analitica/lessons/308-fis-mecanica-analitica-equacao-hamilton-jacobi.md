@@ -19,6 +19,6 @@ Este tema aprofunda a formulação analítica da mecânica clássica: em vez de 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Equação de Hamilton–Jacobi, qual afirmação está correta?
+**Pergunta:** Para $S = W(q) - E t$ com $E = 3$ J e $t = 1$ s, calcule o módulo $|\partial S/\partial t|$ em J. (responda apenas com o número)
 
-**Resolução:** Equação de Hamilton–Jacobi: equação diferencial parcial para a função principal de Hamilton.
+**Resolução:** $\frac{\partial S}{\partial t} = -E$, logo $|\partial S/\partial t| = 3$ J. Resposta: 3.

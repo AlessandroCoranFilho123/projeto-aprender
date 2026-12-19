@@ -15,6 +15,6 @@ Este tema explica por que soluções fervem mais alto, congelam mais baixo e exe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ebulioscopia, qual afirmação está correta?
+**Pergunta:** Por que a água com sal ferve acima de 100 °C ao nível do mar?
 
-**Resolução:** Ebulioscopia: elevação do ponto de ebulição causada pela adição de soluto não volante.
+**Resolução:** Com a pressão de vapor reduzida pelo soluto, a ebulição (Pvapor = Pexterna) só ocorre em temperatura mais alta: ebulioscopia.

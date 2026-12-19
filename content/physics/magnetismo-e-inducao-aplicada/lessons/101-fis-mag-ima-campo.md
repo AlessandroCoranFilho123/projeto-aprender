@@ -20,6 +20,6 @@ Campos magnéticos vêm de ímãs e correntes; a indução transforma movimento 
 
 ### Exemplo
 
-**Pergunta:** Ao partir um ímã ao meio, obtém-se:
+**Pergunta:** Um ímã de laboratório produz um campo de 0,5 T, enquanto o campo magnético terrestre local é cerca de 5×10⁻⁵ T. Quantas vezes o campo do ímã é mais intenso que o terrestre? (responda apenas com o número)
 
-**Resolução:** Não existem monopolos magnéticos isolados: cada pedaço formado ganha seus próprios polos norte e sul.
+**Resolução:** Razão = 0,5/(5×10⁻⁵) = 10⁴ = 10000 vezes. Resposta: 10000.

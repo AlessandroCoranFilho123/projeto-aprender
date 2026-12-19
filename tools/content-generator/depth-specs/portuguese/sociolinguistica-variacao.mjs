@@ -21,6 +21,10 @@ export default {
         ['Variante', 'cada forma alternativa de uma variável, com distribuição social e linguística', 'norma prescritiva que condena as demais formas'],
         ['Fator condicionante', 'elemento linguístico ou social que favorece uma variante', 'regra que determina cem por cento dos usos'],
       ],
+      apps: [
+        { type: 'mc', statement: 'No português brasileiro, "tu" e "você" na função de sujeito são...', correct: 'variantes de uma mesma variável, com distribuição regional e estilística', wrong: ['línguas diferentes em contato', 'formas sem qualquer sistematicidade', 'normas prescritivas idênticas'], explanation: 'As duas formas expressam a segunda pessoa: são variantes da mesma variável, condicionadas por região, registro e paradigma.' },
+        { type: 'tf', statement: 'Um fator condicionante favorece uma variante: por exemplo, o grau de formalidade pode favorecer a forma padrão.', answer: true, explanation: 'Fatores linguísticos e sociais alteram a probabilidade de cada variante, sem determinar cem por cento dos usos.' },
+      ],
     },
     {
       id: 'por-socio-registro-estilo',
@@ -29,9 +33,13 @@ export default {
       order: 203,
       prerequisites: ['por-socio-variavel-linguistica'],
       concepts: [
-        ['Registro', 'variedade adequada a uma situação de uso, definida por grau de formalidade e relação entre interlocutores', 'erro gramatical cometido por falantes não escolarizados'],
-        ['Estilo', 'ajuste do falante ao grau de atenção e à situação comunicativa', 'identidade fixa e imutável de um indivíduo'],
+        ['Registro linguístico', 'variedade adequada a uma situação de uso, definida por grau de formalidade e relação entre interlocutores', 'erro gramatical cometido por falantes não escolarizados'],
+        ['Estilo de atenção', 'ajuste do falante ao grau de atenção e à situação comunicativa', 'identidade fixa e imutável de um indivíduo'],
         ['Gradação de formalidade', 'escala em que o estilo mais cuidado aproxima-se da norma padrão', 'distinção entre línguas diferentes de um mesmo país'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um falante diz "a gente vai" na conversa e "nós iremos" na entrevista de emprego. Essa variação conforme a situação ilustra...', correct: 'a gradação de formalidade: o estilo se ajusta à atenção e à situação', wrong: ['erro gramatical na fala espontânea', 'mudança de língua dentro do mesmo país', 'identidade fixa e imutável do falante'], explanation: 'A escolha entre formas acompanha o grau de formalidade e atenção: é o contínuo de estilos, não erro.', },
+        { type: 'tf', statement: 'Registro é a variedade adequada a uma situação de uso, definida por formalidade e relação entre interlocutores.', answer: true, explanation: 'O registro se define pela adequação à situação comunicativa, não por correção gramatical intrínseca.' },
       ],
     },
     {
@@ -45,6 +53,10 @@ export default {
         ['Entrevista sociolinguística', 'coleta de fala em situações que variam do informal ao formal', 'experimento laboratorial sem interação'],
         ['Análise multivariada', 'procedimento que estima o peso relativo de fatores sobre a escolha de variantes', 'contagem simples de frequências sem controle de fatores'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Ao estudar o /r/ final, o pesquisador equilibra a amostra por sexo, idade e escolaridade. Essa escolha caracteriza...', correct: 'amostra estratificada: seleção por variáveis sociais para representar a comunidade', wrong: ['amostra por conveniência', 'experimento laboratorial sem interação', 'contagem simples sem controle de fatores'], explanation: 'A estratificação garante que as variáveis sociais estejam representadas, permitindo comparar seus efeitos na análise multivariada.' },
+        { type: 'tf', statement: 'A análise multivariada estima o peso relativo de fatores sobre a escolha de variantes.', answer: true, explanation: 'Ela quantifica o efeito de cada fator (social ou linguístico) controlando os demais, em vez de apenas contar frequências.' },
+      ],
     },
     {
       id: 'por-socio-mudanca-linguistica',
@@ -56,6 +68,10 @@ export default {
         ['Mudança em progresso', 'processo observável na distribuição de variantes por idade e estilo', 'estado estável em que nenhuma variante varia'],
         ['Tempo aparente', 'uso da variação por faixa etária como indício de mudança no tempo real', 'estudo de documentos antigos apenas'],
         ['Tempo real', 'comparação de dados de uma comunidade entre épocas distintas', 'suposição de que a idade explica tudo sem controlar estilo'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Se jovens usam a forma X mais que idosos em contextos semelhantes, o pesquisador pode interpretar o padrão como...', correct: 'mudança em progresso, em dados de tempo aparente', wrong: ['estabilidade total do sistema', 'estudo de documentos antigos apenas', 'variação sem qualquer relação com idade'], explanation: 'A distribuição por idade em tempo aparente sugere mudança em progresso, a ser confirmada em tempo real.', },
+        { type: 'tf', statement: 'O tempo real compara dados de uma comunidade entre épocas distintas, controlando estilo e outros fatores.', answer: true, explanation: 'Comparar épocas distintas (painéis ou tendências) confirma ou refuta a mudança sugerida pelo tempo aparente.' },
       ],
     },
     {
@@ -69,6 +85,10 @@ export default {
         ['Crioulo', 'língua natural com falantes nativos que se desenvolve a partir de um pidgin', 'dialeto que não possui falantes'],
         ['Continuum pós-crioulo', 'gradação entre formas basiletais e acroletais em comunidades crioulas', 'fronteira rígida entre duas línguas sem contato'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Uma língua de contato surge entre grupos sem língua comum, sem falantes nativos, para comunicação prática. Ela é um...', correct: 'pidgin', wrong: ['crioulo', 'dialeto regional do português', 'língua oficial'], explanation: 'O pidgin é a língua de contato reduzida e sem falantes nativos; quando nativizada por crianças, torna-se crioulo.' },
+        { type: 'tf', statement: 'Um crioulo é uma língua natural com falantes nativos que se desenvolve a partir de um pidgin.', answer: true, explanation: 'A nativização do pidgin por uma nova geração o transforma em crioulo, língua materna plena.' },
+      ],
     },
     {
       id: 'por-socio-contato-linguistico',
@@ -80,6 +100,10 @@ export default {
         ['Contato linguístico', 'situação em que comunidades de línguas diferentes interagem e se influenciam', 'isolamento completo sem qualquer troca'],
         ['Empréstimo', 'adoção de elemento de uma língua por outra', 'mudança interna sem qualquer influência externa'],
         ['Alternância de código', 'troca de línguas na fala bilíngue em contextos de contato', 'erro fonológico isolado'],
+      ],
+      apps: [
+        { type: 'mc', statement: '"Shopping" e "deletar" entraram no português por...', correct: 'empréstimo de outras línguas em situação de contato', wrong: ['mudança interna sem influência externa', 'erro fonológico isolado', 'alternância de código obrigatória'], explanation: 'Palavras adotadas de outra língua são empréstimos, resultado típico de contato linguístico; a alternância de código é a troca no enunciado.' },
+        { type: 'tf', statement: 'O continuum pós-crioulo descreve a gradação entre formas basiletais e acroletais em comunidades crioulas.', answer: true, explanation: 'Entre o basileto (mais distante da língua de superstrato) e o acroleto (mais próximo), há um contínuo de variedades.' },
       ],
     },
     {
@@ -93,6 +117,10 @@ export default {
         ['Língua minoritária', 'língua com menos falantes ou prestígio em relação a outra no mesmo espaço', 'língua sem gramática própria'],
         ['Política linguística', 'decisões institucionais sobre status e uso de línguas', 'opinião individual sem efeito coletivo'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em uma comunidade em que o francês domina a escola e a administração, e o crioulo, a vida doméstica, a distribuição funcional das variedades alta e baixa caracteriza...', correct: 'diglossia', wrong: ['bilinguismo individual sem distribuição funcional', 'monoglossia normativa', 'dialeto sem função social'], explanation: 'Diglossia é a repartição funcional entre variedade alta (formal) e baixa (informal) em uma comunidade, independentemente do bilinguismo individual.' },
+        { type: 'tf', statement: 'Política linguística envolve decisões institucionais sobre status e uso de línguas.', answer: true, explanation: 'São decisões de Estado e instituições sobre quais línguas usar e em que funções.' },
+      ],
     },
     {
       id: 'por-socio-identidade-linguistica',
@@ -105,6 +133,10 @@ export default {
         ['Marcador de pertencimento', 'traço linguístico que sinaliza filiação a um grupo', 'erro involuntário sem valor social'],
         ['Comodidade estilística', 'reapropriação de traços linguísticos de outros grupos em contextos de consumo cultural', 'proibição legal do uso de gírias'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Jovens de periferia veem gírias antes estigmatizadas circularem em músicas comerciais. Esse movimento é...', correct: 'comodidade estilística: reapropriação de traços em contextos de consumo cultural', wrong: ['proibição legal de gírias', 'erro involuntário sem valor social', 'traço biológico herdado'], explanation: 'A circulação e reapropriação de traços estilísticos em mercados culturais é a comodidade estilística.' },
+        { type: 'tf', statement: 'Marcadores de pertencimento são traços linguísticos que sinalizam filiação a um grupo.', answer: true, explanation: 'Escolhas linguísticas funcionam como emblemas de identidade grupal.' },
+      ],
     },
     {
       id: 'por-socio-dialetologia',
@@ -113,9 +145,13 @@ export default {
       order: 307,
       prerequisites: ['por-socio-identidade-linguistica'],
       concepts: [
-        ['Dialeto', 'variedade linguística associada a uma região ou grupo, com diferenças sistemáticas', 'língua sem gramática ou com erros'],
+        ['Variedade dialetal', 'variedade linguística associada a uma região ou grupo, com diferenças sistemáticas', 'língua sem gramática ou com erros'],
         ['Isoglossa', 'linha que delimita a fronteira de um traço linguístico', 'limite administrativo entre estados'],
         ['Atlas linguístico', 'conjunto de mapas que registram a distribuição de formas', 'lista de regras gramaticais normativas'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'A linha que separa, em um mapa, o uso de "tu" do uso de "você" é...', correct: 'uma isoglossa, fronteira de um traço linguístico', wrong: ['um limite administrativo entre estados', 'uma regra gramatical normativa', 'uma lista de dialetos sem fronteira'], explanation: 'Isoglossas delimitam onde um traço (como "tu") começa e termina; coincidem às vezes, mas não necessariamente, com divisas políticas.' },
+        { type: 'tf', statement: 'Um dialeto é uma variedade associada a uma região ou grupo, com diferenças sistemáticas, e não uma língua sem gramática.', answer: true, explanation: 'Todo dialeto é uma variedade gramatical plena; a ideia de "língua sem gramática" é preconceito, não descrição.' },
       ],
     },
     {
@@ -129,6 +165,10 @@ export default {
         ['Norma padrão', 'variedade idealizada tomada como modelo em contextos formais', 'única variedade gramatical existente'],
         ['Pedagogia da variação', 'ensino que reconhece variedades e amplia repertórios sem estigmatizar', 'proibição do ensino da norma padrão'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Dizer que "nós vai" é "feio" ou "errado", sem discutir variedades, exemplifica...', correct: 'preconceito linguístico: desqualificação por critérios sociais, não linguísticos', wrong: ['descrição científica da variedade', 'pedagogia da variação', 'uso da norma padrão em contexto formal'], explanation: 'Avaliar uma variedade como feia/errada confunde diferença social com defeito linguístico: é preconceito.' },
+        { type: 'tf', statement: 'A pedagogia da variação reconhece variedades e amplia repertórios sem estigmatizar os falantes.', answer: true, explanation: 'Ela ensina a norma padrão sem negar a legitimidade das demais variedades.' },
+      ],
     },
     {
       id: 'por-socio-variacao-brasil',
@@ -140,6 +180,10 @@ export default {
         ['Concordância nominal variável', 'marcação opcional de plural em certas variedades do português brasileiro', 'fenômeno universal sem variação'],
         ['Alternância tu e você', 'uso concorrente de formas de segunda pessoa com paradigmas distintos', 'mudança obrigatória de tempo verbal'],
         ['Rotacismo', 'realização de /l/ como /r/ em contexto de coda em variedades do português', 'troca de qualquer consoante em qualquer posição'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'A pronúncia "arto" para "alto" em algumas variedades é um caso de...', correct: 'rotacismo: /l/ em coda realizado como /r/', wrong: ['concordância nominal variável', 'alternância entre tu e você', 'mudança de língua'], explanation: 'O rotacismo troca o /l/ pós-vocálico por /r/ em certas variedades: uma variável fonológica sistemática.' },
+        { type: 'tf', statement: 'A alternância entre "tu" e "você" no português brasileiro envolve formas concorrentes de segunda pessoa com paradigmas distintos.', answer: true, explanation: 'Cada forma arrasta um paradigma próprio ("tu vais"/"você vai"), o que caracteriza a variável.', },
       ],
     },
     {
@@ -153,6 +197,10 @@ export default {
         ['Monoglossia normativa', 'ideal de uma língua única, homogênea e padronizada', 'reconhecimento da variação como riqueza'],
         ['Estigma linguístico', 'atribuição de valor negativo a uma variedade e a seus falantes', 'medida objetiva de complexidade gramatical'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Afirmar que "quem não sabe português não pensa direito" é um exemplo de...', correct: 'ideologia linguística que sustenta hierarquias entre falantes', wrong: ['descrição neutra de propriedades fonológicas', 'medida objetiva de complexidade', 'reconhecimento da variação como riqueza'], explanation: 'A crença associa competência cognitiva a domínio de uma variedade: ideologia que naturaliza hierarquias sociais.' },
+        { type: 'tf', statement: 'O estigma linguístico atribui valor negativo a uma variedade e, por extensão, a seus falantes.', answer: true, explanation: 'O estigma atinge a língua e as pessoas que a falam, reforçando desigualdades.' },
+      ],
     },
     {
       id: 'por-socio-etnografia-comunicacao',
@@ -164,6 +212,10 @@ export default {
         ['Evento de fala', 'atividade comunicativa delimitada com participantes, objetivos e normas próprias', 'frase isolada sem contexto cultural'],
         ['Repertório verbal', 'conjunto de variedades e estilos disponíveis a uma comunidade', 'língua única de um indivíduo isolado'],
         ['Competência comunicativa', 'capacidade de usar a língua adequadamente em contextos sociais', 'conhecimento apenas de regras sintáticas'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um estudo descreve uma reunião com participantes, objetivos, normas e gênero do evento. A unidade analisada é o...', correct: 'evento de fala', wrong: ['frase isolada sem contexto', 'letra de música sem interação', 'lista de regras sintáticas'], explanation: 'O evento de fala é a atividade comunicativa delimitada com participantes, metas e normas próprias.' },
+        { type: 'tf', statement: 'Competência comunicativa é a capacidade de usar a língua adequadamente em contextos sociais, além das regras sintáticas.', answer: true, explanation: 'Além da gramática, envolve saber quando, como e com quem usar cada variedade.' },
       ],
     },
     {
@@ -177,6 +229,10 @@ export default {
         ['Língua oficial', 'língua adotada pelo Estado em documentos e instituições', 'língua falada pela maioria sem decisão legal'],
         ['Direitos linguísticos', 'garantias de uso de línguas por comunidades, inclusive minorizadas', 'obrigação de falar uma única língua'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Uma lei que garante atendimento em línguas indígenas em serviços públicos é uma medida de...', correct: 'planejamento linguístico, implementando política sobre línguas', wrong: ['registro acadêmico de dialetos', 'proibição de línguas minoritárias', 'experimento de laboratório'], explanation: 'Planejamento linguístico é a formulação e implementação concreta de decisões sobre status e uso de línguas.' },
+        { type: 'tf', statement: 'Direitos linguísticos são garantias de uso de línguas por comunidades, inclusive minorizadas.', answer: true, explanation: 'Eles protegem o uso de línguas por comunidades, sobretudo as minorizadas, em serviços, escola e justiça.' },
+      ],
     },
     {
       id: 'por-socio-revitalizacao',
@@ -188,6 +244,10 @@ export default {
         ['Língua ameaçada', 'língua com transmissão intergeracional reduzida ou interrompida', 'língua com muitos falantes e uso pleno'],
         ['Revitalização linguística', 'conjunto de ações para retomar uso e transmissão de uma língua', 'proibição do uso da língua minoritária'],
         ['Dormência da língua', 'situação em que a língua perde falantes fluentes mas permanece documentada ou revitalizável', 'morte definitiva sem qualquer registro'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Uma comunidade com poucos falantes idosos inicia escolas de imersão e documentação. Essas ações são de...', correct: 'revitalização linguística', wrong: ['proibição do uso da língua', 'dormência definitiva', 'mudança obrigatória de língua'], explanation: 'Imersão e documentação buscam retomar uso e transmissão: é revitalização, não morte da língua.' },
+        { type: 'tf', statement: 'Uma língua em dormência perdeu falantes fluentes, mas permanece documentada ou revitalizável.', answer: true, explanation: 'Dormência distingue-se de extinção total: há registros e potencial de retomada.' },
       ],
     },
   ],

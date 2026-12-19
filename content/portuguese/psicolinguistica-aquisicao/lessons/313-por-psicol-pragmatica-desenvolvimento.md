@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Desenvolvimento pragmático, qual afirmação está correta?
+**Pergunta:** Uma criança de quatro anos diz "o nenê quer o brinquedo" ao ver o bebê chorar. Inferir a intenção do outro exige...
 
-**Resolução:** Desenvolvimento pragmático: progressiva compreensão e produção de usos sociais da língua.
+**Resolução:** A interpretação da intenção alheia depende de atribuir estados mentais: base do desenvolvimento pragmático.

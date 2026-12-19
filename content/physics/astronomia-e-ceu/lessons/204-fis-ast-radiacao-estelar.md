@@ -21,6 +21,6 @@ Da esfera celeste às galáxias distantes, a astronomia aplica gravitação, óp
 
 ### Exemplo
 
-**Pergunta:** Quanto maior a temperatura de uma estrela, menor o comprimento de onda do pico de emissão.
+**Pergunta:** Uma estrela tem temperatura de superfície de 6000 K. Pela lei de Wien (λ_max·T = 3×10⁶ nm·K), qual é o comprimento de onda do pico de emissão, em nanômetros? (responda apenas com o número)
 
-**Resolução:** Pela lei de Wien, λ_max = b/T: temperatura e comprimento de onda máximo são inversamente proporcionais.
+**Resolução:** λ_max = 3×10⁶/6000 = 500 nm. Resposta: 500.

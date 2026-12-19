@@ -10,101 +10,103 @@ questions:
     explanation: "P = nRT/V = 2 × 0,082 × 300 / 20 = 2,46 atm."
 
   - id: qui-fisico-quimica-termodinamica-gases-g02
+    type: numeric
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-gases]
+    statement: "Um gás ocupa 20 L a 300 K com n = 2 mol e pressão de 2 atm, usando R = 0,082 atm·L/(mol·K). Qual é o fator de compressibilidade Z? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,813
+    explanation: "Z = PV/(nRT) = 2 × 20 / (2 × 0,082 × 300) = 40 / 49.2 = 0,813."
+
+  - id: qui-fisico-quimica-termodinamica-gases-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-gases]
+    statement: "Em pressões muito altas, qual termo do modelo de van der Waals domina o desvio do gás ideal, fazendo Z > 1?"
+    options:
+      - { id: a, text: "o número de mols, que diminui com a compressão" }
+      - { id: b, text: "a temperatura, que tende a zero em altas pressões" }
+      - { id: c, text: "o volume excluído b, que reduz o espaço disponível e aumenta a pressão" }
+      - { id: d, text: "o termo atrativo a, que aproxima as moléculas" }
+    answer: c
+    explanation: "Em alta pressão as moléculas estão próximas e a repulsão (volume excluído) domina: o gás é menos compressível que o ideal, com Z > 1. As atrações dominam em pressões moderadas, gerando Z < 1."
+
+  - id: qui-fisico-quimica-termodinamica-gases-g04
     type: multiple_choice
     difficulty: easy
     skills: [qui-fisico-quimica-termodinamica-gases]
-    statement: "Em relação a Gás ideal, qual afirmação está correta?"
+    statement: "Em relação a Modelo de gás ideal, qual afirmação está correta?"
     options:
       - { id: a, text: "Z = PV/(nRT), igual a 1 no gás ideal" }
       - { id: b, text: "modelo que inclui atrações intermoleculares e volume molecular finito" }
-      - { id: c, text: "modelo sem volume próprio das moléculas e sem forças intermoleculares" }
-      - { id: d, text: "pressão corrigida que mede o potencial químico real de um gás" }
-    answer: c
-    explanation: "Gás ideal: modelo sem volume próprio das moléculas e sem forças intermoleculares."
+      - { id: c, text: "pressão corrigida que mede o potencial químico real de um gás" }
+      - { id: d, text: "modelo sem volume próprio das moléculas e sem forças intermoleculares" }
+    answer: d
+    explanation: "Modelo de gás ideal: modelo sem volume próprio das moléculas e sem forças intermoleculares."
 
-  - id: qui-fisico-quimica-termodinamica-gases-g03
+  - id: qui-fisico-quimica-termodinamica-gases-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-gases]
-    statement: "Gás ideal: modelo sem volume próprio das moléculas e sem forças intermoleculares."
+    statement: "Modelo de gás ideal: modelo sem volume próprio das moléculas e sem forças intermoleculares."
     answer: true
-    explanation: "Correto. Gás ideal: modelo sem volume próprio das moléculas e sem forças intermoleculares."
+    explanation: "Correto. Modelo de gás ideal: modelo sem volume próprio das moléculas e sem forças intermoleculares."
 
-  - id: qui-fisico-quimica-termodinamica-gases-g04
+  - id: qui-fisico-quimica-termodinamica-gases-g06
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-gases]
     statement: "Qual conceito corresponde à descrição: modelo sem volume próprio das moléculas e sem forças intermoleculares?"
     options:
       - { id: a, text: "Fugacidade" }
-      - { id: b, text: "Fator de compressibilidade" }
+      - { id: b, text: "Fator de compressibilidade do gás" }
       - { id: c, text: "Equação de van der Waals" }
-      - { id: d, text: "Gás ideal" }
+      - { id: d, text: "Modelo de gás ideal" }
     answer: d
-    explanation: "A descrição corresponde a Gás ideal: modelo sem volume próprio das moléculas e sem forças intermoleculares."
-
-  - id: qui-fisico-quimica-termodinamica-gases-g05
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-gases]
-    statement: "Gás ideal: modelo que inclui atrações intermoleculares e volume molecular finito."
-    answer: false
-    explanation: "Incorreto. Gás ideal: modelo sem volume próprio das moléculas e sem forças intermoleculares. A formulação \"modelo que inclui atrações intermoleculares e volume molecular finito\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-gases-g06
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-fisico-quimica-termodinamica-gases]
-    statement: "Em relação a Fator de compressibilidade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "pressão corrigida que mede o potencial químico real de um gás" }
-      - { id: b, text: "razão entre a pressão e a temperatura do gás" }
-      - { id: c, text: "corrige o volume excluído e as atrações com os parâmetros a e b" }
-      - { id: d, text: "Z = PV/(nRT), igual a 1 no gás ideal" }
-    answer: d
-    explanation: "Fator de compressibilidade: Z = PV/(nRT), igual a 1 no gás ideal."
+    explanation: "A descrição corresponde a Modelo de gás ideal: modelo sem volume próprio das moléculas e sem forças intermoleculares."
 
   - id: qui-fisico-quimica-termodinamica-gases-g07
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-gases]
-    statement: "Fator de compressibilidade: Z = PV/(nRT), igual a 1 no gás ideal."
-    answer: true
-    explanation: "Correto. Fator de compressibilidade: Z = PV/(nRT), igual a 1 no gás ideal."
+    statement: "Modelo de gás ideal: modelo que inclui atrações intermoleculares e volume molecular finito."
+    answer: false
+    explanation: "Incorreto. Modelo de gás ideal: modelo sem volume próprio das moléculas e sem forças intermoleculares. A formulação \"modelo que inclui atrações intermoleculares e volume molecular finito\" é um erro comum."
 
   - id: qui-fisico-quimica-termodinamica-gases-g08
+    type: multiple_choice
+    difficulty: easy
+    skills: [qui-fisico-quimica-termodinamica-gases]
+    statement: "Em relação a Fator de compressibilidade do gás, qual afirmação está correta?"
+    options:
+      - { id: a, text: "razão entre a pressão e a temperatura do gás" }
+      - { id: b, text: "corrige o volume excluído e as atrações com os parâmetros a e b" }
+      - { id: c, text: "pressão corrigida que mede o potencial químico real de um gás" }
+      - { id: d, text: "Z = PV/(nRT), igual a 1 no gás ideal" }
+    answer: d
+    explanation: "Fator de compressibilidade do gás: Z = PV/(nRT), igual a 1 no gás ideal."
+
+  - id: qui-fisico-quimica-termodinamica-gases-g09
+    type: true_false
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-gases]
+    statement: "Fator de compressibilidade do gás: Z = PV/(nRT), igual a 1 no gás ideal."
+    answer: true
+    explanation: "Correto. Fator de compressibilidade do gás: Z = PV/(nRT), igual a 1 no gás ideal."
+
+  - id: qui-fisico-quimica-termodinamica-gases-g10
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-gases]
     statement: "Qual conceito corresponde à descrição: Z = PV/(nRT), igual a 1 no gás ideal?"
     options:
-      - { id: a, text: "Gás ideal" }
-      - { id: b, text: "Equação de van der Waals" }
+      - { id: a, text: "Fator de compressibilidade do gás" }
+      - { id: b, text: "Modelo de gás ideal" }
       - { id: c, text: "Fugacidade" }
-      - { id: d, text: "Fator de compressibilidade" }
-    answer: d
-    explanation: "A descrição corresponde a Fator de compressibilidade: Z = PV/(nRT), igual a 1 no gás ideal."
-
-  - id: qui-fisico-quimica-termodinamica-gases-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-gases]
-    statement: "Fator de compressibilidade: razão entre a pressão e a temperatura do gás."
-    answer: false
-    explanation: "Incorreto. Fator de compressibilidade: Z = PV/(nRT), igual a 1 no gás ideal. A formulação \"razão entre a pressão e a temperatura do gás\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-gases-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-fisico-quimica-termodinamica-gases]
-    statement: "Em relação a Fugacidade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "pressão corrigida que mede o potencial químico real de um gás" }
-      - { id: b, text: "pressão parcial idealizada que ignora o comportamento real" }
-      - { id: c, text: "corrige o volume excluído e as atrações com os parâmetros a e b" }
-      - { id: d, text: "modelo sem volume próprio das moléculas e sem forças intermoleculares" }
+      - { id: d, text: "Equação de van der Waals" }
     answer: a
-    explanation: "Fugacidade: pressão corrigida que mede o potencial químico real de um gás."
+    explanation: "A descrição corresponde a Fator de compressibilidade do gás: Z = PV/(nRT), igual a 1 no gás ideal."
 
   - id: qui-fisico-quimica-termodinamica-primeira-lei-g01
     type: numeric
@@ -117,61 +119,84 @@ questions:
     explanation: "q = m c ΔT = 250 × 4,18 × 12 = 12540 J."
 
   - id: qui-fisico-quimica-termodinamica-primeira-lei-g02
+    type: numeric
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-primeira-lei]
+    statement: "Um gás se expande de 1 L para 3 L contra pressão externa constante de 1,5 atm. Qual é o trabalho de expansão, em L·atm? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -3
+    explanation: "w = −P_ext ΔV = −1,5 × (3 − 1) = −1,5 × 2 = -3 L·atm (negativo, pois o sistema realiza trabalho)."
+
+  - id: qui-fisico-quimica-termodinamica-primeira-lei-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-primeira-lei]
+    statement: "Em uma expansão adiabática de um gás ideal (q = 0), o que acontece?"
+    options:
+      - { id: a, text: "a temperatura permanece constante porque não há calor trocado" }
+      - { id: b, text: "o gás recebe calor do ambiente para compensar o trabalho" }
+      - { id: c, text: "a entalpia permanece constante durante a expansão" }
+      - { id: d, text: "o gás realiza trabalho à custa da energia interna e se resfria" }
+    answer: d
+    explanation: "Com q = 0, ΔU = w. Como o trabalho é negativo na expansão, ΔU < 0; para o gás ideal isso implica queda de temperatura. É a base do resfriamento adiabático."
+
+  - id: qui-fisico-quimica-termodinamica-primeira-lei-g04
     type: multiple_choice
     difficulty: easy
     skills: [qui-fisico-quimica-termodinamica-primeira-lei]
-    statement: "Em relação a Primeira lei, qual afirmação está correta?"
+    statement: "Em relação a Primeira lei e balanço de energia, qual afirmação está correta?"
     options:
-      - { id: a, text: "H = U + PV, igual ao calor trocado a pressão constante" }
+      - { id: a, text: "w = -P_ext ΔV, negativo quando o sistema se expande" }
       - { id: b, text: "ΔU = q + w, com a energia interna como função de estado" }
-      - { id: c, text: "w = -P_ext ΔV, negativo quando o sistema se expande" }
+      - { id: c, text: "H = U + PV, igual ao calor trocado a pressão constante" }
       - { id: d, text: "q e w são funções de estado porque aparecem na soma" }
     answer: b
-    explanation: "Primeira lei: ΔU = q + w, com a energia interna como função de estado."
+    explanation: "Primeira lei e balanço de energia: ΔU = q + w, com a energia interna como função de estado."
 
-  - id: qui-fisico-quimica-termodinamica-primeira-lei-g03
+  - id: qui-fisico-quimica-termodinamica-primeira-lei-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-primeira-lei]
-    statement: "Primeira lei: ΔU = q + w, com a energia interna como função de estado."
+    statement: "Primeira lei e balanço de energia: ΔU = q + w, com a energia interna como função de estado."
     answer: true
-    explanation: "Correto. Primeira lei: ΔU = q + w, com a energia interna como função de estado."
+    explanation: "Correto. Primeira lei e balanço de energia: ΔU = q + w, com a energia interna como função de estado."
 
-  - id: qui-fisico-quimica-termodinamica-primeira-lei-g04
+  - id: qui-fisico-quimica-termodinamica-primeira-lei-g06
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-primeira-lei]
     statement: "Qual conceito corresponde à descrição: ΔU = q + w, com a energia interna como função de estado?"
     options:
       - { id: a, text: "Entalpia" }
-      - { id: b, text: "Primeira lei" }
-      - { id: c, text: "Capacidade calorífica" }
-      - { id: d, text: "Trabalho de expansão" }
-    answer: b
-    explanation: "A descrição corresponde a Primeira lei: ΔU = q + w, com a energia interna como função de estado."
+      - { id: b, text: "Capacidade calorífica" }
+      - { id: c, text: "Trabalho de expansão" }
+      - { id: d, text: "Primeira lei e balanço de energia" }
+    answer: d
+    explanation: "A descrição corresponde a Primeira lei e balanço de energia: ΔU = q + w, com a energia interna como função de estado."
 
-  - id: qui-fisico-quimica-termodinamica-primeira-lei-g05
+  - id: qui-fisico-quimica-termodinamica-primeira-lei-g07
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-primeira-lei]
-    statement: "Primeira lei: q e w são funções de estado porque aparecem na soma."
+    statement: "Primeira lei e balanço de energia: q e w são funções de estado porque aparecem na soma."
     answer: false
-    explanation: "Incorreto. Primeira lei: ΔU = q + w, com a energia interna como função de estado. A formulação \"q e w são funções de estado porque aparecem na soma\" é um erro comum."
+    explanation: "Incorreto. Primeira lei e balanço de energia: ΔU = q + w, com a energia interna como função de estado. A formulação \"q e w são funções de estado porque aparecem na soma\" é um erro comum."
 
-  - id: qui-fisico-quimica-termodinamica-primeira-lei-g06
+  - id: qui-fisico-quimica-termodinamica-primeira-lei-g08
     type: multiple_choice
     difficulty: easy
     skills: [qui-fisico-quimica-termodinamica-primeira-lei]
     statement: "Em relação a Trabalho de expansão, qual afirmação está correta?"
     options:
       - { id: a, text: "H = U + PV, igual ao calor trocado a pressão constante" }
-      - { id: b, text: "razão entre calor trocado e variação de temperatura, a volume ou a pressão constante" }
-      - { id: c, text: "trabalho positivo na expansão porque o volume aumenta" }
-      - { id: d, text: "w = -P_ext ΔV, negativo quando o sistema se expande" }
-    answer: d
+      - { id: b, text: "trabalho positivo na expansão porque o volume aumenta" }
+      - { id: c, text: "w = -P_ext ΔV, negativo quando o sistema se expande" }
+      - { id: d, text: "razão entre calor trocado e variação de temperatura, a volume ou a pressão constante" }
+    answer: c
     explanation: "Trabalho de expansão: w = -P_ext ΔV, negativo quando o sistema se expande."
 
-  - id: qui-fisico-quimica-termodinamica-primeira-lei-g07
+  - id: qui-fisico-quimica-termodinamica-primeira-lei-g09
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-primeira-lei]
@@ -179,39 +204,18 @@ questions:
     answer: true
     explanation: "Correto. Trabalho de expansão: w = -P_ext ΔV, negativo quando o sistema se expande."
 
-  - id: qui-fisico-quimica-termodinamica-primeira-lei-g08
+  - id: qui-fisico-quimica-termodinamica-primeira-lei-g10
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-primeira-lei]
     statement: "Qual conceito corresponde à descrição: w = -P_ext ΔV, negativo quando o sistema se expande?"
     options:
-      - { id: a, text: "Entalpia" }
-      - { id: b, text: "Primeira lei" }
-      - { id: c, text: "Trabalho de expansão" }
+      - { id: a, text: "Trabalho de expansão" }
+      - { id: b, text: "Entalpia" }
+      - { id: c, text: "Primeira lei e balanço de energia" }
       - { id: d, text: "Capacidade calorífica" }
-    answer: c
-    explanation: "A descrição corresponde a Trabalho de expansão: w = -P_ext ΔV, negativo quando o sistema se expande."
-
-  - id: qui-fisico-quimica-termodinamica-primeira-lei-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-primeira-lei]
-    statement: "Trabalho de expansão: trabalho positivo na expansão porque o volume aumenta."
-    answer: false
-    explanation: "Incorreto. Trabalho de expansão: w = -P_ext ΔV, negativo quando o sistema se expande. A formulação \"trabalho positivo na expansão porque o volume aumenta\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-primeira-lei-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-fisico-quimica-termodinamica-primeira-lei]
-    statement: "Em relação a Entalpia, qual afirmação está correta?"
-    options:
-      - { id: a, text: "H = U + PV, igual ao calor trocado a pressão constante" }
-      - { id: b, text: "razão entre calor trocado e variação de temperatura, a volume ou a pressão constante" }
-      - { id: c, text: "energia interna menos o trabalho elétrico" }
-      - { id: d, text: "ΔU = q + w, com a energia interna como função de estado" }
     answer: a
-    explanation: "Entalpia: H = U + PV, igual ao calor trocado a pressão constante."
+    explanation: "A descrição corresponde a Trabalho de expansão: w = -P_ext ΔV, negativo quando o sistema se expande."
 
   - id: qui-fisico-quimica-termodinamica-hess-g01
     type: numeric
@@ -224,101 +228,98 @@ questions:
     explanation: "Pela lei de Hess, ΔH(A -> C) = ΔH(A -> B) + ΔH(B -> C) = -85 + -56 = -141 kJ."
 
   - id: qui-fisico-quimica-termodinamica-hess-g02
-    type: multiple_choice
-    difficulty: medium
+    type: numeric
+    difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-hess]
-    statement: "Em relação a Lei de Hess, qual afirmação está correta?"
-    options:
-      - { id: a, text: "variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão" }
-      - { id: b, text: "a entalpia total depende apenas dos estados inicial e final, somando-se as etapas" }
-      - { id: c, text: "a entalpia depende do caminho e das etapas intermediárias" }
-      - { id: d, text: "variação de entalpia na queima completa de 1 mol da substância" }
-    answer: b
-    explanation: "Lei de Hess: a entalpia total depende apenas dos estados inicial e final, somando-se as etapas."
+    statement: "Dados ΔHf°(CO2) = -393,5 kJ/mol, ΔHf°(H2O gasosa) = -241,8 kJ/mol e ΔHf°(CH4) = -74,8 kJ/mol, qual é o ΔH° da combustão CH4 + 2 O2 → CO2 + 2 H2O, em kJ/mol? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: -802,3
+    explanation: "ΔH° = ΣΔHf(produtos) − ΣΔHf(reagentes) = -393,5 + 2 × (-241,8) − (-74,8) = -802,3 kJ/mol."
 
   - id: qui-fisico-quimica-termodinamica-hess-g03
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-hess]
-    statement: "Lei de Hess: a entalpia total depende apenas dos estados inicial e final, somando-se as etapas."
+    statement: "A entalpia de formação de um elemento em sua forma mais estável é zero por definição."
     answer: true
-    explanation: "Correto. Lei de Hess: a entalpia total depende apenas dos estados inicial e final, somando-se as etapas."
+    explanation: "A entalpia de formação é definida a partir dos elementos na forma padrão, então para eles próprios ΔHf° = 0, como no O2(g)."
 
   - id: qui-fisico-quimica-termodinamica-hess-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-hess]
+    statement: "Em relação a Lei de Hess em termoquímica, qual afirmação está correta?"
+    options:
+      - { id: a, text: "a entalpia total depende apenas dos estados inicial e final, somando-se as etapas" }
+      - { id: b, text: "variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão" }
+      - { id: c, text: "variação de entalpia na queima completa de 1 mol da substância" }
+      - { id: d, text: "a entalpia depende do caminho e das etapas intermediárias" }
+    answer: a
+    explanation: "Lei de Hess em termoquímica: a entalpia total depende apenas dos estados inicial e final, somando-se as etapas."
+
+  - id: qui-fisico-quimica-termodinamica-hess-g05
+    type: true_false
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-hess]
+    statement: "Lei de Hess em termoquímica: a entalpia total depende apenas dos estados inicial e final, somando-se as etapas."
+    answer: true
+    explanation: "Correto. Lei de Hess em termoquímica: a entalpia total depende apenas dos estados inicial e final, somando-se as etapas."
+
+  - id: qui-fisico-quimica-termodinamica-hess-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-hess]
     statement: "Qual conceito corresponde à descrição: a entalpia total depende apenas dos estados inicial e final, somando-se as etapas?"
     options:
-      - { id: a, text: "Lei de Hess" }
-      - { id: b, text: "Entalpia de combustão" }
-      - { id: c, text: "Entalpia de ligação" }
-      - { id: d, text: "Entalpia de formação" }
-    answer: a
-    explanation: "A descrição corresponde a Lei de Hess: a entalpia total depende apenas dos estados inicial e final, somando-se as etapas."
-
-  - id: qui-fisico-quimica-termodinamica-hess-g05
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-hess]
-    statement: "Lei de Hess: a entalpia depende do caminho e das etapas intermediárias."
-    answer: false
-    explanation: "Incorreto. Lei de Hess: a entalpia total depende apenas dos estados inicial e final, somando-se as etapas. A formulação \"a entalpia depende do caminho e das etapas intermediárias\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-hess-g06
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-hess]
-    statement: "Em relação a Entalpia de formação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "variação de entalpia na queima completa de 1 mol da substância" }
-      - { id: b, text: "calor liberado na combustão completa de 1 mol" }
-      - { id: c, text: "variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão" }
-      - { id: d, text: "energia média para quebrar 1 mol de ligações no estado gasoso" }
+      - { id: a, text: "Entalpia de combustão" }
+      - { id: b, text: "Entalpia padrão de formação" }
+      - { id: c, text: "Lei de Hess em termoquímica" }
+      - { id: d, text: "Entalpia de ligação" }
     answer: c
-    explanation: "Entalpia de formação: variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão."
+    explanation: "A descrição corresponde a Lei de Hess em termoquímica: a entalpia total depende apenas dos estados inicial e final, somando-se as etapas."
 
   - id: qui-fisico-quimica-termodinamica-hess-g07
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-hess]
-    statement: "Entalpia de formação: variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão."
-    answer: true
-    explanation: "Correto. Entalpia de formação: variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão."
+    statement: "Lei de Hess em termoquímica: a entalpia depende do caminho e das etapas intermediárias."
+    answer: false
+    explanation: "Incorreto. Lei de Hess em termoquímica: a entalpia total depende apenas dos estados inicial e final, somando-se as etapas. A formulação \"a entalpia depende do caminho e das etapas intermediárias\" é um erro comum."
 
   - id: qui-fisico-quimica-termodinamica-hess-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-hess]
+    statement: "Em relação a Entalpia padrão de formação, qual afirmação está correta?"
+    options:
+      - { id: a, text: "energia média para quebrar 1 mol de ligações no estado gasoso" }
+      - { id: b, text: "variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão" }
+      - { id: c, text: "variação de entalpia na queima completa de 1 mol da substância" }
+      - { id: d, text: "calor liberado na combustão completa de 1 mol" }
+    answer: b
+    explanation: "Entalpia padrão de formação: variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão."
+
+  - id: qui-fisico-quimica-termodinamica-hess-g09
+    type: true_false
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-hess]
+    statement: "Entalpia padrão de formação: variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão."
+    answer: true
+    explanation: "Correto. Entalpia padrão de formação: variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão."
+
+  - id: qui-fisico-quimica-termodinamica-hess-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-hess]
     statement: "Qual conceito corresponde à descrição: variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão?"
     options:
-      - { id: a, text: "Entalpia de ligação" }
-      - { id: b, text: "Entalpia de formação" }
-      - { id: c, text: "Entalpia de combustão" }
-      - { id: d, text: "Lei de Hess" }
-    answer: b
-    explanation: "A descrição corresponde a Entalpia de formação: variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão."
-
-  - id: qui-fisico-quimica-termodinamica-hess-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-hess]
-    statement: "Entalpia de formação: calor liberado na combustão completa de 1 mol."
-    answer: false
-    explanation: "Incorreto. Entalpia de formação: variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão. A formulação \"calor liberado na combustão completa de 1 mol\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-hess-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-hess]
-    statement: "Em relação a Entalpia de combustão, qual afirmação está correta?"
-    options:
-      - { id: a, text: "energia média para quebrar 1 mol de ligações no estado gasoso" }
-      - { id: b, text: "a entalpia total depende apenas dos estados inicial e final, somando-se as etapas" }
-      - { id: c, text: "variação de entalpia na queima completa de 1 mol da substância" }
-      - { id: d, text: "energia de formação do CO2 a partir do carbono" }
+      - { id: a, text: "Entalpia de combustão" }
+      - { id: b, text: "Entalpia de ligação" }
+      - { id: c, text: "Entalpia padrão de formação" }
+      - { id: d, text: "Lei de Hess em termoquímica" }
     answer: c
-    explanation: "Entalpia de combustão: variação de entalpia na queima completa de 1 mol da substância."
+    explanation: "A descrição corresponde a Entalpia padrão de formação: variação de entalpia ao formar 1 mol da substância a partir dos elementos na forma padrão."
 
   - id: qui-fisico-quimica-termodinamica-segunda-lei-g01
     type: numeric
@@ -331,101 +332,103 @@ questions:
     explanation: "ΔS = q_rev / T = 500 / 500 = 1 J/K."
 
   - id: qui-fisico-quimica-termodinamica-segunda-lei-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-segunda-lei]
+    statement: "A fusão de 1 mol de uma substância consome 12000 J de calor a 373 K, de forma reversível. Qual é a variação de entropia, em J/K? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 32,172
+    explanation: "ΔS = q_rev / T = 12000 / 373 = 32,172 J/K."
+
+  - id: qui-fisico-quimica-termodinamica-segunda-lei-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-segunda-lei]
+    statement: "Em um sistema isolado (sem troca de calor nem trabalho), qual processo é espontâneo?"
+    options:
+      - { id: a, text: "aquele em que a entalpia do sistema diminui" }
+      - { id: b, text: "qualquer processo com ΔG = 0" }
+      - { id: c, text: "aquele em que a entropia do sistema aumenta" }
+      - { id: d, text: "aquele em que a entropia do sistema diminui" }
+    answer: c
+    explanation: "No sistema isolado não há troca, então a segunda lei exige ΔS ≥ 0: o processo espontâneo é o de aumento de entropia. Critérios com entalpia ou Gibbs valem para outras condições (T e P constantes, por exemplo)."
+
+  - id: qui-fisico-quimica-termodinamica-segunda-lei-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-segunda-lei]
-    statement: "Em relação a Entropia, qual afirmação está correta?"
+    statement: "Em relação a Entropia como função de estado, qual afirmação está correta?"
     options:
-      - { id: a, text: "aumento ao misturar gases ou líquidos ideais" }
-      - { id: b, text: "ΔS do universo é maior ou igual a zero, com igualdade no processo reversível" }
-      - { id: c, text: "quantidade de calor armazenada no sistema" }
-      - { id: d, text: "medida da dispersão de energia, função de estado com S = k ln W" }
-    answer: d
-    explanation: "Entropia: medida da dispersão de energia, função de estado com S = k ln W."
+      - { id: a, text: "medida da dispersão de energia, função de estado com S = k ln W" }
+      - { id: b, text: "quantidade de calor armazenada no sistema" }
+      - { id: c, text: "ΔS do universo é maior ou igual a zero, com igualdade no processo reversível" }
+      - { id: d, text: "aumento ao misturar gases ou líquidos ideais" }
+    answer: a
+    explanation: "Entropia como função de estado: medida da dispersão de energia, função de estado com S = k ln W."
 
-  - id: qui-fisico-quimica-termodinamica-segunda-lei-g03
+  - id: qui-fisico-quimica-termodinamica-segunda-lei-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-segunda-lei]
-    statement: "Entropia: medida da dispersão de energia, função de estado com S = k ln W."
+    statement: "Entropia como função de estado: medida da dispersão de energia, função de estado com S = k ln W."
     answer: true
-    explanation: "Correto. Entropia: medida da dispersão de energia, função de estado com S = k ln W."
+    explanation: "Correto. Entropia como função de estado: medida da dispersão de energia, função de estado com S = k ln W."
 
-  - id: qui-fisico-quimica-termodinamica-segunda-lei-g04
+  - id: qui-fisico-quimica-termodinamica-segunda-lei-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-segunda-lei]
     statement: "Qual conceito corresponde à descrição: medida da dispersão de energia, função de estado com S = k ln W?"
     options:
-      - { id: a, text: "Entropia" }
-      - { id: b, text: "Segunda lei" }
-      - { id: c, text: "Entropia de mistura" }
+      - { id: a, text: "Entropia de mistura" }
+      - { id: b, text: "Entropia como função de estado" }
+      - { id: c, text: "Segunda lei e entropia do universo" }
       - { id: d, text: "Terceira lei" }
-    answer: a
-    explanation: "A descrição corresponde a Entropia: medida da dispersão de energia, função de estado com S = k ln W."
-
-  - id: qui-fisico-quimica-termodinamica-segunda-lei-g05
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-segunda-lei]
-    statement: "Entropia: quantidade de calor armazenada no sistema."
-    answer: false
-    explanation: "Incorreto. Entropia: medida da dispersão de energia, função de estado com S = k ln W. A formulação \"quantidade de calor armazenada no sistema\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-segunda-lei-g06
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-segunda-lei]
-    statement: "Em relação a Segunda lei, qual afirmação está correta?"
-    options:
-      - { id: a, text: "aumento ao misturar gases ou líquidos ideais" }
-      - { id: b, text: "ΔS do universo é maior ou igual a zero, com igualdade no processo reversível" }
-      - { id: c, text: "ΔS do universo é sempre negativa em processo espontâneo" }
-      - { id: d, text: "a entropia tende a zero quando T tende a 0 K em cristal perfeito" }
     answer: b
-    explanation: "Segunda lei: ΔS do universo é maior ou igual a zero, com igualdade no processo reversível."
+    explanation: "A descrição corresponde a Entropia como função de estado: medida da dispersão de energia, função de estado com S = k ln W."
 
   - id: qui-fisico-quimica-termodinamica-segunda-lei-g07
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-segunda-lei]
-    statement: "Segunda lei: ΔS do universo é maior ou igual a zero, com igualdade no processo reversível."
-    answer: true
-    explanation: "Correto. Segunda lei: ΔS do universo é maior ou igual a zero, com igualdade no processo reversível."
+    statement: "Entropia como função de estado: quantidade de calor armazenada no sistema."
+    answer: false
+    explanation: "Incorreto. Entropia como função de estado: medida da dispersão de energia, função de estado com S = k ln W. A formulação \"quantidade de calor armazenada no sistema\" é um erro comum."
 
   - id: qui-fisico-quimica-termodinamica-segunda-lei-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-segunda-lei]
+    statement: "Em relação a Segunda lei e entropia do universo, qual afirmação está correta?"
+    options:
+      - { id: a, text: "ΔS do universo é maior ou igual a zero, com igualdade no processo reversível" }
+      - { id: b, text: "aumento ao misturar gases ou líquidos ideais" }
+      - { id: c, text: "ΔS do universo é sempre negativa em processo espontâneo" }
+      - { id: d, text: "a entropia tende a zero quando T tende a 0 K em cristal perfeito" }
+    answer: a
+    explanation: "Segunda lei e entropia do universo: ΔS do universo é maior ou igual a zero, com igualdade no processo reversível."
+
+  - id: qui-fisico-quimica-termodinamica-segunda-lei-g09
+    type: true_false
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-segunda-lei]
+    statement: "Segunda lei e entropia do universo: ΔS do universo é maior ou igual a zero, com igualdade no processo reversível."
+    answer: true
+    explanation: "Correto. Segunda lei e entropia do universo: ΔS do universo é maior ou igual a zero, com igualdade no processo reversível."
+
+  - id: qui-fisico-quimica-termodinamica-segunda-lei-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-segunda-lei]
     statement: "Qual conceito corresponde à descrição: ΔS do universo é maior ou igual a zero, com igualdade no processo reversível?"
     options:
-      - { id: a, text: "Segunda lei" }
-      - { id: b, text: "Entropia de mistura" }
-      - { id: c, text: "Entropia" }
-      - { id: d, text: "Terceira lei" }
+      - { id: a, text: "Segunda lei e entropia do universo" }
+      - { id: b, text: "Terceira lei" }
+      - { id: c, text: "Entropia de mistura" }
+      - { id: d, text: "Entropia como função de estado" }
     answer: a
-    explanation: "A descrição corresponde a Segunda lei: ΔS do universo é maior ou igual a zero, com igualdade no processo reversível."
-
-  - id: qui-fisico-quimica-termodinamica-segunda-lei-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-segunda-lei]
-    statement: "Segunda lei: ΔS do universo é sempre negativa em processo espontâneo."
-    answer: false
-    explanation: "Incorreto. Segunda lei: ΔS do universo é maior ou igual a zero, com igualdade no processo reversível. A formulação \"ΔS do universo é sempre negativa em processo espontâneo\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-segunda-lei-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-segunda-lei]
-    statement: "Em relação a Entropia de mistura, qual afirmação está correta?"
-    options:
-      - { id: a, text: "aumento ao misturar gases ou líquidos ideais" }
-      - { id: b, text: "medida da dispersão de energia, função de estado com S = k ln W" }
-      - { id: c, text: "a entropia tende a zero quando T tende a 0 K em cristal perfeito" }
-      - { id: d, text: "diminuição ao misturar substâncias diferentes" }
-    answer: a
-    explanation: "Entropia de mistura: aumento ao misturar gases ou líquidos ideais."
+    explanation: "A descrição corresponde a Segunda lei e entropia do universo: ΔS do universo é maior ou igual a zero, com igualdade no processo reversível."
 
   - id: qui-fisico-quimica-termodinamica-gibbs-g01
     type: numeric
@@ -438,19 +441,42 @@ questions:
     explanation: "ΔG = ΔH - TΔS = -99 - 300 × 40/1000 = -99 - 12 = -111 kJ."
 
   - id: qui-fisico-quimica-termodinamica-gibbs-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-gibbs]
+    statement: "Uma reação tem ΔH = -40 kJ e ΔS = -125 J/K, ambos com o mesmo sinal. Qual é a temperatura de inversão, em K, em que ΔG = 0? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 320
+    explanation: "ΔG = ΔH − TΔS = 0 → T = ΔH/ΔS = -40000 J / -125 J/K = 320 K."
+
+  - id: qui-fisico-quimica-termodinamica-gibbs-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-gibbs]
+    statement: "Para uma reação com ΔH > 0 e ΔS > 0, em que faixa de temperatura ela é espontânea?"
+    options:
+      - { id: a, text: "abaixo de T = ΔH/ΔS" }
+      - { id: b, text: "acima de T = ΔH/ΔS" }
+      - { id: c, text: "em nenhuma temperatura" }
+      - { id: d, text: "em qualquer temperatura" }
+    answer: b
+    explanation: "ΔG = ΔH − TΔS: com os dois termos positivos, o termo −TΔS só supera ΔH quando T > ΔH/ΔS. Abaixo disso, ΔG > 0 e a reação não é espontânea."
+
+  - id: qui-fisico-quimica-termodinamica-gibbs-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-gibbs]
     statement: "Em relação a Energia de Gibbs, qual afirmação está correta?"
     options:
-      - { id: a, text: "temperatura em que ΔG = 0 e o sinal muda, com T = ΔH/ΔS" }
-      - { id: b, text: "ΔG < 0 para processo espontâneo a T e P constantes" }
-      - { id: c, text: "grandeza que sempre aumenta em processo espontâneo" }
+      - { id: a, text: "grandeza que sempre aumenta em processo espontâneo" }
+      - { id: b, text: "temperatura em que ΔG = 0 e o sinal muda, com T = ΔH/ΔS" }
+      - { id: c, text: "ΔG < 0 para processo espontâneo a T e P constantes" }
       - { id: d, text: "G = H - TS, cuja variação negativa indica espontaneidade a T e P constantes" }
     answer: d
     explanation: "Energia de Gibbs: G = H - TS, cuja variação negativa indica espontaneidade a T e P constantes."
 
-  - id: qui-fisico-quimica-termodinamica-gibbs-g03
+  - id: qui-fisico-quimica-termodinamica-gibbs-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-gibbs]
@@ -458,20 +484,20 @@ questions:
     answer: true
     explanation: "Correto. Energia de Gibbs: G = H - TS, cuja variação negativa indica espontaneidade a T e P constantes."
 
-  - id: qui-fisico-quimica-termodinamica-gibbs-g04
+  - id: qui-fisico-quimica-termodinamica-gibbs-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-gibbs]
     statement: "Qual conceito corresponde à descrição: G = H - TS, cuja variação negativa indica espontaneidade a T e P constantes?"
     options:
-      - { id: a, text: "Espontaneidade" }
-      - { id: b, text: "Relação com a constante de equilíbrio" }
-      - { id: c, text: "Temperatura de inversão" }
-      - { id: d, text: "Energia de Gibbs" }
-    answer: d
+      - { id: a, text: "Energia de Gibbs" }
+      - { id: b, text: "Espontaneidade" }
+      - { id: c, text: "Relação com a constante de equilíbrio" }
+      - { id: d, text: "Temperatura de inversão" }
+    answer: a
     explanation: "A descrição corresponde a Energia de Gibbs: G = H - TS, cuja variação negativa indica espontaneidade a T e P constantes."
 
-  - id: qui-fisico-quimica-termodinamica-gibbs-g05
+  - id: qui-fisico-quimica-termodinamica-gibbs-g07
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-gibbs]
@@ -479,20 +505,20 @@ questions:
     answer: false
     explanation: "Incorreto. Energia de Gibbs: G = H - TS, cuja variação negativa indica espontaneidade a T e P constantes. A formulação \"grandeza que sempre aumenta em processo espontâneo\" é um erro comum."
 
-  - id: qui-fisico-quimica-termodinamica-gibbs-g06
+  - id: qui-fisico-quimica-termodinamica-gibbs-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-gibbs]
     statement: "Em relação a Espontaneidade, qual afirmação está correta?"
     options:
-      - { id: a, text: "ΔG < 0 para processo espontâneo a T e P constantes" }
-      - { id: b, text: "ΔG < 0 indica reação infinitamente rápida, independente da cinética" }
-      - { id: c, text: "ΔG° = -RT ln K no equilíbrio" }
+      - { id: a, text: "ΔG° = -RT ln K no equilíbrio" }
+      - { id: b, text: "ΔG < 0 para processo espontâneo a T e P constantes" }
+      - { id: c, text: "ΔG < 0 indica reação infinitamente rápida, independente da cinética" }
       - { id: d, text: "temperatura em que ΔG = 0 e o sinal muda, com T = ΔH/ΔS" }
-    answer: a
+    answer: b
     explanation: "Espontaneidade: ΔG < 0 para processo espontâneo a T e P constantes."
 
-  - id: qui-fisico-quimica-termodinamica-gibbs-g07
+  - id: qui-fisico-quimica-termodinamica-gibbs-g09
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-gibbs]
@@ -500,96 +526,106 @@ questions:
     answer: true
     explanation: "Correto. Espontaneidade: ΔG < 0 para processo espontâneo a T e P constantes."
 
-  - id: qui-fisico-quimica-termodinamica-gibbs-g08
+  - id: qui-fisico-quimica-termodinamica-gibbs-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-gibbs]
     statement: "Qual conceito corresponde à descrição: ΔG < 0 para processo espontâneo a T e P constantes?"
     options:
       - { id: a, text: "Relação com a constante de equilíbrio" }
-      - { id: b, text: "Espontaneidade" }
+      - { id: b, text: "Temperatura de inversão" }
       - { id: c, text: "Energia de Gibbs" }
-      - { id: d, text: "Temperatura de inversão" }
-    answer: b
+      - { id: d, text: "Espontaneidade" }
+    answer: d
     explanation: "A descrição corresponde a Espontaneidade: ΔG < 0 para processo espontâneo a T e P constantes."
 
-  - id: qui-fisico-quimica-termodinamica-gibbs-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-gibbs]
-    statement: "Espontaneidade: ΔG < 0 indica reação infinitamente rápida, independente da cinética."
-    answer: false
-    explanation: "Incorreto. Espontaneidade: ΔG < 0 para processo espontâneo a T e P constantes. A formulação \"ΔG < 0 indica reação infinitamente rápida, independente da cinética\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-gibbs-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-gibbs]
-    statement: "Em relação a Temperatura de inversão, qual afirmação está correta?"
-    options:
-      - { id: a, text: "G = H - TS, cuja variação negativa indica espontaneidade a T e P constantes" }
-      - { id: b, text: "ΔG° = -RT ln K no equilíbrio" }
-      - { id: c, text: "temperatura em que a entalpia se anula para sempre" }
-      - { id: d, text: "temperatura em que ΔG = 0 e o sinal muda, com T = ΔH/ΔS" }
-    answer: d
-    explanation: "Temperatura de inversão: temperatura em que ΔG = 0 e o sinal muda, com T = ΔH/ΔS."
-
   - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g01
-    type: multiple_choice
-    difficulty: medium
+    type: numeric
+    difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-potenciais-quimicos]
-    statement: "Em relação a Potencial químico, qual afirmação está correta?"
-    options:
-      - { id: a, text: "energia total do sistema dividida pela massa" }
-      - { id: b, text: "o potencial químico cresce com o logaritmo da atividade da espécie" }
-      - { id: c, text: "derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape" }
-      - { id: d, text: "igualdade dos potenciais químicos de cada espécie entre as fases" }
-    answer: c
-    explanation: "Potencial químico: derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape."
+    statement: "A atividade de uma espécie passa de a1 para a2, com a2/a1 = 10, a T = 298 K (R = 8,314 J/(mol·K)). Qual é a variação do potencial químico, em kJ/mol? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 5,705
+    explanation: "Δμ = RT ln(a2/a1) = 8,314 × 298 × ln(10) = 5,705 kJ/mol."
 
   - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-potenciais-quimicos]
+    statement: "No equilíbrio líquido-vapor de uma substância pura, qual igualdade é a condição termodinâmica correta?"
+    options:
+      - { id: a, text: "S(líquido) = S(vapor)" }
+      - { id: b, text: "V(líquido) = V(vapor)" }
+      - { id: c, text: "H(líquido) = H(vapor)" }
+      - { id: d, text: "μ(líquido) = μ(vapor)" }
+    answer: d
+    explanation: "O equilíbrio material exige igualdade de potenciais químicos de cada espécie nas fases; entalpia, entropia e volume molar diferem entre líquido e vapor."
+
+  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g03
+    type: true_false
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-potenciais-quimicos]
+    statement: "A temperatura constante, o potencial químico de uma fase condensada varia com a pressão segundo dμ = V dP."
+    answer: true
+    explanation: "Da relação fundamental dμ = −S dT + V dP; a T constante, sobra dμ = V dP. Como o volume molar do líquido é pequeno, μ varia pouco com a pressão."
+
+  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-potenciais-quimicos]
+    statement: "Em relação a Potencial químico de uma espécie, qual afirmação está correta?"
+    options:
+      - { id: a, text: "igualdade dos potenciais químicos de cada espécie entre as fases" }
+      - { id: b, text: "energia total do sistema dividida pela massa" }
+      - { id: c, text: "derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape" }
+      - { id: d, text: "o potencial químico cresce com o logaritmo da atividade da espécie" }
+    answer: c
+    explanation: "Potencial químico de uma espécie: derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape."
+
+  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-potenciais-quimicos]
-    statement: "Potencial químico: derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape."
+    statement: "Potencial químico de uma espécie: derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape."
     answer: true
-    explanation: "Correto. Potencial químico: derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape."
+    explanation: "Correto. Potencial químico de uma espécie: derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape."
 
-  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g03
+  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-potenciais-quimicos]
     statement: "Qual conceito corresponde à descrição: derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape?"
     options:
-      - { id: a, text: "Condição de equilíbrio material" }
-      - { id: b, text: "Dependência da atividade" }
+      - { id: a, text: "Potencial químico de uma espécie" }
+      - { id: b, text: "Condição de equilíbrio material" }
       - { id: c, text: "Efeito da pressão" }
-      - { id: d, text: "Potencial químico" }
-    answer: d
-    explanation: "A descrição corresponde a Potencial químico: derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape."
+      - { id: d, text: "Dependência da atividade" }
+    answer: a
+    explanation: "A descrição corresponde a Potencial químico de uma espécie: derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape."
 
-  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g04
+  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g07
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-potenciais-quimicos]
-    statement: "Potencial químico: energia total do sistema dividida pela massa."
+    statement: "Potencial químico de uma espécie: energia total do sistema dividida pela massa."
     answer: false
-    explanation: "Incorreto. Potencial químico: derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape. A formulação \"energia total do sistema dividida pela massa\" é um erro comum."
+    explanation: "Incorreto. Potencial químico de uma espécie: derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape. A formulação \"energia total do sistema dividida pela massa\" é um erro comum."
 
-  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g05
+  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-potenciais-quimicos]
     statement: "Em relação a Condição de equilíbrio material, qual afirmação está correta?"
     options:
       - { id: a, text: "o potencial químico cresce com o logaritmo da atividade da espécie" }
-      - { id: b, text: "igualdade dos potenciais químicos de cada espécie entre as fases" }
+      - { id: b, text: "dμ = V dP a temperatura constante, com o volume parcial molar" }
       - { id: c, text: "igualdade das concentrações em todas as fases" }
-      - { id: d, text: "dμ = V dP a temperatura constante, com o volume parcial molar" }
-    answer: b
+      - { id: d, text: "igualdade dos potenciais químicos de cada espécie entre as fases" }
+    answer: d
     explanation: "Condição de equilíbrio material: igualdade dos potenciais químicos de cada espécie entre as fases."
 
-  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g06
+  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g09
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-potenciais-quimicos]
@@ -597,62 +633,66 @@ questions:
     answer: true
     explanation: "Correto. Condição de equilíbrio material: igualdade dos potenciais químicos de cada espécie entre as fases."
 
-  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g07
+  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-potenciais-quimicos]
     statement: "Qual conceito corresponde à descrição: igualdade dos potenciais químicos de cada espécie entre as fases?"
     options:
-      - { id: a, text: "Potencial químico" }
-      - { id: b, text: "Condição de equilíbrio material" }
-      - { id: c, text: "Efeito da pressão" }
-      - { id: d, text: "Dependência da atividade" }
-    answer: b
+      - { id: a, text: "Dependência da atividade" }
+      - { id: b, text: "Efeito da pressão" }
+      - { id: c, text: "Potencial químico de uma espécie" }
+      - { id: d, text: "Condição de equilíbrio material" }
+    answer: d
     explanation: "A descrição corresponde a Condição de equilíbrio material: igualdade dos potenciais químicos de cada espécie entre as fases."
 
-  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-potenciais-quimicos]
-    statement: "Condição de equilíbrio material: igualdade das concentrações em todas as fases."
-    answer: false
-    explanation: "Incorreto. Condição de equilíbrio material: igualdade dos potenciais químicos de cada espécie entre as fases. A formulação \"igualdade das concentrações em todas as fases\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-potenciais-quimicos]
-    statement: "Em relação a Dependência da atividade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "o potencial químico independe da concentração da espécie" }
-      - { id: b, text: "o potencial químico cresce com o logaritmo da atividade da espécie" }
-      - { id: c, text: "derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape" }
-      - { id: d, text: "dμ = V dP a temperatura constante, com o volume parcial molar" }
-    answer: b
-    explanation: "Dependência da atividade: o potencial químico cresce com o logaritmo da atividade da espécie."
-
-  - id: qui-fisico-quimica-termodinamica-potenciais-quimicos-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-potenciais-quimicos]
-    statement: "Dependência da atividade: o potencial químico cresce com o logaritmo da atividade da espécie."
-    answer: true
-    explanation: "Correto. Dependência da atividade: o potencial químico cresce com o logaritmo da atividade da espécie."
-
   - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-equilibrio-fases]
+    statement: "Para o sistema “sal sólido em equilíbrio com solução saturada” (C = 2 componentes e P = 3 fases), quantos graus de liberdade prevê a regra das fases de Gibbs, F = C − P + 2? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "F = C − P + 2 = 2 − 3 + 2 = 1."
+
+  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-equilibrio-fases]
+    statement: "Em um sistema binário a 100 mol no total, a fase líquida tem x = 0,3, a fase vapor tem y = 0,8 e a composição global é z = 0,55. Pela regra da alavanca, quantos mols estão na fase líquida? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "n_líq / n_total = (y − z)/(y − x) = (0,8 − 0,55)/(0,8 − 0,3); n_líq = 0,5 × 100 = 50 mol."
+
+  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-equilibrio-fases]
+    statement: "Por que uma mistura azeotrópica não pode ser separada completamente por destilação simples?"
+    options:
+      - { id: a, text: "porque o azeótropo tem apenas um componente volátil" }
+      - { id: b, text: "porque vapor e líquido têm a mesma composição no azeótropo" }
+      - { id: c, text: "porque a mistura ferve sempre exatamente a 100 °C" }
+      - { id: d, text: "porque a destilação só funciona com substâncias sólidas" }
+    answer: b
+    explanation: "No azeótropo as composições das fases se igualam, então a vaporização não enriquece o vapor em um dos componentes; é preciso outro método, como destilação azeotrópica ou extração."
+
+  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-equilibrio-fases]
     statement: "Em relação a Regra das fases de Gibbs, qual afirmação está correta?"
     options:
-      - { id: a, text: "mistura cuja composição do vapor iguala a do líquido, sem separação por destilação simples" }
-      - { id: b, text: "relaciona as frações das fases às distâncias no diagrama binário" }
-      - { id: c, text: "F = C + P - 2 porque cada fase adiciona graus de liberdade" }
-      - { id: d, text: "F = C - P + 2 para sistemas não restritos" }
-    answer: d
+      - { id: a, text: "F = C - P + 2 para sistemas não restritos" }
+      - { id: b, text: "F = C + P - 2 porque cada fase adiciona graus de liberdade" }
+      - { id: c, text: "relaciona as frações das fases às distâncias no diagrama binário" }
+      - { id: d, text: "mistura cuja composição do vapor iguala a do líquido, sem separação por destilação simples" }
+    answer: a
     explanation: "Regra das fases de Gibbs: F = C - P + 2 para sistemas não restritos."
 
-  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g02
+  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-equilibrio-fases]
@@ -660,20 +700,20 @@ questions:
     answer: true
     explanation: "Correto. Regra das fases de Gibbs: F = C - P + 2 para sistemas não restritos."
 
-  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g03
+  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-equilibrio-fases]
     statement: "Qual conceito corresponde à descrição: F = C - P + 2 para sistemas não restritos?"
     options:
-      - { id: a, text: "Azeótropo" }
+      - { id: a, text: "Equilíbrio líquido-vapor" }
       - { id: b, text: "Regra das fases de Gibbs" }
       - { id: c, text: "Regra da alavanca" }
-      - { id: d, text: "Equilíbrio líquido-vapor" }
+      - { id: d, text: "Azeótropo" }
     answer: b
     explanation: "A descrição corresponde a Regra das fases de Gibbs: F = C - P + 2 para sistemas não restritos."
 
-  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g04
+  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g07
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-equilibrio-fases]
@@ -681,20 +721,20 @@ questions:
     answer: false
     explanation: "Incorreto. Regra das fases de Gibbs: F = C - P + 2 para sistemas não restritos. A formulação \"F = C + P - 2 porque cada fase adiciona graus de liberdade\" é um erro comum."
 
-  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g05
+  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-equilibrio-fases]
     statement: "Em relação a Regra da alavanca, qual afirmação está correta?"
     options:
-      - { id: a, text: "igualdade dos potenciais químicos entre as fases líquida e vapor" }
-      - { id: b, text: "regra que determina a temperatura de ebulição da mistura" }
+      - { id: a, text: "mistura cuja composição do vapor iguala a do líquido, sem separação por destilação simples" }
+      - { id: b, text: "igualdade dos potenciais químicos entre as fases líquida e vapor" }
       - { id: c, text: "relaciona as frações das fases às distâncias no diagrama binário" }
-      - { id: d, text: "mistura cuja composição do vapor iguala a do líquido, sem separação por destilação simples" }
+      - { id: d, text: "regra que determina a temperatura de ebulição da mistura" }
     answer: c
     explanation: "Regra da alavanca: relaciona as frações das fases às distâncias no diagrama binário."
 
-  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g06
+  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g09
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-equilibrio-fases]
@@ -702,62 +742,56 @@ questions:
     answer: true
     explanation: "Correto. Regra da alavanca: relaciona as frações das fases às distâncias no diagrama binário."
 
-  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g07
+  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-equilibrio-fases]
     statement: "Qual conceito corresponde à descrição: relaciona as frações das fases às distâncias no diagrama binário?"
     options:
-      - { id: a, text: "Regra da alavanca" }
-      - { id: b, text: "Regra das fases de Gibbs" }
+      - { id: a, text: "Azeótropo" }
+      - { id: b, text: "Regra da alavanca" }
       - { id: c, text: "Equilíbrio líquido-vapor" }
-      - { id: d, text: "Azeótropo" }
-    answer: a
+      - { id: d, text: "Regra das fases de Gibbs" }
+    answer: b
     explanation: "A descrição corresponde a Regra da alavanca: relaciona as frações das fases às distâncias no diagrama binário."
 
-  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-equilibrio-fases]
-    statement: "Regra da alavanca: regra que determina a temperatura de ebulição da mistura."
-    answer: false
-    explanation: "Incorreto. Regra da alavanca: relaciona as frações das fases às distâncias no diagrama binário. A formulação \"regra que determina a temperatura de ebulição da mistura\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-equilibrio-fases]
-    statement: "Em relação a Azeótropo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "mistura cuja composição do vapor iguala a do líquido, sem separação por destilação simples" }
-      - { id: b, text: "F = C - P + 2 para sistemas não restritos" }
-      - { id: c, text: "mistura que sempre ferve exatamente a 100 °C" }
-      - { id: d, text: "igualdade dos potenciais químicos entre as fases líquida e vapor" }
-    answer: a
-    explanation: "Azeótropo: mistura cuja composição do vapor iguala a do líquido, sem separação por destilação simples."
-
-  - id: qui-fisico-quimica-termodinamica-equilibrio-fases-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-equilibrio-fases]
-    statement: "Azeótropo: mistura cuja composição do vapor iguala a do líquido, sem separação por destilação simples."
-    answer: true
-    explanation: "Correto. Azeótropo: mistura cuja composição do vapor iguala a do líquido, sem separação por destilação simples."
-
   - id: qui-fisico-quimica-termodinamica-solucoes-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-solucoes]
+    statement: "O solvente puro tem pressão de vapor de 100 mmHg. Em uma solução ideal com fração molar do solvente igual a 0,95, qual é a pressão parcial do solvente, em mmHg (lei de Raoult)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 95
+    explanation: "p = x_solvente × p° = 0,95 × 100 = 95 mmHg."
+
+  - id: qui-fisico-quimica-termodinamica-solucoes-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-solucoes]
+    statement: "A que se deve a elevação do ponto de ebulição de uma solução em relação ao solvente puro?"
+    options:
+      - { id: a, text: "à maior pressão de vapor da solução em qualquer temperatura" }
+      - { id: b, text: "à diminuição do potencial químico do solvente pela presença do soluto, exigindo maior temperatura para igualar o vapor" }
+      - { id: c, text: "à dissociação do solvente promovida pelo soluto" }
+      - { id: d, text: "ao aumento da entalpia de vaporização causado pelo soluto volátil" }
+    answer: b
+    explanation: "O soluto reduz a fração molar (e o potencial químico) do solvente na fase líquida; a curva de vapor cruza a do líquido a temperatura mais alta. É uma propriedade coligativa."
+
+  - id: qui-fisico-quimica-termodinamica-solucoes-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-solucoes]
     statement: "Em relação a Grandeza parcial molar, qual afirmação está correta?"
     options:
       - { id: a, text: "contribuição de um componente ao total em composição fixa" }
-      - { id: b, text: "propriedade da substância pura dividida pelo número de componentes" }
-      - { id: c, text: "pressão parcial proporcional à fração molar do solvente" }
-      - { id: d, text: "mistura com ΔH e ΔV próximos de zero e potencial químico dado pela lei de Raoult" }
+      - { id: b, text: "pressão parcial proporcional à fração molar do solvente" }
+      - { id: c, text: "mistura com ΔH e ΔV próximos de zero e potencial químico dado pela lei de Raoult" }
+      - { id: d, text: "propriedade da substância pura dividida pelo número de componentes" }
     answer: a
     explanation: "Grandeza parcial molar: contribuição de um componente ao total em composição fixa."
 
-  - id: qui-fisico-quimica-termodinamica-solucoes-g02
+  - id: qui-fisico-quimica-termodinamica-solucoes-g04
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-solucoes]
@@ -765,20 +799,20 @@ questions:
     answer: true
     explanation: "Correto. Grandeza parcial molar: contribuição de um componente ao total em composição fixa."
 
-  - id: qui-fisico-quimica-termodinamica-solucoes-g03
+  - id: qui-fisico-quimica-termodinamica-solucoes-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-solucoes]
     statement: "Qual conceito corresponde à descrição: contribuição de um componente ao total em composição fixa?"
     options:
-      - { id: a, text: "Grandeza parcial molar" }
-      - { id: b, text: "Propriedade coligativa" }
+      - { id: a, text: "Solução ideal" }
+      - { id: b, text: "Grandeza parcial molar" }
       - { id: c, text: "Lei de Raoult" }
-      - { id: d, text: "Solução ideal" }
-    answer: a
+      - { id: d, text: "Propriedade coligativa" }
+    answer: b
     explanation: "A descrição corresponde a Grandeza parcial molar: contribuição de um componente ao total em composição fixa."
 
-  - id: qui-fisico-quimica-termodinamica-solucoes-g04
+  - id: qui-fisico-quimica-termodinamica-solucoes-g06
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-solucoes]
@@ -786,20 +820,20 @@ questions:
     answer: false
     explanation: "Incorreto. Grandeza parcial molar: contribuição de um componente ao total em composição fixa. A formulação \"propriedade da substância pura dividida pelo número de componentes\" é um erro comum."
 
-  - id: qui-fisico-quimica-termodinamica-solucoes-g05
+  - id: qui-fisico-quimica-termodinamica-solucoes-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-solucoes]
     statement: "Em relação a Solução ideal, qual afirmação está correta?"
     options:
-      - { id: a, text: "solução que sempre obedece à lei de Henry em toda a faixa" }
+      - { id: a, text: "depende do número de partículas do soluto, como a depressão do ponto de congelamento" }
       - { id: b, text: "mistura com ΔH e ΔV próximos de zero e potencial químico dado pela lei de Raoult" }
       - { id: c, text: "pressão parcial proporcional à fração molar do solvente" }
-      - { id: d, text: "depende do número de partículas do soluto, como a depressão do ponto de congelamento" }
+      - { id: d, text: "solução que sempre obedece à lei de Henry em toda a faixa" }
     answer: b
     explanation: "Solução ideal: mistura com ΔH e ΔV próximos de zero e potencial químico dado pela lei de Raoult."
 
-  - id: qui-fisico-quimica-termodinamica-solucoes-g06
+  - id: qui-fisico-quimica-termodinamica-solucoes-g08
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-solucoes]
@@ -807,47 +841,26 @@ questions:
     answer: true
     explanation: "Correto. Solução ideal: mistura com ΔH e ΔV próximos de zero e potencial químico dado pela lei de Raoult."
 
-  - id: qui-fisico-quimica-termodinamica-solucoes-g07
+  - id: qui-fisico-quimica-termodinamica-solucoes-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-solucoes]
     statement: "Qual conceito corresponde à descrição: mistura com ΔH e ΔV próximos de zero e potencial químico dado pela lei de Raoult?"
     options:
-      - { id: a, text: "Propriedade coligativa" }
-      - { id: b, text: "Solução ideal" }
-      - { id: c, text: "Lei de Raoult" }
-      - { id: d, text: "Grandeza parcial molar" }
-    answer: b
+      - { id: a, text: "Lei de Raoult" }
+      - { id: b, text: "Grandeza parcial molar" }
+      - { id: c, text: "Solução ideal" }
+      - { id: d, text: "Propriedade coligativa" }
+    answer: c
     explanation: "A descrição corresponde a Solução ideal: mistura com ΔH e ΔV próximos de zero e potencial químico dado pela lei de Raoult."
 
-  - id: qui-fisico-quimica-termodinamica-solucoes-g08
+  - id: qui-fisico-quimica-termodinamica-solucoes-g10
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-solucoes]
     statement: "Solução ideal: solução que sempre obedece à lei de Henry em toda a faixa."
     answer: false
     explanation: "Incorreto. Solução ideal: mistura com ΔH e ΔV próximos de zero e potencial químico dado pela lei de Raoult. A formulação \"solução que sempre obedece à lei de Henry em toda a faixa\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-solucoes-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-solucoes]
-    statement: "Em relação a Lei de Raoult, qual afirmação está correta?"
-    options:
-      - { id: a, text: "depende do número de partículas do soluto, como a depressão do ponto de congelamento" }
-      - { id: b, text: "pressão de vapor independente da composição" }
-      - { id: c, text: "pressão parcial proporcional à fração molar do solvente" }
-      - { id: d, text: "contribuição de um componente ao total em composição fixa" }
-    answer: c
-    explanation: "Lei de Raoult: pressão parcial proporcional à fração molar do solvente."
-
-  - id: qui-fisico-quimica-termodinamica-solucoes-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-solucoes]
-    statement: "Lei de Raoult: pressão parcial proporcional à fração molar do solvente."
-    answer: true
-    explanation: "Correto. Lei de Raoult: pressão parcial proporcional à fração molar do solvente."
 
   - id: qui-fisico-quimica-termodinamica-atividade-g01
     type: numeric
@@ -860,19 +873,42 @@ questions:
     explanation: "I = 1/2 × (c_+ z_+² + c_- z_-²) = 1/2 × (0.05 × 1² + 0.1 × 2²) = 0,225 mol/L."
 
   - id: qui-fisico-quimica-termodinamica-atividade-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-atividade]
+    statement: "Em uma solução, a concentração de uma espécie é 0,02 mol/L e seu coeficiente de atividade é γ = 0,8. Qual é a atividade? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,016
+    explanation: "a = γ × c = 0,8 × 0,02 = 0,016."
+
+  - id: qui-fisico-quimica-termodinamica-atividade-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-atividade]
+    statement: "O que acontece com o coeficiente de atividade médio de um eletrólito quando sua concentração tende a zero?"
+    options:
+      - { id: a, text: "tende a zero, pois não há mais íons" }
+      - { id: b, text: "permanece constante e igual ao valor em 0,1 mol/L" }
+      - { id: c, text: "tende a 1, recuperando o comportamento ideal" }
+      - { id: d, text: "cresce indefinidamente com a diluição" }
+    answer: c
+    explanation: "Em diluição infinita as interações iônicas desaparecem; a atividade se confunde com a concentração e γ → 1. A lei limite de Debye-Hückel descreve a queda de γ em concentrações moderadas."
+
+  - id: qui-fisico-quimica-termodinamica-atividade-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-atividade]
     statement: "Em relação a Atividade, qual afirmação está correta?"
     options:
-      - { id: a, text: "metade da soma de c_i z_i² para todos os íons em solução" }
-      - { id: b, text: "concentração analítica pesada na balança" }
-      - { id: c, text: "concentração efetiva que substitui a concentração na expressão do potencial químico" }
-      - { id: d, text: "razão entre atividade e concentração que mede o desvio do comportamento ideal" }
-    answer: c
+      - { id: a, text: "concentração efetiva que substitui a concentração na expressão do potencial químico" }
+      - { id: b, text: "razão entre atividade e concentração que mede o desvio do comportamento ideal" }
+      - { id: c, text: "concentração analítica pesada na balança" }
+      - { id: d, text: "metade da soma de c_i z_i² para todos os íons em solução" }
+    answer: a
     explanation: "Atividade: concentração efetiva que substitui a concentração na expressão do potencial químico."
 
-  - id: qui-fisico-quimica-termodinamica-atividade-g03
+  - id: qui-fisico-quimica-termodinamica-atividade-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-atividade]
@@ -880,20 +916,20 @@ questions:
     answer: true
     explanation: "Correto. Atividade: concentração efetiva que substitui a concentração na expressão do potencial químico."
 
-  - id: qui-fisico-quimica-termodinamica-atividade-g04
+  - id: qui-fisico-quimica-termodinamica-atividade-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-atividade]
     statement: "Qual conceito corresponde à descrição: concentração efetiva que substitui a concentração na expressão do potencial químico?"
     options:
-      - { id: a, text: "Atividade" }
-      - { id: b, text: "Força iônica" }
-      - { id: c, text: "Coeficiente de atividade" }
-      - { id: d, text: "Lei limite de Debye-Hückel" }
-    answer: a
+      - { id: a, text: "Lei limite de Debye-Hückel" }
+      - { id: b, text: "Atividade" }
+      - { id: c, text: "Força iônica" }
+      - { id: d, text: "Coeficiente de atividade" }
+    answer: b
     explanation: "A descrição corresponde a Atividade: concentração efetiva que substitui a concentração na expressão do potencial químico."
 
-  - id: qui-fisico-quimica-termodinamica-atividade-g05
+  - id: qui-fisico-quimica-termodinamica-atividade-g07
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-atividade]
@@ -901,20 +937,20 @@ questions:
     answer: false
     explanation: "Incorreto. Atividade: concentração efetiva que substitui a concentração na expressão do potencial químico. A formulação \"concentração analítica pesada na balança\" é um erro comum."
 
-  - id: qui-fisico-quimica-termodinamica-atividade-g06
+  - id: qui-fisico-quimica-termodinamica-atividade-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-atividade]
     statement: "Em relação a Coeficiente de atividade, qual afirmação está correta?"
     options:
-      - { id: a, text: "log γ proporcional a -A z² sqrt(I) em soluções muito diluídas" }
+      - { id: a, text: "fração molar do soluto dividida pela do solvente" }
       - { id: b, text: "razão entre atividade e concentração que mede o desvio do comportamento ideal" }
       - { id: c, text: "metade da soma de c_i z_i² para todos os íons em solução" }
-      - { id: d, text: "fração molar do soluto dividida pela do solvente" }
+      - { id: d, text: "log γ proporcional a -A z² sqrt(I) em soluções muito diluídas" }
     answer: b
     explanation: "Coeficiente de atividade: razão entre atividade e concentração que mede o desvio do comportamento ideal."
 
-  - id: qui-fisico-quimica-termodinamica-atividade-g07
+  - id: qui-fisico-quimica-termodinamica-atividade-g09
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-atividade]
@@ -922,54 +958,64 @@ questions:
     answer: true
     explanation: "Correto. Coeficiente de atividade: razão entre atividade e concentração que mede o desvio do comportamento ideal."
 
-  - id: qui-fisico-quimica-termodinamica-atividade-g08
+  - id: qui-fisico-quimica-termodinamica-atividade-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-atividade]
     statement: "Qual conceito corresponde à descrição: razão entre atividade e concentração que mede o desvio do comportamento ideal?"
     options:
-      - { id: a, text: "Atividade" }
-      - { id: b, text: "Coeficiente de atividade" }
+      - { id: a, text: "Coeficiente de atividade" }
+      - { id: b, text: "Lei limite de Debye-Hückel" }
       - { id: c, text: "Força iônica" }
-      - { id: d, text: "Lei limite de Debye-Hückel" }
-    answer: b
+      - { id: d, text: "Atividade" }
+    answer: a
     explanation: "A descrição corresponde a Coeficiente de atividade: razão entre atividade e concentração que mede o desvio do comportamento ideal."
 
-  - id: qui-fisico-quimica-termodinamica-atividade-g09
+  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-equilibrio-quimico]
+    statement: "Uma reação tem ΔG° = -10 kJ/mol a 298 K (R = 8,314 J/(mol·K)). Qual é o valor de ln K? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 4,036
+    explanation: "ΔG° = −RT ln K → ln K = −ΔG°/(RT) = −(-10000) / (8,314 × 298) = 4,036."
+
+  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-equilibrio-quimico]
+    statement: "Se o quociente de reação Q é menor que K, em que sentido a reação evolui?"
+    options:
+      - { id: a, text: "no sentido que aumenta Q até superar K" }
+      - { id: b, text: "permanece no equilíbrio porque Q e K são adimensionais" }
+      - { id: c, text: "para a direita, formando produtos até Q alcançar K" }
+      - { id: d, text: "para a esquerda, formando reagentes" }
+    answer: c
+    explanation: "ΔG = RT ln(Q/K): com Q < K, ΔG < 0 e a reação é espontânea no sentido direto, consumindo reagentes e formando produtos."
+
+  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g03
     type: true_false
     difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-atividade]
-    statement: "Coeficiente de atividade: fração molar do soluto dividida pela do solvente."
-    answer: false
-    explanation: "Incorreto. Coeficiente de atividade: razão entre atividade e concentração que mede o desvio do comportamento ideal. A formulação \"fração molar do soluto dividida pela do solvente\" é um erro comum."
+    skills: [qui-fisico-quimica-termodinamica-equilibrio-quimico]
+    statement: "Se ΔH° > 0, a constante K aumenta com a temperatura."
+    answer: true
+    explanation: "Pela equação de van’t Hoff, d(ln K)/dT = ΔH°/(RT²); para ΔH° positivo a derivada é positiva e K cresce com T (reação endotérmica favorecida pelo aquecimento)."
 
-  - id: qui-fisico-quimica-termodinamica-atividade-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-atividade]
-    statement: "Em relação a Força iônica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "metade da soma de c_i z_i² para todos os íons em solução" }
-      - { id: b, text: "concentração efetiva que substitui a concentração na expressão do potencial químico" }
-      - { id: c, text: "log γ proporcional a -A z² sqrt(I) em soluções muito diluídas" }
-      - { id: d, text: "soma simples das concentrações dos íons em mol/L" }
-    answer: a
-    explanation: "Força iônica: metade da soma de c_i z_i² para todos os íons em solução."
-
-  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g01
+  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-equilibrio-quimico]
     statement: "Em relação a Constante termodinâmica, qual afirmação está correta?"
     options:
-      - { id: a, text: "K definida por atividades e adimensional" }
-      - { id: b, text: "ΔG = ΔG° + RT ln Q" }
-      - { id: c, text: "Q com as atividades atuais, comparado a K para prever a direção do processo" }
-      - { id: d, text: "K igual ao quociente de concentrações em qualquer condição" }
-    answer: a
+      - { id: a, text: "Q com as atividades atuais, comparado a K para prever a direção do processo" }
+      - { id: b, text: "K igual ao quociente de concentrações em qualquer condição" }
+      - { id: c, text: "K definida por atividades e adimensional" }
+      - { id: d, text: "ΔG = ΔG° + RT ln Q" }
+    answer: c
     explanation: "Constante termodinâmica: K definida por atividades e adimensional."
 
-  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g02
+  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-equilibrio-quimico]
@@ -977,7 +1023,7 @@ questions:
     answer: true
     explanation: "Correto. Constante termodinâmica: K definida por atividades e adimensional."
 
-  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g03
+  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-equilibrio-quimico]
@@ -990,7 +1036,7 @@ questions:
     answer: c
     explanation: "A descrição corresponde a Constante termodinâmica: K definida por atividades e adimensional."
 
-  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g04
+  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g07
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-equilibrio-quimico]
@@ -998,20 +1044,20 @@ questions:
     answer: false
     explanation: "Incorreto. Constante termodinâmica: K definida por atividades e adimensional. A formulação \"K igual ao quociente de concentrações em qualquer condição\" é um erro comum."
 
-  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g05
+  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-equilibrio-quimico]
     statement: "Em relação a Quociente de reação, qual afirmação está correta?"
     options:
-      - { id: a, text: "Q com as atividades atuais, comparado a K para prever a direção do processo" }
-      - { id: b, text: "a equação de van’t Hoff relaciona d(ln K)/dT a ΔH°/(RT²)" }
-      - { id: c, text: "ΔG = ΔG° + RT ln Q" }
-      - { id: d, text: "Q é a constante de equilíbrio porque tem a mesma forma" }
-    answer: a
+      - { id: a, text: "Q é a constante de equilíbrio porque tem a mesma forma" }
+      - { id: b, text: "ΔG = ΔG° + RT ln Q" }
+      - { id: c, text: "a equação de van’t Hoff relaciona d(ln K)/dT a ΔH°/(RT²)" }
+      - { id: d, text: "Q com as atividades atuais, comparado a K para prever a direção do processo" }
+    answer: d
     explanation: "Quociente de reação: Q com as atividades atuais, comparado a K para prever a direção do processo."
 
-  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g06
+  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g09
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-equilibrio-quimico]
@@ -1019,62 +1065,64 @@ questions:
     answer: true
     explanation: "Correto. Quociente de reação: Q com as atividades atuais, comparado a K para prever a direção do processo."
 
-  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g07
+  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-equilibrio-quimico]
     statement: "Qual conceito corresponde à descrição: Q com as atividades atuais, comparado a K para prever a direção do processo?"
     options:
-      - { id: a, text: "Efeito da temperatura em K" }
-      - { id: b, text: "Quociente de reação" }
-      - { id: c, text: "Energia de Gibbs fora do equilíbrio" }
-      - { id: d, text: "Constante termodinâmica" }
-    answer: b
+      - { id: a, text: "Quociente de reação" }
+      - { id: b, text: "Energia de Gibbs fora do equilíbrio" }
+      - { id: c, text: "Constante termodinâmica" }
+      - { id: d, text: "Efeito da temperatura em K" }
+    answer: a
     explanation: "A descrição corresponde a Quociente de reação: Q com as atividades atuais, comparado a K para prever a direção do processo."
 
-  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g08
+  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-diagramas-de-fases]
+    statement: "Na vaporização de uma substância, ΔHvap = 40000 J/mol, T = 373 K e ΔV ≈ 0,031 m³/mol. Pela equação de Clapeyron, qual é dP/dT aproximado, em Pa/K? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 3516,02
+    explanation: "dP/dT = ΔH/(TΔV) = 40000 / (373 × 0,031) = 3516,02 Pa/K."
+
+  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-diagramas-de-fases]
+    statement: "Por que a linha de fusão da água no diagrama de fases tem inclinação negativa?"
+    options:
+      - { id: a, text: "porque o líquido é mais denso que o gelo, de modo que ΔV de fusão é negativo" }
+      - { id: b, text: "porque o ponto triplo da água está acima de 1 atm" }
+      - { id: c, text: "porque a fusão da água libera calor, com ΔH negativo" }
+      - { id: d, text: "porque a entropia do gelo é maior que a do líquido" }
+    answer: a
+    explanation: "Na fusão da água, ΔH > 0 e ΔV < 0 (o gelo expande ao congelar); pela equação de Clapeyron, dP/dT = ΔH/(TΔV) < 0. Aumentar a pressão favorece o líquido, mais denso."
+
+  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g03
     type: true_false
     difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-equilibrio-quimico]
-    statement: "Quociente de reação: Q é a constante de equilíbrio porque tem a mesma forma."
-    answer: false
-    explanation: "Incorreto. Quociente de reação: Q com as atividades atuais, comparado a K para prever a direção do processo. A formulação \"Q é a constante de equilíbrio porque tem a mesma forma\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-equilibrio-quimico]
-    statement: "Em relação a Energia de Gibbs fora do equilíbrio, qual afirmação está correta?"
-    options:
-      - { id: a, text: "energia de Gibbs que não depende da composição da mistura" }
-      - { id: b, text: "ΔG = ΔG° + RT ln Q" }
-      - { id: c, text: "K definida por atividades e adimensional" }
-      - { id: d, text: "a equação de van’t Hoff relaciona d(ln K)/dT a ΔH°/(RT²)" }
-    answer: b
-    explanation: "Energia de Gibbs fora do equilíbrio: ΔG = ΔG° + RT ln Q."
-
-  - id: qui-fisico-quimica-termodinamica-equilibrio-quimico-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-equilibrio-quimico]
-    statement: "Energia de Gibbs fora do equilíbrio: ΔG = ΔG° + RT ln Q."
+    skills: [qui-fisico-quimica-termodinamica-diagramas-de-fases]
+    statement: "Acima do ponto crítico, líquido e gás formam uma única fase fluida que não se distingue."
     answer: true
-    explanation: "Correto. Energia de Gibbs fora do equilíbrio: ΔG = ΔG° + RT ln Q."
+    explanation: "No ponto crítico as densidades das fases se igualam; acima dele não há transição de primeira ordem entre líquido e gás, apenas um fluido supercrítico."
 
-  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g01
+  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-diagramas-de-fases]
     statement: "Em relação a Ponto triplo, qual afirmação está correta?"
     options:
-      - { id: a, text: "temperatura em que só duas fases podem existir" }
-      - { id: b, text: "condição em que três fases coexistem em equilíbrio" }
-      - { id: c, text: "dP/dT = ΔH/(T ΔV) ao longo de uma linha de coexistência" }
-      - { id: d, text: "limite em que líquido e gás deixam de se distinguir" }
-    answer: b
+      - { id: a, text: "condição em que três fases coexistem em equilíbrio" }
+      - { id: b, text: "temperatura em que só duas fases podem existir" }
+      - { id: c, text: "limite em que líquido e gás deixam de se distinguir" }
+      - { id: d, text: "dP/dT = ΔH/(T ΔV) ao longo de uma linha de coexistência" }
+    answer: a
     explanation: "Ponto triplo: condição em que três fases coexistem em equilíbrio."
 
-  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g02
+  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-diagramas-de-fases]
@@ -1082,20 +1130,20 @@ questions:
     answer: true
     explanation: "Correto. Ponto triplo: condição em que três fases coexistem em equilíbrio."
 
-  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g03
+  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-diagramas-de-fases]
     statement: "Qual conceito corresponde à descrição: condição em que três fases coexistem em equilíbrio?"
     options:
-      - { id: a, text: "Ponto triplo" }
-      - { id: b, text: "Inclinação da linha de fusão" }
-      - { id: c, text: "Equação de Clapeyron" }
-      - { id: d, text: "Ponto crítico" }
-    answer: a
+      - { id: a, text: "Equação de Clapeyron" }
+      - { id: b, text: "Ponto triplo" }
+      - { id: c, text: "Inclinação da linha de fusão" }
+      - { id: d, text: "Ponto crítico no diagrama de fases" }
+    answer: b
     explanation: "A descrição corresponde a Ponto triplo: condição em que três fases coexistem em equilíbrio."
 
-  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g04
+  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g07
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-diagramas-de-fases]
@@ -1103,83 +1151,85 @@ questions:
     answer: false
     explanation: "Incorreto. Ponto triplo: condição em que três fases coexistem em equilíbrio. A formulação \"temperatura em que só duas fases podem existir\" é um erro comum."
 
-  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g05
+  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-diagramas-de-fases]
-    statement: "Em relação a Ponto crítico, qual afirmação está correta?"
+    statement: "Em relação a Ponto crítico no diagrama de fases, qual afirmação está correta?"
     options:
-      - { id: a, text: "dP/dT = ΔH/(T ΔV) ao longo de uma linha de coexistência" }
+      - { id: a, text: "limite em que líquido e gás deixam de se distinguir" }
       - { id: b, text: "negativa para a água porque o líquido é mais denso que o gelo" }
-      - { id: c, text: "limite em que líquido e gás deixam de se distinguir" }
-      - { id: d, text: "ponto em que o sólido sublima diretamente" }
-    answer: c
-    explanation: "Ponto crítico: limite em que líquido e gás deixam de se distinguir."
+      - { id: c, text: "ponto em que o sólido sublima diretamente" }
+      - { id: d, text: "dP/dT = ΔH/(T ΔV) ao longo de uma linha de coexistência" }
+    answer: a
+    explanation: "Ponto crítico no diagrama de fases: limite em que líquido e gás deixam de se distinguir."
 
-  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g06
+  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g09
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-diagramas-de-fases]
-    statement: "Ponto crítico: limite em que líquido e gás deixam de se distinguir."
+    statement: "Ponto crítico no diagrama de fases: limite em que líquido e gás deixam de se distinguir."
     answer: true
-    explanation: "Correto. Ponto crítico: limite em que líquido e gás deixam de se distinguir."
+    explanation: "Correto. Ponto crítico no diagrama de fases: limite em que líquido e gás deixam de se distinguir."
 
-  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g07
+  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-diagramas-de-fases]
     statement: "Qual conceito corresponde à descrição: limite em que líquido e gás deixam de se distinguir?"
     options:
       - { id: a, text: "Ponto triplo" }
-      - { id: b, text: "Ponto crítico" }
+      - { id: b, text: "Ponto crítico no diagrama de fases" }
       - { id: c, text: "Equação de Clapeyron" }
       - { id: d, text: "Inclinação da linha de fusão" }
     answer: b
-    explanation: "A descrição corresponde a Ponto crítico: limite em que líquido e gás deixam de se distinguir."
-
-  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-diagramas-de-fases]
-    statement: "Ponto crítico: ponto em que o sólido sublima diretamente."
-    answer: false
-    explanation: "Incorreto. Ponto crítico: limite em que líquido e gás deixam de se distinguir. A formulação \"ponto em que o sólido sublima diretamente\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-diagramas-de-fases]
-    statement: "Em relação a Equação de Clapeyron, qual afirmação está correta?"
-    options:
-      - { id: a, text: "condição em que três fases coexistem em equilíbrio" }
-      - { id: b, text: "dP/dT = ΔH/(T ΔV) ao longo de uma linha de coexistência" }
-      - { id: c, text: "negativa para a água porque o líquido é mais denso que o gelo" }
-      - { id: d, text: "dP/dT = ΔG/(RT) sobre a curva de coexistência" }
-    answer: b
-    explanation: "Equação de Clapeyron: dP/dT = ΔH/(T ΔV) ao longo de uma linha de coexistência."
-
-  - id: qui-fisico-quimica-termodinamica-diagramas-de-fases-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-diagramas-de-fases]
-    statement: "Equação de Clapeyron: dP/dT = ΔH/(T ΔV) ao longo de uma linha de coexistência."
-    answer: true
-    explanation: "Correto. Equação de Clapeyron: dP/dT = ΔH/(T ΔV) ao longo de uma linha de coexistência."
+    explanation: "A descrição corresponde a Ponto crítico no diagrama de fases: limite em que líquido e gás deixam de se distinguir."
 
   - id: qui-fisico-quimica-termodinamica-transicoes-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-transicoes]
+    statement: "A água ferve a 760 mmHg em 373 K. Com ΔHvap = 40700 J/mol, qual é a pressão de vapor aproximada, em mmHg, a 353 K? (Use ln(P2/P1) = −ΔH/R (1/T2 − 1/T1).) (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 361,3
+    explanation: "ln(P2/760) = −(40700/8,314) × (1/353 − 1/373) = -0,744; P2 = 760 × exp(-0,744) ≈ 361,3 mmHg."
+
+  - id: qui-fisico-quimica-termodinamica-transicoes-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-transicoes]
+    statement: "Em uma transição de primeira ordem, qual grandeza permanece contínua?"
+    options:
+      - { id: a, text: "a entropia S" }
+      - { id: b, text: "a entalpia H" }
+      - { id: c, text: "o volume V" }
+      - { id: d, text: "a energia de Gibbs G" }
+    answer: d
+    explanation: "G é contínua nas transições, mas suas primeiras derivadas (S, V) são descontínuas na transição de primeira ordem, o que dá origem ao calor latente."
+
+  - id: qui-fisico-quimica-termodinamica-transicoes-g03
+    type: true_false
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-transicoes]
+    statement: "Na superfusão, a água pode permanecer líquida abaixo de 0 °C porque a nucleação do gelo é cineticamente lenta."
+    answer: true
+    explanation: "Abaixo de 0 °C o líquido é metaestável (ΔG de fusão negativo para o gelo), mas a formação do cristal exige núcleos; sem nucleação, o sistema permanece no estado líquido."
+
+  - id: qui-fisico-quimica-termodinamica-transicoes-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-transicoes]
     statement: "Em relação a Transição de primeira ordem, qual afirmação está correta?"
     options:
-      - { id: a, text: "descontinuidade nas segundas derivadas de G, como a capacidade calorífica" }
-      - { id: b, text: "transição sem calor latente e com volume contínuo" }
-      - { id: c, text: "relaciona ln(P2/P1) a -ΔHvap/R e às temperaturas inversas" }
-      - { id: d, text: "descontinuidade nas primeiras derivadas de G, como S e V, com calor latente" }
-    answer: d
+      - { id: a, text: "transição sem calor latente e com volume contínuo" }
+      - { id: b, text: "descontinuidade nas primeiras derivadas de G, como S e V, com calor latente" }
+      - { id: c, text: "descontinuidade nas segundas derivadas de G, como a capacidade calorífica" }
+      - { id: d, text: "relaciona ln(P2/P1) a -ΔHvap/R e às temperaturas inversas" }
+    answer: b
     explanation: "Transição de primeira ordem: descontinuidade nas primeiras derivadas de G, como S e V, com calor latente."
 
-  - id: qui-fisico-quimica-termodinamica-transicoes-g02
+  - id: qui-fisico-quimica-termodinamica-transicoes-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-transicoes]
@@ -1187,20 +1237,20 @@ questions:
     answer: true
     explanation: "Correto. Transição de primeira ordem: descontinuidade nas primeiras derivadas de G, como S e V, com calor latente."
 
-  - id: qui-fisico-quimica-termodinamica-transicoes-g03
+  - id: qui-fisico-quimica-termodinamica-transicoes-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-transicoes]
     statement: "Qual conceito corresponde à descrição: descontinuidade nas primeiras derivadas de G, como S e V, com calor latente?"
     options:
-      - { id: a, text: "Transição de primeira ordem" }
+      - { id: a, text: "Equação de Clausius-Clapeyron" }
       - { id: b, text: "Transição de segunda ordem" }
       - { id: c, text: "Superfusão" }
-      - { id: d, text: "Equação de Clausius-Clapeyron" }
-    answer: a
+      - { id: d, text: "Transição de primeira ordem" }
+    answer: d
     explanation: "A descrição corresponde a Transição de primeira ordem: descontinuidade nas primeiras derivadas de G, como S e V, com calor latente."
 
-  - id: qui-fisico-quimica-termodinamica-transicoes-g04
+  - id: qui-fisico-quimica-termodinamica-transicoes-g07
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-transicoes]
@@ -1208,7 +1258,7 @@ questions:
     answer: false
     explanation: "Incorreto. Transição de primeira ordem: descontinuidade nas primeiras derivadas de G, como S e V, com calor latente. A formulação \"transição sem calor latente e com volume contínuo\" é um erro comum."
 
-  - id: qui-fisico-quimica-termodinamica-transicoes-g05
+  - id: qui-fisico-quimica-termodinamica-transicoes-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-transicoes]
@@ -1216,12 +1266,12 @@ questions:
     options:
       - { id: a, text: "transição com entropia descontínua e calor latente" }
       - { id: b, text: "descontinuidade nas segundas derivadas de G, como a capacidade calorífica" }
-      - { id: c, text: "resfriamento abaixo da temperatura de fusão sem cristalização" }
-      - { id: d, text: "relaciona ln(P2/P1) a -ΔHvap/R e às temperaturas inversas" }
+      - { id: c, text: "relaciona ln(P2/P1) a -ΔHvap/R e às temperaturas inversas" }
+      - { id: d, text: "resfriamento abaixo da temperatura de fusão sem cristalização" }
     answer: b
     explanation: "Transição de segunda ordem: descontinuidade nas segundas derivadas de G, como a capacidade calorífica."
 
-  - id: qui-fisico-quimica-termodinamica-transicoes-g06
+  - id: qui-fisico-quimica-termodinamica-transicoes-g09
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-transicoes]
@@ -1229,196 +1279,192 @@ questions:
     answer: true
     explanation: "Correto. Transição de segunda ordem: descontinuidade nas segundas derivadas de G, como a capacidade calorífica."
 
-  - id: qui-fisico-quimica-termodinamica-transicoes-g07
+  - id: qui-fisico-quimica-termodinamica-transicoes-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-transicoes]
     statement: "Qual conceito corresponde à descrição: descontinuidade nas segundas derivadas de G, como a capacidade calorífica?"
     options:
-      - { id: a, text: "Transição de segunda ordem" }
+      - { id: a, text: "Transição de primeira ordem" }
       - { id: b, text: "Equação de Clausius-Clapeyron" }
-      - { id: c, text: "Transição de primeira ordem" }
-      - { id: d, text: "Superfusão" }
-    answer: a
+      - { id: c, text: "Superfusão" }
+      - { id: d, text: "Transição de segunda ordem" }
+    answer: d
     explanation: "A descrição corresponde a Transição de segunda ordem: descontinuidade nas segundas derivadas de G, como a capacidade calorífica."
 
-  - id: qui-fisico-quimica-termodinamica-transicoes-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-transicoes]
-    statement: "Transição de segunda ordem: transição com entropia descontínua e calor latente."
-    answer: false
-    explanation: "Incorreto. Transição de segunda ordem: descontinuidade nas segundas derivadas de G, como a capacidade calorífica. A formulação \"transição com entropia descontínua e calor latente\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-transicoes-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-transicoes]
-    statement: "Em relação a Equação de Clausius-Clapeyron, qual afirmação está correta?"
-    options:
-      - { id: a, text: "descontinuidade nas primeiras derivadas de G, como S e V, com calor latente" }
-      - { id: b, text: "relaciona ln(P2/P1) a -ΔHvap/R e às temperaturas inversas" }
-      - { id: c, text: "relação direta P2/P1 = ΔHvap T2/T1 sem logaritmo" }
-      - { id: d, text: "resfriamento abaixo da temperatura de fusão sem cristalização" }
-    answer: b
-    explanation: "Equação de Clausius-Clapeyron: relaciona ln(P2/P1) a -ΔHvap/R e às temperaturas inversas."
-
-  - id: qui-fisico-quimica-termodinamica-transicoes-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-transicoes]
-    statement: "Equação de Clausius-Clapeyron: relaciona ln(P2/P1) a -ΔHvap/R e às temperaturas inversas."
-    answer: true
-    explanation: "Correto. Equação de Clausius-Clapeyron: relaciona ln(P2/P1) a -ΔHvap/R e às temperaturas inversas."
-
   - id: qui-fisico-quimica-termodinamica-estatistica-g01
-    type: multiple_choice
-    difficulty: medium
+    type: numeric
+    difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-estatistica]
-    statement: "Em relação a Função de partição, qual afirmação está correta?"
-    options:
-      - { id: a, text: "S = k ln W, ou S = U/T + k ln Q" }
-      - { id: b, text: "número de partículas no estado fundamental" }
-      - { id: c, text: "população relativa exp(-ΔE/kT)" }
-      - { id: d, text: "soma sobre os estados ponderada por exp(-Ei/kT)" }
-    answer: d
-    explanation: "Função de partição: soma sobre os estados ponderada por exp(-Ei/kT)."
+    statement: "A 300 K, dois estados são separados por ΔE = 2 kJ/mol. Qual é a razão de populações n1/n0 = exp(−ΔE/RT)? (R = 8,314 J/(mol·K)) (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,448
+    explanation: "n1/n0 = exp(−2000 / (8,314 × 300)) = exp(-0,802) = 0,448."
 
   - id: qui-fisico-quimica-termodinamica-estatistica-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-estatistica]
+    statement: "O que acontece com a população de um estado excitado quando a temperatura aumenta?"
+    options:
+      - { id: a, text: "diminui, pois a agitação térmica emparelha os elétrons" }
+      - { id: b, text: "permanece constante, pois a diferença de energia é fixa" }
+      - { id: c, text: "aumenta, pois mais estados ficam acessíveis pela distribuição de Boltzmann" }
+      - { id: d, text: "cai a zero, pois o estado fundamental se torna instável" }
+    answer: c
+    explanation: "A razão n1/n0 = exp(−ΔE/kT) cresce com T: quanto maior a temperatura, mais a distribuição se espalha entre os estados disponíveis."
+
+  - id: qui-fisico-quimica-termodinamica-estatistica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-estatistica]
+    statement: "Em relação a Função de partição molecular Q, qual afirmação está correta?"
+    options:
+      - { id: a, text: "soma sobre os estados ponderada por exp(-Ei/kT)" }
+      - { id: b, text: "número de partículas no estado fundamental" }
+      - { id: c, text: "S = k ln W, ou S = U/T + k ln Q" }
+      - { id: d, text: "população relativa exp(-ΔE/kT)" }
+    answer: a
+    explanation: "Função de partição molecular Q: soma sobre os estados ponderada por exp(-Ei/kT)."
+
+  - id: qui-fisico-quimica-termodinamica-estatistica-g04
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-estatistica]
-    statement: "Função de partição: soma sobre os estados ponderada por exp(-Ei/kT)."
+    statement: "Função de partição molecular Q: soma sobre os estados ponderada por exp(-Ei/kT)."
     answer: true
-    explanation: "Correto. Função de partição: soma sobre os estados ponderada por exp(-Ei/kT)."
+    explanation: "Correto. Função de partição molecular Q: soma sobre os estados ponderada por exp(-Ei/kT)."
 
-  - id: qui-fisico-quimica-termodinamica-estatistica-g03
+  - id: qui-fisico-quimica-termodinamica-estatistica-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-estatistica]
     statement: "Qual conceito corresponde à descrição: soma sobre os estados ponderada por exp(-Ei/kT)?"
     options:
-      - { id: a, text: "Função de partição" }
-      - { id: b, text: "Fator de Boltzmann" }
-      - { id: c, text: "Temperatura característica" }
-      - { id: d, text: "Entropia estatística" }
-    answer: a
-    explanation: "A descrição corresponde a Função de partição: soma sobre os estados ponderada por exp(-Ei/kT)."
-
-  - id: qui-fisico-quimica-termodinamica-estatistica-g04
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-estatistica]
-    statement: "Função de partição: número de partículas no estado fundamental."
-    answer: false
-    explanation: "Incorreto. Função de partição: soma sobre os estados ponderada por exp(-Ei/kT). A formulação \"número de partículas no estado fundamental\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-estatistica-g05
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-estatistica]
-    statement: "Em relação a Fator de Boltzmann, qual afirmação está correta?"
-    options:
-      - { id: a, text: "S = k ln W, ou S = U/T + k ln Q" }
-      - { id: b, text: "população relativa exp(-ΔE/kT)" }
-      - { id: c, text: "probabilidade igual para todos os estados em qualquer temperatura" }
-      - { id: d, text: "escala θ = hν/k que compara o espaçamento de níveis com kT" }
+      - { id: a, text: "Entropia estatística" }
+      - { id: b, text: "Função de partição molecular Q" }
+      - { id: c, text: "Fator de Boltzmann populacional" }
+      - { id: d, text: "Temperatura característica" }
     answer: b
-    explanation: "Fator de Boltzmann: população relativa exp(-ΔE/kT)."
+    explanation: "A descrição corresponde a Função de partição molecular Q: soma sobre os estados ponderada por exp(-Ei/kT)."
 
   - id: qui-fisico-quimica-termodinamica-estatistica-g06
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-estatistica]
-    statement: "Fator de Boltzmann: população relativa exp(-ΔE/kT)."
-    answer: true
-    explanation: "Correto. Fator de Boltzmann: população relativa exp(-ΔE/kT)."
+    statement: "Função de partição molecular Q: número de partículas no estado fundamental."
+    answer: false
+    explanation: "Incorreto. Função de partição molecular Q: soma sobre os estados ponderada por exp(-Ei/kT). A formulação \"número de partículas no estado fundamental\" é um erro comum."
 
   - id: qui-fisico-quimica-termodinamica-estatistica-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-estatistica]
+    statement: "Em relação a Fator de Boltzmann populacional, qual afirmação está correta?"
+    options:
+      - { id: a, text: "S = k ln W, ou S = U/T + k ln Q" }
+      - { id: b, text: "probabilidade igual para todos os estados em qualquer temperatura" }
+      - { id: c, text: "população relativa exp(-ΔE/kT)" }
+      - { id: d, text: "escala θ = hν/k que compara o espaçamento de níveis com kT" }
+    answer: c
+    explanation: "Fator de Boltzmann populacional: população relativa exp(-ΔE/kT)."
+
+  - id: qui-fisico-quimica-termodinamica-estatistica-g08
+    type: true_false
+    difficulty: medium
+    skills: [qui-fisico-quimica-termodinamica-estatistica]
+    statement: "Fator de Boltzmann populacional: população relativa exp(-ΔE/kT)."
+    answer: true
+    explanation: "Correto. Fator de Boltzmann populacional: população relativa exp(-ΔE/kT)."
+
+  - id: qui-fisico-quimica-termodinamica-estatistica-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-estatistica]
     statement: "Qual conceito corresponde à descrição: população relativa exp(-ΔE/kT)?"
     options:
-      - { id: a, text: "Entropia estatística" }
-      - { id: b, text: "Função de partição" }
-      - { id: c, text: "Fator de Boltzmann" }
-      - { id: d, text: "Temperatura característica" }
-    answer: c
-    explanation: "A descrição corresponde a Fator de Boltzmann: população relativa exp(-ΔE/kT)."
-
-  - id: qui-fisico-quimica-termodinamica-estatistica-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-estatistica]
-    statement: "Fator de Boltzmann: probabilidade igual para todos os estados em qualquer temperatura."
-    answer: false
-    explanation: "Incorreto. Fator de Boltzmann: população relativa exp(-ΔE/kT). A formulação \"probabilidade igual para todos os estados em qualquer temperatura\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-estatistica-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-estatistica]
-    statement: "Em relação a Entropia estatística, qual afirmação está correta?"
-    options:
-      - { id: a, text: "soma sobre os estados ponderada por exp(-Ei/kT)" }
-      - { id: b, text: "S = k ln W, ou S = U/T + k ln Q" }
-      - { id: c, text: "S = kT ln Q sem termo de energia" }
-      - { id: d, text: "escala θ = hν/k que compara o espaçamento de níveis com kT" }
+      - { id: a, text: "Temperatura característica" }
+      - { id: b, text: "Fator de Boltzmann populacional" }
+      - { id: c, text: "Função de partição molecular Q" }
+      - { id: d, text: "Entropia estatística" }
     answer: b
-    explanation: "Entropia estatística: S = k ln W, ou S = U/T + k ln Q."
+    explanation: "A descrição corresponde a Fator de Boltzmann populacional: população relativa exp(-ΔE/kT)."
 
   - id: qui-fisico-quimica-termodinamica-estatistica-g10
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-estatistica]
-    statement: "Entropia estatística: S = k ln W, ou S = U/T + k ln Q."
-    answer: true
-    explanation: "Correto. Entropia estatística: S = k ln W, ou S = U/T + k ln Q."
+    statement: "Fator de Boltzmann populacional: probabilidade igual para todos os estados em qualquer temperatura."
+    answer: false
+    explanation: "Incorreto. Fator de Boltzmann populacional: população relativa exp(-ΔE/kT). A formulação \"probabilidade igual para todos os estados em qualquer temperatura\" é um erro comum."
 
   - id: qui-fisico-quimica-termodinamica-superficies-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-superficies]
+    statement: "A tensão superficial da água é 0,072 J/m². Qual é o excesso de energia de Gibbs, em J, para criar 1 m² de nova superfície? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,072
+    explanation: "ΔG_superfície = γ × A = 0,072 × 1 = 0,072 J."
+
+  - id: qui-fisico-quimica-termodinamica-superficies-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-superficies]
+    statement: "Uma adsorção segue a isoterma de Langmuir e o gráfico atinge um patamar. O que esse patamar indica?"
+    options:
+      - { id: a, text: "que a temperatura deixou de influenciar o processo" }
+      - { id: b, text: "que a adsorção passou a ocorrer em multicamadas sem limite" }
+      - { id: c, text: "que o adsorbato reagiu e desapareceu da interface" }
+      - { id: d, text: "que os sítios formaram uma monocamada completa e a adsorção saturou" }
+    answer: d
+    explanation: "Langmuir pressupõe sítios equivalentes e uma única molécula por sítio; a saturação corresponde à ocupação completa da monocamada, quando a taxa de adsorção iguala a de dessorção."
+
+  - id: qui-fisico-quimica-termodinamica-superficies-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-superficies]
-    statement: "Em relação a Tensão superficial, qual afirmação está correta?"
+    statement: "Em relação a Tensão superficial de líquidos, qual afirmação está correta?"
     options:
       - { id: a, text: "energia por área necessária para aumentar a superfície de um líquido" }
       - { id: b, text: "força que empurra o líquido para o fundo do recipiente" }
-      - { id: c, text: "acúmulo de espécies na interface, descrito por isotermas" }
-      - { id: d, text: "excesso de energia de Gibbs por unidade de área" }
+      - { id: c, text: "excesso de energia de Gibbs por unidade de área" }
+      - { id: d, text: "acúmulo de espécies na interface, descrito por isotermas" }
     answer: a
-    explanation: "Tensão superficial: energia por área necessária para aumentar a superfície de um líquido."
+    explanation: "Tensão superficial de líquidos: energia por área necessária para aumentar a superfície de um líquido."
 
-  - id: qui-fisico-quimica-termodinamica-superficies-g02
+  - id: qui-fisico-quimica-termodinamica-superficies-g04
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-superficies]
-    statement: "Tensão superficial: energia por área necessária para aumentar a superfície de um líquido."
+    statement: "Tensão superficial de líquidos: energia por área necessária para aumentar a superfície de um líquido."
     answer: true
-    explanation: "Correto. Tensão superficial: energia por área necessária para aumentar a superfície de um líquido."
+    explanation: "Correto. Tensão superficial de líquidos: energia por área necessária para aumentar a superfície de um líquido."
 
-  - id: qui-fisico-quimica-termodinamica-superficies-g03
+  - id: qui-fisico-quimica-termodinamica-superficies-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-superficies]
     statement: "Qual conceito corresponde à descrição: energia por área necessária para aumentar a superfície de um líquido?"
     options:
-      - { id: a, text: "Tensão superficial" }
+      - { id: a, text: "Adsorção" }
       - { id: b, text: "Energia de superfície" }
-      - { id: c, text: "Adsorção" }
+      - { id: c, text: "Tensão superficial de líquidos" }
       - { id: d, text: "Isoterma de Langmuir" }
-    answer: a
-    explanation: "A descrição corresponde a Tensão superficial: energia por área necessária para aumentar a superfície de um líquido."
+    answer: c
+    explanation: "A descrição corresponde a Tensão superficial de líquidos: energia por área necessária para aumentar a superfície de um líquido."
 
-  - id: qui-fisico-quimica-termodinamica-superficies-g04
+  - id: qui-fisico-quimica-termodinamica-superficies-g06
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-superficies]
-    statement: "Tensão superficial: força que empurra o líquido para o fundo do recipiente."
+    statement: "Tensão superficial de líquidos: força que empurra o líquido para o fundo do recipiente."
     answer: false
-    explanation: "Incorreto. Tensão superficial: energia por área necessária para aumentar a superfície de um líquido. A formulação \"força que empurra o líquido para o fundo do recipiente\" é um erro comum."
+    explanation: "Incorreto. Tensão superficial de líquidos: energia por área necessária para aumentar a superfície de um líquido. A formulação \"força que empurra o líquido para o fundo do recipiente\" é um erro comum."
 
-  - id: qui-fisico-quimica-termodinamica-superficies-g05
+  - id: qui-fisico-quimica-termodinamica-superficies-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-superficies]
@@ -1426,12 +1472,12 @@ questions:
     options:
       - { id: a, text: "acúmulo de espécies na interface, descrito por isotermas" }
       - { id: b, text: "energia total do líquido dividida pela massa" }
-      - { id: c, text: "excesso de energia de Gibbs por unidade de área" }
-      - { id: d, text: "adsorção em monocamada com sítios equivalentes e saturação" }
-    answer: c
+      - { id: c, text: "adsorção em monocamada com sítios equivalentes e saturação" }
+      - { id: d, text: "excesso de energia de Gibbs por unidade de área" }
+    answer: d
     explanation: "Energia de superfície: excesso de energia de Gibbs por unidade de área."
 
-  - id: qui-fisico-quimica-termodinamica-superficies-g06
+  - id: qui-fisico-quimica-termodinamica-superficies-g08
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-superficies]
@@ -1439,20 +1485,20 @@ questions:
     answer: true
     explanation: "Correto. Energia de superfície: excesso de energia de Gibbs por unidade de área."
 
-  - id: qui-fisico-quimica-termodinamica-superficies-g07
+  - id: qui-fisico-quimica-termodinamica-superficies-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-superficies]
     statement: "Qual conceito corresponde à descrição: excesso de energia de Gibbs por unidade de área?"
     options:
       - { id: a, text: "Adsorção" }
-      - { id: b, text: "Tensão superficial" }
-      - { id: c, text: "Isoterma de Langmuir" }
+      - { id: b, text: "Isoterma de Langmuir" }
+      - { id: c, text: "Tensão superficial de líquidos" }
       - { id: d, text: "Energia de superfície" }
     answer: d
     explanation: "A descrição corresponde a Energia de superfície: excesso de energia de Gibbs por unidade de área."
 
-  - id: qui-fisico-quimica-termodinamica-superficies-g08
+  - id: qui-fisico-quimica-termodinamica-superficies-g10
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-superficies]
@@ -1460,41 +1506,43 @@ questions:
     answer: false
     explanation: "Incorreto. Energia de superfície: excesso de energia de Gibbs por unidade de área. A formulação \"energia total do líquido dividida pela massa\" é um erro comum."
 
-  - id: qui-fisico-quimica-termodinamica-superficies-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-superficies]
-    statement: "Em relação a Adsorção, qual afirmação está correta?"
-    options:
-      - { id: a, text: "adsorção em monocamada com sítios equivalentes e saturação" }
-      - { id: b, text: "energia por área necessária para aumentar a superfície de um líquido" }
-      - { id: c, text: "absorção que penetra no volume do sólido" }
-      - { id: d, text: "acúmulo de espécies na interface, descrito por isotermas" }
-    answer: d
-    explanation: "Adsorção: acúmulo de espécies na interface, descrito por isotermas."
-
-  - id: qui-fisico-quimica-termodinamica-superficies-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-superficies]
-    statement: "Adsorção: acúmulo de espécies na interface, descrito por isotermas."
-    answer: true
-    explanation: "Correto. Adsorção: acúmulo de espécies na interface, descrito por isotermas."
-
   - id: qui-fisico-quimica-termodinamica-polimeros-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-polimeros]
+    statement: "Uma cadeia polimérica ideal tem 900 segmentos de comprimento 0,5 nm. Qual é a distância quadrática média ponta a ponta, em nm? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "Para a cadeia aleatória, ⟨r²⟩ = n l² → r_rms = l√n = 0,5 × √900 = 15 nm."
+
+  - id: qui-fisico-quimica-termodinamica-polimeros-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-polimeros]
+    statement: "O que caracteriza a condição teta (temperatura teta) de uma solução polimérica?"
+    options:
+      - { id: a, text: "o polímero cristaliza completamente da solução" }
+      - { id: b, text: "as interações de volume excluído e atrativas se compensam, e a cadeia se comporta como ideal" }
+      - { id: c, text: "o solvente evapora e o polímero precipita irreversivelmente" }
+      - { id: d, text: "as interações polímero-solvente são máximas e a cadeia se expande ao máximo" }
+    answer: b
+    explanation: "Na temperatura teta o parâmetro de interação de Flory-Huggins vale 1/2; o segundo coeficiente virial se anula e a cadeia recupera estatística ideal, apesar do volume excluído local."
+
+  - id: qui-fisico-quimica-termodinamica-polimeros-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-polimeros]
     statement: "Em relação a Cadeia aleatória, qual afirmação está correta?"
     options:
-      - { id: a, text: "condição em que interações de volume excluído e atrativas se compensam" }
+      - { id: a, text: "modelo estatístico de conformações com distância quadrática média proporcional ao número de segmentos" }
       - { id: b, text: "explica a elasticidade da borracha pela perda de conformações" }
-      - { id: c, text: "modelo estatístico de conformações com distância quadrática média proporcional ao número de segmentos" }
-      - { id: d, text: "cadeia rígida que mantém sempre o comprimento estendido" }
-    answer: c
+      - { id: c, text: "cadeia rígida que mantém sempre o comprimento estendido" }
+      - { id: d, text: "condição em que interações de volume excluído e atrativas se compensam" }
+    answer: a
     explanation: "Cadeia aleatória: modelo estatístico de conformações com distância quadrática média proporcional ao número de segmentos."
 
-  - id: qui-fisico-quimica-termodinamica-polimeros-g02
+  - id: qui-fisico-quimica-termodinamica-polimeros-g04
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-polimeros]
@@ -1502,20 +1550,20 @@ questions:
     answer: true
     explanation: "Correto. Cadeia aleatória: modelo estatístico de conformações com distância quadrática média proporcional ao número de segmentos."
 
-  - id: qui-fisico-quimica-termodinamica-polimeros-g03
+  - id: qui-fisico-quimica-termodinamica-polimeros-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-polimeros]
     statement: "Qual conceito corresponde à descrição: modelo estatístico de conformações com distância quadrática média proporcional ao número de segmentos?"
     options:
       - { id: a, text: "Cadeia aleatória" }
-      - { id: b, text: "Temperatura teta" }
-      - { id: c, text: "Entropia conformacional" }
-      - { id: d, text: "Modelo de Flory-Huggins" }
+      - { id: b, text: "Modelo de Flory-Huggins" }
+      - { id: c, text: "Temperatura teta" }
+      - { id: d, text: "Entropia conformacional" }
     answer: a
     explanation: "A descrição corresponde a Cadeia aleatória: modelo estatístico de conformações com distância quadrática média proporcional ao número de segmentos."
 
-  - id: qui-fisico-quimica-termodinamica-polimeros-g04
+  - id: qui-fisico-quimica-termodinamica-polimeros-g06
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-polimeros]
@@ -1523,20 +1571,20 @@ questions:
     answer: false
     explanation: "Incorreto. Cadeia aleatória: modelo estatístico de conformações com distância quadrática média proporcional ao número de segmentos. A formulação \"cadeia rígida que mantém sempre o comprimento estendido\" é um erro comum."
 
-  - id: qui-fisico-quimica-termodinamica-polimeros-g05
+  - id: qui-fisico-quimica-termodinamica-polimeros-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-polimeros]
     statement: "Em relação a Entropia conformacional, qual afirmação está correta?"
     options:
-      - { id: a, text: "explica a elasticidade da borracha pela perda de conformações" }
-      - { id: b, text: "energia livre de mistura com o parâmetro de interação χ" }
-      - { id: c, text: "condição em que interações de volume excluído e atrativas se compensam" }
-      - { id: d, text: "energia interna que domina a elasticidade ideal" }
-    answer: a
+      - { id: a, text: "condição em que interações de volume excluído e atrativas se compensam" }
+      - { id: b, text: "energia interna que domina a elasticidade ideal" }
+      - { id: c, text: "explica a elasticidade da borracha pela perda de conformações" }
+      - { id: d, text: "energia livre de mistura com o parâmetro de interação χ" }
+    answer: c
     explanation: "Entropia conformacional: explica a elasticidade da borracha pela perda de conformações."
 
-  - id: qui-fisico-quimica-termodinamica-polimeros-g06
+  - id: qui-fisico-quimica-termodinamica-polimeros-g08
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-polimeros]
@@ -1544,20 +1592,20 @@ questions:
     answer: true
     explanation: "Correto. Entropia conformacional: explica a elasticidade da borracha pela perda de conformações."
 
-  - id: qui-fisico-quimica-termodinamica-polimeros-g07
+  - id: qui-fisico-quimica-termodinamica-polimeros-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-polimeros]
     statement: "Qual conceito corresponde à descrição: explica a elasticidade da borracha pela perda de conformações?"
     options:
       - { id: a, text: "Temperatura teta" }
-      - { id: b, text: "Cadeia aleatória" }
-      - { id: c, text: "Entropia conformacional" }
-      - { id: d, text: "Modelo de Flory-Huggins" }
-    answer: c
+      - { id: b, text: "Entropia conformacional" }
+      - { id: c, text: "Modelo de Flory-Huggins" }
+      - { id: d, text: "Cadeia aleatória" }
+    answer: b
     explanation: "A descrição corresponde a Entropia conformacional: explica a elasticidade da borracha pela perda de conformações."
 
-  - id: qui-fisico-quimica-termodinamica-polimeros-g08
+  - id: qui-fisico-quimica-termodinamica-polimeros-g10
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-polimeros]
@@ -1565,41 +1613,53 @@ questions:
     answer: false
     explanation: "Incorreto. Entropia conformacional: explica a elasticidade da borracha pela perda de conformações. A formulação \"energia interna que domina a elasticidade ideal\" é um erro comum."
 
-  - id: qui-fisico-quimica-termodinamica-polimeros-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-polimeros]
-    statement: "Em relação a Temperatura teta, qual afirmação está correta?"
-    options:
-      - { id: a, text: "energia livre de mistura com o parâmetro de interação χ" }
-      - { id: b, text: "condição em que interações de volume excluído e atrativas se compensam" }
-      - { id: c, text: "modelo estatístico de conformações com distância quadrática média proporcional ao número de segmentos" }
-      - { id: d, text: "temperatura em que o polímero obrigatoriamente cristaliza" }
-    answer: b
-    explanation: "Temperatura teta: condição em que interações de volume excluído e atrativas se compensam."
-
-  - id: qui-fisico-quimica-termodinamica-polimeros-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-polimeros]
-    statement: "Temperatura teta: condição em que interações de volume excluído e atrativas se compensam."
-    answer: true
-    explanation: "Correto. Temperatura teta: condição em que interações de volume excluído e atrativas se compensam."
-
   - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g01
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-maquinas-termicas]
+    statement: "Uma máquina de Carnot opera entre reservatórios a 400 K e 600 K. Qual é a eficiência teórica? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,333
+    explanation: "η = 1 − Tc/Th = 1 − 400/600 = 0,333 (33,3%)."
+
+  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-maquinas-termicas]
+    statement: "Uma célula eletroquímica tem ΔG = -250 kJ para uma dada reação. Qual é o trabalho elétrico máximo, em kJ, que ela pode fornecer? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 250
+    explanation: "w_max = −ΔG = −(-250) = 250 kJ; a energia de Gibbs liberada se converte em trabalho elétrico em processo reversível."
+
+  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-fisico-quimica-termodinamica-maquinas-termicas]
+    statement: "O que impede uma máquina térmica real de atingir a eficiência de Carnot?"
+    options:
+      - { id: a, text: "a impossibilidade de receber qualquer calor do reservatório quente" }
+      - { id: b, text: "a segunda lei, que só vale para máquinas reversíveis" }
+      - { id: c, text: "o fato de o fluido de trabalho não ser um gás ideal" }
+      - { id: d, text: "as irreversibilidades, como atrito, expansão não equilibrada e transferência de calor finita" }
+    answer: d
+    explanation: "A eficiência de Carnot é o limite para processos reversíveis; irreversibilidades geram entropia adicional e reduzem o trabalho obtido, conforme a segunda lei."
+
+  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-maquinas-termicas]
     statement: "Em relação a Eficiência de Carnot, qual afirmação está correta?"
     options:
-      - { id: a, text: "η = Th/Tc porque a maior diferença de temperatura aumenta a eficiência" }
+      - { id: a, text: "duas isotermas e duas adiabáticas reversíveis" }
       - { id: b, text: "η = 1 - Tc/Th para máquina reversível entre dois reservatórios" }
-      - { id: c, text: "duas isotermas e duas adiabáticas reversíveis" }
+      - { id: c, text: "η = Th/Tc porque a maior diferença de temperatura aumenta a eficiência" }
       - { id: d, text: "o trabalho elétrico máximo é igual a -ΔG" }
     answer: b
     explanation: "Eficiência de Carnot: η = 1 - Tc/Th para máquina reversível entre dois reservatórios."
 
-  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g02
+  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g05
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-maquinas-termicas]
@@ -1607,20 +1667,20 @@ questions:
     answer: true
     explanation: "Correto. Eficiência de Carnot: η = 1 - Tc/Th para máquina reversível entre dois reservatórios."
 
-  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g03
+  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-maquinas-termicas]
     statement: "Qual conceito corresponde à descrição: η = 1 - Tc/Th para máquina reversível entre dois reservatórios?"
     options:
-      - { id: a, text: "Célula eletroquímica como máquina" }
-      - { id: b, text: "Eficiência termodinâmica" }
-      - { id: c, text: "Ciclo de Carnot" }
+      - { id: a, text: "Ciclo de Carnot reversível" }
+      - { id: b, text: "Célula eletroquímica como máquina" }
+      - { id: c, text: "Eficiência termodinâmica" }
       - { id: d, text: "Eficiência de Carnot" }
     answer: d
     explanation: "A descrição corresponde a Eficiência de Carnot: η = 1 - Tc/Th para máquina reversível entre dois reservatórios."
 
-  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g04
+  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g07
     type: true_false
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-maquinas-termicas]
@@ -1628,65 +1688,36 @@ questions:
     answer: false
     explanation: "Incorreto. Eficiência de Carnot: η = 1 - Tc/Th para máquina reversível entre dois reservatórios. A formulação \"η = Th/Tc porque a maior diferença de temperatura aumenta a eficiência\" é um erro comum."
 
-  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g05
+  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g08
     type: multiple_choice
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-maquinas-termicas]
-    statement: "Em relação a Ciclo de Carnot, qual afirmação está correta?"
+    statement: "Em relação a Ciclo de Carnot reversível, qual afirmação está correta?"
     options:
-      - { id: a, text: "razão entre o trabalho obtido e o calor fornecido" }
-      - { id: b, text: "o trabalho elétrico máximo é igual a -ΔG" }
-      - { id: c, text: "duas isotermas e duas adiabáticas reversíveis" }
-      - { id: d, text: "ciclo com duas isotermas e duas isocóricas irreversíveis" }
-    answer: c
-    explanation: "Ciclo de Carnot: duas isotermas e duas adiabáticas reversíveis."
+      - { id: a, text: "ciclo com duas isotermas e duas isocóricas irreversíveis" }
+      - { id: b, text: "razão entre o trabalho obtido e o calor fornecido" }
+      - { id: c, text: "o trabalho elétrico máximo é igual a -ΔG" }
+      - { id: d, text: "duas isotermas e duas adiabáticas reversíveis" }
+    answer: d
+    explanation: "Ciclo de Carnot reversível: duas isotermas e duas adiabáticas reversíveis."
 
-  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g06
+  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g09
     type: true_false
     difficulty: medium
     skills: [qui-fisico-quimica-termodinamica-maquinas-termicas]
-    statement: "Ciclo de Carnot: duas isotermas e duas adiabáticas reversíveis."
+    statement: "Ciclo de Carnot reversível: duas isotermas e duas adiabáticas reversíveis."
     answer: true
-    explanation: "Correto. Ciclo de Carnot: duas isotermas e duas adiabáticas reversíveis."
+    explanation: "Correto. Ciclo de Carnot reversível: duas isotermas e duas adiabáticas reversíveis."
 
-  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g07
+  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-fisico-quimica-termodinamica-maquinas-termicas]
     statement: "Qual conceito corresponde à descrição: duas isotermas e duas adiabáticas reversíveis?"
     options:
-      - { id: a, text: "Eficiência de Carnot" }
-      - { id: b, text: "Ciclo de Carnot" }
+      - { id: a, text: "Ciclo de Carnot reversível" }
+      - { id: b, text: "Eficiência de Carnot" }
       - { id: c, text: "Eficiência termodinâmica" }
       - { id: d, text: "Célula eletroquímica como máquina" }
-    answer: b
-    explanation: "A descrição corresponde a Ciclo de Carnot: duas isotermas e duas adiabáticas reversíveis."
-
-  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-fisico-quimica-termodinamica-maquinas-termicas]
-    statement: "Ciclo de Carnot: ciclo com duas isotermas e duas isocóricas irreversíveis."
-    answer: false
-    explanation: "Incorreto. Ciclo de Carnot: duas isotermas e duas adiabáticas reversíveis. A formulação \"ciclo com duas isotermas e duas isocóricas irreversíveis\" é um erro comum."
-
-  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-maquinas-termicas]
-    statement: "Em relação a Célula eletroquímica como máquina, qual afirmação está correta?"
-    options:
-      - { id: a, text: "razão entre o trabalho obtido e o calor fornecido" }
-      - { id: b, text: "η = 1 - Tc/Th para máquina reversível entre dois reservatórios" }
-      - { id: c, text: "o trabalho elétrico máximo é igual a -ΔG" }
-      - { id: d, text: "o trabalho elétrico é igual a ΔH porque toda a entalpia vira eletricidade" }
-    answer: c
-    explanation: "Célula eletroquímica como máquina: o trabalho elétrico máximo é igual a -ΔG."
-
-  - id: qui-fisico-quimica-termodinamica-maquinas-termicas-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-fisico-quimica-termodinamica-maquinas-termicas]
-    statement: "Célula eletroquímica como máquina: o trabalho elétrico máximo é igual a -ΔG."
-    answer: true
-    explanation: "Correto. Célula eletroquímica como máquina: o trabalho elétrico máximo é igual a -ΔG."
+    answer: a
+    explanation: "A descrição corresponde a Ciclo de Carnot reversível: duas isotermas e duas adiabáticas reversíveis."

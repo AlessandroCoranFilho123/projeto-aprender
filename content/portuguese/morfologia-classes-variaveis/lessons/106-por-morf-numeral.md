@@ -15,6 +15,6 @@ Este tema estuda as classes de palavras que flexionam em gênero, número, pesso
 
 ### Exemplo
 
-**Pergunta:** Em relação a Numeral cardinal, qual afirmação está correta?
+**Pergunta:** Em "Ele ficou em terceiro lugar", o numeral "terceiro" é:
 
-**Resolução:** Numeral cardinal: numeral que indica quantidade exata, como um, dois, três.
+**Resolução:** Numerais ordinais (primeiro, segundo, terceiro) indicam ordem ou posição; cardinais indicam quantidade.

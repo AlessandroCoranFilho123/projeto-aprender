@@ -16,6 +16,6 @@ Este tema aplica princípios físico-químicos ao destino, ao transporte e ao tr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ciclo de Chapman, qual afirmação está correta?
+**Pergunta:** Um CFC libera 3 átomos de cloro na estratosfera e cada átomo de cloro participa de cerca de 100000 ciclos de destruição de O3 antes de ser removido. Quantas moléculas de O3 podem ser destruídas por um CFC, aproximadamente? (responda apenas com o número)
 
-**Resolução:** Ciclo de Chapman: formação e destruição de O3 por radiação UV sobre O2.
+**Resolução:** Total ≈ 3 × 100000 = 300000 moléculas de O3 por molécula de CFC. Resposta: 300000.

@@ -15,6 +15,6 @@ Este tema aplica a energia das reações a cálculos e à previsão de espontane
 
 ### Exemplo
 
-**Pergunta:** Em relação a Entalpia de combustão, qual afirmação está correta?
+**Pergunta:** O ΔH da combustão completa do metano é cerca de -890 kJ/mol. Isso indica que...
 
-**Resolução:** Entalpia de combustão: ΔH para queimar 1 mol do combustível em excesso de O2.
+**Resolução:** Sinal negativo indica liberação de energia; o valor é por mol de CH4 queimado.

@@ -19,6 +19,6 @@ Este tema conecta a estrutura do núcleo atômico às partículas elementares, c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Número bariônico, qual afirmação está correta?
+**Pergunta:** Calcule o número bariônico total de um sistema com 3 bárions e 1 antibárion. (responda apenas com o número)
 
-**Resolução:** Número bariônico: diferença entre bárions e antibárions, conservada no Modelo Padrão.
+**Resolução:** $B = 3 \cdot 1 + 1 \cdot (-1) = 2$. Resposta: 2.

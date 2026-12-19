@@ -16,6 +16,6 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Voltametria de pulso diferencial, qual afirmação está correta?
+**Pergunta:** Por que a voltametria de pulso diferencial reduz a contribuição da corrente capacitiva?
 
-**Resolução:** Voltametria de pulso diferencial: aplica pulsos crescentes e mede a corrente antes e ao fim do pulso, reduzindo a capacitiva.
+**Resolução:** A corrente capacitiva decai exponencialmente após o pulso, enquanto a faradaica permanece relevante; amostrar tarde melhora a razão faradaica/capacitiva e a sensibilidade.

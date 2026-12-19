@@ -15,6 +15,6 @@ Este tema estuda o planejamento, a escrita e a revisão de textos, com atenção
 
 ### Exemplo
 
-**Pergunta:** Em relação a Dissertação argumentativa, qual afirmação está correta?
+**Pergunta:** Qual parágrafo funciona melhor como introdução com tese?
 
-**Resolução:** Dissertação argumentativa: gênero que defende uma tese por meio de argumentos e conclusão.
+**Resolução:** A introdução com tese contextualiza o tema e expõe a posição que será defendida.

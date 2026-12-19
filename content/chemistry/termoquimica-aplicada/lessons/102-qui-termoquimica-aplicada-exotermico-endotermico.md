@@ -16,6 +16,6 @@ Este tema aplica a energia das reações a cálculos e à previsão de espontane
 
 ### Exemplo
 
-**Pergunta:** Em relação a Reação exotérmica, qual afirmação está correta?
+**Pergunta:** A combustão do carvão libera calor. Ela é...
 
-**Resolução:** Reação exotérmica: libera calor para o ambiente, com ΔH negativo.
+**Resolução:** Liberar calor indica ΔH < 0: os produtos têm entalpia menor que os reagentes.

@@ -9,12 +9,12 @@ Este tema estuda como localizar informações, inferir sentidos, reconhecer inte
 
 ### Conceitos essenciais
 
-- **Tese** — posição que o texto sustenta ao longo de sua argumentação.
-- **Argumento** — razão apresentada para defender a tese.
+- **Tese no texto argumentativo** — posição que o texto sustenta ao longo de sua argumentação.
+- **Argumento textual** — razão apresentada para defender a tese.
 - **Evidência** — dado, exemplo ou fato que comprova um argumento.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tese, qual afirmação está correta?
+**Pergunta:** Em "As ciclovias devem ser ampliadas, pois reduzem acidentes e poluição", a tese é:
 
-**Resolução:** Tese: posição que o texto sustenta ao longo de sua argumentação.
+**Resolução:** A tese é a posição defendida; "reduzem acidentes e poluição" são os argumentos que a sustentam.

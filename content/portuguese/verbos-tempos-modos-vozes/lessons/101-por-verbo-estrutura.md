@@ -15,6 +15,6 @@ Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Verbo, qual afirmação está correta?
+**Pergunta:** Na forma "cantávamos", o elemento -va- indica:
 
-**Resolução:** Verbo: palavra que expressa ação, estado ou processo e varia em tempo, modo, pessoa e número.
+**Resolução:** O radical cant- carrega o sentido; -va- marca modo e tempo; -mos marca pessoa e número.

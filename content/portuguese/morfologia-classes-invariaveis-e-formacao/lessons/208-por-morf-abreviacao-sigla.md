@@ -15,6 +15,6 @@ Este tema estuda advérbios, preposições, conjunções e interjeições, além
 
 ### Exemplo
 
-**Pergunta:** Em relação a Abreviação, qual afirmação está correta?
+**Pergunta:** A palavra "moto", usada em lugar de "motocicleta", exemplifica:
 
-**Resolução:** Abreviação: redução da palavra, como moto a partir de motocicleta.
+**Resolução:** A abreviação é a redução da palavra (motocicleta → moto); a sigla usa iniciais de uma expressão.

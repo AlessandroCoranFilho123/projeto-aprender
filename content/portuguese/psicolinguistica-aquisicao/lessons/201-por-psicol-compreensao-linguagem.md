@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Compreensão, qual afirmação está correta?
+**Pergunta:** Em "Enquanto o menino comia o chocolate derreteu", o ouvinte tende a tomar "o chocolate" como objeto e precisa rever ao chegar a "derreteu". O fenômeno é...
 
-**Resolução:** Compreensão: processo de construir representação a partir do input linguístico.
+**Resolução:** A frase induz uma análise preferida e depois a frustra: o ouvinte "cai no jardim" e precisa reanalisar.

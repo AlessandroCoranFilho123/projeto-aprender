@@ -18,6 +18,6 @@ Este tema consolida a linguagem da química orgânica, das cadeias às reações
 
 ### Exemplo
 
-**Pergunta:** Em relação a Álcool, qual afirmação está correta?
+**Pergunta:** O grupo funcional da propanona (acetona) é...
 
-**Resolução:** Álcool: grupo OH ligado a carbono saturado, como etanol.
+**Resolução:** A carbonila está entre dois carbonos, o que caracteriza cetona; aldeído teria a carbonila na extremidade.

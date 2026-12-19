@@ -21,6 +21,6 @@ O som é uma onda mecânica longitudinal; frequência, intensidade e forma de on
 
 ### Exemplo
 
-**Pergunta:** A difração é mais pronunciada quando a fenda tem dimensão da ordem do comprimento de onda.
+**Pergunta:** Duas fontes sonoras emitem em fase, com comprimento de onda de 2 m. Para um reforço de ordem n = 2, qual deve ser a diferença de caminho, em metros? (responda apenas com o número)
 
-**Resolução:** Quanto mais próxima do comprimento de onda for a abertura, mais o som se espalha para além da fenda.
+**Resolução:** Interferência construtiva: Δx = nλ = 2·2 = 4 m. Resposta: 4.

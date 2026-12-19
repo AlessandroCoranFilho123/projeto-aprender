@@ -9,7 +9,7 @@ Fluidos em repouso exercem pressão e empuxo; em movimento, vazão e energia exp
 
 ### Conceitos essenciais
 
-- **Tubo de Venturi** — estreitamento que gera queda de pressão para medir vazão.
+- **Tubo de Venturi horizontal** — estreitamento que gera queda de pressão para medir vazão.
 - **Pressão dinâmica** — $\frac{1}{2}\rho v^2$, parte da pressão associada à velocidade.
 - **Medidor de Venturi** — relaciona diferença de pressão à velocidade: $v = \sqrt{\frac{2 \Delta p}{\rho}}$ em simplificação.
 - **Manômetro acoplado** — mede a diferença entre a pressão da seção larga e a da estreita.

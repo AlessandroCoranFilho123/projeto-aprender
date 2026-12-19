@@ -9,7 +9,7 @@ Este tema percorre a base universitária da análise quantitativa, do plano de a
 
 ### Conceitos essenciais
 
-- **Ponto de equivalência** — condição estequiométrica em que ácido e base foram misturados em proporção exata.
+- **Ponto de equivalência da titulação** — condição estequiométrica em que ácido e base foram misturados em proporção exata.
 - **Ponto final** — instante observado da viragem do indicador, próximo mas geralmente diferente da equivalência.
 - **Titulante** — solução de concentração conhecida adicionada da bureta ao analito.
 - **Analito** — espécie cuja quantidade se determina durante a titulação.

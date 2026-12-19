@@ -9,8 +9,8 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 
 ### Conceitos essenciais
 
-- **Entropia** — medida da dispersão de energia, função de estado com S = k ln W.
-- **Segunda lei** — ΔS do universo é maior ou igual a zero, com igualdade no processo reversível.
+- **Entropia como função de estado** — medida da dispersão de energia, função de estado com S = k ln W.
+- **Segunda lei e entropia do universo** — ΔS do universo é maior ou igual a zero, com igualdade no processo reversível.
 - **Entropia de mistura** — aumento ao misturar gases ou líquidos ideais.
 - **Terceira lei** — a entropia tende a zero quando T tende a 0 K em cristal perfeito.
 

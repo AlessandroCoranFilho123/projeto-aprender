@@ -16,6 +16,6 @@ Corrente, tensão e resistência descrevem circuitos; leis de Ohm e Kirchhoff pe
 
 ### Exemplo
 
-**Pergunta:** Um curto-circuito entre os terminais de uma bateria provoca:
+**Pergunta:** Uma bateria de f.e.m. 21 V e resistência interna 3 Ω é curto-circuitada. Qual é a corrente de curto-circuito, em ampères? (responda apenas com o número)
 
-**Resolução:** i = ε/(r + R_ext) e R_ext ≈ 0, então a corrente é limitada apenas pela resistência interna e fica muito alta.
+**Resolução:** Com R_ext ≈ 0: i = ε/r = 21/3 = 7 A, limitada apenas pela resistência interna. Resposta: 7.

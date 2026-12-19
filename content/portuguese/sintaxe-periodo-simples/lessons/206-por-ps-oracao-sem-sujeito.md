@@ -15,6 +15,6 @@ Este tema estuda como se organizam os termos da oração, identificando funçõe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Oração sem sujeito, qual afirmação está correta?
+**Pergunta:** Em "Há livros na estante", a oração:
 
-**Resolução:** Oração sem sujeito: oração cujo verbo é impessoal e não admite sujeito, como em choveu ontem.
+**Resolução:** Haver impessoal não admite sujeito; livros é objeto direto.

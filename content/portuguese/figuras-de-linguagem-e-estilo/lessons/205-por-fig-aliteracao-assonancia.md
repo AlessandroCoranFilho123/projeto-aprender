@@ -15,6 +15,6 @@ Este tema estuda os recursos expressivos que desviam do uso literal e produzem e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Aliteração, qual afirmação está correta?
+**Pergunta:** Em "O rato roeu a roupa do rei de Roma", predomina:
 
-**Resolução:** Aliteração: repetição de sons consonantais semelhantes, como em o rato roeu a roupa.
+**Resolução:** A aliteração repete sons consonantais; aqui o r se repete em quase todas as palavras.

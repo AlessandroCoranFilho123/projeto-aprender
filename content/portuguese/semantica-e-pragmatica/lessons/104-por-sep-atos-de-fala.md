@@ -9,12 +9,12 @@ Este tema estuda o significado das palavras e dos enunciados e o modo como o con
 
 ### Conceitos essenciais
 
-- **Ato locucionário** — produção do enunciado com seu conteúdo proposicional.
-- **Ato ilocucionário** — ação realizada ao dizer algo, como prometer, pedir ou avisar.
+- **Ato locucionário (o que se diz)** — produção do enunciado com seu conteúdo proposicional.
+- **Ato ilocucionário (o que se faz)** — ação realizada ao dizer algo, como prometer, pedir ou avisar.
 - **Ato perlocucionário** — efeito produzido no interlocutor pela fala, como convencer ou assustar.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ato locucionário, qual afirmação está correta?
+**Pergunta:** Ao dizer "Prometo entregar o trabalho amanhã", a promessa é o:
 
-**Resolução:** Ato locucionário: produção do enunciado com seu conteúdo proposicional.
+**Resolução:** Prometer é uma ação feita pelo próprio ato de dizer, o que caracteriza o ilocucionário.

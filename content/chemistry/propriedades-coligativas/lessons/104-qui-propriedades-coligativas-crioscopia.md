@@ -15,6 +15,6 @@ Este tema explica por que soluções fervem mais alto, congelam mais baixo e exe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Crioscopia, qual afirmação está correta?
+**Pergunta:** Uma solução aquosa tem molalidade 1 e i = 1 (Kc = 1,86 °C·kg/mol). Qual é o ponto de congelamento da solução em °C (responda apenas com o número)?
 
-**Resolução:** Crioscopia: abaixamento do ponto de congelamento pela adição de soluto.
+**Resolução:** ΔTc = Kc · m · i = 1,86 × 1 = 1,86 °C abaixo de 0; T = 0 - 1,86 = -1,86 °C. Resposta: -1,86.

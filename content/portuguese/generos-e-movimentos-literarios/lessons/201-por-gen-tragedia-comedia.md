@@ -15,6 +15,6 @@ Este tema estuda a classificação dos textos literários em gêneros e os conce
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tragédia, qual afirmação está correta?
+**Pergunta:** Édipo Rei, com conflito grave e destino inexorável, é:
 
-**Resolução:** Tragédia: forma dramática marcada por conflito grave e destino inexorável.
+**Resolução:** O herói trágico enfrenta um destino do qual não escapa, provocando temor e piedade.

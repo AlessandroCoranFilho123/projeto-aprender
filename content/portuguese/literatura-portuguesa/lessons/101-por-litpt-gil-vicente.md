@@ -15,6 +15,6 @@ Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Gil Vicente, qual afirmação está correta?
+**Pergunta:** Qual destas obras é de Gil Vicente?
 
-**Resolução:** Gil Vicente: dramaturgo português do início do século XVI, autor de autos e farsas.
+**Resolução:** O Auto da Barca do Inferno é um auto vicentino; as outras obras são de Camões, Eça e Pessoa.

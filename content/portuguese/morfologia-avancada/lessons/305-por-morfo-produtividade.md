@@ -15,6 +15,6 @@ Este tema examina a palavra como construção estruturada, articulando modelos c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Produtividade morfológica, qual afirmação está correta?
+**Pergunta:** O sufixo -mente forma "rapidamente" e "felizmente" e aceita bases novas ("chatamente"). Isso mostra que ele é...
 
-**Resolução:** Produtividade morfológica: capacidade de um processo formar novas palavras atestadas e aceitáveis.
+**Resolução:** Produtividade é a capacidade de gerar formas novas e aceitáveis, e não o número absoluto de palavras já dicionarizadas.

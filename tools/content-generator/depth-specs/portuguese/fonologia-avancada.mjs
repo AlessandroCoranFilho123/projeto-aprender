@@ -17,9 +17,13 @@ export default {
       order: 201,
       prerequisites: [],
       concepts: [
-        ['Fonema', 'unidade distintiva abstrata que opõe significados em uma língua', 'som físico concreto produzido em cada ocorrência'],
-        ['Alofone', 'realização fonética concreta de um fonema, condicionada pelo contexto', 'fonema diferente que muda o significado da palavra'],
+        ['Fonema como classe abstrata', 'unidade distintiva abstrata que opõe significados em uma língua', 'som físico concreto produzido em cada ocorrência'],
+        ['Alofone condicionado', 'realização fonética concreta de um fonema, condicionada pelo contexto', 'fonema diferente que muda o significado da palavra'],
         ['Par mínimo', 'par de palavras que difere por um único segmento e muda o significado', 'duas palavras que rimam sem qualquer diferença de sentido'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'No português, o [tʃ] de "tia" em algumas variedades e o [t] de "tia" em outras são...', correct: 'alofones do mesmo fonema /t/, condicionados pelo contexto e pela variedade', wrong: ['fonemas distintos, pois opõem significados', 'um par mínimo, pois mudam o significado da palavra', 'segmentos pertencentes a línguas diferentes'], explanation: 'As duas pronúncias não opõem palavras: são realizações (alofones) do mesmo fonema /t/, condicionadas pelo contexto e pela variedade dialetal.' },
+        { type: 'tf', statement: '"Pala" e "bala" diferem por um único segmento e têm significados distintos; logo /p/ e /b/ são fonemas diferentes do português.', answer: true, explanation: 'Um par mínimo mostra oposição distintiva: a troca de /p/ por /b/ muda o significado, provando que são fonemas distintos.' },
       ],
     },
     {
@@ -33,6 +37,10 @@ export default {
         ['Oposição fonológica', 'contraste entre fonemas por um traço que distingue significados', 'diferença de pronúncia que nunca altera o sentido'],
         ['Classe natural', 'conjunto de segmentos que compartilham traços e se comportam igual em regras', 'agrupamento arbitrário de sons sem propriedade comum'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em português, /p/ e /b/ ("pala" e "bala") opõem-se por qual traço distintivo?', correct: 'Sonoridade (vozeamento): /b/ é sonoro e /p/ não', wrong: ['Ponto de articulação: /p/ é dental e /b/ é velar', 'Nasalidade: /b/ é nasal e /p/ é oral', 'Altura vocálica do núcleo seguinte'], explanation: '/p/ e /b/ compartilham o ponto labial e diferem pela vibração das cordas vocais: um traço binário de sonoridade que opõe significados.' },
+        { type: 'tf', statement: 'Se dois sons nunca se opõem no mesmo contexto (distribuição complementar), eles podem ser alofones de um mesmo fonema.', answer: true, explanation: 'A distribuição complementar indica que cada som ocorre em contextos exclusivos: candidatos naturais a alofones do mesmo fonema.' },
+      ],
     },
     {
       id: 'por-fono-fonologia-gerativa',
@@ -44,6 +52,10 @@ export default {
         ['Representação subjacente', 'forma abstrata armazenada, antes da aplicação de regras fonológicas', 'transcrição fonética detalhada da fala'],
         ['Regra fonológica', 'mapeamento formal de uma representação em outra, como A se torna B em contexto C', 'lista de palavras permitidas no dicionário'],
         ['Forma de superfície', 'representação fonética resultante da aplicação das regras', 'forma lexical anterior a qualquer regra'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Se a forma subjacente de "cama" é /kama/ e a de superfície é [ˈkɐ̃mɐ], a fonologia gerativa descreve a diferença como...', correct: 'efeito de regras que mapeiam a representação subjacente à forma de superfície', wrong: ['mudança apenas ortográfica, sem relação com sons', 'duas palavras diferentes no léxico', 'erro de fala sem regularidade'], explanation: 'A representação subjacente armazena a forma abstrata; regras fonológicas derivam a forma de superfície com nasalização e redução vocálica.' },
+        { type: 'tf', statement: 'Na fonologia gerativa, a representação subjacente é a transcrição fonética detalhada da fala.', answer: false, explanation: 'A representação subjacente é abstrata, antes das regras; a transcrição fonética detalhada corresponde à forma de superfície.' },
       ],
     },
     {
@@ -57,6 +69,10 @@ export default {
         ['Espraiamento', 'associação de um traço a mais de um segmento, propagando-o', 'apagamento total de um segmento da cadeia'],
         ['Linha de associação', 'ligação entre traços e unidades de tempo que indica sua distribuição', 'fronteira entre palavras que impede qualquer associação'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em uma língua em que a nasalidade de uma consoante se espalha para as vogais vizinhas, a fonologia autossegmental analisa o fato como...', correct: 'espraiamento do traço nasal, associado a vários segmentos por linhas de associação', wrong: ['apagamento total do segmento nasal', 'inserção de vogais orais', 'mudança de ponto de articulação da consoante'], explanation: 'O traço nasal é uma camada autônoma que se associa, por espraiamento, a mais de um segmento na cadeia.' },
+        { type: 'tf', statement: 'Na fonologia autossegmental, os traços podem ser dispostos em camadas associadas a unidades de tempo, de modo não linear.', answer: true, explanation: 'A representação é multilinha: traços ficam em camadas ligadas às unidades de tempo, permitindo associações como um-para-muitos.' },
+      ],
     },
     {
       id: 'por-fono-silaba-mora',
@@ -65,9 +81,13 @@ export default {
       order: 303,
       prerequisites: ['por-fono-fonologia-autossegmental'],
       concepts: [
-        ['Sílaba', 'unidade prosódica organizada em ataque, núcleo e coda', 'sequência arbitrária de consoantes sem núcleo vocálico'],
-        ['Núcleo silábico', 'elemento central da sílaba, geralmente vocálico, sobre o qual recai a sonoridade', 'consoante inicial que abre a sílaba'],
+        ['Estrutura silábica', 'unidade prosódica organizada em ataque, núcleo e coda', 'sequência arbitrária de consoantes sem núcleo vocálico'],
+        ['Núcleo e sonoridade', 'elemento central da sílaba, geralmente vocálico, sobre o qual recai a sonoridade', 'consoante inicial que abre a sílaba'],
         ['Mora', 'unidade de peso que conta vogais curtas como uma e codas ou vogais longas como duas', 'número de sílabas de uma palavra, independentemente de duração'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em português, "mar" e "ma" têm o mesmo número de sílabas, mas diferem na análise moraica porque...', correct: 'a coda de "mar" acrescenta uma mora, tornando a sílaba pesada', wrong: ['ambas têm o mesmo peso, pois têm uma vogal', 'a coda nunca conta para peso em nenhuma língua', 'a mora equivale ao número de letras da palavra'], explanation: 'Na teoria moraica, a vogal do núcleo conta uma mora e a consoante em coda conta outra: "mar" é pesada, "ma" é leve.' },
+        { type: 'tf', statement: 'A mora é uma unidade de peso: vogais curtas contam uma; vogais longas ou sílabas com coda podem contar duas.', answer: true, explanation: 'A mora mede peso prosódico, relevante para acento e processos como alongamento compensatório.' },
       ],
     },
     {
@@ -81,6 +101,10 @@ export default {
         ['Hierarquia de restrições', 'ordenação específica de cada língua que define o candidato ótimo', 'lista alfabética de regras sem relação com a língua'],
         ['Candidato ótimo', 'forma que viola as restrições menos ranqueadas do que qualquer rival', 'forma perfeita que não viola nenhuma restrição'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Na teoria da otimalidade, a forma que de fato aparece na língua é...', correct: 'o candidato que viola as restrições menos ranqueadas do que qualquer rival', wrong: ['a que não viola nenhuma restrição', 'a que viola o maior número possível de restrições', 'a primeira candidata gerada, independentemente da hierarquia'], explanation: 'Restrições são violáveis; o ótimo é o candidato cuja violação recai nas restrições mais baixas na hierarquia da língua.' },
+        { type: 'tf', statement: 'Na teoria da otimalidade, restrições são violáveis: o que decide é a hierarquia, não o cumprimento absoluto de cada uma.', answer: true, explanation: 'Toda restrição pode ser violada; a gramática é a ordenação das restrições, e o ótimo minimiza violações mais graves.' },
+      ],
     },
     {
       id: 'por-fono-processos-fonologicos',
@@ -89,9 +113,13 @@ export default {
       order: 305,
       prerequisites: ['por-fono-teoria-otimalidade'],
       concepts: [
-        ['Assimilação', 'processo em que um segmento se torna mais semelhante a outro vizinho', 'dissemelhança crescente entre sons distantes'],
-        ['Elisão', 'apagamento de um segmento em determinado contexto', 'inserção de um som que não existia'],
+        ['Assimilação de traços', 'processo em que um segmento se torna mais semelhante a outro vizinho', 'dissemelhança crescente entre sons distantes'],
+        ['Cancelamento (elisão)', 'apagamento de um segmento em determinado contexto', 'inserção de um som que não existia'],
         ['Epêntese', 'inserção de um segmento para ajustar a estrutura silábica', 'supressão de uma vogal átona'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'A pronúncia [ˈpõtʃi] para "ponte" em algumas variedades do português ilustra...', correct: 'assimilação: o /t/ assimila traços palatais diante de /i/', wrong: ['elisão do /t/', 'epêntese de uma consoante', 'dissimilação do /i/'], explanation: 'O /t/ diante da vogal alta /i/ assimila o ponto palatal, virando [tʃ]: um caso de assimilação.' },
+        { type: 'tf', statement: 'A passagem de "pneu" a "peneu" exemplifica epêntese de vogal para ajustar a estrutura silábica.', answer: true, explanation: 'A vogal epentética quebra o encontro consonantal inicial, tornando a sílaba conforme ao padrão da língua.' },
       ],
     },
     {
@@ -105,6 +133,10 @@ export default {
         ['Pé métrico', 'agrupamento de sílabas em torno de uma cabeça prosódica', 'unidade de medida do verso apenas, sem relação com a fala'],
         ['Acento primário', 'proeminência máxima de uma palavra ou sintagma fonológico', 'sílaba átona que recebe enfraquecimento'],
       ],
+      apps: [
+        { type: 'mc', statement: 'A distinção entre "sábia" e "sabiá" mostra que...', correct: 'a posição do acento é lexical e pode distinguir significados', wrong: ['o acento é sempre marcado graficamente em toda palavra', 'o acento não tem relação com o significado', 'as duas formas têm o mesmo padrão acentual'], explanation: 'O acento é uma proeminência fixada no léxico: deslocá-lo muda a palavra e o significado, como em "sábia" e "sabiá".' },
+        { type: 'tf', statement: 'O pé métrico agrupa sílabas em torno de uma cabeça prosódica, organizando o ritmo da fala.', answer: true, explanation: 'O pé é a unidade rítmica que reúne sílabas sob uma cabeça (a tônica), base da metrificação e do acento.' },
+      ],
     },
     {
       id: 'por-fono-tonologia',
@@ -116,6 +148,10 @@ export default {
         ['Tom', 'uso de altura melódica para distinguir significados lexicais ou gramaticais', 'intensidade maior dada a uma sílaba tônica'],
         ['Língua tonal', 'língua em que os tons distinguem palavras ou formas gramaticais', 'língua que canta ao falar, sem função distintiva'],
         ['Contorno tonal', 'movimento de altura, como ascendente ou descendente, associado a uma unidade', 'pausa respiratória entre grupos de palavras'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em mandarim, a sílaba "ma" com tom alto e com tom descendente corresponde a palavras diferentes. Isso mostra que...', correct: 'a altura melódica distingue significados lexicais em línguas tonais', wrong: ['o tom é apenas a intensidade da sílaba tônica', 'o mandarim não é uma língua tonal', 'o contorno tonal não tem função distintiva'], explanation: 'Em línguas tonais, o tom é um traço distintivo do léxico: a mesma sequência segmental com alturas diferentes gera palavras diferentes.' },
+        { type: 'tf', statement: 'Uma língua tonal usa a altura melódica para distinguir palavras ou formas gramaticais.', answer: true, explanation: 'Esse é o critério de língua tonal: o tom cumpre função distintiva lexical ou gramatical.' },
       ],
     },
     {
@@ -129,6 +165,10 @@ export default {
         ['Harmonia de altura', 'restrição em que as vogais de uma palavra compartilham altura, isto é, abertura', 'proibição de vogais nasais em qualquer posição'],
         ['Domínio da harmonia', 'porção da palavra em que o traço se espalha das raízes para os afixos', 'sílaba final que neutraliza toda diferença vocálica'],
       ],
+      apps: [
+        { type: 'mc', statement: 'No turco, o plural é "-ler" após vogais anteriores e "-lar" após posteriores. Isso ilustra...', correct: 'harmonia vocálica: as vogais do sufixo se conformam ao traço da raiz', wrong: ['harmonia consonântica, sem relação com vogais', 'alternância livre entre as formas do sufixo', 'supressão da vogal do sufixo em contexto tônico'], explanation: 'As vogais do sufixo copiam a anterioridade/posterioridade da raiz: o traço se espalha à distância no domínio da palavra.' },
+        { type: 'tf', statement: 'Na harmonia vocálica, um traço se espalha à distância dentro de um domínio, como a palavra.', answer: true, explanation: 'A harmonia é assimilação à distância: as vogais de um domínio se conformam a um traço comum.' },
+      ],
     },
     {
       id: 'por-fono-prosodia-entonacao',
@@ -137,9 +177,13 @@ export default {
       order: 309,
       prerequisites: ['por-fono-harmonia-vocalica'],
       concepts: [
-        ['Entoação', 'padrão melódico da frase que veicula distinções como pergunta e asserção', 'acento lexical fixo de uma palavra'],
+        ['Entoação frasal', 'padrão melódico da frase que veicula distinções como pergunta e asserção', 'acento lexical fixo de uma palavra'],
         ['Frase fonológica', 'domínio prosódico que agrupa palavras em torno de um contorno entoacional', 'sintagma nominal desprovido de som'],
         ['Grupo tonal', 'porção do enunciado coberta por um movimento melódico', 'som isolado sem duração'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em português, "Você vem." e "Você vem?" distinguem-se principalmente...', correct: 'pelo contorno entoacional: asserção descendente versus pergunta com subida final', wrong: ['apenas pela pontuação escrita, sem correlato sonoro', 'apenas pela duração das consoantes', 'por harmonia vocálica entre as palavras'], explanation: 'A melodia da frase é o principal correlato da distinção entre asserção e pergunta, especialmente nas interrogativas totais.' },
+        { type: 'tf', statement: 'A frase fonológica é um domínio prosódico que agrupa palavras em torno de um contorno entoacional.', answer: true, explanation: 'A frase fonológica é o constituinte prosódico sobre o qual se organiza o contorno entoacional.' },
       ],
     },
     {
@@ -153,6 +197,10 @@ export default {
         ['Regra pós-lexical', 'aplicação após a formação da palavra, em todo o domínio da frase', 'regra que só vale dentro do morfema'],
         ['Ciclo fonológico', 'reaplicação de regras a cada estágio da derivação da palavra', 'alternância de vogais entre línguas diferentes'],
       ],
+      apps: [
+        { type: 'mc', statement: 'A alternância entre "gato" [ˈgatu] e "gatinho" [gaˈtʃĩɲu] mostra que...', correct: 'regras fonológicas interagem com a formação de palavras, motivando níveis lexicais e pós-lexicais', wrong: ['a fonologia ignora o léxico e só descreve frases', 'cada palavra tem uma única forma fixa, sem regras', 'a alternância é puramente ortográfica'], explanation: 'O sufixo altera o contexto e dispara processos (como a palatalização), o que sustenta a distinção entre regras lexicais e pós-lexicais.' },
+        { type: 'tf', statement: 'Na fonologia lexical, regras podem se reaplicar a cada ciclo de derivação da palavra.', answer: true, explanation: 'O ciclo fonológico reaplica as regras a cada estágio da formação da palavra.' },
+      ],
     },
     {
       id: 'por-fono-geometria-tracos',
@@ -164,6 +212,10 @@ export default {
         ['Geometria de traços', 'organização hierárquica dos traços em nós como laringal, supralaríngeo e lugar', 'lista binária plana sem qualquer agrupamento'],
         ['Nó laringal', 'agrupamento dos traços de fonação, como voz e aspiração', 'nó que reúne apenas traços de ponto de articulação'],
         ['Nó de lugar', 'agrupamento dos traços articulatórios de ponto, como labial, coronal e dorsal', 'marca da posição do acento na palavra'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Que /p/, /b/ e /m/ formem uma classe que condiciona a assimilação de ponto (como /n/ virar [m] antes de /p/) é explicado pela geometria de traços porque...', correct: 'esses segmentos compartilham o nó de lugar labial', wrong: ['esses segmentos compartilham o nó laringal de fonação', 'esses segmentos não têm relação estrutural', 'esses segmentos pertencem ao mesmo nó tonal'], explanation: 'A assimilação copia o nó de lugar do segmento seguinte: /p/, /b/ e /m/ são labiais, por isso atraem o /n/ para [m].' },
+        { type: 'tf', statement: 'Na geometria de traços, os traços são organizados hierarquicamente em nós, como laringal e supralaríngeo.', answer: true, explanation: 'A geometria de traços dispõe os traços em uma hierarquia de nós, e não em lista plana.' },
       ],
     },
     {
@@ -177,6 +229,10 @@ export default {
         ['Sândi', 'fenômeno de juntura entre palavras, como a ressilabificação em português', 'alternância entre tempos verbais na conjugação'],
         ['Processos do português', 'fenômenos como palatalização, abaixamento de vogais e elisão em contextos específicos', 'regras idênticas e obrigatórias em todas as variedades do português'],
       ],
+      apps: [
+        { type: 'mc', statement: 'No português brasileiro, a vogal de "canto" é produzida nasalizada antes da consoante nasal em coda. Essa nasalidade é analisada como...', correct: 'nasalização vocálica condicionada pelo contexto de coda nasal', wrong: ['vogal oral plenamente realizada em todos os falantes', 'tom lexical alto, independente da consoante', 'fenômeno sem qualquer regularidade fonológica'], explanation: 'O véu palatino abaixa sob influência da consoante nasal, produzindo vogal nasalizada: um processo regular do português, sujeito a variação.' },
+        { type: 'tf', statement: 'A ressilabificação entre palavras, como em "casa amarela", é um exemplo de sândi externo.', answer: true, explanation: 'Sândi é a juntura entre palavras: a fronteira se reajusta e ocorrem ressilabificação e elisão.' },
+      ],
     },
     {
       id: 'por-fono-fonologia-experimental',
@@ -188,6 +244,10 @@ export default {
         ['Fonologia experimental', 'uso de dados acústicos e perceptuais para testar hipóteses fonológicas', 'estudo exclusivo da escrita literária'],
         ['Análise acústica', 'medição de propriedades físicas do som, como duração, frequência e intensidade', 'transcrição simbólica sem qualquer medição'],
         ['Percepção categórica', 'fenômeno em que estímulos contínuos são percebidos como categorias discretas', 'incapacidade de distinguir qualquer som da fala'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em um experimento, ouvintes identificam estímulos de uma série contínua /ba–da/ como duas categorias distintas, sem passos intermediários estáveis. Esse resultado evidencia...', correct: 'percepção categórica: o contínuo acústico é percebido em categorias discretas', wrong: ['análise acústica sem participação da percepção', 'produção categórica sem qualquer percepção', 'ausência de fronteira perceptiva entre os estímulos'], explanation: 'A identificação abrupta entre categorias, típica da percepção da fala, é a assinatura da percepção categórica.' },
+        { type: 'tf', statement: 'A análise acústica mede propriedades físicas do som, como duração, frequência e intensidade.', answer: true, explanation: 'A fonologia experimental usa medidas físicas do sinal para testar hipóteses sobre representações e processos.' },
       ],
     },
   ],

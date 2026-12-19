@@ -9,13 +9,13 @@ Este tema conecta a estrutura eletrônica dos elementos à química de coordena�
 
 ### Conceitos essenciais
 
-- **Raio atômico** — diminui ao longo do período e aumenta ao descer no grupo.
-- **Energia de ionização** — energia mínima para remover um elétron de um átomo gasoso no estado fundamental.
+- **Raio atômico ao longo do período** — diminui ao longo do período e aumenta ao descer no grupo.
+- **Primeira energia de ionização** — energia mínima para remover um elétron de um átomo gasoso no estado fundamental.
 - **Afinidade eletrônica** — variação de energia ao adicionar um elétron a um átomo gasoso.
 - **Contração lantanídea** — diminuição do raio pela blindagem imperfeita dos orbitais 4f.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Raio atômico, qual afirmação está correta?
+**Pergunta:** Por que o raio atômico diminui ao longo de um período?
 
-**Resolução:** Raio atômico: diminui ao longo do período e aumenta ao descer no grupo.
+**Resolução:** Ao longo do período entram prótons e elétrons no mesmo nível: a carga nuclear efetiva cresce e puxa a nuvem para dentro. A blindagem extra é pequena, então o raio diminui.

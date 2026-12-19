@@ -16,6 +16,6 @@ Este tema aplica a energia das reações a cálculos e à previsão de espontane
 
 ### Exemplo
 
-**Pergunta:** Em relação a Entropia (S), qual afirmação está correta?
+**Pergunta:** Qual processo tem ΔS positivo?
 
-**Resolução:** Entropia (S): medida da desordem ou do número de microestados do sistema.
+**Resolução:** A passagem para o estado gasoso aumenta a desordem; os outros processos organizam as partículas e têm ΔS negativo.

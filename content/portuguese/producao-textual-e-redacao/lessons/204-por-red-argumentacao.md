@@ -15,6 +15,6 @@ Este tema estuda o planejamento, a escrita e a revisão de textos, com atenção
 
 ### Exemplo
 
-**Pergunta:** Em relação a Argumento de autoridade, qual afirmação está correta?
+**Pergunta:** Ao citar um estudo de pesquisadores para sustentar uma opinião, usa-se:
 
-**Resolução:** Argumento de autoridade: apoio em fonte reconhecida ou especialista para sustentar a tese.
+**Resolução:** O argumento de autoridade se apoia em fonte reconhecida ou especialista.

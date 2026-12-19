@@ -9,8 +9,8 @@ Este tema liga o comportamento dos gases ao das dispersões, do ar atmosférico 
 
 ### Conceitos essenciais
 
-- **Lei de Charles** — volume e temperatura absoluta são diretamente proporcionais a pressão constante.
-- **Lei de Gay-Lussac** — pressão e temperatura absoluta são diretamente proporcionais a volume constante.
+- **Lei de Charles (isobárica)** — volume e temperatura absoluta são diretamente proporcionais a pressão constante.
+- **Lei de Gay-Lussac (isocórica)** — pressão e temperatura absoluta são diretamente proporcionais a volume constante.
 - **Transformação isobárica** — ocorre a pressão constante, com variação de volume e temperatura.
 - **Zero absoluto** — temperatura de 0 K (cerca de -273 °C) em que o volume ideal tenderia a zero.
 

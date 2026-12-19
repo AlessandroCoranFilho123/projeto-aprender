@@ -16,6 +16,6 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 
 ### Exemplo
 
-**Pergunta:** Em relação a Regra de Zaitsev, qual afirmação está correta?
+**Pergunta:** Com substrato secundário, qual condição favorece E2 em vez de SN2?
 
-**Resolução:** Regra de Zaitsev: predominância do alceno mais substituído na eliminação.
+**Resolução:** Uma base volumosa ataca preferencialmente o hidrogênio beta, desfavorecendo a substituição; bases fortes favorecem a eliminação concertada E2.

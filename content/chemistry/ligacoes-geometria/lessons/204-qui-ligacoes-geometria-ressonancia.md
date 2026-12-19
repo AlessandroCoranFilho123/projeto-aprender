@@ -15,6 +15,6 @@ Este tema mostra como os elétrons explicam as ligações, as formas das molécu
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ressonância, qual afirmação está correta?
+**Pergunta:** Quantas formas de ressonância equivalentes tem o íon carbonato (CO3 2-)?
 
-**Resolução:** Ressonância: descrição de uma molécula por várias estruturas de Lewis equivalentes, sendo a real um híbrido.
+**Resolução:** A dupla ligação C=O pode estar em cada uma das três posições equivalentes, gerando três estruturas contribuintes.

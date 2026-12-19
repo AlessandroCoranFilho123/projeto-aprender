@@ -15,6 +15,6 @@ Este tema articula a análise estrutural da oração a modelos gerativos e funci
 
 ### Exemplo
 
-**Pergunta:** Em relação a Construção, qual afirmação está correta?
+**Pergunta:** Em "O forno assou o bolo" e "O bolo assou", o mesmo verbo aparece em duas construções. Isso ilustra que...
 
-**Resolução:** Construção: pareamento convencional de forma e sentido, de palavra a esquema abstrato.
+**Resolução:** A alternância causativa/incoativa mostra que a construção (com ou sem agente causador) acrescenta sentido e papéis ao verbo.

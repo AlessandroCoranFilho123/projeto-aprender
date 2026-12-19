@@ -15,6 +15,6 @@ Este tema examina a palavra como construção estruturada, articulando modelos c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Língua isolante, qual afirmação está correta?
+**Pergunta:** O turco encadeia afixos transparentes, cada um tendendo a um único sentido. Morfologicamente, ele é uma língua...
 
-**Resolução:** Língua isolante: língua com pouca ou nenhuma flexão, em que morfemas são em grande parte livres.
+**Resolução:** A transparência e o encadeamento de afixos com sentidos únicos são o perfil aglutinante; no português, "-s" de "casas" acumula número, por exemplo.

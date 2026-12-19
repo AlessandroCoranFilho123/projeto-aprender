@@ -15,6 +15,6 @@ Este tema conecta a leitura comparada de literaturas às teorias e práticas da 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Literatura comparada, qual afirmação está correta?
+**Pergunta:** Comparar dois romances de países diferentes que tratam do adultério, sem contato comprovado entre os autores, é fazer...
 
-**Resolução:** Literatura comparada: estudo de obras em relação entre línguas, culturas e mídias.
+**Resolução:** A analogia compara sem pressupor contato: obras de contextos distintos enfrentam problemas semelhantes.

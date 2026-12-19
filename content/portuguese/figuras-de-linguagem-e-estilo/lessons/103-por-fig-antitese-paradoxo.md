@@ -15,6 +15,6 @@ Este tema estuda os recursos expressivos que desviam do uso literal e produzem e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Antítese, qual afirmação está correta?
+**Pergunta:** Em "É uma mentira verdadeira", ocorre:
 
-**Resolução:** Antítese: aproximação de termos ou ideias de sentidos opostos, como em amor e ódio.
+**Resolução:** No paradoxo, os termos se contradizem internamente; na antítese, apenas se opõem sem contradição lógica.

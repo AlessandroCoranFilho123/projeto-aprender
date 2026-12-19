@@ -16,6 +16,6 @@ Este tema aplica princípios físico-químicos ao destino, ao transporte e ao tr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Princípios da química verde, qual afirmação está correta?
+**Pergunta:** Na reação A + B → C, as massas molares são 120 g/mol (A) e 80 g/mol (B), e a massa de subprodutos descartados é 10 g por mol de C. Qual é a economia atômica, em %? (responda apenas com o número)
 
-**Resolução:** Princípios da química verde: prevenção de resíduos, economia atômica, segurança e eficiência energética.
+**Resolução:** M(C) = 120 + 80 − 10 = 190 g/mol; EA = 190/(120 + 80) × 100 = 95%. Resposta: 95.

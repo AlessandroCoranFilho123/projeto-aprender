@@ -16,6 +16,6 @@ Este tema consolida a linguagem da química orgânica, das cadeias às reações
 
 ### Exemplo
 
-**Pergunta:** Em relação a Haleto orgânico, qual afirmação está correta?
+**Pergunta:** O composto CH3-S-CH3 é classificado como...
 
-**Resolução:** Haleto orgânico: composto com halogênio ligado a carbono, como clorometano.
+**Resolução:** O enxofre entre dois carbonos define o tioéter; o tiol teria SH e a sulfona, enxofre com dois oxigênios.

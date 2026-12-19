@@ -16,6 +16,6 @@ Este tema parte das origens da teoria quântica e chega aos métodos computacion
 
 ### Exemplo
 
-**Pergunta:** Em relação a Interação de configurações, qual afirmação está correta?
+**Pergunta:** Em um cálculo, E_HF = -76,026 u.a. e a energia MP2 é -76,026 − 0,35 u.a. Qual é a energia de correlação recuperada pela MP2, em u.a.? (responda apenas com o número)
 
-**Resolução:** Interação de configurações: expansão da função em determinantes excitados para recuperar correlação.
+**Resolução:** E_corr(MP2) = E(MP2) − E(HF) = (−76,026 − 0,35) − (−76,026) = -0,35 u.a. Resposta: -0,35.

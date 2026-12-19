@@ -1,18 +1,41 @@
 questions:
   - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g01
+    type: numeric
+    difficulty: medium
+    skills: [qui-quimica-organica-avancada-estrutura-e-ligacao]
+    statement: "A energia média da ligação C–C no etano é 346 kJ/mol e a da ligação C=C no eteno é 600 kJ/mol. Qual é a energia aproximada da componente pi da dupla, em kJ/mol? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 254
+    explanation: "A dupla é uma ligação sigma mais uma pi: E(pi) ≈ E(C=C) − E(C–C) = 600 − 346 = 254 kJ/mol."
+
+  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-quimica-organica-avancada-estrutura-e-ligacao]
+    statement: "Qual par de estruturas representa formas de ressonância da mesma espécie?"
+    options:
+      - { id: a, text: "os isômeros cis e trans do 2-buteno" }
+      - { id: b, text: "os confôrmeros cadeira e barco do cicloexano" }
+      - { id: c, text: "as formas ceto e enol da acetona" }
+      - { id: d, text: "as duas estruturas do íon acetato, com a carga negativa em cada oxigênio" }
+    answer: d
+    explanation: "Formas de ressonância diferem apenas na distribuição de elétrons pi, com os mesmos átomos e mesma conectividade. Ceto/enol, conformeros e cis/trans envolvem mudança de conectividade, geometria ou posição de átomos."
+
+  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g03
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-organica-avancada-estrutura-e-ligacao]
     statement: "Em relação a Hibridização, qual afirmação está correta?"
     options:
-      - { id: a, text: "mistura de orbitais atômicos que gera orbitais equivalentes com geometria definida, como sp3 tetraédrica" }
-      - { id: b, text: "tendência de um átomo em atrair elétrons de uma ligação" }
-      - { id: c, text: "arranjo em que os orbitais permanecem puros e a geometria fica indefinida" }
+      - { id: a, text: "tendência de um átomo em atrair elétrons de uma ligação" }
+      - { id: b, text: "arranjo em que os orbitais permanecem puros e a geometria fica indefinida" }
+      - { id: c, text: "mistura de orbitais atômicos que gera orbitais equivalentes com geometria definida, como sp3 tetraédrica" }
       - { id: d, text: "delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes" }
-    answer: a
+    answer: c
     explanation: "Hibridização: mistura de orbitais atômicos que gera orbitais equivalentes com geometria definida, como sp3 tetraédrica."
 
-  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g02
+  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-estrutura-e-ligacao]
@@ -20,20 +43,20 @@ questions:
     answer: true
     explanation: "Correto. Hibridização: mistura de orbitais atômicos que gera orbitais equivalentes com geometria definida, como sp3 tetraédrica."
 
-  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g03
+  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-estrutura-e-ligacao]
     statement: "Qual conceito corresponde à descrição: mistura de orbitais atômicos que gera orbitais equivalentes com geometria definida, como sp3 tetraédrica?"
     options:
-      - { id: a, text: "Polarizabilidade" }
-      - { id: b, text: "Ressonância" }
-      - { id: c, text: "Hibridização" }
+      - { id: a, text: "Ressonância de Lewis" }
+      - { id: b, text: "Hibridização" }
+      - { id: c, text: "Polarizabilidade" }
       - { id: d, text: "Eletronegatividade" }
-    answer: c
+    answer: b
     explanation: "A descrição corresponde a Hibridização: mistura de orbitais atômicos que gera orbitais equivalentes com geometria definida, como sp3 tetraédrica."
 
-  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g04
+  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-estrutura-e-ligacao]
@@ -41,125 +64,135 @@ questions:
     answer: false
     explanation: "Incorreto. Hibridização: mistura de orbitais atômicos que gera orbitais equivalentes com geometria definida, como sp3 tetraédrica. A formulação \"arranjo em que os orbitais permanecem puros e a geometria fica indefinida\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g05
+  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-organica-avancada-estrutura-e-ligacao]
-    statement: "Em relação a Ressonância, qual afirmação está correta?"
+    statement: "Em relação a Ressonância de Lewis, qual afirmação está correta?"
     options:
-      - { id: a, text: "equilíbrio rápido entre duas moléculas distintas que se interconvertem" }
-      - { id: b, text: "delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes" }
+      - { id: a, text: "delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes" }
+      - { id: b, text: "equilíbrio rápido entre duas moléculas distintas que se interconvertem" }
       - { id: c, text: "facilidade com que a nuvem eletrônica se distorce sob um campo elétrico externo" }
       - { id: d, text: "tendência de um átomo em atrair elétrons de uma ligação" }
-    answer: b
-    explanation: "Ressonância: delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes."
+    answer: a
+    explanation: "Ressonância de Lewis: delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes."
 
-  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g06
+  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-estrutura-e-ligacao]
-    statement: "Ressonância: delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes."
+    statement: "Ressonância de Lewis: delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes."
     answer: true
-    explanation: "Correto. Ressonância: delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes."
+    explanation: "Correto. Ressonância de Lewis: delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes."
 
-  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g07
+  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-estrutura-e-ligacao]
     statement: "Qual conceito corresponde à descrição: delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes?"
     options:
-      - { id: a, text: "Ressonância" }
+      - { id: a, text: "Eletronegatividade" }
       - { id: b, text: "Hibridização" }
       - { id: c, text: "Polarizabilidade" }
-      - { id: d, text: "Eletronegatividade" }
-    answer: a
-    explanation: "A descrição corresponde a Ressonância: delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes."
-
-  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-organica-avancada-estrutura-e-ligacao]
-    statement: "Ressonância: equilíbrio rápido entre duas moléculas distintas que se interconvertem."
-    answer: false
-    explanation: "Incorreto. Ressonância: delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes. A formulação \"equilíbrio rápido entre duas moléculas distintas que se interconvertem\" é um erro comum."
-
-  - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-quimica-organica-avancada-estrutura-e-ligacao]
-    statement: "Em relação a Eletronegatividade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "facilidade com que a nuvem eletrônica se distorce sob um campo elétrico externo" }
-      - { id: b, text: "energia liberada ao ganhar um elétron isolado" }
-      - { id: c, text: "mistura de orbitais atômicos que gera orbitais equivalentes com geometria definida, como sp3 tetraédrica" }
-      - { id: d, text: "tendência de um átomo em atrair elétrons de uma ligação" }
+      - { id: d, text: "Ressonância de Lewis" }
     answer: d
-    explanation: "Eletronegatividade: tendência de um átomo em atrair elétrons de uma ligação."
+    explanation: "A descrição corresponde a Ressonância de Lewis: delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes."
 
   - id: qui-quimica-organica-avancada-estrutura-e-ligacao-g10
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-quimica-organica-avancada-estrutura-e-ligacao]
-    statement: "Eletronegatividade: tendência de um átomo em atrair elétrons de uma ligação."
-    answer: true
-    explanation: "Correto. Eletronegatividade: tendência de um átomo em atrair elétrons de uma ligação."
+    statement: "Ressonância de Lewis: equilíbrio rápido entre duas moléculas distintas que se interconvertem."
+    answer: false
+    explanation: "Incorreto. Ressonância de Lewis: delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes. A formulação \"equilíbrio rápido entre duas moléculas distintas que se interconvertem\" é um erro comum."
 
   - id: qui-quimica-organica-avancada-acidez-basicidade-g01
-    type: multiple_choice
-    difficulty: easy
+    type: numeric
+    difficulty: medium
     skills: [qui-quimica-organica-avancada-acidez-basicidade]
-    statement: "Em relação a pKa, qual afirmação está correta?"
-    options:
-      - { id: a, text: "logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte" }
-      - { id: b, text: "deslocamento de densidade eletrônica pela eletronegatividade dos grupos vizinhos" }
-      - { id: c, text: "pH da solução saturada do composto" }
-      - { id: d, text: "estabilização da base conjugada por delocalização que aumenta a acidez" }
-    answer: a
-    explanation: "pKa: logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte."
+    statement: "Um ácido carboxílico tem Ka = 1 × 10^-3. Qual é o seu pKa? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "pKa = −log Ka = −log(1 × 10^-3) = 3 − log 1 = 3."
 
   - id: qui-quimica-organica-avancada-acidez-basicidade-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-quimica-organica-avancada-acidez-basicidade]
+    statement: "Entre o ácido acético e o ácido fluoroacético, qual é o mais forte e por quê?"
+    options:
+      - { id: a, text: "os dois têm a mesma força, pois ambos são carboxílicos" }
+      - { id: b, text: "o fluoroacético, porque o flúor retira densidade eletrônica e estabiliza a base conjugada" }
+      - { id: c, text: "o acético, porque o flúor torna o próton menos polarizável" }
+      - { id: d, text: "o acético, porque o grupo metila doa elétrons e estabiliza o ânion" }
+    answer: b
+    explanation: "O efeito indutivo retirador do flúor estabiliza o carboxilato conjugado, aumentando a acidez; metila é doadora e desestabiliza o ânion."
+
+  - id: qui-quimica-organica-avancada-acidez-basicidade-g03
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-acidez-basicidade]
-    statement: "pKa: logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte."
-    answer: true
-    explanation: "Correto. pKa: logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte."
+    statement: "A anilina é mais básica que a metilamina porque o anel aromático doa elétrons ao nitrogênio."
+    answer: false
+    explanation: "É o contrário: o par do nitrogênio da anilina se conjuga com o anel, ficando menos disponível; a metilamina é mais básica, com pKb bastante menor."
 
-  - id: qui-quimica-organica-avancada-acidez-basicidade-g03
+  - id: qui-quimica-organica-avancada-acidez-basicidade-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [qui-quimica-organica-avancada-acidez-basicidade]
+    statement: "Em relação a pKa de ácidos orgânicos, qual afirmação está correta?"
+    options:
+      - { id: a, text: "pH da solução saturada do composto" }
+      - { id: b, text: "deslocamento de densidade eletrônica pela eletronegatividade dos grupos vizinhos" }
+      - { id: c, text: "logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte" }
+      - { id: d, text: "estabilização da base conjugada por delocalização que aumenta a acidez" }
+    answer: c
+    explanation: "pKa de ácidos orgânicos: logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte."
+
+  - id: qui-quimica-organica-avancada-acidez-basicidade-g05
+    type: true_false
+    difficulty: medium
+    skills: [qui-quimica-organica-avancada-acidez-basicidade]
+    statement: "pKa de ácidos orgânicos: logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte."
+    answer: true
+    explanation: "Correto. pKa de ácidos orgânicos: logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte."
+
+  - id: qui-quimica-organica-avancada-acidez-basicidade-g06
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-acidez-basicidade]
     statement: "Qual conceito corresponde à descrição: logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte?"
     options:
-      - { id: a, text: "pKa" }
+      - { id: a, text: "Basicidade de aminas" }
       - { id: b, text: "Efeito de ressonância na acidez" }
-      - { id: c, text: "Basicidade de aminas" }
+      - { id: c, text: "pKa de ácidos orgânicos" }
       - { id: d, text: "Efeito indutivo" }
-    answer: a
-    explanation: "A descrição corresponde a pKa: logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte."
+    answer: c
+    explanation: "A descrição corresponde a pKa de ácidos orgânicos: logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte."
 
-  - id: qui-quimica-organica-avancada-acidez-basicidade-g04
+  - id: qui-quimica-organica-avancada-acidez-basicidade-g07
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-acidez-basicidade]
-    statement: "pKa: pH da solução saturada do composto."
+    statement: "pKa de ácidos orgânicos: pH da solução saturada do composto."
     answer: false
-    explanation: "Incorreto. pKa: logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte. A formulação \"pH da solução saturada do composto\" é um erro comum."
+    explanation: "Incorreto. pKa de ácidos orgânicos: logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte. A formulação \"pH da solução saturada do composto\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-acidez-basicidade-g05
+  - id: qui-quimica-organica-avancada-acidez-basicidade-g08
     type: multiple_choice
     difficulty: easy
     skills: [qui-quimica-organica-avancada-acidez-basicidade]
     statement: "Em relação a Efeito indutivo, qual afirmação está correta?"
     options:
-      - { id: a, text: "transferência de elétrons pi por conjugação entre orbitais" }
-      - { id: b, text: "disponibilidade do par de elétrons do nitrogênio, reduzida pela conjugação com anel aromático" }
-      - { id: c, text: "estabilização da base conjugada por delocalização que aumenta a acidez" }
-      - { id: d, text: "deslocamento de densidade eletrônica pela eletronegatividade dos grupos vizinhos" }
-    answer: d
+      - { id: a, text: "deslocamento de densidade eletrônica pela eletronegatividade dos grupos vizinhos" }
+      - { id: b, text: "transferência de elétrons pi por conjugação entre orbitais" }
+      - { id: c, text: "disponibilidade do par de elétrons do nitrogênio, reduzida pela conjugação com anel aromático" }
+      - { id: d, text: "estabilização da base conjugada por delocalização que aumenta a acidez" }
+    answer: a
     explanation: "Efeito indutivo: deslocamento de densidade eletrônica pela eletronegatividade dos grupos vizinhos."
 
-  - id: qui-quimica-organica-avancada-acidez-basicidade-g06
+  - id: qui-quimica-organica-avancada-acidez-basicidade-g09
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-acidez-basicidade]
@@ -167,47 +200,18 @@ questions:
     answer: true
     explanation: "Correto. Efeito indutivo: deslocamento de densidade eletrônica pela eletronegatividade dos grupos vizinhos."
 
-  - id: qui-quimica-organica-avancada-acidez-basicidade-g07
+  - id: qui-quimica-organica-avancada-acidez-basicidade-g10
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-acidez-basicidade]
     statement: "Qual conceito corresponde à descrição: deslocamento de densidade eletrônica pela eletronegatividade dos grupos vizinhos?"
     options:
-      - { id: a, text: "Basicidade de aminas" }
+      - { id: a, text: "pKa de ácidos orgânicos" }
       - { id: b, text: "Efeito de ressonância na acidez" }
-      - { id: c, text: "pKa" }
+      - { id: c, text: "Basicidade de aminas" }
       - { id: d, text: "Efeito indutivo" }
     answer: d
     explanation: "A descrição corresponde a Efeito indutivo: deslocamento de densidade eletrônica pela eletronegatividade dos grupos vizinhos."
-
-  - id: qui-quimica-organica-avancada-acidez-basicidade-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-organica-avancada-acidez-basicidade]
-    statement: "Efeito indutivo: transferência de elétrons pi por conjugação entre orbitais."
-    answer: false
-    explanation: "Incorreto. Efeito indutivo: deslocamento de densidade eletrônica pela eletronegatividade dos grupos vizinhos. A formulação \"transferência de elétrons pi por conjugação entre orbitais\" é um erro comum."
-
-  - id: qui-quimica-organica-avancada-acidez-basicidade-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-quimica-organica-avancada-acidez-basicidade]
-    statement: "Em relação a Efeito de ressonância na acidez, qual afirmação está correta?"
-    options:
-      - { id: a, text: "logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte" }
-      - { id: b, text: "estabilização da base conjugada por delocalização que aumenta a acidez" }
-      - { id: c, text: "aumento da acidez apenas pela maior massa molar do ácido" }
-      - { id: d, text: "disponibilidade do par de elétrons do nitrogênio, reduzida pela conjugação com anel aromático" }
-    answer: b
-    explanation: "Efeito de ressonância na acidez: estabilização da base conjugada por delocalização que aumenta a acidez."
-
-  - id: qui-quimica-organica-avancada-acidez-basicidade-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-acidez-basicidade]
-    statement: "Efeito de ressonância na acidez: estabilização da base conjugada por delocalização que aumenta a acidez."
-    answer: true
-    explanation: "Correto. Efeito de ressonância na acidez: estabilização da base conjugada por delocalização que aumenta a acidez."
 
   - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g01
     type: numeric
@@ -221,18 +225,31 @@ questions:
 
   - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g02
     type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-mecanismos-sn1-sn2]
+    statement: "Qual substrato reage mais rapidamente por SN2 com um nucleófilo forte em solvente aprótico?"
+    options:
+      - { id: a, text: "brometo de terc-butila" }
+      - { id: b, text: "brometo de neopentila" }
+      - { id: c, text: "brometo de metila" }
+      - { id: d, text: "brometo de isopropila" }
+    answer: c
+    explanation: "A SN2 depende do ataque pelas costas: quanto menor o impedimento estérico, mais rápida a reação. Metila é o caso menos impedido; terc-butila e neopentila praticamente só reagem por SN1 ou não reagem."
+
+  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g03
+    type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-mecanismos-sn1-sn2]
     statement: "Em relação a Mecanismo SN2, qual afirmação está correta?"
     options:
-      - { id: a, text: "reação em dois passos com carbocátion intermediário" }
-      - { id: b, text: "espécie rica em elétrons que ataca o carbono deficiente" }
+      - { id: a, text: "espécie rica em elétrons que ataca o carbono deficiente" }
+      - { id: b, text: "substituição em dois passos, com carbocátion e mistura de configurações" }
       - { id: c, text: "substituição concertada em um passo, com inversão de configuração" }
-      - { id: d, text: "substituição em dois passos, com carbocátion e mistura de configurações" }
+      - { id: d, text: "reação em dois passos com carbocátion intermediário" }
     answer: c
     explanation: "Mecanismo SN2: substituição concertada em um passo, com inversão de configuração."
 
-  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g03
+  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-mecanismos-sn1-sn2]
@@ -240,20 +257,20 @@ questions:
     answer: true
     explanation: "Correto. Mecanismo SN2: substituição concertada em um passo, com inversão de configuração."
 
-  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g04
+  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-mecanismos-sn1-sn2]
     statement: "Qual conceito corresponde à descrição: substituição concertada em um passo, com inversão de configuração?"
     options:
-      - { id: a, text: "Mecanismo SN1" }
-      - { id: b, text: "Nucleófilo" }
-      - { id: c, text: "Carbocátion" }
-      - { id: d, text: "Mecanismo SN2" }
-    answer: d
+      - { id: a, text: "Carbocátion" }
+      - { id: b, text: "Mecanismo SN2" }
+      - { id: c, text: "Nucleófilo" }
+      - { id: d, text: "Mecanismo SN1" }
+    answer: b
     explanation: "A descrição corresponde a Mecanismo SN2: substituição concertada em um passo, com inversão de configuração."
 
-  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g05
+  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-mecanismos-sn1-sn2]
@@ -261,20 +278,20 @@ questions:
     answer: false
     explanation: "Incorreto. Mecanismo SN2: substituição concertada em um passo, com inversão de configuração. A formulação \"reação em dois passos com carbocátion intermediário\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g06
+  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-mecanismos-sn1-sn2]
     statement: "Em relação a Mecanismo SN1, qual afirmação está correta?"
     options:
-      - { id: a, text: "intermediário deficiente em elétrons estabilizado por hiperconjugação e grupos doadores" }
-      - { id: b, text: "substituição em dois passos, com carbocátion e mistura de configurações" }
+      - { id: a, text: "substituição em dois passos, com carbocátion e mistura de configurações" }
+      - { id: b, text: "ataque concertado do nucleófilo pelas costas, sem intermediário" }
       - { id: c, text: "espécie rica em elétrons que ataca o carbono deficiente" }
-      - { id: d, text: "ataque concertado do nucleófilo pelas costas, sem intermediário" }
-    answer: b
+      - { id: d, text: "intermediário deficiente em elétrons estabilizado por hiperconjugação e grupos doadores" }
+    answer: a
     explanation: "Mecanismo SN1: substituição em dois passos, com carbocátion e mistura de configurações."
 
-  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g07
+  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-mecanismos-sn1-sn2]
@@ -282,20 +299,20 @@ questions:
     answer: true
     explanation: "Correto. Mecanismo SN1: substituição em dois passos, com carbocátion e mistura de configurações."
 
-  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g08
+  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-mecanismos-sn1-sn2]
     statement: "Qual conceito corresponde à descrição: substituição em dois passos, com carbocátion e mistura de configurações?"
     options:
-      - { id: a, text: "Mecanismo SN1" }
-      - { id: b, text: "Carbocátion" }
+      - { id: a, text: "Mecanismo SN2" }
+      - { id: b, text: "Mecanismo SN1" }
       - { id: c, text: "Nucleófilo" }
-      - { id: d, text: "Mecanismo SN2" }
-    answer: a
+      - { id: d, text: "Carbocátion" }
+    answer: b
     explanation: "A descrição corresponde a Mecanismo SN1: substituição em dois passos, com carbocátion e mistura de configurações."
 
-  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g09
+  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-mecanismos-sn1-sn2]
@@ -303,33 +320,41 @@ questions:
     answer: false
     explanation: "Incorreto. Mecanismo SN1: substituição em dois passos, com carbocátion e mistura de configurações. A formulação \"ataque concertado do nucleófilo pelas costas, sem intermediário\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-mecanismos-sn1-sn2-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-mecanismos-sn1-sn2]
-    statement: "Em relação a Nucleófilo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "substituição concertada em um passo, com inversão de configuração" }
-      - { id: b, text: "espécie rica em elétrons que ataca o carbono deficiente" }
-      - { id: c, text: "espécie que sai levando o par de elétrons da ligação" }
-      - { id: d, text: "intermediário deficiente em elétrons estabilizado por hiperconjugação e grupos doadores" }
-    answer: b
-    explanation: "Nucleófilo: espécie rica em elétrons que ataca o carbono deficiente."
-
   - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-eliminacoes-e1-e2]
+    statement: "Com substrato secundário, qual condição favorece E2 em vez de SN2?"
+    options:
+      - { id: a, text: "aquecimento em água neutra" }
+      - { id: b, text: "base forte e volumosa, como terc-butóxido de potássio" }
+      - { id: c, text: "solvente prótico muito polar e base fraca" }
+      - { id: d, text: "nucleófilo forte e pouco impedido, como iodeto" }
+    answer: b
+    explanation: "Uma base volumosa ataca preferencialmente o hidrogênio beta, desfavorecendo a substituição; bases fortes favorecem a eliminação concertada E2."
+
+  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-eliminacoes-e1-e2]
+    statement: "Na eliminação E1, a velocidade depende apenas da concentração do substrato."
+    answer: true
+    explanation: "A etapa determinante é a ionização do carbocátion, que envolve apenas o substrato; a base entra rapidamente na desprotonação seguinte."
+
+  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-eliminacoes-e1-e2]
     statement: "Em relação a Regra de Zaitsev, qual afirmação está correta?"
     options:
       - { id: a, text: "eliminação em dois passos via carbocátion, favorecida por substrato terciário e base fraca" }
-      - { id: b, text: "predominância do alceno mais substituído na eliminação" }
-      - { id: c, text: "eliminação concertada em um passo, antiperiplanar, favorecida por base forte" }
-      - { id: d, text: "formação preferencial do alceno menos estável por ser mais rápido" }
-    answer: b
+      - { id: b, text: "formação preferencial do alceno menos estável por ser mais rápido" }
+      - { id: c, text: "predominância do alceno mais substituído na eliminação" }
+      - { id: d, text: "eliminação concertada em um passo, antiperiplanar, favorecida por base forte" }
+    answer: c
     explanation: "Regra de Zaitsev: predominância do alceno mais substituído na eliminação."
 
-  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g02
+  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-eliminacoes-e1-e2]
@@ -337,20 +362,20 @@ questions:
     answer: true
     explanation: "Correto. Regra de Zaitsev: predominância do alceno mais substituído na eliminação."
 
-  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g03
+  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-eliminacoes-e1-e2]
     statement: "Qual conceito corresponde à descrição: predominância do alceno mais substituído na eliminação?"
     options:
-      - { id: a, text: "Estabilidade de alcenos" }
-      - { id: b, text: "Mecanismo E2" }
-      - { id: c, text: "Regra de Zaitsev" }
-      - { id: d, text: "Mecanismo E1" }
-    answer: c
+      - { id: a, text: "Mecanismo E2" }
+      - { id: b, text: "Mecanismo E1" }
+      - { id: c, text: "Estabilidade de alcenos" }
+      - { id: d, text: "Regra de Zaitsev" }
+    answer: d
     explanation: "A descrição corresponde a Regra de Zaitsev: predominância do alceno mais substituído na eliminação."
 
-  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g04
+  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-eliminacoes-e1-e2]
@@ -358,20 +383,20 @@ questions:
     answer: false
     explanation: "Incorreto. Regra de Zaitsev: predominância do alceno mais substituído na eliminação. A formulação \"formação preferencial do alceno menos estável por ser mais rápido\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g05
+  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-eliminacoes-e1-e2]
     statement: "Em relação a Mecanismo E2, qual afirmação está correta?"
     options:
-      - { id: a, text: "eliminação em dois passos com carbocátion e base fraca" }
-      - { id: b, text: "eliminação em dois passos via carbocátion, favorecida por substrato terciário e base fraca" }
-      - { id: c, text: "alcenos mais substituídos são mais estáveis por hiperconjugação" }
+      - { id: a, text: "alcenos mais substituídos são mais estáveis por hiperconjugação" }
+      - { id: b, text: "eliminação em dois passos com carbocátion e base fraca" }
+      - { id: c, text: "eliminação em dois passos via carbocátion, favorecida por substrato terciário e base fraca" }
       - { id: d, text: "eliminação concertada em um passo, antiperiplanar, favorecida por base forte" }
     answer: d
     explanation: "Mecanismo E2: eliminação concertada em um passo, antiperiplanar, favorecida por base forte."
 
-  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g06
+  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-eliminacoes-e1-e2]
@@ -379,20 +404,20 @@ questions:
     answer: true
     explanation: "Correto. Mecanismo E2: eliminação concertada em um passo, antiperiplanar, favorecida por base forte."
 
-  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g07
+  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-eliminacoes-e1-e2]
     statement: "Qual conceito corresponde à descrição: eliminação concertada em um passo, antiperiplanar, favorecida por base forte?"
     options:
-      - { id: a, text: "Estabilidade de alcenos" }
-      - { id: b, text: "Regra de Zaitsev" }
-      - { id: c, text: "Mecanismo E1" }
-      - { id: d, text: "Mecanismo E2" }
-    answer: d
+      - { id: a, text: "Mecanismo E1" }
+      - { id: b, text: "Mecanismo E2" }
+      - { id: c, text: "Estabilidade de alcenos" }
+      - { id: d, text: "Regra de Zaitsev" }
+    answer: b
     explanation: "A descrição corresponde a Mecanismo E2: eliminação concertada em um passo, antiperiplanar, favorecida por base forte."
 
-  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g08
+  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-eliminacoes-e1-e2]
@@ -400,41 +425,41 @@ questions:
     answer: false
     explanation: "Incorreto. Mecanismo E2: eliminação concertada em um passo, antiperiplanar, favorecida por base forte. A formulação \"eliminação em dois passos com carbocátion e base fraca\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-eliminacoes-e1-e2]
-    statement: "Em relação a Mecanismo E1, qual afirmação está correta?"
-    options:
-      - { id: a, text: "alcenos mais substituídos são mais estáveis por hiperconjugação" }
-      - { id: b, text: "eliminação em dois passos via carbocátion, favorecida por substrato terciário e base fraca" }
-      - { id: c, text: "predominância do alceno mais substituído na eliminação" }
-      - { id: d, text: "eliminação concertada que exige base forte e geometria antiperiplanar" }
-    answer: b
-    explanation: "Mecanismo E1: eliminação em dois passos via carbocátion, favorecida por substrato terciário e base fraca."
-
-  - id: qui-quimica-organica-avancada-eliminacoes-e1-e2-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-eliminacoes-e1-e2]
-    statement: "Mecanismo E1: eliminação em dois passos via carbocátion, favorecida por substrato terciário e base fraca."
-    answer: true
-    explanation: "Correto. Mecanismo E1: eliminação em dois passos via carbocátion, favorecida por substrato terciário e base fraca."
-
   - id: qui-quimica-organica-avancada-adicao-eletrofilica-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-adicao-eletrofilica]
+    statement: "Qual é o produto majoritário da hidratação ácida do propeno?"
+    options:
+      - { id: a, text: "2-propanol" }
+      - { id: b, text: "1-propanol" }
+      - { id: c, text: "propanal" }
+      - { id: d, text: "acetona" }
+    answer: a
+    explanation: "A adição segue Markovnikov: o próton gera o carbocátion secundário mais estável e a água ataca esse carbono, dando 2-propanol."
+
+  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-adicao-eletrofilica]
+    statement: "A bromação de um alceno em CCl4 ocorre com adição anti, explicada pelo íon bromônio cíclico."
+    answer: true
+    explanation: "O bromônio é atacado pelo brometo no carbono oposto, resultando em estereoquímica anti; a hidrogenação catalítica, por outro lado, é syn."
+
+  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-adicao-eletrofilica]
     statement: "Em relação a Regra de Markovnikov, qual afirmação está correta?"
     options:
-      - { id: a, text: "o eletrófilo se adiciona de modo a formar o carbocátion mais estável" }
-      - { id: b, text: "o nucleófilo se adiciona sempre ao carbono mais hidrogenado" }
-      - { id: c, text: "ponte de halogênio que explica a adição anti de halogênios" }
-      - { id: d, text: "adição syn de H2 na superfície metálica" }
-    answer: a
+      - { id: a, text: "ponte de halogênio que explica a adição anti de halogênios" }
+      - { id: b, text: "o eletrófilo se adiciona de modo a formar o carbocátion mais estável" }
+      - { id: c, text: "adição syn de H2 na superfície metálica" }
+      - { id: d, text: "o nucleófilo se adiciona sempre ao carbono mais hidrogenado" }
+    answer: b
     explanation: "Regra de Markovnikov: o eletrófilo se adiciona de modo a formar o carbocátion mais estável."
 
-  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g02
+  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-adicao-eletrofilica]
@@ -442,20 +467,20 @@ questions:
     answer: true
     explanation: "Correto. Regra de Markovnikov: o eletrófilo se adiciona de modo a formar o carbocátion mais estável."
 
-  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g03
+  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-adicao-eletrofilica]
     statement: "Qual conceito corresponde à descrição: o eletrófilo se adiciona de modo a formar o carbocátion mais estável?"
     options:
       - { id: a, text: "Hidrogenação catalítica" }
-      - { id: b, text: "Regra de Markovnikov" }
-      - { id: c, text: "Hidratação ácida" }
+      - { id: b, text: "Hidratação ácida" }
+      - { id: c, text: "Regra de Markovnikov" }
       - { id: d, text: "Mecanismo via halônio" }
-    answer: b
+    answer: c
     explanation: "A descrição corresponde a Regra de Markovnikov: o eletrófilo se adiciona de modo a formar o carbocátion mais estável."
 
-  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g04
+  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-adicao-eletrofilica]
@@ -463,7 +488,7 @@ questions:
     answer: false
     explanation: "Incorreto. Regra de Markovnikov: o eletrófilo se adiciona de modo a formar o carbocátion mais estável. A formulação \"o nucleófilo se adiciona sempre ao carbono mais hidrogenado\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g05
+  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-adicao-eletrofilica]
@@ -476,7 +501,7 @@ questions:
     answer: c
     explanation: "Mecanismo via halônio: ponte de halogênio que explica a adição anti de halogênios."
 
-  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g06
+  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-adicao-eletrofilica]
@@ -484,7 +509,7 @@ questions:
     answer: true
     explanation: "Correto. Mecanismo via halônio: ponte de halogênio que explica a adição anti de halogênios."
 
-  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g07
+  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-adicao-eletrofilica]
@@ -497,7 +522,7 @@ questions:
     answer: c
     explanation: "A descrição corresponde a Mecanismo via halônio: ponte de halogênio que explica a adição anti de halogênios."
 
-  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g08
+  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-adicao-eletrofilica]
@@ -505,41 +530,41 @@ questions:
     answer: false
     explanation: "Incorreto. Mecanismo via halônio: ponte de halogênio que explica a adição anti de halogênios. A formulação \"carbocátion livre que explicaria adição syn de halogênios\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-adicao-eletrofilica]
-    statement: "Em relação a Hidrogenação catalítica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "adição de água catalisada por ácido que segue Markovnikov" }
-      - { id: b, text: "o eletrófilo se adiciona de modo a formar o carbocátion mais estável" }
-      - { id: c, text: "adição syn de H2 na superfície metálica" }
-      - { id: d, text: "adição anti que gera uma mistura racêmica de alcanos" }
-    answer: c
-    explanation: "Hidrogenação catalítica: adição syn de H2 na superfície metálica."
-
-  - id: qui-quimica-organica-avancada-adicao-eletrofilica-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-adicao-eletrofilica]
-    statement: "Hidrogenação catalítica: adição syn de H2 na superfície metálica."
-    answer: true
-    explanation: "Correto. Hidrogenação catalítica: adição syn de H2 na superfície metálica."
-
   - id: qui-quimica-organica-avancada-substituicao-aromatica-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-substituicao-aromatica]
+    statement: "O nitrobenzeno sofre segunda substituição eletrofílica principalmente em qual posição?"
+    options:
+      - { id: a, text: "meta" }
+      - { id: b, text: "nas três posições com igual velocidade" }
+      - { id: c, text: "para" }
+      - { id: d, text: "orto" }
+    answer: a
+    explanation: "O NO2 é retirador por indução e ressonância; os intermediários arenium por ataque orto/para têm carga positiva adjacente ao nitro, sendo menos estáveis. Por isso orienta meta."
+
+  - id: qui-quimica-organica-avancada-substituicao-aromatica-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-substituicao-aromatica]
+    statement: "Halogênios no anel aromático desativam o anel por indução, mas orientam orto/para por ressonância."
+    answer: true
+    explanation: "O halogênio retira elétrons pelo efeito indutivo (desativando), mas doa por ressonância nos intermediários orto/para, que ficam menos desestabilizados que os meta."
+
+  - id: qui-quimica-organica-avancada-substituicao-aromatica-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-substituicao-aromatica]
     statement: "Em relação a Complexo sigma (arenium), qual afirmação está correta?"
     options:
       - { id: a, text: "intermediário catiônico estabilizado por ressonância após o ataque do eletrófilo" }
-      - { id: b, text: "retiradores de elétrons que diminuem a velocidade e, salvo haletos, orientam meta" }
-      - { id: c, text: "doadores de elétrons que aumentam a velocidade e orientam orto/para" }
-      - { id: d, text: "ânion aromático estável em que o eletrófilo sai do anel" }
+      - { id: b, text: "ânion aromático estável em que o eletrófilo sai do anel" }
+      - { id: c, text: "retiradores de elétrons que diminuem a velocidade e, salvo haletos, orientam meta" }
+      - { id: d, text: "doadores de elétrons que aumentam a velocidade e orientam orto/para" }
     answer: a
     explanation: "Complexo sigma (arenium): intermediário catiônico estabilizado por ressonância após o ataque do eletrófilo."
 
-  - id: qui-quimica-organica-avancada-substituicao-aromatica-g02
+  - id: qui-quimica-organica-avancada-substituicao-aromatica-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-substituicao-aromatica]
@@ -547,20 +572,20 @@ questions:
     answer: true
     explanation: "Correto. Complexo sigma (arenium): intermediário catiônico estabilizado por ressonância após o ataque do eletrófilo."
 
-  - id: qui-quimica-organica-avancada-substituicao-aromatica-g03
+  - id: qui-quimica-organica-avancada-substituicao-aromatica-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-substituicao-aromatica]
     statement: "Qual conceito corresponde à descrição: intermediário catiônico estabilizado por ressonância após o ataque do eletrófilo?"
     options:
-      - { id: a, text: "Complexo sigma (arenium)" }
-      - { id: b, text: "Grupos ativantes" }
-      - { id: c, text: "Halobenzenos" }
-      - { id: d, text: "Grupos desativantes" }
-    answer: a
+      - { id: a, text: "Grupos desativantes" }
+      - { id: b, text: "Halobenzenos" }
+      - { id: c, text: "Grupos ativantes" }
+      - { id: d, text: "Complexo sigma (arenium)" }
+    answer: d
     explanation: "A descrição corresponde a Complexo sigma (arenium): intermediário catiônico estabilizado por ressonância após o ataque do eletrófilo."
 
-  - id: qui-quimica-organica-avancada-substituicao-aromatica-g04
+  - id: qui-quimica-organica-avancada-substituicao-aromatica-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-substituicao-aromatica]
@@ -568,20 +593,20 @@ questions:
     answer: false
     explanation: "Incorreto. Complexo sigma (arenium): intermediário catiônico estabilizado por ressonância após o ataque do eletrófilo. A formulação \"ânion aromático estável em que o eletrófilo sai do anel\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-substituicao-aromatica-g05
+  - id: qui-quimica-organica-avancada-substituicao-aromatica-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-substituicao-aromatica]
     statement: "Em relação a Grupos ativantes, qual afirmação está correta?"
     options:
-      - { id: a, text: "retiradores de elétrons que diminuem a velocidade e, salvo haletos, orientam meta" }
+      - { id: a, text: "doadores de elétrons que aumentam a velocidade e orientam orto/para" }
       - { id: b, text: "halogênios desativam por indução, mas orientam orto/para por ressonância" }
-      - { id: c, text: "retiradores de elétrons que aceleram a substituição em meta" }
-      - { id: d, text: "doadores de elétrons que aumentam a velocidade e orientam orto/para" }
-    answer: d
+      - { id: c, text: "retiradores de elétrons que diminuem a velocidade e, salvo haletos, orientam meta" }
+      - { id: d, text: "retiradores de elétrons que aceleram a substituição em meta" }
+    answer: a
     explanation: "Grupos ativantes: doadores de elétrons que aumentam a velocidade e orientam orto/para."
 
-  - id: qui-quimica-organica-avancada-substituicao-aromatica-g06
+  - id: qui-quimica-organica-avancada-substituicao-aromatica-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-substituicao-aromatica]
@@ -589,20 +614,20 @@ questions:
     answer: true
     explanation: "Correto. Grupos ativantes: doadores de elétrons que aumentam a velocidade e orientam orto/para."
 
-  - id: qui-quimica-organica-avancada-substituicao-aromatica-g07
+  - id: qui-quimica-organica-avancada-substituicao-aromatica-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-substituicao-aromatica]
     statement: "Qual conceito corresponde à descrição: doadores de elétrons que aumentam a velocidade e orientam orto/para?"
     options:
       - { id: a, text: "Grupos ativantes" }
-      - { id: b, text: "Halobenzenos" }
+      - { id: b, text: "Complexo sigma (arenium)" }
       - { id: c, text: "Grupos desativantes" }
-      - { id: d, text: "Complexo sigma (arenium)" }
+      - { id: d, text: "Halobenzenos" }
     answer: a
     explanation: "A descrição corresponde a Grupos ativantes: doadores de elétrons que aumentam a velocidade e orientam orto/para."
 
-  - id: qui-quimica-organica-avancada-substituicao-aromatica-g08
+  - id: qui-quimica-organica-avancada-substituicao-aromatica-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-substituicao-aromatica]
@@ -610,41 +635,41 @@ questions:
     answer: false
     explanation: "Incorreto. Grupos ativantes: doadores de elétrons que aumentam a velocidade e orientam orto/para. A formulação \"retiradores de elétrons que aceleram a substituição em meta\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-substituicao-aromatica-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-substituicao-aromatica]
-    statement: "Em relação a Grupos desativantes, qual afirmação está correta?"
-    options:
-      - { id: a, text: "retiradores de elétrons que diminuem a velocidade e, salvo haletos, orientam meta" }
-      - { id: b, text: "grupos que aumentam a velocidade e orientam orto/para" }
-      - { id: c, text: "halogênios desativam por indução, mas orientam orto/para por ressonância" }
-      - { id: d, text: "intermediário catiônico estabilizado por ressonância após o ataque do eletrófilo" }
-    answer: a
-    explanation: "Grupos desativantes: retiradores de elétrons que diminuem a velocidade e, salvo haletos, orientam meta."
-
-  - id: qui-quimica-organica-avancada-substituicao-aromatica-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-substituicao-aromatica]
-    statement: "Grupos desativantes: retiradores de elétrons que diminuem a velocidade e, salvo haletos, orientam meta."
-    answer: true
-    explanation: "Correto. Grupos desativantes: retiradores de elétrons que diminuem a velocidade e, salvo haletos, orientam meta."
-
   - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo]
+    statement: "Qual carbonilo é mais reativo frente a um nucleófilo forte: formaldeído, acetaldeído ou acetona?"
+    options:
+      - { id: a, text: "acetona" }
+      - { id: b, text: "acetaldeído" }
+      - { id: c, text: "os três reagem com a mesma velocidade" }
+      - { id: d, text: "formaldeído" }
+    answer: d
+    explanation: "Grupos alquila doam elétrons e estabilizam o carbono carbonílico parcialmente positivo, além de impedir o ataque; por isso a reatividade cai de formaldeído para cetona."
+
+  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo]
+    statement: "A adição de amina primária a um aldeído seguida de perda de água produz uma imina."
+    answer: true
+    explanation: "Primeiro forma-se o carbinolamino (hemiaminal), que desidrata no pH ácido adequado, gerando a base de Schiff (imina) C=N."
+
+  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo]
     statement: "Em relação a Adição nucleofílica, qual afirmação está correta?"
     options:
-      - { id: a, text: "aldeídos são mais reativos que cetonas por menor impedimento e menor doação alquílica" }
-      - { id: b, text: "eliminação do grupo carbonila com perda de oxigênio" }
+      - { id: a, text: "eliminação do grupo carbonila com perda de oxigênio" }
+      - { id: b, text: "ataque do nucleófilo ao carbono carbonílico, seguido de protonação do oxigênio" }
       - { id: c, text: "produto da adição de álcool ao carbonilo, que pode avançar a acetal" }
-      - { id: d, text: "ataque do nucleófilo ao carbono carbonílico, seguido de protonação do oxigênio" }
-    answer: d
+      - { id: d, text: "aldeídos são mais reativos que cetonas por menor impedimento e menor doação alquílica" }
+    answer: b
     explanation: "Adição nucleofílica: ataque do nucleófilo ao carbono carbonílico, seguido de protonação do oxigênio."
 
-  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g02
+  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo]
@@ -652,20 +677,20 @@ questions:
     answer: true
     explanation: "Correto. Adição nucleofílica: ataque do nucleófilo ao carbono carbonílico, seguido de protonação do oxigênio."
 
-  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g03
+  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo]
     statement: "Qual conceito corresponde à descrição: ataque do nucleófilo ao carbono carbonílico, seguido de protonação do oxigênio?"
     options:
-      - { id: a, text: "Reatividade do carbonilo" }
+      - { id: a, text: "Imínio (base de Schiff)" }
       - { id: b, text: "Adição nucleofílica" }
-      - { id: c, text: "Imínio (base de Schiff)" }
-      - { id: d, text: "Hemiacetal" }
+      - { id: c, text: "Hemiacetal" }
+      - { id: d, text: "Reatividade do carbonilo" }
     answer: b
     explanation: "A descrição corresponde a Adição nucleofílica: ataque do nucleófilo ao carbono carbonílico, seguido de protonação do oxigênio."
 
-  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g04
+  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo]
@@ -673,20 +698,20 @@ questions:
     answer: false
     explanation: "Incorreto. Adição nucleofílica: ataque do nucleófilo ao carbono carbonílico, seguido de protonação do oxigênio. A formulação \"eliminação do grupo carbonila com perda de oxigênio\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g05
+  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo]
     statement: "Em relação a Reatividade do carbonilo, qual afirmação está correta?"
     options:
-      - { id: a, text: "condensação de amina primária com carbonilo com perda de água" }
-      - { id: b, text: "aldeídos são mais reativos que cetonas por menor impedimento e menor doação alquílica" }
+      - { id: a, text: "aldeídos são mais reativos que cetonas por menor impedimento e menor doação alquílica" }
+      - { id: b, text: "condensação de amina primária com carbonilo com perda de água" }
       - { id: c, text: "produto da adição de álcool ao carbonilo, que pode avançar a acetal" }
       - { id: d, text: "cetonas são mais reativas que aldeídos por maior estabilidade do produto" }
-    answer: b
+    answer: a
     explanation: "Reatividade do carbonilo: aldeídos são mais reativos que cetonas por menor impedimento e menor doação alquílica."
 
-  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g06
+  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo]
@@ -694,20 +719,20 @@ questions:
     answer: true
     explanation: "Correto. Reatividade do carbonilo: aldeídos são mais reativos que cetonas por menor impedimento e menor doação alquílica."
 
-  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g07
+  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo]
     statement: "Qual conceito corresponde à descrição: aldeídos são mais reativos que cetonas por menor impedimento e menor doação alquílica?"
     options:
-      - { id: a, text: "Reatividade do carbonilo" }
-      - { id: b, text: "Imínio (base de Schiff)" }
-      - { id: c, text: "Hemiacetal" }
+      - { id: a, text: "Imínio (base de Schiff)" }
+      - { id: b, text: "Hemiacetal" }
+      - { id: c, text: "Reatividade do carbonilo" }
       - { id: d, text: "Adição nucleofílica" }
-    answer: a
+    answer: c
     explanation: "A descrição corresponde a Reatividade do carbonilo: aldeídos são mais reativos que cetonas por menor impedimento e menor doação alquílica."
 
-  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g08
+  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo]
@@ -715,28 +740,28 @@ questions:
     answer: false
     explanation: "Incorreto. Reatividade do carbonilo: aldeídos são mais reativos que cetonas por menor impedimento e menor doação alquílica. A formulação \"cetonas são mais reativas que aldeídos por maior estabilidade do produto\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo]
-    statement: "Em relação a Hemiacetal, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ataque do nucleófilo ao carbono carbonílico, seguido de protonação do oxigênio" }
-      - { id: b, text: "condensação de amina primária com carbonilo com perda de água" }
-      - { id: c, text: "produto da adição de álcool ao carbonilo, que pode avançar a acetal" }
-      - { id: d, text: "produto de oxidação do álcool a ácido carboxílico" }
-    answer: c
-    explanation: "Hemiacetal: produto da adição de álcool ao carbonilo, que pode avançar a acetal."
-
-  - id: qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo]
-    statement: "Hemiacetal: produto da adição de álcool ao carbonilo, que pode avançar a acetal."
-    answer: true
-    explanation: "Correto. Hemiacetal: produto da adição de álcool ao carbonilo, que pode avançar a acetal."
-
   - id: qui-quimica-organica-avancada-substituicao-acila-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-substituicao-acila]
+    statement: "Qual derivado de ácido carboxílico hidrolisa mais rapidamente em meio básico?"
+    options:
+      - { id: a, text: "anidrido acético" }
+      - { id: b, text: "acetamida" }
+      - { id: c, text: "acetato de metila" }
+      - { id: d, text: "cloreto de acila" }
+    answer: d
+    explanation: "A reatividade cai na ordem cloreto de acila > anidrido > éster > amida, conforme a capacidade do grupo de saída e a doação do par do heteroátomo ao carbonilo."
+
+  - id: qui-quimica-organica-avancada-substituicao-acila-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-substituicao-acila]
+    statement: "Na saponificação de um éster, a base é consumida em quantidade estequiométrica."
+    answer: true
+    explanation: "A hidrólise alcalina é irreversível porque o carboxilato formado não é atacado pela base conjugada; por isso a base é consumida e o equilíbrio é deslocado."
+
+  - id: qui-quimica-organica-avancada-substituicao-acila-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-substituicao-acila]
@@ -749,7 +774,7 @@ questions:
     answer: d
     explanation: "Cloreto de acila: derivado altamente reativo que hidrolisa com facilidade."
 
-  - id: qui-quimica-organica-avancada-substituicao-acila-g02
+  - id: qui-quimica-organica-avancada-substituicao-acila-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-substituicao-acila]
@@ -757,20 +782,20 @@ questions:
     answer: true
     explanation: "Correto. Cloreto de acila: derivado altamente reativo que hidrolisa com facilidade."
 
-  - id: qui-quimica-organica-avancada-substituicao-acila-g03
+  - id: qui-quimica-organica-avancada-substituicao-acila-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-substituicao-acila]
     statement: "Qual conceito corresponde à descrição: derivado altamente reativo que hidrolisa com facilidade?"
     options:
-      - { id: a, text: "Anidrido" }
+      - { id: a, text: "Amida" }
       - { id: b, text: "Hidrólise alcalina de éster" }
-      - { id: c, text: "Amida" }
-      - { id: d, text: "Cloreto de acila" }
-    answer: d
+      - { id: c, text: "Cloreto de acila" }
+      - { id: d, text: "Anidrido" }
+    answer: c
     explanation: "A descrição corresponde a Cloreto de acila: derivado altamente reativo que hidrolisa com facilidade."
 
-  - id: qui-quimica-organica-avancada-substituicao-acila-g04
+  - id: qui-quimica-organica-avancada-substituicao-acila-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-substituicao-acila]
@@ -778,20 +803,20 @@ questions:
     answer: false
     explanation: "Incorreto. Cloreto de acila: derivado altamente reativo que hidrolisa com facilidade. A formulação \"derivado menos reativo que uma amida por já possuir o grupo amino\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-substituicao-acila-g05
+  - id: qui-quimica-organica-avancada-substituicao-acila-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-substituicao-acila]
     statement: "Em relação a Anidrido, qual afirmação está correta?"
     options:
-      - { id: a, text: "derivado pouco reativo por doação do par do nitrogênio ao carbonilo" }
+      - { id: a, text: "derivado inerte usado apenas como solvente" }
       - { id: b, text: "saponificação que consome a base e desloca o equilíbrio" }
-      - { id: c, text: "derivado reativo formado pela condensação de dois carboxilatos com perda de água" }
-      - { id: d, text: "derivado inerte usado apenas como solvente" }
-    answer: c
+      - { id: c, text: "derivado pouco reativo por doação do par do nitrogênio ao carbonilo" }
+      - { id: d, text: "derivado reativo formado pela condensação de dois carboxilatos com perda de água" }
+    answer: d
     explanation: "Anidrido: derivado reativo formado pela condensação de dois carboxilatos com perda de água."
 
-  - id: qui-quimica-organica-avancada-substituicao-acila-g06
+  - id: qui-quimica-organica-avancada-substituicao-acila-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-substituicao-acila]
@@ -799,20 +824,20 @@ questions:
     answer: true
     explanation: "Correto. Anidrido: derivado reativo formado pela condensação de dois carboxilatos com perda de água."
 
-  - id: qui-quimica-organica-avancada-substituicao-acila-g07
+  - id: qui-quimica-organica-avancada-substituicao-acila-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-substituicao-acila]
     statement: "Qual conceito corresponde à descrição: derivado reativo formado pela condensação de dois carboxilatos com perda de água?"
     options:
-      - { id: a, text: "Cloreto de acila" }
-      - { id: b, text: "Hidrólise alcalina de éster" }
-      - { id: c, text: "Amida" }
-      - { id: d, text: "Anidrido" }
-    answer: d
+      - { id: a, text: "Hidrólise alcalina de éster" }
+      - { id: b, text: "Anidrido" }
+      - { id: c, text: "Cloreto de acila" }
+      - { id: d, text: "Amida" }
+    answer: b
     explanation: "A descrição corresponde a Anidrido: derivado reativo formado pela condensação de dois carboxilatos com perda de água."
 
-  - id: qui-quimica-organica-avancada-substituicao-acila-g08
+  - id: qui-quimica-organica-avancada-substituicao-acila-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-substituicao-acila]
@@ -820,41 +845,41 @@ questions:
     answer: false
     explanation: "Incorreto. Anidrido: derivado reativo formado pela condensação de dois carboxilatos com perda de água. A formulação \"derivado inerte usado apenas como solvente\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-substituicao-acila-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-substituicao-acila]
-    statement: "Em relação a Amida, qual afirmação está correta?"
-    options:
-      - { id: a, text: "derivado altamente reativo que hidrolisa com facilidade" }
-      - { id: b, text: "derivado pouco reativo por doação do par do nitrogênio ao carbonilo" }
-      - { id: c, text: "derivado mais reativo do grupo carboxila" }
-      - { id: d, text: "saponificação que consome a base e desloca o equilíbrio" }
-    answer: b
-    explanation: "Amida: derivado pouco reativo por doação do par do nitrogênio ao carbonilo."
-
-  - id: qui-quimica-organica-avancada-substituicao-acila-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-substituicao-acila]
-    statement: "Amida: derivado pouco reativo por doação do par do nitrogênio ao carbonilo."
-    answer: true
-    explanation: "Correto. Amida: derivado pouco reativo por doação do par do nitrogênio ao carbonilo."
-
   - id: qui-quimica-organica-avancada-enois-e-aldol-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-enois-e-aldol]
+    statement: "Na condensação aldólica do benzaldeído com acetona em meio básico, qual espécie é o nucleófilo?"
+    options:
+      - { id: a, text: "o benzaldeído protonado" }
+      - { id: b, text: "o enolato do benzaldeído" }
+      - { id: c, text: "o íon hidróxido" }
+      - { id: d, text: "o enolato gerado a partir da acetona" }
+    answer: d
+    explanation: "O benzaldeído não tem hidrogênio alfa; apenas a acetona pode ser desprotonada no carbono alfa, formando o enolato que ataca o carbonilo do benzaldeído."
+
+  - id: qui-quimica-organica-avancada-enois-e-aldol-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-enois-e-aldol]
+    statement: "A desidratação do produto aldólico leva a um composto α,β-insaturado."
+    answer: true
+    explanation: "A perda de água remove H alfa e OH beta, gerando a dupla ligação conjugada com o carbonilo (enona)."
+
+  - id: qui-quimica-organica-avancada-enois-e-aldol-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-enois-e-aldol]
     statement: "Em relação a Enol, qual afirmação está correta?"
     options:
-      - { id: a, text: "carbânion estável que nunca se protona" }
+      - { id: a, text: "adição de enolato a carbonilo seguida de desidratação" }
       - { id: b, text: "nucleófilo gerado pela desprotonação do carbono alfa" }
-      - { id: c, text: "adição de enolato a carbonilo seguida de desidratação" }
-      - { id: d, text: "tautômero com dupla ligação e hidroxila gerado pela migração de um hidrogênio alfa" }
-    answer: d
+      - { id: c, text: "tautômero com dupla ligação e hidroxila gerado pela migração de um hidrogênio alfa" }
+      - { id: d, text: "carbânion estável que nunca se protona" }
+    answer: c
     explanation: "Enol: tautômero com dupla ligação e hidroxila gerado pela migração de um hidrogênio alfa."
 
-  - id: qui-quimica-organica-avancada-enois-e-aldol-g02
+  - id: qui-quimica-organica-avancada-enois-e-aldol-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-enois-e-aldol]
@@ -862,7 +887,7 @@ questions:
     answer: true
     explanation: "Correto. Enol: tautômero com dupla ligação e hidroxila gerado pela migração de um hidrogênio alfa."
 
-  - id: qui-quimica-organica-avancada-enois-e-aldol-g03
+  - id: qui-quimica-organica-avancada-enois-e-aldol-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-enois-e-aldol]
@@ -870,12 +895,12 @@ questions:
     options:
       - { id: a, text: "Aldol cruzado" }
       - { id: b, text: "Condensação aldólica" }
-      - { id: c, text: "Enol" }
-      - { id: d, text: "Íon enolato" }
-    answer: c
+      - { id: c, text: "Íon enolato" }
+      - { id: d, text: "Enol" }
+    answer: d
     explanation: "A descrição corresponde a Enol: tautômero com dupla ligação e hidroxila gerado pela migração de um hidrogênio alfa."
 
-  - id: qui-quimica-organica-avancada-enois-e-aldol-g04
+  - id: qui-quimica-organica-avancada-enois-e-aldol-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-enois-e-aldol]
@@ -883,20 +908,20 @@ questions:
     answer: false
     explanation: "Incorreto. Enol: tautômero com dupla ligação e hidroxila gerado pela migração de um hidrogênio alfa. A formulação \"carbânion estável que nunca se protona\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-enois-e-aldol-g05
+  - id: qui-quimica-organica-avancada-enois-e-aldol-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-enois-e-aldol]
     statement: "Em relação a Íon enolato, qual afirmação está correta?"
     options:
-      - { id: a, text: "reação entre dois carbonilos diferentes, frequentemente controlada por adição lenta" }
-      - { id: b, text: "adição de enolato a carbonilo seguida de desidratação" }
-      - { id: c, text: "eletrófilo que ataca o oxigênio carbonílico" }
-      - { id: d, text: "nucleófilo gerado pela desprotonação do carbono alfa" }
-    answer: d
+      - { id: a, text: "adição de enolato a carbonilo seguida de desidratação" }
+      - { id: b, text: "reação entre dois carbonilos diferentes, frequentemente controlada por adição lenta" }
+      - { id: c, text: "nucleófilo gerado pela desprotonação do carbono alfa" }
+      - { id: d, text: "eletrófilo que ataca o oxigênio carbonílico" }
+    answer: c
     explanation: "Íon enolato: nucleófilo gerado pela desprotonação do carbono alfa."
 
-  - id: qui-quimica-organica-avancada-enois-e-aldol-g06
+  - id: qui-quimica-organica-avancada-enois-e-aldol-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-enois-e-aldol]
@@ -904,20 +929,20 @@ questions:
     answer: true
     explanation: "Correto. Íon enolato: nucleófilo gerado pela desprotonação do carbono alfa."
 
-  - id: qui-quimica-organica-avancada-enois-e-aldol-g07
+  - id: qui-quimica-organica-avancada-enois-e-aldol-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-enois-e-aldol]
     statement: "Qual conceito corresponde à descrição: nucleófilo gerado pela desprotonação do carbono alfa?"
     options:
-      - { id: a, text: "Condensação aldólica" }
-      - { id: b, text: "Aldol cruzado" }
+      - { id: a, text: "Aldol cruzado" }
+      - { id: b, text: "Enol" }
       - { id: c, text: "Íon enolato" }
-      - { id: d, text: "Enol" }
+      - { id: d, text: "Condensação aldólica" }
     answer: c
     explanation: "A descrição corresponde a Íon enolato: nucleófilo gerado pela desprotonação do carbono alfa."
 
-  - id: qui-quimica-organica-avancada-enois-e-aldol-g08
+  - id: qui-quimica-organica-avancada-enois-e-aldol-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-enois-e-aldol]
@@ -925,28 +950,28 @@ questions:
     answer: false
     explanation: "Incorreto. Íon enolato: nucleófilo gerado pela desprotonação do carbono alfa. A formulação \"eletrófilo que ataca o oxigênio carbonílico\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-enois-e-aldol-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-enois-e-aldol]
-    statement: "Em relação a Condensação aldólica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "tautômero com dupla ligação e hidroxila gerado pela migração de um hidrogênio alfa" }
-      - { id: b, text: "adição do carbonilo ao anel aromático com substituição do hidrogênio" }
-      - { id: c, text: "adição de enolato a carbonilo seguida de desidratação" }
-      - { id: d, text: "reação entre dois carbonilos diferentes, frequentemente controlada por adição lenta" }
-    answer: c
-    explanation: "Condensação aldólica: adição de enolato a carbonilo seguida de desidratação."
-
-  - id: qui-quimica-organica-avancada-enois-e-aldol-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-enois-e-aldol]
-    statement: "Condensação aldólica: adição de enolato a carbonilo seguida de desidratação."
-    answer: true
-    explanation: "Correto. Condensação aldólica: adição de enolato a carbonilo seguida de desidratação."
-
   - id: qui-quimica-organica-avancada-oxidacao-reducao-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-oxidacao-reducao]
+    statement: "O que o PCC produz ao oxidar um álcool primário em diclorometano?"
+    options:
+      - { id: a, text: "uma cetona" }
+      - { id: b, text: "um ácido carboxílico" }
+      - { id: c, text: "um aldeído, parando nesse estágio" }
+      - { id: d, text: "um alceno por desidratação" }
+    answer: c
+    explanation: "O PCC é um oxidante brando em meio anidro: o aldeído formado não é oxidado ao ácido porque não há água suficiente para a segunda etapa."
+
+  - id: qui-quimica-organica-avancada-oxidacao-reducao-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-oxidacao-reducao]
+    statement: "O NaBH4 reduz ésteres a álcoois primários com a mesma facilidade com que reduz cetonas."
+    answer: false
+    explanation: "O NaBH4 reduz aldeídos e cetonas, mas é geralmente ineficaz com ésteres; para reduzir ésteres usa-se LiAlH4 (ou redução catalítica especializada)."
+
+  - id: qui-quimica-organica-avancada-oxidacao-reducao-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-oxidacao-reducao]
@@ -954,12 +979,12 @@ questions:
     options:
       - { id: a, text: "adição de hidreto que converte aldeído ou cetona em álcool" }
       - { id: b, text: "conversão direta do álcool a alcano com ganho de hidrogênio" }
-      - { id: c, text: "conversão a aldeído com agentes brandos como PCC e a ácido carboxílico com agentes fortes" }
-      - { id: d, text: "varia com o número de ligações ao oxigênio e ao hidrogênio e permite balancear reações" }
-    answer: c
+      - { id: c, text: "varia com o número de ligações ao oxigênio e ao hidrogênio e permite balancear reações" }
+      - { id: d, text: "conversão a aldeído com agentes brandos como PCC e a ácido carboxílico com agentes fortes" }
+    answer: d
     explanation: "Oxidação de álcool primário: conversão a aldeído com agentes brandos como PCC e a ácido carboxílico com agentes fortes."
 
-  - id: qui-quimica-organica-avancada-oxidacao-reducao-g02
+  - id: qui-quimica-organica-avancada-oxidacao-reducao-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-oxidacao-reducao]
@@ -967,20 +992,20 @@ questions:
     answer: true
     explanation: "Correto. Oxidação de álcool primário: conversão a aldeído com agentes brandos como PCC e a ácido carboxílico com agentes fortes."
 
-  - id: qui-quimica-organica-avancada-oxidacao-reducao-g03
+  - id: qui-quimica-organica-avancada-oxidacao-reducao-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-oxidacao-reducao]
     statement: "Qual conceito corresponde à descrição: conversão a aldeído com agentes brandos como PCC e a ácido carboxílico com agentes fortes?"
     options:
-      - { id: a, text: "Número de oxidação do carbono" }
-      - { id: b, text: "Redução de carbonilo" }
-      - { id: c, text: "Clivagem com permanganato" }
-      - { id: d, text: "Oxidação de álcool primário" }
-    answer: d
+      - { id: a, text: "Redução de carbonilo" }
+      - { id: b, text: "Oxidação de álcool primário" }
+      - { id: c, text: "Número de oxidação do carbono" }
+      - { id: d, text: "Clivagem com permanganato" }
+    answer: b
     explanation: "A descrição corresponde a Oxidação de álcool primário: conversão a aldeído com agentes brandos como PCC e a ácido carboxílico com agentes fortes."
 
-  - id: qui-quimica-organica-avancada-oxidacao-reducao-g04
+  - id: qui-quimica-organica-avancada-oxidacao-reducao-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-oxidacao-reducao]
@@ -988,20 +1013,20 @@ questions:
     answer: false
     explanation: "Incorreto. Oxidação de álcool primário: conversão a aldeído com agentes brandos como PCC e a ácido carboxílico com agentes fortes. A formulação \"conversão direta do álcool a alcano com ganho de hidrogênio\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-oxidacao-reducao-g05
+  - id: qui-quimica-organica-avancada-oxidacao-reducao-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-oxidacao-reducao]
     statement: "Em relação a Redução de carbonilo, qual afirmação está correta?"
     options:
-      - { id: a, text: "perda de hidreto que converte álcool em cetona" }
+      - { id: a, text: "oxidação enérgica de alcenos que produz ácidos ou cetonas conforme a substituição" }
       - { id: b, text: "adição de hidreto que converte aldeído ou cetona em álcool" }
       - { id: c, text: "varia com o número de ligações ao oxigênio e ao hidrogênio e permite balancear reações" }
-      - { id: d, text: "oxidação enérgica de alcenos que produz ácidos ou cetonas conforme a substituição" }
+      - { id: d, text: "perda de hidreto que converte álcool em cetona" }
     answer: b
     explanation: "Redução de carbonilo: adição de hidreto que converte aldeído ou cetona em álcool."
 
-  - id: qui-quimica-organica-avancada-oxidacao-reducao-g06
+  - id: qui-quimica-organica-avancada-oxidacao-reducao-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-oxidacao-reducao]
@@ -1009,20 +1034,20 @@ questions:
     answer: true
     explanation: "Correto. Redução de carbonilo: adição de hidreto que converte aldeído ou cetona em álcool."
 
-  - id: qui-quimica-organica-avancada-oxidacao-reducao-g07
+  - id: qui-quimica-organica-avancada-oxidacao-reducao-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-oxidacao-reducao]
     statement: "Qual conceito corresponde à descrição: adição de hidreto que converte aldeído ou cetona em álcool?"
     options:
-      - { id: a, text: "Clivagem com permanganato" }
-      - { id: b, text: "Redução de carbonilo" }
+      - { id: a, text: "Redução de carbonilo" }
+      - { id: b, text: "Oxidação de álcool primário" }
       - { id: c, text: "Número de oxidação do carbono" }
-      - { id: d, text: "Oxidação de álcool primário" }
-    answer: b
+      - { id: d, text: "Clivagem com permanganato" }
+    answer: a
     explanation: "A descrição corresponde a Redução de carbonilo: adição de hidreto que converte aldeído ou cetona em álcool."
 
-  - id: qui-quimica-organica-avancada-oxidacao-reducao-g08
+  - id: qui-quimica-organica-avancada-oxidacao-reducao-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-oxidacao-reducao]
@@ -1030,41 +1055,41 @@ questions:
     answer: false
     explanation: "Incorreto. Redução de carbonilo: adição de hidreto que converte aldeído ou cetona em álcool. A formulação \"perda de hidreto que converte álcool em cetona\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-oxidacao-reducao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-oxidacao-reducao]
-    statement: "Em relação a Número de oxidação do carbono, qual afirmação está correta?"
-    options:
-      - { id: a, text: "varia com o número de ligações ao oxigênio e ao hidrogênio e permite balancear reações" }
-      - { id: b, text: "é sempre zero porque o carbono está no centro da molécula" }
-      - { id: c, text: "oxidação enérgica de alcenos que produz ácidos ou cetonas conforme a substituição" }
-      - { id: d, text: "conversão a aldeído com agentes brandos como PCC e a ácido carboxílico com agentes fortes" }
-    answer: a
-    explanation: "Número de oxidação do carbono: varia com o número de ligações ao oxigênio e ao hidrogênio e permite balancear reações."
-
-  - id: qui-quimica-organica-avancada-oxidacao-reducao-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-oxidacao-reducao]
-    statement: "Número de oxidação do carbono: varia com o número de ligações ao oxigênio e ao hidrogênio e permite balancear reações."
-    answer: true
-    explanation: "Correto. Número de oxidação do carbono: varia com o número de ligações ao oxigênio e ao hidrogênio e permite balancear reações."
-
   - id: qui-quimica-organica-avancada-retrossintese-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-retrossintese]
+    statement: "Ao planejar a síntese de um álcool secundário por adição de Grignard, qual desconexão é mais direta?"
+    options:
+      - { id: a, text: "a ligação C–H do carbono carbinólico" }
+      - { id: b, text: "a ligação C–C entre o carbono carbinólico e um dos grupos que ele carrega" }
+      - { id: c, text: "a ligação C–O do álcool, gerando um alcano" }
+      - { id: d, text: "a ligação O–H do álcool" }
+    answer: b
+    explanation: "A análise retrossintética busca o último passo formador de ligação: no Grignard, o carbono carbinólico nasce da ligação entre o nucleófilo organometálico e o carbonilo."
+
+  - id: qui-quimica-organica-avancada-retrossintese-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-retrossintese]
+    statement: "Na retrossíntese, os precursores propostos devem ser comercialmente disponíveis ou acessíveis por poucas etapas."
+    answer: true
+    explanation: "Uma rota útil termina em materiais de partida baratos e disponíveis; desconexões que geram intermediários exóticos não são boas estratégias."
+
+  - id: qui-quimica-organica-avancada-retrossintese-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-retrossintese]
     statement: "Em relação a Retrossíntese, qual afirmação está correta?"
     options:
-      - { id: a, text: "síntese direta que apenas copia a literatura sem análise" }
+      - { id: a, text: "estrutura hipotética obtida pela quebra de uma ligação na análise retrossintética" }
       - { id: b, text: "análise que desmonta a molécula por setas a partir de reações conhecidas" }
-      - { id: c, text: "estrutura hipotética obtida pela quebra de uma ligação na análise retrossintética" }
+      - { id: c, text: "síntese direta que apenas copia a literatura sem análise" }
       - { id: d, text: "sequência planejada de reações que constrói a molécula a partir de precursores disponíveis" }
     answer: b
     explanation: "Retrossíntese: análise que desmonta a molécula por setas a partir de reações conhecidas."
 
-  - id: qui-quimica-organica-avancada-retrossintese-g02
+  - id: qui-quimica-organica-avancada-retrossintese-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-retrossintese]
@@ -1072,20 +1097,20 @@ questions:
     answer: true
     explanation: "Correto. Retrossíntese: análise que desmonta a molécula por setas a partir de reações conhecidas."
 
-  - id: qui-quimica-organica-avancada-retrossintese-g03
+  - id: qui-quimica-organica-avancada-retrossintese-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-retrossintese]
     statement: "Qual conceito corresponde à descrição: análise que desmonta a molécula por setas a partir de reações conhecidas?"
     options:
-      - { id: a, text: "Desconexão" }
+      - { id: a, text: "Intermediário sintético" }
       - { id: b, text: "Retrossíntese" }
       - { id: c, text: "Síntese" }
-      - { id: d, text: "Intermediário sintético" }
+      - { id: d, text: "Desconexão" }
     answer: b
     explanation: "A descrição corresponde a Retrossíntese: análise que desmonta a molécula por setas a partir de reações conhecidas."
 
-  - id: qui-quimica-organica-avancada-retrossintese-g04
+  - id: qui-quimica-organica-avancada-retrossintese-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-retrossintese]
@@ -1093,20 +1118,20 @@ questions:
     answer: false
     explanation: "Incorreto. Retrossíntese: análise que desmonta a molécula por setas a partir de reações conhecidas. A formulação \"síntese direta que apenas copia a literatura sem análise\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-retrossintese-g05
+  - id: qui-quimica-organica-avancada-retrossintese-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-retrossintese]
     statement: "Em relação a Síntese, qual afirmação está correta?"
     options:
-      - { id: a, text: "estrutura hipotética obtida pela quebra de uma ligação na análise retrossintética" }
-      - { id: b, text: "sequência planejada de reações que constrói a molécula a partir de precursores disponíveis" }
-      - { id: c, text: "mistura simples dos reagentes, sem ordem planejada" }
-      - { id: d, text: "quebra formal de uma ligação que gera precursores comercialmente disponíveis" }
-    answer: b
+      - { id: a, text: "mistura simples dos reagentes, sem ordem planejada" }
+      - { id: b, text: "quebra formal de uma ligação que gera precursores comercialmente disponíveis" }
+      - { id: c, text: "sequência planejada de reações que constrói a molécula a partir de precursores disponíveis" }
+      - { id: d, text: "estrutura hipotética obtida pela quebra de uma ligação na análise retrossintética" }
+    answer: c
     explanation: "Síntese: sequência planejada de reações que constrói a molécula a partir de precursores disponíveis."
 
-  - id: qui-quimica-organica-avancada-retrossintese-g06
+  - id: qui-quimica-organica-avancada-retrossintese-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-retrossintese]
@@ -1114,20 +1139,20 @@ questions:
     answer: true
     explanation: "Correto. Síntese: sequência planejada de reações que constrói a molécula a partir de precursores disponíveis."
 
-  - id: qui-quimica-organica-avancada-retrossintese-g07
+  - id: qui-quimica-organica-avancada-retrossintese-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-retrossintese]
     statement: "Qual conceito corresponde à descrição: sequência planejada de reações que constrói a molécula a partir de precursores disponíveis?"
     options:
-      - { id: a, text: "Retrossíntese" }
-      - { id: b, text: "Desconexão" }
-      - { id: c, text: "Síntese" }
+      - { id: a, text: "Síntese" }
+      - { id: b, text: "Retrossíntese" }
+      - { id: c, text: "Desconexão" }
       - { id: d, text: "Intermediário sintético" }
-    answer: c
+    answer: a
     explanation: "A descrição corresponde a Síntese: sequência planejada de reações que constrói a molécula a partir de precursores disponíveis."
 
-  - id: qui-quimica-organica-avancada-retrossintese-g08
+  - id: qui-quimica-organica-avancada-retrossintese-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-retrossintese]
@@ -1135,41 +1160,41 @@ questions:
     answer: false
     explanation: "Incorreto. Síntese: sequência planejada de reações que constrói a molécula a partir de precursores disponíveis. A formulação \"mistura simples dos reagentes, sem ordem planejada\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-retrossintese-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-retrossintese]
-    statement: "Em relação a Intermediário sintético, qual afirmação está correta?"
-    options:
-      - { id: a, text: "estrutura hipotética obtida pela quebra de uma ligação na análise retrossintética" }
-      - { id: b, text: "produto final isolado após a última etapa" }
-      - { id: c, text: "análise que desmonta a molécula por setas a partir de reações conhecidas" }
-      - { id: d, text: "quebra formal de uma ligação que gera precursores comercialmente disponíveis" }
-    answer: a
-    explanation: "Intermediário sintético: estrutura hipotética obtida pela quebra de uma ligação na análise retrossintética."
-
-  - id: qui-quimica-organica-avancada-retrossintese-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-retrossintese]
-    statement: "Intermediário sintético: estrutura hipotética obtida pela quebra de uma ligação na análise retrossintética."
-    answer: true
-    explanation: "Correto. Intermediário sintético: estrutura hipotética obtida pela quebra de uma ligação na análise retrossintética."
-
   - id: qui-quimica-organica-avancada-protecao-de-grupos-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-protecao-de-grupos]
+    statement: "Como remover um acetal de metila usado para proteger um carbonilo?"
+    options:
+      - { id: a, text: "hidrólise ácida aquosa" }
+      - { id: b, text: "hidrogenação catalítica" }
+      - { id: c, text: "tratamento com fluoreto de tetrabutilamônio" }
+      - { id: d, text: "base forte aquosa" }
+    answer: a
+    explanation: "Acetais são estáveis em base e em nucleófilos, mas são clivados em meio ácido aquoso, regenerando o carbonilo."
+
+  - id: qui-quimica-organica-avancada-protecao-de-grupos-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-protecao-de-grupos]
+    statement: "Protetores ortogonais podem ser removidos em condições independentes e seletivas."
+    answer: true
+    explanation: "A ortogonalidade é justamente a escolha de grupos removíveis por mecanismos distintos (ácido, base, fluoreto, hidrogenação), o que permite liberar uma função por vez."
+
+  - id: qui-quimica-organica-avancada-protecao-de-grupos-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-protecao-de-grupos]
     statement: "Em relação a Grupo protetor, qual afirmação está correta?"
     options:
-      - { id: a, text: "derivado temporário que mascara uma função reativa e pode ser removido depois" }
-      - { id: b, text: "mascara o carbonilo e é removido por hidrólise ácida" }
-      - { id: c, text: "reagente que altera permanentemente a molécula" }
+      - { id: a, text: "reagente que altera permanentemente a molécula" }
+      - { id: b, text: "derivado temporário que mascara uma função reativa e pode ser removido depois" }
+      - { id: c, text: "mascara o carbonilo e é removido por hidrólise ácida" }
       - { id: d, text: "proteção de álcoois removida por fluoreto" }
-    answer: a
+    answer: b
     explanation: "Grupo protetor: derivado temporário que mascara uma função reativa e pode ser removido depois."
 
-  - id: qui-quimica-organica-avancada-protecao-de-grupos-g02
+  - id: qui-quimica-organica-avancada-protecao-de-grupos-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-protecao-de-grupos]
@@ -1177,20 +1202,20 @@ questions:
     answer: true
     explanation: "Correto. Grupo protetor: derivado temporário que mascara uma função reativa e pode ser removido depois."
 
-  - id: qui-quimica-organica-avancada-protecao-de-grupos-g03
+  - id: qui-quimica-organica-avancada-protecao-de-grupos-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-protecao-de-grupos]
     statement: "Qual conceito corresponde à descrição: derivado temporário que mascara uma função reativa e pode ser removido depois?"
     options:
-      - { id: a, text: "Éter de silila (TBS)" }
+      - { id: a, text: "Acetal como proteção" }
       - { id: b, text: "Grupo protetor" }
-      - { id: c, text: "Ortogonalidade" }
-      - { id: d, text: "Acetal como proteção" }
+      - { id: c, text: "Éter de silila (TBS)" }
+      - { id: d, text: "Ortogonalidade" }
     answer: b
     explanation: "A descrição corresponde a Grupo protetor: derivado temporário que mascara uma função reativa e pode ser removido depois."
 
-  - id: qui-quimica-organica-avancada-protecao-de-grupos-g04
+  - id: qui-quimica-organica-avancada-protecao-de-grupos-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-protecao-de-grupos]
@@ -1198,20 +1223,20 @@ questions:
     answer: false
     explanation: "Incorreto. Grupo protetor: derivado temporário que mascara uma função reativa e pode ser removido depois. A formulação \"reagente que altera permanentemente a molécula\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-protecao-de-grupos-g05
+  - id: qui-quimica-organica-avancada-protecao-de-grupos-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-protecao-de-grupos]
     statement: "Em relação a Éter de silila (TBS), qual afirmação está correta?"
     options:
-      - { id: a, text: "mascara o carbonilo e é removido por hidrólise ácida" }
-      - { id: b, text: "proteção de álcoois removida por fluoreto" }
-      - { id: c, text: "proteção de aminas removida apenas por oxidação" }
-      - { id: d, text: "escolha de protetores que se removem sob condições independentes" }
-    answer: b
+      - { id: a, text: "proteção de aminas removida apenas por oxidação" }
+      - { id: b, text: "escolha de protetores que se removem sob condições independentes" }
+      - { id: c, text: "mascara o carbonilo e é removido por hidrólise ácida" }
+      - { id: d, text: "proteção de álcoois removida por fluoreto" }
+    answer: d
     explanation: "Éter de silila (TBS): proteção de álcoois removida por fluoreto."
 
-  - id: qui-quimica-organica-avancada-protecao-de-grupos-g06
+  - id: qui-quimica-organica-avancada-protecao-de-grupos-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-protecao-de-grupos]
@@ -1219,20 +1244,20 @@ questions:
     answer: true
     explanation: "Correto. Éter de silila (TBS): proteção de álcoois removida por fluoreto."
 
-  - id: qui-quimica-organica-avancada-protecao-de-grupos-g07
+  - id: qui-quimica-organica-avancada-protecao-de-grupos-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-protecao-de-grupos]
     statement: "Qual conceito corresponde à descrição: proteção de álcoois removida por fluoreto?"
     options:
-      - { id: a, text: "Grupo protetor" }
-      - { id: b, text: "Ortogonalidade" }
-      - { id: c, text: "Acetal como proteção" }
+      - { id: a, text: "Acetal como proteção" }
+      - { id: b, text: "Grupo protetor" }
+      - { id: c, text: "Ortogonalidade" }
       - { id: d, text: "Éter de silila (TBS)" }
     answer: d
     explanation: "A descrição corresponde a Éter de silila (TBS): proteção de álcoois removida por fluoreto."
 
-  - id: qui-quimica-organica-avancada-protecao-de-grupos-g08
+  - id: qui-quimica-organica-avancada-protecao-de-grupos-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-protecao-de-grupos]
@@ -1240,41 +1265,41 @@ questions:
     answer: false
     explanation: "Incorreto. Éter de silila (TBS): proteção de álcoois removida por fluoreto. A formulação \"proteção de aminas removida apenas por oxidação\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-protecao-de-grupos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-protecao-de-grupos]
-    statement: "Em relação a Acetal como proteção, qual afirmação está correta?"
-    options:
-      - { id: a, text: "escolha de protetores que se removem sob condições independentes" }
-      - { id: b, text: "protege álcool e é removido apenas por base forte" }
-      - { id: c, text: "derivado temporário que mascara uma função reativa e pode ser removido depois" }
-      - { id: d, text: "mascara o carbonilo e é removido por hidrólise ácida" }
-    answer: d
-    explanation: "Acetal como proteção: mascara o carbonilo e é removido por hidrólise ácida."
-
-  - id: qui-quimica-organica-avancada-protecao-de-grupos-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-protecao-de-grupos]
-    statement: "Acetal como proteção: mascara o carbonilo e é removido por hidrólise ácida."
-    answer: true
-    explanation: "Correto. Acetal como proteção: mascara o carbonilo e é removido por hidrólise ácida."
-
   - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-organometalicos-acoplamentos]
+    statement: "No acoplamento de Suzuki, em qual etapa do ciclo do paládio se forma a ligação C–C?"
+    options:
+      - { id: a, text: "na eliminação redutiva" }
+      - { id: b, text: "na adição oxidativa do haleto" }
+      - { id: c, text: "na transmetalação com o borônico" }
+      - { id: d, text: "na coordenação inicial do alceno" }
+    answer: a
+    explanation: "O ciclo é adição oxidativa, transmetalação e eliminação redutiva; a última junta os dois fragmentos carbônicos e regenera o Pd(0)."
+
+  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-organometalicos-acoplamentos]
+    statement: "O reagente de Grignard é incompatível com funções que tenham hidrogênios ácidos, como álcoois e ácidos carboxílicos."
+    answer: true
+    explanation: "O Grignard é também base forte: reage com o próton ácido antes de atacar o carbonilo, consumindo o reagente. Por isso essas funções precisam ser protegidas."
+
+  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-organometalicos-acoplamentos]
     statement: "Em relação a Grignard, qual afirmação está correta?"
     options:
-      - { id: a, text: "organomagnésio nucleofílico que ataca carbonilos e haletos" }
-      - { id: b, text: "eletrófilo que doa elétrons ao magnésio" }
-      - { id: c, text: "formação de ligação C-C entre ácido borônico e haleto, catalisada por paládio" }
-      - { id: d, text: "etapas de adição oxidativa, transmetalação e eliminação redutiva" }
-    answer: a
+      - { id: a, text: "formação de ligação C-C entre ácido borônico e haleto, catalisada por paládio" }
+      - { id: b, text: "organomagnésio nucleofílico que ataca carbonilos e haletos" }
+      - { id: c, text: "etapas de adição oxidativa, transmetalação e eliminação redutiva" }
+      - { id: d, text: "eletrófilo que doa elétrons ao magnésio" }
+    answer: b
     explanation: "Grignard: organomagnésio nucleofílico que ataca carbonilos e haletos."
 
-  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g02
+  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-organometalicos-acoplamentos]
@@ -1282,20 +1307,20 @@ questions:
     answer: true
     explanation: "Correto. Grignard: organomagnésio nucleofílico que ataca carbonilos e haletos."
 
-  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g03
+  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-organometalicos-acoplamentos]
     statement: "Qual conceito corresponde à descrição: organomagnésio nucleofílico que ataca carbonilos e haletos?"
     options:
-      - { id: a, text: "Ciclo catalítico do paládio" }
-      - { id: b, text: "Grignard" }
-      - { id: c, text: "Organolítio" }
-      - { id: d, text: "Acoplamento de Suzuki" }
-    answer: b
+      - { id: a, text: "Acoplamento de Suzuki" }
+      - { id: b, text: "Organolítio" }
+      - { id: c, text: "Grignard" }
+      - { id: d, text: "Ciclo catalítico do paládio" }
+    answer: c
     explanation: "A descrição corresponde a Grignard: organomagnésio nucleofílico que ataca carbonilos e haletos."
 
-  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g04
+  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-organometalicos-acoplamentos]
@@ -1303,20 +1328,20 @@ questions:
     answer: false
     explanation: "Incorreto. Grignard: organomagnésio nucleofílico que ataca carbonilos e haletos. A formulação \"eletrófilo que doa elétrons ao magnésio\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g05
+  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-organometalicos-acoplamentos]
     statement: "Em relação a Acoplamento de Suzuki, qual afirmação está correta?"
     options:
-      - { id: a, text: "acoplamento que dispensa catalisador metálico" }
-      - { id: b, text: "base e nucleófilo forte formado por troca com lítio" }
-      - { id: c, text: "formação de ligação C-C entre ácido borônico e haleto, catalisada por paládio" }
-      - { id: d, text: "etapas de adição oxidativa, transmetalação e eliminação redutiva" }
-    answer: c
+      - { id: a, text: "etapas de adição oxidativa, transmetalação e eliminação redutiva" }
+      - { id: b, text: "acoplamento que dispensa catalisador metálico" }
+      - { id: c, text: "base e nucleófilo forte formado por troca com lítio" }
+      - { id: d, text: "formação de ligação C-C entre ácido borônico e haleto, catalisada por paládio" }
+    answer: d
     explanation: "Acoplamento de Suzuki: formação de ligação C-C entre ácido borônico e haleto, catalisada por paládio."
 
-  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g06
+  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-organometalicos-acoplamentos]
@@ -1324,7 +1349,7 @@ questions:
     answer: true
     explanation: "Correto. Acoplamento de Suzuki: formação de ligação C-C entre ácido borônico e haleto, catalisada por paládio."
 
-  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g07
+  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-organometalicos-acoplamentos]
@@ -1337,7 +1362,7 @@ questions:
     answer: d
     explanation: "A descrição corresponde a Acoplamento de Suzuki: formação de ligação C-C entre ácido borônico e haleto, catalisada por paládio."
 
-  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g08
+  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-organometalicos-acoplamentos]
@@ -1345,41 +1370,41 @@ questions:
     answer: false
     explanation: "Incorreto. Acoplamento de Suzuki: formação de ligação C-C entre ácido borônico e haleto, catalisada por paládio. A formulação \"acoplamento que dispensa catalisador metálico\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-organometalicos-acoplamentos]
-    statement: "Em relação a Ciclo catalítico do paládio, qual afirmação está correta?"
-    options:
-      - { id: a, text: "base e nucleófilo forte formado por troca com lítio" }
-      - { id: b, text: "sequência de protonação, hidrólise e precipitação" }
-      - { id: c, text: "organomagnésio nucleofílico que ataca carbonilos e haletos" }
-      - { id: d, text: "etapas de adição oxidativa, transmetalação e eliminação redutiva" }
-    answer: d
-    explanation: "Ciclo catalítico do paládio: etapas de adição oxidativa, transmetalação e eliminação redutiva."
-
-  - id: qui-quimica-organica-avancada-organometalicos-acoplamentos-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-organometalicos-acoplamentos]
-    statement: "Ciclo catalítico do paládio: etapas de adição oxidativa, transmetalação e eliminação redutiva."
-    answer: true
-    explanation: "Correto. Ciclo catalítico do paládio: etapas de adição oxidativa, transmetalação e eliminação redutiva."
-
   - id: qui-quimica-organica-avancada-periciclicas-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-periciclicas]
+    statement: "Qual é o produto da cicloadição de Diels-Alder entre 1,3-butadieno e eteno?"
+    options:
+      - { id: a, text: "cicloexeno" }
+      - { id: b, text: "1,4-cicloexadieno" }
+      - { id: c, text: "cicloexano" }
+      - { id: d, text: "ciclobutano" }
+    answer: a
+    explanation: "A cicloadição [4+2] usa quatro elétrons pi do dieno e dois do dienófilo, fechando um anel de seis membros com uma única dupla ligação: o cicloexeno."
+
+  - id: qui-quimica-organica-avancada-periciclicas-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-periciclicas]
+    statement: "Sob aquecimento, a cicloadição [4+2] é permitida de forma suprafacial nos dois componentes."
+    answer: true
+    explanation: "Com 6 elétrons pi (4n+2), a regra de Woodward-Hoffmann prevê suprafacial/suprafacial no estado fundamental térmico."
+
+  - id: qui-quimica-organica-avancada-periciclicas-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-periciclicas]
     statement: "Em relação a Reação pericíclica, qual afirmação está correta?"
     options:
-      - { id: a, text: "reorganização concertada de elétrons pi com regras de simetria orbital" }
+      - { id: a, text: "prevê permissibilidade pela contagem de elétrons e pela geometria sob aquecimento ou luz" }
       - { id: b, text: "cicloadição [4+2] que gera um anel de seis membros" }
-      - { id: c, text: "reação radicalar em cadeia com quebra homolítica" }
-      - { id: d, text: "prevê permissibilidade pela contagem de elétrons e pela geometria sob aquecimento ou luz" }
-    answer: a
+      - { id: c, text: "reorganização concertada de elétrons pi com regras de simetria orbital" }
+      - { id: d, text: "reação radicalar em cadeia com quebra homolítica" }
+    answer: c
     explanation: "Reação pericíclica: reorganização concertada de elétrons pi com regras de simetria orbital."
 
-  - id: qui-quimica-organica-avancada-periciclicas-g02
+  - id: qui-quimica-organica-avancada-periciclicas-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-periciclicas]
@@ -1387,20 +1412,20 @@ questions:
     answer: true
     explanation: "Correto. Reação pericíclica: reorganização concertada de elétrons pi com regras de simetria orbital."
 
-  - id: qui-quimica-organica-avancada-periciclicas-g03
+  - id: qui-quimica-organica-avancada-periciclicas-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-periciclicas]
     statement: "Qual conceito corresponde à descrição: reorganização concertada de elétrons pi com regras de simetria orbital?"
     options:
-      - { id: a, text: "Diels-Alder" }
-      - { id: b, text: "Rearranjo de Cope" }
-      - { id: c, text: "Reação pericíclica" }
-      - { id: d, text: "Regra de Woodward-Hoffmann" }
-    answer: c
+      - { id: a, text: "Rearranjo de Cope" }
+      - { id: b, text: "Reação pericíclica" }
+      - { id: c, text: "Regra de Woodward-Hoffmann" }
+      - { id: d, text: "Diels-Alder" }
+    answer: b
     explanation: "A descrição corresponde a Reação pericíclica: reorganização concertada de elétrons pi com regras de simetria orbital."
 
-  - id: qui-quimica-organica-avancada-periciclicas-g04
+  - id: qui-quimica-organica-avancada-periciclicas-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-periciclicas]
@@ -1408,20 +1433,20 @@ questions:
     answer: false
     explanation: "Incorreto. Reação pericíclica: reorganização concertada de elétrons pi com regras de simetria orbital. A formulação \"reação radicalar em cadeia com quebra homolítica\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-periciclicas-g05
+  - id: qui-quimica-organica-avancada-periciclicas-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-periciclicas]
     statement: "Em relação a Regra de Woodward-Hoffmann, qual afirmação está correta?"
     options:
       - { id: a, text: "rearranjo [3,3] sigmatrópico de 1,5-dienos" }
-      - { id: b, text: "prevê permissibilidade pela contagem de elétrons e pela geometria sob aquecimento ou luz" }
-      - { id: c, text: "depende apenas da temperatura, sem contar elétrons" }
-      - { id: d, text: "cicloadição [4+2] que gera um anel de seis membros" }
-    answer: b
+      - { id: b, text: "cicloadição [4+2] que gera um anel de seis membros" }
+      - { id: c, text: "prevê permissibilidade pela contagem de elétrons e pela geometria sob aquecimento ou luz" }
+      - { id: d, text: "depende apenas da temperatura, sem contar elétrons" }
+    answer: c
     explanation: "Regra de Woodward-Hoffmann: prevê permissibilidade pela contagem de elétrons e pela geometria sob aquecimento ou luz."
 
-  - id: qui-quimica-organica-avancada-periciclicas-g06
+  - id: qui-quimica-organica-avancada-periciclicas-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-periciclicas]
@@ -1429,20 +1454,20 @@ questions:
     answer: true
     explanation: "Correto. Regra de Woodward-Hoffmann: prevê permissibilidade pela contagem de elétrons e pela geometria sob aquecimento ou luz."
 
-  - id: qui-quimica-organica-avancada-periciclicas-g07
+  - id: qui-quimica-organica-avancada-periciclicas-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-periciclicas]
     statement: "Qual conceito corresponde à descrição: prevê permissibilidade pela contagem de elétrons e pela geometria sob aquecimento ou luz?"
     options:
-      - { id: a, text: "Rearranjo de Cope" }
-      - { id: b, text: "Diels-Alder" }
-      - { id: c, text: "Regra de Woodward-Hoffmann" }
-      - { id: d, text: "Reação pericíclica" }
-    answer: c
+      - { id: a, text: "Reação pericíclica" }
+      - { id: b, text: "Rearranjo de Cope" }
+      - { id: c, text: "Diels-Alder" }
+      - { id: d, text: "Regra de Woodward-Hoffmann" }
+    answer: d
     explanation: "A descrição corresponde a Regra de Woodward-Hoffmann: prevê permissibilidade pela contagem de elétrons e pela geometria sob aquecimento ou luz."
 
-  - id: qui-quimica-organica-avancada-periciclicas-g08
+  - id: qui-quimica-organica-avancada-periciclicas-g10
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-periciclicas]
@@ -1450,41 +1475,41 @@ questions:
     answer: false
     explanation: "Incorreto. Regra de Woodward-Hoffmann: prevê permissibilidade pela contagem de elétrons e pela geometria sob aquecimento ou luz. A formulação \"depende apenas da temperatura, sem contar elétrons\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-periciclicas-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-periciclicas]
-    statement: "Em relação a Diels-Alder, qual afirmação está correta?"
-    options:
-      - { id: a, text: "substituição eletrofílica aromática com perda de H2" }
-      - { id: b, text: "reorganização concertada de elétrons pi com regras de simetria orbital" }
-      - { id: c, text: "rearranjo [3,3] sigmatrópico de 1,5-dienos" }
-      - { id: d, text: "cicloadição [4+2] que gera um anel de seis membros" }
-    answer: d
-    explanation: "Diels-Alder: cicloadição [4+2] que gera um anel de seis membros."
-
-  - id: qui-quimica-organica-avancada-periciclicas-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-periciclicas]
-    statement: "Diels-Alder: cicloadição [4+2] que gera um anel de seis membros."
-    answer: true
-    explanation: "Correto. Diels-Alder: cicloadição [4+2] que gera um anel de seis membros."
-
   - id: qui-quimica-organica-avancada-radicais-fotocatalise-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-radicais-fotocatalise]
+    statement: "Na halogenação radicalar do metano com Cl2, qual etapa é de propagação?"
+    options:
+      - { id: a, text: "Cl· + CH4 → CH3· + HCl como etapa de terminação" }
+      - { id: b, text: "2 Cl· → Cl2" }
+      - { id: c, text: "CH3· + Cl2 → CH3Cl + Cl·" }
+      - { id: d, text: "Cl2 → 2 Cl· sob luz" }
+    answer: c
+    explanation: "A propagação regenera o radical: Cl· abstrai H do metano e CH3· reage com Cl2 formando o produto e devolvendo Cl·. A fotólise inicia e a recombinação termina a cadeia."
+
+  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g02
+    type: true_false
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-radicais-fotocatalise]
+    statement: "Em fotocatálise com um complexo de irídio, o catalisador excitado pode transferir um elétron ao substrato."
+    answer: true
+    explanation: "A excitação gera um estado com potencial redox muito mais forte, capaz de transferir elétron (ou energia) antes de retornar ao estado fundamental."
+
+  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g03
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-radicais-fotocatalise]
     statement: "Em relação a Radical livre, qual afirmação está correta?"
     options:
-      - { id: a, text: "formação de radicais por quebra homolítica ou transferência de elétron" }
-      - { id: b, text: "espécie que absorve luz e transfere energia ou elétron ao substrato" }
-      - { id: c, text: "espécie com elétron desemparelhado que reage em cadeia" }
-      - { id: d, text: "espécie estável com todos os elétrons emparelhados" }
-    answer: c
+      - { id: a, text: "espécie com elétron desemparelhado que reage em cadeia" }
+      - { id: b, text: "formação de radicais por quebra homolítica ou transferência de elétron" }
+      - { id: c, text: "espécie estável com todos os elétrons emparelhados" }
+      - { id: d, text: "espécie que absorve luz e transfere energia ou elétron ao substrato" }
+    answer: a
     explanation: "Radical livre: espécie com elétron desemparelhado que reage em cadeia."
 
-  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g02
+  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g04
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-radicais-fotocatalise]
@@ -1492,20 +1517,20 @@ questions:
     answer: true
     explanation: "Correto. Radical livre: espécie com elétron desemparelhado que reage em cadeia."
 
-  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g03
+  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g05
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-radicais-fotocatalise]
     statement: "Qual conceito corresponde à descrição: espécie com elétron desemparelhado que reage em cadeia?"
     options:
-      - { id: a, text: "Radical livre" }
+      - { id: a, text: "Iniciação de radicais" }
       - { id: b, text: "Fotocatalisador" }
-      - { id: c, text: "Iniciação radicalar" }
+      - { id: c, text: "Radical livre" }
       - { id: d, text: "Transferência de elétron fotoinduzida" }
-    answer: a
+    answer: c
     explanation: "A descrição corresponde a Radical livre: espécie com elétron desemparelhado que reage em cadeia."
 
-  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g04
+  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g06
     type: true_false
     difficulty: hard
     skills: [qui-quimica-organica-avancada-radicais-fotocatalise]
@@ -1513,68 +1538,47 @@ questions:
     answer: false
     explanation: "Incorreto. Radical livre: espécie com elétron desemparelhado que reage em cadeia. A formulação \"espécie estável com todos os elétrons emparelhados\" é um erro comum."
 
-  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g05
+  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g07
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-radicais-fotocatalise]
-    statement: "Em relação a Iniciação radicalar, qual afirmação está correta?"
+    statement: "Em relação a Iniciação de radicais, qual afirmação está correta?"
     options:
-      - { id: a, text: "etapa em que dois radicais se combinam formando ligação" }
-      - { id: b, text: "espécie que absorve luz e transfere energia ou elétron ao substrato" }
-      - { id: c, text: "formação de radicais por quebra homolítica ou transferência de elétron" }
-      - { id: d, text: "processo em que o catalisador excitado oxida ou reduz o substrato" }
-    answer: c
-    explanation: "Iniciação radicalar: formação de radicais por quebra homolítica ou transferência de elétron."
+      - { id: a, text: "formação de radicais por quebra homolítica ou transferência de elétron" }
+      - { id: b, text: "processo em que o catalisador excitado oxida ou reduz o substrato" }
+      - { id: c, text: "espécie que absorve luz e transfere energia ou elétron ao substrato" }
+      - { id: d, text: "etapa em que dois radicais se combinam formando ligação" }
+    answer: a
+    explanation: "Iniciação de radicais: formação de radicais por quebra homolítica ou transferência de elétron."
 
-  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g06
+  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g08
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-radicais-fotocatalise]
-    statement: "Iniciação radicalar: formação de radicais por quebra homolítica ou transferência de elétron."
+    statement: "Iniciação de radicais: formação de radicais por quebra homolítica ou transferência de elétron."
     answer: true
-    explanation: "Correto. Iniciação radicalar: formação de radicais por quebra homolítica ou transferência de elétron."
+    explanation: "Correto. Iniciação de radicais: formação de radicais por quebra homolítica ou transferência de elétron."
 
-  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g07
+  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g09
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-radicais-fotocatalise]
     statement: "Qual conceito corresponde à descrição: formação de radicais por quebra homolítica ou transferência de elétron?"
     options:
-      - { id: a, text: "Iniciação radicalar" }
-      - { id: b, text: "Transferência de elétron fotoinduzida" }
-      - { id: c, text: "Fotocatalisador" }
+      - { id: a, text: "Iniciação de radicais" }
+      - { id: b, text: "Fotocatalisador" }
+      - { id: c, text: "Transferência de elétron fotoinduzida" }
       - { id: d, text: "Radical livre" }
     answer: a
-    explanation: "A descrição corresponde a Iniciação radicalar: formação de radicais por quebra homolítica ou transferência de elétron."
-
-  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-organica-avancada-radicais-fotocatalise]
-    statement: "Iniciação radicalar: etapa em que dois radicais se combinam formando ligação."
-    answer: false
-    explanation: "Incorreto. Iniciação radicalar: formação de radicais por quebra homolítica ou transferência de elétron. A formulação \"etapa em que dois radicais se combinam formando ligação\" é um erro comum."
-
-  - id: qui-quimica-organica-avancada-radicais-fotocatalise-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-radicais-fotocatalise]
-    statement: "Em relação a Fotocatalisador, qual afirmação está correta?"
-    options:
-      - { id: a, text: "espécie que absorve luz e transfere energia ou elétron ao substrato" }
-      - { id: b, text: "processo em que o catalisador excitado oxida ou reduz o substrato" }
-      - { id: c, text: "espécie com elétron desemparelhado que reage em cadeia" }
-      - { id: d, text: "filtro que bloqueia a luz sem participar da reação" }
-    answer: a
-    explanation: "Fotocatalisador: espécie que absorve luz e transfere energia ou elétron ao substrato."
+    explanation: "A descrição corresponde a Iniciação de radicais: formação de radicais por quebra homolítica ou transferência de elétron."
 
   - id: qui-quimica-organica-avancada-radicais-fotocatalise-g10
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-quimica-organica-avancada-radicais-fotocatalise]
-    statement: "Fotocatalisador: espécie que absorve luz e transfere energia ou elétron ao substrato."
-    answer: true
-    explanation: "Correto. Fotocatalisador: espécie que absorve luz e transfere energia ou elétron ao substrato."
+    statement: "Iniciação de radicais: etapa em que dois radicais se combinam formando ligação."
+    answer: false
+    explanation: "Incorreto. Iniciação de radicais: formação de radicais por quebra homolítica ou transferência de elétron. A formulação \"etapa em que dois radicais se combinam formando ligação\" é um erro comum."
 
   - id: qui-quimica-organica-avancada-determinacao-estrutural-g01
     type: numeric
@@ -1587,98 +1591,100 @@ questions:
     explanation: "GI = C - H/2 + 1 = 6 - 10/2 + 1 = 2."
 
   - id: qui-quimica-organica-avancada-determinacao-estrutural-g02
+    type: numeric
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-determinacao-estrutural]
+    statement: "Um alcano de fórmula molecular C7H16 foi analisado por espectrometria de massas de baixa resolução. Qual é o m/z do íon molecular? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "m/z = 12 × C + 1 × H = 12 × 7 + 16 = 100."
+
+  - id: qui-quimica-organica-avancada-determinacao-estrutural-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [qui-quimica-organica-avancada-determinacao-estrutural]
+    statement: "Qual combinação de dados distingue melhor orto, meta e para-xileno?"
+    options:
+      - { id: a, text: "absorção atômica do carbono" }
+      - { id: b, text: "espectroscopia no infravermelho da região de estiramento C–H" }
+      - { id: c, text: "RMN de 1H, pelo padrão de acoplamento e pela simetria dos sinais aromáticos" }
+      - { id: d, text: "espectrometria de massas de baixa resolução, pois a massa molecular difere" }
+    answer: c
+    explanation: "Os três são isômeros com a mesma massa e grupos iguais; a simetria distinta aparece no número e no desdobramento dos sinais de RMN (para: singleto; orto: padrão AB; meta: sinais mais separados)."
+
+  - id: qui-quimica-organica-avancada-determinacao-estrutural-g04
     type: multiple_choice
     difficulty: medium
     skills: [qui-quimica-organica-avancada-determinacao-estrutural]
-    statement: "Em relação a Grau de insaturação, qual afirmação está correta?"
+    statement: "Em relação a Grau de insaturação pela fórmula molecular, qual afirmação está correta?"
     options:
-      - { id: a, text: "posição do sinal de RMN dependente do ambiente magnético local" }
-      - { id: b, text: "área do sinal proporcional ao número de núcleos equivalentes" }
+      - { id: a, text: "área do sinal proporcional ao número de núcleos equivalentes" }
+      - { id: b, text: "número de ligações simples da molécula, sem contar anéis nem ligações pi" }
       - { id: c, text: "índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi" }
-      - { id: d, text: "número de ligações simples da molécula" }
+      - { id: d, text: "posição do sinal de RMN dependente do ambiente magnético local" }
     answer: c
-    explanation: "Grau de insaturação: índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi."
+    explanation: "Grau de insaturação pela fórmula molecular: índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi."
 
-  - id: qui-quimica-organica-avancada-determinacao-estrutural-g03
+  - id: qui-quimica-organica-avancada-determinacao-estrutural-g05
     type: true_false
     difficulty: medium
     skills: [qui-quimica-organica-avancada-determinacao-estrutural]
-    statement: "Grau de insaturação: índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi."
+    statement: "Grau de insaturação pela fórmula molecular: índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi."
     answer: true
-    explanation: "Correto. Grau de insaturação: índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi."
+    explanation: "Correto. Grau de insaturação pela fórmula molecular: índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi."
 
-  - id: qui-quimica-organica-avancada-determinacao-estrutural-g04
+  - id: qui-quimica-organica-avancada-determinacao-estrutural-g06
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-determinacao-estrutural]
     statement: "Qual conceito corresponde à descrição: índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi?"
     options:
-      - { id: a, text: "Íon molecular" }
-      - { id: b, text: "Deslocamento químico" }
-      - { id: c, text: "Grau de insaturação" }
-      - { id: d, text: "Integração em RMN" }
-    answer: c
-    explanation: "A descrição corresponde a Grau de insaturação: índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi."
-
-  - id: qui-quimica-organica-avancada-determinacao-estrutural-g05
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-organica-avancada-determinacao-estrutural]
-    statement: "Grau de insaturação: número de ligações simples da molécula."
-    answer: false
-    explanation: "Incorreto. Grau de insaturação: índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi. A formulação \"número de ligações simples da molécula\" é um erro comum."
-
-  - id: qui-quimica-organica-avancada-determinacao-estrutural-g06
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-determinacao-estrutural]
-    statement: "Em relação a Deslocamento químico, qual afirmação está correta?"
-    options:
-      - { id: a, text: "área do sinal proporcional ao número de núcleos equivalentes" }
-      - { id: b, text: "pico que corresponde à massa da molécula intacta em espectrometria de massa" }
-      - { id: c, text: "altura do pico medida em centímetros no espectro" }
-      - { id: d, text: "posição do sinal de RMN dependente do ambiente magnético local" }
+      - { id: a, text: "Integração em RMN" }
+      - { id: b, text: "Íon molecular" }
+      - { id: c, text: "Deslocamento químico em RMN" }
+      - { id: d, text: "Grau de insaturação pela fórmula molecular" }
     answer: d
-    explanation: "Deslocamento químico: posição do sinal de RMN dependente do ambiente magnético local."
+    explanation: "A descrição corresponde a Grau de insaturação pela fórmula molecular: índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi."
 
   - id: qui-quimica-organica-avancada-determinacao-estrutural-g07
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-quimica-organica-avancada-determinacao-estrutural]
-    statement: "Deslocamento químico: posição do sinal de RMN dependente do ambiente magnético local."
-    answer: true
-    explanation: "Correto. Deslocamento químico: posição do sinal de RMN dependente do ambiente magnético local."
+    statement: "Grau de insaturação pela fórmula molecular: número de ligações simples da molécula, sem contar anéis nem ligações pi."
+    answer: false
+    explanation: "Incorreto. Grau de insaturação pela fórmula molecular: índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi. A formulação \"número de ligações simples da molécula, sem contar anéis nem ligações pi\" é um erro comum."
 
   - id: qui-quimica-organica-avancada-determinacao-estrutural-g08
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-quimica-organica-avancada-determinacao-estrutural]
+    statement: "Em relação a Deslocamento químico em RMN, qual afirmação está correta?"
+    options:
+      - { id: a, text: "pico que corresponde à massa da molécula intacta em espectrometria de massa" }
+      - { id: b, text: "área do sinal proporcional ao número de núcleos equivalentes" }
+      - { id: c, text: "posição do sinal de RMN dependente do ambiente magnético local" }
+      - { id: d, text: "altura do pico medida em centímetros no espectro" }
+    answer: c
+    explanation: "Deslocamento químico em RMN: posição do sinal de RMN dependente do ambiente magnético local."
+
+  - id: qui-quimica-organica-avancada-determinacao-estrutural-g09
+    type: true_false
+    difficulty: medium
+    skills: [qui-quimica-organica-avancada-determinacao-estrutural]
+    statement: "Deslocamento químico em RMN: posição do sinal de RMN dependente do ambiente magnético local."
+    answer: true
+    explanation: "Correto. Deslocamento químico em RMN: posição do sinal de RMN dependente do ambiente magnético local."
+
+  - id: qui-quimica-organica-avancada-determinacao-estrutural-g10
     type: multiple_choice
     difficulty: hard
     skills: [qui-quimica-organica-avancada-determinacao-estrutural]
     statement: "Qual conceito corresponde à descrição: posição do sinal de RMN dependente do ambiente magnético local?"
     options:
-      - { id: a, text: "Íon molecular" }
+      - { id: a, text: "Grau de insaturação pela fórmula molecular" }
       - { id: b, text: "Integração em RMN" }
-      - { id: c, text: "Deslocamento químico" }
-      - { id: d, text: "Grau de insaturação" }
-    answer: c
-    explanation: "A descrição corresponde a Deslocamento químico: posição do sinal de RMN dependente do ambiente magnético local."
-
-  - id: qui-quimica-organica-avancada-determinacao-estrutural-g09
-    type: true_false
-    difficulty: hard
-    skills: [qui-quimica-organica-avancada-determinacao-estrutural]
-    statement: "Deslocamento químico: altura do pico medida em centímetros no espectro."
-    answer: false
-    explanation: "Incorreto. Deslocamento químico: posição do sinal de RMN dependente do ambiente magnético local. A formulação \"altura do pico medida em centímetros no espectro\" é um erro comum."
-
-  - id: qui-quimica-organica-avancada-determinacao-estrutural-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [qui-quimica-organica-avancada-determinacao-estrutural]
-    statement: "Em relação a Integração em RMN, qual afirmação está correta?"
-    options:
-      - { id: a, text: "número de sinais visíveis, independente da área de cada um" }
-      - { id: b, text: "pico que corresponde à massa da molécula intacta em espectrometria de massa" }
-      - { id: c, text: "índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi" }
-      - { id: d, text: "área do sinal proporcional ao número de núcleos equivalentes" }
+      - { id: c, text: "Íon molecular" }
+      - { id: d, text: "Deslocamento químico em RMN" }
     answer: d
-    explanation: "Integração em RMN: área do sinal proporcional ao número de núcleos equivalentes."
+    explanation: "A descrição corresponde a Deslocamento químico em RMN: posição do sinal de RMN dependente do ambiente magnético local."

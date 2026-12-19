@@ -15,6 +15,6 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Autoria feminina, qual afirmação está correta?
+**Pergunta:** Estudar a linhagem de interlocuções entre escritoras, em vez de autoras isoladas, corresponde a investigar...
 
-**Resolução:** Autoria feminina: produção literária de mulheres historicamente marginalizada do cânone.
+**Resolução:** A tradição literária feminina é a linhagem de obras e interlocuções entre escritoras ao longo do tempo.

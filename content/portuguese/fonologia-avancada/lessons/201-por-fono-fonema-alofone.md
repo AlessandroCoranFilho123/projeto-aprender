@@ -9,12 +9,12 @@ Este tema conecta a fonologia clássica aos modelos formais contemporâneos e ao
 
 ### Conceitos essenciais
 
-- **Fonema** — unidade distintiva abstrata que opõe significados em uma língua.
-- **Alofone** — realização fonética concreta de um fonema, condicionada pelo contexto.
+- **Fonema como classe abstrata** — unidade distintiva abstrata que opõe significados em uma língua.
+- **Alofone condicionado** — realização fonética concreta de um fonema, condicionada pelo contexto.
 - **Par mínimo** — par de palavras que difere por um único segmento e muda o significado.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Fonema, qual afirmação está correta?
+**Pergunta:** No português, o [tʃ] de "tia" em algumas variedades e o [t] de "tia" em outras são...
 
-**Resolução:** Fonema: unidade distintiva abstrata que opõe significados em uma língua.
+**Resolução:** As duas pronúncias não opõem palavras: são realizações (alofones) do mesmo fonema /t/, condicionadas pelo contexto e pela variedade dialetal.

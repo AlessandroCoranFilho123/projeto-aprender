@@ -10,11 +10,11 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 ### Conceitos essenciais
 
 - **Figura de linguagem** — uso expressivo da língua que altera o padrão literal em um nível específico.
-- **Comparação** — aproximação explícita entre dois termos por meio de conectivo comparativo.
+- **Símile** — aproximação explícita entre dois termos por meio de conectivo comparativo.
 - **Metonímia** — substituição por proximidade de sentido, como causa pelo efeito.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Figura de linguagem, qual afirmação está correta?
+**Pergunta:** "Ele é forte como um touro" e "Ele é um touro" diferem porque a primeira...
 
-**Resolução:** Figura de linguagem: uso expressivo da língua que altera o padrão literal em um nível específico.
+**Resolução:** A presença de "como" marca a comparação explícita; sem conectivo, a segunda frase identifica os termos, caracterizando a metáfora.

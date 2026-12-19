@@ -16,6 +16,6 @@ Este tema aplica a cinética e o equilíbrio a situações concretas e a cálcul
 
 ### Exemplo
 
-**Pergunta:** Em relação a Reação de Haber-Bosch, qual afirmação está correta?
+**Pergunta:** Segundo Le Chatelier, aumentar a pressão na síntese da amônia...
 
-**Resolução:** Reação de Haber-Bosch: N2 + 3 H2 ⇌ 2 NH3, exotérmica.
+**Resolução:** 2 mols gasosos nos produtos contra 4 nos reagentes: a compressão desloca para o lado de menor volume.

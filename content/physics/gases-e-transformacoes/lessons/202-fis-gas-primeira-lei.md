@@ -10,7 +10,7 @@ As leis dos gases conectam pressão, volume e temperatura; a termodinâmica most
 ### Conceitos essenciais
 
 - **Primeira lei da termodinâmica** — $\Delta U = Q - W$, com W o trabalho realizado pelo gás.
-- **Convenção de sinais** — Q positivo se o gás recebe calor e W positivo se o gás realiza trabalho.
+- **Convenção de sinais da primeira lei** — Q positivo se o gás recebe calor e W positivo se o gás realiza trabalho.
 - **Transformação isotérmica de gás ideal** — $\Delta U = 0$, pois a energia interna depende de T.
 - **Transformação isocórica** — $W = 0$ e $\Delta U = Q$.
 

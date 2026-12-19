@@ -9,12 +9,12 @@ Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco e
 
 ### Conceitos essenciais
 
-- **Epopeia** — poema narrativo longo que celebra feitos heroicos de um povo.
+- **Epopeia camoniana** — poema narrativo longo que celebra feitos heroicos de um povo.
 - **Proposição** — parte inicial da epopeia que anuncia o assunto e os heróis.
 - **Adamastor** — figura gigantesca que representa as forças da natureza e os perigos do mar.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Epopeia, qual afirmação está correta?
+**Pergunta:** A proposição de Os Lusíadas:
 
-**Resolução:** Epopeia: poema narrativo longo que celebra feitos heroicos de um povo.
+**Resolução:** A proposição é a parte inicial que apresenta o tema, os heróis e o propósito da epopeia.

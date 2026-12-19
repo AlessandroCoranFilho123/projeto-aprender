@@ -9,7 +9,7 @@ Este tema parte das origens da teoria quântica e chega aos métodos computacion
 
 ### Conceitos essenciais
 
-- **Equação de Schrödinger** — equação de autovalor Hψ = Eψ que determina estados estacionários.
+- **Equação de Schrödinger independente do tempo** — equação de autovalor Hψ = Eψ que determina estados estacionários.
 - **Operador hamiltoniano** — soma dos operadores de energia cinética e potencial.
 - **Autofunção e autovalor** — função que, sob o operador, retorna ela mesma multiplicada pela energia.
 - **Interpretação de Born** — |ψ|² é a densidade de probabilidade de encontrar a partícula.
@@ -21,6 +21,6 @@ Este tema parte das origens da teoria quântica e chega aos métodos computacion
 
 ### Exemplo
 
-**Pergunta:** Em relação a Equação de Schrödinger, qual afirmação está correta?
+**Pergunta:** Uma função de onda constante, ψ = c, vale em uma caixa unidimensional de comprimento L = 4 (unidades arbitrárias) e é zero fora dela. Qual é o valor de c para que ψ esteja normalizada? (responda apenas com o número)
 
-**Resolução:** Equação de Schrödinger: equação de autovalor Hψ = Eψ que determina estados estacionários.
+**Resolução:** Normalização: ∫0^L c² dx = c² L = 1 → c = 1/√L = 1/√4 = 0,5. Resposta: 0,5.

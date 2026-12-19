@@ -68,6 +68,8 @@ conceituais. Não é preciso escrever 10 questões à mão.
 
 ## Regras editoriais
 
+- **Aplicações autorais:** cada skill precisa de pelo menos **2 apps** (questões próprias, específicas da skill); skills com `formulas` precisam de **3**, sendo ao menos uma numérica. O `depth-build` recusa gerar abaixo disso.
+- **Enunciados únicos no catálogo:** nenhuma questão pode repetir o enunciado de outra skill ou tema. O `analyze-questions` trata duplicata como erro e `node tools/quality/duplicates.mjs --subject <slug>` lista os pares de um subject. Os templates conceituais usam o termo e a definição no enunciado, então conceitos repetidos entre skills geram duplicata: diferencie o termo/definição (mais específico ao nível da skill) ou troque por uma app autoral.
 - **3 conceitos no mínimo por skill**, cada um com termo, definição correta e
   erro comum. A definição correta e o erro comum devem ser distintos e
   específicos (nada de “é importante”, “depende do caso”).

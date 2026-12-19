@@ -15,6 +15,6 @@ Este tema estuda as relações de ajuste entre palavras e as exigências que ver
 
 ### Exemplo
 
-**Pergunta:** Em relação a Particípio com ter e haver, qual afirmação está correta?
+**Pergunta:** Em "Havia entregado as cartas", o particípio "entregado" permanece invariável porque:
 
-**Resolução:** Particípio com ter e haver: fica invariável quando o auxiliar é ter ou haver, como em havia chegado as cartas.
+**Resolução:** Com ter e haver, o particípio fica invariável; com ser, concorda com o sujeito.

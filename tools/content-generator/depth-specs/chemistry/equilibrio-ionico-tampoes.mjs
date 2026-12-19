@@ -23,6 +23,21 @@ export default {
         ['Grau de ionização (α)', 'fração das moléculas que se ionizam, de 0 a 1', 'número absoluto de moléculas ionizadas, sem fração'],
         ['Eletrólito forte', 'ioniza-se totalmente, com α próximo de 100%, como o HCl', 'ioniza-se muito pouco, com α próximo de 1%, como o HCl'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual das substâncias abaixo se dissocia em água, em vez de ionizar?',
+          correct: 'NaCl',
+          wrong: ['HCl', 'H2SO4', 'CH3COOH'],
+          explanation: 'O NaCl já é iônico: seus íons apenas se separam (dissociação). HCl, H2SO4 e CH3COOH são moleculares e formam íons ao reagir com a água (ionização).',
+        },
+        {
+          type: 'tf',
+          statement: 'Um eletrólito forte tem grau de ionização próximo de 100%.',
+          answer: true,
+          explanation: 'Ka, Kb e Kw: quanto maior α, mais íons livres e maior a condutividade da solução.',
+        },
+      ],
     },
     {
       id: 'qui-equilibrio-ionico-tampoes-ka-kb-kw',
@@ -35,6 +50,21 @@ export default {
         ['Kb', 'constante de ionização de uma base, dada por [BH+][OH-]/[B]', 'constante que mede a concentração inicial da base'],
         ['Kw', 'produto iônico da água, igual a 10^-14 a 25 °C', 'constante igual a 1 em qualquer temperatura'],
         ['Relação Ka · Kb = Kw', 'para um par ácido-base conjugado, o produto das constantes vale Kw', 'para um par conjugado, as constantes são independentes entre si'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'A 25 °C, em qualquer solução aquosa, o produto [H+]·[OH-] vale...',
+          correct: '10^-14',
+          wrong: ['10^-7', '1', '10^14'],
+          explanation: 'É o Kw da água a 25 °C; em solução neutra os fatores valem 10^-7 cada, mas o produto é sempre 10^-14.',
+        },
+        {
+          type: 'tf',
+          statement: 'Para um par ácido-base conjugado, Ka · Kb = Kw.',
+          answer: true,
+          explanation: 'Somando as ionizações do ácido e da base conjugada, obtém-se a autoionização da água: por isso o produto das constantes é Kw.',
+        },
       ],
     },
     {
@@ -57,6 +87,11 @@ export default {
           statement: `Uma solução tem [H+] = 10^-${x} mol/L. Qual é o pH (responda apenas com o número)?`,
           value: Math.round(-Math.log10(h)),
           explanation: `pH = -log[H+] = -log(10^-${x}) = ${x}.`,
+        }, {
+          type: 'tf',
+          statement: 'Em solução aquosa neutra a 25 °C, [H+] = [OH-] = 10^-7 mol/L.',
+          answer: true,
+          explanation: 'Como [H+]·[OH-] = 10^-14 e as concentrações são iguais, cada uma vale 10^-7 mol/L, resultando em pH 7.',
         }];
       },
     },
@@ -79,6 +114,12 @@ export default {
           statement: `Uma solução aquosa a 25 °C tem pH = ${ph}. Qual é o pOH (responda apenas com o número)?`,
           value: 14 - ph,
           explanation: `pH + pOH = 14, logo pOH = 14 - ${ph} = ${14 - ph}.`,
+        }, {
+          type: 'mc',
+          statement: 'Comparando um ácido forte e um ácido fraco, ambos a 0,1 mol/L, qual solução tem o maior pH?',
+          correct: 'A do ácido fraco, pois ele ioniza menos e libera menos H+',
+          wrong: ['A do ácido forte, pois libera mais H+', 'As duas têm o mesmo pH', 'Depende apenas da temperatura'],
+          explanation: 'pH = -log[H+]; menos ionização significa menor [H+] e, portanto, maior pH.',
         }];
       },
     },
@@ -94,6 +135,21 @@ export default {
         ['Sal de ácido fraco e base forte', 'solução básica, como acetato de sódio', 'solução ácida, pois o sódio é ácido'],
         ['Hidrólise', 'reação de íons do sal com a água, alterando o pH', 'reação do sal com ele mesmo, sem água'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Uma solução de NH4Cl tem caráter...',
+          correct: 'Ácido, pois NH4+ hidrolisa liberando H+',
+          wrong: ['Básico, pois Cl- hidrolisa liberando OH-', 'Neutro, pois o sal é iônico', 'Depende só da temperatura'],
+          explanation: 'O NH4+ é ácido conjugado de base fraca e doa H+ à água; o Cl- é base conjugada de ácido forte e não hidrolisa.',
+        },
+        {
+          type: 'tf',
+          statement: 'Solução de acetato de sódio é básica.',
+          answer: true,
+          explanation: 'O acetato (base conjugada de ácido fraco) hidrolisa captando H+ da água e liberando OH-.',
+        },
+      ],
     },
     {
       id: 'qui-equilibrio-ionico-tampoes-indicadores',
@@ -107,6 +163,21 @@ export default {
         ['Tornassol', 'vermelho em meio ácido e azul em meio básico', 'azul em meio ácido e vermelho em meio básico'],
         ['Faixa de viragem', 'intervalo de pH em que o indicador muda de cor', 'pH exato único em que o indicador muda de cor'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'A fenolftaleína é incolor em meio ácido e rosa em meio básico. Em uma solução de pH 10, ela fica...',
+          correct: 'Rosa',
+          wrong: ['Incolor', 'Amarela', 'Azul'],
+          explanation: 'pH 10 está acima da faixa de viragem da fenolftaleína (cerca de 8,2 a 10), então predomina a forma rosa.',
+        },
+        {
+          type: 'tf',
+          statement: 'O intervalo de viragem é a faixa de pH em que o indicador muda de cor.',
+          answer: true,
+          explanation: 'Cada indicador tem sua faixa, o que orienta a escolha para cada titulação.',
+        },
+      ],
     },
     {
       id: 'qui-equilibrio-ionico-tampoes-solucao-tampao',
@@ -119,6 +190,21 @@ export default {
         ['Composição do tampão', 'ácido fraco com sua base conjugada, ou base fraca com seu ácido conjugado', 'ácido forte com sua base conjugada'],
         ['Capacidade tamponante', 'é maior quando as concentrações do par são altas e próximas', 'é maior quando há excesso de ácido forte'],
         ['Faixa tamponante', 'região de pH em torno de pKa ± 1', 'toda a escala de pH, de 0 a 14'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual dos pares abaixo forma uma solução tampão?',
+          correct: 'Ácido acético e acetato de sódio',
+          wrong: ['HCl e NaCl', 'NaOH e NaCl', 'H2SO4 e Na2SO4'],
+          explanation: 'É preciso um ácido fraco com sua base conjugada (ou base fraca com ácido conjugado). HCl e H2SO4 são ácidos fortes.',
+        },
+        {
+          type: 'tf',
+          statement: 'Um tampão resiste a variações de pH ao se adicionarem pequenas quantidades de ácido ou base.',
+          answer: true,
+          explanation: 'O par conjugado consome H+ ou OH- adicionados, mantendo o pH aproximadamente constante.',
+        },
       ],
     },
     {
@@ -142,6 +228,12 @@ export default {
           statement: `Um tampão tem pKa = ${pka} e razão [base conjugada]/[ácido] = ${ratioText}. Qual é o pH (responda apenas com o número)?`,
           value: ph,
           explanation: `pH = pKa + log(razão) = ${pka} + log(${ratioText}) = ${pka} + (${Math.log10(ratio)}) = ${ph}.`,
+        }, {
+          type: 'mc',
+          statement: 'Em um tampão equimolar, o pH é igual a...',
+          correct: 'pKa',
+          wrong: ['7', 'pKb', '14 - pKa'],
+          explanation: 'Com [A-] = [HA], log(1) = 0 e a equação de Henderson-Hasselbalch reduz-se a pH = pKa.',
         }];
       },
     },
@@ -156,6 +248,21 @@ export default {
         ['Titulante e titulado', 'titulante é a solução de concentração conhecida; titulado é a de concentração desconhecida', 'titulante é a solução desconhecida e titulado é a conhecida'],
         ['Ponto de equivalência', 'momento em que os mols de titulante reagiram totalmente com os do titulado', 'momento em que o indicador muda de cor por acaso'],
         ['Ponto final', 'observado pela mudança de cor do indicador, próximo do ponto de equivalência', 'é sempre exatamente igual ao ponto de equivalência'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Em uma titulação, o titulante é...',
+          correct: 'a solução de concentração conhecida',
+          wrong: ['a solução de concentração desconhecida', 'o indicador usado', 'o precipitado formado'],
+          explanation: 'O titulante, de concentração conhecida, é adicionado ao titulado até o ponto final; o indicador apenas sinaliza a mudança de cor.',
+        },
+        {
+          type: 'tf',
+          statement: 'O ponto final observado pelo indicador coincide exatamente com o ponto de equivalência em toda titulação.',
+          answer: false,
+          explanation: 'O ponto final é o que se observa pela cor; ele fica próximo, mas não necessariamente idêntico ao ponto de equivalência teórico.',
+        },
       ],
     },
     {
@@ -179,6 +286,11 @@ export default {
           statement: `Na titulação de ${v1} mL de solução de HCl, gastaram-se ${v2} mL de NaOH ${decimal(c2)} mol/L. Qual é a concentração do HCl em mol/L (responda apenas com o número)?`,
           value: c1,
           explanation: `Proporção 1:1, logo C1V1 = C2V2: C1 = (${decimal(c2)} × ${v2}) / ${v1} = ${decimal(c1)} mol/L.`,
+        }, {
+          type: 'numeric',
+          statement: `Na titulação de ${v1} mL de H2SO4, gastaram-se ${v2} mL de NaOH ${decimal(c2)} mol/L. Qual é a concentração do H2SO4 em mol/L (responda apenas com o número)?`,
+          value: (c2 * v2) / (2 * v1),
+          explanation: `H2SO4 + 2 NaOH -> Na2SO4 + 2 H2O, proporção 1:2. n(ácido) = (${decimal(c2)} × ${v2}) / 2; C = n / ${v1} = ${decimal((c2 * v2) / (2 * v1))} mol/L.`,
         }];
       },
     },
@@ -194,6 +306,21 @@ export default {
         ['Salto de pH', 'variação brusca do pH próximo ao ponto de equivalência', 'variação suave de pH ao longo de toda a curva'],
         ['Titulação de ácido forte com base forte', 'ponto de equivalência em pH 7', 'ponto de equivalência sempre em pH 2'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Na titulação de ácido forte com base forte, o pH no ponto de equivalência é...',
+          correct: '7',
+          wrong: ['maior que 7', 'menor que 7', 'sempre 2'],
+          explanation: 'O sal formado (ex.: NaCl) não hidrolisa, então a solução é neutra em pH 7 a 25 °C.',
+        },
+        {
+          type: 'tf',
+          statement: 'O salto de pH é a variação brusca de pH próxima ao ponto de equivalência.',
+          answer: true,
+          explanation: 'É a região quase vertical da curva, que permite escolher indicadores com faixa de viragem adequada.',
+        },
+      ],
     },
     {
       id: 'qui-equilibrio-ionico-tampoes-ponto-equivalencia',
@@ -205,6 +332,21 @@ export default {
         ['Escolha do indicador', 'o indicador deve virar dentro do salto de pH da titulação', 'qualquer indicador serve em qualquer titulação'],
         ['Equivalência de ácido fraco com base forte', 'pH maior que 7 no ponto de equivalência, pois o sal formado é básico', 'pH igual a 7 no ponto de equivalência'],
         ['Equivalência de base fraca com ácido forte', 'pH menor que 7 no ponto de equivalência, pois o sal formado é ácido', 'pH maior que 7 no ponto de equivalência'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Na titulação de ácido fraco com base forte, o pH no ponto de equivalência é...',
+          correct: 'Maior que 7, pois o sal formado é básico',
+          wrong: ['Igual a 7', 'Menor que 7, pois o sal é ácido', 'Sempre 14'],
+          explanation: 'O sal de ácido fraco e base forte hidrolisa gerando OH-, o que eleva o pH acima de 7.',
+        },
+        {
+          type: 'tf',
+          statement: 'A fenolftaleína é adequada para titular ácido fraco com base forte, pois o ponto de equivalência é básico.',
+          answer: true,
+          explanation: 'Sua faixa de viragem (aproximadamente 8,2 a 10) cai dentro do salto básico dessa titulação.',
+        },
       ],
     },
     {
@@ -228,6 +370,17 @@ export default {
           statement: `Um sal do tipo 1:1 tem Kps = ${base} × 10^-4. Qual é a solubilidade em mol/L (responda apenas com o número)?`,
           value: s,
           explanation: `Kps = s², logo s = raiz(${base} × 10^-4) = ${decimal(s)} mol/L.`,
+        }, {
+          type: 'mc',
+          statement: 'Em que condição ocorre precipitação de um sal pouco solúvel?',
+          correct: 'Quando o produto iônico supera o Kps',
+          wrong: ['Quando o produto iônico é menor que o Kps', 'Quando o produto iônico é igual a zero', 'Independentemente do Kps'],
+          explanation: 'Se o produto das concentrações dos íons excede Kps, a solução fica supersaturada e o excesso precipita.',
+        }, {
+          type: 'tf',
+          statement: 'A adição de um íon comum diminui a solubilidade de um sal pouco solúvel.',
+          answer: true,
+          explanation: 'Pelo princípio de Le Châtelier, o excesso de um dos íons desloca o equilíbrio de dissolução para o sólido.',
         }];
       },
     },
@@ -243,6 +396,21 @@ export default {
         ['Alcalose', 'excesso de bases eleva o pH sanguíneo acima do normal', 'excesso de bases reduz o pH sanguíneo'],
         ['Regulação respiratória', 'a respiração ajusta o CO2 e, com ele, o equilíbrio do bicarbonato', 'a respiração não influencia o pH do sangue'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual par é o principal tampão do sangue?',
+          correct: 'H2CO3/HCO3-',
+          wrong: ['HCl/NaCl', 'NaOH/NaCl', 'H2SO4/SO4 2-'],
+          explanation: 'O equilíbrio CO2 + H2O <-> H2CO3 <-> H+ + HCO3- mantém o pH sanguíneo em torno de 7,4.',
+        },
+        {
+          type: 'tf',
+          statement: 'A hiperventilação, que elimina mais CO2, tende a elevar o pH do sangue.',
+          answer: true,
+          explanation: 'Menos CO2 desloca o equilíbrio do bicarbonato no sentido de consumir H+, elevando o pH (alcalose respiratória).',
+        },
+      ],
     },
     {
       id: 'qui-equilibrio-ionico-tampoes-problemas-sais',
@@ -254,6 +422,21 @@ export default {
         ['Acetato de sódio', 'solução básica porque o acetato hidrolisa formando OH-', 'solução ácida porque o sódio libera H+'],
         ['Cloreto de amônio', 'solução ácida porque o amônio hidrolisa formando H+', 'solução neutra porque o cloreto é neutro'],
         ['Comparação de pH de sais', 'quanto maior o pKa do ácido formador do ânion, mais básica é a solução do sal', 'quanto menor o pKa do ácido formador, mais básica é a solução do sal'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual solução salina aquosa é ácida?',
+          correct: 'NH4Cl',
+          wrong: ['NaCl', 'CH3COONa', 'NaNO3'],
+          explanation: 'O NH4+ hidrolisa liberando H+; o acetato gera solução básica e NaCl e NaNO3 são neutros.',
+        },
+        {
+          type: 'tf',
+          statement: 'Quanto maior o pKa do ácido formador do ânion, mais básica é a solução do sal.',
+          answer: true,
+          explanation: 'Ácido mais fraco (pKa maior) tem base conjugada mais forte, que hidrolisa mais e eleva o pH.',
+        },
       ],
     },
   ],

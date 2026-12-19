@@ -15,6 +15,6 @@ Este tema examina a palavra como construção estruturada, articulando modelos c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Sufixação, qual afirmação está correta?
+**Pergunta:** Na série "feliz" → "infeliz" → "infelizmente", qual análise é correta?
 
-**Resolução:** Sufixação: adição de afixo após a base, frequentemente mudando a classe da palavra.
+**Resolução:** In- é prefixo sobre adjetivo (inútil continua adjetivo); -mente é sufixo que deriva advérbio a partir do adjetivo.

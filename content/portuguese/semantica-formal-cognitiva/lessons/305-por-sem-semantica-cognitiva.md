@@ -15,6 +15,6 @@ Este tema contrasta a semântica formal, baseada em condições de verdade, com 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Semântica cognitiva, qual afirmação está correta?
+**Pergunta:** "Ele está dentro da dívida" usa a experiência corporal de contenção para um domínio abstrato. Isso ilustra...
 
-**Resolução:** Semântica cognitiva: abordagem que trata o significado como conceptualização ligada à experiência.
+**Resolução:** Esquemas como recipiente/contenção derivam da experiência corpórea e são projetados metaforicamente para domínios abstratos.

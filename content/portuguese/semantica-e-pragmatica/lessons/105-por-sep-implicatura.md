@@ -15,6 +15,6 @@ Este tema estuda o significado das palavras e dos enunciados e o modo como o con
 
 ### Exemplo
 
-**Pergunta:** Em relação a Implicatura, qual afirmação está correta?
+**Pergunta:** Em "A: Vamos jantar? B: Estou sem dinheiro", a resposta sugere que B não pode ir. Essa sugestão é:
 
-**Resolução:** Implicatura: sentido sugerido pela situação e que pode ser cancelado sem contradição.
+**Resolução:** A implicatura nasce do contexto e pode ser desfeita ("mas eu pago com o cartão"), diferentemente da pressuposição.

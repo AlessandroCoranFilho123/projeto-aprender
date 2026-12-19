@@ -15,6 +15,6 @@ Este tema estuda advérbios, preposições, conjunções e interjeições, além
 
 ### Exemplo
 
-**Pergunta:** Em relação a Interjeição, qual afirmação está correta?
+**Pergunta:** Em "Ufa! Terminei o trabalho", a palavra "Ufa!" expressa:
 
-**Resolução:** Interjeição: palavra invariável que expressa emoção, reação ou chamamento, como ai e olá.
+**Resolução:** A interjeição é invariável e expressa emoções ou reações, como alívio em "Ufa!".

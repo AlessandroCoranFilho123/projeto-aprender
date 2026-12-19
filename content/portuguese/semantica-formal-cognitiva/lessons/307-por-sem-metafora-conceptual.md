@@ -15,6 +15,6 @@ Este tema contrasta a semântica formal, baseada em condições de verdade, com 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Metáfora conceptual, qual afirmação está correta?
+**Pergunta:** Em "Ele defendeu suas ideias", a metáfora conceptual subjacente é...
 
-**Resolução:** Metáfora conceptual: mapeamento sistemático entre domínios que estrutura o pensamento.
+**Resolução:** "Defender" traz o domínio-fonte da guerra para o alvo da argumentação: a metáfora conceptual ARGUMENTAR É GUERREAR.

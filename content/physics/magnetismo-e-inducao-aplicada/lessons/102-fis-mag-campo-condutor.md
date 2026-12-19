@@ -21,6 +21,6 @@ Campos magnéticos vêm de ímãs e correntes; a indução transforma movimento 
 
 ### Exemplo
 
-**Pergunta:** As linhas de campo magnético de um fio reto percorrido por corrente são círculos ao redor do condutor.
+**Pergunta:** No centro de uma espira, o campo magnético é B para um raio R. Se o raio dobrar, mantendo a corrente, qual é a razão B'/B entre os campos? (responda apenas com o número)
 
-**Resolução:** Pela regra da mão direita, o campo é tangente a círculos centrados no fio, em planos perpendiculares a ele.
+**Resolução:** B = μ₀i/(2R) é inversamente proporcional ao raio: com 2R, B' = B/2, então B'/B = 0,5. Resposta: 0,5.

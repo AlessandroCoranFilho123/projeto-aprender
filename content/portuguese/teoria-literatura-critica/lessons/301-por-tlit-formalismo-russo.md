@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Literariedade, qual afirmação está correta?
+**Pergunta:** Uma narrativa que apresenta o cotidiano sob uma perspectiva inusitada, tornando-o estranho ao leitor, exemplifica...
 
-**Resolução:** Literariedade: qualidade que torna uma obra especificamente literária.
+**Resolução:** O procedimento de deformação que torna o familiar estranho é o estranhamento formalista, que renova a percepção.

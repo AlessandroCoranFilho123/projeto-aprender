@@ -1,4 +1,4 @@
-export default {
+const spec = {
   discipline: 'portuguese',
   subject: 'concordancia-e-regencia',
   orderIndex: 13,
@@ -30,7 +30,7 @@ export default {
       prerequisites: ['por-conc-nominal'],
       concepts: [
         ['Concordância verbal', 'ajuste entre o verbo e o sujeito em pessoa e número', 'ajuste entre o verbo e o objeto direto em gênero e número'],
-        ['Sujeito simples', 'sujeito com um só núcleo, que determina a flexão do verbo', 'sujeito com vários núcleos que exige sempre verbo no singular'],
+        ['Sujeito simples na concordância', 'sujeito com um só núcleo, que determina a flexão do verbo', 'sujeito com vários núcleos que exige sempre verbo no singular'],
         ['Sujeito composto', 'sujeito com mais de um núcleo, que em geral leva o verbo ao plural', 'sujeito oculto que nunca pode ser identificado pela desinência'],
       ],
     },
@@ -42,7 +42,7 @@ export default {
       prerequisites: ['por-conc-verbal-sujeito'],
       concepts: [
         ['Regência verbal', 'relação de dependência entre o verbo e seus complementos com ou sem preposição', 'relação de concordância entre o verbo e o sujeito'],
-        ['Verbo transitivo direto', 'verbo que se liga ao complemento sem preposição obrigatória', 'verbo que exige dois objetos diretos ao mesmo tempo'],
+        ['Verbo transitivo direto e regência', 'verbo que se liga ao complemento sem preposição obrigatória', 'verbo que exige dois objetos diretos ao mesmo tempo'],
         ['Objeto indireto', 'complemento regido por preposição, como em obedecer aos pais', 'complemento que se liga ao verbo sem qualquer preposição'],
       ],
     },
@@ -114,7 +114,7 @@ export default {
       prerequisites: ['por-conc-pronome-se'],
       concepts: [
         ['Preposição exigida', 'preposição determinada pela regência do verbo ou nome', 'preposição escolhida livremente sem relação com o verbo'],
-        ['Mudança de sentido', 'troca da preposição que altera o significado, como em assistir ao filme e assistir o paciente', 'troca da preposição que nunca afeta o significado'],
+        ['Mudança de sentido pela preposição', 'troca da preposição que altera o significado, como em assistir ao filme e assistir o paciente', 'troca da preposição que nunca afeta o significado'],
         ['Assistir', 'no sentido de ver, exige a preposição a; no sentido de ajudar, dispensa-a', 'exige sempre a preposição a em qualquer sentido'],
       ],
     },
@@ -180,3 +180,224 @@ export default {
     },
   ],
 };
+
+const APPS = {
+  'por-conc-nominal': [
+    {
+      type: 'mc',
+      statement: 'Em "Comprei livros e revistas usados", o adjetivo vai ao plural masculino porque:',
+      correct: 'concorda com o conjunto de substantivos de gêneros diferentes, prevalecendo o masculino',
+      wrong: ['concorda apenas com o último substantivo, sempre no feminino', 'permanece invariável quando há dois substantivos', 'concorda com o artigo inicial, que é masculino'],
+      explanation: 'Com substantivos de gêneros diferentes, o adjetivo posposto vai ao plural masculino: livros e revistas usados.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "É proibido entrada", "proibido" fica invariável porque não há artigo antes de "entrada"; com "É proibida a entrada", o artigo faz a concordância.',
+      answer: true,
+      explanation: 'A presença do artigo determina a concordância: sem artigo, o termo funciona como expressão invariável.',
+    },
+  ],
+  'por-conc-verbal-sujeito': [
+    {
+      type: 'mc',
+      statement: 'Em "Os alunos chegou atrasado" há um erro porque:',
+      correct: 'o verbo deve concordar com o sujeito plural: "chegaram"',
+      wrong: ['o adjetivo deveria estar no singular', 'o sujeito está oculto e o verbo deveria estar no imperativo', 'não há erro, pois o verbo pode ficar no singular'],
+      explanation: 'A concordância verbal ajusta o verbo ao sujeito em pessoa e número: "os alunos chegaram".',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "Fui eu que fiz o bolo", o verbo "fiz" concorda com o sujeito "eu".',
+      answer: true,
+      explanation: 'O pronome relativo "que" assume a função do antecedente, e o verbo concorda com ele: eu fiz.',
+    },
+  ],
+  'por-reg-verbal': [
+    {
+      type: 'mc',
+      statement: 'Assinale a frase correta quanto à regência do verbo "obedecer":',
+      correct: 'Devemos obedecer às regras.',
+      wrong: ['Devemos obedecer as regras.', 'Devemos obedecer das regras.', 'Devemos obedecer nas regras.'],
+      explanation: 'Obedecer é transitivo indireto e exige a preposição a: obedecer a algo → obedecer às regras.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "Preciso de ajuda", o complemento é objeto indireto, pois o verbo precisar exige a preposição de.',
+      answer: true,
+      explanation: 'Regência verbal é a relação entre o verbo e seus complementos; precisar rege a preposição de.',
+    },
+  ],
+  'por-reg-nominal': [
+    {
+      type: 'mc',
+      statement: 'Complete corretamente: "Ele demonstrou obediência ____ regulamento."',
+      correct: 'ao',
+      wrong: ['o', 'do', 'no'],
+      explanation: 'O substantivo obediência rege a preposição a: obediência a algo → ao regulamento.',
+    },
+    {
+      type: 'tf',
+      statement: 'A regência nominal é a exigência de preposição por parte de substantivos, adjetivos e advérbios, como em "assistência a".',
+      answer: true,
+      explanation: 'Nomes como assistência, obediência e favorável impõem preposições aos seus complementos.',
+    },
+  ],
+  'por-crase': [
+    {
+      type: 'mc',
+      statement: 'Em "Vou à escola", a crase ocorre porque:',
+      correct: 'há a preposição "a" exigida por "ir" fundida com o artigo feminino "a" de "escola"',
+      wrong: ['há apenas o artigo feminino, sem preposição', 'há a preposição "a" diante de verbo', 'há um artigo masculino antes de substantivo feminino'],
+      explanation: 'Crase é a fusão de duas vogais idênticas: a preposição a + o artigo a.',
+    },
+    {
+      type: 'tf',
+      statement: 'O teste da crase pode ser feito substituindo a palavra feminina por uma masculina: "Vou ao mercado" confirma "à escola".',
+      answer: true,
+      explanation: 'Se a construção masculina equivalente aceita "ao", a feminina aceita "à".',
+    },
+  ],
+  'por-conc-casos-especiais': [
+    {
+      type: 'mc',
+      statement: 'Em "Havia muitos problemas na empresa", o verbo "haver" fica no singular porque:',
+      correct: 'no sentido de existir, é impessoal e não tem sujeito',
+      wrong: ['concorda com "muitos problemas"', 'está no imperfeito por indicar ação futura', 'é transitivo direto e o objeto obriga o plural'],
+      explanation: 'Haver impessoal permanece na terceira pessoa do singular, pois "muitos problemas" é objeto direto, não sujeito.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "Faz dois anos que ele saiu", o "fazer" fica no singular por ser impessoal, mas em "Existem dois anos de garantia", o "existir" vai ao plural porque tem sujeito.',
+      answer: true,
+      explanation: 'Haver e fazer, quando impessoais, não flexionam; existir é pessoal e concorda com o sujeito.',
+    },
+  ],
+  'por-conc-expressoes-partitivas': [
+    {
+      type: 'mc',
+      statement: 'Em "A maioria dos alunos passou/passaram", o que é correto dizer?',
+      correct: 'ambas as formas são aceitas: concordância com o núcleo (singular) ou com o especificador (plural)',
+      wrong: ['apenas a forma singular é aceita', 'apenas a forma plural é aceita', 'o verbo deveria ficar no imperativo'],
+      explanation: 'Expressões partitivas admitem as duas concordâncias, embora a do núcleo seja considerada preferível.',
+    },
+    {
+      type: 'tf',
+      statement: 'Com expressões partitivas, como "a maioria de", o verbo pode concordar com o núcleo singular ou com o termo plural que completa a expressão.',
+      answer: true,
+      explanation: 'A norma admite dupla concordância nesse caso, desde que a escolha seja coerente.',
+    },
+  ],
+  'por-conc-pronome-se': [
+    {
+      type: 'mc',
+      statement: 'Em "Vendem-se casas", o "se" é:',
+      correct: 'apassivador, e o verbo concorda com "casas", sujeito paciente',
+      wrong: ['índice de indeterminação, e o verbo fica no singular', 'reflexivo, pois a ação recai no sujeito', 'conjunção subordinativa integrante'],
+      explanation: 'Com verbo transitivo direto, o se forma passiva sintética: "casas são vendidas".',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "Precisa-se de médicos", o "se" indetermina o sujeito e o verbo permanece no singular.',
+      answer: true,
+      explanation: 'Com verbo transitivo indireto, o se é índice de indeterminação, e não há sujeito para concordar.',
+    },
+  ],
+  'por-reg-preposicoes': [
+    {
+      type: 'mc',
+      statement: 'Qual frase mostra mudança de sentido provocada pela troca de preposição?',
+      correct: '"Assistimos ao filme" (vimos) e "Assistimos o paciente" (ajudamos)',
+      wrong: ['"Fui ao mercado" e "Fui no mercado"', '"Gosto de música" e "Gosto de dança"', '"Ele saiu de casa" e "Ele saiu da casa"'],
+      explanation: 'Assistir muda de sentido (ver/ajudar) e de regência; nos demais pares a preposição varia sem criar sentidos verbais distintos.',
+    },
+    {
+      type: 'tf',
+      statement: 'No par "assistir ao filme" e "assistir o paciente", a preposição distingue os sentidos de ver e de ajudar.',
+      answer: true,
+      explanation: 'A regência pode ser o próprio marcador do sentido do verbo.',
+    },
+  ],
+  'por-reg-verbos-sentido': [
+    {
+      type: 'mc',
+      statement: 'Em "Aspiro ao cargo de diretor", o verbo "aspirar" significa:',
+      correct: 'desejar, sentido em que exige a preposição a',
+      wrong: ['sorver, sentido em que é transitivo direto', 'inspirar ar, sentido físico obrigatório', 'ajudar, sentido transitivo direto'],
+      explanation: 'Com o sentido de desejar ou almejar, aspirar é transitivo indireto e pede a.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "Aspirei o perfume", o verbo "aspirar" tem o sentido de sorver e dispensa preposição.',
+      answer: true,
+      explanation: 'No sentido físico de cheirar ou sorver, aspirar é transitivo direto.',
+    },
+  ],
+  'por-reg-relativos': [
+    {
+      type: 'mc',
+      statement: 'Em "O livro ___ eu gosto é este", a forma correta é:',
+      correct: '"de que", pois gostar exige a preposição de',
+      wrong: ['"que", pois o relativo dispensa preposição', '"a que", pois gostar exige a', '"com que", pois gostar exige com'],
+      explanation: 'O relativo herda a regência do verbo: gostar de algo → de que.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "A pessoa com quem falei chegou", o relativo "quem" vem precedido da preposição "com", exigida pelo verbo falar no sentido de conversar.',
+      answer: true,
+      explanation: 'A preposição exigida pelo verbo acompanha o pronome relativo que retoma o antecedente.',
+    },
+  ],
+  'por-reg-crase-casos': [
+    {
+      type: 'mc',
+      statement: 'Em "Começou a falar", não há crase porque:',
+      correct: 'não se usa crase antes de verbo',
+      wrong: ['há crase obrigatória diante de infinitivo', 'o verbo é feminino', 'falta o artigo depois da preposição'],
+      explanation: 'A crase pressupõe artigo feminino; diante de verbo, há apenas a preposição a.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "Entreguei o presente à Maria", a crase é facultativa, pois se trata de nome próprio feminino; já em "Vou à festa" ela é obrigatória.',
+      answer: true,
+      explanation: 'Nomes próprios femininos admitem o artigo ou não (crase facultativa); com substantivo feminino determinado, a fusão é obrigatória.',
+    },
+  ],
+  'por-conc-silepse': [
+    {
+      type: 'mc',
+      statement: 'Em "Os brasileiros somos otimistas", a concordância com "somos" exemplifica:',
+      correct: 'silepse de pessoa, misturando a terceira pessoa do sujeito com a primeira do verbo',
+      wrong: ['silepse de gênero', 'concordância regular entre sujeito e verbo', 'erro de regência verbal'],
+      explanation: 'A silepse concorda com a ideia, não com a forma: o falante se inclui no grupo.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em "Vossa Majestade está cansada", a concordância exemplifica silepse de gênero, pois segue o referente e não o gênero gramatical do tratamento.',
+      answer: true,
+      explanation: 'O tratamento é formalmente feminino, mas a concordância acompanha o sexo de quem é designado.',
+    },
+  ],
+  'por-conc-participio': [
+    {
+      type: 'mc',
+      statement: 'Em "Havia entregado as cartas", o particípio "entregado" permanece invariável porque:',
+      correct: 'o auxiliar é "haver", caso em que o particípio não concorda',
+      wrong: ['concorda com o sujeito em gênero e número', 'o verbo está na voz passiva com "ser"', 'o particípio concorda com o objeto direto obrigatoriamente'],
+      explanation: 'Com ter e haver, o particípio fica invariável; com ser, concorda com o sujeito.',
+    },
+    {
+      type: 'tf',
+      statement: 'Na voz passiva com "ser", o particípio concorda com o sujeito, como em "As cartas foram entregues".',
+      answer: true,
+      explanation: 'Com o auxiliar ser, o particípio se comporta como adjetivo predicativo e concorda com o sujeito paciente.',
+    },
+  ],
+};
+
+for (const skill of spec.skills) {
+  const apps = APPS[skill.id];
+  if (!apps) throw new Error(`apps ausentes para ${skill.id}`);
+  skill.apps = apps;
+}
+
+export default spec;

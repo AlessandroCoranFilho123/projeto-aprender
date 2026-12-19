@@ -15,6 +15,6 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 
 ### Exemplo
 
-**Pergunta:** Em relação a Multimodalidade, qual afirmação está correta?
+**Pergunta:** Uma propaganda com imagem, slogan escrito e jingle articula...
 
-**Resolução:** Multimodalidade: produção de sentido pela combinação de recursos como fala, gesto, imagem e escrita.
+**Resolução:** Multimodalidade é a combinação de recursos (imagem, escrita, som) que conjuntamente produzem sentido.

@@ -16,6 +16,6 @@ Este tema consolida a linguagem da química orgânica, das cadeias às reações
 
 ### Exemplo
 
-**Pergunta:** Em relação a Adição, qual afirmação está correta?
+**Pergunta:** A hidrogenação catalítica do eteno produz...
 
-**Resolução:** Adição: átomos entram na molécula quebrando a insaturação, típica de alcenos e alcinos.
+**Resolução:** H2 se adiciona à dupla C=C, saturando a molécula e formando o alcano de dois carbonos.

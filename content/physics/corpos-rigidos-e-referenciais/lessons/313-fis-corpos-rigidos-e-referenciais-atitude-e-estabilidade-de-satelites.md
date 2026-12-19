@@ -19,6 +19,6 @@ Este tema estuda a rotação de corpos extensos e a descrição do movimento em 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Estabilidade de atitude, qual afirmação está correta?
+**Pergunta:** Um satélite tem $I_1 = 2$ kg m², $I_2 = 6$ kg m² e $I_3 = 12$ kg m², girando com $\omega_2 = 2$ rad/s e $\omega_3 = 1$ rad/s. Calcule o módulo de $|\dot{\omega}_1| = |(I_2 - I_3)\omega_2\omega_3|/I_1$ em rad/s². (responda apenas com o número)
 
-**Resolução:** Estabilidade de atitude: condição em que pequenas perturbações da orientação permanecem limitadas.
+**Resolução:** $|\dot{\omega}_1| = \frac{|(6 - 12) \cdot 2 \cdot 1|}{2} = \frac{6 \cdot 2}{2} = 6$ rad/s². Resposta: 6.

@@ -15,6 +15,6 @@ Este tema conecta a fonologia clássica aos modelos formais contemporâneos e ao
 
 ### Exemplo
 
-**Pergunta:** Em relação a Geometria de traços, qual afirmação está correta?
+**Pergunta:** Que /p/, /b/ e /m/ formem uma classe que condiciona a assimilação de ponto (como /n/ virar [m] antes de /p/) é explicado pela geometria de traços porque...
 
-**Resolução:** Geometria de traços: organização hierárquica dos traços em nós como laringal, supralaríngeo e lugar.
+**Resolução:** A assimilação copia o nó de lugar do segmento seguinte: /p/, /b/ e /m/ são labiais, por isso atraem o /n/ para [m].

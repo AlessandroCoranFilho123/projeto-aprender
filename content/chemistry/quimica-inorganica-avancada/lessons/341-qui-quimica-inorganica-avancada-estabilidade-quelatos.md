@@ -16,6 +16,6 @@ Este tema conecta a estrutura eletrônica dos elementos à química de coordena�
 
 ### Exemplo
 
-**Pergunta:** Em relação a Efeito quelato, qual afirmação está correta?
+**Pergunta:** Para um complexo metal-EDTA, log Kf = 8 e, em certo pH, a fração do EDTA na forma Y4− corresponde a log α = -2. Qual é o log da constante condicional, log K' = log Kf + log α? (responda apenas com o número)
 
-**Resolução:** Efeito quelato: aumento da estabilidade ao formar anéis com ligante polidentado, em parte por favor entrópico.
+**Resolução:** log K' = log Kf + log α = 8 + (-2) = 6; a protonação do ligante reduz a estabilidade efetiva. Resposta: 6.

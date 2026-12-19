@@ -19,6 +19,6 @@ Este tema cobre a relatividade especial de forma covariante e introduz a relativ
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tensor de Riemann, qual afirmação está correta?
+**Pergunta:** Em quatro dimensões, quantas componentes independentes tem o tensor de Riemann (com as simetrias de $R_{\rho\sigma\mu\nu}$)? (responda apenas com o número)
 
-**Resolução:** Tensor de Riemann: mede a curvatura pela não comutação de derivadas covariantes.
+**Resolução:** $\frac{n^2(n^2-1)}{12}$ com $n = 4$: $\frac{16 \cdot 15}{12} = 20$. Resposta: 20.

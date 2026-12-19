@@ -15,6 +15,6 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Geração de 45, qual afirmação está correta?
+**Pergunta:** Um poema distribui palavras pelo espaço da página, explorando o desenho gráfico e o som: é típico do...
 
-**Resolução:** Geração de 45: grupo que buscou rigor formal após a liberdade modernista.
+**Resolução:** A exploração do espaço gráfico e da materialidade sonora caracteriza a vanguarda concretista (e o poema-processo, seu desdobramento).

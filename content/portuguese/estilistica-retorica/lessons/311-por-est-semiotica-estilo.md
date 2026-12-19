@@ -15,6 +15,6 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 
 ### Exemplo
 
-**Pergunta:** Em relação a Semiótica, qual afirmação está correta?
+**Pergunta:** Em um poema concreto, o desenho das letras participa do sentido. Isso ilustra o...
 
-**Resolução:** Semiótica: estudo dos signos e sistemas de significação.
+**Resolução:** No signo estético, a forma material não é veículo neutro: ela própria constitui o efeito de sentido.

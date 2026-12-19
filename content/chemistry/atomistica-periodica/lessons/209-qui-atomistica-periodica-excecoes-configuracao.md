@@ -15,6 +15,6 @@ Este tema conecta a estrutura do átomo à organização da tabela periódica e 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Configuração do cromo (Cr), qual afirmação está correta?
+**Pergunta:** Quantos elétrons desemparelhados há no átomo de cromo (Z = 24) no estado fundamental?
 
-**Resolução:** Configuração do cromo (Cr): exceção com [Ar] 4s1 3d5, pois o subnível d semipreenchido é mais estável.
+**Resolução:** O Cr é [Ar] 4s1 3d5: um elétron em 4s e cinco em 3d, todos desemparelhados, total 6.

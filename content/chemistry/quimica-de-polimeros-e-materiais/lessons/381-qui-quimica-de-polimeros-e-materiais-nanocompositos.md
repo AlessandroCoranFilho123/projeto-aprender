@@ -16,6 +16,6 @@ Este tema conecta a síntese e a estrutura macromolecular às propriedades térm
 
 ### Exemplo
 
-**Pergunta:** Em relação a Nanocompósito, qual afirmação está correta?
+**Pergunta:** Qual vantagem um nanocompósito de argila tem sobre um compósito convencional com fibra de vidro?
 
-**Resolução:** Nanocompósito: polímero com carga de dimensão nanométrica dispersa.
+**Resolução:** A alta área superficial específica das nanopartículas permite reforçar e melhorar a barreira com pouca massa de carga, mantendo leveza e processabilidade.

@@ -15,6 +15,6 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ethos, qual afirmação está correta?
+**Pergunta:** Em um julgamento, o advogado cita seus vinte anos de experiência para ganhar confiança da plateia. Ele explora...
 
-**Resolução:** Ethos: imagem de si que o orador projeta e que sustenta a credibilidade.
+**Resolução:** Construir credibilidade pela imagem de si é o ethos; pathos apela a emoções e logos ao raciocínio.

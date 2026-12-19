@@ -16,6 +16,6 @@ Este tema aprofunda o comportamento ácido-base em solução e os métodos de me
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ka, qual afirmação está correta?
+**Pergunta:** A 25 °C, em qualquer solução aquosa, o produto [H+]·[OH-] vale...
 
-**Resolução:** Ka: constante de ionização de um ácido, dada por [H+][A-]/[HA].
+**Resolução:** É o Kw da água a 25 °C; em solução neutra os fatores valem 10^-7 cada, mas o produto é sempre 10^-14.

@@ -15,6 +15,6 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Recensio, qual afirmação está correta?
+**Pergunta:** Se dois testemunhos compartilham o mesmo erro estranho, o editor conclui que...
 
-**Resolução:** Recensio: levantamento e classificação dos testemunhos para reconstruir a tradição.
+**Resolução:** Compartilhar um erro significativo indica ancestral comum: é o critério conjuntivo.

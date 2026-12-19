@@ -9,7 +9,7 @@ Este tema aplica a energia das reações a cálculos e à previsão de espontane
 
 ### Conceitos essenciais
 
-- **Energia de ligação** — energia necessária para romper 1 mol de ligações no estado gasoso.
+- **Energia de dissociação de ligação** — energia necessária para romper 1 mol de ligações no estado gasoso.
 - **ΔH a partir de ligações** — ΔH = (energias rompidas) - (energias formadas).
 - **Ligação forte** — quanto maior a energia de ligação, mais estável a molécula.
 

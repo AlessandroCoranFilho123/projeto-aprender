@@ -20,6 +20,6 @@ Temperatura mede a agitação térmica; dilatação e trocas de calor explicam d
 
 ### Exemplo
 
-**Pergunta:** Ao aquecer um frasco cheio de líquido, ele pode transbordar porque o líquido dilata mais que o vidro.
+**Pergunta:** O coeficiente de dilatação real de um líquido é 10×10⁻⁴ °C⁻¹ e o do recipiente é 5×10⁻⁴ °C⁻¹. Qual é o coeficiente de dilatação aparente, em 10⁻⁴ °C⁻¹? (responda apenas com o número)
 
-**Resolução:** O líquido tem coeficiente de dilatação maior que o do recipiente; o excesso aparece como dilatação aparente e transborda.
+**Resolução:** γ_ap = γ_L - γ_R = (10 - 5)×10⁻⁴ = 5×10⁻⁴ °C⁻¹. Resposta: 5.

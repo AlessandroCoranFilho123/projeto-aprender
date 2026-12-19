@@ -21,6 +21,6 @@ Campos magnéticos vêm de ímãs e correntes; a indução transforma movimento 
 
 ### Exemplo
 
-**Pergunta:** No espectrômetro de massa, com a mesma velocidade e carga, um íon mais pesado descreve raio maior.
+**Pergunta:** No selecionador de velocidades de um espectrômetro de massa, o campo elétrico vale 200 V/m e o magnético 5 T. Qual é a velocidade selecionada, em m/s? (responda apenas com o número)
 
-**Resolução:** Como R = m v/(qB), o raio é proporcional à massa para v, q e B fixos.
+**Resolução:** Equilíbrio das forças: qE = qvB, logo v = E/B = 200/5 = 40 m/s. Resposta: 40.

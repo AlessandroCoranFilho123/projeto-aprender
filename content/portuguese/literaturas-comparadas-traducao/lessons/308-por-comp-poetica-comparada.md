@@ -15,6 +15,6 @@ Este tema conecta a leitura comparada de literaturas às teorias e práticas da 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Poética, qual afirmação está correta?
+**Pergunta:** Traduzir um soneto de Camões ao inglês exige recriar esquema métrico e rimas com compensações. Isso é...
 
-**Resolução:** Poética: teoria geral das formas e modos literários.
+**Resolução:** Formas fixas exigem recriação do esquema métrico e rímico, com compensações entre as línguas.

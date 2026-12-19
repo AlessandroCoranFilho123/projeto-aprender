@@ -16,6 +16,6 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Amperometria, qual afirmação está correta?
+**Pergunta:** Um sensor amperométrico responde linearmente: 0,2 mmol/L geram 1 µA. Qual é a corrente, em µA, para 0,8 mmol/L? (responda apenas com o número)
 
-**Resolução:** Amperometria: medida de corrente em potencial fixo sob transporte controlado.
+**Resolução:** Sensibilidade = 1/0,2 = 5 µA/(mmol/L); i = 5 × 0,8 = 4 µA. Resposta: 4.

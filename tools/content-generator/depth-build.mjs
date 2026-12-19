@@ -19,6 +19,7 @@ import {
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import {
+  checkAppPolicy,
   levelOf,
   makeLesson,
   makeQuestions,
@@ -226,6 +227,7 @@ async function main() {
   let totalQuestions = 0;
   let problems = 0;
   for (const { spec } of loaded) {
+    for (const skill of spec.skills) checkAppPolicy(skill, spec.discipline, spec.subject);
     const { files: outFiles, questions } = buildFiles(spec);
     const targetDir = path.join(CONTENT, spec.discipline, spec.subject);
     if (args.check) {

@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Léxico mental, qual afirmação está correta?
+**Pergunta:** Depois de ler "médico", os participantes reconhecem "enfermeira" mais rápido do que "mesa". Esse efeito é...
 
-**Resolução:** Léxico mental: repositório de representações de palavras com informação fonológica, sintática e semântica.
+**Resolução:** A ativação de uma palavra relacionada semanticamente acelera o reconhecimento da seguinte: priming semântico.

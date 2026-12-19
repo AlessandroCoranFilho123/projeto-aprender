@@ -16,6 +16,6 @@ Este tema conecta a química das biomoléculas às vias metabólicas e aos mecan
 
 ### Exemplo
 
-**Pergunta:** Em relação a Beta-oxidação, qual afirmação está correta?
+**Pergunta:** Um ácido graxo saturado de 18 carbonos, com número par de carbonos, sofre quantas voltas completas de beta-oxidação? (responda apenas com o número)
 
-**Resolução:** Beta-oxidação: remove acetil-CoA da cadeia graxa gerando NADH e FADH2.
+**Resolução:** Cada volta remove 2 carbonos (acetil-CoA): voltas = C/2 − 1 = 18/2 − 1 = 8 (a última libera 2 acetil-CoA). Resposta: 8.

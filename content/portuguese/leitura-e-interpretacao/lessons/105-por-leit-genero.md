@@ -15,6 +15,6 @@ Este tema estuda como localizar informações, inferir sentidos, reconhecer inte
 
 ### Exemplo
 
-**Pergunta:** Em relação a Gênero discursivo, qual afirmação está correta?
+**Pergunta:** Qual conjunto de características corresponde à notícia?
 
-**Resolução:** Gênero discursivo: forma relativamente estável de enunciado típica de uma situação social, como notícia ou receita.
+**Resolução:** A notícia relata um fato atual de interesse público, com estrutura própria e circulação jornalística.

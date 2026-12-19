@@ -15,6 +15,6 @@ Este tema conecta a leitura comparada de literaturas às teorias e práticas da 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Estudos descritivos, qual afirmação está correta?
+**Pergunta:** Pesquisar como editoras brasileiras traduziram romances ingleses no século XX, descrevendo normas e escolhas reais, é um...
 
-**Resolução:** Estudos descritivos: pesquisa que descreve traduções reais e normas de tradução.
+**Resolução:** Estudos descritivos analisam traduções reais e normas vigentes, sem prescrever regras.

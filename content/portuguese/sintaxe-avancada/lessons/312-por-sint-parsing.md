@@ -15,6 +15,6 @@ Este tema articula a análise estrutural da oração a modelos gerativos e funci
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ambiguidade de anexação, qual afirmação está correta?
+**Pergunta:** Em "Vi o menino com o binóculo", o fechamento tardio tende a anexar "com o binóculo"...
 
-**Resolução:** Ambiguidade de anexação: incerteza sobre a que nó uma estrutura se liga na análise incremental.
+**Resolução:** O fechamento tardio é a estratégia de anexar ao constituinte aberto mais recentemente construído, o DP "o menino".

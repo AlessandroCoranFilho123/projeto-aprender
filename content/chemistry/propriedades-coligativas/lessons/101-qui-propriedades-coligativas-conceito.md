@@ -16,6 +16,6 @@ Este tema explica por que soluções fervem mais alto, congelam mais baixo e exe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Propriedades coligativas, qual afirmação está correta?
+**Pergunta:** Duas soluções de mesma molalidade, uma de glicose e outra de NaCl, apresentam efeitos coligativos diferentes. Por quê?
 
-**Resolução:** Propriedades coligativas: dependem apenas do número de partículas de soluto, não de sua natureza.
+**Resolução:** O efeito coligativo depende do número de partículas; NaCl se dissocia em Na+ e Cl- (i ≈ 2), enquanto a glicose não se dissocia (i = 1).

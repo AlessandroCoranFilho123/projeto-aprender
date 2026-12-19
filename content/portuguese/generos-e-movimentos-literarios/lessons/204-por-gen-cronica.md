@@ -15,6 +15,6 @@ Este tema estuda a classificação dos textos literários em gêneros e os conce
 
 ### Exemplo
 
-**Pergunta:** Em relação a Crônica literária, qual afirmação está correta?
+**Pergunta:** Uma crônica jornalística se caracteriza por:
 
-**Resolução:** Crônica literária: texto breve com elaboração estética sobre o cotidiano.
+**Resolução:** A crônica parte de fatos miúdos e os comenta com voz pessoal, ao contrário da notícia objetiva.

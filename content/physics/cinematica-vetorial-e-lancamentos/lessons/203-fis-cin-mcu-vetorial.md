@@ -10,7 +10,7 @@ Cinemática vetorial descreve o movimento com vetores; lançamentos combinam mov
 ### Conceitos essenciais
 
 - **MCU** — movimento circular com módulo da velocidade constante.
-- **Velocidade angular** — $\omega = \frac{\Delta\theta}{\Delta t} = \frac{2\pi}{T}$.
+- **Velocidade angular no MCU** — $\omega = \frac{\Delta\theta}{\Delta t} = \frac{2\pi}{T}$, medida em rad/s.
 - **Aceleração centrípeta** — $a_c = v^2/R = \omega^2 R$.
 - **Período e frequência** — período é o tempo de uma volta e a frequência é $f = 1/T$.
 

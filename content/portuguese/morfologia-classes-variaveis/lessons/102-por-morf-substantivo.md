@@ -15,6 +15,6 @@ Este tema estuda as classes de palavras que flexionam em gênero, número, pesso
 
 ### Exemplo
 
-**Pergunta:** Em relação a Substantivo, qual afirmação está correta?
+**Pergunta:** Qual destas palavras é um substantivo abstrato?
 
-**Resolução:** Substantivo: classe que nomeia seres, coisas, lugares, sentimentos e noções.
+**Resolução:** "Saudade" nomeia um sentimento, sem existência física própria; mesa, pedra e cachorro nomeiam seres concretos.

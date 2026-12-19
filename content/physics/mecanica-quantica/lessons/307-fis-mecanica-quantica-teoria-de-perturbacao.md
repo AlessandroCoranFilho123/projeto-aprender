@@ -19,6 +19,6 @@ Este tema constrói a mecânica quântica de forma axiomática e resolve os sist
 
 ### Exemplo
 
-**Pergunta:** Em relação a Teoria de perturbação, qual afirmação está correta?
+**Pergunta:** Um sistema tem $E_n^{(0)} = -10$ eV e a perturbação tem valor esperado $\langle n|H'|n\rangle = 3$ eV. Calcule a energia corrigida em primeira ordem, $E_n \approx E_n^{(0)} + \langle H' \rangle$, em eV. (responda apenas com o número)
 
-**Resolução:** Teoria de perturbação: correções em série de potências do acoplamento perturbativo.
+**Resolução:** $E_n \approx -10 + 3 = -7$ eV. Resposta: -7.

@@ -15,6 +15,6 @@ Este tema estuda como localizar informações, inferir sentidos, reconhecer inte
 
 ### Exemplo
 
-**Pergunta:** Em relação a Finalidade do texto, qual afirmação está correta?
+**Pergunta:** Um anúncio com "Tomem cuidado ao atravessar a rua" tem finalidade predominante de:
 
-**Resolução:** Finalidade do texto: objetivo comunicativo que orienta o texto, como informar, convencer ou divertir.
+**Resolução:** O objetivo comunicativo do enunciado é a prevenção, típica de textos instrucionais e de alerta.

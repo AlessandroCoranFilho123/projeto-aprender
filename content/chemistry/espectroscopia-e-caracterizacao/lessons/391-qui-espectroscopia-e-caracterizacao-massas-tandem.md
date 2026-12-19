@@ -16,6 +16,6 @@ Este tema reúne as principais técnicas espectroscópicas e de difração usada
 
 ### Exemplo
 
-**Pergunta:** Em relação a Espectrometria em tandem, qual afirmação está correta?
+**Pergunta:** Em um experimento MS/MS, o íon precursor m/z = 181 perde uma massa neutra de 18 u. Qual é o m/z do íon produto? (responda apenas com o número)
 
-**Resolução:** Espectrometria em tandem: seleção de íon precursor, fragmentação e análise dos produtos.
+**Resolução:** m/z do produto = precursor − massa neutra = 181 − 18 = 163. Resposta: 163.

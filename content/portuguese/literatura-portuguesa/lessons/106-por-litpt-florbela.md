@@ -15,6 +15,6 @@ Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Florbela Espanca, qual afirmação está correta?
+**Pergunta:** A poesia de Florbela Espanca é marcada por:
 
-**Resolução:** Florbela Espanca: poetisa portuguesa do início do século XX, autora de Livro de Mágoas.
+**Resolução:** A poesia intimista expõe sentimentos pessoais, marca da obra florbeliana.

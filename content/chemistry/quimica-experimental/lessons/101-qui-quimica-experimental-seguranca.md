@@ -17,6 +17,6 @@ Este tema leva a química ao laboratório e à vida diária, com práticas, medi
 
 ### Exemplo
 
-**Pergunta:** Em relação a Uso de jaleco e óculos, qual afirmação está correta?
+**Pergunta:** Ao preparar uma solução diluída de ácido sulfúrico, deve-se...
 
-**Resolução:** Uso de jaleco e óculos: equipamentos de proteção individual obrigatórios no laboratório.
+**Resolução:** A diluição é muito exotérmica; jogar água sobre o ácido concentrado pode provocar respingos violentos.

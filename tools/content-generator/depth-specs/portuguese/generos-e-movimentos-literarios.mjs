@@ -1,4 +1,4 @@
-export default {
+const spec = {
   discipline: 'portuguese',
   subject: 'generos-e-movimentos-literarios',
   orderIndex: 21,
@@ -181,3 +181,224 @@ export default {
     },
   ],
 };
+
+const APPS = {
+  'por-gen-epico': [
+    {
+      type: 'mc',
+      statement: 'Em "As armas e os barões assinalados...", abertura de Os Lusíadas, reconhece-se:',
+      correct: 'a abertura de uma epopeia, com narrador épico que invoca as musas',
+      wrong: ['um eu lírico confessional', 'uma rubrica cênica de teatro', 'um narrador-personagem de conto'],
+      explanation: 'A proposição épica anuncia armas e heróis, e o narrador invoca as musas, marcas do gênero.',
+    },
+    {
+      type: 'tf',
+      statement: 'O gênero épico narra feitos heroicos coletivos e costuma invocar as musas.',
+      answer: true,
+      explanation: 'A narrativa épica celebra um povo ou herói, com narrador que pode intervir e pedir inspiração.',
+    },
+  ],
+  'por-gen-lirico': [
+    {
+      type: 'mc',
+      statement: 'Em "Minha terra tem palmeiras / Onde canta o Sabiá", o eu lírico:',
+      correct: 'expressa saudade em primeira pessoa poética, distinta do autor empírico',
+      wrong: ['narra uma batalha histórica', 'é o próprio Gonçalves Dias em pessoa, sem distinção', 'é um narrador observador de romance'],
+      explanation: 'O eu lírico é a voz construída no poema, que não se confunde com o autor biográfico.'
+    },
+    {
+      type: 'tf',
+      statement: 'O poema se organiza em versos, estrofes e ritmo próprio, ao contrário da prosa longa.',
+      answer: true,
+      explanation: 'A organização formal em versos é uma marca do texto poético.'
+    },
+  ],
+  'por-gen-dramatico': [
+    {
+      type: 'mc',
+      statement: 'Em uma peça teatral, a indicação "(Entra, chorando, pela porta da esquerda)" é:',
+      correct: 'rubrica cênica, com indicação de cenário, gestos e entradas',
+      wrong: ['fala do personagem dirigida ao público', 'narração em terceira pessoa', 'título de capítulo'],
+      explanation: 'Rubricas orientam a encenação e não são ditas pelos personagens.'
+    },
+    {
+      type: 'tf',
+      statement: 'O gênero dramático é destinado à representação teatral, com diálogos e ação cênica.',
+      answer: true,
+      explanation: 'O texto dramático é escrito para o palco, predominando diálogos e rubricas.'
+    },
+  ],
+  'por-gen-narrativo': [
+    {
+      type: 'mc',
+      statement: 'Em "Era uma vez um rei que tinha três filhas. Um dia, a mais nova partiu...", o narrador é:',
+      correct: 'voz que conta a história, aqui fora da ação',
+      wrong: ['personagem que vive a ação e a narra', 'rubrica cênica de teatro', 'eu lírico de um soneto'],
+      explanation: 'O narrador é a voz que conta; neste trecho, ele observa de fora, sem participar dos acontecimentos.'
+    },
+    {
+      type: 'tf',
+      statement: 'O enredo é a sequência de acontecimentos que compõem a história.',
+      answer: true,
+      explanation: 'A narrativa articula ações em um enredo, com personagens e conflitos.'
+    },
+  ],
+  'por-gen-conto': [
+    {
+      type: 'mc',
+      statement: 'Uma narrativa breve, com unidade de ação e poucos personagens, é:',
+      correct: 'conto',
+      wrong: ['romance', 'epopeia', 'ensaio'],
+      explanation: 'O conto condensa uma ação única; o romance expande tramas e personagens.'
+    },
+    {
+      type: 'tf',
+      statement: 'A crônica trata de fatos do cotidiano com tom pessoal, enquanto a novela tem extensão média, entre conto e romance.',
+      answer: true,
+      explanation: 'São formas narrativas breves com marcas próprias: cotidiano e subjetividade na crônica; extensão intermediária na novela.'
+    },
+  ],
+  'por-gen-fabula': [
+    {
+      type: 'mc',
+      statement: '"A raposa e as uvas" é fábula porque:',
+      correct: 'usa animais personificados e transmite uma lição moral',
+      wrong: ['narra a expansão marítima', 'é um poema lírico de amor', 'é uma peça trágica em cinco atos'],
+      explanation: 'A fábula é narrativa curta com seres personificados e moralidade final.'
+    },
+    {
+      type: 'tf',
+      statement: 'No apólogo, personagens podem ser humanos ou objetos, também com uma moralidade.',
+      answer: true,
+      explanation: 'O apólogo se aproxima da fábula, mas dispensa os animais e usa humanos, objetos ou ideias para ensinar.'
+    },
+  ],
+  'por-gen-tragedia-comedia': [
+    {
+      type: 'mc',
+      statement: 'Édipo Rei, com conflito grave e destino inexorável, é:',
+      correct: 'tragédia',
+      wrong: ['comédia', 'fábula', 'ensaio'],
+      explanation: 'O herói trágico enfrenta um destino do qual não escapa, provocando temor e piedade.'
+    },
+    {
+      type: 'tf',
+      statement: 'A catarse é a purificação emocional provocada pela tragédia no espectador.',
+      answer: true,
+      explanation: 'O conceito, de origem aristotélica, descreve a descarga de emoções como piedade e temor.'
+    },
+  ],
+  'por-gen-poema-epico': [
+    {
+      type: 'mc',
+      statement: 'A invocação em um poema épico é:',
+      correct: 'o pedido de inspiração às musas, no início do poema',
+      wrong: ['a conclusão moral da história', 'a descrição do herói no meio da batalha', 'o diálogo entre personagens'],
+      explanation: 'A invocação abre a epopeia, pedindo inspiração divina para narrar os feitos.'
+    },
+    {
+      type: 'tf',
+      statement: 'O herói épico representa valores coletivos e enfrenta provas, como Vasco da Gama em Os Lusíadas.',
+      answer: true,
+      explanation: 'O herói encarna os ideais do grupo e supera obstáculos em proveito da coletividade.'
+    },
+  ],
+  'por-gen-romance': [
+    {
+      type: 'mc',
+      statement: 'Um romance que acompanha o amadurecimento do protagonista desde a juventude é:',
+      correct: 'romance de formação',
+      wrong: ['romance histórico', 'conto', 'crônica'],
+      explanation: 'O romance de formação focaliza o desenvolvimento do personagem ao longo do tempo.'
+    },
+    {
+      type: 'tf',
+      statement: 'O romance é uma narrativa longa em prosa, com personagens desenvolvidos e tramas amplas.',
+      answer: true,
+      explanation: 'Daí sua diferença em relação ao conto, breve e de ação única.'
+    },
+  ],
+  'por-gen-cronica': [
+    {
+      type: 'mc',
+      statement: 'Uma crônica jornalística se caracteriza por:',
+      correct: 'comentar o cotidiano com leveza e opinião, em jornal ou revista',
+      wrong: ['ser notícia objetiva sem estilo pessoal', 'ser poema épico em livro', 'ser fábula com animais'],
+      explanation: 'A crônica parte de fatos miúdos e os comenta com voz pessoal, ao contrário da notícia objetiva.'
+    },
+    {
+      type: 'tf',
+      statement: 'A crônica literária elabora esteticamente temas do cotidiano, enquanto a jornalística os comenta com leveza.',
+      answer: true,
+      explanation: 'Ambas partem do cotidiano, variando o grau de elaboração estética e o veículo.'
+    },
+  ],
+  'por-gen-ensaio': [
+    {
+      type: 'mc',
+      statement: 'O ensaio se distingue do romance por:',
+      correct: 'explorar uma ideia em argumentação breve e pessoal, sem enredo ficcional longo',
+      wrong: ['ter enredo fechado e personagens', 'ser escrito apenas em versos', 'ser destinado apenas ao teatro'],
+      explanation: 'O ensaio é argumentativo e subjetivo, sem a estrutura narrativa ficcional do romance.'
+    },
+    {
+      type: 'tf',
+      statement: 'O ensaísta defende uma posição marcada por sua voz, mesmo quando parte de dados.',
+      answer: true,
+      explanation: 'A argumentação do ensaio é subjetiva: a interpretação do autor é parte do texto.'
+    },
+  ],
+  'por-gen-autobiografia': [
+    {
+      type: 'mc',
+      statement: 'Um livro em que a autora narra sua própria vida é:',
+      correct: 'autobiografia',
+      wrong: ['biografia, pois outra pessoa narra', 'romance histórico', 'diário datado sem destinatário'],
+      explanation: 'A autobiografia é a narrativa da própria vida feita pelo autor sobre si.'
+    },
+    {
+      type: 'tf',
+      statement: 'As memórias registram experiências vividas com foco em acontecimentos e pessoas, enquanto o diário é um escrito cotidiano datado.',
+      answer: true,
+      explanation: 'As memórias selecionam o vivido; o diário acompanha o dia a dia em datas, sem público necessariamente.'
+    },
+  ],
+  'por-gen-drama-moderno': [
+    {
+      type: 'mc',
+      statement: 'A peça que rompe com as unidades clássicas e explora conflito psicológico é exemplo de:',
+      correct: 'drama moderno',
+      wrong: ['tragédia grega', 'auto medieval religioso', 'fábula em versos'],
+      explanation: 'O drama moderno abandona regras clássicas e privilegia conflitos psicológicos e sociais.'
+    },
+    {
+      type: 'tf',
+      statement: 'A tragicomédia mistura elementos trágicos e cômicos.',
+      answer: true,
+      explanation: 'A mistura de registros é uma das marcas da dramaturgia moderna.'
+    },
+  ],
+  'por-gen-movimento': [
+    {
+      type: 'mc',
+      statement: 'Autores próximos no tempo e marcados por experiências comuns formam uma:',
+      correct: 'geração literária',
+      wrong: ['escola literária', 'instituição de ensino', 'conjunto de leitores'],
+      explanation: 'A geração se define pela proximidade temporal e por experiências compartilhadas, distintos de escola e movimento.'
+    },
+    {
+      type: 'tf',
+      statement: 'O movimento literário reúne autores com propostas estéticas e ideológicas comuns em certo período.',
+      answer: true,
+      explanation: 'O movimento supõe um grupo organizado em torno de propostas, como o modernismo.'
+    },
+  ],
+};
+
+for (const skill of spec.skills) {
+  const apps = APPS[skill.id];
+  if (!apps) throw new Error(`apps ausentes para ${skill.id}`);
+  skill.apps = apps;
+}
+
+export default spec;

@@ -15,6 +15,6 @@ Este tema conecta a leitura comparada de literaturas às teorias e práticas da 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Adaptação, qual afirmação está correta?
+**Pergunta:** Um romance vira filme, com mudanças de estrutura e de ponto de vista. Isso é...
 
-**Resolução:** Adaptação: transposição de uma obra para outra mídia ou contexto com transformações.
+**Resolução:** Adaptar é transpor para outra mídia/contexto, inevitavelmente transformando a obra.

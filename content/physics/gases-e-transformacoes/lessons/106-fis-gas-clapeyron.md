@@ -9,7 +9,7 @@ As leis dos gases conectam pressão, volume e temperatura; a termodinâmica most
 
 ### Conceitos essenciais
 
-- **Equação de Clapeyron** — $p V = n R T$, com n o número de mols.
+- **Equação de Clapeyron do gás ideal** — $p V = n R T$, com n o número de mols.
 - **Constante universal dos gases** — $R \approx 0,082$ atm·L/(mol·K) ou 8,31 J/(mol·K).
 - **Número de mols** — $n = m/M$, massa dividida pela massa molar.
 - **Relação com a densidade** — $\rho = \frac{p M}{R T}$ para o gás ideal.

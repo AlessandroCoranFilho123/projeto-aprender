@@ -16,6 +16,6 @@ Este tema mostra como os elétrons explicam as ligações, as formas das molécu
 
 ### Exemplo
 
-**Pergunta:** Em relação a Forças de London, qual afirmação está correta?
+**Pergunta:** Qual dessas substâncias tem o maior ponto de ebulição por formar ligações de hidrogênio?
 
-**Resolução:** Forças de London: interações fracas entre moléculas apolares por dipolos instantâneos e induzidos.
+**Resolução:** A água forma ligações de hidrogênio (H ligado a O); H2S tem apenas dipolo-dipolo mais fraco, e CH4 e CO2 são apolares.

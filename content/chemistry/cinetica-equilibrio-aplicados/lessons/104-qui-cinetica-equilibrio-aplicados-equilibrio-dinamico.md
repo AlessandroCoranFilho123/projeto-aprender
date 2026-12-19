@@ -15,6 +15,6 @@ Este tema aplica a cinética e o equilíbrio a situações concretas e a cálcul
 
 ### Exemplo
 
-**Pergunta:** Em relação a Equilíbrio dinâmico, qual afirmação está correta?
+**Pergunta:** No equilíbrio dinâmico, as concentrações de reagentes e produtos...
 
-**Resolução:** Equilíbrio dinâmico: velocidades direta e inversa iguais, com concentrações constantes.
+**Resolução:** As velocidades direta e inversa se igualam; as concentrações estabilizam, mas as reações continuam.

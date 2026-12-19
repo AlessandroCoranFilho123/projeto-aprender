@@ -10,7 +10,7 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 ### Conceitos essenciais
 
 - **Eficiência de Carnot** — η = 1 - Tc/Th para máquina reversível entre dois reservatórios.
-- **Ciclo de Carnot** — duas isotermas e duas adiabáticas reversíveis.
+- **Ciclo de Carnot reversível** — duas isotermas e duas adiabáticas reversíveis.
 - **Célula eletroquímica como máquina** — o trabalho elétrico máximo é igual a -ΔG.
 - **Eficiência termodinâmica** — razão entre o trabalho obtido e o calor fornecido.
 
@@ -21,6 +21,6 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 
 ### Exemplo
 
-**Pergunta:** Em relação a Eficiência de Carnot, qual afirmação está correta?
+**Pergunta:** Uma máquina de Carnot opera entre reservatórios a 400 K e 600 K. Qual é a eficiência teórica? (responda apenas com o número)
 
-**Resolução:** Eficiência de Carnot: η = 1 - Tc/Th para máquina reversível entre dois reservatórios.
+**Resolução:** η = 1 − Tc/Th = 1 − 400/600 = 0,333 (33,3%). Resposta: 0,333.

@@ -19,6 +19,6 @@ Este tema consolida o eletromagnetismo clássico na forma vetorial e relativíst
 
 ### Exemplo
 
-**Pergunta:** Em relação a Transformação de gauge, qual afirmação está correta?
+**Pergunta:** Um potencial escalar $\phi = 5$ V sofre uma transformação de gauge com $\frac{\partial \chi}{\partial t} = 2$ V. Calcule o novo potencial $\phi' = \phi - \frac{\partial \chi}{\partial t}$ em volts. (responda apenas com o número)
 
-**Resolução:** Transformação de gauge: $\phi \to \phi - \partial_t \chi$ e $\vec{A} \to \vec{A} + \nabla \chi$ deixam $\vec{E}$ e $\vec{B}$ invariantes.
+**Resolução:** $\phi' = 5 - 2 = 3$ V. Resposta: 3.

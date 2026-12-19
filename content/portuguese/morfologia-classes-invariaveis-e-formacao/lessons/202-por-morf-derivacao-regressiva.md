@@ -15,6 +15,6 @@ Este tema estuda advérbios, preposições, conjunções e interjeições, além
 
 ### Exemplo
 
-**Pergunta:** Em relação a Derivação regressiva, qual afirmação está correta?
+**Pergunta:** Qual par ilustra derivação regressiva?
 
-**Resolução:** Derivação regressiva: formação de palavra por redução, como pesca a partir de pescar.
+**Resolução:** A derivação regressiva reduz a palavra: de pescar surge pesca; os demais exemplos são derivação sufixal, prefixal e composição.

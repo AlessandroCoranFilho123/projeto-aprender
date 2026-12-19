@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Argumento da pobreza do estímulo, qual afirmação está correta?
+**Pergunta:** A generalização infantil "fazi" (nunca ouvida do adulto) é invocada como...
 
-**Resolução:** Argumento da pobreza do estímulo: evidência de que a criança generaliza mais do que o input permite sem restrições internas.
+**Resolução:** A criança produz o que não ouve: generaliza além do input, o que sugere restrições internas à aquisição.

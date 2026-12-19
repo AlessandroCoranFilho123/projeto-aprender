@@ -15,6 +15,6 @@ Este tema aprofunda a termodinâmica clássica com potenciais, relações formai
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ponto crítico, qual afirmação está correta?
+**Pergunta:** Um fluido tem temperatura crítica $T_c = 300$ K. A $T = 330$ K, calcule a temperatura reduzida $T_r = T/T_c$. (responda apenas com o número)
 
-**Resolução:** Ponto crítico: estado em que as fases líquida e gasosa se tornam indistinguíveis.
+**Resolução:** $T_r = \frac{330}{300} = 1{,}1$. Resposta: 1,1.

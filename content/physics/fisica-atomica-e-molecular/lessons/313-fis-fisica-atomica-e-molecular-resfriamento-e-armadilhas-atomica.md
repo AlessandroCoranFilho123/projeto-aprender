@@ -15,6 +15,6 @@ Este tema aplica a mecânica quântica a átomos e moléculas, ligando estrutura
 
 ### Exemplo
 
-**Pergunta:** Em relação a Resfriamento Doppler, qual afirmação está correta?
+**Pergunta:** No resfriamento Doppler, os átomos absorvem luz:
 
-**Resolução:** Resfriamento Doppler: resfriamento por absorção de luz deslocada contra átomos que se aproximam.
+**Resolução:** Por efeito Doppler, átomos que se movem contra o feixe veem a luz mais próxima da ressonância e são freados ao absorvê-la.

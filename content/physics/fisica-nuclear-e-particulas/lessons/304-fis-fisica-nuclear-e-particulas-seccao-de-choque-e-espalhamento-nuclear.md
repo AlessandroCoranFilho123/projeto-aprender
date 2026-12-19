@@ -9,7 +9,7 @@ Este tema conecta a estrutura do núcleo atômico às partículas elementares, c
 
 ### Conceitos essenciais
 
-- **Seção de choque** — área efetiva que mede a probabilidade de interação.
+- **Seção de choque nuclear** — área efetiva de interação entre projétil e núcleo-alvo, medida em barns.
 - **Livre caminho médio nuclear** — distância média até interação $\lambda = 1/(n\sigma)$.
 - **Espalhamento Rutherford** — distribuição angular devida ao potencial coulombiano do núcleo.
 
@@ -19,6 +19,6 @@ Este tema conecta a estrutura do núcleo atômico às partículas elementares, c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Seção de choque, qual afirmação está correta?
+**Pergunta:** Um feixe atravessa um meio com densidade de alvos $n = 3$ m⁻³ e seção de choque $\sigma = 1$ m². Calcule o livre caminho médio $\lambda = 1/(n\sigma)$ em metros. (responda apenas com o número)
 
-**Resolução:** Seção de choque: área efetiva que mede a probabilidade de interação.
+**Resolução:** $\lambda = \frac{1}{n\sigma} = \frac{1}{3 \cdot 1} \approx 0,333$ m. Resposta: 0,333.

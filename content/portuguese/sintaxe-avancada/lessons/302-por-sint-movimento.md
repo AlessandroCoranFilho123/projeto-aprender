@@ -15,6 +15,6 @@ Este tema articula a análise estrutural da oração a modelos gerativos e funci
 
 ### Exemplo
 
-**Pergunta:** Em relação a Movimento, qual afirmação está correta?
+**Pergunta:** Em "O que você comprou?", o constituinte "o que"...
 
-**Resolução:** Movimento: deslocamento de um constituinte de uma posição para outra, deixando vestígio ou cópia.
+**Resolução:** O pronome interrogativo é gerado como objeto de "comprar" e se desloca para a periferia; a posição original fica como cópia.

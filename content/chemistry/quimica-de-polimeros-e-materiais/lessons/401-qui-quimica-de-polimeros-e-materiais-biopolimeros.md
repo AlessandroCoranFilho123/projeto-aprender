@@ -16,6 +16,6 @@ Este tema conecta a síntese e a estrutura macromolecular às propriedades térm
 
 ### Exemplo
 
-**Pergunta:** Em relação a Bioplástico, qual afirmação está correta?
+**Pergunta:** Por que o PLA se degrada em meio fisiológico?
 
-**Resolução:** Bioplástico: polímero de fonte renovável ou biodegradável.
+**Resolução:** O PLA (poliácido lático) tem ligações éster hidrolisáveis, o que permite sua degradação em ácido lático, absorvível pelo organismo.

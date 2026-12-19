@@ -15,6 +15,6 @@ Este tema estuda como localizar informações, inferir sentidos, reconhecer inte
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pressuposto, qual afirmação está correta?
+**Pergunta:** Em "Ele parou de fumar", o pressuposto é:
 
-**Resolução:** Pressuposto: conteúdo implícito marcado por palavras como parou de ou ainda.
+**Resolução:** O verbo "parou de" pressupõe a ação anterior; o restante depende do contexto.

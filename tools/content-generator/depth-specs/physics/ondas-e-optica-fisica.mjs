@@ -17,7 +17,7 @@ export default {
       prerequisites: [],
       concepts: [
         ['Princípio da superposição', 'o campo resultante é a soma dos campos de cada onda', 'a intensidade resultante é sempre a soma das intensidades'],
-        ['Interferência construtiva', 'ocorre quando as ondas chegam em fase e a amplitude resultante é máxima', 'ocorre quando as ondas chegam com diferença de fase de meia volta'],
+        ['Condição de interferência construtiva', 'ocorre quando as ondas chegam em fase e a amplitude resultante é máxima', 'ocorre quando as ondas chegam com diferença de fase de meia volta'],
         ['Interferência destrutiva', 'ocorre quando as ondas chegam em oposição de fase e a amplitude resultante é mínima', 'ocorre quando as ondas têm a mesma polarização e a mesma fase'],
         ['Diferença de caminho', 'diferença de percurso que gera a diferença de fase entre duas ondas', 'distância entre as fontes medida no instante inicial'],
       ],
@@ -30,6 +30,17 @@ export default {
           statement: `Duas ondas coerentes têm diferença de caminho $\\Delta x = \\frac{${n}}{8}\\lambda$. Calcule a diferença de fase em graus.`,
           value: delta,
           explanation: `$\\delta = \\frac{360^\\circ}{\\lambda} \\cdot \\frac{${n}}{8}\\lambda = ${delta}^\\circ$.`,
+        }, {
+          type: 'numeric',
+          statement: `Se a diferença de caminho dobrasse ($\\Delta x = \\frac{${2 * n}}{8}\\lambda$), qual seria a nova diferença de fase em graus?`,
+          value: 2 * delta,
+          explanation: `$\\delta = \\frac{360^\\circ}{\\lambda} \\cdot \\frac{${2 * n}}{8}\\lambda = ${2 * delta}^\\circ$.`,
+        }, {
+          type: 'mc',
+          statement: 'Duas ondas incoerentes de intensidades $I_1$ e $I_2$ se sobrepõem. A intensidade média resultante é:',
+          correct: '$I_1 + I_2$',
+          wrong: ['$I_1 - I_2$', '$(\\sqrt{I_1} + \\sqrt{I_2})^2$', 'zero, pois não há correlação'],
+          explanation: 'Sem correlação de fase, o termo de interferência se anula em média: as intensidades se somam.',
         }];
       },
     },
@@ -53,6 +64,17 @@ export default {
           statement: `Uma onda tem comprimento de onda $\\lambda = ${l}$ m e frequência $f = ${f}$ Hz. Calcule a velocidade de fase em m/s.`,
           value: l * f,
           explanation: `$v = \\lambda f = ${l} \\cdot ${f} = ${l * f}$ m/s.`,
+        }, {
+          type: 'numeric',
+          statement: `Uma onda harmônica tem $\\omega = ${2 * l * f}$ rad/s e número de onda $k = ${2 * l}$ rad/m. Calcule a velocidade de fase $v = \\omega/k$ em m/s.`,
+          value: f,
+          explanation: `$v = \\frac{\\omega}{k} = \\frac{${2 * l * f}}{${2 * l}} = ${f}$ m/s.`,
+        }, {
+          type: 'mc',
+          statement: 'A velocidade de fase de uma onda harmônica é dada por:',
+          correct: '$\\omega/k$',
+          wrong: ['$\\omega k$', '$k/\\omega$', '$\\lambda T^2$'],
+          explanation: 'Por definição $v_f = \\omega/k = \\lambda f$.',
         }];
       },
     },
@@ -77,6 +99,21 @@ export default {
           statement: `Luz de intensidade $I_0 = 100$ W/m² incide em um analisador com eixo a $\\theta = ${theta}^\\circ$ da polarização. Calcule a intensidade transmitida em W/m².`,
           value: i,
           explanation: `$I = I_0 \\cos^2\\theta = 100 \\cdot \\cos^2(${theta}^\\circ) = ${i}$ W/m².`,
+        }, {
+          type: 'numeric',
+          statement: `Se o analisador girasse para o dobro do ângulo ($\\theta = ${2 * theta}^\\circ$), qual seria a intensidade transmitida em W/m²?`,
+          value: Math.round(100 * Math.cos((2 * theta * Math.PI) / 180) ** 2),
+          explanation: `$I = 100 \\cos^2(${2 * theta}^\\circ) = ${Math.round(100 * Math.cos((2 * theta * Math.PI) / 180) ** 2)}$ W/m².`,
+        }, {
+          type: 'mc',
+          statement: 'Na incidência pelo ângulo de Brewster, a luz refletida é:',
+          correct: 'totalmente polarizada na direção perpendicular ao plano de incidência',
+          wrong: [
+            'não polarizada',
+            'totalmente absorvida pelo dielétrico',
+            'polarizada circularmente',
+          ],
+          explanation: 'Em $\\theta_B$ com $\\tan\\theta_B = n_2/n_1$, a componente paralela ao plano de incidência não é refletida: sobra a perpendicular.',
         }];
       },
     },
@@ -100,6 +137,21 @@ export default {
           statement: `Uma lâmina de meia onda para $\\lambda = 500$ nm tem birrefringência $\\Delta n = ${String(dn).replace('.', ',')}$. Calcule sua espessura $d$ em micrômetros.`,
           value: d,
           explanation: `$d = \\frac{\\lambda}{2\\Delta n} = \\frac{500\\; nm}{2 \\cdot ${String(dn).replace('.', ',')}} = ${d}$ $\\mu$m.`,
+        }, {
+          type: 'numeric',
+          statement: `Se o comprimento de onda fosse $1000$ nm, qual seria a espessura da lâmina de meia onda em micrômetros, com a mesma birrefringência $\\Delta n = ${String(dn).replace('.', ',')}$?`,
+          value: 2 * d,
+          explanation: `$d$ é proporcional a $\\lambda$: $2 \\cdot ${d} = ${2 * d}$ $\\mu$m.`,
+        }, {
+          type: 'mc',
+          statement: 'Em um cristal birrefringente, os raios ordinário e extraordinário:',
+          correct: 'têm índices de refração diferentes, exceto ao longo do eixo óptico',
+          wrong: [
+            'têm sempre a mesma velocidade',
+            'não podem se recombinar',
+            'só existem em meios isotrópicos',
+          ],
+          explanation: 'A birrefringência faz $n_o \\neq n_e$ na maioria das direções; sobre o eixo óptico os dois modos coincidem.',
         }];
       },
     },
@@ -116,6 +168,27 @@ export default {
         ['Visibilidade de franjas', 'razão de contraste entre máximo e mínimo das franjas', 'frequência espacial das franjas'],
       ],
       formulas: ['$L_c \\approx c \\tau_c$', '$V = \\frac{I_{max} - I_{min}}{I_{max} + I_{min}}$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'Com tempo de coerência $\\tau_c = 2$ ns e $c = 3 \\times 10^8$ m/s, calcule o comprimento de coerência $L_c \\approx c\\,\\tau_c$ em metros.',
+        value: 0.6,
+        explanation: '$L_c = 3 \\times 10^8 \\cdot 2 \\times 10^{-9} = 0{,}6$ m.',
+      }, {
+        type: 'mc',
+        statement: 'A visibilidade das franjas de interferência diminui quando:',
+        correct: 'a diferença de caminho ultrapassa o comprimento de coerência',
+        wrong: [
+          'as fontes são perfeitamente coerentes',
+          'a intensidade das fontes aumenta',
+          'a luz é estritamente monocromática',
+        ],
+        explanation: 'Fora do tempo de coerência, a defasagem aleatória descorrelaciona as ondas e as franjas se apagam.',
+      }, {
+        type: 'tf',
+        statement: 'A coerência temporal está ligada à largura espectral da fonte.',
+        answer: true,
+        explanation: '$\\tau_c \\sim 1/\\Delta\\nu$: quanto mais larga a banda espectral, menor o tempo de coerência.',
+      }],
     },
     {
       id: 'fis-ondas-e-optica-fisica-difracao-de-fraunhofer',
@@ -129,6 +202,27 @@ export default {
         ['Largura do máximo central', 'largura angular inversamente proporcional à largura da fenda', 'largura angular proporcional à largura da fenda'],
       ],
       formulas: ['$a \\sin\\theta = m\\lambda$', '$I(\\theta) = I_0 \\left(\\frac{\\sin\\beta}{\\beta}\\right)^2$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'Em uma fenda simples de largura $a = 1\\ \\mu$m iluminada com $\\lambda = 500$ nm, calcule $\\sin\\theta$ correspondente ao primeiro mínimo ($m = 1$).',
+        value: 0.5,
+        explanation: '$\\sin\\theta = \\frac{m\\lambda}{a} = \\frac{500 \\times 10^{-9}}{1 \\times 10^{-6}} = 0{,}5$.',
+      }, {
+        type: 'mc',
+        statement: 'A largura angular do máximo central de difração de uma fenda simples:',
+        correct: 'aumenta quando a largura da fenda diminui',
+        wrong: [
+          'aumenta quando a largura da fenda aumenta',
+          'não depende da largura da fenda',
+          'depende apenas da intensidade incidente',
+        ],
+        explanation: 'Os mínimos ocorrem em $\\sin\\theta = \\lambda/a$: fenda menor espalha mais a luz.',
+      }, {
+        type: 'tf',
+        statement: 'Na difração de Fraunhofer, a frente de onda incidente é aproximadamente plana sobre a abertura.',
+        answer: true,
+        explanation: 'É o regime de campo distante (ou com lente), em que raios chegam praticamente paralelos.',
+      }],
     },
     {
       id: 'fis-ondas-e-optica-fisica-difracao-de-fresnel',
@@ -142,6 +236,27 @@ export default {
         ['Integral de difração', 'integral sobre a abertura com fator de fase quadrático na aproximação parabólica', 'produto simples da abertura pela distância de observação'],
       ],
       formulas: ['$U(P) \\propto \\int_{abertura} e^{i k \\frac{(x-x_P)^2 + (y-y_P)^2}{2z}} dx\\,dy$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'Para uma abertura circular de raio $1$ mm, $\\lambda = 500$ nm e distância de observação $z = 1$ m, calcule o número de zonas de Fresnel $N \\approx a^2/(\\lambda z)$.',
+        value: 2,
+        explanation: '$N = \\frac{(10^{-3})^2}{500 \\times 10^{-9} \\cdot 1} = \\frac{10^{-6}}{5 \\times 10^{-7}} = 2$.',
+      }, {
+        type: 'mc',
+        statement: 'A difração de Fresnel difere da de Fraunhofer por:',
+        correct: 'tratar o campo próximo, em que a curvatura da frente de onda não é desprezível',
+        wrong: [
+          'valer apenas para raios X',
+          'ser independente da distância de observação',
+          'exigir uma lente convergente',
+        ],
+        explanation: 'Em Fresnel, o termo quadrático de fase na distância importa; Fraunhofer é o limite de campo distante com frente de onda plana.',
+      }, {
+        type: 'tf',
+        statement: 'O número de zonas de Fresnel que cabem na abertura cresce quando a distância de observação diminui.',
+        answer: true,
+        explanation: '$N \\approx a^2/(\\lambda z)$: reduzindo $z$, mais zonas contribuem.',
+      }],
     },
     {
       id: 'fis-ondas-e-optica-fisica-redes-de-difracao',
@@ -163,6 +278,21 @@ export default {
           statement: `Uma rede tem $N = ${n}$ fendas iluminadas e opera na ordem $m = ${m}$. Calcule o poder resolvente $R$.`,
           value: m * n,
           explanation: `$R = mN = ${m} \\cdot ${n} = ${m * n}$.`,
+        }, {
+          type: 'numeric',
+          statement: `Se a rede operasse na ordem dobrada ($m = ${2 * m}$), com as mesmas ${n} fendas iluminadas, qual seria o poder resolvente?`,
+          value: 2 * m * n,
+          explanation: `$R = ${2 * m} \\cdot ${n} = ${2 * m * n}$.`,
+        }, {
+          type: 'mc',
+          statement: 'Em uma rede de difração, os máximos principais de ordem $m$ ocorrem quando:',
+          correct: 'a diferença de caminho entre fendas vizinhas é $m\\lambda$',
+          wrong: [
+            'as fendas interferem destrutivamente',
+            'a luz é polarizada circularmente',
+            'a largura da fenda é maior que $\\lambda$',
+          ],
+          explanation: 'As contribuições de todas as fendas se somam em fase quando $d\\sin\\theta = m\\lambda$.',
         }];
       },
     },
@@ -185,6 +315,21 @@ export default {
           statement: `Um fóton tem comprimento de onda $\\lambda = ${lambda}$ nm. Com $hc = 1240$ eV nm, calcule sua energia em eV.`,
           value: e,
           explanation: `$E = \\frac{hc}{\\lambda} = \\frac{1240}{${lambda}} = ${e}$ eV.`,
+        }, {
+          type: 'numeric',
+          statement: 'Um fóton tem energia $E = 2$ eV. Com $hc = 1240$ eV nm, calcule seu comprimento de onda em nm.',
+          value: 620,
+          explanation: `$\\lambda = \\frac{hc}{E} = \\frac{1240}{2} = 620$ nm.`,
+        }, {
+          type: 'mc',
+          statement: 'A inversão de população é necessária para o laser porque:',
+          correct: 'garante ganho óptico: há mais emissão estimulada do que absorção',
+          wrong: [
+            'aumenta a energia de ponto zero da cavidade',
+            'reduz o índice de refração a zero',
+            'é exigida pela primeira lei da termodinâmica',
+          ],
+          explanation: 'Com mais átomos no nível superior, a emissão estimulada supera a absorção e a luz é amplificada.',
         }];
       },
     },
@@ -200,6 +345,27 @@ export default {
         ['Divergência do feixe', 'abertura angular inversamente proporcional à cintura', 'abertura angular proporcional à cintura'],
       ],
       formulas: ['$\\theta \\approx \\frac{\\lambda}{\\pi w_0}$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'Se a cintura de um feixe gaussiano dobra, por qual fator a divergência angular $\\theta \\approx \\lambda/(\\pi w_0)$ se multiplica?',
+        value: 0.5,
+        explanation: '$\\theta \\propto 1/w_0$: dobrando $w_0$, a divergência cai pela metade.',
+      }, {
+        type: 'mc',
+        statement: 'A divergência de um feixe gaussiano é:',
+        correct: 'inversamente proporcional à cintura',
+        wrong: [
+          'proporcional à cintura',
+          'independente da cintura',
+          'função apenas da potência do feixe',
+        ],
+        explanation: '$\\theta \\approx \\lambda/(\\pi w_0)$: feixe mais estreito no foco diverge mais rapidamente.',
+      }, {
+        type: 'tf',
+        statement: 'O perfil de intensidade de um feixe gaussiano é máximo no eixo e decai radialmente.',
+        answer: true,
+        explanation: '$I(r) = I_0 e^{-2r^2/w^2}$: máximo no eixo e queda gaussiana com a distância radial.',
+      }],
     },
     {
       id: 'fis-ondas-e-optica-fisica-interferometros',
@@ -221,6 +387,17 @@ export default {
           statement: `No interferômetro de Michelson, um espelho se desloca $d = ${d}$ nm com $\\lambda = 500$ nm. Quantas franjas passam por um ponto fixo?`,
           value: k,
           explanation: `$N = \\frac{2d}{\\lambda} = \\frac{2 \\cdot ${d}}{500} = ${k}$ franjas.`,
+        }, {
+          type: 'numeric',
+          statement: `Se o deslocamento do espelho fosse o dobro ($d = ${2 * d}$ nm), quantas franjas passariam pelo ponto fixo?`,
+          value: 2 * k,
+          explanation: `$N$ é proporcional a $d$: $2 \\cdot ${k} = ${2 * k}$ franjas.`,
+        }, {
+          type: 'mc',
+          statement: 'No interferômetro de Michelson, deslocar o espelho de uma distância $d$ altera a diferença de caminho em:',
+          correct: '$2d$, pois a luz percorre o braço duas vezes',
+          wrong: ['$d$', '$d/2$', '$4d$'],
+          explanation: 'A ida e a volta no braço somam $2d$ de caminho adicional para cada franja.',
         }];
       },
     },
@@ -232,7 +409,7 @@ export default {
       prerequisites: ['fis-ondas-e-optica-fisica-interferometros'],
       concepts: [
         ['Velocidade de grupo', 'velocidade do envelope do pacote de ondas', 'velocidade de cada frente de onda individual'],
-        ['Dispersão', 'dependência da velocidade de fase com o número de onda', 'variação da amplitude da onda com a distância'],
+        ['Dispersão de ondas', 'dependência da velocidade de fase com o número de onda', 'variação da amplitude da onda com a distância'],
         ['Relação de dispersão', 'relação entre frequência angular e número de onda para o meio', 'relação entre intensidade e polarização da onda'],
       ],
       formulas: ['$v_g = \\frac{d\\omega}{dk}$', '$v_g = v_f - \\lambda \\frac{dv_f}{d\\lambda}$'],
@@ -244,6 +421,21 @@ export default {
           statement: `Um meio tem relação de dispersão $\\omega = ${a} k^2$ em unidades do SI. Calcule a velocidade de grupo em $k = ${k}$ m⁻¹.`,
           value: 2 * a * k,
           explanation: `$v_g = \\frac{d\\omega}{dk} = 2 \\cdot ${a} \\cdot k = ${2 * a} \\cdot ${k} = ${2 * a * k}$ m/s.`,
+        }, {
+          type: 'numeric',
+          statement: `Ainda com $\\omega = ${a} k^2$, calcule a velocidade de fase $v_f = \\omega/k$ em $k = ${k}$ m⁻¹, em m/s.`,
+          value: a * k,
+          explanation: `$v_f = \\frac{\\omega}{k} = ${a} k = ${a} \\cdot ${k} = ${a * k}$ m/s.`,
+        }, {
+          type: 'mc',
+          statement: 'Em um meio dispersivo, a velocidade de grupo:',
+          correct: 'é a velocidade do envelope e pode diferir da velocidade de fase',
+          wrong: [
+            'é sempre igual à velocidade de fase',
+            'é sempre maior que $c$',
+            'não tem relação com a relação de dispersão',
+          ],
+          explanation: '$v_g = d\\omega/dk$ descreve o pacote de ondas; $v_f = \\omega/k$ descreve cada frente. Elas coincidem só sem dispersão.',
         }];
       },
     },
@@ -259,6 +451,30 @@ export default {
         ['Efeito Kerr', 'índice de refração dependente da intensidade', 'ganho de energia da luz proporcional à distância percorrida'],
       ],
       formulas: ['$P = \\varepsilon_0(\\chi^{(1)} E + \\chi^{(2)} E^2 + \\chi^{(3)} E^3 + \\dots)$', '$n = n_0 + n_2 I$'],
+      apps: ({ randint }) => {
+        const f = randint(100, 400);
+        return [{
+          type: 'numeric',
+          statement: `Um laser fundamental opera a $${f}$ THz e gera o segundo harmônico em um cristal não linear. Calcule a frequência do segundo harmônico em THz.`,
+          value: 2 * f,
+          explanation: `A geração de segundo harmônico dobra a frequência: $2 \\cdot ${f} = ${2 * f}$ THz.`,
+        }, {
+          type: 'mc',
+          statement: 'A geração de segundo harmônico exige:',
+          correct: 'meio com $\\chi^{(2)}$ não nulo, isto é, sem simetria de inversão',
+          wrong: [
+            'meio centrossimétrico',
+            'vácuo perfeito',
+            'meio estritamente linear',
+          ],
+          explanation: 'Em meios com simetria de inversão, $\\chi^{(2)} = 0$; cristais não centrossimétricos permitem o termo quadrático.',
+        }, {
+          type: 'tf',
+          statement: 'No efeito Kerr, o índice de refração depende da intensidade da luz.',
+          answer: true,
+          explanation: '$n = n_0 + n_2 I$: a resposta $\\chi^{(3)}$ modifica o índice conforme a intensidade.',
+        }];
+      },
     },
     {
       id: 'fis-ondas-e-optica-fisica-espalhamento-de-luz',
@@ -279,6 +495,21 @@ export default {
           statement: `O comprimento de onda da luz espalhada por Rayleigh é multiplicado por ${m}. Por qual fator a intensidade espalhada se multiplica?`,
           value: `1/${m ** 4}`,
           explanation: `Como $I \\propto \\lambda^{-4}$, multiplicar $\\lambda$ por ${m} divide a intensidade por $${m}^4 = ${m ** 4}$.`,
+        }, {
+          type: 'numeric',
+          statement: 'Se o comprimento de onda dobrar, por qual fator a intensidade espalhada por Rayleigh é dividida?',
+          value: 16,
+          explanation: '$I \\propto \\lambda^{-4}$: dobrando $\\lambda$, o fator é $2^4 = 16$.',
+        }, {
+          type: 'mc',
+          statement: 'O espalhamento Raman se distingue do Rayleigh por:',
+          correct: 'ser inelástico, com deslocamento de frequência pelos modos moleculares',
+          wrong: [
+            'ser elástico, sem mudança de frequência',
+            'não depender da molécula espalhadora',
+            'ocorrer apenas no vácuo',
+          ],
+          explanation: 'No Raman, o fóton troca energia com modos vibracionais ou rotacionais: a luz espalhada muda de frequência.',
         }];
       },
     },
@@ -294,6 +525,27 @@ export default {
         ['Função de transferência óptica', 'resposta do sistema óptico em frequência espacial', 'amplitude da luz transmitida pela lente'],
       ],
       formulas: ['$U_f(u,v) \\propto \\int U(x,y) e^{-i 2\\pi (ux + vy)} dx\\,dy$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'A transformada de Fourier de uma abertura quadrada de lado $a$ tem o primeiro zero em $u = 1/a$. Para $a = 2$ mm, calcule esse zero em mm⁻¹.',
+        value: 0.5,
+        explanation: '$u_0 = \\frac{1}{a} = \\frac{1}{2} = 0{,}5$ mm⁻¹.',
+      }, {
+        type: 'mc',
+        statement: 'No plano focal de uma lente, obtém-se:',
+        correct: 'a transformada de Fourier do campo na abertura',
+        wrong: [
+          'a imagem geométrica exata da abertura',
+          'a polarização da luz',
+          'o espectro temporal do pulso',
+        ],
+        explanation: 'A lente faz exatamente a transformada de Fourier óptica: cada ponto do plano focal corresponde a uma frequência espacial da abertura.',
+      }, {
+        type: 'tf',
+        statement: 'Bloquear o máximo central no plano de Fourier remove as frequências espaciais baixas.',
+        answer: true,
+        explanation: 'O máximo central corresponde às baixas frequências espaciais (componentes de variação lenta); bloqueá-lo dá filtragem passa-alta.',
+      }],
     },
   ],
 };

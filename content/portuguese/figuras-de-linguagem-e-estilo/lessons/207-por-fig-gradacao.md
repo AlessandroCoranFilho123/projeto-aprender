@@ -15,6 +15,6 @@ Este tema estuda os recursos expressivos que desviam do uso literal e produzem e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Gradação, qual afirmação está correta?
+**Pergunta:** Em "Ficou surpreso, depois indignado, por fim furioso", ocorre:
 
-**Resolução:** Gradação: sequência de termos que aumentam ou diminuem em intensidade.
+**Resolução:** A gradação encadeia termos em intensidade crescente, culminando no clímax.

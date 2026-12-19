@@ -15,6 +15,6 @@ Este tema conecta a leitura comparada de literaturas às teorias e práticas da 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Recepção comparada, qual afirmação está correta?
+**Pergunta:** Comparar como um romance brasileiro foi lido no Brasil e na Argentina é fazer...
 
-**Resolução:** Recepção comparada: estudo de como obras são lidas em diferentes contextos nacionais.
+**Resolução:** A recepção comparada estuda leituras de uma obra em contextos nacionais diferentes, com seus cânones e instituições.

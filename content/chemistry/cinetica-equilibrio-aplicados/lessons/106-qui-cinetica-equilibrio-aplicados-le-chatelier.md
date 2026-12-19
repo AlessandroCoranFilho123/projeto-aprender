@@ -16,6 +16,6 @@ Este tema aplica a cinética e o equilíbrio a situações concretas e a cálcul
 
 ### Exemplo
 
-**Pergunta:** Em relação a Princípio de Le Chatelier, qual afirmação está correta?
+**Pergunta:** Na síntese da amônia (exotérmica), aumentar a temperatura desloca o equilíbrio para...
 
-**Resolução:** Princípio de Le Chatelier: o sistema desloca para minimizar a perturbação imposta.
+**Resolução:** Le Chatelier: o sistema absorve calor indo no sentido endotérmico, que é o inverso (decomposição da amônia).

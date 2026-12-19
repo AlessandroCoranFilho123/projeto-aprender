@@ -17,6 +17,6 @@ Este tema consolida a linguagem da química orgânica, das cadeias às reações
 
 ### Exemplo
 
-**Pergunta:** Em relação a Isomeria de cadeia, qual afirmação está correta?
+**Pergunta:** Etanol e éter dimetílico (ambos C2H6O) são isômeros de...
 
-**Resolução:** Isomeria de cadeia: mesma fórmula molecular, cadeia diferente, como n-butano e isobutano.
+**Resolução:** Mesma fórmula molecular, mas funções diferentes (álcool e éter): isomeria funcional.

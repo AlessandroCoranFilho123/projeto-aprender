@@ -15,6 +15,6 @@ Este tema estuda como localizar informações, inferir sentidos, reconhecer inte
 
 ### Exemplo
 
-**Pergunta:** Em relação a Referência anafórica, qual afirmação está correta?
+**Pergunta:** Em "Comprei os ingressos. Entreguei-____ ao meu irmão", a lacuna se preenche com:
 
-**Resolução:** Referência anafórica: retomada de termo anterior por pronome ou outro recurso.
+**Resolução:** O objeto direto é retomado pelo pronome "os"; como "ao meu irmão" já expressa o destinatário, "lhe" seria redundante.

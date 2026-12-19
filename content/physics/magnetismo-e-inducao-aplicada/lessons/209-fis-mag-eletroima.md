@@ -20,6 +20,6 @@ Campos magnéticos vêm de ímãs e correntes; a indução transforma movimento 
 
 ### Exemplo
 
-**Pergunta:** Em um eletroímã, desligar a corrente elimina praticamente o campo magnético.
+**Pergunta:** Em um eletroímã, a corrente é multiplicada por 3 e a densidade de espiras por 4. Por qual fator o campo magnético se multiplica? (responda apenas com o número)
 
-**Resolução:** Sem corrente não há campo gerado pela bobina; o núcleo de ferro pode reter magnetismo residual, mas ele é pequeno.
+**Resolução:** B = μ₀ n i é proporcional ao produto n·i: fator = 3·4 = 12. Resposta: 12.

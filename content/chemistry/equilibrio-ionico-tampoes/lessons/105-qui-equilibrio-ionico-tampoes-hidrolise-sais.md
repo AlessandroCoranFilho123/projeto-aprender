@@ -16,6 +16,6 @@ Este tema aprofunda o comportamento ácido-base em solução e os métodos de me
 
 ### Exemplo
 
-**Pergunta:** Em relação a Sal de ácido forte e base forte, qual afirmação está correta?
+**Pergunta:** Uma solução de NH4Cl tem caráter...
 
-**Resolução:** Sal de ácido forte e base forte: solução neutra, como NaCl.
+**Resolução:** O NH4+ é ácido conjugado de base fraca e doa H+ à água; o Cl- é base conjugada de ácido forte e não hidrolisa.

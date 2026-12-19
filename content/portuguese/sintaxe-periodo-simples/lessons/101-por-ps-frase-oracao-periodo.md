@@ -15,6 +15,6 @@ Este tema estuda como se organizam os termos da oração, identificando funçõe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Frase, qual afirmação está correta?
+**Pergunta:** Em "Socorro!" e "O menino correu", o que distingue os dois enunciados?
 
-**Resolução:** Frase: enunciado com sentido completo que pode ou não conter verbo.
+**Resolução:** Frase é enunciado com sentido completo, com ou sem verbo; a oração se organiza em torno de um verbo.

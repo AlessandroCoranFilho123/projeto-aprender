@@ -16,6 +16,6 @@ Este tema conecta a síntese e a estrutura macromolecular às propriedades térm
 
 ### Exemplo
 
-**Pergunta:** Em relação a Cromatografia de exclusão por tamanho, qual afirmação está correta?
+**Pergunta:** Qual técnica determina a distribuição de massas molares de um polímero?
 
-**Resolução:** Cromatografia de exclusão por tamanho: separa por volume hidrodinâmico e determina a distribuição de massas molares.
+**Resolução:** A SEC separa as cadeias por volume hidrodinâmico, e o detector (índice de refração, viscosimétrico, multiângulo) permite obter Mn, Mw e o índice de polidispersão. DSC e TGA medem transições e perda de massa; IV mostra grupos funcionais.

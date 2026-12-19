@@ -15,6 +15,6 @@ Este tema estuda os sons da fala e o modo como o português os organiza em fonem
 
 ### Exemplo
 
-**Pergunta:** Em relação a Aparelho fonador, qual afirmação está correta?
+**Pergunta:** Em "saia" e "zebra", o que essencialmente distingue o [s] inicial do [z]?
 
-**Resolução:** Aparelho fonador: conjunto de órgãos que produzem a corrente de ar e a moldam em sons da fala.
+**Resolução:** [s] e [z] são fricativas alveolares que diferem pela sonoridade: [s] é surda e [z] é sonora.

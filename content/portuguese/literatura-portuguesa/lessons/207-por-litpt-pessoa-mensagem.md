@@ -15,6 +15,6 @@ Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Mensagem, qual afirmação está correta?
+**Pergunta:** Mensagem, de Pessoa, é:
 
-**Resolução:** Mensagem: única obra de Pessoa publicada em livro, composta de poemas sobre a história de Portugal.
+**Resolução:** Publicada em 1934, reúne poemas sobre figuras e mitos portugueses.

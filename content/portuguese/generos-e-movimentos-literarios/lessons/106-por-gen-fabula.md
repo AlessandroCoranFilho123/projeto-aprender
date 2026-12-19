@@ -15,6 +15,6 @@ Este tema estuda a classificação dos textos literários em gêneros e os conce
 
 ### Exemplo
 
-**Pergunta:** Em relação a Fábula, qual afirmação está correta?
+**Pergunta:** "A raposa e as uvas" é fábula porque:
 
-**Resolução:** Fábula: narrativa curta com animais ou seres personificados e lição moral.
+**Resolução:** A fábula é narrativa curta com seres personificados e moralidade final.

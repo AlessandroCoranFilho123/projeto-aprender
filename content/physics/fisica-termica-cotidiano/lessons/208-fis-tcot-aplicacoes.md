@@ -10,7 +10,7 @@ Mudanças de estado, umidade, geladeira e motores mostram a termodinâmica em si
 ### Conceitos essenciais
 
 - **Cozimento em panela de pressão** — a pressão maior eleva a temperatura de ebulição e acelera a cocção.
-- **Sensação térmica** — depende de vento, umidade e radiação, não só da temperatura do ar.
+- **Sensação térmica corporal** — depende de vento, umidade e radiação, não apenas da temperatura medida pelo termômetro.
 - **Climatização** — o ar-condicionado retira calor e umidade do ambiente interno.
 - **Coleta de energia solar** — painéis absorvem radiação e a convertem em calor ou eletricidade.
 

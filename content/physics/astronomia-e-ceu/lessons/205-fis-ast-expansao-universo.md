@@ -20,6 +20,6 @@ Da esfera celeste às galáxias distantes, a astronomia aplica gravitação, óp
 
 ### Exemplo
 
-**Pergunta:** O desvio para o vermelho de galáxias distantes é evidência da expansão do universo.
+**Pergunta:** Uma galáxia está a 100 Mpc da Terra. Com H₀ = 70 km/s/Mpc, qual é a velocidade de afastamento, em km/s? (responda apenas com o número)
 
-**Resolução:** O alongamento dos comprimentos de onda indica afastamento crescente com a distância, conforme a lei de Hubble.
+**Resolução:** v = H₀·d = 70·100 = 7000 km/s. Resposta: 7000.

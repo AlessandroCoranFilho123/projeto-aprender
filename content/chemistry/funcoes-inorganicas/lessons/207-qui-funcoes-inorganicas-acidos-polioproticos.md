@@ -16,6 +16,6 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Hidrogênios ionizáveis, qual afirmação está correta?
+**Pergunta:** Quantos hidrogênios ionizáveis tem o H3PO4?
 
-**Resolução:** Hidrogênios ionizáveis: só os H ligados a oxigênio em oxiácidos e o H de hidrácidos podem se ionizar.
+**Resolução:** Os três hidrogênios estão ligados a oxigênio, portanto podem se ionizar em etapas; a fórmula tem apenas 3 H.

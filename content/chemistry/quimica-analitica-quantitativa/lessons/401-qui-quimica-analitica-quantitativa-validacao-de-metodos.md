@@ -21,6 +21,6 @@ Este tema percorre a base universitária da análise quantitativa, do plano de a
 
 ### Exemplo
 
-**Pergunta:** Em relação a Exatidão, qual afirmação está correta?
+**Pergunta:** Um método tem desvio padrão do branco σ = 1 e sensibilidade S = 10 (unidade de resposta por unidade de concentração). Qual é o limite de detecção LD = 3,3σ/S? (responda apenas com o número)
 
-**Resolução:** Exatidão: grau de concordância entre o resultado e o valor de referência.
+**Resolução:** LD = 3,3 × 1 / 10 = 0,33 (unidade de concentração). Resposta: 0,33.

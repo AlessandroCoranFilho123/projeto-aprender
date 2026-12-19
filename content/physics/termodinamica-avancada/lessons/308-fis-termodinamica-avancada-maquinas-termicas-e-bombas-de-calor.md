@@ -9,8 +9,8 @@ Este tema aprofunda a termodinâmica clássica com potenciais, relações formai
 
 ### Conceitos essenciais
 
-- **Máquina térmica** — dispositivo que converte parte do calor da fonte quente em trabalho.
-- **Bomba de calor** — dispositivo que transporta calor da fonte fria para a quente consumindo trabalho.
+- **Máquina térmica cíclica** — dispositivo que opera em ciclos convertendo parte do calor da fonte quente em trabalho.
+- **Bomba de calor por compressão** — dispositivo que transporta calor da fonte fria para a quente consumindo trabalho de compressão.
 - **Coeficiente de desempenho** — razão entre o calor útil transferido e o trabalho consumido.
 
 ### Fórmulas e propriedades

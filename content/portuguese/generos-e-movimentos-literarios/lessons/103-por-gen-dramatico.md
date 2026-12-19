@@ -15,6 +15,6 @@ Este tema estuda a classificação dos textos literários em gêneros e os conce
 
 ### Exemplo
 
-**Pergunta:** Em relação a Gênero dramático, qual afirmação está correta?
+**Pergunta:** Em uma peça teatral, a indicação "(Entra, chorando, pela porta da esquerda)" é:
 
-**Resolução:** Gênero dramático: gênero destinado à representação teatral, com diálogos e ação cênica.
+**Resolução:** Rubricas orientam a encenação e não são ditas pelos personagens.

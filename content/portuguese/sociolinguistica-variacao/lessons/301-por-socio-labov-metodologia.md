@@ -15,6 +15,6 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Amostra estratificada, qual afirmação está correta?
+**Pergunta:** Ao estudar o /r/ final, o pesquisador equilibra a amostra por sexo, idade e escolaridade. Essa escolha caracteriza...
 
-**Resolução:** Amostra estratificada: seleção de informantes por variáveis sociais para representar uma comunidade.
+**Resolução:** A estratificação garante que as variáveis sociais estejam representadas, permitindo comparar seus efeitos na análise multivariada.

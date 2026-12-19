@@ -16,6 +16,6 @@ Este tema conecta a química das biomoléculas às vias metabólicas e aos mecan
 
 ### Exemplo
 
-**Pergunta:** Em relação a Receptor de membrana, qual afirmação está correta?
+**Pergunta:** Como a toxina da cólera altera a sinalização por proteína Gs?
 
-**Resolução:** Receptor de membrana: proteína que reconhece o ligante e inicia a transdução.
+**Resolução:** A toxina ADP-ribosila a subunidade alfa de Gs, inibindo sua atividade GTPásica; Gs permanece ativa e a adenilil ciclase produz cAMP contínuo, levando à diarreia secretória.

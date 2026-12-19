@@ -15,6 +15,6 @@ Este tema ensina a reconhecer, representar e balancear reações químicas corre
 
 ### Exemplo
 
-**Pergunta:** Em relação a Balanceamento algébrico, qual afirmação está correta?
+**Pergunta:** Na equação a C2H8 + b O2 -> c CO2 + d H2O, balanceada com os menores inteiros e a = 1, qual é o valor de b? (responda apenas com o número)
 
-**Resolução:** Balanceamento algébrico: atribuem-se incógnitas aos coeficientes e resolvem-se equações de conservação.
+**Resolução:** Com a = 1: c = 2 e d = 4 (8 H). O oxigênio: 2b = 2c + d = 4 + 4, logo b = 4. Resposta: 4.

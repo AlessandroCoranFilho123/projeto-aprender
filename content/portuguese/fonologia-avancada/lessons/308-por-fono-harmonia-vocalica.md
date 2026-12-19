@@ -15,6 +15,6 @@ Este tema conecta a fonologia clássica aos modelos formais contemporâneos e ao
 
 ### Exemplo
 
-**Pergunta:** Em relação a Harmonia vocálica, qual afirmação está correta?
+**Pergunta:** No turco, o plural é "-ler" após vogais anteriores e "-lar" após posteriores. Isso ilustra...
 
-**Resolução:** Harmonia vocálica: assimilação à distância em que vogais da palavra se conformam a um traço.
+**Resolução:** As vogais do sufixo copiam a anterioridade/posterioridade da raiz: o traço se espalha à distância no domínio da palavra.

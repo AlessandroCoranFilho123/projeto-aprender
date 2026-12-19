@@ -9,12 +9,12 @@ Este tema estuda o significado das palavras e dos enunciados e o modo como o con
 
 ### Conceitos essenciais
 
-- **Paráfrase** — relação de equivalência de sentido entre enunciados.
+- **Paráfrase (equivalência de sentido)** — relação de equivalência de sentido entre enunciados.
 - **Contradição** — relação em que dois enunciados não podem ser verdadeiros ao mesmo tempo.
 - **Acarretamento** — relação em que a verdade de um enunciado garante a de outro.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Paráfrase, qual afirmação está correta?
+**Pergunta:** Os enunciados "O cachorro correu" e "O cão correu" mantêm relação de:
 
-**Resolução:** Paráfrase: relação de equivalência de sentido entre enunciados.
+**Resolução:** "Cachorro" e "cão" são sinônimos no contexto, e os enunciados dizem o mesmo.

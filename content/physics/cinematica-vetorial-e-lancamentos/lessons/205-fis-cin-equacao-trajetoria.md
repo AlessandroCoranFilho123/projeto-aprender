@@ -19,6 +19,6 @@ Cinemática vetorial descreve o movimento com vetores; lançamentos combinam mov
 
 ### Exemplo
 
-**Pergunta:** Ao eliminar o tempo das equações de um lançamento oblíquo, sem resistência do ar, a trajetória resultante é:
+**Pergunta:** Um projétil é lançado horizontalmente de 125 m de altura com 20 m/s. Sua trajetória obedece a y = h - gx²/(2v₀²). Com g = 10 m/s², qual é a altura y, em metros, quando x = 40 m? (responda apenas com o número)
 
-**Resolução:** x(t) é linear e y(t) é quadrático em t; ao eliminar t, y é uma função quadrática de x com coeficiente negativo, ou seja, uma parábola de concavidade para baixo.
+**Resolução:** y = 125 - 10·40²/(2·20²) = 125 - 16000/800 = 125 - 20 = 105 m. Resposta: 105.

@@ -1,4 +1,4 @@
-export default {
+const spec = {
   discipline: 'portuguese',
   subject: 'literatura-portuguesa',
   orderIndex: 20,
@@ -138,7 +138,7 @@ export default {
       order: 205,
       prerequisites: ['por-litpt-saramago'],
       concepts: [
-        ['Epopeia', 'poema narrativo longo que celebra feitos heroicos de um povo', 'soneto breve de tema amoroso'],
+        ['Epopeia camoniana', 'poema narrativo longo que celebra feitos heroicos de um povo', 'soneto breve de tema amoroso'],
         ['Proposição', 'parte inicial da epopeia que anuncia o assunto e os heróis', 'conclusão em que se propõe um novo tema'],
         ['Adamastor', 'figura gigantesca que representa as forças da natureza e os perigos do mar', 'personagem histórica que comandou a frota de Cabral'],
       ],
@@ -181,3 +181,224 @@ export default {
     },
   ],
 };
+
+const APPS = {
+  'por-litpt-gil-vicente': [
+    {
+      type: 'mc',
+      statement: 'Qual destas obras é de Gil Vicente?',
+      correct: 'Auto da Barca do Inferno',
+      wrong: ['Os Lusíadas', 'Os Maias', 'Mensagem'],
+      explanation: 'O Auto da Barca do Inferno é um auto vicentino; as outras obras são de Camões, Eça e Pessoa.',
+    },
+    {
+      type: 'tf',
+      statement: 'Gil Vicente foi dramaturgo português do início do século XVI, autor de autos e farsas.',
+      answer: true,
+      explanation: 'Sua produção teatral inclui autos de caráter religioso, moral ou alegórico e farsas cômicas e satíricas.',
+    },
+  ],
+  'por-litpt-camoes': [
+    {
+      type: 'mc',
+      statement: 'Os Lusíadas, de Camões, é:',
+      correct: 'uma epopeia que celebra a expansão portuguesa em torno da viagem de Vasco da Gama',
+      wrong: ['um romance modernista sobre a seca no Nordeste', 'uma peça vicentina sobre barcas', 'um tratado de sintaxe latina'],
+      explanation: 'A epopeia camoniana narrativa a viagem de Vasco da Gama e a história de Portugal.',
+    },
+    {
+      type: 'tf',
+      statement: 'As Rimas reúnem a produção lírica de Camões, com sonetos, canções e elegias.',
+      answer: true,
+      explanation: 'Além da epopeia, Camões produziu vasta lírica reunida nas Rimas.',
+    },
+  ],
+  'por-litpt-bocage': [
+    {
+      type: 'mc',
+      statement: 'Bocage é conhecido por:',
+      correct: 'sonetos e sátiras, na poesia portuguesa do século XVIII',
+      wrong: ['romances angolanos do pós-independência', 'autos religiosos do século XVI', 'heterônimos clássicos do século XX'],
+      explanation: 'Bocage foi poeta neoclássico do século XVIII, com sonetos líricos e sátiras mordazes.',
+    },
+    {
+      type: 'tf',
+      statement: 'A poesia satírica de Bocage critica costumes e pessoas por meio do humor e da ironia.',
+      answer: true,
+      explanation: 'A sátira é produção que critica costumes e pessoas por meio do humor e da ironia.',
+    },
+  ],
+  'por-litpt-eca': [
+    {
+      type: 'mc',
+      statement: 'Os Maias, de Eça de Queirós, retrata:',
+      correct: 'a decadência da aristocracia portuguesa, em perspectiva realista',
+      wrong: ['a expansão marítima do século XVI', 'a guerra de libertação de Angola', 'a vida pastoral dos heterônimos'],
+      explanation: 'O romance acompanha a família Maia e critica os costumes da alta sociedade lisboeta.',
+    },
+    {
+      type: 'tf',
+      statement: 'O realismo português busca retratar a sociedade com crítica e observação, como na obra de Eça.',
+      answer: true,
+      explanation: 'O realismo se opõe ao idealismo romântico, com observação crítica dos costumes.',
+    },
+  ],
+  'por-litpt-fernando-pessoa': [
+    {
+      type: 'mc',
+      statement: 'Os heterônimos de Fernando Pessoa são:',
+      correct: 'personalidades poéticas com estilo próprio, como Caeiro, Reis e Campos',
+      wrong: ['apenas pseudônimos sem estilo próprio', 'autores do século XIX que ele imitava', 'personagens de seus romances'],
+      explanation: 'Cada heterônimo tem biografia e estilo próprios, distintos de um simples pseudônimo.',
+    },
+    {
+      type: 'tf',
+      statement: 'O ortônimo é o próprio Fernando Pessoa, que assina alguns poemas com seu nome.',
+      answer: true,
+      explanation: 'Ortônimo é o autor real, em oposição às personalidades criadas por ele.',
+    },
+  ],
+  'por-litpt-florbela': [
+    {
+      type: 'mc',
+      statement: 'A poesia de Florbela Espanca é marcada por:',
+      correct: 'intimismo, com amor, saudade e desilusão em sonetos',
+      wrong: ['epopeia histórica coletiva', 'sátira de costumes do século XVIII', 'prosa de viagem romântica'],
+      explanation: 'A poesia intimista expõe sentimentos pessoais, marca da obra florbeliana.',
+    },
+    {
+      type: 'tf',
+      statement: 'Livro de Mágoas, de 1919, é obra de Florbela Espanca.',
+      answer: true,
+      explanation: 'É o primeiro livro da poetisa, que também usa com frequência a forma do soneto.',
+    },
+  ],
+  'por-litpt-alberto-caeiro': [
+    {
+      type: 'mc',
+      statement: 'Alberto Caeiro é apresentado como:',
+      correct: 'o mestre dos demais heterônimos, com olhar simples sobre a natureza',
+      wrong: ['heterônimo classicista que escreve odes em latim', 'semi-heterônimo autor do Livro do Desassossego', 'dramaturgo do século XVI'],
+      explanation: 'No mundo heteronímico pessoano, Caeiro é o mestre de Reis e Campos.',
+    },
+    {
+      type: 'tf',
+      statement: 'O Guardador de Rebanhos é obra de Caeiro, com poemas de olhar simples sobre a natureza.',
+      answer: true,
+      explanation: 'A simplicidade sensorial é a marca do heterônimo bucólico.',
+    },
+  ],
+  'por-litpt-ricardo-reis': [
+    {
+      type: 'mc',
+      statement: 'Ricardo Reis cultiva:',
+      correct: 'odes de métrica horaciana, em estilo classicista',
+      wrong: ['futurismo e manifesto antropofágico', 'prosa de viagens romântica', 'teatro de moralidade'],
+      explanation: 'Reis escreve odes clássicas, inspiradas em Horácio, com disciplina métrica.',
+    },
+    {
+      type: 'tf',
+      statement: 'O neoclassicismo valoriza formas e temas da Antiguidade clássica, como nas odes de Reis.',
+      answer: true,
+      explanation: 'A retomada de modelos greco-latinos define a estética neoclássica.',
+    },
+  ],
+  'por-litpt-bernardo-soares': [
+    {
+      type: 'mc',
+      statement: 'O Livro do Desassossego é atribuído a:',
+      correct: 'Bernardo Soares, semi-heterônimo de Pessoa',
+      wrong: ['Ricardo Reis, heterônimo classicista', 'Álvaro de Campos, heterônimo futurista', 'Alberto Caeiro, poeta da natureza'],
+      explanation: 'Soares tem estilo próximo ao de Pessoa, mas identidade própria, sendo por isso semi-heterônimo.',
+    },
+    {
+      type: 'tf',
+      statement: 'O Livro do Desassossego é uma obra em prosa fragmentária sobre tédio, sonho e vida urbana em Lisboa.',
+      answer: true,
+      explanation: 'A obra reúne fragmentos de diário e meditação, sem enredo romanesco.',
+    },
+  ],
+  'por-litpt-saramago': [
+    {
+      type: 'mc',
+      statement: 'O estilo de Saramago é marcado por:',
+      correct: 'longos períodos com pouca pontuação tradicional',
+      wrong: ['versos rimados de forma fixa', 'diálogos teatrais em latim', 'sonetos barrocos religiosos'],
+      explanation: 'Saramago usa períodos longos, com vírgulas em vez de muitos pontos e diálogos diluídos no texto.',
+    },
+    {
+      type: 'tf',
+      statement: 'Ensaio sobre a Cegueira, de Saramago, é uma alegoria sobre a fragilidade social, e o autor recebeu o Nobel de 1998.',
+      answer: true,
+      explanation: 'A cegueira coletiva expõe a fragilidade da organização social; Saramago foi Nobel de Literatura em 1998.',
+    },
+  ],
+  'por-litpt-camoes-epopeia': [
+    {
+      type: 'mc',
+      statement: 'A proposição de Os Lusíadas:',
+      correct: 'anuncia o assunto e os heróis, no início do poema',
+      wrong: ['encerra o poema com uma conclusão moral', 'é a parte em que o Adamastor aparece', 'é o episódio do Velho do Restelo'],
+      explanation: 'A proposição é a parte inicial que apresenta o tema, os heróis e o propósito da epopeia.',
+    },
+    {
+      type: 'tf',
+      statement: 'O Adamastor representa as forças da natureza e os perigos do mar, no episódio do Gigante.',
+      answer: true,
+      explanation: 'O episódio alegoriza os riscos da navegação e a hostilidade do oceano.',
+    },
+  ],
+  'por-litpt-garrett': [
+    {
+      type: 'mc',
+      statement: 'Viagens na Minha Terra é:',
+      correct: 'obra híbrida que mistura relato de viagem, ensaio e romance',
+      wrong: ['epopeia clássica em dez cantos', 'auto religioso do século XVI', 'peça sobre heterônimos'],
+      explanation: 'Garrett mistura gêneros no relato de sua viagem de Lisboa a Santarém, incluindo um romance.'
+    },
+    {
+      type: 'tf',
+      statement: 'O romantismo português do século XIX valoriza a subjetividade, a história nacional e a liberdade.',
+      answer: true,
+      explanation: 'São marcas do movimento, do qual Garrett foi nome central.',
+    },
+  ],
+  'por-litpt-pessoa-mensagem': [
+    {
+      type: 'mc',
+      statement: 'Mensagem, de Pessoa, é:',
+      correct: 'sua única obra publicada em livro, com poemas sobre a história de Portugal',
+      wrong: ['um romance picaresco espanhol', 'uma peça vicentina', 'um tratado de latim'],
+      explanation: 'Publicada em 1934, reúne poemas sobre figuras e mitos portugueses.',
+    },
+    {
+      type: 'tf',
+      statement: 'O sebastianismo é a crença messiânica ligada ao retorno de D. Sebastião.',
+      answer: true,
+      explanation: 'A crença, alimentada após a derrota de Alcácer Quibir, aparece na Mensagem.'
+    },
+  ],
+  'por-litpt-prosa-contemporanea': [
+    {
+      type: 'mc',
+      statement: 'Qual escritora portuguesa contemporânea tematiza memória e pós-colonialismo em seus romances?',
+      correct: 'Lídia Jorge',
+      wrong: ['Florbela Espanca', 'Noémia de Sousa', 'Cecília Meireles'],
+      explanation: 'Lídia Jorge é romancista portuguesa que aborda memória e o legado colonial; as demais são poetisas de outros contextos.',
+    },
+    {
+      type: 'tf',
+      statement: 'António Lobo Antunes é romancista português contemporâneo, autor de O Manual dos Inquisidores.',
+      answer: true,
+      explanation: 'Lobo Antunes integra a prosa portuguesa atual, marcada por memória e história recente.',
+    },
+  ],
+};
+
+for (const skill of spec.skills) {
+  const apps = APPS[skill.id];
+  if (!apps) throw new Error(`apps ausentes para ${skill.id}`);
+  skill.apps = apps;
+}
+
+export default spec;

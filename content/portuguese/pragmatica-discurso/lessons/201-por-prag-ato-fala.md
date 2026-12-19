@@ -9,12 +9,12 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 
 ### Conceitos essenciais
 
-- **Ato locucionário** — produção de um enunciado com conteúdo proposicional e forma linguística.
-- **Ato ilocucionário** — ação realizada ao dizer algo, como prometer, pedir ou afirmar.
+- **Ato locutório** — produção de um enunciado com conteúdo proposicional e forma linguística.
+- **Ato ilocutório** — ação realizada ao dizer algo, como prometer, pedir ou afirmar.
 - **Ato perlocucionário** — efeito produzido no interlocutor pela realização do ato de fala.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ato locucionário, qual afirmação está correta?
+**Pergunta:** Ao dizer "Prometo chegar cedo", o ato ilocucionário é a promessa; o ato perlocucionário seria...
 
-**Resolução:** Ato locucionário: produção de um enunciado com conteúdo proposicional e forma linguística.
+**Resolução:** Locução = dizer; ilocução = ação (prometer); perlocução = efeito produzido no ouvinte pela fala.

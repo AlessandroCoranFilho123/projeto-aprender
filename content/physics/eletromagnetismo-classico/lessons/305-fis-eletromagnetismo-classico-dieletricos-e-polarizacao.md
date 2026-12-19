@@ -20,6 +20,6 @@ Este tema consolida o eletromagnetismo clássico na forma vetorial e relativíst
 
 ### Exemplo
 
-**Pergunta:** Em relação a Polarização elétrica, qual afirmação está correta?
+**Pergunta:** Um capacitor plano tem área $A = 4$ m², separação $d = 1$ mm, dielétrico com $\varepsilon_r = 2$ e $\varepsilon_0 = 9 \times 10^{-12}$ F/m. Calcule $C = \varepsilon_0\varepsilon_r A/d$ em pF. (responda apenas com o número)
 
-**Resolução:** Polarização elétrica: momento de dipolo por unidade de volume em um dielétrico.
+**Resolução:** $C = \frac{9 \times 10^{-12} \cdot 2 \cdot 4}{10^{-3}} = 72000 \times 10^{-12}$ F $= 72000$ pF. Resposta: 72000.

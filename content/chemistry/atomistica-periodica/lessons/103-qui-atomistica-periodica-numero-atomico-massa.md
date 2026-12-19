@@ -9,8 +9,8 @@ Este tema conecta a estrutura do átomo à organização da tabela periódica e 
 
 ### Conceitos essenciais
 
-- **Número atômico** — número de prótons no núcleo, que identifica o elemento químico.
-- **Número de massa** — soma das partículas do núcleo: prótons mais nêutrons.
+- **Número atômico (Z)** — número de prótons no núcleo, que identifica o elemento químico.
+- **Número de massa (A)** — soma das partículas do núcleo: prótons mais nêutrons.
 - **Isótopos** — átomos do mesmo elemento com o mesmo número de prótons e diferentes números de nêutrons.
 - **Íon** — espécie com carga elétrica por ganho ou perda de elétrons.
 

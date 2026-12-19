@@ -9,13 +9,13 @@ Este tema percorre a base universitária da análise quantitativa, do plano de a
 
 ### Conceitos essenciais
 
-- **Indicador ácido-base** — ácido ou base fraca cujas formas protonada e desprotonada têm cores diferentes.
+- **Indicador ácido-base de viragem** — ácido ou base fraca cujas formas protonada e desprotonada têm cores diferentes.
 - **Zona de viragem** — intervalo de pH de aproximadamente $pK_a \pm 1$ em que a cor percebida muda.
 - **Escolha do indicador** — uso do indicador cuja zona de viragem contém o pH do ponto de equivalência.
 - **Fenolftaleína** — indicador incolor em meio ácido e rosa em meio básico, com viragem próxima de pH 8 a 10.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Indicador ácido-base, qual afirmação está correta?
+**Pergunta:** Na titulação de amônia com HCl, o pH de equivalência é ácido (≈ 5). Qual indicador é mais adequado?
 
-**Resolução:** Indicador ácido-base: ácido ou base fraca cujas formas protonada e desprotonada têm cores diferentes.
+**Resolução:** O sal formado (NH4Cl) hidrolisa gerando solução ácida; o indicador deve virar nessa faixa, como o vermelho de metila. Fenolftaleína e timolftaleína viram em meio básico.

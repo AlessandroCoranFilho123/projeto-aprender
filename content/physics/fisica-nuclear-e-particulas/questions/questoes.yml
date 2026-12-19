@@ -10,19 +10,42 @@ questions:
     explanation: "$N = A - Z = 14 - 7 = 7$."
 
   - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-fisica-nuclear-e-particulas-propriedades-do-nucleo]
+    statement: "O núcleo de hélio-4 tem energia de ligação de 28,3 MeV. Calcule a energia por núcleon $E_B/A$ em MeV (use $A = 4$). (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 7,075
+    explanation: "$E_B/A = \\frac{28{,}3}{4} = 7{,}075$ MeV por núcleon."
+
+  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-nuclear-e-particulas-propriedades-do-nucleo]
+    statement: "Dois isótopos do mesmo elemento têm:"
+    options:
+      - { id: a, text: "números atômicos diferentes" }
+      - { id: b, text: "o mesmo número de nêutrons e diferentes prótons" }
+      - { id: c, text: "o mesmo número de prótons e diferentes números de nêutrons" }
+      - { id: d, text: "sempre o mesmo número de massa" }
+    answer: c
+    explanation: "Isótopos compartilham $Z$ (o elemento) e diferem em $N$, logo em $A = Z + N$."
+
+  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-fisica-nuclear-e-particulas-propriedades-do-nucleo]
     statement: "Em relação a Número atômico, qual afirmação está correta?"
     options:
-      - { id: a, text: "soma de prótons e nêutrons do núcleo" }
-      - { id: b, text: "número total de nucleons do núcleo" }
+      - { id: a, text: "número total de nucleons do núcleo" }
+      - { id: b, text: "número de prótons do núcleo que define o elemento" }
       - { id: c, text: "núcleos com mesmo número de prótons e diferente número de nêutrons" }
-      - { id: d, text: "número de prótons do núcleo que define o elemento" }
-    answer: d
+      - { id: d, text: "soma de prótons e nêutrons do núcleo" }
+    answer: b
     explanation: "Número atômico: número de prótons do núcleo que define o elemento."
 
-  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g03
+  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-propriedades-do-nucleo]
@@ -30,20 +53,20 @@ questions:
     answer: true
     explanation: "Correto. Número atômico: número de prótons do núcleo que define o elemento."
 
-  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g04
+  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-propriedades-do-nucleo]
     statement: "Qual conceito corresponde à descrição: número de prótons do núcleo que define o elemento?"
     options:
-      - { id: a, text: "Número de massa" }
+      - { id: a, text: "Isótopo" }
       - { id: b, text: "Número atômico" }
-      - { id: c, text: "Energia de ligação" }
-      - { id: d, text: "Isótopo" }
+      - { id: c, text: "Número de massa" }
+      - { id: d, text: "Energia de ligação" }
     answer: b
     explanation: "A descrição corresponde a Número atômico: número de prótons do núcleo que define o elemento."
 
-  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g05
+  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-propriedades-do-nucleo]
@@ -51,20 +74,20 @@ questions:
     answer: false
     explanation: "Incorreto. Número atômico: número de prótons do núcleo que define o elemento. A formulação \"número total de nucleons do núcleo\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g06
+  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-fisica-nuclear-e-particulas-propriedades-do-nucleo]
     statement: "Em relação a Número de massa, qual afirmação está correta?"
     options:
       - { id: a, text: "núcleos com mesmo número de prótons e diferente número de nêutrons" }
-      - { id: b, text: "soma de prótons e nêutrons do núcleo" }
+      - { id: b, text: "energia necessária para separar o núcleo em nucleons livres" }
       - { id: c, text: "massa do núcleo em quilogramas dividida pela massa do próton" }
-      - { id: d, text: "energia necessária para separar o núcleo em nucleons livres" }
-    answer: b
+      - { id: d, text: "soma de prótons e nêutrons do núcleo" }
+    answer: d
     explanation: "Número de massa: soma de prótons e nêutrons do núcleo."
 
-  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g07
+  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-propriedades-do-nucleo]
@@ -72,39 +95,18 @@ questions:
     answer: true
     explanation: "Correto. Número de massa: soma de prótons e nêutrons do núcleo."
 
-  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g08
+  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-propriedades-do-nucleo]
     statement: "Qual conceito corresponde à descrição: soma de prótons e nêutrons do núcleo?"
     options:
-      - { id: a, text: "Isótopo" }
-      - { id: b, text: "Energia de ligação" }
-      - { id: c, text: "Número atômico" }
-      - { id: d, text: "Número de massa" }
-    answer: d
-    explanation: "A descrição corresponde a Número de massa: soma de prótons e nêutrons do núcleo."
-
-  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-fisica-nuclear-e-particulas-propriedades-do-nucleo]
-    statement: "Número de massa: massa do núcleo em quilogramas dividida pela massa do próton."
-    answer: false
-    explanation: "Incorreto. Número de massa: soma de prótons e nêutrons do núcleo. A formulação \"massa do núcleo em quilogramas dividida pela massa do próton\" é um erro comum."
-
-  - id: fis-fisica-nuclear-e-particulas-propriedades-do-nucleo-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-fisica-nuclear-e-particulas-propriedades-do-nucleo]
-    statement: "Em relação a Isótopo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "número de prótons do núcleo que define o elemento" }
-      - { id: b, text: "energia necessária para separar o núcleo em nucleons livres" }
-      - { id: c, text: "núcleos com mesmo número de prótons e diferente número de nêutrons" }
-      - { id: d, text: "núcleos com mesma massa total e diferente número de prótons" }
+      - { id: a, text: "Energia de ligação" }
+      - { id: b, text: "Isótopo" }
+      - { id: c, text: "Número de massa" }
+      - { id: d, text: "Número atômico" }
     answer: c
-    explanation: "Isótopo: núcleos com mesmo número de prótons e diferente número de nêutrons."
+    explanation: "A descrição corresponde a Número de massa: soma de prótons e nêutrons do núcleo."
 
   - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g01
     type: numeric
@@ -117,19 +119,42 @@ questions:
     explanation: "A cada meia-vida a população cai pela metade: fração = $\\left(\\frac{1}{2}\\right)^{3} = \\frac{1}{8}$."
 
   - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-fisica-nuclear-e-particulas-decaimento-radioativo]
+    statement: "Se a constante de decaimento $\\lambda$ dobra, por qual fator a atividade $A = \\lambda N$ se multiplica (com $N$ fixo)? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "A atividade é linear em $\\lambda$: dobrando $\\lambda$, $A$ dobra."
+
+  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-nuclear-e-particulas-decaimento-radioativo]
+    statement: "No decaimento $\\beta^-$, o núcleo:"
+    options:
+      - { id: a, text: "transforma um nêutron em próton, emitindo elétron e antineutrino" }
+      - { id: b, text: "aumenta $A$ em 1" }
+      - { id: c, text: "emite uma partícula alfa" }
+      - { id: d, text: "diminui $Z$ em 1" }
+    answer: a
+    explanation: "$n \\to p + e^- + \\bar\\nu_e$: $Z$ aumenta em 1 e $A$ permanece constante."
+
+  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-fisica-nuclear-e-particulas-decaimento-radioativo]
     statement: "Em relação a Decaimento alfa, qual afirmação está correta?"
     options:
-      - { id: a, text: "emissão de elétron que aumenta $Z$ em 1" }
+      - { id: a, text: "$N(t) = N_0 e^{-\\lambda t}$ com meia-vida $t_{1/2} = \\frac{\\ln 2}{\\lambda}$" }
       - { id: b, text: "emissão de núcleo de hélio que reduz $A$ em 4 e $Z$ em 2" }
-      - { id: c, text: "$N(t) = N_0 e^{-\\lambda t}$ com meia-vida $t_{1/2} = \\frac{\\ln 2}{\\lambda}$" }
+      - { id: c, text: "emissão de elétron que aumenta $Z$ em 1" }
       - { id: d, text: "transformação de nêutron ou próton com emissão de elétron/antineutrino ou pósitron/neutrino" }
     answer: b
     explanation: "Decaimento alfa: emissão de núcleo de hélio que reduz $A$ em 4 e $Z$ em 2."
 
-  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g03
+  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-decaimento-radioativo]
@@ -137,20 +162,20 @@ questions:
     answer: true
     explanation: "Correto. Decaimento alfa: emissão de núcleo de hélio que reduz $A$ em 4 e $Z$ em 2."
 
-  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g04
+  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-decaimento-radioativo]
     statement: "Qual conceito corresponde à descrição: emissão de núcleo de hélio que reduz $A$ em 4 e $Z$ em 2?"
     options:
-      - { id: a, text: "Atividade" }
-      - { id: b, text: "Decaimento alfa" }
-      - { id: c, text: "Decaimento beta" }
-      - { id: d, text: "Lei de decaimento" }
-    answer: b
+      - { id: a, text: "Decaimento beta" }
+      - { id: b, text: "Lei de decaimento" }
+      - { id: c, text: "Atividade" }
+      - { id: d, text: "Decaimento alfa" }
+    answer: d
     explanation: "A descrição corresponde a Decaimento alfa: emissão de núcleo de hélio que reduz $A$ em 4 e $Z$ em 2."
 
-  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g05
+  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-decaimento-radioativo]
@@ -158,20 +183,20 @@ questions:
     answer: false
     explanation: "Incorreto. Decaimento alfa: emissão de núcleo de hélio que reduz $A$ em 4 e $Z$ em 2. A formulação \"emissão de elétron que aumenta $Z$ em 1\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g06
+  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-fisica-nuclear-e-particulas-decaimento-radioativo]
     statement: "Em relação a Decaimento beta, qual afirmação está correta?"
     options:
-      - { id: a, text: "emissão de um núcleo de hélio do núcleo pai" }
-      - { id: b, text: "$N(t) = N_0 e^{-\\lambda t}$ com meia-vida $t_{1/2} = \\frac{\\ln 2}{\\lambda}$" }
-      - { id: c, text: "número de decaimentos por unidade de tempo $A = \\lambda N$" }
-      - { id: d, text: "transformação de nêutron ou próton com emissão de elétron/antineutrino ou pósitron/neutrino" }
-    answer: d
+      - { id: a, text: "número de decaimentos por unidade de tempo $A = \\lambda N$" }
+      - { id: b, text: "emissão de um núcleo de hélio do núcleo pai" }
+      - { id: c, text: "transformação de nêutron ou próton com emissão de elétron/antineutrino ou pósitron/neutrino" }
+      - { id: d, text: "$N(t) = N_0 e^{-\\lambda t}$ com meia-vida $t_{1/2} = \\frac{\\ln 2}{\\lambda}$" }
+    answer: c
     explanation: "Decaimento beta: transformação de nêutron ou próton com emissão de elétron/antineutrino ou pósitron/neutrino."
 
-  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g07
+  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-decaimento-radioativo]
@@ -179,54 +204,64 @@ questions:
     answer: true
     explanation: "Correto. Decaimento beta: transformação de nêutron ou próton com emissão de elétron/antineutrino ou pósitron/neutrino."
 
-  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g08
+  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-decaimento-radioativo]
     statement: "Qual conceito corresponde à descrição: transformação de nêutron ou próton com emissão de elétron/antineutrino ou pósitron/neutrino?"
     options:
-      - { id: a, text: "Atividade" }
-      - { id: b, text: "Decaimento alfa" }
-      - { id: c, text: "Decaimento beta" }
-      - { id: d, text: "Lei de decaimento" }
-    answer: c
+      - { id: a, text: "Lei de decaimento" }
+      - { id: b, text: "Decaimento beta" }
+      - { id: c, text: "Atividade" }
+      - { id: d, text: "Decaimento alfa" }
+    answer: b
     explanation: "A descrição corresponde a Decaimento beta: transformação de nêutron ou próton com emissão de elétron/antineutrino ou pósitron/neutrino."
 
-  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g09
+  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-modelos-nucleares]
+    statement: "No modelo da gota líquida, o termo de superfície é proporcional a $A^{2/3}$. Se $A$ é multiplicado por 8, por qual fator o termo de superfície se multiplica? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "$8^{2/3} = (2^3)^{2/3} = 2^2 = 4$."
+
+  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-modelos-nucleares]
+    statement: "Os números mágicos (2, 8, 20, 28, 50, 82, 126) correspondem a:"
+    options:
+      - { id: a, text: "múltiplos de 10 sempre" }
+      - { id: b, text: "fechamentos de camada que dão estabilidade extra aos núcleos" }
+      - { id: c, text: "números de prótons apenas" }
+      - { id: d, text: "números de quarks de valência" }
+    answer: b
+    explanation: "No modelo de camadas, esses números fecham camadas nucleares, gerando núcleos especialmente estáveis."
+
+  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g03
     type: true_false
     difficulty: hard
-    skills: [fis-fisica-nuclear-e-particulas-decaimento-radioativo]
-    statement: "Decaimento beta: emissão de um núcleo de hélio do núcleo pai."
-    answer: false
-    explanation: "Incorreto. Decaimento beta: transformação de nêutron ou próton com emissão de elétron/antineutrino ou pósitron/neutrino. A formulação \"emissão de um núcleo de hélio do núcleo pai\" é um erro comum."
+    skills: [fis-fisica-nuclear-e-particulas-modelos-nucleares]
+    statement: "No modelo da gota líquida, o termo de Coulomb reduz a energia de ligação para núcleos com $Z$ grande."
+    answer: true
+    explanation: "A repulsão entre prótons contribui negativamente ($-a_C Z^2/A^{1/3}$), competindo com a atração nuclear."
 
-  - id: fis-fisica-nuclear-e-particulas-decaimento-radioativo-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-fisica-nuclear-e-particulas-decaimento-radioativo]
-    statement: "Em relação a Lei de decaimento, qual afirmação está correta?"
-    options:
-      - { id: a, text: "número de decaimentos por unidade de tempo $A = \\lambda N$" }
-      - { id: b, text: "$N(t) = N_0 e^{-\\lambda t}$ com meia-vida $t_{1/2} = \\frac{\\ln 2}{\\lambda}$" }
-      - { id: c, text: "emissão de núcleo de hélio que reduz $A$ em 4 e $Z$ em 2" }
-      - { id: d, text: "número de núcleos constante no tempo" }
-    answer: b
-    explanation: "Lei de decaimento: $N(t) = N_0 e^{-\\lambda t}$ com meia-vida $t_{1/2} = \\frac{\\ln 2}{\\lambda}$."
-
-  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g01
+  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-modelos-nucleares]
     statement: "Em relação a Modelo da gota líquida, qual afirmação está correta?"
     options:
-      - { id: a, text: "nêutrons e prótons ocupam níveis quantizados gerando números mágicos" }
-      - { id: b, text: "núcleo tratado como líquido incompressível com energia de volume, superfície, Coulomb e assimetria" }
-      - { id: c, text: "núcleo descrito como gás ideal sem interação" }
-      - { id: d, text: "contagens de nucleons com núcleos especialmente estáveis" }
-    answer: b
+      - { id: a, text: "núcleo tratado como líquido incompressível com energia de volume, superfície, Coulomb e assimetria" }
+      - { id: b, text: "núcleo descrito como gás ideal sem interação" }
+      - { id: c, text: "contagens de nucleons com núcleos especialmente estáveis" }
+      - { id: d, text: "nêutrons e prótons ocupam níveis quantizados gerando números mágicos" }
+    answer: a
     explanation: "Modelo da gota líquida: núcleo tratado como líquido incompressível com energia de volume, superfície, Coulomb e assimetria."
 
-  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g02
+  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-modelos-nucleares]
@@ -234,20 +269,20 @@ questions:
     answer: true
     explanation: "Correto. Modelo da gota líquida: núcleo tratado como líquido incompressível com energia de volume, superfície, Coulomb e assimetria."
 
-  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g03
+  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-modelos-nucleares]
     statement: "Qual conceito corresponde à descrição: núcleo tratado como líquido incompressível com energia de volume, superfície, Coulomb e assimetria?"
     options:
-      - { id: a, text: "Números mágicos" }
+      - { id: a, text: "Número atômico" }
       - { id: b, text: "Modelo da gota líquida" }
-      - { id: c, text: "Modelo de camadas" }
-      - { id: d, text: "Número atômico" }
+      - { id: c, text: "Números mágicos" }
+      - { id: d, text: "Modelo de camadas" }
     answer: b
     explanation: "A descrição corresponde a Modelo da gota líquida: núcleo tratado como líquido incompressível com energia de volume, superfície, Coulomb e assimetria."
 
-  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g04
+  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-modelos-nucleares]
@@ -255,20 +290,20 @@ questions:
     answer: false
     explanation: "Incorreto. Modelo da gota líquida: núcleo tratado como líquido incompressível com energia de volume, superfície, Coulomb e assimetria. A formulação \"núcleo descrito como gás ideal sem interação\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g05
+  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-modelos-nucleares]
     statement: "Em relação a Modelo de camadas, qual afirmação está correta?"
     options:
-      - { id: a, text: "núcleo tratado como líquido incompressível com energia de volume, superfície, Coulomb e assimetria" }
-      - { id: b, text: "modelo que ignora completamente o princípio de Pauli" }
+      - { id: a, text: "modelo que ignora completamente o princípio de Pauli" }
+      - { id: b, text: "contagens de nucleons com núcleos especialmente estáveis" }
       - { id: c, text: "nêutrons e prótons ocupam níveis quantizados gerando números mágicos" }
-      - { id: d, text: "contagens de nucleons com núcleos especialmente estáveis" }
+      - { id: d, text: "núcleo tratado como líquido incompressível com energia de volume, superfície, Coulomb e assimetria" }
     answer: c
     explanation: "Modelo de camadas: nêutrons e prótons ocupam níveis quantizados gerando números mágicos."
 
-  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g06
+  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-modelos-nucleares]
@@ -276,7 +311,7 @@ questions:
     answer: true
     explanation: "Correto. Modelo de camadas: nêutrons e prótons ocupam níveis quantizados gerando números mágicos."
 
-  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g07
+  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-modelos-nucleares]
@@ -284,39 +319,10 @@ questions:
     options:
       - { id: a, text: "Números mágicos" }
       - { id: b, text: "Modelo da gota líquida" }
-      - { id: c, text: "Número atômico" }
-      - { id: d, text: "Modelo de camadas" }
-    answer: d
+      - { id: c, text: "Modelo de camadas" }
+      - { id: d, text: "Número atômico" }
+    answer: c
     explanation: "A descrição corresponde a Modelo de camadas: nêutrons e prótons ocupam níveis quantizados gerando números mágicos."
-
-  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-fisica-nuclear-e-particulas-modelos-nucleares]
-    statement: "Modelo de camadas: modelo que ignora completamente o princípio de Pauli."
-    answer: false
-    explanation: "Incorreto. Modelo de camadas: nêutrons e prótons ocupam níveis quantizados gerando números mágicos. A formulação \"modelo que ignora completamente o princípio de Pauli\" é um erro comum."
-
-  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-modelos-nucleares]
-    statement: "Em relação a Números mágicos, qual afirmação está correta?"
-    options:
-      - { id: a, text: "núcleo tratado como líquido incompressível com energia de volume, superfície, Coulomb e assimetria" }
-      - { id: b, text: "nêutrons e prótons ocupam níveis quantizados gerando números mágicos" }
-      - { id: c, text: "números de quark do núcleo de hélio" }
-      - { id: d, text: "contagens de nucleons com núcleos especialmente estáveis" }
-    answer: d
-    explanation: "Números mágicos: contagens de nucleons com núcleos especialmente estáveis."
-
-  - id: fis-fisica-nuclear-e-particulas-modelos-nucleares-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-modelos-nucleares]
-    statement: "Números mágicos: contagens de nucleons com núcleos especialmente estáveis."
-    answer: true
-    explanation: "Correto. Números mágicos: contagens de nucleons com núcleos especialmente estáveis."
 
   - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g01
     type: numeric
@@ -329,19 +335,42 @@ questions:
     explanation: "$Q = (m_i - m_f)c^2 = 53 - 51 = 2$ MeV."
 
   - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-reacoes-nucleares]
+    statement: "Se a massa final aumentasse em 1 MeV/$c^2$, quanto valeria o novo $Q$ em MeV? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "$Q' = (53 - 52) = 1$ MeV: mais massa final significa menos energia liberada."
+
+  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-reacoes-nucleares]
+    statement: "Em uma reação nuclear, conservam-se:"
+    options:
+      - { id: a, text: "a carga elétrica e o número total de nucleons" }
+      - { id: b, text: "apenas a energia cinética" }
+      - { id: c, text: "o número de elétrons atômicos" }
+      - { id: d, text: "apenas a massa em repouso" }
+    answer: a
+    explanation: "$Z$ e $A$ se conservam (além de energia, momento e carga bariônica); a massa em repouso pode variar, virando energia cinética."
+
+  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-reacoes-nucleares]
     statement: "Em relação a Reação nuclear, qual afirmação está correta?"
     options:
-      - { id: a, text: "$Q = (m_{iniciais} - m_{finais})c^2$ mede a energia liberada ou absorvida" }
+      - { id: a, text: "carga elétrica e número de massa total se conservam na reação" }
       - { id: b, text: "processo que altera número de nucleons ou identidade dos núcleos" }
-      - { id: c, text: "colisão elástica em que os núcleos permanecem idênticos" }
-      - { id: d, text: "carga elétrica e número de massa total se conservam na reação" }
+      - { id: c, text: "$Q = (m_{iniciais} - m_{finais})c^2$ mede a energia liberada ou absorvida" }
+      - { id: d, text: "colisão elástica em que os núcleos permanecem idênticos" }
     answer: b
     explanation: "Reação nuclear: processo que altera número de nucleons ou identidade dos núcleos."
 
-  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g03
+  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-reacoes-nucleares]
@@ -349,20 +378,20 @@ questions:
     answer: true
     explanation: "Correto. Reação nuclear: processo que altera número de nucleons ou identidade dos núcleos."
 
-  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g04
+  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-reacoes-nucleares]
     statement: "Qual conceito corresponde à descrição: processo que altera número de nucleons ou identidade dos núcleos?"
     options:
-      - { id: a, text: "Valor Q" }
+      - { id: a, text: "Número atômico" }
       - { id: b, text: "Reação nuclear" }
-      - { id: c, text: "Número atômico" }
+      - { id: c, text: "Valor Q" }
       - { id: d, text: "Conservação de carga e nucleons" }
     answer: b
     explanation: "A descrição corresponde a Reação nuclear: processo que altera número de nucleons ou identidade dos núcleos."
 
-  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g05
+  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-reacoes-nucleares]
@@ -370,7 +399,7 @@ questions:
     answer: false
     explanation: "Incorreto. Reação nuclear: processo que altera número de nucleons ou identidade dos núcleos. A formulação \"colisão elástica em que os núcleos permanecem idênticos\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g06
+  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-reacoes-nucleares]
@@ -378,12 +407,12 @@ questions:
     options:
       - { id: a, text: "processo que altera número de nucleons ou identidade dos núcleos" }
       - { id: b, text: "carga elétrica e número de massa total se conservam na reação" }
-      - { id: c, text: "$Q = (m_{iniciais} - m_{finais})c^2$ mede a energia liberada ou absorvida" }
-      - { id: d, text: "número de nucleons pode aumentar sem fonte externa" }
+      - { id: c, text: "número de nucleons pode aumentar sem fonte externa" }
+      - { id: d, text: "$Q = (m_{iniciais} - m_{finais})c^2$ mede a energia liberada ou absorvida" }
     answer: b
     explanation: "Conservação de carga e nucleons: carga elétrica e número de massa total se conservam na reação."
 
-  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g07
+  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-reacoes-nucleares]
@@ -391,39 +420,18 @@ questions:
     answer: true
     explanation: "Correto. Conservação de carga e nucleons: carga elétrica e número de massa total se conservam na reação."
 
-  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g08
+  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-reacoes-nucleares]
     statement: "Qual conceito corresponde à descrição: carga elétrica e número de massa total se conservam na reação?"
     options:
-      - { id: a, text: "Número atômico" }
-      - { id: b, text: "Conservação de carga e nucleons" }
-      - { id: c, text: "Reação nuclear" }
-      - { id: d, text: "Valor Q" }
-    answer: b
-    explanation: "A descrição corresponde a Conservação de carga e nucleons: carga elétrica e número de massa total se conservam na reação."
-
-  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-fisica-nuclear-e-particulas-reacoes-nucleares]
-    statement: "Conservação de carga e nucleons: número de nucleons pode aumentar sem fonte externa."
-    answer: false
-    explanation: "Incorreto. Conservação de carga e nucleons: carga elétrica e número de massa total se conservam na reação. A formulação \"número de nucleons pode aumentar sem fonte externa\" é um erro comum."
-
-  - id: fis-fisica-nuclear-e-particulas-reacoes-nucleares-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-reacoes-nucleares]
-    statement: "Em relação a Valor Q, qual afirmação está correta?"
-    options:
-      - { id: a, text: "Q igual à soma das massas em repouso" }
-      - { id: b, text: "processo que altera número de nucleons ou identidade dos núcleos" }
-      - { id: c, text: "carga elétrica e número de massa total se conservam na reação" }
-      - { id: d, text: "$Q = (m_{iniciais} - m_{finais})c^2$ mede a energia liberada ou absorvida" }
+      - { id: a, text: "Reação nuclear" }
+      - { id: b, text: "Valor Q" }
+      - { id: c, text: "Número atômico" }
+      - { id: d, text: "Conservação de carga e nucleons" }
     answer: d
-    explanation: "Valor Q: $Q = (m_{iniciais} - m_{finais})c^2$ mede a energia liberada ou absorvida."
+    explanation: "A descrição corresponde a Conservação de carga e nucleons: carga elétrica e número de massa total se conservam na reação."
 
   - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g01
     type: numeric
@@ -436,19 +444,42 @@ questions:
     explanation: "$E = 200 \\cdot 9 = 1800$ MeV."
 
   - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear]
+    statement: "Se o número de fissões dobrasse, qual seria a energia liberada em MeV? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3600
+    explanation: "$E = 200 \\cdot 18 = 3600$ MeV."
+
+  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear]
+    statement: "A massa crítica é:"
+    options:
+      - { id: a, text: "a massa em que a fissão deixa de ocorrer" }
+      - { id: b, text: "a massa de nêutrons necessária para iniciar a fissão" }
+      - { id: c, text: "a massa mínima de material físsil que sustenta a reação em cadeia" }
+      - { id: d, text: "a massa total de combustível de um reator" }
+    answer: c
+    explanation: "Abaixo dela, nêutrons escapam mais do que induzem novas fissões; acima, a reação em cadeia se sustenta."
+
+  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear]
     statement: "Em relação a Fissão nuclear, qual afirmação está correta?"
     options:
-      - { id: a, text: "nêutrons liberados em fissão induzem novas fissões" }
-      - { id: b, text: "divisão de núcleo pesado em fragmentos com liberação de energia e nêutrons" }
-      - { id: c, text: "junção de núcleos leves que absorve energia" }
-      - { id: d, text: "junção de núcleos leves que libera energia por núcleon" }
-    answer: b
+      - { id: a, text: "junção de núcleos leves que absorve energia" }
+      - { id: b, text: "nêutrons liberados em fissão induzem novas fissões" }
+      - { id: c, text: "junção de núcleos leves que libera energia por núcleon" }
+      - { id: d, text: "divisão de núcleo pesado em fragmentos com liberação de energia e nêutrons" }
+    answer: d
     explanation: "Fissão nuclear: divisão de núcleo pesado em fragmentos com liberação de energia e nêutrons."
 
-  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g03
+  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear]
@@ -456,20 +487,20 @@ questions:
     answer: true
     explanation: "Correto. Fissão nuclear: divisão de núcleo pesado em fragmentos com liberação de energia e nêutrons."
 
-  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g04
+  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear]
     statement: "Qual conceito corresponde à descrição: divisão de núcleo pesado em fragmentos com liberação de energia e nêutrons?"
     options:
-      - { id: a, text: "Fusão nuclear" }
-      - { id: b, text: "Massa crítica" }
-      - { id: c, text: "Reação em cadeia" }
-      - { id: d, text: "Fissão nuclear" }
-    answer: d
+      - { id: a, text: "Reação em cadeia" }
+      - { id: b, text: "Fissão nuclear" }
+      - { id: c, text: "Massa crítica" }
+      - { id: d, text: "Fusão nuclear" }
+    answer: b
     explanation: "A descrição corresponde a Fissão nuclear: divisão de núcleo pesado em fragmentos com liberação de energia e nêutrons."
 
-  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g05
+  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear]
@@ -477,20 +508,20 @@ questions:
     answer: false
     explanation: "Incorreto. Fissão nuclear: divisão de núcleo pesado em fragmentos com liberação de energia e nêutrons. A formulação \"junção de núcleos leves que absorve energia\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g06
+  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear]
     statement: "Em relação a Fusão nuclear, qual afirmação está correta?"
     options:
-      - { id: a, text: "nêutrons liberados em fissão induzem novas fissões" }
-      - { id: b, text: "junção de núcleos leves que libera energia por núcleon" }
+      - { id: a, text: "junção de núcleos leves que libera energia por núcleon" }
+      - { id: b, text: "divisão de núcleo pesado em fragmentos" }
       - { id: c, text: "mínima quantidade de material físsil para sustentar a reação em cadeia" }
-      - { id: d, text: "divisão de núcleo pesado em fragmentos" }
-    answer: b
+      - { id: d, text: "nêutrons liberados em fissão induzem novas fissões" }
+    answer: a
     explanation: "Fusão nuclear: junção de núcleos leves que libera energia por núcleon."
 
-  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g07
+  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear]
@@ -498,96 +529,106 @@ questions:
     answer: true
     explanation: "Correto. Fusão nuclear: junção de núcleos leves que libera energia por núcleon."
 
-  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g08
+  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear]
     statement: "Qual conceito corresponde à descrição: junção de núcleos leves que libera energia por núcleon?"
     options:
       - { id: a, text: "Fusão nuclear" }
-      - { id: b, text: "Fissão nuclear" }
-      - { id: c, text: "Massa crítica" }
-      - { id: d, text: "Reação em cadeia" }
+      - { id: b, text: "Reação em cadeia" }
+      - { id: c, text: "Fissão nuclear" }
+      - { id: d, text: "Massa crítica" }
     answer: a
     explanation: "A descrição corresponde a Fusão nuclear: junção de núcleos leves que libera energia por núcleon."
 
-  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear]
-    statement: "Fusão nuclear: divisão de núcleo pesado em fragmentos."
-    answer: false
-    explanation: "Incorreto. Fusão nuclear: junção de núcleos leves que libera energia por núcleon. A formulação \"divisão de núcleo pesado em fragmentos\" é um erro comum."
-
-  - id: fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-fissao-e-fusao-nuclear]
-    statement: "Em relação a Reação em cadeia, qual afirmação está correta?"
-    options:
-      - { id: a, text: "nêutrons liberados em fissão induzem novas fissões" }
-      - { id: b, text: "mínima quantidade de material físsil para sustentar a reação em cadeia" }
-      - { id: c, text: "processo em que cada fissão consome todos os nêutrons produzidos" }
-      - { id: d, text: "divisão de núcleo pesado em fragmentos com liberação de energia e nêutrons" }
-    answer: a
-    explanation: "Reação em cadeia: nêutrons liberados em fissão induzem novas fissões."
-
   - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g01
-    type: multiple_choice
-    difficulty: medium
+    type: numeric
+    difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
-    statement: "Em relação a Seção de choque, qual afirmação está correta?"
-    options:
-      - { id: a, text: "área geométrica do alvo independente do processo" }
-      - { id: b, text: "área efetiva que mede a probabilidade de interação" }
-      - { id: c, text: "distribuição angular devida ao potencial coulombiano do núcleo" }
-      - { id: d, text: "distância média até interação $\\lambda = 1/(n\\sigma)$" }
-    answer: b
-    explanation: "Seção de choque: área efetiva que mede a probabilidade de interação."
+    statement: "Um feixe atravessa um meio com densidade de alvos $n = 3$ m⁻³ e seção de choque $\\sigma = 1$ m². Calcule o livre caminho médio $\\lambda = 1/(n\\sigma)$ em metros. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,333
+    explanation: "$\\lambda = \\frac{1}{n\\sigma} = \\frac{1}{3 \\cdot 1} \\approx 0,333$ m."
 
   - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g02
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
-    statement: "Seção de choque: área efetiva que mede a probabilidade de interação."
-    answer: true
-    explanation: "Correto. Seção de choque: área efetiva que mede a probabilidade de interação."
-
-  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g03
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
-    statement: "Qual conceito corresponde à descrição: área efetiva que mede a probabilidade de interação?"
+    statement: "O espalhamento Rutherford revela:"
     options:
-      - { id: a, text: "Seção de choque" }
-      - { id: b, text: "Espalhamento Rutherford" }
-      - { id: c, text: "Número atômico" }
-      - { id: d, text: "Livre caminho médio nuclear" }
-    answer: a
-    explanation: "A descrição corresponde a Seção de choque: área efetiva que mede a probabilidade de interação."
+      - { id: a, text: "apenas espalhamento frontal" }
+      - { id: b, text: "dependência da cor dos quarks" }
+      - { id: c, text: "independência total do ângulo de espalhamento" }
+      - { id: d, text: "a distribuição angular devida ao potencial coulombiano do núcleo" }
+    answer: d
+    explanation: "A fórmula de Rutherford descreve o desvio coulombiano dos projéteis pelo núcleo, concentrando a carga numa região pequena."
 
-  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g04
+  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g03
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
-    statement: "Seção de choque: área geométrica do alvo independente do processo."
-    answer: false
-    explanation: "Incorreto. Seção de choque: área efetiva que mede a probabilidade de interação. A formulação \"área geométrica do alvo independente do processo\" é um erro comum."
+    statement: "A seção de choque mede a probabilidade efetiva de interação."
+    answer: true
+    explanation: "Ela é a área efetiva que, multiplicada pelo fluxo incidente, dá a taxa de interações."
+
+  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g04
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
+    statement: "Em relação a Seção de choque nuclear, qual afirmação está correta?"
+    options:
+      - { id: a, text: "distância média até interação $\\lambda = 1/(n\\sigma)$" }
+      - { id: b, text: "área efetiva de interação entre projétil e núcleo-alvo, medida em barns" }
+      - { id: c, text: "distribuição angular devida ao potencial coulombiano do núcleo" }
+      - { id: d, text: "área geométrica do alvo independente do processo" }
+    answer: b
+    explanation: "Seção de choque nuclear: área efetiva de interação entre projétil e núcleo-alvo, medida em barns."
 
   - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g05
+    type: true_false
+    difficulty: medium
+    skills: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
+    statement: "Seção de choque nuclear: área efetiva de interação entre projétil e núcleo-alvo, medida em barns."
+    answer: true
+    explanation: "Correto. Seção de choque nuclear: área efetiva de interação entre projétil e núcleo-alvo, medida em barns."
+
+  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
+    statement: "Qual conceito corresponde à descrição: área efetiva de interação entre projétil e núcleo-alvo, medida em barns?"
+    options:
+      - { id: a, text: "Livre caminho médio nuclear" }
+      - { id: b, text: "Seção de choque nuclear" }
+      - { id: c, text: "Número atômico" }
+      - { id: d, text: "Espalhamento Rutherford" }
+    answer: b
+    explanation: "A descrição corresponde a Seção de choque nuclear: área efetiva de interação entre projétil e núcleo-alvo, medida em barns."
+
+  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g07
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
+    statement: "Seção de choque nuclear: área geométrica do alvo independente do processo."
+    answer: false
+    explanation: "Incorreto. Seção de choque nuclear: área efetiva de interação entre projétil e núcleo-alvo, medida em barns. A formulação \"área geométrica do alvo independente do processo\" é um erro comum."
+
+  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
     statement: "Em relação a Livre caminho médio nuclear, qual afirmação está correta?"
     options:
-      - { id: a, text: "área efetiva que mede a probabilidade de interação" }
-      - { id: b, text: "tempo médio entre decaimentos" }
-      - { id: c, text: "distância média até interação $\\lambda = 1/(n\\sigma)$" }
-      - { id: d, text: "distribuição angular devida ao potencial coulombiano do núcleo" }
-    answer: c
+      - { id: a, text: "distribuição angular devida ao potencial coulombiano do núcleo" }
+      - { id: b, text: "distância média até interação $\\lambda = 1/(n\\sigma)$" }
+      - { id: c, text: "tempo médio entre decaimentos" }
+      - { id: d, text: "área efetiva de interação entre projétil e núcleo-alvo, medida em barns" }
+    answer: b
     explanation: "Livre caminho médio nuclear: distância média até interação $\\lambda = 1/(n\\sigma)$."
 
-  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g06
+  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
@@ -595,62 +636,54 @@ questions:
     answer: true
     explanation: "Correto. Livre caminho médio nuclear: distância média até interação $\\lambda = 1/(n\\sigma)$."
 
-  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g07
+  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
     statement: "Qual conceito corresponde à descrição: distância média até interação $\\lambda = 1/(n\\sigma)$?"
     options:
-      - { id: a, text: "Livre caminho médio nuclear" }
-      - { id: b, text: "Seção de choque" }
-      - { id: c, text: "Espalhamento Rutherford" }
+      - { id: a, text: "Espalhamento Rutherford" }
+      - { id: b, text: "Livre caminho médio nuclear" }
+      - { id: c, text: "Seção de choque nuclear" }
       - { id: d, text: "Número atômico" }
-    answer: a
+    answer: b
     explanation: "A descrição corresponde a Livre caminho médio nuclear: distância média até interação $\\lambda = 1/(n\\sigma)$."
 
-  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g08
+  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons]
+    statement: "Um méson é composto por:"
+    options:
+      - { id: a, text: "apenas glúons" }
+      - { id: b, text: "dois quarks e um antiquark" }
+      - { id: c, text: "um quark e um antiquark" }
+      - { id: d, text: "três quarks" }
+    answer: c
+    explanation: "Mésons têm número bariônico 0 e são, tipicamente, estados $q\\bar q$."
+
+  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g02
     type: true_false
     difficulty: hard
-    skills: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
-    statement: "Livre caminho médio nuclear: tempo médio entre decaimentos."
-    answer: false
-    explanation: "Incorreto. Livre caminho médio nuclear: distância média até interação $\\lambda = 1/(n\\sigma)$. A formulação \"tempo médio entre decaimentos\" é um erro comum."
-
-  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
-    statement: "Em relação a Espalhamento Rutherford, qual afirmação está correta?"
-    options:
-      - { id: a, text: "espalhamento independente do ângulo de incidência" }
-      - { id: b, text: "área efetiva que mede a probabilidade de interação" }
-      - { id: c, text: "distância média até interação $\\lambda = 1/(n\\sigma)$" }
-      - { id: d, text: "distribuição angular devida ao potencial coulombiano do núcleo" }
-    answer: d
-    explanation: "Espalhamento Rutherford: distribuição angular devida ao potencial coulombiano do núcleo."
-
-  - id: fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-seccao-de-choque-e-espalhamento-nuclear]
-    statement: "Espalhamento Rutherford: distribuição angular devida ao potencial coulombiano do núcleo."
+    skills: [fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons]
+    statement: "Bárions têm três quarks e são férmions."
     answer: true
-    explanation: "Correto. Espalhamento Rutherford: distribuição angular devida ao potencial coulombiano do núcleo."
+    explanation: "Três quarks de spin 1/2 compõem um estado de spin semi-inteiro, obedecendo a estatística de Fermi–Dirac."
 
-  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g01
+  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g03
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons]
     statement: "Em relação a Quark, qual afirmação está correta?"
     options:
       - { id: a, text: "bárions têm três quarks e mésons um quark e um antiquark" }
-      - { id: b, text: "partícula composta de quarks ligados pela interação forte" }
-      - { id: c, text: "constituinte elementar com carga de cor que forma hádrons" }
-      - { id: d, text: "partícula composta por prótons e nêutrons" }
-    answer: c
+      - { id: b, text: "partícula composta por prótons e nêutrons" }
+      - { id: c, text: "partícula composta de quarks ligados pela interação forte" }
+      - { id: d, text: "constituinte elementar com carga de cor que forma hádrons" }
+    answer: d
     explanation: "Quark: constituinte elementar com carga de cor que forma hádrons."
 
-  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g02
+  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g04
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons]
@@ -658,20 +691,20 @@ questions:
     answer: true
     explanation: "Correto. Quark: constituinte elementar com carga de cor que forma hádrons."
 
-  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g03
+  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g05
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons]
     statement: "Qual conceito corresponde à descrição: constituinte elementar com carga de cor que forma hádrons?"
     options:
-      - { id: a, text: "Confinamento de cor" }
-      - { id: b, text: "Hádron" }
+      - { id: a, text: "Hádron" }
+      - { id: b, text: "Quark" }
       - { id: c, text: "Bárions e mésons" }
-      - { id: d, text: "Quark" }
-    answer: d
+      - { id: d, text: "Confinamento de cor" }
+    answer: b
     explanation: "A descrição corresponde a Quark: constituinte elementar com carga de cor que forma hádrons."
 
-  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g04
+  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g06
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons]
@@ -679,20 +712,20 @@ questions:
     answer: false
     explanation: "Incorreto. Quark: constituinte elementar com carga de cor que forma hádrons. A formulação \"partícula composta por prótons e nêutrons\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g05
+  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g07
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons]
     statement: "Em relação a Hádron, qual afirmação está correta?"
     options:
-      - { id: a, text: "partícula elementar sem estrutura interna" }
+      - { id: a, text: "bárions têm três quarks e mésons um quark e um antiquark" }
       - { id: b, text: "partícula composta de quarks ligados pela interação forte" }
-      - { id: c, text: "bárions têm três quarks e mésons um quark e um antiquark" }
+      - { id: c, text: "partícula elementar sem estrutura interna" }
       - { id: d, text: "quarks não são observados isolados e formam estados sem cor" }
     answer: b
     explanation: "Hádron: partícula composta de quarks ligados pela interação forte."
 
-  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g06
+  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g08
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons]
@@ -700,7 +733,7 @@ questions:
     answer: true
     explanation: "Correto. Hádron: partícula composta de quarks ligados pela interação forte."
 
-  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g07
+  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g09
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons]
@@ -708,12 +741,12 @@ questions:
     options:
       - { id: a, text: "Bárions e mésons" }
       - { id: b, text: "Hádron" }
-      - { id: c, text: "Quark" }
-      - { id: d, text: "Confinamento de cor" }
+      - { id: c, text: "Confinamento de cor" }
+      - { id: d, text: "Quark" }
     answer: b
     explanation: "A descrição corresponde a Hádron: partícula composta de quarks ligados pela interação forte."
 
-  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g08
+  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g10
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons]
@@ -721,41 +754,41 @@ questions:
     answer: false
     explanation: "Incorreto. Hádron: partícula composta de quarks ligados pela interação forte. A formulação \"partícula elementar sem estrutura interna\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons]
-    statement: "Em relação a Bárions e mésons, qual afirmação está correta?"
-    options:
-      - { id: a, text: "quarks não são observados isolados e formam estados sem cor" }
-      - { id: b, text: "bárions têm três quarks e mésons um quark e um antiquark" }
-      - { id: c, text: "constituinte elementar com carga de cor que forma hádrons" }
-      - { id: d, text: "mésons têm três quarks e bárions dois quarks" }
-    answer: b
-    explanation: "Bárions e mésons: bárions têm três quarks e mésons um quark e um antiquark."
-
-  - id: fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-estrutura-de-quarks-e-hadrons]
-    statement: "Bárions e mésons: bárions têm três quarks e mésons um quark e um antiquark."
-    answer: true
-    explanation: "Correto. Bárions e mésons: bárions têm três quarks e mésons um quark e um antiquark."
-
   - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-modelo-padrao-particulas]
+    statement: "Os léptons se distinguem dos quarks por:"
+    options:
+      - { id: a, text: "serem sempre neutros" }
+      - { id: b, text: "terem sempre massa maior" }
+      - { id: c, text: "não sentirem interação fraca" }
+      - { id: d, text: "não carregarem carga de cor" }
+    answer: d
+    explanation: "Léptons são singletes de cor; quarks carregam cor e sentem a interação forte."
+
+  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g02
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-modelo-padrao-particulas]
+    statement: "O Modelo Padrão tem três gerações de quarks e léptons."
+    answer: true
+    explanation: "São três famílias com a mesma estrutura de interações, diferindo apenas pelas massas."
+
+  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g03
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-modelo-padrao-particulas]
     statement: "Em relação a Modelo Padrão, qual afirmação está correta?"
     options:
       - { id: a, text: "partícula sem carga de cor, como o elétron e o neutrino" }
-      - { id: b, text: "modelo que já inclui a gravidade como força quântica" }
+      - { id: b, text: "teoria que descreve quarks, léptons e as interações eletrofraca e forte" }
       - { id: c, text: "três famílias de quarks e léptons com a mesma estrutura de interações" }
-      - { id: d, text: "teoria que descreve quarks, léptons e as interações eletrofraca e forte" }
-    answer: d
+      - { id: d, text: "modelo que já inclui a gravidade como força quântica" }
+    answer: b
     explanation: "Modelo Padrão: teoria que descreve quarks, léptons e as interações eletrofraca e forte."
 
-  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g02
+  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g04
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-modelo-padrao-particulas]
@@ -763,20 +796,20 @@ questions:
     answer: true
     explanation: "Correto. Modelo Padrão: teoria que descreve quarks, léptons e as interações eletrofraca e forte."
 
-  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g03
+  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g05
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-modelo-padrao-particulas]
     statement: "Qual conceito corresponde à descrição: teoria que descreve quarks, léptons e as interações eletrofraca e forte?"
     options:
       - { id: a, text: "Geração de férmions" }
-      - { id: b, text: "Modelo Padrão" }
-      - { id: c, text: "Número atômico" }
+      - { id: b, text: "Número atômico" }
+      - { id: c, text: "Modelo Padrão" }
       - { id: d, text: "Lépton" }
-    answer: b
+    answer: c
     explanation: "A descrição corresponde a Modelo Padrão: teoria que descreve quarks, léptons e as interações eletrofraca e forte."
 
-  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g04
+  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g06
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-modelo-padrao-particulas]
@@ -784,20 +817,20 @@ questions:
     answer: false
     explanation: "Incorreto. Modelo Padrão: teoria que descreve quarks, léptons e as interações eletrofraca e forte. A formulação \"modelo que já inclui a gravidade como força quântica\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g05
+  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g07
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-modelo-padrao-particulas]
     statement: "Em relação a Lépton, qual afirmação está correta?"
     options:
-      - { id: a, text: "três famílias de quarks e léptons com a mesma estrutura de interações" }
-      - { id: b, text: "teoria que descreve quarks, léptons e as interações eletrofraca e forte" }
-      - { id: c, text: "partícula sem carga de cor, como o elétron e o neutrino" }
-      - { id: d, text: "partícula composta de quarks" }
-    answer: c
+      - { id: a, text: "partícula composta de quarks" }
+      - { id: b, text: "três famílias de quarks e léptons com a mesma estrutura de interações" }
+      - { id: c, text: "teoria que descreve quarks, léptons e as interações eletrofraca e forte" }
+      - { id: d, text: "partícula sem carga de cor, como o elétron e o neutrino" }
+    answer: d
     explanation: "Lépton: partícula sem carga de cor, como o elétron e o neutrino."
 
-  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g06
+  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g08
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-modelo-padrao-particulas]
@@ -805,7 +838,7 @@ questions:
     answer: true
     explanation: "Correto. Lépton: partícula sem carga de cor, como o elétron e o neutrino."
 
-  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g07
+  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g09
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-modelo-padrao-particulas]
@@ -818,7 +851,7 @@ questions:
     answer: d
     explanation: "A descrição corresponde a Lépton: partícula sem carga de cor, como o elétron e o neutrino."
 
-  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g08
+  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g10
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-modelo-padrao-particulas]
@@ -826,41 +859,41 @@ questions:
     answer: false
     explanation: "Incorreto. Lépton: partícula sem carga de cor, como o elétron e o neutrino. A formulação \"partícula composta de quarks\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-modelo-padrao-particulas]
-    statement: "Em relação a Geração de férmions, qual afirmação está correta?"
-    options:
-      - { id: a, text: "número de famílias igual ao número de cores" }
-      - { id: b, text: "teoria que descreve quarks, léptons e as interações eletrofraca e forte" }
-      - { id: c, text: "partícula sem carga de cor, como o elétron e o neutrino" }
-      - { id: d, text: "três famílias de quarks e léptons com a mesma estrutura de interações" }
-    answer: d
-    explanation: "Geração de férmions: três famílias de quarks e léptons com a mesma estrutura de interações."
-
-  - id: fis-fisica-nuclear-e-particulas-modelo-padrao-particulas-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-modelo-padrao-particulas]
-    statement: "Geração de férmions: três famílias de quarks e léptons com a mesma estrutura de interações."
-    answer: true
-    explanation: "Correto. Geração de férmions: três famílias de quarks e léptons com a mesma estrutura de interações."
-
   - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-interacoes-fundamentais]
+    statement: "A interação forte é mediada por:"
+    options:
+      - { id: a, text: "bósons W e Z" }
+      - { id: b, text: "grávitons já confirmados" }
+      - { id: c, text: "glúons" }
+      - { id: d, text: "fótons" }
+    answer: c
+    explanation: "Glúons carregam cor e são os mediadores da interação forte entre quarks."
+
+  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g02
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-interacoes-fundamentais]
+    statement: "A gravidade é a mais fraca das interações entre partículas elementares."
+    answer: true
+    explanation: "Em escalas de partículas, a gravidade é desprezível frente às demais forças; ela domina apenas em escalas astronômicas."
+
+  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g03
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-interacoes-fundamentais]
     statement: "Em relação a Interação forte, qual afirmação está correta?"
     options:
       - { id: a, text: "unifica interação eletromagnética e fraca, mediada por fóton, W e Z" }
-      - { id: b, text: "interação de longo alcance, a mais fraca entre partículas elementares" }
-      - { id: c, text: "responsável pela ligação de quarks e núcleos, mediada por glúons" }
+      - { id: b, text: "responsável pela ligação de quarks e núcleos, mediada por glúons" }
+      - { id: c, text: "interação de longo alcance, a mais fraca entre partículas elementares" }
       - { id: d, text: "interação que governa decaimentos beta" }
-    answer: c
+    answer: b
     explanation: "Interação forte: responsável pela ligação de quarks e núcleos, mediada por glúons."
 
-  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g02
+  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g04
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-interacoes-fundamentais]
@@ -868,20 +901,20 @@ questions:
     answer: true
     explanation: "Correto. Interação forte: responsável pela ligação de quarks e núcleos, mediada por glúons."
 
-  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g03
+  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g05
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-interacoes-fundamentais]
     statement: "Qual conceito corresponde à descrição: responsável pela ligação de quarks e núcleos, mediada por glúons?"
     options:
-      - { id: a, text: "Gravidade" }
-      - { id: b, text: "Interação forte" }
-      - { id: c, text: "Número atômico" }
-      - { id: d, text: "Interação eletrofraca" }
-    answer: b
+      - { id: a, text: "Interação eletrofraca" }
+      - { id: b, text: "Gravidade" }
+      - { id: c, text: "Interação forte" }
+      - { id: d, text: "Número atômico" }
+    answer: c
     explanation: "A descrição corresponde a Interação forte: responsável pela ligação de quarks e núcleos, mediada por glúons."
 
-  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g04
+  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g06
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-interacoes-fundamentais]
@@ -889,20 +922,20 @@ questions:
     answer: false
     explanation: "Incorreto. Interação forte: responsável pela ligação de quarks e núcleos, mediada por glúons. A formulação \"interação que governa decaimentos beta\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g05
+  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g07
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-interacoes-fundamentais]
     statement: "Em relação a Interação eletrofraca, qual afirmação está correta?"
     options:
-      - { id: a, text: "interação que mantém quarks confinados" }
-      - { id: b, text: "interação de longo alcance, a mais fraca entre partículas elementares" }
-      - { id: c, text: "unifica interação eletromagnética e fraca, mediada por fóton, W e Z" }
-      - { id: d, text: "responsável pela ligação de quarks e núcleos, mediada por glúons" }
-    answer: c
+      - { id: a, text: "unifica interação eletromagnética e fraca, mediada por fóton, W e Z" }
+      - { id: b, text: "responsável pela ligação de quarks e núcleos, mediada por glúons" }
+      - { id: c, text: "interação que mantém quarks confinados" }
+      - { id: d, text: "interação de longo alcance, a mais fraca entre partículas elementares" }
+    answer: a
     explanation: "Interação eletrofraca: unifica interação eletromagnética e fraca, mediada por fóton, W e Z."
 
-  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g06
+  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g08
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-interacoes-fundamentais]
@@ -910,20 +943,20 @@ questions:
     answer: true
     explanation: "Correto. Interação eletrofraca: unifica interação eletromagnética e fraca, mediada por fóton, W e Z."
 
-  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g07
+  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g09
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-interacoes-fundamentais]
     statement: "Qual conceito corresponde à descrição: unifica interação eletromagnética e fraca, mediada por fóton, W e Z?"
     options:
       - { id: a, text: "Interação eletrofraca" }
-      - { id: b, text: "Número atômico" }
+      - { id: b, text: "Gravidade" }
       - { id: c, text: "Interação forte" }
-      - { id: d, text: "Gravidade" }
+      - { id: d, text: "Número atômico" }
     answer: a
     explanation: "A descrição corresponde a Interação eletrofraca: unifica interação eletromagnética e fraca, mediada por fóton, W e Z."
 
-  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g08
+  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g10
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-interacoes-fundamentais]
@@ -931,41 +964,51 @@ questions:
     answer: false
     explanation: "Incorreto. Interação eletrofraca: unifica interação eletromagnética e fraca, mediada por fóton, W e Z. A formulação \"interação que mantém quarks confinados\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-interacoes-fundamentais]
-    statement: "Em relação a Gravidade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "interação de longo alcance, a mais fraca entre partículas elementares" }
-      - { id: b, text: "responsável pela ligação de quarks e núcleos, mediada por glúons" }
-      - { id: c, text: "interação que domina em escala nuclear" }
-      - { id: d, text: "unifica interação eletromagnética e fraca, mediada por fóton, W e Z" }
-    answer: a
-    explanation: "Gravidade: interação de longo alcance, a mais fraca entre partículas elementares."
-
-  - id: fis-fisica-nuclear-e-particulas-interacoes-fundamentais-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-interacoes-fundamentais]
-    statement: "Gravidade: interação de longo alcance, a mais fraca entre partículas elementares."
-    answer: true
-    explanation: "Correto. Gravidade: interação de longo alcance, a mais fraca entre partículas elementares."
-
   - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos]
+    statement: "Calcule o número bariônico total de um sistema com 3 bárions e 1 antibárion. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$B = 3 \\cdot 1 + 1 \\cdot (-1) = 2$."
+
+  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos]
+    statement: "A carga de cor tem quantos valores (mais anticores)?"
+    options:
+      - { id: a, text: "três cores (r, g, b) e três anticores" }
+      - { id: b, text: "duas cores" }
+      - { id: c, text: "uma única cor" }
+      - { id: d, text: "seis cores sem anticores" }
+    answer: a
+    explanation: "A interação forte se baseia no grupo $SU(3)$ de cor: três cores e três anticores."
+
+  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g03
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos]
+    statement: "O número bariônico se conserva no Modelo Padrão."
+    answer: true
+    explanation: "$B = (n_q - n_{\\bar q})/3$ se conserva nas interações do Modelo Padrão."
+
+  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos]
     statement: "Em relação a Número bariônico, qual afirmação está correta?"
     options:
-      - { id: a, text: "diferença entre bárions e antibárions, conservada no Modelo Padrão" }
-      - { id: b, text: "número de quarks sem distinção de sabor" }
-      - { id: c, text: "número quântico da interação forte com três valores e anticores" }
-      - { id: d, text: "diferença entre léptons e antiléptons, conservada perturbativamente no Modelo Padrão" }
-    answer: a
+      - { id: a, text: "número quântico da interação forte com três valores e anticores" }
+      - { id: b, text: "diferença entre léptons e antiléptons, conservada perturbativamente no Modelo Padrão" }
+      - { id: c, text: "diferença entre bárions e antibárions, conservada no Modelo Padrão" }
+      - { id: d, text: "número de quarks sem distinção de sabor" }
+    answer: c
     explanation: "Número bariônico: diferença entre bárions e antibárions, conservada no Modelo Padrão."
 
-  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g02
+  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos]
@@ -973,20 +1016,20 @@ questions:
     answer: true
     explanation: "Correto. Número bariônico: diferença entre bárions e antibárions, conservada no Modelo Padrão."
 
-  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g03
+  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos]
     statement: "Qual conceito corresponde à descrição: diferença entre bárions e antibárions, conservada no Modelo Padrão?"
     options:
-      - { id: a, text: "Número bariônico" }
-      - { id: b, text: "Número leptônico" }
-      - { id: c, text: "Número atômico" }
-      - { id: d, text: "Carga de cor" }
-    answer: a
+      - { id: a, text: "Número atômico" }
+      - { id: b, text: "Número bariônico" }
+      - { id: c, text: "Carga de cor" }
+      - { id: d, text: "Número leptônico" }
+    answer: b
     explanation: "A descrição corresponde a Número bariônico: diferença entre bárions e antibárions, conservada no Modelo Padrão."
 
-  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g04
+  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos]
@@ -994,7 +1037,7 @@ questions:
     answer: false
     explanation: "Incorreto. Número bariônico: diferença entre bárions e antibárions, conservada no Modelo Padrão. A formulação \"número de quarks sem distinção de sabor\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g05
+  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos]
@@ -1007,7 +1050,7 @@ questions:
     answer: b
     explanation: "Número leptônico: diferença entre léptons e antiléptons, conservada perturbativamente no Modelo Padrão."
 
-  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g06
+  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos]
@@ -1015,7 +1058,7 @@ questions:
     answer: true
     explanation: "Correto. Número leptônico: diferença entre léptons e antiléptons, conservada perturbativamente no Modelo Padrão."
 
-  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g07
+  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos]
@@ -1028,49 +1071,41 @@ questions:
     answer: c
     explanation: "A descrição corresponde a Número leptônico: diferença entre léptons e antiléptons, conservada perturbativamente no Modelo Padrão."
 
-  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g08
+  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-deteccao-de-particulas]
+    statement: "Um calorímetro em um experimento de partículas mede:"
+    options:
+      - { id: a, text: "a energia depositada pela partícula" }
+      - { id: b, text: "a carga elétrica apenas" }
+      - { id: c, text: "a polarização do feixe" }
+      - { id: d, text: "a massa de repouso diretamente" }
+    answer: a
+    explanation: "Calorímetros absorvem a partícula e convertem sua energia em sinal proporcional à energia depositada."
+
+  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g02
     type: true_false
     difficulty: hard
-    skills: [fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos]
-    statement: "Número leptônico: carga elétrica do lépton."
-    answer: false
-    explanation: "Incorreto. Número leptônico: diferença entre léptons e antiléptons, conservada perturbativamente no Modelo Padrão. A formulação \"carga elétrica do lépton\" é um erro comum."
-
-  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos]
-    statement: "Em relação a Carga de cor, qual afirmação está correta?"
-    options:
-      - { id: a, text: "carga elétrica fracionária do quark" }
-      - { id: b, text: "diferença entre léptons e antiléptons, conservada perturbativamente no Modelo Padrão" }
-      - { id: c, text: "número quântico da interação forte com três valores e anticores" }
-      - { id: d, text: "diferença entre bárions e antibárions, conservada no Modelo Padrão" }
-    answer: c
-    explanation: "Carga de cor: número quântico da interação forte com três valores e anticores."
-
-  - id: fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-simetrias-e-numeros-quanticos]
-    statement: "Carga de cor: número quântico da interação forte com três valores e anticores."
+    skills: [fis-fisica-nuclear-e-particulas-deteccao-de-particulas]
+    statement: "Uma câmara de bolhas registra traços de partículas em um líquido supersaturado."
     answer: true
-    explanation: "Correto. Carga de cor: número quântico da interação forte com três valores e anticores."
+    explanation: "A ionização ao longo da trajetória forma bolhas no líquido supersaturado, revelando o traço."
 
-  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g01
+  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g03
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-deteccao-de-particulas]
     statement: "Em relação a Detector de partículas, qual afirmação está correta?"
     options:
-      - { id: a, text: "dispositivo que mede traços, energia ou tempo de partículas" }
-      - { id: b, text: "máquina que acelera partículas para altas energias" }
+      - { id: a, text: "máquina que acelera partículas para altas energias" }
+      - { id: b, text: "detector de traços em meio líquido supersaturado" }
       - { id: c, text: "dispositivo que mede a energia depositada por partículas" }
-      - { id: d, text: "detector de traços em meio líquido supersaturado" }
-    answer: a
+      - { id: d, text: "dispositivo que mede traços, energia ou tempo de partículas" }
+    answer: d
     explanation: "Detector de partículas: dispositivo que mede traços, energia ou tempo de partículas."
 
-  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g02
+  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g04
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-deteccao-de-particulas]
@@ -1078,20 +1113,20 @@ questions:
     answer: true
     explanation: "Correto. Detector de partículas: dispositivo que mede traços, energia ou tempo de partículas."
 
-  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g03
+  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g05
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-deteccao-de-particulas]
     statement: "Qual conceito corresponde à descrição: dispositivo que mede traços, energia ou tempo de partículas?"
     options:
-      - { id: a, text: "Câmara de bolhas" }
-      - { id: b, text: "Calorímetro" }
-      - { id: c, text: "Número atômico" }
-      - { id: d, text: "Detector de partículas" }
-    answer: d
+      - { id: a, text: "Calorímetro" }
+      - { id: b, text: "Detector de partículas" }
+      - { id: c, text: "Câmara de bolhas" }
+      - { id: d, text: "Número atômico" }
+    answer: b
     explanation: "A descrição corresponde a Detector de partículas: dispositivo que mede traços, energia ou tempo de partículas."
 
-  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g04
+  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g06
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-deteccao-de-particulas]
@@ -1099,20 +1134,20 @@ questions:
     answer: false
     explanation: "Incorreto. Detector de partículas: dispositivo que mede traços, energia ou tempo de partículas. A formulação \"máquina que acelera partículas para altas energias\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g05
+  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g07
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-deteccao-de-particulas]
     statement: "Em relação a Câmara de bolhas, qual afirmação está correta?"
     options:
       - { id: a, text: "dispositivo que mede a energia depositada por partículas" }
-      - { id: b, text: "detector de traços em meio líquido supersaturado" }
-      - { id: c, text: "acelerador linear de prótons" }
-      - { id: d, text: "dispositivo que mede traços, energia ou tempo de partículas" }
-    answer: b
+      - { id: b, text: "dispositivo que mede traços, energia ou tempo de partículas" }
+      - { id: c, text: "detector de traços em meio líquido supersaturado" }
+      - { id: d, text: "acelerador linear de prótons" }
+    answer: c
     explanation: "Câmara de bolhas: detector de traços em meio líquido supersaturado."
 
-  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g06
+  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g08
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-deteccao-de-particulas]
@@ -1120,7 +1155,7 @@ questions:
     answer: true
     explanation: "Correto. Câmara de bolhas: detector de traços em meio líquido supersaturado."
 
-  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g07
+  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g09
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-deteccao-de-particulas]
@@ -1133,34 +1168,13 @@ questions:
     answer: c
     explanation: "A descrição corresponde a Câmara de bolhas: detector de traços em meio líquido supersaturado."
 
-  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g08
+  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g10
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-deteccao-de-particulas]
     statement: "Câmara de bolhas: acelerador linear de prótons."
     answer: false
     explanation: "Incorreto. Câmara de bolhas: detector de traços em meio líquido supersaturado. A formulação \"acelerador linear de prótons\" é um erro comum."
-
-  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-deteccao-de-particulas]
-    statement: "Em relação a Calorímetro, qual afirmação está correta?"
-    options:
-      - { id: a, text: "dispositivo que mede traços, energia ou tempo de partículas" }
-      - { id: b, text: "detector de traços em meio líquido supersaturado" }
-      - { id: c, text: "dispositivo que mede a energia depositada por partículas" }
-      - { id: d, text: "detector que mede apenas a carga elétrica" }
-    answer: c
-    explanation: "Calorímetro: dispositivo que mede a energia depositada por partículas."
-
-  - id: fis-fisica-nuclear-e-particulas-deteccao-de-particulas-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-deteccao-de-particulas]
-    statement: "Calorímetro: dispositivo que mede a energia depositada por partículas."
-    answer: true
-    explanation: "Correto. Calorímetro: dispositivo que mede a energia depositada por partículas."
 
   - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g01
     type: numeric
@@ -1173,6 +1187,29 @@ questions:
     explanation: "$\\sqrt{s} = E_1 + E_2 = 50 + 50 = 100$ GeV."
 
   - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes]
+    statement: "Se as energias dos dois feixes frontais fossem $3E$ e $E$ ($E = 50$ GeV), qual seria $E_{cm}$ em GeV, desprezando as massas? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 200
+    explanation: "$E_{cm} = 3E + E = 4E = 200$ GeV."
+
+  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes]
+    statement: "A energia de centro de massa em um colisor:"
+    options:
+      - { id: a, text: "é a energia disponível para criar partículas no referencial do centro de massa" }
+      - { id: b, text: "depende apenas da massa do alvo" }
+      - { id: c, text: "é a soma das energias cinéticas no laboratório sem correção" }
+      - { id: d, text: "é sempre maior que a energia total" }
+    answer: a
+    explanation: "$E_{cm} = \\sqrt{s}$ é a energia invariante disponível para produção de partículas."
+
+  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes]
@@ -1185,7 +1222,7 @@ questions:
     answer: b
     explanation: "Acelerador de partículas: dispositivo que acelera cargas com campos eletromagnéticos."
 
-  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g03
+  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes]
@@ -1193,20 +1230,20 @@ questions:
     answer: true
     explanation: "Correto. Acelerador de partículas: dispositivo que acelera cargas com campos eletromagnéticos."
 
-  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g04
+  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes]
     statement: "Qual conceito corresponde à descrição: dispositivo que acelera cargas com campos eletromagnéticos?"
     options:
-      - { id: a, text: "Colisor" }
-      - { id: b, text: "Acelerador de partículas" }
-      - { id: c, text: "Número atômico" }
+      - { id: a, text: "Número atômico" }
+      - { id: b, text: "Colisor" }
+      - { id: c, text: "Acelerador de partículas" }
       - { id: d, text: "Energia de centro de massa" }
-    answer: b
+    answer: c
     explanation: "A descrição corresponde a Acelerador de partículas: dispositivo que acelera cargas com campos eletromagnéticos."
 
-  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g05
+  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes]
@@ -1214,20 +1251,20 @@ questions:
     answer: false
     explanation: "Incorreto. Acelerador de partículas: dispositivo que acelera cargas com campos eletromagnéticos. A formulação \"detector que mede a massa em repouso das partículas\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g06
+  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes]
     statement: "Em relação a Colisor, qual afirmação está correta?"
     options:
-      - { id: a, text: "dispositivo que acelera cargas com campos eletromagnéticos" }
-      - { id: b, text: "acelerador em que apenas um feixe atinge um alvo fixo" }
-      - { id: c, text: "acelerador em que feixes se cruzam e as colisões produzem novas partículas" }
-      - { id: d, text: "energia disponível para produzir partículas no referencial de centro de massa" }
-    answer: c
+      - { id: a, text: "energia disponível para produzir partículas no referencial de centro de massa" }
+      - { id: b, text: "acelerador em que feixes se cruzam e as colisões produzem novas partículas" }
+      - { id: c, text: "dispositivo que acelera cargas com campos eletromagnéticos" }
+      - { id: d, text: "acelerador em que apenas um feixe atinge um alvo fixo" }
+    answer: b
     explanation: "Colisor: acelerador em que feixes se cruzam e as colisões produzem novas partículas."
 
-  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g07
+  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes]
@@ -1235,39 +1272,18 @@ questions:
     answer: true
     explanation: "Correto. Colisor: acelerador em que feixes se cruzam e as colisões produzem novas partículas."
 
-  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g08
+  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes]
     statement: "Qual conceito corresponde à descrição: acelerador em que feixes se cruzam e as colisões produzem novas partículas?"
     options:
-      - { id: a, text: "Energia de centro de massa" }
-      - { id: b, text: "Colisor" }
-      - { id: c, text: "Número atômico" }
-      - { id: d, text: "Acelerador de partículas" }
-    answer: b
-    explanation: "A descrição corresponde a Colisor: acelerador em que feixes se cruzam e as colisões produzem novas partículas."
-
-  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes]
-    statement: "Colisor: acelerador em que apenas um feixe atinge um alvo fixo."
-    answer: false
-    explanation: "Incorreto. Colisor: acelerador em que feixes se cruzam e as colisões produzem novas partículas. A formulação \"acelerador em que apenas um feixe atinge um alvo fixo\" é um erro comum."
-
-  - id: fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-aceleradores-e-colisoes]
-    statement: "Em relação a Energia de centro de massa, qual afirmação está correta?"
-    options:
-      - { id: a, text: "energia total somada no laboratório sem correção do referencial" }
-      - { id: b, text: "dispositivo que acelera cargas com campos eletromagnéticos" }
-      - { id: c, text: "energia disponível para produzir partículas no referencial de centro de massa" }
-      - { id: d, text: "acelerador em que feixes se cruzam e as colisões produzem novas partículas" }
+      - { id: a, text: "Acelerador de partículas" }
+      - { id: b, text: "Energia de centro de massa" }
+      - { id: c, text: "Colisor" }
+      - { id: d, text: "Número atômico" }
     answer: c
-    explanation: "Energia de centro de massa: energia disponível para produzir partículas no referencial de centro de massa."
+    explanation: "A descrição corresponde a Colisor: acelerador em que feixes se cruzam e as colisões produzem novas partículas."
 
   - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g01
     type: numeric
@@ -1280,19 +1296,42 @@ questions:
     explanation: "$\\sin(2\\theta) = \\sin(90^\\circ)$, logo $\\sin^2(2\\theta) = 1$."
 
   - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos]
+    statement: "O comprimento de oscilação vale $L_{osc} = 4\\pi E/\\Delta m^2$. Se a energia do neutrino dobra, por qual fator $L_{osc}$ se multiplica? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$L_{osc}$ é linear em $E$: dobrando $E$, o comprimento de oscilação dobra."
+
+  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos]
+    statement: "A oscilação de neutrinos evidencia:"
+    options:
+      - { id: a, text: "que neutrinos não têm massa" }
+      - { id: b, text: "que o número leptônico nunca se conserva" }
+      - { id: c, text: "que a carga elétrica do neutrino oscila" }
+      - { id: d, text: "que neutrinos têm massa, com pelo menos duas massas distintas" }
+    answer: d
+    explanation: "Oscilação exige mistura entre sabores e massas diferentes, o que requer neutrinos massivos fora do Modelo Padrão mínimo."
+
+  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos]
     statement: "Em relação a Oscilação de neutrinos, qual afirmação está correta?"
     options:
-      - { id: a, text: "mudança de sabor devido a mistura e diferenças de massa" }
-      - { id: b, text: "três sabores se misturam com três massas" }
-      - { id: c, text: "parâmetro que mede a probabilidade de troca de sabor" }
-      - { id: d, text: "neutrinos que não se misturam e mantêm o sabor" }
-    answer: a
+      - { id: a, text: "parâmetro que mede a probabilidade de troca de sabor" }
+      - { id: b, text: "mudança de sabor devido a mistura e diferenças de massa" }
+      - { id: c, text: "neutrinos que não se misturam e mantêm o sabor" }
+      - { id: d, text: "três sabores se misturam com três massas" }
+    answer: b
     explanation: "Oscilação de neutrinos: mudança de sabor devido a mistura e diferenças de massa."
 
-  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g03
+  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g05
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos]
@@ -1300,20 +1339,20 @@ questions:
     answer: true
     explanation: "Correto. Oscilação de neutrinos: mudança de sabor devido a mistura e diferenças de massa."
 
-  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g04
+  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos]
     statement: "Qual conceito corresponde à descrição: mudança de sabor devido a mistura e diferenças de massa?"
     options:
-      - { id: a, text: "Sabores de neutrino" }
-      - { id: b, text: "Oscilação de neutrinos" }
-      - { id: c, text: "Ângulo de mistura" }
-      - { id: d, text: "Número atômico" }
-    answer: b
+      - { id: a, text: "Número atômico" }
+      - { id: b, text: "Ângulo de mistura" }
+      - { id: c, text: "Sabores de neutrino" }
+      - { id: d, text: "Oscilação de neutrinos" }
+    answer: d
     explanation: "A descrição corresponde a Oscilação de neutrinos: mudança de sabor devido a mistura e diferenças de massa."
 
-  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g05
+  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g07
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos]
@@ -1321,20 +1360,20 @@ questions:
     answer: false
     explanation: "Incorreto. Oscilação de neutrinos: mudança de sabor devido a mistura e diferenças de massa. A formulação \"neutrinos que não se misturam e mantêm o sabor\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g06
+  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos]
     statement: "Em relação a Ângulo de mistura, qual afirmação está correta?"
     options:
-      - { id: a, text: "mudança de sabor devido a mistura e diferenças de massa" }
-      - { id: b, text: "massa do neutrino dividida pela massa do elétron" }
-      - { id: c, text: "três sabores se misturam com três massas" }
-      - { id: d, text: "parâmetro que mede a probabilidade de troca de sabor" }
-    answer: d
+      - { id: a, text: "massa do neutrino dividida pela massa do elétron" }
+      - { id: b, text: "parâmetro que mede a probabilidade de troca de sabor" }
+      - { id: c, text: "mudança de sabor devido a mistura e diferenças de massa" }
+      - { id: d, text: "três sabores se misturam com três massas" }
+    answer: b
     explanation: "Ângulo de mistura: parâmetro que mede a probabilidade de troca de sabor."
 
-  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g07
+  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g09
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos]
@@ -1342,41 +1381,41 @@ questions:
     answer: true
     explanation: "Correto. Ângulo de mistura: parâmetro que mede a probabilidade de troca de sabor."
 
-  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g08
+  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos]
     statement: "Qual conceito corresponde à descrição: parâmetro que mede a probabilidade de troca de sabor?"
     options:
-      - { id: a, text: "Oscilação de neutrinos" }
-      - { id: b, text: "Ângulo de mistura" }
-      - { id: c, text: "Número atômico" }
-      - { id: d, text: "Sabores de neutrino" }
-    answer: b
+      - { id: a, text: "Ângulo de mistura" }
+      - { id: b, text: "Oscilação de neutrinos" }
+      - { id: c, text: "Sabores de neutrino" }
+      - { id: d, text: "Número atômico" }
+    answer: a
     explanation: "A descrição corresponde a Ângulo de mistura: parâmetro que mede a probabilidade de troca de sabor."
 
-  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g09
+  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa]
+    statement: "O mecanismo de Higgs confere massa a:"
+    options:
+      - { id: a, text: "apenas aos neutrinos" }
+      - { id: b, text: "apenas ao fóton" }
+      - { id: c, text: "bósons W e Z e férmions, mantendo o fóton sem massa" }
+      - { id: d, text: "apenas aos quarks" }
+    answer: c
+    explanation: "A quebra eletrofraca dá massa a W e Z (e aos férmions via acoplamentos de Yukawa), mas a simetria residual mantém o fóton sem massa."
+
+  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g02
     type: true_false
     difficulty: hard
-    skills: [fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos]
-    statement: "Ângulo de mistura: massa do neutrino dividida pela massa do elétron."
-    answer: false
-    explanation: "Incorreto. Ângulo de mistura: parâmetro que mede a probabilidade de troca de sabor. A formulação \"massa do neutrino dividida pela massa do elétron\" é um erro comum."
+    skills: [fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa]
+    statement: "A quebra espontânea de simetria ocorre quando o estado fundamental escolhe uma direção."
+    answer: true
+    explanation: "A ação pode ser simétrica enquanto o vácuo (estado fundamental) seleciona um ponto particular, quebrando a simetria espontaneamente."
 
-  - id: fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-oscilacao-de-neutrinos]
-    statement: "Em relação a Sabores de neutrino, qual afirmação está correta?"
-    options:
-      - { id: a, text: "três sabores se misturam com três massas" }
-      - { id: b, text: "apenas um sabor de neutrino existe no Modelo Padrão estendido" }
-      - { id: c, text: "mudança de sabor devido a mistura e diferenças de massa" }
-      - { id: d, text: "parâmetro que mede a probabilidade de troca de sabor" }
-    answer: a
-    explanation: "Sabores de neutrino: três sabores se misturam com três massas."
-
-  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g01
+  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g03
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa]
@@ -1384,12 +1423,12 @@ questions:
     options:
       - { id: a, text: "excitação escalar em torno do vácuo que confere massa às partículas" }
       - { id: b, text: "campo que gera massa apenas para o fóton" }
-      - { id: c, text: "campo escalar com potencial de quebra espontânea gera massa para W, Z e férmions" }
-      - { id: d, text: "estado fundamental escolhe uma direção apesar da simetria da ação" }
-    answer: c
+      - { id: c, text: "estado fundamental escolhe uma direção apesar da simetria da ação" }
+      - { id: d, text: "campo escalar com potencial de quebra espontânea gera massa para W, Z e férmions" }
+    answer: d
     explanation: "Mecanismo de Higgs: campo escalar com potencial de quebra espontânea gera massa para W, Z e férmions."
 
-  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g02
+  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g04
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa]
@@ -1397,20 +1436,20 @@ questions:
     answer: true
     explanation: "Correto. Mecanismo de Higgs: campo escalar com potencial de quebra espontânea gera massa para W, Z e férmions."
 
-  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g03
+  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g05
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa]
     statement: "Qual conceito corresponde à descrição: campo escalar com potencial de quebra espontânea gera massa para W, Z e férmions?"
     options:
-      - { id: a, text: "Número atômico" }
-      - { id: b, text: "Quebra espontânea de simetria" }
+      - { id: a, text: "Quebra espontânea de simetria" }
+      - { id: b, text: "Mecanismo de Higgs" }
       - { id: c, text: "Bóson de Higgs" }
-      - { id: d, text: "Mecanismo de Higgs" }
-    answer: d
+      - { id: d, text: "Número atômico" }
+    answer: b
     explanation: "A descrição corresponde a Mecanismo de Higgs: campo escalar com potencial de quebra espontânea gera massa para W, Z e férmions."
 
-  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g04
+  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g06
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa]
@@ -1418,20 +1457,20 @@ questions:
     answer: false
     explanation: "Incorreto. Mecanismo de Higgs: campo escalar com potencial de quebra espontânea gera massa para W, Z e férmions. A formulação \"campo que gera massa apenas para o fóton\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g05
+  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g07
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa]
     statement: "Em relação a Quebra espontânea de simetria, qual afirmação está correta?"
     options:
-      - { id: a, text: "simetria quebrada explicitamente por um termo da lagrangiana" }
-      - { id: b, text: "estado fundamental escolhe uma direção apesar da simetria da ação" }
-      - { id: c, text: "excitação escalar em torno do vácuo que confere massa às partículas" }
-      - { id: d, text: "campo escalar com potencial de quebra espontânea gera massa para W, Z e férmions" }
-    answer: b
+      - { id: a, text: "excitação escalar em torno do vácuo que confere massa às partículas" }
+      - { id: b, text: "campo escalar com potencial de quebra espontânea gera massa para W, Z e férmions" }
+      - { id: c, text: "estado fundamental escolhe uma direção apesar da simetria da ação" }
+      - { id: d, text: "simetria quebrada explicitamente por um termo da lagrangiana" }
+    answer: c
     explanation: "Quebra espontânea de simetria: estado fundamental escolhe uma direção apesar da simetria da ação."
 
-  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g06
+  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g08
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa]
@@ -1439,20 +1478,20 @@ questions:
     answer: true
     explanation: "Correto. Quebra espontânea de simetria: estado fundamental escolhe uma direção apesar da simetria da ação."
 
-  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g07
+  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g09
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa]
     statement: "Qual conceito corresponde à descrição: estado fundamental escolhe uma direção apesar da simetria da ação?"
     options:
-      - { id: a, text: "Bóson de Higgs" }
-      - { id: b, text: "Número atômico" }
-      - { id: c, text: "Quebra espontânea de simetria" }
-      - { id: d, text: "Mecanismo de Higgs" }
-    answer: c
+      - { id: a, text: "Mecanismo de Higgs" }
+      - { id: b, text: "Quebra espontânea de simetria" }
+      - { id: c, text: "Bóson de Higgs" }
+      - { id: d, text: "Número atômico" }
+    answer: b
     explanation: "A descrição corresponde a Quebra espontânea de simetria: estado fundamental escolhe uma direção apesar da simetria da ação."
 
-  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g08
+  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g10
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa]
@@ -1460,41 +1499,41 @@ questions:
     answer: false
     explanation: "Incorreto. Quebra espontânea de simetria: estado fundamental escolhe uma direção apesar da simetria da ação. A formulação \"simetria quebrada explicitamente por um termo da lagrangiana\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa]
-    statement: "Em relação a Bóson de Higgs, qual afirmação está correta?"
-    options:
-      - { id: a, text: "fóton massivo que carrega a carga elétrica" }
-      - { id: b, text: "excitação escalar em torno do vácuo que confere massa às partículas" }
-      - { id: c, text: "campo escalar com potencial de quebra espontânea gera massa para W, Z e férmions" }
-      - { id: d, text: "estado fundamental escolhe uma direção apesar da simetria da ação" }
-    answer: b
-    explanation: "Bóson de Higgs: excitação escalar em torno do vácuo que confere massa às partículas."
-
-  - id: fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-quebra-de-simetria-e-massa]
-    statement: "Bóson de Higgs: excitação escalar em torno do vácuo que confere massa às partículas."
-    answer: true
-    explanation: "Correto. Bóson de Higgs: excitação escalar em torno do vácuo que confere massa às partículas."
-
   - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao]
+    statement: "A supersimetria relaciona:"
+    options:
+      - { id: a, text: "nêutrons e neutrinos" }
+      - { id: b, text: "bósons e férmions" }
+      - { id: c, text: "prótons e nêutrons" }
+      - { id: d, text: "quarks e léptons apenas" }
+    answer: b
+    explanation: "SUSY transforma bósons em férmions e vice-versa, prevendo parceiros supersimétricos para cada partícula."
+
+  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g02
+    type: true_false
+    difficulty: hard
+    skills: [fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao]
+    statement: "A grande unificação busca unificar as interações do Modelo Padrão em altas energias."
+    answer: true
+    explanation: "GUTs buscam um grupo único que contenha as interações forte, fraca e eletromagnética em escalas muito altas."
+
+  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g03
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao]
     statement: "Em relação a Matéria escura de partículas, qual afirmação está correta?"
     options:
-      - { id: a, text: "ideia de uma única interação em altas energias unificando as forças do Modelo Padrão" }
+      - { id: a, text: "simetria que relaciona bósons e férmions e prevê parceiros de cada partícula" }
       - { id: b, text: "componente não luminosa que interage gravitacionalmente e talvez fracamente" }
-      - { id: c, text: "simetria que relaciona bósons e férmions e prevê parceiros de cada partícula" }
-      - { id: d, text: "poeira comum que absorve luz visível" }
+      - { id: c, text: "poeira comum que absorve luz visível" }
+      - { id: d, text: "ideia de uma única interação em altas energias unificando as forças do Modelo Padrão" }
     answer: b
     explanation: "Matéria escura de partículas: componente não luminosa que interage gravitacionalmente e talvez fracamente."
 
-  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g02
+  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g04
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao]
@@ -1502,20 +1541,20 @@ questions:
     answer: true
     explanation: "Correto. Matéria escura de partículas: componente não luminosa que interage gravitacionalmente e talvez fracamente."
 
-  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g03
+  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g05
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao]
     statement: "Qual conceito corresponde à descrição: componente não luminosa que interage gravitacionalmente e talvez fracamente?"
     options:
-      - { id: a, text: "Grande unificação" }
-      - { id: b, text: "Matéria escura de partículas" }
-      - { id: c, text: "Supersimetria" }
-      - { id: d, text: "Número atômico" }
-    answer: b
+      - { id: a, text: "Número atômico" }
+      - { id: b, text: "Supersimetria" }
+      - { id: c, text: "Matéria escura de partículas" }
+      - { id: d, text: "Grande unificação" }
+    answer: c
     explanation: "A descrição corresponde a Matéria escura de partículas: componente não luminosa que interage gravitacionalmente e talvez fracamente."
 
-  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g04
+  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g06
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao]
@@ -1523,20 +1562,20 @@ questions:
     answer: false
     explanation: "Incorreto. Matéria escura de partículas: componente não luminosa que interage gravitacionalmente e talvez fracamente. A formulação \"poeira comum que absorve luz visível\" é um erro comum."
 
-  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g05
+  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g07
     type: multiple_choice
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao]
     statement: "Em relação a Supersimetria, qual afirmação está correta?"
     options:
-      - { id: a, text: "componente não luminosa que interage gravitacionalmente e talvez fracamente" }
-      - { id: b, text: "simetria que dobra o número de quarks mantendo os spins" }
+      - { id: a, text: "simetria que dobra o número de quarks mantendo os spins" }
+      - { id: b, text: "componente não luminosa que interage gravitacionalmente e talvez fracamente" }
       - { id: c, text: "simetria que relaciona bósons e férmions e prevê parceiros de cada partícula" }
       - { id: d, text: "ideia de uma única interação em altas energias unificando as forças do Modelo Padrão" }
     answer: c
     explanation: "Supersimetria: simetria que relaciona bósons e férmions e prevê parceiros de cada partícula."
 
-  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g06
+  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g08
     type: true_false
     difficulty: medium
     skills: [fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao]
@@ -1544,44 +1583,23 @@ questions:
     answer: true
     explanation: "Correto. Supersimetria: simetria que relaciona bósons e férmions e prevê parceiros de cada partícula."
 
-  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g07
+  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g09
     type: multiple_choice
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao]
     statement: "Qual conceito corresponde à descrição: simetria que relaciona bósons e férmions e prevê parceiros de cada partícula?"
     options:
       - { id: a, text: "Matéria escura de partículas" }
-      - { id: b, text: "Número atômico" }
-      - { id: c, text: "Supersimetria" }
+      - { id: b, text: "Supersimetria" }
+      - { id: c, text: "Número atômico" }
       - { id: d, text: "Grande unificação" }
-    answer: c
+    answer: b
     explanation: "A descrição corresponde a Supersimetria: simetria que relaciona bósons e férmions e prevê parceiros de cada partícula."
 
-  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g08
+  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g10
     type: true_false
     difficulty: hard
     skills: [fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao]
     statement: "Supersimetria: simetria que dobra o número de quarks mantendo os spins."
     answer: false
     explanation: "Incorreto. Supersimetria: simetria que relaciona bósons e férmions e prevê parceiros de cada partícula. A formulação \"simetria que dobra o número de quarks mantendo os spins\" é um erro comum."
-
-  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao]
-    statement: "Em relação a Grande unificação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "unificação que já inclui a gravidade quântica de forma comprovada" }
-      - { id: b, text: "ideia de uma única interação em altas energias unificando as forças do Modelo Padrão" }
-      - { id: c, text: "simetria que relaciona bósons e férmions e prevê parceiros de cada partícula" }
-      - { id: d, text: "componente não luminosa que interage gravitacionalmente e talvez fracamente" }
-    answer: b
-    explanation: "Grande unificação: ideia de uma única interação em altas energias unificando as forças do Modelo Padrão."
-
-  - id: fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-fisica-nuclear-e-particulas-fisica-alem-do-modelo-padrao]
-    statement: "Grande unificação: ideia de uma única interação em altas energias unificando as forças do Modelo Padrão."
-    answer: true
-    explanation: "Correto. Grande unificação: ideia de uma única interação em altas energias unificando as forças do Modelo Padrão."

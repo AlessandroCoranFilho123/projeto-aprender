@@ -16,6 +16,6 @@ Este tema leva a química ao laboratório e à vida diária, com práticas, medi
 
 ### Exemplo
 
-**Pergunta:** Em relação a Segregação de resíduos, qual afirmação está correta?
+**Pergunta:** Uma solução contendo íons de prata deve ser...
 
-**Resolução:** Segregação de resíduos: cada resíduo vai para recipiente identificado conforme sua classe.
+**Resolução:** Metais pesados como a prata exigem segregação e tratamento; o descarte na pia contamina o ambiente.

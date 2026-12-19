@@ -1,18 +1,39 @@
 questions:
   - id: por-ct-filologia-g01
     type: multiple_choice
+    difficulty: medium
+    skills: [por-ct-filologia]
+    statement: "Comparar manuscritos de um poema para estabelecer a melhor versão possível do texto é tarefa da..."
+    options:
+      - { id: a, text: "correção gramatical normativa" }
+      - { id: b, text: "leitura interpretativa sem base documental" }
+      - { id: c, text: "opinião crítica sobre o valor da obra" }
+      - { id: d, text: "crítica textual, que reconstrói a forma confiável do texto" }
+    answer: d
+    explanation: "A crítica textual reconstrói o texto a partir dos documentos; a interpretação e a opinião vêm depois."
+
+  - id: por-ct-filologia-g02
+    type: true_false
+    difficulty: medium
+    skills: [por-ct-filologia]
+    statement: "A tradição textual é o conjunto de cópias e transmissões de uma obra ao longo do tempo."
+    answer: true
+    explanation: "Tradição é a cadeia histórica de cópias e versões que transmite a obra até nós."
+
+  - id: por-ct-filologia-g03
+    type: multiple_choice
     difficulty: easy
     skills: [por-ct-filologia]
     statement: "Em relação a Filologia, qual afirmação está correta?"
     options:
-      - { id: a, text: "correção gramatical normativa de redações" }
-      - { id: b, text: "disciplina que reconstrói e estabelece a forma mais confiável de um texto" }
+      - { id: a, text: "disciplina que reconstrói e estabelece a forma mais confiável de um texto" }
+      - { id: b, text: "correção gramatical normativa de redações" }
       - { id: c, text: "conjunto de cópias e transmissões de uma obra ao longo do tempo" }
       - { id: d, text: "estudo dos textos a partir de documentos, língua e história" }
     answer: d
     explanation: "Filologia: estudo dos textos a partir de documentos, língua e história."
 
-  - id: por-ct-filologia-g02
+  - id: por-ct-filologia-g04
     type: true_false
     difficulty: medium
     skills: [por-ct-filologia]
@@ -20,20 +41,20 @@ questions:
     answer: true
     explanation: "Correto. Filologia: estudo dos textos a partir de documentos, língua e história."
 
-  - id: por-ct-filologia-g03
+  - id: por-ct-filologia-g05
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-filologia]
     statement: "Qual conceito corresponde à descrição: estudo dos textos a partir de documentos, língua e história?"
     options:
       - { id: a, text: "Tradição textual" }
-      - { id: b, text: "Crítica textual" }
-      - { id: c, text: "Testemunho" }
-      - { id: d, text: "Filologia" }
-    answer: d
+      - { id: b, text: "Testemunho textual" }
+      - { id: c, text: "Filologia" }
+      - { id: d, text: "Crítica textual" }
+    answer: c
     explanation: "A descrição corresponde a Filologia: estudo dos textos a partir de documentos, língua e história."
 
-  - id: por-ct-filologia-g04
+  - id: por-ct-filologia-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-filologia]
@@ -41,20 +62,20 @@ questions:
     answer: false
     explanation: "Incorreto. Filologia: estudo dos textos a partir de documentos, língua e história. A formulação \"correção gramatical normativa de redações\" é um erro comum."
 
-  - id: por-ct-filologia-g05
+  - id: por-ct-filologia-g07
     type: multiple_choice
     difficulty: easy
     skills: [por-ct-filologia]
     statement: "Em relação a Crítica textual, qual afirmação está correta?"
     options:
-      - { id: a, text: "conjunto de cópias e transmissões de uma obra ao longo do tempo" }
-      - { id: b, text: "estudo dos textos a partir de documentos, língua e história" }
-      - { id: c, text: "disciplina que reconstrói e estabelece a forma mais confiável de um texto" }
-      - { id: d, text: "leitura interpretativa sem qualquer base documental" }
-    answer: c
+      - { id: a, text: "disciplina que reconstrói e estabelece a forma mais confiável de um texto" }
+      - { id: b, text: "leitura interpretativa sem qualquer base documental" }
+      - { id: c, text: "conjunto de cópias e transmissões de uma obra ao longo do tempo" }
+      - { id: d, text: "estudo dos textos a partir de documentos, língua e história" }
+    answer: a
     explanation: "Crítica textual: disciplina que reconstrói e estabelece a forma mais confiável de um texto."
 
-  - id: por-ct-filologia-g06
+  - id: por-ct-filologia-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-filologia]
@@ -62,20 +83,20 @@ questions:
     answer: true
     explanation: "Correto. Crítica textual: disciplina que reconstrói e estabelece a forma mais confiável de um texto."
 
-  - id: por-ct-filologia-g07
+  - id: por-ct-filologia-g09
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-filologia]
     statement: "Qual conceito corresponde à descrição: disciplina que reconstrói e estabelece a forma mais confiável de um texto?"
     options:
-      - { id: a, text: "Crítica textual" }
-      - { id: b, text: "Filologia" }
-      - { id: c, text: "Tradição textual" }
-      - { id: d, text: "Testemunho" }
-    answer: a
+      - { id: a, text: "Tradição textual" }
+      - { id: b, text: "Crítica textual" }
+      - { id: c, text: "Filologia" }
+      - { id: d, text: "Testemunho textual" }
+    answer: b
     explanation: "A descrição corresponde a Crítica textual: disciplina que reconstrói e estabelece a forma mais confiável de um texto."
 
-  - id: por-ct-filologia-g08
+  - id: por-ct-filologia-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-filologia]
@@ -83,70 +104,70 @@ questions:
     answer: false
     explanation: "Incorreto. Crítica textual: disciplina que reconstrói e estabelece a forma mais confiável de um texto. A formulação \"leitura interpretativa sem qualquer base documental\" é um erro comum."
 
-  - id: por-ct-filologia-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [por-ct-filologia]
-    statement: "Em relação a Tradição textual, qual afirmação está correta?"
-    options:
-      - { id: a, text: "estudo dos textos a partir de documentos, língua e história" }
-      - { id: b, text: "conjunto de cópias e transmissões de uma obra ao longo do tempo" }
-      - { id: c, text: "opinião crítica sobre o valor da obra" }
-      - { id: d, text: "disciplina que reconstrói e estabelece a forma mais confiável de um texto" }
-    answer: b
-    explanation: "Tradição textual: conjunto de cópias e transmissões de uma obra ao longo do tempo."
-
-  - id: por-ct-filologia-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-filologia]
-    statement: "Tradição textual: conjunto de cópias e transmissões de uma obra ao longo do tempo."
-    answer: true
-    explanation: "Correto. Tradição textual: conjunto de cópias e transmissões de uma obra ao longo do tempo."
-
   - id: por-ct-testemunho-fonte-g01
     type: multiple_choice
-    difficulty: easy
+    difficulty: medium
     skills: [por-ct-testemunho-fonte]
-    statement: "Em relação a Testemunho, qual afirmação está correta?"
+    statement: "Dois manuscritos medievais e uma impressão antiga de uma obra são, para o editor, ..."
     options:
-      - { id: a, text: "cada documento que transmite o texto de uma obra" }
-      - { id: b, text: "texto do autor de que só restam cópias ou versões" }
-      - { id: c, text: "declaração oral de uma testemunha em tribunal" }
-      - { id: d, text: "confronto sistemático de testemunhos para registrar variantes" }
+      - { id: a, text: "testemunhos: cada documento que transmite o texto" }
+      - { id: b, text: "traduções sem relação com o original" }
+      - { id: c, text: "originais autógrafos do autor" }
+      - { id: d, text: "opiniões críticas sobre a obra" }
     answer: a
-    explanation: "Testemunho: cada documento que transmite o texto de uma obra."
+    explanation: "Testemunho é todo documento que transmite o texto, mesmo cópia ou impressão tardia."
 
   - id: por-ct-testemunho-fonte-g02
     type: true_false
     difficulty: medium
     skills: [por-ct-testemunho-fonte]
-    statement: "Testemunho: cada documento que transmite o texto de uma obra."
+    statement: "A colação confronta sistematicamente os testemunhos para registrar suas variantes."
     answer: true
-    explanation: "Correto. Testemunho: cada documento que transmite o texto de uma obra."
+    explanation: "Colacionar é comparar os testemunhos lado a lado, anotando as variantes de cada um."
 
   - id: por-ct-testemunho-fonte-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [por-ct-testemunho-fonte]
+    statement: "Em relação a Testemunho textual, qual afirmação está correta?"
+    options:
+      - { id: a, text: "texto do autor de que só restam cópias ou versões" }
+      - { id: b, text: "declaração oral de uma testemunha em tribunal" }
+      - { id: c, text: "cada documento que transmite o texto de uma obra" }
+      - { id: d, text: "confronto sistemático de testemunhos para registrar variantes" }
+    answer: c
+    explanation: "Testemunho textual: cada documento que transmite o texto de uma obra."
+
+  - id: por-ct-testemunho-fonte-g04
+    type: true_false
+    difficulty: medium
+    skills: [por-ct-testemunho-fonte]
+    statement: "Testemunho textual: cada documento que transmite o texto de uma obra."
+    answer: true
+    explanation: "Correto. Testemunho textual: cada documento que transmite o texto de uma obra."
+
+  - id: por-ct-testemunho-fonte-g05
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-testemunho-fonte]
     statement: "Qual conceito corresponde à descrição: cada documento que transmite o texto de uma obra?"
     options:
       - { id: a, text: "Colação" }
-      - { id: b, text: "Original perdido" }
-      - { id: c, text: "Testemunho" }
+      - { id: b, text: "Testemunho textual" }
+      - { id: c, text: "Original perdido" }
       - { id: d, text: "Filologia" }
-    answer: c
-    explanation: "A descrição corresponde a Testemunho: cada documento que transmite o texto de uma obra."
+    answer: b
+    explanation: "A descrição corresponde a Testemunho textual: cada documento que transmite o texto de uma obra."
 
-  - id: por-ct-testemunho-fonte-g04
+  - id: por-ct-testemunho-fonte-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-testemunho-fonte]
-    statement: "Testemunho: declaração oral de uma testemunha em tribunal."
+    statement: "Testemunho textual: declaração oral de uma testemunha em tribunal."
     answer: false
-    explanation: "Incorreto. Testemunho: cada documento que transmite o texto de uma obra. A formulação \"declaração oral de uma testemunha em tribunal\" é um erro comum."
+    explanation: "Incorreto. Testemunho textual: cada documento que transmite o texto de uma obra. A formulação \"declaração oral de uma testemunha em tribunal\" é um erro comum."
 
-  - id: por-ct-testemunho-fonte-g05
+  - id: por-ct-testemunho-fonte-g07
     type: multiple_choice
     difficulty: easy
     skills: [por-ct-testemunho-fonte]
@@ -159,7 +180,7 @@ questions:
     answer: b
     explanation: "Original perdido: texto do autor de que só restam cópias ou versões."
 
-  - id: por-ct-testemunho-fonte-g06
+  - id: por-ct-testemunho-fonte-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-testemunho-fonte]
@@ -167,20 +188,20 @@ questions:
     answer: true
     explanation: "Correto. Original perdido: texto do autor de que só restam cópias ou versões."
 
-  - id: por-ct-testemunho-fonte-g07
+  - id: por-ct-testemunho-fonte-g09
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-testemunho-fonte]
     statement: "Qual conceito corresponde à descrição: texto do autor de que só restam cópias ou versões?"
     options:
-      - { id: a, text: "Colação" }
+      - { id: a, text: "Testemunho textual" }
       - { id: b, text: "Original perdido" }
-      - { id: c, text: "Testemunho" }
-      - { id: d, text: "Filologia" }
+      - { id: c, text: "Filologia" }
+      - { id: d, text: "Colação" }
     answer: b
     explanation: "A descrição corresponde a Original perdido: texto do autor de que só restam cópias ou versões."
 
-  - id: por-ct-testemunho-fonte-g08
+  - id: por-ct-testemunho-fonte-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-testemunho-fonte]
@@ -188,41 +209,41 @@ questions:
     answer: false
     explanation: "Incorreto. Original perdido: texto do autor de que só restam cópias ou versões. A formulação \"cópia manuscrita feita por escriba\" é um erro comum."
 
-  - id: por-ct-testemunho-fonte-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [por-ct-testemunho-fonte]
-    statement: "Em relação a Colação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "tradução de uma obra para outra língua" }
-      - { id: b, text: "confronto sistemático de testemunhos para registrar variantes" }
-      - { id: c, text: "texto do autor de que só restam cópias ou versões" }
-      - { id: d, text: "cada documento que transmite o texto de uma obra" }
-    answer: b
-    explanation: "Colação: confronto sistemático de testemunhos para registrar variantes."
-
-  - id: por-ct-testemunho-fonte-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-testemunho-fonte]
-    statement: "Colação: confronto sistemático de testemunhos para registrar variantes."
-    answer: true
-    explanation: "Correto. Colação: confronto sistemático de testemunhos para registrar variantes."
-
   - id: por-ct-ecdotica-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-ct-ecdotica]
+    statement: "Uma edição que traz o texto estabelecido e um aparato com as variantes dos manuscritos é uma..."
+    options:
+      - { id: a, text: "transcrição automática de um único testemunho" }
+      - { id: b, text: "edição crítica" }
+      - { id: c, text: "estudo filosófico da obra" }
+      - { id: d, text: "reimpressão comercial sem aparato" }
+    answer: b
+    explanation: "A edição crítica reúne texto estabelecido e aparato de variantes, resultado do trabalho ecdótico."
+
+  - id: por-ct-ecdotica-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-ct-ecdotica]
+    statement: "A ecdótica é a parte da crítica textual dedicada à edição de textos."
+    answer: true
+    explanation: "Ecdótica é a teoria e a prática da edição, dentro da crítica textual."
+
+  - id: por-ct-ecdotica-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-ecdotica]
     statement: "Em relação a Ecdótica, qual afirmação está correta?"
     options:
       - { id: a, text: "edição que apresenta texto estabelecido com aparato de variantes" }
-      - { id: b, text: "parte da crítica textual dedicada à edição de textos" }
-      - { id: c, text: "texto resultante de decisões editoriais justificadas" }
-      - { id: d, text: "estudo do conteúdo filosófico da obra" }
-    answer: b
+      - { id: b, text: "texto resultante de decisões editoriais justificadas" }
+      - { id: c, text: "estudo do conteúdo filosófico da obra" }
+      - { id: d, text: "parte da crítica textual dedicada à edição de textos" }
+    answer: d
     explanation: "Ecdótica: parte da crítica textual dedicada à edição de textos."
 
-  - id: por-ct-ecdotica-g02
+  - id: por-ct-ecdotica-g04
     type: true_false
     difficulty: medium
     skills: [por-ct-ecdotica]
@@ -230,20 +251,20 @@ questions:
     answer: true
     explanation: "Correto. Ecdótica: parte da crítica textual dedicada à edição de textos."
 
-  - id: por-ct-ecdotica-g03
+  - id: por-ct-ecdotica-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-ecdotica]
     statement: "Qual conceito corresponde à descrição: parte da crítica textual dedicada à edição de textos?"
     options:
-      - { id: a, text: "Texto crítico" }
-      - { id: b, text: "Filologia" }
+      - { id: a, text: "Filologia" }
+      - { id: b, text: "Texto crítico" }
       - { id: c, text: "Edição crítica" }
       - { id: d, text: "Ecdótica" }
     answer: d
     explanation: "A descrição corresponde a Ecdótica: parte da crítica textual dedicada à edição de textos."
 
-  - id: por-ct-ecdotica-g04
+  - id: por-ct-ecdotica-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-ecdotica]
@@ -251,20 +272,20 @@ questions:
     answer: false
     explanation: "Incorreto. Ecdótica: parte da crítica textual dedicada à edição de textos. A formulação \"estudo do conteúdo filosófico da obra\" é um erro comum."
 
-  - id: por-ct-ecdotica-g05
+  - id: por-ct-ecdotica-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-ecdotica]
     statement: "Em relação a Edição crítica, qual afirmação está correta?"
     options:
-      - { id: a, text: "parte da crítica textual dedicada à edição de textos" }
+      - { id: a, text: "edição que apresenta texto estabelecido com aparato de variantes" }
       - { id: b, text: "texto resultante de decisões editoriais justificadas" }
-      - { id: c, text: "reimpressão comercial sem qualquer aparato" }
-      - { id: d, text: "edição que apresenta texto estabelecido com aparato de variantes" }
-    answer: d
+      - { id: c, text: "parte da crítica textual dedicada à edição de textos" }
+      - { id: d, text: "reimpressão comercial sem qualquer aparato" }
+    answer: a
     explanation: "Edição crítica: edição que apresenta texto estabelecido com aparato de variantes."
 
-  - id: por-ct-ecdotica-g06
+  - id: por-ct-ecdotica-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-ecdotica]
@@ -272,20 +293,20 @@ questions:
     answer: true
     explanation: "Correto. Edição crítica: edição que apresenta texto estabelecido com aparato de variantes."
 
-  - id: por-ct-ecdotica-g07
+  - id: por-ct-ecdotica-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-ecdotica]
     statement: "Qual conceito corresponde à descrição: edição que apresenta texto estabelecido com aparato de variantes?"
     options:
-      - { id: a, text: "Edição crítica" }
-      - { id: b, text: "Texto crítico" }
-      - { id: c, text: "Filologia" }
-      - { id: d, text: "Ecdótica" }
-    answer: a
+      - { id: a, text: "Texto crítico" }
+      - { id: b, text: "Filologia" }
+      - { id: c, text: "Ecdótica" }
+      - { id: d, text: "Edição crítica" }
+    answer: d
     explanation: "A descrição corresponde a Edição crítica: edição que apresenta texto estabelecido com aparato de variantes."
 
-  - id: por-ct-ecdotica-g08
+  - id: por-ct-ecdotica-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-ecdotica]
@@ -293,41 +314,41 @@ questions:
     answer: false
     explanation: "Incorreto. Edição crítica: edição que apresenta texto estabelecido com aparato de variantes. A formulação \"reimpressão comercial sem qualquer aparato\" é um erro comum."
 
-  - id: por-ct-ecdotica-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-ct-ecdotica]
-    statement: "Em relação a Texto crítico, qual afirmação está correta?"
-    options:
-      - { id: a, text: "parte da crítica textual dedicada à edição de textos" }
-      - { id: b, text: "edição que apresenta texto estabelecido com aparato de variantes" }
-      - { id: c, text: "transcrição automática de um único testemunho" }
-      - { id: d, text: "texto resultante de decisões editoriais justificadas" }
-    answer: d
-    explanation: "Texto crítico: texto resultante de decisões editoriais justificadas."
-
-  - id: por-ct-ecdotica-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-ecdotica]
-    statement: "Texto crítico: texto resultante de decisões editoriais justificadas."
-    answer: true
-    explanation: "Correto. Texto crítico: texto resultante de decisões editoriais justificadas."
-
   - id: por-ct-recensio-emendatio-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-ct-recensio-emendatio]
+    statement: "Se dois testemunhos compartilham o mesmo erro estranho, o editor conclui que..."
+    options:
+      - { id: a, text: "não há qualquer relação entre eles" }
+      - { id: b, text: "um deles é necessariamente o original autógrafo" }
+      - { id: c, text: "há erro conjuntivo, indicando origem comum" }
+      - { id: d, text: "há erro separativo, provando que não derivam um do outro" }
+    answer: c
+    explanation: "Compartilhar um erro significativo indica ancestral comum: é o critério conjuntivo."
+
+  - id: por-ct-recensio-emendatio-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-ct-recensio-emendatio]
+    statement: "A emendatio corrige erros por conjectura ou com apoio de outros testemunhos."
+    answer: true
+    explanation: "Emendar é corrigir: por conjetura do editor ou com base em testemunhos que preservam a lição."
+
+  - id: por-ct-recensio-emendatio-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-recensio-emendatio]
     statement: "Em relação a Recensio, qual afirmação está correta?"
     options:
-      - { id: a, text: "erro compartilhado que indica origem comum dos testemunhos" }
-      - { id: b, text: "correção de erros por conjectura ou por outros testemunhos" }
-      - { id: c, text: "levantamento e classificação dos testemunhos para reconstruir a tradição" }
+      - { id: a, text: "levantamento e classificação dos testemunhos para reconstruir a tradição" }
+      - { id: b, text: "erro compartilhado que indica origem comum dos testemunhos" }
+      - { id: c, text: "correção de erros por conjectura ou por outros testemunhos" }
       - { id: d, text: "correção conjectural do texto sem base documental" }
-    answer: c
+    answer: a
     explanation: "Recensio: levantamento e classificação dos testemunhos para reconstruir a tradição."
 
-  - id: por-ct-recensio-emendatio-g02
+  - id: por-ct-recensio-emendatio-g04
     type: true_false
     difficulty: medium
     skills: [por-ct-recensio-emendatio]
@@ -335,20 +356,20 @@ questions:
     answer: true
     explanation: "Correto. Recensio: levantamento e classificação dos testemunhos para reconstruir a tradição."
 
-  - id: por-ct-recensio-emendatio-g03
+  - id: por-ct-recensio-emendatio-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-recensio-emendatio]
     statement: "Qual conceito corresponde à descrição: levantamento e classificação dos testemunhos para reconstruir a tradição?"
     options:
       - { id: a, text: "Recensio" }
-      - { id: b, text: "Filologia" }
+      - { id: b, text: "Emendatio" }
       - { id: c, text: "Erro conjuntivo" }
-      - { id: d, text: "Emendatio" }
+      - { id: d, text: "Filologia" }
     answer: a
     explanation: "A descrição corresponde a Recensio: levantamento e classificação dos testemunhos para reconstruir a tradição."
 
-  - id: por-ct-recensio-emendatio-g04
+  - id: por-ct-recensio-emendatio-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-recensio-emendatio]
@@ -356,20 +377,20 @@ questions:
     answer: false
     explanation: "Incorreto. Recensio: levantamento e classificação dos testemunhos para reconstruir a tradição. A formulação \"correção conjectural do texto sem base documental\" é um erro comum."
 
-  - id: por-ct-recensio-emendatio-g05
+  - id: por-ct-recensio-emendatio-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-recensio-emendatio]
     statement: "Em relação a Emendatio, qual afirmação está correta?"
     options:
-      - { id: a, text: "correção de erros por conjectura ou por outros testemunhos" }
+      - { id: a, text: "erro compartilhado que indica origem comum dos testemunhos" }
       - { id: b, text: "coleta de cópias sem qualquer decisão textual" }
-      - { id: c, text: "erro compartilhado que indica origem comum dos testemunhos" }
+      - { id: c, text: "correção de erros por conjectura ou por outros testemunhos" }
       - { id: d, text: "levantamento e classificação dos testemunhos para reconstruir a tradição" }
-    answer: a
+    answer: c
     explanation: "Emendatio: correção de erros por conjectura ou por outros testemunhos."
 
-  - id: por-ct-recensio-emendatio-g06
+  - id: por-ct-recensio-emendatio-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-recensio-emendatio]
@@ -377,20 +398,20 @@ questions:
     answer: true
     explanation: "Correto. Emendatio: correção de erros por conjectura ou por outros testemunhos."
 
-  - id: por-ct-recensio-emendatio-g07
+  - id: por-ct-recensio-emendatio-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-recensio-emendatio]
     statement: "Qual conceito corresponde à descrição: correção de erros por conjectura ou por outros testemunhos?"
     options:
       - { id: a, text: "Erro conjuntivo" }
-      - { id: b, text: "Recensio" }
-      - { id: c, text: "Emendatio" }
+      - { id: b, text: "Emendatio" }
+      - { id: c, text: "Recensio" }
       - { id: d, text: "Filologia" }
-    answer: c
+    answer: b
     explanation: "A descrição corresponde a Emendatio: correção de erros por conjectura ou por outros testemunhos."
 
-  - id: por-ct-recensio-emendatio-g08
+  - id: por-ct-recensio-emendatio-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-recensio-emendatio]
@@ -398,41 +419,41 @@ questions:
     answer: false
     explanation: "Incorreto. Emendatio: correção de erros por conjectura ou por outros testemunhos. A formulação \"coleta de cópias sem qualquer decisão textual\" é um erro comum."
 
-  - id: por-ct-recensio-emendatio-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-ct-recensio-emendatio]
-    statement: "Em relação a Erro conjuntivo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "levantamento e classificação dos testemunhos para reconstruir a tradição" }
-      - { id: b, text: "erro compartilhado que indica origem comum dos testemunhos" }
-      - { id: c, text: "variante isolada em um único manuscrito" }
-      - { id: d, text: "correção de erros por conjectura ou por outros testemunhos" }
-    answer: b
-    explanation: "Erro conjuntivo: erro compartilhado que indica origem comum dos testemunhos."
-
-  - id: por-ct-recensio-emendatio-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-recensio-emendatio]
-    statement: "Erro conjuntivo: erro compartilhado que indica origem comum dos testemunhos."
-    answer: true
-    explanation: "Correto. Erro conjuntivo: erro compartilhado que indica origem comum dos testemunhos."
-
   - id: por-ct-stematica-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-ct-stematica]
+    statement: "Se o testemunho A tem um erro que B não tem, e B tem um erro que A não tem, então..."
+    options:
+      - { id: a, text: "A e B derivam um do outro" }
+      - { id: b, text: "há erros separativos: nenhum deriva do outro" }
+      - { id: c, text: "os dois são a primeira edição impressa" }
+      - { id: d, text: "ambos são o arquétipo" }
+    answer: b
+    explanation: "Erros exclusivos de cada lado mostram que nenhum é cópia do outro: são ramos separados."
+
+  - id: por-ct-stematica-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-ct-stematica]
+    statement: "O arquétipo é o testemunho perdido do qual derivam os testemunhos conservados."
+    answer: true
+    explanation: "O arquétipo é o ancestral comum perdido de toda a tradição conservada."
+
+  - id: por-ct-stematica-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-stematica]
     statement: "Em relação a Stema, qual afirmação está correta?"
     options:
       - { id: a, text: "árvore genealógica dos autores de uma literatura" }
-      - { id: b, text: "diagrama das relações de dependência entre testemunhos" }
+      - { id: b, text: "erro que mostra que dois testemunhos não derivam um do outro" }
       - { id: c, text: "testemunho perdido do qual derivam os testemunhos conservados" }
-      - { id: d, text: "erro que mostra que dois testemunhos não derivam um do outro" }
-    answer: b
+      - { id: d, text: "diagrama das relações de dependência entre testemunhos" }
+    answer: d
     explanation: "Stema: diagrama das relações de dependência entre testemunhos."
 
-  - id: por-ct-stematica-g02
+  - id: por-ct-stematica-g04
     type: true_false
     difficulty: medium
     skills: [por-ct-stematica]
@@ -440,20 +461,20 @@ questions:
     answer: true
     explanation: "Correto. Stema: diagrama das relações de dependência entre testemunhos."
 
-  - id: por-ct-stematica-g03
+  - id: por-ct-stematica-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-stematica]
     statement: "Qual conceito corresponde à descrição: diagrama das relações de dependência entre testemunhos?"
     options:
       - { id: a, text: "Erro separativo" }
-      - { id: b, text: "Arquétipo" }
-      - { id: c, text: "Filologia" }
+      - { id: b, text: "Filologia" }
+      - { id: c, text: "Arquétipo" }
       - { id: d, text: "Stema" }
     answer: d
     explanation: "A descrição corresponde a Stema: diagrama das relações de dependência entre testemunhos."
 
-  - id: por-ct-stematica-g04
+  - id: por-ct-stematica-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-stematica]
@@ -461,20 +482,20 @@ questions:
     answer: false
     explanation: "Incorreto. Stema: diagrama das relações de dependência entre testemunhos. A formulação \"árvore genealógica dos autores de uma literatura\" é um erro comum."
 
-  - id: por-ct-stematica-g05
+  - id: por-ct-stematica-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-stematica]
     statement: "Em relação a Erro separativo, qual afirmação está correta?"
     options:
-      - { id: a, text: "variante comum que prova parentesco" }
+      - { id: a, text: "testemunho perdido do qual derivam os testemunhos conservados" }
       - { id: b, text: "diagrama das relações de dependência entre testemunhos" }
-      - { id: c, text: "testemunho perdido do qual derivam os testemunhos conservados" }
+      - { id: c, text: "variante comum que prova parentesco" }
       - { id: d, text: "erro que mostra que dois testemunhos não derivam um do outro" }
     answer: d
     explanation: "Erro separativo: erro que mostra que dois testemunhos não derivam um do outro."
 
-  - id: por-ct-stematica-g06
+  - id: por-ct-stematica-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-stematica]
@@ -482,20 +503,20 @@ questions:
     answer: true
     explanation: "Correto. Erro separativo: erro que mostra que dois testemunhos não derivam um do outro."
 
-  - id: por-ct-stematica-g07
+  - id: por-ct-stematica-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-stematica]
     statement: "Qual conceito corresponde à descrição: erro que mostra que dois testemunhos não derivam um do outro?"
     options:
-      - { id: a, text: "Arquétipo" }
-      - { id: b, text: "Filologia" }
-      - { id: c, text: "Stema" }
+      - { id: a, text: "Filologia" }
+      - { id: b, text: "Stema" }
+      - { id: c, text: "Arquétipo" }
       - { id: d, text: "Erro separativo" }
     answer: d
     explanation: "A descrição corresponde a Erro separativo: erro que mostra que dois testemunhos não derivam um do outro."
 
-  - id: por-ct-stematica-g08
+  - id: por-ct-stematica-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-stematica]
@@ -503,41 +524,41 @@ questions:
     answer: false
     explanation: "Incorreto. Erro separativo: erro que mostra que dois testemunhos não derivam um do outro. A formulação \"variante comum que prova parentesco\" é um erro comum."
 
-  - id: por-ct-stematica-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-ct-stematica]
-    statement: "Em relação a Arquétipo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "erro que mostra que dois testemunhos não derivam um do outro" }
-      - { id: b, text: "primeira edição impressa de uma obra" }
-      - { id: c, text: "diagrama das relações de dependência entre testemunhos" }
-      - { id: d, text: "testemunho perdido do qual derivam os testemunhos conservados" }
-    answer: d
-    explanation: "Arquétipo: testemunho perdido do qual derivam os testemunhos conservados."
-
-  - id: por-ct-stematica-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-stematica]
-    statement: "Arquétipo: testemunho perdido do qual derivam os testemunhos conservados."
-    answer: true
-    explanation: "Correto. Arquétipo: testemunho perdido do qual derivam os testemunhos conservados."
-
   - id: por-ct-paleografia-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-ct-paleografia]
+    statement: "Ler uma carta medieval não oficial, com letras abreviadas e peculiaridades gráficas, é tarefa da..."
+    options:
+      - { id: a, text: "bibliografia material, que estuda a impressão" }
+      - { id: b, text: "paleografia" }
+      - { id: c, text: "diplomática, que estuda autenticidade de documentos oficiais" }
+      - { id: d, text: "codicologia, que estuda suporte e encadernação" }
+    answer: b
+    explanation: "A paleografia estuda as escritas antigas e sua leitura; a diplomática cuida de autenticidade documental e a codicologia do objeto-livro."
+
+  - id: por-ct-paleografia-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-ct-paleografia]
+    statement: "A scripta é o sistema de escrita de uma época e lugar, com suas peculiaridades gráficas."
+    answer: true
+    explanation: "Scripta designa o conjunto de hábitos gráficos de uma época e região."
+
+  - id: por-ct-paleografia-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-paleografia]
     statement: "Em relação a Paleografia, qual afirmação está correta?"
     options:
-      - { id: a, text: "recurso gráfico que reduz uma palavra na escrita manual" }
-      - { id: b, text: "estudo das escritas antigas e da leitura de documentos" }
-      - { id: c, text: "estudo dos autores antigos por biografia" }
-      - { id: d, text: "sistema de escrita de uma época e lugar" }
-    answer: b
+      - { id: a, text: "estudo dos autores antigos por biografia" }
+      - { id: b, text: "sistema de escrita de uma época e lugar" }
+      - { id: c, text: "estudo das escritas antigas e da leitura de documentos" }
+      - { id: d, text: "recurso gráfico que reduz uma palavra na escrita manual" }
+    answer: c
     explanation: "Paleografia: estudo das escritas antigas e da leitura de documentos."
 
-  - id: por-ct-paleografia-g02
+  - id: por-ct-paleografia-g04
     type: true_false
     difficulty: medium
     skills: [por-ct-paleografia]
@@ -545,20 +566,20 @@ questions:
     answer: true
     explanation: "Correto. Paleografia: estudo das escritas antigas e da leitura de documentos."
 
-  - id: por-ct-paleografia-g03
+  - id: por-ct-paleografia-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-paleografia]
     statement: "Qual conceito corresponde à descrição: estudo das escritas antigas e da leitura de documentos?"
     options:
-      - { id: a, text: "Scripta" }
-      - { id: b, text: "Abreviatura" }
-      - { id: c, text: "Paleografia" }
-      - { id: d, text: "Filologia" }
-    answer: c
+      - { id: a, text: "Filologia" }
+      - { id: b, text: "Paleografia" }
+      - { id: c, text: "Abreviatura" }
+      - { id: d, text: "Scripta" }
+    answer: b
     explanation: "A descrição corresponde a Paleografia: estudo das escritas antigas e da leitura de documentos."
 
-  - id: por-ct-paleografia-g04
+  - id: por-ct-paleografia-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-paleografia]
@@ -566,20 +587,20 @@ questions:
     answer: false
     explanation: "Incorreto. Paleografia: estudo das escritas antigas e da leitura de documentos. A formulação \"estudo dos autores antigos por biografia\" é um erro comum."
 
-  - id: por-ct-paleografia-g05
+  - id: por-ct-paleografia-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-paleografia]
     statement: "Em relação a Scripta, qual afirmação está correta?"
     options:
-      - { id: a, text: "estudo das escritas antigas e da leitura de documentos" }
-      - { id: b, text: "sistema de escrita de uma época e lugar" }
-      - { id: c, text: "recurso gráfico que reduz uma palavra na escrita manual" }
-      - { id: d, text: "lista de abreviaturas autorizadas pela norma" }
-    answer: b
+      - { id: a, text: "sistema de escrita de uma época e lugar" }
+      - { id: b, text: "recurso gráfico que reduz uma palavra na escrita manual" }
+      - { id: c, text: "lista de abreviaturas autorizadas pela norma" }
+      - { id: d, text: "estudo das escritas antigas e da leitura de documentos" }
+    answer: a
     explanation: "Scripta: sistema de escrita de uma época e lugar."
 
-  - id: por-ct-paleografia-g06
+  - id: por-ct-paleografia-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-paleografia]
@@ -587,20 +608,20 @@ questions:
     answer: true
     explanation: "Correto. Scripta: sistema de escrita de uma época e lugar."
 
-  - id: por-ct-paleografia-g07
+  - id: por-ct-paleografia-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-paleografia]
     statement: "Qual conceito corresponde à descrição: sistema de escrita de uma época e lugar?"
     options:
-      - { id: a, text: "Scripta" }
-      - { id: b, text: "Abreviatura" }
-      - { id: c, text: "Paleografia" }
-      - { id: d, text: "Filologia" }
-    answer: a
+      - { id: a, text: "Abreviatura" }
+      - { id: b, text: "Scripta" }
+      - { id: c, text: "Filologia" }
+      - { id: d, text: "Paleografia" }
+    answer: b
     explanation: "A descrição corresponde a Scripta: sistema de escrita de uma época e lugar."
 
-  - id: por-ct-paleografia-g08
+  - id: por-ct-paleografia-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-paleografia]
@@ -608,41 +629,41 @@ questions:
     answer: false
     explanation: "Incorreto. Scripta: sistema de escrita de uma época e lugar. A formulação \"lista de abreviaturas autorizadas pela norma\" é um erro comum."
 
-  - id: por-ct-paleografia-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-ct-paleografia]
-    statement: "Em relação a Abreviatura, qual afirmação está correta?"
-    options:
-      - { id: a, text: "estudo das escritas antigas e da leitura de documentos" }
-      - { id: b, text: "recurso gráfico que reduz uma palavra na escrita manual" }
-      - { id: c, text: "sistema de escrita de uma época e lugar" }
-      - { id: d, text: "erro de cópia que altera o sentido" }
-    answer: b
-    explanation: "Abreviatura: recurso gráfico que reduz uma palavra na escrita manual."
-
-  - id: por-ct-paleografia-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-paleografia]
-    statement: "Abreviatura: recurso gráfico que reduz uma palavra na escrita manual."
-    answer: true
-    explanation: "Correto. Abreviatura: recurso gráfico que reduz uma palavra na escrita manual."
-
   - id: por-ct-codicologia-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-ct-codicologia]
+    statement: "Descrever cadernos, encadernação e tipo de pergaminho de um livro manuscrito é tarefa da..."
+    options:
+      - { id: a, text: "paleografia, que decifra escritas antigas" }
+      - { id: b, text: "crítica genética, que estuda processos de criação" }
+      - { id: c, text: "codicologia" }
+      - { id: d, text: "diplomática, que analisa autenticidade documental" }
+    answer: c
+    explanation: "A codicologia estuda o códice como objeto material: suporte, cadernos, encadernação."
+
+  - id: por-ct-codicologia-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-ct-codicologia]
+    statement: "O suporte material é a substância em que o texto é escrito, como pergaminho ou papel."
+    answer: true
+    explanation: "O suporte é a base física da escrita, objeto de estudo codicológico."
+
+  - id: por-ct-codicologia-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-codicologia]
     statement: "Em relação a Codicologia, qual afirmação está correta?"
     options:
-      - { id: a, text: "decifração de escritas antigas apenas" }
-      - { id: b, text: "substância em que o texto é escrito, como pergaminho ou papel" }
-      - { id: c, text: "estudo material dos códices: suporte, encadernação e fabricação" }
+      - { id: a, text: "substância em que o texto é escrito, como pergaminho ou papel" }
+      - { id: b, text: "estudo material dos códices: suporte, encadernação e fabricação" }
+      - { id: c, text: "decifração de escritas antigas apenas" }
       - { id: d, text: "livro manuscrito composto de cadernos" }
-    answer: c
+    answer: b
     explanation: "Codicologia: estudo material dos códices: suporte, encadernação e fabricação."
 
-  - id: por-ct-codicologia-g02
+  - id: por-ct-codicologia-g04
     type: true_false
     difficulty: medium
     skills: [por-ct-codicologia]
@@ -650,20 +671,20 @@ questions:
     answer: true
     explanation: "Correto. Codicologia: estudo material dos códices: suporte, encadernação e fabricação."
 
-  - id: por-ct-codicologia-g03
+  - id: por-ct-codicologia-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-codicologia]
     statement: "Qual conceito corresponde à descrição: estudo material dos códices: suporte, encadernação e fabricação?"
     options:
-      - { id: a, text: "Filologia" }
-      - { id: b, text: "Codicologia" }
-      - { id: c, text: "Códice" }
-      - { id: d, text: "Suporte material" }
-    answer: b
+      - { id: a, text: "Códice" }
+      - { id: b, text: "Suporte material" }
+      - { id: c, text: "Filologia" }
+      - { id: d, text: "Codicologia" }
+    answer: d
     explanation: "A descrição corresponde a Codicologia: estudo material dos códices: suporte, encadernação e fabricação."
 
-  - id: por-ct-codicologia-g04
+  - id: por-ct-codicologia-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-codicologia]
@@ -671,20 +692,20 @@ questions:
     answer: false
     explanation: "Incorreto. Codicologia: estudo material dos códices: suporte, encadernação e fabricação. A formulação \"decifração de escritas antigas apenas\" é um erro comum."
 
-  - id: por-ct-codicologia-g05
+  - id: por-ct-codicologia-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-codicologia]
     statement: "Em relação a Códice, qual afirmação está correta?"
     options:
-      - { id: a, text: "fragmento de papiro sem encadernação" }
-      - { id: b, text: "substância em que o texto é escrito, como pergaminho ou papel" }
-      - { id: c, text: "estudo material dos códices: suporte, encadernação e fabricação" }
+      - { id: a, text: "substância em que o texto é escrito, como pergaminho ou papel" }
+      - { id: b, text: "estudo material dos códices: suporte, encadernação e fabricação" }
+      - { id: c, text: "fragmento de papiro sem encadernação" }
       - { id: d, text: "livro manuscrito composto de cadernos" }
     answer: d
     explanation: "Códice: livro manuscrito composto de cadernos."
 
-  - id: por-ct-codicologia-g06
+  - id: por-ct-codicologia-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-codicologia]
@@ -692,20 +713,20 @@ questions:
     answer: true
     explanation: "Correto. Códice: livro manuscrito composto de cadernos."
 
-  - id: por-ct-codicologia-g07
+  - id: por-ct-codicologia-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-codicologia]
     statement: "Qual conceito corresponde à descrição: livro manuscrito composto de cadernos?"
     options:
-      - { id: a, text: "Suporte material" }
+      - { id: a, text: "Códice" }
       - { id: b, text: "Filologia" }
-      - { id: c, text: "Codicologia" }
-      - { id: d, text: "Códice" }
-    answer: d
+      - { id: c, text: "Suporte material" }
+      - { id: d, text: "Codicologia" }
+    answer: a
     explanation: "A descrição corresponde a Códice: livro manuscrito composto de cadernos."
 
-  - id: por-ct-codicologia-g08
+  - id: por-ct-codicologia-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-codicologia]
@@ -713,41 +734,41 @@ questions:
     answer: false
     explanation: "Incorreto. Códice: livro manuscrito composto de cadernos. A formulação \"fragmento de papiro sem encadernação\" é um erro comum."
 
-  - id: por-ct-codicologia-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-ct-codicologia]
-    statement: "Em relação a Suporte material, qual afirmação está correta?"
-    options:
-      - { id: a, text: "substância em que o texto é escrito, como pergaminho ou papel" }
-      - { id: b, text: "livro manuscrito composto de cadernos" }
-      - { id: c, text: "estudo material dos códices: suporte, encadernação e fabricação" }
-      - { id: d, text: "conteúdo semântico do texto" }
-    answer: a
-    explanation: "Suporte material: substância em que o texto é escrito, como pergaminho ou papel."
-
-  - id: por-ct-codicologia-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-codicologia]
-    statement: "Suporte material: substância em que o texto é escrito, como pergaminho ou papel."
-    answer: true
-    explanation: "Correto. Suporte material: substância em que o texto é escrito, como pergaminho ou papel."
-
   - id: por-ct-diplomatica-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-ct-diplomatica]
+    statement: "Verificar se uma carta régia é autêntica, comparando fórmulas, data e subscrição, é..."
+    options:
+      - { id: a, text: "uma análise diplomática" }
+      - { id: b, text: "um estudo da escrita antiga apenas" }
+      - { id: c, text: "uma crítica genética de manuscritos literários" }
+      - { id: d, text: "uma pesquisa de história do livro impresso" }
+    answer: a
+    explanation: "A diplomática examina a forma e a autenticidade de documentos oficiais, comparando suas fórmulas."
+
+  - id: por-ct-diplomatica-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-ct-diplomatica]
+    statement: "Um documento autêntico tem origem e forma correspondentes ao que declara."
+    answer: true
+    explanation: "Autenticidade diplomática é a correspondência entre o que o documento declara ser e sua origem real."
+
+  - id: por-ct-diplomatica-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-diplomatica]
     statement: "Em relação a Diplomática, qual afirmação está correta?"
     options:
-      - { id: a, text: "estudo da forma e autenticidade de documentos oficiais" }
+      - { id: a, text: "elemento padronizado como invocação, data e subscrição" }
       - { id: b, text: "arte de negociar tratados internacionais" }
-      - { id: c, text: "elemento padronizado como invocação, data e subscrição" }
-      - { id: d, text: "documento cuja origem e forma correspondem ao que declara" }
-    answer: a
+      - { id: c, text: "documento cuja origem e forma correspondem ao que declara" }
+      - { id: d, text: "estudo da forma e autenticidade de documentos oficiais" }
+    answer: d
     explanation: "Diplomática: estudo da forma e autenticidade de documentos oficiais."
 
-  - id: por-ct-diplomatica-g02
+  - id: por-ct-diplomatica-g04
     type: true_false
     difficulty: medium
     skills: [por-ct-diplomatica]
@@ -755,20 +776,20 @@ questions:
     answer: true
     explanation: "Correto. Diplomática: estudo da forma e autenticidade de documentos oficiais."
 
-  - id: por-ct-diplomatica-g03
+  - id: por-ct-diplomatica-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-diplomatica]
     statement: "Qual conceito corresponde à descrição: estudo da forma e autenticidade de documentos oficiais?"
     options:
-      - { id: a, text: "Filologia" }
-      - { id: b, text: "Documento autêntico" }
-      - { id: c, text: "Fórmula documental" }
-      - { id: d, text: "Diplomática" }
-    answer: d
+      - { id: a, text: "Fórmula documental" }
+      - { id: b, text: "Diplomática" }
+      - { id: c, text: "Filologia" }
+      - { id: d, text: "Documento autêntico" }
+    answer: b
     explanation: "A descrição corresponde a Diplomática: estudo da forma e autenticidade de documentos oficiais."
 
-  - id: por-ct-diplomatica-g04
+  - id: por-ct-diplomatica-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-diplomatica]
@@ -776,20 +797,20 @@ questions:
     answer: false
     explanation: "Incorreto. Diplomática: estudo da forma e autenticidade de documentos oficiais. A formulação \"arte de negociar tratados internacionais\" é um erro comum."
 
-  - id: por-ct-diplomatica-g05
+  - id: por-ct-diplomatica-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-diplomatica]
     statement: "Em relação a Documento autêntico, qual afirmação está correta?"
     options:
-      - { id: a, text: "elemento padronizado como invocação, data e subscrição" }
-      - { id: b, text: "documento cuja origem e forma correspondem ao que declara" }
-      - { id: c, text: "estudo da forma e autenticidade de documentos oficiais" }
+      - { id: a, text: "documento cuja origem e forma correspondem ao que declara" }
+      - { id: b, text: "estudo da forma e autenticidade de documentos oficiais" }
+      - { id: c, text: "elemento padronizado como invocação, data e subscrição" }
       - { id: d, text: "documento interessante por seu conteúdo" }
-    answer: b
+    answer: a
     explanation: "Documento autêntico: documento cuja origem e forma correspondem ao que declara."
 
-  - id: por-ct-diplomatica-g06
+  - id: por-ct-diplomatica-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-diplomatica]
@@ -797,20 +818,20 @@ questions:
     answer: true
     explanation: "Correto. Documento autêntico: documento cuja origem e forma correspondem ao que declara."
 
-  - id: por-ct-diplomatica-g07
+  - id: por-ct-diplomatica-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-diplomatica]
     statement: "Qual conceito corresponde à descrição: documento cuja origem e forma correspondem ao que declara?"
     options:
-      - { id: a, text: "Documento autêntico" }
+      - { id: a, text: "Diplomática" }
       - { id: b, text: "Filologia" }
-      - { id: c, text: "Fórmula documental" }
-      - { id: d, text: "Diplomática" }
-    answer: a
+      - { id: c, text: "Documento autêntico" }
+      - { id: d, text: "Fórmula documental" }
+    answer: c
     explanation: "A descrição corresponde a Documento autêntico: documento cuja origem e forma correspondem ao que declara."
 
-  - id: por-ct-diplomatica-g08
+  - id: por-ct-diplomatica-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-diplomatica]
@@ -818,28 +839,28 @@ questions:
     answer: false
     explanation: "Incorreto. Documento autêntico: documento cuja origem e forma correspondem ao que declara. A formulação \"documento interessante por seu conteúdo\" é um erro comum."
 
-  - id: por-ct-diplomatica-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-ct-diplomatica]
-    statement: "Em relação a Fórmula documental, qual afirmação está correta?"
-    options:
-      - { id: a, text: "opinião do historiador sobre o documento" }
-      - { id: b, text: "documento cuja origem e forma correspondem ao que declara" }
-      - { id: c, text: "elemento padronizado como invocação, data e subscrição" }
-      - { id: d, text: "estudo da forma e autenticidade de documentos oficiais" }
-    answer: c
-    explanation: "Fórmula documental: elemento padronizado como invocação, data e subscrição."
-
-  - id: por-ct-diplomatica-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-diplomatica]
-    statement: "Fórmula documental: elemento padronizado como invocação, data e subscrição."
-    answer: true
-    explanation: "Correto. Fórmula documental: elemento padronizado como invocação, data e subscrição."
-
   - id: por-ct-historia-livro-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-ct-historia-livro]
+    statement: "Estudar como um livro do século XVI foi impresso, vendido e lido é fazer..."
+    options:
+      - { id: a, text: "catálogo alfabético de títulos" }
+      - { id: b, text: "crítica genética" }
+      - { id: c, text: "história do livro" }
+      - { id: d, text: "paleografia de manuscritos" }
+    answer: c
+    explanation: "A história do livro abrange produção, circulação e leitura dos textos impressos."
+
+  - id: por-ct-historia-livro-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-ct-historia-livro]
+    statement: "Incunábulo designa livro impresso antes de 1501 na tradição tipográfica europeia."
+    answer: true
+    explanation: "Incunábulos são os impressos do primeiro meio século da tipografia europeia, até 1500."
+
+  - id: por-ct-historia-livro-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-historia-livro]
@@ -847,12 +868,12 @@ questions:
     options:
       - { id: a, text: "catálogo alfabético de títulos apenas" }
       - { id: b, text: "técnica de composição e impressão com tipos móveis" }
-      - { id: c, text: "estudo da produção, circulação e leitura de textos impressos" }
-      - { id: d, text: "livro impresso antes de 1501 na tradição tipográfica europeia" }
-    answer: c
+      - { id: c, text: "livro impresso antes de 1501 na tradição tipográfica europeia" }
+      - { id: d, text: "estudo da produção, circulação e leitura de textos impressos" }
+    answer: d
     explanation: "História do livro: estudo da produção, circulação e leitura de textos impressos."
 
-  - id: por-ct-historia-livro-g02
+  - id: por-ct-historia-livro-g04
     type: true_false
     difficulty: medium
     skills: [por-ct-historia-livro]
@@ -860,20 +881,20 @@ questions:
     answer: true
     explanation: "Correto. História do livro: estudo da produção, circulação e leitura de textos impressos."
 
-  - id: por-ct-historia-livro-g03
+  - id: por-ct-historia-livro-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-historia-livro]
     statement: "Qual conceito corresponde à descrição: estudo da produção, circulação e leitura de textos impressos?"
     options:
-      - { id: a, text: "Incunábulo" }
-      - { id: b, text: "Filologia" }
-      - { id: c, text: "Tipografia" }
-      - { id: d, text: "História do livro" }
-    answer: d
+      - { id: a, text: "História do livro" }
+      - { id: b, text: "Incunábulo" }
+      - { id: c, text: "Filologia" }
+      - { id: d, text: "Tipografia" }
+    answer: a
     explanation: "A descrição corresponde a História do livro: estudo da produção, circulação e leitura de textos impressos."
 
-  - id: por-ct-historia-livro-g04
+  - id: por-ct-historia-livro-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-historia-livro]
@@ -881,20 +902,20 @@ questions:
     answer: false
     explanation: "Incorreto. História do livro: estudo da produção, circulação e leitura de textos impressos. A formulação \"catálogo alfabético de títulos apenas\" é um erro comum."
 
-  - id: por-ct-historia-livro-g05
+  - id: por-ct-historia-livro-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-historia-livro]
     statement: "Em relação a Incunábulo, qual afirmação está correta?"
     options:
-      - { id: a, text: "livro impresso antes de 1501 na tradição tipográfica europeia" }
-      - { id: b, text: "manuscrito medieval copiado por monges" }
-      - { id: c, text: "estudo da produção, circulação e leitura de textos impressos" }
+      - { id: a, text: "manuscrito medieval copiado por monges" }
+      - { id: b, text: "estudo da produção, circulação e leitura de textos impressos" }
+      - { id: c, text: "livro impresso antes de 1501 na tradição tipográfica europeia" }
       - { id: d, text: "técnica de composição e impressão com tipos móveis" }
-    answer: a
+    answer: c
     explanation: "Incunábulo: livro impresso antes de 1501 na tradição tipográfica europeia."
 
-  - id: por-ct-historia-livro-g06
+  - id: por-ct-historia-livro-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-historia-livro]
@@ -902,20 +923,20 @@ questions:
     answer: true
     explanation: "Correto. Incunábulo: livro impresso antes de 1501 na tradição tipográfica europeia."
 
-  - id: por-ct-historia-livro-g07
+  - id: por-ct-historia-livro-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-historia-livro]
     statement: "Qual conceito corresponde à descrição: livro impresso antes de 1501 na tradição tipográfica europeia?"
     options:
-      - { id: a, text: "História do livro" }
-      - { id: b, text: "Filologia" }
-      - { id: c, text: "Incunábulo" }
+      - { id: a, text: "Filologia" }
+      - { id: b, text: "Incunábulo" }
+      - { id: c, text: "História do livro" }
       - { id: d, text: "Tipografia" }
-    answer: c
+    answer: b
     explanation: "A descrição corresponde a Incunábulo: livro impresso antes de 1501 na tradição tipográfica europeia."
 
-  - id: por-ct-historia-livro-g08
+  - id: por-ct-historia-livro-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-historia-livro]
@@ -923,41 +944,41 @@ questions:
     answer: false
     explanation: "Incorreto. Incunábulo: livro impresso antes de 1501 na tradição tipográfica europeia. A formulação \"manuscrito medieval copiado por monges\" é um erro comum."
 
-  - id: por-ct-historia-livro-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-ct-historia-livro]
-    statement: "Em relação a Tipografia, qual afirmação está correta?"
-    options:
-      - { id: a, text: "livro impresso antes de 1501 na tradição tipográfica europeia" }
-      - { id: b, text: "técnica de composição e impressão com tipos móveis" }
-      - { id: c, text: "escrita manual realizada por escribas" }
-      - { id: d, text: "estudo da produção, circulação e leitura de textos impressos" }
-    answer: b
-    explanation: "Tipografia: técnica de composição e impressão com tipos móveis."
-
-  - id: por-ct-historia-livro-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-historia-livro]
-    statement: "Tipografia: técnica de composição e impressão com tipos móveis."
-    answer: true
-    explanation: "Correto. Tipografia: técnica de composição e impressão com tipos móveis."
-
   - id: por-ct-critica-genetica-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-ct-critica-genetica]
+    statement: "Analisar rascunhos, versões e cadernos de um romance para entender seu processo de criação é fazer..."
+    options:
+      - { id: a, text: "crítica genética" }
+      - { id: b, text: "diplomática" }
+      - { id: c, text: "crítica da obra publicada apenas" }
+      - { id: d, text: "história da leitura" }
+    answer: a
+    explanation: "A crítica genética reconstrói o processo criativo a partir dos documentos de gênese."
+
+  - id: por-ct-critica-genetica-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-ct-critica-genetica]
+    statement: "A fase redacional é uma etapa de escrita identificada em versões sucessivas."
+    answer: true
+    explanation: "Cada fase redacional corresponde a um estágio documentado da escrita da obra."
+
+  - id: por-ct-critica-genetica-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-critica-genetica]
     statement: "Em relação a Crítica genética, qual afirmação está correta?"
     options:
-      - { id: a, text: "estudo dos processos de criação a partir de manuscritos e versões" }
-      - { id: b, text: "conjunto de documentos que registram a gênese de uma obra" }
-      - { id: c, text: "crítica que julga apenas a obra publicada" }
-      - { id: d, text: "etapa de escrita identificada em versões sucessivas" }
-    answer: a
+      - { id: a, text: "crítica que julga apenas a obra publicada" }
+      - { id: b, text: "estudo dos processos de criação a partir de manuscritos e versões" }
+      - { id: c, text: "etapa de escrita identificada em versões sucessivas" }
+      - { id: d, text: "conjunto de documentos que registram a gênese de uma obra" }
+    answer: b
     explanation: "Crítica genética: estudo dos processos de criação a partir de manuscritos e versões."
 
-  - id: por-ct-critica-genetica-g02
+  - id: por-ct-critica-genetica-g04
     type: true_false
     difficulty: medium
     skills: [por-ct-critica-genetica]
@@ -965,20 +986,20 @@ questions:
     answer: true
     explanation: "Correto. Crítica genética: estudo dos processos de criação a partir de manuscritos e versões."
 
-  - id: por-ct-critica-genetica-g03
+  - id: por-ct-critica-genetica-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-critica-genetica]
     statement: "Qual conceito corresponde à descrição: estudo dos processos de criação a partir de manuscritos e versões?"
     options:
-      - { id: a, text: "Dossiê genético" }
-      - { id: b, text: "Crítica genética" }
-      - { id: c, text: "Filologia" }
+      - { id: a, text: "Filologia" }
+      - { id: b, text: "Dossiê genético" }
+      - { id: c, text: "Crítica genética" }
       - { id: d, text: "Fase redacional" }
-    answer: b
+    answer: c
     explanation: "A descrição corresponde a Crítica genética: estudo dos processos de criação a partir de manuscritos e versões."
 
-  - id: por-ct-critica-genetica-g04
+  - id: por-ct-critica-genetica-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-critica-genetica]
@@ -986,20 +1007,20 @@ questions:
     answer: false
     explanation: "Incorreto. Crítica genética: estudo dos processos de criação a partir de manuscritos e versões. A formulação \"crítica que julga apenas a obra publicada\" é um erro comum."
 
-  - id: por-ct-critica-genetica-g05
+  - id: por-ct-critica-genetica-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-critica-genetica]
     statement: "Em relação a Dossiê genético, qual afirmação está correta?"
     options:
       - { id: a, text: "estudo dos processos de criação a partir de manuscritos e versões" }
-      - { id: b, text: "processo judicial sobre direitos autorais" }
-      - { id: c, text: "conjunto de documentos que registram a gênese de uma obra" }
-      - { id: d, text: "etapa de escrita identificada em versões sucessivas" }
-    answer: c
+      - { id: b, text: "etapa de escrita identificada em versões sucessivas" }
+      - { id: c, text: "processo judicial sobre direitos autorais" }
+      - { id: d, text: "conjunto de documentos que registram a gênese de uma obra" }
+    answer: d
     explanation: "Dossiê genético: conjunto de documentos que registram a gênese de uma obra."
 
-  - id: por-ct-critica-genetica-g06
+  - id: por-ct-critica-genetica-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-critica-genetica]
@@ -1007,20 +1028,20 @@ questions:
     answer: true
     explanation: "Correto. Dossiê genético: conjunto de documentos que registram a gênese de uma obra."
 
-  - id: por-ct-critica-genetica-g07
+  - id: por-ct-critica-genetica-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-critica-genetica]
     statement: "Qual conceito corresponde à descrição: conjunto de documentos que registram a gênese de uma obra?"
     options:
-      - { id: a, text: "Filologia" }
-      - { id: b, text: "Fase redacional" }
-      - { id: c, text: "Crítica genética" }
+      - { id: a, text: "Fase redacional" }
+      - { id: b, text: "Crítica genética" }
+      - { id: c, text: "Filologia" }
       - { id: d, text: "Dossiê genético" }
     answer: d
     explanation: "A descrição corresponde a Dossiê genético: conjunto de documentos que registram a gênese de uma obra."
 
-  - id: por-ct-critica-genetica-g08
+  - id: por-ct-critica-genetica-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-critica-genetica]
@@ -1028,41 +1049,41 @@ questions:
     answer: false
     explanation: "Incorreto. Dossiê genético: conjunto de documentos que registram a gênese de uma obra. A formulação \"processo judicial sobre direitos autorais\" é um erro comum."
 
-  - id: por-ct-critica-genetica-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-ct-critica-genetica]
-    statement: "Em relação a Fase redacional, qual afirmação está correta?"
-    options:
-      - { id: a, text: "estudo dos processos de criação a partir de manuscritos e versões" }
-      - { id: b, text: "período histórico em que a obra foi recebida" }
-      - { id: c, text: "conjunto de documentos que registram a gênese de uma obra" }
-      - { id: d, text: "etapa de escrita identificada em versões sucessivas" }
-    answer: d
-    explanation: "Fase redacional: etapa de escrita identificada em versões sucessivas."
-
-  - id: por-ct-critica-genetica-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-critica-genetica]
-    statement: "Fase redacional: etapa de escrita identificada em versões sucessivas."
-    answer: true
-    explanation: "Correto. Fase redacional: etapa de escrita identificada em versões sucessivas."
-
   - id: por-ct-edicao-digital-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-ct-edicao-digital]
+    statement: "Publicar um texto codificado em XML com aparato navegável em ambiente eletrônico é fazer..."
+    options:
+      - { id: a, text: "edição impressa crítica apenas" }
+      - { id: b, text: "edição digital" }
+      - { id: c, text: "digitalização de imagem sem codificação" }
+      - { id: d, text: "fac-símile sem transcrição" }
+    answer: b
+    explanation: "A edição digital codifica o texto (por exemplo em TEI) e oferece aparato navegável eletronicamente."
+
+  - id: por-ct-edicao-digital-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-ct-edicao-digital]
+    statement: "A marcação TEI é um esquema de codificação XML para textos humanísticos."
+    answer: true
+    explanation: "TEI (Text Encoding Initiative) é o padrão XML para representar textos das humanidades."
+
+  - id: por-ct-edicao-digital-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-edicao-digital]
     statement: "Em relação a Edição digital, qual afirmação está correta?"
     options:
-      - { id: a, text: "reprodução fiel do documento, em imagem ou transcrição diplomática" }
-      - { id: b, text: "edição codificada e publicada em meio eletrônico com aparato navegável" }
-      - { id: c, text: "digitalização de imagem sem qualquer codificação" }
-      - { id: d, text: "esquema de codificação XML para textos humanísticos" }
-    answer: b
+      - { id: a, text: "digitalização de imagem sem qualquer codificação" }
+      - { id: b, text: "esquema de codificação XML para textos humanísticos" }
+      - { id: c, text: "edição codificada e publicada em meio eletrônico com aparato navegável" }
+      - { id: d, text: "reprodução fiel do documento, em imagem ou transcrição diplomática" }
+    answer: c
     explanation: "Edição digital: edição codificada e publicada em meio eletrônico com aparato navegável."
 
-  - id: por-ct-edicao-digital-g02
+  - id: por-ct-edicao-digital-g04
     type: true_false
     difficulty: medium
     skills: [por-ct-edicao-digital]
@@ -1070,20 +1091,20 @@ questions:
     answer: true
     explanation: "Correto. Edição digital: edição codificada e publicada em meio eletrônico com aparato navegável."
 
-  - id: por-ct-edicao-digital-g03
+  - id: por-ct-edicao-digital-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-edicao-digital]
     statement: "Qual conceito corresponde à descrição: edição codificada e publicada em meio eletrônico com aparato navegável?"
     options:
-      - { id: a, text: "Marcação TEI" }
-      - { id: b, text: "Fac-símile" }
+      - { id: a, text: "Fac-símile" }
+      - { id: b, text: "Marcação TEI" }
       - { id: c, text: "Edição digital" }
       - { id: d, text: "Filologia" }
     answer: c
     explanation: "A descrição corresponde a Edição digital: edição codificada e publicada em meio eletrônico com aparato navegável."
 
-  - id: por-ct-edicao-digital-g04
+  - id: por-ct-edicao-digital-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-edicao-digital]
@@ -1091,20 +1112,20 @@ questions:
     answer: false
     explanation: "Incorreto. Edição digital: edição codificada e publicada em meio eletrônico com aparato navegável. A formulação \"digitalização de imagem sem qualquer codificação\" é um erro comum."
 
-  - id: por-ct-edicao-digital-g05
+  - id: por-ct-edicao-digital-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-edicao-digital]
     statement: "Em relação a Marcação TEI, qual afirmação está correta?"
     options:
-      - { id: a, text: "reprodução fiel do documento, em imagem ou transcrição diplomática" }
-      - { id: b, text: "formato de áudio para leitura em voz alta" }
-      - { id: c, text: "esquema de codificação XML para textos humanísticos" }
-      - { id: d, text: "edição codificada e publicada em meio eletrônico com aparato navegável" }
-    answer: c
+      - { id: a, text: "edição codificada e publicada em meio eletrônico com aparato navegável" }
+      - { id: b, text: "esquema de codificação XML para textos humanísticos" }
+      - { id: c, text: "formato de áudio para leitura em voz alta" }
+      - { id: d, text: "reprodução fiel do documento, em imagem ou transcrição diplomática" }
+    answer: b
     explanation: "Marcação TEI: esquema de codificação XML para textos humanísticos."
 
-  - id: por-ct-edicao-digital-g06
+  - id: por-ct-edicao-digital-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-edicao-digital]
@@ -1112,7 +1133,7 @@ questions:
     answer: true
     explanation: "Correto. Marcação TEI: esquema de codificação XML para textos humanísticos."
 
-  - id: por-ct-edicao-digital-g07
+  - id: por-ct-edicao-digital-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-edicao-digital]
@@ -1120,12 +1141,12 @@ questions:
     options:
       - { id: a, text: "Filologia" }
       - { id: b, text: "Marcação TEI" }
-      - { id: c, text: "Edição digital" }
-      - { id: d, text: "Fac-símile" }
+      - { id: c, text: "Fac-símile" }
+      - { id: d, text: "Edição digital" }
     answer: b
     explanation: "A descrição corresponde a Marcação TEI: esquema de codificação XML para textos humanísticos."
 
-  - id: por-ct-edicao-digital-g08
+  - id: por-ct-edicao-digital-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-edicao-digital]
@@ -1133,41 +1154,41 @@ questions:
     answer: false
     explanation: "Incorreto. Marcação TEI: esquema de codificação XML para textos humanísticos. A formulação \"formato de áudio para leitura em voz alta\" é um erro comum."
 
-  - id: por-ct-edicao-digital-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-ct-edicao-digital]
-    statement: "Em relação a Fac-símile, qual afirmação está correta?"
-    options:
-      - { id: a, text: "esquema de codificação XML para textos humanísticos" }
-      - { id: b, text: "reprodução fiel do documento, em imagem ou transcrição diplomática" }
-      - { id: c, text: "edição codificada e publicada em meio eletrônico com aparato navegável" }
-      - { id: d, text: "reinterpretação livre do texto original" }
-    answer: b
-    explanation: "Fac-símile: reprodução fiel do documento, em imagem ou transcrição diplomática."
-
-  - id: por-ct-edicao-digital-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-edicao-digital]
-    statement: "Fac-símile: reprodução fiel do documento, em imagem ou transcrição diplomática."
-    answer: true
-    explanation: "Correto. Fac-símile: reprodução fiel do documento, em imagem ou transcrição diplomática."
-
   - id: por-ct-historia-leitura-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-ct-historia-leitura]
+    statement: "Estudar quem lia o quê e como no século XVIII é fazer..."
+    options:
+      - { id: a, text: "história oficial dos grandes autores" }
+      - { id: b, text: "bibliografia material" }
+      - { id: c, text: "história da leitura" }
+      - { id: d, text: "crítica textual" }
+    answer: c
+    explanation: "A história da leitura investiga práticas e públicos de leitura em contextos históricos."
+
+  - id: por-ct-historia-leitura-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-ct-historia-leitura]
+    statement: "A distinção entre alfabetização e letramento separa aprender a decodificar de participar de práticas sociais de escrita."
+    answer: true
+    explanation: "Alfabetizar é ensinar a decodificar; letrar é inserir nas práticas sociais de leitura e escrita."
+
+  - id: por-ct-historia-leitura-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-historia-leitura]
     statement: "Em relação a História da leitura, qual afirmação está correta?"
     options:
       - { id: a, text: "história oficial dos grandes autores" }
-      - { id: b, text: "distinção entre aprender a decodificar e participar de práticas sociais de escrita" }
-      - { id: c, text: "estudo das práticas e públicos de leitura em contextos históricos" }
+      - { id: b, text: "estudo das práticas e públicos de leitura em contextos históricos" }
+      - { id: c, text: "distinção entre aprender a decodificar e participar de práticas sociais de escrita" }
       - { id: d, text: "prática de ler muitos textos de modo mais rápido e silencioso" }
-    answer: c
+    answer: b
     explanation: "História da leitura: estudo das práticas e públicos de leitura em contextos históricos."
 
-  - id: por-ct-historia-leitura-g02
+  - id: por-ct-historia-leitura-g04
     type: true_false
     difficulty: medium
     skills: [por-ct-historia-leitura]
@@ -1175,20 +1196,20 @@ questions:
     answer: true
     explanation: "Correto. História da leitura: estudo das práticas e públicos de leitura em contextos históricos."
 
-  - id: por-ct-historia-leitura-g03
+  - id: por-ct-historia-leitura-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-historia-leitura]
     statement: "Qual conceito corresponde à descrição: estudo das práticas e públicos de leitura em contextos históricos?"
     options:
-      - { id: a, text: "Leitura extensiva" }
-      - { id: b, text: "História da leitura" }
-      - { id: c, text: "Filologia" }
-      - { id: d, text: "Alfabetização e letramento" }
-    answer: b
+      - { id: a, text: "Filologia" }
+      - { id: b, text: "Leitura extensiva" }
+      - { id: c, text: "Alfabetização e letramento" }
+      - { id: d, text: "História da leitura" }
+    answer: d
     explanation: "A descrição corresponde a História da leitura: estudo das práticas e públicos de leitura em contextos históricos."
 
-  - id: por-ct-historia-leitura-g04
+  - id: por-ct-historia-leitura-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-historia-leitura]
@@ -1196,20 +1217,20 @@ questions:
     answer: false
     explanation: "Incorreto. História da leitura: estudo das práticas e públicos de leitura em contextos históricos. A formulação \"história oficial dos grandes autores\" é um erro comum."
 
-  - id: por-ct-historia-leitura-g05
+  - id: por-ct-historia-leitura-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-historia-leitura]
     statement: "Em relação a Leitura extensiva, qual afirmação está correta?"
     options:
-      - { id: a, text: "estudo das práticas e públicos de leitura em contextos históricos" }
-      - { id: b, text: "leitura em voz alta restrita a um único livro" }
-      - { id: c, text: "distinção entre aprender a decodificar e participar de práticas sociais de escrita" }
+      - { id: a, text: "leitura em voz alta restrita a um único livro" }
+      - { id: b, text: "distinção entre aprender a decodificar e participar de práticas sociais de escrita" }
+      - { id: c, text: "estudo das práticas e públicos de leitura em contextos históricos" }
       - { id: d, text: "prática de ler muitos textos de modo mais rápido e silencioso" }
     answer: d
     explanation: "Leitura extensiva: prática de ler muitos textos de modo mais rápido e silencioso."
 
-  - id: por-ct-historia-leitura-g06
+  - id: por-ct-historia-leitura-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-historia-leitura]
@@ -1217,20 +1238,20 @@ questions:
     answer: true
     explanation: "Correto. Leitura extensiva: prática de ler muitos textos de modo mais rápido e silencioso."
 
-  - id: por-ct-historia-leitura-g07
+  - id: por-ct-historia-leitura-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-historia-leitura]
     statement: "Qual conceito corresponde à descrição: prática de ler muitos textos de modo mais rápido e silencioso?"
     options:
       - { id: a, text: "História da leitura" }
-      - { id: b, text: "Alfabetização e letramento" }
+      - { id: b, text: "Leitura extensiva" }
       - { id: c, text: "Filologia" }
-      - { id: d, text: "Leitura extensiva" }
-    answer: d
+      - { id: d, text: "Alfabetização e letramento" }
+    answer: b
     explanation: "A descrição corresponde a Leitura extensiva: prática de ler muitos textos de modo mais rápido e silencioso."
 
-  - id: por-ct-historia-leitura-g08
+  - id: por-ct-historia-leitura-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-historia-leitura]
@@ -1238,41 +1259,41 @@ questions:
     answer: false
     explanation: "Incorreto. Leitura extensiva: prática de ler muitos textos de modo mais rápido e silencioso. A formulação \"leitura em voz alta restrita a um único livro\" é um erro comum."
 
-  - id: por-ct-historia-leitura-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-ct-historia-leitura]
-    statement: "Em relação a Alfabetização e letramento, qual afirmação está correta?"
-    options:
-      - { id: a, text: "processo idêntico em todas as épocas e classes" }
-      - { id: b, text: "distinção entre aprender a decodificar e participar de práticas sociais de escrita" }
-      - { id: c, text: "prática de ler muitos textos de modo mais rápido e silencioso" }
-      - { id: d, text: "estudo das práticas e públicos de leitura em contextos históricos" }
-    answer: b
-    explanation: "Alfabetização e letramento: distinção entre aprender a decodificar e participar de práticas sociais de escrita."
-
-  - id: por-ct-historia-leitura-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-historia-leitura]
-    statement: "Alfabetização e letramento: distinção entre aprender a decodificar e participar de práticas sociais de escrita."
-    answer: true
-    explanation: "Correto. Alfabetização e letramento: distinção entre aprender a decodificar e participar de práticas sociais de escrita."
-
   - id: por-ct-censura-livro-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-ct-censura-livro]
+    statement: "Um livro proibido é vendido e lido por canais paralelos. Isso é um exemplo de..."
+    options:
+      - { id: a, text: "circulação clandestina de texto censurado" }
+      - { id: b, text: "escolha editorial sem poder" }
+      - { id: c, text: "Index de livros proibidos" }
+      - { id: d, text: "venda legal aprovada por censores" }
+    answer: a
+    explanation: "A circulação clandestina é a resposta prática à censura: textos proibidos correm por canais não oficiais."
+
+  - id: por-ct-censura-livro-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-ct-censura-livro]
+    statement: "O Index foi uma lista institucional de obras vetadas em contextos históricos."
+    answer: true
+    explanation: "O Index librorum prohibitorum catalogava obras proibidas pela Igreja, exemplo institucional de censura."
+
+  - id: por-ct-censura-livro-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-censura-livro]
     statement: "Em relação a Censura, qual afirmação está correta?"
     options:
-      - { id: a, text: "controle institucional da circulação de textos" }
-      - { id: b, text: "transmissão de textos proibidos por canais paralelos" }
+      - { id: a, text: "transmissão de textos proibidos por canais paralelos" }
+      - { id: b, text: "lista institucional de obras vetadas em contextos históricos" }
       - { id: c, text: "escolha editorial individual sem poder" }
-      - { id: d, text: "lista institucional de obras vetadas em contextos históricos" }
-    answer: a
+      - { id: d, text: "controle institucional da circulação de textos" }
+    answer: d
     explanation: "Censura: controle institucional da circulação de textos."
 
-  - id: por-ct-censura-livro-g02
+  - id: por-ct-censura-livro-g04
     type: true_false
     difficulty: medium
     skills: [por-ct-censura-livro]
@@ -1280,7 +1301,7 @@ questions:
     answer: true
     explanation: "Correto. Censura: controle institucional da circulação de textos."
 
-  - id: por-ct-censura-livro-g03
+  - id: por-ct-censura-livro-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-censura-livro]
@@ -1293,7 +1314,7 @@ questions:
     answer: d
     explanation: "A descrição corresponde a Censura: controle institucional da circulação de textos."
 
-  - id: por-ct-censura-livro-g04
+  - id: por-ct-censura-livro-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-censura-livro]
@@ -1301,20 +1322,20 @@ questions:
     answer: false
     explanation: "Incorreto. Censura: controle institucional da circulação de textos. A formulação \"escolha editorial individual sem poder\" é um erro comum."
 
-  - id: por-ct-censura-livro-g05
+  - id: por-ct-censura-livro-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-censura-livro]
     statement: "Em relação a Index de livros proibidos, qual afirmação está correta?"
     options:
-      - { id: a, text: "controle institucional da circulação de textos" }
-      - { id: b, text: "transmissão de textos proibidos por canais paralelos" }
-      - { id: c, text: "ranking de best-sellers de uma editora" }
-      - { id: d, text: "lista institucional de obras vetadas em contextos históricos" }
-    answer: d
+      - { id: a, text: "lista institucional de obras vetadas em contextos históricos" }
+      - { id: b, text: "ranking de best-sellers de uma editora" }
+      - { id: c, text: "controle institucional da circulação de textos" }
+      - { id: d, text: "transmissão de textos proibidos por canais paralelos" }
+    answer: a
     explanation: "Index de livros proibidos: lista institucional de obras vetadas em contextos históricos."
 
-  - id: por-ct-censura-livro-g06
+  - id: por-ct-censura-livro-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-censura-livro]
@@ -1322,20 +1343,20 @@ questions:
     answer: true
     explanation: "Correto. Index de livros proibidos: lista institucional de obras vetadas em contextos históricos."
 
-  - id: por-ct-censura-livro-g07
+  - id: por-ct-censura-livro-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-censura-livro]
     statement: "Qual conceito corresponde à descrição: lista institucional de obras vetadas em contextos históricos?"
     options:
-      - { id: a, text: "Index de livros proibidos" }
+      - { id: a, text: "Circulação clandestina" }
       - { id: b, text: "Censura" }
       - { id: c, text: "Filologia" }
-      - { id: d, text: "Circulação clandestina" }
-    answer: a
+      - { id: d, text: "Index de livros proibidos" }
+    answer: d
     explanation: "A descrição corresponde a Index de livros proibidos: lista institucional de obras vetadas em contextos históricos."
 
-  - id: por-ct-censura-livro-g08
+  - id: por-ct-censura-livro-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-censura-livro]
@@ -1343,41 +1364,41 @@ questions:
     answer: false
     explanation: "Incorreto. Index de livros proibidos: lista institucional de obras vetadas em contextos históricos. A formulação \"ranking de best-sellers de uma editora\" é um erro comum."
 
-  - id: por-ct-censura-livro-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-ct-censura-livro]
-    statement: "Em relação a Circulação clandestina, qual afirmação está correta?"
-    options:
-      - { id: a, text: "controle institucional da circulação de textos" }
-      - { id: b, text: "venda legal aprovada por censores" }
-      - { id: c, text: "lista institucional de obras vetadas em contextos históricos" }
-      - { id: d, text: "transmissão de textos proibidos por canais paralelos" }
-    answer: d
-    explanation: "Circulação clandestina: transmissão de textos proibidos por canais paralelos."
-
-  - id: por-ct-censura-livro-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-censura-livro]
-    statement: "Circulação clandestina: transmissão de textos proibidos por canais paralelos."
-    answer: true
-    explanation: "Correto. Circulação clandestina: transmissão de textos proibidos por canais paralelos."
-
   - id: por-ct-bibliografia-material-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-ct-bibliografia-material]
+    statement: "Descrever a composição tipográfica de um livro com fórmulas de cadernos é tarefa da..."
+    options:
+      - { id: a, text: "bibliografia material" }
+      - { id: b, text: "lista de referências de um artigo" }
+      - { id: c, text: "colação de variantes textuais" }
+      - { id: d, text: "paleografia" }
+    answer: a
+    explanation: "A bibliografia material estuda os processos físicos de fabricação do livro impresso, incluindo a estrutura de cadernos."
+
+  - id: por-ct-bibliografia-material-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-ct-bibliografia-material]
+    statement: "A edição fantasma é um registro bibliográfico de obra que nunca existiu."
+    answer: true
+    explanation: "Catálogos às vezes registram obras inexistentes, criadas por erros ou fraudes: as edições fantasma."
+
+  - id: por-ct-bibliografia-material-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-bibliografia-material]
     statement: "Em relação a Bibliografia material, qual afirmação está correta?"
     options:
-      - { id: a, text: "estudo dos processos físicos que produzem os livros impressos" }
-      - { id: b, text: "lista de referências ao final de um artigo" }
-      - { id: c, text: "registro da estrutura material do livro com fórmulas descritivas" }
-      - { id: d, text: "registro bibliográfico de obra que nunca existiu" }
-    answer: a
+      - { id: a, text: "registro da estrutura material do livro com fórmulas descritivas" }
+      - { id: b, text: "registro bibliográfico de obra que nunca existiu" }
+      - { id: c, text: "lista de referências ao final de um artigo" }
+      - { id: d, text: "estudo dos processos físicos que produzem os livros impressos" }
+    answer: d
     explanation: "Bibliografia material: estudo dos processos físicos que produzem os livros impressos."
 
-  - id: por-ct-bibliografia-material-g02
+  - id: por-ct-bibliografia-material-g04
     type: true_false
     difficulty: medium
     skills: [por-ct-bibliografia-material]
@@ -1385,20 +1406,20 @@ questions:
     answer: true
     explanation: "Correto. Bibliografia material: estudo dos processos físicos que produzem os livros impressos."
 
-  - id: por-ct-bibliografia-material-g03
+  - id: por-ct-bibliografia-material-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-bibliografia-material]
     statement: "Qual conceito corresponde à descrição: estudo dos processos físicos que produzem os livros impressos?"
     options:
-      - { id: a, text: "Edição fantasma" }
-      - { id: b, text: "Filologia" }
-      - { id: c, text: "Colação de cadernos" }
+      - { id: a, text: "Colação de cadernos" }
+      - { id: b, text: "Edição fantasma" }
+      - { id: c, text: "Filologia" }
       - { id: d, text: "Bibliografia material" }
     answer: d
     explanation: "A descrição corresponde a Bibliografia material: estudo dos processos físicos que produzem os livros impressos."
 
-  - id: por-ct-bibliografia-material-g04
+  - id: por-ct-bibliografia-material-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-bibliografia-material]
@@ -1406,20 +1427,20 @@ questions:
     answer: false
     explanation: "Incorreto. Bibliografia material: estudo dos processos físicos que produzem os livros impressos. A formulação \"lista de referências ao final de um artigo\" é um erro comum."
 
-  - id: por-ct-bibliografia-material-g05
+  - id: por-ct-bibliografia-material-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-bibliografia-material]
     statement: "Em relação a Colação de cadernos, qual afirmação está correta?"
     options:
-      - { id: a, text: "processo de comparar variantes textuais" }
-      - { id: b, text: "registro bibliográfico de obra que nunca existiu" }
+      - { id: a, text: "registro bibliográfico de obra que nunca existiu" }
+      - { id: b, text: "registro da estrutura material do livro com fórmulas descritivas" }
       - { id: c, text: "estudo dos processos físicos que produzem os livros impressos" }
-      - { id: d, text: "registro da estrutura material do livro com fórmulas descritivas" }
-    answer: d
+      - { id: d, text: "processo de comparar variantes textuais" }
+    answer: b
     explanation: "Colação de cadernos: registro da estrutura material do livro com fórmulas descritivas."
 
-  - id: por-ct-bibliografia-material-g06
+  - id: por-ct-bibliografia-material-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-bibliografia-material]
@@ -1427,20 +1448,20 @@ questions:
     answer: true
     explanation: "Correto. Colação de cadernos: registro da estrutura material do livro com fórmulas descritivas."
 
-  - id: por-ct-bibliografia-material-g07
+  - id: por-ct-bibliografia-material-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-bibliografia-material]
     statement: "Qual conceito corresponde à descrição: registro da estrutura material do livro com fórmulas descritivas?"
     options:
-      - { id: a, text: "Edição fantasma" }
-      - { id: b, text: "Colação de cadernos" }
-      - { id: c, text: "Filologia" }
-      - { id: d, text: "Bibliografia material" }
-    answer: b
+      - { id: a, text: "Filologia" }
+      - { id: b, text: "Bibliografia material" }
+      - { id: c, text: "Colação de cadernos" }
+      - { id: d, text: "Edição fantasma" }
+    answer: c
     explanation: "A descrição corresponde a Colação de cadernos: registro da estrutura material do livro com fórmulas descritivas."
 
-  - id: por-ct-bibliografia-material-g08
+  - id: por-ct-bibliografia-material-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-bibliografia-material]
@@ -1448,41 +1469,41 @@ questions:
     answer: false
     explanation: "Incorreto. Colação de cadernos: registro da estrutura material do livro com fórmulas descritivas. A formulação \"processo de comparar variantes textuais\" é um erro comum."
 
-  - id: por-ct-bibliografia-material-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-ct-bibliografia-material]
-    statement: "Em relação a Edição fantasma, qual afirmação está correta?"
-    options:
-      - { id: a, text: "registro da estrutura material do livro com fórmulas descritivas" }
-      - { id: b, text: "obra com múltiplas reimpressões reais" }
-      - { id: c, text: "registro bibliográfico de obra que nunca existiu" }
-      - { id: d, text: "estudo dos processos físicos que produzem os livros impressos" }
-    answer: c
-    explanation: "Edição fantasma: registro bibliográfico de obra que nunca existiu."
-
-  - id: por-ct-bibliografia-material-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-bibliografia-material]
-    statement: "Edição fantasma: registro bibliográfico de obra que nunca existiu."
-    answer: true
-    explanation: "Correto. Edição fantasma: registro bibliográfico de obra que nunca existiu."
-
   - id: por-ct-critica-digital-textual-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [por-ct-critica-digital-textual]
+    statement: "Um conjunto de textos de épocas diferentes, anotado para pesquisa, é um..."
+    options:
+      - { id: a, text: "corpus diacrônico" }
+      - { id: b, text: "lista de livros de uma única década" }
+      - { id: c, text: "fac-símile diplomático" }
+      - { id: d, text: "edição fantasma" }
+    answer: a
+    explanation: "Corpus diacrônico reúne textos de épocas distintas, anotados para estudos históricos da língua."
+
+  - id: por-ct-critica-digital-textual-g02
+    type: true_false
+    difficulty: hard
+    skills: [por-ct-critica-digital-textual]
+    statement: "A licença aberta permite juridicamente o uso e a redistribuição de um texto digital."
+    answer: true
+    explanation: "Licenças abertas autorizam uso, adaptação e redistribuição, em contraste com restrições fechadas."
+
+  - id: por-ct-critica-digital-textual-g03
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-critica-digital-textual]
     statement: "Em relação a Colação automática, qual afirmação está correta?"
     options:
-      - { id: a, text: "comparação computacional de versões que alinha variantes" }
-      - { id: b, text: "impressão sem qualquer comparação" }
-      - { id: c, text: "permissão jurídica de uso e redistribuição de um texto digital" }
-      - { id: d, text: "conjunto de textos de épocas diferentes anotado para pesquisa" }
-    answer: a
+      - { id: a, text: "conjunto de textos de épocas diferentes anotado para pesquisa" }
+      - { id: b, text: "permissão jurídica de uso e redistribuição de um texto digital" }
+      - { id: c, text: "comparação computacional de versões que alinha variantes" }
+      - { id: d, text: "impressão sem qualquer comparação" }
+    answer: c
     explanation: "Colação automática: comparação computacional de versões que alinha variantes."
 
-  - id: por-ct-critica-digital-textual-g02
+  - id: por-ct-critica-digital-textual-g04
     type: true_false
     difficulty: medium
     skills: [por-ct-critica-digital-textual]
@@ -1490,20 +1511,20 @@ questions:
     answer: true
     explanation: "Correto. Colação automática: comparação computacional de versões que alinha variantes."
 
-  - id: por-ct-critica-digital-textual-g03
+  - id: por-ct-critica-digital-textual-g05
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-critica-digital-textual]
     statement: "Qual conceito corresponde à descrição: comparação computacional de versões que alinha variantes?"
     options:
-      - { id: a, text: "Licença aberta" }
+      - { id: a, text: "Corpus diacrônico" }
       - { id: b, text: "Filologia" }
       - { id: c, text: "Colação automática" }
-      - { id: d, text: "Corpus diacrônico" }
+      - { id: d, text: "Licença aberta" }
     answer: c
     explanation: "A descrição corresponde a Colação automática: comparação computacional de versões que alinha variantes."
 
-  - id: por-ct-critica-digital-textual-g04
+  - id: por-ct-critica-digital-textual-g06
     type: true_false
     difficulty: hard
     skills: [por-ct-critica-digital-textual]
@@ -1511,20 +1532,20 @@ questions:
     answer: false
     explanation: "Incorreto. Colação automática: comparação computacional de versões que alinha variantes. A formulação \"impressão sem qualquer comparação\" é um erro comum."
 
-  - id: por-ct-critica-digital-textual-g05
+  - id: por-ct-critica-digital-textual-g07
     type: multiple_choice
     difficulty: medium
     skills: [por-ct-critica-digital-textual]
     statement: "Em relação a Corpus diacrônico, qual afirmação está correta?"
     options:
-      - { id: a, text: "lista de livros de uma única década" }
+      - { id: a, text: "permissão jurídica de uso e redistribuição de um texto digital" }
       - { id: b, text: "comparação computacional de versões que alinha variantes" }
       - { id: c, text: "conjunto de textos de épocas diferentes anotado para pesquisa" }
-      - { id: d, text: "permissão jurídica de uso e redistribuição de um texto digital" }
+      - { id: d, text: "lista de livros de uma única década" }
     answer: c
     explanation: "Corpus diacrônico: conjunto de textos de épocas diferentes anotado para pesquisa."
 
-  - id: por-ct-critica-digital-textual-g06
+  - id: por-ct-critica-digital-textual-g08
     type: true_false
     difficulty: medium
     skills: [por-ct-critica-digital-textual]
@@ -1532,44 +1553,23 @@ questions:
     answer: true
     explanation: "Correto. Corpus diacrônico: conjunto de textos de épocas diferentes anotado para pesquisa."
 
-  - id: por-ct-critica-digital-textual-g07
+  - id: por-ct-critica-digital-textual-g09
     type: multiple_choice
     difficulty: hard
     skills: [por-ct-critica-digital-textual]
     statement: "Qual conceito corresponde à descrição: conjunto de textos de épocas diferentes anotado para pesquisa?"
     options:
       - { id: a, text: "Licença aberta" }
-      - { id: b, text: "Filologia" }
+      - { id: b, text: "Colação automática" }
       - { id: c, text: "Corpus diacrônico" }
-      - { id: d, text: "Colação automática" }
+      - { id: d, text: "Filologia" }
     answer: c
     explanation: "A descrição corresponde a Corpus diacrônico: conjunto de textos de épocas diferentes anotado para pesquisa."
 
-  - id: por-ct-critica-digital-textual-g08
+  - id: por-ct-critica-digital-textual-g10
     type: true_false
     difficulty: hard
     skills: [por-ct-critica-digital-textual]
     statement: "Corpus diacrônico: lista de livros de uma única década."
     answer: false
     explanation: "Incorreto. Corpus diacrônico: conjunto de textos de épocas diferentes anotado para pesquisa. A formulação \"lista de livros de uma única década\" é um erro comum."
-
-  - id: por-ct-critica-digital-textual-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [por-ct-critica-digital-textual]
-    statement: "Em relação a Licença aberta, qual afirmação está correta?"
-    options:
-      - { id: a, text: "comparação computacional de versões que alinha variantes" }
-      - { id: b, text: "cofre fechado sem acesso público" }
-      - { id: c, text: "permissão jurídica de uso e redistribuição de um texto digital" }
-      - { id: d, text: "conjunto de textos de épocas diferentes anotado para pesquisa" }
-    answer: c
-    explanation: "Licença aberta: permissão jurídica de uso e redistribuição de um texto digital."
-
-  - id: por-ct-critica-digital-textual-g10
-    type: true_false
-    difficulty: medium
-    skills: [por-ct-critica-digital-textual]
-    statement: "Licença aberta: permissão jurídica de uso e redistribuição de um texto digital."
-    answer: true
-    explanation: "Correto. Licença aberta: permissão jurídica de uso e redistribuição de um texto digital."

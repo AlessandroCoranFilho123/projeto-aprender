@@ -15,6 +15,6 @@ Este tema examina a palavra como construção estruturada, articulando modelos c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Corpus anotado, qual afirmação está correta?
+**Pergunta:** Em um corpus, "casa" ocorre 500 vezes e "casas" 200. Essas contagens de ocorrências são...
 
-**Resolução:** Corpus anotado: conjunto de dados com marcação morfológica para análise quantitativa.
+**Resolução:** Cada ocorrência no texto é um token; o tipo é a forma distinta. "Casa" repetida 500 vezes é um tipo com 500 tokens.

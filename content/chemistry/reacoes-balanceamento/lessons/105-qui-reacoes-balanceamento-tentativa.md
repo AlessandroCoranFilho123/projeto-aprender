@@ -16,6 +16,6 @@ Este tema ensina a reconhecer, representar e balancear reações químicas corre
 
 ### Exemplo
 
-**Pergunta:** Em relação a Método por tentativa, qual afirmação está correta?
+**Pergunta:** Na combustão completa do C1H4, balanceada com os menores coeficientes inteiros, C1H4 + 2 O2 -> 1 CO2 + 2 H2O, o coeficiente do O2 é 2. Considere agora a equação x H2 + O2 -> y H2O. Depois de balanceada, qual é o valor de x? (responda apenas com o número)
 
-**Resolução:** Método por tentativa: ajustam-se coeficientes até igualar os átomos, começando pelos compostos mais complexos.
+**Resolução:** 2 H2 + O2 -> 2 H2O: o coeficiente do H2 é 2, igual ao do H2O, pois cada H2O contém um O e dois H. Resposta: 2.

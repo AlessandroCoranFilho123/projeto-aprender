@@ -16,6 +16,6 @@ O som é uma onda mecânica longitudinal; frequência, intensidade e forma de on
 
 ### Exemplo
 
-**Pergunta:** O som não se propaga no vácuo.
+**Pergunta:** O som precisa de um meio material e, por isso, não se propaga no vácuo.
 
 **Resolução:** O som é onda mecânica e depende de um meio material para transferir vibração; no vácuo não há partículas.

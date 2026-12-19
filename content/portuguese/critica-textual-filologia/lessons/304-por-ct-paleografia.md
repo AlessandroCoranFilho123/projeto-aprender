@@ -15,6 +15,6 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Paleografia, qual afirmação está correta?
+**Pergunta:** Ler uma carta medieval não oficial, com letras abreviadas e peculiaridades gráficas, é tarefa da...
 
-**Resolução:** Paleografia: estudo das escritas antigas e da leitura de documentos.
+**Resolução:** A paleografia estuda as escritas antigas e sua leitura; a diplomática cuida de autenticidade documental e a codicologia do objeto-livro.

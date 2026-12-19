@@ -15,6 +15,6 @@ Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Bocage, qual afirmação está correta?
+**Pergunta:** Bocage é conhecido por:
 
-**Resolução:** Bocage: poeta português do século XVIII conhecido por sonetos e sátiras.
+**Resolução:** Bocage foi poeta neoclássico do século XVIII, com sonetos líricos e sátiras mordazes.

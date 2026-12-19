@@ -16,6 +16,6 @@ Este tema conecta a química das biomoléculas às vias metabólicas e aos mecan
 
 ### Exemplo
 
-**Pergunta:** Em relação a Monossacarídeo, qual afirmação está correta?
+**Pergunta:** Qual dissacarídeo é formado por duas unidades de glicose ligadas α-1,4?
 
-**Resolução:** Monossacarídeo: unidade simples de polihidroxialdeído ou cetona, como a glicose.
+**Resolução:** Maltose = glicose + glicose (α-1,4). Sacarose = glicose + frutose; lactose = galactose + glicose (β-1,4); trealose = glicose + glicose (α-1,1).

@@ -16,6 +16,6 @@ Este tema leva a química ao laboratório e à vida diária, com práticas, medi
 
 ### Exemplo
 
-**Pergunta:** Em relação a Cromatografia em papel, qual afirmação está correta?
+**Pergunta:** Em uma cromatografia, uma mancha percorreu 8 cm e o solvente percorreu 12 cm. Qual é o fator de retenção Rf (responda apenas com o número)?
 
-**Resolução:** Cromatografia em papel: a fase estacionária é a água adsorvida no papel.
+**Resolução:** Rf = distância da substância / distância do solvente = 8 / 12 = 0,667. Resposta: 0,667.

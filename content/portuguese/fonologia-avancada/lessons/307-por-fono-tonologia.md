@@ -15,6 +15,6 @@ Este tema conecta a fonologia clássica aos modelos formais contemporâneos e ao
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tom, qual afirmação está correta?
+**Pergunta:** Em mandarim, a sílaba "ma" com tom alto e com tom descendente corresponde a palavras diferentes. Isso mostra que...
 
-**Resolução:** Tom: uso de altura melódica para distinguir significados lexicais ou gramaticais.
+**Resolução:** Em línguas tonais, o tom é um traço distintivo do léxico: a mesma sequência segmental com alturas diferentes gera palavras diferentes.

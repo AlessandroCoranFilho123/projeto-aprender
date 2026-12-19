@@ -15,6 +15,6 @@ Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Presente do indicativo, qual afirmação está correta?
+**Pergunta:** Em "D. Pedro proclama a Independência em 1822", o presente expressa:
 
-**Resolução:** Presente do indicativo: forma que situa o processo no momento da fala ou em verdades gerais.
+**Resolução:** O presente histórico narra fatos passados com vivacidade, como se ocorressem agora.

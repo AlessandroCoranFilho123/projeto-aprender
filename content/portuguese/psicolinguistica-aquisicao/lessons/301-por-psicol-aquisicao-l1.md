@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Aquisição da L1, qual afirmação está correta?
+**Pergunta:** Uma criança diz "fazi" em vez de "fiz". Isso é evidência de...
 
-**Resolução:** Aquisição da L1: processo natural pelo qual a criança constrói a gramática da língua do ambiente.
+**Resolução:** A criança aplica o padrão regular a uma forma irregular: generaliza demais, o que revela regras produtivas na aquisição.

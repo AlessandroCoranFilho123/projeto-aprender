@@ -16,6 +16,6 @@ Este tema conecta a química das biomoléculas às vias metabólicas e aos mecan
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ácido graxo, qual afirmação está correta?
+**Pergunta:** O que tende a aumentar a fluidez de uma membrana lipídica?
 
-**Resolução:** Ácido graxo: cadeia carbônica com carboxila, saturada ou insaturada.
+**Resolução:** Duplas cis encurvam as caudas e dificultam o empacotamento; a temperatura aumenta o movimento. Cadeias longas e saturadas e baixas temperaturas reduzem a fluidez.

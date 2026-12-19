@@ -15,6 +15,6 @@ Este tema estuda a classificação dos textos literários em gêneros e os conce
 
 ### Exemplo
 
-**Pergunta:** Em relação a Autobiografia, qual afirmação está correta?
+**Pergunta:** Um livro em que a autora narra sua própria vida é:
 
-**Resolução:** Autobiografia: narrativa da própria vida escrita pelo autor sobre si.
+**Resolução:** A autobiografia é a narrativa da própria vida feita pelo autor sobre si.

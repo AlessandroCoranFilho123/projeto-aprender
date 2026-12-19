@@ -10,19 +10,42 @@ questions:
     explanation: "$F = qE = 3 \\cdot 2 = 6$ N."
 
   - id: fis-eletromagnetismo-classico-campos-e-potenciais-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-eletromagnetismo-classico-campos-e-potenciais]
+    statement: "A mesma carga $q = 3$ C atravessa uma diferença de potencial $\\Delta V = 4$ V. Calcule o trabalho $W = q\\,\\Delta V$ em joules. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "$W = q\\,\\Delta V = 3 \\cdot 4 = 12$ J."
+
+  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-eletromagnetismo-classico-campos-e-potenciais]
+    statement: "A relação entre o potencial vetor e o campo magnético é:"
+    options:
+      - { id: a, text: "$\\vec{B} = \\frac{\\partial \\vec{A}}{\\partial t}$" }
+      - { id: b, text: "$\\vec{B} = \\nabla \\cdot \\vec{A}$" }
+      - { id: c, text: "$\\vec{B} = -\\nabla \\phi$" }
+      - { id: d, text: "$\\vec{B} = \\nabla \\times \\vec{A}$" }
+    answer: d
+    explanation: "O potencial vetor $\\vec A$ é definido de modo que seu rotacional dê $\\vec B$; $\\vec B$ é sempre solenoidal."
+
+  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-eletromagnetismo-classico-campos-e-potenciais]
     statement: "Em relação a Campo elétrico, qual afirmação está correta?"
     options:
-      - { id: a, text: "força por unidade de carga exercida em um ponto" }
-      - { id: b, text: "energia potencial por unidade de carga armazenada no ponto" }
-      - { id: c, text: "energia potencial por unidade de carga" }
-      - { id: d, text: "campo vetorial cujo rotacional dá o campo magnético" }
-    answer: a
+      - { id: a, text: "energia potencial por unidade de carga" }
+      - { id: b, text: "campo vetorial cujo rotacional dá o campo magnético" }
+      - { id: c, text: "energia potencial por unidade de carga armazenada no ponto" }
+      - { id: d, text: "força por unidade de carga exercida em um ponto" }
+    answer: d
     explanation: "Campo elétrico: força por unidade de carga exercida em um ponto."
 
-  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g03
+  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g05
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-campos-e-potenciais]
@@ -30,20 +53,20 @@ questions:
     answer: true
     explanation: "Correto. Campo elétrico: força por unidade de carga exercida em um ponto."
 
-  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g04
+  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-campos-e-potenciais]
     statement: "Qual conceito corresponde à descrição: força por unidade de carga exercida em um ponto?"
     options:
-      - { id: a, text: "Potencial vetor" }
-      - { id: b, text: "Relação campo–potencial" }
-      - { id: c, text: "Potencial elétrico" }
+      - { id: a, text: "Potencial elétrico" }
+      - { id: b, text: "Potencial vetor" }
+      - { id: c, text: "Relação campo–potencial" }
       - { id: d, text: "Campo elétrico" }
     answer: d
     explanation: "A descrição corresponde a Campo elétrico: força por unidade de carga exercida em um ponto."
 
-  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g05
+  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g07
     type: true_false
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-campos-e-potenciais]
@@ -51,20 +74,20 @@ questions:
     answer: false
     explanation: "Incorreto. Campo elétrico: força por unidade de carga exercida em um ponto. A formulação \"energia potencial por unidade de carga armazenada no ponto\" é um erro comum."
 
-  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g06
+  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-eletromagnetismo-classico-campos-e-potenciais]
     statement: "Em relação a Potencial elétrico, qual afirmação está correta?"
     options:
-      - { id: a, text: "campo elétrico multiplicado pela distância em qualquer direção" }
+      - { id: a, text: "energia potencial por unidade de carga" }
       - { id: b, text: "campo vetorial cujo rotacional dá o campo magnético" }
       - { id: c, text: "$\\vec{E} = -\\nabla \\phi - \\frac{\\partial \\vec{A}}{\\partial t}$" }
-      - { id: d, text: "energia potencial por unidade de carga" }
-    answer: d
+      - { id: d, text: "campo elétrico multiplicado pela distância em qualquer direção" }
+    answer: a
     explanation: "Potencial elétrico: energia potencial por unidade de carga."
 
-  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g07
+  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-campos-e-potenciais]
@@ -72,54 +95,64 @@ questions:
     answer: true
     explanation: "Correto. Potencial elétrico: energia potencial por unidade de carga."
 
-  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g08
+  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-campos-e-potenciais]
     statement: "Qual conceito corresponde à descrição: energia potencial por unidade de carga?"
     options:
       - { id: a, text: "Potencial elétrico" }
-      - { id: b, text: "Potencial vetor" }
-      - { id: c, text: "Relação campo–potencial" }
-      - { id: d, text: "Campo elétrico" }
+      - { id: b, text: "Relação campo–potencial" }
+      - { id: c, text: "Campo elétrico" }
+      - { id: d, text: "Potencial vetor" }
     answer: a
     explanation: "A descrição corresponde a Potencial elétrico: energia potencial por unidade de carga."
 
-  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-eletromagnetismo-classico-campos-e-potenciais]
-    statement: "Potencial elétrico: campo elétrico multiplicado pela distância em qualquer direção."
-    answer: false
-    explanation: "Incorreto. Potencial elétrico: energia potencial por unidade de carga. A formulação \"campo elétrico multiplicado pela distância em qualquer direção\" é um erro comum."
-
-  - id: fis-eletromagnetismo-classico-campos-e-potenciais-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-eletromagnetismo-classico-campos-e-potenciais]
-    statement: "Em relação a Potencial vetor, qual afirmação está correta?"
-    options:
-      - { id: a, text: "campo vetorial cujo rotacional dá o campo magnético" }
-      - { id: b, text: "força por unidade de carga exercida em um ponto" }
-      - { id: c, text: "campo escalar cujo gradiente dá o campo magnético" }
-      - { id: d, text: "$\\vec{E} = -\\nabla \\phi - \\frac{\\partial \\vec{A}}{\\partial t}$" }
-    answer: a
-    explanation: "Potencial vetor: campo vetorial cujo rotacional dá o campo magnético."
-
   - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g01
+    type: numeric
+    difficulty: medium
+    skills: [fis-eletromagnetismo-classico-lei-de-gauss-e-ampere]
+    statement: "Uma superfície gaussiana fechada envolve uma carga de 6 C. Se essa carga dobrar, por qual fator o fluxo elétrico através da superfície se multiplica? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "O fluxo vale $Q_{int}/\\varepsilon_0$: dobrando a carga interna, o fluxo dobra."
+
+  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-eletromagnetismo-classico-lei-de-gauss-e-ampere]
+    statement: "A lei de Gauss permite calcular o campo elétrico de forma simples quando:"
+    options:
+      - { id: a, text: "há cargas puntiformes em qualquer arranjo" }
+      - { id: b, text: "o campo elétrico é nulo em todo o espaço" }
+      - { id: c, text: "a distribuição de carga tem simetria esférica, cilíndrica ou plana" }
+      - { id: d, text: "há correntes variáveis no tempo" }
+    answer: c
+    explanation: "A simetria permite tirar $\\vec E$ da integral $\\oint \\vec E \\cdot d\\vec A$ e usar apenas a carga interna."
+
+  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-eletromagnetismo-classico-lei-de-gauss-e-ampere]
+    statement: "A lei de Ampère–Maxwell inclui a corrente de deslocamento, além da corrente de condução."
+    answer: true
+    explanation: "O termo $\\mu_0\\varepsilon_0\\, d\\Phi_E/dt$ foi a correção de Maxwell que fecha a equação."
+
+  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-eletromagnetismo-classico-lei-de-gauss-e-ampere]
     statement: "Em relação a Lei de Gauss, qual afirmação está correta?"
     options:
-      - { id: a, text: "a circulação de $\\vec{B}$ é $\\mu_0$ vezes a corrente que atravessa a superfície, mais a corrente de deslocamento" }
-      - { id: b, text: "o fluxo elétrico depende da carga externa à superfície" }
-      - { id: c, text: "o fluxo de $\\vec{E}$ por uma superfície fechada é a carga interna dividida por $\\varepsilon_0$" }
+      - { id: a, text: "o fluxo de $\\vec{E}$ por uma superfície fechada é a carga interna dividida por $\\varepsilon_0$" }
+      - { id: b, text: "a circulação de $\\vec{B}$ é $\\mu_0$ vezes a corrente que atravessa a superfície, mais a corrente de deslocamento" }
+      - { id: c, text: "o fluxo elétrico depende da carga externa à superfície" }
       - { id: d, text: "superfícies gaussianas e amperianas são escolhidas para explorar a simetria do problema" }
-    answer: c
+    answer: a
     explanation: "Lei de Gauss: o fluxo de $\\vec{E}$ por uma superfície fechada é a carga interna dividida por $\\varepsilon_0$."
 
-  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g02
+  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g05
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-lei-de-gauss-e-ampere]
@@ -127,7 +160,7 @@ questions:
     answer: true
     explanation: "Correto. Lei de Gauss: o fluxo de $\\vec{E}$ por uma superfície fechada é a carga interna dividida por $\\varepsilon_0$."
 
-  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g03
+  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-lei-de-gauss-e-ampere]
@@ -140,7 +173,7 @@ questions:
     answer: b
     explanation: "A descrição corresponde a Lei de Gauss: o fluxo de $\\vec{E}$ por uma superfície fechada é a carga interna dividida por $\\varepsilon_0$."
 
-  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g04
+  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g07
     type: true_false
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-lei-de-gauss-e-ampere]
@@ -148,20 +181,20 @@ questions:
     answer: false
     explanation: "Incorreto. Lei de Gauss: o fluxo de $\\vec{E}$ por uma superfície fechada é a carga interna dividida por $\\varepsilon_0$. A formulação \"o fluxo elétrico depende da carga externa à superfície\" é um erro comum."
 
-  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g05
+  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-eletromagnetismo-classico-lei-de-gauss-e-ampere]
     statement: "Em relação a Lei de Ampère, qual afirmação está correta?"
     options:
-      - { id: a, text: "a circulação magnética é nula sempre que há corrente" }
+      - { id: a, text: "superfícies gaussianas e amperianas são escolhidas para explorar a simetria do problema" }
       - { id: b, text: "o fluxo de $\\vec{E}$ por uma superfície fechada é a carga interna dividida por $\\varepsilon_0$" }
-      - { id: c, text: "a circulação de $\\vec{B}$ é $\\mu_0$ vezes a corrente que atravessa a superfície, mais a corrente de deslocamento" }
-      - { id: d, text: "superfícies gaussianas e amperianas são escolhidas para explorar a simetria do problema" }
-    answer: c
+      - { id: c, text: "a circulação magnética é nula sempre que há corrente" }
+      - { id: d, text: "a circulação de $\\vec{B}$ é $\\mu_0$ vezes a corrente que atravessa a superfície, mais a corrente de deslocamento" }
+    answer: d
     explanation: "Lei de Ampère: a circulação de $\\vec{B}$ é $\\mu_0$ vezes a corrente que atravessa a superfície, mais a corrente de deslocamento."
 
-  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g06
+  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-lei-de-gauss-e-ampere]
@@ -169,47 +202,18 @@ questions:
     answer: true
     explanation: "Correto. Lei de Ampère: a circulação de $\\vec{B}$ é $\\mu_0$ vezes a corrente que atravessa a superfície, mais a corrente de deslocamento."
 
-  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g07
+  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-lei-de-gauss-e-ampere]
     statement: "Qual conceito corresponde à descrição: a circulação de $\\vec{B}$ é $\\mu_0$ vezes a corrente que atravessa a superfície, mais a corrente de deslocamento?"
     options:
-      - { id: a, text: "Lei de Ampère" }
-      - { id: b, text: "Lei de Gauss" }
-      - { id: c, text: "Campo elétrico" }
+      - { id: a, text: "Lei de Gauss" }
+      - { id: b, text: "Campo elétrico" }
+      - { id: c, text: "Lei de Ampère" }
       - { id: d, text: "Simetria de aplicação" }
-    answer: a
-    explanation: "A descrição corresponde a Lei de Ampère: a circulação de $\\vec{B}$ é $\\mu_0$ vezes a corrente que atravessa a superfície, mais a corrente de deslocamento."
-
-  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-eletromagnetismo-classico-lei-de-gauss-e-ampere]
-    statement: "Lei de Ampère: a circulação magnética é nula sempre que há corrente."
-    answer: false
-    explanation: "Incorreto. Lei de Ampère: a circulação de $\\vec{B}$ é $\\mu_0$ vezes a corrente que atravessa a superfície, mais a corrente de deslocamento. A formulação \"a circulação magnética é nula sempre que há corrente\" é um erro comum."
-
-  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-eletromagnetismo-classico-lei-de-gauss-e-ampere]
-    statement: "Em relação a Simetria de aplicação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "o fluxo de $\\vec{E}$ por uma superfície fechada é a carga interna dividida por $\\varepsilon_0$" }
-      - { id: b, text: "a circulação de $\\vec{B}$ é $\\mu_0$ vezes a corrente que atravessa a superfície, mais a corrente de deslocamento" }
-      - { id: c, text: "superfícies gaussianas e amperianas são escolhidas para explorar a simetria do problema" }
-      - { id: d, text: "a lei de Gauss só vale em esferas perfeitas" }
     answer: c
-    explanation: "Simetria de aplicação: superfícies gaussianas e amperianas são escolhidas para explorar a simetria do problema."
-
-  - id: fis-eletromagnetismo-classico-lei-de-gauss-e-ampere-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-lei-de-gauss-e-ampere]
-    statement: "Simetria de aplicação: superfícies gaussianas e amperianas são escolhidas para explorar a simetria do problema."
-    answer: true
-    explanation: "Correto. Simetria de aplicação: superfícies gaussianas e amperianas são escolhidas para explorar a simetria do problema."
+    explanation: "A descrição corresponde a Lei de Ampère: a circulação de $\\vec{B}$ é $\\mu_0$ vezes a corrente que atravessa a superfície, mais a corrente de deslocamento."
 
   - id: fis-eletromagnetismo-classico-leis-de-maxwell-g01
     type: numeric
@@ -222,61 +226,84 @@ questions:
     explanation: "$|\\varepsilon| = N \\frac{\\Delta \\Phi}{\\Delta t} = 1 \\cdot \\frac{8}{4} = 2$ V."
 
   - id: fis-eletromagnetismo-classico-leis-de-maxwell-g02
-    type: multiple_choice
-    difficulty: medium
+    type: numeric
+    difficulty: hard
     skills: [fis-eletromagnetismo-classico-leis-de-maxwell]
-    statement: "Em relação a Lei de Faraday, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético" }
-      - { id: b, text: "não existem monopolos magnéticos, pois a divergência de $\\vec{B}$ é nula" }
-      - { id: c, text: "termo $\\varepsilon_0 \\frac{d\\Phi_E}{dt}$ que completa a lei de Ampère–Maxwell" }
-      - { id: d, text: "o campo elétrico induzido é proporcional ao fluxo magnético, sem derivada temporal" }
-    answer: a
-    explanation: "Lei de Faraday: a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético."
+    statement: "Se a variação de fluxo dobrar ($\\Delta \\Phi = 16$ Wb) no mesmo $\\Delta t = 4$ s e com as mesmas 1 espiras, calcule o novo módulo da fem induzida em volts. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "$|\\varepsilon| = N \\frac{\\Delta \\Phi}{\\Delta t} = 1 \\cdot \\frac{16}{4} = 4$ V."
 
   - id: fis-eletromagnetismo-classico-leis-de-maxwell-g03
-    type: true_false
-    difficulty: medium
+    type: multiple_choice
+    difficulty: hard
     skills: [fis-eletromagnetismo-classico-leis-de-maxwell]
-    statement: "Lei de Faraday: a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético."
-    answer: true
-    explanation: "Correto. Lei de Faraday: a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético."
+    statement: "A corrente de deslocamento foi introduzida na lei de Ampère para:"
+    options:
+      - { id: a, text: "explicar a existência de monopolos magnéticos" }
+      - { id: b, text: "substituir a lei de Faraday" }
+      - { id: c, text: "medir a carga estática de um capacitor" }
+      - { id: d, text: "garantir a continuidade da corrente e permitir ondas eletromagnéticas" }
+    answer: d
+    explanation: "Sem $\\varepsilon_0\\, d\\Phi_E/dt$ a lei falharia em capacitores em carga; com ela, Maxwell previu ondas eletromagnéticas."
 
   - id: fis-eletromagnetismo-classico-leis-de-maxwell-g04
     type: multiple_choice
-    difficulty: hard
+    difficulty: medium
     skills: [fis-eletromagnetismo-classico-leis-de-maxwell]
-    statement: "Qual conceito corresponde à descrição: a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético?"
+    statement: "Em relação a Lei de Faraday–Lenz, qual afirmação está correta?"
     options:
-      - { id: a, text: "Estrutura das equações de Maxwell" }
-      - { id: b, text: "Corrente de deslocamento" }
-      - { id: c, text: "Lei de Gauss magnética" }
-      - { id: d, text: "Lei de Faraday" }
+      - { id: a, text: "termo $\\varepsilon_0 \\frac{d\\Phi_E}{dt}$ que completa a lei de Ampère–Maxwell" }
+      - { id: b, text: "não existem monopolos magnéticos, pois a divergência de $\\vec{B}$ é nula" }
+      - { id: c, text: "o campo elétrico induzido é proporcional ao fluxo magnético, sem derivada temporal" }
+      - { id: d, text: "a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético, com o sinal de Lenz" }
     answer: d
-    explanation: "A descrição corresponde a Lei de Faraday: a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético."
+    explanation: "Lei de Faraday–Lenz: a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético, com o sinal de Lenz."
 
   - id: fis-eletromagnetismo-classico-leis-de-maxwell-g05
     type: true_false
-    difficulty: hard
+    difficulty: medium
     skills: [fis-eletromagnetismo-classico-leis-de-maxwell]
-    statement: "Lei de Faraday: o campo elétrico induzido é proporcional ao fluxo magnético, sem derivada temporal."
-    answer: false
-    explanation: "Incorreto. Lei de Faraday: a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético. A formulação \"o campo elétrico induzido é proporcional ao fluxo magnético, sem derivada temporal\" é um erro comum."
+    statement: "Lei de Faraday–Lenz: a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético, com o sinal de Lenz."
+    answer: true
+    explanation: "Correto. Lei de Faraday–Lenz: a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético, com o sinal de Lenz."
 
   - id: fis-eletromagnetismo-classico-leis-de-maxwell-g06
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-leis-de-maxwell]
+    statement: "Qual conceito corresponde à descrição: a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético, com o sinal de Lenz?"
+    options:
+      - { id: a, text: "Lei de Faraday–Lenz" }
+      - { id: b, text: "Lei de Gauss magnética" }
+      - { id: c, text: "Estrutura das equações de Maxwell" }
+      - { id: d, text: "Corrente de deslocamento" }
+    answer: a
+    explanation: "A descrição corresponde a Lei de Faraday–Lenz: a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético, com o sinal de Lenz."
+
+  - id: fis-eletromagnetismo-classico-leis-de-maxwell-g07
+    type: true_false
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-leis-de-maxwell]
+    statement: "Lei de Faraday–Lenz: o campo elétrico induzido é proporcional ao fluxo magnético, sem derivada temporal."
+    answer: false
+    explanation: "Incorreto. Lei de Faraday–Lenz: a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético, com o sinal de Lenz. A formulação \"o campo elétrico induzido é proporcional ao fluxo magnético, sem derivada temporal\" é um erro comum."
+
+  - id: fis-eletromagnetismo-classico-leis-de-maxwell-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-leis-de-maxwell]
     statement: "Em relação a Lei de Gauss magnética, qual afirmação está correta?"
     options:
-      - { id: a, text: "não existem monopolos magnéticos, pois a divergência de $\\vec{B}$ é nula" }
-      - { id: b, text: "o fluxo magnético por superfície fechada é proporcional à carga magnética interna" }
-      - { id: c, text: "quatro equações que relacionam campos e fontes e permitem ondas eletromagnéticas" }
-      - { id: d, text: "termo $\\varepsilon_0 \\frac{d\\Phi_E}{dt}$ que completa a lei de Ampère–Maxwell" }
-    answer: a
+      - { id: a, text: "o fluxo magnético por superfície fechada é proporcional à carga magnética interna" }
+      - { id: b, text: "termo $\\varepsilon_0 \\frac{d\\Phi_E}{dt}$ que completa a lei de Ampère–Maxwell" }
+      - { id: c, text: "não existem monopolos magnéticos, pois a divergência de $\\vec{B}$ é nula" }
+      - { id: d, text: "quatro equações que relacionam campos e fontes e permitem ondas eletromagnéticas" }
+    answer: c
     explanation: "Lei de Gauss magnética: não existem monopolos magnéticos, pois a divergência de $\\vec{B}$ é nula."
 
-  - id: fis-eletromagnetismo-classico-leis-de-maxwell-g07
+  - id: fis-eletromagnetismo-classico-leis-de-maxwell-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-leis-de-maxwell]
@@ -284,39 +311,18 @@ questions:
     answer: true
     explanation: "Correto. Lei de Gauss magnética: não existem monopolos magnéticos, pois a divergência de $\\vec{B}$ é nula."
 
-  - id: fis-eletromagnetismo-classico-leis-de-maxwell-g08
+  - id: fis-eletromagnetismo-classico-leis-de-maxwell-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-leis-de-maxwell]
     statement: "Qual conceito corresponde à descrição: não existem monopolos magnéticos, pois a divergência de $\\vec{B}$ é nula?"
     options:
-      - { id: a, text: "Lei de Faraday" }
-      - { id: b, text: "Corrente de deslocamento" }
-      - { id: c, text: "Lei de Gauss magnética" }
-      - { id: d, text: "Estrutura das equações de Maxwell" }
-    answer: c
-    explanation: "A descrição corresponde a Lei de Gauss magnética: não existem monopolos magnéticos, pois a divergência de $\\vec{B}$ é nula."
-
-  - id: fis-eletromagnetismo-classico-leis-de-maxwell-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-eletromagnetismo-classico-leis-de-maxwell]
-    statement: "Lei de Gauss magnética: o fluxo magnético por superfície fechada é proporcional à carga magnética interna."
-    answer: false
-    explanation: "Incorreto. Lei de Gauss magnética: não existem monopolos magnéticos, pois a divergência de $\\vec{B}$ é nula. A formulação \"o fluxo magnético por superfície fechada é proporcional à carga magnética interna\" é um erro comum."
-
-  - id: fis-eletromagnetismo-classico-leis-de-maxwell-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-leis-de-maxwell]
-    statement: "Em relação a Corrente de deslocamento, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético" }
-      - { id: b, text: "termo $\\varepsilon_0 \\frac{d\\Phi_E}{dt}$ que completa a lei de Ampère–Maxwell" }
-      - { id: c, text: "corrente real de cargas que atravessa o dielétrico" }
-      - { id: d, text: "quatro equações que relacionam campos e fontes e permitem ondas eletromagnéticas" }
+      - { id: a, text: "Estrutura das equações de Maxwell" }
+      - { id: b, text: "Lei de Gauss magnética" }
+      - { id: c, text: "Lei de Faraday–Lenz" }
+      - { id: d, text: "Corrente de deslocamento" }
     answer: b
-    explanation: "Corrente de deslocamento: termo $\\varepsilon_0 \\frac{d\\Phi_E}{dt}$ que completa a lei de Ampère–Maxwell."
+    explanation: "A descrição corresponde a Lei de Gauss magnética: não existem monopolos magnéticos, pois a divergência de $\\vec{B}$ é nula."
 
   - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g01
     type: numeric
@@ -329,19 +335,42 @@ questions:
     explanation: "$f = \\frac{c}{\\lambda} = \\frac{3 \\times 10^8}{50} = 6 \\times 10^6$ Hz $= 6$ MHz."
 
   - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica]
+    statement: "Se o comprimento de onda da mesma onda fosse reduzido à metade, qual seria a nova frequência em MHz? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "$f = c/\\lambda$: com $\\lambda$ pela metade, a frequência dobra: $2 \\cdot 6 = 12$ MHz."
+
+  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica]
+    statement: "No vácuo, a velocidade de uma onda eletromagnética:"
+    options:
+      - { id: a, text: "vale $1/\\sqrt{\\mu_0\\varepsilon_0} \\approx c$, independente da frequência" }
+      - { id: b, text: "depende da amplitude do campo elétrico" }
+      - { id: c, text: "é maior para ondas mais intensas" }
+      - { id: d, text: "depende da frequência da onda" }
+    answer: a
+    explanation: "As equações de Maxwell no vácuo dão $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$, constante para todas as frequências."
+
+  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica]
     statement: "Em relação a Equação de onda eletromagnética, qual afirmação está correta?"
     options:
-      - { id: a, text: "campos $\\vec{E}$ e $\\vec{B}$ são perpendiculares à direção de propagação e entre si" }
-      - { id: b, text: "equação de difusão do calor para campos estáticos" }
-      - { id: c, text: "derivada das equações de Maxwell no vácuo com $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$" }
-      - { id: d, text: "$c = \\lambda f$ para onda plana no vácuo" }
-    answer: c
+      - { id: a, text: "equação de difusão do calor para campos estáticos" }
+      - { id: b, text: "campos $\\vec{E}$ e $\\vec{B}$ são perpendiculares à direção de propagação e entre si" }
+      - { id: c, text: "$c = \\lambda f$ para onda plana no vácuo" }
+      - { id: d, text: "derivada das equações de Maxwell no vácuo com $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$" }
+    answer: d
     explanation: "Equação de onda eletromagnética: derivada das equações de Maxwell no vácuo com $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$."
 
-  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g03
+  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g05
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica]
@@ -349,20 +378,20 @@ questions:
     answer: true
     explanation: "Correto. Equação de onda eletromagnética: derivada das equações de Maxwell no vácuo com $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$."
 
-  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g04
+  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica]
     statement: "Qual conceito corresponde à descrição: derivada das equações de Maxwell no vácuo com $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$?"
     options:
-      - { id: a, text: "Relação entre frequência e comprimento de onda" }
-      - { id: b, text: "Campo elétrico" }
+      - { id: a, text: "Equação de onda eletromagnética" }
+      - { id: b, text: "Relação entre frequência e comprimento de onda" }
       - { id: c, text: "Transversalidade" }
-      - { id: d, text: "Equação de onda eletromagnética" }
-    answer: d
+      - { id: d, text: "Campo elétrico" }
+    answer: a
     explanation: "A descrição corresponde a Equação de onda eletromagnética: derivada das equações de Maxwell no vácuo com $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$."
 
-  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g05
+  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g07
     type: true_false
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica]
@@ -370,20 +399,20 @@ questions:
     answer: false
     explanation: "Incorreto. Equação de onda eletromagnética: derivada das equações de Maxwell no vácuo com $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$. A formulação \"equação de difusão do calor para campos estáticos\" é um erro comum."
 
-  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g06
+  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica]
     statement: "Em relação a Relação entre frequência e comprimento de onda, qual afirmação está correta?"
     options:
-      - { id: a, text: "$c = \\lambda f$ para onda plana no vácuo" }
-      - { id: b, text: "a velocidade da luz depende da amplitude do campo elétrico" }
-      - { id: c, text: "campos $\\vec{E}$ e $\\vec{B}$ são perpendiculares à direção de propagação e entre si" }
-      - { id: d, text: "derivada das equações de Maxwell no vácuo com $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$" }
-    answer: a
+      - { id: a, text: "campos $\\vec{E}$ e $\\vec{B}$ são perpendiculares à direção de propagação e entre si" }
+      - { id: b, text: "$c = \\lambda f$ para onda plana no vácuo" }
+      - { id: c, text: "derivada das equações de Maxwell no vácuo com $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$" }
+      - { id: d, text: "a velocidade da luz depende da amplitude do campo elétrico" }
+    answer: b
     explanation: "Relação entre frequência e comprimento de onda: $c = \\lambda f$ para onda plana no vácuo."
 
-  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g07
+  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica]
@@ -391,54 +420,64 @@ questions:
     answer: true
     explanation: "Correto. Relação entre frequência e comprimento de onda: $c = \\lambda f$ para onda plana no vácuo."
 
-  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g08
+  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica]
     statement: "Qual conceito corresponde à descrição: $c = \\lambda f$ para onda plana no vácuo?"
     options:
-      - { id: a, text: "Transversalidade" }
+      - { id: a, text: "Equação de onda eletromagnética" }
       - { id: b, text: "Relação entre frequência e comprimento de onda" }
-      - { id: c, text: "Campo elétrico" }
-      - { id: d, text: "Equação de onda eletromagnética" }
+      - { id: c, text: "Transversalidade" }
+      - { id: d, text: "Campo elétrico" }
     answer: b
     explanation: "A descrição corresponde a Relação entre frequência e comprimento de onda: $c = \\lambda f$ para onda plana no vácuo."
 
-  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g09
+  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-potenciais-e-gauge]
+    statement: "Um potencial escalar $\\phi = 5$ V sofre uma transformação de gauge com $\\frac{\\partial \\chi}{\\partial t} = 2$ V. Calcule o novo potencial $\\phi' = \\phi - \\frac{\\partial \\chi}{\\partial t}$ em volts. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "$\\phi' = 5 - 2 = 3$ V."
+
+  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-potenciais-e-gauge]
+    statement: "Uma transformação de gauge altera os potenciais e:"
+    options:
+      - { id: a, text: "deixa os campos $\\vec{E}$ e $\\vec{B}$ invariantes" }
+      - { id: b, text: "altera também $\\vec{E}$ e $\\vec{B}$" }
+      - { id: c, text: "muda a carga elétrica total" }
+      - { id: d, text: "anula o campo magnético" }
+    answer: a
+    explanation: "As mudanças $\\phi - \\partial_t\\chi$ e $\\vec A + \\nabla\\chi$ se cancelam nas expressões dos campos físicos."
+
+  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g03
     type: true_false
     difficulty: hard
-    skills: [fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica]
-    statement: "Relação entre frequência e comprimento de onda: a velocidade da luz depende da amplitude do campo elétrico."
-    answer: false
-    explanation: "Incorreto. Relação entre frequência e comprimento de onda: $c = \\lambda f$ para onda plana no vácuo. A formulação \"a velocidade da luz depende da amplitude do campo elétrico\" é um erro comum."
+    skills: [fis-eletromagnetismo-classico-potenciais-e-gauge]
+    statement: "No gauge de Coulomb, a divergência do potencial vetor é nula."
+    answer: true
+    explanation: "O gauge de Coulomb impõe $\\nabla \\cdot \\vec A = 0$, útil em problemas magnetostáticos."
 
-  - id: fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-equacao-de-onda-eletromagnetica]
-    statement: "Em relação a Transversalidade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "campos $\\vec{E}$ e $\\vec{B}$ paralelos à direção de propagação" }
-      - { id: b, text: "campos $\\vec{E}$ e $\\vec{B}$ são perpendiculares à direção de propagação e entre si" }
-      - { id: c, text: "derivada das equações de Maxwell no vácuo com $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$" }
-      - { id: d, text: "$c = \\lambda f$ para onda plana no vácuo" }
-    answer: b
-    explanation: "Transversalidade: campos $\\vec{E}$ e $\\vec{B}$ são perpendiculares à direção de propagação e entre si."
-
-  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g01
+  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-potenciais-e-gauge]
     statement: "Em relação a Transformação de gauge, qual afirmação está correta?"
     options:
       - { id: a, text: "escolha em que $\\nabla \\cdot \\vec{A} = 0$" }
-      - { id: b, text: "mudança de potencial que altera os campos físicos medidos" }
-      - { id: c, text: "$\\phi \\to \\phi - \\partial_t \\chi$ e $\\vec{A} \\to \\vec{A} + \\nabla \\chi$ deixam $\\vec{E}$ e $\\vec{B}$ invariantes" }
-      - { id: d, text: "escolha em que $\\nabla \\cdot \\vec{A} + \\mu_0\\varepsilon_0 \\, \\partial_t \\phi = 0$" }
-    answer: c
+      - { id: b, text: "$\\phi \\to \\phi - \\partial_t \\chi$ e $\\vec{A} \\to \\vec{A} + \\nabla \\chi$ deixam $\\vec{E}$ e $\\vec{B}$ invariantes" }
+      - { id: c, text: "escolha em que $\\nabla \\cdot \\vec{A} + \\mu_0\\varepsilon_0 \\, \\partial_t \\phi = 0$" }
+      - { id: d, text: "mudança de potencial que altera os campos físicos medidos" }
+    answer: b
     explanation: "Transformação de gauge: $\\phi \\to \\phi - \\partial_t \\chi$ e $\\vec{A} \\to \\vec{A} + \\nabla \\chi$ deixam $\\vec{E}$ e $\\vec{B}$ invariantes."
 
-  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g02
+  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g05
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-potenciais-e-gauge]
@@ -446,20 +485,20 @@ questions:
     answer: true
     explanation: "Correto. Transformação de gauge: $\\phi \\to \\phi - \\partial_t \\chi$ e $\\vec{A} \\to \\vec{A} + \\nabla \\chi$ deixam $\\vec{E}$ e $\\vec{B}$ invariantes."
 
-  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g03
+  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-potenciais-e-gauge]
     statement: "Qual conceito corresponde à descrição: $\\phi \\to \\phi - \\partial_t \\chi$ e $\\vec{A} \\to \\vec{A} + \\nabla \\chi$ deixam $\\vec{E}$ e $\\vec{B}$ invariantes?"
     options:
-      - { id: a, text: "Gauge de Lorentz" }
-      - { id: b, text: "Transformação de gauge" }
-      - { id: c, text: "Gauge de Coulomb" }
-      - { id: d, text: "Campo elétrico" }
-    answer: b
+      - { id: a, text: "Gauge de Coulomb" }
+      - { id: b, text: "Gauge de Lorentz" }
+      - { id: c, text: "Campo elétrico" }
+      - { id: d, text: "Transformação de gauge" }
+    answer: d
     explanation: "A descrição corresponde a Transformação de gauge: $\\phi \\to \\phi - \\partial_t \\chi$ e $\\vec{A} \\to \\vec{A} + \\nabla \\chi$ deixam $\\vec{E}$ e $\\vec{B}$ invariantes."
 
-  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g04
+  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g07
     type: true_false
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-potenciais-e-gauge]
@@ -467,20 +506,20 @@ questions:
     answer: false
     explanation: "Incorreto. Transformação de gauge: $\\phi \\to \\phi - \\partial_t \\chi$ e $\\vec{A} \\to \\vec{A} + \\nabla \\chi$ deixam $\\vec{E}$ e $\\vec{B}$ invariantes. A formulação \"mudança de potencial que altera os campos físicos medidos\" é um erro comum."
 
-  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g05
+  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-potenciais-e-gauge]
     statement: "Em relação a Gauge de Coulomb, qual afirmação está correta?"
     options:
-      - { id: a, text: "escolha em que $\\nabla \\cdot \\vec{A} = 0$" }
-      - { id: b, text: "escolha em que o potencial escalar é nulo em todo o espaço" }
-      - { id: c, text: "$\\phi \\to \\phi - \\partial_t \\chi$ e $\\vec{A} \\to \\vec{A} + \\nabla \\chi$ deixam $\\vec{E}$ e $\\vec{B}$ invariantes" }
-      - { id: d, text: "escolha em que $\\nabla \\cdot \\vec{A} + \\mu_0\\varepsilon_0 \\, \\partial_t \\phi = 0$" }
-    answer: a
+      - { id: a, text: "escolha em que o potencial escalar é nulo em todo o espaço" }
+      - { id: b, text: "escolha em que $\\nabla \\cdot \\vec{A} + \\mu_0\\varepsilon_0 \\, \\partial_t \\phi = 0$" }
+      - { id: c, text: "escolha em que $\\nabla \\cdot \\vec{A} = 0$" }
+      - { id: d, text: "$\\phi \\to \\phi - \\partial_t \\chi$ e $\\vec{A} \\to \\vec{A} + \\nabla \\chi$ deixam $\\vec{E}$ e $\\vec{B}$ invariantes" }
+    answer: c
     explanation: "Gauge de Coulomb: escolha em que $\\nabla \\cdot \\vec{A} = 0$."
 
-  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g06
+  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-potenciais-e-gauge]
@@ -488,47 +527,18 @@ questions:
     answer: true
     explanation: "Correto. Gauge de Coulomb: escolha em que $\\nabla \\cdot \\vec{A} = 0$."
 
-  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g07
+  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-potenciais-e-gauge]
     statement: "Qual conceito corresponde à descrição: escolha em que $\\nabla \\cdot \\vec{A} = 0$?"
     options:
-      - { id: a, text: "Campo elétrico" }
-      - { id: b, text: "Gauge de Lorentz" }
+      - { id: a, text: "Gauge de Coulomb" }
+      - { id: b, text: "Campo elétrico" }
       - { id: c, text: "Transformação de gauge" }
-      - { id: d, text: "Gauge de Coulomb" }
-    answer: d
+      - { id: d, text: "Gauge de Lorentz" }
+    answer: a
     explanation: "A descrição corresponde a Gauge de Coulomb: escolha em que $\\nabla \\cdot \\vec{A} = 0$."
-
-  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-eletromagnetismo-classico-potenciais-e-gauge]
-    statement: "Gauge de Coulomb: escolha em que o potencial escalar é nulo em todo o espaço."
-    answer: false
-    explanation: "Incorreto. Gauge de Coulomb: escolha em que $\\nabla \\cdot \\vec{A} = 0$. A formulação \"escolha em que o potencial escalar é nulo em todo o espaço\" é um erro comum."
-
-  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-potenciais-e-gauge]
-    statement: "Em relação a Gauge de Lorentz, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$\\phi \\to \\phi - \\partial_t \\chi$ e $\\vec{A} \\to \\vec{A} + \\nabla \\chi$ deixam $\\vec{E}$ e $\\vec{B}$ invariantes" }
-      - { id: b, text: "escolha em que $\\nabla \\cdot \\vec{A} + \\mu_0\\varepsilon_0 \\, \\partial_t \\phi = 0$" }
-      - { id: c, text: "escolha em que $\\nabla \\cdot \\vec{A} = 0$" }
-      - { id: d, text: "escolha em que os potenciais são sempre constantes" }
-    answer: b
-    explanation: "Gauge de Lorentz: escolha em que $\\nabla \\cdot \\vec{A} + \\mu_0\\varepsilon_0 \\, \\partial_t \\phi = 0$."
-
-  - id: fis-eletromagnetismo-classico-potenciais-e-gauge-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-potenciais-e-gauge]
-    statement: "Gauge de Lorentz: escolha em que $\\nabla \\cdot \\vec{A} + \\mu_0\\varepsilon_0 \\, \\partial_t \\phi = 0$."
-    answer: true
-    explanation: "Correto. Gauge de Lorentz: escolha em que $\\nabla \\cdot \\vec{A} + \\mu_0\\varepsilon_0 \\, \\partial_t \\phi = 0$."
 
   - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g01
     type: numeric
@@ -541,19 +551,42 @@ questions:
     explanation: "$\\tau = pE \\sin 90^\\circ = 4 \\cdot 2 = 8$ N m."
 
   - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-dipolos-e-multipolos]
+    statement: "Se a separação entre as cargas do dipolo dobrasse, mantendo a carga, por qual fator o módulo do torque no mesmo campo se multiplicaria? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$p = q d$ dobra com $d$ dobrado; como $\\tau = pE$, o torque também dobra."
+
+  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-dipolos-e-multipolos]
+    statement: "O termo de monopolo é nulo para um dipolo puro porque:"
+    options:
+      - { id: a, text: "a carga total do dipolo é nula" }
+      - { id: b, text: "a distância entre as cargas é grande" }
+      - { id: c, text: "o potencial decai como $1/r^2$" }
+      - { id: d, text: "o dipolo tem simetria esférica" }
+    answer: a
+    explanation: "A carga líquida $\\sum q_i = 0$ anula o termo $\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r}$; sobra o termo de dipolo $\\propto 1/r^2$."
+
+  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-dipolos-e-multipolos]
     statement: "Em relação a Dipolo elétrico, qual afirmação está correta?"
     options:
-      - { id: a, text: "par de cargas opostas separadas por uma distância que gera momento $\\vec{p} = q \\vec{d}$" }
-      - { id: b, text: "termo que mede a anisotropia da distribuição de carga de segunda ordem" }
-      - { id: c, text: "aproximação do potencial por monopolo, dipolo, quadrupolo e ordens superiores" }
-      - { id: d, text: "carga total do sistema, que é sempre nula em um dipolo" }
-    answer: a
+      - { id: a, text: "carga total do sistema, que é sempre nula em um dipolo" }
+      - { id: b, text: "aproximação do potencial por monopolo, dipolo, quadrupolo e ordens superiores" }
+      - { id: c, text: "par de cargas opostas separadas por uma distância que gera momento $\\vec{p} = q \\vec{d}$" }
+      - { id: d, text: "termo que mede a anisotropia da distribuição de carga de segunda ordem" }
+    answer: c
     explanation: "Dipolo elétrico: par de cargas opostas separadas por uma distância que gera momento $\\vec{p} = q \\vec{d}$."
 
-  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g03
+  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g05
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-dipolos-e-multipolos]
@@ -561,20 +594,20 @@ questions:
     answer: true
     explanation: "Correto. Dipolo elétrico: par de cargas opostas separadas por uma distância que gera momento $\\vec{p} = q \\vec{d}$."
 
-  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g04
+  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-dipolos-e-multipolos]
     statement: "Qual conceito corresponde à descrição: par de cargas opostas separadas por uma distância que gera momento $\\vec{p} = q \\vec{d}$?"
     options:
-      - { id: a, text: "Expansão multipolar" }
-      - { id: b, text: "Momento de quadrupolo" }
-      - { id: c, text: "Dipolo elétrico" }
-      - { id: d, text: "Campo elétrico" }
-    answer: c
+      - { id: a, text: "Dipolo elétrico" }
+      - { id: b, text: "Campo elétrico" }
+      - { id: c, text: "Momento de quadrupolo" }
+      - { id: d, text: "Expansão multipolar" }
+    answer: a
     explanation: "A descrição corresponde a Dipolo elétrico: par de cargas opostas separadas por uma distância que gera momento $\\vec{p} = q \\vec{d}$."
 
-  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g05
+  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g07
     type: true_false
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-dipolos-e-multipolos]
@@ -582,7 +615,7 @@ questions:
     answer: false
     explanation: "Incorreto. Dipolo elétrico: par de cargas opostas separadas por uma distância que gera momento $\\vec{p} = q \\vec{d}$. A formulação \"carga total do sistema, que é sempre nula em um dipolo\" é um erro comum."
 
-  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g06
+  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-dipolos-e-multipolos]
@@ -595,7 +628,7 @@ questions:
     answer: a
     explanation: "Expansão multipolar: aproximação do potencial por monopolo, dipolo, quadrupolo e ordens superiores."
 
-  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g07
+  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-dipolos-e-multipolos]
@@ -603,7 +636,7 @@ questions:
     answer: true
     explanation: "Correto. Expansão multipolar: aproximação do potencial por monopolo, dipolo, quadrupolo e ordens superiores."
 
-  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g08
+  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-dipolos-e-multipolos]
@@ -616,41 +649,51 @@ questions:
     answer: a
     explanation: "A descrição corresponde a Expansão multipolar: aproximação do potencial por monopolo, dipolo, quadrupolo e ordens superiores."
 
-  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g09
+  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-dieletricos-e-polarizacao]
+    statement: "Um capacitor plano tem área $A = 4$ m², separação $d = 1$ mm, dielétrico com $\\varepsilon_r = 2$ e $\\varepsilon_0 = 9 \\times 10^{-12}$ F/m. Calcule $C = \\varepsilon_0\\varepsilon_r A/d$ em pF. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 72000
+    explanation: "$C = \\frac{9 \\times 10^{-12} \\cdot 2 \\cdot 4}{10^{-3}} = 72000 \\times 10^{-12}$ F $= 72000$ pF."
+
+  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-dieletricos-e-polarizacao]
+    statement: "O deslocamento elétrico $\\vec{D}$ depende diretamente:"
+    options:
+      - { id: a, text: "das cargas livres" }
+      - { id: b, text: "da magnetização do material" }
+      - { id: c, text: "apenas da polarização do meio" }
+      - { id: d, text: "apenas do campo magnético" }
+    answer: a
+    explanation: "Pela lei de Gauss para $\\vec D$, $\\nabla \\cdot \\vec D = \\rho_{livre}$: a polarização já vem embutida na definição $\\vec D = \\varepsilon_0\\vec E + \\vec P$."
+
+  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g03
     type: true_false
     difficulty: hard
-    skills: [fis-eletromagnetismo-classico-dipolos-e-multipolos]
-    statement: "Expansão multipolar: série que só vale para cargas puntiformes isoladas."
-    answer: false
-    explanation: "Incorreto. Expansão multipolar: aproximação do potencial por monopolo, dipolo, quadrupolo e ordens superiores. A formulação \"série que só vale para cargas puntiformes isoladas\" é um erro comum."
+    skills: [fis-eletromagnetismo-classico-dieletricos-e-polarizacao]
+    statement: "Em um dielétrico linear, a polarização é proporcional ao campo elétrico aplicado."
+    answer: true
+    explanation: "$\\vec P = \\varepsilon_0 \\chi_e \\vec E$ em meio linear isotrópico, com $\\chi_e = \\varepsilon_r - 1$."
 
-  - id: fis-eletromagnetismo-classico-dipolos-e-multipolos-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-dipolos-e-multipolos]
-    statement: "Em relação a Momento de quadrupolo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "termo que mede a anisotropia da distribuição de carga de segunda ordem" }
-      - { id: b, text: "aproximação do potencial por monopolo, dipolo, quadrupolo e ordens superiores" }
-      - { id: c, text: "par de cargas opostas separadas por uma distância que gera momento $\\vec{p} = q \\vec{d}$" }
-      - { id: d, text: "produto da carga total pela distância ao quadrado" }
-    answer: a
-    explanation: "Momento de quadrupolo: termo que mede a anisotropia da distribuição de carga de segunda ordem."
-
-  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g01
+  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-dieletricos-e-polarizacao]
     statement: "Em relação a Polarização elétrica, qual afirmação está correta?"
     options:
       - { id: a, text: "$\\vec{D} = \\varepsilon_0 \\vec{E} + \\vec{P}$" }
-      - { id: b, text: "$\\varepsilon_r$ que relaciona $\\vec{D}$ e $\\vec{E}$ em meio linear isotrópico" }
-      - { id: c, text: "carga livre acumulada na superfície do condutor" }
-      - { id: d, text: "momento de dipolo por unidade de volume em um dielétrico" }
-    answer: d
+      - { id: b, text: "carga livre acumulada na superfície do condutor" }
+      - { id: c, text: "momento de dipolo por unidade de volume em um dielétrico" }
+      - { id: d, text: "$\\varepsilon_r$ que relaciona $\\vec{D}$ e $\\vec{E}$ em meio linear isotrópico" }
+    answer: c
     explanation: "Polarização elétrica: momento de dipolo por unidade de volume em um dielétrico."
 
-  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g02
+  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g05
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-dieletricos-e-polarizacao]
@@ -658,7 +701,7 @@ questions:
     answer: true
     explanation: "Correto. Polarização elétrica: momento de dipolo por unidade de volume em um dielétrico."
 
-  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g03
+  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-dieletricos-e-polarizacao]
@@ -666,12 +709,12 @@ questions:
     options:
       - { id: a, text: "Campo elétrico" }
       - { id: b, text: "Deslocamento elétrico" }
-      - { id: c, text: "Constante dielétrica" }
-      - { id: d, text: "Polarização elétrica" }
-    answer: d
+      - { id: c, text: "Polarização elétrica" }
+      - { id: d, text: "Constante dielétrica" }
+    answer: c
     explanation: "A descrição corresponde a Polarização elétrica: momento de dipolo por unidade de volume em um dielétrico."
 
-  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g04
+  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g07
     type: true_false
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-dieletricos-e-polarizacao]
@@ -679,20 +722,20 @@ questions:
     answer: false
     explanation: "Incorreto. Polarização elétrica: momento de dipolo por unidade de volume em um dielétrico. A formulação \"carga livre acumulada na superfície do condutor\" é um erro comum."
 
-  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g05
+  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-dieletricos-e-polarizacao]
     statement: "Em relação a Deslocamento elétrico, qual afirmação está correta?"
     options:
-      - { id: a, text: "campo magnético induzido pela polarização" }
-      - { id: b, text: "momento de dipolo por unidade de volume em um dielétrico" }
-      - { id: c, text: "$\\varepsilon_r$ que relaciona $\\vec{D}$ e $\\vec{E}$ em meio linear isotrópico" }
-      - { id: d, text: "$\\vec{D} = \\varepsilon_0 \\vec{E} + \\vec{P}$" }
-    answer: d
+      - { id: a, text: "$\\varepsilon_r$ que relaciona $\\vec{D}$ e $\\vec{E}$ em meio linear isotrópico" }
+      - { id: b, text: "$\\vec{D} = \\varepsilon_0 \\vec{E} + \\vec{P}$" }
+      - { id: c, text: "momento de dipolo por unidade de volume em um dielétrico" }
+      - { id: d, text: "campo magnético induzido pela polarização" }
+    answer: b
     explanation: "Deslocamento elétrico: $\\vec{D} = \\varepsilon_0 \\vec{E} + \\vec{P}$."
 
-  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g06
+  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-dieletricos-e-polarizacao]
@@ -700,62 +743,64 @@ questions:
     answer: true
     explanation: "Correto. Deslocamento elétrico: $\\vec{D} = \\varepsilon_0 \\vec{E} + \\vec{P}$."
 
-  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g07
+  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-dieletricos-e-polarizacao]
     statement: "Qual conceito corresponde à descrição: $\\vec{D} = \\varepsilon_0 \\vec{E} + \\vec{P}$?"
     options:
-      - { id: a, text: "Constante dielétrica" }
-      - { id: b, text: "Polarização elétrica" }
-      - { id: c, text: "Deslocamento elétrico" }
-      - { id: d, text: "Campo elétrico" }
-    answer: c
+      - { id: a, text: "Polarização elétrica" }
+      - { id: b, text: "Deslocamento elétrico" }
+      - { id: c, text: "Campo elétrico" }
+      - { id: d, text: "Constante dielétrica" }
+    answer: b
     explanation: "A descrição corresponde a Deslocamento elétrico: $\\vec{D} = \\varepsilon_0 \\vec{E} + \\vec{P}$."
 
-  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g08
+  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-magnetismo-em-meios-materiais]
+    statement: "Em um meio linear com permeabilidade relativa constante, se o campo $H$ dobra, por qual fator o campo $B$ se multiplica? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Com $\\vec M = \\chi_m \\vec H$, $B = \\mu_0(1+\\chi_m)H$: $B$ é proporcional a $H$, então dobra junto."
+
+  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-magnetismo-em-meios-materiais]
+    statement: "Materiais ferromagnéticos apresentam histerese porque:"
+    options:
+      - { id: a, text: "a magnetização é sempre proporcional a $H$" }
+      - { id: b, text: "têm permeabilidade relativa igual a 1" }
+      - { id: c, text: "a magnetização depende da história do campo aplicado" }
+      - { id: d, text: "não respondem a campos externos" }
+    answer: c
+    explanation: "Domínios magnéticos e paredes de domínio guardam memória do campo aplicado, gerando o laço de histerese."
+
+  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g03
     type: true_false
     difficulty: hard
-    skills: [fis-eletromagnetismo-classico-dieletricos-e-polarizacao]
-    statement: "Deslocamento elétrico: campo magnético induzido pela polarização."
-    answer: false
-    explanation: "Incorreto. Deslocamento elétrico: $\\vec{D} = \\varepsilon_0 \\vec{E} + \\vec{P}$. A formulação \"campo magnético induzido pela polarização\" é um erro comum."
-
-  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-dieletricos-e-polarizacao]
-    statement: "Em relação a Constante dielétrica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$\\varepsilon_r$ que relaciona $\\vec{D}$ e $\\vec{E}$ em meio linear isotrópico" }
-      - { id: b, text: "momento de dipolo por unidade de volume em um dielétrico" }
-      - { id: c, text: "índice de refração elevado ao quadrado dividido pela permeabilidade" }
-      - { id: d, text: "$\\vec{D} = \\varepsilon_0 \\vec{E} + \\vec{P}$" }
-    answer: a
-    explanation: "Constante dielétrica: $\\varepsilon_r$ que relaciona $\\vec{D}$ e $\\vec{E}$ em meio linear isotrópico."
-
-  - id: fis-eletromagnetismo-classico-dieletricos-e-polarizacao-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-dieletricos-e-polarizacao]
-    statement: "Constante dielétrica: $\\varepsilon_r$ que relaciona $\\vec{D}$ e $\\vec{E}$ em meio linear isotrópico."
+    skills: [fis-eletromagnetismo-classico-magnetismo-em-meios-materiais]
+    statement: "O campo $\\vec{H}$ isola as correntes livres no magnetismo em meios materiais."
     answer: true
-    explanation: "Correto. Constante dielétrica: $\\varepsilon_r$ que relaciona $\\vec{D}$ e $\\vec{E}$ em meio linear isotrópico."
+    explanation: "$\\nabla \\times \\vec H = \\vec J_{livre}$: as correntes de magnetização já estão incorporadas em $\\vec M$."
 
-  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g01
+  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-magnetismo-em-meios-materiais]
     statement: "Em relação a Magnetização, qual afirmação está correta?"
     options:
-      - { id: a, text: "campo magnético externo dividido pela permeabilidade" }
-      - { id: b, text: "$\\vec{H} = \\vec{B}/\\mu_0 - \\vec{M}$ que isola correntes livres" }
-      - { id: c, text: "momento magnético por unidade de volume" }
-      - { id: d, text: "material com magnetização espontânea e histerese abaixo da temperatura de Curie" }
-    answer: c
+      - { id: a, text: "material com magnetização espontânea e histerese abaixo da temperatura de Curie" }
+      - { id: b, text: "campo magnético externo dividido pela permeabilidade" }
+      - { id: c, text: "$\\vec{H} = \\vec{B}/\\mu_0 - \\vec{M}$ que isola correntes livres" }
+      - { id: d, text: "momento magnético por unidade de volume" }
+    answer: d
     explanation: "Magnetização: momento magnético por unidade de volume."
 
-  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g02
+  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g05
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-magnetismo-em-meios-materiais]
@@ -763,20 +808,20 @@ questions:
     answer: true
     explanation: "Correto. Magnetização: momento magnético por unidade de volume."
 
-  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g03
+  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-magnetismo-em-meios-materiais]
     statement: "Qual conceito corresponde à descrição: momento magnético por unidade de volume?"
     options:
       - { id: a, text: "Magnetização" }
-      - { id: b, text: "Campo elétrico" }
-      - { id: c, text: "Material ferromagnético" }
-      - { id: d, text: "Campo magnético auxiliar" }
+      - { id: b, text: "Material ferromagnético" }
+      - { id: c, text: "Campo magnético auxiliar" }
+      - { id: d, text: "Campo elétrico" }
     answer: a
     explanation: "A descrição corresponde a Magnetização: momento magnético por unidade de volume."
 
-  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g04
+  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g07
     type: true_false
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-magnetismo-em-meios-materiais]
@@ -784,20 +829,20 @@ questions:
     answer: false
     explanation: "Incorreto. Magnetização: momento magnético por unidade de volume. A formulação \"campo magnético externo dividido pela permeabilidade\" é um erro comum."
 
-  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g05
+  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-magnetismo-em-meios-materiais]
     statement: "Em relação a Campo magnético auxiliar, qual afirmação está correta?"
     options:
       - { id: a, text: "material com magnetização espontânea e histerese abaixo da temperatura de Curie" }
-      - { id: b, text: "$\\vec{H} = \\vec{B}/\\mu_0 - \\vec{M}$ que isola correntes livres" }
-      - { id: c, text: "campo que substitui completamente o campo magnético em qualquer meio" }
-      - { id: d, text: "momento magnético por unidade de volume" }
-    answer: b
+      - { id: b, text: "momento magnético por unidade de volume" }
+      - { id: c, text: "$\\vec{H} = \\vec{B}/\\mu_0 - \\vec{M}$ que isola correntes livres" }
+      - { id: d, text: "campo que substitui completamente o campo magnético em qualquer meio" }
+    answer: c
     explanation: "Campo magnético auxiliar: $\\vec{H} = \\vec{B}/\\mu_0 - \\vec{M}$ que isola correntes livres."
 
-  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g06
+  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-magnetismo-em-meios-materiais]
@@ -805,47 +850,18 @@ questions:
     answer: true
     explanation: "Correto. Campo magnético auxiliar: $\\vec{H} = \\vec{B}/\\mu_0 - \\vec{M}$ que isola correntes livres."
 
-  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g07
+  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-magnetismo-em-meios-materiais]
     statement: "Qual conceito corresponde à descrição: $\\vec{H} = \\vec{B}/\\mu_0 - \\vec{M}$ que isola correntes livres?"
     options:
-      - { id: a, text: "Magnetização" }
-      - { id: b, text: "Campo elétrico" }
-      - { id: c, text: "Campo magnético auxiliar" }
-      - { id: d, text: "Material ferromagnético" }
-    answer: c
+      - { id: a, text: "Campo elétrico" }
+      - { id: b, text: "Material ferromagnético" }
+      - { id: c, text: "Magnetização" }
+      - { id: d, text: "Campo magnético auxiliar" }
+    answer: d
     explanation: "A descrição corresponde a Campo magnético auxiliar: $\\vec{H} = \\vec{B}/\\mu_0 - \\vec{M}$ que isola correntes livres."
-
-  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-eletromagnetismo-classico-magnetismo-em-meios-materiais]
-    statement: "Campo magnético auxiliar: campo que substitui completamente o campo magnético em qualquer meio."
-    answer: false
-    explanation: "Incorreto. Campo magnético auxiliar: $\\vec{H} = \\vec{B}/\\mu_0 - \\vec{M}$ que isola correntes livres. A formulação \"campo que substitui completamente o campo magnético em qualquer meio\" é um erro comum."
-
-  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-magnetismo-em-meios-materiais]
-    statement: "Em relação a Material ferromagnético, qual afirmação está correta?"
-    options:
-      - { id: a, text: "material cuja magnetização é sempre proporcional ao campo aplicado sem memória" }
-      - { id: b, text: "momento magnético por unidade de volume" }
-      - { id: c, text: "material com magnetização espontânea e histerese abaixo da temperatura de Curie" }
-      - { id: d, text: "$\\vec{H} = \\vec{B}/\\mu_0 - \\vec{M}$ que isola correntes livres" }
-    answer: c
-    explanation: "Material ferromagnético: material com magnetização espontânea e histerese abaixo da temperatura de Curie."
-
-  - id: fis-eletromagnetismo-classico-magnetismo-em-meios-materiais-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-magnetismo-em-meios-materiais]
-    statement: "Material ferromagnético: material com magnetização espontânea e histerese abaixo da temperatura de Curie."
-    answer: true
-    explanation: "Correto. Material ferromagnético: material com magnetização espontânea e histerese abaixo da temperatura de Curie."
 
   - id: fis-eletromagnetismo-classico-vetor-de-poynting-g01
     type: numeric
@@ -858,6 +874,29 @@ questions:
     explanation: "$B = \\frac{E}{c} = \\frac{12000}{3 \\times 10^8} = 4 \\times 10^{-5}$ T $= 40$ $\\mu$T."
 
   - id: fis-eletromagnetismo-classico-vetor-de-poynting-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-vetor-de-poynting]
+    statement: "Se tanto $E$ quanto $B$ de uma onda dobram, por qual fator a magnitude do vetor de Poynting $|\\vec S| \\propto EB$ se multiplica? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Com $E \\to 2E$ e $B \\to 2B$, $|S| \\to 2 \\cdot 2\\,|S| = 4\\,|S|$."
+
+  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-vetor-de-poynting]
+    statement: "O vetor de Poynting aponta na direção:"
+    options:
+      - { id: a, text: "do campo elétrico" }
+      - { id: b, text: "oposta à propagação da energia" }
+      - { id: c, text: "do campo magnético" }
+      - { id: d, text: "de propagação da energia, dada por $\\vec{E} \\times \\vec{B}$" }
+    answer: d
+    explanation: "$\\vec S = \\frac{1}{\\mu_0}\\vec E \\times \\vec B$: o produto vetorial é perpendicular a ambos os campos e dá o fluxo de energia."
+
+  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-vetor-de-poynting]
@@ -865,12 +904,12 @@ questions:
     options:
       - { id: a, text: "densidade de energia armazenada no campo eletromagnético" }
       - { id: b, text: "$u = \\frac{\\varepsilon_0}{2}E^2 + \\frac{1}{2\\mu_0}B^2$" }
-      - { id: c, text: "a variação de energia no volume mais o fluxo de Poynting é igual ao negativo do trabalho sobre cargas" }
-      - { id: d, text: "$\\vec{S} = \\frac{1}{\\mu_0}\\vec{E} \\times \\vec{B}$ dá o fluxo de energia" }
-    answer: d
+      - { id: c, text: "$\\vec{S} = \\frac{1}{\\mu_0}\\vec{E} \\times \\vec{B}$ dá o fluxo de energia" }
+      - { id: d, text: "a variação de energia no volume mais o fluxo de Poynting é igual ao negativo do trabalho sobre cargas" }
+    answer: c
     explanation: "Vetor de Poynting: $\\vec{S} = \\frac{1}{\\mu_0}\\vec{E} \\times \\vec{B}$ dá o fluxo de energia."
 
-  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g03
+  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g05
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-vetor-de-poynting]
@@ -878,20 +917,20 @@ questions:
     answer: true
     explanation: "Correto. Vetor de Poynting: $\\vec{S} = \\frac{1}{\\mu_0}\\vec{E} \\times \\vec{B}$ dá o fluxo de energia."
 
-  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g04
+  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-vetor-de-poynting]
     statement: "Qual conceito corresponde à descrição: $\\vec{S} = \\frac{1}{\\mu_0}\\vec{E} \\times \\vec{B}$ dá o fluxo de energia?"
     options:
       - { id: a, text: "Densidade de energia" }
-      - { id: b, text: "Conservação de energia eletromagnética" }
-      - { id: c, text: "Vetor de Poynting" }
-      - { id: d, text: "Campo elétrico" }
-    answer: c
+      - { id: b, text: "Vetor de Poynting" }
+      - { id: c, text: "Campo elétrico" }
+      - { id: d, text: "Conservação de energia eletromagnética" }
+    answer: b
     explanation: "A descrição corresponde a Vetor de Poynting: $\\vec{S} = \\frac{1}{\\mu_0}\\vec{E} \\times \\vec{B}$ dá o fluxo de energia."
 
-  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g05
+  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g07
     type: true_false
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-vetor-de-poynting]
@@ -899,20 +938,20 @@ questions:
     answer: false
     explanation: "Incorreto. Vetor de Poynting: $\\vec{S} = \\frac{1}{\\mu_0}\\vec{E} \\times \\vec{B}$ dá o fluxo de energia. A formulação \"densidade de energia armazenada no campo eletromagnético\" é um erro comum."
 
-  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g06
+  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-vetor-de-poynting]
     statement: "Em relação a Densidade de energia, qual afirmação está correta?"
     options:
-      - { id: a, text: "energia total transportada por unidade de área" }
-      - { id: b, text: "$u = \\frac{\\varepsilon_0}{2}E^2 + \\frac{1}{2\\mu_0}B^2$" }
+      - { id: a, text: "a variação de energia no volume mais o fluxo de Poynting é igual ao negativo do trabalho sobre cargas" }
+      - { id: b, text: "energia total transportada por unidade de área" }
       - { id: c, text: "$\\vec{S} = \\frac{1}{\\mu_0}\\vec{E} \\times \\vec{B}$ dá o fluxo de energia" }
-      - { id: d, text: "a variação de energia no volume mais o fluxo de Poynting é igual ao negativo do trabalho sobre cargas" }
-    answer: b
+      - { id: d, text: "$u = \\frac{\\varepsilon_0}{2}E^2 + \\frac{1}{2\\mu_0}B^2$" }
+    answer: d
     explanation: "Densidade de energia: $u = \\frac{\\varepsilon_0}{2}E^2 + \\frac{1}{2\\mu_0}B^2$."
 
-  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g07
+  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-vetor-de-poynting]
@@ -920,39 +959,18 @@ questions:
     answer: true
     explanation: "Correto. Densidade de energia: $u = \\frac{\\varepsilon_0}{2}E^2 + \\frac{1}{2\\mu_0}B^2$."
 
-  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g08
+  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-vetor-de-poynting]
     statement: "Qual conceito corresponde à descrição: $u = \\frac{\\varepsilon_0}{2}E^2 + \\frac{1}{2\\mu_0}B^2$?"
     options:
       - { id: a, text: "Conservação de energia eletromagnética" }
-      - { id: b, text: "Vetor de Poynting" }
-      - { id: c, text: "Campo elétrico" }
+      - { id: b, text: "Campo elétrico" }
+      - { id: c, text: "Vetor de Poynting" }
       - { id: d, text: "Densidade de energia" }
     answer: d
     explanation: "A descrição corresponde a Densidade de energia: $u = \\frac{\\varepsilon_0}{2}E^2 + \\frac{1}{2\\mu_0}B^2$."
-
-  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-eletromagnetismo-classico-vetor-de-poynting]
-    statement: "Densidade de energia: energia total transportada por unidade de área."
-    answer: false
-    explanation: "Incorreto. Densidade de energia: $u = \\frac{\\varepsilon_0}{2}E^2 + \\frac{1}{2\\mu_0}B^2$. A formulação \"energia total transportada por unidade de área\" é um erro comum."
-
-  - id: fis-eletromagnetismo-classico-vetor-de-poynting-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-vetor-de-poynting]
-    statement: "Em relação a Conservação de energia eletromagnética, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$\\vec{S} = \\frac{1}{\\mu_0}\\vec{E} \\times \\vec{B}$ dá o fluxo de energia" }
-      - { id: b, text: "$u = \\frac{\\varepsilon_0}{2}E^2 + \\frac{1}{2\\mu_0}B^2$" }
-      - { id: c, text: "a energia do campo não se conserva quando há ondas" }
-      - { id: d, text: "a variação de energia no volume mais o fluxo de Poynting é igual ao negativo do trabalho sobre cargas" }
-    answer: d
-    explanation: "Conservação de energia eletromagnética: a variação de energia no volume mais o fluxo de Poynting é igual ao negativo do trabalho sobre cargas."
 
   - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g01
     type: numeric
@@ -965,19 +983,42 @@ questions:
     explanation: "$p_{rad} = \\frac{I}{c} = \\frac{9000}{3 \\times 10^8} = 3 \\times 10^{-5}$ Pa $= 30$ $\\mu$Pa."
 
   - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao]
+    statement: "Se a superfície for perfeitamente refletora, a pressão de radiação dobra em relação ao caso absorvedor. Para a mesma intensidade $I = 9000$ W/m², calcule a pressão de radiação na reflexão em micropascal ($\\mu$Pa). (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "$p_{rad} = \\frac{2I}{c} = 2 \\cdot 30 = 60$ $\\mu$Pa."
+
+  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao]
+    statement: "A pressão de radiação sobre uma superfície perfeitamente absorvedora, de intensidade $I$, vale:"
+    options:
+      - { id: a, text: "zero, pois a luz não tem momento" }
+      - { id: b, text: "$I/c$" }
+      - { id: c, text: "$I c$" }
+      - { id: d, text: "$2I/c$" }
+    answer: b
+    explanation: "A absorção transfere momento $I/c$ por unidade de tempo e área; na reflexão total é $2I/c$."
+
+  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao]
     statement: "Em relação a Densidade de momento eletromagnético, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\vec{g} = \\varepsilon_0 \\vec{E} \\times \\vec{B}$" }
-      - { id: b, text: "pressão exercida pela luz proporcional à intensidade dividida pela velocidade da luz" }
-      - { id: c, text: "momento mecânico das cargas dividido pela velocidade" }
-      - { id: d, text: "dado por $\\vec{r} \\times \\vec{g}$ integrado no volume" }
-    answer: a
+      - { id: a, text: "pressão exercida pela luz proporcional à intensidade dividida pela velocidade da luz" }
+      - { id: b, text: "momento mecânico das cargas dividido pela velocidade" }
+      - { id: c, text: "dado por $\\vec{r} \\times \\vec{g}$ integrado no volume" }
+      - { id: d, text: "$\\vec{g} = \\varepsilon_0 \\vec{E} \\times \\vec{B}$" }
+    answer: d
     explanation: "Densidade de momento eletromagnético: $\\vec{g} = \\varepsilon_0 \\vec{E} \\times \\vec{B}$."
 
-  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g03
+  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g05
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao]
@@ -985,20 +1026,20 @@ questions:
     answer: true
     explanation: "Correto. Densidade de momento eletromagnético: $\\vec{g} = \\varepsilon_0 \\vec{E} \\times \\vec{B}$."
 
-  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g04
+  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao]
     statement: "Qual conceito corresponde à descrição: $\\vec{g} = \\varepsilon_0 \\vec{E} \\times \\vec{B}$?"
     options:
-      - { id: a, text: "Momento angular de campos" }
-      - { id: b, text: "Pressão de radiação" }
-      - { id: c, text: "Campo elétrico" }
-      - { id: d, text: "Densidade de momento eletromagnético" }
-    answer: d
+      - { id: a, text: "Densidade de momento eletromagnético" }
+      - { id: b, text: "Momento angular de campos" }
+      - { id: c, text: "Pressão de radiação" }
+      - { id: d, text: "Campo elétrico" }
+    answer: a
     explanation: "A descrição corresponde a Densidade de momento eletromagnético: $\\vec{g} = \\varepsilon_0 \\vec{E} \\times \\vec{B}$."
 
-  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g05
+  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g07
     type: true_false
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao]
@@ -1006,20 +1047,20 @@ questions:
     answer: false
     explanation: "Incorreto. Densidade de momento eletromagnético: $\\vec{g} = \\varepsilon_0 \\vec{E} \\times \\vec{B}$. A formulação \"momento mecânico das cargas dividido pela velocidade\" é um erro comum."
 
-  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g06
+  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao]
     statement: "Em relação a Pressão de radiação, qual afirmação está correta?"
     options:
-      - { id: a, text: "pressão exercida pela luz proporcional à intensidade dividida pela velocidade da luz" }
+      - { id: a, text: "$\\vec{g} = \\varepsilon_0 \\vec{E} \\times \\vec{B}$" }
       - { id: b, text: "dado por $\\vec{r} \\times \\vec{g}$ integrado no volume" }
-      - { id: c, text: "pressão nula porque a luz não tem momento" }
-      - { id: d, text: "$\\vec{g} = \\varepsilon_0 \\vec{E} \\times \\vec{B}$" }
-    answer: a
+      - { id: c, text: "pressão exercida pela luz proporcional à intensidade dividida pela velocidade da luz" }
+      - { id: d, text: "pressão nula porque a luz não tem momento" }
+    answer: c
     explanation: "Pressão de radiação: pressão exercida pela luz proporcional à intensidade dividida pela velocidade da luz."
 
-  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g07
+  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao]
@@ -1027,54 +1068,64 @@ questions:
     answer: true
     explanation: "Correto. Pressão de radiação: pressão exercida pela luz proporcional à intensidade dividida pela velocidade da luz."
 
-  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g08
+  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao]
     statement: "Qual conceito corresponde à descrição: pressão exercida pela luz proporcional à intensidade dividida pela velocidade da luz?"
     options:
-      - { id: a, text: "Campo elétrico" }
-      - { id: b, text: "Momento angular de campos" }
+      - { id: a, text: "Densidade de momento eletromagnético" }
+      - { id: b, text: "Campo elétrico" }
       - { id: c, text: "Pressão de radiação" }
-      - { id: d, text: "Densidade de momento eletromagnético" }
+      - { id: d, text: "Momento angular de campos" }
     answer: c
     explanation: "A descrição corresponde a Pressão de radiação: pressão exercida pela luz proporcional à intensidade dividida pela velocidade da luz."
 
-  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g09
+  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-tensor-de-maxwell]
+    statement: "O tensor de Maxwell $F^{\\mu\\nu}$ é antissimétrico e tem índices $\\mu, \\nu \\in \\{0,1,2,3\\}$. Quantas componentes independentes ele tem? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "Em uma matriz $4 \\times 4$ antissimétrica, a diagonal é nula e sobram $\\frac{4 \\cdot 3}{2} = 6$ componentes independentes (3 de $\\vec E$ e 3 de $\\vec B$)."
+
+  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-tensor-de-maxwell]
+    statement: "Os invariantes do campo eletromagnético são:"
+    options:
+      - { id: a, text: "apenas $E^2$" }
+      - { id: b, text: "$\\vec{E}\\cdot\\vec{B}$ e $E^2 - c^2 B^2$" }
+      - { id: c, text: "$\\vec{E}\\cdot\\vec{B}$ e $E^2 + c^2 B^2$" }
+      - { id: d, text: "apenas $B^2$" }
+    answer: b
+    explanation: "Essas duas combinações são invariantes sob transformações de Lorentz e caracterizam o campo independentemente do referencial."
+
+  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g03
     type: true_false
     difficulty: hard
-    skills: [fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao]
-    statement: "Pressão de radiação: pressão nula porque a luz não tem momento."
-    answer: false
-    explanation: "Incorreto. Pressão de radiação: pressão exercida pela luz proporcional à intensidade dividida pela velocidade da luz. A formulação \"pressão nula porque a luz não tem momento\" é um erro comum."
+    skills: [fis-eletromagnetismo-classico-tensor-de-maxwell]
+    statement: "Se $\\vec{E}\\cdot\\vec{B} = 0$ em um referencial inercial, o produto permanece nulo em todos os referenciais inerciais."
+    answer: true
+    explanation: "Como $\\vec E\\cdot\\vec B$ é invariante de Lorentz, seu valor zero se preserva em qualquer referencial inercial."
 
-  - id: fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-momento-eletromagnetico-e-radiacao]
-    statement: "Em relação a Momento angular de campos, qual afirmação está correta?"
-    options:
-      - { id: a, text: "momento angular igual ao fluxo de energia" }
-      - { id: b, text: "pressão exercida pela luz proporcional à intensidade dividida pela velocidade da luz" }
-      - { id: c, text: "dado por $\\vec{r} \\times \\vec{g}$ integrado no volume" }
-      - { id: d, text: "$\\vec{g} = \\varepsilon_0 \\vec{E} \\times \\vec{B}$" }
-    answer: c
-    explanation: "Momento angular de campos: dado por $\\vec{r} \\times \\vec{g}$ integrado no volume."
-
-  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g01
+  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-tensor-de-maxwell]
     statement: "Em relação a Tensor de Maxwell, qual afirmação está correta?"
     options:
-      - { id: a, text: "tensor antissimétrico que reúne $\\vec{E}$ e $\\vec{B}$ de forma relativisticamente covariante" }
-      - { id: b, text: "$\\vec{E}\\cdot\\vec{B}$ e $E^2 - c^2 B^2$ são iguais em todo referencial inercial" }
-      - { id: c, text: "matriz de momentos de inércia do campo" }
-      - { id: d, text: "$T^{\\mu\\nu}$ que contém densidade de energia, fluxo e pressão do campo" }
-    answer: a
+      - { id: a, text: "$\\vec{E}\\cdot\\vec{B}$ e $E^2 - c^2 B^2$ são iguais em todo referencial inercial" }
+      - { id: b, text: "$T^{\\mu\\nu}$ que contém densidade de energia, fluxo e pressão do campo" }
+      - { id: c, text: "tensor antissimétrico que reúne $\\vec{E}$ e $\\vec{B}$ de forma relativisticamente covariante" }
+      - { id: d, text: "matriz de momentos de inércia do campo" }
+    answer: c
     explanation: "Tensor de Maxwell: tensor antissimétrico que reúne $\\vec{E}$ e $\\vec{B}$ de forma relativisticamente covariante."
 
-  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g02
+  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g05
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-tensor-de-maxwell]
@@ -1082,20 +1133,20 @@ questions:
     answer: true
     explanation: "Correto. Tensor de Maxwell: tensor antissimétrico que reúne $\\vec{E}$ e $\\vec{B}$ de forma relativisticamente covariante."
 
-  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g03
+  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-tensor-de-maxwell]
     statement: "Qual conceito corresponde à descrição: tensor antissimétrico que reúne $\\vec{E}$ e $\\vec{B}$ de forma relativisticamente covariante?"
     options:
-      - { id: a, text: "Tensor de Maxwell" }
-      - { id: b, text: "Tensor momento–energia do campo" }
-      - { id: c, text: "Invariantes do campo" }
-      - { id: d, text: "Campo elétrico" }
-    answer: a
+      - { id: a, text: "Campo elétrico" }
+      - { id: b, text: "Invariantes do campo" }
+      - { id: c, text: "Tensor momento–energia do campo" }
+      - { id: d, text: "Tensor de Maxwell" }
+    answer: d
     explanation: "A descrição corresponde a Tensor de Maxwell: tensor antissimétrico que reúne $\\vec{E}$ e $\\vec{B}$ de forma relativisticamente covariante."
 
-  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g04
+  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g07
     type: true_false
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-tensor-de-maxwell]
@@ -1103,20 +1154,20 @@ questions:
     answer: false
     explanation: "Incorreto. Tensor de Maxwell: tensor antissimétrico que reúne $\\vec{E}$ e $\\vec{B}$ de forma relativisticamente covariante. A formulação \"matriz de momentos de inércia do campo\" é um erro comum."
 
-  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g05
+  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-tensor-de-maxwell]
     statement: "Em relação a Tensor momento–energia do campo, qual afirmação está correta?"
     options:
-      - { id: a, text: "tensor que contém apenas a carga elétrica" }
-      - { id: b, text: "$T^{\\mu\\nu}$ que contém densidade de energia, fluxo e pressão do campo" }
-      - { id: c, text: "$\\vec{E}\\cdot\\vec{B}$ e $E^2 - c^2 B^2$ são iguais em todo referencial inercial" }
-      - { id: d, text: "tensor antissimétrico que reúne $\\vec{E}$ e $\\vec{B}$ de forma relativisticamente covariante" }
-    answer: b
+      - { id: a, text: "$\\vec{E}\\cdot\\vec{B}$ e $E^2 - c^2 B^2$ são iguais em todo referencial inercial" }
+      - { id: b, text: "tensor antissimétrico que reúne $\\vec{E}$ e $\\vec{B}$ de forma relativisticamente covariante" }
+      - { id: c, text: "tensor que contém apenas a carga elétrica" }
+      - { id: d, text: "$T^{\\mu\\nu}$ que contém densidade de energia, fluxo e pressão do campo" }
+    answer: d
     explanation: "Tensor momento–energia do campo: $T^{\\mu\\nu}$ que contém densidade de energia, fluxo e pressão do campo."
 
-  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g06
+  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-tensor-de-maxwell]
@@ -1124,47 +1175,18 @@ questions:
     answer: true
     explanation: "Correto. Tensor momento–energia do campo: $T^{\\mu\\nu}$ que contém densidade de energia, fluxo e pressão do campo."
 
-  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g07
+  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-tensor-de-maxwell]
     statement: "Qual conceito corresponde à descrição: $T^{\\mu\\nu}$ que contém densidade de energia, fluxo e pressão do campo?"
     options:
-      - { id: a, text: "Campo elétrico" }
-      - { id: b, text: "Tensor de Maxwell" }
-      - { id: c, text: "Tensor momento–energia do campo" }
-      - { id: d, text: "Invariantes do campo" }
-    answer: c
+      - { id: a, text: "Tensor momento–energia do campo" }
+      - { id: b, text: "Invariantes do campo" }
+      - { id: c, text: "Tensor de Maxwell" }
+      - { id: d, text: "Campo elétrico" }
+    answer: a
     explanation: "A descrição corresponde a Tensor momento–energia do campo: $T^{\\mu\\nu}$ que contém densidade de energia, fluxo e pressão do campo."
-
-  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-eletromagnetismo-classico-tensor-de-maxwell]
-    statement: "Tensor momento–energia do campo: tensor que contém apenas a carga elétrica."
-    answer: false
-    explanation: "Incorreto. Tensor momento–energia do campo: $T^{\\mu\\nu}$ que contém densidade de energia, fluxo e pressão do campo. A formulação \"tensor que contém apenas a carga elétrica\" é um erro comum."
-
-  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-tensor-de-maxwell]
-    statement: "Em relação a Invariantes do campo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$T^{\\mu\\nu}$ que contém densidade de energia, fluxo e pressão do campo" }
-      - { id: b, text: "a intensidade de $\\vec{E}$ é a mesma em todos os referenciais" }
-      - { id: c, text: "$\\vec{E}\\cdot\\vec{B}$ e $E^2 - c^2 B^2$ são iguais em todo referencial inercial" }
-      - { id: d, text: "tensor antissimétrico que reúne $\\vec{E}$ e $\\vec{B}$ de forma relativisticamente covariante" }
-    answer: c
-    explanation: "Invariantes do campo: $\\vec{E}\\cdot\\vec{B}$ e $E^2 - c^2 B^2$ são iguais em todo referencial inercial."
-
-  - id: fis-eletromagnetismo-classico-tensor-de-maxwell-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-tensor-de-maxwell]
-    statement: "Invariantes do campo: $\\vec{E}\\cdot\\vec{B}$ e $E^2 - c^2 B^2$ são iguais em todo referencial inercial."
-    answer: true
-    explanation: "Correto. Invariantes do campo: $\\vec{E}\\cdot\\vec{B}$ e $E^2 - c^2 B^2$ são iguais em todo referencial inercial."
 
   - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g01
     type: numeric
@@ -1177,19 +1199,42 @@ questions:
     explanation: "$U = \\frac{1}{2} L I^2 = \\frac{1}{2} \\cdot 6 \\cdot 5^2 = 75$ J."
 
   - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados]
+    statement: "Para o mesmo indutor ($L = 6$ H), se a corrente variar a $\\frac{dI}{dt} = 5$ A/s, calcule o módulo da fem autoinduzida $|\\varepsilon| = L\\frac{dI}{dt}$ em volts. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "$|\\varepsilon| = L\\frac{dI}{dt} = 6 \\cdot 5 = 30$ V."
+
+  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados]
+    statement: "A indutância mútua entre dois circuitos depende:"
+    options:
+      - { id: a, text: "da geometria e da posição relativa dos circuitos" }
+      - { id: b, text: "da resistência dos fios" }
+      - { id: c, text: "da tensão aplicada" }
+      - { id: d, text: "da corrente instantânea em cada circuito" }
+    answer: a
+    explanation: "$M = \\Phi_{12}/I_1$ é uma propriedade geométrica do acoplamento (para meios lineares), não da corrente."
+
+  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados]
     statement: "Em relação a Indutância, qual afirmação está correta?"
     options:
       - { id: a, text: "razão entre o fluxo magnético concatenado e a corrente" }
-      - { id: b, text: "fluxo em um circuito produzido pela corrente de outro dividido por essa corrente" }
-      - { id: c, text: "$U = \\frac{1}{2} L I^2$ armazenada no indutor" }
+      - { id: b, text: "$U = \\frac{1}{2} L I^2$ armazenada no indutor" }
+      - { id: c, text: "fluxo em um circuito produzido pela corrente de outro dividido por essa corrente" }
       - { id: d, text: "energia dissipada em forma de calor no indutor" }
     answer: a
     explanation: "Indutância: razão entre o fluxo magnético concatenado e a corrente."
 
-  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g03
+  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g05
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados]
@@ -1197,20 +1242,20 @@ questions:
     answer: true
     explanation: "Correto. Indutância: razão entre o fluxo magnético concatenado e a corrente."
 
-  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g04
+  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados]
     statement: "Qual conceito corresponde à descrição: razão entre o fluxo magnético concatenado e a corrente?"
     options:
-      - { id: a, text: "Indutância" }
+      - { id: a, text: "Energia magnética" }
       - { id: b, text: "Campo elétrico" }
-      - { id: c, text: "Energia magnética" }
-      - { id: d, text: "Indutância mútua" }
-    answer: a
+      - { id: c, text: "Indutância mútua" }
+      - { id: d, text: "Indutância" }
+    answer: d
     explanation: "A descrição corresponde a Indutância: razão entre o fluxo magnético concatenado e a corrente."
 
-  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g05
+  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g07
     type: true_false
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados]
@@ -1218,20 +1263,20 @@ questions:
     answer: false
     explanation: "Incorreto. Indutância: razão entre o fluxo magnético concatenado e a corrente. A formulação \"energia dissipada em forma de calor no indutor\" é um erro comum."
 
-  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g06
+  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados]
     statement: "Em relação a Indutância mútua, qual afirmação está correta?"
     options:
-      - { id: a, text: "$U = \\frac{1}{2} L I^2$ armazenada no indutor" }
-      - { id: b, text: "razão entre o fluxo magnético concatenado e a corrente" }
-      - { id: c, text: "capacitância compartilhada entre dois circuitos" }
-      - { id: d, text: "fluxo em um circuito produzido pela corrente de outro dividido por essa corrente" }
-    answer: d
+      - { id: a, text: "razão entre o fluxo magnético concatenado e a corrente" }
+      - { id: b, text: "capacitância compartilhada entre dois circuitos" }
+      - { id: c, text: "fluxo em um circuito produzido pela corrente de outro dividido por essa corrente" }
+      - { id: d, text: "$U = \\frac{1}{2} L I^2$ armazenada no indutor" }
+    answer: c
     explanation: "Indutância mútua: fluxo em um circuito produzido pela corrente de outro dividido por essa corrente."
 
-  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g07
+  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados]
@@ -1239,39 +1284,18 @@ questions:
     answer: true
     explanation: "Correto. Indutância mútua: fluxo em um circuito produzido pela corrente de outro dividido por essa corrente."
 
-  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g08
+  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados]
     statement: "Qual conceito corresponde à descrição: fluxo em um circuito produzido pela corrente de outro dividido por essa corrente?"
     options:
-      - { id: a, text: "Campo elétrico" }
-      - { id: b, text: "Indutância" }
-      - { id: c, text: "Indutância mútua" }
-      - { id: d, text: "Energia magnética" }
-    answer: c
-    explanation: "A descrição corresponde a Indutância mútua: fluxo em um circuito produzido pela corrente de outro dividido por essa corrente."
-
-  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados]
-    statement: "Indutância mútua: capacitância compartilhada entre dois circuitos."
-    answer: false
-    explanation: "Incorreto. Indutância mútua: fluxo em um circuito produzido pela corrente de outro dividido por essa corrente. A formulação \"capacitância compartilhada entre dois circuitos\" é um erro comum."
-
-  - id: fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-indutancia-e-circuitos-acoplados]
-    statement: "Em relação a Energia magnética, qual afirmação está correta?"
-    options:
-      - { id: a, text: "energia igual à tensão aplicada dividida pela corrente" }
-      - { id: b, text: "fluxo em um circuito produzido pela corrente de outro dividido por essa corrente" }
-      - { id: c, text: "razão entre o fluxo magnético concatenado e a corrente" }
-      - { id: d, text: "$U = \\frac{1}{2} L I^2$ armazenada no indutor" }
+      - { id: a, text: "Indutância" }
+      - { id: b, text: "Campo elétrico" }
+      - { id: c, text: "Energia magnética" }
+      - { id: d, text: "Indutância mútua" }
     answer: d
-    explanation: "Energia magnética: $U = \\frac{1}{2} L I^2$ armazenada no indutor."
+    explanation: "A descrição corresponde a Indutância mútua: fluxo em um circuito produzido pela corrente de outro dividido por essa corrente."
 
   - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g01
     type: numeric
@@ -1284,19 +1308,42 @@ questions:
     explanation: "$Q = C V = 3 \\cdot 4 = 12$ $\\mu$C."
 
   - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno]
+    statement: "Se a tensão aplicada ao mesmo capacitor dobrar ($V = 8$ V), qual será a nova carga armazenada em microcoulombs? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 24
+    explanation: "$Q' = C \\cdot 8 = 24$ $\\mu$C, o dobro da anterior, pois $Q \\propto V$."
+
+  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno]
+    statement: "O efeito pelicular faz a corrente alternada:"
+    options:
+      - { id: a, text: "fluir apenas no centro do condutor" }
+      - { id: b, text: "se distribuir uniformemente em qualquer frequência" }
+      - { id: c, text: "desaparecer em altas frequências" }
+      - { id: d, text: "se concentrar junto à superfície em altas frequências" }
+    answer: d
+    explanation: "Em alta frequência, a profundidade de penetração $\\delta = \\sqrt{2/(\\omega\\mu\\sigma)}$ fica pequena e a corrente se concentra na superfície."
+
+  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno]
     statement: "Em relação a Condição de contorno do condutor, qual afirmação está correta?"
     options:
-      - { id: a, text: "componente tangencial de $\\vec{E}$ nula e campo elétrico normal proporcional à densidade superficial de carga" }
+      - { id: a, text: "o campo elétrico dentro do condutor em equilíbrio é máximo" }
       - { id: b, text: "a corrente se concentra na superfície em altas frequências" }
-      - { id: c, text: "cavidade em condutor isola o interior de campos externos em equilíbrio" }
-      - { id: d, text: "o campo elétrico dentro do condutor em equilíbrio é máximo" }
-    answer: a
+      - { id: c, text: "componente tangencial de $\\vec{E}$ nula e campo elétrico normal proporcional à densidade superficial de carga" }
+      - { id: d, text: "cavidade em condutor isola o interior de campos externos em equilíbrio" }
+    answer: c
     explanation: "Condição de contorno do condutor: componente tangencial de $\\vec{E}$ nula e campo elétrico normal proporcional à densidade superficial de carga."
 
-  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g03
+  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g05
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno]
@@ -1304,20 +1351,20 @@ questions:
     answer: true
     explanation: "Correto. Condição de contorno do condutor: componente tangencial de $\\vec{E}$ nula e campo elétrico normal proporcional à densidade superficial de carga."
 
-  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g04
+  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno]
     statement: "Qual conceito corresponde à descrição: componente tangencial de $\\vec{E}$ nula e campo elétrico normal proporcional à densidade superficial de carga?"
     options:
-      - { id: a, text: "Efeito pelicular" }
+      - { id: a, text: "Campo elétrico" }
       - { id: b, text: "Blindagem eletrostática" }
       - { id: c, text: "Condição de contorno do condutor" }
-      - { id: d, text: "Campo elétrico" }
+      - { id: d, text: "Efeito pelicular" }
     answer: c
     explanation: "A descrição corresponde a Condição de contorno do condutor: componente tangencial de $\\vec{E}$ nula e campo elétrico normal proporcional à densidade superficial de carga."
 
-  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g05
+  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g07
     type: true_false
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno]
@@ -1325,20 +1372,20 @@ questions:
     answer: false
     explanation: "Incorreto. Condição de contorno do condutor: componente tangencial de $\\vec{E}$ nula e campo elétrico normal proporcional à densidade superficial de carga. A formulação \"o campo elétrico dentro do condutor em equilíbrio é máximo\" é um erro comum."
 
-  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g06
+  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno]
     statement: "Em relação a Efeito pelicular, qual afirmação está correta?"
     options:
-      - { id: a, text: "componente tangencial de $\\vec{E}$ nula e campo elétrico normal proporcional à densidade superficial de carga" }
+      - { id: a, text: "a corrente se distribui uniformemente em qualquer frequência" }
       - { id: b, text: "cavidade em condutor isola o interior de campos externos em equilíbrio" }
-      - { id: c, text: "a corrente se concentra na superfície em altas frequências" }
-      - { id: d, text: "a corrente se distribui uniformemente em qualquer frequência" }
-    answer: c
+      - { id: c, text: "componente tangencial de $\\vec{E}$ nula e campo elétrico normal proporcional à densidade superficial de carga" }
+      - { id: d, text: "a corrente se concentra na superfície em altas frequências" }
+    answer: d
     explanation: "Efeito pelicular: a corrente se concentra na superfície em altas frequências."
 
-  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g07
+  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno]
@@ -1346,39 +1393,18 @@ questions:
     answer: true
     explanation: "Correto. Efeito pelicular: a corrente se concentra na superfície em altas frequências."
 
-  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g08
+  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno]
     statement: "Qual conceito corresponde à descrição: a corrente se concentra na superfície em altas frequências?"
     options:
-      - { id: a, text: "Condição de contorno do condutor" }
-      - { id: b, text: "Blindagem eletrostática" }
-      - { id: c, text: "Campo elétrico" }
-      - { id: d, text: "Efeito pelicular" }
-    answer: d
-    explanation: "A descrição corresponde a Efeito pelicular: a corrente se concentra na superfície em altas frequências."
-
-  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno]
-    statement: "Efeito pelicular: a corrente se distribui uniformemente em qualquer frequência."
-    answer: false
-    explanation: "Incorreto. Efeito pelicular: a corrente se concentra na superfície em altas frequências. A formulação \"a corrente se distribui uniformemente em qualquer frequência\" é um erro comum."
-
-  - id: fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-condutores-e-condicoes-de-contorno]
-    statement: "Em relação a Blindagem eletrostática, qual afirmação está correta?"
-    options:
-      - { id: a, text: "cavidade em condutor isola o interior de campos externos em equilíbrio" }
-      - { id: b, text: "a corrente se concentra na superfície em altas frequências" }
-      - { id: c, text: "cavidade condutora amplifica o campo externo" }
-      - { id: d, text: "componente tangencial de $\\vec{E}$ nula e campo elétrico normal proporcional à densidade superficial de carga" }
+      - { id: a, text: "Efeito pelicular" }
+      - { id: b, text: "Campo elétrico" }
+      - { id: c, text: "Condição de contorno do condutor" }
+      - { id: d, text: "Blindagem eletrostática" }
     answer: a
-    explanation: "Blindagem eletrostática: cavidade em condutor isola o interior de campos externos em equilíbrio."
+    explanation: "A descrição corresponde a Efeito pelicular: a corrente se concentra na superfície em altas frequências."
 
   - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g01
     type: numeric
@@ -1391,19 +1417,42 @@ questions:
     explanation: "Como $P \\propto \\omega^4$, o fator é $3^4 = 81$."
 
   - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-radiacao-de-dipolo]
+    statement: "Se a frequência de oscilação do dipolo triplicar, por qual fator a potência irradiada se multiplica? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 81
+    explanation: "$P \\propto \\omega^4$, então o fator é $3^4 = 81$."
+
+  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-radiacao-de-dipolo]
+    statement: "O padrão de radiação de um dipolo elétrico oscilante tem intensidade máxima:"
+    options:
+      - { id: a, text: "ao longo do eixo do dipolo" }
+      - { id: b, text: "perpendicularmente ao eixo do dipolo" }
+      - { id: c, text: "apenas na direção do campo elétrico estático" }
+      - { id: d, text: "de forma isotrópica em todas as direções" }
+    answer: b
+    explanation: "A potência irradiada é proporcional a $\\sin^2\\theta$, com $\\theta$ medido em relação ao eixo do dipolo: é máxima em $\\theta = 90^\\circ$."
+
+  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-radiacao-de-dipolo]
     statement: "Em relação a Radiação de dipolo elétrico, qual afirmação está correta?"
     options:
-      - { id: a, text: "potência irradiada independente da frequência" }
+      - { id: a, text: "potência irradiada proporcional ao quadrado do momento de dipolo e à quarta potência da frequência" }
       - { id: b, text: "distribuição angular da potência irradiada, com nulo na direção do dipolo" }
-      - { id: c, text: "potência irradiada proporcional ao quadrado do momento de dipolo e à quarta potência da frequência" }
+      - { id: c, text: "potência irradiada independente da frequência" }
       - { id: d, text: "$P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$ para carga acelerada" }
-    answer: c
+    answer: a
     explanation: "Radiação de dipolo elétrico: potência irradiada proporcional ao quadrado do momento de dipolo e à quarta potência da frequência."
 
-  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g03
+  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g05
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-radiacao-de-dipolo]
@@ -1411,20 +1460,20 @@ questions:
     answer: true
     explanation: "Correto. Radiação de dipolo elétrico: potência irradiada proporcional ao quadrado do momento de dipolo e à quarta potência da frequência."
 
-  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g04
+  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-radiacao-de-dipolo]
     statement: "Qual conceito corresponde à descrição: potência irradiada proporcional ao quadrado do momento de dipolo e à quarta potência da frequência?"
     options:
-      - { id: a, text: "Radiação de dipolo elétrico" }
-      - { id: b, text: "Campo elétrico" }
+      - { id: a, text: "Campo elétrico" }
+      - { id: b, text: "Radiação de dipolo elétrico" }
       - { id: c, text: "Fórmula de Larmor" }
       - { id: d, text: "Padrão de radiação" }
-    answer: a
+    answer: b
     explanation: "A descrição corresponde a Radiação de dipolo elétrico: potência irradiada proporcional ao quadrado do momento de dipolo e à quarta potência da frequência."
 
-  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g05
+  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g07
     type: true_false
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-radiacao-de-dipolo]
@@ -1432,20 +1481,20 @@ questions:
     answer: false
     explanation: "Incorreto. Radiação de dipolo elétrico: potência irradiada proporcional ao quadrado do momento de dipolo e à quarta potência da frequência. A formulação \"potência irradiada independente da frequência\" é um erro comum."
 
-  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g06
+  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-radiacao-de-dipolo]
     statement: "Em relação a Fórmula de Larmor, qual afirmação está correta?"
     options:
-      - { id: a, text: "potência irradiada proporcional ao quadrado do momento de dipolo e à quarta potência da frequência" }
+      - { id: a, text: "potência proporcional à velocidade da carga" }
       - { id: b, text: "$P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$ para carga acelerada" }
-      - { id: c, text: "potência proporcional à velocidade da carga" }
+      - { id: c, text: "potência irradiada proporcional ao quadrado do momento de dipolo e à quarta potência da frequência" }
       - { id: d, text: "distribuição angular da potência irradiada, com nulo na direção do dipolo" }
     answer: b
     explanation: "Fórmula de Larmor: $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$ para carga acelerada."
 
-  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g07
+  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-radiacao-de-dipolo]
@@ -1453,7 +1502,7 @@ questions:
     answer: true
     explanation: "Correto. Fórmula de Larmor: $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$ para carga acelerada."
 
-  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g08
+  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-radiacao-de-dipolo]
@@ -1466,27 +1515,6 @@ questions:
     answer: b
     explanation: "A descrição corresponde a Fórmula de Larmor: $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$ para carga acelerada."
 
-  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-eletromagnetismo-classico-radiacao-de-dipolo]
-    statement: "Fórmula de Larmor: potência proporcional à velocidade da carga."
-    answer: false
-    explanation: "Incorreto. Fórmula de Larmor: $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$ para carga acelerada. A formulação \"potência proporcional à velocidade da carga\" é um erro comum."
-
-  - id: fis-eletromagnetismo-classico-radiacao-de-dipolo-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-radiacao-de-dipolo]
-    statement: "Em relação a Padrão de radiação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "distribuição isotrópica de um dipolo oscilante" }
-      - { id: b, text: "distribuição angular da potência irradiada, com nulo na direção do dipolo" }
-      - { id: c, text: "$P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$ para carga acelerada" }
-      - { id: d, text: "potência irradiada proporcional ao quadrado do momento de dipolo e à quarta potência da frequência" }
-    answer: b
-    explanation: "Padrão de radiação: distribuição angular da potência irradiada, com nulo na direção do dipolo."
-
   - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g01
     type: numeric
     difficulty: hard
@@ -1498,6 +1526,29 @@ questions:
     explanation: "$F = qvB = 4 \\cdot 6 \\cdot 1 = 24$ N."
 
   - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento]
+    statement: "Agora a mesma carga $q = 4$ C, com massa $m = 4$ kg e velocidade $v = 6$ m/s, entra perpendicularmente ao mesmo campo $B = 1$ T. Calcule o raio da trajetória circular $r = \\frac{mv}{qB}$ em metros. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "$r = \\frac{mv}{qB} = \\frac{4 \\cdot 6}{4 \\cdot 1} = 6$ m."
+
+  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento]
+    statement: "A força magnética sobre uma carga em movimento:"
+    options:
+      - { id: a, text: "é paralela à velocidade" }
+      - { id: b, text: "é sempre nula" }
+      - { id: c, text: "aumenta a energia cinética da carga" }
+      - { id: d, text: "é perpendicular à velocidade e não realiza trabalho" }
+    answer: d
+    explanation: "$\\vec F = q\\vec v \\times \\vec B$ é perpendicular a $\\vec v$, então $\\vec F \\cdot \\vec v = 0$ e a energia cinética não muda."
+
+  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento]
@@ -1505,12 +1556,12 @@ questions:
     options:
       - { id: a, text: "carga em $\\vec{B}$ uniforme descreve hélice com raio $r = mv/(qB)$" }
       - { id: b, text: "a força magnética é perpendicular à velocidade e não realiza trabalho" }
-      - { id: c, text: "$\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$" }
-      - { id: d, text: "força igual a $q\\vec{E}$ mesmo com campo magnético" }
-    answer: c
+      - { id: c, text: "força igual a $q\\vec{E}$ mesmo com campo magnético" }
+      - { id: d, text: "$\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$" }
+    answer: d
     explanation: "Força de Lorentz: $\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$."
 
-  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g03
+  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g05
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento]
@@ -1518,20 +1569,20 @@ questions:
     answer: true
     explanation: "Correto. Força de Lorentz: $\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$."
 
-  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g04
+  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento]
     statement: "Qual conceito corresponde à descrição: $\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$?"
     options:
-      - { id: a, text: "Invariância da energia magnética" }
+      - { id: a, text: "Força de Lorentz" }
       - { id: b, text: "Campo elétrico" }
-      - { id: c, text: "Movimento circular magnético" }
-      - { id: d, text: "Força de Lorentz" }
-    answer: d
+      - { id: c, text: "Invariância da energia magnética" }
+      - { id: d, text: "Movimento circular magnético" }
+    answer: a
     explanation: "A descrição corresponde a Força de Lorentz: $\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$."
 
-  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g05
+  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g07
     type: true_false
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento]
@@ -1539,20 +1590,20 @@ questions:
     answer: false
     explanation: "Incorreto. Força de Lorentz: $\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$. A formulação \"força igual a $q\\vec{E}$ mesmo com campo magnético\" é um erro comum."
 
-  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g06
+  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento]
     statement: "Em relação a Movimento circular magnético, qual afirmação está correta?"
     options:
-      - { id: a, text: "carga em $\\vec{B}$ uniforme descreve hélice com raio $r = mv/(qB)$" }
-      - { id: b, text: "$\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$" }
+      - { id: a, text: "$\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$" }
+      - { id: b, text: "carga em $\\vec{B}$ uniforme descreve parábola independente da velocidade" }
       - { id: c, text: "a força magnética é perpendicular à velocidade e não realiza trabalho" }
-      - { id: d, text: "carga em $\\vec{B}$ uniforme descreve parábola independente da velocidade" }
-    answer: a
+      - { id: d, text: "carga em $\\vec{B}$ uniforme descreve hélice com raio $r = mv/(qB)$" }
+    answer: d
     explanation: "Movimento circular magnético: carga em $\\vec{B}$ uniforme descreve hélice com raio $r = mv/(qB)$."
 
-  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g07
+  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g09
     type: true_false
     difficulty: medium
     skills: [fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento]
@@ -1560,36 +1611,15 @@ questions:
     answer: true
     explanation: "Correto. Movimento circular magnético: carga em $\\vec{B}$ uniforme descreve hélice com raio $r = mv/(qB)$."
 
-  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g08
+  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento]
     statement: "Qual conceito corresponde à descrição: carga em $\\vec{B}$ uniforme descreve hélice com raio $r = mv/(qB)$?"
     options:
-      - { id: a, text: "Campo elétrico" }
-      - { id: b, text: "Força de Lorentz" }
+      - { id: a, text: "Movimento circular magnético" }
+      - { id: b, text: "Campo elétrico" }
       - { id: c, text: "Invariância da energia magnética" }
-      - { id: d, text: "Movimento circular magnético" }
-    answer: d
-    explanation: "A descrição corresponde a Movimento circular magnético: carga em $\\vec{B}$ uniforme descreve hélice com raio $r = mv/(qB)$."
-
-  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento]
-    statement: "Movimento circular magnético: carga em $\\vec{B}$ uniforme descreve parábola independente da velocidade."
-    answer: false
-    explanation: "Incorreto. Movimento circular magnético: carga em $\\vec{B}$ uniforme descreve hélice com raio $r = mv/(qB)$. A formulação \"carga em $\\vec{B}$ uniforme descreve parábola independente da velocidade\" é um erro comum."
-
-  - id: fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-eletromagnetismo-classico-forca-de-lorentz-e-movimento]
-    statement: "Em relação a Invariância da energia magnética, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a força magnética é perpendicular à velocidade e não realiza trabalho" }
-      - { id: b, text: "carga em $\\vec{B}$ uniforme descreve hélice com raio $r = mv/(qB)$" }
-      - { id: c, text: "$\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$" }
-      - { id: d, text: "o campo magnético aumenta a energia cinética da carga" }
+      - { id: d, text: "Força de Lorentz" }
     answer: a
-    explanation: "Invariância da energia magnética: a força magnética é perpendicular à velocidade e não realiza trabalho."
+    explanation: "A descrição corresponde a Movimento circular magnético: carga em $\\vec{B}$ uniforme descreve hélice com raio $r = mv/(qB)$."

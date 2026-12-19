@@ -15,6 +15,6 @@ Este tema estuda advérbios, preposições, conjunções e interjeições, além
 
 ### Exemplo
 
-**Pergunta:** Em relação a Advérbio, qual afirmação está correta?
+**Pergunta:** Em "Ele correu muito rapidamente", como se classificam "muito" e "rapidamente"?
 
-**Resolução:** Advérbio: palavra invariável que modifica verbo, adjetivo ou outro advérbio indicando circunstância.
+**Resolução:** O advérbio é invariável e modifica verbo, adjetivo ou outro advérbio; aqui muito intensifica rapidamente, que por sua vez modifica o verbo correr.

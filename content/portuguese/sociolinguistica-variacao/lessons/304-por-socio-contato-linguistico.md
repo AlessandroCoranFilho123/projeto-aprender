@@ -15,6 +15,6 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Contato linguístico, qual afirmação está correta?
+**Pergunta:** "Shopping" e "deletar" entraram no português por...
 
-**Resolução:** Contato linguístico: situação em que comunidades de línguas diferentes interagem e se influenciam.
+**Resolução:** Palavras adotadas de outra língua são empréstimos, resultado típico de contato linguístico; a alternância de código é a troca no enunciado.

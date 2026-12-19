@@ -16,6 +16,6 @@ Este tema ensina a reconhecer, representar e balancear reações químicas corre
 
 ### Exemplo
 
-**Pergunta:** Em relação a Formação de gás, qual afirmação está correta?
+**Pergunta:** Ao misturar solução de AgNO3 com NaCl, forma-se um sólido branco. Esse sinal indica...
 
-**Resolução:** Formação de gás: aparecimento de bolhas ou liberação de gás indica reação, como zinco com HCl.
+**Resolução:** O sólido insolúvel que se separa é o AgCl, um precipitado; não houve gás nem aquecimento.

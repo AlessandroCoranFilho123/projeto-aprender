@@ -15,6 +15,6 @@ Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Almeida Garrett, qual afirmação está correta?
+**Pergunta:** Viagens na Minha Terra é:
 
-**Resolução:** Almeida Garrett: escritor romântico português, autor de Viagens na Minha Terra.
+**Resolução:** Garrett mistura gêneros no relato de sua viagem de Lisboa a Santarém, incluindo um romance.

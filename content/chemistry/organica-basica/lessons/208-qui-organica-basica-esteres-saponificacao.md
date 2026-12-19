@@ -16,6 +16,6 @@ Este tema consolida a linguagem da química orgânica, das cadeias às reações
 
 ### Exemplo
 
-**Pergunta:** Em relação a Esterificação, qual afirmação está correta?
+**Pergunta:** Ácido acético e etanol, com catalisador ácido, formam...
 
-**Resolução:** Esterificação: ácido carboxílico + álcool ⇌ éster + água, com ácido como catalisador.
+**Resolução:** É a esterificação: ácido carboxílico + álcool ⇌ éster + água.

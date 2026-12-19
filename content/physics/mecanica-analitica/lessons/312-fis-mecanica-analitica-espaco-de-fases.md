@@ -19,6 +19,6 @@ Este tema aprofunda a formulação analítica da mecânica clássica: em vez de 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Fluxo hamiltoniano, qual afirmação está correta?
+**Pergunta:** Uma célula do espaço de fase tem lados $\Delta q = 2$ m e $\Delta p = 3$ kg m/s. Calcule sua área em kg m²/s. (responda apenas com o número)
 
-**Resolução:** Fluxo hamiltoniano: família de trajetórias no espaço de fase gerada pelas equações de Hamilton.
+**Resolução:** $A = \Delta q \, \Delta p = 2 \cdot 3 = 6$ kg m²/s. Resposta: 6.

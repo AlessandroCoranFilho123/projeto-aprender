@@ -15,6 +15,6 @@ Este tema estuda o planejamento, a escrita e a revisão de textos, com atenção
 
 ### Exemplo
 
-**Pergunta:** Em relação a Relatório, qual afirmação está correta?
+**Pergunta:** Um relatório de estágio deve conter, sobretudo:
 
-**Resolução:** Relatório: gênero que descreve atividades, resultados e conclusões de forma organizada.
+**Resolução:** O relatório organiza o que foi realizado, os resultados e as conclusões, com linguagem objetiva.

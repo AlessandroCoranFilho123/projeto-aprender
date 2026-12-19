@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Interlíngua, qual afirmação está correta?
+**Pergunta:** Um falante de português diz em inglês "Is raining", com sujeito nulo típico do português. Isso ilustra...
 
-**Resolução:** Interlíngua: sistema próprio do aprendiz, entre a L1 e a L2, com regras em desenvolvimento.
+**Resolução:** A propriedade da L1 (sujeito nulo) é transferida para a interlíngua da L2: é transferência, não mera estabilização.

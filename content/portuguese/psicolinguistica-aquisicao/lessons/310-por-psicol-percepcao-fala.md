@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Percepção categórica, qual afirmação está correta?
+**Pergunta:** No efeito McGurk, ao ouvir /ba/ com vídeo de /ga/, o participante percebe /da/. Isso evidencia...
 
-**Resolução:** Percepção categórica: fenômeno em que estímulos acústicos contínuos são percebidos como categorias discretas.
+**Resolução:** A percepção resultante combina o áudio com a informação visual: a fala é percebida multimodalmente.

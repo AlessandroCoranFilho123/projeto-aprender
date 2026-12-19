@@ -16,6 +16,6 @@ Este tema conecta a síntese e a estrutura macromolecular às propriedades térm
 
 ### Exemplo
 
-**Pergunta:** Em relação a Módulo de Young, qual afirmação está correta?
+**Pergunta:** Em um ensaio de tração na região elástica, o material suporta tensão de 20 MPa com deformação de 0,01. Qual é o módulo de Young, em MPa? (responda apenas com o número)
 
-**Resolução:** Módulo de Young: razão entre tensão e deformação na região elástica.
+**Resolução:** E = σ/ε = 20/0,01 = 2000 MPa. Resposta: 2000.

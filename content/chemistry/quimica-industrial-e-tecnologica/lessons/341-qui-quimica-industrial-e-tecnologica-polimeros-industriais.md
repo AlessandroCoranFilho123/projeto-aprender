@@ -16,6 +16,6 @@ Este tema percorre a cadeia industrial química, dos balanços e reatores aos pr
 
 ### Exemplo
 
-**Pergunta:** Em relação a PEAD, qual afirmação está correta?
+**Pergunta:** Qual aplicação é típica dos catalisadores Ziegler-Natta na indústria?
 
-**Resolução:** PEAD: polietileno de alta densidade, semicristalino e rígido.
+**Resolução:** Ziegler-Natta polimeriza olefinas de forma coordenativa, controlando taticidade e distribuição, diferente dos catalisadores de outros processos citados.

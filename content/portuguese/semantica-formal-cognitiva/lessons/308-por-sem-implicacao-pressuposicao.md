@@ -10,11 +10,11 @@ Este tema contrasta a semântica formal, baseada em condições de verdade, com 
 ### Conceitos essenciais
 
 - **Implicação lógica** — relação em que sempre que uma proposição é verdadeira a outra também é.
-- **Pressuposição** — conteúdo tomado como dado que sobrevive à negação do enunciado.
+- **Pressuposição semântica** — conteúdo tomado como dado que sobrevive à negação do enunciado.
 - **Acarretamento lexical** — relação de sentido entre palavras, como entre solteiro e não casado.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Implicação lógica, qual afirmação está correta?
+**Pergunta:** "O rei da França é calvo" pressupõe que existe um rei da França. Se negarmos a frase ("O rei da França não é calvo"), a pressuposição...
 
-**Resolução:** Implicação lógica: relação em que sempre que uma proposição é verdadeira a outra também é.
+**Resolução:** A pressuposição é projetada pela negação: tanto a afirmativa quanto a negativa mantêm o pressuposto de existência.

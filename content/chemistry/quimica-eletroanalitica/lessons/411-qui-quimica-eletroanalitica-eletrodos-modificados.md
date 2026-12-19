@@ -16,6 +16,6 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Monocamada automontada, qual afirmação está correta?
+**Pergunta:** Como uma monocamada automontada de alcanotióis se organiza sobre ouro?
 
-**Resolução:** Monocamada automontada: organização espontânea de alcanotióis sobre ouro.
+**Resolução:** O tiolato se quimissorve no ouro (Au–S) formando monocamada densa e ordenada; o grupo terminal é escolhido para controlar molhabilidade, carga e função.

@@ -15,6 +15,6 @@ Este tema estuda os recursos expressivos que desviam do uso literal e produzem e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Hipérbato, qual afirmação está correta?
+**Pergunta:** Em "Do que ele viu, nada disse", a ordem dos termos está:
 
-**Resolução:** Hipérbato: inversão da ordem natural dos termos no enunciado, como em do que ele viu, nada disse.
+**Resolução:** O hipérbato desloca termos em relação à ordem direta, muitas vezes com efeito expressivo.

@@ -15,6 +15,6 @@ Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Futuro do presente, qual afirmação está correta?
+**Pergunta:** Em "Se eu tivesse dinheiro, iria à praia", o "iria" é:
 
-**Resolução:** Futuro do presente: tempo que indica processo posterior ao momento da fala, como em irei.
+**Resolução:** O futuro do pretérito expressa hipótese ou consequência de uma condição não realizada.

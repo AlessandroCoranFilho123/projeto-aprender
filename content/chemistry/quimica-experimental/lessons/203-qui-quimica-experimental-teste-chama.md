@@ -17,6 +17,6 @@ Este tema leva a química ao laboratório e à vida diária, com práticas, medi
 
 ### Exemplo
 
-**Pergunta:** Em relação a Teste de chama, qual afirmação está correta?
+**Pergunta:** Qual cor é observada no teste de chama para o sódio?
 
-**Resolução:** Teste de chama: cátions metálicos emitem cores características ao aquecer.
+**Resolução:** O sódio emite amarelo intenso; violeta é do potássio, verde-azulado do cobre e vermelho-tijolo do cálcio.

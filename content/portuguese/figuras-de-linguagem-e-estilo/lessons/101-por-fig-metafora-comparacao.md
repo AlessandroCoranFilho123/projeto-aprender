@@ -10,11 +10,11 @@ Este tema estuda os recursos expressivos que desviam do uso literal e produzem e
 ### Conceitos essenciais
 
 - **Metáfora** — comparação implícita, sem conectivo, em que um termo é transferido para outro campo de sentido.
-- **Comparação** — aproximação explícita de dois termos por meio de conectivo comparativo.
+- **Comparação explícita** — aproximação explícita de dois termos por meio de conectivo comparativo.
 - **Comparação implícita** — sentido figurado que depende do contexto sem marca formal de comparação.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Metáfora, qual afirmação está correta?
+**Pergunta:** Em "Meu coração é um deserto", ocorre:
 
-**Resolução:** Metáfora: comparação implícita, sem conectivo, em que um termo é transferido para outro campo de sentido.
+**Resolução:** A metáfora transfere um termo para outro campo de sentido sem conectivo comparativo; a comparação exigiria "como".

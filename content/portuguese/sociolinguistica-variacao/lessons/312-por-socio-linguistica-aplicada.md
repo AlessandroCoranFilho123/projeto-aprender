@@ -15,6 +15,6 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Planejamento linguístico, qual afirmação está correta?
+**Pergunta:** Uma lei que garante atendimento em línguas indígenas em serviços públicos é uma medida de...
 
-**Resolução:** Planejamento linguístico: formulação e implementação de políticas sobre línguas.
+**Resolução:** Planejamento linguístico é a formulação e implementação concreta de decisões sobre status e uso de línguas.

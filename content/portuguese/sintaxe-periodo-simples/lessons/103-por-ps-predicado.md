@@ -15,6 +15,6 @@ Este tema estuda como se organizam os termos da oração, identificando funçõe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Predicado verbal, qual afirmação está correta?
+**Pergunta:** Em "A menina chegou cansada", o predicado é:
 
-**Resolução:** Predicado verbal: predicado cujo núcleo é um verbo significativo, como em correu rápido.
+**Resolução:** O verbo-nominal tem dois núcleos: o verbo significativo e o predicativo.

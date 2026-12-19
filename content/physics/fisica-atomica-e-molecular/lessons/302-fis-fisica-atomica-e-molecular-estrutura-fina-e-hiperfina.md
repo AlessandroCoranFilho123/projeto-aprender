@@ -20,6 +20,6 @@ Este tema aplica a mecânica quântica a átomos e moléculas, ligando estrutura
 
 ### Exemplo
 
-**Pergunta:** Em relação a Estrutura fina, qual afirmação está correta?
+**Pergunta:** Para $J = 1$ e spin nuclear $I = 1/2$, quantos valores distintos de $F$ existem (de $|J-I|$ a $J+I$)? (responda apenas com o número)
 
-**Resolução:** Estrutura fina: correções relativística, spin–órbita e de Darwin da ordem de $\alpha^2$.
+**Resolução:** $F$ pode ser $1/2$ ou $3/2$: dois valores, pois $F$ varia de $|J-I|$ a $J+I$ em passos de 1. Resposta: 2.

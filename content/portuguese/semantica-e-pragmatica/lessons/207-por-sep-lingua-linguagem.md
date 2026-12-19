@@ -15,6 +15,6 @@ Este tema estuda o significado das palavras e dos enunciados e o modo como o con
 
 ### Exemplo
 
-**Pergunta:** Em relação a Linguagem, qual afirmação está correta?
+**Pergunta:** A capacidade de representar e comunicar por signos, comum aos humanos, é:
 
-**Resolução:** Linguagem: capacidade humana de representar e comunicar por signos.
+**Resolução:** Linguagem é a capacidade geral; a língua é um sistema particular; o discurso é o uso em contexto.

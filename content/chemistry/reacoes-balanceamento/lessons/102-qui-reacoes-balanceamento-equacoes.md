@@ -16,6 +16,6 @@ Este tema ensina a reconhecer, representar e balancear reações químicas corre
 
 ### Exemplo
 
-**Pergunta:** Em relação a Equação química, qual afirmação está correta?
+**Pergunta:** Na equação 2 H2(g) + O2(g) -> 2 H2O(l), o que indica o símbolo (g)?
 
-**Resolução:** Equação química: representação com reagentes à esquerda, produtos à direita e seta entre eles.
+**Resolução:** (g) é o estado físico gasoso; (aq) indicaria dissolvido em água e os coeficientes indicam a quantidade.

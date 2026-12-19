@@ -9,8 +9,8 @@ Este tema parte das origens da teoria quântica e chega aos métodos computacion
 
 ### Conceitos essenciais
 
-- **Níveis do oscilador** — E_v = (v + 1/2)hν, equidistantes.
-- **Energia de ponto zero** — hν/2 residual no estado fundamental.
+- **Níveis do oscilador harmônico** — E_v = (v + 1/2)hν, equidistantes.
+- **Ponto zero vibracional do oscilador** — hν/2 residual no estado fundamental.
 - **Forma gaussiana** — a função do estado fundamental decai gaussianamente longe do centro.
 - **Regra de seleção** — Δv = ±1 para transições dipolares no oscilador harmônico.
 

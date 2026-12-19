@@ -10,6 +10,29 @@ questions:
     explanation: "$m = \\rho V = 8 \\cdot 2 = 16$ kg."
 
   - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-mecanica-dos-fluidos-propriedades-dos-fluidos]
+    statement: "Para a mesma massa específica $\\rho = 8$ kg/m³, calcule o peso específico $\\gamma = \\rho g$ em N/m³ (use $g = 10$ m/s²). (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 80
+    explanation: "$\\gamma = \\rho g = 8 \\cdot 10 = 80$ N/m³."
+
+  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-dos-fluidos-propriedades-dos-fluidos]
+    statement: "A viscosidade cinemática $\\nu$ de um fluido é:"
+    options:
+      - { id: a, text: "a tensão de cisalhamento dividida pela velocidade" }
+      - { id: b, text: "a razão entre a viscosidade dinâmica e a massa específica" }
+      - { id: c, text: "a vazão em massa por unidade de área" }
+      - { id: d, text: "o produto entre a massa específica e a viscosidade dinâmica" }
+    answer: b
+    explanation: "$\\nu = \\mu/\\rho$; como é uma razão de difusividade de momento, tem dimensão de área por tempo (m²/s)."
+
+  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-mecanica-dos-fluidos-propriedades-dos-fluidos]
@@ -17,12 +40,12 @@ questions:
     options:
       - { id: a, text: "substância cuja tensão de cisalhamento é proporcional à taxa de deformação" }
       - { id: b, text: "força normal por unidade de área exercida pelo fluido" }
-      - { id: c, text: "massa por unidade de volume" }
-      - { id: d, text: "fluido cuja viscosidade cresce sempre com a velocidade até se tornar infinita" }
+      - { id: c, text: "fluido cuja viscosidade cresce sempre com a velocidade até se tornar infinita" }
+      - { id: d, text: "massa por unidade de volume" }
     answer: a
     explanation: "Fluido newtoniano: substância cuja tensão de cisalhamento é proporcional à taxa de deformação."
 
-  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g03
+  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-propriedades-dos-fluidos]
@@ -30,20 +53,20 @@ questions:
     answer: true
     explanation: "Correto. Fluido newtoniano: substância cuja tensão de cisalhamento é proporcional à taxa de deformação."
 
-  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g04
+  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-propriedades-dos-fluidos]
     statement: "Qual conceito corresponde à descrição: substância cuja tensão de cisalhamento é proporcional à taxa de deformação?"
     options:
-      - { id: a, text: "Fluido newtoniano" }
-      - { id: b, text: "Viscosidade dinâmica" }
+      - { id: a, text: "Viscosidade dinâmica" }
+      - { id: b, text: "Pressão" }
       - { id: c, text: "Massa específica" }
-      - { id: d, text: "Pressão" }
-    answer: a
+      - { id: d, text: "Fluido newtoniano" }
+    answer: d
     explanation: "A descrição corresponde a Fluido newtoniano: substância cuja tensão de cisalhamento é proporcional à taxa de deformação."
 
-  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g05
+  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-propriedades-dos-fluidos]
@@ -51,20 +74,20 @@ questions:
     answer: false
     explanation: "Incorreto. Fluido newtoniano: substância cuja tensão de cisalhamento é proporcional à taxa de deformação. A formulação \"fluido cuja viscosidade cresce sempre com a velocidade até se tornar infinita\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g06
+  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mecanica-dos-fluidos-propriedades-dos-fluidos]
     statement: "Em relação a Massa específica, qual afirmação está correta?"
     options:
-      - { id: a, text: "resistência interna ao escoamento medida pela razão entre tensão e taxa de deformação" }
-      - { id: b, text: "força normal por unidade de área exercida pelo fluido" }
-      - { id: c, text: "peso por unidade de volume" }
-      - { id: d, text: "massa por unidade de volume" }
-    answer: d
+      - { id: a, text: "força normal por unidade de área exercida pelo fluido" }
+      - { id: b, text: "peso por unidade de volume" }
+      - { id: c, text: "massa por unidade de volume" }
+      - { id: d, text: "resistência interna ao escoamento medida pela razão entre tensão e taxa de deformação" }
+    answer: c
     explanation: "Massa específica: massa por unidade de volume."
 
-  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g07
+  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-propriedades-dos-fluidos]
@@ -72,39 +95,18 @@ questions:
     answer: true
     explanation: "Correto. Massa específica: massa por unidade de volume."
 
-  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g08
+  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-propriedades-dos-fluidos]
     statement: "Qual conceito corresponde à descrição: massa por unidade de volume?"
     options:
       - { id: a, text: "Pressão" }
-      - { id: b, text: "Fluido newtoniano" }
-      - { id: c, text: "Massa específica" }
+      - { id: b, text: "Massa específica" }
+      - { id: c, text: "Fluido newtoniano" }
       - { id: d, text: "Viscosidade dinâmica" }
-    answer: c
-    explanation: "A descrição corresponde a Massa específica: massa por unidade de volume."
-
-  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-dos-fluidos-propriedades-dos-fluidos]
-    statement: "Massa específica: peso por unidade de volume."
-    answer: false
-    explanation: "Incorreto. Massa específica: massa por unidade de volume. A formulação \"peso por unidade de volume\" é um erro comum."
-
-  - id: fis-mecanica-dos-fluidos-propriedades-dos-fluidos-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mecanica-dos-fluidos-propriedades-dos-fluidos]
-    statement: "Em relação a Pressão, qual afirmação está correta?"
-    options:
-      - { id: a, text: "resistência interna ao escoamento medida pela razão entre tensão e taxa de deformação" }
-      - { id: b, text: "força normal por unidade de área exercida pelo fluido" }
-      - { id: c, text: "energia por unidade de massa do fluido" }
-      - { id: d, text: "substância cuja tensão de cisalhamento é proporcional à taxa de deformação" }
     answer: b
-    explanation: "Pressão: força normal por unidade de área exercida pelo fluido."
+    explanation: "A descrição corresponde a Massa específica: massa por unidade de volume."
 
   - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g01
     type: numeric
@@ -117,19 +119,42 @@ questions:
     explanation: "$v\\frac{dv}{dx} = (1x) \\cdot 1 = 1^2 x = 1 \\cdot 1 = 1$ m/s²."
 
   - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-mecanica-dos-fluidos-cinematica-fluidica]
+    statement: "Se o campo depende do tempo, $v = 1 x t$ m/s ($x$ em m, $t$ em s), calcule a derivada material $\\frac{Dv}{Dt} = \\frac{\\partial v}{\\partial t} + v\\frac{\\partial v}{\\partial x}$ em $x = 1$ m e $t = 1$ s, em m/s². (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$\\frac{\\partial v}{\\partial t} = 1x = 1$ e $v\\frac{\\partial v}{\\partial x} = (1x) \\cdot 1 = 1$; somando, $1 + 1 = 2$ m/s²."
+
+  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-dos-fluidos-cinematica-fluidica]
+    statement: "A derivada material difere da derivada parcial no tempo porque:"
+    options:
+      - { id: a, text: "vale apenas em regime permanente" }
+      - { id: b, text: "acompanha uma partícula do fluido, somando o termo convectivo" }
+      - { id: c, text: "é independente do campo de velocidade" }
+      - { id: d, text: "despreza a dependência temporal do campo" }
+    answer: b
+    explanation: "$\\frac{D}{Dt} = \\frac{\\partial}{\\partial t} + (\\vec{v}\\cdot\\nabla)$: a derivada material mede a variação vista por quem se move com o fluido."
+
+  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-mecanica-dos-fluidos-cinematica-fluidica]
     statement: "Em relação a Descrição euleriana, qual afirmação está correta?"
     options:
-      - { id: a, text: "caminho percorrido por uma partícula individual do fluido" }
-      - { id: b, text: "acompanhar cada partícula material ao longo do tempo" }
-      - { id: c, text: "curva tangente em cada ponto ao vetor velocidade instantâneo" }
-      - { id: d, text: "campo de velocidades fixo no espaço descreve o escoamento" }
-    answer: d
+      - { id: a, text: "curva tangente em cada ponto ao vetor velocidade instantâneo" }
+      - { id: b, text: "caminho percorrido por uma partícula individual do fluido" }
+      - { id: c, text: "campo de velocidades fixo no espaço descreve o escoamento" }
+      - { id: d, text: "acompanhar cada partícula material ao longo do tempo" }
+    answer: c
     explanation: "Descrição euleriana: campo de velocidades fixo no espaço descreve o escoamento."
 
-  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g03
+  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-cinematica-fluidica]
@@ -137,20 +162,20 @@ questions:
     answer: true
     explanation: "Correto. Descrição euleriana: campo de velocidades fixo no espaço descreve o escoamento."
 
-  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g04
+  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-cinematica-fluidica]
     statement: "Qual conceito corresponde à descrição: campo de velocidades fixo no espaço descreve o escoamento?"
     options:
-      - { id: a, text: "Linha de trajetória" }
+      - { id: a, text: "Linha de corrente" }
       - { id: b, text: "Derivada material" }
       - { id: c, text: "Descrição euleriana" }
-      - { id: d, text: "Linha de corrente" }
+      - { id: d, text: "Linha de trajetória" }
     answer: c
     explanation: "A descrição corresponde a Descrição euleriana: campo de velocidades fixo no espaço descreve o escoamento."
 
-  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g05
+  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-cinematica-fluidica]
@@ -158,20 +183,20 @@ questions:
     answer: false
     explanation: "Incorreto. Descrição euleriana: campo de velocidades fixo no espaço descreve o escoamento. A formulação \"acompanhar cada partícula material ao longo do tempo\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g06
+  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mecanica-dos-fluidos-cinematica-fluidica]
     statement: "Em relação a Linha de corrente, qual afirmação está correta?"
     options:
-      - { id: a, text: "trajetória de uma partícula ao longo do tempo" }
+      - { id: a, text: "caminho percorrido por uma partícula individual do fluido" }
       - { id: b, text: "taxa de variação acompanhando o fluido, soma da derivada local e do termo convectivo" }
       - { id: c, text: "curva tangente em cada ponto ao vetor velocidade instantâneo" }
-      - { id: d, text: "caminho percorrido por uma partícula individual do fluido" }
+      - { id: d, text: "trajetória de uma partícula ao longo do tempo" }
     answer: c
     explanation: "Linha de corrente: curva tangente em cada ponto ao vetor velocidade instantâneo."
 
-  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g07
+  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-cinematica-fluidica]
@@ -179,39 +204,18 @@ questions:
     answer: true
     explanation: "Correto. Linha de corrente: curva tangente em cada ponto ao vetor velocidade instantâneo."
 
-  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g08
+  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-cinematica-fluidica]
     statement: "Qual conceito corresponde à descrição: curva tangente em cada ponto ao vetor velocidade instantâneo?"
     options:
-      - { id: a, text: "Linha de trajetória" }
-      - { id: b, text: "Derivada material" }
+      - { id: a, text: "Derivada material" }
+      - { id: b, text: "Linha de trajetória" }
       - { id: c, text: "Linha de corrente" }
       - { id: d, text: "Descrição euleriana" }
     answer: c
     explanation: "A descrição corresponde a Linha de corrente: curva tangente em cada ponto ao vetor velocidade instantâneo."
-
-  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-dos-fluidos-cinematica-fluidica]
-    statement: "Linha de corrente: trajetória de uma partícula ao longo do tempo."
-    answer: false
-    explanation: "Incorreto. Linha de corrente: curva tangente em cada ponto ao vetor velocidade instantâneo. A formulação \"trajetória de uma partícula ao longo do tempo\" é um erro comum."
-
-  - id: fis-mecanica-dos-fluidos-cinematica-fluidica-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mecanica-dos-fluidos-cinematica-fluidica]
-    statement: "Em relação a Linha de trajetória, qual afirmação está correta?"
-    options:
-      - { id: a, text: "campo de velocidades fixo no espaço descreve o escoamento" }
-      - { id: b, text: "taxa de variação acompanhando o fluido, soma da derivada local e do termo convectivo" }
-      - { id: c, text: "caminho percorrido por uma partícula individual do fluido" }
-      - { id: d, text: "curva tangente ao campo de velocidade em um instante" }
-    answer: c
-    explanation: "Linha de trajetória: caminho percorrido por uma partícula individual do fluido."
 
   - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g01
     type: numeric
@@ -225,18 +229,39 @@ questions:
 
   - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g02
     type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-equacao-da-continuidade]
+    statement: "Em regime permanente e incompressível, quando a área da seção de um tubo diminui, a velocidade do fluido:"
+    options:
+      - { id: a, text: "aumenta, pois a vazão volumétrica se conserva" }
+      - { id: b, text: "permanece igual" }
+      - { id: c, text: "pode aumentar ou diminuir conforme a pressão" }
+      - { id: d, text: "diminui na mesma proporção" }
+    answer: a
+    explanation: "$A v = const$: área menor exige velocidade maior para a mesma vazão."
+
+  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g03
+    type: true_false
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-equacao-da-continuidade]
+    statement: "Em regime permanente e incompressível, a vazão volumétrica é a mesma em qualquer seção do tubo."
+    answer: true
+    explanation: "A equação da continuidade $A_1 v_1 = A_2 v_2$ expressa a conservação de massa com $\\rho$ constante."
+
+  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g04
+    type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-da-continuidade]
     statement: "Em relação a Equação da continuidade, qual afirmação está correta?"
     options:
-      - { id: a, text: "a taxa de variação da massa em um volume é o negativo do fluxo líquido de massa" }
-      - { id: b, text: "produto da massa específica pela velocidade e pela área" }
+      - { id: a, text: "produto da massa específica pela velocidade e pela área" }
+      - { id: b, text: "a massa pode ser criada em regime estacionário" }
       - { id: c, text: "densidade constante faz a vazão volumétrica se conservar" }
-      - { id: d, text: "a massa pode ser criada em regime estacionário" }
-    answer: a
+      - { id: d, text: "a taxa de variação da massa em um volume é o negativo do fluxo líquido de massa" }
+    answer: d
     explanation: "Equação da continuidade: a taxa de variação da massa em um volume é o negativo do fluxo líquido de massa."
 
-  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g03
+  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-da-continuidade]
@@ -244,20 +269,20 @@ questions:
     answer: true
     explanation: "Correto. Equação da continuidade: a taxa de variação da massa em um volume é o negativo do fluxo líquido de massa."
 
-  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g04
+  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-equacao-da-continuidade]
     statement: "Qual conceito corresponde à descrição: a taxa de variação da massa em um volume é o negativo do fluxo líquido de massa?"
     options:
-      - { id: a, text: "Regime incompressível" }
-      - { id: b, text: "Fluxo de massa" }
-      - { id: c, text: "Fluido newtoniano" }
-      - { id: d, text: "Equação da continuidade" }
-    answer: d
+      - { id: a, text: "Fluxo de massa" }
+      - { id: b, text: "Fluido newtoniano" }
+      - { id: c, text: "Equação da continuidade" }
+      - { id: d, text: "Regime incompressível" }
+    answer: c
     explanation: "A descrição corresponde a Equação da continuidade: a taxa de variação da massa em um volume é o negativo do fluxo líquido de massa."
 
-  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g05
+  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-equacao-da-continuidade]
@@ -265,20 +290,20 @@ questions:
     answer: false
     explanation: "Incorreto. Equação da continuidade: a taxa de variação da massa em um volume é o negativo do fluxo líquido de massa. A formulação \"a massa pode ser criada em regime estacionário\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g06
+  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-da-continuidade]
     statement: "Em relação a Fluxo de massa, qual afirmação está correta?"
     options:
       - { id: a, text: "produto da pressão pela área" }
-      - { id: b, text: "a taxa de variação da massa em um volume é o negativo do fluxo líquido de massa" }
-      - { id: c, text: "produto da massa específica pela velocidade e pela área" }
-      - { id: d, text: "densidade constante faz a vazão volumétrica se conservar" }
-    answer: c
+      - { id: b, text: "densidade constante faz a vazão volumétrica se conservar" }
+      - { id: c, text: "a taxa de variação da massa em um volume é o negativo do fluxo líquido de massa" }
+      - { id: d, text: "produto da massa específica pela velocidade e pela área" }
+    answer: d
     explanation: "Fluxo de massa: produto da massa específica pela velocidade e pela área."
 
-  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g07
+  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-da-continuidade]
@@ -286,39 +311,18 @@ questions:
     answer: true
     explanation: "Correto. Fluxo de massa: produto da massa específica pela velocidade e pela área."
 
-  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g08
+  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-equacao-da-continuidade]
     statement: "Qual conceito corresponde à descrição: produto da massa específica pela velocidade e pela área?"
     options:
-      - { id: a, text: "Equação da continuidade" }
-      - { id: b, text: "Regime incompressível" }
-      - { id: c, text: "Fluido newtoniano" }
-      - { id: d, text: "Fluxo de massa" }
-    answer: d
-    explanation: "A descrição corresponde a Fluxo de massa: produto da massa específica pela velocidade e pela área."
-
-  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-dos-fluidos-equacao-da-continuidade]
-    statement: "Fluxo de massa: produto da pressão pela área."
-    answer: false
-    explanation: "Incorreto. Fluxo de massa: produto da massa específica pela velocidade e pela área. A formulação \"produto da pressão pela área\" é um erro comum."
-
-  - id: fis-mecanica-dos-fluidos-equacao-da-continuidade-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-equacao-da-continuidade]
-    statement: "Em relação a Regime incompressível, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a taxa de variação da massa em um volume é o negativo do fluxo líquido de massa" }
-      - { id: b, text: "produto da massa específica pela velocidade e pela área" }
-      - { id: c, text: "densidade constante faz a vazão volumétrica se conservar" }
-      - { id: d, text: "densidade que varia com a pressão em todo escoamento de líquidos" }
+      - { id: a, text: "Regime incompressível" }
+      - { id: b, text: "Fluido newtoniano" }
+      - { id: c, text: "Fluxo de massa" }
+      - { id: d, text: "Equação da continuidade" }
     answer: c
-    explanation: "Regime incompressível: densidade constante faz a vazão volumétrica se conservar."
+    explanation: "A descrição corresponde a Fluxo de massa: produto da massa específica pela velocidade e pela área."
 
   - id: fis-mecanica-dos-fluidos-equacao-de-euler-g01
     type: numeric
@@ -331,19 +335,42 @@ questions:
     explanation: "$p = \\rho g h = 100 \\cdot 10 \\cdot 10 = 10000$ Pa."
 
   - id: fis-mecanica-dos-fluidos-equacao-de-euler-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-equacao-de-euler]
+    statement: "Para o mesmo líquido ($\\rho = 100$ kg/m³), calcule o módulo do gradiente vertical de pressão $|dp/dz| = \\rho g$ em Pa/m (use $g = 10$ m/s²). (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1000
+    explanation: "$|dp/dz| = \\rho g = 100 \\cdot 10 = 1000$ Pa/m."
+
+  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-equacao-de-euler]
+    statement: "A equação de Euler do movimento de fluidos supõe:"
+    options:
+      - { id: a, text: "apenas escoamentos compressíveis" }
+      - { id: b, text: "apenas fluidos em repouso" }
+      - { id: c, text: "fluido ideal, sem viscosidade" }
+      - { id: d, text: "fluido com atrito interno dominante" }
+    answer: c
+    explanation: "Euler despreza a difusão viscosa de momento; os termos de viscosidade aparecem em Navier–Stokes."
+
+  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-de-euler]
     statement: "Em relação a Equação de Euler, qual afirmação está correta?"
     options:
       - { id: a, text: "equação que vale apenas para fluidos em repouso" }
-      - { id: b, text: "termo $\\rho \\vec{g}$ que representa o peso por unidade de volume" }
-      - { id: c, text: "força por unidade de volume que acelera o fluido das regiões de maior para as de menor pressão" }
-      - { id: d, text: "forma da segunda lei para fluido ideal sem viscosidade" }
-    answer: d
+      - { id: b, text: "força por unidade de volume que acelera o fluido das regiões de maior para as de menor pressão" }
+      - { id: c, text: "forma da segunda lei para fluido ideal sem viscosidade" }
+      - { id: d, text: "termo $\\rho \\vec{g}$ que representa o peso por unidade de volume" }
+    answer: c
     explanation: "Equação de Euler: forma da segunda lei para fluido ideal sem viscosidade."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g03
+  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-de-euler]
@@ -351,20 +378,20 @@ questions:
     answer: true
     explanation: "Correto. Equação de Euler: forma da segunda lei para fluido ideal sem viscosidade."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g04
+  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-equacao-de-euler]
     statement: "Qual conceito corresponde à descrição: forma da segunda lei para fluido ideal sem viscosidade?"
     options:
-      - { id: a, text: "Gradiente de pressão" }
-      - { id: b, text: "Força gravitacional em fluidos" }
-      - { id: c, text: "Equação de Euler" }
-      - { id: d, text: "Fluido newtoniano" }
-    answer: c
+      - { id: a, text: "Equação de Euler" }
+      - { id: b, text: "Gradiente de pressão" }
+      - { id: c, text: "Fluido newtoniano" }
+      - { id: d, text: "Força gravitacional em fluidos" }
+    answer: a
     explanation: "A descrição corresponde a Equação de Euler: forma da segunda lei para fluido ideal sem viscosidade."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g05
+  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-equacao-de-euler]
@@ -372,7 +399,7 @@ questions:
     answer: false
     explanation: "Incorreto. Equação de Euler: forma da segunda lei para fluido ideal sem viscosidade. A formulação \"equação que vale apenas para fluidos em repouso\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g06
+  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-de-euler]
@@ -380,12 +407,12 @@ questions:
     options:
       - { id: a, text: "força por unidade de volume que acelera o fluido das regiões de maior para as de menor pressão" }
       - { id: b, text: "força que empurra o fluido para as regiões de maior pressão" }
-      - { id: c, text: "forma da segunda lei para fluido ideal sem viscosidade" }
-      - { id: d, text: "termo $\\rho \\vec{g}$ que representa o peso por unidade de volume" }
+      - { id: c, text: "termo $\\rho \\vec{g}$ que representa o peso por unidade de volume" }
+      - { id: d, text: "forma da segunda lei para fluido ideal sem viscosidade" }
     answer: a
     explanation: "Gradiente de pressão: força por unidade de volume que acelera o fluido das regiões de maior para as de menor pressão."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g07
+  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-de-euler]
@@ -393,39 +420,18 @@ questions:
     answer: true
     explanation: "Correto. Gradiente de pressão: força por unidade de volume que acelera o fluido das regiões de maior para as de menor pressão."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g08
+  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-equacao-de-euler]
     statement: "Qual conceito corresponde à descrição: força por unidade de volume que acelera o fluido das regiões de maior para as de menor pressão?"
     options:
-      - { id: a, text: "Gradiente de pressão" }
-      - { id: b, text: "Equação de Euler" }
+      - { id: a, text: "Equação de Euler" }
+      - { id: b, text: "Fluido newtoniano" }
       - { id: c, text: "Força gravitacional em fluidos" }
-      - { id: d, text: "Fluido newtoniano" }
-    answer: a
-    explanation: "A descrição corresponde a Gradiente de pressão: força por unidade de volume que acelera o fluido das regiões de maior para as de menor pressão."
-
-  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-dos-fluidos-equacao-de-euler]
-    statement: "Gradiente de pressão: força que empurra o fluido para as regiões de maior pressão."
-    answer: false
-    explanation: "Incorreto. Gradiente de pressão: força por unidade de volume que acelera o fluido das regiões de maior para as de menor pressão. A formulação \"força que empurra o fluido para as regiões de maior pressão\" é um erro comum."
-
-  - id: fis-mecanica-dos-fluidos-equacao-de-euler-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-equacao-de-euler]
-    statement: "Em relação a Força gravitacional em fluidos, qual afirmação está correta?"
-    options:
-      - { id: a, text: "termo que representa a viscosidade do fluido" }
-      - { id: b, text: "força por unidade de volume que acelera o fluido das regiões de maior para as de menor pressão" }
-      - { id: c, text: "forma da segunda lei para fluido ideal sem viscosidade" }
-      - { id: d, text: "termo $\\rho \\vec{g}$ que representa o peso por unidade de volume" }
+      - { id: d, text: "Gradiente de pressão" }
     answer: d
-    explanation: "Força gravitacional em fluidos: termo $\\rho \\vec{g}$ que representa o peso por unidade de volume."
+    explanation: "A descrição corresponde a Gradiente de pressão: força por unidade de volume que acelera o fluido das regiões de maior para as de menor pressão."
 
   - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g01
     type: numeric
@@ -438,19 +444,42 @@ questions:
     explanation: "$v = \\sqrt{2gh} = \\sqrt{2 \\cdot 10 \\cdot 20} = 20$ m/s."
 
   - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-equacao-de-bernoulli]
+    statement: "Para essa mesma velocidade de saída ($v = 20$ m/s) em água de massa específica $1000$ kg/m³, calcule a pressão dinâmica $\\frac{1}{2}\\rho v^2$ em Pa. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 200000
+    explanation: "$\\frac{1}{2}\\rho v^2 = \\frac{1}{2} \\cdot 1000 \\cdot 20^2 = 200000$ Pa."
+
+  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-equacao-de-bernoulli]
+    statement: "Em um estreitamento horizontal de um tubo (efeito Venturi), a pressão no fluido:"
+    options:
+      - { id: a, text: "diminui onde a velocidade aumenta" }
+      - { id: b, text: "aumenta onde a velocidade aumenta" }
+      - { id: c, text: "depende apenas da altura do tubo" }
+      - { id: d, text: "permanece constante ao longo da linha de corrente" }
+    answer: a
+    explanation: "Na linha de corrente, $p + \\frac{1}{2}\\rho v^2 = const$: velocidade maior implica pressão menor."
+
+  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-de-bernoulli]
     statement: "Em relação a Equação de Bernoulli, qual afirmação está correta?"
     options:
-      - { id: a, text: "redução de pressão em regiões onde a velocidade do fluido aumenta" }
-      - { id: b, text: "ao longo de uma linha de corrente de fluido ideal em regime permanente a soma de pressão, energia cinética específica e potencial gravitacional é constante" }
-      - { id: c, text: "a velocidade do fluido é sempre maior onde a pressão é maior" }
-      - { id: d, text: "energia mecânica do fluido por unidade de peso expressa como altura" }
-    answer: b
+      - { id: a, text: "ao longo de uma linha de corrente de fluido ideal em regime permanente a soma de pressão, energia cinética específica e potencial gravitacional é constante" }
+      - { id: b, text: "a velocidade do fluido é sempre maior onde a pressão é maior" }
+      - { id: c, text: "energia mecânica do fluido por unidade de peso expressa como altura" }
+      - { id: d, text: "redução de pressão em regiões onde a velocidade do fluido aumenta" }
+    answer: a
     explanation: "Equação de Bernoulli: ao longo de uma linha de corrente de fluido ideal em regime permanente a soma de pressão, energia cinética específica e potencial gravitacional é constante."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g03
+  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-de-bernoulli]
@@ -458,20 +487,20 @@ questions:
     answer: true
     explanation: "Correto. Equação de Bernoulli: ao longo de uma linha de corrente de fluido ideal em regime permanente a soma de pressão, energia cinética específica e potencial gravitacional é constante."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g04
+  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-equacao-de-bernoulli]
     statement: "Qual conceito corresponde à descrição: ao longo de uma linha de corrente de fluido ideal em regime permanente a soma de pressão, energia cinética específica e potencial gravitacional é constante?"
     options:
-      - { id: a, text: "Equação de Bernoulli" }
-      - { id: b, text: "Carga hidráulica" }
-      - { id: c, text: "Efeito Venturi" }
-      - { id: d, text: "Fluido newtoniano" }
-    answer: a
+      - { id: a, text: "Carga hidráulica" }
+      - { id: b, text: "Efeito Venturi" }
+      - { id: c, text: "Fluido newtoniano" }
+      - { id: d, text: "Equação de Bernoulli" }
+    answer: d
     explanation: "A descrição corresponde a Equação de Bernoulli: ao longo de uma linha de corrente de fluido ideal em regime permanente a soma de pressão, energia cinética específica e potencial gravitacional é constante."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g05
+  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-equacao-de-bernoulli]
@@ -479,20 +508,20 @@ questions:
     answer: false
     explanation: "Incorreto. Equação de Bernoulli: ao longo de uma linha de corrente de fluido ideal em regime permanente a soma de pressão, energia cinética específica e potencial gravitacional é constante. A formulação \"a velocidade do fluido é sempre maior onde a pressão é maior\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g06
+  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-de-bernoulli]
     statement: "Em relação a Carga hidráulica, qual afirmação está correta?"
     options:
-      - { id: a, text: "peso total do fluido contido no reservatório" }
-      - { id: b, text: "redução de pressão em regiões onde a velocidade do fluido aumenta" }
-      - { id: c, text: "ao longo de uma linha de corrente de fluido ideal em regime permanente a soma de pressão, energia cinética específica e potencial gravitacional é constante" }
-      - { id: d, text: "energia mecânica do fluido por unidade de peso expressa como altura" }
-    answer: d
+      - { id: a, text: "ao longo de uma linha de corrente de fluido ideal em regime permanente a soma de pressão, energia cinética específica e potencial gravitacional é constante" }
+      - { id: b, text: "energia mecânica do fluido por unidade de peso expressa como altura" }
+      - { id: c, text: "redução de pressão em regiões onde a velocidade do fluido aumenta" }
+      - { id: d, text: "peso total do fluido contido no reservatório" }
+    answer: b
     explanation: "Carga hidráulica: energia mecânica do fluido por unidade de peso expressa como altura."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g07
+  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-de-bernoulli]
@@ -500,39 +529,18 @@ questions:
     answer: true
     explanation: "Correto. Carga hidráulica: energia mecânica do fluido por unidade de peso expressa como altura."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g08
+  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-equacao-de-bernoulli]
     statement: "Qual conceito corresponde à descrição: energia mecânica do fluido por unidade de peso expressa como altura?"
     options:
-      - { id: a, text: "Fluido newtoniano" }
-      - { id: b, text: "Carga hidráulica" }
+      - { id: a, text: "Carga hidráulica" }
+      - { id: b, text: "Fluido newtoniano" }
       - { id: c, text: "Efeito Venturi" }
       - { id: d, text: "Equação de Bernoulli" }
-    answer: b
-    explanation: "A descrição corresponde a Carga hidráulica: energia mecânica do fluido por unidade de peso expressa como altura."
-
-  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-dos-fluidos-equacao-de-bernoulli]
-    statement: "Carga hidráulica: peso total do fluido contido no reservatório."
-    answer: false
-    explanation: "Incorreto. Carga hidráulica: energia mecânica do fluido por unidade de peso expressa como altura. A formulação \"peso total do fluido contido no reservatório\" é um erro comum."
-
-  - id: fis-mecanica-dos-fluidos-equacao-de-bernoulli-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-equacao-de-bernoulli]
-    statement: "Em relação a Efeito Venturi, qual afirmação está correta?"
-    options:
-      - { id: a, text: "redução de pressão em regiões onde a velocidade do fluido aumenta" }
-      - { id: b, text: "energia mecânica do fluido por unidade de peso expressa como altura" }
-      - { id: c, text: "ao longo de uma linha de corrente de fluido ideal em regime permanente a soma de pressão, energia cinética específica e potencial gravitacional é constante" }
-      - { id: d, text: "aumento de pressão em regiões onde a velocidade aumenta" }
     answer: a
-    explanation: "Efeito Venturi: redução de pressão em regiões onde a velocidade do fluido aumenta."
+    explanation: "A descrição corresponde a Carga hidráulica: energia mecânica do fluido por unidade de peso expressa como altura."
 
   - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g01
     type: numeric
@@ -545,19 +553,42 @@ questions:
     explanation: "$\\nu = \\frac{\\mu}{\\rho} = \\frac{600}{200} = 3$ m²/s."
 
   - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-equacao-de-navier-stokes]
+    statement: "Para o mesmo fluido ($\\mu = 600$ Pa s) escoando com gradiente de velocidade $du/dy = 1$ s⁻¹ junto à parede, calcule a tensão de cisalhamento $\\tau = \\mu\\, du/dy$ em Pa. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 600
+    explanation: "$\\tau = \\mu \\frac{du}{dy} = 600 \\cdot 1 = 600$ Pa."
+
+  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-equacao-de-navier-stokes]
+    statement: "A condição de não deslizamento na interface fluido–parede estabelece que:"
+    options:
+      - { id: a, text: "a velocidade do fluido é sempre nula, mesmo com parede móvel" }
+      - { id: b, text: "a velocidade do fluido é máxima na parede" }
+      - { id: c, text: "a velocidade do fluido na parede é igual à da parede" }
+      - { id: d, text: "a velocidade do fluido é perpendicular à parede" }
+    answer: c
+    explanation: "Efeitos de aderência viscosa igualam as velocidades na interface; a parede arrasta o fluido vizinho."
+
+  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-de-navier-stokes]
     statement: "Em relação a Equação de Navier–Stokes, qual afirmação está correta?"
     options:
-      - { id: a, text: "razão entre viscosidade dinâmica e massa específica" }
-      - { id: b, text: "a velocidade do fluido na parede é igual à velocidade da parede" }
-      - { id: c, text: "equação do movimento de fluidos viscosos com termo difusivo de velocidade" }
-      - { id: d, text: "equação válida apenas para fluidos ideais sem atrito" }
-    answer: c
+      - { id: a, text: "equação do movimento de fluidos viscosos com termo difusivo de velocidade" }
+      - { id: b, text: "razão entre viscosidade dinâmica e massa específica" }
+      - { id: c, text: "equação válida apenas para fluidos ideais sem atrito" }
+      - { id: d, text: "a velocidade do fluido na parede é igual à velocidade da parede" }
+    answer: a
     explanation: "Equação de Navier–Stokes: equação do movimento de fluidos viscosos com termo difusivo de velocidade."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g03
+  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-de-navier-stokes]
@@ -565,20 +596,20 @@ questions:
     answer: true
     explanation: "Correto. Equação de Navier–Stokes: equação do movimento de fluidos viscosos com termo difusivo de velocidade."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g04
+  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-equacao-de-navier-stokes]
     statement: "Qual conceito corresponde à descrição: equação do movimento de fluidos viscosos com termo difusivo de velocidade?"
     options:
       - { id: a, text: "Equação de Navier–Stokes" }
-      - { id: b, text: "Condição de não deslizamento" }
-      - { id: c, text: "Viscosidade cinemática" }
-      - { id: d, text: "Fluido newtoniano" }
+      - { id: b, text: "Fluido newtoniano" }
+      - { id: c, text: "Condição de não deslizamento" }
+      - { id: d, text: "Viscosidade cinemática" }
     answer: a
     explanation: "A descrição corresponde a Equação de Navier–Stokes: equação do movimento de fluidos viscosos com termo difusivo de velocidade."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g05
+  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-equacao-de-navier-stokes]
@@ -586,20 +617,20 @@ questions:
     answer: false
     explanation: "Incorreto. Equação de Navier–Stokes: equação do movimento de fluidos viscosos com termo difusivo de velocidade. A formulação \"equação válida apenas para fluidos ideais sem atrito\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g06
+  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-de-navier-stokes]
     statement: "Em relação a Viscosidade cinemática, qual afirmação está correta?"
     options:
-      - { id: a, text: "razão entre viscosidade dinâmica e massa específica" }
-      - { id: b, text: "equação do movimento de fluidos viscosos com termo difusivo de velocidade" }
-      - { id: c, text: "a velocidade do fluido na parede é igual à velocidade da parede" }
-      - { id: d, text: "produto da massa específica pela viscosidade dinâmica" }
-    answer: a
+      - { id: a, text: "produto da massa específica pela viscosidade dinâmica" }
+      - { id: b, text: "razão entre viscosidade dinâmica e massa específica" }
+      - { id: c, text: "equação do movimento de fluidos viscosos com termo difusivo de velocidade" }
+      - { id: d, text: "a velocidade do fluido na parede é igual à velocidade da parede" }
+    answer: b
     explanation: "Viscosidade cinemática: razão entre viscosidade dinâmica e massa específica."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g07
+  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-equacao-de-navier-stokes]
@@ -607,54 +638,54 @@ questions:
     answer: true
     explanation: "Correto. Viscosidade cinemática: razão entre viscosidade dinâmica e massa específica."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g08
+  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-equacao-de-navier-stokes]
     statement: "Qual conceito corresponde à descrição: razão entre viscosidade dinâmica e massa específica?"
     options:
-      - { id: a, text: "Equação de Navier–Stokes" }
-      - { id: b, text: "Viscosidade cinemática" }
-      - { id: c, text: "Fluido newtoniano" }
-      - { id: d, text: "Condição de não deslizamento" }
-    answer: b
+      - { id: a, text: "Condição de não deslizamento" }
+      - { id: b, text: "Fluido newtoniano" }
+      - { id: c, text: "Viscosidade cinemática" }
+      - { id: d, text: "Equação de Navier–Stokes" }
+    answer: c
     explanation: "A descrição corresponde a Viscosidade cinemática: razão entre viscosidade dinâmica e massa específica."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g09
+  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-regime-laminar-e-turbulento]
+    statement: "Em dutos, o escoamento laminar ocorre tipicamente para números de Reynolds:"
+    options:
+      - { id: a, text: "altos, acima de 10000" }
+      - { id: b, text: "baixos, tipicamente abaixo de cerca de 2300" }
+      - { id: c, text: "irrelevantes, pois não há transição" }
+      - { id: d, text: "exatamente iguais a 1" }
+    answer: b
+    explanation: "Abaixo do Reynolds crítico a viscosidade estabiliza o escoamento em camadas; acima dele aparecem flutuações e turbulência."
+
+  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g02
     type: true_false
     difficulty: hard
-    skills: [fis-mecanica-dos-fluidos-equacao-de-navier-stokes]
-    statement: "Viscosidade cinemática: produto da massa específica pela viscosidade dinâmica."
-    answer: false
-    explanation: "Incorreto. Viscosidade cinemática: razão entre viscosidade dinâmica e massa específica. A formulação \"produto da massa específica pela viscosidade dinâmica\" é um erro comum."
+    skills: [fis-mecanica-dos-fluidos-regime-laminar-e-turbulento]
+    statement: "A turbulência se caracteriza por flutuações caóticas de velocidade e mistura entre as camadas do fluido."
+    answer: true
+    explanation: "Vórtices tridimensionais e flutuações de velocidade distinguem o regime turbulento do laminar ordenado."
 
-  - id: fis-mecanica-dos-fluidos-equacao-de-navier-stokes-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-equacao-de-navier-stokes]
-    statement: "Em relação a Condição de não deslizamento, qual afirmação está correta?"
-    options:
-      - { id: a, text: "equação do movimento de fluidos viscosos com termo difusivo de velocidade" }
-      - { id: b, text: "razão entre viscosidade dinâmica e massa específica" }
-      - { id: c, text: "a velocidade do fluido na parede é igual à velocidade da parede" }
-      - { id: d, text: "a velocidade do fluido é máxima na parede" }
-    answer: c
-    explanation: "Condição de não deslizamento: a velocidade do fluido na parede é igual à velocidade da parede."
-
-  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g01
+  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g03
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-regime-laminar-e-turbulento]
     statement: "Em relação a Escoamento laminar, qual afirmação está correta?"
     options:
-      - { id: a, text: "movimento caótico com vórtices que se misturam" }
-      - { id: b, text: "movimento ordenado em camadas paralelas sem mistura macroscópica" }
-      - { id: c, text: "mudança de laminar para turbulento quando o número de Reynolds cresce" }
-      - { id: d, text: "movimento caótico e tridimensional com mistura e flutuações de velocidade" }
-    answer: b
+      - { id: a, text: "movimento caótico e tridimensional com mistura e flutuações de velocidade" }
+      - { id: b, text: "mudança de laminar para turbulento quando o número de Reynolds cresce" }
+      - { id: c, text: "movimento caótico com vórtices que se misturam" }
+      - { id: d, text: "movimento ordenado em camadas paralelas sem mistura macroscópica" }
+    answer: d
     explanation: "Escoamento laminar: movimento ordenado em camadas paralelas sem mistura macroscópica."
 
-  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g02
+  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g04
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-regime-laminar-e-turbulento]
@@ -662,20 +693,20 @@ questions:
     answer: true
     explanation: "Correto. Escoamento laminar: movimento ordenado em camadas paralelas sem mistura macroscópica."
 
-  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g03
+  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g05
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-regime-laminar-e-turbulento]
     statement: "Qual conceito corresponde à descrição: movimento ordenado em camadas paralelas sem mistura macroscópica?"
     options:
       - { id: a, text: "Transição de regime" }
-      - { id: b, text: "Fluido newtoniano" }
-      - { id: c, text: "Escoamento turbulento" }
+      - { id: b, text: "Escoamento turbulento" }
+      - { id: c, text: "Fluido newtoniano" }
       - { id: d, text: "Escoamento laminar" }
     answer: d
     explanation: "A descrição corresponde a Escoamento laminar: movimento ordenado em camadas paralelas sem mistura macroscópica."
 
-  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g04
+  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g06
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-regime-laminar-e-turbulento]
@@ -683,20 +714,20 @@ questions:
     answer: false
     explanation: "Incorreto. Escoamento laminar: movimento ordenado em camadas paralelas sem mistura macroscópica. A formulação \"movimento caótico com vórtices que se misturam\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g05
+  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g07
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-regime-laminar-e-turbulento]
     statement: "Em relação a Escoamento turbulento, qual afirmação está correta?"
     options:
-      - { id: a, text: "mudança de laminar para turbulento quando o número de Reynolds cresce" }
+      - { id: a, text: "movimento ordenado em camadas paralelas sem mistura macroscópica" }
       - { id: b, text: "movimento perfeitamente ordenado em camadas" }
-      - { id: c, text: "movimento ordenado em camadas paralelas sem mistura macroscópica" }
+      - { id: c, text: "mudança de laminar para turbulento quando o número de Reynolds cresce" }
       - { id: d, text: "movimento caótico e tridimensional com mistura e flutuações de velocidade" }
     answer: d
     explanation: "Escoamento turbulento: movimento caótico e tridimensional com mistura e flutuações de velocidade."
 
-  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g06
+  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g08
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-regime-laminar-e-turbulento]
@@ -704,47 +735,26 @@ questions:
     answer: true
     explanation: "Correto. Escoamento turbulento: movimento caótico e tridimensional com mistura e flutuações de velocidade."
 
-  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g07
+  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g09
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-regime-laminar-e-turbulento]
     statement: "Qual conceito corresponde à descrição: movimento caótico e tridimensional com mistura e flutuações de velocidade?"
     options:
-      - { id: a, text: "Fluido newtoniano" }
+      - { id: a, text: "Escoamento turbulento" }
       - { id: b, text: "Escoamento laminar" }
-      - { id: c, text: "Transição de regime" }
-      - { id: d, text: "Escoamento turbulento" }
-    answer: d
+      - { id: c, text: "Fluido newtoniano" }
+      - { id: d, text: "Transição de regime" }
+    answer: a
     explanation: "A descrição corresponde a Escoamento turbulento: movimento caótico e tridimensional com mistura e flutuações de velocidade."
 
-  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g08
+  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g10
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-regime-laminar-e-turbulento]
     statement: "Escoamento turbulento: movimento perfeitamente ordenado em camadas."
     answer: false
     explanation: "Incorreto. Escoamento turbulento: movimento caótico e tridimensional com mistura e flutuações de velocidade. A formulação \"movimento perfeitamente ordenado em camadas\" é um erro comum."
-
-  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-regime-laminar-e-turbulento]
-    statement: "Em relação a Transição de regime, qual afirmação está correta?"
-    options:
-      - { id: a, text: "mudança de laminar para turbulento quando o número de Reynolds cresce" }
-      - { id: b, text: "mudança que ocorre apenas quando a temperatura muda" }
-      - { id: c, text: "movimento caótico e tridimensional com mistura e flutuações de velocidade" }
-      - { id: d, text: "movimento ordenado em camadas paralelas sem mistura macroscópica" }
-    answer: a
-    explanation: "Transição de regime: mudança de laminar para turbulento quando o número de Reynolds cresce."
-
-  - id: fis-mecanica-dos-fluidos-regime-laminar-e-turbulento-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-regime-laminar-e-turbulento]
-    statement: "Transição de regime: mudança de laminar para turbulento quando o número de Reynolds cresce."
-    answer: true
-    explanation: "Correto. Transição de regime: mudança de laminar para turbulento quando o número de Reynolds cresce."
 
   - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g01
     type: numeric
@@ -757,19 +767,42 @@ questions:
     explanation: "$Re = \\frac{v D}{\\nu} = \\frac{2 \\cdot 4}{1} = 8$."
 
   - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-numero-de-reynolds]
+    statement: "Se o diâmetro característico fosse o dobro ($D = 8$ m), mantendo $v = 2$ m/s e $\\nu = 1$ m²/s, qual seria o novo número de Reynolds? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "$Re' = \\frac{v \\cdot 8}{\\nu} = 2 \\cdot \\frac{2 \\cdot 4}{1} = 16$."
+
+  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-numero-de-reynolds]
+    statement: "O número de Reynolds mede a razão entre:"
+    options:
+      - { id: a, text: "forças de pressão e gravitacionais" }
+      - { id: b, text: "velocidade e pressão" }
+      - { id: c, text: "energia e entropia" }
+      - { id: d, text: "forças inerciais e forças viscosas" }
+    answer: d
+    explanation: "$Re = \\rho v D/\\mu$ compara o termo convectivo (inércia) ao termo viscoso de Navier–Stokes."
+
+  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-numero-de-reynolds]
     statement: "Em relação a Número de Reynolds, qual afirmação está correta?"
     options:
-      - { id: a, text: "valores baixos indicam escoamento dominado pela viscosidade" }
-      - { id: b, text: "parâmetro adimensional que compara efeitos inerciais e viscosos" }
-      - { id: c, text: "valor típico a partir do qual o escoamento em dutos se torna turbulento" }
-      - { id: d, text: "parâmetro com dimensão de velocidade que mede turbulência diretamente" }
-    answer: b
+      - { id: a, text: "valor típico a partir do qual o escoamento em dutos se torna turbulento" }
+      - { id: b, text: "parâmetro com dimensão de velocidade que mede turbulência diretamente" }
+      - { id: c, text: "valores baixos indicam escoamento dominado pela viscosidade" }
+      - { id: d, text: "parâmetro adimensional que compara efeitos inerciais e viscosos" }
+    answer: d
     explanation: "Número de Reynolds: parâmetro adimensional que compara efeitos inerciais e viscosos."
 
-  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g03
+  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-numero-de-reynolds]
@@ -777,20 +810,20 @@ questions:
     answer: true
     explanation: "Correto. Número de Reynolds: parâmetro adimensional que compara efeitos inerciais e viscosos."
 
-  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g04
+  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-numero-de-reynolds]
     statement: "Qual conceito corresponde à descrição: parâmetro adimensional que compara efeitos inerciais e viscosos?"
     options:
-      - { id: a, text: "Fluido newtoniano" }
+      - { id: a, text: "Número de Reynolds" }
       - { id: b, text: "Interpretação do Reynolds" }
       - { id: c, text: "Reynolds crítico" }
-      - { id: d, text: "Número de Reynolds" }
-    answer: d
+      - { id: d, text: "Fluido newtoniano" }
+    answer: a
     explanation: "A descrição corresponde a Número de Reynolds: parâmetro adimensional que compara efeitos inerciais e viscosos."
 
-  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g05
+  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-numero-de-reynolds]
@@ -798,20 +831,20 @@ questions:
     answer: false
     explanation: "Incorreto. Número de Reynolds: parâmetro adimensional que compara efeitos inerciais e viscosos. A formulação \"parâmetro com dimensão de velocidade que mede turbulência diretamente\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g06
+  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-numero-de-reynolds]
     statement: "Em relação a Interpretação do Reynolds, qual afirmação está correta?"
     options:
-      - { id: a, text: "valores baixos indicam escoamento dominado pela viscosidade" }
-      - { id: b, text: "valores baixos indicam escoamento turbulento" }
-      - { id: c, text: "valor típico a partir do qual o escoamento em dutos se torna turbulento" }
-      - { id: d, text: "parâmetro adimensional que compara efeitos inerciais e viscosos" }
-    answer: a
+      - { id: a, text: "valores baixos indicam escoamento turbulento" }
+      - { id: b, text: "valor típico a partir do qual o escoamento em dutos se torna turbulento" }
+      - { id: c, text: "parâmetro adimensional que compara efeitos inerciais e viscosos" }
+      - { id: d, text: "valores baixos indicam escoamento dominado pela viscosidade" }
+    answer: d
     explanation: "Interpretação do Reynolds: valores baixos indicam escoamento dominado pela viscosidade."
 
-  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g07
+  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-numero-de-reynolds]
@@ -819,39 +852,18 @@ questions:
     answer: true
     explanation: "Correto. Interpretação do Reynolds: valores baixos indicam escoamento dominado pela viscosidade."
 
-  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g08
+  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-numero-de-reynolds]
     statement: "Qual conceito corresponde à descrição: valores baixos indicam escoamento dominado pela viscosidade?"
     options:
-      - { id: a, text: "Número de Reynolds" }
-      - { id: b, text: "Reynolds crítico" }
-      - { id: c, text: "Fluido newtoniano" }
-      - { id: d, text: "Interpretação do Reynolds" }
-    answer: d
-    explanation: "A descrição corresponde a Interpretação do Reynolds: valores baixos indicam escoamento dominado pela viscosidade."
-
-  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-dos-fluidos-numero-de-reynolds]
-    statement: "Interpretação do Reynolds: valores baixos indicam escoamento turbulento."
-    answer: false
-    explanation: "Incorreto. Interpretação do Reynolds: valores baixos indicam escoamento dominado pela viscosidade. A formulação \"valores baixos indicam escoamento turbulento\" é um erro comum."
-
-  - id: fis-mecanica-dos-fluidos-numero-de-reynolds-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-numero-de-reynolds]
-    statement: "Em relação a Reynolds crítico, qual afirmação está correta?"
-    options:
-      - { id: a, text: "parâmetro adimensional que compara efeitos inerciais e viscosos" }
-      - { id: b, text: "valores baixos indicam escoamento dominado pela viscosidade" }
-      - { id: c, text: "valor típico a partir do qual o escoamento em dutos se torna turbulento" }
-      - { id: d, text: "valor exato igual em qualquer geometria e fluido" }
+      - { id: a, text: "Reynolds crítico" }
+      - { id: b, text: "Fluido newtoniano" }
+      - { id: c, text: "Interpretação do Reynolds" }
+      - { id: d, text: "Número de Reynolds" }
     answer: c
-    explanation: "Reynolds crítico: valor típico a partir do qual o escoamento em dutos se torna turbulento."
+    explanation: "A descrição corresponde a Interpretação do Reynolds: valores baixos indicam escoamento dominado pela viscosidade."
 
   - id: fis-mecanica-dos-fluidos-escoamento-potencial-g01
     type: numeric
@@ -864,6 +876,29 @@ questions:
     explanation: "$v_x = \\frac{\\partial \\phi}{\\partial x} = 2x = 10$ m/s."
 
   - id: fis-mecanica-dos-fluidos-escoamento-potencial-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-escoamento-potencial]
+    statement: "Ainda com $\\phi = x^2 - y^2$, calcule $v_x$ em m/s no ponto $x = 10$ m. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 20
+    explanation: "$v_x = 2x = 2 \\cdot 10 = 20$ m/s."
+
+  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-escoamento-potencial]
+    statement: "Em um escoamento potencial, a vorticidade é:"
+    options:
+      - { id: a, text: "igual à divergência da velocidade" }
+      - { id: b, text: "proporcional à velocidade" }
+      - { id: c, text: "nula, pois o campo é irrotacional" }
+      - { id: d, text: "máxima no centro do escoamento" }
+    answer: c
+    explanation: "$\\vec v = \\nabla\\phi$ implica $\\nabla \\times \\vec v = \\nabla \\times \\nabla\\phi = 0$."
+
+  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-escoamento-potencial]
@@ -871,12 +906,12 @@ questions:
     options:
       - { id: a, text: "escoamento em que a vorticidade é máxima" }
       - { id: b, text: "escoamento irrotacional com potencial de velocidade" }
-      - { id: c, text: "incompressibilidade e irrotacionalidade fazem o potencial obedecer à equação de Laplace" }
-      - { id: d, text: "função cujas derivadas dão as componentes do escoamento e cujas linhas são linhas de corrente" }
+      - { id: c, text: "função cujas derivadas dão as componentes do escoamento e cujas linhas são linhas de corrente" }
+      - { id: d, text: "incompressibilidade e irrotacionalidade fazem o potencial obedecer à equação de Laplace" }
     answer: b
     explanation: "Escoamento potencial: escoamento irrotacional com potencial de velocidade."
 
-  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g03
+  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-escoamento-potencial]
@@ -884,20 +919,20 @@ questions:
     answer: true
     explanation: "Correto. Escoamento potencial: escoamento irrotacional com potencial de velocidade."
 
-  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g04
+  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-escoamento-potencial]
     statement: "Qual conceito corresponde à descrição: escoamento irrotacional com potencial de velocidade?"
     options:
-      - { id: a, text: "Função de corrente" }
+      - { id: a, text: "Fluido newtoniano" }
       - { id: b, text: "Escoamento potencial" }
-      - { id: c, text: "Condição de Laplace" }
-      - { id: d, text: "Fluido newtoniano" }
+      - { id: c, text: "Função de corrente" }
+      - { id: d, text: "Condição de Laplace" }
     answer: b
     explanation: "A descrição corresponde a Escoamento potencial: escoamento irrotacional com potencial de velocidade."
 
-  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g05
+  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-escoamento-potencial]
@@ -905,20 +940,20 @@ questions:
     answer: false
     explanation: "Incorreto. Escoamento potencial: escoamento irrotacional com potencial de velocidade. A formulação \"escoamento em que a vorticidade é máxima\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g06
+  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-escoamento-potencial]
     statement: "Em relação a Função de corrente, qual afirmação está correta?"
     options:
       - { id: a, text: "escoamento irrotacional com potencial de velocidade" }
-      - { id: b, text: "função cujas derivadas dão as componentes do escoamento e cujas linhas são linhas de corrente" }
-      - { id: c, text: "potencial escalar cujo gradiente é a vorticidade" }
-      - { id: d, text: "incompressibilidade e irrotacionalidade fazem o potencial obedecer à equação de Laplace" }
-    answer: b
+      - { id: b, text: "potencial escalar cujo gradiente é a vorticidade" }
+      - { id: c, text: "incompressibilidade e irrotacionalidade fazem o potencial obedecer à equação de Laplace" }
+      - { id: d, text: "função cujas derivadas dão as componentes do escoamento e cujas linhas são linhas de corrente" }
+    answer: d
     explanation: "Função de corrente: função cujas derivadas dão as componentes do escoamento e cujas linhas são linhas de corrente."
 
-  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g07
+  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-escoamento-potencial]
@@ -926,39 +961,18 @@ questions:
     answer: true
     explanation: "Correto. Função de corrente: função cujas derivadas dão as componentes do escoamento e cujas linhas são linhas de corrente."
 
-  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g08
+  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-escoamento-potencial]
     statement: "Qual conceito corresponde à descrição: função cujas derivadas dão as componentes do escoamento e cujas linhas são linhas de corrente?"
     options:
-      - { id: a, text: "Fluido newtoniano" }
-      - { id: b, text: "Escoamento potencial" }
-      - { id: c, text: "Condição de Laplace" }
+      - { id: a, text: "Condição de Laplace" }
+      - { id: b, text: "Fluido newtoniano" }
+      - { id: c, text: "Escoamento potencial" }
       - { id: d, text: "Função de corrente" }
     answer: d
     explanation: "A descrição corresponde a Função de corrente: função cujas derivadas dão as componentes do escoamento e cujas linhas são linhas de corrente."
-
-  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-dos-fluidos-escoamento-potencial]
-    statement: "Função de corrente: potencial escalar cujo gradiente é a vorticidade."
-    answer: false
-    explanation: "Incorreto. Função de corrente: função cujas derivadas dão as componentes do escoamento e cujas linhas são linhas de corrente. A formulação \"potencial escalar cujo gradiente é a vorticidade\" é um erro comum."
-
-  - id: fis-mecanica-dos-fluidos-escoamento-potencial-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-escoamento-potencial]
-    statement: "Em relação a Condição de Laplace, qual afirmação está correta?"
-    options:
-      - { id: a, text: "escoamento irrotacional com potencial de velocidade" }
-      - { id: b, text: "função cujas derivadas dão as componentes do escoamento e cujas linhas são linhas de corrente" }
-      - { id: c, text: "o potencial satisfaz a equação de onda em todo escoamento" }
-      - { id: d, text: "incompressibilidade e irrotacionalidade fazem o potencial obedecer à equação de Laplace" }
-    answer: d
-    explanation: "Condição de Laplace: incompressibilidade e irrotacionalidade fazem o potencial obedecer à equação de Laplace."
 
   - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g01
     type: numeric
@@ -971,6 +985,29 @@ questions:
     explanation: "Para $\\vec{v} = \\vec{\\omega} \\times \\vec{r}$ a vorticidade vale $2\\vec{\\omega}$, logo $|\\zeta| = 2 \\cdot 5 = 10$ rad/s."
 
   - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-vorticidade-e-circulacao]
+    statement: "Para o mesmo fluido ($\\omega = 5$ rad/s), calcule a circulação $\\Gamma$ ao longo de um contorno quadrado de área $A = 25$ m² contido no escoamento, em m²/s. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 250
+    explanation: "$\\Gamma = \\int \\vec\\zeta \\cdot d\\vec S = |\\zeta| A = 10 \\cdot 25 = 250$ m²/s."
+
+  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-vorticidade-e-circulacao]
+    statement: "Pelo teorema de Kelvin, em fluido ideal barotrópico a circulação ao longo de um contorno material:"
+    options:
+      - { id: a, text: "se conserva ao longo do tempo" }
+      - { id: b, text: "só se conserva na presença de atrito" }
+      - { id: c, text: "cresce sempre com o tempo" }
+      - { id: d, text: "é sempre nula" }
+    answer: a
+    explanation: "Sem difusão viscosa nem gradientes de densidade cruzados com pressão, $d\\Gamma/dt = 0$."
+
+  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-vorticidade-e-circulacao]
@@ -983,7 +1020,7 @@ questions:
     answer: d
     explanation: "Vorticidade: rotacional do campo de velocidade."
 
-  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g03
+  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-vorticidade-e-circulacao]
@@ -991,20 +1028,20 @@ questions:
     answer: true
     explanation: "Correto. Vorticidade: rotacional do campo de velocidade."
 
-  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g04
+  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-vorticidade-e-circulacao]
     statement: "Qual conceito corresponde à descrição: rotacional do campo de velocidade?"
     options:
-      - { id: a, text: "Teorema de Stokes" }
-      - { id: b, text: "Circulação" }
+      - { id: a, text: "Vorticidade" }
+      - { id: b, text: "Teorema de Stokes" }
       - { id: c, text: "Teorema de Kelvin" }
-      - { id: d, text: "Vorticidade" }
-    answer: d
+      - { id: d, text: "Circulação" }
+    answer: a
     explanation: "A descrição corresponde a Vorticidade: rotacional do campo de velocidade."
 
-  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g05
+  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-vorticidade-e-circulacao]
@@ -1012,20 +1049,20 @@ questions:
     answer: false
     explanation: "Incorreto. Vorticidade: rotacional do campo de velocidade. A formulação \"divergência do campo de velocidade\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g06
+  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-vorticidade-e-circulacao]
     statement: "Em relação a Circulação, qual afirmação está correta?"
     options:
-      - { id: a, text: "integral de linha da velocidade ao longo de um contorno fechado" }
+      - { id: a, text: "fluxo de massa através de uma superfície fechada" }
       - { id: b, text: "circulação igual ao fluxo da vorticidade através da superfície delimitada" }
       - { id: c, text: "a circulação ao longo de um contorno material se conserva em fluido ideal barotrópico" }
-      - { id: d, text: "fluxo de massa através de uma superfície fechada" }
-    answer: a
+      - { id: d, text: "integral de linha da velocidade ao longo de um contorno fechado" }
+    answer: d
     explanation: "Circulação: integral de linha da velocidade ao longo de um contorno fechado."
 
-  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g07
+  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-vorticidade-e-circulacao]
@@ -1033,54 +1070,64 @@ questions:
     answer: true
     explanation: "Correto. Circulação: integral de linha da velocidade ao longo de um contorno fechado."
 
-  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g08
+  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-vorticidade-e-circulacao]
     statement: "Qual conceito corresponde à descrição: integral de linha da velocidade ao longo de um contorno fechado?"
     options:
-      - { id: a, text: "Vorticidade" }
-      - { id: b, text: "Teorema de Stokes" }
-      - { id: c, text: "Teorema de Kelvin" }
-      - { id: d, text: "Circulação" }
-    answer: d
+      - { id: a, text: "Teorema de Stokes" }
+      - { id: b, text: "Vorticidade" }
+      - { id: c, text: "Circulação" }
+      - { id: d, text: "Teorema de Kelvin" }
+    answer: c
     explanation: "A descrição corresponde a Circulação: integral de linha da velocidade ao longo de um contorno fechado."
 
-  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g09
+  - id: fis-mecanica-dos-fluidos-camada-limite-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-camada-limite]
+    statement: "Uma placa plana está imersa em escoamento com velocidade externa $U = 2$ m/s e viscosidade cinemática $\\nu = 1$ m²/s. Calcule o Reynolds local $Re_x = Ux/\\nu$ em $x = 3$ m. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 6
+    explanation: "$Re_x = \\frac{U x}{\\nu} = \\frac{2 \\cdot 3}{1} = 6$."
+
+  - id: fis-mecanica-dos-fluidos-camada-limite-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-camada-limite]
+    statement: "A separação da camada limite ocorre quando:"
+    options:
+      - { id: a, text: "o gradiente adverso de pressão vence os efeitos inerciais junto à parede" }
+      - { id: b, text: "a viscosidade se anula no fluido" }
+      - { id: c, text: "o número de Reynolds tende a zero" }
+      - { id: d, text: "a velocidade externa é constante" }
+    answer: a
+    explanation: "Com $dp/dx > 0$, o fluido próximo à parede desacelera até reverter, descolando da superfície e formando esteira."
+
+  - id: fis-mecanica-dos-fluidos-camada-limite-g03
     type: true_false
     difficulty: hard
-    skills: [fis-mecanica-dos-fluidos-vorticidade-e-circulacao]
-    statement: "Circulação: fluxo de massa através de uma superfície fechada."
-    answer: false
-    explanation: "Incorreto. Circulação: integral de linha da velocidade ao longo de um contorno fechado. A formulação \"fluxo de massa através de uma superfície fechada\" é um erro comum."
+    skills: [fis-mecanica-dos-fluidos-camada-limite]
+    statement: "Dentro da camada limite o efeito viscoso é relevante e a velocidade vai de zero na parede ao valor externo."
+    answer: true
+    explanation: "É a definição da camada limite: transição da condição de não deslizamento até $U$ em uma espessura $\\delta$."
 
-  - id: fis-mecanica-dos-fluidos-vorticidade-e-circulacao-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-vorticidade-e-circulacao]
-    statement: "Em relação a Teorema de Stokes, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a circulação ao longo de um contorno material se conserva em fluido ideal barotrópico" }
-      - { id: b, text: "circulação igual ao fluxo de massa" }
-      - { id: c, text: "circulação igual ao fluxo da vorticidade através da superfície delimitada" }
-      - { id: d, text: "rotacional do campo de velocidade" }
-    answer: c
-    explanation: "Teorema de Stokes: circulação igual ao fluxo da vorticidade através da superfície delimitada."
-
-  - id: fis-mecanica-dos-fluidos-camada-limite-g01
+  - id: fis-mecanica-dos-fluidos-camada-limite-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-camada-limite]
     statement: "Em relação a Camada limite, qual afirmação está correta?"
     options:
-      - { id: a, text: "região central do escoamento onde a velocidade é máxima" }
-      - { id: b, text: "distância da parede em que a velocidade atinge cerca de 99 por cento da velocidade externa" }
-      - { id: c, text: "região junto à parede onde os efeitos viscosos são relevantes" }
-      - { id: d, text: "descolamento da camada quando o gradiente adverso de pressão supera os efeitos inerciais" }
-    answer: c
+      - { id: a, text: "descolamento da camada quando o gradiente adverso de pressão supera os efeitos inerciais" }
+      - { id: b, text: "região central do escoamento onde a velocidade é máxima" }
+      - { id: c, text: "distância da parede em que a velocidade atinge cerca de 99 por cento da velocidade externa" }
+      - { id: d, text: "região junto à parede onde os efeitos viscosos são relevantes" }
+    answer: d
     explanation: "Camada limite: região junto à parede onde os efeitos viscosos são relevantes."
 
-  - id: fis-mecanica-dos-fluidos-camada-limite-g02
+  - id: fis-mecanica-dos-fluidos-camada-limite-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-camada-limite]
@@ -1088,20 +1135,20 @@ questions:
     answer: true
     explanation: "Correto. Camada limite: região junto à parede onde os efeitos viscosos são relevantes."
 
-  - id: fis-mecanica-dos-fluidos-camada-limite-g03
+  - id: fis-mecanica-dos-fluidos-camada-limite-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-camada-limite]
     statement: "Qual conceito corresponde à descrição: região junto à parede onde os efeitos viscosos são relevantes?"
     options:
-      - { id: a, text: "Separação da camada limite" }
+      - { id: a, text: "Camada limite" }
       - { id: b, text: "Fluido newtoniano" }
       - { id: c, text: "Espessura de camada limite" }
-      - { id: d, text: "Camada limite" }
-    answer: d
+      - { id: d, text: "Separação da camada limite" }
+    answer: a
     explanation: "A descrição corresponde a Camada limite: região junto à parede onde os efeitos viscosos são relevantes."
 
-  - id: fis-mecanica-dos-fluidos-camada-limite-g04
+  - id: fis-mecanica-dos-fluidos-camada-limite-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-camada-limite]
@@ -1109,20 +1156,20 @@ questions:
     answer: false
     explanation: "Incorreto. Camada limite: região junto à parede onde os efeitos viscosos são relevantes. A formulação \"região central do escoamento onde a velocidade é máxima\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-camada-limite-g05
+  - id: fis-mecanica-dos-fluidos-camada-limite-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-camada-limite]
     statement: "Em relação a Espessura de camada limite, qual afirmação está correta?"
     options:
-      - { id: a, text: "distância em que a viscosidade se anula" }
-      - { id: b, text: "região junto à parede onde os efeitos viscosos são relevantes" }
-      - { id: c, text: "distância da parede em que a velocidade atinge cerca de 99 por cento da velocidade externa" }
-      - { id: d, text: "descolamento da camada quando o gradiente adverso de pressão supera os efeitos inerciais" }
-    answer: c
+      - { id: a, text: "descolamento da camada quando o gradiente adverso de pressão supera os efeitos inerciais" }
+      - { id: b, text: "distância em que a viscosidade se anula" }
+      - { id: c, text: "região junto à parede onde os efeitos viscosos são relevantes" }
+      - { id: d, text: "distância da parede em que a velocidade atinge cerca de 99 por cento da velocidade externa" }
+    answer: d
     explanation: "Espessura de camada limite: distância da parede em que a velocidade atinge cerca de 99 por cento da velocidade externa."
 
-  - id: fis-mecanica-dos-fluidos-camada-limite-g06
+  - id: fis-mecanica-dos-fluidos-camada-limite-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-camada-limite]
@@ -1130,47 +1177,18 @@ questions:
     answer: true
     explanation: "Correto. Espessura de camada limite: distância da parede em que a velocidade atinge cerca de 99 por cento da velocidade externa."
 
-  - id: fis-mecanica-dos-fluidos-camada-limite-g07
+  - id: fis-mecanica-dos-fluidos-camada-limite-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-camada-limite]
     statement: "Qual conceito corresponde à descrição: distância da parede em que a velocidade atinge cerca de 99 por cento da velocidade externa?"
     options:
-      - { id: a, text: "Espessura de camada limite" }
-      - { id: b, text: "Camada limite" }
+      - { id: a, text: "Camada limite" }
+      - { id: b, text: "Espessura de camada limite" }
       - { id: c, text: "Fluido newtoniano" }
       - { id: d, text: "Separação da camada limite" }
-    answer: a
+    answer: b
     explanation: "A descrição corresponde a Espessura de camada limite: distância da parede em que a velocidade atinge cerca de 99 por cento da velocidade externa."
-
-  - id: fis-mecanica-dos-fluidos-camada-limite-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-dos-fluidos-camada-limite]
-    statement: "Espessura de camada limite: distância em que a viscosidade se anula."
-    answer: false
-    explanation: "Incorreto. Espessura de camada limite: distância da parede em que a velocidade atinge cerca de 99 por cento da velocidade externa. A formulação \"distância em que a viscosidade se anula\" é um erro comum."
-
-  - id: fis-mecanica-dos-fluidos-camada-limite-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-camada-limite]
-    statement: "Em relação a Separação da camada limite, qual afirmação está correta?"
-    options:
-      - { id: a, text: "aumento da velocidade junto à parede por efeito viscoso" }
-      - { id: b, text: "distância da parede em que a velocidade atinge cerca de 99 por cento da velocidade externa" }
-      - { id: c, text: "região junto à parede onde os efeitos viscosos são relevantes" }
-      - { id: d, text: "descolamento da camada quando o gradiente adverso de pressão supera os efeitos inerciais" }
-    answer: d
-    explanation: "Separação da camada limite: descolamento da camada quando o gradiente adverso de pressão supera os efeitos inerciais."
-
-  - id: fis-mecanica-dos-fluidos-camada-limite-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-camada-limite]
-    statement: "Separação da camada limite: descolamento da camada quando o gradiente adverso de pressão supera os efeitos inerciais."
-    answer: true
-    explanation: "Correto. Separação da camada limite: descolamento da camada quando o gradiente adverso de pressão supera os efeitos inerciais."
 
   - id: fis-mecanica-dos-fluidos-perda-de-carga-g01
     type: numeric
@@ -1183,19 +1201,42 @@ questions:
     explanation: "$h_f = f \\frac{L}{D} \\frac{v^2}{2g} = 0{,}02 \\cdot 400 \\cdot \\frac{9}{20} = 3,6$ m."
 
   - id: fis-mecanica-dos-fluidos-perda-de-carga-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-perda-de-carga]
+    statement: "Para o mesmo duto, se o fator de atrito dobrasse ($f = 0{,}04$), mantendo $L/D = 400$ e $v = 3$ m/s, qual seria a perda de carga em metros? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 7,2
+    explanation: "$h_f$ é proporcional a $f$: $2 \\cdot 3,6 = 7,2$ m."
+
+  - id: fis-mecanica-dos-fluidos-perda-de-carga-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-perda-de-carga]
+    statement: "Na equação de Darcy–Weisbach, a perda de carga $h_f$ é proporcional a:"
+    options:
+      - { id: a, text: "$(L/D)$ e ao quadrado da velocidade" }
+      - { id: b, text: "à raiz quadrada da velocidade" }
+      - { id: c, text: "apenas à viscosidade do fluido" }
+      - { id: d, text: "à pressão atmosférica local" }
+    answer: a
+    explanation: "$h_f = f \\frac{L}{D}\\frac{v^2}{2g}$: proporcional ao comprimento relativo e a $v^2$ (para $f$ constante)."
+
+  - id: fis-mecanica-dos-fluidos-perda-de-carga-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-perda-de-carga]
     statement: "Em relação a Perda de carga, qual afirmação está correta?"
     options:
-      - { id: a, text: "coeficiente adimensional que depende do Reynolds e da rugosidade relativa" }
-      - { id: b, text: "queda de pressão ao longo de um duto devida a atrito e acessórios" }
-      - { id: c, text: "perda de carga proporcional ao quadrado da velocidade e ao comprimento" }
-      - { id: d, text: "ganho de pressão produzido pelo atrito" }
-    answer: b
+      - { id: a, text: "queda de pressão ao longo de um duto devida a atrito e acessórios" }
+      - { id: b, text: "perda de carga proporcional ao quadrado da velocidade e ao comprimento" }
+      - { id: c, text: "ganho de pressão produzido pelo atrito" }
+      - { id: d, text: "coeficiente adimensional que depende do Reynolds e da rugosidade relativa" }
+    answer: a
     explanation: "Perda de carga: queda de pressão ao longo de um duto devida a atrito e acessórios."
 
-  - id: fis-mecanica-dos-fluidos-perda-de-carga-g03
+  - id: fis-mecanica-dos-fluidos-perda-de-carga-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-perda-de-carga]
@@ -1203,20 +1244,20 @@ questions:
     answer: true
     explanation: "Correto. Perda de carga: queda de pressão ao longo de um duto devida a atrito e acessórios."
 
-  - id: fis-mecanica-dos-fluidos-perda-de-carga-g04
+  - id: fis-mecanica-dos-fluidos-perda-de-carga-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-perda-de-carga]
     statement: "Qual conceito corresponde à descrição: queda de pressão ao longo de um duto devida a atrito e acessórios?"
     options:
       - { id: a, text: "Perda de carga" }
-      - { id: b, text: "Fluido newtoniano" }
-      - { id: c, text: "Fator de atrito" }
-      - { id: d, text: "Equação de Darcy–Weisbach" }
+      - { id: b, text: "Equação de Darcy–Weisbach" }
+      - { id: c, text: "Fluido newtoniano" }
+      - { id: d, text: "Fator de atrito" }
     answer: a
     explanation: "A descrição corresponde a Perda de carga: queda de pressão ao longo de um duto devida a atrito e acessórios."
 
-  - id: fis-mecanica-dos-fluidos-perda-de-carga-g05
+  - id: fis-mecanica-dos-fluidos-perda-de-carga-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-perda-de-carga]
@@ -1224,20 +1265,20 @@ questions:
     answer: false
     explanation: "Incorreto. Perda de carga: queda de pressão ao longo de um duto devida a atrito e acessórios. A formulação \"ganho de pressão produzido pelo atrito\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-perda-de-carga-g06
+  - id: fis-mecanica-dos-fluidos-perda-de-carga-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-perda-de-carga]
     statement: "Em relação a Fator de atrito, qual afirmação está correta?"
     options:
-      - { id: a, text: "coeficiente adimensional que depende do Reynolds e da rugosidade relativa" }
+      - { id: a, text: "queda de pressão ao longo de um duto devida a atrito e acessórios" }
       - { id: b, text: "perda de carga proporcional ao quadrado da velocidade e ao comprimento" }
-      - { id: c, text: "queda de pressão ao longo de um duto devida a atrito e acessórios" }
+      - { id: c, text: "coeficiente adimensional que depende do Reynolds e da rugosidade relativa" }
       - { id: d, text: "viscosidade dinâmica do fluido" }
-    answer: a
+    answer: c
     explanation: "Fator de atrito: coeficiente adimensional que depende do Reynolds e da rugosidade relativa."
 
-  - id: fis-mecanica-dos-fluidos-perda-de-carga-g07
+  - id: fis-mecanica-dos-fluidos-perda-de-carga-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-perda-de-carga]
@@ -1245,39 +1286,18 @@ questions:
     answer: true
     explanation: "Correto. Fator de atrito: coeficiente adimensional que depende do Reynolds e da rugosidade relativa."
 
-  - id: fis-mecanica-dos-fluidos-perda-de-carga-g08
+  - id: fis-mecanica-dos-fluidos-perda-de-carga-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-perda-de-carga]
     statement: "Qual conceito corresponde à descrição: coeficiente adimensional que depende do Reynolds e da rugosidade relativa?"
     options:
       - { id: a, text: "Fluido newtoniano" }
-      - { id: b, text: "Equação de Darcy–Weisbach" }
-      - { id: c, text: "Fator de atrito" }
-      - { id: d, text: "Perda de carga" }
-    answer: c
-    explanation: "A descrição corresponde a Fator de atrito: coeficiente adimensional que depende do Reynolds e da rugosidade relativa."
-
-  - id: fis-mecanica-dos-fluidos-perda-de-carga-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-dos-fluidos-perda-de-carga]
-    statement: "Fator de atrito: viscosidade dinâmica do fluido."
-    answer: false
-    explanation: "Incorreto. Fator de atrito: coeficiente adimensional que depende do Reynolds e da rugosidade relativa. A formulação \"viscosidade dinâmica do fluido\" é um erro comum."
-
-  - id: fis-mecanica-dos-fluidos-perda-de-carga-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-perda-de-carga]
-    statement: "Em relação a Equação de Darcy–Weisbach, qual afirmação está correta?"
-    options:
-      - { id: a, text: "coeficiente adimensional que depende do Reynolds e da rugosidade relativa" }
-      - { id: b, text: "perda de carga proporcional à pressão atmosférica" }
-      - { id: c, text: "queda de pressão ao longo de um duto devida a atrito e acessórios" }
-      - { id: d, text: "perda de carga proporcional ao quadrado da velocidade e ao comprimento" }
+      - { id: b, text: "Perda de carga" }
+      - { id: c, text: "Equação de Darcy–Weisbach" }
+      - { id: d, text: "Fator de atrito" }
     answer: d
-    explanation: "Equação de Darcy–Weisbach: perda de carga proporcional ao quadrado da velocidade e ao comprimento."
+    explanation: "A descrição corresponde a Fator de atrito: coeficiente adimensional que depende do Reynolds e da rugosidade relativa."
 
   - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g01
     type: numeric
@@ -1290,19 +1310,42 @@ questions:
     explanation: "$\\Delta p = \\frac{2\\gamma}{R} = \\frac{2 \\cdot 5}{2} = 5$ Pa."
 
   - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade]
+    statement: "Uma película líquida de tensão superficial $\\gamma = 5$ N/m aumenta sua área em $\\Delta A = 2$ m². Calcule a energia superficial $W = \\gamma \\Delta A$ em joules. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10
+    explanation: "$W = \\gamma \\Delta A = 5 \\cdot 2 = 10$ J."
+
+  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade]
+    statement: "A tensão superficial tem dimensão de:"
+    options:
+      - { id: a, text: "massa por unidade de tempo" }
+      - { id: b, text: "pressão por unidade de volume" }
+      - { id: c, text: "aceleração por unidade de comprimento" }
+      - { id: d, text: "força por unidade de comprimento (ou energia por área)" }
+    answer: d
+    explanation: "N/m e J/m² são equivalentes: a tensão é a energia necessária para criar nova área de interface."
+
+  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade]
     statement: "Em relação a Tensão superficial, qual afirmação está correta?"
     options:
-      - { id: a, text: "a diferença de pressão através da interface é proporcional à tensão superficial e inversa ao raio" }
+      - { id: a, text: "pressão interna do líquido multiplicada pela área" }
       - { id: b, text: "energia por unidade de área ou força por unidade de comprimento na interface líquido-gás" }
-      - { id: c, text: "ascensão ou depressão de líquido em tubos estreitos por efeito da tensão superficial" }
-      - { id: d, text: "pressão interna do líquido multiplicada pela área" }
+      - { id: c, text: "a diferença de pressão através da interface é proporcional à tensão superficial e inversa ao raio" }
+      - { id: d, text: "ascensão ou depressão de líquido em tubos estreitos por efeito da tensão superficial" }
     answer: b
     explanation: "Tensão superficial: energia por unidade de área ou força por unidade de comprimento na interface líquido-gás."
 
-  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g03
+  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade]
@@ -1310,20 +1353,20 @@ questions:
     answer: true
     explanation: "Correto. Tensão superficial: energia por unidade de área ou força por unidade de comprimento na interface líquido-gás."
 
-  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g04
+  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade]
     statement: "Qual conceito corresponde à descrição: energia por unidade de área ou força por unidade de comprimento na interface líquido-gás?"
     options:
       - { id: a, text: "Capilaridade" }
-      - { id: b, text: "Tensão superficial" }
-      - { id: c, text: "Fluido newtoniano" }
-      - { id: d, text: "Lei de Laplace para bolhas" }
-    answer: b
+      - { id: b, text: "Lei de Laplace para bolhas" }
+      - { id: c, text: "Tensão superficial" }
+      - { id: d, text: "Fluido newtoniano" }
+    answer: c
     explanation: "A descrição corresponde a Tensão superficial: energia por unidade de área ou força por unidade de comprimento na interface líquido-gás."
 
-  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g05
+  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade]
@@ -1331,20 +1374,20 @@ questions:
     answer: false
     explanation: "Incorreto. Tensão superficial: energia por unidade de área ou força por unidade de comprimento na interface líquido-gás. A formulação \"pressão interna do líquido multiplicada pela área\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g06
+  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade]
     statement: "Em relação a Capilaridade, qual afirmação está correta?"
     options:
-      - { id: a, text: "aumento da viscosidade em tubos muito finos" }
+      - { id: a, text: "ascensão ou depressão de líquido em tubos estreitos por efeito da tensão superficial" }
       - { id: b, text: "a diferença de pressão através da interface é proporcional à tensão superficial e inversa ao raio" }
-      - { id: c, text: "ascensão ou depressão de líquido em tubos estreitos por efeito da tensão superficial" }
+      - { id: c, text: "aumento da viscosidade em tubos muito finos" }
       - { id: d, text: "energia por unidade de área ou força por unidade de comprimento na interface líquido-gás" }
-    answer: c
+    answer: a
     explanation: "Capilaridade: ascensão ou depressão de líquido em tubos estreitos por efeito da tensão superficial."
 
-  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g07
+  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade]
@@ -1352,39 +1395,18 @@ questions:
     answer: true
     explanation: "Correto. Capilaridade: ascensão ou depressão de líquido em tubos estreitos por efeito da tensão superficial."
 
-  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g08
+  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade]
     statement: "Qual conceito corresponde à descrição: ascensão ou depressão de líquido em tubos estreitos por efeito da tensão superficial?"
     options:
-      - { id: a, text: "Capilaridade" }
-      - { id: b, text: "Lei de Laplace para bolhas" }
-      - { id: c, text: "Tensão superficial" }
-      - { id: d, text: "Fluido newtoniano" }
-    answer: a
-    explanation: "A descrição corresponde a Capilaridade: ascensão ou depressão de líquido em tubos estreitos por efeito da tensão superficial."
-
-  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade]
-    statement: "Capilaridade: aumento da viscosidade em tubos muito finos."
-    answer: false
-    explanation: "Incorreto. Capilaridade: ascensão ou depressão de líquido em tubos estreitos por efeito da tensão superficial. A formulação \"aumento da viscosidade em tubos muito finos\" é um erro comum."
-
-  - id: fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-tensao-superficial-e-capilaridade]
-    statement: "Em relação a Lei de Laplace para bolhas, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a pressão dentro da bolha é menor que fora para bolhas em equilíbrio" }
-      - { id: b, text: "a diferença de pressão através da interface é proporcional à tensão superficial e inversa ao raio" }
-      - { id: c, text: "ascensão ou depressão de líquido em tubos estreitos por efeito da tensão superficial" }
-      - { id: d, text: "energia por unidade de área ou força por unidade de comprimento na interface líquido-gás" }
+      - { id: a, text: "Tensão superficial" }
+      - { id: b, text: "Capilaridade" }
+      - { id: c, text: "Fluido newtoniano" }
+      - { id: d, text: "Lei de Laplace para bolhas" }
     answer: b
-    explanation: "Lei de Laplace para bolhas: a diferença de pressão através da interface é proporcional à tensão superficial e inversa ao raio."
+    explanation: "A descrição corresponde a Capilaridade: ascensão ou depressão de líquido em tubos estreitos por efeito da tensão superficial."
 
   - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g01
     type: numeric
@@ -1397,19 +1419,42 @@ questions:
     explanation: "$M = \\frac{v}{c} = \\frac{170}{340} = 0,5$."
 
   - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-escoamento-compressivel]
+    statement: "Se o avião voasse a Mach 3, com velocidade do som $c = 340$ m/s, qual seria sua velocidade em m/s? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1020
+    explanation: "$v = M c = 3 \\cdot 340 = 1020$ m/s."
+
+  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-escoamento-compressivel]
+    statement: "Uma onda de choque se forma quando:"
+    options:
+      - { id: a, text: "a velocidade do som se torna infinita" }
+      - { id: b, text: "o escoamento é subsônico e lento" }
+      - { id: c, text: "a massa específica do fluido é constante" }
+      - { id: d, text: "o escoamento é supersônico e há descontinuidade de pressão e temperatura" }
+    answer: d
+    explanation: "Perturbações não conseguem se propagar a montante em $M > 1$; elas se acumulam numa descontinuidade (choque)."
+
+  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-escoamento-compressivel]
     statement: "Em relação a Número de Mach, qual afirmação está correta?"
     options:
-      - { id: a, text: "Mach menor que 1, em que perturbações podem se propagar a montante" }
-      - { id: b, text: "descontinuidade em que pressão e temperatura aumentam e a velocidade supersônica diminui" }
+      - { id: a, text: "razão entre a velocidade do escoamento e a velocidade do som local" }
+      - { id: b, text: "Mach menor que 1, em que perturbações podem se propagar a montante" }
       - { id: c, text: "razão entre pressão e massa específica do fluido" }
-      - { id: d, text: "razão entre a velocidade do escoamento e a velocidade do som local" }
-    answer: d
+      - { id: d, text: "descontinuidade em que pressão e temperatura aumentam e a velocidade supersônica diminui" }
+    answer: a
     explanation: "Número de Mach: razão entre a velocidade do escoamento e a velocidade do som local."
 
-  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g03
+  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-escoamento-compressivel]
@@ -1417,20 +1462,20 @@ questions:
     answer: true
     explanation: "Correto. Número de Mach: razão entre a velocidade do escoamento e a velocidade do som local."
 
-  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g04
+  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-escoamento-compressivel]
     statement: "Qual conceito corresponde à descrição: razão entre a velocidade do escoamento e a velocidade do som local?"
     options:
-      - { id: a, text: "Número de Mach" }
-      - { id: b, text: "Onda de choque" }
-      - { id: c, text: "Escoamento subsônico" }
-      - { id: d, text: "Fluido newtoniano" }
-    answer: a
+      - { id: a, text: "Onda de choque" }
+      - { id: b, text: "Escoamento subsônico" }
+      - { id: c, text: "Fluido newtoniano" }
+      - { id: d, text: "Número de Mach" }
+    answer: d
     explanation: "A descrição corresponde a Número de Mach: razão entre a velocidade do escoamento e a velocidade do som local."
 
-  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g05
+  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-escoamento-compressivel]
@@ -1438,7 +1483,7 @@ questions:
     answer: false
     explanation: "Incorreto. Número de Mach: razão entre a velocidade do escoamento e a velocidade do som local. A formulação \"razão entre pressão e massa específica do fluido\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g06
+  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-escoamento-compressivel]
@@ -1446,12 +1491,12 @@ questions:
     options:
       - { id: a, text: "descontinuidade em que pressão e temperatura aumentam e a velocidade supersônica diminui" }
       - { id: b, text: "Mach maior que 1, com ondas de choque obrigatórias" }
-      - { id: c, text: "razão entre a velocidade do escoamento e a velocidade do som local" }
-      - { id: d, text: "Mach menor que 1, em que perturbações podem se propagar a montante" }
-    answer: d
+      - { id: c, text: "Mach menor que 1, em que perturbações podem se propagar a montante" }
+      - { id: d, text: "razão entre a velocidade do escoamento e a velocidade do som local" }
+    answer: c
     explanation: "Escoamento subsônico: Mach menor que 1, em que perturbações podem se propagar a montante."
 
-  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g07
+  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-escoamento-compressivel]
@@ -1459,39 +1504,18 @@ questions:
     answer: true
     explanation: "Correto. Escoamento subsônico: Mach menor que 1, em que perturbações podem se propagar a montante."
 
-  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g08
+  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-escoamento-compressivel]
     statement: "Qual conceito corresponde à descrição: Mach menor que 1, em que perturbações podem se propagar a montante?"
     options:
       - { id: a, text: "Onda de choque" }
-      - { id: b, text: "Número de Mach" }
-      - { id: c, text: "Escoamento subsônico" }
-      - { id: d, text: "Fluido newtoniano" }
-    answer: c
-    explanation: "A descrição corresponde a Escoamento subsônico: Mach menor que 1, em que perturbações podem se propagar a montante."
-
-  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-dos-fluidos-escoamento-compressivel]
-    statement: "Escoamento subsônico: Mach maior que 1, com ondas de choque obrigatórias."
-    answer: false
-    explanation: "Incorreto. Escoamento subsônico: Mach menor que 1, em que perturbações podem se propagar a montante. A formulação \"Mach maior que 1, com ondas de choque obrigatórias\" é um erro comum."
-
-  - id: fis-mecanica-dos-fluidos-escoamento-compressivel-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-escoamento-compressivel]
-    statement: "Em relação a Onda de choque, qual afirmação está correta?"
-    options:
-      - { id: a, text: "razão entre a velocidade do escoamento e a velocidade do som local" }
-      - { id: b, text: "Mach menor que 1, em que perturbações podem se propagar a montante" }
-      - { id: c, text: "região onde a velocidade do som se torna infinita" }
-      - { id: d, text: "descontinuidade em que pressão e temperatura aumentam e a velocidade supersônica diminui" }
+      - { id: b, text: "Fluido newtoniano" }
+      - { id: c, text: "Número de Mach" }
+      - { id: d, text: "Escoamento subsônico" }
     answer: d
-    explanation: "Onda de choque: descontinuidade em que pressão e temperatura aumentam e a velocidade supersônica diminui."
+    explanation: "A descrição corresponde a Escoamento subsônico: Mach menor que 1, em que perturbações podem se propagar a montante."
 
   - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g01
     type: numeric
@@ -1504,6 +1528,29 @@ questions:
     explanation: "$v = \\sqrt{\\frac{2\\Delta p}{\\rho}} = \\sqrt{\\frac{2 \\cdot 8000}{1000}} = 4$ m/s."
 
   - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-medidores-e-instrumentacao]
+    statement: "Se a pressão diferencial quadruplicasse ($\\Delta p = 32000$ Pa), mantendo $\\rho = 1000$ kg/m³, qual seria a nova velocidade em m/s? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "$v = \\sqrt{\\frac{2 \\cdot 32000}{1000}} = 2\\sqrt{\\frac{2 \\cdot 8000}{1000}} = 8$ m/s."
+
+  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-dos-fluidos-medidores-e-instrumentacao]
+    statement: "Um tubo de Pitot mede diretamente:"
+    options:
+      - { id: a, text: "a vazão em massa sem usar pressão" }
+      - { id: b, text: "a pressão de estagnação, da qual se obtém a velocidade" }
+      - { id: c, text: "a viscosidade do fluido" }
+      - { id: d, text: "a tensão superficial da interface" }
+    answer: b
+    explanation: "A pressão de estagnação $p_0 = p + \\frac{1}{2}\\rho v^2$ permite obter $v = \\sqrt{2(p_0 - p)/\\rho}$."
+
+  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-medidores-e-instrumentacao]
@@ -1511,12 +1558,12 @@ questions:
     options:
       - { id: a, text: "mede a pressão de estagnação para determinar a velocidade local" }
       - { id: b, text: "estreitamento que gera diferença de pressão proporcional à vazão" }
-      - { id: c, text: "mede diretamente a vazão em massa sem usar pressão" }
-      - { id: d, text: "medidor de área variável em que a altura do flutuador indica a vazão" }
+      - { id: c, text: "medidor de área variável em que a altura do flutuador indica a vazão" }
+      - { id: d, text: "mede diretamente a vazão em massa sem usar pressão" }
     answer: a
     explanation: "Tubo de Pitot: mede a pressão de estagnação para determinar a velocidade local."
 
-  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g03
+  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-medidores-e-instrumentacao]
@@ -1524,7 +1571,7 @@ questions:
     answer: true
     explanation: "Correto. Tubo de Pitot: mede a pressão de estagnação para determinar a velocidade local."
 
-  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g04
+  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-medidores-e-instrumentacao]
@@ -1537,7 +1584,7 @@ questions:
     answer: a
     explanation: "A descrição corresponde a Tubo de Pitot: mede a pressão de estagnação para determinar a velocidade local."
 
-  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g05
+  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-medidores-e-instrumentacao]
@@ -1545,20 +1592,20 @@ questions:
     answer: false
     explanation: "Incorreto. Tubo de Pitot: mede a pressão de estagnação para determinar a velocidade local. A formulação \"mede diretamente a vazão em massa sem usar pressão\" é um erro comum."
 
-  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g06
+  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-medidores-e-instrumentacao]
     statement: "Em relação a Tubo de Venturi, qual afirmação está correta?"
     options:
       - { id: a, text: "estreitamento que gera diferença de pressão proporcional à vazão" }
-      - { id: b, text: "medidor de área variável em que a altura do flutuador indica a vazão" }
-      - { id: c, text: "mede a pressão de estagnação para determinar a velocidade local" }
-      - { id: d, text: "dispositivo que mede a viscosidade do fluido" }
+      - { id: b, text: "mede a pressão de estagnação para determinar a velocidade local" }
+      - { id: c, text: "dispositivo que mede a viscosidade do fluido" }
+      - { id: d, text: "medidor de área variável em que a altura do flutuador indica a vazão" }
     answer: a
     explanation: "Tubo de Venturi: estreitamento que gera diferença de pressão proporcional à vazão."
 
-  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g07
+  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-dos-fluidos-medidores-e-instrumentacao]
@@ -1566,7 +1613,7 @@ questions:
     answer: true
     explanation: "Correto. Tubo de Venturi: estreitamento que gera diferença de pressão proporcional à vazão."
 
-  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g08
+  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-dos-fluidos-medidores-e-instrumentacao]
@@ -1578,24 +1625,3 @@ questions:
       - { id: d, text: "Rotâmetro" }
     answer: a
     explanation: "A descrição corresponde a Tubo de Venturi: estreitamento que gera diferença de pressão proporcional à vazão."
-
-  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-dos-fluidos-medidores-e-instrumentacao]
-    statement: "Tubo de Venturi: dispositivo que mede a viscosidade do fluido."
-    answer: false
-    explanation: "Incorreto. Tubo de Venturi: estreitamento que gera diferença de pressão proporcional à vazão. A formulação \"dispositivo que mede a viscosidade do fluido\" é um erro comum."
-
-  - id: fis-mecanica-dos-fluidos-medidores-e-instrumentacao-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-dos-fluidos-medidores-e-instrumentacao]
-    statement: "Em relação a Rotâmetro, qual afirmação está correta?"
-    options:
-      - { id: a, text: "medidor de área variável em que a altura do flutuador indica a vazão" }
-      - { id: b, text: "estreitamento que gera diferença de pressão proporcional à vazão" }
-      - { id: c, text: "manômetro que mede apenas a pressão estática" }
-      - { id: d, text: "mede a pressão de estagnação para determinar a velocidade local" }
-    answer: a
-    explanation: "Rotâmetro: medidor de área variável em que a altura do flutuador indica a vazão."

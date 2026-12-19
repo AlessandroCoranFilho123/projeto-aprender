@@ -5,7 +5,7 @@ const S = (id, name, description, order, prerequisites, concepts, extra = {}) =>
 
 const P = 'qui-quimica-organica-avancada';
 
-export default {
+const spec = {
   discipline: 'chemistry',
   subject: 'quimica-organica-avancada',
   orderIndex: 24,
@@ -20,14 +20,14 @@ export default {
       'Relacionar hibridização, ressonância e polaridade à estrutura das moléculas.',
       201, [], [
         ['Hibridização', 'mistura de orbitais atômicos que gera orbitais equivalentes com geometria definida, como sp3 tetraédrica', 'arranjo em que os orbitais permanecem puros e a geometria fica indefinida'],
-        ['Ressonância', 'delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes', 'equilíbrio rápido entre duas moléculas distintas que se interconvertem'],
+        ['Ressonância de Lewis', 'delocalização de elétrons pi descrita pela superposição de estruturas de Lewis equivalentes', 'equilíbrio rápido entre duas moléculas distintas que se interconvertem'],
         ['Eletronegatividade', 'tendência de um átomo em atrair elétrons de uma ligação', 'energia liberada ao ganhar um elétron isolado'],
         ['Polarizabilidade', 'facilidade com que a nuvem eletrônica se distorce sob um campo elétrico externo', 'capacidade de doar um próton a uma base'],
       ]),
     S(`${P}-acidez-basicidade`, 'Acidez e basicidade orgânica',
       'Comparar forças de ácidos e bases orgânicos por efeitos estruturais.',
       211, [`${P}-estrutura-e-ligacao`], [
-        ['pKa', 'logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte', 'pH da solução saturada do composto'],
+        ['pKa de ácidos orgânicos', 'logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte', 'pH da solução saturada do composto'],
         ['Efeito indutivo', 'deslocamento de densidade eletrônica pela eletronegatividade dos grupos vizinhos', 'transferência de elétrons pi por conjugação entre orbitais'],
         ['Efeito de ressonância na acidez', 'estabilização da base conjugada por delocalização que aumenta a acidez', 'aumento da acidez apenas pela maior massa molar do ácido'],
         ['Basicidade de aminas', 'disponibilidade do par de elétrons do nitrogênio, reduzida pela conjugação com anel aromático', 'aumento da basicidade pela retirada de elétrons do nitrogênio'],
@@ -146,15 +146,15 @@ export default {
       'Descrever reações radicalares e processos fotoinduzidos.',
       421, [`${P}-periciclicas`], [
         ['Radical livre', 'espécie com elétron desemparelhado que reage em cadeia', 'espécie estável com todos os elétrons emparelhados'],
-        ['Iniciação radicalar', 'formação de radicais por quebra homolítica ou transferência de elétron', 'etapa em que dois radicais se combinam formando ligação'],
+        ['Iniciação de radicais', 'formação de radicais por quebra homolítica ou transferência de elétron', 'etapa em que dois radicais se combinam formando ligação'],
         ['Fotocatalisador', 'espécie que absorve luz e transfere energia ou elétron ao substrato', 'filtro que bloqueia a luz sem participar da reação'],
         ['Transferência de elétron fotoinduzida', 'processo em que o catalisador excitado oxida ou reduz o substrato', 'quebra térmica de ligação sem envolvimento de luz'],
       ]),
     S(`${P}-determinacao-estrutural`, 'Determinação estrutural de orgânicos',
       'Combinar espectroscopias para propor estruturas.',
       431, [`${P}-radicais-fotocatalise`], [
-        ['Grau de insaturação', 'índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi', 'número de ligações simples da molécula'],
-        ['Deslocamento químico', 'posição do sinal de RMN dependente do ambiente magnético local', 'altura do pico medida em centímetros no espectro'],
+        ['Grau de insaturação pela fórmula molecular', 'índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi', 'número de ligações simples da molécula, sem contar anéis nem ligações pi'],
+        ['Deslocamento químico em RMN', 'posição do sinal de RMN dependente do ambiente magnético local', 'altura do pico medida em centímetros no espectro'],
         ['Integração em RMN', 'área do sinal proporcional ao número de núcleos equivalentes', 'número de sinais visíveis, independente da área de cada um'],
         ['Íon molecular', 'pico que corresponde à massa da molécula intacta em espectrometria de massa', 'fragmento mais abundante formado após a quebra'],
       ], {
@@ -174,3 +174,337 @@ export default {
       }),
   ],
 };
+
+// Aplicações autorais adicionais por skill (as declaradas acima são preservadas).
+const EXTRA_APPS = {
+  'qui-quimica-organica-avancada-estrutura-e-ligacao': ({ pick }) => {
+    const dc = pick([346, 347]);
+    const dcc = pick([600, 611]);
+    const pi = dcc - dc;
+    return [
+      {
+        type: 'numeric',
+        statement: `A energia média da ligação C–C no etano é ${dc} kJ/mol e a da ligação C=C no eteno é ${dcc} kJ/mol. Qual é a energia aproximada da componente pi da dupla, em kJ/mol?`,
+        value: pi,
+        explanation: `A dupla é uma ligação sigma mais uma pi: E(pi) ≈ E(C=C) − E(C–C) = ${dcc} − ${dc} = ${pi} kJ/mol.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Qual par de estruturas representa formas de ressonância da mesma espécie?',
+        correct: 'as duas estruturas do íon acetato, com a carga negativa em cada oxigênio',
+        wrong: [
+          'as formas ceto e enol da acetona',
+          'os confôrmeros cadeira e barco do cicloexano',
+          'os isômeros cis e trans do 2-buteno',
+        ],
+        explanation: 'Formas de ressonância diferem apenas na distribuição de elétrons pi, com os mesmos átomos e mesma conectividade. Ceto/enol, conformeros e cis/trans envolvem mudança de conectividade, geometria ou posição de átomos.',
+      },
+    ];
+  },
+  'qui-quimica-organica-avancada-acidez-basicidade': ({ pick, decimal }) => {
+    const [m, e] = pick([[1, -4], [1.8, -5], [1, -3]]);
+    const pKa = Math.round(-(e + Math.log10(m)) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Um ácido carboxílico tem Ka = ${decimal(m)} × 10^${e}. Qual é o seu pKa?`,
+        value: pKa,
+        explanation: `pKa = −log Ka = −log(${decimal(m)} × 10^${e}) = ${-e} − log ${decimal(m)} = ${decimal(pKa)}.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Entre o ácido acético e o ácido fluoroacético, qual é o mais forte e por quê?',
+        correct: 'o fluoroacético, porque o flúor retira densidade eletrônica e estabiliza a base conjugada',
+        wrong: [
+          'o acético, porque o grupo metila doa elétrons e estabiliza o ânion',
+          'o acético, porque o flúor torna o próton menos polarizável',
+          'os dois têm a mesma força, pois ambos são carboxílicos',
+        ],
+        explanation: 'O efeito indutivo retirador do flúor estabiliza o carboxilato conjugado, aumentando a acidez; metila é doadora e desestabiliza o ânion.',
+      },
+      {
+        type: 'tf',
+        statement: 'A anilina é mais básica que a metilamina porque o anel aromático doa elétrons ao nitrogênio.',
+        answer: false,
+        explanation: 'É o contrário: o par do nitrogênio da anilina se conjuga com o anel, ficando menos disponível; a metilamina é mais básica, com pKb bastante menor.',
+      },
+    ];
+  },
+  'qui-quimica-organica-avancada-mecanismos-sn1-sn2': () => [
+    {
+      type: 'mc',
+      statement: 'Qual substrato reage mais rapidamente por SN2 com um nucleófilo forte em solvente aprótico?',
+      correct: 'brometo de metila',
+      wrong: [
+        'brometo de terc-butila',
+        'brometo de isopropila',
+        'brometo de neopentila',
+      ],
+      explanation: 'A SN2 depende do ataque pelas costas: quanto menor o impedimento estérico, mais rápida a reação. Metila é o caso menos impedido; terc-butila e neopentila praticamente só reagem por SN1 ou não reagem.',
+    },
+  ],
+  'qui-quimica-organica-avancada-eliminacoes-e1-e2': () => [
+    {
+      type: 'mc',
+      statement: 'Com substrato secundário, qual condição favorece E2 em vez de SN2?',
+      correct: 'base forte e volumosa, como terc-butóxido de potássio',
+      wrong: [
+        'nucleófilo forte e pouco impedido, como iodeto',
+        'solvente prótico muito polar e base fraca',
+        'aquecimento em água neutra',
+      ],
+      explanation: 'Uma base volumosa ataca preferencialmente o hidrogênio beta, desfavorecendo a substituição; bases fortes favorecem a eliminação concertada E2.',
+    },
+    {
+      type: 'tf',
+      statement: 'Na eliminação E1, a velocidade depende apenas da concentração do substrato.',
+      answer: true,
+      explanation: 'A etapa determinante é a ionização do carbocátion, que envolve apenas o substrato; a base entra rapidamente na desprotonação seguinte.',
+    },
+  ],
+  'qui-quimica-organica-avancada-adicao-eletrofilica': () => [
+    {
+      type: 'mc',
+      statement: 'Qual é o produto majoritário da hidratação ácida do propeno?',
+      correct: '2-propanol',
+      wrong: [
+        '1-propanol',
+        'propanal',
+        'acetona',
+      ],
+      explanation: 'A adição segue Markovnikov: o próton gera o carbocátion secundário mais estável e a água ataca esse carbono, dando 2-propanol.',
+    },
+    {
+      type: 'tf',
+      statement: 'A bromação de um alceno em CCl4 ocorre com adição anti, explicada pelo íon bromônio cíclico.',
+      answer: true,
+      explanation: 'O bromônio é atacado pelo brometo no carbono oposto, resultando em estereoquímica anti; a hidrogenação catalítica, por outro lado, é syn.',
+    },
+  ],
+  'qui-quimica-organica-avancada-substituicao-aromatica': () => [
+    {
+      type: 'mc',
+      statement: 'O nitrobenzeno sofre segunda substituição eletrofílica principalmente em qual posição?',
+      correct: 'meta',
+      wrong: [
+        'orto',
+        'para',
+        'nas três posições com igual velocidade',
+      ],
+      explanation: 'O NO2 é retirador por indução e ressonância; os intermediários arenium por ataque orto/para têm carga positiva adjacente ao nitro, sendo menos estáveis. Por isso orienta meta.',
+    },
+    {
+      type: 'tf',
+      statement: 'Halogênios no anel aromático desativam o anel por indução, mas orientam orto/para por ressonância.',
+      answer: true,
+      explanation: 'O halogênio retira elétrons pelo efeito indutivo (desativando), mas doa por ressonância nos intermediários orto/para, que ficam menos desestabilizados que os meta.',
+    },
+  ],
+  'qui-quimica-organica-avancada-adicao-nucleofilica-carbonilo': () => [
+    {
+      type: 'mc',
+      statement: 'Qual carbonilo é mais reativo frente a um nucleófilo forte: formaldeído, acetaldeído ou acetona?',
+      correct: 'formaldeído',
+      wrong: [
+        'acetaldeído',
+        'acetona',
+        'os três reagem com a mesma velocidade',
+      ],
+      explanation: 'Grupos alquila doam elétrons e estabilizam o carbono carbonílico parcialmente positivo, além de impedir o ataque; por isso a reatividade cai de formaldeído para cetona.',
+    },
+    {
+      type: 'tf',
+      statement: 'A adição de amina primária a um aldeído seguida de perda de água produz uma imina.',
+      answer: true,
+      explanation: 'Primeiro forma-se o carbinolamino (hemiaminal), que desidrata no pH ácido adequado, gerando a base de Schiff (imina) C=N.',
+    },
+  ],
+  'qui-quimica-organica-avancada-substituicao-acila': () => [
+    {
+      type: 'mc',
+      statement: 'Qual derivado de ácido carboxílico hidrolisa mais rapidamente em meio básico?',
+      correct: 'cloreto de acila',
+      wrong: [
+        'anidrido acético',
+        'acetato de metila',
+        'acetamida',
+      ],
+      explanation: 'A reatividade cai na ordem cloreto de acila > anidrido > éster > amida, conforme a capacidade do grupo de saída e a doação do par do heteroátomo ao carbonilo.',
+    },
+    {
+      type: 'tf',
+      statement: 'Na saponificação de um éster, a base é consumida em quantidade estequiométrica.',
+      answer: true,
+      explanation: 'A hidrólise alcalina é irreversível porque o carboxilato formado não é atacado pela base conjugada; por isso a base é consumida e o equilíbrio é deslocado.',
+    },
+  ],
+  'qui-quimica-organica-avancada-enois-e-aldol': () => [
+    {
+      type: 'mc',
+      statement: 'Na condensação aldólica do benzaldeído com acetona em meio básico, qual espécie é o nucleófilo?',
+      correct: 'o enolato gerado a partir da acetona',
+      wrong: [
+        'o benzaldeído protonado',
+        'o enolato do benzaldeído',
+        'o íon hidróxido',
+      ],
+      explanation: 'O benzaldeído não tem hidrogênio alfa; apenas a acetona pode ser desprotonada no carbono alfa, formando o enolato que ataca o carbonilo do benzaldeído.',
+    },
+    {
+      type: 'tf',
+      statement: 'A desidratação do produto aldólico leva a um composto α,β-insaturado.',
+      answer: true,
+      explanation: 'A perda de água remove H alfa e OH beta, gerando a dupla ligação conjugada com o carbonilo (enona).',
+    },
+  ],
+  'qui-quimica-organica-avancada-oxidacao-reducao': () => [
+    {
+      type: 'mc',
+      statement: 'O que o PCC produz ao oxidar um álcool primário em diclorometano?',
+      correct: 'um aldeído, parando nesse estágio',
+      wrong: [
+        'um ácido carboxílico',
+        'uma cetona',
+        'um alceno por desidratação',
+      ],
+      explanation: 'O PCC é um oxidante brando em meio anidro: o aldeído formado não é oxidado ao ácido porque não há água suficiente para a segunda etapa.',
+    },
+    {
+      type: 'tf',
+      statement: 'O NaBH4 reduz ésteres a álcoois primários com a mesma facilidade com que reduz cetonas.',
+      answer: false,
+      explanation: 'O NaBH4 reduz aldeídos e cetonas, mas é geralmente ineficaz com ésteres; para reduzir ésteres usa-se LiAlH4 (ou redução catalítica especializada).',
+    },
+  ],
+  'qui-quimica-organica-avancada-retrossintese': () => [
+    {
+      type: 'mc',
+      statement: 'Ao planejar a síntese de um álcool secundário por adição de Grignard, qual desconexão é mais direta?',
+      correct: 'a ligação C–C entre o carbono carbinólico e um dos grupos que ele carrega',
+      wrong: [
+        'a ligação C–H do carbono carbinólico',
+        'a ligação O–H do álcool',
+        'a ligação C–O do álcool, gerando um alcano',
+      ],
+      explanation: 'A análise retrossintética busca o último passo formador de ligação: no Grignard, o carbono carbinólico nasce da ligação entre o nucleófilo organometálico e o carbonilo.',
+    },
+    {
+      type: 'tf',
+      statement: 'Na retrossíntese, os precursores propostos devem ser comercialmente disponíveis ou acessíveis por poucas etapas.',
+      answer: true,
+      explanation: 'Uma rota útil termina em materiais de partida baratos e disponíveis; desconexões que geram intermediários exóticos não são boas estratégias.',
+    },
+  ],
+  'qui-quimica-organica-avancada-protecao-de-grupos': () => [
+    {
+      type: 'mc',
+      statement: 'Como remover um acetal de metila usado para proteger um carbonilo?',
+      correct: 'hidrólise ácida aquosa',
+      wrong: [
+        'tratamento com fluoreto de tetrabutilamônio',
+        'base forte aquosa',
+        'hidrogenação catalítica',
+      ],
+      explanation: 'Acetais são estáveis em base e em nucleófilos, mas são clivados em meio ácido aquoso, regenerando o carbonilo.',
+    },
+    {
+      type: 'tf',
+      statement: 'Protetores ortogonais podem ser removidos em condições independentes e seletivas.',
+      answer: true,
+      explanation: 'A ortogonalidade é justamente a escolha de grupos removíveis por mecanismos distintos (ácido, base, fluoreto, hidrogenação), o que permite liberar uma função por vez.',
+    },
+  ],
+  'qui-quimica-organica-avancada-organometalicos-acoplamentos': () => [
+    {
+      type: 'mc',
+      statement: 'No acoplamento de Suzuki, em qual etapa do ciclo do paládio se forma a ligação C–C?',
+      correct: 'na eliminação redutiva',
+      wrong: [
+        'na adição oxidativa do haleto',
+        'na transmetalação com o borônico',
+        'na coordenação inicial do alceno',
+      ],
+      explanation: 'O ciclo é adição oxidativa, transmetalação e eliminação redutiva; a última junta os dois fragmentos carbônicos e regenera o Pd(0).',
+    },
+    {
+      type: 'tf',
+      statement: 'O reagente de Grignard é incompatível com funções que tenham hidrogênios ácidos, como álcoois e ácidos carboxílicos.',
+      answer: true,
+      explanation: 'O Grignard é também base forte: reage com o próton ácido antes de atacar o carbonilo, consumindo o reagente. Por isso essas funções precisam ser protegidas.',
+    },
+  ],
+  'qui-quimica-organica-avancada-periciclicas': () => [
+    {
+      type: 'mc',
+      statement: 'Qual é o produto da cicloadição de Diels-Alder entre 1,3-butadieno e eteno?',
+      correct: 'cicloexeno',
+      wrong: [
+        'cicloexano',
+        'ciclobutano',
+        '1,4-cicloexadieno',
+      ],
+      explanation: 'A cicloadição [4+2] usa quatro elétrons pi do dieno e dois do dienófilo, fechando um anel de seis membros com uma única dupla ligação: o cicloexeno.',
+    },
+    {
+      type: 'tf',
+      statement: 'Sob aquecimento, a cicloadição [4+2] é permitida de forma suprafacial nos dois componentes.',
+      answer: true,
+      explanation: 'Com 6 elétrons pi (4n+2), a regra de Woodward-Hoffmann prevê suprafacial/suprafacial no estado fundamental térmico.',
+    },
+  ],
+  'qui-quimica-organica-avancada-radicais-fotocatalise': () => [
+    {
+      type: 'mc',
+      statement: 'Na halogenação radicalar do metano com Cl2, qual etapa é de propagação?',
+      correct: 'CH3· + Cl2 → CH3Cl + Cl·',
+      wrong: [
+        'Cl2 → 2 Cl· sob luz',
+        'Cl· + CH4 → CH3· + HCl como etapa de terminação',
+        '2 Cl· → Cl2',
+      ],
+      explanation: 'A propagação regenera o radical: Cl· abstrai H do metano e CH3· reage com Cl2 formando o produto e devolvendo Cl·. A fotólise inicia e a recombinação termina a cadeia.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em fotocatálise com um complexo de irídio, o catalisador excitado pode transferir um elétron ao substrato.',
+      answer: true,
+      explanation: 'A excitação gera um estado com potencial redox muito mais forte, capaz de transferir elétron (ou energia) antes de retornar ao estado fundamental.',
+    },
+  ],
+  'qui-quimica-organica-avancada-determinacao-estrutural': ({ randint }) => {
+    const c = randint(6, 10);
+    const h = 2 * c + 2;
+    const mz = 12 * c + h;
+    return [
+      {
+        type: 'numeric',
+        statement: `Um alcano de fórmula molecular C${c}H${h} foi analisado por espectrometria de massas de baixa resolução. Qual é o m/z do íon molecular?`,
+        value: mz,
+        explanation: `m/z = 12 × C + 1 × H = 12 × ${c} + ${h} = ${mz}.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Qual combinação de dados distingue melhor orto, meta e para-xileno?',
+        correct: 'RMN de 1H, pelo padrão de acoplamento e pela simetria dos sinais aromáticos',
+        wrong: [
+          'espectrometria de massas de baixa resolução, pois a massa molecular difere',
+          'espectroscopia no infravermelho da região de estiramento C–H',
+          'absorção atômica do carbono',
+        ],
+        explanation: 'Os três são isômeros com a mesma massa e grupos iguais; a simetria distinta aparece no número e no desdobramento dos sinais de RMN (para: singleto; orto: padrão AB; meta: sinais mais separados).',
+      },
+    ];
+  },
+};
+const skillById = new Map(spec.skills.map((skill) => [skill.id, skill]));
+for (const [id, extra] of Object.entries(EXTRA_APPS)) {
+  const skill = skillById.get(id);
+  if (!skill) throw new Error(`EXTRA_APPS: skill inexistente ${id}`);
+  const base = skill.apps;
+  skill.apps = (ctx) => [
+    ...(typeof base === 'function' ? base(ctx) : (base ?? [])),
+    ...extra(ctx),
+  ];
+}
+
+export default spec;

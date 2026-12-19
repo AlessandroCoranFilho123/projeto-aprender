@@ -20,6 +20,6 @@ Este tema conecta a mecânica estatística de equilíbrio à termodinâmica, pas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Estatística de Fermi–Dirac, qual afirmação está correta?
+**Pergunta:** No nível de Fermi ($\epsilon = \mu$), calcule a ocupação segundo a estatística de Fermi–Dirac. (responda apenas com o número)
 
-**Resolução:** Estatística de Fermi–Dirac: ocupação $\frac{1}{e^{(\epsilon-\mu)/k_BT}+1}$ para férmions com exclusão.
+**Resolução:** $n_{FD} = \frac{1}{e^{0}+1} = \frac{1}{2}$. Resposta: 0,5.

@@ -16,6 +16,6 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Sal, qual afirmação está correta?
+**Pergunta:** O sal formado na reação entre HCl e NaOH é...
 
-**Resolução:** Sal: composto iônico formado por cátion de base e ânion de ácido.
+**Resolução:** O H+ do ácido e o OH- da base formam água; sobram Na+ e Cl-, que formam NaCl.

@@ -10,6 +10,29 @@ questions:
     explanation: "$\\delta = \\frac{360^\\circ}{\\lambda} \\cdot \\frac{3}{8}\\lambda = 135^\\circ$."
 
   - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-ondas-e-optica-fisica-superposicao-e-interferencia]
+    statement: "Se a diferença de caminho dobrasse ($\\Delta x = \\frac{6}{8}\\lambda$), qual seria a nova diferença de fase em graus? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 270
+    explanation: "$\\delta = \\frac{360^\\circ}{\\lambda} \\cdot \\frac{6}{8}\\lambda = 270^\\circ$."
+
+  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-ondas-e-optica-fisica-superposicao-e-interferencia]
+    statement: "Duas ondas incoerentes de intensidades $I_1$ e $I_2$ se sobrepõem. A intensidade média resultante é:"
+    options:
+      - { id: a, text: "$I_1 + I_2$" }
+      - { id: b, text: "$(\\sqrt{I_1} + \\sqrt{I_2})^2$" }
+      - { id: c, text: "$I_1 - I_2$" }
+      - { id: d, text: "zero, pois não há correlação" }
+    answer: a
+    explanation: "Sem correlação de fase, o termo de interferência se anula em média: as intensidades se somam."
+
+  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-ondas-e-optica-fisica-superposicao-e-interferencia]
@@ -22,7 +45,7 @@ questions:
     answer: c
     explanation: "Princípio da superposição: o campo resultante é a soma dos campos de cada onda."
 
-  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g03
+  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-superposicao-e-interferencia]
@@ -30,20 +53,20 @@ questions:
     answer: true
     explanation: "Correto. Princípio da superposição: o campo resultante é a soma dos campos de cada onda."
 
-  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g04
+  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-superposicao-e-interferencia]
     statement: "Qual conceito corresponde à descrição: o campo resultante é a soma dos campos de cada onda?"
     options:
-      - { id: a, text: "Diferença de caminho" }
-      - { id: b, text: "Interferência construtiva" }
-      - { id: c, text: "Princípio da superposição" }
-      - { id: d, text: "Interferência destrutiva" }
-    answer: c
+      - { id: a, text: "Condição de interferência construtiva" }
+      - { id: b, text: "Princípio da superposição" }
+      - { id: c, text: "Interferência destrutiva" }
+      - { id: d, text: "Diferença de caminho" }
+    answer: b
     explanation: "A descrição corresponde a Princípio da superposição: o campo resultante é a soma dos campos de cada onda."
 
-  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g05
+  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-superposicao-e-interferencia]
@@ -51,60 +74,39 @@ questions:
     answer: false
     explanation: "Incorreto. Princípio da superposição: o campo resultante é a soma dos campos de cada onda. A formulação \"a intensidade resultante é sempre a soma das intensidades\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g06
+  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-ondas-e-optica-fisica-superposicao-e-interferencia]
-    statement: "Em relação a Interferência construtiva, qual afirmação está correta?"
+    statement: "Em relação a Condição de interferência construtiva, qual afirmação está correta?"
     options:
-      - { id: a, text: "ocorre quando as ondas chegam com diferença de fase de meia volta" }
+      - { id: a, text: "ocorre quando as ondas chegam em oposição de fase e a amplitude resultante é mínima" }
       - { id: b, text: "ocorre quando as ondas chegam em fase e a amplitude resultante é máxima" }
-      - { id: c, text: "ocorre quando as ondas chegam em oposição de fase e a amplitude resultante é mínima" }
+      - { id: c, text: "ocorre quando as ondas chegam com diferença de fase de meia volta" }
       - { id: d, text: "diferença de percurso que gera a diferença de fase entre duas ondas" }
     answer: b
-    explanation: "Interferência construtiva: ocorre quando as ondas chegam em fase e a amplitude resultante é máxima."
+    explanation: "Condição de interferência construtiva: ocorre quando as ondas chegam em fase e a amplitude resultante é máxima."
 
-  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g07
+  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-superposicao-e-interferencia]
-    statement: "Interferência construtiva: ocorre quando as ondas chegam em fase e a amplitude resultante é máxima."
+    statement: "Condição de interferência construtiva: ocorre quando as ondas chegam em fase e a amplitude resultante é máxima."
     answer: true
-    explanation: "Correto. Interferência construtiva: ocorre quando as ondas chegam em fase e a amplitude resultante é máxima."
+    explanation: "Correto. Condição de interferência construtiva: ocorre quando as ondas chegam em fase e a amplitude resultante é máxima."
 
-  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g08
+  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-superposicao-e-interferencia]
     statement: "Qual conceito corresponde à descrição: ocorre quando as ondas chegam em fase e a amplitude resultante é máxima?"
     options:
-      - { id: a, text: "Interferência destrutiva" }
-      - { id: b, text: "Interferência construtiva" }
-      - { id: c, text: "Princípio da superposição" }
-      - { id: d, text: "Diferença de caminho" }
-    answer: b
-    explanation: "A descrição corresponde a Interferência construtiva: ocorre quando as ondas chegam em fase e a amplitude resultante é máxima."
-
-  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-superposicao-e-interferencia]
-    statement: "Interferência construtiva: ocorre quando as ondas chegam com diferença de fase de meia volta."
-    answer: false
-    explanation: "Incorreto. Interferência construtiva: ocorre quando as ondas chegam em fase e a amplitude resultante é máxima. A formulação \"ocorre quando as ondas chegam com diferença de fase de meia volta\" é um erro comum."
-
-  - id: fis-ondas-e-optica-fisica-superposicao-e-interferencia-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-ondas-e-optica-fisica-superposicao-e-interferencia]
-    statement: "Em relação a Interferência destrutiva, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ocorre quando as ondas têm a mesma polarização e a mesma fase" }
-      - { id: b, text: "diferença de percurso que gera a diferença de fase entre duas ondas" }
-      - { id: c, text: "o campo resultante é a soma dos campos de cada onda" }
-      - { id: d, text: "ocorre quando as ondas chegam em oposição de fase e a amplitude resultante é mínima" }
+      - { id: a, text: "Princípio da superposição" }
+      - { id: b, text: "Interferência destrutiva" }
+      - { id: c, text: "Diferença de caminho" }
+      - { id: d, text: "Condição de interferência construtiva" }
     answer: d
-    explanation: "Interferência destrutiva: ocorre quando as ondas chegam em oposição de fase e a amplitude resultante é mínima."
+    explanation: "A descrição corresponde a Condição de interferência construtiva: ocorre quando as ondas chegam em fase e a amplitude resultante é máxima."
 
   - id: fis-ondas-e-optica-fisica-equacao-de-onda-g01
     type: numeric
@@ -117,19 +119,42 @@ questions:
     explanation: "$v = \\lambda f = 1 \\cdot 60 = 60$ m/s."
 
   - id: fis-ondas-e-optica-fisica-equacao-de-onda-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-ondas-e-optica-fisica-equacao-de-onda]
+    statement: "Uma onda harmônica tem $\\omega = 120$ rad/s e número de onda $k = 2$ rad/m. Calcule a velocidade de fase $v = \\omega/k$ em m/s. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 60
+    explanation: "$v = \\frac{\\omega}{k} = \\frac{120}{2} = 60$ m/s."
+
+  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-ondas-e-optica-fisica-equacao-de-onda]
+    statement: "A velocidade de fase de uma onda harmônica é dada por:"
+    options:
+      - { id: a, text: "$\\lambda T^2$" }
+      - { id: b, text: "$k/\\omega$" }
+      - { id: c, text: "$\\omega k$" }
+      - { id: d, text: "$\\omega/k$" }
+    answer: d
+    explanation: "Por definição $v_f = \\omega/k = \\lambda f$."
+
+  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-ondas-e-optica-fisica-equacao-de-onda]
     statement: "Em relação a Equação de onda, qual afirmação está correta?"
     options:
-      - { id: a, text: "equação que descreve apenas ondas estacionárias" }
+      - { id: a, text: "equação diferencial linear de segunda ordem que descreve ondas" }
       - { id: b, text: "razão entre frequência angular e número de onda" }
-      - { id: c, text: "equação diferencial linear de segunda ordem que descreve ondas" }
-      - { id: d, text: "combinação de senos e cossenos que satisfaz a equação de onda" }
-    answer: c
+      - { id: c, text: "combinação de senos e cossenos que satisfaz a equação de onda" }
+      - { id: d, text: "equação que descreve apenas ondas estacionárias" }
+    answer: a
     explanation: "Equação de onda: equação diferencial linear de segunda ordem que descreve ondas."
 
-  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g03
+  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-equacao-de-onda]
@@ -137,20 +162,20 @@ questions:
     answer: true
     explanation: "Correto. Equação de onda: equação diferencial linear de segunda ordem que descreve ondas."
 
-  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g04
+  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-equacao-de-onda]
     statement: "Qual conceito corresponde à descrição: equação diferencial linear de segunda ordem que descreve ondas?"
     options:
       - { id: a, text: "Equação de onda" }
-      - { id: b, text: "Solução harmônica" }
-      - { id: c, text: "Princípio da superposição" }
+      - { id: b, text: "Princípio da superposição" }
+      - { id: c, text: "Solução harmônica" }
       - { id: d, text: "Velocidade de fase" }
     answer: a
     explanation: "A descrição corresponde a Equação de onda: equação diferencial linear de segunda ordem que descreve ondas."
 
-  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g05
+  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-equacao-de-onda]
@@ -158,20 +183,20 @@ questions:
     answer: false
     explanation: "Incorreto. Equação de onda: equação diferencial linear de segunda ordem que descreve ondas. A formulação \"equação que descreve apenas ondas estacionárias\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g06
+  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-ondas-e-optica-fisica-equacao-de-onda]
     statement: "Em relação a Velocidade de fase, qual afirmação está correta?"
     options:
-      - { id: a, text: "razão entre frequência angular e número de onda" }
+      - { id: a, text: "combinação de senos e cossenos que satisfaz a equação de onda" }
       - { id: b, text: "equação diferencial linear de segunda ordem que descreve ondas" }
-      - { id: c, text: "combinação de senos e cossenos que satisfaz a equação de onda" }
-      - { id: d, text: "velocidade de deslocamento máximo das partículas do meio" }
-    answer: a
+      - { id: c, text: "velocidade de deslocamento máximo das partículas do meio" }
+      - { id: d, text: "razão entre frequência angular e número de onda" }
+    answer: d
     explanation: "Velocidade de fase: razão entre frequência angular e número de onda."
 
-  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g07
+  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-equacao-de-onda]
@@ -179,39 +204,18 @@ questions:
     answer: true
     explanation: "Correto. Velocidade de fase: razão entre frequência angular e número de onda."
 
-  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g08
+  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-equacao-de-onda]
     statement: "Qual conceito corresponde à descrição: razão entre frequência angular e número de onda?"
     options:
-      - { id: a, text: "Solução harmônica" }
-      - { id: b, text: "Princípio da superposição" }
+      - { id: a, text: "Velocidade de fase" }
+      - { id: b, text: "Solução harmônica" }
       - { id: c, text: "Equação de onda" }
-      - { id: d, text: "Velocidade de fase" }
-    answer: d
-    explanation: "A descrição corresponde a Velocidade de fase: razão entre frequência angular e número de onda."
-
-  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-equacao-de-onda]
-    statement: "Velocidade de fase: velocidade de deslocamento máximo das partículas do meio."
-    answer: false
-    explanation: "Incorreto. Velocidade de fase: razão entre frequência angular e número de onda. A formulação \"velocidade de deslocamento máximo das partículas do meio\" é um erro comum."
-
-  - id: fis-ondas-e-optica-fisica-equacao-de-onda-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-ondas-e-optica-fisica-equacao-de-onda]
-    statement: "Em relação a Solução harmônica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "combinação de senos e cossenos que satisfaz a equação de onda" }
-      - { id: b, text: "equação diferencial linear de segunda ordem que descreve ondas" }
-      - { id: c, text: "soma de exponenciais que crescem sem limite no meio" }
-      - { id: d, text: "razão entre frequência angular e número de onda" }
+      - { id: d, text: "Princípio da superposição" }
     answer: a
-    explanation: "Solução harmônica: combinação de senos e cossenos que satisfaz a equação de onda."
+    explanation: "A descrição corresponde a Velocidade de fase: razão entre frequência angular e número de onda."
 
   - id: fis-ondas-e-optica-fisica-polarizacao-g01
     type: numeric
@@ -224,6 +228,29 @@ questions:
     explanation: "$I = I_0 \\cos^2\\theta = 100 \\cdot \\cos^2(0^\\circ) = 100$ W/m²."
 
   - id: fis-ondas-e-optica-fisica-polarizacao-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-polarizacao]
+    statement: "Se o analisador girasse para o dobro do ângulo ($\\theta = 0^\\circ$), qual seria a intensidade transmitida em W/m²? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "$I = 100 \\cos^2(0^\\circ) = 100$ W/m²."
+
+  - id: fis-ondas-e-optica-fisica-polarizacao-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-polarizacao]
+    statement: "Na incidência pelo ângulo de Brewster, a luz refletida é:"
+    options:
+      - { id: a, text: "não polarizada" }
+      - { id: b, text: "totalmente absorvida pelo dielétrico" }
+      - { id: c, text: "polarizada circularmente" }
+      - { id: d, text: "totalmente polarizada na direção perpendicular ao plano de incidência" }
+    answer: d
+    explanation: "Em $\\theta_B$ com $\\tan\\theta_B = n_2/n_1$, a componente paralela ao plano de incidência não é refletida: sobra a perpendicular."
+
+  - id: fis-ondas-e-optica-fisica-polarizacao-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-polarizacao]
@@ -236,7 +263,7 @@ questions:
     answer: c
     explanation: "Polarização linear: campo elétrico oscila em um único plano."
 
-  - id: fis-ondas-e-optica-fisica-polarizacao-g03
+  - id: fis-ondas-e-optica-fisica-polarizacao-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-polarizacao]
@@ -244,20 +271,20 @@ questions:
     answer: true
     explanation: "Correto. Polarização linear: campo elétrico oscila em um único plano."
 
-  - id: fis-ondas-e-optica-fisica-polarizacao-g04
+  - id: fis-ondas-e-optica-fisica-polarizacao-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-polarizacao]
     statement: "Qual conceito corresponde à descrição: campo elétrico oscila em um único plano?"
     options:
-      - { id: a, text: "Polarização circular" }
-      - { id: b, text: "Ângulo de Brewster" }
-      - { id: c, text: "Polarização linear" }
+      - { id: a, text: "Polarização linear" }
+      - { id: b, text: "Polarização circular" }
+      - { id: c, text: "Ângulo de Brewster" }
       - { id: d, text: "Lei de Malus" }
-    answer: c
+    answer: a
     explanation: "A descrição corresponde a Polarização linear: campo elétrico oscila em um único plano."
 
-  - id: fis-ondas-e-optica-fisica-polarizacao-g05
+  - id: fis-ondas-e-optica-fisica-polarizacao-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-polarizacao]
@@ -265,20 +292,20 @@ questions:
     answer: false
     explanation: "Incorreto. Polarização linear: campo elétrico oscila em um único plano. A formulação \"campo elétrico gira descrevendo uma elipse\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-polarizacao-g06
+  - id: fis-ondas-e-optica-fisica-polarizacao-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-polarizacao]
     statement: "Em relação a Lei de Malus, qual afirmação está correta?"
     options:
-      - { id: a, text: "intensidade transmitida por analisador é $I_0 \\cos^2\\theta$" }
-      - { id: b, text: "extremidade do vetor campo elétrico descreve um círculo" }
-      - { id: c, text: "ângulo de incidência em que a luz refletida é totalmente polarizada" }
-      - { id: d, text: "intensidade transmitida independente do ângulo entre polarizadores" }
-    answer: a
+      - { id: a, text: "intensidade transmitida independente do ângulo entre polarizadores" }
+      - { id: b, text: "ângulo de incidência em que a luz refletida é totalmente polarizada" }
+      - { id: c, text: "intensidade transmitida por analisador é $I_0 \\cos^2\\theta$" }
+      - { id: d, text: "extremidade do vetor campo elétrico descreve um círculo" }
+    answer: c
     explanation: "Lei de Malus: intensidade transmitida por analisador é $I_0 \\cos^2\\theta$."
 
-  - id: fis-ondas-e-optica-fisica-polarizacao-g07
+  - id: fis-ondas-e-optica-fisica-polarizacao-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-polarizacao]
@@ -286,39 +313,18 @@ questions:
     answer: true
     explanation: "Correto. Lei de Malus: intensidade transmitida por analisador é $I_0 \\cos^2\\theta$."
 
-  - id: fis-ondas-e-optica-fisica-polarizacao-g08
+  - id: fis-ondas-e-optica-fisica-polarizacao-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-polarizacao]
     statement: "Qual conceito corresponde à descrição: intensidade transmitida por analisador é $I_0 \\cos^2\\theta$?"
     options:
-      - { id: a, text: "Polarização linear" }
-      - { id: b, text: "Ângulo de Brewster" }
-      - { id: c, text: "Lei de Malus" }
-      - { id: d, text: "Polarização circular" }
-    answer: c
-    explanation: "A descrição corresponde a Lei de Malus: intensidade transmitida por analisador é $I_0 \\cos^2\\theta$."
-
-  - id: fis-ondas-e-optica-fisica-polarizacao-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-polarizacao]
-    statement: "Lei de Malus: intensidade transmitida independente do ângulo entre polarizadores."
-    answer: false
-    explanation: "Incorreto. Lei de Malus: intensidade transmitida por analisador é $I_0 \\cos^2\\theta$. A formulação \"intensidade transmitida independente do ângulo entre polarizadores\" é um erro comum."
-
-  - id: fis-ondas-e-optica-fisica-polarizacao-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-polarizacao]
-    statement: "Em relação a Polarização circular, qual afirmação está correta?"
-    options:
-      - { id: a, text: "extremidade do vetor campo elétrico descreve um círculo" }
-      - { id: b, text: "ângulo de incidência em que a luz refletida é totalmente polarizada" }
-      - { id: c, text: "campo elétrico oscila em fase em duas direções perpendiculares" }
-      - { id: d, text: "campo elétrico oscila em um único plano" }
+      - { id: a, text: "Lei de Malus" }
+      - { id: b, text: "Polarização circular" }
+      - { id: c, text: "Polarização linear" }
+      - { id: d, text: "Ângulo de Brewster" }
     answer: a
-    explanation: "Polarização circular: extremidade do vetor campo elétrico descreve um círculo."
+    explanation: "A descrição corresponde a Lei de Malus: intensidade transmitida por analisador é $I_0 \\cos^2\\theta$."
 
   - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g01
     type: numeric
@@ -331,19 +337,42 @@ questions:
     explanation: "$d = \\frac{\\lambda}{2\\Delta n} = \\frac{500\\; nm}{2 \\cdot 0,005} = 50$ $\\mu$m."
 
   - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia]
+    statement: "Se o comprimento de onda fosse $1000$ nm, qual seria a espessura da lâmina de meia onda em micrômetros, com a mesma birrefringência $\\Delta n = 0,005$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "$d$ é proporcional a $\\lambda$: $2 \\cdot 50 = 100$ $\\mu$m."
+
+  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia]
+    statement: "Em um cristal birrefringente, os raios ordinário e extraordinário:"
+    options:
+      - { id: a, text: "têm índices de refração diferentes, exceto ao longo do eixo óptico" }
+      - { id: b, text: "não podem se recombinar" }
+      - { id: c, text: "têm sempre a mesma velocidade" }
+      - { id: d, text: "só existem em meios isotrópicos" }
+    answer: a
+    explanation: "A birrefringência faz $n_o \\neq n_e$ na maioria das direções; sobre o eixo óptico os dois modos coincidem."
+
+  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia]
     statement: "Em relação a Birrefringência, qual afirmação está correta?"
     options:
-      - { id: a, text: "lâmina que introduz diferença de fase de $\\pi$ entre os modos" }
-      - { id: b, text: "índice de refração igual em todas as direções do cristal" }
+      - { id: a, text: "índice de refração igual em todas as direções do cristal" }
+      - { id: b, text: "lâmina que introduz diferença de fase de $\\pi$ entre os modos" }
       - { id: c, text: "dois índices de refração distintos para direções de polarização diferentes" }
       - { id: d, text: "direção em que os dois modos de propagação têm a mesma velocidade" }
     answer: c
     explanation: "Birrefringência: dois índices de refração distintos para direções de polarização diferentes."
 
-  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g03
+  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia]
@@ -351,7 +380,7 @@ questions:
     answer: true
     explanation: "Correto. Birrefringência: dois índices de refração distintos para direções de polarização diferentes."
 
-  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g04
+  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia]
@@ -359,12 +388,12 @@ questions:
     options:
       - { id: a, text: "Eixo óptico" }
       - { id: b, text: "Princípio da superposição" }
-      - { id: c, text: "Birrefringência" }
-      - { id: d, text: "Lâmina de meia onda" }
-    answer: c
+      - { id: c, text: "Lâmina de meia onda" }
+      - { id: d, text: "Birrefringência" }
+    answer: d
     explanation: "A descrição corresponde a Birrefringência: dois índices de refração distintos para direções de polarização diferentes."
 
-  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g05
+  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia]
@@ -372,20 +401,20 @@ questions:
     answer: false
     explanation: "Incorreto. Birrefringência: dois índices de refração distintos para direções de polarização diferentes. A formulação \"índice de refração igual em todas as direções do cristal\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g06
+  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia]
     statement: "Em relação a Eixo óptico, qual afirmação está correta?"
     options:
-      - { id: a, text: "direção em que a luz é sempre absorvida" }
-      - { id: b, text: "dois índices de refração distintos para direções de polarização diferentes" }
-      - { id: c, text: "lâmina que introduz diferença de fase de $\\pi$ entre os modos" }
-      - { id: d, text: "direção em que os dois modos de propagação têm a mesma velocidade" }
-    answer: d
+      - { id: a, text: "direção em que os dois modos de propagação têm a mesma velocidade" }
+      - { id: b, text: "direção em que a luz é sempre absorvida" }
+      - { id: c, text: "dois índices de refração distintos para direções de polarização diferentes" }
+      - { id: d, text: "lâmina que introduz diferença de fase de $\\pi$ entre os modos" }
+    answer: a
     explanation: "Eixo óptico: direção em que os dois modos de propagação têm a mesma velocidade."
 
-  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g07
+  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia]
@@ -393,54 +422,64 @@ questions:
     answer: true
     explanation: "Correto. Eixo óptico: direção em que os dois modos de propagação têm a mesma velocidade."
 
-  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g08
+  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia]
     statement: "Qual conceito corresponde à descrição: direção em que os dois modos de propagação têm a mesma velocidade?"
     options:
-      - { id: a, text: "Eixo óptico" }
-      - { id: b, text: "Birrefringência" }
+      - { id: a, text: "Lâmina de meia onda" }
+      - { id: b, text: "Eixo óptico" }
       - { id: c, text: "Princípio da superposição" }
-      - { id: d, text: "Lâmina de meia onda" }
-    answer: a
+      - { id: d, text: "Birrefringência" }
+    answer: b
     explanation: "A descrição corresponde a Eixo óptico: direção em que os dois modos de propagação têm a mesma velocidade."
 
-  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g09
+  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-interferencia-e-coerencia]
+    statement: "Com tempo de coerência $\\tau_c = 2$ ns e $c = 3 \\times 10^8$ m/s, calcule o comprimento de coerência $L_c \\approx c\\,\\tau_c$ em metros. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,6
+    explanation: "$L_c = 3 \\times 10^8 \\cdot 2 \\times 10^{-9} = 0{,}6$ m."
+
+  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-interferencia-e-coerencia]
+    statement: "A visibilidade das franjas de interferência diminui quando:"
+    options:
+      - { id: a, text: "a diferença de caminho ultrapassa o comprimento de coerência" }
+      - { id: b, text: "a intensidade das fontes aumenta" }
+      - { id: c, text: "a luz é estritamente monocromática" }
+      - { id: d, text: "as fontes são perfeitamente coerentes" }
+    answer: a
+    explanation: "Fora do tempo de coerência, a defasagem aleatória descorrelaciona as ondas e as franjas se apagam."
+
+  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g03
     type: true_false
     difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia]
-    statement: "Eixo óptico: direção em que a luz é sempre absorvida."
-    answer: false
-    explanation: "Incorreto. Eixo óptico: direção em que os dois modos de propagação têm a mesma velocidade. A formulação \"direção em que a luz é sempre absorvida\" é um erro comum."
+    skills: [fis-ondas-e-optica-fisica-interferencia-e-coerencia]
+    statement: "A coerência temporal está ligada à largura espectral da fonte."
+    answer: true
+    explanation: "$\\tau_c \\sim 1/\\Delta\\nu$: quanto mais larga a banda espectral, menor o tempo de coerência."
 
-  - id: fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-meios-anisotropicos-e-birrefringencia]
-    statement: "Em relação a Lâmina de meia onda, qual afirmação está correta?"
-    options:
-      - { id: a, text: "dois índices de refração distintos para direções de polarização diferentes" }
-      - { id: b, text: "lâmina que introduz diferença de fase de $\\pi$ entre os modos" }
-      - { id: c, text: "direção em que os dois modos de propagação têm a mesma velocidade" }
-      - { id: d, text: "lâmina que introduz diferença de fase de $2\\pi$ entre os modos" }
-    answer: b
-    explanation: "Lâmina de meia onda: lâmina que introduz diferença de fase de $\\pi$ entre os modos."
-
-  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g01
+  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-interferencia-e-coerencia]
     statement: "Em relação a Coerência temporal, qual afirmação está correta?"
     options:
-      - { id: a, text: "capacidade de a onda manter a mesma direção de propagação" }
+      - { id: a, text: "correlação de fase entre pontos diferentes da frente de onda" }
       - { id: b, text: "distância em que a defasagem aleatória degrada a interferência" }
-      - { id: c, text: "correlação de fase entre pontos diferentes da frente de onda" }
+      - { id: c, text: "capacidade de a onda manter a mesma direção de propagação" }
       - { id: d, text: "correlação de fase da onda consigo mesma em tempos diferentes" }
     answer: d
     explanation: "Coerência temporal: correlação de fase da onda consigo mesma em tempos diferentes."
 
-  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g02
+  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-interferencia-e-coerencia]
@@ -448,20 +487,20 @@ questions:
     answer: true
     explanation: "Correto. Coerência temporal: correlação de fase da onda consigo mesma em tempos diferentes."
 
-  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g03
+  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-interferencia-e-coerencia]
     statement: "Qual conceito corresponde à descrição: correlação de fase da onda consigo mesma em tempos diferentes?"
     options:
-      - { id: a, text: "Coerência espacial" }
+      - { id: a, text: "Coerência temporal" }
       - { id: b, text: "Visibilidade de franjas" }
-      - { id: c, text: "Coerência temporal" }
+      - { id: c, text: "Coerência espacial" }
       - { id: d, text: "Comprimento de coerência" }
-    answer: c
+    answer: a
     explanation: "A descrição corresponde a Coerência temporal: correlação de fase da onda consigo mesma em tempos diferentes."
 
-  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g04
+  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-interferencia-e-coerencia]
@@ -469,20 +508,20 @@ questions:
     answer: false
     explanation: "Incorreto. Coerência temporal: correlação de fase da onda consigo mesma em tempos diferentes. A formulação \"capacidade de a onda manter a mesma direção de propagação\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g05
+  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-interferencia-e-coerencia]
     statement: "Em relação a Coerência espacial, qual afirmação está correta?"
     options:
-      - { id: a, text: "razão de contraste entre máximo e mínimo das franjas" }
-      - { id: b, text: "distância em que a defasagem aleatória degrada a interferência" }
-      - { id: c, text: "correlação entre instantes diferentes no mesmo ponto" }
-      - { id: d, text: "correlação de fase entre pontos diferentes da frente de onda" }
-    answer: d
+      - { id: a, text: "correlação de fase entre pontos diferentes da frente de onda" }
+      - { id: b, text: "correlação entre instantes diferentes no mesmo ponto" }
+      - { id: c, text: "razão de contraste entre máximo e mínimo das franjas" }
+      - { id: d, text: "distância em que a defasagem aleatória degrada a interferência" }
+    answer: a
     explanation: "Coerência espacial: correlação de fase entre pontos diferentes da frente de onda."
 
-  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g06
+  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-interferencia-e-coerencia]
@@ -490,62 +529,64 @@ questions:
     answer: true
     explanation: "Correto. Coerência espacial: correlação de fase entre pontos diferentes da frente de onda."
 
-  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g07
+  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-interferencia-e-coerencia]
     statement: "Qual conceito corresponde à descrição: correlação de fase entre pontos diferentes da frente de onda?"
     options:
-      - { id: a, text: "Visibilidade de franjas" }
-      - { id: b, text: "Coerência temporal" }
-      - { id: c, text: "Comprimento de coerência" }
-      - { id: d, text: "Coerência espacial" }
-    answer: d
+      - { id: a, text: "Comprimento de coerência" }
+      - { id: b, text: "Coerência espacial" }
+      - { id: c, text: "Visibilidade de franjas" }
+      - { id: d, text: "Coerência temporal" }
+    answer: b
     explanation: "A descrição corresponde a Coerência espacial: correlação de fase entre pontos diferentes da frente de onda."
 
-  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g08
+  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-difracao-de-fraunhofer]
+    statement: "Em uma fenda simples de largura $a = 1\\ \\mu$m iluminada com $\\lambda = 500$ nm, calcule $\\sin\\theta$ correspondente ao primeiro mínimo ($m = 1$). (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,5
+    explanation: "$\\sin\\theta = \\frac{m\\lambda}{a} = \\frac{500 \\times 10^{-9}}{1 \\times 10^{-6}} = 0{,}5$."
+
+  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-difracao-de-fraunhofer]
+    statement: "A largura angular do máximo central de difração de uma fenda simples:"
+    options:
+      - { id: a, text: "depende apenas da intensidade incidente" }
+      - { id: b, text: "não depende da largura da fenda" }
+      - { id: c, text: "aumenta quando a largura da fenda diminui" }
+      - { id: d, text: "aumenta quando a largura da fenda aumenta" }
+    answer: c
+    explanation: "Os mínimos ocorrem em $\\sin\\theta = \\lambda/a$: fenda menor espalha mais a luz."
+
+  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g03
     type: true_false
     difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-interferencia-e-coerencia]
-    statement: "Coerência espacial: correlação entre instantes diferentes no mesmo ponto."
-    answer: false
-    explanation: "Incorreto. Coerência espacial: correlação de fase entre pontos diferentes da frente de onda. A formulação \"correlação entre instantes diferentes no mesmo ponto\" é um erro comum."
-
-  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-interferencia-e-coerencia]
-    statement: "Em relação a Comprimento de coerência, qual afirmação está correta?"
-    options:
-      - { id: a, text: "correlação de fase da onda consigo mesma em tempos diferentes" }
-      - { id: b, text: "distância total percorrida pela luz desde a fonte" }
-      - { id: c, text: "distância em que a defasagem aleatória degrada a interferência" }
-      - { id: d, text: "razão de contraste entre máximo e mínimo das franjas" }
-    answer: c
-    explanation: "Comprimento de coerência: distância em que a defasagem aleatória degrada a interferência."
-
-  - id: fis-ondas-e-optica-fisica-interferencia-e-coerencia-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-interferencia-e-coerencia]
-    statement: "Comprimento de coerência: distância em que a defasagem aleatória degrada a interferência."
+    skills: [fis-ondas-e-optica-fisica-difracao-de-fraunhofer]
+    statement: "Na difração de Fraunhofer, a frente de onda incidente é aproximadamente plana sobre a abertura."
     answer: true
-    explanation: "Correto. Comprimento de coerência: distância em que a defasagem aleatória degrada a interferência."
+    explanation: "É o regime de campo distante (ou com lente), em que raios chegam praticamente paralelos."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g01
+  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-difracao-de-fraunhofer]
     statement: "Em relação a Difração de Fraunhofer, qual afirmação está correta?"
     options:
-      - { id: a, text: "condição $a \\sin\\theta = m\\lambda$ para mínimos de intensidade, com $m$ inteiro não nulo" }
-      - { id: b, text: "difração de campo próximo com obstáculo na frente da lente" }
+      - { id: a, text: "largura angular inversamente proporcional à largura da fenda" }
+      - { id: b, text: "condição $a \\sin\\theta = m\\lambda$ para mínimos de intensidade, com $m$ inteiro não nulo" }
       - { id: c, text: "difração de campo distante em que a onda incidente é aproximadamente plana" }
-      - { id: d, text: "largura angular inversamente proporcional à largura da fenda" }
+      - { id: d, text: "difração de campo próximo com obstáculo na frente da lente" }
     answer: c
     explanation: "Difração de Fraunhofer: difração de campo distante em que a onda incidente é aproximadamente plana."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g02
+  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-difracao-de-fraunhofer]
@@ -553,20 +594,20 @@ questions:
     answer: true
     explanation: "Correto. Difração de Fraunhofer: difração de campo distante em que a onda incidente é aproximadamente plana."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g03
+  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-difracao-de-fraunhofer]
     statement: "Qual conceito corresponde à descrição: difração de campo distante em que a onda incidente é aproximadamente plana?"
     options:
-      - { id: a, text: "Princípio da superposição" }
-      - { id: b, text: "Difração de Fraunhofer" }
+      - { id: a, text: "Difração de Fraunhofer" }
+      - { id: b, text: "Largura do máximo central" }
       - { id: c, text: "Mínimos de fenda simples" }
-      - { id: d, text: "Largura do máximo central" }
-    answer: b
+      - { id: d, text: "Princípio da superposição" }
+    answer: a
     explanation: "A descrição corresponde a Difração de Fraunhofer: difração de campo distante em que a onda incidente é aproximadamente plana."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g04
+  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-difracao-de-fraunhofer]
@@ -574,20 +615,20 @@ questions:
     answer: false
     explanation: "Incorreto. Difração de Fraunhofer: difração de campo distante em que a onda incidente é aproximadamente plana. A formulação \"difração de campo próximo com obstáculo na frente da lente\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g05
+  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-difracao-de-fraunhofer]
     statement: "Em relação a Mínimos de fenda simples, qual afirmação está correta?"
     options:
-      - { id: a, text: "condição $a \\sin\\theta = m\\lambda$ para mínimos de intensidade, com $m$ inteiro não nulo" }
-      - { id: b, text: "largura angular inversamente proporcional à largura da fenda" }
-      - { id: c, text: "condição $a \\sin\\theta = (m+1/2)\\lambda$ para mínimos" }
-      - { id: d, text: "difração de campo distante em que a onda incidente é aproximadamente plana" }
-    answer: a
+      - { id: a, text: "condição $a \\sin\\theta = (m+1/2)\\lambda$ para mínimos" }
+      - { id: b, text: "difração de campo distante em que a onda incidente é aproximadamente plana" }
+      - { id: c, text: "condição $a \\sin\\theta = m\\lambda$ para mínimos de intensidade, com $m$ inteiro não nulo" }
+      - { id: d, text: "largura angular inversamente proporcional à largura da fenda" }
+    answer: c
     explanation: "Mínimos de fenda simples: condição $a \\sin\\theta = m\\lambda$ para mínimos de intensidade, com $m$ inteiro não nulo."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g06
+  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-difracao-de-fraunhofer]
@@ -595,62 +636,64 @@ questions:
     answer: true
     explanation: "Correto. Mínimos de fenda simples: condição $a \\sin\\theta = m\\lambda$ para mínimos de intensidade, com $m$ inteiro não nulo."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g07
+  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-difracao-de-fraunhofer]
     statement: "Qual conceito corresponde à descrição: condição $a \\sin\\theta = m\\lambda$ para mínimos de intensidade, com $m$ inteiro não nulo?"
     options:
-      - { id: a, text: "Largura do máximo central" }
-      - { id: b, text: "Mínimos de fenda simples" }
-      - { id: c, text: "Princípio da superposição" }
+      - { id: a, text: "Princípio da superposição" }
+      - { id: b, text: "Largura do máximo central" }
+      - { id: c, text: "Mínimos de fenda simples" }
       - { id: d, text: "Difração de Fraunhofer" }
-    answer: b
+    answer: c
     explanation: "A descrição corresponde a Mínimos de fenda simples: condição $a \\sin\\theta = m\\lambda$ para mínimos de intensidade, com $m$ inteiro não nulo."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g08
+  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-difracao-de-fresnel]
+    statement: "Para uma abertura circular de raio $1$ mm, $\\lambda = 500$ nm e distância de observação $z = 1$ m, calcule o número de zonas de Fresnel $N \\approx a^2/(\\lambda z)$. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$N = \\frac{(10^{-3})^2}{500 \\times 10^{-9} \\cdot 1} = \\frac{10^{-6}}{5 \\times 10^{-7}} = 2$."
+
+  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-difracao-de-fresnel]
+    statement: "A difração de Fresnel difere da de Fraunhofer por:"
+    options:
+      - { id: a, text: "ser independente da distância de observação" }
+      - { id: b, text: "exigir uma lente convergente" }
+      - { id: c, text: "valer apenas para raios X" }
+      - { id: d, text: "tratar o campo próximo, em que a curvatura da frente de onda não é desprezível" }
+    answer: d
+    explanation: "Em Fresnel, o termo quadrático de fase na distância importa; Fraunhofer é o limite de campo distante com frente de onda plana."
+
+  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g03
     type: true_false
     difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-difracao-de-fraunhofer]
-    statement: "Mínimos de fenda simples: condição $a \\sin\\theta = (m+1/2)\\lambda$ para mínimos."
-    answer: false
-    explanation: "Incorreto. Mínimos de fenda simples: condição $a \\sin\\theta = m\\lambda$ para mínimos de intensidade, com $m$ inteiro não nulo. A formulação \"condição $a \\sin\\theta = (m+1/2)\\lambda$ para mínimos\" é um erro comum."
-
-  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-difracao-de-fraunhofer]
-    statement: "Em relação a Largura do máximo central, qual afirmação está correta?"
-    options:
-      - { id: a, text: "largura angular inversamente proporcional à largura da fenda" }
-      - { id: b, text: "largura angular proporcional à largura da fenda" }
-      - { id: c, text: "difração de campo distante em que a onda incidente é aproximadamente plana" }
-      - { id: d, text: "condição $a \\sin\\theta = m\\lambda$ para mínimos de intensidade, com $m$ inteiro não nulo" }
-    answer: a
-    explanation: "Largura do máximo central: largura angular inversamente proporcional à largura da fenda."
-
-  - id: fis-ondas-e-optica-fisica-difracao-de-fraunhofer-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-difracao-de-fraunhofer]
-    statement: "Largura do máximo central: largura angular inversamente proporcional à largura da fenda."
+    skills: [fis-ondas-e-optica-fisica-difracao-de-fresnel]
+    statement: "O número de zonas de Fresnel que cabem na abertura cresce quando a distância de observação diminui."
     answer: true
-    explanation: "Correto. Largura do máximo central: largura angular inversamente proporcional à largura da fenda."
+    explanation: "$N \\approx a^2/(\\lambda z)$: reduzindo $z$, mais zonas contribuem."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g01
+  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-difracao-de-fresnel]
     statement: "Em relação a Difração de Fresnel, qual afirmação está correta?"
     options:
-      - { id: a, text: "integral sobre a abertura com fator de fase quadrático na aproximação parabólica" }
-      - { id: b, text: "difração de campo próximo em que a curvatura da frente de onda não é desprezível" }
-      - { id: c, text: "difração em que raios são paralelos e a frente de onda é plana" }
-      - { id: d, text: "regiões anulares que contribuem alternadamente em fase e em oposição" }
-    answer: b
+      - { id: a, text: "difração de campo próximo em que a curvatura da frente de onda não é desprezível" }
+      - { id: b, text: "integral sobre a abertura com fator de fase quadrático na aproximação parabólica" }
+      - { id: c, text: "regiões anulares que contribuem alternadamente em fase e em oposição" }
+      - { id: d, text: "difração em que raios são paralelos e a frente de onda é plana" }
+    answer: a
     explanation: "Difração de Fresnel: difração de campo próximo em que a curvatura da frente de onda não é desprezível."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g02
+  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-difracao-de-fresnel]
@@ -658,20 +701,20 @@ questions:
     answer: true
     explanation: "Correto. Difração de Fresnel: difração de campo próximo em que a curvatura da frente de onda não é desprezível."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g03
+  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-difracao-de-fresnel]
     statement: "Qual conceito corresponde à descrição: difração de campo próximo em que a curvatura da frente de onda não é desprezível?"
     options:
-      - { id: a, text: "Integral de difração" }
-      - { id: b, text: "Difração de Fresnel" }
-      - { id: c, text: "Princípio da superposição" }
-      - { id: d, text: "Zonas de Fresnel" }
-    answer: b
+      - { id: a, text: "Difração de Fresnel" }
+      - { id: b, text: "Princípio da superposição" }
+      - { id: c, text: "Zonas de Fresnel" }
+      - { id: d, text: "Integral de difração" }
+    answer: a
     explanation: "A descrição corresponde a Difração de Fresnel: difração de campo próximo em que a curvatura da frente de onda não é desprezível."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g04
+  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-difracao-de-fresnel]
@@ -679,20 +722,20 @@ questions:
     answer: false
     explanation: "Incorreto. Difração de Fresnel: difração de campo próximo em que a curvatura da frente de onda não é desprezível. A formulação \"difração em que raios são paralelos e a frente de onda é plana\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g05
+  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-difracao-de-fresnel]
     statement: "Em relação a Zonas de Fresnel, qual afirmação está correta?"
     options:
-      - { id: a, text: "difração de campo próximo em que a curvatura da frente de onda não é desprezível" }
-      - { id: b, text: "integral sobre a abertura com fator de fase quadrático na aproximação parabólica" }
-      - { id: c, text: "regiões circulares em que a amplitude é sempre máxima" }
-      - { id: d, text: "regiões anulares que contribuem alternadamente em fase e em oposição" }
-    answer: d
+      - { id: a, text: "regiões anulares que contribuem alternadamente em fase e em oposição" }
+      - { id: b, text: "difração de campo próximo em que a curvatura da frente de onda não é desprezível" }
+      - { id: c, text: "integral sobre a abertura com fator de fase quadrático na aproximação parabólica" }
+      - { id: d, text: "regiões circulares em que a amplitude é sempre máxima" }
+    answer: a
     explanation: "Zonas de Fresnel: regiões anulares que contribuem alternadamente em fase e em oposição."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g06
+  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-difracao-de-fresnel]
@@ -700,47 +743,18 @@ questions:
     answer: true
     explanation: "Correto. Zonas de Fresnel: regiões anulares que contribuem alternadamente em fase e em oposição."
 
-  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g07
+  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-difracao-de-fresnel]
     statement: "Qual conceito corresponde à descrição: regiões anulares que contribuem alternadamente em fase e em oposição?"
     options:
-      - { id: a, text: "Princípio da superposição" }
-      - { id: b, text: "Zonas de Fresnel" }
-      - { id: c, text: "Difração de Fresnel" }
+      - { id: a, text: "Difração de Fresnel" }
+      - { id: b, text: "Princípio da superposição" }
+      - { id: c, text: "Zonas de Fresnel" }
       - { id: d, text: "Integral de difração" }
-    answer: b
+    answer: c
     explanation: "A descrição corresponde a Zonas de Fresnel: regiões anulares que contribuem alternadamente em fase e em oposição."
-
-  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-difracao-de-fresnel]
-    statement: "Zonas de Fresnel: regiões circulares em que a amplitude é sempre máxima."
-    answer: false
-    explanation: "Incorreto. Zonas de Fresnel: regiões anulares que contribuem alternadamente em fase e em oposição. A formulação \"regiões circulares em que a amplitude é sempre máxima\" é um erro comum."
-
-  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-difracao-de-fresnel]
-    statement: "Em relação a Integral de difração, qual afirmação está correta?"
-    options:
-      - { id: a, text: "integral sobre a abertura com fator de fase quadrático na aproximação parabólica" }
-      - { id: b, text: "regiões anulares que contribuem alternadamente em fase e em oposição" }
-      - { id: c, text: "produto simples da abertura pela distância de observação" }
-      - { id: d, text: "difração de campo próximo em que a curvatura da frente de onda não é desprezível" }
-    answer: a
-    explanation: "Integral de difração: integral sobre a abertura com fator de fase quadrático na aproximação parabólica."
-
-  - id: fis-ondas-e-optica-fisica-difracao-de-fresnel-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-difracao-de-fresnel]
-    statement: "Integral de difração: integral sobre a abertura com fator de fase quadrático na aproximação parabólica."
-    answer: true
-    explanation: "Correto. Integral de difração: integral sobre a abertura com fator de fase quadrático na aproximação parabólica."
 
   - id: fis-ondas-e-optica-fisica-redes-de-difracao-g01
     type: numeric
@@ -753,19 +767,42 @@ questions:
     explanation: "$R = mN = 4 \\cdot 2710 = 10840$."
 
   - id: fis-ondas-e-optica-fisica-redes-de-difracao-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-redes-de-difracao]
+    statement: "Se a rede operasse na ordem dobrada ($m = 8$), com as mesmas 2710 fendas iluminadas, qual seria o poder resolvente? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 21680
+    explanation: "$R = 8 \\cdot 2710 = 21680$."
+
+  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-redes-de-difracao]
+    statement: "Em uma rede de difração, os máximos principais de ordem $m$ ocorrem quando:"
+    options:
+      - { id: a, text: "a luz é polarizada circularmente" }
+      - { id: b, text: "a diferença de caminho entre fendas vizinhas é $m\\lambda$" }
+      - { id: c, text: "a largura da fenda é maior que $\\lambda$" }
+      - { id: d, text: "as fendas interferem destrutivamente" }
+    answer: b
+    explanation: "As contribuições de todas as fendas se somam em fase quando $d\\sin\\theta = m\\lambda$."
+
+  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-redes-de-difracao]
     statement: "Em relação a Rede de difração, qual afirmação está correta?"
     options:
-      - { id: a, text: "estrutura periódica que separa comprimentos de onda por interferência" }
-      - { id: b, text: "$d \\sin\\theta = m\\lambda$ para máximos principais" }
+      - { id: a, text: "$d \\sin\\theta = m\\lambda$ para máximos principais" }
+      - { id: b, text: "estrutura periódica que separa comprimentos de onda por interferência" }
       - { id: c, text: "lâmina que absorve todos os comprimentos de onda exceto um" }
       - { id: d, text: "$R = mN$ cresce com a ordem e o número de fendas iluminadas" }
-    answer: a
+    answer: b
     explanation: "Rede de difração: estrutura periódica que separa comprimentos de onda por interferência."
 
-  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g03
+  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-redes-de-difracao]
@@ -773,7 +810,7 @@ questions:
     answer: true
     explanation: "Correto. Rede de difração: estrutura periódica que separa comprimentos de onda por interferência."
 
-  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g04
+  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-redes-de-difracao]
@@ -781,12 +818,12 @@ questions:
     options:
       - { id: a, text: "Poder resolvente" }
       - { id: b, text: "Rede de difração" }
-      - { id: c, text: "Equação da rede" }
-      - { id: d, text: "Princípio da superposição" }
+      - { id: c, text: "Princípio da superposição" }
+      - { id: d, text: "Equação da rede" }
     answer: b
     explanation: "A descrição corresponde a Rede de difração: estrutura periódica que separa comprimentos de onda por interferência."
 
-  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g05
+  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-redes-de-difracao]
@@ -794,20 +831,20 @@ questions:
     answer: false
     explanation: "Incorreto. Rede de difração: estrutura periódica que separa comprimentos de onda por interferência. A formulação \"lâmina que absorve todos os comprimentos de onda exceto um\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g06
+  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-redes-de-difracao]
     statement: "Em relação a Equação da rede, qual afirmação está correta?"
     options:
-      - { id: a, text: "$R = mN$ cresce com a ordem e o número de fendas iluminadas" }
+      - { id: a, text: "$d \\cos\\theta = m\\lambda$ para máximos principais" }
       - { id: b, text: "$d \\sin\\theta = m\\lambda$ para máximos principais" }
-      - { id: c, text: "estrutura periódica que separa comprimentos de onda por interferência" }
-      - { id: d, text: "$d \\cos\\theta = m\\lambda$ para máximos principais" }
+      - { id: c, text: "$R = mN$ cresce com a ordem e o número de fendas iluminadas" }
+      - { id: d, text: "estrutura periódica que separa comprimentos de onda por interferência" }
     answer: b
     explanation: "Equação da rede: $d \\sin\\theta = m\\lambda$ para máximos principais."
 
-  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g07
+  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-redes-de-difracao]
@@ -815,39 +852,18 @@ questions:
     answer: true
     explanation: "Correto. Equação da rede: $d \\sin\\theta = m\\lambda$ para máximos principais."
 
-  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g08
+  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-redes-de-difracao]
     statement: "Qual conceito corresponde à descrição: $d \\sin\\theta = m\\lambda$ para máximos principais?"
     options:
       - { id: a, text: "Rede de difração" }
-      - { id: b, text: "Equação da rede" }
-      - { id: c, text: "Poder resolvente" }
+      - { id: b, text: "Poder resolvente" }
+      - { id: c, text: "Equação da rede" }
       - { id: d, text: "Princípio da superposição" }
-    answer: b
-    explanation: "A descrição corresponde a Equação da rede: $d \\sin\\theta = m\\lambda$ para máximos principais."
-
-  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-redes-de-difracao]
-    statement: "Equação da rede: $d \\cos\\theta = m\\lambda$ para máximos principais."
-    answer: false
-    explanation: "Incorreto. Equação da rede: $d \\sin\\theta = m\\lambda$ para máximos principais. A formulação \"$d \\cos\\theta = m\\lambda$ para máximos principais\" é um erro comum."
-
-  - id: fis-ondas-e-optica-fisica-redes-de-difracao-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-redes-de-difracao]
-    statement: "Em relação a Poder resolvente, qual afirmação está correta?"
-    options:
-      - { id: a, text: "resolução independente do número de fendas" }
-      - { id: b, text: "estrutura periódica que separa comprimentos de onda por interferência" }
-      - { id: c, text: "$R = mN$ cresce com a ordem e o número de fendas iluminadas" }
-      - { id: d, text: "$d \\sin\\theta = m\\lambda$ para máximos principais" }
     answer: c
-    explanation: "Poder resolvente: $R = mN$ cresce com a ordem e o número de fendas iluminadas."
+    explanation: "A descrição corresponde a Equação da rede: $d \\sin\\theta = m\\lambda$ para máximos principais."
 
   - id: fis-ondas-e-optica-fisica-lasers-g01
     type: numeric
@@ -860,19 +876,42 @@ questions:
     explanation: "$E = \\frac{hc}{\\lambda} = \\frac{1240}{310} = 4$ eV."
 
   - id: fis-ondas-e-optica-fisica-lasers-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-lasers]
+    statement: "Um fóton tem energia $E = 2$ eV. Com $hc = 1240$ eV nm, calcule seu comprimento de onda em nm. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 620
+    explanation: "$\\lambda = \\frac{hc}{E} = \\frac{1240}{2} = 620$ nm."
+
+  - id: fis-ondas-e-optica-fisica-lasers-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-lasers]
+    statement: "A inversão de população é necessária para o laser porque:"
+    options:
+      - { id: a, text: "reduz o índice de refração a zero" }
+      - { id: b, text: "aumenta a energia de ponto zero da cavidade" }
+      - { id: c, text: "é exigida pela primeira lei da termodinâmica" }
+      - { id: d, text: "garante ganho óptico: há mais emissão estimulada do que absorção" }
+    answer: d
+    explanation: "Com mais átomos no nível superior, a emissão estimulada supera a absorção e a luz é amplificada."
+
+  - id: fis-ondas-e-optica-fisica-lasers-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-lasers]
     statement: "Em relação a Emissão estimulada, qual afirmação está correta?"
     options:
-      - { id: a, text: "absorção de fóton que reduz a ocupação do estado excitado" }
-      - { id: b, text: "conjunto de espelhos que seleciona modos e realimenta o ganho" }
-      - { id: c, text: "fóton incide e estimula a emissão de outro fóton em fase" }
-      - { id: d, text: "ocupação maior no nível superior que no inferior, necessária para ganho" }
-    answer: c
+      - { id: a, text: "fóton incide e estimula a emissão de outro fóton em fase" }
+      - { id: b, text: "absorção de fóton que reduz a ocupação do estado excitado" }
+      - { id: c, text: "ocupação maior no nível superior que no inferior, necessária para ganho" }
+      - { id: d, text: "conjunto de espelhos que seleciona modos e realimenta o ganho" }
+    answer: a
     explanation: "Emissão estimulada: fóton incide e estimula a emissão de outro fóton em fase."
 
-  - id: fis-ondas-e-optica-fisica-lasers-g03
+  - id: fis-ondas-e-optica-fisica-lasers-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-lasers]
@@ -880,20 +919,20 @@ questions:
     answer: true
     explanation: "Correto. Emissão estimulada: fóton incide e estimula a emissão de outro fóton em fase."
 
-  - id: fis-ondas-e-optica-fisica-lasers-g04
+  - id: fis-ondas-e-optica-fisica-lasers-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-lasers]
     statement: "Qual conceito corresponde à descrição: fóton incide e estimula a emissão de outro fóton em fase?"
     options:
       - { id: a, text: "Emissão estimulada" }
-      - { id: b, text: "Inversão de população" }
-      - { id: c, text: "Cavidade ressonante" }
-      - { id: d, text: "Princípio da superposição" }
+      - { id: b, text: "Princípio da superposição" }
+      - { id: c, text: "Inversão de população" }
+      - { id: d, text: "Cavidade ressonante" }
     answer: a
     explanation: "A descrição corresponde a Emissão estimulada: fóton incide e estimula a emissão de outro fóton em fase."
 
-  - id: fis-ondas-e-optica-fisica-lasers-g05
+  - id: fis-ondas-e-optica-fisica-lasers-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-lasers]
@@ -901,20 +940,20 @@ questions:
     answer: false
     explanation: "Incorreto. Emissão estimulada: fóton incide e estimula a emissão de outro fóton em fase. A formulação \"absorção de fóton que reduz a ocupação do estado excitado\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-lasers-g06
+  - id: fis-ondas-e-optica-fisica-lasers-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-lasers]
     statement: "Em relação a Inversão de população, qual afirmação está correta?"
     options:
-      - { id: a, text: "ocupação maior no nível superior que no inferior, necessária para ganho" }
-      - { id: b, text: "fóton incide e estimula a emissão de outro fóton em fase" }
-      - { id: c, text: "equilíbrio térmico com ocupação maior no nível inferior" }
-      - { id: d, text: "conjunto de espelhos que seleciona modos e realimenta o ganho" }
-    answer: a
+      - { id: a, text: "fóton incide e estimula a emissão de outro fóton em fase" }
+      - { id: b, text: "equilíbrio térmico com ocupação maior no nível inferior" }
+      - { id: c, text: "conjunto de espelhos que seleciona modos e realimenta o ganho" }
+      - { id: d, text: "ocupação maior no nível superior que no inferior, necessária para ganho" }
+    answer: d
     explanation: "Inversão de população: ocupação maior no nível superior que no inferior, necessária para ganho."
 
-  - id: fis-ondas-e-optica-fisica-lasers-g07
+  - id: fis-ondas-e-optica-fisica-lasers-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-lasers]
@@ -922,54 +961,64 @@ questions:
     answer: true
     explanation: "Correto. Inversão de população: ocupação maior no nível superior que no inferior, necessária para ganho."
 
-  - id: fis-ondas-e-optica-fisica-lasers-g08
+  - id: fis-ondas-e-optica-fisica-lasers-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-lasers]
     statement: "Qual conceito corresponde à descrição: ocupação maior no nível superior que no inferior, necessária para ganho?"
     options:
-      - { id: a, text: "Princípio da superposição" }
+      - { id: a, text: "Inversão de população" }
       - { id: b, text: "Emissão estimulada" }
       - { id: c, text: "Cavidade ressonante" }
-      - { id: d, text: "Inversão de população" }
-    answer: d
+      - { id: d, text: "Princípio da superposição" }
+    answer: a
     explanation: "A descrição corresponde a Inversão de população: ocupação maior no nível superior que no inferior, necessária para ganho."
 
-  - id: fis-ondas-e-optica-fisica-lasers-g09
+  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-feixes-gaussianos]
+    statement: "Se a cintura de um feixe gaussiano dobra, por qual fator a divergência angular $\\theta \\approx \\lambda/(\\pi w_0)$ se multiplica? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,5
+    explanation: "$\\theta \\propto 1/w_0$: dobrando $w_0$, a divergência cai pela metade."
+
+  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-feixes-gaussianos]
+    statement: "A divergência de um feixe gaussiano é:"
+    options:
+      - { id: a, text: "inversamente proporcional à cintura" }
+      - { id: b, text: "independente da cintura" }
+      - { id: c, text: "proporcional à cintura" }
+      - { id: d, text: "função apenas da potência do feixe" }
+    answer: a
+    explanation: "$\\theta \\approx \\lambda/(\\pi w_0)$: feixe mais estreito no foco diverge mais rapidamente."
+
+  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g03
     type: true_false
     difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-lasers]
-    statement: "Inversão de população: equilíbrio térmico com ocupação maior no nível inferior."
-    answer: false
-    explanation: "Incorreto. Inversão de população: ocupação maior no nível superior que no inferior, necessária para ganho. A formulação \"equilíbrio térmico com ocupação maior no nível inferior\" é um erro comum."
+    skills: [fis-ondas-e-optica-fisica-feixes-gaussianos]
+    statement: "O perfil de intensidade de um feixe gaussiano é máximo no eixo e decai radialmente."
+    answer: true
+    explanation: "$I(r) = I_0 e^{-2r^2/w^2}$: máximo no eixo e queda gaussiana com a distância radial."
 
-  - id: fis-ondas-e-optica-fisica-lasers-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-lasers]
-    statement: "Em relação a Cavidade ressonante, qual afirmação está correta?"
-    options:
-      - { id: a, text: "conjunto de espelhos que seleciona modos e realimenta o ganho" }
-      - { id: b, text: "meio amplificador que dispensa espelhos" }
-      - { id: c, text: "fóton incide e estimula a emissão de outro fóton em fase" }
-      - { id: d, text: "ocupação maior no nível superior que no inferior, necessária para ganho" }
-    answer: a
-    explanation: "Cavidade ressonante: conjunto de espelhos que seleciona modos e realimenta o ganho."
-
-  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g01
+  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-feixes-gaussianos]
     statement: "Em relação a Feixe gaussiano, qual afirmação está correta?"
     options:
-      - { id: a, text: "abertura angular inversamente proporcional à cintura" }
-      - { id: b, text: "feixe de intensidade uniforme na seção transversal" }
+      - { id: a, text: "feixe de intensidade uniforme na seção transversal" }
+      - { id: b, text: "abertura angular inversamente proporcional à cintura" }
       - { id: c, text: "raio em que a intensidade cai a $1/e^2$ do máximo no foco" }
       - { id: d, text: "perfil transversal de intensidade gaussiano com cintura $w_0$" }
     answer: d
     explanation: "Feixe gaussiano: perfil transversal de intensidade gaussiano com cintura $w_0$."
 
-  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g02
+  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-feixes-gaussianos]
@@ -977,20 +1026,20 @@ questions:
     answer: true
     explanation: "Correto. Feixe gaussiano: perfil transversal de intensidade gaussiano com cintura $w_0$."
 
-  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g03
+  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-feixes-gaussianos]
     statement: "Qual conceito corresponde à descrição: perfil transversal de intensidade gaussiano com cintura $w_0$?"
     options:
-      - { id: a, text: "Princípio da superposição" }
+      - { id: a, text: "Divergência do feixe" }
       - { id: b, text: "Cintura do feixe" }
       - { id: c, text: "Feixe gaussiano" }
-      - { id: d, text: "Divergência do feixe" }
+      - { id: d, text: "Princípio da superposição" }
     answer: c
     explanation: "A descrição corresponde a Feixe gaussiano: perfil transversal de intensidade gaussiano com cintura $w_0$."
 
-  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g04
+  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-feixes-gaussianos]
@@ -998,20 +1047,20 @@ questions:
     answer: false
     explanation: "Incorreto. Feixe gaussiano: perfil transversal de intensidade gaussiano com cintura $w_0$. A formulação \"feixe de intensidade uniforme na seção transversal\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g05
+  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-feixes-gaussianos]
     statement: "Em relação a Cintura do feixe, qual afirmação está correta?"
     options:
       - { id: a, text: "distância total percorrida pelo feixe" }
-      - { id: b, text: "perfil transversal de intensidade gaussiano com cintura $w_0$" }
-      - { id: c, text: "abertura angular inversamente proporcional à cintura" }
+      - { id: b, text: "abertura angular inversamente proporcional à cintura" }
+      - { id: c, text: "perfil transversal de intensidade gaussiano com cintura $w_0$" }
       - { id: d, text: "raio em que a intensidade cai a $1/e^2$ do máximo no foco" }
     answer: d
     explanation: "Cintura do feixe: raio em que a intensidade cai a $1/e^2$ do máximo no foco."
 
-  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g06
+  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-feixes-gaussianos]
@@ -1019,47 +1068,18 @@ questions:
     answer: true
     explanation: "Correto. Cintura do feixe: raio em que a intensidade cai a $1/e^2$ do máximo no foco."
 
-  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g07
+  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-feixes-gaussianos]
     statement: "Qual conceito corresponde à descrição: raio em que a intensidade cai a $1/e^2$ do máximo no foco?"
     options:
-      - { id: a, text: "Divergência do feixe" }
-      - { id: b, text: "Cintura do feixe" }
+      - { id: a, text: "Cintura do feixe" }
+      - { id: b, text: "Princípio da superposição" }
       - { id: c, text: "Feixe gaussiano" }
-      - { id: d, text: "Princípio da superposição" }
-    answer: b
+      - { id: d, text: "Divergência do feixe" }
+    answer: a
     explanation: "A descrição corresponde a Cintura do feixe: raio em que a intensidade cai a $1/e^2$ do máximo no foco."
-
-  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-feixes-gaussianos]
-    statement: "Cintura do feixe: distância total percorrida pelo feixe."
-    answer: false
-    explanation: "Incorreto. Cintura do feixe: raio em que a intensidade cai a $1/e^2$ do máximo no foco. A formulação \"distância total percorrida pelo feixe\" é um erro comum."
-
-  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-feixes-gaussianos]
-    statement: "Em relação a Divergência do feixe, qual afirmação está correta?"
-    options:
-      - { id: a, text: "perfil transversal de intensidade gaussiano com cintura $w_0$" }
-      - { id: b, text: "raio em que a intensidade cai a $1/e^2$ do máximo no foco" }
-      - { id: c, text: "abertura angular proporcional à cintura" }
-      - { id: d, text: "abertura angular inversamente proporcional à cintura" }
-    answer: d
-    explanation: "Divergência do feixe: abertura angular inversamente proporcional à cintura."
-
-  - id: fis-ondas-e-optica-fisica-feixes-gaussianos-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-feixes-gaussianos]
-    statement: "Divergência do feixe: abertura angular inversamente proporcional à cintura."
-    answer: true
-    explanation: "Correto. Divergência do feixe: abertura angular inversamente proporcional à cintura."
 
   - id: fis-ondas-e-optica-fisica-interferometros-g01
     type: numeric
@@ -1072,19 +1092,42 @@ questions:
     explanation: "$N = \\frac{2d}{\\lambda} = \\frac{2 \\cdot 1750}{500} = 7$ franjas."
 
   - id: fis-ondas-e-optica-fisica-interferometros-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-interferometros]
+    statement: "Se o deslocamento do espelho fosse o dobro ($d = 3500$ nm), quantas franjas passariam pelo ponto fixo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 14
+    explanation: "$N$ é proporcional a $d$: $2 \\cdot 7 = 14$ franjas."
+
+  - id: fis-ondas-e-optica-fisica-interferometros-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-interferometros]
+    statement: "No interferômetro de Michelson, deslocar o espelho de uma distância $d$ altera a diferença de caminho em:"
+    options:
+      - { id: a, text: "$d/2$" }
+      - { id: b, text: "$d$" }
+      - { id: c, text: "$2d$, pois a luz percorre o braço duas vezes" }
+      - { id: d, text: "$4d$" }
+    answer: c
+    explanation: "A ida e a volta no braço somam $2d$ de caminho adicional para cada franja."
+
+  - id: fis-ondas-e-optica-fisica-interferometros-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-interferometros]
     statement: "Em relação a Interferômetro de Michelson, qual afirmação está correta?"
     options:
-      - { id: a, text: "divisão em dois braços com recombinação que produz franjas sensíveis à diferença de caminho" }
-      - { id: b, text: "dispositivo que mede apenas a intensidade absoluta da fonte" }
-      - { id: c, text: "franjas localizadas formadas por diferença de caminho devida à espessura do filme" }
-      - { id: d, text: "dois caminhos separados espacialmente em configuração de dois divisores" }
-    answer: a
+      - { id: a, text: "dispositivo que mede apenas a intensidade absoluta da fonte" }
+      - { id: b, text: "dois caminhos separados espacialmente em configuração de dois divisores" }
+      - { id: c, text: "divisão em dois braços com recombinação que produz franjas sensíveis à diferença de caminho" }
+      - { id: d, text: "franjas localizadas formadas por diferença de caminho devida à espessura do filme" }
+    answer: c
     explanation: "Interferômetro de Michelson: divisão em dois braços com recombinação que produz franjas sensíveis à diferença de caminho."
 
-  - id: fis-ondas-e-optica-fisica-interferometros-g03
+  - id: fis-ondas-e-optica-fisica-interferometros-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-interferometros]
@@ -1092,20 +1135,20 @@ questions:
     answer: true
     explanation: "Correto. Interferômetro de Michelson: divisão em dois braços com recombinação que produz franjas sensíveis à diferença de caminho."
 
-  - id: fis-ondas-e-optica-fisica-interferometros-g04
+  - id: fis-ondas-e-optica-fisica-interferometros-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-interferometros]
     statement: "Qual conceito corresponde à descrição: divisão em dois braços com recombinação que produz franjas sensíveis à diferença de caminho?"
     options:
-      - { id: a, text: "Interferômetro de Mach–Zehnder" }
-      - { id: b, text: "Franjas de igual espessura" }
-      - { id: c, text: "Interferômetro de Michelson" }
-      - { id: d, text: "Princípio da superposição" }
-    answer: c
+      - { id: a, text: "Princípio da superposição" }
+      - { id: b, text: "Interferômetro de Mach–Zehnder" }
+      - { id: c, text: "Franjas de igual espessura" }
+      - { id: d, text: "Interferômetro de Michelson" }
+    answer: d
     explanation: "A descrição corresponde a Interferômetro de Michelson: divisão em dois braços com recombinação que produz franjas sensíveis à diferença de caminho."
 
-  - id: fis-ondas-e-optica-fisica-interferometros-g05
+  - id: fis-ondas-e-optica-fisica-interferometros-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-interferometros]
@@ -1113,20 +1156,20 @@ questions:
     answer: false
     explanation: "Incorreto. Interferômetro de Michelson: divisão em dois braços com recombinação que produz franjas sensíveis à diferença de caminho. A formulação \"dispositivo que mede apenas a intensidade absoluta da fonte\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-interferometros-g06
+  - id: fis-ondas-e-optica-fisica-interferometros-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-interferometros]
     statement: "Em relação a Interferômetro de Mach–Zehnder, qual afirmação está correta?"
     options:
-      - { id: a, text: "divisão em dois braços com recombinação que produz franjas sensíveis à diferença de caminho" }
-      - { id: b, text: "cavidade ressonante com um único espelho" }
-      - { id: c, text: "franjas localizadas formadas por diferença de caminho devida à espessura do filme" }
-      - { id: d, text: "dois caminhos separados espacialmente em configuração de dois divisores" }
-    answer: d
+      - { id: a, text: "cavidade ressonante com um único espelho" }
+      - { id: b, text: "franjas localizadas formadas por diferença de caminho devida à espessura do filme" }
+      - { id: c, text: "dois caminhos separados espacialmente em configuração de dois divisores" }
+      - { id: d, text: "divisão em dois braços com recombinação que produz franjas sensíveis à diferença de caminho" }
+    answer: c
     explanation: "Interferômetro de Mach–Zehnder: dois caminhos separados espacialmente em configuração de dois divisores."
 
-  - id: fis-ondas-e-optica-fisica-interferometros-g07
+  - id: fis-ondas-e-optica-fisica-interferometros-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-interferometros]
@@ -1134,39 +1177,18 @@ questions:
     answer: true
     explanation: "Correto. Interferômetro de Mach–Zehnder: dois caminhos separados espacialmente em configuração de dois divisores."
 
-  - id: fis-ondas-e-optica-fisica-interferometros-g08
+  - id: fis-ondas-e-optica-fisica-interferometros-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-interferometros]
     statement: "Qual conceito corresponde à descrição: dois caminhos separados espacialmente em configuração de dois divisores?"
     options:
-      - { id: a, text: "Interferômetro de Michelson" }
-      - { id: b, text: "Franjas de igual espessura" }
+      - { id: a, text: "Franjas de igual espessura" }
+      - { id: b, text: "Princípio da superposição" }
       - { id: c, text: "Interferômetro de Mach–Zehnder" }
-      - { id: d, text: "Princípio da superposição" }
+      - { id: d, text: "Interferômetro de Michelson" }
     answer: c
     explanation: "A descrição corresponde a Interferômetro de Mach–Zehnder: dois caminhos separados espacialmente em configuração de dois divisores."
-
-  - id: fis-ondas-e-optica-fisica-interferometros-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-interferometros]
-    statement: "Interferômetro de Mach–Zehnder: cavidade ressonante com um único espelho."
-    answer: false
-    explanation: "Incorreto. Interferômetro de Mach–Zehnder: dois caminhos separados espacialmente em configuração de dois divisores. A formulação \"cavidade ressonante com um único espelho\" é um erro comum."
-
-  - id: fis-ondas-e-optica-fisica-interferometros-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-interferometros]
-    statement: "Em relação a Franjas de igual espessura, qual afirmação está correta?"
-    options:
-      - { id: a, text: "divisão em dois braços com recombinação que produz franjas sensíveis à diferença de caminho" }
-      - { id: b, text: "dois caminhos separados espacialmente em configuração de dois divisores" }
-      - { id: c, text: "franjas localizadas formadas por diferença de caminho devida à espessura do filme" }
-      - { id: d, text: "franjas formadas pela polarização da luz" }
-    answer: c
-    explanation: "Franjas de igual espessura: franjas localizadas formadas por diferença de caminho devida à espessura do filme."
 
   - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g01
     type: numeric
@@ -1179,19 +1201,42 @@ questions:
     explanation: "$v_g = \\frac{d\\omega}{dk} = 2 \\cdot 2 \\cdot k = 4 \\cdot 4 = 16$ m/s."
 
   - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao]
+    statement: "Ainda com $\\omega = 2 k^2$, calcule a velocidade de fase $v_f = \\omega/k$ em $k = 4$ m⁻¹, em m/s. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "$v_f = \\frac{\\omega}{k} = 2 k = 2 \\cdot 4 = 8$ m/s."
+
+  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao]
+    statement: "Em um meio dispersivo, a velocidade de grupo:"
+    options:
+      - { id: a, text: "é sempre igual à velocidade de fase" }
+      - { id: b, text: "é sempre maior que $c$" }
+      - { id: c, text: "não tem relação com a relação de dispersão" }
+      - { id: d, text: "é a velocidade do envelope e pode diferir da velocidade de fase" }
+    answer: d
+    explanation: "$v_g = d\\omega/dk$ descreve o pacote de ondas; $v_f = \\omega/k$ descreve cada frente. Elas coincidem só sem dispersão."
+
+  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao]
     statement: "Em relação a Velocidade de grupo, qual afirmação está correta?"
     options:
       - { id: a, text: "relação entre frequência angular e número de onda para o meio" }
-      - { id: b, text: "velocidade do envelope do pacote de ondas" }
-      - { id: c, text: "dependência da velocidade de fase com o número de onda" }
-      - { id: d, text: "velocidade de cada frente de onda individual" }
-    answer: b
+      - { id: b, text: "dependência da velocidade de fase com o número de onda" }
+      - { id: c, text: "velocidade de cada frente de onda individual" }
+      - { id: d, text: "velocidade do envelope do pacote de ondas" }
+    answer: d
     explanation: "Velocidade de grupo: velocidade do envelope do pacote de ondas."
 
-  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g03
+  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao]
@@ -1199,20 +1244,20 @@ questions:
     answer: true
     explanation: "Correto. Velocidade de grupo: velocidade do envelope do pacote de ondas."
 
-  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g04
+  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao]
     statement: "Qual conceito corresponde à descrição: velocidade do envelope do pacote de ondas?"
     options:
       - { id: a, text: "Princípio da superposição" }
-      - { id: b, text: "Relação de dispersão" }
-      - { id: c, text: "Dispersão" }
-      - { id: d, text: "Velocidade de grupo" }
-    answer: d
+      - { id: b, text: "Dispersão de ondas" }
+      - { id: c, text: "Velocidade de grupo" }
+      - { id: d, text: "Relação de dispersão" }
+    answer: c
     explanation: "A descrição corresponde a Velocidade de grupo: velocidade do envelope do pacote de ondas."
 
-  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g05
+  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao]
@@ -1220,75 +1265,85 @@ questions:
     answer: false
     explanation: "Incorreto. Velocidade de grupo: velocidade do envelope do pacote de ondas. A formulação \"velocidade de cada frente de onda individual\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g06
+  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao]
-    statement: "Em relação a Dispersão, qual afirmação está correta?"
+    statement: "Em relação a Dispersão de ondas, qual afirmação está correta?"
     options:
-      - { id: a, text: "velocidade do envelope do pacote de ondas" }
-      - { id: b, text: "variação da amplitude da onda com a distância" }
+      - { id: a, text: "relação entre frequência angular e número de onda para o meio" }
+      - { id: b, text: "velocidade do envelope do pacote de ondas" }
       - { id: c, text: "dependência da velocidade de fase com o número de onda" }
-      - { id: d, text: "relação entre frequência angular e número de onda para o meio" }
+      - { id: d, text: "variação da amplitude da onda com a distância" }
     answer: c
-    explanation: "Dispersão: dependência da velocidade de fase com o número de onda."
+    explanation: "Dispersão de ondas: dependência da velocidade de fase com o número de onda."
 
-  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g07
+  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao]
-    statement: "Dispersão: dependência da velocidade de fase com o número de onda."
+    statement: "Dispersão de ondas: dependência da velocidade de fase com o número de onda."
     answer: true
-    explanation: "Correto. Dispersão: dependência da velocidade de fase com o número de onda."
+    explanation: "Correto. Dispersão de ondas: dependência da velocidade de fase com o número de onda."
 
-  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g08
+  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao]
     statement: "Qual conceito corresponde à descrição: dependência da velocidade de fase com o número de onda?"
     options:
-      - { id: a, text: "Relação de dispersão" }
-      - { id: b, text: "Princípio da superposição" }
-      - { id: c, text: "Dispersão" }
-      - { id: d, text: "Velocidade de grupo" }
-    answer: c
-    explanation: "A descrição corresponde a Dispersão: dependência da velocidade de fase com o número de onda."
-
-  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao]
-    statement: "Dispersão: variação da amplitude da onda com a distância."
-    answer: false
-    explanation: "Incorreto. Dispersão: dependência da velocidade de fase com o número de onda. A formulação \"variação da amplitude da onda com a distância\" é um erro comum."
-
-  - id: fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-velocidade-de-grupo-e-dispersao]
-    statement: "Em relação a Relação de dispersão, qual afirmação está correta?"
-    options:
-      - { id: a, text: "relação entre frequência angular e número de onda para o meio" }
-      - { id: b, text: "velocidade do envelope do pacote de ondas" }
-      - { id: c, text: "relação entre intensidade e polarização da onda" }
-      - { id: d, text: "dependência da velocidade de fase com o número de onda" }
+      - { id: a, text: "Dispersão de ondas" }
+      - { id: b, text: "Relação de dispersão" }
+      - { id: c, text: "Velocidade de grupo" }
+      - { id: d, text: "Princípio da superposição" }
     answer: a
-    explanation: "Relação de dispersão: relação entre frequência angular e número de onda para o meio."
+    explanation: "A descrição corresponde a Dispersão de ondas: dependência da velocidade de fase com o número de onda."
 
   - id: fis-ondas-e-optica-fisica-optica-nao-linear-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-optica-nao-linear]
+    statement: "Um laser fundamental opera a $216$ THz e gera o segundo harmônico em um cristal não linear. Calcule a frequência do segundo harmônico em THz. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 432
+    explanation: "A geração de segundo harmônico dobra a frequência: $2 \\cdot 216 = 432$ THz."
+
+  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-optica-nao-linear]
+    statement: "A geração de segundo harmônico exige:"
+    options:
+      - { id: a, text: "meio com $\\chi^{(2)}$ não nulo, isto é, sem simetria de inversão" }
+      - { id: b, text: "vácuo perfeito" }
+      - { id: c, text: "meio estritamente linear" }
+      - { id: d, text: "meio centrossimétrico" }
+    answer: a
+    explanation: "Em meios com simetria de inversão, $\\chi^{(2)} = 0$; cristais não centrossimétricos permitem o termo quadrático."
+
+  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g03
+    type: true_false
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-optica-nao-linear]
+    statement: "No efeito Kerr, o índice de refração depende da intensidade da luz."
+    answer: true
+    explanation: "$n = n_0 + n_2 I$: a resposta $\\chi^{(3)}$ modifica o índice conforme a intensidade."
+
+  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-optica-nao-linear]
     statement: "Em relação a Susceptibilidade não linear, qual afirmação está correta?"
     options:
-      - { id: a, text: "resposta linear em que a polarização é proporcional ao campo" }
-      - { id: b, text: "resposta da polarização que depende de potências superiores do campo" }
+      - { id: a, text: "índice de refração dependente da intensidade" }
+      - { id: b, text: "resposta linear em que a polarização é proporcional ao campo" }
       - { id: c, text: "conversão de dois fótons em um de frequência dupla em meio não linear" }
-      - { id: d, text: "índice de refração dependente da intensidade" }
-    answer: b
+      - { id: d, text: "resposta da polarização que depende de potências superiores do campo" }
+    answer: d
     explanation: "Susceptibilidade não linear: resposta da polarização que depende de potências superiores do campo."
 
-  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g02
+  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-optica-nao-linear]
@@ -1296,20 +1351,20 @@ questions:
     answer: true
     explanation: "Correto. Susceptibilidade não linear: resposta da polarização que depende de potências superiores do campo."
 
-  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g03
+  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-optica-nao-linear]
     statement: "Qual conceito corresponde à descrição: resposta da polarização que depende de potências superiores do campo?"
     options:
-      - { id: a, text: "Princípio da superposição" }
-      - { id: b, text: "Efeito Kerr" }
+      - { id: a, text: "Efeito Kerr" }
+      - { id: b, text: "Princípio da superposição" }
       - { id: c, text: "Susceptibilidade não linear" }
       - { id: d, text: "Geração de segundo harmônico" }
     answer: c
     explanation: "A descrição corresponde a Susceptibilidade não linear: resposta da polarização que depende de potências superiores do campo."
 
-  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g04
+  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-optica-nao-linear]
@@ -1317,20 +1372,20 @@ questions:
     answer: false
     explanation: "Incorreto. Susceptibilidade não linear: resposta da polarização que depende de potências superiores do campo. A formulação \"resposta linear em que a polarização é proporcional ao campo\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g05
+  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-optica-nao-linear]
     statement: "Em relação a Geração de segundo harmônico, qual afirmação está correta?"
     options:
       - { id: a, text: "resposta da polarização que depende de potências superiores do campo" }
-      - { id: b, text: "conversão de dois fótons em um de frequência dupla em meio não linear" }
-      - { id: c, text: "absorção de dois fótons que reduz a frequência" }
-      - { id: d, text: "índice de refração dependente da intensidade" }
-    answer: b
+      - { id: b, text: "índice de refração dependente da intensidade" }
+      - { id: c, text: "conversão de dois fótons em um de frequência dupla em meio não linear" }
+      - { id: d, text: "absorção de dois fótons que reduz a frequência" }
+    answer: c
     explanation: "Geração de segundo harmônico: conversão de dois fótons em um de frequência dupla em meio não linear."
 
-  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g06
+  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-optica-nao-linear]
@@ -1338,47 +1393,18 @@ questions:
     answer: true
     explanation: "Correto. Geração de segundo harmônico: conversão de dois fótons em um de frequência dupla em meio não linear."
 
-  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g07
+  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-optica-nao-linear]
     statement: "Qual conceito corresponde à descrição: conversão de dois fótons em um de frequência dupla em meio não linear?"
     options:
-      - { id: a, text: "Efeito Kerr" }
-      - { id: b, text: "Princípio da superposição" }
-      - { id: c, text: "Geração de segundo harmônico" }
-      - { id: d, text: "Susceptibilidade não linear" }
-    answer: c
+      - { id: a, text: "Princípio da superposição" }
+      - { id: b, text: "Efeito Kerr" }
+      - { id: c, text: "Susceptibilidade não linear" }
+      - { id: d, text: "Geração de segundo harmônico" }
+    answer: d
     explanation: "A descrição corresponde a Geração de segundo harmônico: conversão de dois fótons em um de frequência dupla em meio não linear."
-
-  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-optica-nao-linear]
-    statement: "Geração de segundo harmônico: absorção de dois fótons que reduz a frequência."
-    answer: false
-    explanation: "Incorreto. Geração de segundo harmônico: conversão de dois fótons em um de frequência dupla em meio não linear. A formulação \"absorção de dois fótons que reduz a frequência\" é um erro comum."
-
-  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-optica-nao-linear]
-    statement: "Em relação a Efeito Kerr, qual afirmação está correta?"
-    options:
-      - { id: a, text: "índice de refração dependente da intensidade" }
-      - { id: b, text: "conversão de dois fótons em um de frequência dupla em meio não linear" }
-      - { id: c, text: "resposta da polarização que depende de potências superiores do campo" }
-      - { id: d, text: "ganho de energia da luz proporcional à distância percorrida" }
-    answer: a
-    explanation: "Efeito Kerr: índice de refração dependente da intensidade."
-
-  - id: fis-ondas-e-optica-fisica-optica-nao-linear-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-optica-nao-linear]
-    statement: "Efeito Kerr: índice de refração dependente da intensidade."
-    answer: true
-    explanation: "Correto. Efeito Kerr: índice de refração dependente da intensidade."
 
   - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g01
     type: numeric
@@ -1391,19 +1417,42 @@ questions:
     explanation: "Como $I \\propto \\lambda^{-4}$, multiplicar $\\lambda$ por 3 divide a intensidade por $3^4 = 81$."
 
   - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-espalhamento-de-luz]
+    statement: "Se o comprimento de onda dobrar, por qual fator a intensidade espalhada por Rayleigh é dividida? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "$I \\propto \\lambda^{-4}$: dobrando $\\lambda$, o fator é $2^4 = 16$."
+
+  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-espalhamento-de-luz]
+    statement: "O espalhamento Raman se distingue do Rayleigh por:"
+    options:
+      - { id: a, text: "ser inelástico, com deslocamento de frequência pelos modos moleculares" }
+      - { id: b, text: "ser elástico, sem mudança de frequência" }
+      - { id: c, text: "ocorrer apenas no vácuo" }
+      - { id: d, text: "não depender da molécula espalhadora" }
+    answer: a
+    explanation: "No Raman, o fóton troca energia com modos vibracionais ou rotacionais: a luz espalhada muda de frequência."
+
+  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-espalhamento-de-luz]
     statement: "Em relação a Espalhamento Rayleigh, qual afirmação está correta?"
     options:
       - { id: a, text: "espalhamento elástico por partículas muito menores que o comprimento de onda com intensidade proporcional a $\\lambda^{-4}$" }
-      - { id: b, text: "espalhamento inelástico de fótons por elétrons com transferência de energia" }
+      - { id: b, text: "espalhamento inelástico com deslocamento de frequência por modos moleculares" }
       - { id: c, text: "processo inelástico que muda o comprimento de onda da luz" }
-      - { id: d, text: "espalhamento inelástico com deslocamento de frequência por modos moleculares" }
+      - { id: d, text: "espalhamento inelástico de fótons por elétrons com transferência de energia" }
     answer: a
     explanation: "Espalhamento Rayleigh: espalhamento elástico por partículas muito menores que o comprimento de onda com intensidade proporcional a $\\lambda^{-4}$."
 
-  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g03
+  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-espalhamento-de-luz]
@@ -1411,20 +1460,20 @@ questions:
     answer: true
     explanation: "Correto. Espalhamento Rayleigh: espalhamento elástico por partículas muito menores que o comprimento de onda com intensidade proporcional a $\\lambda^{-4}$."
 
-  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g04
+  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-espalhamento-de-luz]
     statement: "Qual conceito corresponde à descrição: espalhamento elástico por partículas muito menores que o comprimento de onda com intensidade proporcional a $\\lambda^{-4}$?"
     options:
-      - { id: a, text: "Espalhamento Rayleigh" }
-      - { id: b, text: "Espalhamento Compton" }
-      - { id: c, text: "Espalhamento Raman" }
-      - { id: d, text: "Princípio da superposição" }
-    answer: a
+      - { id: a, text: "Princípio da superposição" }
+      - { id: b, text: "Espalhamento Raman" }
+      - { id: c, text: "Espalhamento Rayleigh" }
+      - { id: d, text: "Espalhamento Compton" }
+    answer: c
     explanation: "A descrição corresponde a Espalhamento Rayleigh: espalhamento elástico por partículas muito menores que o comprimento de onda com intensidade proporcional a $\\lambda^{-4}$."
 
-  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g05
+  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-espalhamento-de-luz]
@@ -1432,20 +1481,20 @@ questions:
     answer: false
     explanation: "Incorreto. Espalhamento Rayleigh: espalhamento elástico por partículas muito menores que o comprimento de onda com intensidade proporcional a $\\lambda^{-4}$. A formulação \"processo inelástico que muda o comprimento de onda da luz\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g06
+  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-espalhamento-de-luz]
     statement: "Em relação a Espalhamento Raman, qual afirmação está correta?"
     options:
-      - { id: a, text: "espalhamento elástico por partículas muito menores que o comprimento de onda com intensidade proporcional a $\\lambda^{-4}$" }
-      - { id: b, text: "espalhamento elástico sem mudança de frequência" }
-      - { id: c, text: "espalhamento inelástico com deslocamento de frequência por modos moleculares" }
-      - { id: d, text: "espalhamento inelástico de fótons por elétrons com transferência de energia" }
-    answer: c
+      - { id: a, text: "espalhamento inelástico de fótons por elétrons com transferência de energia" }
+      - { id: b, text: "espalhamento inelástico com deslocamento de frequência por modos moleculares" }
+      - { id: c, text: "espalhamento elástico por partículas muito menores que o comprimento de onda com intensidade proporcional a $\\lambda^{-4}$" }
+      - { id: d, text: "espalhamento elástico sem mudança de frequência" }
+    answer: b
     explanation: "Espalhamento Raman: espalhamento inelástico com deslocamento de frequência por modos moleculares."
 
-  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g07
+  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-espalhamento-de-luz]
@@ -1453,54 +1502,64 @@ questions:
     answer: true
     explanation: "Correto. Espalhamento Raman: espalhamento inelástico com deslocamento de frequência por modos moleculares."
 
-  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g08
+  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-espalhamento-de-luz]
     statement: "Qual conceito corresponde à descrição: espalhamento inelástico com deslocamento de frequência por modos moleculares?"
     options:
-      - { id: a, text: "Espalhamento Compton" }
-      - { id: b, text: "Espalhamento Raman" }
+      - { id: a, text: "Espalhamento Rayleigh" }
+      - { id: b, text: "Espalhamento Compton" }
       - { id: c, text: "Princípio da superposição" }
-      - { id: d, text: "Espalhamento Rayleigh" }
-    answer: b
+      - { id: d, text: "Espalhamento Raman" }
+    answer: d
     explanation: "A descrição corresponde a Espalhamento Raman: espalhamento inelástico com deslocamento de frequência por modos moleculares."
 
-  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g09
+  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-optica-de-fourier]
+    statement: "A transformada de Fourier de uma abertura quadrada de lado $a$ tem o primeiro zero em $u = 1/a$. Para $a = 2$ mm, calcule esse zero em mm⁻¹. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,5
+    explanation: "$u_0 = \\frac{1}{a} = \\frac{1}{2} = 0{,}5$ mm⁻¹."
+
+  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-ondas-e-optica-fisica-optica-de-fourier]
+    statement: "No plano focal de uma lente, obtém-se:"
+    options:
+      - { id: a, text: "a transformada de Fourier do campo na abertura" }
+      - { id: b, text: "a imagem geométrica exata da abertura" }
+      - { id: c, text: "a polarização da luz" }
+      - { id: d, text: "o espectro temporal do pulso" }
+    answer: a
+    explanation: "A lente faz exatamente a transformada de Fourier óptica: cada ponto do plano focal corresponde a uma frequência espacial da abertura."
+
+  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g03
     type: true_false
     difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-espalhamento-de-luz]
-    statement: "Espalhamento Raman: espalhamento elástico sem mudança de frequência."
-    answer: false
-    explanation: "Incorreto. Espalhamento Raman: espalhamento inelástico com deslocamento de frequência por modos moleculares. A formulação \"espalhamento elástico sem mudança de frequência\" é um erro comum."
+    skills: [fis-ondas-e-optica-fisica-optica-de-fourier]
+    statement: "Bloquear o máximo central no plano de Fourier remove as frequências espaciais baixas."
+    answer: true
+    explanation: "O máximo central corresponde às baixas frequências espaciais (componentes de variação lenta); bloqueá-lo dá filtragem passa-alta."
 
-  - id: fis-ondas-e-optica-fisica-espalhamento-de-luz-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-espalhamento-de-luz]
-    statement: "Em relação a Espalhamento Compton, qual afirmação está correta?"
-    options:
-      - { id: a, text: "espalhamento por partículas grandes em que a cor não muda" }
-      - { id: b, text: "espalhamento elástico por partículas muito menores que o comprimento de onda com intensidade proporcional a $\\lambda^{-4}$" }
-      - { id: c, text: "espalhamento inelástico com deslocamento de frequência por modos moleculares" }
-      - { id: d, text: "espalhamento inelástico de fótons por elétrons com transferência de energia" }
-    answer: d
-    explanation: "Espalhamento Compton: espalhamento inelástico de fótons por elétrons com transferência de energia."
-
-  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g01
+  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-optica-de-fourier]
     statement: "Em relação a Plano focal de lente, qual afirmação está correta?"
     options:
-      - { id: a, text: "resposta do sistema óptico em frequência espacial" }
+      - { id: a, text: "a lente forma a imagem geométrica exata no plano focal" }
       - { id: b, text: "a lente realiza a transformada de Fourier do campo da abertura no plano focal" }
       - { id: c, text: "bloqueio seletivo de frequências no plano de Fourier" }
-      - { id: d, text: "a lente forma a imagem geométrica exata no plano focal" }
+      - { id: d, text: "resposta do sistema óptico em frequência espacial" }
     answer: b
     explanation: "Plano focal de lente: a lente realiza a transformada de Fourier do campo da abertura no plano focal."
 
-  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g02
+  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g05
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-optica-de-fourier]
@@ -1508,20 +1567,20 @@ questions:
     answer: true
     explanation: "Correto. Plano focal de lente: a lente realiza a transformada de Fourier do campo da abertura no plano focal."
 
-  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g03
+  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-optica-de-fourier]
     statement: "Qual conceito corresponde à descrição: a lente realiza a transformada de Fourier do campo da abertura no plano focal?"
     options:
-      - { id: a, text: "Filtragem espacial" }
-      - { id: b, text: "Função de transferência óptica" }
-      - { id: c, text: "Princípio da superposição" }
-      - { id: d, text: "Plano focal de lente" }
-    answer: d
+      - { id: a, text: "Plano focal de lente" }
+      - { id: b, text: "Princípio da superposição" }
+      - { id: c, text: "Função de transferência óptica" }
+      - { id: d, text: "Filtragem espacial" }
+    answer: a
     explanation: "A descrição corresponde a Plano focal de lente: a lente realiza a transformada de Fourier do campo da abertura no plano focal."
 
-  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g04
+  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g07
     type: true_false
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-optica-de-fourier]
@@ -1529,7 +1588,7 @@ questions:
     answer: false
     explanation: "Incorreto. Plano focal de lente: a lente realiza a transformada de Fourier do campo da abertura no plano focal. A formulação \"a lente forma a imagem geométrica exata no plano focal\" é um erro comum."
 
-  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g05
+  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-optica-de-fourier]
@@ -1542,7 +1601,7 @@ questions:
     answer: d
     explanation: "Filtragem espacial: bloqueio seletivo de frequências no plano de Fourier."
 
-  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g06
+  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g09
     type: true_false
     difficulty: medium
     skills: [fis-ondas-e-optica-fisica-optica-de-fourier]
@@ -1550,44 +1609,15 @@ questions:
     answer: true
     explanation: "Correto. Filtragem espacial: bloqueio seletivo de frequências no plano de Fourier."
 
-  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g07
+  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-ondas-e-optica-fisica-optica-de-fourier]
     statement: "Qual conceito corresponde à descrição: bloqueio seletivo de frequências no plano de Fourier?"
     options:
-      - { id: a, text: "Função de transferência óptica" }
+      - { id: a, text: "Princípio da superposição" }
       - { id: b, text: "Plano focal de lente" }
-      - { id: c, text: "Filtragem espacial" }
-      - { id: d, text: "Princípio da superposição" }
-    answer: c
+      - { id: c, text: "Função de transferência óptica" }
+      - { id: d, text: "Filtragem espacial" }
+    answer: d
     explanation: "A descrição corresponde a Filtragem espacial: bloqueio seletivo de frequências no plano de Fourier."
-
-  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-ondas-e-optica-fisica-optica-de-fourier]
-    statement: "Filtragem espacial: aumento de resolução bloqueando o máximo central."
-    answer: false
-    explanation: "Incorreto. Filtragem espacial: bloqueio seletivo de frequências no plano de Fourier. A formulação \"aumento de resolução bloqueando o máximo central\" é um erro comum."
-
-  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-optica-de-fourier]
-    statement: "Em relação a Função de transferência óptica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "amplitude da luz transmitida pela lente" }
-      - { id: b, text: "a lente realiza a transformada de Fourier do campo da abertura no plano focal" }
-      - { id: c, text: "resposta do sistema óptico em frequência espacial" }
-      - { id: d, text: "bloqueio seletivo de frequências no plano de Fourier" }
-    answer: c
-    explanation: "Função de transferência óptica: resposta do sistema óptico em frequência espacial."
-
-  - id: fis-ondas-e-optica-fisica-optica-de-fourier-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-ondas-e-optica-fisica-optica-de-fourier]
-    statement: "Função de transferência óptica: resposta do sistema óptico em frequência espacial."
-    answer: true
-    explanation: "Correto. Função de transferência óptica: resposta do sistema óptico em frequência espacial."

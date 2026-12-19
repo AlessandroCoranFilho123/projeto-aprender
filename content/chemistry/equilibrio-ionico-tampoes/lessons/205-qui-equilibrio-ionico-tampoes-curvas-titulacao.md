@@ -16,6 +16,6 @@ Este tema aprofunda o comportamento ácido-base em solução e os métodos de me
 
 ### Exemplo
 
-**Pergunta:** Em relação a Curva de titulação, qual afirmação está correta?
+**Pergunta:** Na titulação de ácido forte com base forte, o pH no ponto de equivalência é...
 
-**Resolução:** Curva de titulação: gráfico de pH em função do volume de titulante adicionado.
+**Resolução:** O sal formado (ex.: NaCl) não hidrolisa, então a solução é neutra em pH 7 a 25 °C.

@@ -15,6 +15,6 @@ Este tema estuda autores e obras de Angola, Moçambique, Cabo Verde, Guiné-Biss
 
 ### Exemplo
 
-**Pergunta:** Em relação a Conceição Evaristo, qual afirmação está correta?
+**Pergunta:** O conceito de escrevivência, de Conceição Evaristo, une:
 
-**Resolução:** Conceição Evaristo: escritora brasileira autora de Ponciá Vicêncio e Olhos D Água.
+**Resolução:** A escrevivência parte da experiência vivida como matéria e método da escrita.

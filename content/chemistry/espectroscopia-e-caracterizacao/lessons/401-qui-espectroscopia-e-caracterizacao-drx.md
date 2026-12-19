@@ -20,6 +20,6 @@ Este tema reúne as principais técnicas espectroscópicas e de difração usada
 
 ### Exemplo
 
-**Pergunta:** Em relação a Difração de raios X, qual afirmação está correta?
+**Pergunta:** Em um difratograma de pó com radiação Cu Kα (λ = 154,06 pm), um pico aparece em θ = 10°. Pela lei de Bragg (n = 1), qual é o espaçamento d, em pm? (responda apenas com o número)
 
-**Resolução:** Difração de raios X: interferência construtiva em ângulos determinados pelos planos do cristal.
+**Resolução:** nλ = 2d senθ → d = λ/(2 senθ) = 154,06/(2 × sen 10°) = 443,6 pm. Resposta: 443,6.

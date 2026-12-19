@@ -21,6 +21,10 @@ export default {
         ['Reconhecimento de palavra', 'acesso à representação lexical a partir da forma fonológica ou escrita', 'formulação de uma frase nova'],
         ['Garden path', 'frase inicialmente interpretada de modo errado por uma análise preferida que precisa ser revista', 'frase perfeitamente ambígua resolvida sem custo'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "Enquanto o menino comia o chocolate derreteu", o ouvinte tende a tomar "o chocolate" como objeto e precisa rever ao chegar a "derreteu". O fenômeno é...', correct: 'garden path: análise preferida inicial que precisa ser revista', wrong: ['priming semântico entre palavras', 'percepção categórica de fonemas', 'lematização na produção'], explanation: 'A frase induz uma análise preferida e depois a frustra: o ouvinte "cai no jardim" e precisa reanalisar.' },
+        { type: 'tf', statement: 'O reconhecimento de palavra é o acesso à representação lexical a partir da forma fonológica ou escrita.', answer: true, explanation: 'É a primeira etapa de compreensão: identificar a palavra no léxico mental a partir do input.' },
+      ],
     },
     {
       id: 'por-psicol-producao-linguagem',
@@ -32,6 +36,10 @@ export default {
         ['Planejamento conceitual', 'etapa em que a intenção comunicativa é formulada', 'articulação dos sons já prontos'],
         ['Lematização', 'seleção da palavra com sua informação sintática e semântica', 'movimento dos articuladores para produzir fonemas'],
         ['Desequilíbrio lexical', 'fenômeno em que a palavra-alvo afeta erros e escolhas na produção', 'tradução simultânea entre duas línguas'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Ao planejar dizer "o vaso caiu", o falante formula a intenção, seleciona as palavras e só então articula. A seleção da palavra com sua informação sintática e semântica é...', correct: 'lematização', wrong: ['planejamento conceitual', 'articulação', 'compreensão auditiva'], explanation: 'A lematização escolhe o lema (palavra com traços sintáticos e semânticos); a articulação vem depois.' },
+        { type: 'tf', statement: 'O desequilíbrio lexical mostra que a palavra-alvo afeta erros e escolhas na produção.', answer: true, explanation: 'A palavra que se quer dizer enviesa trocas e decisões durante a produção, evidência de que o léxico está ativo no processo.' },
       ],
     },
     {
@@ -45,6 +53,10 @@ export default {
         ['Balbucio', 'produção inicial de sons e sílabas sem correspondência lexical estável', 'uso deliberado de palavras com sentido pleno'],
         ['Sobregeneralização', 'aplicação de uma regra a contextos que ela não cobre, como formas regulares em verbos irregulares', 'ausência total de regras na fala infantil'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Uma criança diz "fazi" em vez de "fiz". Isso é evidência de...', correct: 'sobregeneralização: aplicação da regra regular a um contexto que ela não cobre', wrong: ['ausência de regras na fala infantil', 'imitação exata da fala adulta', 'aprendizado formal de gramática'], explanation: 'A criança aplica o padrão regular a uma forma irregular: generaliza demais, o que revela regras produtivas na aquisição.' },
+        { type: 'tf', statement: 'O balbucio é a produção inicial de sons e sílabas sem correspondência lexical estável.', answer: true, explanation: 'É o estágio pré-linguístico: sons e sílabas sem palavras estáveis associadas.' },
+      ],
     },
     {
       id: 'por-psicol-inatismo-aquisicao',
@@ -56,6 +68,10 @@ export default {
         ['Argumento da pobreza do estímulo', 'evidência de que a criança generaliza mais do que o input permite sem restrições internas', 'prova de que a criança repete apenas o que ouve'],
         ['Período crítico', 'janela biológica em que a aquisição da língua ocorre com mais facilidade', 'idade legal em que se aprende gramática na escola'],
         ['Gramática internalizada', 'sistema de regras construído pela criança e evidenciado por sua produção', 'manual de gramática normativa memorizado'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'A generalização infantil "fazi" (nunca ouvida do adulto) é invocada como...', correct: 'argumento da pobreza do estímulo, a favor de restrições internas', wrong: ['prova de imitação pura', 'evidência de aprendizado formal', 'demonstração de ausência de gramática'], explanation: 'A criança produz o que não ouve: generaliza além do input, o que sugere restrições internas à aquisição.' },
+        { type: 'tf', statement: 'O período crítico indica uma janela biológica em que a aquisição da língua ocorre com mais facilidade.', answer: true, explanation: 'A facilidade de aquisição varia com a idade, sugerindo uma janela biológica sensível.' },
       ],
     },
     {
@@ -69,6 +85,10 @@ export default {
         ['Alternância de código', 'troca entre línguas dentro do enunciado ou da interação', 'erro de paladar na pronúncia de um som'],
         ['Bilinguismo simultâneo', 'exposição a duas línguas durante a infância de forma concomitante', 'aprendizado de uma língua apenas depois da idade adulta'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um bilíngue diz "Vou comprar um book amanhã", alternando línguas no mesmo enunciado. O fenômeno é...', correct: 'alternância de código', wrong: ['erro de pronúncia sem relação com línguas', 'fossilização de uma forma não nativa', 'afasia bilíngue'], explanation: 'Trocar entre línguas dentro do enunciado ou da interação é alternância de código, prática comum de bilíngues.' },
+        { type: 'tf', statement: 'O bilinguismo simultâneo decorre da exposição a duas línguas concomitantemente na infância.', answer: true, explanation: 'A aquisição simultânea ocorre quando as duas línguas estão presentes desde cedo, em contraste com a sequencial.' },
+      ],
     },
     {
       id: 'por-psicol-leitura-consciencia',
@@ -80,6 +100,10 @@ export default {
         ['Consciência fonológica', 'habilidade de perceber e manipular unidades sonoras da fala', 'capacidade de recitar o alfabeto de cor'],
         ['Rota fonológica de leitura', 'conversão de grafemas em fonemas para ler palavras regulares e novas', 'reconhecimento visual direto de palavras já conhecidas'],
         ['Dislexia', 'transtorno específico de aprendizagem da leitura de origem neurobiológica', 'falta de inteligência geral para aprender a ler'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'A tarefa de dizer que "gato" começa com o som /g/ mede...', correct: 'consciência fonológica', wrong: ['recitação do alfabeto de cor', 'rota lexical de leitura', 'compreensão de texto escrito'], explanation: 'Manipular unidades sonoras da fala (identificar o fonema inicial) é exatamente consciência fonológica, preditora da leitura.' },
+        { type: 'tf', statement: 'A rota fonológica de leitura converte grafemas em fonemas, permitindo ler palavras regulares e novas.', answer: true, explanation: 'A rota fonológica monta a pronúncia por correspondência letra-som, essencial para palavras novas e regulares.' },
       ],
     },
     {
@@ -93,6 +117,10 @@ export default {
         ['Anexação mínima', 'preferência por construir o menor número de nós ao analisar uma sequência ambígua', 'preferência por estruturas mais profundas e complexas'],
         ['Custo de processamento', 'esforço cognitivo associado a integrações e reanálises na compreensão', 'número de palavras de uma frase isolada'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Ao ler "O menino viu o cachorro com o binóculo", o parser tende a anexar "com o binóculo" ao cachorro. Essa preferência ilustra...', correct: 'anexação mínima: preferência por construir o menor número de nós', wrong: ['preferência por estruturas mais profundas', 'produção escrita sem leitura', 'parsing que dispensa ambiguidade'], explanation: 'Anexar ao constituinte mais recente cria menos nós: é a estratégia de anexação mínima do parser incremental.' },
+        { type: 'tf', statement: 'O custo de processamento aumenta em integrações e reanálises e pode ser medido por tempo de leitura.', answer: true, explanation: 'Reanálises e integrações exigem esforço extra, detectável em medidas on-line como o tempo de leitura.' },
+      ],
     },
     {
       id: 'por-psicol-lexico-mental',
@@ -104,6 +132,10 @@ export default {
         ['Léxico mental', 'repositório de representações de palavras com informação fonológica, sintática e semântica', 'dicionário impresso consultado externamente'],
         ['Priming semântico', 'facilitação no reconhecimento de uma palavra após outra relacionada', 'bloqueio total de itens não relacionados'],
         ['Efeito de frequência', 'reconhecimento mais rápido de palavras mais frequentes', 'preferência por palavras mais longas independentemente de frequência'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Depois de ler "médico", os participantes reconhecem "enfermeira" mais rápido do que "mesa". Esse efeito é...', correct: 'priming semântico: facilitação por relação de sentido', wrong: ['efeito de frequência lexical', 'percepção categórica', 'fossilização de uma forma'], explanation: 'A ativação de uma palavra relacionada semanticamente acelera o reconhecimento da seguinte: priming semântico.' },
+        { type: 'tf', statement: 'O efeito de frequência mostra reconhecimento mais rápido de palavras mais frequentes.', answer: true, explanation: 'Palavras mais frequentes têm representações mais acessíveis, o que acelera o reconhecimento.' },
       ],
     },
     {
@@ -117,6 +149,10 @@ export default {
         ['Afasia de Broca', 'déficit de produção com agramatismo, com compreensão relativamente preservada', 'perda completa da audição sem lesão cortical'],
         ['Afasia de Wernicke', 'déficit de compreensão com fala fluente porém pouco informativa', 'paralisia dos músculos da fala com compreensão intacta'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um paciente com fala lenta e agramática, mas compreensão relativamente preservada, é compatível com...', correct: 'afasia de Broca', wrong: ['afasia de Wernicke', 'surdez cortical sem lesão', 'dislexia do desenvolvimento'], explanation: 'Produção comprometida com compreensão preservada é o perfil clássico da afasia de Broca; Wernicke inverte o padrão.' },
+        { type: 'tf', statement: 'Na afasia de Wernicke, a fala é fluente, mas pouco informativa, com déficit de compreensão.', answer: true, explanation: 'O quadro de Wernicke combina fluência com má compreensão e fala vazia.' },
+      ],
     },
     {
       id: 'por-psicol-metodos-experimentais',
@@ -128,6 +164,10 @@ export default {
         ['Tempo de leitura', 'medida on-line do esforço de processamento por segmento', 'opinião subjetiva sobre a utilidade do texto'],
         ['Movimentos oculares', 'registro de fixações e sacadas que revela dificuldades de processamento', 'medição da altura da voz do participante'],
         ['Potencial evocado', 'medida eletroencefalográfica da resposta cerebral sincronizada a estímulos linguísticos', 'tempo total gasto no experimento'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Ao registrar fixações e sacadas durante a leitura, o pesquisador utiliza...', correct: 'movimentos oculares, que revelam dificuldades de processamento', wrong: ['potencial evocado, por eletroencefalografia', 'opinião subjetiva sobre a utilidade do texto', 'altura da voz do participante'], explanation: 'Fixações e sacadas são rastreadas por eye-tracking: pausas longas ou regressões indicam custo de processamento.' },
+        { type: 'tf', statement: 'O potencial evocado é uma medida eletroencefalográfica da resposta cerebral a estímulos linguísticos.', answer: true, explanation: 'Ele capta a resposta elétrica sincronizada do cérebro a eventos linguísticos, com resolução temporal fina.' },
       ],
     },
     {
@@ -141,6 +181,10 @@ export default {
         ['Transferência', 'influência da L1 sobre a construção da L2', 'esquecimento completo da língua materna'],
         ['Fossilização', 'estabilização de formas não nativas no desenvolvimento', 'progresso linear garantido até a proficiência plena'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um falante de português diz em inglês "Is raining", com sujeito nulo típico do português. Isso ilustra...', correct: 'transferência: influência da L1 na construção da L2', wrong: ['fossilização: apenas a estabilização da forma', 'afasia: perda da linguagem por lesão', 'balbucio: produção inicial sem léxico'], explanation: 'A propriedade da L1 (sujeito nulo) é transferida para a interlíngua da L2: é transferência, não mera estabilização.' },
+        { type: 'tf', statement: 'A interlíngua é um sistema próprio do aprendiz, com regras em desenvolvimento entre a L1 e a L2.', answer: true, explanation: 'A interlíngua tem regras próprias e evolui; não é cópia da L1 nem da língua-alvo.' },
+      ],
     },
     {
       id: 'por-psicol-percepcao-fala',
@@ -152,6 +196,10 @@ export default {
         ['Percepção categórica', 'fenômeno em que estímulos acústicos contínuos são percebidos como categorias discretas', 'incapacidade de distinguir sons da fala'],
         ['Invariância acústica', 'problema de um mesmo fonema variar acusticamente entre contextos e falantes', 'propriedade de um som ter sempre o mesmo espectro exato'],
         ['Efeito McGurk', 'integração entre informação visual e auditiva que altera a percepção do som', 'predominância total da audição e ignorância da visão'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'No efeito McGurk, ao ouvir /ba/ com vídeo de /ga/, o participante percebe /da/. Isso evidencia...', correct: 'integração audiovisual na percepção da fala', wrong: ['dominância total da audição sobre a visão', 'invariância acústica perfeita', 'incapacidade de distinguir sons da fala'], explanation: 'A percepção resultante combina o áudio com a informação visual: a fala é percebida multimodalmente.' },
+        { type: 'tf', statement: 'A invariância acústica é o problema de um mesmo fonema variar acusticamente entre contextos e falantes.', answer: true, explanation: 'O mesmo fonema tem realizações acústicas diferentes; explicar como ainda o percebemos como um só é o problema da invariância.' },
       ],
     },
     {
@@ -165,6 +213,10 @@ export default {
         ['Plasticidade linguística', 'capacidade do cérebro reorganizar funções após lesão ou experiência', 'imutabilidade completa do cérebro adulto'],
         ['Área de Broca', 'região frontal associada à produção e ao processamento gramatical', 'região occipital responsável apenas pela visão'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um paciente com lesão frontal tem fala não fluente e dificuldade com estruturas gramaticais. A região classicamente implicada é...', correct: 'a área de Broca', wrong: ['a região occipital', 'o hemisfério direito exclusivamente', 'o cerebelo, sem função linguística'], explanation: 'Lesões frontais na área de Broca associam-se a agramatismo e dificuldade de produção, com compreensão relativamente preservada.' },
+        { type: 'tf', statement: 'A dominância hemisférica indica que o hemisfério esquerdo costuma concentrar a linguagem na maioria das pessoas.', answer: true, explanation: 'Na maioria dos falantes, as áreas linguísticas estão lateralizadas à esquerda, ainda que o hemisfério direito contribua para prosódia e discurso.' },
+      ],
     },
     {
       id: 'por-psicol-emergentismo',
@@ -177,6 +229,10 @@ export default {
         ['Competição de pistas', 'mecanismo em que múltiplas pistas do input competem na formação de categorias', 'ausência de qualquer regularidade no input'],
         ['Redes neurais conexionistas', 'modelos computacionais que aprendem padrões por ajuste de pesos', 'programas com regras gramaticais escritas manualmente'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um modelo conexionista aprende o passado de verbos ingleses por ajuste de pesos e produz "goed" antes de "went". Isso é usado como apoio de...', correct: 'emergência de padrões a partir de processos gerais de aprendizagem', wrong: ['gramática inata pronta ao nascer', 'regras escritas manualmente no programa', 'ausência de regularidade no input'], explanation: 'O modelo reproduz a sobregeneralização e depois a correção por dados, sem regras programadas: padrão emergente do ajuste de pesos.' },
+        { type: 'tf', statement: 'Redes neurais conexionistas aprendem padrões por ajuste de pesos, em vez de seguir regras escritas manualmente.', answer: true, explanation: 'A aprendizagem conexionista é estatística: os pesos se ajustam aos dados, sem regras explícitas programadas.' },
+      ],
     },
     {
       id: 'por-psicol-pragmatica-desenvolvimento',
@@ -188,6 +244,10 @@ export default {
         ['Desenvolvimento pragmático', 'progressiva compreensão e produção de usos sociais da língua', 'aquisição apenas de vocabulário isolado'],
         ['Teoria da mente', 'capacidade de atribuir estados mentais a si e aos outros, base para interpretar intenções', 'crença de que todos pensam exatamente igual'],
         ['Ajuste ao interlocutor', 'adaptação da fala às necessidades e ao conhecimento do outro', 'uso de registro único e invariável em toda situação'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Uma criança de quatro anos diz "o nenê quer o brinquedo" ao ver o bebê chorar. Inferir a intenção do outro exige...', correct: 'teoria da mente: atribuir estados mentais e intenções', wrong: ['recitação do alfabeto', 'consciência fonológica', 'leitura pela rota lexical'], explanation: 'A interpretação da intenção alheia depende de atribuir estados mentais: base do desenvolvimento pragmático.' },
+        { type: 'tf', statement: 'O ajuste ao interlocutor é a adaptação da fala às necessidades e ao conhecimento do outro.', answer: true, explanation: 'Falamos diferente com bebês, estrangeiros ou especialistas: o registro se ajusta ao interlocutor.' },
       ],
     },
   ],

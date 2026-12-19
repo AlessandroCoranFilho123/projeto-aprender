@@ -15,6 +15,6 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 
 ### Exemplo
 
-**Pergunta:** Em relação a Mudança linguística, qual afirmação está correta?
+**Pergunta:** Em português, o verbo "haver" de posse plena passou a integrar a perífrase "hei de partir". Esse processo é um exemplo de...
 
-**Resolução:** Mudança linguística: transformação histórica do sistema, sistemática e não meramente individual.
+**Resolução:** Na gramaticalização, um item lexical passa a cumprir função gramatical (auxiliar), com reanálise e erosão fonética associadas.

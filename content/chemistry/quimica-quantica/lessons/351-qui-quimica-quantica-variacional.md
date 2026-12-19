@@ -16,6 +16,6 @@ Este tema parte das origens da teoria quântica e chega aos métodos computacion
 
 ### Exemplo
 
-**Pergunta:** Em relação a Princípio variacional, qual afirmação está correta?
+**Pergunta:** Uma função de teste normalizada é ψ = c1 φ1 + c2 φ2, com φ1 e φ2 ortonormais e c2 positivo. Para c1 = 0,28, qual é c2? (responda apenas com o número)
 
-**Resolução:** Princípio variacional: a energia de qualquer função de teste é maior ou igual à do estado fundamental.
+**Resolução:** Normalização: c1² + c2² = 1 → c2 = √(1 − 0,28²) = √0,922 = 0,96. Resposta: 0,96.

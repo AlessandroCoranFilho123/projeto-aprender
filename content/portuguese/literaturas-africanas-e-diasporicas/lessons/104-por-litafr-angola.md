@@ -10,11 +10,11 @@ Este tema estuda autores e obras de Angola, Moçambique, Cabo Verde, Guiné-Biss
 ### Conceitos essenciais
 
 - **Literatura angolana** — produção literária de Angola, com forte marca de guerra, cidade e identidade nacional.
-- **Pepetela** — escritor angolano, autor de Mayombe e Geração da Utopia.
+- **Pepetela, autor de Mayombe** — escritor angolano, autor de Mayombe e Geração da Utopia.
 - **Ondjaki** — escritor angolano contemporâneo, autor de Bom Dia, Camaradas.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Literatura angolana, qual afirmação está correta?
+**Pergunta:** Qual obra é de um autor angolano?
 
-**Resolução:** Literatura angolana: produção literária de Angola, com forte marca de guerra, cidade e identidade nacional.
+**Resolução:** Mayombe é de Pepetela, angolano; as outras obras são moçambicana, são-tomense e brasileira.

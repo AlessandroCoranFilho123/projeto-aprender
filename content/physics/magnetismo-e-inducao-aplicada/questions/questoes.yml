@@ -16,16 +16,47 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-ima-campo]
+    statement: "O polo norte magnético de um ímã é a região em que, fora do ímã:"
+    options:
+      - { id: a, text: "há apenas carga elétrica positiva concentrada" }
+      - { id: b, text: "as linhas de campo entram no material" }
+      - { id: c, text: "as linhas de campo saem do material" }
+      - { id: d, text: "não existe campo magnético" }
+    answer: c
+    explanation: "Por convenção, as linhas de campo magnético saem do polo norte e entram no polo sul, na região externa ao ímã."
+
+  - id: fis-mag-ima-campo-g03
+    type: true_false
+    difficulty: easy
+    skills: [fis-mag-ima-campo]
+    statement: "Dentro de um ímã, as linhas de campo magnético vão do polo sul para o polo norte."
+    answer: true
+    explanation: "As linhas de campo são fechadas: fora do ímã vão do norte ao sul; dentro, completam o laço do sul ao norte."
+
+  - id: fis-mag-ima-campo-g04
+    type: numeric
+    difficulty: easy
+    skills: [fis-mag-ima-campo]
+    statement: "Um ímã de laboratório produz um campo de 0,5 T, enquanto o campo magnético terrestre local é cerca de 5×10⁻⁵ T. Quantas vezes o campo do ímã é mais intenso que o terrestre? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10000
+    explanation: "Razão = 0,5/(5×10⁻⁵) = 10⁴ = 10000 vezes."
+
+  - id: fis-mag-ima-campo-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mag-ima-campo]
     statement: "Em relação a Ímã, qual afirmação está correta?"
     options:
-      - { id: a, text: "saem do polo norte e entram no polo sul fora do ímã" }
-      - { id: b, text: "corpo que só atrai metais e nunca outros ímãs" }
+      - { id: a, text: "corpo que só atrai metais e nunca outros ímãs" }
+      - { id: b, text: "saem do polo norte e entram no polo sul fora do ímã" }
       - { id: c, text: "corpo com polos norte e sul que se atraem ou se repelem magneticamente" }
       - { id: d, text: "região em que cargas em movimento ou ímãs sofrem força magnética, medida em tesla" }
     answer: c
     explanation: "Ímã: corpo com polos norte e sul que se atraem ou se repelem magneticamente."
 
-  - id: fis-mag-ima-campo-g03
+  - id: fis-mag-ima-campo-g06
     type: true_false
     difficulty: easy
     skills: [fis-mag-ima-campo]
@@ -33,20 +64,20 @@ questions:
     answer: true
     explanation: "Correto. Ímã: corpo com polos norte e sul que se atraem ou se repelem magneticamente."
 
-  - id: fis-mag-ima-campo-g04
+  - id: fis-mag-ima-campo-g07
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-ima-campo]
     statement: "Qual conceito corresponde à descrição: corpo com polos norte e sul que se atraem ou se repelem magneticamente?"
     options:
       - { id: a, text: "Polos magnéticos" }
-      - { id: b, text: "Campo magnético" }
-      - { id: c, text: "Ímã" }
-      - { id: d, text: "Linhas de campo magnético" }
-    answer: c
+      - { id: b, text: "Ímã" }
+      - { id: c, text: "Linhas de campo magnético" }
+      - { id: d, text: "Campo magnético" }
+    answer: b
     explanation: "A descrição corresponde a Ímã: corpo com polos norte e sul que se atraem ou se repelem magneticamente."
 
-  - id: fis-mag-ima-campo-g05
+  - id: fis-mag-ima-campo-g08
     type: true_false
     difficulty: medium
     skills: [fis-mag-ima-campo]
@@ -54,60 +85,26 @@ questions:
     answer: false
     explanation: "Incorreto. Ímã: corpo com polos norte e sul que se atraem ou se repelem magneticamente. A formulação \"corpo que só atrai metais e nunca outros ímãs\" é um erro comum."
 
-  - id: fis-mag-ima-campo-g06
+  - id: fis-mag-ima-campo-g09
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-ima-campo]
     statement: "Em relação a Campo magnético, qual afirmação está correta?"
     options:
       - { id: a, text: "polos iguais se repelem e opostos se atraem" }
-      - { id: b, text: "região em que cargas em movimento ou ímãs sofrem força magnética, medida em tesla" }
-      - { id: c, text: "saem do polo norte e entram no polo sul fora do ímã" }
-      - { id: d, text: "região em que cargas paradas sentem força elétrica, medida em newtons" }
-    answer: b
+      - { id: b, text: "região em que cargas paradas sentem força elétrica, medida em newtons" }
+      - { id: c, text: "região em que cargas em movimento ou ímãs sofrem força magnética, medida em tesla" }
+      - { id: d, text: "saem do polo norte e entram no polo sul fora do ímã" }
+    answer: c
     explanation: "Campo magnético: região em que cargas em movimento ou ímãs sofrem força magnética, medida em tesla."
 
-  - id: fis-mag-ima-campo-g07
+  - id: fis-mag-ima-campo-g10
     type: true_false
     difficulty: easy
     skills: [fis-mag-ima-campo]
     statement: "Campo magnético: região em que cargas em movimento ou ímãs sofrem força magnética, medida em tesla."
     answer: true
     explanation: "Correto. Campo magnético: região em que cargas em movimento ou ímãs sofrem força magnética, medida em tesla."
-
-  - id: fis-mag-ima-campo-g08
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mag-ima-campo]
-    statement: "Qual conceito corresponde à descrição: região em que cargas em movimento ou ímãs sofrem força magnética, medida em tesla?"
-    options:
-      - { id: a, text: "Campo magnético" }
-      - { id: b, text: "Ímã" }
-      - { id: c, text: "Polos magnéticos" }
-      - { id: d, text: "Linhas de campo magnético" }
-    answer: a
-    explanation: "A descrição corresponde a Campo magnético: região em que cargas em movimento ou ímãs sofrem força magnética, medida em tesla."
-
-  - id: fis-mag-ima-campo-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-mag-ima-campo]
-    statement: "Campo magnético: região em que cargas paradas sentem força elétrica, medida em newtons."
-    answer: false
-    explanation: "Incorreto. Campo magnético: região em que cargas em movimento ou ímãs sofrem força magnética, medida em tesla. A formulação \"região em que cargas paradas sentem força elétrica, medida em newtons\" é um erro comum."
-
-  - id: fis-mag-ima-campo-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-ima-campo]
-    statement: "Em relação a Linhas de campo magnético, qual afirmação está correta?"
-    options:
-      - { id: a, text: "corpo com polos norte e sul que se atraem ou se repelem magneticamente" }
-      - { id: b, text: "saem do polo sul e entram no polo norte fora do ímã" }
-      - { id: c, text: "saem do polo norte e entram no polo sul fora do ímã" }
-      - { id: d, text: "polos iguais se repelem e opostos se atraem" }
-    answer: c
-    explanation: "Linhas de campo magnético: saem do polo norte e entram no polo sul fora do ímã."
 
   - id: fis-mag-campo-condutor-g01
     type: true_false
@@ -121,16 +118,52 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-campo-condutor]
-    statement: "Em relação a Campo de um fio reto, qual afirmação está correta?"
+    statement: "Para uma corrente que sobe em um fio vertical, a regra da mão direita indica que as linhas de campo magnético:"
     options:
-      - { id: a, text: "circunda o condutor, com linhas circulares e sentido dado pela regra da mão direita" }
-      - { id: b, text: "polegar no sentido da corrente e dedos no sentido do campo" }
-      - { id: c, text: "no centro, perpendicular ao plano da espira, dado por $B = \\frac{\\mu_0 i}{2R}$" }
-      - { id: d, text: "aponta ao longo do fio, no mesmo sentido da corrente" }
+      - { id: a, text: "formam círculos horizontais ao redor do fio" }
+      - { id: b, text: "apontam radialmente para fora do fio" }
+      - { id: c, text: "são nulas fora do fio" }
+      - { id: d, text: "apontam ao longo do fio, no sentido da corrente" }
     answer: a
-    explanation: "Campo de um fio reto: circunda o condutor, com linhas circulares e sentido dado pela regra da mão direita."
+    explanation: "Com o polegar no sentido da corrente, os dedos giram em torno do fio: o campo é circular, perpendicular ao condutor."
 
   - id: fis-mag-campo-condutor-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mag-campo-condutor]
+    statement: "No interior de um solenoide percorrido por corrente, o campo magnético é:"
+    options:
+      - { id: a, text: "mais intenso fora da bobina" }
+      - { id: b, text: "quase uniforme e ao longo do eixo, como o de um ímã" }
+      - { id: c, text: "perpendicular ao eixo, saindo pelas paredes" }
+      - { id: d, text: "nulo, pois as espiras se cancelam" }
+    answer: b
+    explanation: "As espiras se somam no interior: B = μ₀ n i ao longo do eixo, com polos norte e sul nas extremidades."
+
+  - id: fis-mag-campo-condutor-g04
+    type: numeric
+    difficulty: easy
+    skills: [fis-mag-campo-condutor]
+    statement: "No centro de uma espira, o campo magnético é B para um raio R. Se o raio dobrar, mantendo a corrente, qual é a razão B'/B entre os campos? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,5
+    explanation: "B = μ₀i/(2R) é inversamente proporcional ao raio: com 2R, B' = B/2, então B'/B = 0,5."
+
+  - id: fis-mag-campo-condutor-g05
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mag-campo-condutor]
+    statement: "Em relação a Campo de um fio reto, qual afirmação está correta?"
+    options:
+      - { id: a, text: "polegar no sentido da corrente e dedos no sentido do campo" }
+      - { id: b, text: "no centro, perpendicular ao plano da espira, dado por $B = \\frac{\\mu_0 i}{2R}$" }
+      - { id: c, text: "aponta ao longo do fio, no mesmo sentido da corrente" }
+      - { id: d, text: "circunda o condutor, com linhas circulares e sentido dado pela regra da mão direita" }
+    answer: d
+    explanation: "Campo de um fio reto: circunda o condutor, com linhas circulares e sentido dado pela regra da mão direita."
+
+  - id: fis-mag-campo-condutor-g06
     type: true_false
     difficulty: easy
     skills: [fis-mag-campo-condutor]
@@ -138,20 +171,20 @@ questions:
     answer: true
     explanation: "Correto. Campo de um fio reto: circunda o condutor, com linhas circulares e sentido dado pela regra da mão direita."
 
-  - id: fis-mag-campo-condutor-g04
+  - id: fis-mag-campo-condutor-g07
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-campo-condutor]
     statement: "Qual conceito corresponde à descrição: circunda o condutor, com linhas circulares e sentido dado pela regra da mão direita?"
     options:
-      - { id: a, text: "Campo de espira" }
+      - { id: a, text: "Regra da mão direita" }
       - { id: b, text: "Solenoide" }
-      - { id: c, text: "Regra da mão direita" }
-      - { id: d, text: "Campo de um fio reto" }
-    answer: d
+      - { id: c, text: "Campo de um fio reto" }
+      - { id: d, text: "Campo de espira" }
+    answer: c
     explanation: "A descrição corresponde a Campo de um fio reto: circunda o condutor, com linhas circulares e sentido dado pela regra da mão direita."
 
-  - id: fis-mag-campo-condutor-g05
+  - id: fis-mag-campo-condutor-g08
     type: true_false
     difficulty: medium
     skills: [fis-mag-campo-condutor]
@@ -159,60 +192,26 @@ questions:
     answer: false
     explanation: "Incorreto. Campo de um fio reto: circunda o condutor, com linhas circulares e sentido dado pela regra da mão direita. A formulação \"aponta ao longo do fio, no mesmo sentido da corrente\" é um erro comum."
 
-  - id: fis-mag-campo-condutor-g06
+  - id: fis-mag-campo-condutor-g09
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-campo-condutor]
     statement: "Em relação a Regra da mão direita, qual afirmação está correta?"
     options:
-      - { id: a, text: "campo interno quase uniforme, $B = \\mu_0 n i$, como um ímã com norte e sul" }
-      - { id: b, text: "polegar no sentido da corrente e dedos no sentido do campo" }
-      - { id: c, text: "polegar no sentido do campo e dedos no sentido da corrente" }
+      - { id: a, text: "polegar no sentido da corrente e dedos no sentido do campo" }
+      - { id: b, text: "polegar no sentido do campo e dedos no sentido da corrente" }
+      - { id: c, text: "campo interno quase uniforme, $B = \\mu_0 n i$, como um ímã com norte e sul" }
       - { id: d, text: "no centro, perpendicular ao plano da espira, dado por $B = \\frac{\\mu_0 i}{2R}$" }
-    answer: b
+    answer: a
     explanation: "Regra da mão direita: polegar no sentido da corrente e dedos no sentido do campo."
 
-  - id: fis-mag-campo-condutor-g07
+  - id: fis-mag-campo-condutor-g10
     type: true_false
     difficulty: easy
     skills: [fis-mag-campo-condutor]
     statement: "Regra da mão direita: polegar no sentido da corrente e dedos no sentido do campo."
     answer: true
     explanation: "Correto. Regra da mão direita: polegar no sentido da corrente e dedos no sentido do campo."
-
-  - id: fis-mag-campo-condutor-g08
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mag-campo-condutor]
-    statement: "Qual conceito corresponde à descrição: polegar no sentido da corrente e dedos no sentido do campo?"
-    options:
-      - { id: a, text: "Campo de espira" }
-      - { id: b, text: "Solenoide" }
-      - { id: c, text: "Regra da mão direita" }
-      - { id: d, text: "Campo de um fio reto" }
-    answer: c
-    explanation: "A descrição corresponde a Regra da mão direita: polegar no sentido da corrente e dedos no sentido do campo."
-
-  - id: fis-mag-campo-condutor-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-mag-campo-condutor]
-    statement: "Regra da mão direita: polegar no sentido do campo e dedos no sentido da corrente."
-    answer: false
-    explanation: "Incorreto. Regra da mão direita: polegar no sentido da corrente e dedos no sentido do campo. A formulação \"polegar no sentido do campo e dedos no sentido da corrente\" é um erro comum."
-
-  - id: fis-mag-campo-condutor-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-campo-condutor]
-    statement: "Em relação a Campo de espira, qual afirmação está correta?"
-    options:
-      - { id: a, text: "paralelo ao plano da espira, no sentido da corrente" }
-      - { id: b, text: "campo interno quase uniforme, $B = \\mu_0 n i$, como um ímã com norte e sul" }
-      - { id: c, text: "no centro, perpendicular ao plano da espira, dado por $B = \\frac{\\mu_0 i}{2R}$" }
-      - { id: d, text: "circunda o condutor, com linhas circulares e sentido dado pela regra da mão direita" }
-    answer: c
-    explanation: "Campo de espira: no centro, perpendicular ao plano da espira, dado por $B = \\frac{\\mu_0 i}{2R}$."
 
   - id: fis-mag-forca-carga-g01
     type: numeric
@@ -228,16 +227,42 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-forca-carga]
+    statement: "Uma carga elétrica em repouso dentro de um campo magnético:"
+    options:
+      - { id: a, text: "sofre força magnética máxima" }
+      - { id: b, text: "sofre força elétrica mesmo sem campo elétrico" }
+      - { id: c, text: "é acelerada na direção do campo" }
+      - { id: d, text: "não sofre força magnética, pois não há movimento" }
+    answer: d
+    explanation: "A força magnética é proporcional à velocidade (F = |q|vB senθ); com v = 0, ela se anula."
+
+  - id: fis-mag-forca-carga-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mag-forca-carga]
+    statement: "Trocando uma carga positiva por uma negativa, mantendo a mesma velocidade e o mesmo campo magnético:"
+    options:
+      - { id: a, text: "o campo magnético também se inverte" }
+      - { id: b, text: "a força mantém o mesmo sentido" }
+      - { id: c, text: "a força se anula" }
+      - { id: d, text: "o sentido da força se inverte, mantendo o módulo" }
+    answer: d
+    explanation: "F = q v × B: o sinal da carga inverte o vetor força, mas o módulo |q| v B senθ é o mesmo."
+
+  - id: fis-mag-forca-carga-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mag-forca-carga]
     statement: "Em relação a Força magnética sobre carga, qual afirmação está correta?"
     options:
       - { id: a, text: "$F = q v B$ sempre, ignorando o ângulo e o fato de que cargas paradas não sentem força" }
       - { id: b, text: "não sofre força magnética, pois não há movimento" }
-      - { id: c, text: "indica o sentido da força para carga positiva" }
-      - { id: d, text: "$F = |q| v B \\sin\\theta$, perpendicular a v e B" }
-    answer: d
+      - { id: c, text: "$F = |q| v B \\sin\\theta$, perpendicular a v e B" }
+      - { id: d, text: "indica o sentido da força para carga positiva" }
+    answer: c
     explanation: "Força magnética sobre carga: $F = |q| v B \\sin\\theta$, perpendicular a v e B."
 
-  - id: fis-mag-forca-carga-g03
+  - id: fis-mag-forca-carga-g05
     type: true_false
     difficulty: easy
     skills: [fis-mag-forca-carga]
@@ -245,20 +270,20 @@ questions:
     answer: true
     explanation: "Correto. Força magnética sobre carga: $F = |q| v B \\sin\\theta$, perpendicular a v e B."
 
-  - id: fis-mag-forca-carga-g04
+  - id: fis-mag-forca-carga-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-forca-carga]
     statement: "Qual conceito corresponde à descrição: $F = |q| v B \\sin\\theta$, perpendicular a v e B?"
     options:
-      - { id: a, text: "Carga parada" }
-      - { id: b, text: "Regra da mão esquerda" }
-      - { id: c, text: "Força magnética sobre carga" }
+      - { id: a, text: "Regra da mão esquerda" }
+      - { id: b, text: "Força magnética sobre carga" }
+      - { id: c, text: "Carga parada" }
       - { id: d, text: "Carga negativa" }
-    answer: c
+    answer: b
     explanation: "A descrição corresponde a Força magnética sobre carga: $F = |q| v B \\sin\\theta$, perpendicular a v e B."
 
-  - id: fis-mag-forca-carga-g05
+  - id: fis-mag-forca-carga-g07
     type: true_false
     difficulty: medium
     skills: [fis-mag-forca-carga]
@@ -266,20 +291,20 @@ questions:
     answer: false
     explanation: "Incorreto. Força magnética sobre carga: $F = |q| v B \\sin\\theta$, perpendicular a v e B. A formulação \"$F = q v B$ sempre, ignorando o ângulo e o fato de que cargas paradas não sentem força\" é um erro comum."
 
-  - id: fis-mag-forca-carga-g06
+  - id: fis-mag-forca-carga-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-forca-carga]
     statement: "Em relação a Carga parada, qual afirmação está correta?"
     options:
-      - { id: a, text: "indica o sentido da força para carga positiva" }
-      - { id: b, text: "não sofre força magnética, pois não há movimento" }
+      - { id: a, text: "não sofre força magnética, pois não há movimento" }
+      - { id: b, text: "inverte o sentido da força em relação à carga positiva" }
       - { id: c, text: "sofre força máxima, pois a carga é maior" }
-      - { id: d, text: "inverte o sentido da força em relação à carga positiva" }
-    answer: b
+      - { id: d, text: "indica o sentido da força para carga positiva" }
+    answer: a
     explanation: "Carga parada: não sofre força magnética, pois não há movimento."
 
-  - id: fis-mag-forca-carga-g07
+  - id: fis-mag-forca-carga-g09
     type: true_false
     difficulty: easy
     skills: [fis-mag-forca-carga]
@@ -287,39 +312,18 @@ questions:
     answer: true
     explanation: "Correto. Carga parada: não sofre força magnética, pois não há movimento."
 
-  - id: fis-mag-forca-carga-g08
+  - id: fis-mag-forca-carga-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-forca-carga]
     statement: "Qual conceito corresponde à descrição: não sofre força magnética, pois não há movimento?"
     options:
       - { id: a, text: "Carga parada" }
-      - { id: b, text: "Carga negativa" }
+      - { id: b, text: "Regra da mão esquerda" }
       - { id: c, text: "Força magnética sobre carga" }
-      - { id: d, text: "Regra da mão esquerda" }
+      - { id: d, text: "Carga negativa" }
     answer: a
     explanation: "A descrição corresponde a Carga parada: não sofre força magnética, pois não há movimento."
-
-  - id: fis-mag-forca-carga-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-mag-forca-carga]
-    statement: "Carga parada: sofre força máxima, pois a carga é maior."
-    answer: false
-    explanation: "Incorreto. Carga parada: não sofre força magnética, pois não há movimento. A formulação \"sofre força máxima, pois a carga é maior\" é um erro comum."
-
-  - id: fis-mag-forca-carga-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-forca-carga]
-    statement: "Em relação a Regra da mão esquerda, qual afirmação está correta?"
-    options:
-      - { id: a, text: "indica o sentido da força para carga positiva" }
-      - { id: b, text: "inverte o sentido da força em relação à carga positiva" }
-      - { id: c, text: "serve apenas para cargas negativas, que não obedecem à regra" }
-      - { id: d, text: "$F = |q| v B \\sin\\theta$, perpendicular a v e B" }
-    answer: a
-    explanation: "Regra da mão esquerda: indica o sentido da força para carga positiva."
 
   - id: fis-mag-forca-condutor-g01
     type: numeric
@@ -332,19 +336,42 @@ questions:
     explanation: "F = B i L sen90° = 4·3·5 = 60 N."
 
   - id: fis-mag-forca-condutor-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-mag-forca-condutor]
+    statement: "Um condutor de 5 m percorrido por 10 A forma 30° com um campo magnético de 4 T. Qual é o módulo da força magnética, em newtons? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 100
+    explanation: "F = B i L sen30° = 4·10·5·0,5 = 100 N."
+
+  - id: fis-mag-forca-condutor-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mag-forca-condutor]
+    statement: "O motor de corrente contínua funciona porque:"
+    options:
+      - { id: a, text: "a espira se aquece e gira por dilatação" }
+      - { id: b, text: "a indução no rotor gera o movimento sem corrente" }
+      - { id: c, text: "o ímã do estator atrai o ferro do rotor, sem corrente" }
+      - { id: d, text: "a força magnética sobre os lados da espira gera torque que a faz girar" }
+    answer: d
+    explanation: "A corrente na espira, imersa no campo do ímã, produz forças opostas nos lados, gerando torque; o comutador mantém o giro."
+
+  - id: fis-mag-forca-condutor-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-forca-condutor]
     statement: "Em relação a Força sobre condutor, qual afirmação está correta?"
     options:
-      - { id: a, text: "permite achar o sentido da força dados B, i e a orientação do fio" }
-      - { id: b, text: "$F = B i L \\sin\\theta$, perpendicular ao fio e ao campo" }
-      - { id: c, text: "força nula, pois o ângulo entre corrente e campo é zero" }
-      - { id: d, text: "$F = B i L$ sempre, mesmo com fio paralelo ao campo" }
-    answer: b
+      - { id: a, text: "$F = B i L \\sin\\theta$, perpendicular ao fio e ao campo" }
+      - { id: b, text: "$F = B i L$ sempre, mesmo com fio paralelo ao campo" }
+      - { id: c, text: "permite achar o sentido da força dados B, i e a orientação do fio" }
+      - { id: d, text: "força nula, pois o ângulo entre corrente e campo é zero" }
+    answer: a
     explanation: "Força sobre condutor: $F = B i L \\sin\\theta$, perpendicular ao fio e ao campo."
 
-  - id: fis-mag-forca-condutor-g03
+  - id: fis-mag-forca-condutor-g05
     type: true_false
     difficulty: easy
     skills: [fis-mag-forca-condutor]
@@ -352,20 +379,20 @@ questions:
     answer: true
     explanation: "Correto. Força sobre condutor: $F = B i L \\sin\\theta$, perpendicular ao fio e ao campo."
 
-  - id: fis-mag-forca-condutor-g04
+  - id: fis-mag-forca-condutor-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-forca-condutor]
     statement: "Qual conceito corresponde à descrição: $F = B i L \\sin\\theta$, perpendicular ao fio e ao campo?"
     options:
-      - { id: a, text: "Força sobre condutor" }
+      - { id: a, text: "Regra da mão esquerda" }
       - { id: b, text: "Condutor paralelo ao campo" }
       - { id: c, text: "Motor de corrente contínua" }
-      - { id: d, text: "Regra da mão esquerda" }
-    answer: a
+      - { id: d, text: "Força sobre condutor" }
+    answer: d
     explanation: "A descrição corresponde a Força sobre condutor: $F = B i L \\sin\\theta$, perpendicular ao fio e ao campo."
 
-  - id: fis-mag-forca-condutor-g05
+  - id: fis-mag-forca-condutor-g07
     type: true_false
     difficulty: medium
     skills: [fis-mag-forca-condutor]
@@ -373,20 +400,20 @@ questions:
     answer: false
     explanation: "Incorreto. Força sobre condutor: $F = B i L \\sin\\theta$, perpendicular ao fio e ao campo. A formulação \"$F = B i L$ sempre, mesmo com fio paralelo ao campo\" é um erro comum."
 
-  - id: fis-mag-forca-condutor-g06
+  - id: fis-mag-forca-condutor-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-forca-condutor]
     statement: "Em relação a Condutor paralelo ao campo, qual afirmação está correta?"
     options:
-      - { id: a, text: "permite achar o sentido da força dados B, i e a orientação do fio" }
+      - { id: a, text: "força nula, pois o ângulo entre corrente e campo é zero" }
       - { id: b, text: "força máxima, pois toda a corrente aproveita o campo" }
       - { id: c, text: "usa a força sobre espiras para gerar torque" }
-      - { id: d, text: "força nula, pois o ângulo entre corrente e campo é zero" }
-    answer: d
+      - { id: d, text: "permite achar o sentido da força dados B, i e a orientação do fio" }
+    answer: a
     explanation: "Condutor paralelo ao campo: força nula, pois o ângulo entre corrente e campo é zero."
 
-  - id: fis-mag-forca-condutor-g07
+  - id: fis-mag-forca-condutor-g09
     type: true_false
     difficulty: easy
     skills: [fis-mag-forca-condutor]
@@ -394,39 +421,18 @@ questions:
     answer: true
     explanation: "Correto. Condutor paralelo ao campo: força nula, pois o ângulo entre corrente e campo é zero."
 
-  - id: fis-mag-forca-condutor-g08
+  - id: fis-mag-forca-condutor-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-forca-condutor]
     statement: "Qual conceito corresponde à descrição: força nula, pois o ângulo entre corrente e campo é zero?"
     options:
       - { id: a, text: "Condutor paralelo ao campo" }
-      - { id: b, text: "Força sobre condutor" }
-      - { id: c, text: "Motor de corrente contínua" }
-      - { id: d, text: "Regra da mão esquerda" }
+      - { id: b, text: "Regra da mão esquerda" }
+      - { id: c, text: "Força sobre condutor" }
+      - { id: d, text: "Motor de corrente contínua" }
     answer: a
     explanation: "A descrição corresponde a Condutor paralelo ao campo: força nula, pois o ângulo entre corrente e campo é zero."
-
-  - id: fis-mag-forca-condutor-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-mag-forca-condutor]
-    statement: "Condutor paralelo ao campo: força máxima, pois toda a corrente aproveita o campo."
-    answer: false
-    explanation: "Incorreto. Condutor paralelo ao campo: força nula, pois o ângulo entre corrente e campo é zero. A formulação \"força máxima, pois toda a corrente aproveita o campo\" é um erro comum."
-
-  - id: fis-mag-forca-condutor-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-forca-condutor]
-    statement: "Em relação a Regra da mão esquerda, qual afirmação está correta?"
-    options:
-      - { id: a, text: "permite achar o sentido da força dados B, i e a orientação do fio" }
-      - { id: b, text: "usa a força sobre espiras para gerar torque" }
-      - { id: c, text: "só vale para ímãs permanentes, não para correntes" }
-      - { id: d, text: "$F = B i L \\sin\\theta$, perpendicular ao fio e ao campo" }
-    answer: a
-    explanation: "Regra da mão esquerda: permite achar o sentido da força dados B, i e a orientação do fio."
 
   - id: fis-mag-fluxo-g01
     type: numeric
@@ -439,19 +445,42 @@ questions:
     explanation: "Φ = B A cos0° = 2·3 = 6 Wb."
 
   - id: fis-mag-fluxo-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-mag-fluxo]
+    statement: "Um campo uniforme de 3 T atravessa uma área de 10 m², formando 60° com a normal à superfície. Qual é o fluxo magnético, em webers? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "Φ = B A cos60° = 3·10·0,5 = 15 Wb."
+
+  - id: fis-mag-fluxo-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mag-fluxo]
+    statement: "O fluxo magnético através de uma superfície é nulo quando:"
+    options:
+      - { id: a, text: "a área da superfície é máxima" }
+      - { id: b, text: "o campo é perpendicular à superfície" }
+      - { id: c, text: "o campo e a normal são paralelos entre si" }
+      - { id: d, text: "o campo é paralelo ao plano da superfície, perpendicular à normal" }
+    answer: d
+    explanation: "Φ = B A cosθ, com θ entre campo e normal: θ = 90° dá cosθ = 0, ou seja, fluxo nulo."
+
+  - id: fis-mag-fluxo-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-fluxo]
     statement: "Em relação a Fluxo magnético, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\Phi = B A$ sempre, ignorando o ângulo com a área" }
-      - { id: b, text: "equivalente a tesla vezes metro quadrado" }
-      - { id: c, text: "$\\Phi = B A \\cos\\theta$, em webers" }
-      - { id: d, text: "ocorre quando o campo é perpendicular à superfície e paralelo à normal" }
-    answer: c
+      - { id: a, text: "ocorre quando o campo é perpendicular à superfície e paralelo à normal" }
+      - { id: b, text: "$\\Phi = B A$ sempre, ignorando o ângulo com a área" }
+      - { id: c, text: "equivalente a tesla vezes metro quadrado" }
+      - { id: d, text: "$\\Phi = B A \\cos\\theta$, em webers" }
+    answer: d
     explanation: "Fluxo magnético: $\\Phi = B A \\cos\\theta$, em webers."
 
-  - id: fis-mag-fluxo-g03
+  - id: fis-mag-fluxo-g05
     type: true_false
     difficulty: easy
     skills: [fis-mag-fluxo]
@@ -459,20 +488,20 @@ questions:
     answer: true
     explanation: "Correto. Fluxo magnético: $\\Phi = B A \\cos\\theta$, em webers."
 
-  - id: fis-mag-fluxo-g04
+  - id: fis-mag-fluxo-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-fluxo]
     statement: "Qual conceito corresponde à descrição: $\\Phi = B A \\cos\\theta$, em webers?"
     options:
       - { id: a, text: "Fluxo nulo" }
-      - { id: b, text: "Unidade weber" }
-      - { id: c, text: "Fluxo máximo" }
-      - { id: d, text: "Fluxo magnético" }
-    answer: d
+      - { id: b, text: "Fluxo máximo" }
+      - { id: c, text: "Fluxo magnético" }
+      - { id: d, text: "Unidade weber" }
+    answer: c
     explanation: "A descrição corresponde a Fluxo magnético: $\\Phi = B A \\cos\\theta$, em webers."
 
-  - id: fis-mag-fluxo-g05
+  - id: fis-mag-fluxo-g07
     type: true_false
     difficulty: medium
     skills: [fis-mag-fluxo]
@@ -480,20 +509,20 @@ questions:
     answer: false
     explanation: "Incorreto. Fluxo magnético: $\\Phi = B A \\cos\\theta$, em webers. A formulação \"$\\Phi = B A$ sempre, ignorando o ângulo com a área\" é um erro comum."
 
-  - id: fis-mag-fluxo-g06
+  - id: fis-mag-fluxo-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-fluxo]
     statement: "Em relação a Unidade weber, qual afirmação está correta?"
     options:
       - { id: a, text: "ocorre quando o campo é paralelo ao plano da superfície, sem atravessá-la" }
-      - { id: b, text: "ocorre quando o campo é perpendicular à superfície e paralelo à normal" }
+      - { id: b, text: "equivalente a newton por metro" }
       - { id: c, text: "equivalente a tesla vezes metro quadrado" }
-      - { id: d, text: "equivalente a newton por metro" }
+      - { id: d, text: "ocorre quando o campo é perpendicular à superfície e paralelo à normal" }
     answer: c
     explanation: "Unidade weber: equivalente a tesla vezes metro quadrado."
 
-  - id: fis-mag-fluxo-g07
+  - id: fis-mag-fluxo-g09
     type: true_false
     difficulty: easy
     skills: [fis-mag-fluxo]
@@ -501,39 +530,18 @@ questions:
     answer: true
     explanation: "Correto. Unidade weber: equivalente a tesla vezes metro quadrado."
 
-  - id: fis-mag-fluxo-g08
+  - id: fis-mag-fluxo-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-fluxo]
     statement: "Qual conceito corresponde à descrição: equivalente a tesla vezes metro quadrado?"
     options:
-      - { id: a, text: "Fluxo nulo" }
-      - { id: b, text: "Fluxo magnético" }
-      - { id: c, text: "Unidade weber" }
-      - { id: d, text: "Fluxo máximo" }
-    answer: c
-    explanation: "A descrição corresponde a Unidade weber: equivalente a tesla vezes metro quadrado."
-
-  - id: fis-mag-fluxo-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-mag-fluxo]
-    statement: "Unidade weber: equivalente a newton por metro."
-    answer: false
-    explanation: "Incorreto. Unidade weber: equivalente a tesla vezes metro quadrado. A formulação \"equivalente a newton por metro\" é um erro comum."
-
-  - id: fis-mag-fluxo-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-fluxo]
-    statement: "Em relação a Fluxo máximo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ocorre quando o campo é paralelo ao plano da superfície, sem atravessá-la" }
-      - { id: b, text: "ocorre quando o campo é perpendicular à superfície e paralelo à normal" }
-      - { id: c, text: "$\\Phi = B A \\cos\\theta$, em webers" }
-      - { id: d, text: "ocorre quando o campo é perpendicular à normal, atravessando a superfície de lado" }
+      - { id: a, text: "Fluxo máximo" }
+      - { id: b, text: "Unidade weber" }
+      - { id: c, text: "Fluxo nulo" }
+      - { id: d, text: "Fluxo magnético" }
     answer: b
-    explanation: "Fluxo máximo: ocorre quando o campo é perpendicular à superfície e paralelo à normal."
+    explanation: "A descrição corresponde a Unidade weber: equivalente a tesla vezes metro quadrado."
 
   - id: fis-mag-inducao-conceitos-g01
     type: true_false
@@ -547,16 +555,42 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-inducao-conceitos]
-    statement: "Em relação a Indução eletromagnética, qual afirmação está correta?"
+    statement: "Para surgir corrente induzida em uma espira, é necessário:"
     options:
-      - { id: a, text: "surge em circuito fechado quando o fluxo varia e depende da resistência" }
-      - { id: b, text: "aparece f.e.m. quando o fluxo magnético varia através de um circuito" }
-      - { id: c, text: "mostra corrente induzida ao mover ímã ou variar corrente na bobina vizinha" }
-      - { id: d, text: "a corrente induzida aparece mesmo com fluxo constante, desde que exista campo magnético" }
+      - { id: a, text: "circuito aberto e ímã parado" }
+      - { id: b, text: "circuito fechado e variação do fluxo magnético através dele" }
+      - { id: c, text: "apenas um ímã próximo, mesmo sem movimento" }
+      - { id: d, text: "apenas um campo magnético constante" }
     answer: b
-    explanation: "Indução eletromagnética: aparece f.e.m. quando o fluxo magnético varia através de um circuito."
+    explanation: "A indução exige variação de fluxo (ímã em movimento, corrente variável...) e um caminho fechado para a corrente."
 
   - id: fis-mag-inducao-conceitos-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mag-inducao-conceitos]
+    statement: "Aproximar e afastar um ímã de uma bobina fechada produzem correntes induzidas:"
+    options:
+      - { id: a, text: "de sentidos opostos, pois as variações de fluxo têm sentidos opostos" }
+      - { id: b, text: "nulas, pois o ímã é permanente" }
+      - { id: c, text: "de mesmo sentido, pois o ímã é o mesmo" }
+      - { id: d, text: "que dependem apenas da massa do ímã" }
+    answer: a
+    explanation: "Pela lei de Lenz, a corrente se opõe à variação: aproximar (fluxo crescente) e afastar (fluxo decrescente) geram correntes opostas."
+
+  - id: fis-mag-inducao-conceitos-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-mag-inducao-conceitos]
+    statement: "Em relação a Indução eletromagnética, qual afirmação está correta?"
+    options:
+      - { id: a, text: "aparece f.e.m. quando o fluxo magnético varia através de um circuito" }
+      - { id: b, text: "mostra corrente induzida ao mover ímã ou variar corrente na bobina vizinha" }
+      - { id: c, text: "surge em circuito fechado quando o fluxo varia e depende da resistência" }
+      - { id: d, text: "a corrente induzida aparece mesmo com fluxo constante, desde que exista campo magnético" }
+    answer: a
+    explanation: "Indução eletromagnética: aparece f.e.m. quando o fluxo magnético varia através de um circuito."
+
+  - id: fis-mag-inducao-conceitos-g05
     type: true_false
     difficulty: easy
     skills: [fis-mag-inducao-conceitos]
@@ -564,20 +598,20 @@ questions:
     answer: true
     explanation: "Correto. Indução eletromagnética: aparece f.e.m. quando o fluxo magnético varia através de um circuito."
 
-  - id: fis-mag-inducao-conceitos-g04
+  - id: fis-mag-inducao-conceitos-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-inducao-conceitos]
     statement: "Qual conceito corresponde à descrição: aparece f.e.m. quando o fluxo magnético varia através de um circuito?"
     options:
       - { id: a, text: "Indução eletromagnética" }
-      - { id: b, text: "F.e.m. induzida" }
-      - { id: c, text: "Experiência de Faraday" }
-      - { id: d, text: "Corrente induzida" }
+      - { id: b, text: "Corrente induzida" }
+      - { id: c, text: "F.e.m. induzida" }
+      - { id: d, text: "Experiência de Faraday" }
     answer: a
     explanation: "A descrição corresponde a Indução eletromagnética: aparece f.e.m. quando o fluxo magnético varia através de um circuito."
 
-  - id: fis-mag-inducao-conceitos-g05
+  - id: fis-mag-inducao-conceitos-g07
     type: true_false
     difficulty: medium
     skills: [fis-mag-inducao-conceitos]
@@ -585,20 +619,20 @@ questions:
     answer: false
     explanation: "Incorreto. Indução eletromagnética: aparece f.e.m. quando o fluxo magnético varia através de um circuito. A formulação \"a corrente induzida aparece mesmo com fluxo constante, desde que exista campo magnético\" é um erro comum."
 
-  - id: fis-mag-inducao-conceitos-g06
+  - id: fis-mag-inducao-conceitos-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-inducao-conceitos]
     statement: "Em relação a Corrente induzida, qual afirmação está correta?"
     options:
-      - { id: a, text: "surge em circuito fechado quando o fluxo varia e depende da resistência" }
-      - { id: b, text: "surge em circuito aberto, pois não precisa de caminho fechado" }
-      - { id: c, text: "igual à taxa de variação do fluxo, com sinal dado por Lenz" }
-      - { id: d, text: "mostra corrente induzida ao mover ímã ou variar corrente na bobina vizinha" }
-    answer: a
+      - { id: a, text: "mostra corrente induzida ao mover ímã ou variar corrente na bobina vizinha" }
+      - { id: b, text: "igual à taxa de variação do fluxo, com sinal dado por Lenz" }
+      - { id: c, text: "surge em circuito aberto, pois não precisa de caminho fechado" }
+      - { id: d, text: "surge em circuito fechado quando o fluxo varia e depende da resistência" }
+    answer: d
     explanation: "Corrente induzida: surge em circuito fechado quando o fluxo varia e depende da resistência."
 
-  - id: fis-mag-inducao-conceitos-g07
+  - id: fis-mag-inducao-conceitos-g09
     type: true_false
     difficulty: easy
     skills: [fis-mag-inducao-conceitos]
@@ -606,7 +640,7 @@ questions:
     answer: true
     explanation: "Correto. Corrente induzida: surge em circuito fechado quando o fluxo varia e depende da resistência."
 
-  - id: fis-mag-inducao-conceitos-g08
+  - id: fis-mag-inducao-conceitos-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-inducao-conceitos]
@@ -619,27 +653,6 @@ questions:
     answer: d
     explanation: "A descrição corresponde a Corrente induzida: surge em circuito fechado quando o fluxo varia e depende da resistência."
 
-  - id: fis-mag-inducao-conceitos-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-mag-inducao-conceitos]
-    statement: "Corrente induzida: surge em circuito aberto, pois não precisa de caminho fechado."
-    answer: false
-    explanation: "Incorreto. Corrente induzida: surge em circuito fechado quando o fluxo varia e depende da resistência. A formulação \"surge em circuito aberto, pois não precisa de caminho fechado\" é um erro comum."
-
-  - id: fis-mag-inducao-conceitos-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-inducao-conceitos]
-    statement: "Em relação a Experiência de Faraday, qual afirmação está correta?"
-    options:
-      - { id: a, text: "igual à taxa de variação do fluxo, com sinal dado por Lenz" }
-      - { id: b, text: "aparece f.e.m. quando o fluxo magnético varia através de um circuito" }
-      - { id: c, text: "mostra atração elétrica entre duas bobinas paradas sem variação" }
-      - { id: d, text: "mostra corrente induzida ao mover ímã ou variar corrente na bobina vizinha" }
-    answer: d
-    explanation: "Experiência de Faraday: mostra corrente induzida ao mover ímã ou variar corrente na bobina vizinha."
-
   - id: fis-mag-lei-faraday-g01
     type: numeric
     difficulty: medium
@@ -651,19 +664,42 @@ questions:
     explanation: "|ε| = N ΔΦ/Δt = 4·6/2 = 12 V."
 
   - id: fis-mag-lei-faraday-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-mag-lei-faraday]
+    statement: "Uma espira única de área 2 m² está imersa em um campo perpendicular que varia 2 T em 4 s. Qual é a f.e.m. induzida média, em volts? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "ΔΦ = A·ΔB = 2·2 = 4 Wb; |ε| = ΔΦ/Δt = 4/4 = 1 V."
+
+  - id: fis-mag-lei-faraday-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mag-lei-faraday]
+    statement: "No gráfico Φ × t de um circuito, a f.e.m. induzida em um instante corresponde:"
+    options:
+      - { id: a, text: "ao valor de Φ naquele instante" }
+      - { id: b, text: "à curvatura da curva" }
+      - { id: c, text: "à área sob a curva" }
+      - { id: d, text: "à inclinação da curva Φ × t, em módulo" }
+    answer: d
+    explanation: "|ε| = |dΦ/dt| é a taxa de variação do fluxo, ou seja, a inclinação da tangente ao gráfico Φ × t."
+
+  - id: fis-mag-lei-faraday-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-lei-faraday]
     statement: "Em relação a Lei de Faraday, qual afirmação está correta?"
     options:
-      - { id: a, text: "ε = N ΔΦ/Δt, multiplicando pela quantidade de espiras" }
-      - { id: b, text: "ε = ΔΦ·Δt, multiplicando pelo intervalo de tempo" }
+      - { id: a, text: "ε = ΔΦ·Δt, multiplicando pelo intervalo de tempo" }
+      - { id: b, text: "ε = N ΔΦ/Δt, multiplicando pela quantidade de espiras" }
       - { id: c, text: "depende da rapidez de variação do fluxo, não do valor absoluto" }
       - { id: d, text: "$\\varepsilon = -\\frac{\\Delta\\Phi}{\\Delta t}$ (em módulo, ΔΦ/Δt)" }
     answer: d
     explanation: "Lei de Faraday: $\\varepsilon = -\\frac{\\Delta\\Phi}{\\Delta t}$ (em módulo, ΔΦ/Δt)."
 
-  - id: fis-mag-lei-faraday-g03
+  - id: fis-mag-lei-faraday-g05
     type: true_false
     difficulty: medium
     skills: [fis-mag-lei-faraday]
@@ -671,20 +707,20 @@ questions:
     answer: true
     explanation: "Correto. Lei de Faraday: $\\varepsilon = -\\frac{\\Delta\\Phi}{\\Delta t}$ (em módulo, ΔΦ/Δt)."
 
-  - id: fis-mag-lei-faraday-g04
+  - id: fis-mag-lei-faraday-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-lei-faraday]
     statement: "Qual conceito corresponde à descrição: $\\varepsilon = -\\frac{\\Delta\\Phi}{\\Delta t}$ (em módulo, ΔΦ/Δt)?"
     options:
-      - { id: a, text: "F.e.m. proporcional à variação" }
-      - { id: b, text: "Gráfico Φ × t" }
+      - { id: a, text: "Lei de Faraday" }
+      - { id: b, text: "F.e.m. proporcional à variação" }
       - { id: c, text: "Espira de N voltas" }
-      - { id: d, text: "Lei de Faraday" }
-    answer: d
+      - { id: d, text: "Gráfico Φ × t" }
+    answer: a
     explanation: "A descrição corresponde a Lei de Faraday: $\\varepsilon = -\\frac{\\Delta\\Phi}{\\Delta t}$ (em módulo, ΔΦ/Δt)."
 
-  - id: fis-mag-lei-faraday-g05
+  - id: fis-mag-lei-faraday-g07
     type: true_false
     difficulty: hard
     skills: [fis-mag-lei-faraday]
@@ -692,20 +728,20 @@ questions:
     answer: false
     explanation: "Incorreto. Lei de Faraday: $\\varepsilon = -\\frac{\\Delta\\Phi}{\\Delta t}$ (em módulo, ΔΦ/Δt). A formulação \"ε = ΔΦ·Δt, multiplicando pelo intervalo de tempo\" é um erro comum."
 
-  - id: fis-mag-lei-faraday-g06
+  - id: fis-mag-lei-faraday-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-lei-faraday]
     statement: "Em relação a F.e.m. proporcional à variação, qual afirmação está correta?"
     options:
-      - { id: a, text: "depende da rapidez de variação do fluxo, não do valor absoluto" }
-      - { id: b, text: "depende do fluxo total, mesmo constante" }
-      - { id: c, text: "ε = N ΔΦ/Δt, multiplicando pela quantidade de espiras" }
+      - { id: a, text: "depende do fluxo total, mesmo constante" }
+      - { id: b, text: "ε = N ΔΦ/Δt, multiplicando pela quantidade de espiras" }
+      - { id: c, text: "depende da rapidez de variação do fluxo, não do valor absoluto" }
       - { id: d, text: "a inclinação da curva dá a f.e.m. induzida" }
-    answer: a
+    answer: c
     explanation: "F.e.m. proporcional à variação: depende da rapidez de variação do fluxo, não do valor absoluto."
 
-  - id: fis-mag-lei-faraday-g07
+  - id: fis-mag-lei-faraday-g09
     type: true_false
     difficulty: medium
     skills: [fis-mag-lei-faraday]
@@ -713,39 +749,18 @@ questions:
     answer: true
     explanation: "Correto. F.e.m. proporcional à variação: depende da rapidez de variação do fluxo, não do valor absoluto."
 
-  - id: fis-mag-lei-faraday-g08
+  - id: fis-mag-lei-faraday-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-lei-faraday]
     statement: "Qual conceito corresponde à descrição: depende da rapidez de variação do fluxo, não do valor absoluto?"
     options:
-      - { id: a, text: "Lei de Faraday" }
-      - { id: b, text: "Espira de N voltas" }
-      - { id: c, text: "F.e.m. proporcional à variação" }
-      - { id: d, text: "Gráfico Φ × t" }
-    answer: c
-    explanation: "A descrição corresponde a F.e.m. proporcional à variação: depende da rapidez de variação do fluxo, não do valor absoluto."
-
-  - id: fis-mag-lei-faraday-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mag-lei-faraday]
-    statement: "F.e.m. proporcional à variação: depende do fluxo total, mesmo constante."
-    answer: false
-    explanation: "Incorreto. F.e.m. proporcional à variação: depende da rapidez de variação do fluxo, não do valor absoluto. A formulação \"depende do fluxo total, mesmo constante\" é um erro comum."
-
-  - id: fis-mag-lei-faraday-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-lei-faraday]
-    statement: "Em relação a Espira de N voltas, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$\\varepsilon = -\\frac{\\Delta\\Phi}{\\Delta t}$ (em módulo, ΔΦ/Δt)" }
-      - { id: b, text: "ε = N ΔΦ/Δt, multiplicando pela quantidade de espiras" }
-      - { id: c, text: "ε = ΔΦ/(N Δt), dividindo pelo número de espiras" }
-      - { id: d, text: "a inclinação da curva dá a f.e.m. induzida" }
+      - { id: a, text: "Gráfico Φ × t" }
+      - { id: b, text: "F.e.m. proporcional à variação" }
+      - { id: c, text: "Lei de Faraday" }
+      - { id: d, text: "Espira de N voltas" }
     answer: b
-    explanation: "Espira de N voltas: ε = N ΔΦ/Δt, multiplicando pela quantidade de espiras."
+    explanation: "A descrição corresponde a F.e.m. proporcional à variação: depende da rapidez de variação do fluxo, não do valor absoluto."
 
   - id: fis-mag-lei-lenz-g01
     type: true_false
@@ -757,18 +772,44 @@ questions:
 
   - id: fis-mag-lei-lenz-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-mag-lei-lenz]
+    statement: "Um ímã se aproxima de uma espira com o polo norte voltado para ela. A corrente induzida cria, na face voltada ao ímã, um polo:"
+    options:
+      - { id: a, text: "norte, para repelir o ímã e opor-se ao aumento do fluxo" }
+      - { id: b, text: "sul, para atrair o ímã" }
+      - { id: c, text: "norte apenas se a espira estiver aberta" }
+      - { id: d, text: "nulo, pois o fluxo ainda não mudou" }
+    answer: a
+    explanation: "Lenz: a corrente induzida se opõe ao aumento do fluxo, gerando um polo norte defronte ao polo norte que se aproxima."
+
+  - id: fis-mag-lei-lenz-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mag-lei-lenz]
+    statement: "O freio magnético funciona porque as correntes induzidas em uma chapa metálica:"
+    options:
+      - { id: a, text: "não geram força, apenas calor" }
+      - { id: b, text: "só existem quando o ímã está parado" }
+      - { id: c, text: "atraem o ímã sempre no sentido do movimento" }
+      - { id: d, text: "dissipam energia e geram força oposta ao movimento relativo" }
+    answer: d
+    explanation: "O movimento relativo induz correntes (Foucault) cujo campo se opõe à variação de fluxo: surge uma força de frenagem que dissipa energia."
+
+  - id: fis-mag-lei-lenz-g04
+    type: multiple_choice
     difficulty: easy
     skills: [fis-mag-lei-lenz]
     statement: "Em relação a Lei de Lenz, qual afirmação está correta?"
     options:
-      - { id: a, text: "a corrente induzida se opõe à variação do fluxo que a gerou" }
-      - { id: b, text: "a corrente induzida reforça a variação do fluxo, para acelerar o processo" }
-      - { id: c, text: "correntes induzidas dissipam energia e freiam o movimento relativo" }
+      - { id: a, text: "correntes induzidas dissipam energia e freiam o movimento relativo" }
+      - { id: b, text: "a corrente induzida se opõe à variação do fluxo que a gerou" }
+      - { id: c, text: "a corrente induzida reforça a variação do fluxo, para acelerar o processo" }
       - { id: d, text: "polaridade e sentido da corrente induzida dependem do aumento ou da diminuição do fluxo" }
-    answer: a
+    answer: b
     explanation: "Lei de Lenz: a corrente induzida se opõe à variação do fluxo que a gerou."
 
-  - id: fis-mag-lei-lenz-g03
+  - id: fis-mag-lei-lenz-g05
     type: true_false
     difficulty: medium
     skills: [fis-mag-lei-lenz]
@@ -776,20 +817,20 @@ questions:
     answer: true
     explanation: "Correto. Lei de Lenz: a corrente induzida se opõe à variação do fluxo que a gerou."
 
-  - id: fis-mag-lei-lenz-g04
+  - id: fis-mag-lei-lenz-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-lei-lenz]
     statement: "Qual conceito corresponde à descrição: a corrente induzida se opõe à variação do fluxo que a gerou?"
     options:
-      - { id: a, text: "Sentido da corrente em espira" }
-      - { id: b, text: "Lei de Lenz" }
-      - { id: c, text: "Aplicação de Lenz" }
+      - { id: a, text: "Lei de Lenz" }
+      - { id: b, text: "Aplicação de Lenz" }
+      - { id: c, text: "Sentido da corrente em espira" }
       - { id: d, text: "Freio magnético" }
-    answer: b
+    answer: a
     explanation: "A descrição corresponde a Lei de Lenz: a corrente induzida se opõe à variação do fluxo que a gerou."
 
-  - id: fis-mag-lei-lenz-g05
+  - id: fis-mag-lei-lenz-g07
     type: true_false
     difficulty: hard
     skills: [fis-mag-lei-lenz]
@@ -797,20 +838,20 @@ questions:
     answer: false
     explanation: "Incorreto. Lei de Lenz: a corrente induzida se opõe à variação do fluxo que a gerou. A formulação \"a corrente induzida reforça a variação do fluxo, para acelerar o processo\" é um erro comum."
 
-  - id: fis-mag-lei-lenz-g06
+  - id: fis-mag-lei-lenz-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-lei-lenz]
     statement: "Em relação a Aplicação de Lenz, qual afirmação está correta?"
     options:
-      - { id: a, text: "polaridade e sentido da corrente induzida dependem do aumento ou da diminuição do fluxo" }
-      - { id: b, text: "a corrente induzida tem sempre o sentido do campo externo, independentemente da variação" }
+      - { id: a, text: "correntes induzidas dissipam energia e freiam o movimento relativo" }
+      - { id: b, text: "polaridade e sentido da corrente induzida dependem do aumento ou da diminuição do fluxo" }
       - { id: c, text: "se o fluxo aumenta, a corrente cria campo contrário; se diminui, campo a favor" }
-      - { id: d, text: "correntes induzidas dissipam energia e freiam o movimento relativo" }
-    answer: a
+      - { id: d, text: "a corrente induzida tem sempre o sentido do campo externo, independentemente da variação" }
+    answer: b
     explanation: "Aplicação de Lenz: polaridade e sentido da corrente induzida dependem do aumento ou da diminuição do fluxo."
 
-  - id: fis-mag-lei-lenz-g07
+  - id: fis-mag-lei-lenz-g09
     type: true_false
     difficulty: medium
     skills: [fis-mag-lei-lenz]
@@ -818,39 +859,18 @@ questions:
     answer: true
     explanation: "Correto. Aplicação de Lenz: polaridade e sentido da corrente induzida dependem do aumento ou da diminuição do fluxo."
 
-  - id: fis-mag-lei-lenz-g08
+  - id: fis-mag-lei-lenz-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-lei-lenz]
     statement: "Qual conceito corresponde à descrição: polaridade e sentido da corrente induzida dependem do aumento ou da diminuição do fluxo?"
     options:
-      - { id: a, text: "Freio magnético" }
-      - { id: b, text: "Aplicação de Lenz" }
-      - { id: c, text: "Sentido da corrente em espira" }
-      - { id: d, text: "Lei de Lenz" }
-    answer: b
-    explanation: "A descrição corresponde a Aplicação de Lenz: polaridade e sentido da corrente induzida dependem do aumento ou da diminuição do fluxo."
-
-  - id: fis-mag-lei-lenz-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mag-lei-lenz]
-    statement: "Aplicação de Lenz: a corrente induzida tem sempre o sentido do campo externo, independentemente da variação."
-    answer: false
-    explanation: "Incorreto. Aplicação de Lenz: polaridade e sentido da corrente induzida dependem do aumento ou da diminuição do fluxo. A formulação \"a corrente induzida tem sempre o sentido do campo externo, independentemente da variação\" é um erro comum."
-
-  - id: fis-mag-lei-lenz-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-lei-lenz]
-    statement: "Em relação a Freio magnético, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a corrente induzida se opõe à variação do fluxo que a gerou" }
-      - { id: b, text: "aceleram o ímã porque a corrente induzida o atrai sempre" }
-      - { id: c, text: "se o fluxo aumenta, a corrente cria campo contrário; se diminui, campo a favor" }
-      - { id: d, text: "correntes induzidas dissipam energia e freiam o movimento relativo" }
+      - { id: a, text: "Sentido da corrente em espira" }
+      - { id: b, text: "Lei de Lenz" }
+      - { id: c, text: "Freio magnético" }
+      - { id: d, text: "Aplicação de Lenz" }
     answer: d
-    explanation: "Freio magnético: correntes induzidas dissipam energia e freiam o movimento relativo."
+    explanation: "A descrição corresponde a Aplicação de Lenz: polaridade e sentido da corrente induzida dependem do aumento ou da diminuição do fluxo."
 
   - id: fis-mag-transformadores-g01
     type: numeric
@@ -863,19 +883,42 @@ questions:
     explanation: "U₁/U₂ = N₁/N₂, logo U₂ = 220·40/20 = 440 V."
 
   - id: fis-mag-transformadores-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-mag-transformadores]
+    statement: "Um transformador ideal de 20 espiras no primário e 40 no secundário é percorrido por 4 A no primário. Qual é a corrente no secundário, em ampères? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "P₁ = P₂: U₁i₁ = U₂i₂ e U₁/U₂ = N₁/N₂, logo i₂ = i₁·N₁/N₂ = 4·20/40 = 2 A."
+
+  - id: fis-mag-transformadores-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mag-transformadores]
+    statement: "Um transformador não funciona alimentado por corrente contínua constante porque:"
+    options:
+      - { id: a, text: "a corrente contínua é fraca demais" }
+      - { id: b, text: "o transformador só funciona com ímãs permanentes" }
+      - { id: c, text: "o núcleo de ferro bloqueia a corrente contínua" }
+      - { id: d, text: "sem variação do fluxo no núcleo, não há f.e.m. induzida no secundário" }
+    answer: d
+    explanation: "O transformador depende de indução mútua: só a variação de fluxo (corrente alternada) induz tensão no secundário."
+
+  - id: fis-mag-transformadores-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-transformadores]
     statement: "Em relação a Transformador, qual afirmação está correta?"
     options:
-      - { id: a, text: "dois enrolamentos acoplados por núcleo que trocam energia por indução mútua" }
-      - { id: b, text: "$\\frac{U_1}{U_2} = \\frac{N_1}{N_2}$" }
-      - { id: c, text: "dispositivo que transfere energia elétrica por contato direto entre os fios" }
-      - { id: d, text: "tem mais espiras no secundário e eleva a tensão" }
-    answer: a
+      - { id: a, text: "$\\frac{U_1}{U_2} = \\frac{N_1}{N_2}$" }
+      - { id: b, text: "tem mais espiras no secundário e eleva a tensão" }
+      - { id: c, text: "dois enrolamentos acoplados por núcleo que trocam energia por indução mútua" }
+      - { id: d, text: "dispositivo que transfere energia elétrica por contato direto entre os fios" }
+    answer: c
     explanation: "Transformador: dois enrolamentos acoplados por núcleo que trocam energia por indução mútua."
 
-  - id: fis-mag-transformadores-g03
+  - id: fis-mag-transformadores-g05
     type: true_false
     difficulty: medium
     skills: [fis-mag-transformadores]
@@ -883,20 +926,20 @@ questions:
     answer: true
     explanation: "Correto. Transformador: dois enrolamentos acoplados por núcleo que trocam energia por indução mútua."
 
-  - id: fis-mag-transformadores-g04
+  - id: fis-mag-transformadores-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-transformadores]
     statement: "Qual conceito corresponde à descrição: dois enrolamentos acoplados por núcleo que trocam energia por indução mútua?"
     options:
-      - { id: a, text: "Transformador elevador" }
-      - { id: b, text: "Potência no transformador ideal" }
-      - { id: c, text: "Transformador" }
-      - { id: d, text: "Relação de espiras" }
-    answer: c
+      - { id: a, text: "Transformador" }
+      - { id: b, text: "Relação de espiras" }
+      - { id: c, text: "Potência no transformador ideal" }
+      - { id: d, text: "Transformador elevador" }
+    answer: a
     explanation: "A descrição corresponde a Transformador: dois enrolamentos acoplados por núcleo que trocam energia por indução mútua."
 
-  - id: fis-mag-transformadores-g05
+  - id: fis-mag-transformadores-g07
     type: true_false
     difficulty: hard
     skills: [fis-mag-transformadores]
@@ -904,20 +947,20 @@ questions:
     answer: false
     explanation: "Incorreto. Transformador: dois enrolamentos acoplados por núcleo que trocam energia por indução mútua. A formulação \"dispositivo que transfere energia elétrica por contato direto entre os fios\" é um erro comum."
 
-  - id: fis-mag-transformadores-g06
+  - id: fis-mag-transformadores-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-transformadores]
     statement: "Em relação a Relação de espiras, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\frac{U_1}{U_2} = \\frac{N_1}{N_2}$" }
-      - { id: b, text: "$\\frac{U_1}{U_2} = \\frac{N_2}{N_1}$, invertendo a razão" }
-      - { id: c, text: "$P_1 = P_2$, com corrente inversamente proporcional à tensão" }
-      - { id: d, text: "tem mais espiras no secundário e eleva a tensão" }
-    answer: a
+      - { id: a, text: "$\\frac{U_1}{U_2} = \\frac{N_2}{N_1}$, invertendo a razão" }
+      - { id: b, text: "$\\frac{U_1}{U_2} = \\frac{N_1}{N_2}$" }
+      - { id: c, text: "tem mais espiras no secundário e eleva a tensão" }
+      - { id: d, text: "$P_1 = P_2$, com corrente inversamente proporcional à tensão" }
+    answer: b
     explanation: "Relação de espiras: $\\frac{U_1}{U_2} = \\frac{N_1}{N_2}$."
 
-  - id: fis-mag-transformadores-g07
+  - id: fis-mag-transformadores-g09
     type: true_false
     difficulty: medium
     skills: [fis-mag-transformadores]
@@ -925,39 +968,18 @@ questions:
     answer: true
     explanation: "Correto. Relação de espiras: $\\frac{U_1}{U_2} = \\frac{N_1}{N_2}$."
 
-  - id: fis-mag-transformadores-g08
+  - id: fis-mag-transformadores-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-transformadores]
     statement: "Qual conceito corresponde à descrição: $\\frac{U_1}{U_2} = \\frac{N_1}{N_2}$?"
     options:
       - { id: a, text: "Transformador" }
-      - { id: b, text: "Relação de espiras" }
+      - { id: b, text: "Potência no transformador ideal" }
       - { id: c, text: "Transformador elevador" }
-      - { id: d, text: "Potência no transformador ideal" }
-    answer: b
-    explanation: "A descrição corresponde a Relação de espiras: $\\frac{U_1}{U_2} = \\frac{N_1}{N_2}$."
-
-  - id: fis-mag-transformadores-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mag-transformadores]
-    statement: "Relação de espiras: $\\frac{U_1}{U_2} = \\frac{N_2}{N_1}$, invertendo a razão."
-    answer: false
-    explanation: "Incorreto. Relação de espiras: $\\frac{U_1}{U_2} = \\frac{N_1}{N_2}$. A formulação \"$\\frac{U_1}{U_2} = \\frac{N_2}{N_1}$, invertendo a razão\" é um erro comum."
-
-  - id: fis-mag-transformadores-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-transformadores]
-    statement: "Em relação a Transformador elevador, qual afirmação está correta?"
-    options:
-      - { id: a, text: "eleva a tensão com menos espiras no secundário" }
-      - { id: b, text: "dois enrolamentos acoplados por núcleo que trocam energia por indução mútua" }
-      - { id: c, text: "$P_1 = P_2$, com corrente inversamente proporcional à tensão" }
-      - { id: d, text: "tem mais espiras no secundário e eleva a tensão" }
+      - { id: d, text: "Relação de espiras" }
     answer: d
-    explanation: "Transformador elevador: tem mais espiras no secundário e eleva a tensão."
+    explanation: "A descrição corresponde a Relação de espiras: $\\frac{U_1}{U_2} = \\frac{N_1}{N_2}$."
 
   - id: fis-mag-geradores-motores-g01
     type: true_false
@@ -969,18 +991,44 @@ questions:
 
   - id: fis-mag-geradores-motores-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-mag-geradores-motores]
+    statement: "O alternador e o dínamo diferem porque:"
+    options:
+      - { id: a, text: "o alternador usa ímã permanente e o dínamo, eletroímã" }
+      - { id: b, text: "os dois geram apenas corrente contínua" }
+      - { id: c, text: "o dínamo gera alternada e o alternador contínua" }
+      - { id: d, text: "o alternador gera corrente alternada; o dínamo usa comutador e gera contínua" }
+    answer: d
+    explanation: "No dínamo, o comutador retifica a corrente a cada meia volta; no alternador, anéis coletores mantêm a corrente alternada."
+
+  - id: fis-mag-geradores-motores-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mag-geradores-motores]
+    statement: "Em uma usina hidrelétrica, a energia se converte na sequência:"
+    options:
+      - { id: a, text: "potencial da água → elétrica direta, sem turbina" }
+      - { id: b, text: "cinética da água → térmica → elétrica" }
+      - { id: c, text: "potencial gravitacional da água → cinética da turbina → elétrica no gerador" }
+      - { id: d, text: "elétrica → cinética → potencial gravitacional" }
+    answer: c
+    explanation: "A água cai convertendo energia potencial em cinética, move a turbina e o gerador converte o movimento em energia elétrica."
+
+  - id: fis-mag-geradores-motores-g04
+    type: multiple_choice
     difficulty: easy
     skills: [fis-mag-geradores-motores]
     statement: "Em relação a Gerador eletromagnético, qual afirmação está correta?"
     options:
-      - { id: a, text: "converte energia elétrica em mecânica pela força sobre condutores" }
+      - { id: a, text: "converte energia elétrica em mecânica, como o motor" }
       - { id: b, text: "a rotação de espira em campo dá corrente alternada" }
-      - { id: c, text: "converte energia elétrica em mecânica, como o motor" }
+      - { id: c, text: "converte energia elétrica em mecânica pela força sobre condutores" }
       - { id: d, text: "converte energia mecânica em elétrica por indução" }
     answer: d
     explanation: "Gerador eletromagnético: converte energia mecânica em elétrica por indução."
 
-  - id: fis-mag-geradores-motores-g03
+  - id: fis-mag-geradores-motores-g05
     type: true_false
     difficulty: medium
     skills: [fis-mag-geradores-motores]
@@ -988,20 +1036,20 @@ questions:
     answer: true
     explanation: "Correto. Gerador eletromagnético: converte energia mecânica em elétrica por indução."
 
-  - id: fis-mag-geradores-motores-g04
+  - id: fis-mag-geradores-motores-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-geradores-motores]
     statement: "Qual conceito corresponde à descrição: converte energia mecânica em elétrica por indução?"
     options:
-      - { id: a, text: "Motor elétrico" }
-      - { id: b, text: "Alternador e dínamo" }
-      - { id: c, text: "Corrente alternada no gerador" }
-      - { id: d, text: "Gerador eletromagnético" }
-    answer: d
+      - { id: a, text: "Alternador e dínamo" }
+      - { id: b, text: "Gerador eletromagnético" }
+      - { id: c, text: "Motor elétrico" }
+      - { id: d, text: "Corrente alternada no gerador" }
+    answer: b
     explanation: "A descrição corresponde a Gerador eletromagnético: converte energia mecânica em elétrica por indução."
 
-  - id: fis-mag-geradores-motores-g05
+  - id: fis-mag-geradores-motores-g07
     type: true_false
     difficulty: hard
     skills: [fis-mag-geradores-motores]
@@ -1009,20 +1057,20 @@ questions:
     answer: false
     explanation: "Incorreto. Gerador eletromagnético: converte energia mecânica em elétrica por indução. A formulação \"converte energia elétrica em mecânica, como o motor\" é um erro comum."
 
-  - id: fis-mag-geradores-motores-g06
+  - id: fis-mag-geradores-motores-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-geradores-motores]
     statement: "Em relação a Motor elétrico, qual afirmação está correta?"
     options:
-      - { id: a, text: "alternador produz corrente alternada; dínamo usa comutador para contínua" }
+      - { id: a, text: "a rotação de espira em campo dá corrente alternada" }
       - { id: b, text: "converte energia elétrica em mecânica pela força sobre condutores" }
-      - { id: c, text: "converte energia mecânica em elétrica pela indução" }
-      - { id: d, text: "a rotação de espira em campo dá corrente alternada" }
+      - { id: c, text: "alternador produz corrente alternada; dínamo usa comutador para contínua" }
+      - { id: d, text: "converte energia mecânica em elétrica pela indução" }
     answer: b
     explanation: "Motor elétrico: converte energia elétrica em mecânica pela força sobre condutores."
 
-  - id: fis-mag-geradores-motores-g07
+  - id: fis-mag-geradores-motores-g09
     type: true_false
     difficulty: medium
     skills: [fis-mag-geradores-motores]
@@ -1030,39 +1078,18 @@ questions:
     answer: true
     explanation: "Correto. Motor elétrico: converte energia elétrica em mecânica pela força sobre condutores."
 
-  - id: fis-mag-geradores-motores-g08
+  - id: fis-mag-geradores-motores-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-geradores-motores]
     statement: "Qual conceito corresponde à descrição: converte energia elétrica em mecânica pela força sobre condutores?"
     options:
-      - { id: a, text: "Corrente alternada no gerador" }
-      - { id: b, text: "Motor elétrico" }
-      - { id: c, text: "Alternador e dínamo" }
-      - { id: d, text: "Gerador eletromagnético" }
-    answer: b
-    explanation: "A descrição corresponde a Motor elétrico: converte energia elétrica em mecânica pela força sobre condutores."
-
-  - id: fis-mag-geradores-motores-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mag-geradores-motores]
-    statement: "Motor elétrico: converte energia mecânica em elétrica pela indução."
-    answer: false
-    explanation: "Incorreto. Motor elétrico: converte energia elétrica em mecânica pela força sobre condutores. A formulação \"converte energia mecânica em elétrica pela indução\" é um erro comum."
-
-  - id: fis-mag-geradores-motores-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-geradores-motores]
-    statement: "Em relação a Corrente alternada no gerador, qual afirmação está correta?"
-    options:
-      - { id: a, text: "converte energia mecânica em elétrica por indução" }
-      - { id: b, text: "a rotação gera corrente contínua constante sem comutação" }
-      - { id: c, text: "alternador produz corrente alternada; dínamo usa comutador para contínua" }
-      - { id: d, text: "a rotação de espira em campo dá corrente alternada" }
+      - { id: a, text: "Alternador e dínamo" }
+      - { id: b, text: "Gerador eletromagnético" }
+      - { id: c, text: "Corrente alternada no gerador" }
+      - { id: d, text: "Motor elétrico" }
     answer: d
-    explanation: "Corrente alternada no gerador: a rotação de espira em campo dá corrente alternada."
+    explanation: "A descrição corresponde a Motor elétrico: converte energia elétrica em mecânica pela força sobre condutores."
 
   - id: fis-mag-particulas-g01
     type: numeric
@@ -1075,19 +1102,42 @@ questions:
     explanation: "R = m v/(|q| B) = 5·4/(1·1) = 20 m."
 
   - id: fis-mag-particulas-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-mag-particulas]
+    statement: "Uma partícula de massa 4 kg e carga 2 C entra com velocidade de 8 m/s perpendicularmente a um campo de 2 T. Qual é o raio da trajetória circular, em metros? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "R = m v/(|q| B) = 4·8/(2·2) = 8 m."
+
+  - id: fis-mag-particulas-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mag-particulas]
+    statement: "A força magnética sobre uma carga em movimento não realiza trabalho porque:"
+    options:
+      - { id: a, text: "é perpendicular à velocidade, mudando apenas a direção" }
+      - { id: b, text: "o campo magnético anula a força resultante" }
+      - { id: c, text: "seu módulo é sempre nulo" }
+      - { id: d, text: "a carga não se desloca ao longo do círculo" }
+    answer: a
+    explanation: "Como F é perpendicular a v a cada instante, a potência F·v é nula: a energia cinética não muda, só a direção."
+
+  - id: fis-mag-particulas-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-particulas]
     statement: "Em relação a Movimento circular de cargas, qual afirmação está correta?"
     options:
-      - { id: a, text: "carga perpendicular a B descreve círculo de raio $R = \\frac{m v}{|q| B}$" }
+      - { id: a, text: "usa campos elétricos para acelerar e magnéticos para guiar" }
       - { id: b, text: "carga perpendicular a B segue em linha reta com velocidade constante" }
-      - { id: c, text: "usa campos elétricos para acelerar e magnéticos para guiar" }
+      - { id: c, text: "carga perpendicular a B descreve círculo de raio $R = \\frac{m v}{|q| B}$" }
       - { id: d, text: "cresce com a massa e a velocidade e diminui com carga e campo" }
-    answer: a
+    answer: c
     explanation: "Movimento circular de cargas: carga perpendicular a B descreve círculo de raio $R = \\frac{m v}{|q| B}$."
 
-  - id: fis-mag-particulas-g03
+  - id: fis-mag-particulas-g05
     type: true_false
     difficulty: medium
     skills: [fis-mag-particulas]
@@ -1095,20 +1145,20 @@ questions:
     answer: true
     explanation: "Correto. Movimento circular de cargas: carga perpendicular a B descreve círculo de raio $R = \\frac{m v}{|q| B}$."
 
-  - id: fis-mag-particulas-g04
+  - id: fis-mag-particulas-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-particulas]
     statement: "Qual conceito corresponde à descrição: carga perpendicular a B descreve círculo de raio $R = \\frac{m v}{|q| B}$?"
     options:
-      - { id: a, text: "Força magnética não realiza trabalho" }
-      - { id: b, text: "Raio da trajetória" }
-      - { id: c, text: "Movimento circular de cargas" }
-      - { id: d, text: "Acelerador de partículas" }
-    answer: c
+      - { id: a, text: "Acelerador de partículas" }
+      - { id: b, text: "Força magnética não realiza trabalho" }
+      - { id: c, text: "Raio da trajetória" }
+      - { id: d, text: "Movimento circular de cargas" }
+    answer: d
     explanation: "A descrição corresponde a Movimento circular de cargas: carga perpendicular a B descreve círculo de raio $R = \\frac{m v}{|q| B}$."
 
-  - id: fis-mag-particulas-g05
+  - id: fis-mag-particulas-g07
     type: true_false
     difficulty: hard
     skills: [fis-mag-particulas]
@@ -1116,20 +1166,20 @@ questions:
     answer: false
     explanation: "Incorreto. Movimento circular de cargas: carga perpendicular a B descreve círculo de raio $R = \\frac{m v}{|q| B}$. A formulação \"carga perpendicular a B segue em linha reta com velocidade constante\" é um erro comum."
 
-  - id: fis-mag-particulas-g06
+  - id: fis-mag-particulas-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-particulas]
     statement: "Em relação a Raio da trajetória, qual afirmação está correta?"
     options:
       - { id: a, text: "usa campos elétricos para acelerar e magnéticos para guiar" }
-      - { id: b, text: "por ser perpendicular à velocidade, só muda a direção" }
-      - { id: c, text: "cresce com a carga e o campo, diminuindo com a velocidade" }
-      - { id: d, text: "cresce com a massa e a velocidade e diminui com carga e campo" }
-    answer: d
+      - { id: b, text: "cresce com a massa e a velocidade e diminui com carga e campo" }
+      - { id: c, text: "por ser perpendicular à velocidade, só muda a direção" }
+      - { id: d, text: "cresce com a carga e o campo, diminuindo com a velocidade" }
+    answer: b
     explanation: "Raio da trajetória: cresce com a massa e a velocidade e diminui com carga e campo."
 
-  - id: fis-mag-particulas-g07
+  - id: fis-mag-particulas-g09
     type: true_false
     difficulty: medium
     skills: [fis-mag-particulas]
@@ -1137,39 +1187,18 @@ questions:
     answer: true
     explanation: "Correto. Raio da trajetória: cresce com a massa e a velocidade e diminui com carga e campo."
 
-  - id: fis-mag-particulas-g08
+  - id: fis-mag-particulas-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-particulas]
     statement: "Qual conceito corresponde à descrição: cresce com a massa e a velocidade e diminui com carga e campo?"
     options:
       - { id: a, text: "Acelerador de partículas" }
-      - { id: b, text: "Raio da trajetória" }
+      - { id: b, text: "Movimento circular de cargas" }
       - { id: c, text: "Força magnética não realiza trabalho" }
-      - { id: d, text: "Movimento circular de cargas" }
-    answer: b
-    explanation: "A descrição corresponde a Raio da trajetória: cresce com a massa e a velocidade e diminui com carga e campo."
-
-  - id: fis-mag-particulas-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mag-particulas]
-    statement: "Raio da trajetória: cresce com a carga e o campo, diminuindo com a velocidade."
-    answer: false
-    explanation: "Incorreto. Raio da trajetória: cresce com a massa e a velocidade e diminui com carga e campo. A formulação \"cresce com a carga e o campo, diminuindo com a velocidade\" é um erro comum."
-
-  - id: fis-mag-particulas-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-particulas]
-    statement: "Em relação a Acelerador de partículas, qual afirmação está correta?"
-    options:
-      - { id: a, text: "por ser perpendicular à velocidade, só muda a direção" }
-      - { id: b, text: "usa apenas campos magnéticos, pois eles realizam trabalho sobre a carga" }
-      - { id: c, text: "carga perpendicular a B descreve círculo de raio $R = \\frac{m v}{|q| B}$" }
-      - { id: d, text: "usa campos elétricos para acelerar e magnéticos para guiar" }
+      - { id: d, text: "Raio da trajetória" }
     answer: d
-    explanation: "Acelerador de partículas: usa campos elétricos para acelerar e magnéticos para guiar."
+    explanation: "A descrição corresponde a Raio da trajetória: cresce com a massa e a velocidade e diminui com carga e campo."
 
   - id: fis-mag-espectrometro-g01
     type: true_false
@@ -1180,19 +1209,42 @@ questions:
     explanation: "Como R = m v/(qB), o raio é proporcional à massa para v, q e B fixos."
 
   - id: fis-mag-espectrometro-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-mag-espectrometro]
+    statement: "No selecionador de velocidades de um espectrômetro de massa, o campo elétrico vale 200 V/m e o magnético 5 T. Qual é a velocidade selecionada, em m/s? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 40
+    explanation: "Equilíbrio das forças: qE = qvB, logo v = E/B = 200/5 = 40 m/s."
+
+  - id: fis-mag-espectrometro-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mag-espectrometro]
+    statement: "No espectrômetro de massa, íons com a mesma carga e velocidade são separados porque:"
+    options:
+      - { id: a, text: "o raio da trajetória é proporcional à massa, R = mv/(qB)" }
+      - { id: b, text: "o campo elétrico separa os íons pela cor" }
+      - { id: c, text: "íons mais pesados descrevem raio menor" }
+      - { id: d, text: "a velocidade depende da massa" }
+    answer: a
+    explanation: "Após o selecionador, todos entram com a mesma v: como R ∝ m, cada massa descreve um raio diferente e atinge o detector em posições distintas."
+
+  - id: fis-mag-espectrometro-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-espectrometro]
     statement: "Em relação a Espectrômetro de massa, qual afirmação está correta?"
     options:
-      - { id: a, text: "separa íons apenas pela cor do feixe" }
+      - { id: a, text: "combina E e B para manter v = E/B sem desvio" }
       - { id: b, text: "separa íons pela razão carga/massa usando campos elétrico e magnético" }
-      - { id: c, text: "combina E e B para manter v = E/B sem desvio" }
+      - { id: c, text: "separa íons apenas pela cor do feixe" }
       - { id: d, text: "íons mais pesados descrevem raio maior com mesma velocidade" }
     answer: b
     explanation: "Espectrômetro de massa: separa íons pela razão carga/massa usando campos elétrico e magnético."
 
-  - id: fis-mag-espectrometro-g03
+  - id: fis-mag-espectrometro-g05
     type: true_false
     difficulty: medium
     skills: [fis-mag-espectrometro]
@@ -1200,20 +1252,20 @@ questions:
     answer: true
     explanation: "Correto. Espectrômetro de massa: separa íons pela razão carga/massa usando campos elétrico e magnético."
 
-  - id: fis-mag-espectrometro-g04
+  - id: fis-mag-espectrometro-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-espectrometro]
     statement: "Qual conceito corresponde à descrição: separa íons pela razão carga/massa usando campos elétrico e magnético?"
     options:
-      - { id: a, text: "Detecção por raio" }
-      - { id: b, text: "Espectrômetro de massa" }
-      - { id: c, text: "Selecionador de velocidades" }
-      - { id: d, text: "Aplicações" }
-    answer: b
+      - { id: a, text: "Espectrômetro de massa" }
+      - { id: b, text: "Aplicações" }
+      - { id: c, text: "Detecção por raio" }
+      - { id: d, text: "Selecionador de velocidades" }
+    answer: a
     explanation: "A descrição corresponde a Espectrômetro de massa: separa íons pela razão carga/massa usando campos elétrico e magnético."
 
-  - id: fis-mag-espectrometro-g05
+  - id: fis-mag-espectrometro-g07
     type: true_false
     difficulty: hard
     skills: [fis-mag-espectrometro]
@@ -1221,20 +1273,20 @@ questions:
     answer: false
     explanation: "Incorreto. Espectrômetro de massa: separa íons pela razão carga/massa usando campos elétrico e magnético. A formulação \"separa íons apenas pela cor do feixe\" é um erro comum."
 
-  - id: fis-mag-espectrometro-g06
+  - id: fis-mag-espectrometro-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-espectrometro]
     statement: "Em relação a Selecionador de velocidades, qual afirmação está correta?"
     options:
-      - { id: a, text: "combina E e B para manter v = E/B sem desvio" }
-      - { id: b, text: "identifica isótopos, analisa amostras e mede massas moleculares" }
-      - { id: c, text: "íons mais pesados descrevem raio maior com mesma velocidade" }
-      - { id: d, text: "usa apenas campo magnético e por isso não seleciona velocidade" }
-    answer: a
+      - { id: a, text: "íons mais pesados descrevem raio maior com mesma velocidade" }
+      - { id: b, text: "usa apenas campo magnético e por isso não seleciona velocidade" }
+      - { id: c, text: "combina E e B para manter v = E/B sem desvio" }
+      - { id: d, text: "identifica isótopos, analisa amostras e mede massas moleculares" }
+    answer: c
     explanation: "Selecionador de velocidades: combina E e B para manter v = E/B sem desvio."
 
-  - id: fis-mag-espectrometro-g07
+  - id: fis-mag-espectrometro-g09
     type: true_false
     difficulty: medium
     skills: [fis-mag-espectrometro]
@@ -1242,39 +1294,18 @@ questions:
     answer: true
     explanation: "Correto. Selecionador de velocidades: combina E e B para manter v = E/B sem desvio."
 
-  - id: fis-mag-espectrometro-g08
+  - id: fis-mag-espectrometro-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-espectrometro]
     statement: "Qual conceito corresponde à descrição: combina E e B para manter v = E/B sem desvio?"
     options:
-      - { id: a, text: "Detecção por raio" }
-      - { id: b, text: "Espectrômetro de massa" }
-      - { id: c, text: "Selecionador de velocidades" }
-      - { id: d, text: "Aplicações" }
-    answer: c
-    explanation: "A descrição corresponde a Selecionador de velocidades: combina E e B para manter v = E/B sem desvio."
-
-  - id: fis-mag-espectrometro-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mag-espectrometro]
-    statement: "Selecionador de velocidades: usa apenas campo magnético e por isso não seleciona velocidade."
-    answer: false
-    explanation: "Incorreto. Selecionador de velocidades: combina E e B para manter v = E/B sem desvio. A formulação \"usa apenas campo magnético e por isso não seleciona velocidade\" é um erro comum."
-
-  - id: fis-mag-espectrometro-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-espectrometro]
-    statement: "Em relação a Detecção por raio, qual afirmação está correta?"
-    options:
-      - { id: a, text: "íons mais pesados descrevem raio maior com mesma velocidade" }
-      - { id: b, text: "identifica isótopos, analisa amostras e mede massas moleculares" }
-      - { id: c, text: "separa íons pela razão carga/massa usando campos elétrico e magnético" }
-      - { id: d, text: "íons mais pesados descrevem raio menor com mesma velocidade" }
+      - { id: a, text: "Selecionador de velocidades" }
+      - { id: b, text: "Detecção por raio" }
+      - { id: c, text: "Aplicações" }
+      - { id: d, text: "Espectrômetro de massa" }
     answer: a
-    explanation: "Detecção por raio: íons mais pesados descrevem raio maior com mesma velocidade."
+    explanation: "A descrição corresponde a Selecionador de velocidades: combina E e B para manter v = E/B sem desvio."
 
   - id: fis-mag-aplicacoes-cotidianas-g01
     type: true_false
@@ -1285,6 +1316,32 @@ questions:
     explanation: "A agulha imantada gira até se alinhar com o campo magnético da Terra."
 
   - id: fis-mag-aplicacoes-cotidianas-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mag-aplicacoes-cotidianas]
+    statement: "Em um alto-falante, o som é produzido quando:"
+    options:
+      - { id: a, text: "a bobina móvel, percorrida por corrente variável, sofre força e faz o cone vibrar" }
+      - { id: b, text: "o ímã induz o som diretamente no ar" }
+      - { id: c, text: "o cone é aquecido e se expande" }
+      - { id: d, text: "uma corrente constante empurra o cone uma única vez" }
+    answer: a
+    explanation: "A corrente de áudio na bobina, dentro do campo do ímã, gera força oscilante; o cone acoplado vibra e produz ondas sonoras."
+
+  - id: fis-mag-aplicacoes-cotidianas-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mag-aplicacoes-cotidianas]
+    statement: "O trem maglev se move com pouco atrito porque:"
+    options:
+      - { id: a, text: "usa rodas de borracha especial" }
+      - { id: b, text: "tem atrito grande, mas compensado pela potência" }
+      - { id: c, text: "levita sobre eletroímãs, sem contato com os trilhos" }
+      - { id: d, text: "usa apenas a gravidade para deslizar" }
+    answer: c
+    explanation: "A levitação magnética elimina o contato mecânico com os trilhos, reduzindo drasticamente o atrito."
+
+  - id: fis-mag-aplicacoes-cotidianas-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-aplicacoes-cotidianas]
@@ -1297,7 +1354,7 @@ questions:
     answer: a
     explanation: "Alto-falante: usa força magnética em bobina móvel para vibrar o cone."
 
-  - id: fis-mag-aplicacoes-cotidianas-g03
+  - id: fis-mag-aplicacoes-cotidianas-g05
     type: true_false
     difficulty: medium
     skills: [fis-mag-aplicacoes-cotidianas]
@@ -1305,20 +1362,20 @@ questions:
     answer: true
     explanation: "Correto. Alto-falante: usa força magnética em bobina móvel para vibrar o cone."
 
-  - id: fis-mag-aplicacoes-cotidianas-g04
+  - id: fis-mag-aplicacoes-cotidianas-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-aplicacoes-cotidianas]
     statement: "Qual conceito corresponde à descrição: usa força magnética em bobina móvel para vibrar o cone?"
     options:
-      - { id: a, text: "Alto-falante" }
-      - { id: b, text: "Cartão magnético" }
-      - { id: c, text: "Trem maglev" }
+      - { id: a, text: "Cartão magnético" }
+      - { id: b, text: "Trem maglev" }
+      - { id: c, text: "Alto-falante" }
       - { id: d, text: "Bússola" }
-    answer: a
+    answer: c
     explanation: "A descrição corresponde a Alto-falante: usa força magnética em bobina móvel para vibrar o cone."
 
-  - id: fis-mag-aplicacoes-cotidianas-g05
+  - id: fis-mag-aplicacoes-cotidianas-g07
     type: true_false
     difficulty: hard
     skills: [fis-mag-aplicacoes-cotidianas]
@@ -1326,20 +1383,20 @@ questions:
     answer: false
     explanation: "Incorreto. Alto-falante: usa força magnética em bobina móvel para vibrar o cone. A formulação \"usa indução no ímã para gerar o som diretamente\" é um erro comum."
 
-  - id: fis-mag-aplicacoes-cotidianas-g06
+  - id: fis-mag-aplicacoes-cotidianas-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-aplicacoes-cotidianas]
     statement: "Em relação a Cartão magnético, qual afirmação está correta?"
     options:
-      - { id: a, text: "armazena dados em chips ópticos que usam luz" }
+      - { id: a, text: "a agulha se alinha ao campo magnético terrestre" }
       - { id: b, text: "levita e se move por forças entre eletroímãs, reduzindo atrito" }
       - { id: c, text: "armazena informação em faixas magnetizáveis lidas pelo leitor" }
-      - { id: d, text: "a agulha se alinha ao campo magnético terrestre" }
+      - { id: d, text: "armazena dados em chips ópticos que usam luz" }
     answer: c
     explanation: "Cartão magnético: armazena informação em faixas magnetizáveis lidas pelo leitor."
 
-  - id: fis-mag-aplicacoes-cotidianas-g07
+  - id: fis-mag-aplicacoes-cotidianas-g09
     type: true_false
     difficulty: medium
     skills: [fis-mag-aplicacoes-cotidianas]
@@ -1347,39 +1404,18 @@ questions:
     answer: true
     explanation: "Correto. Cartão magnético: armazena informação em faixas magnetizáveis lidas pelo leitor."
 
-  - id: fis-mag-aplicacoes-cotidianas-g08
+  - id: fis-mag-aplicacoes-cotidianas-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-aplicacoes-cotidianas]
     statement: "Qual conceito corresponde à descrição: armazena informação em faixas magnetizáveis lidas pelo leitor?"
     options:
-      - { id: a, text: "Bússola" }
-      - { id: b, text: "Trem maglev" }
-      - { id: c, text: "Cartão magnético" }
-      - { id: d, text: "Alto-falante" }
-    answer: c
-    explanation: "A descrição corresponde a Cartão magnético: armazena informação em faixas magnetizáveis lidas pelo leitor."
-
-  - id: fis-mag-aplicacoes-cotidianas-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mag-aplicacoes-cotidianas]
-    statement: "Cartão magnético: armazena dados em chips ópticos que usam luz."
-    answer: false
-    explanation: "Incorreto. Cartão magnético: armazena informação em faixas magnetizáveis lidas pelo leitor. A formulação \"armazena dados em chips ópticos que usam luz\" é um erro comum."
-
-  - id: fis-mag-aplicacoes-cotidianas-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-aplicacoes-cotidianas]
-    statement: "Em relação a Trem maglev, qual afirmação está correta?"
-    options:
-      - { id: a, text: "levita e se move por forças entre eletroímãs, reduzindo atrito" }
-      - { id: b, text: "usa atrito reduzido com rodas de borracha especial" }
-      - { id: c, text: "usa força magnética em bobina móvel para vibrar o cone" }
-      - { id: d, text: "a agulha se alinha ao campo magnético terrestre" }
+      - { id: a, text: "Cartão magnético" }
+      - { id: b, text: "Alto-falante" }
+      - { id: c, text: "Bússola" }
+      - { id: d, text: "Trem maglev" }
     answer: a
-    explanation: "Trem maglev: levita e se move por forças entre eletroímãs, reduzindo atrito."
+    explanation: "A descrição corresponde a Cartão magnético: armazena informação em faixas magnetizáveis lidas pelo leitor."
 
   - id: fis-mag-motor-dc-g01
     type: true_false
@@ -1390,19 +1426,42 @@ questions:
     explanation: "Sem essa inversão, o torque mudaria de sentido e o rotor apenas oscilaria em torno do equilíbrio."
 
   - id: fis-mag-motor-dc-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-mag-motor-dc]
+    statement: "Uma espira de área 2 m² é percorrida por 4 A e está com o plano paralelo a um campo de 5 T (θ = 90° entre a normal e o campo). Qual é o módulo do torque magnético, em N·m? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 40
+    explanation: "τ = B i A sen90° = 5·4·2 = 40 N·m."
+
+  - id: fis-mag-motor-dc-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mag-motor-dc]
+    statement: "O torque magnético sobre a espira do motor é máximo quando:"
+    options:
+      - { id: a, text: "o plano da espira é paralelo ao campo magnético" }
+      - { id: b, text: "a normal da espira é paralela ao campo" }
+      - { id: c, text: "a corrente na espira é nula" }
+      - { id: d, text: "o plano da espira é perpendicular ao campo" }
+    answer: a
+    explanation: "τ = B i A senθ, com θ entre a normal e B: senθ é máximo quando θ = 90°, isto é, plano da espira paralelo ao campo."
+
+  - id: fis-mag-motor-dc-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-motor-dc]
     statement: "Em relação a Comutador, qual afirmação está correta?"
     options:
-      - { id: a, text: "inverte a corrente na espira a cada meia volta para manter o torque" }
-      - { id: b, text: "o torque é máximo quando o plano da espira é paralelo ao campo" }
-      - { id: c, text: "$\\tau = B i A \\sin\\theta$ em espira plana" }
-      - { id: d, text: "mantém a corrente fixa e por isso o motor para após meia volta" }
-    answer: a
+      - { id: a, text: "mantém a corrente fixa e por isso o motor para após meia volta" }
+      - { id: b, text: "$\\tau = B i A \\sin\\theta$ em espira plana" }
+      - { id: c, text: "inverte a corrente na espira a cada meia volta para manter o torque" }
+      - { id: d, text: "o torque é máximo quando o plano da espira é paralelo ao campo" }
+    answer: c
     explanation: "Comutador: inverte a corrente na espira a cada meia volta para manter o torque."
 
-  - id: fis-mag-motor-dc-g03
+  - id: fis-mag-motor-dc-g05
     type: true_false
     difficulty: medium
     skills: [fis-mag-motor-dc]
@@ -1410,20 +1469,20 @@ questions:
     answer: true
     explanation: "Correto. Comutador: inverte a corrente na espira a cada meia volta para manter o torque."
 
-  - id: fis-mag-motor-dc-g04
+  - id: fis-mag-motor-dc-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-motor-dc]
     statement: "Qual conceito corresponde à descrição: inverte a corrente na espira a cada meia volta para manter o torque?"
     options:
-      - { id: a, text: "Torque magnético" }
-      - { id: b, text: "Espira e campo" }
-      - { id: c, text: "Comutador" }
-      - { id: d, text: "Escovas" }
-    answer: c
+      - { id: a, text: "Escovas" }
+      - { id: b, text: "Comutador" }
+      - { id: c, text: "Espira e campo" }
+      - { id: d, text: "Torque magnético" }
+    answer: b
     explanation: "A descrição corresponde a Comutador: inverte a corrente na espira a cada meia volta para manter o torque."
 
-  - id: fis-mag-motor-dc-g05
+  - id: fis-mag-motor-dc-g07
     type: true_false
     difficulty: hard
     skills: [fis-mag-motor-dc]
@@ -1431,20 +1490,20 @@ questions:
     answer: false
     explanation: "Incorreto. Comutador: inverte a corrente na espira a cada meia volta para manter o torque. A formulação \"mantém a corrente fixa e por isso o motor para após meia volta\" é um erro comum."
 
-  - id: fis-mag-motor-dc-g06
+  - id: fis-mag-motor-dc-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-motor-dc]
     statement: "Em relação a Torque magnético, qual afirmação está correta?"
     options:
-      - { id: a, text: "fazem contato elétrico com o comutador girante" }
-      - { id: b, text: "$\\tau = B i A \\sin\\theta$ em espira plana" }
-      - { id: c, text: "o torque é máximo quando o plano da espira é paralelo ao campo" }
-      - { id: d, text: "$\\tau = B i A$ sempre, independente da orientação" }
-    answer: b
+      - { id: a, text: "o torque é máximo quando o plano da espira é paralelo ao campo" }
+      - { id: b, text: "$\\tau = B i A$ sempre, independente da orientação" }
+      - { id: c, text: "fazem contato elétrico com o comutador girante" }
+      - { id: d, text: "$\\tau = B i A \\sin\\theta$ em espira plana" }
+    answer: d
     explanation: "Torque magnético: $\\tau = B i A \\sin\\theta$ em espira plana."
 
-  - id: fis-mag-motor-dc-g07
+  - id: fis-mag-motor-dc-g09
     type: true_false
     difficulty: medium
     skills: [fis-mag-motor-dc]
@@ -1452,39 +1511,18 @@ questions:
     answer: true
     explanation: "Correto. Torque magnético: $\\tau = B i A \\sin\\theta$ em espira plana."
 
-  - id: fis-mag-motor-dc-g08
+  - id: fis-mag-motor-dc-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-motor-dc]
     statement: "Qual conceito corresponde à descrição: $\\tau = B i A \\sin\\theta$ em espira plana?"
     options:
-      - { id: a, text: "Espira e campo" }
-      - { id: b, text: "Comutador" }
-      - { id: c, text: "Escovas" }
-      - { id: d, text: "Torque magnético" }
-    answer: d
-    explanation: "A descrição corresponde a Torque magnético: $\\tau = B i A \\sin\\theta$ em espira plana."
-
-  - id: fis-mag-motor-dc-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mag-motor-dc]
-    statement: "Torque magnético: $\\tau = B i A$ sempre, independente da orientação."
-    answer: false
-    explanation: "Incorreto. Torque magnético: $\\tau = B i A \\sin\\theta$ em espira plana. A formulação \"$\\tau = B i A$ sempre, independente da orientação\" é um erro comum."
-
-  - id: fis-mag-motor-dc-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-motor-dc]
-    statement: "Em relação a Espira e campo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "o torque é máximo quando o plano da espira é paralelo ao campo" }
-      - { id: b, text: "fazem contato elétrico com o comutador girante" }
-      - { id: c, text: "o torque é máximo quando a espira está perpendicular ao campo" }
-      - { id: d, text: "inverte a corrente na espira a cada meia volta para manter o torque" }
+      - { id: a, text: "Torque magnético" }
+      - { id: b, text: "Espira e campo" }
+      - { id: c, text: "Comutador" }
+      - { id: d, text: "Escovas" }
     answer: a
-    explanation: "Espira e campo: o torque é máximo quando o plano da espira é paralelo ao campo."
+    explanation: "A descrição corresponde a Torque magnético: $\\tau = B i A \\sin\\theta$ em espira plana."
 
   - id: fis-mag-eletroima-g01
     type: true_false
@@ -1496,18 +1534,54 @@ questions:
 
   - id: fis-mag-eletroima-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-mag-eletroima]
+    statement: "O núcleo de ferro em um eletroímã:"
+    options:
+      - { id: a, text: "concentra as linhas de campo e intensifica o magnetismo" }
+      - { id: b, text: "torna o campo permanente depois de desligar a corrente" }
+      - { id: c, text: "isola o campo, reduzindo sua intensidade" }
+      - { id: d, text: "impede o campo de existir fora da bobina" }
+    answer: a
+    explanation: "O ferro tem alta permeabilidade magnética: as linhas de campo se concentram nele, aumentando B para a mesma corrente."
+
+  - id: fis-mag-eletroima-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mag-eletroima]
+    statement: "A intensidade do campo de um eletroímã aumenta quando:"
+    options:
+      - { id: a, text: "aumenta a resistência da bobina" }
+      - { id: b, text: "diminui a corrente" }
+      - { id: c, text: "se retira o núcleo de ferro" }
+      - { id: d, text: "aumentam a corrente, o número de espiras ou a permeabilidade do núcleo" }
+    answer: d
+    explanation: "B = μ n i: campo proporcional à corrente, à densidade de espiras e à permeabilidade do material do núcleo."
+
+  - id: fis-mag-eletroima-g04
+    type: numeric
+    difficulty: medium
+    skills: [fis-mag-eletroima]
+    statement: "Em um eletroímã, a corrente é multiplicada por 3 e a densidade de espiras por 4. Por qual fator o campo magnético se multiplica? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 12
+    explanation: "B = μ₀ n i é proporcional ao produto n·i: fator = 3·4 = 12."
+
+  - id: fis-mag-eletroima-g05
+    type: multiple_choice
     difficulty: easy
     skills: [fis-mag-eletroima]
     statement: "Em relação a Eletroímã, qual afirmação está correta?"
     options:
-      - { id: a, text: "bobina com núcleo de ferro que produz campo magnético controlado pela corrente" }
-      - { id: b, text: "aumenta com corrente, número de espiras e material do núcleo" }
+      - { id: a, text: "aumenta com corrente, número de espiras e material do núcleo" }
+      - { id: b, text: "bobina com núcleo de ferro que produz campo magnético controlado pela corrente" }
       - { id: c, text: "ímã permanente que não depende de corrente" }
       - { id: d, text: "concentra as linhas de campo e intensifica o magnetismo" }
-    answer: a
+    answer: b
     explanation: "Eletroímã: bobina com núcleo de ferro que produz campo magnético controlado pela corrente."
 
-  - id: fis-mag-eletroima-g03
+  - id: fis-mag-eletroima-g06
     type: true_false
     difficulty: medium
     skills: [fis-mag-eletroima]
@@ -1515,20 +1589,20 @@ questions:
     answer: true
     explanation: "Correto. Eletroímã: bobina com núcleo de ferro que produz campo magnético controlado pela corrente."
 
-  - id: fis-mag-eletroima-g04
+  - id: fis-mag-eletroima-g07
     type: multiple_choice
     difficulty: medium
     skills: [fis-mag-eletroima]
     statement: "Qual conceito corresponde à descrição: bobina com núcleo de ferro que produz campo magnético controlado pela corrente?"
     options:
-      - { id: a, text: "Núcleo de ferro" }
-      - { id: b, text: "Aplicações industriais" }
-      - { id: c, text: "Eletroímã" }
-      - { id: d, text: "Controle da intensidade" }
-    answer: c
+      - { id: a, text: "Controle da intensidade" }
+      - { id: b, text: "Núcleo de ferro" }
+      - { id: c, text: "Aplicações industriais" }
+      - { id: d, text: "Eletroímã" }
+    answer: d
     explanation: "A descrição corresponde a Eletroímã: bobina com núcleo de ferro que produz campo magnético controlado pela corrente."
 
-  - id: fis-mag-eletroima-g05
+  - id: fis-mag-eletroima-g08
     type: true_false
     difficulty: hard
     skills: [fis-mag-eletroima]
@@ -1536,57 +1610,23 @@ questions:
     answer: false
     explanation: "Incorreto. Eletroímã: bobina com núcleo de ferro que produz campo magnético controlado pela corrente. A formulação \"ímã permanente que não depende de corrente\" é um erro comum."
 
-  - id: fis-mag-eletroima-g06
+  - id: fis-mag-eletroima-g09
     type: multiple_choice
     difficulty: easy
     skills: [fis-mag-eletroima]
     statement: "Em relação a Núcleo de ferro, qual afirmação está correta?"
     options:
-      - { id: a, text: "concentra as linhas de campo e intensifica o magnetismo" }
-      - { id: b, text: "aumenta com corrente, número de espiras e material do núcleo" }
-      - { id: c, text: "usado em guindastes, relés, campainhas e motores" }
-      - { id: d, text: "isola o campo magnético, reduzindo sua intensidade" }
-    answer: a
+      - { id: a, text: "isola o campo magnético, reduzindo sua intensidade" }
+      - { id: b, text: "usado em guindastes, relés, campainhas e motores" }
+      - { id: c, text: "aumenta com corrente, número de espiras e material do núcleo" }
+      - { id: d, text: "concentra as linhas de campo e intensifica o magnetismo" }
+    answer: d
     explanation: "Núcleo de ferro: concentra as linhas de campo e intensifica o magnetismo."
 
-  - id: fis-mag-eletroima-g07
+  - id: fis-mag-eletroima-g10
     type: true_false
     difficulty: medium
     skills: [fis-mag-eletroima]
     statement: "Núcleo de ferro: concentra as linhas de campo e intensifica o magnetismo."
     answer: true
     explanation: "Correto. Núcleo de ferro: concentra as linhas de campo e intensifica o magnetismo."
-
-  - id: fis-mag-eletroima-g08
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mag-eletroima]
-    statement: "Qual conceito corresponde à descrição: concentra as linhas de campo e intensifica o magnetismo?"
-    options:
-      - { id: a, text: "Núcleo de ferro" }
-      - { id: b, text: "Controle da intensidade" }
-      - { id: c, text: "Eletroímã" }
-      - { id: d, text: "Aplicações industriais" }
-    answer: a
-    explanation: "A descrição corresponde a Núcleo de ferro: concentra as linhas de campo e intensifica o magnetismo."
-
-  - id: fis-mag-eletroima-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mag-eletroima]
-    statement: "Núcleo de ferro: isola o campo magnético, reduzindo sua intensidade."
-    answer: false
-    explanation: "Incorreto. Núcleo de ferro: concentra as linhas de campo e intensifica o magnetismo. A formulação \"isola o campo magnético, reduzindo sua intensidade\" é um erro comum."
-
-  - id: fis-mag-eletroima-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mag-eletroima]
-    statement: "Em relação a Controle da intensidade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "aumenta com corrente, número de espiras e material do núcleo" }
-      - { id: b, text: "bobina com núcleo de ferro que produz campo magnético controlado pela corrente" }
-      - { id: c, text: "aumenta com a resistência da bobina, reduzindo a corrente" }
-      - { id: d, text: "usado em guindastes, relés, campainhas e motores" }
-    answer: a
-    explanation: "Controle da intensidade: aumenta com corrente, número de espiras e material do núcleo."

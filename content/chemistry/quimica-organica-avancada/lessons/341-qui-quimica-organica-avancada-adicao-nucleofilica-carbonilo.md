@@ -16,6 +16,6 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 
 ### Exemplo
 
-**Pergunta:** Em relação a Adição nucleofílica, qual afirmação está correta?
+**Pergunta:** Qual carbonilo é mais reativo frente a um nucleófilo forte: formaldeído, acetaldeído ou acetona?
 
-**Resolução:** Adição nucleofílica: ataque do nucleófilo ao carbono carbonílico, seguido de protonação do oxigênio.
+**Resolução:** Grupos alquila doam elétrons e estabilizam o carbono carbonílico parcialmente positivo, além de impedir o ataque; por isso a reatividade cai de formaldeído para cetona.

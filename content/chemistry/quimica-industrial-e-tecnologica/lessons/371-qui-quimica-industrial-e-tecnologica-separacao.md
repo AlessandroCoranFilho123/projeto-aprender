@@ -16,6 +16,6 @@ Este tema percorre a cadeia industrial química, dos balanços e reatores aos pr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Destilação industrial, qual afirmação está correta?
+**Pergunta:** Uma coluna recebe 100 kg de alimentação com 50% de A e produz 60 kg de destilado com 80% de A. Qual é a recuperação de A no destilado, em %? (responda apenas com o número)
 
-**Resolução:** Destilação industrial: separação por volatilidade relativa em pratos ou recheios.
+**Resolução:** Recuperação = A no destilado / A na alimentação × 100 = (60 × 0,8) / (100 × 0,5) × 100 = 96%. Resposta: 96.

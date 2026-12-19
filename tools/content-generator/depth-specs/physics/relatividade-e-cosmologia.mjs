@@ -30,6 +30,21 @@ export default {
           statement: `Uma partícula se move a $v = ${frac}c$. Calcule o fator de Lorentz $\\gamma$ como fração irredutível.`,
           value: gammaFrac,
           explanation: `$\\gamma = \\frac{1}{\\sqrt{1 - v^2/c^2}} = \\frac{1}{\\sqrt{1 - ${frac}^2}} = ${gammaFrac}$.`,
+        }, {
+          type: 'mc',
+          statement: 'Dois eventos simultâneos em um referencial inercial:',
+          correct: 'podem não ser simultâneos em outro referencial',
+          wrong: [
+            'são sempre simultâneos em qualquer referencial',
+            'nunca podem ser simultâneos',
+            'só são simultâneos se tiverem a mesma posição',
+          ],
+          explanation: 'A simultaneidade é relativa para eventos com separação espacial: $t\' = \\gamma(t - vx/c^2)$ mistura tempo e posição.',
+        }, {
+          type: 'tf',
+          statement: 'O fator de Lorentz $\\gamma$ é maior ou igual a 1 para velocidades sublumínicas.',
+          answer: true,
+          explanation: '$\\gamma = 1/\\sqrt{1 - v^2/c^2} \\ge 1$, com igualdade apenas em repouso.',
         }];
       },
     },
@@ -54,6 +69,21 @@ export default {
           statement: `Uma partícula instável tem tempo de vida próprio $\\tau = ${tau}$ $\\mu$s e se move com fator de Lorentz $\\gamma = ${g}$. Calcule o tempo de vida medido no laboratório em $\\mu$s.`,
           value: g * tau,
           explanation: `$\\Delta t = \\gamma \\tau = ${g} \\cdot ${tau} = ${g * tau}$ $\\mu$s.`,
+        }, {
+          type: 'numeric',
+          statement: `Uma haste tem comprimento próprio $L_0 = ${g * tau}$ m e se move com fator de Lorentz $\\gamma = ${g}$. Calcule o comprimento medido no laboratório, $L = L_0/\\gamma$, em metros.`,
+          value: tau,
+          explanation: `$L = \\frac{L_0}{\\gamma} = \\frac{${g * tau}}{${g}} = ${tau}$ m.`,
+        }, {
+          type: 'mc',
+          statement: 'A composição relativística de velocidades garante que a velocidade resultante:',
+          correct: 'nunca excede $c$',
+          wrong: [
+            'pode exceder $c$ para velocidades altas',
+            'é a soma aritmética das velocidades',
+            'independe do valor de $c$',
+          ],
+          explanation: 'O denominador $1 - uv/c^2$ comprime a soma de modo que o resultado fique abaixo de $c$.',
         }];
       },
     },
@@ -78,6 +108,21 @@ export default {
           statement: `Em unidades com $c = 1$, dois eventos têm separação temporal $\\Delta t = ${dt}$ e espacial $\\Delta x = ${dx}$. Calcule $\\Delta s^2$.`,
           value: dt * dt - dx * dx,
           explanation: `$\\Delta s^2 = \\Delta t^2 - \\Delta x^2 = ${dt}^2 - ${dx}^2 = ${dt * dt - dx * dx}$.`,
+        }, {
+          type: 'numeric',
+          statement: `Ainda com $c = 1$ e $\\Delta t = ${dt}$, se a separação espacial aumentasse em 1 unidade ($\\Delta x = ${dx + 1}$), qual seria o novo $\\Delta s^2$?`,
+          value: dt * dt - (dx + 1) * (dx + 1),
+          explanation: `$\\Delta s^2 = ${dt}^2 - ${dx + 1}^2 = ${dt * dt - (dx + 1) * (dx + 1)}$.`,
+        }, {
+          type: 'mc',
+          statement: 'Dois eventos com separação tipo espaço:',
+          correct: 'não podem ser conectados causalmente',
+          wrong: [
+            'podem se influenciar com um sinal subluminal',
+            'são sempre simultâneos em qualquer referencial',
+            'têm $\\Delta s^2 > 0$',
+          ],
+          explanation: 'Com $\\Delta x > c\\Delta t$, nenhum sinal (mesmo luminoso) vai de um evento ao outro; a ordem temporal pode inverter entre referenciais.',
         }];
       },
     },
@@ -93,7 +138,7 @@ export default {
         ['Tempo próprio como parâmetro', 'parâmetro escalar invariante ao longo da linha de mundo', 'coordenada temporal do referencial do laboratório'],
       ],
       formulas: ['$u^\\mu = \\frac{dx^\\mu}{d\\tau}$', '$a \\cdot b = \\eta_{\\mu\\nu} a^\\mu b^\\nu$'],
-      apps: ({ pick }) => {
+      apps: ({ pick, decimal }) => {
         const [e, pc] = pick([[5, 3], [5, 4], [13, 12], [13, 5], [10, 6], [10, 8]]);
         const mc2 = Math.sqrt(e * e - pc * pc);
         return [{
@@ -101,6 +146,22 @@ export default {
           statement: `Uma partícula tem energia $E = ${e}$ GeV e módulo do momento $pc = ${pc}$ GeV. Calcule a massa de repouso $mc^2$ em GeV.`,
           value: mc2,
           explanation: `$mc^2 = \\sqrt{E^2 - (pc)^2} = \\sqrt{${e}^2 - ${pc}^2} = ${mc2}$ GeV.`,
+        }, {
+          type: 'numeric',
+          statement: `Para a mesma partícula ($E = ${e}$ GeV, $pc = ${pc}$ GeV), calcule $\\beta = v/c = pc/E$ com três casas decimais.`,
+          value: decimal(pc / e),
+          explanation: `$\\beta = \\frac{pc}{E} = \\frac{${pc}}{${e}} \\approx ${decimal(pc / e)}$.`,
+        }, {
+          type: 'mc',
+          statement: 'Com a métrica de Minkowski $(+,-,-,-)$, o produto escalar de um quadrivetor tipo tempo consigo mesmo é:',
+          correct: 'positivo',
+          wrong: ['sempre nulo', 'negativo', 'igual à soma das componentes'],
+          explanation: '$a \\cdot a = (a^0)^2 - |\\vec a|^2 > 0$ caracteriza vetores tipo tempo (dentro do cone de luz).',
+        }, {
+          type: 'tf',
+          statement: 'O tempo próprio é invariante sob transformações de Lorentz.',
+          answer: true,
+          explanation: 'É o intervalo tipo tempo $d\\tau = ds/c$, e $ds^2$ não muda entre referenciais inerciais.',
         }];
       },
     },
@@ -118,12 +179,27 @@ export default {
       ],
       formulas: ['$E = \\gamma m c^2$', '$E^2 = p^2 c^2 + m^2 c^4$'],
       apps: ({ pick }) => {
-        const [frac, gammaFrac] = pick([['0,6', '5/4'], ['0,8', '5/3']]);
+        const [frac, gammaFrac, pFrac] = pick([['0,6', '5/4', '3/4'], ['0,8', '5/3', '4/3']]);
         return [{
           type: 'numeric',
           statement: `Uma partícula se move a $v = ${frac}c$. Calcule $E/(mc^2)$ como fração irredutível.`,
           value: gammaFrac,
           explanation: `$\\frac{E}{mc^2} = \\gamma = \\frac{1}{\\sqrt{1 - ${frac}^2}} = ${gammaFrac}$.`,
+        }, {
+          type: 'numeric',
+          statement: `Para a mesma partícula ($v = ${frac}c$), calcule $p/(mc) = \\gamma \\frac{v}{c}$ como fração irredutível.`,
+          value: pFrac,
+          explanation: `$\\frac{p}{mc} = \\gamma \\beta = ${gammaFrac} \\cdot ${frac} = ${pFrac}$.`,
+        }, {
+          type: 'mc',
+          statement: 'Para uma partícula massiva, a relação $E = pc$ vale:',
+          correct: 'apenas no limite ultra-relativístico, aproximadamente',
+          wrong: [
+            'para qualquer velocidade',
+            'apenas em repouso',
+            'nunca, pois $E = mc^2$ sempre'
+          ],
+          explanation: 'De $E^2 = (pc)^2 + (mc^2)^2$, $E \\approx pc$ só quando $pc \\gg mc^2$.',
         }];
       },
     },
@@ -139,6 +215,27 @@ export default {
         ['Transformação de campos', '$\\vec{E}$ e $\\vec{B}$ se misturam sob mudança de referencial', '$\\vec{E}$ e $\\vec{B}$ são invariantes sob transformações de Lorentz'],
       ],
       formulas: ['$A^\\mu = \\left(\\frac{\\phi}{c}, \\vec{A}\\right)$', '$F^{\\mu\\nu} = \\partial^\\mu A^\\nu - \\partial^\\nu A^\\mu$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'Com $E_x = 300$ V/m e $c = 3 \\times 10^8$ m/s, calcule $|F^{01}| = E_x/c$ em microtesla ($\\mu$T).',
+        value: 1,
+        explanation: '$|F^{01}| = \\frac{300}{3 \\times 10^8} = 10^{-6}$ T $= 1$ $\\mu$T.',
+      }, {
+        type: 'mc',
+        statement: 'Sob uma transformação de Lorentz, os campos $\\vec{E}$ e $\\vec{B}$:',
+        correct: 'se misturam: um campo elétrico em um referencial pode ter componente magnética em outro',
+        wrong: [
+          'são invariantes separadamente',
+          'são sempre perpendiculares entre si',
+          'se anulam mutuamente'
+        ],
+        explanation: 'Eles são componentes do mesmo tensor $F^{\\mu\\nu}$; o que é elétrico em um referencial pode ser magnético em outro.',
+      }, {
+        type: 'tf',
+        statement: 'O quadripotencial reúne o potencial escalar e o potencial vetor em um único quadrivetor.',
+        answer: true,
+        explanation: '$A^\\mu = (\\phi/c, \\vec A)$ se transforma como quadrivetor sob Lorentz.',
+      }],
     },
     {
       id: 'fis-relatividade-e-cosmologia-principio-equivalencia',
@@ -151,6 +248,22 @@ export default {
         ['Massa inercial e gravitacional', 'as duas são iguais, o que sustenta a equivalência', 'as duas são diferentes e isso explica a queda dos corpos'],
         ['Experimento mental do elevador', 'elevador acelerado e elevador em repouso num campo gravitacional produzem efeitos locais iguais', 'elevador acelerado pode ser distinguido localmente de um campo gravitacional'],
       ],
+      apps: () => [{
+        type: 'mc',
+        statement: 'O princípio da equivalência afirma que, localmente:',
+        correct: 'um referencial acelerado é indistinguível de um campo gravitacional uniforme',
+        wrong: [
+          'a gravidade é uma força newtoniana em todo o espaço-tempo',
+          'massa inercial e massa gravitacional são diferentes',
+          'a luz não sente gravidade',
+        ],
+        explanation: 'Localmente, a aceleração do referencial e o campo gravitacional têm o mesmo efeito sobre a matéria.',
+      }, {
+        type: 'tf',
+        statement: 'A igualdade entre massa inercial e massa gravitacional sustenta o princípio da equivalência.',
+        answer: true,
+        explanation: 'Se $m_i = m_g$, a aceleração em queda livre independe da massa e é equivalente a um referencial acelerado.',
+      }],
     },
     {
       id: 'fis-relatividade-e-cosmologia-metrica-e-geometria-curva',
@@ -164,6 +277,27 @@ export default {
         ['Geodésica', 'curva de extremo comprimento próprio que representa queda livre', 'linha de força do campo gravitacional'],
       ],
       formulas: ['$ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'Na métrica de Schwarzschild, $g_{00} = -(1 - r_s/r)$. Para $r = 2r_s$, calcule $|g_{00}|$.',
+        value: 0.5,
+        explanation: '$|g_{00}| = 1 - \\frac{r_s}{2r_s} = 1 - \\frac{1}{2} = 0{,}5$.',
+      }, {
+        type: 'mc',
+        statement: 'Uma geodésica no espaço-tempo representa:',
+        correct: 'a trajetória de queda livre, que extremiza o tempo próprio',
+        wrong: [
+          'a linha de força do campo gravitacional',
+          'a trajetória de maior aceleração',
+          'o caminho mais curto euclidiano',
+        ],
+        explanation: 'Partículas livres seguem geodésicas: curvas que extremizam $\\int ds$, generalizando a linha reta em espaço curvo.',
+      }, {
+        type: 'tf',
+        statement: 'Em espaço-tempo curvo, o intervalo entre eventos próximos é $ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu$.',
+        answer: true,
+        explanation: 'A métrica $g_{\\mu\\nu}$ generaliza o produto de Minkowski para coordenadas curvas.',
+      }],
     },
     {
       id: 'fis-relatividade-e-cosmologia-curvatura-e-tensor-de-riemann',
@@ -177,6 +311,27 @@ export default {
         ['Escalar de curvatura', 'traço do tensor de Ricci', 'determinante da métrica'],
       ],
       formulas: ['$R^\\rho{}_{\\sigma\\mu\\nu} = \\partial_\\mu \\Gamma^\\rho_{\\nu\\sigma} - \\partial_\\nu \\Gamma^\\rho_{\\mu\\sigma} + \\Gamma^\\rho_{\\mu\\lambda}\\Gamma^\\lambda_{\\nu\\sigma} - \\Gamma^\\rho_{\\nu\\lambda}\\Gamma^\\lambda_{\\mu\\sigma}$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'Em quatro dimensões, quantas componentes independentes tem o tensor de Riemann (com as simetrias de $R_{\\rho\\sigma\\mu\\nu}$)?',
+        value: 20,
+        explanation: '$\\frac{n^2(n^2-1)}{12}$ com $n = 4$: $\\frac{16 \\cdot 15}{12} = 20$.',
+      }, {
+        type: 'mc',
+        statement: 'O tensor de Riemann mede:',
+        correct: 'a curvatura pela não comutatividade das derivadas covariantes',
+        wrong: [
+          'apenas a expansão do universo',
+          'a massa total do espaço-tempo',
+          'o determinante da métrica',
+        ],
+        explanation: '$[\\nabla_\\mu, \\nabla_\\nu] V^\\rho = R^\\rho{}_{\\sigma\\mu\\nu} V^\\sigma$: a falha de comutação das derivadas covariantes é a curvatura.',
+      }, {
+        type: 'tf',
+        statement: 'Se o tensor de Riemann é nulo em uma região, o espaço-tempo é localmente plano ali.',
+        answer: true,
+        explanation: 'Riemann nulo significa que existe um referencial local em que a métrica vira Minkowski (coordenadas normais de Riemann).',
+      }],
     },
     {
       id: 'fis-relatividade-e-cosmologia-equacao-de-einstein',
@@ -190,6 +345,27 @@ export default {
         ['Constante cosmológica', 'termo $\\Lambda$ que representa energia do vácuo e acelera a expansão', 'constante que fixa a velocidade da luz'],
       ],
       formulas: ['$G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4} T_{\\mu\\nu}$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'Com $\\Lambda = 0$, se o tensor energia-momento $T_{\\mu\\nu}$ de um fluido dobra, por qual fator o tensor de Einstein $G_{\\mu\\nu}$ se multiplica?',
+        value: 2,
+        explanation: 'A equação é linear em $T_{\\mu\\nu}$: $G_{\\mu\\nu} = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$ dobra quando $T_{\\mu\\nu}$ dobra.',
+      }, {
+        type: 'mc',
+        statement: 'A constante cosmológica $\\Lambda > 0$ produz:',
+        correct: 'aceleração da expansão, por ter pressão efetiva negativa',
+        wrong: [
+          'freada da expansão',
+          'mudança no valor da velocidade da luz',
+          'criação de carga elétrica',
+        ],
+        explanation: 'O termo $\\Lambda g_{\\mu\\nu}$ age como energia do vácuo com pressão negativa, acelerando a expansão.',
+      }, {
+        type: 'tf',
+        statement: 'A equação de Einstein relaciona a geometria ($G_{\\mu\\nu}$) ao conteúdo de energia-momento ($T_{\\mu\\nu}$).',
+        answer: true,
+        explanation: 'É exatamente a estrutura da equação: geometria do lado esquerdo, matéria-energia do lado direito.',
+      }],
     },
     {
       id: 'fis-relatividade-e-cosmologia-schwarzschild-e-buracos-negros',
@@ -203,6 +379,27 @@ export default {
         ['Horizonte de eventos', 'superfície a partir da qual nenhum sinal escapa', 'superfície onde a gravidade se anula'],
       ],
       formulas: ['$ds^2 = -\\left(1 - \\frac{r_s}{r}\\right)c^2 dt^2 + \\left(1 - \\frac{r_s}{r}\\right)^{-1} dr^2 + r^2 d\\Omega^2$', '$r_s = \\frac{2GM}{c^2}$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'O raio de Schwarzschild é proporcional à massa. Se a massa de um buraco negro dobra, por qual fator o raio do horizonte se multiplica?',
+        value: 2,
+        explanation: '$r_s = 2GM/c^2$ é linear em $M$: dobrando $M$, dobra $r_s$.',
+      }, {
+        type: 'mc',
+        statement: 'No horizonte de eventos de Schwarzschild:',
+        correct: 'nenhum sinal do interior escapa para fora',
+        wrong: [
+          'a gravidade se anula',
+          'a métrica é plana',
+          'o tempo coordenado é infinito para $r$ grande',
+        ],
+        explanation: 'Em $r = r_s$, o cone de luz se fecha: o horizonte é uma superfície de mão única para sinais.',
+      }, {
+        type: 'tf',
+        statement: 'Para a massa do Sol, o raio de Schwarzschild seria de poucos quilômetros.',
+        answer: true,
+        explanation: '$r_s = \\frac{2GM}{c^2} \\approx \\frac{2 \\cdot 6{,}67 \\times 10^{-11} \\cdot 2 \\times 10^{30}}{9 \\times 10^{16}} \\approx 3$ km.',
+      }],
     },
     {
       id: 'fis-relatividade-e-cosmologia-ondas-gravitacionais',
@@ -216,6 +413,23 @@ export default {
         ['Perda de energia por radiação', 'sistemas ligados emitem ondas gravitacionais e perdem energia orbital', 'sistemas ligados ganham energia por emissão gravitacional'],
       ],
       formulas: ['$h_{\\mu\\nu} = g_{\\mu\\nu} - \\eta_{\\mu\\nu}$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'A amplitude de uma onda gravitacional decai com $1/r$. Se a distância à fonte dobra, por qual fator a amplitude $h$ se multiplica?',
+        value: 0.5,
+        explanation: '$h \\propto 1/r$: dobrando $r$, a amplitude cai pela metade.',
+      }, {
+        type: 'mc',
+        statement: 'Na relatividade geral, as ondas gravitacionais têm quantos modos de polarização?',
+        correct: 'dois modos tensoriais (“mais” e “cruz”)',
+        wrong: ['um modo escalar', 'três modos vetoriais', 'quatro modos tensoriais'],
+        explanation: 'Os dois modos tensoriais deformam anéis de forma quadrupolar, alternando alongamento e compressão em direções ortogonais.',
+      }, {
+        type: 'tf',
+        statement: 'Sistemas binários em órbita emitem ondas gravitacionais e perdem energia orbital.',
+        answer: true,
+        explanation: 'A variação do quadrupolo de massa irradia ondas gravitacionais; a órbita encolhe - efeito confirmado, por exemplo, no binário Hulse–Taylor.',
+      }],
     },
     {
       id: 'fis-relatividade-e-cosmologia-cosmologia-relativistica-frw',
@@ -229,13 +443,28 @@ export default {
         ['Desvio para o vermelho cosmológico', 'alongamento do comprimento de onda proporcional ao fator de escala', 'mudança de cor causada apenas por poeira interestelar'],
       ],
       formulas: ['$ds^2 = -c^2 dt^2 + a(t)^2\\left[\\frac{dr^2}{1-kr^2} + r^2 d\\Omega^2\\right]$', '$1 + z = \\frac{a_0}{a}$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, decimal }) => {
         const n = randint(2, 5);
         return [{
           type: 'numeric',
           statement: `Uma galáxia emitiu luz quando o fator de escala era $a = \\frac{1}{${n}}$ do valor atual ($a_0 = 1$). Calcule o desvio para o vermelho $z$.`,
           value: n - 1,
           explanation: `$1 + z = \\frac{a_0}{a} = ${n}$, logo $z = ${n} - 1 = ${n - 1}$.`,
+        }, {
+          type: 'numeric',
+          statement: `Com o fator de escala atual normalizado em $a_0 = 1$, calcule o fator de escala $a = a_0/(1+z)$ para um desvio para o vermelho $z = ${n - 1}$.`,
+          value: 1 / n,
+          explanation: `$a = \\frac{1}{1 + ${n - 1}} = \\frac{1}{${n}} \\approx ${decimal(1 / n)}$.`,
+        }, {
+          type: 'mc',
+          statement: 'A métrica FRW supõe, em larga escala:',
+          correct: 'homogeneidade e isotropia do universo',
+          wrong: [
+            'a geometria estática do sistema solar',
+            'anisotropia em todas as escalas',
+            'um éter em escoamento turbulento',
+          ],
+          explanation: 'O princípio cosmológico (homogeneidade e isotropia média) leva à forma de Friedmann–Lemaître–Robertson–Walker.',
         }];
       },
     },
@@ -258,6 +487,21 @@ export default {
           statement: `Uma galáxia está a $d = ${d}$ Mpc de nós. Com $H_0 = 70$ km/s/Mpc, calcule a velocidade de recessão em km/s.`,
           value: 70 * d,
           explanation: `$v = H_0 d = 70 \\cdot ${d} = ${70 * d}$ km/s.`,
+        }, {
+          type: 'numeric',
+          statement: `Se a galáxia estivesse ao dobro da distância ($d = ${2 * d}$ Mpc), qual seria a velocidade de recessão em km/s, com $H_0 = 70$ km/s/Mpc?`,
+          value: 140 * d,
+          explanation: `$v = 70 \\cdot ${2 * d} = ${140 * d}$ km/s.`,
+        }, {
+          type: 'mc',
+          statement: 'A radiação cósmica de fundo é:',
+          correct: 'radiação relicta do universo quente e denso, hoje desviada para micro-ondas',
+          wrong: [
+            'radiação emitida apenas por estrelas atuais',
+            'a luz das galáxias mais próximas',
+            'radiação de buracos negros supermassivos',
+          ],
+          explanation: 'Ela é o resquício da era em que o universo se tornou transparente, resfriada pela expansão até ~2,7 K.',
         }];
       },
     },
@@ -273,6 +517,27 @@ export default {
         ['Parâmetro de densidade', '$\\Omega = \\rho/\\rho_c$ mede a fração da densidade crítica', 'fração da massa total convertida em energia'],
       ],
       formulas: ['$\\Omega = \\frac{\\rho}{\\rho_c}$', '$\\rho_c = \\frac{3H_0^2}{8\\pi G}$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'Se a densidade de matéria é 30% da densidade crítica, calcule o parâmetro de densidade $\\Omega_m$.',
+        value: 0.3,
+        explanation: '$\\Omega_m = \\rho_m/\\rho_c = 0{,}3$.',
+      }, {
+        type: 'mc',
+        statement: 'A energia escura se distingue da matéria escura principalmente por:',
+        correct: 'ter pressão negativa e acelerar a expansão',
+        wrong: [
+          'ter massa muito maior',
+          'brilhar mais que as estrelas',
+          'interagir fortemente com a luz',
+        ],
+        explanation: 'Ambas são “escuras”, mas a energia escura age como vácuo com pressão negativa ($w \\approx -1$), acelerando a expansão; a matéria escura atrai.',
+      }, {
+        type: 'tf',
+        statement: 'A matéria escura não emite luz, mas contribui gravitacionalmente.',
+        answer: true,
+        explanation: 'Curvas de rotação de galáxias e lentes gravitacionais evidenciam massa que não brilha.',
+      }],
     },
   ],
 };

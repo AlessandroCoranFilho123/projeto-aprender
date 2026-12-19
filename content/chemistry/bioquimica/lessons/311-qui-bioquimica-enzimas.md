@@ -16,6 +16,6 @@ Este tema conecta a química das biomoléculas às vias metabólicas e aos mecan
 
 ### Exemplo
 
-**Pergunta:** Em relação a Enzima, qual afirmação está correta?
+**Pergunta:** Uma enzima tem kcat = 100 s−1 e Km = 2 mmol/L. Qual é a eficiência catalítica kcat/Km, em s−1·(mmol/L)−1? (responda apenas com o número)
 
-**Resolução:** Enzima: catalisador biológico que acelera a reação sem ser consumido.
+**Resolução:** kcat/Km = 100 / 2 = 50 s−1·(mmol/L)−1; quanto maior, mais eficiente a enzima em baixa [S]. Resposta: 50.

@@ -20,6 +20,6 @@ Mudanças de estado, umidade, geladeira e motores mostram a termodinâmica em si
 
 ### Exemplo
 
-**Pergunta:** Em um sistema isolado, a entropia nunca diminui.
+**Pergunta:** Um sistema recebe 200 J de calor de forma reversível a 400 K. Qual é a variação de entropia, em J/K? (responda apenas com o número)
 
-**Resolução:** A segunda lei garante ΔS ≥ 0 para o universo; em sistema isolado, a entropia só cresce ou se mantém em processos reversíveis.
+**Resolução:** ΔS = Q/T = 200/400 = 0,5 J/K. Resposta: 0,5.

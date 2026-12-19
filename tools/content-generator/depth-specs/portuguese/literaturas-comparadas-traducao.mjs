@@ -21,6 +21,10 @@ export default {
         ['Influência literária', 'efeito de uma obra sobre outra, nem sempre consciente ou direto', 'plágio comprovado por tribunal'],
         ['Analogia comparativa', 'aproximação entre obras sem contato comprovado, por semelhança de problemas', 'prova de que uma obra copiou a outra'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Comparar dois romances de países diferentes que tratam do adultério, sem contato comprovado entre os autores, é fazer...', correct: 'analogia comparativa: aproximar obras por semelhança de problemas', wrong: ['prova de plágio', 'comparação inválida por princípio', 'estudo restrito a autores do mesmo país'], explanation: 'A analogia compara sem pressupor contato: obras de contextos distintos enfrentam problemas semelhantes.' },
+        { type: 'tf', statement: 'A influência literária pode ser indireta ou inconsciente, sem exigir plágio comprovado.', answer: true, explanation: 'Influência é efeito de uma obra sobre outra, nem sempre consciente ou direto; plágio é outra categoria.' },
+      ],
     },
     {
       id: 'por-comp-traducao-introducao',
@@ -32,6 +36,10 @@ export default {
         ['Tradução', 'produção de um texto em outra língua que mantém funções comunicativas', 'transcrição palavra a palavra sem qualquer ajuste'],
         ['Texto-fonte e texto-alvo', 'par de textos em que o primeiro serve de base para o segundo', 'autor e leitor de um mesmo texto'],
         ['Fidelidade e equivalência', 'discussão sobre o que preservar: sentido, forma, efeito ou função', 'obrigação de copiar a sintaxe original em toda língua'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Ao traduzir um poema, o tradutor troca uma rima por outra para preservar o efeito rítmico. Isso ilustra...', correct: 'a negociação entre fidelidade e equivalência: decidir o que preservar (forma, efeito, função)', wrong: ['a transcrição palavra a palavra sem ajustes', 'a obrigação de copiar a sintaxe original', 'a confusão entre autor e leitor'], explanation: 'Traduzir é negociar equivalências: nem sempre se preserva tudo, e o tradutor escolhe entre sentido, forma, efeito ou função.' },
+        { type: 'tf', statement: 'Texto-fonte é o texto de partida que serve de base à tradução; texto-alvo é o resultado na outra língua.', answer: true, explanation: 'A distinção fonte/alvo organiza qualquer análise tradutória.' },
       ],
     },
     {
@@ -45,6 +53,10 @@ export default {
         ['Norma tradutória', 'convenções que orientam escolhas em uma cultura e época', 'lei universal imutável para qualquer língua'],
         ['Pseudotradução', 'texto apresentado como tradução sem original correspondente', 'tradução feita por duas pessoas'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Pesquisar como editoras brasileiras traduziram romances ingleses no século XX, descrevendo normas e escolhas reais, é um...', correct: 'estudo descritivo da tradução', wrong: ['prescrição de como o tradutor deve proceder', 'enunciado de uma lei universal imutável', 'exemplo de pseudotradução'], explanation: 'Estudos descritivos analisam traduções reais e normas vigentes, sem prescrever regras.' },
+        { type: 'tf', statement: 'Uma pseudotradução é apresentada como tradução sem que exista original correspondente.', answer: true, explanation: 'Pseudotraduções simulam um original inexistente, caso curioso para os estudos da tradução.' },
+      ],
     },
     {
       id: 'por-comp-traducao-literaria',
@@ -56,6 +68,10 @@ export default {
         ['Tradução literária', 'recriação que negocia forma, voz e efeitos estéticos', 'conversão mecânica de palavras do dicionário'],
         ['Recriação', 'produção de equivalentes estéticos, não apenas semânticos', 'cópia literal que ignora o ritmo'],
         ['Nota do tradutor', 'comentário que explicita escolhas e perdas', 'texto do autor reproduzido sem autorização'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Traduzir um poema de Drummond para o inglês exige recriar ritmo e voz, não só o sentido. Isso caracteriza...', correct: 'a tradução literária como recriação de equivalentes estéticos', wrong: ['a conversão mecânica de palavras do dicionário', 'a cópia literal que ignora o ritmo', 'a reprodução do autor sem autorização'], explanation: 'A tradução literária negocia forma, voz e efeitos estéticos: recria, não decalca.' },
+        { type: 'tf', statement: 'A nota do tradutor explicita escolhas e perdas do processo tradutório.', answer: true, explanation: 'É o espaço em que o tradutor justifica soluções e reconhece o que se perdeu.' },
       ],
     },
     {
@@ -69,6 +85,10 @@ export default {
         ['Reescrita', 'transformação de uma obra em outro contexto cultural', 'tradução interlinear sem alterações'],
         ['Influência ansiosa', 'hipótese de que poetas lutam com precursores para abrir espaço próprio', 'cópia servil que se satisfaz com o modelo'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um poeta contemporâneo dialoga com um precursor consagrado, distorcendo sua obra para abrir espaço próprio. A hipótese de Bloom descreve isso como...', correct: 'influência ansiosa', wrong: ['cópia servil', 'tradução interlinear', 'manuscrito apagado sem nova escrita'], explanation: 'Na influência ansiosa, o poeta reescreve o precursor para se diferenciar, numa luta criativa.' },
+        { type: 'tf', statement: 'Palimpsesto é texto sobre texto: a obra anterior é retomada e transformada pela nova escrita.', answer: true, explanation: 'A imagem do pergaminho raspado e reescrito descreve a sobreposição transformadora de textos.' },
+      ],
     },
     {
       id: 'por-comp-sistema-mundo',
@@ -80,6 +100,10 @@ export default {
         ['Sistema-mundo', 'rede desigual de produção, distribuição e reconhecimento literário', 'organização política única sem relação com cultura'],
         ['Centro e periferia', 'posições desiguais de prestígio e poder na circulação literária', 'divisão igualitária de recursos entre países'],
         ['Tradução como capital', 'valor simbólico que a passagem por certas línguas confere a obras', 'lei que proíbe traduzir obras periféricas'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Uma obra só ganha prestígio internacional ao ser traduzida para o inglês. Isso ilustra...', correct: 'a tradução como capital simbólico em um sistema-mundo desigual', wrong: ['uma lei que proíbe traduzir obras periféricas', 'a divisão igualitária de recursos entre países', 'uma organização política única sem relação com cultura'], explanation: 'A passagem por línguas centrais confere capital simbólico, revelando desigualdades do sistema-mundo literário.' },
+        { type: 'tf', statement: 'Centro e periferia designam posições desiguais de prestígio e poder na circulação literária.', answer: true, explanation: 'O sistema-mundo literário distribui prestígio desigualmente entre centros e periferias.' },
       ],
     },
     {
@@ -93,6 +117,10 @@ export default {
         ['Fidelidade na adaptação', 'critério problemático que mede a obra derivada pela proximidade ao original', 'obrigação legal de reproduzir o original palavra por palavra'],
         ['Remidiação', 'processo em que uma mídia incorpora procedimentos de outra', 'apagamento total da mídia de origem'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um romance vira filme, com mudanças de estrutura e de ponto de vista. Isso é...', correct: 'adaptação: transposição para outra mídia com transformações', wrong: ['cópia idêntica sem qualquer mudança', 'obrigação legal de reproduzir palavra por palavra', 'apagamento total da mídia de origem'], explanation: 'Adaptar é transpor para outra mídia/contexto, inevitavelmente transformando a obra.' },
+        { type: 'tf', statement: 'A remidiação ocorre quando uma mídia incorpora procedimentos de outra.', answer: true, explanation: 'Exemplo: o cinema incorporando procedimentos do romance, ou o livro incorporando recursos do vídeo.' },
+      ],
     },
     {
       id: 'por-comp-lusofonia',
@@ -102,8 +130,12 @@ export default {
       prerequisites: ['por-comp-estudos-adaptacao'],
       concepts: [
         ['Lusofonia', 'espaço cultural e linguístico marcado pela língua portuguesa e por histórias coloniais', 'nação única com governo comum'],
-        ['Literatura lusófona', 'conjunto de literaturas de língua portuguesa em espaços nacionais diversos', 'literatura escrita apenas em Portugal'],
+        ['Literaturas de língua portuguesa', 'conjunto de literaturas de língua portuguesa em espaços nacionais diversos', 'literatura escrita apenas em Portugal'],
         ['Colonialidade', 'permanência de hierarquias coloniais após a independência política', 'retorno literal ao regime colonial'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Ler em conjunto um romance angolano, um brasileiro e um português, sem reduzir um ao outro, é estudar...', correct: 'a lusofonia como espaço cultural plural, com literaturas nacionais diversas', wrong: ['uma nação única com governo comum', 'a literatura escrita apenas em Portugal', 'o retorno literal ao regime colonial'], explanation: 'Lusofonia é espaço linguístico-cultural plural, não uma nação única; as literaturas nacionais mantêm autonomia.', },
+        { type: 'tf', statement: 'A colonialidade designa a permanência de hierarquias coloniais após a independência política.', answer: true, explanation: 'Independência jurídica não encerra heranças coloniais: hierarquias persistem, o que a colonialidade nomeia.' },
       ],
     },
     {
@@ -117,6 +149,10 @@ export default {
         ['Domesticação', 'estratégia que aproxima o texto das convenções da cultura de chegada', 'estratégia que mantém tudo estrangeiro no texto'],
         ['Estrangeirização', 'estratégia que preserva marcas do texto original e da cultura de partida', 'adaptação completa aos costumes locais'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um tradutor troca uma expressão cultural brasileira por equivalente familiar ao leitor francês. Ele adota...', correct: 'a domesticação, aproximando o texto das convenções de chegada', wrong: ['a estrangeirização, preservando marcas da cultura de partida', 'a tradução automática sem mediação', 'a pseudotradução'], explanation: 'Domesticar é aproximar do leitor de chegada; estrangeirizar é preservar o estranhamento da cultura de partida.' },
+        { type: 'tf', statement: 'A tradução cultural negocia valores e práticas entre culturas, sem transmissão neutra.', answer: true, explanation: 'Traduzir culturas envolve negociação e perdas, nunca transferência neutra.' },
+      ],
     },
     {
       id: 'por-comp-poetica-comparada',
@@ -128,6 +164,10 @@ export default {
         ['Poética', 'teoria geral das formas e modos literários', 'opinião pessoal sobre um poema'],
         ['Tradução de forma fixa', 'recriação de esquemas métricos e rítmicos que exige escolhas compensatórias', 'preservação automática da rima sem qualquer ajuste'],
         ['Prosódia comparada', 'estudo contrastivo de sistemas rítmicos entre línguas', 'contagem idêntica de sílabas em todas as línguas'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Traduzir um soneto de Camões ao inglês exige recriar esquema métrico e rimas com compensações. Isso é...', correct: 'tradução de forma fixa, com escolhas compensatórias', wrong: ['preservação automática da rima sem ajuste', 'contagem idêntica de sílabas em todas as línguas', 'uma opinião pessoal sobre o poema'], explanation: 'Formas fixas exigem recriação do esquema métrico e rímico, com compensações entre as línguas.' },
+        { type: 'tf', statement: 'A prosódia comparada estuda contrastivamente os sistemas rítmicos das línguas.', answer: true, explanation: 'Ela contrasta padrões de acento, quantidade e ritmo entre línguas diferentes.' },
       ],
     },
     {
@@ -141,6 +181,10 @@ export default {
         ['Cânone transnacional', 'conjunto de obras legitimadas além de fronteiras nacionais', 'lei internacional de direitos autorais'],
         ['Mediação editorial', 'papel de editores, agentes e revistas na circulação de obras', 'biblioteca sem qualquer intervenção humana'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Comparar como um romance brasileiro foi lido no Brasil e na Argentina é fazer...', correct: 'recepção comparada: como obras são lidas em contextos nacionais distintos', wrong: ['história oficial única sem variação', 'lei internacional de direitos autorais', 'mediação editorial sem leitores'], explanation: 'A recepção comparada estuda leituras de uma obra em contextos nacionais diferentes, com seus cânones e instituições.', },
+        { type: 'tf', statement: 'O cânone transnacional reúne obras legitimadas além de fronteiras nacionais.', answer: true, explanation: 'Instituições e mercados internacionais legitimam obras em escala transnacional, acima dos cânones nacionais.' },
+      ],
     },
     {
       id: 'por-comp-traducao-maquina',
@@ -152,6 +196,10 @@ export default {
         ['Tradução automática', 'produção de tradução por sistemas computacionais', 'tradução feita por tradutor humano sem tecnologia'],
         ['Tradução neural', 'abordagem baseada em redes neurais que aprende padrões de grandes corpora', 'sistema de regras gramaticais escritas manualmente'],
         ['Pós-edição', 'revisão humana da saída automática para adequar qualidade', 'tradução sem qualquer intervenção humana'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um sistema aprende a traduzir a partir de milhões de pares de frases, sem regras escritas à mão. Ele é...', correct: 'um sistema de tradução neural, por redes que aprendem padrões de grandes corpora', wrong: ['um sistema de regras gramaticais manuais', 'um exemplo de pós-edição humana', 'uma tradução feita sem tecnologia'], explanation: 'A tradução neural aprende padrões estatísticos de grandes corpora por redes neurais, sem regras programadas manualmente.' },
+        { type: 'tf', statement: 'A pós-edição é a revisão humana da saída automática para adequar a qualidade.', answer: true, explanation: 'Depois da máquina, o humano revisa e ajusta o texto, etapa chamada pós-edição.' },
       ],
     },
     {
@@ -165,6 +213,10 @@ export default {
         ['Memória de tradução', 'base de segmentos já traduzidos reutilizados pelo tradutor', 'história oral transmitida entre gerações'],
         ['Internacionalização', 'preparação técnica do produto para múltiplos mercados', 'adaptação cultural feita após o lançamento'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Adaptar um aplicativo ao mercado japonês, mudando idioma, formato de data e cores, é...', correct: 'localização: adaptação de produtos digitais a línguas e culturas de destino', wrong: ['memória de tradução', 'internacionalização apenas', 'tradução de romances impressos'], explanation: 'Localizar é adaptar o produto à cultura de destino; internacionalizar é prepará-lo tecnicamente para vários mercados.', },
+        { type: 'tf', statement: 'A memória de tradução reutiliza segmentos já traduzidos, agilizando o trabalho do tradutor.', answer: true, explanation: 'Ela armazena e recupera traduções anteriores de segmentos, garantindo consistência e velocidade.' },
+      ],
     },
     {
       id: 'por-comp-traducao-audiovisual',
@@ -173,9 +225,13 @@ export default {
       order: 312,
       prerequisites: ['por-comp-localizacao'],
       concepts: [
-        ['Legenda', 'transcrição traduzida sincronizada com o áudio, com restrições de tempo e espaço', 'dublagem em que vozes substituem o áudio original'],
+        ['Legendagem', 'transcrição traduzida sincronizada com o áudio, com restrições de tempo e espaço', 'dublagem em que vozes substituem o áudio original'],
         ['Dublagem', 'substituição das falas por vozes em outra língua', 'legenda escrita na tela mantendo o áudio'],
         ['Sincronia labial', 'ajuste entre a fala dublada e a articulação visível', 'coincidência de duração entre duas línguas sem esforço'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em um filme, o texto aparece na tela sincronizado ao áudio, com limites de tempo e espaço. Trata-se de...', correct: 'legendagem', wrong: ['dublagem', 'sincronia labial', 'tradução automática sem revisão'], explanation: 'A legenda escrita na tela, sincronizada e com restrições, é legendagem; dublagem substitui o áudio por vozes.', },
+        { type: 'tf', statement: 'A sincronia labial é o ajuste entre a fala dublada e a articulação visível dos atores.', answer: true, explanation: 'Na dublagem, a fala precisa casar com a boca visível: é a sincronia labial.' },
       ],
     },
     {
@@ -188,6 +244,10 @@ export default {
         ['Descolonialidade', 'crítica às permanências coloniais no saber e no poder', 'independência jurídica que encerra toda herança colonial'],
         ['Tradução descolonial', 'prática que questiona assimetrias entre línguas e legitima saberes subalternos', 'imposição de uma única língua franca'],
         ['Epistemologias do Sul', 'perspectivas que valorizam saberes produzidos fora do eixo hegemônico', 'teorias exclusivamente europeias sem diálogo'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Traduzir um mito indígena em parceria com a comunidade, negociando escolhas e legitimando sua voz, é um exemplo de...', correct: 'tradução descolonial, que questiona assimetrias e legitima saberes subalternos', wrong: ['imposição de uma única língua franca', 'tradução automática sem mediação', 'independência jurídica que encerra toda herança colonial'], explanation: 'A prática descolonial negocia com a comunidade e questiona assimetrias entre línguas e saberes.' },
+        { type: 'tf', statement: 'As epistemologias do Sul valorizam saberes produzidos fora do eixo hegemônico.', answer: true, explanation: 'Elas reconhecem a legitimidade de saberes do Sul global, historicamente subalternizados.' },
       ],
     },
   ],

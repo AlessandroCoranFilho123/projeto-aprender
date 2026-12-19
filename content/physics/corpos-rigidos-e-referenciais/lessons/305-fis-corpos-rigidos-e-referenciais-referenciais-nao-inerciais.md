@@ -19,6 +19,6 @@ Este tema estuda a rotação de corpos extensos e a descrição do movimento em 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Referencial não inercial, qual afirmação está correta?
+**Pergunta:** Um trem acelera a $a = 2$ m/s². Para um passageiro de massa $m = 1$ kg, calcule o módulo da força fictícia de transporte $F = m a$ em newtons. (responda apenas com o número)
 
-**Resolução:** Referencial não inercial: referencial acelerado em relação a um referencial inercial.
+**Resolução:** $F_{trans} = m a = 1 \cdot 2 = 2$ N. Resposta: 2.

@@ -9,7 +9,7 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 
 ### Conceitos essenciais
 
-- **pKa** — logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte.
+- **pKa de ácidos orgânicos** — logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte.
 - **Efeito indutivo** — deslocamento de densidade eletrônica pela eletronegatividade dos grupos vizinhos.
 - **Efeito de ressonância na acidez** — estabilização da base conjugada por delocalização que aumenta a acidez.
 - **Basicidade de aminas** — disponibilidade do par de elétrons do nitrogênio, reduzida pela conjugação com anel aromático.
@@ -21,6 +21,6 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 
 ### Exemplo
 
-**Pergunta:** Em relação a pKa, qual afirmação está correta?
+**Pergunta:** Um ácido carboxílico tem Ka = 1 × 10^-3. Qual é o seu pKa? (responda apenas com o número)
 
-**Resolução:** pKa: logaritmo negativo da constante de acidez, em que menor valor indica ácido mais forte.
+**Resolução:** pKa = −log Ka = −log(1 × 10^-3) = 3 − log 1 = 3. Resposta: 3.

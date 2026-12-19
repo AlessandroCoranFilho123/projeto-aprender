@@ -15,6 +15,6 @@ Este tema estuda autores e obras de Angola, Moçambique, Cabo Verde, Guiné-Biss
 
 ### Exemplo
 
-**Pergunta:** Em relação a Literatura cabo-verdiana, qual afirmação está correta?
+**Pergunta:** A revista Claridade, iniciada em 1936, foi:
 
-**Resolução:** Literatura cabo-verdiana: produção de Cabo Verde, marcada por seca, emigração e crioulidade.
+**Resolução:** Claridade é o marco do modernismo cabo-verdiano, com atenção à seca, à emigração e à cultura crioula.

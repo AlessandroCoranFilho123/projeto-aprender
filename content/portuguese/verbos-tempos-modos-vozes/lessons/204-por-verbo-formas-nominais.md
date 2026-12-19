@@ -15,6 +15,6 @@ Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Infinitivo, qual afirmação está correta?
+**Pergunta:** Em "Chegando todos, a reunião começou", o "chegando" é:
 
-**Resolução:** Infinitivo: forma nominal terminada em -r que nomeia o processo, como cantar.
+**Resolução:** O gerúndio (-ndo) expressa o processo em curso, muitas vezes como circunstância da ação principal.

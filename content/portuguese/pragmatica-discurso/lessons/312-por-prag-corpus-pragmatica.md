@@ -15,6 +15,6 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 
 ### Exemplo
 
-**Pergunta:** Em relação a Corpus pragmático, qual afirmação está correta?
+**Pergunta:** Um corpus em que cada enunciado recebe a marca "pedido" ou "desculpa" permite...
 
-**Resolução:** Corpus pragmático: conjunto de interações anotadas para estudo de funções comunicativas.
+**Resolução:** A anotação de atos de fala torna o corpus pragmático mensurável, permitindo estudar funções em uso real.

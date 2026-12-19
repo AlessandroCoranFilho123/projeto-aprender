@@ -33,6 +33,13 @@ export default {
             value: total,
             explanation: `A imagem fica ${d} m atrás do espelho, então a distância é ${d} + ${d} = ${total} m.`,
           },
+          {
+            type: 'mc',
+            statement: 'Uma pessoa se aproxima de um espelho plano com 1 m/s. A que velocidade ela e sua imagem se aproximam uma da outra?',
+            correct: '2 m/s, pois a imagem se aproxima do espelho ao mesmo tempo que a pessoa',
+            wrong: ['1 m/s, pois só a pessoa se move', '0,5 m/s, pois a imagem é virtual', 'a imagem não se move: só a pessoa anda'],
+            explanation: 'A imagem está sempre simétrica: se a pessoa se aproxima 1 m em 1 s, a imagem também, reduzindo a separação entre elas em 2 m por segundo.',
+          },
         ];
       },
     },
@@ -49,14 +56,35 @@ export default {
         ['Meio mais refringente', 'tem maior índice e menor velocidade da luz', 'tem maior índice e maior velocidade da luz'],
       ],
       formulas: ['$n = \\frac{c}{v}$', '$n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$'],
-      apps: () => [
-        {
-          type: 'tf',
-          statement: 'Ao passar de um meio para outro com índice de refração maior, a luz diminui sua velocidade.',
-          answer: true,
-          explanation: 'v = c/n: quanto maior o índice do meio, menor a velocidade de propagação da luz nele.',
-        },
-      ],
+      apps: ({ pick, decimal }) => {
+        const n = pick([1.5, 2, 3]);
+        const v = 3 / n;
+        return [
+          {
+            type: 'tf',
+            statement: 'Ao passar de um meio para outro com índice de refração maior, a luz diminui sua velocidade.',
+            answer: true,
+            explanation: 'v = c/n: quanto maior o índice do meio, menor a velocidade de propagação da luz nele.',
+          },
+          {
+            type: 'numeric',
+            statement: `Em certo meio, a luz se propaga a ${decimal(v)}×10⁸ m/s. Qual é o índice de refração desse meio? (use c = 3×10⁸ m/s)`,
+            value: 3 / v,
+            explanation: `n = c/v = 3/${decimal(v)} = ${decimal(3 / v)}.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A luz passa do ar para o vidro (índice maior). Em relação à normal, o raio refratado:',
+            correct: 'se aproxima da normal, pois a velocidade diminui',
+            wrong: [
+              'se afasta da normal, pois a velocidade aumenta',
+              'mantém a direção, mudando apenas a cor',
+              'sofre reflexão total no vidro',
+            ],
+            explanation: 'Pela lei de Snell, n₁senθ₁ = n₂senθ₂: entrando em meio mais refringente, θ₂ < θ₁, ou seja, o raio dobra em direção à normal.',
+          },
+        ];
+      },
     },
     {
       id: 'fis-opti-lentes-convergentes',
@@ -76,6 +104,17 @@ export default {
           statement: 'Uma lente convergente pode formar imagem real e invertida.',
           answer: true,
           explanation: 'Para objeto além do foco, a lente convergente forma imagem real, invertida e do outro lado da lente.',
+        },
+        {
+          type: 'mc',
+          statement: 'Um objeto é colocado entre o foco e uma lente convergente. A imagem formada é:',
+          correct: 'virtual, direita e maior, como em uma lupa',
+          wrong: [
+            'real, invertida e menor',
+            'real, direita e maior',
+            'virtual, invertida e menor',
+          ],
+          explanation: 'Dentro do foco, os raios saem divergentes e o prolongamento forma imagem virtual, direita e maior, do mesmo lado do objeto.',
         },
       ],
     },
@@ -97,6 +136,17 @@ export default {
           statement: 'A imagem formada por uma lente divergente de um objeto real é sempre virtual.',
           answer: true,
           explanation: 'Os raios divergem após a lente e só o prolongamento para trás forma a imagem, que é virtual, direita e menor.',
+        },
+        {
+          type: 'mc',
+          statement: 'Na convenção de sinais de Gauss, a distância focal de uma lente divergente é:',
+          correct: 'negativa (f < 0), pois o foco é virtual',
+          wrong: [
+            'positiva (f > 0), pois a imagem é direita',
+            'nula, pois os raios não convergem',
+            'igual ao aumento linear',
+          ],
+          explanation: 'Como o foco da divergente fica do mesmo lado do objeto (virtual), a convenção adota f < 0 para ela.',
         },
       ],
     },
@@ -122,6 +172,23 @@ export default {
             value: pp,
             explanation: `1/f = 1/p + 1/p', logo p' = f·p/(p - f) = ${f}·${p}/(${p} - ${f}) = ${pp} cm.`,
           },
+          {
+            type: 'numeric',
+            statement: `Um objeto está a ${p} cm de uma lente convergente de distância focal ${f} cm. Qual é o aumento linear da imagem?`,
+            value: -pp / p,
+            explanation: `p' = ${pp} cm, logo A = -p'/p = -${pp}/${p} = ${-pp / p}.`,
+          },
+          {
+            type: 'mc',
+            statement: 'Uma imagem formada por uma lente tem aumento linear A = -2. Isso significa que a imagem é:',
+            correct: 'invertida e duas vezes maior que o objeto',
+            wrong: [
+              'direita e duas vezes maior que o objeto',
+              'invertida e metade do objeto',
+              'virtual e duas vezes maior',
+            ],
+            explanation: 'A negativo indica imagem invertida; |A| = 2 indica que ela tem o dobro do tamanho do objeto.',
+          },
         ];
       },
     },
@@ -144,6 +211,17 @@ export default {
           answer: true,
           explanation: 'O olho míope converge demais; a lente divergente afasta o foco de volta para a retina.',
         },
+        {
+          type: 'mc',
+          statement: 'A hipermetropia é corrigida com lente:',
+          correct: 'convergente, que aproxima o foco para a retina',
+          wrong: [
+            'divergente, que afasta o foco',
+            'cilíndrica, que corrige qualquer defeito',
+            'nenhuma: só cirurgia resolve',
+          ],
+          explanation: 'No olho hipermétrope a imagem tende a se formar atrás da retina; a lente convergente traz o foco para frente.',
+        },
       ],
     },
     {
@@ -159,14 +237,34 @@ export default {
         ['Usos dos espelhos', 'convexo amplia o campo de visão em retrovisores; côncavo é usado em refletores e espelhos de maquiagem', 'convexo forma imagem real em qualquer distância'],
       ],
       formulas: ['$f = \\frac{R}{2}$'],
-      apps: () => [
-        {
-          type: 'tf',
-          statement: 'Espelhos convexos são usados em retrovisores por ampliarem o campo de visão.',
-          answer: true,
-          explanation: 'A imagem menor e virtual permite enquadrar mais cena no mesmo espelho.',
-        },
-      ],
+      apps: ({ randint }) => {
+        const R = 2 * randint(5, 50);
+        return [
+          {
+            type: 'tf',
+            statement: 'Espelhos convexos são usados em retrovisores por ampliarem o campo de visão.',
+            answer: true,
+            explanation: 'A imagem menor e virtual permite enquadrar mais cena no mesmo espelho.',
+          },
+          {
+            type: 'numeric',
+            statement: `Um espelho esférico tem raio de curvatura de ${R} cm. Qual é a sua distância focal, em centímetros?`,
+            value: R / 2,
+            explanation: `f = R/2 = ${R}/2 = ${R / 2} cm.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A imagem de um objeto real em um espelho convexo é:',
+            correct: 'virtual, direita e menor',
+            wrong: [
+              'real, invertida e maior',
+              'real, direita e maior',
+              'virtual, invertida e maior',
+            ],
+            explanation: 'O espelho convexo diverge os raios: a imagem é formada pelo prolongamento, sendo virtual, direita e reduzida.',
+          },
+        ];
+      },
     },
     {
       id: 'fis-opti-equacao-espelhos',
@@ -175,7 +273,7 @@ export default {
       order: 202,
       prerequisites: ['fis-opti-espelhos-esfericos'],
       concepts: [
-        ['Equação dos espelhos', '$\\frac{1}{f} = \\frac{1}{p} + \\frac{1}{p\'}$', '$f = p + p\'$, como se as distâncias se somassem'],
+        ['Equação dos espelhos', '$\\frac{1}{f} = \\frac{1}{p} + \\frac{1}{p\'}$, com p\' positivo para imagem real à frente do espelho', '$f = p + p\'$, como se as distâncias se somassem'],
         ['Aumento em espelhos', '$A = -\\frac{p\'}{p}$', '$A = \\frac{p}{p\'}$, sem o sinal negativo'],
         ['Imagem real em espelho côncavo', 'ocorre quando o objeto está além do foco, com imagem invertida', 'ocorre sempre em espelho côncavo, mesmo com objeto dentro do foco'],
         ['Espelho convexo', 'imagem virtual, direita e menor, com p\' negativo', 'imagem real, invertida e maior, com p\' positivo'],
@@ -189,6 +287,23 @@ export default {
             statement: `Um objeto está a ${p} cm de um espelho côncavo de distância focal ${f} cm. A que distância do vértice, em centímetros, se forma a imagem?`,
             value: pp,
             explanation: `1/f = 1/p + 1/p', logo p' = f·p/(p - f) = ${f}·${p}/(${p} - ${f}) = ${pp} cm.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Um objeto está a ${p} cm de um espelho côncavo de distância focal ${f} cm, cuja imagem se forma a ${pp} cm do vértice. Qual é o aumento linear?`,
+            value: -pp / p,
+            explanation: `A = -p'/p = -${pp}/${p} = ${-pp / p}.`,
+          },
+          {
+            type: 'mc',
+            statement: 'Em um espelho convexo, a imagem é virtual; na equação dos espelhos isso corresponde a:',
+            correct: "p' negativo, pois a imagem fica atrás do espelho",
+            wrong: [
+              "p' positivo, pois a imagem é sempre real",
+              'f positivo, pois o foco é real',
+              'A negativo e p\' positivo',
+            ],
+            explanation: 'A convenção adota p\' < 0 para imagem virtual atrás do espelho; no convexo, f também é negativo.',
           },
         ];
       },
@@ -212,6 +327,17 @@ export default {
           answer: true,
           explanation: 'A luz entra na gota, refrata, reflete na face interna, refrata de novo e se dispersa em cores.',
         },
+        {
+          type: 'mc',
+          statement: 'Ao atravessar um prisma de vidro, qual cor da luz branca sofre o maior desvio?',
+          correct: 'a violeta, que tem maior índice de refração no vidro',
+          wrong: [
+            'a vermelha, que tem maior índice de refração',
+            'todas sofrem o mesmo desvio',
+            'a verde, em qualquer prisma',
+          ],
+          explanation: 'O desvio cresce com o índice de refração, que é maior para o violeta no vidro; por isso a violeta sai mais desviada.',
+        },
       ],
     },
     {
@@ -230,12 +356,31 @@ export default {
       apps: ({ pick, decimal }) => {
         const f = pick([2.5, 5, 10]);
         const A = 25 / f;
+        const A2 = pick([2.5, 5, 10]);
+        const f2 = 25 / A2;
         return [
           {
             type: 'numeric',
             statement: `Qual é o aumento aproximado de uma lupa de distância focal ${String(f).replace('.', ',')} cm? (use A = 25/f, com 25 cm o ponto próximo)`,
             value: A,
-            explanation: `A = 25/${String(f).replace('.', ',')} = ${decimal(A)}.`,
+            explanation: `Aumento da lupa: A = 25/f = 25/${String(f).replace('.', ',')} = ${decimal(A)} vezes.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Uma lupa fornece um aumento aproximado de ${String(A2).replace('.', ',')} vezes. Qual é a sua distância focal, em centímetros? (use A = 25/f)`,
+            value: f2,
+            explanation: `f = 25/A = 25/${String(A2).replace('.', ',')} = ${decimal(f2)} cm.`,
+          },
+          {
+            type: 'mc',
+            statement: 'O microscópio composto forma a imagem final usando:',
+            correct: 'objetiva que forma imagem real ampliada e ocular que amplia essa imagem',
+            wrong: [
+              'uma única lente que forma a imagem direto na retina',
+              'dois espelhos planos',
+              'uma lente divergente como objetiva',
+            ],
+            explanation: 'A objetiva (convergente) forma uma imagem real intermediária ampliada, que a ocular amplia ainda mais, resultando na imagem final virtual.',
           },
         ];
       },
@@ -257,12 +402,32 @@ export default {
         const fob = pick([400, 600, 1000]);
         const foc = pick([10, 20, 25]);
         const A = fob / foc;
+        const A2 = pick([20, 30, 50]);
+        const foc2 = pick([10, 20]);
+        const fob2 = A2 * foc2;
         return [
           {
             type: 'numeric',
             statement: `Um telescópio tem objetiva de ${fob} mm de focal e ocular de ${foc} mm. Qual é o aumento angular? (use A = f_ob/f_oc)`,
             value: A,
-            explanation: `A = ${fob}/${foc} = ${A}.`,
+            explanation: `Aumento do telescópio: A = f_objetiva/f_ocular = ${fob}/${foc} = ${A} vezes.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Um telescópio tem aumento angular de ${A2} vezes e ocular de ${foc2} mm de focal. Qual é a distância focal da objetiva, em milímetros?`,
+            value: fob2,
+            explanation: `A = f_ob/f_oc, logo f_ob = A·f_oc = ${A2}·${foc2} = ${fob2} mm.`,
+          },
+          {
+            type: 'mc',
+            statement: 'O telescópio refletor usa espelho côncavo como objetiva em vez de lente porque:',
+            correct: 'evita a aberração cromática e permite construir aberturas maiores',
+            wrong: [
+              'é mais barato que qualquer lente',
+              'o espelho forma imagem virtual do objeto distante',
+              'o espelho amplia mais que qualquer lente',
+            ],
+            explanation: 'Espelhos não dispersam a luz em cores (sem aberração cromática) e podem ser grandes sem o peso de uma lente equivalente.',
           },
         ];
       },
@@ -280,14 +445,34 @@ export default {
         ['Atenuação na fibra', 'perdas por absorção e espalhamento limitam o alcance do sinal', 'ganho de intensidade a cada reflexão, permitindo distância ilimitada'],
       ],
       formulas: ['$\\sin\\theta_c = \\frac{n_2}{n_1}$'],
-      apps: () => [
-        {
-          type: 'tf',
-          statement: 'A fibra óptica funciona por reflexão total interna.',
-          answer: true,
-          explanation: 'A luz fica confinada no núcleo porque incide acima do ângulo limite na interface com a casca de menor índice.',
-        },
-      ],
+      apps: ({ pick, decimal }) => {
+        const n1 = pick([2, 4]);
+        return [
+          {
+            type: 'tf',
+            statement: 'A fibra óptica funciona por reflexão total interna.',
+            answer: true,
+            explanation: 'A luz fica confinada no núcleo porque incide acima do ângulo limite na interface com a casca de menor índice.',
+          },
+          {
+            type: 'numeric',
+            statement: `A luz passa de um meio de índice ${n1} para o ar (n₂ = 1). Qual é o seno do ângulo limite da reflexão total?`,
+            value: 1 / n1,
+            explanation: `senθ_c = n₂/n₁ = 1/${n1} = ${decimal(1 / n1)}.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A reflexão total interna ocorre quando a luz passa:',
+            correct: 'de um meio mais refringente para um menos refringente, com incidência acima do ângulo limite',
+            wrong: [
+              'de um meio menos refringente para um mais refringente',
+              'com incidência abaixo do ângulo limite',
+              'somente no vácuo',
+            ],
+            explanation: 'É preciso ir de meio mais refringente (n₁ > n₂) e superar o ângulo limite: aí não há refração, toda a luz reflete.',
+          },
+        ];
+      },
     },
     {
       id: 'fis-opti-camera',
@@ -307,6 +492,17 @@ export default {
           statement: 'Na câmera, a imagem formada no sensor é real e invertida.',
           answer: true,
           explanation: 'A lente convergente projeta raios que realmente se cruzam no sensor, formando imagem real e invertida.',
+        },
+        {
+          type: 'mc',
+          statement: 'O diafragma de uma câmera fotográfica controla:',
+          correct: 'a quantidade de luz pela abertura e a profundidade de campo',
+          wrong: [
+            'o tempo de exposição',
+            'a cor da imagem',
+            'a distância focal da lente',
+          ],
+          explanation: 'A abertura do diafragma regula quanta luz entra; aberturas menores aumentam a profundidade de campo. O tempo de exposição é papel do obturador.',
         },
       ],
     },
@@ -329,6 +525,17 @@ export default {
           correct: 'microscópio óptico',
           wrong: ['lupa de mão', 'telescópio refrator', 'espelho convexo'],
           explanation: 'O microscópio composto combina objetiva e ocular para grandes aumentos de objetos pequenos e próximos.',
+        },
+        {
+          type: 'mc',
+          statement: 'Para observar as crateras da Lua com detalhe, o instrumento mais adequado é:',
+          correct: 'um telescópio, pois o objeto é distante e extenso',
+          wrong: [
+            'uma lupa de mão',
+            'um microscópio composto',
+            'um espelho convexo',
+          ],
+          explanation: 'Telescópios são feitos para objetos distantes, coletando muita luz e ampliando o ângulo; lupa e microscópio servem a objetos próximos e pequenos.',
         },
       ],
     },

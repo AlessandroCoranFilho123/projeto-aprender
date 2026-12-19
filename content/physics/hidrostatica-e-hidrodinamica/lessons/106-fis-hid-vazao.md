@@ -10,7 +10,7 @@ Fluidos em repouso exercem pressão e empuxo; em movimento, vazão e energia exp
 ### Conceitos essenciais
 
 - **Vazão** — $Z = A v = \Delta V/\Delta t$, em m³/s.
-- **Equação da continuidade** — em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível.
+- **Equação da continuidade em tubos** — em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível.
 - **Incompressibilidade** — a densidade do fluido não muda ao longo do escoamento.
 - **Unidades de vazão** — litros por segundo podem ser convertidos para m³/s dividindo por 1000.
 

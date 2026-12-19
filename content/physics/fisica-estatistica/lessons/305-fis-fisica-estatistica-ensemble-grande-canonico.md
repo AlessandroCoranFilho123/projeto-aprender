@@ -20,6 +20,6 @@ Este tema conecta a mecânica estatística de equilíbrio à termodinâmica, pas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ensemble grande canônico, qual afirmação está correta?
+**Pergunta:** Um sistema tem $Z_0 = 1$, $Z_1 = 1$ e fugacidade $z = 2$. Calcule $\Xi = \sum_N z^N Z_N$ considerando apenas $N = 0$ e $N = 1$. (responda apenas com o número)
 
-**Resolução:** Ensemble grande canônico: conjunto com temperatura, volume e potencial químico fixos e número de partículas variável.
+**Resolução:** $\Xi = z^0 Z_0 + z^1 Z_1 = 1 \cdot 1 + 2 \cdot 1 = 3$. Resposta: 3.

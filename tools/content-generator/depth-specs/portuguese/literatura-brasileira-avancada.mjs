@@ -21,6 +21,10 @@ export default {
         ['Romantismo brasileiro', 'movimento do século XIX marcado por nacionalismo, subjetividade e projeto de literatura nacional', 'escola do século XX ligada ao concretismo'],
         ['Modernismo brasileiro', 'conjunto de rupturas estéticas das décadas de 1920 em diante, com experimentação e projeto nacional', 'período colonial da literatura jesuítica'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Dizer que o Romantismo "vai de 1836 a 1881" é útil, mas problemático porque...', correct: 'a periodização é uma divisão didática por critérios estéticos e históricos, não uma lei natural', wrong: ['as datas são naturais e indiscutíveis', 'cada autor pertence a um único período sem exceções', 'não há mudança estética entre períodos'], explanation: 'Periodizar é um instrumento didático e interpretativo: fronteiras são convenções discutíveis, não fatos naturais.' },
+        { type: 'tf', statement: 'O Romantismo brasileiro foi um movimento do século XIX marcado por nacionalismo, subjetividade e projeto de literatura nacional.', answer: true, explanation: 'Esses traços definem o projeto romântico brasileiro, exemplificado pelo indianismo.' },
+      ],
     },
     {
       id: 'por-litbr-canon-formacao',
@@ -32,6 +36,10 @@ export default {
         ['Cânone literário', 'conjunto de obras legitimadas por instituições, crítica e ensino', 'lista definitiva sem qualquer disputa'],
         ['Formação de leitores', 'processos escolares e editoriais que constituem públicos', 'conjunto de livros proibidos por lei'],
         ['Historiografia literária', 'escrita da história da literatura, com seleções e hierarquias', 'biografia isolada de um autor'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um romance esquecido por décadas é reeditado, entra em programas escolares e passa a ser estudado. Isso mostra que...', correct: 'o cânone se forma por instituições, crítica e ensino, e é disputável', wrong: ['o cânone é uma lista definitiva sem disputa', 'a formação de leitores é proibida por lei', 'a historiografia não seleciona nem hierarquiza'], explanation: 'Instituições, crítica e ensino legitimam obras: o cânone é processo histórico disputável, não lista definitiva.' },
+        { type: 'tf', statement: 'A historiografia literária envolve seleções e hierarquias, não apenas a justaposição de biografias.', answer: true, explanation: 'Escrever a história da literatura implica escolher, ordenar e hierarquizar obras e autores.' },
       ],
     },
     {
@@ -45,6 +53,10 @@ export default {
         ['Herói nacional', 'personagem indígena idealizada que encarna valores da nação', 'retrato histórico de lideranças indígenas reais'],
         ['Exotismo', 'valorização do outro pela diferença e pelo pitoresco', 'descrição neutra sem projeções do observador'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "Iracema", de Alencar, a indígena é idealizada como símbolo da nacionalidade. A crítica atual aponta que esse gesto...', correct: 'projeta valores românticos sobre o indígena, com mais exotismo do que etnografia', wrong: ['é etnografia rigorosa produzida por povos indígenas', 'descreve lideranças históricas sem idealização', 'é descrição neutra sem projeções do observador'], explanation: 'O indianismo idealiza o indígena como herói nacional: projeção romântica e exótica, não registro etnográfico.' },
+        { type: 'tf', statement: 'O exotismo valoriza o outro pela diferença e pelo pitoresco, projetando o olhar do observador.', answer: true, explanation: 'Exotismo é a valorização do diferente a partir da perspectiva de quem observa, frequentemente sem crítica.' },
+      ],
     },
     {
       id: 'por-litbr-machado-maduro',
@@ -56,6 +68,10 @@ export default {
         ['Narrador irônico', 'voz que manifesta distância crítica e duplo sentido', 'narrador que relata sem qualquer julgamento'],
         ['Realismo machadiano', 'representação crítica das relações sociais mediada por ironia e análise psicológica', 'descrição exaustiva de cenários naturalistas'],
         ['Interpelação ao leitor', 'recurso que rompe a ilusão narrativa e expõe convenções', 'lista de personagens no início do capítulo'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em "Dom Casmurro", Bentinho narra sua versão de Capitu. O efeito de narrativa não confiável vem...', correct: 'da ironia e da interpelação ao leitor, que expõem as convenções e o ponto de vista do narrador', wrong: ['da descrição exaustiva de cenários naturalistas', 'de um narrador onisciente impessoal', 'da lista de personagens no início do capítulo'], explanation: 'O narrador machadiano é irônico e interpela o leitor: sua versão é perspectivada, não objetiva.' },
+        { type: 'tf', statement: 'O realismo machadiano representa criticamente as relações sociais por meio de ironia e análise psicológica.', answer: true, explanation: 'Machado combina ironia e sondagem psicológica na crítica das relações sociais, distinto do naturalismo descritivo.' },
       ],
     },
     {
@@ -69,6 +85,10 @@ export default {
         ['Romance experimental', 'projeto de aplicar método científico à observação da sociedade', 'relato fantástico sem qualquer pretensão de observação'],
         ['Patologia social', 'representação de desvios como sintomas de um meio doentio', 'descrição neutra da vida cotidiana sem crítica'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "O cortiço", de Aluísio Azevedo, o ambiente e a herança parecem explicar o destino dos personagens. Isso é típico do...', correct: 'determinismo do romance experimental naturalista', wrong: ['subjetivismo romântico indianista', 'concretismo poético', 'teatro de protesto'], explanation: 'Meio, raça e hereditariedade determinam as personagens no projeto científico-naturalista, que se quer observação experimental.' },
+        { type: 'tf', statement: 'O romance experimental busca aplicar o método científico à observação da sociedade.', answer: true, explanation: 'O naturalismo toma a ficção como laboratório de observação social, herdeiro do experimentalismo científico do século XIX.' },
+      ],
     },
     {
       id: 'por-litbr-modernismo-mario',
@@ -80,6 +100,10 @@ export default {
         ['Pesquisa da brasilidade', 'busca modernista de reinventar a cultura nacional em clave crítica', 'exaltação oficial sem tensão'],
         ['Poema-piada', 'composição breve de tom humorístico que rompe com o lirismo solene', 'soneto obrigatório com rima rica'],
         ['Orquestração cultural', 'articulação modernista entre cultura erudita e popular', 'hierarquia que separa definitivamente erudito e popular'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'O "poema-piada" é a composição breve e humorística que...', correct: 'rompe com o lirismo solene do passado', wrong: ['exige soneto com rima rica', 'celebra o rigor parnasiano', 'abandona qualquer humor'], explanation: 'O poema-piada é a forma modernista breve e humorística que desmonta o lirismo solene e o formalismo parnasiano.' },
+        { type: 'tf', statement: 'O modernismo de Mário de Andrade articulou cultura erudita e popular em projeto de pesquisa da brasilidade.', answer: true, explanation: 'Mário buscava reinventar criticamente a cultura nacional, combinando pesquisa erudita e fontes populares.' },
       ],
     },
     {
@@ -93,6 +117,10 @@ export default {
         ['Regionalismo crítico', 'uso da paisagem e do falar regional como problema social, não exotismo', 'descrição pitoresca sem tensão social'],
         ['Personagem coletiva', 'grupos sociais que ganham protagonismo junto a indivíduos', 'personagem única que representa toda a nação'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "Vidas secas", de Graciliano Ramos, a família de retirantes funciona como...', correct: 'personagem coletiva, com protagonismo junto a Fabiano e Sinhá Vitória', wrong: ['personagem única que representa toda a nação', 'idealização romântica do povo', 'descrição pitoresca sem tensão social'], explanation: 'O grupo familiar ganha protagonismo coletivo, traço do romance de 1930 e do realismo social.' },
+        { type: 'tf', statement: 'O regionalismo crítico usa a paisagem e o falar regional como problema social, não como exotismo.', answer: true, explanation: 'A região é tratada criticamente, como questão social, em oposição ao pitoresco exótico.' },
+      ],
     },
     {
       id: 'por-litbr-poesia-experimental',
@@ -104,6 +132,10 @@ export default {
         ['Geração de 45', 'grupo que buscou rigor formal após a liberdade modernista', 'movimento do século XIX da poesia romântica'],
         ['Concretismo', 'vanguarda de meados do século XX que explorou o plano gráfico e sonoro do poema', 'retorno ao soneto com rima toante'],
         ['Poema-processo', 'composição experimental que enfatiza o processo e a materialidade visual', 'texto narrativo em prosa linear'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um poema distribui palavras pelo espaço da página, explorando o desenho gráfico e o som: é típico do...', correct: 'concretismo, que explorou o plano gráfico e sonoro do poema', wrong: ['indianismo romântico', 'teatro de protesto', 'romance de 1930'], explanation: 'A exploração do espaço gráfico e da materialidade sonora caracteriza a vanguarda concretista (e o poema-processo, seu desdobramento).' },
+        { type: 'tf', statement: 'O poema-processo enfatiza o processo e a materialidade visual, contra a composição fechada do poema tradicional.', answer: true, explanation: 'O poema-processo radicaliza a experimentação visual, tratando o poema como processo aberto, não produto fechado.' },
       ],
     },
     {
@@ -117,6 +149,10 @@ export default {
         ['Metaficção', 'ficção que expõe e problematiza seus próprios procedimentos', 'narrativa que esconde qualquer marca de construção'],
         ['Fragmentação narrativa', 'estrutura composta por partes descontínuas e múltiplas vozes', 'enredo linear com um único narrador onisciente'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um romance em que o narrador comenta o próprio ato de escrever e expõe seus procedimentos é um caso de...', correct: 'metaficção', wrong: ['narrativa que esconde qualquer marca de construção', 'regionalismo crítico', 'poema-piada'], explanation: 'Metaficção é a ficção que problematiza seus próprios procedimentos, expondo a construção do texto.' },
+        { type: 'tf', statement: 'A fragmentação narrativa se caracteriza por partes descontínuas e múltiplas vozes, em vez de enredo linear com narrador onisciente único.', answer: true, explanation: 'A estrutura fragmentada rompe a linearidade e a voz única da narrativa tradicional.' },
+      ],
     },
     {
       id: 'por-litbr-literatura-afro-brasileira',
@@ -125,9 +161,13 @@ export default {
       order: 308,
       prerequisites: ['por-litbr-contemporanea'],
       concepts: [
-        ['Literatura afro-brasileira', 'produção marcada por experiências negras, com autoria e perspectivas afrodescendentes', 'folclore coletado por brancos sem autoria negra'],
+        ['Literatura afro-brasileira de autoria negra', 'produção marcada por experiências negras, com autoria e perspectivas afrodescendentes', 'folclore coletado por brancos sem autoria negra'],
         ['Oralidade', 'traços de performance e memória oral incorporados ao texto', 'escrita que nega qualquer vínculo com a fala'],
         ['Resistência', 'estratégias estéticas e políticas de enfrentamento ao racismo no campo literário', 'acomodação passiva aos estereótipos dominantes'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um romance de autoria negra em que a oralidade e a memória comunitária marcam a forma narrativa se filia à...', correct: 'literatura afro-brasileira, marcada por experiências e perspectivas afrodescendentes', wrong: ['literatura indígena de autoria coletiva', 'poesia concretista', 'dramaturgia de rubricas'], explanation: 'A presença da oralidade e da memória comunitária com autoria negra caracteriza a literatura afro-brasileira.' },
+        { type: 'tf', statement: 'A resistência, na literatura afro-brasileira, inclui estratégias estéticas e políticas de enfrentamento ao racismo no campo literário.', answer: true, explanation: 'Resistência abrange formas estéticas e posições políticas que confrontam o racismo literário e social.' },
       ],
     },
     {
@@ -141,6 +181,10 @@ export default {
         ['Tradição literária feminina', 'linhagem de obras e interlocuções entre escritoras', 'lista isolada de autoras sem relação entre si'],
         ['Dupla marginalização', 'efeito conjunto de exclusões de gênero, raça e classe', 'privilégio exclusivo de um único grupo'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Estudar a linhagem de interlocuções entre escritoras, em vez de autoras isoladas, corresponde a investigar...', correct: 'a tradição literária feminina', wrong: ['uma lista isolada de autoras sem relação entre si', 'o cânone androcêntrico', 'a dramaturgia de protesto'], explanation: 'A tradição literária feminina é a linhagem de obras e interlocuções entre escritoras ao longo do tempo.' },
+        { type: 'tf', statement: 'A dupla marginalização designa o efeito conjunto de exclusões de gênero, raça e classe.', answer: true, explanation: 'Exclusões se acumulam: uma autora negra e pobre enfrenta barreiras que se somam, não se alternam.' },
+      ],
     },
     {
       id: 'por-litbr-literatura-indigena',
@@ -152,6 +196,10 @@ export default {
         ['Literatura indígena', 'produção de autores indígenas que articula oralidade, línguas e crítica', 'mito recolhido e reescrito por não indígenas'],
         ['Tradução interlinguística', 'passagem entre línguas indígenas e o português com perdas e escolhas políticas', 'transcrição automática sem mediação'],
         ['Autoria coletiva', 'concepção de autoria em que comunidades participam da enunciação', 'plágio sem qualquer legitimidade cultural'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um livro de autoria indígena inclui cantos em língua originária e sua tradução para o português. Ele explicita...', correct: 'tradução interlinguística com perdas e escolhas políticas', wrong: ['transcrição automática sem mediação', 'mito recolhido por não indígenas', 'plágio sem legitimidade cultural'], explanation: 'A passagem entre línguas indígenas e o português envolve perdas e decisões políticas, parte do projeto da literatura indígena.', },
+        { type: 'tf', statement: 'A autoria coletiva concebe a enunciação como participação da comunidade, e não como plágio.', answer: true, explanation: 'Autoria coletiva é uma concepção cultural legítima, na qual a comunidade participa da enunciação.' },
       ],
     },
     {
@@ -165,6 +213,10 @@ export default {
         ['Formação da literatura brasileira', 'projeto historiográfico que organiza obras em sistema e tradição', 'lista telefônica de autores'],
         ['Dependência cultural', 'discussão sobre cópia e invenção na relação com modelos europeus', 'independência absoluta sem qualquer diálogo externo'],
       ],
+      apps: [
+        { type: 'mc', statement: '"Formação da literatura brasileira", de Antonio Candido, organiza obras em sistema e tradição. É um exemplo de...', correct: 'projeto historiográfico da crítica literária', wrong: ['lista telefônica de autores', 'crítica impressionista baseada em gosto', 'romance experimental'], explanation: 'A obra de Candido é um projeto historiográfico que pensa a literatura como sistema em formação, com seleções e hierarquias.' },
+        { type: 'tf', statement: 'A crítica impressionista avalia com base em gosto pessoal, sem critérios explícitos.', answer: true, explanation: 'Ela se opõe à crítica que explicita pressupostos teóricos e critérios de análise.' },
+      ],
     },
     {
       id: 'por-litbr-dramaturgia',
@@ -177,6 +229,10 @@ export default {
         ['Teatro de protesto', 'obras que denunciam injustiças sociais e políticas', 'comédia de costumes que celebra a ordem vigente'],
         ['Rubrica', 'indicação cênica do texto dramático', 'fala do personagem no palco'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em um texto teatral, a linha "sala de estar ao amanhecer" antes do diálogo é...', correct: 'uma rubrica: indicação cênica', wrong: ['a fala de um personagem', 'um salmo religioso cantado', 'uma crítica do espectador'], explanation: 'Rubricas são as indicações cênicas (cenário, tempo, ações) que orientam a montagem, distintas da fala.' },
+        { type: 'tf', statement: 'O teatro de protesto se caracteriza por denunciar injustiças sociais e políticas.', answer: true, explanation: 'Ele usa a cena para criticar injustiças, em contraste com a comédia de costumes que celebra a ordem.' },
+      ],
     },
     {
       id: 'por-litbr-regionalismo',
@@ -188,6 +244,10 @@ export default {
         ['Regionalismo', 'representação de espaços periféricos com questões próprias', 'exotismo que trata a região como pitoresca sem crítica'],
         ['Sertão como espaço simbólico', 'construção do sertão como imagem-chave da nacionalidade em disputa', 'descrição geográfica neutra sem investimento simbólico'],
         ['Fala regional na ficção', 'recursos de representação da fala que tensionam norma e oralidade', 'transcrição fonética exata sem qualquer convenção'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Um romance ambientado no sertão expõe a seca como problema social, sem pitoresco. Ele pratica...', correct: 'regionalismo crítico', wrong: ['exotismo pitoresco', 'descrição geográfica neutra', 'transcrição fonética exata sem convenções'], explanation: 'O regionalismo crítico trata a região como questão social, não como espetáculo pitoresco.' },
+        { type: 'tf', statement: 'A fala regional na ficção tensiona norma e oralidade, em vez de transcrever foneticamente o real.', answer: true, explanation: 'A representação da fala é convencional: negocia norma culta e oralidade regional, sem transcrição exata.' },
       ],
     },
   ],

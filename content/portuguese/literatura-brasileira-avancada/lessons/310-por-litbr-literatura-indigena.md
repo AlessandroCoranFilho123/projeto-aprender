@@ -15,6 +15,6 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Literatura indígena, qual afirmação está correta?
+**Pergunta:** Um livro de autoria indígena inclui cantos em língua originária e sua tradução para o português. Ele explicita...
 
-**Resolução:** Literatura indígena: produção de autores indígenas que articula oralidade, línguas e crítica.
+**Resolução:** A passagem entre línguas indígenas e o português envolve perdas e decisões políticas, parte do projeto da literatura indígena.

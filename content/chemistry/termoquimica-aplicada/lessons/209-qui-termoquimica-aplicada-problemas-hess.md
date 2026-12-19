@@ -15,6 +15,6 @@ Este tema aplica a energia das reações a cálculos e à previsão de espontane
 
 ### Exemplo
 
-**Pergunta:** Em relação a Reação global a partir de etapas, qual afirmação está correta?
+**Pergunta:** Dadas as etapas N2 + O2 -> 2 NO (ΔH1 = -165 kJ) e 2 NO + O2 -> 2 NO2 (ΔH2 = -69 kJ), qual é o ΔH da reação N2 + 2 O2 -> 2 NO2, em kJ (responda apenas com o número)?
 
-**Resolução:** Reação global a partir de etapas: somam-se as etapas após inverter e multiplicar conforme necessário.
+**Resolução:** Somando as etapas, o NO intermediário se cancela: ΔH = ΔH1 + ΔH2 = (-165) + (-69) = -234 kJ. Resposta: -234.

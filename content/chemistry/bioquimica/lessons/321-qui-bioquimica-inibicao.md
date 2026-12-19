@@ -16,6 +16,6 @@ Este tema conecta a química das biomoléculas às vias metabólicas e aos mecan
 
 ### Exemplo
 
-**Pergunta:** Em relação a Inibição competitiva, qual afirmação está correta?
+**Pergunta:** Onde um inibidor acompetitivo se liga?
 
-**Resolução:** Inibição competitiva: substrato e inibidor disputam o sítio ativo, com Km aparente maior e Vmax mantido.
+**Resolução:** O inibidor acompetitivo (uncompetitive) liga-se exclusivamente ao ES, estabilizando o complexo; isso reduz Vmax e Km aparentes.

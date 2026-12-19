@@ -10,11 +10,11 @@ Este tema articula a análise estrutural da oração a modelos gerativos e funci
 ### Conceitos essenciais
 
 - **Verbo leve** — verbo de conteúdo reduzido que carrega traços funcionais e toma um nominal como complemento.
-- **Locução verbal** — sequência em que auxiliar e particípio ou infinitivo expressam um evento conjunto.
 - **Causativa sintática** — estrutura em que um núcleo causativo introduz um agente e delega a ação a outro predicado.
+- **Locução verbal** — sequência em que auxiliar e particípio ou infinitivo expressam um evento conjunto.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Verbo leve, qual afirmação está correta?
+**Pergunta:** Em "fazer uma pergunta" (equivalente a "perguntar"), o verbo "fazer" é...
 
-**Resolução:** Verbo leve: verbo de conteúdo reduzido que carrega traços funcionais e toma um nominal como complemento.
+**Resolução:** O verbo leve carrega traços funcionais e o sentido vem do nominal complemento; não é auxiliar nem causativo.

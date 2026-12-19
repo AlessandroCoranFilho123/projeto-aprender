@@ -16,6 +16,6 @@ Este tema reúne as principais técnicas espectroscópicas e de difração usada
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ressonância magnética nuclear, qual afirmação está correta?
+**Pergunta:** Para o 1H, a frequência de Larmor vale aproximadamente 42,58 MHz por tesla. Qual é a frequência de ressonância, em MHz, em um campo de 9,4 T? (responda apenas com o número)
 
-**Resolução:** Ressonância magnética nuclear: absorção de radiofrequência por núcleos com spin em campo magnético.
+**Resolução:** ν = 42,58 × B0 = 42,58 × 9,4 = 400,3 MHz (o espectrômetro de 9,4 T é chamado de 400 MHz). Resposta: 400,3.

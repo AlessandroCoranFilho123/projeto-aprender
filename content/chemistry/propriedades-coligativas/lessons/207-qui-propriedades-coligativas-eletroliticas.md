@@ -15,6 +15,6 @@ Este tema explica por que soluções fervem mais alto, congelam mais baixo e exe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Eletrólito, qual afirmação está correta?
+**Pergunta:** Qual destas substâncias é um não eletrólito em água?
 
-**Resolução:** Eletrólito: substância que libera íons em água e conduz corrente.
+**Resolução:** A glicose se dissolve molecularmente, sem gerar íons; as outras três liberam íons e conduzem corrente.

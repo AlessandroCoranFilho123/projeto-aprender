@@ -16,6 +16,6 @@ Este tema aplica a cinética e o equilíbrio a situações concretas e a cálcul
 
 ### Exemplo
 
-**Pergunta:** Em relação a Quociente de reação (Q), qual afirmação está correta?
+**Pergunta:** Se Q < Kc em um sistema, a reação...
 
-**Resolução:** Quociente de reação (Q): mesma expressão de Kc, mas com concentrações em qualquer momento.
+**Resolução:** Q abaixo de Kc indica que ainda faltam produtos: o sistema se desloca para a direita até Q = Kc.

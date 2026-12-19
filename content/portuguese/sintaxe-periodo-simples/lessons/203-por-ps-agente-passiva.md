@@ -15,6 +15,6 @@ Este tema estuda como se organizam os termos da oração, identificando funçõe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Agente da passiva, qual afirmação está correta?
+**Pergunta:** A passiva correspondente a "O vento derrubou a árvore" é:
 
-**Resolução:** Agente da passiva: termo que pratica a ação em oração passiva, geralmente com por.
+**Resolução:** O objeto direto vira sujeito paciente e o sujeito ativo vira agente da passiva.

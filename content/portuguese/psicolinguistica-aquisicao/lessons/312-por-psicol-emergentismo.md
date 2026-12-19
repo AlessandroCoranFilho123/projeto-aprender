@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Emergentismo, qual afirmação está correta?
+**Pergunta:** Um modelo conexionista aprende o passado de verbos ingleses por ajuste de pesos e produz "goed" antes de "went". Isso é usado como apoio de...
 
-**Resolução:** Emergentismo: hipótese de que a gramática emerge de processos gerais de aprendizagem e uso.
+**Resolução:** O modelo reproduz a sobregeneralização e depois a correção por dados, sem regras programadas: padrão emergente do ajuste de pesos.

@@ -16,6 +16,6 @@ Este tema conecta dados experimentais de velocidade a mecanismos moleculares, pa
 
 ### Exemplo
 
-**Pergunta:** Em relação a Catalisador homogêneo, qual afirmação está correta?
+**Pergunta:** Em um ciclo catalítico, 0,005 mol de produto foram obtidos com 0 mol de catalisador. Qual é o número de turnover (TON)? (responda apenas com o número)
 
-**Resolução:** Catalisador homogêneo: espécie dissolvida que abre caminho de menor energia e é regenerada.
+**Resolução:** TON = n(produto)/n(catalisador) = 0,005 / 0 = 500. Resposta: 500.

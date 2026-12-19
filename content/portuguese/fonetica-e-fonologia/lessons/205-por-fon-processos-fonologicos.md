@@ -15,6 +15,6 @@ Este tema estuda os sons da fala e o modo como o português os organiza em fonem
 
 ### Exemplo
 
-**Pergunta:** Em relação a Assimilação, qual afirmação está correta?
+**Pergunta:** Na pronúncia [piˈnew] para "pneu", que processo fonológico ocorreu?
 
-**Resolução:** Assimilação: processo em que um som adquire traços de um som vizinho.
+**Resolução:** A epêntese insere um som para desfazer um encontro consonantal difícil; o [i] não existe na escrita.

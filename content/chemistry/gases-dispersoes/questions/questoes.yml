@@ -3,16 +3,39 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-conceito-gas]
-    statement: "Em relação a Gás, qual afirmação está correta?"
+    statement: "O vapor de água é chamado de vapor, e não de gás, porque..."
     options:
-      - { id: a, text: "força média exercida pelas colisões das partículas contra as paredes do recipiente" }
-      - { id: b, text: "substância que se expande ocupando todo o recipiente, sem forma e volume próprios" }
-      - { id: c, text: "estado gasoso de algo que à temperatura ambiente é líquido ou sólido, como o vapor de água" }
-      - { id: d, text: "substância com volume próprio que não se comprime" }
+      - { id: a, text: "o vapor não pode condensar" }
+      - { id: b, text: "à temperatura ambiente a água é líquida, e o estado gasoso é obtido por aquecimento" }
+      - { id: c, text: "o vapor não exerce pressão" }
+      - { id: d, text: "as partículas do vapor são maiores que as de um gás" }
     answer: b
-    explanation: "Gás: substância que se expande ocupando todo o recipiente, sem forma e volume próprios."
+    explanation: "Chama-se gás a substância que já é gasosa à temperatura ambiente; vapor designa o estado gasoso de algo líquido ou sólido nas condições usuais."
 
   - id: qui-gases-dispersoes-conceito-gas-g02
+    type: numeric
+    difficulty: easy
+    skills: [qui-gases-dispersoes-conceito-gas]
+    statement: "A temperatura de um gás é 5 °C. Qual é essa temperatura em kelvin (responda apenas com o número)?"
+    answer:
+      type: exact_integer
+      value: 278
+    explanation: "T(K) = T(°C) + 273 = 5 + 273 = 278 K."
+
+  - id: qui-gases-dispersoes-conceito-gas-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [qui-gases-dispersoes-conceito-gas]
+    statement: "Em relação a Gás, qual afirmação está correta?"
+    options:
+      - { id: a, text: "substância com volume próprio que não se comprime" }
+      - { id: b, text: "força média exercida pelas colisões das partículas contra as paredes do recipiente" }
+      - { id: c, text: "estado gasoso de algo que à temperatura ambiente é líquido ou sólido, como o vapor de água" }
+      - { id: d, text: "substância que se expande ocupando todo o recipiente, sem forma e volume próprios" }
+    answer: d
+    explanation: "Gás: substância que se expande ocupando todo o recipiente, sem forma e volume próprios."
+
+  - id: qui-gases-dispersoes-conceito-gas-g04
     type: true_false
     difficulty: easy
     skills: [qui-gases-dispersoes-conceito-gas]
@@ -20,20 +43,20 @@ questions:
     answer: true
     explanation: "Correto. Gás: substância que se expande ocupando todo o recipiente, sem forma e volume próprios."
 
-  - id: qui-gases-dispersoes-conceito-gas-g03
+  - id: qui-gases-dispersoes-conceito-gas-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-conceito-gas]
     statement: "Qual conceito corresponde à descrição: substância que se expande ocupando todo o recipiente, sem forma e volume próprios?"
     options:
-      - { id: a, text: "Vapor" }
-      - { id: b, text: "Temperatura absoluta" }
-      - { id: c, text: "Pressão de um gás" }
+      - { id: a, text: "Pressão de um gás" }
+      - { id: b, text: "Vapor" }
+      - { id: c, text: "Temperatura absoluta" }
       - { id: d, text: "Gás" }
     answer: d
     explanation: "A descrição corresponde a Gás: substância que se expande ocupando todo o recipiente, sem forma e volume próprios."
 
-  - id: qui-gases-dispersoes-conceito-gas-g04
+  - id: qui-gases-dispersoes-conceito-gas-g06
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-conceito-gas]
@@ -41,20 +64,20 @@ questions:
     answer: false
     explanation: "Incorreto. Gás: substância que se expande ocupando todo o recipiente, sem forma e volume próprios. A formulação \"substância com volume próprio que não se comprime\" é um erro comum."
 
-  - id: qui-gases-dispersoes-conceito-gas-g05
+  - id: qui-gases-dispersoes-conceito-gas-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-conceito-gas]
     statement: "Em relação a Vapor, qual afirmação está correta?"
     options:
       - { id: a, text: "força média exercida pelas colisões das partículas contra as paredes do recipiente" }
-      - { id: b, text: "gás que nunca pode condensar" }
-      - { id: c, text: "medida em kelvin, proporcional à energia cinética média das partículas" }
+      - { id: b, text: "medida em kelvin, proporcional à energia cinética média das partículas" }
+      - { id: c, text: "gás que nunca pode condensar" }
       - { id: d, text: "estado gasoso de algo que à temperatura ambiente é líquido ou sólido, como o vapor de água" }
     answer: d
     explanation: "Vapor: estado gasoso de algo que à temperatura ambiente é líquido ou sólido, como o vapor de água."
 
-  - id: qui-gases-dispersoes-conceito-gas-g06
+  - id: qui-gases-dispersoes-conceito-gas-g08
     type: true_false
     difficulty: easy
     skills: [qui-gases-dispersoes-conceito-gas]
@@ -62,47 +85,26 @@ questions:
     answer: true
     explanation: "Correto. Vapor: estado gasoso de algo que à temperatura ambiente é líquido ou sólido, como o vapor de água."
 
-  - id: qui-gases-dispersoes-conceito-gas-g07
+  - id: qui-gases-dispersoes-conceito-gas-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-conceito-gas]
     statement: "Qual conceito corresponde à descrição: estado gasoso de algo que à temperatura ambiente é líquido ou sólido, como o vapor de água?"
     options:
-      - { id: a, text: "Pressão de um gás" }
+      - { id: a, text: "Gás" }
       - { id: b, text: "Temperatura absoluta" }
-      - { id: c, text: "Gás" }
-      - { id: d, text: "Vapor" }
-    answer: d
+      - { id: c, text: "Vapor" }
+      - { id: d, text: "Pressão de um gás" }
+    answer: c
     explanation: "A descrição corresponde a Vapor: estado gasoso de algo que à temperatura ambiente é líquido ou sólido, como o vapor de água."
 
-  - id: qui-gases-dispersoes-conceito-gas-g08
+  - id: qui-gases-dispersoes-conceito-gas-g10
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-conceito-gas]
     statement: "Vapor: gás que nunca pode condensar."
     answer: false
     explanation: "Incorreto. Vapor: estado gasoso de algo que à temperatura ambiente é líquido ou sólido, como o vapor de água. A formulação \"gás que nunca pode condensar\" é um erro comum."
-
-  - id: qui-gases-dispersoes-conceito-gas-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-conceito-gas]
-    statement: "Em relação a Pressão de um gás, qual afirmação está correta?"
-    options:
-      - { id: a, text: "massa total das partículas dividida pela área" }
-      - { id: b, text: "substância que se expande ocupando todo o recipiente, sem forma e volume próprios" }
-      - { id: c, text: "força média exercida pelas colisões das partículas contra as paredes do recipiente" }
-      - { id: d, text: "medida em kelvin, proporcional à energia cinética média das partículas" }
-    answer: c
-    explanation: "Pressão de um gás: força média exercida pelas colisões das partículas contra as paredes do recipiente."
-
-  - id: qui-gases-dispersoes-conceito-gas-g10
-    type: true_false
-    difficulty: easy
-    skills: [qui-gases-dispersoes-conceito-gas]
-    statement: "Pressão de um gás: força média exercida pelas colisões das partículas contra as paredes do recipiente."
-    answer: true
-    explanation: "Correto. Pressão de um gás: força média exercida pelas colisões das partículas contra as paredes do recipiente."
 
   - id: qui-gases-dispersoes-lei-boyle-g01
     type: numeric
@@ -115,101 +117,96 @@ questions:
     explanation: "P1V1 = P2V2, logo V2 = (3 × 4) / 4 = 3 L."
 
   - id: qui-gases-dispersoes-lei-boyle-g02
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-lei-boyle]
-    statement: "Em relação a Lei de Boyle, qual afirmação está correta?"
-    options:
-      - { id: a, text: "curva hiperbólica que representa a lei de Boyle" }
-      - { id: b, text: "ocorre a temperatura constante, como a compressão lenta de um gás" }
-      - { id: c, text: "a pressão e o volume são diretamente proporcionais a temperatura constante" }
-      - { id: d, text: "a pressão e o volume de um gás são inversamente proporcionais a temperatura constante" }
-    answer: d
-    explanation: "Lei de Boyle: a pressão e o volume de um gás são inversamente proporcionais a temperatura constante."
-
-  - id: qui-gases-dispersoes-lei-boyle-g03
     type: true_false
     difficulty: easy
     skills: [qui-gases-dispersoes-lei-boyle]
-    statement: "Lei de Boyle: a pressão e o volume de um gás são inversamente proporcionais a temperatura constante."
+    statement: "Em uma transformação isotérmica de um gás ideal, se o volume dobra, a pressão cai pela metade."
     answer: true
-    explanation: "Correto. Lei de Boyle: a pressão e o volume de um gás são inversamente proporcionais a temperatura constante."
+    explanation: "P × V é constante a temperatura constante; dobrar V exige dividir P por 2."
+
+  - id: qui-gases-dispersoes-lei-boyle-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [qui-gases-dispersoes-lei-boyle]
+    statement: "Em relação a Lei de Boyle-Mariotte, qual afirmação está correta?"
+    options:
+      - { id: a, text: "a pressão e o volume são diretamente proporcionais a temperatura constante" }
+      - { id: b, text: "ocorre a temperatura constante, como a compressão lenta de um gás" }
+      - { id: c, text: "curva hiperbólica que representa a lei de Boyle" }
+      - { id: d, text: "a pressão e o volume de um gás são inversamente proporcionais a temperatura constante" }
+    answer: d
+    explanation: "Lei de Boyle-Mariotte: a pressão e o volume de um gás são inversamente proporcionais a temperatura constante."
 
   - id: qui-gases-dispersoes-lei-boyle-g04
+    type: true_false
+    difficulty: easy
+    skills: [qui-gases-dispersoes-lei-boyle]
+    statement: "Lei de Boyle-Mariotte: a pressão e o volume de um gás são inversamente proporcionais a temperatura constante."
+    answer: true
+    explanation: "Correto. Lei de Boyle-Mariotte: a pressão e o volume de um gás são inversamente proporcionais a temperatura constante."
+
+  - id: qui-gases-dispersoes-lei-boyle-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-lei-boyle]
     statement: "Qual conceito corresponde à descrição: a pressão e o volume de um gás são inversamente proporcionais a temperatura constante?"
     options:
-      - { id: a, text: "Transformação isotérmica" }
-      - { id: b, text: "Gráfico P × V" }
+      - { id: a, text: "Isoterma (temperatura constante)" }
+      - { id: b, text: "Lei de Boyle-Mariotte" }
       - { id: c, text: "Gás" }
-      - { id: d, text: "Lei de Boyle" }
-    answer: d
-    explanation: "A descrição corresponde a Lei de Boyle: a pressão e o volume de um gás são inversamente proporcionais a temperatura constante."
+      - { id: d, text: "Gráfico P × V" }
+    answer: b
+    explanation: "A descrição corresponde a Lei de Boyle-Mariotte: a pressão e o volume de um gás são inversamente proporcionais a temperatura constante."
 
-  - id: qui-gases-dispersoes-lei-boyle-g05
+  - id: qui-gases-dispersoes-lei-boyle-g06
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-lei-boyle]
-    statement: "Lei de Boyle: a pressão e o volume são diretamente proporcionais a temperatura constante."
+    statement: "Lei de Boyle-Mariotte: a pressão e o volume são diretamente proporcionais a temperatura constante."
     answer: false
-    explanation: "Incorreto. Lei de Boyle: a pressão e o volume de um gás são inversamente proporcionais a temperatura constante. A formulação \"a pressão e o volume são diretamente proporcionais a temperatura constante\" é um erro comum."
+    explanation: "Incorreto. Lei de Boyle-Mariotte: a pressão e o volume de um gás são inversamente proporcionais a temperatura constante. A formulação \"a pressão e o volume são diretamente proporcionais a temperatura constante\" é um erro comum."
 
-  - id: qui-gases-dispersoes-lei-boyle-g06
+  - id: qui-gases-dispersoes-lei-boyle-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-lei-boyle]
-    statement: "Em relação a Transformação isotérmica, qual afirmação está correta?"
+    statement: "Em relação a Isoterma (temperatura constante), qual afirmação está correta?"
     options:
-      - { id: a, text: "ocorre a temperatura constante, como a compressão lenta de um gás" }
-      - { id: b, text: "curva hiperbólica que representa a lei de Boyle" }
-      - { id: c, text: "ocorre a pressão constante, com aquecimento" }
-      - { id: d, text: "a pressão e o volume de um gás são inversamente proporcionais a temperatura constante" }
-    answer: a
-    explanation: "Transformação isotérmica: ocorre a temperatura constante, como a compressão lenta de um gás."
+      - { id: a, text: "a pressão e o volume de um gás são inversamente proporcionais a temperatura constante" }
+      - { id: b, text: "ocorre a pressão constante, com aquecimento" }
+      - { id: c, text: "curva hiperbólica que representa a lei de Boyle" }
+      - { id: d, text: "ocorre a temperatura constante, como a compressão lenta de um gás" }
+    answer: d
+    explanation: "Isoterma (temperatura constante): ocorre a temperatura constante, como a compressão lenta de um gás."
 
-  - id: qui-gases-dispersoes-lei-boyle-g07
+  - id: qui-gases-dispersoes-lei-boyle-g08
     type: true_false
     difficulty: easy
     skills: [qui-gases-dispersoes-lei-boyle]
-    statement: "Transformação isotérmica: ocorre a temperatura constante, como a compressão lenta de um gás."
+    statement: "Isoterma (temperatura constante): ocorre a temperatura constante, como a compressão lenta de um gás."
     answer: true
-    explanation: "Correto. Transformação isotérmica: ocorre a temperatura constante, como a compressão lenta de um gás."
+    explanation: "Correto. Isoterma (temperatura constante): ocorre a temperatura constante, como a compressão lenta de um gás."
 
-  - id: qui-gases-dispersoes-lei-boyle-g08
+  - id: qui-gases-dispersoes-lei-boyle-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-lei-boyle]
     statement: "Qual conceito corresponde à descrição: ocorre a temperatura constante, como a compressão lenta de um gás?"
     options:
-      - { id: a, text: "Gráfico P × V" }
-      - { id: b, text: "Gás" }
-      - { id: c, text: "Lei de Boyle" }
-      - { id: d, text: "Transformação isotérmica" }
-    answer: d
-    explanation: "A descrição corresponde a Transformação isotérmica: ocorre a temperatura constante, como a compressão lenta de um gás."
+      - { id: a, text: "Gás" }
+      - { id: b, text: "Gráfico P × V" }
+      - { id: c, text: "Isoterma (temperatura constante)" }
+      - { id: d, text: "Lei de Boyle-Mariotte" }
+    answer: c
+    explanation: "A descrição corresponde a Isoterma (temperatura constante): ocorre a temperatura constante, como a compressão lenta de um gás."
 
-  - id: qui-gases-dispersoes-lei-boyle-g09
+  - id: qui-gases-dispersoes-lei-boyle-g10
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-lei-boyle]
-    statement: "Transformação isotérmica: ocorre a pressão constante, com aquecimento."
+    statement: "Isoterma (temperatura constante): ocorre a pressão constante, com aquecimento."
     answer: false
-    explanation: "Incorreto. Transformação isotérmica: ocorre a temperatura constante, como a compressão lenta de um gás. A formulação \"ocorre a pressão constante, com aquecimento\" é um erro comum."
-
-  - id: qui-gases-dispersoes-lei-boyle-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-lei-boyle]
-    statement: "Em relação a Gráfico P × V, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ocorre a temperatura constante, como a compressão lenta de um gás" }
-      - { id: b, text: "a pressão e o volume de um gás são inversamente proporcionais a temperatura constante" }
-      - { id: c, text: "curva hiperbólica que representa a lei de Boyle" }
-      - { id: d, text: "linha reta crescente passando pela origem" }
-    answer: c
-    explanation: "Gráfico P × V: curva hiperbólica que representa a lei de Boyle."
+    explanation: "Incorreto. Isoterma (temperatura constante): ocorre a temperatura constante, como a compressão lenta de um gás. A formulação \"ocorre a pressão constante, com aquecimento\" é um erro comum."
 
   - id: qui-gases-dispersoes-lei-charles-g01
     type: numeric
@@ -225,155 +222,178 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-lei-charles]
-    statement: "Em relação a Lei de Charles, qual afirmação está correta?"
+    statement: "Um gás passa de 300 K para 600 K a volume constante. O que acontece com sua pressão?"
     options:
-      - { id: a, text: "volume e temperatura são inversamente proporcionais a pressão constante" }
-      - { id: b, text: "ocorre a pressão constante, com variação de volume e temperatura" }
-      - { id: c, text: "volume e temperatura absoluta são diretamente proporcionais a pressão constante" }
-      - { id: d, text: "pressão e temperatura absoluta são diretamente proporcionais a volume constante" }
+      - { id: a, text: "Cai pela metade" }
+      - { id: b, text: "Não se altera" }
+      - { id: c, text: "Dobra" }
+      - { id: d, text: "Quadruplica" }
     answer: c
-    explanation: "Lei de Charles: volume e temperatura absoluta são diretamente proporcionais a pressão constante."
+    explanation: "P/T é constante a volume constante (lei de Gay-Lussac): dobrar T em kelvin dobra P."
 
   - id: qui-gases-dispersoes-lei-charles-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [qui-gases-dispersoes-lei-charles]
+    statement: "Em relação a Lei de Charles (isobárica), qual afirmação está correta?"
+    options:
+      - { id: a, text: "pressão e temperatura absoluta são diretamente proporcionais a volume constante" }
+      - { id: b, text: "volume e temperatura são inversamente proporcionais a pressão constante" }
+      - { id: c, text: "volume e temperatura absoluta são diretamente proporcionais a pressão constante" }
+      - { id: d, text: "ocorre a pressão constante, com variação de volume e temperatura" }
+    answer: c
+    explanation: "Lei de Charles (isobárica): volume e temperatura absoluta são diretamente proporcionais a pressão constante."
+
+  - id: qui-gases-dispersoes-lei-charles-g04
     type: true_false
     difficulty: easy
     skills: [qui-gases-dispersoes-lei-charles]
-    statement: "Lei de Charles: volume e temperatura absoluta são diretamente proporcionais a pressão constante."
+    statement: "Lei de Charles (isobárica): volume e temperatura absoluta são diretamente proporcionais a pressão constante."
     answer: true
-    explanation: "Correto. Lei de Charles: volume e temperatura absoluta são diretamente proporcionais a pressão constante."
+    explanation: "Correto. Lei de Charles (isobárica): volume e temperatura absoluta são diretamente proporcionais a pressão constante."
 
-  - id: qui-gases-dispersoes-lei-charles-g04
+  - id: qui-gases-dispersoes-lei-charles-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-lei-charles]
     statement: "Qual conceito corresponde à descrição: volume e temperatura absoluta são diretamente proporcionais a pressão constante?"
     options:
-      - { id: a, text: "Lei de Gay-Lussac" }
-      - { id: b, text: "Transformação isobárica" }
-      - { id: c, text: "Lei de Charles" }
-      - { id: d, text: "Zero absoluto" }
-    answer: c
-    explanation: "A descrição corresponde a Lei de Charles: volume e temperatura absoluta são diretamente proporcionais a pressão constante."
+      - { id: a, text: "Zero absoluto" }
+      - { id: b, text: "Lei de Gay-Lussac (isocórica)" }
+      - { id: c, text: "Transformação isobárica" }
+      - { id: d, text: "Lei de Charles (isobárica)" }
+    answer: d
+    explanation: "A descrição corresponde a Lei de Charles (isobárica): volume e temperatura absoluta são diretamente proporcionais a pressão constante."
 
-  - id: qui-gases-dispersoes-lei-charles-g05
+  - id: qui-gases-dispersoes-lei-charles-g06
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-lei-charles]
-    statement: "Lei de Charles: volume e temperatura são inversamente proporcionais a pressão constante."
+    statement: "Lei de Charles (isobárica): volume e temperatura são inversamente proporcionais a pressão constante."
     answer: false
-    explanation: "Incorreto. Lei de Charles: volume e temperatura absoluta são diretamente proporcionais a pressão constante. A formulação \"volume e temperatura são inversamente proporcionais a pressão constante\" é um erro comum."
+    explanation: "Incorreto. Lei de Charles (isobárica): volume e temperatura absoluta são diretamente proporcionais a pressão constante. A formulação \"volume e temperatura são inversamente proporcionais a pressão constante\" é um erro comum."
 
-  - id: qui-gases-dispersoes-lei-charles-g06
+  - id: qui-gases-dispersoes-lei-charles-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-lei-charles]
-    statement: "Em relação a Lei de Gay-Lussac, qual afirmação está correta?"
+    statement: "Em relação a Lei de Gay-Lussac (isocórica), qual afirmação está correta?"
     options:
-      - { id: a, text: "pressão e temperatura são inversamente proporcionais a volume constante" }
-      - { id: b, text: "temperatura de 0 K (cerca de -273 °C) em que o volume ideal tenderia a zero" }
-      - { id: c, text: "ocorre a pressão constante, com variação de volume e temperatura" }
-      - { id: d, text: "pressão e temperatura absoluta são diretamente proporcionais a volume constante" }
-    answer: d
-    explanation: "Lei de Gay-Lussac: pressão e temperatura absoluta são diretamente proporcionais a volume constante."
+      - { id: a, text: "ocorre a pressão constante, com variação de volume e temperatura" }
+      - { id: b, text: "pressão e temperatura absoluta são diretamente proporcionais a volume constante" }
+      - { id: c, text: "temperatura de 0 K (cerca de -273 °C) em que o volume ideal tenderia a zero" }
+      - { id: d, text: "pressão e temperatura são inversamente proporcionais a volume constante" }
+    answer: b
+    explanation: "Lei de Gay-Lussac (isocórica): pressão e temperatura absoluta são diretamente proporcionais a volume constante."
 
-  - id: qui-gases-dispersoes-lei-charles-g07
+  - id: qui-gases-dispersoes-lei-charles-g08
     type: true_false
     difficulty: easy
     skills: [qui-gases-dispersoes-lei-charles]
-    statement: "Lei de Gay-Lussac: pressão e temperatura absoluta são diretamente proporcionais a volume constante."
+    statement: "Lei de Gay-Lussac (isocórica): pressão e temperatura absoluta são diretamente proporcionais a volume constante."
     answer: true
-    explanation: "Correto. Lei de Gay-Lussac: pressão e temperatura absoluta são diretamente proporcionais a volume constante."
+    explanation: "Correto. Lei de Gay-Lussac (isocórica): pressão e temperatura absoluta são diretamente proporcionais a volume constante."
 
-  - id: qui-gases-dispersoes-lei-charles-g08
+  - id: qui-gases-dispersoes-lei-charles-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-lei-charles]
     statement: "Qual conceito corresponde à descrição: pressão e temperatura absoluta são diretamente proporcionais a volume constante?"
     options:
-      - { id: a, text: "Lei de Gay-Lussac" }
-      - { id: b, text: "Transformação isobárica" }
-      - { id: c, text: "Zero absoluto" }
-      - { id: d, text: "Lei de Charles" }
-    answer: a
-    explanation: "A descrição corresponde a Lei de Gay-Lussac: pressão e temperatura absoluta são diretamente proporcionais a volume constante."
+      - { id: a, text: "Lei de Charles (isobárica)" }
+      - { id: b, text: "Lei de Gay-Lussac (isocórica)" }
+      - { id: c, text: "Transformação isobárica" }
+      - { id: d, text: "Zero absoluto" }
+    answer: b
+    explanation: "A descrição corresponde a Lei de Gay-Lussac (isocórica): pressão e temperatura absoluta são diretamente proporcionais a volume constante."
 
-  - id: qui-gases-dispersoes-lei-charles-g09
+  - id: qui-gases-dispersoes-lei-charles-g10
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-lei-charles]
-    statement: "Lei de Gay-Lussac: pressão e temperatura são inversamente proporcionais a volume constante."
+    statement: "Lei de Gay-Lussac (isocórica): pressão e temperatura são inversamente proporcionais a volume constante."
     answer: false
-    explanation: "Incorreto. Lei de Gay-Lussac: pressão e temperatura absoluta são diretamente proporcionais a volume constante. A formulação \"pressão e temperatura são inversamente proporcionais a volume constante\" é um erro comum."
-
-  - id: qui-gases-dispersoes-lei-charles-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-lei-charles]
-    statement: "Em relação a Transformação isobárica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ocorre a volume constante, sem variação de pressão" }
-      - { id: b, text: "temperatura de 0 K (cerca de -273 °C) em que o volume ideal tenderia a zero" }
-      - { id: c, text: "ocorre a pressão constante, com variação de volume e temperatura" }
-      - { id: d, text: "volume e temperatura absoluta são diretamente proporcionais a pressão constante" }
-    answer: c
-    explanation: "Transformação isobárica: ocorre a pressão constante, com variação de volume e temperatura."
+    explanation: "Incorreto. Lei de Gay-Lussac (isocórica): pressão e temperatura absoluta são diretamente proporcionais a volume constante. A formulação \"pressão e temperatura são inversamente proporcionais a volume constante\" é um erro comum."
 
   - id: qui-gases-dispersoes-equacao-geral-g01
+    type: numeric
+    difficulty: easy
+    skills: [qui-gases-dispersoes-equacao-geral]
+    statement: "Um gás ocupa 2 L a 4 atm e 300 K. Ele é levado a 2 atm e 600 K. Qual é o novo volume em litros (responda apenas com o número)?"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "P1V1/T1 = P2V2/T2, logo V2 = P1V1T2/(T1P2) = (4 × 2 × 600) / (300 × 2) = 8 L."
+
+  - id: qui-gases-dispersoes-equacao-geral-g02
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-equacao-geral]
-    statement: "Em relação a Equação geral dos gases, qual afirmação está correta?"
+    statement: "Nas leis dos gases, por que a temperatura deve ser usada em kelvin?"
     options:
-      - { id: a, text: "a temperatura deve ser usada em kelvin nas leis dos gases" }
-      - { id: b, text: "P1 + V1 + T1 = P2 + V2 + T2 para uma massa fixa" }
-      - { id: c, text: "P1V1/T1 = P2V2/T2 para uma massa fixa de gás" }
-      - { id: d, text: "permite combinar variações de pressão, volume e temperatura de uma mesma massa de gás" }
-    answer: c
-    explanation: "Equação geral dos gases: P1V1/T1 = P2V2/T2 para uma massa fixa de gás."
+      - { id: a, text: "Porque a escala é proporcional à energia cinética e parte do zero absoluto" }
+      - { id: b, text: "Porque as massas molares são dadas em kelvin" }
+      - { id: c, text: "Porque graus Celsius não podem ser convertidos" }
+      - { id: d, text: "Porque o kelvin mede a pressão do gás" }
+    answer: a
+    explanation: "As relações de proporcionalidade exigem uma escala que comece no zero absoluto; em Celsius, a proporção não vale diretamente."
 
-  - id: qui-gases-dispersoes-equacao-geral-g02
+  - id: qui-gases-dispersoes-equacao-geral-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [qui-gases-dispersoes-equacao-geral]
+    statement: "Em relação a Equação combinada dos gases, qual afirmação está correta?"
+    options:
+      - { id: a, text: "P1 + V1 + T1 = P2 + V2 + T2 para uma massa fixa" }
+      - { id: b, text: "a temperatura deve ser usada em kelvin nas leis dos gases" }
+      - { id: c, text: "permite combinar variações de pressão, volume e temperatura de uma mesma massa de gás" }
+      - { id: d, text: "P1V1/T1 = P2V2/T2 para uma massa fixa de gás" }
+    answer: d
+    explanation: "Equação combinada dos gases: P1V1/T1 = P2V2/T2 para uma massa fixa de gás."
+
+  - id: qui-gases-dispersoes-equacao-geral-g04
     type: true_false
     difficulty: easy
     skills: [qui-gases-dispersoes-equacao-geral]
-    statement: "Equação geral dos gases: P1V1/T1 = P2V2/T2 para uma massa fixa de gás."
+    statement: "Equação combinada dos gases: P1V1/T1 = P2V2/T2 para uma massa fixa de gás."
     answer: true
-    explanation: "Correto. Equação geral dos gases: P1V1/T1 = P2V2/T2 para uma massa fixa de gás."
+    explanation: "Correto. Equação combinada dos gases: P1V1/T1 = P2V2/T2 para uma massa fixa de gás."
 
-  - id: qui-gases-dispersoes-equacao-geral-g03
+  - id: qui-gases-dispersoes-equacao-geral-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-equacao-geral]
     statement: "Qual conceito corresponde à descrição: P1V1/T1 = P2V2/T2 para uma massa fixa de gás?"
     options:
-      - { id: a, text: "Uso da equação geral" }
-      - { id: b, text: "Gás" }
-      - { id: c, text: "Temperatura em kelvin" }
-      - { id: d, text: "Equação geral dos gases" }
-    answer: d
-    explanation: "A descrição corresponde a Equação geral dos gases: P1V1/T1 = P2V2/T2 para uma massa fixa de gás."
+      - { id: a, text: "Gás" }
+      - { id: b, text: "Uso da equação geral" }
+      - { id: c, text: "Equação combinada dos gases" }
+      - { id: d, text: "Temperatura em kelvin" }
+    answer: c
+    explanation: "A descrição corresponde a Equação combinada dos gases: P1V1/T1 = P2V2/T2 para uma massa fixa de gás."
 
-  - id: qui-gases-dispersoes-equacao-geral-g04
+  - id: qui-gases-dispersoes-equacao-geral-g06
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-equacao-geral]
-    statement: "Equação geral dos gases: P1 + V1 + T1 = P2 + V2 + T2 para uma massa fixa."
+    statement: "Equação combinada dos gases: P1 + V1 + T1 = P2 + V2 + T2 para uma massa fixa."
     answer: false
-    explanation: "Incorreto. Equação geral dos gases: P1V1/T1 = P2V2/T2 para uma massa fixa de gás. A formulação \"P1 + V1 + T1 = P2 + V2 + T2 para uma massa fixa\" é um erro comum."
+    explanation: "Incorreto. Equação combinada dos gases: P1V1/T1 = P2V2/T2 para uma massa fixa de gás. A formulação \"P1 + V1 + T1 = P2 + V2 + T2 para uma massa fixa\" é um erro comum."
 
-  - id: qui-gases-dispersoes-equacao-geral-g05
+  - id: qui-gases-dispersoes-equacao-geral-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-equacao-geral]
     statement: "Em relação a Uso da equação geral, qual afirmação está correta?"
     options:
-      - { id: a, text: "P1V1/T1 = P2V2/T2 para uma massa fixa de gás" }
+      - { id: a, text: "a temperatura deve ser usada em kelvin nas leis dos gases" }
       - { id: b, text: "só vale quando as três grandezas variam juntas ao mesmo tempo" }
       - { id: c, text: "permite combinar variações de pressão, volume e temperatura de uma mesma massa de gás" }
-      - { id: d, text: "a temperatura deve ser usada em kelvin nas leis dos gases" }
+      - { id: d, text: "P1V1/T1 = P2V2/T2 para uma massa fixa de gás" }
     answer: c
     explanation: "Uso da equação geral: permite combinar variações de pressão, volume e temperatura de uma mesma massa de gás."
 
-  - id: qui-gases-dispersoes-equacao-geral-g06
+  - id: qui-gases-dispersoes-equacao-geral-g08
     type: true_false
     difficulty: easy
     skills: [qui-gases-dispersoes-equacao-geral]
@@ -381,47 +401,26 @@ questions:
     answer: true
     explanation: "Correto. Uso da equação geral: permite combinar variações de pressão, volume e temperatura de uma mesma massa de gás."
 
-  - id: qui-gases-dispersoes-equacao-geral-g07
+  - id: qui-gases-dispersoes-equacao-geral-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-equacao-geral]
     statement: "Qual conceito corresponde à descrição: permite combinar variações de pressão, volume e temperatura de uma mesma massa de gás?"
     options:
       - { id: a, text: "Temperatura em kelvin" }
-      - { id: b, text: "Equação geral dos gases" }
+      - { id: b, text: "Equação combinada dos gases" }
       - { id: c, text: "Uso da equação geral" }
       - { id: d, text: "Gás" }
     answer: c
     explanation: "A descrição corresponde a Uso da equação geral: permite combinar variações de pressão, volume e temperatura de uma mesma massa de gás."
 
-  - id: qui-gases-dispersoes-equacao-geral-g08
+  - id: qui-gases-dispersoes-equacao-geral-g10
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-equacao-geral]
     statement: "Uso da equação geral: só vale quando as três grandezas variam juntas ao mesmo tempo."
     answer: false
     explanation: "Incorreto. Uso da equação geral: permite combinar variações de pressão, volume e temperatura de uma mesma massa de gás. A formulação \"só vale quando as três grandezas variam juntas ao mesmo tempo\" é um erro comum."
-
-  - id: qui-gases-dispersoes-equacao-geral-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-equacao-geral]
-    statement: "Em relação a Temperatura em kelvin, qual afirmação está correta?"
-    options:
-      - { id: a, text: "P1V1/T1 = P2V2/T2 para uma massa fixa de gás" }
-      - { id: b, text: "pode-se usar graus Celsius diretamente nas leis dos gases" }
-      - { id: c, text: "a temperatura deve ser usada em kelvin nas leis dos gases" }
-      - { id: d, text: "permite combinar variações de pressão, volume e temperatura de uma mesma massa de gás" }
-    answer: c
-    explanation: "Temperatura em kelvin: a temperatura deve ser usada em kelvin nas leis dos gases."
-
-  - id: qui-gases-dispersoes-equacao-geral-g10
-    type: true_false
-    difficulty: easy
-    skills: [qui-gases-dispersoes-equacao-geral]
-    statement: "Temperatura em kelvin: a temperatura deve ser usada em kelvin nas leis dos gases."
-    answer: true
-    explanation: "Correto. Temperatura em kelvin: a temperatura deve ser usada em kelvin nas leis dos gases."
 
   - id: qui-gases-dispersoes-gases-ideais-g01
     type: numeric
@@ -437,16 +436,29 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-gases-ideais]
-    statement: "Em relação a Lei dos gases ideais, qual afirmação está correta?"
+    statement: "Nas CNTP (0 °C e 1 atm), qual é o volume ocupado por 3 mol de gás ideal?"
     options:
-      - { id: a, text: "PV = nRT relaciona apenas pressão e volume, sem temperatura" }
-      - { id: b, text: "PV = nRT relaciona pressão, volume, quantidade de matéria e temperatura" }
-      - { id: c, text: "vale 0,082 atm·L/(mol·K) quando se usam essas unidades" }
-      - { id: d, text: "modelo com partículas puntuais sem interação, exceto colisões elásticas" }
+      - { id: a, text: "89,6 L" }
+      - { id: b, text: "67,2 L" }
+      - { id: c, text: "112 L" }
+      - { id: d, text: "11,2 L" }
     answer: b
-    explanation: "Lei dos gases ideais: PV = nRT relaciona pressão, volume, quantidade de matéria e temperatura."
+    explanation: "V = n × 22,4 = 3 × 22,4 = 67,2 L."
 
   - id: qui-gases-dispersoes-gases-ideais-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [qui-gases-dispersoes-gases-ideais]
+    statement: "Em relação a Lei dos gases ideais, qual afirmação está correta?"
+    options:
+      - { id: a, text: "modelo com partículas puntuais sem interação, exceto colisões elásticas" }
+      - { id: b, text: "vale 0,082 atm·L/(mol·K) quando se usam essas unidades" }
+      - { id: c, text: "PV = nRT relaciona pressão, volume, quantidade de matéria e temperatura" }
+      - { id: d, text: "PV = nRT relaciona apenas pressão e volume, sem temperatura" }
+    answer: c
+    explanation: "Lei dos gases ideais: PV = nRT relaciona pressão, volume, quantidade de matéria e temperatura."
+
+  - id: qui-gases-dispersoes-gases-ideais-g04
     type: true_false
     difficulty: easy
     skills: [qui-gases-dispersoes-gases-ideais]
@@ -454,20 +466,20 @@ questions:
     answer: true
     explanation: "Correto. Lei dos gases ideais: PV = nRT relaciona pressão, volume, quantidade de matéria e temperatura."
 
-  - id: qui-gases-dispersoes-gases-ideais-g04
+  - id: qui-gases-dispersoes-gases-ideais-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-gases-ideais]
     statement: "Qual conceito corresponde à descrição: PV = nRT relaciona pressão, volume, quantidade de matéria e temperatura?"
     options:
-      - { id: a, text: "Gás ideal" }
-      - { id: b, text: "Constante R" }
-      - { id: c, text: "Lei dos gases ideais" }
-      - { id: d, text: "Volume molar nas CNTP" }
-    answer: c
+      - { id: a, text: "Volume molar nas CNTP" }
+      - { id: b, text: "Lei dos gases ideais" }
+      - { id: c, text: "Constante R" }
+      - { id: d, text: "Gás ideal" }
+    answer: b
     explanation: "A descrição corresponde a Lei dos gases ideais: PV = nRT relaciona pressão, volume, quantidade de matéria e temperatura."
 
-  - id: qui-gases-dispersoes-gases-ideais-g05
+  - id: qui-gases-dispersoes-gases-ideais-g06
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-gases-ideais]
@@ -475,20 +487,20 @@ questions:
     answer: false
     explanation: "Incorreto. Lei dos gases ideais: PV = nRT relaciona pressão, volume, quantidade de matéria e temperatura. A formulação \"PV = nRT relaciona apenas pressão e volume, sem temperatura\" é um erro comum."
 
-  - id: qui-gases-dispersoes-gases-ideais-g06
+  - id: qui-gases-dispersoes-gases-ideais-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-gases-ideais]
     statement: "Em relação a Constante R, qual afirmação está correta?"
     options:
-      - { id: a, text: "é uma constante adimensional igual a 1 em qualquer unidade" }
+      - { id: a, text: "vale 0,082 atm·L/(mol·K) quando se usam essas unidades" }
       - { id: b, text: "modelo com partículas puntuais sem interação, exceto colisões elásticas" }
-      - { id: c, text: "vale 0,082 atm·L/(mol·K) quando se usam essas unidades" }
+      - { id: c, text: "é uma constante adimensional igual a 1 em qualquer unidade" }
       - { id: d, text: "22,4 L por mol a 0 °C e 1 atm, no modelo de gás ideal" }
-    answer: c
+    answer: a
     explanation: "Constante R: vale 0,082 atm·L/(mol·K) quando se usam essas unidades."
 
-  - id: qui-gases-dispersoes-gases-ideais-g07
+  - id: qui-gases-dispersoes-gases-ideais-g08
     type: true_false
     difficulty: easy
     skills: [qui-gases-dispersoes-gases-ideais]
@@ -496,39 +508,26 @@ questions:
     answer: true
     explanation: "Correto. Constante R: vale 0,082 atm·L/(mol·K) quando se usam essas unidades."
 
-  - id: qui-gases-dispersoes-gases-ideais-g08
+  - id: qui-gases-dispersoes-gases-ideais-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-gases-ideais]
     statement: "Qual conceito corresponde à descrição: vale 0,082 atm·L/(mol·K) quando se usam essas unidades?"
     options:
-      - { id: a, text: "Lei dos gases ideais" }
-      - { id: b, text: "Gás ideal" }
-      - { id: c, text: "Volume molar nas CNTP" }
-      - { id: d, text: "Constante R" }
-    answer: d
+      - { id: a, text: "Volume molar nas CNTP" }
+      - { id: b, text: "Constante R" }
+      - { id: c, text: "Lei dos gases ideais" }
+      - { id: d, text: "Gás ideal" }
+    answer: b
     explanation: "A descrição corresponde a Constante R: vale 0,082 atm·L/(mol·K) quando se usam essas unidades."
 
-  - id: qui-gases-dispersoes-gases-ideais-g09
+  - id: qui-gases-dispersoes-gases-ideais-g10
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-gases-ideais]
     statement: "Constante R: é uma constante adimensional igual a 1 em qualquer unidade."
     answer: false
     explanation: "Incorreto. Constante R: vale 0,082 atm·L/(mol·K) quando se usam essas unidades. A formulação \"é uma constante adimensional igual a 1 em qualquer unidade\" é um erro comum."
-
-  - id: qui-gases-dispersoes-gases-ideais-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-gases-ideais]
-    statement: "Em relação a Gás ideal, qual afirmação está correta?"
-    options:
-      - { id: a, text: "22,4 L por mol a 0 °C e 1 atm, no modelo de gás ideal" }
-      - { id: b, text: "modelo em que as partículas se atraem com força constante" }
-      - { id: c, text: "PV = nRT relaciona pressão, volume, quantidade de matéria e temperatura" }
-      - { id: d, text: "modelo com partículas puntuais sem interação, exceto colisões elásticas" }
-    answer: d
-    explanation: "Gás ideal: modelo com partículas puntuais sem interação, exceto colisões elásticas."
 
   - id: qui-gases-dispersoes-misturas-gasosas-g01
     type: numeric
@@ -544,16 +543,29 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-misturas-gasosas]
+    statement: "Em uma mistura gasosa, a fração em mol de um componente é 0,2 e a pressão total é 10 atm. Qual é a pressão parcial desse componente?"
+    options:
+      - { id: a, text: "8 atm" }
+      - { id: b, text: "10 atm" }
+      - { id: c, text: "2 atm" }
+      - { id: d, text: "0,2 atm" }
+    answer: c
+    explanation: "P(parcial) = fração em mol × P(total) = 0,2 × 10 = 2 atm."
+
+  - id: qui-gases-dispersoes-misturas-gasosas-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [qui-gases-dispersoes-misturas-gasosas]
     statement: "Em relação a Lei de Dalton das pressões parciais, qual afirmação está correta?"
     options:
       - { id: a, text: "razão entre mols do componente e mols totais, igual à fração da pressão" }
-      - { id: b, text: "a pressão total é o produto das pressões parciais" }
-      - { id: c, text: "a pressão total é a soma das pressões parciais dos gases da mistura" }
-      - { id: d, text: "pressão que o gás exerceria se ocupasse sozinho o mesmo volume" }
-    answer: c
+      - { id: b, text: "pressão que o gás exerceria se ocupasse sozinho o mesmo volume" }
+      - { id: c, text: "a pressão total é o produto das pressões parciais" }
+      - { id: d, text: "a pressão total é a soma das pressões parciais dos gases da mistura" }
+    answer: d
     explanation: "Lei de Dalton das pressões parciais: a pressão total é a soma das pressões parciais dos gases da mistura."
 
-  - id: qui-gases-dispersoes-misturas-gasosas-g03
+  - id: qui-gases-dispersoes-misturas-gasosas-g04
     type: true_false
     difficulty: easy
     skills: [qui-gases-dispersoes-misturas-gasosas]
@@ -561,20 +573,20 @@ questions:
     answer: true
     explanation: "Correto. Lei de Dalton das pressões parciais: a pressão total é a soma das pressões parciais dos gases da mistura."
 
-  - id: qui-gases-dispersoes-misturas-gasosas-g04
+  - id: qui-gases-dispersoes-misturas-gasosas-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-misturas-gasosas]
     statement: "Qual conceito corresponde à descrição: a pressão total é a soma das pressões parciais dos gases da mistura?"
     options:
-      - { id: a, text: "Fração em mol" }
-      - { id: b, text: "Lei de Dalton das pressões parciais" }
-      - { id: c, text: "Pressão parcial" }
-      - { id: d, text: "Gás" }
-    answer: b
+      - { id: a, text: "Lei de Dalton das pressões parciais" }
+      - { id: b, text: "Gás" }
+      - { id: c, text: "Fração em mol" }
+      - { id: d, text: "Pressão parcial" }
+    answer: a
     explanation: "A descrição corresponde a Lei de Dalton das pressões parciais: a pressão total é a soma das pressões parciais dos gases da mistura."
 
-  - id: qui-gases-dispersoes-misturas-gasosas-g05
+  - id: qui-gases-dispersoes-misturas-gasosas-g06
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-misturas-gasosas]
@@ -582,20 +594,20 @@ questions:
     answer: false
     explanation: "Incorreto. Lei de Dalton das pressões parciais: a pressão total é a soma das pressões parciais dos gases da mistura. A formulação \"a pressão total é o produto das pressões parciais\" é um erro comum."
 
-  - id: qui-gases-dispersoes-misturas-gasosas-g06
+  - id: qui-gases-dispersoes-misturas-gasosas-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-misturas-gasosas]
     statement: "Em relação a Pressão parcial, qual afirmação está correta?"
     options:
-      - { id: a, text: "pressão que o gás exerceria se ocupasse sozinho o mesmo volume" }
-      - { id: b, text: "pressão do gás mais leve da mistura" }
-      - { id: c, text: "a pressão total é a soma das pressões parciais dos gases da mistura" }
-      - { id: d, text: "razão entre mols do componente e mols totais, igual à fração da pressão" }
-    answer: a
+      - { id: a, text: "a pressão total é a soma das pressões parciais dos gases da mistura" }
+      - { id: b, text: "razão entre mols do componente e mols totais, igual à fração da pressão" }
+      - { id: c, text: "pressão que o gás exerceria se ocupasse sozinho o mesmo volume" }
+      - { id: d, text: "pressão do gás mais leve da mistura" }
+    answer: c
     explanation: "Pressão parcial: pressão que o gás exerceria se ocupasse sozinho o mesmo volume."
 
-  - id: qui-gases-dispersoes-misturas-gasosas-g07
+  - id: qui-gases-dispersoes-misturas-gasosas-g08
     type: true_false
     difficulty: easy
     skills: [qui-gases-dispersoes-misturas-gasosas]
@@ -603,39 +615,26 @@ questions:
     answer: true
     explanation: "Correto. Pressão parcial: pressão que o gás exerceria se ocupasse sozinho o mesmo volume."
 
-  - id: qui-gases-dispersoes-misturas-gasosas-g08
+  - id: qui-gases-dispersoes-misturas-gasosas-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-misturas-gasosas]
     statement: "Qual conceito corresponde à descrição: pressão que o gás exerceria se ocupasse sozinho o mesmo volume?"
     options:
       - { id: a, text: "Pressão parcial" }
-      - { id: b, text: "Fração em mol" }
+      - { id: b, text: "Gás" }
       - { id: c, text: "Lei de Dalton das pressões parciais" }
-      - { id: d, text: "Gás" }
+      - { id: d, text: "Fração em mol" }
     answer: a
     explanation: "A descrição corresponde a Pressão parcial: pressão que o gás exerceria se ocupasse sozinho o mesmo volume."
 
-  - id: qui-gases-dispersoes-misturas-gasosas-g09
+  - id: qui-gases-dispersoes-misturas-gasosas-g10
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-misturas-gasosas]
     statement: "Pressão parcial: pressão do gás mais leve da mistura."
     answer: false
     explanation: "Incorreto. Pressão parcial: pressão que o gás exerceria se ocupasse sozinho o mesmo volume. A formulação \"pressão do gás mais leve da mistura\" é um erro comum."
-
-  - id: qui-gases-dispersoes-misturas-gasosas-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-misturas-gasosas]
-    statement: "Em relação a Fração em mol, qual afirmação está correta?"
-    options:
-      - { id: a, text: "pressão que o gás exerceria se ocupasse sozinho o mesmo volume" }
-      - { id: b, text: "percentagem em massa que ignora o número de mols" }
-      - { id: c, text: "razão entre mols do componente e mols totais, igual à fração da pressão" }
-      - { id: d, text: "a pressão total é a soma das pressões parciais dos gases da mistura" }
-    answer: c
-    explanation: "Fração em mol: razão entre mols do componente e mols totais, igual à fração da pressão."
 
   - id: qui-gases-dispersoes-densidade-gases-g01
     type: numeric
@@ -649,18 +648,31 @@ questions:
 
   - id: qui-gases-dispersoes-densidade-gases-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [qui-gases-dispersoes-densidade-gases]
+    statement: "Ao aquecer um gás com pressão constante em um recipiente de volume variável, o que acontece com sua densidade?"
+    options:
+      - { id: a, text: "Diminui, pois o volume aumenta" }
+      - { id: b, text: "Dobra a cada 10 °C" }
+      - { id: c, text: "Permanece igual" }
+      - { id: d, text: "Aumenta, pois a temperatura aumenta" }
+    answer: a
+    explanation: "d = m/V; a massa não muda, mas o aquecimento expande o gás, aumentando V e reduzindo d."
+
+  - id: qui-gases-dispersoes-densidade-gases-g03
+    type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-densidade-gases]
     statement: "Em relação a Densidade de um gás, qual afirmação está correta?"
     options:
-      - { id: a, text: "massa por volume, que depende de pressão e temperatura" }
-      - { id: b, text: "relaciona densidade, pressão, massa molar e temperatura" }
-      - { id: c, text: "aumenta com a pressão e diminui com o aumento da temperatura" }
+      - { id: a, text: "aumenta com a pressão e diminui com o aumento da temperatura" }
+      - { id: b, text: "massa por volume, que depende de pressão e temperatura" }
+      - { id: c, text: "relaciona densidade, pressão, massa molar e temperatura" }
       - { id: d, text: "massa por mol, independente de pressão e temperatura" }
-    answer: a
+    answer: b
     explanation: "Densidade de um gás: massa por volume, que depende de pressão e temperatura."
 
-  - id: qui-gases-dispersoes-densidade-gases-g03
+  - id: qui-gases-dispersoes-densidade-gases-g04
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-densidade-gases]
@@ -668,20 +680,20 @@ questions:
     answer: true
     explanation: "Correto. Densidade de um gás: massa por volume, que depende de pressão e temperatura."
 
-  - id: qui-gases-dispersoes-densidade-gases-g04
+  - id: qui-gases-dispersoes-densidade-gases-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-densidade-gases]
     statement: "Qual conceito corresponde à descrição: massa por volume, que depende de pressão e temperatura?"
     options:
-      - { id: a, text: "Fórmula d = PM/RT" }
-      - { id: b, text: "Densidade de um gás" }
-      - { id: c, text: "Gás" }
-      - { id: d, text: "Densidade e temperatura" }
-    answer: b
+      - { id: a, text: "Densidade de um gás" }
+      - { id: b, text: "Densidade e temperatura" }
+      - { id: c, text: "Fórmula d = PM/RT" }
+      - { id: d, text: "Gás" }
+    answer: a
     explanation: "A descrição corresponde a Densidade de um gás: massa por volume, que depende de pressão e temperatura."
 
-  - id: qui-gases-dispersoes-densidade-gases-g05
+  - id: qui-gases-dispersoes-densidade-gases-g06
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-densidade-gases]
@@ -689,7 +701,7 @@ questions:
     answer: false
     explanation: "Incorreto. Densidade de um gás: massa por volume, que depende de pressão e temperatura. A formulação \"massa por mol, independente de pressão e temperatura\" é um erro comum."
 
-  - id: qui-gases-dispersoes-densidade-gases-g06
+  - id: qui-gases-dispersoes-densidade-gases-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-densidade-gases]
@@ -702,7 +714,7 @@ questions:
     answer: c
     explanation: "Densidade e temperatura: aumenta com a pressão e diminui com o aumento da temperatura."
 
-  - id: qui-gases-dispersoes-densidade-gases-g07
+  - id: qui-gases-dispersoes-densidade-gases-g08
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-densidade-gases]
@@ -710,39 +722,26 @@ questions:
     answer: true
     explanation: "Correto. Densidade e temperatura: aumenta com a pressão e diminui com o aumento da temperatura."
 
-  - id: qui-gases-dispersoes-densidade-gases-g08
+  - id: qui-gases-dispersoes-densidade-gases-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-densidade-gases]
     statement: "Qual conceito corresponde à descrição: aumenta com a pressão e diminui com o aumento da temperatura?"
     options:
-      - { id: a, text: "Gás" }
+      - { id: a, text: "Densidade de um gás" }
       - { id: b, text: "Fórmula d = PM/RT" }
-      - { id: c, text: "Densidade e temperatura" }
-      - { id: d, text: "Densidade de um gás" }
-    answer: c
+      - { id: c, text: "Gás" }
+      - { id: d, text: "Densidade e temperatura" }
+    answer: d
     explanation: "A descrição corresponde a Densidade e temperatura: aumenta com a pressão e diminui com o aumento da temperatura."
 
-  - id: qui-gases-dispersoes-densidade-gases-g09
+  - id: qui-gases-dispersoes-densidade-gases-g10
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-densidade-gases]
     statement: "Densidade e temperatura: aumenta com a temperatura, pois o gás se expande."
     answer: false
     explanation: "Incorreto. Densidade e temperatura: aumenta com a pressão e diminui com o aumento da temperatura. A formulação \"aumenta com a temperatura, pois o gás se expande\" é um erro comum."
-
-  - id: qui-gases-dispersoes-densidade-gases-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-densidade-gases]
-    statement: "Em relação a Fórmula d = PM/RT, qual afirmação está correta?"
-    options:
-      - { id: a, text: "aumenta com a pressão e diminui com o aumento da temperatura" }
-      - { id: b, text: "relaciona densidade apenas com a pressão, sem massa molar" }
-      - { id: c, text: "relaciona densidade, pressão, massa molar e temperatura" }
-      - { id: d, text: "massa por volume, que depende de pressão e temperatura" }
-    answer: c
-    explanation: "Fórmula d = PM/RT: relaciona densidade, pressão, massa molar e temperatura."
 
   - id: qui-gases-dispersoes-difusao-efusao-g01
     type: numeric
@@ -755,61 +754,69 @@ questions:
     explanation: "Lei de Graham: v1/v2 = raiz(M2/M1) = raiz(32/2) = raiz(16) = 4."
 
   - id: qui-gases-dispersoes-difusao-efusao-g02
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-difusao-efusao]
-    statement: "Em relação a Difusão, qual afirmação está correta?"
-    options:
-      - { id: a, text: "espalhamento espontâneo de um gás pelo movimento aleatório das partículas" }
-      - { id: b, text: "movimento ordenado do gás em direção ao vácuo somente" }
-      - { id: c, text: "a velocidade de difusão é inversamente proporcional à raiz da massa molar" }
-      - { id: d, text: "passagem de um gás por um orifício pequeno para região de menor pressão" }
-    answer: a
-    explanation: "Difusão: espalhamento espontâneo de um gás pelo movimento aleatório das partículas."
-
-  - id: qui-gases-dispersoes-difusao-efusao-g03
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-difusao-efusao]
-    statement: "Difusão: espalhamento espontâneo de um gás pelo movimento aleatório das partículas."
+    statement: "Pela lei de Graham, o gás de menor massa molar efunde mais rápido."
     answer: true
-    explanation: "Correto. Difusão: espalhamento espontâneo de um gás pelo movimento aleatório das partículas."
+    explanation: "A velocidade é inversamente proporcional à raiz da massa molar; moléculas mais leves se movem mais rápido."
+
+  - id: qui-gases-dispersoes-difusao-efusao-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [qui-gases-dispersoes-difusao-efusao]
+    statement: "Em relação a Difusão gasosa, qual afirmação está correta?"
+    options:
+      - { id: a, text: "passagem de um gás por um orifício pequeno para região de menor pressão" }
+      - { id: b, text: "a velocidade de difusão é inversamente proporcional à raiz da massa molar" }
+      - { id: c, text: "espalhamento espontâneo de um gás pelo movimento aleatório das partículas" }
+      - { id: d, text: "movimento ordenado do gás em direção ao vácuo somente" }
+    answer: c
+    explanation: "Difusão gasosa: espalhamento espontâneo de um gás pelo movimento aleatório das partículas."
 
   - id: qui-gases-dispersoes-difusao-efusao-g04
+    type: true_false
+    difficulty: medium
+    skills: [qui-gases-dispersoes-difusao-efusao]
+    statement: "Difusão gasosa: espalhamento espontâneo de um gás pelo movimento aleatório das partículas."
+    answer: true
+    explanation: "Correto. Difusão gasosa: espalhamento espontâneo de um gás pelo movimento aleatório das partículas."
+
+  - id: qui-gases-dispersoes-difusao-efusao-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-difusao-efusao]
     statement: "Qual conceito corresponde à descrição: espalhamento espontâneo de um gás pelo movimento aleatório das partículas?"
     options:
-      - { id: a, text: "Gás" }
+      - { id: a, text: "Difusão gasosa" }
       - { id: b, text: "Lei de Graham" }
       - { id: c, text: "Efusão" }
-      - { id: d, text: "Difusão" }
-    answer: d
-    explanation: "A descrição corresponde a Difusão: espalhamento espontâneo de um gás pelo movimento aleatório das partículas."
+      - { id: d, text: "Gás" }
+    answer: a
+    explanation: "A descrição corresponde a Difusão gasosa: espalhamento espontâneo de um gás pelo movimento aleatório das partículas."
 
-  - id: qui-gases-dispersoes-difusao-efusao-g05
+  - id: qui-gases-dispersoes-difusao-efusao-g06
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-difusao-efusao]
-    statement: "Difusão: movimento ordenado do gás em direção ao vácuo somente."
+    statement: "Difusão gasosa: movimento ordenado do gás em direção ao vácuo somente."
     answer: false
-    explanation: "Incorreto. Difusão: espalhamento espontâneo de um gás pelo movimento aleatório das partículas. A formulação \"movimento ordenado do gás em direção ao vácuo somente\" é um erro comum."
+    explanation: "Incorreto. Difusão gasosa: espalhamento espontâneo de um gás pelo movimento aleatório das partículas. A formulação \"movimento ordenado do gás em direção ao vácuo somente\" é um erro comum."
 
-  - id: qui-gases-dispersoes-difusao-efusao-g06
+  - id: qui-gases-dispersoes-difusao-efusao-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-difusao-efusao]
     statement: "Em relação a Efusão, qual afirmação está correta?"
     options:
-      - { id: a, text: "espalhamento espontâneo de um gás pelo movimento aleatório das partículas" }
+      - { id: a, text: "a velocidade de difusão é inversamente proporcional à raiz da massa molar" }
       - { id: b, text: "mistura lenta de dois gases em um mesmo recipiente" }
       - { id: c, text: "passagem de um gás por um orifício pequeno para região de menor pressão" }
-      - { id: d, text: "a velocidade de difusão é inversamente proporcional à raiz da massa molar" }
+      - { id: d, text: "espalhamento espontâneo de um gás pelo movimento aleatório das partículas" }
     answer: c
     explanation: "Efusão: passagem de um gás por um orifício pequeno para região de menor pressão."
 
-  - id: qui-gases-dispersoes-difusao-efusao-g07
+  - id: qui-gases-dispersoes-difusao-efusao-g08
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-difusao-efusao]
@@ -817,20 +824,20 @@ questions:
     answer: true
     explanation: "Correto. Efusão: passagem de um gás por um orifício pequeno para região de menor pressão."
 
-  - id: qui-gases-dispersoes-difusao-efusao-g08
+  - id: qui-gases-dispersoes-difusao-efusao-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-difusao-efusao]
     statement: "Qual conceito corresponde à descrição: passagem de um gás por um orifício pequeno para região de menor pressão?"
     options:
-      - { id: a, text: "Gás" }
-      - { id: b, text: "Difusão" }
-      - { id: c, text: "Efusão" }
-      - { id: d, text: "Lei de Graham" }
-    answer: c
+      - { id: a, text: "Lei de Graham" }
+      - { id: b, text: "Efusão" }
+      - { id: c, text: "Difusão gasosa" }
+      - { id: d, text: "Gás" }
+    answer: b
     explanation: "A descrição corresponde a Efusão: passagem de um gás por um orifício pequeno para região de menor pressão."
 
-  - id: qui-gases-dispersoes-difusao-efusao-g09
+  - id: qui-gases-dispersoes-difusao-efusao-g10
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-difusao-efusao]
@@ -838,33 +845,41 @@ questions:
     answer: false
     explanation: "Incorreto. Efusão: passagem de um gás por um orifício pequeno para região de menor pressão. A formulação \"mistura lenta de dois gases em um mesmo recipiente\" é um erro comum."
 
-  - id: qui-gases-dispersoes-difusao-efusao-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-difusao-efusao]
-    statement: "Em relação a Lei de Graham, qual afirmação está correta?"
-    options:
-      - { id: a, text: "passagem de um gás por um orifício pequeno para região de menor pressão" }
-      - { id: b, text: "espalhamento espontâneo de um gás pelo movimento aleatório das partículas" }
-      - { id: c, text: "a velocidade de difusão é inversamente proporcional à raiz da massa molar" }
-      - { id: d, text: "a velocidade de difusão é diretamente proporcional à massa molar" }
-    answer: c
-    explanation: "Lei de Graham: a velocidade de difusão é inversamente proporcional à raiz da massa molar."
-
   - id: qui-gases-dispersoes-gases-reais-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-gases-dispersoes-gases-reais]
+    statement: "Em quais condições um gás real mais se desvia do comportamento ideal?"
+    options:
+      - { id: a, text: "Apenas em temperaturas muito altas" }
+      - { id: b, text: "Baixas pressões e altas temperaturas" }
+      - { id: c, text: "Somente a 1 atm e 0 °C" }
+      - { id: d, text: "Altas pressões e baixas temperaturas" }
+    answer: d
+    explanation: "Aproximando as moléculas (alta pressão) e reduzindo sua energia cinética (baixa temperatura), o volume próprio e as interações pesam mais."
+
+  - id: qui-gases-dispersoes-gases-reais-g02
+    type: true_false
+    difficulty: medium
+    skills: [qui-gases-dispersoes-gases-reais]
+    statement: "Para um gás ideal, o fator de compressibilidade Z vale 1."
+    answer: true
+    explanation: "Z = PV/(nRT) = 1 quando a equação do gás ideal vale exatamente; desvios de 1 indicam comportamento real."
+
+  - id: qui-gases-dispersoes-gases-reais-g03
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-gases-reais]
     statement: "Em relação a Gás real, qual afirmação está correta?"
     options:
-      - { id: a, text: "Z = PV/(nRT), que vale 1 para o gás ideal" }
+      - { id: a, text: "são maiores em altas pressões e baixas temperaturas" }
       - { id: b, text: "se comporta exatamente como o modelo ideal em qualquer condição" }
-      - { id: c, text: "são maiores em altas pressões e baixas temperaturas" }
+      - { id: c, text: "Z = PV/(nRT), que vale 1 para o gás ideal" }
       - { id: d, text: "apresenta volume próprio das moléculas e interações entre elas" }
     answer: d
     explanation: "Gás real: apresenta volume próprio das moléculas e interações entre elas."
 
-  - id: qui-gases-dispersoes-gases-reais-g02
+  - id: qui-gases-dispersoes-gases-reais-g04
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-gases-reais]
@@ -872,7 +887,7 @@ questions:
     answer: true
     explanation: "Correto. Gás real: apresenta volume próprio das moléculas e interações entre elas."
 
-  - id: qui-gases-dispersoes-gases-reais-g03
+  - id: qui-gases-dispersoes-gases-reais-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-gases-reais]
@@ -885,7 +900,7 @@ questions:
     answer: d
     explanation: "A descrição corresponde a Gás real: apresenta volume próprio das moléculas e interações entre elas."
 
-  - id: qui-gases-dispersoes-gases-reais-g04
+  - id: qui-gases-dispersoes-gases-reais-g06
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-gases-reais]
@@ -893,7 +908,7 @@ questions:
     answer: false
     explanation: "Incorreto. Gás real: apresenta volume próprio das moléculas e interações entre elas. A formulação \"se comporta exatamente como o modelo ideal em qualquer condição\" é um erro comum."
 
-  - id: qui-gases-dispersoes-gases-reais-g05
+  - id: qui-gases-dispersoes-gases-reais-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-gases-reais]
@@ -901,12 +916,12 @@ questions:
     options:
       - { id: a, text: "Z = PV/(nRT), que vale 1 para o gás ideal" }
       - { id: b, text: "são maiores em baixas pressões e altas temperaturas" }
-      - { id: c, text: "apresenta volume próprio das moléculas e interações entre elas" }
-      - { id: d, text: "são maiores em altas pressões e baixas temperaturas" }
-    answer: d
+      - { id: c, text: "são maiores em altas pressões e baixas temperaturas" }
+      - { id: d, text: "apresenta volume próprio das moléculas e interações entre elas" }
+    answer: c
     explanation: "Desvios da idealidade: são maiores em altas pressões e baixas temperaturas."
 
-  - id: qui-gases-dispersoes-gases-reais-g06
+  - id: qui-gases-dispersoes-gases-reais-g08
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-gases-reais]
@@ -914,20 +929,20 @@ questions:
     answer: true
     explanation: "Correto. Desvios da idealidade: são maiores em altas pressões e baixas temperaturas."
 
-  - id: qui-gases-dispersoes-gases-reais-g07
+  - id: qui-gases-dispersoes-gases-reais-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-gases-reais]
     statement: "Qual conceito corresponde à descrição: são maiores em altas pressões e baixas temperaturas?"
     options:
-      - { id: a, text: "Fator de compressibilidade (Z)" }
-      - { id: b, text: "Gás real" }
+      - { id: a, text: "Gás real" }
+      - { id: b, text: "Fator de compressibilidade (Z)" }
       - { id: c, text: "Desvios da idealidade" }
       - { id: d, text: "Gás" }
     answer: c
     explanation: "A descrição corresponde a Desvios da idealidade: são maiores em altas pressões e baixas temperaturas."
 
-  - id: qui-gases-dispersoes-gases-reais-g08
+  - id: qui-gases-dispersoes-gases-reais-g10
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-gases-reais]
@@ -935,41 +950,41 @@ questions:
     answer: false
     explanation: "Incorreto. Desvios da idealidade: são maiores em altas pressões e baixas temperaturas. A formulação \"são maiores em baixas pressões e altas temperaturas\" é um erro comum."
 
-  - id: qui-gases-dispersoes-gases-reais-g09
+  - id: qui-gases-dispersoes-classificacao-dispersoes-g01
     type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-gases-reais]
-    statement: "Em relação a Fator de compressibilidade (Z), qual afirmação está correta?"
+    difficulty: medium
+    skills: [qui-gases-dispersoes-classificacao-dispersoes]
+    statement: "O leite é um exemplo de..."
     options:
-      - { id: a, text: "Z é sempre maior que 2 para qualquer gás" }
-      - { id: b, text: "apresenta volume próprio das moléculas e interações entre elas" }
-      - { id: c, text: "Z = PV/(nRT), que vale 1 para o gás ideal" }
-      - { id: d, text: "são maiores em altas pressões e baixas temperaturas" }
-    answer: c
-    explanation: "Fator de compressibilidade (Z): Z = PV/(nRT), que vale 1 para o gás ideal."
+      - { id: a, text: "Suspensão grosseira" }
+      - { id: b, text: "Solução verdadeira" }
+      - { id: c, text: "Composto puro" }
+      - { id: d, text: "Coloide" }
+    answer: d
+    explanation: "As partículas de gordura e proteína do leite estão na faixa coloidal (1 a 1000 nm), sem sedimentar rapidamente."
 
-  - id: qui-gases-dispersoes-gases-reais-g10
+  - id: qui-gases-dispersoes-classificacao-dispersoes-g02
     type: true_false
     difficulty: medium
-    skills: [qui-gases-dispersoes-gases-reais]
-    statement: "Fator de compressibilidade (Z): Z = PV/(nRT), que vale 1 para o gás ideal."
+    skills: [qui-gases-dispersoes-classificacao-dispersoes]
+    statement: "Em uma suspensão, as partículas são grandes o suficiente para sedimentar com o tempo."
     answer: true
-    explanation: "Correto. Fator de compressibilidade (Z): Z = PV/(nRT), que vale 1 para o gás ideal."
+    explanation: "É o caso da areia na água: as partículas são visíveis e se separam por decantação ou filtração."
 
-  - id: qui-gases-dispersoes-classificacao-dispersoes-g01
+  - id: qui-gases-dispersoes-classificacao-dispersoes-g03
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-classificacao-dispersoes]
     statement: "Em relação a Solução, qual afirmação está correta?"
     options:
-      - { id: a, text: "mistura com partículas de 1 nm a 1000 nm, que não sedimentam, como o leite" }
+      - { id: a, text: "mistura homogênea com partículas menores que 1 nm, como água com sal" }
       - { id: b, text: "mistura heterogênea com partículas visíveis a olho nu" }
       - { id: c, text: "mistura heterogênea com partículas grandes que sedimentam, como areia na água" }
-      - { id: d, text: "mistura homogênea com partículas menores que 1 nm, como água com sal" }
-    answer: d
+      - { id: d, text: "mistura com partículas de 1 nm a 1000 nm, que não sedimentam, como o leite" }
+    answer: a
     explanation: "Solução: mistura homogênea com partículas menores que 1 nm, como água com sal."
 
-  - id: qui-gases-dispersoes-classificacao-dispersoes-g02
+  - id: qui-gases-dispersoes-classificacao-dispersoes-g04
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-classificacao-dispersoes]
@@ -977,20 +992,20 @@ questions:
     answer: true
     explanation: "Correto. Solução: mistura homogênea com partículas menores que 1 nm, como água com sal."
 
-  - id: qui-gases-dispersoes-classificacao-dispersoes-g03
+  - id: qui-gases-dispersoes-classificacao-dispersoes-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-classificacao-dispersoes]
     statement: "Qual conceito corresponde à descrição: mistura homogênea com partículas menores que 1 nm, como água com sal?"
     options:
-      - { id: a, text: "Solução" }
+      - { id: a, text: "Suspensão" }
       - { id: b, text: "Coloide" }
-      - { id: c, text: "Fase dispersa e dispersante" }
-      - { id: d, text: "Suspensão" }
-    answer: a
+      - { id: c, text: "Solução" }
+      - { id: d, text: "Fase dispersa e dispersante" }
+    answer: c
     explanation: "A descrição corresponde a Solução: mistura homogênea com partículas menores que 1 nm, como água com sal."
 
-  - id: qui-gases-dispersoes-classificacao-dispersoes-g04
+  - id: qui-gases-dispersoes-classificacao-dispersoes-g06
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-classificacao-dispersoes]
@@ -998,20 +1013,20 @@ questions:
     answer: false
     explanation: "Incorreto. Solução: mistura homogênea com partículas menores que 1 nm, como água com sal. A formulação \"mistura heterogênea com partículas visíveis a olho nu\" é um erro comum."
 
-  - id: qui-gases-dispersoes-classificacao-dispersoes-g05
+  - id: qui-gases-dispersoes-classificacao-dispersoes-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-classificacao-dispersoes]
     statement: "Em relação a Coloide, qual afirmação está correta?"
     options:
-      - { id: a, text: "mistura heterogênea com partículas grandes que sedimentam, como areia na água" }
+      - { id: a, text: "mistura com partículas de 1 nm a 1000 nm, que não sedimentam, como o leite" }
       - { id: b, text: "mistura homogênea com íons dissolvidos" }
-      - { id: c, text: "mistura com partículas de 1 nm a 1000 nm, que não sedimentam, como o leite" }
-      - { id: d, text: "a fase dispersa é a partícula e o dispersante é o meio" }
-    answer: c
+      - { id: c, text: "a fase dispersa é a partícula e o dispersante é o meio" }
+      - { id: d, text: "mistura heterogênea com partículas grandes que sedimentam, como areia na água" }
+    answer: a
     explanation: "Coloide: mistura com partículas de 1 nm a 1000 nm, que não sedimentam, como o leite."
 
-  - id: qui-gases-dispersoes-classificacao-dispersoes-g06
+  - id: qui-gases-dispersoes-classificacao-dispersoes-g08
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-classificacao-dispersoes]
@@ -1019,20 +1034,20 @@ questions:
     answer: true
     explanation: "Correto. Coloide: mistura com partículas de 1 nm a 1000 nm, que não sedimentam, como o leite."
 
-  - id: qui-gases-dispersoes-classificacao-dispersoes-g07
+  - id: qui-gases-dispersoes-classificacao-dispersoes-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-classificacao-dispersoes]
     statement: "Qual conceito corresponde à descrição: mistura com partículas de 1 nm a 1000 nm, que não sedimentam, como o leite?"
     options:
-      - { id: a, text: "Coloide" }
-      - { id: b, text: "Solução" }
-      - { id: c, text: "Fase dispersa e dispersante" }
-      - { id: d, text: "Suspensão" }
-    answer: a
+      - { id: a, text: "Solução" }
+      - { id: b, text: "Fase dispersa e dispersante" }
+      - { id: c, text: "Suspensão" }
+      - { id: d, text: "Coloide" }
+    answer: d
     explanation: "A descrição corresponde a Coloide: mistura com partículas de 1 nm a 1000 nm, que não sedimentam, como o leite."
 
-  - id: qui-gases-dispersoes-classificacao-dispersoes-g08
+  - id: qui-gases-dispersoes-classificacao-dispersoes-g10
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-classificacao-dispersoes]
@@ -1040,41 +1055,41 @@ questions:
     answer: false
     explanation: "Incorreto. Coloide: mistura com partículas de 1 nm a 1000 nm, que não sedimentam, como o leite. A formulação \"mistura homogênea com íons dissolvidos\" é um erro comum."
 
-  - id: qui-gases-dispersoes-classificacao-dispersoes-g09
+  - id: qui-gases-dispersoes-coloides-propriedades-g01
     type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-classificacao-dispersoes]
-    statement: "Em relação a Suspensão, qual afirmação está correta?"
+    difficulty: medium
+    skills: [qui-gases-dispersoes-coloides-propriedades]
+    statement: "O feixe de luz visível ao atravessar um copo de leite é explicado pelo..."
     options:
-      - { id: a, text: "mistura homogênea de aspecto transparente" }
-      - { id: b, text: "mistura homogênea com partículas menores que 1 nm, como água com sal" }
-      - { id: c, text: "a fase dispersa é a partícula e o dispersante é o meio" }
-      - { id: d, text: "mistura heterogênea com partículas grandes que sedimentam, como areia na água" }
-    answer: d
-    explanation: "Suspensão: mistura heterogênea com partículas grandes que sedimentam, como areia na água."
+      - { id: a, text: "Movimento browniano" }
+      - { id: b, text: "Efeito Tyndall" }
+      - { id: c, text: "Diálise" }
+      - { id: d, text: "Coagulação" }
+    answer: b
+    explanation: "As partículas coloidais espalham a luz, tornando o feixe visível; o movimento browniano é o deslocamento aleatório, não o espalhamento."
 
-  - id: qui-gases-dispersoes-classificacao-dispersoes-g10
+  - id: qui-gases-dispersoes-coloides-propriedades-g02
     type: true_false
     difficulty: medium
-    skills: [qui-gases-dispersoes-classificacao-dispersoes]
-    statement: "Suspensão: mistura heterogênea com partículas grandes que sedimentam, como areia na água."
+    skills: [qui-gases-dispersoes-coloides-propriedades]
+    statement: "A diálise separa íons de coloides usando uma membrana semipermeável."
     answer: true
-    explanation: "Correto. Suspensão: mistura heterogênea com partículas grandes que sedimentam, como areia na água."
+    explanation: "Íons e moléculas pequenas atravessam a membrana, enquanto as partículas coloidais maiores ficam retidas."
 
-  - id: qui-gases-dispersoes-coloides-propriedades-g01
+  - id: qui-gases-dispersoes-coloides-propriedades-g03
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-coloides-propriedades]
     statement: "Em relação a Efeito Tyndall, qual afirmação está correta?"
     options:
-      - { id: a, text: "absorção total da luz, sem espalhamento" }
+      - { id: a, text: "movimento aleatório das partículas coloidais por colisões com o meio" }
       - { id: b, text: "dispersão da luz pelas partículas coloidais, tornando o feixe visível" }
-      - { id: c, text: "movimento aleatório das partículas coloidais por colisões com o meio" }
+      - { id: c, text: "absorção total da luz, sem espalhamento" }
       - { id: d, text: "separação de íons de coloides por membrana semipermeável" }
     answer: b
     explanation: "Efeito Tyndall: dispersão da luz pelas partículas coloidais, tornando o feixe visível."
 
-  - id: qui-gases-dispersoes-coloides-propriedades-g02
+  - id: qui-gases-dispersoes-coloides-propriedades-g04
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-coloides-propriedades]
@@ -1082,20 +1097,20 @@ questions:
     answer: true
     explanation: "Correto. Efeito Tyndall: dispersão da luz pelas partículas coloidais, tornando o feixe visível."
 
-  - id: qui-gases-dispersoes-coloides-propriedades-g03
+  - id: qui-gases-dispersoes-coloides-propriedades-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-coloides-propriedades]
     statement: "Qual conceito corresponde à descrição: dispersão da luz pelas partículas coloidais, tornando o feixe visível?"
     options:
-      - { id: a, text: "Diálise" }
-      - { id: b, text: "Efeito Tyndall" }
+      - { id: a, text: "Coagulação" }
+      - { id: b, text: "Diálise" }
       - { id: c, text: "Movimento browniano" }
-      - { id: d, text: "Coagulação" }
-    answer: b
+      - { id: d, text: "Efeito Tyndall" }
+    answer: d
     explanation: "A descrição corresponde a Efeito Tyndall: dispersão da luz pelas partículas coloidais, tornando o feixe visível."
 
-  - id: qui-gases-dispersoes-coloides-propriedades-g04
+  - id: qui-gases-dispersoes-coloides-propriedades-g06
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-coloides-propriedades]
@@ -1103,20 +1118,20 @@ questions:
     answer: false
     explanation: "Incorreto. Efeito Tyndall: dispersão da luz pelas partículas coloidais, tornando o feixe visível. A formulação \"absorção total da luz, sem espalhamento\" é um erro comum."
 
-  - id: qui-gases-dispersoes-coloides-propriedades-g05
+  - id: qui-gases-dispersoes-coloides-propriedades-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-coloides-propriedades]
     statement: "Em relação a Movimento browniano, qual afirmação está correta?"
     options:
-      - { id: a, text: "aglutinação das partículas coloidais por calor ou eletrólitos, separando as fases" }
-      - { id: b, text: "separação de íons de coloides por membrana semipermeável" }
-      - { id: c, text: "sedimentação ordenada das partículas por gravidade" }
-      - { id: d, text: "movimento aleatório das partículas coloidais por colisões com o meio" }
-    answer: d
+      - { id: a, text: "separação de íons de coloides por membrana semipermeável" }
+      - { id: b, text: "sedimentação ordenada das partículas por gravidade" }
+      - { id: c, text: "movimento aleatório das partículas coloidais por colisões com o meio" }
+      - { id: d, text: "aglutinação das partículas coloidais por calor ou eletrólitos, separando as fases" }
+    answer: c
     explanation: "Movimento browniano: movimento aleatório das partículas coloidais por colisões com o meio."
 
-  - id: qui-gases-dispersoes-coloides-propriedades-g06
+  - id: qui-gases-dispersoes-coloides-propriedades-g08
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-coloides-propriedades]
@@ -1124,20 +1139,20 @@ questions:
     answer: true
     explanation: "Correto. Movimento browniano: movimento aleatório das partículas coloidais por colisões com o meio."
 
-  - id: qui-gases-dispersoes-coloides-propriedades-g07
+  - id: qui-gases-dispersoes-coloides-propriedades-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-coloides-propriedades]
     statement: "Qual conceito corresponde à descrição: movimento aleatório das partículas coloidais por colisões com o meio?"
     options:
-      - { id: a, text: "Diálise" }
+      - { id: a, text: "Coagulação" }
       - { id: b, text: "Efeito Tyndall" }
       - { id: c, text: "Movimento browniano" }
-      - { id: d, text: "Coagulação" }
+      - { id: d, text: "Diálise" }
     answer: c
     explanation: "A descrição corresponde a Movimento browniano: movimento aleatório das partículas coloidais por colisões com o meio."
 
-  - id: qui-gases-dispersoes-coloides-propriedades-g08
+  - id: qui-gases-dispersoes-coloides-propriedades-g10
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-coloides-propriedades]
@@ -1145,41 +1160,41 @@ questions:
     answer: false
     explanation: "Incorreto. Movimento browniano: movimento aleatório das partículas coloidais por colisões com o meio. A formulação \"sedimentação ordenada das partículas por gravidade\" é um erro comum."
 
-  - id: qui-gases-dispersoes-coloides-propriedades-g09
+  - id: qui-gases-dispersoes-tipos-coloides-g01
     type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-coloides-propriedades]
-    statement: "Em relação a Diálise, qual afirmação está correta?"
+    difficulty: medium
+    skills: [qui-gases-dispersoes-tipos-coloides]
+    statement: "A maionese é um exemplo de..."
     options:
-      - { id: a, text: "dispersão da luz pelas partículas coloidais, tornando o feixe visível" }
-      - { id: b, text: "separação de coloides por evaporação total" }
-      - { id: c, text: "separação de íons de coloides por membrana semipermeável" }
-      - { id: d, text: "aglutinação das partículas coloidais por calor ou eletrólitos, separando as fases" }
-    answer: c
-    explanation: "Diálise: separação de íons de coloides por membrana semipermeável."
+      - { id: a, text: "Espuma" }
+      - { id: b, text: "Emulsão" }
+      - { id: c, text: "Sol coloidal" }
+      - { id: d, text: "Aerossol" }
+    answer: b
+    explanation: "É a dispersão de gotículas de óleo em meio aquoso (líquido em líquido imiscível): emulsão."
 
-  - id: qui-gases-dispersoes-coloides-propriedades-g10
+  - id: qui-gases-dispersoes-tipos-coloides-g02
     type: true_false
     difficulty: medium
-    skills: [qui-gases-dispersoes-coloides-propriedades]
-    statement: "Diálise: separação de íons de coloides por membrana semipermeável."
+    skills: [qui-gases-dispersoes-tipos-coloides]
+    statement: "O isopor é uma espuma, com gás disperso em sólido."
     answer: true
-    explanation: "Correto. Diálise: separação de íons de coloides por membrana semipermeável."
+    explanation: "Bolhas de gás presas em uma matriz polimérica sólida caracterizam uma espuma sólida."
 
-  - id: qui-gases-dispersoes-tipos-coloides-g01
+  - id: qui-gases-dispersoes-tipos-coloides-g03
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-tipos-coloides]
     statement: "Em relação a Aerossol, qual afirmação está correta?"
     options:
-      - { id: a, text: "dispersão de líquido em líquido imiscível, como leite e maionese" }
-      - { id: b, text: "dispersão de líquido ou sólido em gás, como neblina e fumaça" }
-      - { id: c, text: "dispersão de gás em líquido ou sólido, como chantilly e isopor" }
-      - { id: d, text: "dispersão de gás em líquido" }
-    answer: b
+      - { id: a, text: "dispersão de líquido ou sólido em gás, como neblina e fumaça" }
+      - { id: b, text: "dispersão de gás em líquido" }
+      - { id: c, text: "dispersão de líquido em líquido imiscível, como leite e maionese" }
+      - { id: d, text: "dispersão de gás em líquido ou sólido, como chantilly e isopor" }
+    answer: a
     explanation: "Aerossol: dispersão de líquido ou sólido em gás, como neblina e fumaça."
 
-  - id: qui-gases-dispersoes-tipos-coloides-g02
+  - id: qui-gases-dispersoes-tipos-coloides-g04
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-tipos-coloides]
@@ -1187,20 +1202,20 @@ questions:
     answer: true
     explanation: "Correto. Aerossol: dispersão de líquido ou sólido em gás, como neblina e fumaça."
 
-  - id: qui-gases-dispersoes-tipos-coloides-g03
+  - id: qui-gases-dispersoes-tipos-coloides-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-tipos-coloides]
     statement: "Qual conceito corresponde à descrição: dispersão de líquido ou sólido em gás, como neblina e fumaça?"
     options:
-      - { id: a, text: "Aerossol" }
+      - { id: a, text: "Espuma" }
       - { id: b, text: "Emulsão" }
-      - { id: c, text: "Espuma" }
-      - { id: d, text: "Sol coloidal" }
-    answer: a
+      - { id: c, text: "Sol coloidal" }
+      - { id: d, text: "Aerossol" }
+    answer: d
     explanation: "A descrição corresponde a Aerossol: dispersão de líquido ou sólido em gás, como neblina e fumaça."
 
-  - id: qui-gases-dispersoes-tipos-coloides-g04
+  - id: qui-gases-dispersoes-tipos-coloides-g06
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-tipos-coloides]
@@ -1208,20 +1223,20 @@ questions:
     answer: false
     explanation: "Incorreto. Aerossol: dispersão de líquido ou sólido em gás, como neblina e fumaça. A formulação \"dispersão de gás em líquido\" é um erro comum."
 
-  - id: qui-gases-dispersoes-tipos-coloides-g05
+  - id: qui-gases-dispersoes-tipos-coloides-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-tipos-coloides]
     statement: "Em relação a Emulsão, qual afirmação está correta?"
     options:
       - { id: a, text: "dispersão de gás em líquido ou sólido, como chantilly e isopor" }
-      - { id: b, text: "dispersão de gás em sólido" }
+      - { id: b, text: "dispersão de líquido em líquido imiscível, como leite e maionese" }
       - { id: c, text: "dispersão de sólido em líquido, como tinta e gelatina" }
-      - { id: d, text: "dispersão de líquido em líquido imiscível, como leite e maionese" }
-    answer: d
+      - { id: d, text: "dispersão de gás em sólido" }
+    answer: b
     explanation: "Emulsão: dispersão de líquido em líquido imiscível, como leite e maionese."
 
-  - id: qui-gases-dispersoes-tipos-coloides-g06
+  - id: qui-gases-dispersoes-tipos-coloides-g08
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-tipos-coloides]
@@ -1229,47 +1244,26 @@ questions:
     answer: true
     explanation: "Correto. Emulsão: dispersão de líquido em líquido imiscível, como leite e maionese."
 
-  - id: qui-gases-dispersoes-tipos-coloides-g07
+  - id: qui-gases-dispersoes-tipos-coloides-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-tipos-coloides]
     statement: "Qual conceito corresponde à descrição: dispersão de líquido em líquido imiscível, como leite e maionese?"
     options:
-      - { id: a, text: "Espuma" }
-      - { id: b, text: "Emulsão" }
-      - { id: c, text: "Sol coloidal" }
-      - { id: d, text: "Aerossol" }
-    answer: b
+      - { id: a, text: "Sol coloidal" }
+      - { id: b, text: "Aerossol" }
+      - { id: c, text: "Espuma" }
+      - { id: d, text: "Emulsão" }
+    answer: d
     explanation: "A descrição corresponde a Emulsão: dispersão de líquido em líquido imiscível, como leite e maionese."
 
-  - id: qui-gases-dispersoes-tipos-coloides-g08
+  - id: qui-gases-dispersoes-tipos-coloides-g10
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-tipos-coloides]
     statement: "Emulsão: dispersão de gás em sólido."
     answer: false
     explanation: "Incorreto. Emulsão: dispersão de líquido em líquido imiscível, como leite e maionese. A formulação \"dispersão de gás em sólido\" é um erro comum."
-
-  - id: qui-gases-dispersoes-tipos-coloides-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-tipos-coloides]
-    statement: "Em relação a Espuma, qual afirmação está correta?"
-    options:
-      - { id: a, text: "dispersão de líquido ou sólido em gás, como neblina e fumaça" }
-      - { id: b, text: "dispersão de sólido em líquido" }
-      - { id: c, text: "dispersão de sólido em líquido, como tinta e gelatina" }
-      - { id: d, text: "dispersão de gás em líquido ou sólido, como chantilly e isopor" }
-    answer: d
-    explanation: "Espuma: dispersão de gás em líquido ou sólido, como chantilly e isopor."
-
-  - id: qui-gases-dispersoes-tipos-coloides-g10
-    type: true_false
-    difficulty: medium
-    skills: [qui-gases-dispersoes-tipos-coloides]
-    statement: "Espuma: dispersão de gás em líquido ou sólido, como chantilly e isopor."
-    answer: true
-    explanation: "Correto. Espuma: dispersão de gás em líquido ou sólido, como chantilly e isopor."
 
   - id: qui-gases-dispersoes-solubilidade-gases-g01
     type: numeric
@@ -1283,18 +1277,31 @@ questions:
 
   - id: qui-gases-dispersoes-solubilidade-gases-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [qui-gases-dispersoes-solubilidade-gases]
+    statement: "Ao abrir uma garrafa de refrigerante, o CO2 escapa porque..."
+    options:
+      - { id: a, text: "o gás reage com o açúcar" }
+      - { id: b, text: "a solubilidade do CO2 aumenta" }
+      - { id: c, text: "a temperatura do líquido diminui" }
+      - { id: d, text: "a pressão parcial de CO2 sobre o líquido diminui" }
+    answer: d
+    explanation: "Pela lei de Henry, a solubilidade cai com a queda da pressão parcial do gás; o CO2 dissolvido sai em bolhas."
+
+  - id: qui-gases-dispersoes-solubilidade-gases-g03
+    type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-solubilidade-gases]
     statement: "Em relação a Lei de Henry, qual afirmação está correta?"
     options:
-      - { id: a, text: "o CO2 permanece dissolvido sob pressão e escapa ao abrir a garrafa" }
-      - { id: b, text: "gases são menos solúveis em água quente" }
+      - { id: a, text: "a solubilidade de um gás é proporcional à sua pressão parcial" }
+      - { id: b, text: "o CO2 permanece dissolvido sob pressão e escapa ao abrir a garrafa" }
       - { id: c, text: "a solubilidade de um gás não depende da pressão" }
-      - { id: d, text: "a solubilidade de um gás é proporcional à sua pressão parcial" }
-    answer: d
+      - { id: d, text: "gases são menos solúveis em água quente" }
+    answer: a
     explanation: "Lei de Henry: a solubilidade de um gás é proporcional à sua pressão parcial."
 
-  - id: qui-gases-dispersoes-solubilidade-gases-g03
+  - id: qui-gases-dispersoes-solubilidade-gases-g04
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-solubilidade-gases]
@@ -1302,20 +1309,20 @@ questions:
     answer: true
     explanation: "Correto. Lei de Henry: a solubilidade de um gás é proporcional à sua pressão parcial."
 
-  - id: qui-gases-dispersoes-solubilidade-gases-g04
+  - id: qui-gases-dispersoes-solubilidade-gases-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-solubilidade-gases]
     statement: "Qual conceito corresponde à descrição: a solubilidade de um gás é proporcional à sua pressão parcial?"
     options:
-      - { id: a, text: "Solubilidade e temperatura" }
-      - { id: b, text: "Lei de Henry" }
-      - { id: c, text: "Gás" }
+      - { id: a, text: "Lei de Henry" }
+      - { id: b, text: "Gás" }
+      - { id: c, text: "Solubilidade e temperatura" }
       - { id: d, text: "Exemplo do refrigerante" }
-    answer: b
+    answer: a
     explanation: "A descrição corresponde a Lei de Henry: a solubilidade de um gás é proporcional à sua pressão parcial."
 
-  - id: qui-gases-dispersoes-solubilidade-gases-g05
+  - id: qui-gases-dispersoes-solubilidade-gases-g06
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-solubilidade-gases]
@@ -1323,20 +1330,20 @@ questions:
     answer: false
     explanation: "Incorreto. Lei de Henry: a solubilidade de um gás é proporcional à sua pressão parcial. A formulação \"a solubilidade de um gás não depende da pressão\" é um erro comum."
 
-  - id: qui-gases-dispersoes-solubilidade-gases-g06
+  - id: qui-gases-dispersoes-solubilidade-gases-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-solubilidade-gases]
     statement: "Em relação a Solubilidade e temperatura, qual afirmação está correta?"
     options:
       - { id: a, text: "a solubilidade de um gás é proporcional à sua pressão parcial" }
-      - { id: b, text: "o CO2 permanece dissolvido sob pressão e escapa ao abrir a garrafa" }
+      - { id: b, text: "gases são mais solúveis em água quente" }
       - { id: c, text: "gases são menos solúveis em água quente" }
-      - { id: d, text: "gases são mais solúveis em água quente" }
+      - { id: d, text: "o CO2 permanece dissolvido sob pressão e escapa ao abrir a garrafa" }
     answer: c
     explanation: "Solubilidade e temperatura: gases são menos solúveis em água quente."
 
-  - id: qui-gases-dispersoes-solubilidade-gases-g07
+  - id: qui-gases-dispersoes-solubilidade-gases-g08
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-solubilidade-gases]
@@ -1344,20 +1351,20 @@ questions:
     answer: true
     explanation: "Correto. Solubilidade e temperatura: gases são menos solúveis em água quente."
 
-  - id: qui-gases-dispersoes-solubilidade-gases-g08
+  - id: qui-gases-dispersoes-solubilidade-gases-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-solubilidade-gases]
     statement: "Qual conceito corresponde à descrição: gases são menos solúveis em água quente?"
     options:
-      - { id: a, text: "Gás" }
-      - { id: b, text: "Lei de Henry" }
-      - { id: c, text: "Exemplo do refrigerante" }
-      - { id: d, text: "Solubilidade e temperatura" }
-    answer: d
+      - { id: a, text: "Lei de Henry" }
+      - { id: b, text: "Solubilidade e temperatura" }
+      - { id: c, text: "Gás" }
+      - { id: d, text: "Exemplo do refrigerante" }
+    answer: b
     explanation: "A descrição corresponde a Solubilidade e temperatura: gases são menos solúveis em água quente."
 
-  - id: qui-gases-dispersoes-solubilidade-gases-g09
+  - id: qui-gases-dispersoes-solubilidade-gases-g10
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-solubilidade-gases]
@@ -1365,138 +1372,146 @@ questions:
     answer: false
     explanation: "Incorreto. Solubilidade e temperatura: gases são menos solúveis em água quente. A formulação \"gases são mais solúveis em água quente\" é um erro comum."
 
-  - id: qui-gases-dispersoes-solubilidade-gases-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-solubilidade-gases]
-    statement: "Em relação a Exemplo do refrigerante, qual afirmação está correta?"
-    options:
-      - { id: a, text: "o CO2 se dissolve mais ao abrir a garrafa" }
-      - { id: b, text: "a solubilidade de um gás é proporcional à sua pressão parcial" }
-      - { id: c, text: "o CO2 permanece dissolvido sob pressão e escapa ao abrir a garrafa" }
-      - { id: d, text: "gases são menos solúveis em água quente" }
-    answer: c
-    explanation: "Exemplo do refrigerante: o CO2 permanece dissolvido sob pressão e escapa ao abrir a garrafa."
-
   - id: qui-gases-dispersoes-transformacoes-g01
     type: multiple_choice
-    difficulty: easy
+    difficulty: medium
     skills: [qui-gases-dispersoes-transformacoes]
-    statement: "Em relação a Transformação isotérmica, qual afirmação está correta?"
+    statement: "Em uma transformação isocórica de um gás, qual grandeza permanece constante?"
     options:
-      - { id: a, text: "temperatura constante; pressão e volume variam na proporção inversa" }
-      - { id: b, text: "pressão constante; volume e temperatura variam juntos" }
-      - { id: c, text: "volume constante; pressão e temperatura variam na proporção direta" }
-      - { id: d, text: "pressão constante; volume e temperatura variam na proporção direta" }
+      - { id: a, text: "Volume" }
+      - { id: b, text: "Pressão" }
+      - { id: c, text: "Número de mols" }
+      - { id: d, text: "Temperatura" }
     answer: a
-    explanation: "Transformação isotérmica: temperatura constante; pressão e volume variam na proporção inversa."
+    explanation: "Isocórica (ou isométrica) significa volume constante, com pressão e temperatura variando proporcionalmente."
 
   - id: qui-gases-dispersoes-transformacoes-g02
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-transformacoes]
-    statement: "Transformação isotérmica: temperatura constante; pressão e volume variam na proporção inversa."
+    statement: "No gráfico V × T de uma transformação isobárica de gás ideal, a reta prolongada passa pela origem (0 K)."
     answer: true
-    explanation: "Correto. Transformação isotérmica: temperatura constante; pressão e volume variam na proporção inversa."
+    explanation: "V é proporcional a T em kelvin; a proporcionalidade direta gera uma reta que cruza a origem na escala absoluta."
 
   - id: qui-gases-dispersoes-transformacoes-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [qui-gases-dispersoes-transformacoes]
+    statement: "Em relação a Transformação isotérmica (gás ideal), qual afirmação está correta?"
+    options:
+      - { id: a, text: "temperatura constante; pressão e volume variam na proporção inversa" }
+      - { id: b, text: "volume constante; pressão e temperatura variam na proporção direta" }
+      - { id: c, text: "pressão constante; volume e temperatura variam na proporção direta" }
+      - { id: d, text: "pressão constante; volume e temperatura variam juntos" }
+    answer: a
+    explanation: "Transformação isotérmica (gás ideal): temperatura constante; pressão e volume variam na proporção inversa."
+
+  - id: qui-gases-dispersoes-transformacoes-g04
+    type: true_false
+    difficulty: medium
+    skills: [qui-gases-dispersoes-transformacoes]
+    statement: "Transformação isotérmica (gás ideal): temperatura constante; pressão e volume variam na proporção inversa."
+    answer: true
+    explanation: "Correto. Transformação isotérmica (gás ideal): temperatura constante; pressão e volume variam na proporção inversa."
+
+  - id: qui-gases-dispersoes-transformacoes-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-transformacoes]
     statement: "Qual conceito corresponde à descrição: temperatura constante; pressão e volume variam na proporção inversa?"
     options:
-      - { id: a, text: "Transformação isotérmica" }
-      - { id: b, text: "Gráfico V × T (isobárica)" }
-      - { id: c, text: "Transformação isocórica (isométrica)" }
-      - { id: d, text: "Transformação isobárica" }
+      - { id: a, text: "Transformação isotérmica (gás ideal)" }
+      - { id: b, text: "Expansão isobárica" }
+      - { id: c, text: "Gráfico V × T (isobárica)" }
+      - { id: d, text: "Transformação isocórica (isométrica)" }
     answer: a
-    explanation: "A descrição corresponde a Transformação isotérmica: temperatura constante; pressão e volume variam na proporção inversa."
-
-  - id: qui-gases-dispersoes-transformacoes-g04
-    type: true_false
-    difficulty: hard
-    skills: [qui-gases-dispersoes-transformacoes]
-    statement: "Transformação isotérmica: pressão constante; volume e temperatura variam juntos."
-    answer: false
-    explanation: "Incorreto. Transformação isotérmica: temperatura constante; pressão e volume variam na proporção inversa. A formulação \"pressão constante; volume e temperatura variam juntos\" é um erro comum."
-
-  - id: qui-gases-dispersoes-transformacoes-g05
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-transformacoes]
-    statement: "Em relação a Transformação isobárica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "pressão constante; volume e temperatura variam na proporção direta" }
-      - { id: b, text: "volume constante; pressão e temperatura não variam" }
-      - { id: c, text: "reta crescente que, prolongada, cruza a origem em 0 K" }
-      - { id: d, text: "volume constante; pressão e temperatura variam na proporção direta" }
-    answer: a
-    explanation: "Transformação isobárica: pressão constante; volume e temperatura variam na proporção direta."
+    explanation: "A descrição corresponde a Transformação isotérmica (gás ideal): temperatura constante; pressão e volume variam na proporção inversa."
 
   - id: qui-gases-dispersoes-transformacoes-g06
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-gases-dispersoes-transformacoes]
-    statement: "Transformação isobárica: pressão constante; volume e temperatura variam na proporção direta."
-    answer: true
-    explanation: "Correto. Transformação isobárica: pressão constante; volume e temperatura variam na proporção direta."
+    statement: "Transformação isotérmica (gás ideal): pressão constante; volume e temperatura variam juntos."
+    answer: false
+    explanation: "Incorreto. Transformação isotérmica (gás ideal): temperatura constante; pressão e volume variam na proporção inversa. A formulação \"pressão constante; volume e temperatura variam juntos\" é um erro comum."
 
   - id: qui-gases-dispersoes-transformacoes-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [qui-gases-dispersoes-transformacoes]
+    statement: "Em relação a Expansão isobárica, qual afirmação está correta?"
+    options:
+      - { id: a, text: "reta crescente que, prolongada, cruza a origem em 0 K" }
+      - { id: b, text: "volume constante; pressão e temperatura não variam" }
+      - { id: c, text: "volume constante; pressão e temperatura variam na proporção direta" }
+      - { id: d, text: "pressão constante; volume e temperatura variam na proporção direta" }
+    answer: d
+    explanation: "Expansão isobárica: pressão constante; volume e temperatura variam na proporção direta."
+
+  - id: qui-gases-dispersoes-transformacoes-g08
+    type: true_false
+    difficulty: medium
+    skills: [qui-gases-dispersoes-transformacoes]
+    statement: "Expansão isobárica: pressão constante; volume e temperatura variam na proporção direta."
+    answer: true
+    explanation: "Correto. Expansão isobárica: pressão constante; volume e temperatura variam na proporção direta."
+
+  - id: qui-gases-dispersoes-transformacoes-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-transformacoes]
     statement: "Qual conceito corresponde à descrição: pressão constante; volume e temperatura variam na proporção direta?"
     options:
       - { id: a, text: "Gráfico V × T (isobárica)" }
-      - { id: b, text: "Transformação isotérmica" }
-      - { id: c, text: "Transformação isocórica (isométrica)" }
-      - { id: d, text: "Transformação isobárica" }
-    answer: d
-    explanation: "A descrição corresponde a Transformação isobárica: pressão constante; volume e temperatura variam na proporção direta."
-
-  - id: qui-gases-dispersoes-transformacoes-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-gases-dispersoes-transformacoes]
-    statement: "Transformação isobárica: volume constante; pressão e temperatura não variam."
-    answer: false
-    explanation: "Incorreto. Transformação isobárica: pressão constante; volume e temperatura variam na proporção direta. A formulação \"volume constante; pressão e temperatura não variam\" é um erro comum."
-
-  - id: qui-gases-dispersoes-transformacoes-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-transformacoes]
-    statement: "Em relação a Transformação isocórica (isométrica), qual afirmação está correta?"
-    options:
-      - { id: a, text: "temperatura constante; pressão e volume variam na proporção inversa" }
-      - { id: b, text: "temperatura constante; pressão e volume variam inversamente" }
-      - { id: c, text: "volume constante; pressão e temperatura variam na proporção direta" }
-      - { id: d, text: "reta crescente que, prolongada, cruza a origem em 0 K" }
+      - { id: b, text: "Transformação isotérmica (gás ideal)" }
+      - { id: c, text: "Expansão isobárica" }
+      - { id: d, text: "Transformação isocórica (isométrica)" }
     answer: c
-    explanation: "Transformação isocórica (isométrica): volume constante; pressão e temperatura variam na proporção direta."
+    explanation: "A descrição corresponde a Expansão isobárica: pressão constante; volume e temperatura variam na proporção direta."
 
   - id: qui-gases-dispersoes-transformacoes-g10
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-gases-dispersoes-transformacoes]
-    statement: "Transformação isocórica (isométrica): volume constante; pressão e temperatura variam na proporção direta."
-    answer: true
-    explanation: "Correto. Transformação isocórica (isométrica): volume constante; pressão e temperatura variam na proporção direta."
+    statement: "Expansão isobárica: volume constante; pressão e temperatura não variam."
+    answer: false
+    explanation: "Incorreto. Expansão isobárica: pressão constante; volume e temperatura variam na proporção direta. A formulação \"volume constante; pressão e temperatura não variam\" é um erro comum."
 
   - id: qui-gases-dispersoes-aplicacoes-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [qui-gases-dispersoes-aplicacoes]
+    statement: "Por que um pneu pode estourar em dias muito quentes?"
+    options:
+      - { id: a, text: "A massa do ar dentro do pneu aumenta" }
+      - { id: b, text: "A pressão do ar aumenta com a temperatura, a volume quase constante" }
+      - { id: c, text: "O ar escapa mais rápido no calor" }
+      - { id: d, text: "A pressão diminui com a temperatura" }
+    answer: b
+    explanation: "P/T é constante a volume constante: aquecer o gás eleva a pressão interna até o limite do pneu."
+
+  - id: qui-gases-dispersoes-aplicacoes-g02
+    type: true_false
+    difficulty: medium
+    skills: [qui-gases-dispersoes-aplicacoes]
+    statement: "Na respiração, a troca gasosa depende de diferenças de pressão parcial de O2 e CO2."
+    answer: true
+    explanation: "Cada gás difunde do local de maior para o de menor pressão parcial, entre alvéolos e sangue."
+
+  - id: qui-gases-dispersoes-aplicacoes-g03
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-aplicacoes]
     statement: "Em relação a Mergulho e pressão, qual afirmação está correta?"
     options:
-      - { id: a, text: "a pressão aumenta com a temperatura a volume quase constante" }
-      - { id: b, text: "a pressão aumenta com a profundidade, exigindo descompressão cuidadosa" }
+      - { id: a, text: "a pressão aumenta com a profundidade, exigindo descompressão cuidadosa" }
+      - { id: b, text: "a troca gasosa depende de diferenças de pressão parcial de O2 e CO2" }
       - { id: c, text: "a pressão diminui com a profundidade, como na superfície" }
-      - { id: d, text: "a troca gasosa depende de diferenças de pressão parcial de O2 e CO2" }
-    answer: b
+      - { id: d, text: "a pressão aumenta com a temperatura a volume quase constante" }
+    answer: a
     explanation: "Mergulho e pressão: a pressão aumenta com a profundidade, exigindo descompressão cuidadosa."
 
-  - id: qui-gases-dispersoes-aplicacoes-g02
+  - id: qui-gases-dispersoes-aplicacoes-g04
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-aplicacoes]
@@ -1504,20 +1519,20 @@ questions:
     answer: true
     explanation: "Correto. Mergulho e pressão: a pressão aumenta com a profundidade, exigindo descompressão cuidadosa."
 
-  - id: qui-gases-dispersoes-aplicacoes-g03
+  - id: qui-gases-dispersoes-aplicacoes-g05
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-aplicacoes]
     statement: "Qual conceito corresponde à descrição: a pressão aumenta com a profundidade, exigindo descompressão cuidadosa?"
     options:
-      - { id: a, text: "Mergulho e pressão" }
-      - { id: b, text: "Gás" }
-      - { id: c, text: "Pneus e temperatura" }
-      - { id: d, text: "Respiração e gases" }
-    answer: a
+      - { id: a, text: "Pneus e variação de temperatura" }
+      - { id: b, text: "Mergulho e pressão" }
+      - { id: c, text: "Respiração e gases" }
+      - { id: d, text: "Gás" }
+    answer: b
     explanation: "A descrição corresponde a Mergulho e pressão: a pressão aumenta com a profundidade, exigindo descompressão cuidadosa."
 
-  - id: qui-gases-dispersoes-aplicacoes-g04
+  - id: qui-gases-dispersoes-aplicacoes-g06
     type: true_false
     difficulty: hard
     skills: [qui-gases-dispersoes-aplicacoes]
@@ -1525,65 +1540,44 @@ questions:
     answer: false
     explanation: "Incorreto. Mergulho e pressão: a pressão aumenta com a profundidade, exigindo descompressão cuidadosa. A formulação \"a pressão diminui com a profundidade, como na superfície\" é um erro comum."
 
-  - id: qui-gases-dispersoes-aplicacoes-g05
+  - id: qui-gases-dispersoes-aplicacoes-g07
     type: multiple_choice
     difficulty: easy
     skills: [qui-gases-dispersoes-aplicacoes]
-    statement: "Em relação a Pneus e temperatura, qual afirmação está correta?"
+    statement: "Em relação a Pneus e variação de temperatura, qual afirmação está correta?"
     options:
-      - { id: a, text: "a pressão não muda com a temperatura do pneu" }
+      - { id: a, text: "a troca gasosa depende de diferenças de pressão parcial de O2 e CO2" }
       - { id: b, text: "a pressão aumenta com a temperatura a volume quase constante" }
-      - { id: c, text: "a troca gasosa depende de diferenças de pressão parcial de O2 e CO2" }
+      - { id: c, text: "a pressão não muda com a temperatura do pneu" }
       - { id: d, text: "a pressão aumenta com a profundidade, exigindo descompressão cuidadosa" }
     answer: b
-    explanation: "Pneus e temperatura: a pressão aumenta com a temperatura a volume quase constante."
+    explanation: "Pneus e variação de temperatura: a pressão aumenta com a temperatura a volume quase constante."
 
-  - id: qui-gases-dispersoes-aplicacoes-g06
+  - id: qui-gases-dispersoes-aplicacoes-g08
     type: true_false
     difficulty: medium
     skills: [qui-gases-dispersoes-aplicacoes]
-    statement: "Pneus e temperatura: a pressão aumenta com a temperatura a volume quase constante."
+    statement: "Pneus e variação de temperatura: a pressão aumenta com a temperatura a volume quase constante."
     answer: true
-    explanation: "Correto. Pneus e temperatura: a pressão aumenta com a temperatura a volume quase constante."
+    explanation: "Correto. Pneus e variação de temperatura: a pressão aumenta com a temperatura a volume quase constante."
 
-  - id: qui-gases-dispersoes-aplicacoes-g07
+  - id: qui-gases-dispersoes-aplicacoes-g09
     type: multiple_choice
     difficulty: medium
     skills: [qui-gases-dispersoes-aplicacoes]
     statement: "Qual conceito corresponde à descrição: a pressão aumenta com a temperatura a volume quase constante?"
     options:
-      - { id: a, text: "Respiração e gases" }
-      - { id: b, text: "Pneus e temperatura" }
-      - { id: c, text: "Mergulho e pressão" }
-      - { id: d, text: "Gás" }
-    answer: b
-    explanation: "A descrição corresponde a Pneus e temperatura: a pressão aumenta com a temperatura a volume quase constante."
-
-  - id: qui-gases-dispersoes-aplicacoes-g08
-    type: true_false
-    difficulty: hard
-    skills: [qui-gases-dispersoes-aplicacoes]
-    statement: "Pneus e temperatura: a pressão não muda com a temperatura do pneu."
-    answer: false
-    explanation: "Incorreto. Pneus e temperatura: a pressão aumenta com a temperatura a volume quase constante. A formulação \"a pressão não muda com a temperatura do pneu\" é um erro comum."
-
-  - id: qui-gases-dispersoes-aplicacoes-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [qui-gases-dispersoes-aplicacoes]
-    statement: "Em relação a Respiração e gases, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a troca gasosa depende de diferenças de pressão parcial de O2 e CO2" }
-      - { id: b, text: "a pressão aumenta com a profundidade, exigindo descompressão cuidadosa" }
-      - { id: c, text: "a pressão aumenta com a temperatura a volume quase constante" }
-      - { id: d, text: "a troca gasosa depende só da massa total do ar" }
+      - { id: a, text: "Pneus e variação de temperatura" }
+      - { id: b, text: "Respiração e gases" }
+      - { id: c, text: "Gás" }
+      - { id: d, text: "Mergulho e pressão" }
     answer: a
-    explanation: "Respiração e gases: a troca gasosa depende de diferenças de pressão parcial de O2 e CO2."
+    explanation: "A descrição corresponde a Pneus e variação de temperatura: a pressão aumenta com a temperatura a volume quase constante."
 
   - id: qui-gases-dispersoes-aplicacoes-g10
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [qui-gases-dispersoes-aplicacoes]
-    statement: "Respiração e gases: a troca gasosa depende de diferenças de pressão parcial de O2 e CO2."
-    answer: true
-    explanation: "Correto. Respiração e gases: a troca gasosa depende de diferenças de pressão parcial de O2 e CO2."
+    statement: "Pneus e variação de temperatura: a pressão não muda com a temperatura do pneu."
+    answer: false
+    explanation: "Incorreto. Pneus e variação de temperatura: a pressão aumenta com a temperatura a volume quase constante. A formulação \"a pressão não muda com a temperatura do pneu\" é um erro comum."

@@ -16,6 +16,6 @@ Cinemática vetorial descreve o movimento com vetores; lançamentos combinam mov
 
 ### Exemplo
 
-**Pergunta:** Em um chute em chão plano, sem resistência do ar, qual ângulo de lançamento maximiza o alcance?
+**Pergunta:** Um jogador chuta a bola verticalmente com 15 m/s. Com g = 10 m/s² e desprezando a resistência do ar, quanto tempo a bola permanece no ar, em segundos? (responda apenas com o número)
 
-**Resolução:** O alcance A = v₀² sen(2θ)/g é máximo quando sen(2θ) = 1, isto é, 2θ = 90° e θ = 45°.
+**Resolução:** Somando subida e descida: t = 2v₀/g = 2·15/10 = 3 s. Resposta: 3.

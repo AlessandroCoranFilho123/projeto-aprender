@@ -10,7 +10,7 @@ As leis dos gases conectam pressão, volume e temperatura; a termodinâmica most
 ### Conceitos essenciais
 
 - **Pneus e temperatura** — a pressão aumenta com o aquecimento a volume quase constante.
-- **Motor a combustão** — ciclos com admissão, compressão, explosão e escape realizam trabalho.
+- **Motor a combustão interna** — ciclos com admissão, compressão, explosão e escape realizam trabalho.
 - **Respiração** — o diafragma aumenta o volume dos pulmões e a pressão interna cai, deixando o ar entrar.
 - **Garrafa de gás** — ao abrir, a expansão rápida do gás resfria o frasco.
 

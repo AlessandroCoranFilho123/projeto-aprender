@@ -15,6 +15,6 @@ Este tema ensina a reconhecer, representar e balancear reações químicas corre
 
 ### Exemplo
 
-**Pergunta:** Em relação a Lei de Lavoisier, qual afirmação está correta?
+**Pergunta:** Em um frasco fechado, 7 g de A reagem completamente com 4 g de B. Qual é a massa total dos produtos, em gramas? (responda apenas com o número)
 
-**Resolução:** Lei de Lavoisier: a massa se conserva: a massa dos reagentes é igual à dos produtos.
+**Resolução:** Pela lei de Lavoisier, a massa se conserva: 7 + 4 = 11 g. Resposta: 11.

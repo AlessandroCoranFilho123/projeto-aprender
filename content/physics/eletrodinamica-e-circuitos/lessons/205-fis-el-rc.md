@@ -21,6 +21,6 @@ Corrente, tensão e resistência descrevem circuitos; leis de Ohm e Kirchhoff pe
 
 ### Exemplo
 
-**Pergunta:** Em corrente contínua, após longo tempo, um capacitor carregado não conduz corrente.
+**Pergunta:** Um resistor de 10 kΩ e um capacitor de 200 µF formam um circuito RC. Qual é a constante de tempo τ, em segundos? (responda apenas com o número)
 
-**Resolução:** Com o capacitor carregado, a corrente no ramo se anula; ele atua como circuito aberto em regime permanente.
+**Resolução:** τ = R C = 10×10³ · 200×10⁻⁶ = 2 s. Resposta: 2.

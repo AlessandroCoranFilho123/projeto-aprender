@@ -9,8 +9,8 @@ Este tema conecta dados experimentais de velocidade a mecanismos moleculares, pa
 
 ### Conceitos essenciais
 
-- **Equação de Arrhenius** — k = A exp(-Ea/RT).
-- **Energia de ativação** — barreira mínima para a reação ocorrer.
+- **Equação de Arrhenius para k(T)** — k = A exp(-Ea/RT).
+- **Energia de ativação de Arrhenius** — barreira mínima para a reação ocorrer.
 - **Gráfico de Arrhenius** — ln k contra 1/T é reta com inclinação -Ea/R.
 - **Fator pré-exponencial** — frequência efetiva de colisões com orientação adequada.
 

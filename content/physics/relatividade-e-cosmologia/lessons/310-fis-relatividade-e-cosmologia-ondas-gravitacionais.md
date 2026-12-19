@@ -19,6 +19,6 @@ Este tema cobre a relatividade especial de forma covariante e introduz a relativ
 
 ### Exemplo
 
-**Pergunta:** Em relação a Onda gravitacional, qual afirmação está correta?
+**Pergunta:** A amplitude de uma onda gravitacional decai com $1/r$. Se a distância à fonte dobra, por qual fator a amplitude $h$ se multiplica? (responda apenas com o número)
 
-**Resolução:** Onda gravitacional: perturbação transversal da métrica que se propaga à velocidade da luz.
+**Resolução:** $h \propto 1/r$: dobrando $r$, a amplitude cai pela metade. Resposta: 0,5.

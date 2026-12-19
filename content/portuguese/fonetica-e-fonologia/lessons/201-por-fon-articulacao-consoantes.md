@@ -15,6 +15,6 @@ Este tema estuda os sons da fala e o modo como o português os organiza em fonem
 
 ### Exemplo
 
-**Pergunta:** Em relação a Modo de articulação, qual afirmação está correta?
+**Pergunta:** Em "família", qual consoante é uma fricativa labiodental surda?
 
-**Resolução:** Modo de articulação: maneira como o ar é obstruído ou liberado na produção da consoante.
+**Resolução:** O [f] é fricativo, pois o ar passa por um estreitamento entre o lábio inferior e os dentes superiores, e é surdo; [m] é nasal bilabial, [l] é lateral e [ɾ] é um tepe.

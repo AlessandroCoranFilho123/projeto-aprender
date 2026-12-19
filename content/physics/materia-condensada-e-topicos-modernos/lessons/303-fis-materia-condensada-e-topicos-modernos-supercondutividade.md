@@ -16,6 +16,6 @@ Este tema final fecha a trilha aplicando a mecânica quântica a sólidos, da es
 
 ### Exemplo
 
-**Pergunta:** Em relação a Supercondutividade, qual afirmação está correta?
+**Pergunta:** O efeito Meissner evidencia que um supercondutor:
 
-**Resolução:** Supercondutividade: resistência elétrica nula e expulsão de campo magnético abaixo da temperatura crítica.
+**Resolução:** Além da resistência nula, o supercondutor é um diamagneto perfeito abaixo de $T_c$ (expulsão do campo).

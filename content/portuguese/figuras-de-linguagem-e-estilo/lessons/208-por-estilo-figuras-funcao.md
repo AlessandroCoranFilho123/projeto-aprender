@@ -15,6 +15,6 @@ Este tema estuda os recursos expressivos que desviam do uso literal e produzem e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Função expressiva, qual afirmação está correta?
+**Pergunta:** Em uma campanha contra o desperdício: "A água é o ouro invisível que escoa pelo ralo", a metáfora cumpre função:
 
-**Resolução:** Função expressiva: uso da figura para intensificar emoção ou imagem no texto.
+**Resolução:** A figura orienta a interpretação do leitor e reforça o argumento da campanha.

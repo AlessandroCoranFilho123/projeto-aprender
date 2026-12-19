@@ -15,6 +15,6 @@ Este tema estuda os sons da fala e o modo como o português os organiza em fonem
 
 ### Exemplo
 
-**Pergunta:** Em relação a Relação letra-som, qual afirmação está correta?
+**Pergunta:** Em "chave", as letras ch formam um dígrafo porque:
 
-**Resolução:** Relação letra-som: correspondência, nem sempre biunívoca, entre a escrita e os sons do português.
+**Resolução:** Dígrafo é o encontro de duas letras para um só fonema; em "chave", o ch corresponde a /ʃ/.

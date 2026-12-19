@@ -16,6 +16,6 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Biossensor, qual afirmação está correta?
+**Pergunta:** Em um biossensor amperométrico, 0,2 mmol/L de analito geram 1 µA e a resposta é linear. Qual é a corrente, em µA, para 0,8 mmol/L? (responda apenas com o número)
 
-**Resolução:** Biossensor: dispositivo com elemento biológico e transdutor que gera sinal mensurável.
+**Resolução:** Sensibilidade = 1/0,2 = 5 µA/(mmol/L); i = 5 × 0,8 = 4 µA. Resposta: 4.

@@ -20,6 +20,6 @@ Este tema constrói a mecânica quântica de forma axiomática e resolve os sist
 
 ### Exemplo
 
-**Pergunta:** Em relação a Matriz densidade, qual afirmação está correta?
+**Pergunta:** Para a mistura $\rho = \frac{1}{2}|0\rangle\langle 0| + \frac{1}{2}|1\rangle\langle 1|$, calcule $\mathrm{Tr}(\rho^2)$. (responda apenas com o número)
 
-**Resolução:** Matriz densidade: operador $\rho$ que descreve estados puros e misturas.
+**Resolução:** $\rho$ é diagonal com entradas $1/2$ e $1/2$: $\mathrm{Tr}(\rho^2) = \frac{1}{4} + \frac{1}{4} = \frac{1}{2}$. Resposta: 0,5.

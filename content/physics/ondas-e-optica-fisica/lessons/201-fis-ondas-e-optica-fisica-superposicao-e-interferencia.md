@@ -10,7 +10,7 @@ Este tema trata a luz como onda, cobrindo polarização, interferência, difraç
 ### Conceitos essenciais
 
 - **Princípio da superposição** — o campo resultante é a soma dos campos de cada onda.
-- **Interferência construtiva** — ocorre quando as ondas chegam em fase e a amplitude resultante é máxima.
+- **Condição de interferência construtiva** — ocorre quando as ondas chegam em fase e a amplitude resultante é máxima.
 - **Interferência destrutiva** — ocorre quando as ondas chegam em oposição de fase e a amplitude resultante é mínima.
 - **Diferença de caminho** — diferença de percurso que gera a diferença de fase entre duas ondas.
 

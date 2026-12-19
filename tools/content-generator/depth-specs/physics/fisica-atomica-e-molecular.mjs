@@ -29,6 +29,21 @@ export default {
           statement: `Uma transição atômica emite luz de $\\lambda = ${lambda}$ nm. Com $hc = 1240$ eV nm, calcule a diferença de energia entre os níveis em eV.`,
           value: e,
           explanation: `$\\Delta E = \\frac{hc}{\\lambda} = \\frac{1240}{${lambda}} = ${e}$ eV.`,
+        }, {
+          type: 'numeric',
+          statement: `Se a diferença de energia entre os níveis dobrasse, qual seria o novo comprimento de onda em nm (use $hc = 1240$ eV nm)?`,
+          value: lambda / 2,
+          explanation: `$\\lambda = \\frac{hc}{\\Delta E}$: dobrando $\\Delta E$, $\\lambda$ cai pela metade: $\\frac{${lambda}}{2} = ${lambda / 2}$ nm.`,
+        }, {
+          type: 'mc',
+          statement: 'Cada linha do espectro atômico corresponde a:',
+          correct: 'uma transição entre dois níveis, com $h\\nu = E_i - E_f$',
+          wrong: [
+            'uma frequência contínua sem relação com níveis',
+            'a soma de todas as energias do átomo',
+            'a massa do núcleo dividida por $h$',
+          ],
+          explanation: 'Os níveis são discretos; as linhas surgem das diferenças de energia entre eles.',
         }];
       },
     },
@@ -51,6 +66,21 @@ export default {
           statement: `Um elétron tem momento orbital $l = ${l}$ e spin $s = 1/2$, com $j = l + 1/2$. Quantos valores de $m_j$ existem nesse nível?`,
           value: 2 * l + 2,
           explanation: `Há $2j + 1 = 2\\left(${l} + \\frac{1}{2}\\right) + 1 = ${2 * l + 2}$ valores de $m_j$.`,
+        }, {
+          type: 'numeric',
+          statement: `Para o mesmo $l = ${l}$, mas com $j = l - 1/2$, quantos valores de $m_j$ existem?`,
+          value: 2 * l,
+          explanation: `$2j + 1 = 2\\left(${l} - \\frac{1}{2}\\right) + 1 = ${2 * l}$ valores de $m_j$.`,
+        }, {
+          type: 'mc',
+          statement: 'No acoplamento LS, o momento angular total $J$ assume:',
+          correct: 'valores inteiros de $|L - S|$ até $L + S$',
+          wrong: [
+            'apenas o valor $J = L + S$',
+            'valores de 0 até $L$',
+            'apenas $J = L$',
+          ],
+          explanation: 'A soma vetorial de $\\vec L$ e $\\vec S$ permite $J = |L-S|, \\dots, L+S$.',
         }];
       },
     },
@@ -66,6 +96,27 @@ export default {
         ['Correção relativística', 'efeito da ordem de $\\alpha^2$ que desloca os níveis', 'efeito dominante da gravidade nuclear'],
       ],
       formulas: ['$\\Delta E_{SO} = \\xi(r)\\,\\vec{L}\\cdot\\vec{S}$', '$\\vec{L}\\cdot\\vec{S} = \\frac{1}{2}(J^2 - L^2 - S^2)$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'Para $l = 2$ e $s = 1/2$, calcule o valor máximo de $j = l + s$ como fração.',
+        value: '5/2',
+        explanation: '$j_{max} = 2 + \\frac{1}{2} = \\frac{5}{2}$.',
+      }, {
+        type: 'mc',
+        statement: 'A estrutura multipleta dos níveis atômicos surge porque:',
+        correct: 'a interação spin–órbita faz níveis com $J$ diferentes terem energias diferentes',
+        wrong: [
+          'todos os níveis com o mesmo $n$ têm a mesma energia sempre',
+          'o spin nuclear domina a energia eletrônica',
+          'a massa do elétron varia com $J$',
+        ],
+        explanation: '$\\Delta E_{SO} \\propto \\vec L \\cdot \\vec S = \\frac{1}{2}[J(J+1) - L(L+1) - S(S+1)]$, que depende de $J$.',
+      }, {
+        type: 'tf',
+        statement: 'O acoplamento spin–órbita vem da interação do momento magnético de spin com o campo magnético associado ao movimento orbital.',
+        answer: true,
+        explanation: 'No referencial do elétron, o núcleo orbitando gera campo magnético que interage com o spin.',
+      }],
     },
     {
       id: 'fis-fisica-atomica-e-molecular-estrutura-fina-e-hiperfina',
@@ -79,6 +130,27 @@ export default {
         ['Interação nuclear', 'acoplamento do spin nuclear $I$ com $J$ para formar $F$', 'momento angular total que ignora o spin nuclear'],
       ],
       formulas: ['$\\vec{F} = \\vec{J} + \\vec{I}$', '$\\Delta E_{hf} \\propto \\vec{I}\\cdot\\vec{J}$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'Para $J = 1$ e spin nuclear $I = 1/2$, quantos valores distintos de $F$ existem (de $|J-I|$ a $J+I$)?',
+        value: 2,
+        explanation: '$F$ pode ser $1/2$ ou $3/2$: dois valores, pois $F$ varia de $|J-I|$ a $J+I$ em passos de 1.',
+      }, {
+        type: 'mc',
+        statement: 'A estrutura hiperfina é menor que a fina porque:',
+        correct: 'envolve o momento magnético nuclear, cerca de mil vezes menor que o do elétron',
+        wrong: [
+          'depende apenas da gravidade',
+          'não envolve spin',
+          'é causada pela massa do elétron apenas',
+        ],
+        explanation: 'O magneton nuclear é $\\approx m_e/m_p$ vezes menor que o de Bohr, o que reduz a escala de energia hiperfina.',
+      }, {
+        type: 'tf',
+        statement: 'A estrutura fina inclui as correções relativística, spin–órbita e de Darwin.',
+        answer: true,
+        explanation: 'As três correções são da ordem de $\\alpha^2$ em relação à energia de Bohr.',
+      }],
     },
     {
       id: 'fis-fisica-atomica-e-molecular-principio-exclusao-e-configuracoes',
@@ -99,6 +171,21 @@ export default {
           statement: `Uma subcamada tem número quântico orbital $l = ${l}$. Qual é o número máximo de elétrons que ela pode acomodar?`,
           value: 2 * (2 * l + 1),
           explanation: `Há $2l + 1 = ${2 * l + 1}$ orbitais e cada um acomoda 2 elétrons: $2 \\cdot ${2 * l + 1} = ${2 * (2 * l + 1)}$.`,
+        }, {
+          type: 'numeric',
+          statement: `Para o nível de número principal $n = ${l + 1}$, calcule a capacidade máxima da camada, $2n^2$.`,
+          value: 2 * (l + 1) * (l + 1),
+          explanation: `$2n^2 = 2 \\cdot ${l + 1}^2 = ${2 * (l + 1) * (l + 1)}$ elétrons.`,
+        }, {
+          type: 'mc',
+          statement: 'A regra de Hund diz que, ao preencher orbitais degenerados:',
+          correct: 'maximiza-se o spin total, colocando elétrons paralelos primeiro',
+          wrong: [
+            'preenche-se primeiro com pares de spins opostos',
+            'minimiza-se o spin total',
+            'preenche-se em ordem alfabética',
+          ],
+          explanation: 'Elétrons desemparelhados em orbitais distintos minimizam a repulsão coulombiana e maximizam $S$.',
         }];
       },
     },
@@ -114,6 +201,27 @@ export default {
         ['Efeito Zeeman anômalo', 'desdobramento com mais componentes que o previsto clássico devido ao spin', 'desdobramento com exatamente três componentes em todo átomo'],
       ],
       formulas: ['$\\Delta E = m_J g_J \\mu_B B$', '$g_J = 1 + \\frac{J(J+1) + S(S+1) - L(L+1)}{2J(J+1)}$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'Com $m_J = 2$, $g_J = 1$ e $B = 1$ T, calcule o desdobramento Zeeman $\\Delta E = m_J g_J \\mu_B B$ em $\\mu$eV (use $\\mu_B = 57{,}9$ $\\mu$eV/T).',
+        value: 115.8,
+        explanation: '$\\Delta E = 2 \\cdot 1 \\cdot 57{,}9 \\cdot 1 = 115{,}8$ $\\mu$eV.',
+      }, {
+        type: 'mc',
+        statement: 'O efeito Zeeman anômalo apresenta mais componentes que o previsto classicamente porque:',
+        correct: 'o spin contribui com fator de Landé $g_J$ diferente de 1',
+        wrong: [
+          'não há campo magnético',
+          'a carga do elétron varia',
+          'o núcleo tem carga negativa',
+        ],
+        explanation: 'O acoplamento do spin ao campo magnético (com $g \\approx 2$) gera o padrão anômalo de linhas.',
+      }, {
+        type: 'tf',
+        statement: 'O fator de Landé $g_J$ depende de $J$, $L$ e $S$.',
+        answer: true,
+        explanation: 'A fórmula de Landé mostrada na skill depende explicitamente dos três números quânticos.',
+      }],
     },
     {
       id: 'fis-fisica-atomica-e-molecular-efeito-stark',
@@ -127,6 +235,27 @@ export default {
         ['Efeito Stark quadrático', 'desdobramento proporcional ao quadrado do campo em átomos sem dipolo permanente', 'deslocamento independente do campo elétrico'],
       ],
       formulas: ['$\\Delta E \\approx -\\frac{1}{2}\\alpha_S E^2$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'No efeito Stark quadrático, $\\Delta E \\propto E^2$. Se o campo elétrico dobra, por qual fator o desdobramento se multiplica?',
+        value: 4,
+        explanation: '$(2E)^2 = 4E^2$: o desdobramento quadruplica.',
+      }, {
+        type: 'mc',
+        statement: 'O efeito Stark linear aparece em átomos:',
+        correct: 'com degenerescência, como o hidrogênio em $n \\ge 2$',
+        wrong: [
+          'sem nenhuma degenerescência',
+          'apenas em metais',
+          'apenas em núcleos atômicos',
+        ],
+        explanation: 'Sem dipolo permanente (átomos não degenerados), a primeira ordem se anula e sobra o termo quadrático; no hidrogênio a degenerescência permite o linear.',
+      }, {
+        type: 'tf',
+        statement: 'O efeito Stark quadrático é proporcional ao quadrado do campo elétrico.',
+        answer: true,
+        explanation: '$\\Delta E \\approx -\\frac{1}{2}\\alpha_S E^2$: a primeira correção não nula em átomos sem dipolo é quadrática.',
+      }],
     },
     {
       id: 'fis-fisica-atomica-e-molecular-transicoes-radiativas-e-regras-de-selecao',
@@ -140,6 +269,27 @@ export default {
         ['Coeficientes de Einstein', '$A$ e $B$ relacionam emissão espontânea, estimulada e absorção', 'coeficientes que medem apenas a energia do fóton'],
       ],
       formulas: ['$h\\nu = E_2 - E_1$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'No hidrogênio, a transição $n = 2 \\to n = 1$ tem $h\\nu = E_2 - E_1 = -3{,}4 - (-13{,}6)$ eV. Calcule a energia do fóton emitido em eV.',
+        value: 10.2,
+        explanation: '$h\\nu = -3{,}4 + 13{,}6 = 10{,}2$ eV.',
+      }, {
+        type: 'mc',
+        statement: 'A emissão espontânea ocorre:',
+        correct: 'sem fóton externo estimulando o decaimento',
+        wrong: [
+          'somente com um fóton incidente',
+          'apenas por colisão atômica',
+          'apenas acima de 10 eV',
+        ],
+        explanation: 'Flutuações do vácuo do campo eletromagnético induzem a emissão espontânea (coeficiente $A$ de Einstein).',
+      }, {
+        type: 'tf',
+        statement: 'As regras de seleção de dipolo elétrico exigem $\\Delta l = \\pm 1$.',
+        answer: true,
+        explanation: 'O elemento de matriz de dipolo é não nulo apenas entre estados com paridade oposta, o que, para um elétron, implica $\\Delta l = \\pm 1$.',
+      }],
     },
     {
       id: 'fis-fisica-atomica-e-molecular-largura-de-linha',
@@ -160,6 +310,21 @@ export default {
           statement: `Um estado excitado tem vida média $\\tau = ${tau}$ ns. Calcule a largura natural $\\Gamma$ em unidades de $\\hbar$/ns.`,
           value: `1/${tau}`,
           explanation: `$\\Gamma = \\frac{\\hbar}{\\tau}$, logo em unidades de $\\hbar$/ns vale $\\frac{1}{${tau}}$.`,
+        }, {
+          type: 'numeric',
+          statement: `Se a vida média fosse o dobro (${2 * tau} ns), qual seria a largura natural em unidades de $\\hbar$/ns (fração irredutível)?`,
+          value: `1/${2 * tau}`,
+          explanation: `$\\Gamma = \\frac{\\hbar}{${2 * tau}\\,ns} = \\frac{1}{${2 * tau}} \\hbar/ns$.`,
+        }, {
+          type: 'mc',
+          statement: 'O alargamento Doppler de uma linha espectral vem:',
+          correct: 'da distribuição de velocidades dos átomos',
+          wrong: [
+            'dos campos magnéticos externos',
+            'da largura da fenda do espectrômetro',
+            'do tamanho finito do átomo',
+          ],
+          explanation: 'Átomos com velocidades diferentes veem a frequência deslocada (efeito Doppler), alargando a linha observada.',
         }];
       },
     },
@@ -174,6 +339,22 @@ export default {
         ['Saturação de transição', 'intensidade alta iguala populações e alarga a linha', 'intensidade alta aumenta indefinidamente a absorção'],
         ['Espectroscopia de absorção saturada', 'técnica que elimina o alargamento Doppler usando feixes contrapropagantes', 'técnica que aumenta o alargamento Doppler para medir melhor'],
       ],
+      apps: () => [{
+        type: 'mc',
+        statement: 'A espectroscopia de absorção saturada elimina o alargamento Doppler usando:',
+        correct: 'dois feixes contrapropagantes (bomba e sonda)',
+        wrong: [
+          'um campo magnético muito forte',
+          'um único feixe contínuo de luz branca',
+          'um filtro de cor na saída do laser',
+        ],
+        explanation: 'Átomos ressonantes com a bomba têm a velocidade seletada; a sonda contrapropagante mede a linha sem Doppler em primeira ordem.',
+      }, {
+        type: 'tf',
+        statement: 'Na saturação, a intensidade alta iguala as populações dos níveis envolvidos.',
+        answer: true,
+        explanation: 'Com taxa de excitação comparável à de decaimento, $N_2 \\approx N_1$ e a absorção satura.',
+      }],
     },
     {
       id: 'fis-fisica-atomica-e-molecular-ligacao-quimica-molecular',
@@ -194,6 +375,21 @@ export default {
           statement: `Uma molécula diatômica tem ${lig} elétrons em orbitais ligantes e ${anti} em antiligantes. Calcule a ordem de ligação.`,
           value: (lig - anti) / 2,
           explanation: `$BO = \\frac{${lig} - ${anti}}{2} = ${(lig - anti) / 2}$.`,
+        }, {
+          type: 'numeric',
+          statement: `Se dois elétrons fossem adicionados a orbitais ligantes da mesma molécula, qual seria a nova ordem de ligação?`,
+          value: (lig - anti) / 2 + 1,
+          explanation: `$BO' = \\frac{(${lig} + 2) - ${anti}}{2} = ${(lig - anti) / 2} + 1 = ${(lig - anti) / 2 + 1}$.`,
+        }, {
+          type: 'mc',
+          statement: 'Uma ligação covalente se caracteriza por:',
+          correct: 'compartilhamento de elétrons que reduz a energia do sistema',
+          wrong: [
+            'transferência total de elétrons entre os átomos',
+            'atração entre íons de cargas opostas',
+            'doação de prótons entre núcleos',
+          ],
+          explanation: 'Na covalência, os elétrons são compartilhados entre os núcleos, formando densidade eletrônica que os atrai.',
         }];
       },
     },
@@ -209,6 +405,27 @@ export default {
         ['Orbital antiligante', 'combinação com plano nodal entre os núcleos que eleva a energia', 'combinação que sempre estabiliza a molécula'],
       ],
       formulas: ['$\\psi_{MO} = \\sum_i c_i \\phi_i$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'Quatro orbitais atômicos se combinam para formar a estrutura molecular. Quantos orbitais moleculares resultam?',
+        value: 4,
+        explanation: 'A combinação linear de $N$ orbitais atômicos gera exatamente $N$ orbitais moleculares.',
+      }, {
+        type: 'mc',
+        statement: 'Um orbital antiligante caracteriza-se por:',
+        correct: 'ter um plano nodal entre os núcleos e energia maior que o ligante',
+        wrong: [
+          'ter energia menor que o ligante',
+          'ter a mesma energia do ligante',
+          'concentrar densidade máxima entre os núcleos',
+        ],
+        explanation: 'A subtração de orbitais cria nó entre os núcleos, reduzindo a densidade ligante e elevando a energia.',
+      }, {
+        type: 'tf',
+        statement: 'Na combinação linear de orbitais atômicos, a soma dos quadrados dos coeficientes é fixada pela normalização.',
+        answer: true,
+        explanation: '$\\langle\\psi|\\psi\\rangle = \\sum_i |c_i|^2 = 1$ para orbitais atômicos ortonormais.',
+      }],
     },
     {
       id: 'fis-fisica-atomica-e-molecular-espectroscopia-molecular',
@@ -229,6 +446,21 @@ export default {
           statement: `Em uma transição rotacional $J \\to J+1$ com $J = ${j}$, calcule a energia da transição em unidades da constante rotacional $B$.`,
           value: 2 * (j + 1),
           explanation: `$\\Delta E = B[(J+1)(J+2) - J(J+1)] = 2B(J+1) = 2 \\cdot ${j + 1} = ${2 * (j + 1)}$ em unidades de $B$.`,
+        }, {
+          type: 'numeric',
+          statement: `Calcule a energia rotacional $E_J$ em unidades da constante rotacional $B$, isto é, $J(J+1)$, para $J = ${j}$.`,
+          value: j * (j + 1),
+          explanation: `$E_J/B = J(J+1) = ${j} \\cdot ${j + 1} = ${j * (j + 1)}$.`,
+        }, {
+          type: 'mc',
+          statement: 'O espectro ro-vibracional de uma molécula diatômica aparece tipicamente:',
+          correct: 'no infravermelho, com ramos P e R em torno da transição vibracional',
+          wrong: [
+            'no raio X duro apenas',
+            'em micro-ondas como uma linha única',
+            'no ultravioleta sem estrutura',
+          ],
+          explanation: 'A transição vibracional carrega a estrutura rotacional: $\\Delta J = \\pm 1$ gera os ramos P e R.',
         }];
       },
     },
@@ -244,6 +476,27 @@ export default {
         ['Estrutura de níveis do hidrogênio', 'correções finas, hiperfinas e Lamb removem degenerescências', 'todos os níveis de mesmo $n$ com diferentes $l$ têm sempre a mesma energia'],
       ],
       formulas: ['$E_{2S_{1/2}} \\neq E_{2P_{1/2}}$'],
+      apps: () => [{
+        type: 'numeric',
+        statement: 'O deslocamento de Lamb do hidrogênio vale cerca de 1058 MHz. Calcule esse valor em GHz.',
+        value: 1.058,
+        explanation: '$1058$ MHz $= 1{,}058$ GHz.',
+      }, {
+        type: 'mc',
+        statement: 'O deslocamento de Lamb remove a degenerescência entre:',
+        correct: 'os níveis $2S_{1/2}$ e $2P_{1/2}$',
+        wrong: [
+          'dois estados idênticos $2S_{1/2}$',
+          'níveis de $n$ diferentes apenas',
+          'spin up e spin down do elétron no mesmo orbital'
+        ],
+        explanation: 'Correções de QED deslocam $2S_{1/2}$ em relação a $2P_{1/2}$, que seriam degenerados na teoria de Dirac.',
+      }, {
+        type: 'tf',
+        statement: 'As correções de QED incluem flutuações do vácuo e correções radiativas.',
+        answer: true,
+        explanation: 'O deslocamento de Lamb é um dos efeitos mais diretos dessas correções, medidas com precisão.',
+      }],
     },
     {
       id: 'fis-fisica-atomica-e-molecular-resfriamento-e-armadilhas-atomica',
@@ -256,6 +509,22 @@ export default {
         ['Armadilha magneto-óptica', 'combinação de campos magnéticos e lasers que resfria e confina átomos', 'campo elétrico estático que acelera os átomos'],
         ['Condensado de Bose–Einstein atômico', 'gás bosônico resfriado abaixo da temperatura crítica em que muitos átomos ocupam o estado fundamental', 'átomo único em estado excitado mantido por lasers'],
       ],
+      apps: () => [{
+        type: 'mc',
+        statement: 'No resfriamento Doppler, os átomos absorvem luz:',
+        correct: 'deslocada para o vermelho em relação à transição, quando se aproximam do feixe',
+        wrong: [
+          'ressonante em qualquer direção, sempre',
+          'com frequência acima da transição sempre',
+          'apenas na direção do movimento',
+        ],
+        explanation: 'Por efeito Doppler, átomos que se movem contra o feixe veem a luz mais próxima da ressonância e são freados ao absorvê-la.',
+      }, {
+        type: 'tf',
+        statement: 'Em uma armadilha magneto-óptica, lasers resfriam e um gradiente de campo magnético confina os átomos.',
+        answer: true,
+        explanation: 'A combinação de pressão de radiação seletiva com o efeito Zeeman num gradiente de campo produz resfriamento e aprisionamento.',
+      }],
     },
   ],
 };

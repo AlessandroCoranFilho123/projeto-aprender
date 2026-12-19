@@ -19,6 +19,6 @@ Este tema cobre a relatividade especial de forma covariante e introduz a relativ
 
 ### Exemplo
 
-**Pergunta:** Em relação a Equação de Einstein, qual afirmação está correta?
+**Pergunta:** Com $\Lambda = 0$, se o tensor energia-momento $T_{\mu\nu}$ de um fluido dobra, por qual fator o tensor de Einstein $G_{\mu\nu}$ se multiplica? (responda apenas com o número)
 
-**Resolução:** Equação de Einstein: $G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu}$ relaciona geometria e energia.
+**Resolução:** A equação é linear em $T_{\mu\nu}$: $G_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu}$ dobra quando $T_{\mu\nu}$ dobra. Resposta: 2.

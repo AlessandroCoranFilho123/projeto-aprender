@@ -16,6 +16,6 @@ Este tema consolida a linguagem da química orgânica, das cadeias às reações
 
 ### Exemplo
 
-**Pergunta:** Em relação a Substituição, qual afirmação está correta?
+**Pergunta:** A reação CH4 + Cl2 (luz) -> CH3Cl + HCl é classificada como...
 
-**Resolução:** Substituição: um grupo da molécula é trocado por outro, típica de alcanos e aromáticos.
+**Resolução:** Um H é trocado por Cl sem alterar a saturação da molécula: substituição típica de alcanos.

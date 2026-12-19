@@ -15,6 +15,6 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 
 ### Exemplo
 
-**Pergunta:** Em relação a Estilística descritiva, qual afirmação está correta?
+**Pergunta:** Em uma passagem com períodos longos, acentos regulares e pausas raras, o analista está descrevendo...
 
-**Resolução:** Estilística descritiva: análise da expressividade a partir de marcas formais do texto.
+**Resolução:** O ritmo da prosa resulta da cadência de acentos, pausas e extensão dos períodos, objeto de descrição, não de prescrição.

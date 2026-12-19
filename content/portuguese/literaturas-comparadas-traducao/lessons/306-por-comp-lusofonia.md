@@ -10,11 +10,11 @@ Este tema conecta a leitura comparada de literaturas às teorias e práticas da 
 ### Conceitos essenciais
 
 - **Lusofonia** — espaço cultural e linguístico marcado pela língua portuguesa e por histórias coloniais.
-- **Literatura lusófona** — conjunto de literaturas de língua portuguesa em espaços nacionais diversos.
+- **Literaturas de língua portuguesa** — conjunto de literaturas de língua portuguesa em espaços nacionais diversos.
 - **Colonialidade** — permanência de hierarquias coloniais após a independência política.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Lusofonia, qual afirmação está correta?
+**Pergunta:** Ler em conjunto um romance angolano, um brasileiro e um português, sem reduzir um ao outro, é estudar...
 
-**Resolução:** Lusofonia: espaço cultural e linguístico marcado pela língua portuguesa e por histórias coloniais.
+**Resolução:** Lusofonia é espaço linguístico-cultural plural, não uma nação única; as literaturas nacionais mantêm autonomia.

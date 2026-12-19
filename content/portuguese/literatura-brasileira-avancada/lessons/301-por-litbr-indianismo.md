@@ -15,6 +15,6 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Indianismo, qual afirmação está correta?
+**Pergunta:** Em "Iracema", de Alencar, a indígena é idealizada como símbolo da nacionalidade. A crítica atual aponta que esse gesto...
 
-**Resolução:** Indianismo: projeto romântico de tomar o indígena como símbolo nacional.
+**Resolução:** O indianismo idealiza o indígena como herói nacional: projeção romântica e exótica, não registro etnográfico.

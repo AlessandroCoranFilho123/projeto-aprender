@@ -15,6 +15,6 @@ Este tema aplica a cinética e o equilíbrio a situações concretas e a cálcul
 
 ### Exemplo
 
-**Pergunta:** Em relação a Equação de Arrhenius, qual afirmação está correta?
+**Pergunta:** Segundo a equação de Arrhenius, aumentar a temperatura...
 
-**Resolução:** Equação de Arrhenius: k = A e^(-Ea/RT), relacionando constante e temperatura.
+**Resolução:** k = A·e^(-Ea/RT): T maior reduz o expoente negativo em módulo, elevando k.

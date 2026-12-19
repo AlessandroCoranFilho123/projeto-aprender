@@ -20,6 +20,6 @@ O som é uma onda mecânica longitudinal; frequência, intensidade e forma de on
 
 ### Exemplo
 
-**Pergunta:** Ao dobrar a intensidade sonora, o nível em decibéis aumenta cerca de 3 dB.
+**Pergunta:** Uma fonte sonora produz um ambiente com intensidade de $10^{-9}$ W/m². Qual é o nível sonoro, em decibéis? (I₀ = 10⁻¹² W/m²) (responda apenas com o número)
 
-**Resolução:** ΔL = 10 log(2) ≈ 10·0,301 ≈ 3 dB.
+**Resolução:** L = 10 log(I/I₀) = 10 log(10⁻9/10⁻¹²) = 10·9 = 90 dB. Resposta: 90.

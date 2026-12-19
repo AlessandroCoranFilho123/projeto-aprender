@@ -9,12 +9,12 @@ Este tema estuda advérbios, preposições, conjunções e interjeições, além
 
 ### Conceitos essenciais
 
-- **Radical** — elemento que concentra o sentido básico da palavra.
+- **Base lexical (radical)** — elemento que concentra o sentido básico da palavra.
 - **Prefixo** — afixo colocado antes do radical, como em desfazer.
 - **Sufixo** — afixo colocado depois do radical, como em pedreiro.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Radical, qual afirmação está correta?
+**Pergunta:** Na palavra "deslealdade", qual é o radical que concentra o sentido básico?
 
-**Resolução:** Radical: elemento que concentra o sentido básico da palavra.
+**Resolução:** O radical leal carrega o sentido básico; des- é prefixo e -dade é sufixo.

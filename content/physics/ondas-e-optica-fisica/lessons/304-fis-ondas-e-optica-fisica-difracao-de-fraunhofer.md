@@ -20,6 +20,6 @@ Este tema trata a luz como onda, cobrindo polarização, interferência, difraç
 
 ### Exemplo
 
-**Pergunta:** Em relação a Difração de Fraunhofer, qual afirmação está correta?
+**Pergunta:** Em uma fenda simples de largura $a = 1\ \mu$m iluminada com $\lambda = 500$ nm, calcule $\sin\theta$ correspondente ao primeiro mínimo ($m = 1$). (responda apenas com o número)
 
-**Resolução:** Difração de Fraunhofer: difração de campo distante em que a onda incidente é aproximadamente plana.
+**Resolução:** $\sin\theta = \frac{m\lambda}{a} = \frac{500 \times 10^{-9}}{1 \times 10^{-6}} = 0{,}5$. Resposta: 0,5.

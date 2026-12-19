@@ -15,6 +15,6 @@ Este tema examina a palavra como construção estruturada, articulando modelos c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Morfofonologia, qual afirmação está correta?
+**Pergunta:** Em "fazer" ~ "faço", a troca de z por ç diante de o final ilustra...
 
-**Resolução:** Morfofonologia: interface em que a combinação de morfemas desencadeia mudanças fonológicas.
+**Resolução:** A consoante do radical muda sistematicamente conforme o contexto morfológico: é uma alternância morfofonológica.

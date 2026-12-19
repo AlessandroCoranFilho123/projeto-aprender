@@ -5,7 +5,7 @@ const S = (id, name, description, order, prerequisites, concepts, extra = {}) =>
 
 const P = 'qui-espectroscopia-e-caracterizacao';
 
-export default {
+const spec = {
   discipline: 'chemistry',
   subject: 'espectroscopia-e-caracterizacao',
   orderIndex: 30,
@@ -77,7 +77,7 @@ export default {
     S(`${P}-raman`, 'Espalhamento Raman',
       'Distinguir espalhamento Stokes, anti-Stokes e regras de seleção.',
       321, [`${P}-infravermelho`], [
-        ['Espalhamento Raman', 'desvio de frequência por troca de energia vibracional com a molécula', 'absorção direta de fóton com a mesma energia do infravermelho'],
+        ['Espalhamento Raman espontâneo', 'desvio de frequência por troca de energia vibracional com a molécula', 'absorção direta de fóton com a mesma energia do infravermelho'],
         ['Espalhamento Stokes', 'fóton espalhado com energia menor que a incidente', 'fóton espalhado com energia maior que a incidente'],
         ['Anti-Stokes', 'fóton espalhado com energia maior, menos intenso por partir de estado excitado', 'fóton com a mesma energia do incidente'],
         ['Regra de seleção Raman', 'mudança de polarizabilidade durante a vibração', 'mudança do dipolo permanente durante a vibração'],
@@ -186,3 +186,375 @@ export default {
       ]),
   ],
 };
+
+// Aplicações autorais adicionais por skill (as declaradas acima são preservadas).
+const EXTRA_APPS = {
+  'qui-espectroscopia-e-caracterizacao-interacao-radiacao': ({ pick, decimal }) => {
+    const lambda = pick([250, 500, 1000]);
+    const nu = Math.round((3000 / lambda) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Qual é a frequência, em unidades de 10^14 Hz, de uma radiação de ${lambda} nm? (c = 3,0 × 10^8 m/s)`,
+        value: nu,
+        explanation: `ν = c/λ = 3,0 × 10^8 / (${lambda} × 10^−9) = ${decimal(nu)} × 10^14 Hz.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Como se ordenam as transições eletrônica, vibracional e rotacional pela energia do fóton envolvido?',
+        correct: 'eletrônica > vibracional > rotacional',
+        wrong: [
+          'rotacional > vibracional > eletrônica',
+          'vibracional > eletrônica > rotacional',
+          'todas têm a mesma energia, pois usam fótons',
+        ],
+        explanation: 'A energia dos níveis decresce na ordem eletrônico (UV-Vis, eV) > vibracional (IV, centenas de meV) > rotacional (micro-ondas, meV); a região do espectro reflete essa escala.',
+      },
+      {
+        type: 'tf',
+        statement: 'Na absorção, a energia do fóton absorvido é igual à diferença de energia entre os estados envolvidos.',
+        answer: true,
+        explanation: 'A condição de ressonância é hν = ΔE; por isso cada transição aparece em um comprimento de onda específico.',
+      },
+    ];
+  },
+  'qui-espectroscopia-e-caracterizacao-beer-lambert': ({ pick, decimal }) => {
+    const T = pick([50, 10, 1]);
+    const A = Math.round(-Math.log10(T / 100) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Uma solução transmite ${T}% da luz em certo comprimento de onda. Qual é a absorbância?`,
+        value: A,
+        explanation: `T = ${T}% = ${decimal(T / 100)}; A = −log T = −log(${decimal(T / 100)}) = ${decimal(A)}.`,
+      },
+      {
+        type: 'tf',
+        statement: 'A absorbância aumenta linearmente com o caminho óptico quando a concentração é mantida fixa.',
+        answer: true,
+        explanation: 'A = ε b c: com ε e c constantes, A é proporcional a b. Dobrar o caminho óptico dobra a absorbância (dentro da faixa de validade da lei).',
+      },
+    ];
+  },
+  'qui-espectroscopia-e-caracterizacao-uv-vis': ({ pick, decimal }) => {
+    const A0 = pick([0.6, 0.8, 1.2]);
+    const fator = pick([2, 4]);
+    const A = Math.round((A0 / fator) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Uma solução tem absorbância ${decimal(A0)}. Ao diluí-la ${fator} vezes (mesmo caminho óptico), qual é a nova absorbância?`,
+        value: A,
+        explanation: `Pela lei de Beer, A é proporcional a c: A' = A/${fator} = ${decimal(A0)}/${fator} = ${decimal(A)}.`,
+      },
+      {
+        type: 'mc',
+        statement: 'O que um deslocamento batocrômico indica no espectro UV-Vis?',
+        correct: 'deslocamento da banda para maior comprimento de onda (menor energia)',
+        wrong: [
+          'deslocamento para menor comprimento de onda (maior energia)',
+          'aumento apenas da intensidade, sem mudar a posição',
+          'desaparecimento completo da banda de absorção',
+        ],
+        explanation: 'Batocrômico = para o vermelho (maior λ, menor ΔE), típico de maior conjugação ou solvente mais polar estabilizando o estado excitado. Hipsocrômico é o deslocamento oposto.',
+      },
+    ];
+  },
+  'qui-espectroscopia-e-caracterizacao-infravermelho': ({ pick }) => {
+    const N = pick([3, 4, 5]);
+    const modos = 3 * N - 5;
+    return [
+      {
+        type: 'numeric',
+        statement: `Quantos modos vibracionais normais tem uma molécula linear com ${N} átomos?`,
+        value: modos,
+        explanation: `Para molécula linear: 3N − 5 = 3 × ${N} − 5 = ${modos} (as duas rotações em torno do eixo molecular não contam).`,
+      },
+    ];
+  },
+  'qui-espectroscopia-e-caracterizacao-raman': ({ pick }) => {
+    const desvio = pick([1000, 1500, 3000]);
+    const nu = 20000 - desvio;
+    return [
+      {
+        type: 'numeric',
+        statement: `A linha Raman Stokes aparece deslocada em ${desvio} cm−1 da excitação em 20 000 cm−1. Em que número de onda, em cm−1, está a linha espalhada?`,
+        value: nu,
+        explanation: `ν_Stokes = ν_excitação − desvio = 20 000 − ${desvio} = ${nu} cm−1 (o fóton perde energia para a vibração).`,
+      },
+      {
+        type: 'mc',
+        statement: 'Qual molécula é ativa no Raman e inativa no infravermelho?',
+        correct: 'N2',
+        wrong: [
+          'HCl',
+          'CO',
+          'H2O',
+        ],
+        explanation: 'N2 é homonuclear: a vibração não altera o dipolo (inativa no IV), mas muda a polarizabilidade (ativa no Raman). HCl, CO e H2O têm dipolo que varia com a vibração e aparecem no IV.',
+      },
+    ];
+  },
+  'qui-espectroscopia-e-caracterizacao-fluorescencia': ({ pick, decimal }) => {
+    const kr = pick([8, 9]) * 1e7;
+    const knr = pick([1, 2]) * 1e7;
+    const tau = Math.round((1e9 / (kr + knr)) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Um fluoróforo tem taxa radiativa kr = ${decimal(kr / 1e7)} × 10^7 s−1 e taxa não radiativa knr = ${decimal(knr / 1e7)} × 10^7 s−1. Qual é o tempo de vida do estado excitado, em ns?`,
+        value: tau,
+        explanation: `τ = 1/(kr + knr) = 1/(${decimal((kr + knr) / 1e7)} × 10^7 s−1) = ${decimal(tau)} ns.`,
+      },
+    ];
+  },
+  'qui-espectroscopia-e-caracterizacao-rmn-fundamentos': ({ pick, decimal }) => {
+    const B0 = pick([4.7, 9.4]);
+    const nu = Math.round(42.58 * B0 * 10) / 10;
+    return [
+      {
+        type: 'numeric',
+        statement: `Para o 1H, a frequência de Larmor vale aproximadamente 42,58 MHz por tesla. Qual é a frequência de ressonância, em MHz, em um campo de ${decimal(B0)} T?`,
+        value: nu,
+        explanation: `ν = 42,58 × B0 = 42,58 × ${decimal(B0)} = ${decimal(nu)} MHz (o espectrômetro de ${decimal(B0)} T é chamado de ${Math.round(nu)} MHz).`,
+      },
+      {
+        type: 'mc',
+        statement: 'Qual destes núcleos é ativo em RMN?',
+        correct: '1H',
+        wrong: [
+          '12C',
+          '16O',
+          '32S',
+        ],
+        explanation: 'RMN exige spin nuclear não nulo: 1H tem I = 1/2. 12C, 16O e 32S têm número par de prótons e nêutrons e I = 0, não sendo ativos (já o 13C é ativo).',
+      },
+    ];
+  },
+  'qui-espectroscopia-e-caracterizacao-rmn-deslocamento': ({ pick, decimal }) => {
+    const delta = pick([400, 800, 1200]);
+    const f = pick([200, 400]);
+    const ppm = Math.round((delta / f) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Em um espectrômetro de ${f} MHz, um sinal está deslocado ${delta} Hz do padrão TMS. Qual é o deslocamento químico, em ppm?`,
+        value: ppm,
+        explanation: `δ = Δν(Hz)/frequência(MHz) = ${delta}/${f} = ${decimal(ppm)} ppm.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Qual composto mostra um sinal de 1H típico na região de 9–10 ppm?',
+        correct: 'acetaldeído (CH3CHO), pelo próton do aldeído',
+        wrong: [
+          'metano (CH4)',
+          'metanol (CH3OH)',
+          'clorometano (CH3Cl)',
+        ],
+        explanation: 'O próton aldeídico, vizinho de carbonilo, é fortemente desblindado e aparece perto de 9–10 ppm. CH4 fica em ~0,2 ppm, CH3Cl em ~3 ppm e o CH3 do acetaldeído em ~2 ppm.',
+      },
+    ];
+  },
+  'qui-espectroscopia-e-caracterizacao-rmn-acoplamento': ({ randint }) => {
+    const n = randint(1, 3);
+    const picos = n + 1;
+    return [
+      {
+        type: 'numeric',
+        statement: `Um sinal de RMN é desdobrado por ${n} núcleo(s) equivalente(s) de spin 1/2 no(s) núcleo(s) vizinho(s). Em quantos picos aparece o múltipleto, pela regra n + 1?`,
+        value: picos,
+        explanation: `Regra n + 1: ${n} vizinhos equivalentes geram ${n} + 1 = ${picos} picos (${picos === 2 ? 'dubleto' : picos === 3 ? 'tripleto' : 'quarteto'}).`,
+      },
+      {
+        type: 'mc',
+        statement: 'Por que a constante de acoplamento vicinal 3J depende do ângulo diedro?',
+        correct: 'pela relação de Karplus, com valores máximos perto de 0° e 180° e mínimos perto de 90°',
+        wrong: [
+          'porque J cresce linearmente com o campo magnético aplicado',
+          'porque J depende apenas da massa dos núcleos acoplados',
+          'porque J é sempre zero quando há três ligações entre os núcleos',
+        ],
+        explanation: 'A sobreposição dos orbitais da ligação C–H depende da conformação, e a relação de Karplus descreve essa dependência do ângulo diedro. Por isso J dá informação conformacional.',
+      },
+    ];
+  },
+  'qui-espectroscopia-e-caracterizacao-rmn-2d': () => [
+    {
+      type: 'mc',
+      statement: 'Qual experimento 2D correlaciona um 1H com o 13C a ele ligado diretamente (uma ligação)?',
+      correct: 'HSQC',
+      wrong: [
+        'COSY',
+        'HMBC',
+        'NOESY',
+      ],
+      explanation: 'HSQC (heteronuclear single-quantum coherence) mostra correlações 1H–13C a uma ligação; HMBC alcança 2–3 ligações, COSY correlaciona 1H–1H e NOESY indica proximidade espacial.',
+    },
+    {
+      type: 'tf',
+      statement: 'O NOESY fornece correlações por proximidade espacial, e não por acoplamento escalar.',
+      answer: true,
+      explanation: 'O efeito nuclear Overhauser depende da interação dipolar magnética, que varia com a distância (∝ 1/r⁶), indicando proximidade no espaço mesmo sem acoplamento J.',
+    },
+  ],
+  'qui-espectroscopia-e-caracterizacao-espectrometria-massa': ({ pick }) => {
+    const M = pick([180, 342, 500]);
+    const mz = M + 1;
+    return [
+      {
+        type: 'numeric',
+        statement: `Em ionização por eletronebulização no modo positivo, um composto de massa molecular ${M} g/mol gera principalmente [M+H]+. Qual é o m/z do íon observado?`,
+        value: mz,
+        explanation: `[M+H]+ tem m/z = M + 1 = ${M} + 1 = ${mz}.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Qual fonte de ionização é mais adequada para um polímero termolábil de alta massa molar?',
+        correct: 'MALDI',
+        wrong: [
+          'impacto de elétrons (EI)',
+          'ICP-OES',
+          'absorção atômica em chama',
+        ],
+        explanation: 'MALDI usa matriz que absorve o laser e dessorve o polímero intacto, gerando íons pouco fragmentados. EI é energético e destrutivo, e as técnicas atômicas não ionizam moléculas orgânicas intactas.',
+      },
+    ];
+  },
+  'qui-espectroscopia-e-caracterizacao-massas-tandem': ({ pick }) => {
+    const precursor = pick([181, 343]);
+    const perda = pick([18, 44]);
+    const produto = precursor - perda;
+    return [
+      {
+        type: 'numeric',
+        statement: `Em um experimento MS/MS, o íon precursor m/z = ${precursor} perde uma massa neutra de ${perda} u. Qual é o m/z do íon produto?`,
+        value: produto,
+        explanation: `m/z do produto = precursor − massa neutra = ${precursor} − ${perda} = ${produto}.`,
+      },
+      {
+        type: 'mc',
+        statement: 'O que são as transições MRM usadas em quantificação por MS/MS?',
+        correct: 'pares precursor → produto monitorados em janelas estreitas de m/z',
+        wrong: [
+          'números de onda de absorção no infravermelho',
+          'deslocamentos químicos de RMN bidimensional',
+          'ângulos de difração de raios X do cristal',
+        ],
+        explanation: 'Na monitorização de reações múltiplas, escolhe-se um precursor, fragmenta-se e monitora-se um produto característico, ganhando seletividade e sensibilidade na quantificação.',
+      },
+    ];
+  },
+  'qui-espectroscopia-e-caracterizacao-drx': ({ pick, decimal }) => {
+    const lambda = 154.06;
+    const theta = pick([10, 15, 20]);
+    const d = Math.round((lambda / (2 * Math.sin((theta * Math.PI) / 180))) * 10) / 10;
+    const d2 = pick([200, 250]);
+    const theta2 = Math.round((Math.asin(lambda / (2 * d2)) * 180 / Math.PI) * 10) / 10;
+    return [
+      {
+        type: 'numeric',
+        statement: `Em um difratograma de pó com radiação Cu Kα (λ = ${decimal(lambda)} pm), um pico aparece em θ = ${theta}°. Pela lei de Bragg (n = 1), qual é o espaçamento d, em pm?`,
+        value: d,
+        explanation: `nλ = 2d senθ → d = λ/(2 senθ) = ${decimal(lambda)}/(2 × sen ${theta}°) = ${decimal(d)} pm.`,
+      },
+      {
+        type: 'numeric',
+        statement: `Para a mesma radiação Cu Kα (λ = ${decimal(lambda)} pm), um cristal com planos espaçados de ${d2} pm difrata em primeira ordem. Qual é o ângulo θ, em graus?`,
+        value: theta2,
+        explanation: `sen θ = nλ/(2d) = ${decimal(lambda)}/(2 × ${d2}) = ${decimal(lambda / (2 * d2))} → θ = arcsen(${decimal(lambda / (2 * d2))}) = ${decimal(theta2)}°.`,
+      },
+      {
+        type: 'mc',
+        statement: 'O que representam os índices de Miller (hkl) de um pico de difração?',
+        correct: 'uma família de planos paralelos do cristal que difrata em um dado 2θ',
+        wrong: [
+          'o número de átomos da célula unitária',
+          'a cor do cristal sob incidência de raios X',
+          'a massa molar da amostra analisada',
+        ],
+        explanation: 'Cada reflexão (hkl) corresponde aos planos cristalinos com espaçamento d_hkl; a posição do pico em 2θ é dada por Bragg e a intensidade depende dos átomos na célula.',
+      },
+    ];
+  },
+  'qui-espectroscopia-e-caracterizacao-espectroscopias-eletrons': ({ pick, decimal }) => {
+    const hv = 1486.6;
+    const phi = pick([0, 4]);
+    const Eb = pick([284, 400, 532]);
+    const Ecin = Math.round((hv - phi - Eb) * 10) / 10;
+    return [
+      {
+        type: 'numeric',
+        statement: `Em um experimento de XPS com radiação Al Kα (hν = ${decimal(hv)} eV), um elétron foi detectado com energia cinética de ${decimal(Ecin)} eV. Considerando função trabalho do analisador φ = ${decimal(phi)} eV, qual é a energia de ligação, em eV?`,
+        value: Eb,
+        explanation: `E_b = hν − E_cin − φ = ${decimal(hv)} − ${decimal(Ecin)} − ${decimal(phi)} = ${decimal(Eb)} eV.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Por que o XPS analisa apenas a superfície (cerca de 10 nm)?',
+        correct: 'os elétrons têm livre caminho médio curto no sólido e só os que escapam sem perder energia são detectados',
+        wrong: [
+          'os raios X penetram apenas 10 nm em qualquer material',
+          'a amostra precisa ser transparente à luz visível',
+          'os elétrons internos só existem na superfície do material',
+        ],
+        explanation: 'Fótons de raios X penetram profundamente, mas elétrons de baixa energia cinética são atenuados rapidamente; a profundidade de escape típica é de poucos nanômetros.',
+      },
+    ];
+  },
+  'qui-espectroscopia-e-caracterizacao-aas-icp': () => [
+    {
+      type: 'mc',
+      statement: 'Por que a absorção atômica usa lâmpada de cátodo oco feita do próprio elemento analisado?',
+      correct: 'para emitir linhas estreitas ressonantes do analito e aumentar a seletividade',
+      wrong: [
+        'para fornecer o plasma de atomização da amostra',
+        'para carregar a amostra líquida até a chama',
+        'para converter o analito em íons positivos',
+      ],
+      explanation: 'A linha de emissão do elemento no cátodo coincide com a linha de absorção atômica na chama, garantindo alta especificidade e sensibilidade.',
+    },
+    {
+      type: 'tf',
+      statement: 'No ICP-OES mede-se a emissão de átomos e íons excitados no plasma, enquanto no ICP-MS separa-se os íons por m/z.',
+      answer: true,
+      explanation: 'Ambos usam plasma de argônio para atomizar/ionizar; o OES detecta a luz emitida na desexcitação e o MS filtra os íons pela razão massa/carga, podendo também quantificar isótopos.',
+    },
+  ],
+  'qui-espectroscopia-e-caracterizacao-determinacao-integrada': ({ pick }) => {
+    const C = pick([8, 10]);
+    const H = 2 * C - 7;
+    const N = 1;
+    const massa = 12 * C + H + 14 * N;
+    return [
+      {
+        type: 'numeric',
+        statement: `Qual é a massa nominal do íon molecular de um composto de fórmula C${C}H${H}N? (Considere 12C, 1H e 14N.)`,
+        value: massa,
+        explanation: `m/z = 12 × ${C} + 1 × ${H} + 14 × ${N} = ${12 * C} + ${H} + ${14 * N} = ${massa}.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Qual conjunto de dados permite propor uma estrutura com mais segurança?',
+        correct: 'massa de alta resolução (fórmula), grau de insaturação, IV (grupos) e RMN 1D/2D (conectividade e proximidade)',
+        wrong: [
+          'apenas o pico base do espectro de massas',
+          'apenas a cor da solução em UV-Vis',
+          'apenas o número de sinais no RMN de 1H',
+        ],
+        explanation: 'Cada técnica cobre uma parte: a massa dá a fórmula, o GI restringe anéis/duplas, o IV indica grupos funcionais e o RMN mostra conectividade e proximidade espacial. A estrutura deve explicar todos os dados.',
+      },
+    ];
+  },
+};
+const skillById = new Map(spec.skills.map((skill) => [skill.id, skill]));
+for (const [id, extra] of Object.entries(EXTRA_APPS)) {
+  const skill = skillById.get(id);
+  if (!skill) throw new Error(`EXTRA_APPS: skill inexistente ${id}`);
+  const base = skill.apps;
+  skill.apps = (ctx) => [
+    ...(typeof base === 'function' ? base(ctx) : (base ?? [])),
+    ...extra(ctx),
+  ];
+}
+
+export default spec;

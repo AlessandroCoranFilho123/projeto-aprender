@@ -15,6 +15,6 @@ Este tema estuda autores e obras de Angola, Moçambique, Cabo Verde, Guiné-Biss
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pan-africanismo, qual afirmação está correta?
+**Pergunta:** O pan-africanismo propõe:
 
-**Resolução:** Pan-africanismo: movimento de união e libertação dos povos africanos e da diáspora.
+**Resolução:** O movimento articula solidariedade e emancipação dos povos africanos e descendentes.

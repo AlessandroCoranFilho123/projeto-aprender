@@ -16,6 +16,6 @@ Este tema consolida a linguagem da química orgânica, das cadeias às reações
 
 ### Exemplo
 
-**Pergunta:** Em relação a Benzeno, qual afirmação está correta?
+**Pergunta:** A fórmula molecular do benzeno é...
 
-**Resolução:** Benzeno: anel de seis carbonos com duplas alternadas em ressonância, fórmula C6H6.
+**Resolução:** Seis carbonos no anel com três duplas alternadas em ressonância resultam em C6H6; C6H12 seria o cicloexano saturado.

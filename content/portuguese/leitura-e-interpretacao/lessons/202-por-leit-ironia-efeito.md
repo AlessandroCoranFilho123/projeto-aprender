@@ -15,6 +15,6 @@ Este tema estuda como localizar informações, inferir sentidos, reconhecer inte
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ironia textual, qual afirmação está correta?
+**Pergunta:** Em uma crônica: "O prefeito, sempre tão pontual, chegou três horas atrasado e culpou o trânsito." O "sempre tão pontual" produz:
 
-**Resolução:** Ironia textual: sentido pretendido contrário ao literal, marcado pelo contexto.
+**Resolução:** O contraste entre o elogio aparente e o atraso evidente marca a ironia.

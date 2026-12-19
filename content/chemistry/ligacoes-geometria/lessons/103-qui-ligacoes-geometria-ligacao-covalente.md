@@ -16,6 +16,6 @@ Este tema mostra como os elétrons explicam as ligações, as formas das molécu
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ligação covalente simples, qual afirmação está correta?
+**Pergunta:** Quantos pares de elétrons são compartilhados em uma ligação tripla? (responda apenas com o número)
 
-**Resolução:** Ligação covalente simples: compartilhamento de um par de elétrons entre dois átomos.
+**Resolução:** Ligação tripla é o compartilhamento de três pares de elétrons, como no N2. Resposta: 3.

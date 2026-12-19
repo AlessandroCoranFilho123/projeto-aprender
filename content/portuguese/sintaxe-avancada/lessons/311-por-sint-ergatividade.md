@@ -15,6 +15,6 @@ Este tema articula a análise estrutural da oração a modelos gerativos e funci
 
 ### Exemplo
 
-**Pergunta:** Em relação a Verbo inergativo, qual afirmação está correta?
+**Pergunta:** Em "O menino chegou" e "O menino chorou", ambos os verbos são intransitivos, mas "chegar" se comporta como inacusativo e "chorar" como inergativo. Isso mostra que...
 
-**Resolução:** Verbo inergativo: intransitivo com sujeito agente, como o de andar.
+**Resolução:** O argumento de "chegar" é tema e se comporta como objeto; o de "chorar" é agente e se comporta como sujeito.

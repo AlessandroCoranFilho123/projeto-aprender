@@ -9,12 +9,12 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 
 ### Conceitos essenciais
 
-- **Discurso** — prática de linguagem atravessada por condições históricas e sociais.
+- **Prática discursiva** — prática de linguagem atravessada por condições históricas e sociais.
 - **Formação discursiva** — conjunto de regras que definem objetos e modos de enunciação em uma época.
 - **Interdiscurso** — memória de discursos anteriores que constitui o que pode ser dito.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Discurso, qual afirmação está correta?
+**Pergunta:** Uma mesma notícia publicada em jornal impresso e em rede social muda de sentido porque...
 
-**Resolução:** Discurso: prática de linguagem atravessada por condições históricas e sociais.
+**Resolução:** O discurso é prática situada: condições de produção e circulação afetam os efeitos de sentido.

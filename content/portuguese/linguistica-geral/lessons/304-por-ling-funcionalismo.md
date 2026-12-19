@@ -15,6 +15,6 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 
 ### Exemplo
 
-**Pergunta:** Em relação a Funcionalismo linguístico, qual afirmação está correta?
+**Pergunta:** Em muitas línguas, o tópico tende a vir antes do comentário na ordem da frase. Para o funcionalismo, isso se explica porque...
 
-**Resolução:** Funcionalismo linguístico: abordagem que explica estruturas linguísticas pelas funções comunicativas e cognitivas que cumprem.
+**Resolução:** A motivação funcional explica a ordem por pressões comunicativas e cognitivas (economia, clareza, topicalização), não por pura arbitrariedade.

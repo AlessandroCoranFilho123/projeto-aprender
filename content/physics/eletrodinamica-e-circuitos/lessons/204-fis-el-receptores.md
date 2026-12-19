@@ -21,6 +21,6 @@ Corrente, tensão e resistência descrevem circuitos; leis de Ohm e Kirchhoff pe
 
 ### Exemplo
 
-**Pergunta:** Em um receptor elétrico, a corrente entra pelo polo positivo.
+**Pergunta:** Um receptor de f.c.e.m. 14 V e resistência interna 3 Ω é percorrido por 1 A. Qual é a tensão nos seus terminais, em volts? (responda apenas com o número)
 
-**Resolução:** No receptor a corrente é forçada contra a f.c.e.m., entrando pelo polo positivo e saindo pelo negativo.
+**Resolução:** U = E + r i = 14 + 3·1 = 17 V. Resposta: 17.

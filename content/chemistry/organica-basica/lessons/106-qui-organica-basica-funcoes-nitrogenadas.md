@@ -16,6 +16,6 @@ Este tema consolida a linguagem da química orgânica, das cadeias às reações
 
 ### Exemplo
 
-**Pergunta:** Em relação a Amina, qual afirmação está correta?
+**Pergunta:** A acetamida (CH3CONH2) pertence à função...
 
-**Resolução:** Amina: derivada da amônia com grupos orgânicos, como metilamina.
+**Resolução:** A carbonila ligada ao nitrogênio caracteriza amida; amina teria o N sem carbonila adjacente.

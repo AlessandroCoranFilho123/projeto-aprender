@@ -21,6 +21,10 @@ export default {
         ['Teste de constituência', 'diagnóstico como clivagem ou pronominalização para verificar agrupamentos', 'contagem de letras de uma frase'],
         ['Ambiguidade estrutural', 'mesma sequência de palavras com mais de uma análise sintática', 'frase sem sentido por erro lexical'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "O menino comprou um livro novo", qual procedimento evidencia que "um livro novo" é um constituinte?', correct: 'a clivagem: "Foi um livro novo que o menino comprou"', wrong: ['contar as letras do segmento', 'trocar "novo" por "velho"', 'separar as sílabas de cada palavra'], explanation: 'A clivagem desloca o segmento como um bloco: só constituintes podem ser focalizados desse modo.' },
+        { type: 'tf', statement: 'A frase "Vi o menino com o binóculo" é estruturalmente ambígua, pois "com o binóculo" pode se ligar ao verbo ou ao menino.', answer: true, explanation: 'A mesma sequência admite duas árvores: o sintagma preposicional anexado ao VP ou ao DP do menino.' },
+      ],
     },
     {
       id: 'por-sint-arvore-dominancia',
@@ -32,6 +36,10 @@ export default {
         ['Nó sintático', 'ponto da árvore que representa uma categoria ou palavra', 'palavra do léxico sem posição estrutural'],
         ['Dominância', 'relação em que um nó abrange outro em seus ramos', 'relação de adjacência linear entre duas palavras'],
         ['C-comando', 'relação entre nós em que um ancestral comum domina ambos e o primeiro nó não domina o segundo', 'precedência imediata na cadeia falada'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Na árvore de "João ama Maria", o nó VP domina...', correct: 'o verbo e o objeto ("ama Maria")', wrong: ['apenas o sujeito "João"', 'toda a sentença, incluindo "João"', 'apenas o objeto "Maria"'], explanation: 'Dominância é abrangência pelos ramos: o VP abrange o núcleo verbal e seu complemento, não o sujeito.' },
+        { type: 'tf', statement: 'Dois nós que têm um ancestral comum estão sempre em relação de c-comando entre si.', answer: false, explanation: 'Ter ancestral comum não basta: para haver c-comando, um nó não pode dominar o outro. Se A domina B, não há c-comando.' },
       ],
     },
     {
@@ -45,6 +53,10 @@ export default {
         ['Projeção máxima', 'sintagma completo encabeçado por um núcleo, com especificador e complemento', 'palavra fonológica isolada'],
         ['Especificador e complemento', 'posições estruturais distintas: o complemento é irmão do núcleo e o especificador é irmão da projeção intermediária', 'dois termos livres que podem ocupar qualquer posição sem distinção'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "quebrar o vidro", o DP "o vidro" é...', correct: 'complemento do verbo, pois é irmão do núcleo', wrong: ['especificador, pois é irmão da projeção intermediária', 'núcleo do sintagma verbal', 'adjunto sem relação estrutural com o verbo'], explanation: 'O complemento é irmão do núcleo V; o especificador é irmão da projeção intermediária (V\'). "O vidro" completa "quebrar": complemento.' },
+        { type: 'tf', statement: 'Toda projeção sintagmática contém um núcleo lexical ou funcional.', answer: true, explanation: 'É o princípio do núcleo da teoria X-barra: não há sintagma sem núcleo identificável.' },
+      ],
     },
     {
       id: 'por-sint-movimento',
@@ -56,6 +68,10 @@ export default {
         ['Movimento', 'deslocamento de um constituinte de uma posição para outra, deixando vestígio ou cópia', 'troca de palavras por sinônimos no léxico'],
         ['Cópia e traço', 'mecanismo em que a versão movida deixa uma cópia na posição original', 'apagamento total da posição de origem sem registro'],
         ['Ilha sintática', 'domínio de onde o movimento é bloqueado', 'qualquer oração sem verbo'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em "O que você comprou?", o constituinte "o que"...', correct: 'moveu-se da posição de objeto para a periferia, deixando cópia na origem', wrong: ['foi copiado do léxico sem posição de origem', 'permaneceu no lugar, tornando a frase agramatical', 'é um adjunto sem relação com "comprar"'], explanation: 'O pronome interrogativo é gerado como objeto de "comprar" e se desloca para a periferia; a posição original fica como cópia.' },
+        { type: 'tf', statement: 'Em "O livro que ele conheceu o autor que escreveu", a extração de "o livro" de dentro da relativa encaixada produz efeito de ilha.', answer: true, explanation: 'Relativas são domínios de ilha: extrair um constituinte de dentro delas degrada a estrutura.' },
       ],
     },
     {
@@ -69,6 +85,10 @@ export default {
         ['Mover como cópia', 'implementação do movimento pela cópia e apagamento do original', 'substituição do constituinte por um sinônimo'],
         ['Interface fonética e semântica', 'níveis de saída que a derivação precisa satisfazer para ser pronunciável e interpretável', 'regras internas sem qualquer efeito na pronúncia ou no sentido'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Na derivação de "Quem você viu?", o minimalismo analisa o movimento como...', correct: 'cópia do constituinte seguida de apagamento da cópia original', wrong: ['substituição do constituinte por um sinônimo no léxico', 'aplicação de todas as regras possíveis', 'inserção de uma palavra nova criada na sintaxe'], explanation: 'Mover é copiar e apagar: a cópia sobe e a original é apagada na interface fonética, mantendo-se para interpretação.' },
+        { type: 'tf', statement: 'A derivação precisa satisfazer as interfaces fonética e semântica para ser pronunciável e interpretável.', answer: true, explanation: 'São as duas interfaces de saída do sistema computacional: a forma fonética e a forma lógica.' },
+      ],
     },
     {
       id: 'por-sint-caso-abstrato',
@@ -80,6 +100,10 @@ export default {
         ['Caso nominativo', 'caso atribuído ao sujeito finito em muitas línguas', 'caso do objeto direto de verbos transitivos'],
         ['Caso acusativo', 'caso do objeto direto, atribuído por verbo ou preposição', 'caso reservado ao sujeito de oração finita'],
         ['Atribuição de caso', 'licenciamento de um DP por núcleo funcional ou lexical em configuração local', 'livre escolha de qualquer caso por qualquer nome'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em "O Pedro comprou o carro", o DP "o carro" recebe caso...', correct: 'acusativo, atribuído pelo verbo transitivo', wrong: ['nominativo, atribuído pelo sujeito finito', 'genitivo, atribuído pelo artigo', 'nenhum caso, pois não é sujeito'], explanation: 'O objeto direto de verbo transitivo recebe caso acusativo; o nominativo cabe ao sujeito finito.' },
+        { type: 'tf', statement: 'A atribuição de caso exige configuração local entre o núcleo atribuidor e o DP licenciado.', answer: true, explanation: 'Caso abstrato é licenciado sob localidade: o DP precisa estar na configuração certa em relação ao núcleo atribuidor.' },
       ],
     },
     {
@@ -93,6 +117,10 @@ export default {
         ['Concordância sujeito-verbo', 'marcação do verbo conforme os traços do sujeito', 'marcação do objeto conforme o tema verbal'],
         ['Sondagem (Agree)', 'operação abstrata em que um núcleo funciona como sonda e um DP como alvo para valorar traços', 'cópia fonética obrigatória do sujeito no verbo'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "As flores estão bonitas", o verbo "estão" concorda em pessoa e número com o sujeito. Em termos de sondagem (Agree)...', correct: 'o núcleo finito sonda o DP sujeito e valora seus traços de pessoa e número', wrong: ['o verbo copia foneticamente o sujeito inteiro', 'o objeto valoriza os traços do verbo', 'não há operação abstrata, só repetição da palavra'], explanation: 'A sonda (núcleo de T) localiza o alvo (o DP sujeito) e valora traços de pessoa e número, realizados na flexão.' },
+        { type: 'tf', statement: 'Concordância é covariação formal em traços como pessoa, número e gênero entre dois elementos.', answer: true, explanation: 'A concordância é a manifestação da covariação de traços entre núcleo e alvo, como sujeito e verbo.' },
+      ],
     },
     {
       id: 'por-sint-binding',
@@ -105,6 +133,10 @@ export default {
         ['Princípio B', 'um pronome não pode ser vinculado dentro de seu domínio local', 'uma anáfora pode ficar livre em qualquer domínio'],
         ['Princípio C', 'uma expressão referencial não pode ser vinculada por antecedente dentro de sua oração', 'um nome próprio exige antecedente na mesma oração'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "Maria disse que ela chegou cedo", "ela" pode ter "Maria" como antecedente porque...', correct: 'o pronome está em oração encaixada, fora do domínio local de "Maria"', wrong: ['o Princípio B proíbe qualquer correferência entre pronome e nome', 'o Princípio A exige que a anáfora seja vinculada localmente', 'o pronome só pode retomar o sujeito da própria oração'], explanation: 'O Princípio B proíbe vínculo dentro do domínio local; como "ela" está na encaixada, "Maria" está fora desse domínio e a correferência é possível.' },
+        { type: 'tf', statement: 'Pelo Princípio A, uma anáfora como "se" deve ser vinculada dentro de seu domínio local.', answer: true, explanation: 'Anáforas exigem antecedente no domínio local, ao contrário dos pronomes (Princípio B) e nomes (Princípio C).' },
+      ],
     },
     {
       id: 'por-sint-estrutura-argumental',
@@ -113,9 +145,13 @@ export default {
       order: 307,
       prerequisites: ['por-sint-binding'],
       concepts: [
-        ['Argumento', 'constituinte exigido ou licenciado pelo predicado', 'palavra acessória que nunca afeta o predicado'],
+        ['Argumento do predicado', 'constituinte exigido ou licenciado pelo predicado', 'palavra acessória que nunca afeta o predicado'],
         ['Papel temático', 'relação semântica entre argumento e predicado, como agente ou paciente', 'função sintática exclusiva como sujeito'],
         ['Predicado', 'elemento que atribui papel temático e seleciona seus argumentos', 'nome que não seleciona nenhum complemento'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em "O menino quebrou o vidro", os argumentos do verbo são...', correct: '"o menino" (agente) e "o vidro" (paciente)', wrong: ['"quebrou" e "o vidro"', '"o menino" e "quebrou"', 'apenas "o vidro", pois "o menino" é adjunto'], explanation: 'O verbo transitivo seleciona dois argumentos: o sujeito agente e o objeto paciente; ambos são exigidos pela valência do predicado.' },
+        { type: 'tf', statement: 'Papel temático é uma relação semântica entre argumento e predicado, distinta da função sintática.', answer: true, explanation: 'O papel temático (agente, tema, paciente) descreve a relação semântica; a função sintática (sujeito, objeto) é outra dimensão.' },
       ],
     },
     {
@@ -126,8 +162,12 @@ export default {
       prerequisites: ['por-sint-estrutura-argumental'],
       concepts: [
         ['Verbo leve', 'verbo de conteúdo reduzido que carrega traços funcionais e toma um nominal como complemento', 'verbo pleno que nunca forma locução'],
-        ['Locução verbal', 'sequência em que auxiliar e particípio ou infinitivo expressam um evento conjunto', 'duas orações sem qualquer relação'],
         ['Causativa sintática', 'estrutura em que um núcleo causativo introduz um agente e delega a ação a outro predicado', 'mudança de classe do verbo por sufixo'],
+        ['Locução verbal', 'sequência em que auxiliar e particípio ou infinitivo expressam um evento conjunto', 'duas orações sem qualquer relação'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em "fazer uma pergunta" (equivalente a "perguntar"), o verbo "fazer" é...', correct: 'verbo leve: conteúdo reduzido, que toma "uma pergunta" como complemento nominal', wrong: ['verbo pleno com sentido concreto de produzir algo físico', 'auxiliar de particípio em uma locução', 'núcleo causativo que introduz um agente'], explanation: 'O verbo leve carrega traços funcionais e o sentido vem do nominal complemento; não é auxiliar nem causativo.' },
+        { type: 'tf', statement: 'Em "mandar construir uma casa", "mandar" introduz um causativo: quem manda e quem constrói são agentes distintos.', answer: true, explanation: 'A causativa sintática introduz um agente causador que delega a ação ao predicado encaixado.' },
       ],
     },
     {
@@ -141,6 +181,10 @@ export default {
         ['Herança de construções', 'rede em que esquemas mais específicos herdam propriedades de esquemas gerais', 'independência total entre léxico e sintaxe'],
         ['Construção de estrutura argumental', 'esquema que fornece papéis e sentido além do verbo principal', 'lista de verbos irregulares decorada'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "O forno assou o bolo" e "O bolo assou", o mesmo verbo aparece em duas construções. Isso ilustra que...', correct: 'esquemas de construção fornecem sentido e papéis além do verbo principal', wrong: ['o verbo principal determina tudo sozinho, sem construções', 'as duas frases têm a mesma estrutura e o mesmo sentido', 'a sintaxe não se relaciona com o sentido'], explanation: 'A alternância causativa/incoativa mostra que a construção (com ou sem agente causador) acrescenta sentido e papéis ao verbo.' },
+        { type: 'tf', statement: 'Na gramática de construções, esquemas mais específicos herdam propriedades de esquemas mais gerais.', answer: true, explanation: 'As construções formam uma rede de herança, em que esquemas específicos herdam propriedades dos gerais.' },
+      ],
     },
     {
       id: 'por-sint-interface-semantica',
@@ -152,6 +196,10 @@ export default {
         ['Interpretação composicional', 'cálculo do sentido da frase a partir das partes e de sua estrutura', 'atribuição do sentido apenas pelo léxico, sem estrutura'],
         ['Escopo de quantificadores', 'domínio em que um quantificador afeta a interpretação de outro', 'ordem alfabética dos quantificadores na frase'],
         ['Posição de base e posição derivada', 'distinção entre lugar em que um item é interpretado e lugar em que é pronunciado', 'coincidência obrigatória entre som e sentido em toda língua'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'A frase "Todos os meninos leram um livro" admite a leitura de um mesmo livro para todos e a de um livro por menino. Isso ilustra...', correct: 'escopo dos quantificadores, que afeta a interpretação da frase', wrong: ['ambiguidade puramente lexical da palavra "livro"', 'variação fonológica na pronúncia do quantificador', 'ausência de composicionalidade na interpretação'], explanation: 'A ordem relativa dos quantificadores na interpretação define escopos diferentes: "todos > um" ou "um > todos".' },
+        { type: 'tf', statement: 'A interpretação composicional calcula o sentido da frase a partir das partes e da estrutura sintática.', answer: true, explanation: 'O princípio da composicionalidade: o sentido do todo deriva do sentido das partes e de como se combinam.' },
       ],
     },
     {
@@ -165,6 +213,10 @@ export default {
         ['Verbo inacusativo', 'intransitivo cujo argumento único é tema e se comporta como objeto, como o de chegar', 'transitivo que exige dois argumentos'],
         ['Ergatividade morfológica', 'sistema em que o argumento de verbos intransitivos recebe o mesmo caso do objeto transitivo', 'sistema em que o sujeito recebe sempre caso acusativo'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "O menino chegou" e "O menino chorou", ambos os verbos são intransitivos, mas "chegar" se comporta como inacusativo e "chorar" como inergativo. Isso mostra que...', correct: 'a classificação depende do comportamento do argumento único, não só da intransitividade', wrong: ['todo verbo intransitivo é idêntico', '"chegar" e "chorar" são transitivos', 'não existe distinção entre inergativo e inacusativo'], explanation: 'O argumento de "chegar" é tema e se comporta como objeto; o de "chorar" é agente e se comporta como sujeito.' },
+        { type: 'tf', statement: 'Na ergatividade morfológica, o argumento de verbos intransitivos recebe o mesmo caso do objeto transitivo.', answer: true, explanation: 'No sistema ergativo, o caso ergativo marca o sujeito transitivo, e o absolutivo cobre objeto e argumento intransitivo.' },
+      ],
     },
     {
       id: 'por-sint-parsing',
@@ -176,6 +228,10 @@ export default {
         ['Ambiguidade de anexação', 'incerteza sobre a que nó uma estrutura se liga na análise incremental', 'certeza estrutural que dispensa desambiguação'],
         ['Fechamento tardio', 'tendência a anexar novos itens ao constituinte mais recente', 'preferência por anexar ao constituinte mais antigo da frase'],
         ['Parsing sintático', 'procedimento automático que constrói árvores para uma sequência', 'tradução automática sem qualquer análise estrutural'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em "Vi o menino com o binóculo", o fechamento tardio tende a anexar "com o binóculo"...', correct: 'ao constituinte mais recente, "o menino"', wrong: ['ao constituinte mais antigo, "vi"', 'a nenhum nó, tornando a frase agramatical', 'ao núcleo do DP por regra obrigatória'], explanation: 'O fechamento tardio é a estratégia de anexar ao constituinte aberto mais recentemente construído, o DP "o menino".' },
+        { type: 'tf', statement: 'O parsing sintático é um procedimento automático que constrói árvores para uma sequência de palavras.', answer: true, explanation: 'Parsing é a análise estrutural automática de uma cadeia, produzindo representações sintáticas.' },
       ],
     },
     {
@@ -189,6 +245,10 @@ export default {
         ['Concordância variável', 'uso alternante de marcas de concordância em variedades do português', 'erro individual sem qualquer padrão social']
         ,
         ['Mudança em progresso', 'distribuição de formas por idade e estilo que sugere mudança', 'estabilidade completa do uso em todas as gerações'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'A alternância entre "Eu vi ele" e "Eu o vi" em variedades do português é...', correct: 'uma variável sintática: construções alternativas com função análoga', wrong: ['uma troca de palavras da mesma classe', 'um erro sem qualquer padrão social', 'uma mudança lexical do verbo "ver"'], explanation: 'As duas construções expressam o mesmo objeto por meios sintáticos distintos, com distribuição social e estilística: variável sintática.' },
+        { type: 'tf', statement: 'Uma distribuição de formas por faixa etária que favorece as mais jovens pode indicar mudança em progresso.', answer: true, explanation: 'O padrão etário em tempo aparente sugere que uma forma está ganhando espaço entre gerações: mudança em progresso.' },
       ],
     },
   ],

@@ -16,6 +16,6 @@ Este tema conecta a estrutura eletrônica dos elementos à química de coordena�
 
 ### Exemplo
 
-**Pergunta:** Em relação a Bandas de energia, qual afirmação está correta?
+**Pergunta:** Por que o silício dopado com fósforo se comporta como semicondutor tipo n?
 
-**Resolução:** Bandas de energia: níveis densos de orbitais delocalizados que descrevem os elétrons do sólido.
+**Resolução:** O P substitui Si (4 elétrons de valência) e sobra um elétron fraco demais para a ligação; ele é promovido à banda de condução, dando portadores negativos (tipo n).

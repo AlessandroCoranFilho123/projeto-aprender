@@ -10,11 +10,11 @@ Este tema estuda as relações de ajuste entre palavras e as exigências que ver
 ### Conceitos essenciais
 
 - **Preposição exigida** — preposição determinada pela regência do verbo ou nome.
-- **Mudança de sentido** — troca da preposição que altera o significado, como em assistir ao filme e assistir o paciente.
+- **Mudança de sentido pela preposição** — troca da preposição que altera o significado, como em assistir ao filme e assistir o paciente.
 - **Assistir** — no sentido de ver, exige a preposição a; no sentido de ajudar, dispensa-a.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Preposição exigida, qual afirmação está correta?
+**Pergunta:** Qual frase mostra mudança de sentido provocada pela troca de preposição?
 
-**Resolução:** Preposição exigida: preposição determinada pela regência do verbo ou nome.
+**Resolução:** Assistir muda de sentido (ver/ajudar) e de regência; nos demais pares a preposição varia sem criar sentidos verbais distintos.

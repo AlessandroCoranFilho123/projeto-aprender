@@ -15,6 +15,6 @@ Este tema conecta a fonologia clássica aos modelos formais contemporâneos e ao
 
 ### Exemplo
 
-**Pergunta:** Em relação a Fonologia lexical, qual afirmação está correta?
+**Pergunta:** A alternância entre "gato" [ˈgatu] e "gatinho" [gaˈtʃĩɲu] mostra que...
 
-**Resolução:** Fonologia lexical: modelo com níveis de representação e ciclos, em que regras interagem com a formação de palavras.
+**Resolução:** O sufixo altera o contexto e dispara processos (como a palatalização), o que sustenta a distinção entre regras lexicais e pós-lexicais.

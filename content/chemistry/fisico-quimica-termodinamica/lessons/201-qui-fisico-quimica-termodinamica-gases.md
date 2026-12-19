@@ -9,8 +9,8 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 
 ### Conceitos essenciais
 
-- **Gás ideal** — modelo sem volume próprio das moléculas e sem forças intermoleculares.
-- **Fator de compressibilidade** — Z = PV/(nRT), igual a 1 no gás ideal.
+- **Modelo de gás ideal** — modelo sem volume próprio das moléculas e sem forças intermoleculares.
+- **Fator de compressibilidade do gás** — Z = PV/(nRT), igual a 1 no gás ideal.
 - **Fugacidade** — pressão corrigida que mede o potencial químico real de um gás.
 - **Equação de van der Waals** — corrige o volume excluído e as atrações com os parâmetros a e b.
 

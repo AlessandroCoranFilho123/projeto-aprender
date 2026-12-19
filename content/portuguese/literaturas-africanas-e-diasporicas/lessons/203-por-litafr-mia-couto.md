@@ -10,11 +10,11 @@ Este tema estuda autores e obras de Angola, Moçambique, Cabo Verde, Guiné-Biss
 ### Conceitos essenciais
 
 - **Mia Couto** — escritor moçambicano nascido em Beira, autor de Terra Sonâmbula.
-- **Neologismo** — criação de palavras novas, recurso frequente em Mia Couto.
+- **Neologismo literário** — criação de palavras novas, recurso frequente em Mia Couto.
 - **Terra Sonâmbula** — romance que mistura guerra, oralidade e sonho em Moçambique.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Mia Couto, qual afirmação está correta?
+**Pergunta:** Em que se destaca o estilo de Mia Couto?
 
-**Resolução:** Mia Couto: escritor moçambicano nascido em Beira, autor de Terra Sonâmbula.
+**Resolução:** Mia Couto reinventa palavras e incorpora a oralidade de Moçambique à sua prosa.

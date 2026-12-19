@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Inconsciente, qual afirmação está correta?
+**Pergunta:** Um personagem repete um gesto aparentemente sem motivo, associado pelo texto a um conflito que nunca nomeia. Na leitura psicanalítica, isso pode ser lido como...
 
-**Resolução:** Inconsciente: instância psíquica que produz efeitos fora da consciência do sujeito.
+**Resolução:** O sintoma é a formação de compromisso que expressa, de modo deslocado, um conflito recalcado.

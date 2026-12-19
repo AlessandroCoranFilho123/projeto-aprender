@@ -16,6 +16,6 @@ Este tema conecta a estrutura eletrônica dos elementos à química de coordena�
 
 ### Exemplo
 
-**Pergunta:** Em relação a Elemento de simetria, qual afirmação está correta?
+**Pergunta:** Qual é o grupo pontual da molécula de água?
 
-**Resolução:** Elemento de simetria: operação como rotação ou reflexão que deixa a molécula idêntica.
+**Resolução:** A água tem um eixo C2, dois planos verticais (σv) e nenhum eixo C2 perpendicular; isso define C2v. D2h exigiria centro de inversão e mais eixos.

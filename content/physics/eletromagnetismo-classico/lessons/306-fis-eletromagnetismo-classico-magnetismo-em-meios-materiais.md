@@ -20,6 +20,6 @@ Este tema consolida o eletromagnetismo clássico na forma vetorial e relativíst
 
 ### Exemplo
 
-**Pergunta:** Em relação a Magnetização, qual afirmação está correta?
+**Pergunta:** Em um meio linear com permeabilidade relativa constante, se o campo $H$ dobra, por qual fator o campo $B$ se multiplica? (responda apenas com o número)
 
-**Resolução:** Magnetização: momento magnético por unidade de volume.
+**Resolução:** Com $\vec M = \chi_m \vec H$, $B = \mu_0(1+\chi_m)H$: $B$ é proporcional a $H$, então dobra junto. Resposta: 2.

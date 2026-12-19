@@ -10,19 +10,42 @@ questions:
     explanation: "p = F/A = 68/5 = 13.6 Pa."
 
   - id: fis-hid-densidade-pressao-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-hid-densidade-pressao]
+    statement: "Um bloco de 2500 kg ocupa um volume de 5 m³. Qual é a sua densidade, em kg/m³? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 500
+    explanation: "ρ = m/V = 2500/5 = 500 kg/m³."
+
+  - id: fis-hid-densidade-pressao-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-hid-densidade-pressao]
+    statement: "A pressão exercida por um tijolo apoiado em uma mesa depende:"
+    options:
+      - { id: a, text: "apenas da área, independentemente da força" }
+      - { id: b, text: "do volume do tijolo, e não da área de apoio" }
+      - { id: c, text: "apenas do peso, independentemente da área" }
+      - { id: d, text: "da força normal e da área de contato: menor área, maior pressão" }
+    answer: d
+    explanation: "p = F/A: com o mesmo peso, apoiar o tijolo em uma face menor aumenta a pressão."
+
+  - id: fis-hid-densidade-pressao-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-densidade-pressao]
     statement: "Em relação a Densidade, qual afirmação está correta?"
     options:
       - { id: a, text: "razão entre massa e volume: $\\rho = m/V$, em kg/m³" }
-      - { id: b, text: "razão entre a densidade do material e a da água, sem unidade" }
-      - { id: c, text: "produto entre massa e volume, em vez da razão" }
-      - { id: d, text: "razão entre a força perpendicular e a área: $p = F/A$, em pascal" }
+      - { id: b, text: "razão entre a força perpendicular e a área: $p = F/A$, em pascal" }
+      - { id: c, text: "razão entre a densidade do material e a da água, sem unidade" }
+      - { id: d, text: "produto entre massa e volume, em vez da razão" }
     answer: a
     explanation: "Densidade: razão entre massa e volume: $\\rho = m/V$, em kg/m³."
 
-  - id: fis-hid-densidade-pressao-g03
+  - id: fis-hid-densidade-pressao-g05
     type: true_false
     difficulty: easy
     skills: [fis-hid-densidade-pressao]
@@ -30,20 +53,20 @@ questions:
     answer: true
     explanation: "Correto. Densidade: razão entre massa e volume: $\\rho = m/V$, em kg/m³."
 
-  - id: fis-hid-densidade-pressao-g04
+  - id: fis-hid-densidade-pressao-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-densidade-pressao]
     statement: "Qual conceito corresponde à descrição: razão entre massa e volume: $\\rho = m/V$, em kg/m³?"
     options:
       - { id: a, text: "Densidade" }
-      - { id: b, text: "Pressão em sólidos" }
-      - { id: c, text: "Pressão" }
-      - { id: d, text: "Densidade relativa" }
+      - { id: b, text: "Densidade relativa" }
+      - { id: c, text: "Pressão em sólidos" }
+      - { id: d, text: "Pressão" }
     answer: a
     explanation: "A descrição corresponde a Densidade: razão entre massa e volume: $\\rho = m/V$, em kg/m³."
 
-  - id: fis-hid-densidade-pressao-g05
+  - id: fis-hid-densidade-pressao-g07
     type: true_false
     difficulty: medium
     skills: [fis-hid-densidade-pressao]
@@ -51,7 +74,7 @@ questions:
     answer: false
     explanation: "Incorreto. Densidade: razão entre massa e volume: $\\rho = m/V$, em kg/m³. A formulação \"produto entre massa e volume, em vez da razão\" é um erro comum."
 
-  - id: fis-hid-densidade-pressao-g06
+  - id: fis-hid-densidade-pressao-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-densidade-pressao]
@@ -59,12 +82,12 @@ questions:
     options:
       - { id: a, text: "razão entre a densidade do material e a da água, sem unidade" }
       - { id: b, text: "mesma coisa que a massa do corpo em quilogramas" }
-      - { id: c, text: "depende da força normal e da área de contato" }
-      - { id: d, text: "razão entre a força perpendicular e a área: $p = F/A$, em pascal" }
+      - { id: c, text: "razão entre a força perpendicular e a área: $p = F/A$, em pascal" }
+      - { id: d, text: "depende da força normal e da área de contato" }
     answer: a
     explanation: "Densidade relativa: razão entre a densidade do material e a da água, sem unidade."
 
-  - id: fis-hid-densidade-pressao-g07
+  - id: fis-hid-densidade-pressao-g09
     type: true_false
     difficulty: easy
     skills: [fis-hid-densidade-pressao]
@@ -72,39 +95,18 @@ questions:
     answer: true
     explanation: "Correto. Densidade relativa: razão entre a densidade do material e a da água, sem unidade."
 
-  - id: fis-hid-densidade-pressao-g08
+  - id: fis-hid-densidade-pressao-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-densidade-pressao]
     statement: "Qual conceito corresponde à descrição: razão entre a densidade do material e a da água, sem unidade?"
     options:
-      - { id: a, text: "Densidade relativa" }
-      - { id: b, text: "Densidade" }
-      - { id: c, text: "Pressão" }
+      - { id: a, text: "Pressão" }
+      - { id: b, text: "Densidade relativa" }
+      - { id: c, text: "Densidade" }
       - { id: d, text: "Pressão em sólidos" }
-    answer: a
-    explanation: "A descrição corresponde a Densidade relativa: razão entre a densidade do material e a da água, sem unidade."
-
-  - id: fis-hid-densidade-pressao-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-hid-densidade-pressao]
-    statement: "Densidade relativa: mesma coisa que a massa do corpo em quilogramas."
-    answer: false
-    explanation: "Incorreto. Densidade relativa: razão entre a densidade do material e a da água, sem unidade. A formulação \"mesma coisa que a massa do corpo em quilogramas\" é um erro comum."
-
-  - id: fis-hid-densidade-pressao-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-densidade-pressao]
-    statement: "Em relação a Pressão, qual afirmação está correta?"
-    options:
-      - { id: a, text: "depende da força normal e da área de contato" }
-      - { id: b, text: "razão entre a força perpendicular e a área: $p = F/A$, em pascal" }
-      - { id: c, text: "força aplicada sobre o corpo, medida em newtons" }
-      - { id: d, text: "razão entre massa e volume: $\\rho = m/V$, em kg/m³" }
     answer: b
-    explanation: "Pressão: razão entre a força perpendicular e a área: $p = F/A$, em pascal."
+    explanation: "A descrição corresponde a Densidade relativa: razão entre a densidade do material e a da água, sem unidade."
 
   - id: fis-hid-pressao-coluna-g01
     type: numeric
@@ -117,19 +119,42 @@ questions:
     explanation: "p = ρ g h = 1000·10·2 = 20000 Pa."
 
   - id: fis-hid-pressao-coluna-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-hid-pressao-coluna]
+    statement: "Dois pontos de um tanque de água estão a profundidades que diferem de 3 m. Qual é a diferença de pressão entre eles, em pascal? (use ρ = 1000 kg/m³ e g = 10 m/s²) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30000
+    explanation: "Pelo teorema de Stevin: Δp = ρ g Δh = 1000·10·3 = 30000 Pa."
+
+  - id: fis-hid-pressao-coluna-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-hid-pressao-coluna]
+    statement: "O teorema de Stevin afirma que, em um líquido em repouso:"
+    options:
+      - { id: a, text: "a pressão cresce com a área do recipiente" }
+      - { id: b, text: "a pressão é a mesma em todas as profundidades" }
+      - { id: c, text: "a pressão depende da forma do recipiente, e não da profundidade" }
+      - { id: d, text: "a diferença de pressão entre dois pontos é ρ g Δh, dependendo só do desnível" }
+    answer: d
+    explanation: "A diferença de pressão entre dois pontos de um mesmo líquido depende apenas do desnível Δh entre eles."
+
+  - id: fis-hid-pressao-coluna-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-pressao-coluna]
     statement: "Em relação a Pressão hidrostática, qual afirmação está correta?"
     options:
-      - { id: a, text: "a diferença de pressão entre dois pontos é $\\rho g \\Delta h$" }
-      - { id: b, text: "$p = \\rho g h$, dependendo da profundidade" }
-      - { id: c, text: "aumenta com a profundidade porque a área do recipiente cresce" }
-      - { id: d, text: "soma da pressão atmosférica com a hidrostática: $p = p_0 + \\rho g h$" }
-    answer: b
+      - { id: a, text: "$p = \\rho g h$, dependendo da profundidade" }
+      - { id: b, text: "a diferença de pressão entre dois pontos é $\\rho g \\Delta h$" }
+      - { id: c, text: "soma da pressão atmosférica com a hidrostática: $p = p_0 + \\rho g h$" }
+      - { id: d, text: "aumenta com a profundidade porque a área do recipiente cresce" }
+    answer: a
     explanation: "Pressão hidrostática: $p = \\rho g h$, dependendo da profundidade."
 
-  - id: fis-hid-pressao-coluna-g03
+  - id: fis-hid-pressao-coluna-g05
     type: true_false
     difficulty: easy
     skills: [fis-hid-pressao-coluna]
@@ -137,20 +162,20 @@ questions:
     answer: true
     explanation: "Correto. Pressão hidrostática: $p = \\rho g h$, dependendo da profundidade."
 
-  - id: fis-hid-pressao-coluna-g04
+  - id: fis-hid-pressao-coluna-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-pressao-coluna]
     statement: "Qual conceito corresponde à descrição: $p = \\rho g h$, dependendo da profundidade?"
     options:
-      - { id: a, text: "Pressão hidrostática" }
-      - { id: b, text: "Pressão absoluta" }
-      - { id: c, text: "Superfície livre" }
-      - { id: d, text: "Teorema de Stevin" }
-    answer: a
+      - { id: a, text: "Teorema de Stevin" }
+      - { id: b, text: "Pressão hidrostática" }
+      - { id: c, text: "Pressão absoluta" }
+      - { id: d, text: "Superfície livre" }
+    answer: b
     explanation: "A descrição corresponde a Pressão hidrostática: $p = \\rho g h$, dependendo da profundidade."
 
-  - id: fis-hid-pressao-coluna-g05
+  - id: fis-hid-pressao-coluna-g07
     type: true_false
     difficulty: medium
     skills: [fis-hid-pressao-coluna]
@@ -158,20 +183,20 @@ questions:
     answer: false
     explanation: "Incorreto. Pressão hidrostática: $p = \\rho g h$, dependendo da profundidade. A formulação \"aumenta com a profundidade porque a área do recipiente cresce\" é um erro comum."
 
-  - id: fis-hid-pressao-coluna-g06
+  - id: fis-hid-pressao-coluna-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-pressao-coluna]
     statement: "Em relação a Teorema de Stevin, qual afirmação está correta?"
     options:
-      - { id: a, text: "a pressão é a mesma em todas as profundidades de um líquido" }
-      - { id: b, text: "a diferença de pressão entre dois pontos é $\\rho g \\Delta h$" }
-      - { id: c, text: "soma da pressão atmosférica com a hidrostática: $p = p_0 + \\rho g h$" }
+      - { id: a, text: "a diferença de pressão entre dois pontos é $\\rho g \\Delta h$" }
+      - { id: b, text: "soma da pressão atmosférica com a hidrostática: $p = p_0 + \\rho g h$" }
+      - { id: c, text: "a pressão é a mesma em todas as profundidades de um líquido" }
       - { id: d, text: "pontos no mesmo líquido e mesma altura têm mesma pressão, igual à atmosférica na superfície" }
-    answer: b
+    answer: a
     explanation: "Teorema de Stevin: a diferença de pressão entre dois pontos é $\\rho g \\Delta h$."
 
-  - id: fis-hid-pressao-coluna-g07
+  - id: fis-hid-pressao-coluna-g09
     type: true_false
     difficulty: easy
     skills: [fis-hid-pressao-coluna]
@@ -179,7 +204,7 @@ questions:
     answer: true
     explanation: "Correto. Teorema de Stevin: a diferença de pressão entre dois pontos é $\\rho g \\Delta h$."
 
-  - id: fis-hid-pressao-coluna-g08
+  - id: fis-hid-pressao-coluna-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-pressao-coluna]
@@ -187,31 +212,10 @@ questions:
     options:
       - { id: a, text: "Teorema de Stevin" }
       - { id: b, text: "Pressão absoluta" }
-      - { id: c, text: "Pressão hidrostática" }
-      - { id: d, text: "Superfície livre" }
+      - { id: c, text: "Superfície livre" }
+      - { id: d, text: "Pressão hidrostática" }
     answer: a
     explanation: "A descrição corresponde a Teorema de Stevin: a diferença de pressão entre dois pontos é $\\rho g \\Delta h$."
-
-  - id: fis-hid-pressao-coluna-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-hid-pressao-coluna]
-    statement: "Teorema de Stevin: a pressão é a mesma em todas as profundidades de um líquido."
-    answer: false
-    explanation: "Incorreto. Teorema de Stevin: a diferença de pressão entre dois pontos é $\\rho g \\Delta h$. A formulação \"a pressão é a mesma em todas as profundidades de um líquido\" é um erro comum."
-
-  - id: fis-hid-pressao-coluna-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-pressao-coluna]
-    statement: "Em relação a Pressão absoluta, qual afirmação está correta?"
-    options:
-      - { id: a, text: "soma da pressão atmosférica com a hidrostática: $p = p_0 + \\rho g h$" }
-      - { id: b, text: "pontos no mesmo líquido e mesma altura têm mesma pressão, igual à atmosférica na superfície" }
-      - { id: c, text: "$p = \\rho g h$, dependendo da profundidade" }
-      - { id: d, text: "é apenas a pressão do líquido, sem a atmosférica" }
-    answer: a
-    explanation: "Pressão absoluta: soma da pressão atmosférica com a hidrostática: $p = p_0 + \\rho g h$."
 
   - id: fis-hid-empuxo-g01
     type: numeric
@@ -224,19 +228,42 @@ questions:
     explanation: "E = ρ_f g V = 1000·10·0,001 = 10 N."
 
   - id: fis-hid-empuxo-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-hid-empuxo]
+    statement: "Um corpo de volume total 0,01 m³ flutua na água com metade do volume submerso. Qual é o empuxo, em newtons? (use ρ = 1000 kg/m³ e g = 10 m/s²) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "V_sub = 0,005 m³; E = ρ_f g V_sub = 1000·10·0,005 = 50 N."
+
+  - id: fis-hid-empuxo-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-hid-empuxo]
+    statement: "Dois corpos de mesmo volume, um de ferro e outro de alumínio, são totalmente imersos na água. Comparando os empuxos:"
+    options:
+      - { id: a, text: "o do ferro é maior, pois sua massa é maior" }
+      - { id: b, text: "dependem da profundidade em que foram imersos" }
+      - { id: c, text: "o do alumínio é maior, pois é mais leve" }
+      - { id: d, text: "são iguais, pois dependem do volume submerso e da densidade do fluido, não do material" }
+    answer: d
+    explanation: "E = ρ_f g V_sub: mesmo fluido e mesmo volume deslocado produzem o mesmo empuxo, independentemente do material do corpo."
+
+  - id: fis-hid-empuxo-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-empuxo]
     statement: "Em relação a Empuxo, qual afirmação está correta?"
     options:
-      - { id: a, text: "força vertical para cima igual ao peso do fluido deslocado: $E = \\rho_f g V_{sub}$" }
-      - { id: b, text: "igual ao volume submerso do corpo, não ao volume total quando ele flutua" }
-      - { id: c, text: "força igual ao peso do corpo, sempre" }
-      - { id: d, text: "o empuxo sobre um corpo submerso é o peso do fluido deslocado" }
-    answer: a
+      - { id: a, text: "igual ao volume submerso do corpo, não ao volume total quando ele flutua" }
+      - { id: b, text: "força igual ao peso do corpo, sempre" }
+      - { id: c, text: "o empuxo sobre um corpo submerso é o peso do fluido deslocado" }
+      - { id: d, text: "força vertical para cima igual ao peso do fluido deslocado: $E = \\rho_f g V_{sub}$" }
+    answer: d
     explanation: "Empuxo: força vertical para cima igual ao peso do fluido deslocado: $E = \\rho_f g V_{sub}$."
 
-  - id: fis-hid-empuxo-g03
+  - id: fis-hid-empuxo-g05
     type: true_false
     difficulty: easy
     skills: [fis-hid-empuxo]
@@ -244,20 +271,20 @@ questions:
     answer: true
     explanation: "Correto. Empuxo: força vertical para cima igual ao peso do fluido deslocado: $E = \\rho_f g V_{sub}$."
 
-  - id: fis-hid-empuxo-g04
+  - id: fis-hid-empuxo-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-empuxo]
     statement: "Qual conceito corresponde à descrição: força vertical para cima igual ao peso do fluido deslocado: $E = \\rho_f g V_{sub}$?"
     options:
-      - { id: a, text: "Dependência do empuxo" }
-      - { id: b, text: "Princípio de Arquimedes" }
-      - { id: c, text: "Volume deslocado" }
-      - { id: d, text: "Empuxo" }
-    answer: d
+      - { id: a, text: "Empuxo" }
+      - { id: b, text: "Dependência do empuxo" }
+      - { id: c, text: "Princípio de Arquimedes" }
+      - { id: d, text: "Volume deslocado" }
+    answer: a
     explanation: "A descrição corresponde a Empuxo: força vertical para cima igual ao peso do fluido deslocado: $E = \\rho_f g V_{sub}$."
 
-  - id: fis-hid-empuxo-g05
+  - id: fis-hid-empuxo-g07
     type: true_false
     difficulty: medium
     skills: [fis-hid-empuxo]
@@ -265,7 +292,7 @@ questions:
     answer: false
     explanation: "Incorreto. Empuxo: força vertical para cima igual ao peso do fluido deslocado: $E = \\rho_f g V_{sub}$. A formulação \"força igual ao peso do corpo, sempre\" é um erro comum."
 
-  - id: fis-hid-empuxo-g06
+  - id: fis-hid-empuxo-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-empuxo]
@@ -278,7 +305,7 @@ questions:
     answer: a
     explanation: "Princípio de Arquimedes: o empuxo sobre um corpo submerso é o peso do fluido deslocado."
 
-  - id: fis-hid-empuxo-g07
+  - id: fis-hid-empuxo-g09
     type: true_false
     difficulty: easy
     skills: [fis-hid-empuxo]
@@ -286,39 +313,18 @@ questions:
     answer: true
     explanation: "Correto. Princípio de Arquimedes: o empuxo sobre um corpo submerso é o peso do fluido deslocado."
 
-  - id: fis-hid-empuxo-g08
+  - id: fis-hid-empuxo-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-empuxo]
     statement: "Qual conceito corresponde à descrição: o empuxo sobre um corpo submerso é o peso do fluido deslocado?"
     options:
-      - { id: a, text: "Princípio de Arquimedes" }
-      - { id: b, text: "Dependência do empuxo" }
-      - { id: c, text: "Empuxo" }
+      - { id: a, text: "Empuxo" }
+      - { id: b, text: "Princípio de Arquimedes" }
+      - { id: c, text: "Dependência do empuxo" }
       - { id: d, text: "Volume deslocado" }
-    answer: a
-    explanation: "A descrição corresponde a Princípio de Arquimedes: o empuxo sobre um corpo submerso é o peso do fluido deslocado."
-
-  - id: fis-hid-empuxo-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-hid-empuxo]
-    statement: "Princípio de Arquimedes: o empuxo depende do peso do corpo, não do fluido deslocado."
-    answer: false
-    explanation: "Incorreto. Princípio de Arquimedes: o empuxo sobre um corpo submerso é o peso do fluido deslocado. A formulação \"o empuxo depende do peso do corpo, não do fluido deslocado\" é um erro comum."
-
-  - id: fis-hid-empuxo-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-empuxo]
-    statement: "Em relação a Volume deslocado, qual afirmação está correta?"
-    options:
-      - { id: a, text: "sempre igual ao volume total do corpo, mesmo flutuando" }
-      - { id: b, text: "igual ao volume submerso do corpo, não ao volume total quando ele flutua" }
-      - { id: c, text: "força vertical para cima igual ao peso do fluido deslocado: $E = \\rho_f g V_{sub}$" }
-      - { id: d, text: "aumenta com a densidade do fluido e com o volume submerso" }
     answer: b
-    explanation: "Volume deslocado: igual ao volume submerso do corpo, não ao volume total quando ele flutua."
+    explanation: "A descrição corresponde a Princípio de Arquimedes: o empuxo sobre um corpo submerso é o peso do fluido deslocado."
 
   - id: fis-hid-flutuacao-g01
     type: numeric
@@ -331,19 +337,42 @@ questions:
     explanation: "V_sub/V = ρ_c/ρ_f = 900/1000 = 0,9, ou seja, 90% do volume."
 
   - id: fis-hid-flutuacao-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-hid-flutuacao]
+    statement: "Um bloco flutua na água (1000 kg/m³) com 20% do volume submerso. Qual é a densidade do bloco, em kg/m³? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 200
+    explanation: "V_sub/V = ρ_c/ρ_f, logo ρ_c = 0.2·1000 = 200 kg/m³."
+
+  - id: fis-hid-flutuacao-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-hid-flutuacao]
+    statement: "Um corpo de densidade maior que a da água, colocado no líquido, afunda porque:"
+    options:
+      - { id: a, text: "a água exerce empuxo apenas sobre corpos que flutuam" }
+      - { id: b, text: "a pressão hidrostática o empurra para baixo" }
+      - { id: c, text: "o empuxo é sempre igual ao peso, em qualquer situação" }
+      - { id: d, text: "o peso supera o empuxo máximo, que é o peso do volume total de água deslocada" }
+    answer: d
+    explanation: "Com o corpo totalmente submerso, o empuxo máximo vale ρ_f g V. Se ρ_c > ρ_f, o peso ρ_c g V é maior e a resultante aponta para baixo."
+
+  - id: fis-hid-flutuacao-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-flutuacao]
     statement: "Em relação a Condição de flutuação, qual afirmação está correta?"
     options:
       - { id: a, text: "fração submersa igual à razão de densidades $\\rho_c/\\rho_f$" }
-      - { id: b, text: "flutua quando seu peso é maior que o empuxo" }
-      - { id: c, text: "corpo flutua quando a densidade média é menor que a do fluido" }
-      - { id: d, text: "no equilíbrio, empuxo iguala o peso do corpo" }
-    answer: c
+      - { id: b, text: "no equilíbrio, empuxo iguala o peso do corpo" }
+      - { id: c, text: "flutua quando seu peso é maior que o empuxo" }
+      - { id: d, text: "corpo flutua quando a densidade média é menor que a do fluido" }
+    answer: d
     explanation: "Condição de flutuação: corpo flutua quando a densidade média é menor que a do fluido."
 
-  - id: fis-hid-flutuacao-g03
+  - id: fis-hid-flutuacao-g05
     type: true_false
     difficulty: easy
     skills: [fis-hid-flutuacao]
@@ -351,20 +380,20 @@ questions:
     answer: true
     explanation: "Correto. Condição de flutuação: corpo flutua quando a densidade média é menor que a do fluido."
 
-  - id: fis-hid-flutuacao-g04
+  - id: fis-hid-flutuacao-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-flutuacao]
     statement: "Qual conceito corresponde à descrição: corpo flutua quando a densidade média é menor que a do fluido?"
     options:
-      - { id: a, text: "Corpo afundando" }
-      - { id: b, text: "Volume submerso na flutuação" }
-      - { id: c, text: "Equilíbrio do corpo flutuante" }
+      - { id: a, text: "Equilíbrio do corpo flutuante" }
+      - { id: b, text: "Corpo afundando" }
+      - { id: c, text: "Volume submerso na flutuação" }
       - { id: d, text: "Condição de flutuação" }
     answer: d
     explanation: "A descrição corresponde a Condição de flutuação: corpo flutua quando a densidade média é menor que a do fluido."
 
-  - id: fis-hid-flutuacao-g05
+  - id: fis-hid-flutuacao-g07
     type: true_false
     difficulty: medium
     skills: [fis-hid-flutuacao]
@@ -372,20 +401,20 @@ questions:
     answer: false
     explanation: "Incorreto. Condição de flutuação: corpo flutua quando a densidade média é menor que a do fluido. A formulação \"flutua quando seu peso é maior que o empuxo\" é um erro comum."
 
-  - id: fis-hid-flutuacao-g06
+  - id: fis-hid-flutuacao-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-flutuacao]
     statement: "Em relação a Equilíbrio do corpo flutuante, qual afirmação está correta?"
     options:
-      - { id: a, text: "o empuxo é maior que o peso, por isso o corpo sobe e fica parado" }
-      - { id: b, text: "ocorre quando a densidade média é maior que a do fluido" }
-      - { id: c, text: "fração submersa igual à razão de densidades $\\rho_c/\\rho_f$" }
-      - { id: d, text: "no equilíbrio, empuxo iguala o peso do corpo" }
-    answer: d
+      - { id: a, text: "fração submersa igual à razão de densidades $\\rho_c/\\rho_f$" }
+      - { id: b, text: "o empuxo é maior que o peso, por isso o corpo sobe e fica parado" }
+      - { id: c, text: "no equilíbrio, empuxo iguala o peso do corpo" }
+      - { id: d, text: "ocorre quando a densidade média é maior que a do fluido" }
+    answer: c
     explanation: "Equilíbrio do corpo flutuante: no equilíbrio, empuxo iguala o peso do corpo."
 
-  - id: fis-hid-flutuacao-g07
+  - id: fis-hid-flutuacao-g09
     type: true_false
     difficulty: easy
     skills: [fis-hid-flutuacao]
@@ -393,39 +422,18 @@ questions:
     answer: true
     explanation: "Correto. Equilíbrio do corpo flutuante: no equilíbrio, empuxo iguala o peso do corpo."
 
-  - id: fis-hid-flutuacao-g08
+  - id: fis-hid-flutuacao-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-flutuacao]
     statement: "Qual conceito corresponde à descrição: no equilíbrio, empuxo iguala o peso do corpo?"
     options:
       - { id: a, text: "Volume submerso na flutuação" }
-      - { id: b, text: "Condição de flutuação" }
+      - { id: b, text: "Corpo afundando" }
       - { id: c, text: "Equilíbrio do corpo flutuante" }
-      - { id: d, text: "Corpo afundando" }
+      - { id: d, text: "Condição de flutuação" }
     answer: c
     explanation: "A descrição corresponde a Equilíbrio do corpo flutuante: no equilíbrio, empuxo iguala o peso do corpo."
-
-  - id: fis-hid-flutuacao-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-hid-flutuacao]
-    statement: "Equilíbrio do corpo flutuante: o empuxo é maior que o peso, por isso o corpo sobe e fica parado."
-    answer: false
-    explanation: "Incorreto. Equilíbrio do corpo flutuante: no equilíbrio, empuxo iguala o peso do corpo. A formulação \"o empuxo é maior que o peso, por isso o corpo sobe e fica parado\" é um erro comum."
-
-  - id: fis-hid-flutuacao-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-flutuacao]
-    statement: "Em relação a Volume submerso na flutuação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ocorre quando a densidade média é maior que a do fluido" }
-      - { id: b, text: "corpo flutua quando a densidade média é menor que a do fluido" }
-      - { id: c, text: "fração submersa igual à razão de densidades $\\rho_c/\\rho_f$" }
-      - { id: d, text: "fração submersa igual à razão inversa $\\rho_f/\\rho_c$" }
-    answer: c
-    explanation: "Volume submerso na flutuação: fração submersa igual à razão de densidades $\\rho_c/\\rho_f$."
 
   - id: fis-hid-pascal-g01
     type: numeric
@@ -438,19 +446,42 @@ questions:
     explanation: "F₁/A₁ = F₂/A₂, então F₂ = F₁·A₂/A₁ = 88·20/5 = 352 N."
 
   - id: fis-hid-pascal-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-hid-pascal]
+    statement: "Em um macaco hidráulico, o êmbolo maior (área 20 m²) deve levantar uma carga de 384 N. O êmbolo menor tem área 5 m². Qual é a força necessária no êmbolo menor, em newtons? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 96
+    explanation: "F₁/A₁ = F₂/A₂, então F₁ = 384·5/20 = 96 N. A força é 4 vezes menor, mas o deslocamento será 4 vezes maior."
+
+  - id: fis-hid-pascal-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-hid-pascal]
+    statement: "Ao se aplicar um acréscimo de pressão em um ponto de um líquido em repouso:"
+    options:
+      - { id: a, text: "apenas o ponto pressionado sofre o acréscimo" }
+      - { id: b, text: "o acréscimo diminui com a profundidade" }
+      - { id: c, text: "o acréscimo se multiplica na área maior" }
+      - { id: d, text: "o mesmo acréscimo é transmitido a todos os pontos do fluido" }
+    answer: d
+    explanation: "É o princípio de Pascal: Δp se transmite integralmente a todo o fluido confinado, originando a vantagem das prensas hidráulicas."
+
+  - id: fis-hid-pascal-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-pascal]
     statement: "Em relação a Princípio de Pascal, qual afirmação está correta?"
     options:
       - { id: a, text: "$F_1/A_1 = F_2/A_2$, com vantagem igual à razão das áreas" }
-      - { id: b, text: "a pressão se multiplica na prensa hidráulica porque a área aumenta" }
+      - { id: b, text: "a força maior aparece no êmbolo de maior área, com deslocamento menor" }
       - { id: c, text: "acréscimo de pressão se transmite integralmente a todo o fluido" }
-      - { id: d, text: "a força maior aparece no êmbolo de maior área, com deslocamento menor" }
+      - { id: d, text: "a pressão se multiplica na prensa hidráulica porque a área aumenta" }
     answer: c
     explanation: "Princípio de Pascal: acréscimo de pressão se transmite integralmente a todo o fluido."
 
-  - id: fis-hid-pascal-g03
+  - id: fis-hid-pascal-g05
     type: true_false
     difficulty: easy
     skills: [fis-hid-pascal]
@@ -458,20 +489,20 @@ questions:
     answer: true
     explanation: "Correto. Princípio de Pascal: acréscimo de pressão se transmite integralmente a todo o fluido."
 
-  - id: fis-hid-pascal-g04
+  - id: fis-hid-pascal-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-pascal]
     statement: "Qual conceito corresponde à descrição: acréscimo de pressão se transmite integralmente a todo o fluido?"
     options:
-      - { id: a, text: "Vantagem mecânica hidráulica" }
+      - { id: a, text: "Princípio de Pascal" }
       - { id: b, text: "Macaco hidráulico" }
-      - { id: c, text: "Princípio de Pascal" }
+      - { id: c, text: "Vantagem mecânica hidráulica" }
       - { id: d, text: "Prensa hidráulica" }
-    answer: c
+    answer: a
     explanation: "A descrição corresponde a Princípio de Pascal: acréscimo de pressão se transmite integralmente a todo o fluido."
 
-  - id: fis-hid-pascal-g05
+  - id: fis-hid-pascal-g07
     type: true_false
     difficulty: medium
     skills: [fis-hid-pascal]
@@ -479,20 +510,20 @@ questions:
     answer: false
     explanation: "Incorreto. Princípio de Pascal: acréscimo de pressão se transmite integralmente a todo o fluido. A formulação \"a pressão se multiplica na prensa hidráulica porque a área aumenta\" é um erro comum."
 
-  - id: fis-hid-pascal-g06
+  - id: fis-hid-pascal-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-pascal]
     statement: "Em relação a Prensa hidráulica, qual afirmação está correta?"
     options:
       - { id: a, text: "$F_1/A_1 = F_2/A_2$, com vantagem igual à razão das áreas" }
-      - { id: b, text: "aplica Pascal para elevar cargas com força pequena em êmbolo pequeno" }
-      - { id: c, text: "a força maior aparece no êmbolo de maior área, com deslocamento menor" }
+      - { id: b, text: "a força maior aparece no êmbolo de maior área, com deslocamento menor" }
+      - { id: c, text: "aplica Pascal para elevar cargas com força pequena em êmbolo pequeno" }
       - { id: d, text: "$F_1 A_1 = F_2 A_2$, multiplicando força por área" }
     answer: a
     explanation: "Prensa hidráulica: $F_1/A_1 = F_2/A_2$, com vantagem igual à razão das áreas."
 
-  - id: fis-hid-pascal-g07
+  - id: fis-hid-pascal-g09
     type: true_false
     difficulty: easy
     skills: [fis-hid-pascal]
@@ -500,39 +531,18 @@ questions:
     answer: true
     explanation: "Correto. Prensa hidráulica: $F_1/A_1 = F_2/A_2$, com vantagem igual à razão das áreas."
 
-  - id: fis-hid-pascal-g08
+  - id: fis-hid-pascal-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-pascal]
     statement: "Qual conceito corresponde à descrição: $F_1/A_1 = F_2/A_2$, com vantagem igual à razão das áreas?"
     options:
       - { id: a, text: "Prensa hidráulica" }
-      - { id: b, text: "Vantagem mecânica hidráulica" }
-      - { id: c, text: "Macaco hidráulico" }
-      - { id: d, text: "Princípio de Pascal" }
+      - { id: b, text: "Macaco hidráulico" }
+      - { id: c, text: "Princípio de Pascal" }
+      - { id: d, text: "Vantagem mecânica hidráulica" }
     answer: a
     explanation: "A descrição corresponde a Prensa hidráulica: $F_1/A_1 = F_2/A_2$, com vantagem igual à razão das áreas."
-
-  - id: fis-hid-pascal-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-hid-pascal]
-    statement: "Prensa hidráulica: $F_1 A_1 = F_2 A_2$, multiplicando força por área."
-    answer: false
-    explanation: "Incorreto. Prensa hidráulica: $F_1/A_1 = F_2/A_2$, com vantagem igual à razão das áreas. A formulação \"$F_1 A_1 = F_2 A_2$, multiplicando força por área\" é um erro comum."
-
-  - id: fis-hid-pascal-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-pascal]
-    statement: "Em relação a Vantagem mecânica hidráulica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a força maior aparece no êmbolo de maior área, com deslocamento menor" }
-      - { id: b, text: "acréscimo de pressão se transmite integralmente a todo o fluido" }
-      - { id: c, text: "a força maior aparece no êmbolo de menor área, que se desloca mais" }
-      - { id: d, text: "aplica Pascal para elevar cargas com força pequena em êmbolo pequeno" }
-    answer: a
-    explanation: "Vantagem mecânica hidráulica: a força maior aparece no êmbolo de maior área, com deslocamento menor."
 
   - id: fis-hid-vazao-g01
     type: numeric
@@ -545,19 +555,42 @@ questions:
     explanation: "A₁v₁ = A₂v₂, então v₂ = 2·2/1 = 4 m/s."
 
   - id: fis-hid-vazao-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-hid-vazao]
+    statement: "Um tubo de seção 2 m² conduz água a 2 m/s. Qual é a vazão, em m³/s? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Z = A v = 2·2 = 4 m³/s."
+
+  - id: fis-hid-vazao-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-hid-vazao]
+    statement: "Em um tubo que estreita, com fluido incompressível, a velocidade aumenta porque:"
+    options:
+      - { id: a, text: "a pressão aumenta no estreitamento" }
+      - { id: b, text: "a densidade diminui no estreitamento" }
+      - { id: c, text: "o fluido ganha energia das paredes" }
+      - { id: d, text: "a vazão A·v deve ser a mesma em todas as seções" }
+    answer: d
+    explanation: "Pela continuidade, A₁v₁ = A₂v₂: se a área diminui, a velocidade aumenta para manter a vazão."
+
+  - id: fis-hid-vazao-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-vazao]
     statement: "Em relação a Vazão, qual afirmação está correta?"
     options:
-      - { id: a, text: "$Z = A v = \\Delta V/\\Delta t$, em m³/s" }
-      - { id: b, text: "a densidade do fluido não muda ao longo do escoamento" }
-      - { id: c, text: "em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível" }
+      - { id: a, text: "em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível" }
+      - { id: b, text: "$Z = A v = \\Delta V/\\Delta t$, em m³/s" }
+      - { id: c, text: "a densidade do fluido não muda ao longo do escoamento" }
       - { id: d, text: "produto da área pela pressão do fluido" }
-    answer: a
+    answer: b
     explanation: "Vazão: $Z = A v = \\Delta V/\\Delta t$, em m³/s."
 
-  - id: fis-hid-vazao-g03
+  - id: fis-hid-vazao-g05
     type: true_false
     difficulty: easy
     skills: [fis-hid-vazao]
@@ -565,7 +598,7 @@ questions:
     answer: true
     explanation: "Correto. Vazão: $Z = A v = \\Delta V/\\Delta t$, em m³/s."
 
-  - id: fis-hid-vazao-g04
+  - id: fis-hid-vazao-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-vazao]
@@ -574,11 +607,11 @@ questions:
       - { id: a, text: "Incompressibilidade" }
       - { id: b, text: "Vazão" }
       - { id: c, text: "Unidades de vazão" }
-      - { id: d, text: "Equação da continuidade" }
+      - { id: d, text: "Equação da continuidade em tubos" }
     answer: b
     explanation: "A descrição corresponde a Vazão: $Z = A v = \\Delta V/\\Delta t$, em m³/s."
 
-  - id: fis-hid-vazao-g05
+  - id: fis-hid-vazao-g07
     type: true_false
     difficulty: medium
     skills: [fis-hid-vazao]
@@ -586,60 +619,39 @@ questions:
     answer: false
     explanation: "Incorreto. Vazão: $Z = A v = \\Delta V/\\Delta t$, em m³/s. A formulação \"produto da área pela pressão do fluido\" é um erro comum."
 
-  - id: fis-hid-vazao-g06
+  - id: fis-hid-vazao-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-vazao]
-    statement: "Em relação a Equação da continuidade, qual afirmação está correta?"
+    statement: "Em relação a Equação da continuidade em tubos, qual afirmação está correta?"
     options:
-      - { id: a, text: "a densidade do fluido não muda ao longo do escoamento" }
-      - { id: b, text: "em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível" }
-      - { id: c, text: "litros por segundo podem ser convertidos para m³/s dividindo por 1000" }
-      - { id: d, text: "a velocidade é maior onde o tubo é mais largo" }
-    answer: b
-    explanation: "Equação da continuidade: em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível."
+      - { id: a, text: "a velocidade é maior onde o tubo é mais largo" }
+      - { id: b, text: "litros por segundo podem ser convertidos para m³/s dividindo por 1000" }
+      - { id: c, text: "em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível" }
+      - { id: d, text: "a densidade do fluido não muda ao longo do escoamento" }
+    answer: c
+    explanation: "Equação da continuidade em tubos: em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível."
 
-  - id: fis-hid-vazao-g07
+  - id: fis-hid-vazao-g09
     type: true_false
     difficulty: easy
     skills: [fis-hid-vazao]
-    statement: "Equação da continuidade: em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível."
+    statement: "Equação da continuidade em tubos: em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível."
     answer: true
-    explanation: "Correto. Equação da continuidade: em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível."
+    explanation: "Correto. Equação da continuidade em tubos: em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível."
 
-  - id: fis-hid-vazao-g08
+  - id: fis-hid-vazao-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-vazao]
     statement: "Qual conceito corresponde à descrição: em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível?"
     options:
-      - { id: a, text: "Vazão" }
-      - { id: b, text: "Unidades de vazão" }
-      - { id: c, text: "Equação da continuidade" }
-      - { id: d, text: "Incompressibilidade" }
-    answer: c
-    explanation: "A descrição corresponde a Equação da continuidade: em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível."
-
-  - id: fis-hid-vazao-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-hid-vazao]
-    statement: "Equação da continuidade: a velocidade é maior onde o tubo é mais largo."
-    answer: false
-    explanation: "Incorreto. Equação da continuidade: em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível. A formulação \"a velocidade é maior onde o tubo é mais largo\" é um erro comum."
-
-  - id: fis-hid-vazao-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-vazao]
-    statement: "Em relação a Incompressibilidade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a densidade do fluido não muda ao longo do escoamento" }
-      - { id: b, text: "litros por segundo podem ser convertidos para m³/s dividindo por 1000" }
-      - { id: c, text: "o volume do fluido diminui quando a velocidade aumenta" }
-      - { id: d, text: "$Z = A v = \\Delta V/\\Delta t$, em m³/s" }
+      - { id: a, text: "Equação da continuidade em tubos" }
+      - { id: b, text: "Incompressibilidade" }
+      - { id: c, text: "Vazão" }
+      - { id: d, text: "Unidades de vazão" }
     answer: a
-    explanation: "Incompressibilidade: a densidade do fluido não muda ao longo do escoamento."
+    explanation: "A descrição corresponde a Equação da continuidade em tubos: em regime estacionário, $A_1 v_1 = A_2 v_2$ para fluido incompressível."
 
   - id: fis-hid-bernoulli-g01
     type: numeric
@@ -653,60 +665,86 @@ questions:
 
   - id: fis-hid-bernoulli-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-hid-bernoulli]
+    statement: "Em um tubo horizontal, onde a velocidade do fluido ideal é maior, a pressão é menor. Essa relação é consequência de:"
+    options:
+      - { id: a, text: "princípio de Pascal, que transmite a pressão integralmente" }
+      - { id: b, text: "conservação da energia no escoamento (equação de Bernoulli)" }
+      - { id: c, text: "aumento da densidade no trecho mais rápido" }
+      - { id: d, text: "aumento do atrito nas paredes do trecho rápido" }
+    answer: b
+    explanation: "Com mesma altura, p + ½ρv² é constante: ganho de energia cinética implica perda de energia de pressão."
+
+  - id: fis-hid-bernoulli-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-hid-bernoulli]
+    statement: "A equação de Bernoulli NÃO se aplica diretamente a:"
+    options:
+      - { id: a, text: "escoamentos com viscosidade significativa e turbulência" }
+      - { id: b, text: "fluidos incompressíveis em regime estacionário" }
+      - { id: c, text: "tubos horizontais com água em regime laminar" }
+      - { id: d, text: "linhas de corrente de um escoamento ideal" }
+    answer: a
+    explanation: "Bernoulli supõe escoamento ideal (sem viscosidade), incompressível e em regime estacionário ao longo de uma linha de corrente."
+
+  - id: fis-hid-bernoulli-g04
+    type: multiple_choice
     difficulty: easy
     skills: [fis-hid-bernoulli]
-    statement: "Em relação a Equação de Bernoulli, qual afirmação está correta?"
+    statement: "Em relação a Equação de Bernoulli em linha de corrente, qual afirmação está correta?"
     options:
       - { id: a, text: "subindo no fluido em repouso, a pressão diminui" }
       - { id: b, text: "$p + \\frac{1}{2}\\rho v^2 + \\rho g h = constante$ ao longo de uma linha de corrente" }
       - { id: c, text: "$p + \\rho v + \\rho g h = constante$, sem os quadrados" }
       - { id: d, text: "onde a velocidade aumenta, a pressão diminui, em mesma altura" }
     answer: b
-    explanation: "Equação de Bernoulli: $p + \\frac{1}{2}\\rho v^2 + \\rho g h = constante$ ao longo de uma linha de corrente."
+    explanation: "Equação de Bernoulli em linha de corrente: $p + \\frac{1}{2}\\rho v^2 + \\rho g h = constante$ ao longo de uma linha de corrente."
 
-  - id: fis-hid-bernoulli-g03
+  - id: fis-hid-bernoulli-g05
     type: true_false
     difficulty: medium
     skills: [fis-hid-bernoulli]
-    statement: "Equação de Bernoulli: $p + \\frac{1}{2}\\rho v^2 + \\rho g h = constante$ ao longo de uma linha de corrente."
+    statement: "Equação de Bernoulli em linha de corrente: $p + \\frac{1}{2}\\rho v^2 + \\rho g h = constante$ ao longo de uma linha de corrente."
     answer: true
-    explanation: "Correto. Equação de Bernoulli: $p + \\frac{1}{2}\\rho v^2 + \\rho g h = constante$ ao longo de uma linha de corrente."
+    explanation: "Correto. Equação de Bernoulli em linha de corrente: $p + \\frac{1}{2}\\rho v^2 + \\rho g h = constante$ ao longo de uma linha de corrente."
 
-  - id: fis-hid-bernoulli-g04
+  - id: fis-hid-bernoulli-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-bernoulli]
     statement: "Qual conceito corresponde à descrição: $p + \\frac{1}{2}\\rho v^2 + \\rho g h = constante$ ao longo de uma linha de corrente?"
     options:
       - { id: a, text: "Limitações de Bernoulli" }
-      - { id: b, text: "Equação de Bernoulli" }
-      - { id: c, text: "Relação pressão-velocidade" }
+      - { id: b, text: "Relação pressão-velocidade" }
+      - { id: c, text: "Equação de Bernoulli em linha de corrente" }
       - { id: d, text: "Relação pressão-altura" }
-    answer: b
-    explanation: "A descrição corresponde a Equação de Bernoulli: $p + \\frac{1}{2}\\rho v^2 + \\rho g h = constante$ ao longo de uma linha de corrente."
+    answer: c
+    explanation: "A descrição corresponde a Equação de Bernoulli em linha de corrente: $p + \\frac{1}{2}\\rho v^2 + \\rho g h = constante$ ao longo de uma linha de corrente."
 
-  - id: fis-hid-bernoulli-g05
+  - id: fis-hid-bernoulli-g07
     type: true_false
     difficulty: hard
     skills: [fis-hid-bernoulli]
-    statement: "Equação de Bernoulli: $p + \\rho v + \\rho g h = constante$, sem os quadrados."
+    statement: "Equação de Bernoulli em linha de corrente: $p + \\rho v + \\rho g h = constante$, sem os quadrados."
     answer: false
-    explanation: "Incorreto. Equação de Bernoulli: $p + \\frac{1}{2}\\rho v^2 + \\rho g h = constante$ ao longo de uma linha de corrente. A formulação \"$p + \\rho v + \\rho g h = constante$, sem os quadrados\" é um erro comum."
+    explanation: "Incorreto. Equação de Bernoulli em linha de corrente: $p + \\frac{1}{2}\\rho v^2 + \\rho g h = constante$ ao longo de uma linha de corrente. A formulação \"$p + \\rho v + \\rho g h = constante$, sem os quadrados\" é um erro comum."
 
-  - id: fis-hid-bernoulli-g06
+  - id: fis-hid-bernoulli-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-bernoulli]
     statement: "Em relação a Relação pressão-velocidade, qual afirmação está correta?"
     options:
-      - { id: a, text: "vale para escoamento ideal, incompressível e em regime estacionário" }
-      - { id: b, text: "onde a velocidade aumenta, a pressão também aumenta" }
-      - { id: c, text: "onde a velocidade aumenta, a pressão diminui, em mesma altura" }
-      - { id: d, text: "subindo no fluido em repouso, a pressão diminui" }
-    answer: c
+      - { id: a, text: "onde a velocidade aumenta, a pressão também aumenta" }
+      - { id: b, text: "vale para escoamento ideal, incompressível e em regime estacionário" }
+      - { id: c, text: "subindo no fluido em repouso, a pressão diminui" }
+      - { id: d, text: "onde a velocidade aumenta, a pressão diminui, em mesma altura" }
+    answer: d
     explanation: "Relação pressão-velocidade: onde a velocidade aumenta, a pressão diminui, em mesma altura."
 
-  - id: fis-hid-bernoulli-g07
+  - id: fis-hid-bernoulli-g09
     type: true_false
     difficulty: medium
     skills: [fis-hid-bernoulli]
@@ -714,39 +752,18 @@ questions:
     answer: true
     explanation: "Correto. Relação pressão-velocidade: onde a velocidade aumenta, a pressão diminui, em mesma altura."
 
-  - id: fis-hid-bernoulli-g08
+  - id: fis-hid-bernoulli-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-bernoulli]
     statement: "Qual conceito corresponde à descrição: onde a velocidade aumenta, a pressão diminui, em mesma altura?"
     options:
-      - { id: a, text: "Equação de Bernoulli" }
+      - { id: a, text: "Relação pressão-altura" }
       - { id: b, text: "Limitações de Bernoulli" }
-      - { id: c, text: "Relação pressão-altura" }
+      - { id: c, text: "Equação de Bernoulli em linha de corrente" }
       - { id: d, text: "Relação pressão-velocidade" }
     answer: d
     explanation: "A descrição corresponde a Relação pressão-velocidade: onde a velocidade aumenta, a pressão diminui, em mesma altura."
-
-  - id: fis-hid-bernoulli-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-hid-bernoulli]
-    statement: "Relação pressão-velocidade: onde a velocidade aumenta, a pressão também aumenta."
-    answer: false
-    explanation: "Incorreto. Relação pressão-velocidade: onde a velocidade aumenta, a pressão diminui, em mesma altura. A formulação \"onde a velocidade aumenta, a pressão também aumenta\" é um erro comum."
-
-  - id: fis-hid-bernoulli-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-bernoulli]
-    statement: "Em relação a Relação pressão-altura, qual afirmação está correta?"
-    options:
-      - { id: a, text: "vale para escoamento ideal, incompressível e em regime estacionário" }
-      - { id: b, text: "$p + \\frac{1}{2}\\rho v^2 + \\rho g h = constante$ ao longo de uma linha de corrente" }
-      - { id: c, text: "a pressão aumenta com a altura porque o fluido pesa mais em cima" }
-      - { id: d, text: "subindo no fluido em repouso, a pressão diminui" }
-    answer: d
-    explanation: "Relação pressão-altura: subindo no fluido em repouso, a pressão diminui."
 
   - id: fis-hid-manometro-g01
     type: numeric
@@ -759,6 +776,29 @@ questions:
     explanation: "Δp = ρ g Δh = 1000·10·9 = 90000 Pa."
 
   - id: fis-hid-manometro-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-hid-manometro]
+    statement: "Um manômetro em U com mercúrio (ρ = 13 600 kg/m³) apresenta desnível de 0,1 m. Qual é a diferença de pressão medida, em pascal? (use g = 10 m/s²) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 13600
+    explanation: "Δp = ρ g Δh = 13600·10·0,1 = 13600 Pa."
+
+  - id: fis-hid-manometro-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-hid-manometro]
+    statement: "A pressão atmosférica ao nível do mar equivale aproximadamente a:"
+    options:
+      - { id: a, text: "760 Pa, ou 10⁵ mmHg" }
+      - { id: b, text: "10⁵ Pa, ou 760 mmHg" }
+      - { id: c, text: "100 Pa, ou 76 mmHg" }
+      - { id: d, text: "1 Pa, em qualquer altitude" }
+    answer: b
+    explanation: "A coluna de mercúrio de 760 mm sobre a superfície gera cerca de 1,01·10⁵ Pa ao nível do mar."
+
+  - id: fis-hid-manometro-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-manometro]
@@ -766,12 +806,12 @@ questions:
     options:
       - { id: a, text: "mede a pressão atmosférica pela altura da coluna de mercúrio" }
       - { id: b, text: "vale exatamente 1 Pa em qualquer altitude" }
-      - { id: c, text: "mede diferença de pressão por $\\rho g \\Delta h$ entre os ramos" }
-      - { id: d, text: "aproximadamente $10^5$ Pa ao nível do mar, equivalente a 760 mmHg" }
-    answer: d
+      - { id: c, text: "aproximadamente $10^5$ Pa ao nível do mar, equivalente a 760 mmHg" }
+      - { id: d, text: "mede diferença de pressão por $\\rho g \\Delta h$ entre os ramos" }
+    answer: c
     explanation: "Pressão atmosférica: aproximadamente $10^5$ Pa ao nível do mar, equivalente a 760 mmHg."
 
-  - id: fis-hid-manometro-g03
+  - id: fis-hid-manometro-g05
     type: true_false
     difficulty: medium
     skills: [fis-hid-manometro]
@@ -779,7 +819,7 @@ questions:
     answer: true
     explanation: "Correto. Pressão atmosférica: aproximadamente $10^5$ Pa ao nível do mar, equivalente a 760 mmHg."
 
-  - id: fis-hid-manometro-g04
+  - id: fis-hid-manometro-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-manometro]
@@ -787,12 +827,12 @@ questions:
     options:
       - { id: a, text: "Manômetro em U" }
       - { id: b, text: "Barômetro de mercúrio" }
-      - { id: c, text: "Pressão atmosférica" }
-      - { id: d, text: "Unidade mmHg" }
-    answer: c
+      - { id: c, text: "Unidade mmHg" }
+      - { id: d, text: "Pressão atmosférica" }
+    answer: d
     explanation: "A descrição corresponde a Pressão atmosférica: aproximadamente $10^5$ Pa ao nível do mar, equivalente a 760 mmHg."
 
-  - id: fis-hid-manometro-g05
+  - id: fis-hid-manometro-g07
     type: true_false
     difficulty: hard
     skills: [fis-hid-manometro]
@@ -800,20 +840,20 @@ questions:
     answer: false
     explanation: "Incorreto. Pressão atmosférica: aproximadamente $10^5$ Pa ao nível do mar, equivalente a 760 mmHg. A formulação \"vale exatamente 1 Pa em qualquer altitude\" é um erro comum."
 
-  - id: fis-hid-manometro-g06
+  - id: fis-hid-manometro-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-manometro]
     statement: "Em relação a Barômetro de mercúrio, qual afirmação está correta?"
     options:
-      - { id: a, text: "mede diferença de pressão por $\\rho g \\Delta h$ entre os ramos" }
-      - { id: b, text: "mede a umidade do ar pela altura da coluna" }
+      - { id: a, text: "mede a umidade do ar pela altura da coluna" }
+      - { id: b, text: "mede a pressão atmosférica pela altura da coluna de mercúrio" }
       - { id: c, text: "milímetros de mercúrio, unidade de pressão equivalente a torr" }
-      - { id: d, text: "mede a pressão atmosférica pela altura da coluna de mercúrio" }
-    answer: d
+      - { id: d, text: "mede diferença de pressão por $\\rho g \\Delta h$ entre os ramos" }
+    answer: b
     explanation: "Barômetro de mercúrio: mede a pressão atmosférica pela altura da coluna de mercúrio."
 
-  - id: fis-hid-manometro-g07
+  - id: fis-hid-manometro-g09
     type: true_false
     difficulty: medium
     skills: [fis-hid-manometro]
@@ -821,39 +861,18 @@ questions:
     answer: true
     explanation: "Correto. Barômetro de mercúrio: mede a pressão atmosférica pela altura da coluna de mercúrio."
 
-  - id: fis-hid-manometro-g08
+  - id: fis-hid-manometro-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-manometro]
     statement: "Qual conceito corresponde à descrição: mede a pressão atmosférica pela altura da coluna de mercúrio?"
     options:
-      - { id: a, text: "Pressão atmosférica" }
+      - { id: a, text: "Unidade mmHg" }
       - { id: b, text: "Barômetro de mercúrio" }
-      - { id: c, text: "Unidade mmHg" }
+      - { id: c, text: "Pressão atmosférica" }
       - { id: d, text: "Manômetro em U" }
     answer: b
     explanation: "A descrição corresponde a Barômetro de mercúrio: mede a pressão atmosférica pela altura da coluna de mercúrio."
-
-  - id: fis-hid-manometro-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-hid-manometro]
-    statement: "Barômetro de mercúrio: mede a umidade do ar pela altura da coluna."
-    answer: false
-    explanation: "Incorreto. Barômetro de mercúrio: mede a pressão atmosférica pela altura da coluna de mercúrio. A formulação \"mede a umidade do ar pela altura da coluna\" é um erro comum."
-
-  - id: fis-hid-manometro-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-manometro]
-    statement: "Em relação a Manômetro em U, qual afirmação está correta?"
-    options:
-      - { id: a, text: "aproximadamente $10^5$ Pa ao nível do mar, equivalente a 760 mmHg" }
-      - { id: b, text: "mede diferença de pressão por $\\rho g \\Delta h$ entre os ramos" }
-      - { id: c, text: "mede a pressão absoluta somando as alturas dos dois ramos" }
-      - { id: d, text: "milímetros de mercúrio, unidade de pressão equivalente a torr" }
-    answer: b
-    explanation: "Manômetro em U: mede diferença de pressão por $\\rho g \\Delta h$ entre os ramos."
 
   - id: fis-hid-baloes-g01
     type: true_false
@@ -864,19 +883,42 @@ questions:
     explanation: "A resultante para cima é empuxo menos peso; se for positiva, o balão acelera para cima."
 
   - id: fis-hid-baloes-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-hid-baloes]
+    statement: "Um balão desloca 10 m³ de ar. Qual é o empuxo exercido pelo ar, em newtons? (use ρ_ar = 1,2 kg/m³ e g = 10 m/s²) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "E = ρ_ar g V = 1,2·10·10 = 120 N."
+
+  - id: fis-hid-baloes-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-hid-baloes]
+    statement: "O balão aerostático sobe quando:"
+    options:
+      - { id: a, text: "o ar interno é mais frio e mais denso que o externo" }
+      - { id: b, text: "o gás interno é mais pesado que o ar externo" }
+      - { id: c, text: "o empuxo do ar deslocado supera o peso total do balão com o gás" }
+      - { id: d, text: "a pressão interna é maior que a externa, empurrando-o para cima" }
+    answer: c
+    explanation: "A condição de subida é E > P_total. Aquecer o ar interno reduz sua densidade e o peso, favorecendo a subida."
+
+  - id: fis-hid-baloes-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-baloes]
     statement: "Em relação a Balão aerostático, qual afirmação está correta?"
     options:
-      - { id: a, text: "sobe porque o gás dentro é mais pesado que o ar" }
-      - { id: b, text: "sobe quando o empuxo do ar excede o peso total do balão com o gás" }
-      - { id: c, text: "reduz a densidade do ar interno e aumenta o empuxo líquido" }
-      - { id: d, text: "peso do volume de ar deslocado, dado por $\\rho_{ar} g V$" }
-    answer: b
+      - { id: a, text: "peso do volume de ar deslocado, dado por $\\rho_{ar} g V$" }
+      - { id: b, text: "sobe porque o gás dentro é mais pesado que o ar" }
+      - { id: c, text: "sobe quando o empuxo do ar excede o peso total do balão com o gás" }
+      - { id: d, text: "reduz a densidade do ar interno e aumenta o empuxo líquido" }
+    answer: c
     explanation: "Balão aerostático: sobe quando o empuxo do ar excede o peso total do balão com o gás."
 
-  - id: fis-hid-baloes-g03
+  - id: fis-hid-baloes-g05
     type: true_false
     difficulty: medium
     skills: [fis-hid-baloes]
@@ -884,20 +926,20 @@ questions:
     answer: true
     explanation: "Correto. Balão aerostático: sobe quando o empuxo do ar excede o peso total do balão com o gás."
 
-  - id: fis-hid-baloes-g04
+  - id: fis-hid-baloes-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-baloes]
     statement: "Qual conceito corresponde à descrição: sobe quando o empuxo do ar excede o peso total do balão com o gás?"
     options:
-      - { id: a, text: "Aquecimento do ar" }
+      - { id: a, text: "Balão aerostático" }
       - { id: b, text: "Empuxo em gases" }
-      - { id: c, text: "Balão aerostático" }
+      - { id: c, text: "Aquecimento do ar" }
       - { id: d, text: "Dirigível" }
-    answer: c
+    answer: a
     explanation: "A descrição corresponde a Balão aerostático: sobe quando o empuxo do ar excede o peso total do balão com o gás."
 
-  - id: fis-hid-baloes-g05
+  - id: fis-hid-baloes-g07
     type: true_false
     difficulty: hard
     skills: [fis-hid-baloes]
@@ -905,7 +947,7 @@ questions:
     answer: false
     explanation: "Incorreto. Balão aerostático: sobe quando o empuxo do ar excede o peso total do balão com o gás. A formulação \"sobe porque o gás dentro é mais pesado que o ar\" é um erro comum."
 
-  - id: fis-hid-baloes-g06
+  - id: fis-hid-baloes-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-baloes]
@@ -918,7 +960,7 @@ questions:
     answer: a
     explanation: "Empuxo em gases: peso do volume de ar deslocado, dado por $\\rho_{ar} g V$."
 
-  - id: fis-hid-baloes-g07
+  - id: fis-hid-baloes-g09
     type: true_false
     difficulty: medium
     skills: [fis-hid-baloes]
@@ -926,39 +968,18 @@ questions:
     answer: true
     explanation: "Correto. Empuxo em gases: peso do volume de ar deslocado, dado por $\\rho_{ar} g V$."
 
-  - id: fis-hid-baloes-g08
+  - id: fis-hid-baloes-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-baloes]
     statement: "Qual conceito corresponde à descrição: peso do volume de ar deslocado, dado por $\\rho_{ar} g V$?"
     options:
-      - { id: a, text: "Empuxo em gases" }
-      - { id: b, text: "Balão aerostático" }
+      - { id: a, text: "Dirigível" }
+      - { id: b, text: "Empuxo em gases" }
       - { id: c, text: "Aquecimento do ar" }
-      - { id: d, text: "Dirigível" }
-    answer: a
-    explanation: "A descrição corresponde a Empuxo em gases: peso do volume de ar deslocado, dado por $\\rho_{ar} g V$."
-
-  - id: fis-hid-baloes-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-hid-baloes]
-    statement: "Empuxo em gases: peso do gás contido no balão, que é sempre igual ao empuxo."
-    answer: false
-    explanation: "Incorreto. Empuxo em gases: peso do volume de ar deslocado, dado por $\\rho_{ar} g V$. A formulação \"peso do gás contido no balão, que é sempre igual ao empuxo\" é um erro comum."
-
-  - id: fis-hid-baloes-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-baloes]
-    statement: "Em relação a Aquecimento do ar, qual afirmação está correta?"
-    options:
-      - { id: a, text: "sobe quando o empuxo do ar excede o peso total do balão com o gás" }
-      - { id: b, text: "reduz a densidade do ar interno e aumenta o empuxo líquido" }
-      - { id: c, text: "controla a subida soltando lastro e a descida liberando gás" }
-      - { id: d, text: "aumenta a massa do ar interno e por isso o balão sobe" }
+      - { id: d, text: "Balão aerostático" }
     answer: b
-    explanation: "Aquecimento do ar: reduz a densidade do ar interno e aumenta o empuxo líquido."
+    explanation: "A descrição corresponde a Empuxo em gases: peso do volume de ar deslocado, dado por $\\rho_{ar} g V$."
 
   - id: fis-hid-viscosidade-g01
     type: multiple_choice
@@ -974,19 +995,42 @@ questions:
     explanation: "A vazão é proporcional a R⁴; com 2R, o fator é 2⁴ = 16."
 
   - id: fis-hid-viscosidade-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-hid-viscosidade]
+    statement: "Um tubo conduz 32 L/s. Reduzindo o raio à metade, com a mesma pressão e o mesmo comprimento, qual é a nova vazão, em L/s? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "Z ∝ R⁴; com R/2, o fator é (1/2)⁴ = 1/16, logo Z' = 32/16 = 2 L/s."
+
+  - id: fis-hid-viscosidade-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-hid-viscosidade]
+    statement: "A viscosidade de um líquido, ao ser aquecido, em geral:"
+    options:
+      - { id: a, text: "torna-se nula acima de 100 °C" }
+      - { id: b, text: "permanece constante com a temperatura" }
+      - { id: c, text: "diminui, pois as moléculas ganham mobilidade" }
+      - { id: d, text: "aumenta, pois as moléculas se movem mais rápido" }
+    answer: c
+    explanation: "Em líquidos, o aumento de temperatura enfraquece as interações entre moléculas e reduz a viscosidade."
+
+  - id: fis-hid-viscosidade-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-viscosidade]
     statement: "Em relação a Viscosidade, qual afirmação está correta?"
     options:
       - { id: a, text: "resistência interna do fluido ao escoamento, medida em Pa·s" }
-      - { id: b, text: "reduzir o raio do tubo pela metade reduz a vazão por um fator 16" }
-      - { id: c, text: "vazão proporcional a $\\Delta p R^4$: $Z = \\frac{\\pi \\Delta p R^4}{8 \\eta L}$" }
-      - { id: d, text: "densidade do fluido, que mede sua massa por volume" }
+      - { id: b, text: "vazão proporcional a $\\Delta p R^4$: $Z = \\frac{\\pi \\Delta p R^4}{8 \\eta L}$" }
+      - { id: c, text: "densidade do fluido, que mede sua massa por volume" }
+      - { id: d, text: "reduzir o raio do tubo pela metade reduz a vazão por um fator 16" }
     answer: a
     explanation: "Viscosidade: resistência interna do fluido ao escoamento, medida em Pa·s."
 
-  - id: fis-hid-viscosidade-g03
+  - id: fis-hid-viscosidade-g05
     type: true_false
     difficulty: medium
     skills: [fis-hid-viscosidade]
@@ -994,7 +1038,7 @@ questions:
     answer: true
     explanation: "Correto. Viscosidade: resistência interna do fluido ao escoamento, medida em Pa·s."
 
-  - id: fis-hid-viscosidade-g04
+  - id: fis-hid-viscosidade-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-viscosidade]
@@ -1007,7 +1051,7 @@ questions:
     answer: a
     explanation: "A descrição corresponde a Viscosidade: resistência interna do fluido ao escoamento, medida em Pa·s."
 
-  - id: fis-hid-viscosidade-g05
+  - id: fis-hid-viscosidade-g07
     type: true_false
     difficulty: hard
     skills: [fis-hid-viscosidade]
@@ -1015,20 +1059,20 @@ questions:
     answer: false
     explanation: "Incorreto. Viscosidade: resistência interna do fluido ao escoamento, medida em Pa·s. A formulação \"densidade do fluido, que mede sua massa por volume\" é um erro comum."
 
-  - id: fis-hid-viscosidade-g06
+  - id: fis-hid-viscosidade-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-viscosidade]
     statement: "Em relação a Lei de Poiseuille, qual afirmação está correta?"
     options:
-      - { id: a, text: "vazão proporcional a $\\Delta p R^4$: $Z = \\frac{\\pi \\Delta p R^4}{8 \\eta L}$" }
-      - { id: b, text: "reduzir o raio do tubo pela metade reduz a vazão por um fator 16" }
+      - { id: a, text: "reduzir o raio do tubo pela metade reduz a vazão por um fator 16" }
+      - { id: b, text: "vazão proporcional a $\\Delta p R^4$: $Z = \\frac{\\pi \\Delta p R^4}{8 \\eta L}$" }
       - { id: c, text: "vazão proporcional ao raio, e não à quarta potência" }
       - { id: d, text: "em líquidos, a viscosidade em geral diminui quando a temperatura aumenta" }
-    answer: a
+    answer: b
     explanation: "Lei de Poiseuille: vazão proporcional a $\\Delta p R^4$: $Z = \\frac{\\pi \\Delta p R^4}{8 \\eta L}$."
 
-  - id: fis-hid-viscosidade-g07
+  - id: fis-hid-viscosidade-g09
     type: true_false
     difficulty: medium
     skills: [fis-hid-viscosidade]
@@ -1036,39 +1080,18 @@ questions:
     answer: true
     explanation: "Correto. Lei de Poiseuille: vazão proporcional a $\\Delta p R^4$: $Z = \\frac{\\pi \\Delta p R^4}{8 \\eta L}$."
 
-  - id: fis-hid-viscosidade-g08
+  - id: fis-hid-viscosidade-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-viscosidade]
     statement: "Qual conceito corresponde à descrição: vazão proporcional a $\\Delta p R^4$: $Z = \\frac{\\pi \\Delta p R^4}{8 \\eta L}$?"
     options:
-      - { id: a, text: "Dependência do raio" }
-      - { id: b, text: "Lei de Poiseuille" }
-      - { id: c, text: "Viscosidade" }
-      - { id: d, text: "Dependência da temperatura" }
-    answer: b
-    explanation: "A descrição corresponde a Lei de Poiseuille: vazão proporcional a $\\Delta p R^4$: $Z = \\frac{\\pi \\Delta p R^4}{8 \\eta L}$."
-
-  - id: fis-hid-viscosidade-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-hid-viscosidade]
-    statement: "Lei de Poiseuille: vazão proporcional ao raio, e não à quarta potência."
-    answer: false
-    explanation: "Incorreto. Lei de Poiseuille: vazão proporcional a $\\Delta p R^4$: $Z = \\frac{\\pi \\Delta p R^4}{8 \\eta L}$. A formulação \"vazão proporcional ao raio, e não à quarta potência\" é um erro comum."
-
-  - id: fis-hid-viscosidade-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-viscosidade]
-    statement: "Em relação a Dependência do raio, qual afirmação está correta?"
-    options:
-      - { id: a, text: "resistência interna do fluido ao escoamento, medida em Pa·s" }
-      - { id: b, text: "reduzir o raio pela metade reduz a vazão apenas pela metade" }
-      - { id: c, text: "em líquidos, a viscosidade em geral diminui quando a temperatura aumenta" }
-      - { id: d, text: "reduzir o raio do tubo pela metade reduz a vazão por um fator 16" }
+      - { id: a, text: "Dependência da temperatura" }
+      - { id: b, text: "Viscosidade" }
+      - { id: c, text: "Dependência do raio" }
+      - { id: d, text: "Lei de Poiseuille" }
     answer: d
-    explanation: "Dependência do raio: reduzir o raio do tubo pela metade reduz a vazão por um fator 16."
+    explanation: "A descrição corresponde a Lei de Poiseuille: vazão proporcional a $\\Delta p R^4$: $Z = \\frac{\\pi \\Delta p R^4}{8 \\eta L}$."
 
   - id: fis-hid-regimes-g01
     type: true_false
@@ -1079,101 +1102,103 @@ questions:
     explanation: "As unidades de ρ v D/η se cancelam, restando um número puro que indica o regime de escoamento."
 
   - id: fis-hid-regimes-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-hid-regimes]
+    statement: "Água (ρ = 1000 kg/m³) escoa a 0,5 m/s em um tubo de diâmetro 0,02 m, com viscosidade 0,001 Pa·s. Qual é o número de Reynolds? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 10000
+    explanation: "Re = ρ v D/η = 1000·0,5·0,02/0,001 = 10000."
+
+  - id: fis-hid-regimes-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-hid-regimes]
+    statement: "Um escoamento com número de Reynolds muito alto tende a ser:"
+    options:
+      - { id: a, text: "necessariamente compressível" }
+      - { id: b, text: "independente da viscosidade do fluido" }
+      - { id: c, text: "laminar, em camadas perfeitamente paralelas" }
+      - { id: d, text: "turbulento, com vórtices e mistura caótica" }
+    answer: d
+    explanation: "Re alto indica que a inércia domina sobre a viscosidade, favorecendo instabilidade e turbulência."
+
+  - id: fis-hid-regimes-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-regimes]
-    statement: "Em relação a Escoamento laminar, qual afirmação está correta?"
+    statement: "Em relação a Escoamento laminar em tubos, qual afirmação está correta?"
     options:
-      - { id: a, text: "$Re = \\frac{\\rho v D}{\\eta}$, adimensional, que classifica o regime" }
-      - { id: b, text: "movimento caótico com vórtices e mistura intensa" }
-      - { id: c, text: "escoamento em que as partículas se cruzam e formam redemoinhos" }
-      - { id: d, text: "camadas de fluido deslizam ordenadamente, sem mistura transversal" }
-    answer: d
-    explanation: "Escoamento laminar: camadas de fluido deslizam ordenadamente, sem mistura transversal."
+      - { id: a, text: "movimento caótico com vórtices e mistura intensa" }
+      - { id: b, text: "escoamento em que as partículas se cruzam e formam redemoinhos" }
+      - { id: c, text: "camadas de fluido deslizam ordenadamente, sem mistura transversal" }
+      - { id: d, text: "$Re = \\frac{\\rho v D}{\\eta}$, adimensional, que classifica o regime" }
+    answer: c
+    explanation: "Escoamento laminar em tubos: camadas de fluido deslizam ordenadamente, sem mistura transversal."
 
-  - id: fis-hid-regimes-g03
+  - id: fis-hid-regimes-g05
     type: true_false
     difficulty: medium
     skills: [fis-hid-regimes]
-    statement: "Escoamento laminar: camadas de fluido deslizam ordenadamente, sem mistura transversal."
+    statement: "Escoamento laminar em tubos: camadas de fluido deslizam ordenadamente, sem mistura transversal."
     answer: true
-    explanation: "Correto. Escoamento laminar: camadas de fluido deslizam ordenadamente, sem mistura transversal."
+    explanation: "Correto. Escoamento laminar em tubos: camadas de fluido deslizam ordenadamente, sem mistura transversal."
 
-  - id: fis-hid-regimes-g04
+  - id: fis-hid-regimes-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-regimes]
     statement: "Qual conceito corresponde à descrição: camadas de fluido deslizam ordenadamente, sem mistura transversal?"
     options:
-      - { id: a, text: "Número de Reynolds" }
-      - { id: b, text: "Escoamento turbulento" }
-      - { id: c, text: "Escoamento laminar" }
-      - { id: d, text: "Transição de regime" }
+      - { id: a, text: "Escoamento turbulento com vórtices" }
+      - { id: b, text: "Transição de regime" }
+      - { id: c, text: "Escoamento laminar em tubos" }
+      - { id: d, text: "Número de Reynolds" }
     answer: c
-    explanation: "A descrição corresponde a Escoamento laminar: camadas de fluido deslizam ordenadamente, sem mistura transversal."
-
-  - id: fis-hid-regimes-g05
-    type: true_false
-    difficulty: hard
-    skills: [fis-hid-regimes]
-    statement: "Escoamento laminar: escoamento em que as partículas se cruzam e formam redemoinhos."
-    answer: false
-    explanation: "Incorreto. Escoamento laminar: camadas de fluido deslizam ordenadamente, sem mistura transversal. A formulação \"escoamento em que as partículas se cruzam e formam redemoinhos\" é um erro comum."
-
-  - id: fis-hid-regimes-g06
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-regimes]
-    statement: "Em relação a Escoamento turbulento, qual afirmação está correta?"
-    options:
-      - { id: a, text: "movimento em camadas perfeitamente paralelas" }
-      - { id: b, text: "ocorre quando Reynolds cresce acima de um valor crítico" }
-      - { id: c, text: "movimento caótico com vórtices e mistura intensa" }
-      - { id: d, text: "$Re = \\frac{\\rho v D}{\\eta}$, adimensional, que classifica o regime" }
-    answer: c
-    explanation: "Escoamento turbulento: movimento caótico com vórtices e mistura intensa."
+    explanation: "A descrição corresponde a Escoamento laminar em tubos: camadas de fluido deslizam ordenadamente, sem mistura transversal."
 
   - id: fis-hid-regimes-g07
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [fis-hid-regimes]
-    statement: "Escoamento turbulento: movimento caótico com vórtices e mistura intensa."
-    answer: true
-    explanation: "Correto. Escoamento turbulento: movimento caótico com vórtices e mistura intensa."
+    statement: "Escoamento laminar em tubos: escoamento em que as partículas se cruzam e formam redemoinhos."
+    answer: false
+    explanation: "Incorreto. Escoamento laminar em tubos: camadas de fluido deslizam ordenadamente, sem mistura transversal. A formulação \"escoamento em que as partículas se cruzam e formam redemoinhos\" é um erro comum."
 
   - id: fis-hid-regimes-g08
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-hid-regimes]
+    statement: "Em relação a Escoamento turbulento com vórtices, qual afirmação está correta?"
+    options:
+      - { id: a, text: "movimento em camadas perfeitamente paralelas" }
+      - { id: b, text: "movimento caótico com vórtices e mistura intensa" }
+      - { id: c, text: "$Re = \\frac{\\rho v D}{\\eta}$, adimensional, que classifica o regime" }
+      - { id: d, text: "ocorre quando Reynolds cresce acima de um valor crítico" }
+    answer: b
+    explanation: "Escoamento turbulento com vórtices: movimento caótico com vórtices e mistura intensa."
+
+  - id: fis-hid-regimes-g09
+    type: true_false
+    difficulty: medium
+    skills: [fis-hid-regimes]
+    statement: "Escoamento turbulento com vórtices: movimento caótico com vórtices e mistura intensa."
+    answer: true
+    explanation: "Correto. Escoamento turbulento com vórtices: movimento caótico com vórtices e mistura intensa."
+
+  - id: fis-hid-regimes-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-regimes]
     statement: "Qual conceito corresponde à descrição: movimento caótico com vórtices e mistura intensa?"
     options:
-      - { id: a, text: "Escoamento laminar" }
-      - { id: b, text: "Escoamento turbulento" }
-      - { id: c, text: "Número de Reynolds" }
-      - { id: d, text: "Transição de regime" }
-    answer: b
-    explanation: "A descrição corresponde a Escoamento turbulento: movimento caótico com vórtices e mistura intensa."
-
-  - id: fis-hid-regimes-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-hid-regimes]
-    statement: "Escoamento turbulento: movimento em camadas perfeitamente paralelas."
-    answer: false
-    explanation: "Incorreto. Escoamento turbulento: movimento caótico com vórtices e mistura intensa. A formulação \"movimento em camadas perfeitamente paralelas\" é um erro comum."
-
-  - id: fis-hid-regimes-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-regimes]
-    statement: "Em relação a Número de Reynolds, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$Re = \\frac{\\rho v D}{\\eta}$, adimensional, que classifica o regime" }
-      - { id: b, text: "produto entre pressão e velocidade, medido em pascal" }
-      - { id: c, text: "camadas de fluido deslizam ordenadamente, sem mistura transversal" }
-      - { id: d, text: "ocorre quando Reynolds cresce acima de um valor crítico" }
+      - { id: a, text: "Escoamento turbulento com vórtices" }
+      - { id: b, text: "Escoamento laminar em tubos" }
+      - { id: c, text: "Transição de regime" }
+      - { id: d, text: "Número de Reynolds" }
     answer: a
-    explanation: "Número de Reynolds: $Re = \\frac{\\rho v D}{\\eta}$, adimensional, que classifica o regime."
+    explanation: "A descrição corresponde a Escoamento turbulento com vórtices: movimento caótico com vórtices e mistura intensa."
 
   - id: fis-hid-venturi-g01
     type: numeric
@@ -1186,61 +1211,84 @@ questions:
     explanation: "v = √(2Δp/ρ) = √(2·4500/1000) = 3 m/s."
 
   - id: fis-hid-venturi-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-hid-venturi]
+    statement: "Em um tubo de Venturi horizontal, a velocidade na seção estreita é 6 m/s. Qual é a diferença de pressão em relação à seção larga, em pascal? (use ρ = 1000 kg/m³) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 18000
+    explanation: "Δp = ½ρv² = 500·6² = 18000 Pa."
+
+  - id: fis-hid-venturi-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-hid-venturi]
+    statement: "No tubo de Venturi, a pressão é menor na seção estreita porque:"
+    options:
+      - { id: a, text: "o atrito reduz a pressão apenas nas paredes largas" }
+      - { id: b, text: "a vazão é maior na seção estreita" }
+      - { id: c, text: "a velocidade é maior ali, e a energia de pressão se converte em energia cinética (Bernoulli)" }
+      - { id: d, text: "a densidade do fluido diminui no estreitamento" }
+    answer: c
+    explanation: "Pela continuidade a velocidade cresce no estreitamento; por Bernoulli, com mesma altura, p + ½ρv² constante implica queda de pressão."
+
+  - id: fis-hid-venturi-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-venturi]
-    statement: "Em relação a Tubo de Venturi, qual afirmação está correta?"
+    statement: "Em relação a Tubo de Venturi horizontal, qual afirmação está correta?"
     options:
       - { id: a, text: "estreitamento que aumenta a pressão porque a velocidade aumenta" }
       - { id: b, text: "$\\frac{1}{2}\\rho v^2$, parte da pressão associada à velocidade" }
       - { id: c, text: "estreitamento que gera queda de pressão para medir vazão" }
       - { id: d, text: "relaciona diferença de pressão à velocidade: $v = \\sqrt{\\frac{2 \\Delta p}{\\rho}}$ em simplificação" }
     answer: c
-    explanation: "Tubo de Venturi: estreitamento que gera queda de pressão para medir vazão."
+    explanation: "Tubo de Venturi horizontal: estreitamento que gera queda de pressão para medir vazão."
 
-  - id: fis-hid-venturi-g03
+  - id: fis-hid-venturi-g05
     type: true_false
     difficulty: medium
     skills: [fis-hid-venturi]
-    statement: "Tubo de Venturi: estreitamento que gera queda de pressão para medir vazão."
+    statement: "Tubo de Venturi horizontal: estreitamento que gera queda de pressão para medir vazão."
     answer: true
-    explanation: "Correto. Tubo de Venturi: estreitamento que gera queda de pressão para medir vazão."
+    explanation: "Correto. Tubo de Venturi horizontal: estreitamento que gera queda de pressão para medir vazão."
 
-  - id: fis-hid-venturi-g04
+  - id: fis-hid-venturi-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-venturi]
     statement: "Qual conceito corresponde à descrição: estreitamento que gera queda de pressão para medir vazão?"
     options:
-      - { id: a, text: "Pressão dinâmica" }
-      - { id: b, text: "Medidor de Venturi" }
-      - { id: c, text: "Tubo de Venturi" }
-      - { id: d, text: "Manômetro acoplado" }
-    answer: c
-    explanation: "A descrição corresponde a Tubo de Venturi: estreitamento que gera queda de pressão para medir vazão."
+      - { id: a, text: "Manômetro acoplado" }
+      - { id: b, text: "Tubo de Venturi horizontal" }
+      - { id: c, text: "Medidor de Venturi" }
+      - { id: d, text: "Pressão dinâmica" }
+    answer: b
+    explanation: "A descrição corresponde a Tubo de Venturi horizontal: estreitamento que gera queda de pressão para medir vazão."
 
-  - id: fis-hid-venturi-g05
+  - id: fis-hid-venturi-g07
     type: true_false
     difficulty: hard
     skills: [fis-hid-venturi]
-    statement: "Tubo de Venturi: estreitamento que aumenta a pressão porque a velocidade aumenta."
+    statement: "Tubo de Venturi horizontal: estreitamento que aumenta a pressão porque a velocidade aumenta."
     answer: false
-    explanation: "Incorreto. Tubo de Venturi: estreitamento que gera queda de pressão para medir vazão. A formulação \"estreitamento que aumenta a pressão porque a velocidade aumenta\" é um erro comum."
+    explanation: "Incorreto. Tubo de Venturi horizontal: estreitamento que gera queda de pressão para medir vazão. A formulação \"estreitamento que aumenta a pressão porque a velocidade aumenta\" é um erro comum."
 
-  - id: fis-hid-venturi-g06
+  - id: fis-hid-venturi-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-venturi]
     statement: "Em relação a Pressão dinâmica, qual afirmação está correta?"
     options:
-      - { id: a, text: "mede a diferença entre a pressão da seção larga e a da estreita" }
-      - { id: b, text: "$\\frac{1}{2}\\rho v^2$, parte da pressão associada à velocidade" }
-      - { id: c, text: "relaciona diferença de pressão à velocidade: $v = \\sqrt{\\frac{2 \\Delta p}{\\rho}}$ em simplificação" }
-      - { id: d, text: "pressão total do fluido parado, sem movimento" }
-    answer: b
+      - { id: a, text: "$\\frac{1}{2}\\rho v^2$, parte da pressão associada à velocidade" }
+      - { id: b, text: "pressão total do fluido parado, sem movimento" }
+      - { id: c, text: "mede a diferença entre a pressão da seção larga e a da estreita" }
+      - { id: d, text: "relaciona diferença de pressão à velocidade: $v = \\sqrt{\\frac{2 \\Delta p}{\\rho}}$ em simplificação" }
+    answer: a
     explanation: "Pressão dinâmica: $\\frac{1}{2}\\rho v^2$, parte da pressão associada à velocidade."
 
-  - id: fis-hid-venturi-g07
+  - id: fis-hid-venturi-g09
     type: true_false
     difficulty: medium
     skills: [fis-hid-venturi]
@@ -1248,39 +1296,18 @@ questions:
     answer: true
     explanation: "Correto. Pressão dinâmica: $\\frac{1}{2}\\rho v^2$, parte da pressão associada à velocidade."
 
-  - id: fis-hid-venturi-g08
+  - id: fis-hid-venturi-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-venturi]
     statement: "Qual conceito corresponde à descrição: $\\frac{1}{2}\\rho v^2$, parte da pressão associada à velocidade?"
     options:
-      - { id: a, text: "Pressão dinâmica" }
-      - { id: b, text: "Tubo de Venturi" }
+      - { id: a, text: "Medidor de Venturi" }
+      - { id: b, text: "Pressão dinâmica" }
       - { id: c, text: "Manômetro acoplado" }
-      - { id: d, text: "Medidor de Venturi" }
-    answer: a
-    explanation: "A descrição corresponde a Pressão dinâmica: $\\frac{1}{2}\\rho v^2$, parte da pressão associada à velocidade."
-
-  - id: fis-hid-venturi-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-hid-venturi]
-    statement: "Pressão dinâmica: pressão total do fluido parado, sem movimento."
-    answer: false
-    explanation: "Incorreto. Pressão dinâmica: $\\frac{1}{2}\\rho v^2$, parte da pressão associada à velocidade. A formulação \"pressão total do fluido parado, sem movimento\" é um erro comum."
-
-  - id: fis-hid-venturi-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-venturi]
-    statement: "Em relação a Medidor de Venturi, qual afirmação está correta?"
-    options:
-      - { id: a, text: "mede a diferença entre a pressão da seção larga e a da estreita" }
-      - { id: b, text: "relaciona diferença de pressão à velocidade: $v = \\sqrt{\\frac{2 \\Delta p}{\\rho}}$ em simplificação" }
-      - { id: c, text: "estreitamento que gera queda de pressão para medir vazão" }
-      - { id: d, text: "velocidade proporcional à diferença de pressão, sem raiz" }
+      - { id: d, text: "Tubo de Venturi horizontal" }
     answer: b
-    explanation: "Medidor de Venturi: relaciona diferença de pressão à velocidade: $v = \\sqrt{\\frac{2 \\Delta p}{\\rho}}$ em simplificação."
+    explanation: "A descrição corresponde a Pressão dinâmica: $\\frac{1}{2}\\rho v^2$, parte da pressão associada à velocidade."
 
   - id: fis-hid-aplicacoes-g01
     type: multiple_choice
@@ -1297,18 +1324,31 @@ questions:
 
   - id: fis-hid-aplicacoes-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-hid-aplicacoes]
+    statement: "Em vasos comunicantes com um mesmo líquido em repouso, a superfície livre:"
+    options:
+      - { id: a, text: "depende da pressão atmosférica de cada recipiente" }
+      - { id: b, text: "é mais alta nos recipientes mais largos" }
+      - { id: c, text: "fica no mesmo nível em todos os recipientes, independentemente da forma" }
+      - { id: d, text: "é mais alta nos recipientes mais estreitos" }
+    answer: c
+    explanation: "Pontos do mesmo líquido em repouso e mesma altura têm mesma pressão; com a mesma atmosfera em todos, o nível se iguala."
+
+  - id: fis-hid-aplicacoes-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-hid-aplicacoes]
     statement: "Em relação a Barragens, qual afirmação está correta?"
     options:
-      - { id: a, text: "a diferença de pressão entre o ambiente e a região de baixa pressão empurra o fluido" }
-      - { id: b, text: "transfere líquido para nível mais baixo usando a pressão atmosférica" }
-      - { id: c, text: "a base é mais espessa porque a pressão cresce com a profundidade" }
-      - { id: d, text: "a base é mais espessa porque o líquido fica mais denso embaixo" }
-    answer: c
+      - { id: a, text: "a base é mais espessa porque o líquido fica mais denso embaixo" }
+      - { id: b, text: "a base é mais espessa porque a pressão cresce com a profundidade" }
+      - { id: c, text: "transfere líquido para nível mais baixo usando a pressão atmosférica" }
+      - { id: d, text: "a diferença de pressão entre o ambiente e a região de baixa pressão empurra o fluido" }
+    answer: b
     explanation: "Barragens: a base é mais espessa porque a pressão cresce com a profundidade."
 
-  - id: fis-hid-aplicacoes-g03
+  - id: fis-hid-aplicacoes-g04
     type: true_false
     difficulty: medium
     skills: [fis-hid-aplicacoes]
@@ -1316,20 +1356,20 @@ questions:
     answer: true
     explanation: "Correto. Barragens: a base é mais espessa porque a pressão cresce com a profundidade."
 
-  - id: fis-hid-aplicacoes-g04
+  - id: fis-hid-aplicacoes-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-aplicacoes]
     statement: "Qual conceito corresponde à descrição: a base é mais espessa porque a pressão cresce com a profundidade?"
     options:
-      - { id: a, text: "Vasos comunicantes" }
-      - { id: b, text: "Aspirador e canudo" }
-      - { id: c, text: "Barragens" }
-      - { id: d, text: "Sifão" }
-    answer: c
+      - { id: a, text: "Barragens" }
+      - { id: b, text: "Vasos comunicantes" }
+      - { id: c, text: "Sifão" }
+      - { id: d, text: "Aspirador e canudo" }
+    answer: a
     explanation: "A descrição corresponde a Barragens: a base é mais espessa porque a pressão cresce com a profundidade."
 
-  - id: fis-hid-aplicacoes-g05
+  - id: fis-hid-aplicacoes-g06
     type: true_false
     difficulty: hard
     skills: [fis-hid-aplicacoes]
@@ -1337,20 +1377,20 @@ questions:
     answer: false
     explanation: "Incorreto. Barragens: a base é mais espessa porque a pressão cresce com a profundidade. A formulação \"a base é mais espessa porque o líquido fica mais denso embaixo\" é um erro comum."
 
-  - id: fis-hid-aplicacoes-g06
+  - id: fis-hid-aplicacoes-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-aplicacoes]
     statement: "Em relação a Sifão, qual afirmação está correta?"
     options:
       - { id: a, text: "funciona apenas se o tubo estiver mergulhado nos dois lados acima do líquido" }
-      - { id: b, text: "a diferença de pressão entre o ambiente e a região de baixa pressão empurra o fluido" }
+      - { id: b, text: "transfere líquido para nível mais baixo usando a pressão atmosférica" }
       - { id: c, text: "em um mesmo líquido, a superfície se nivelha em recipientes ligados" }
-      - { id: d, text: "transfere líquido para nível mais baixo usando a pressão atmosférica" }
-    answer: d
+      - { id: d, text: "a diferença de pressão entre o ambiente e a região de baixa pressão empurra o fluido" }
+    answer: b
     explanation: "Sifão: transfere líquido para nível mais baixo usando a pressão atmosférica."
 
-  - id: fis-hid-aplicacoes-g07
+  - id: fis-hid-aplicacoes-g08
     type: true_false
     difficulty: medium
     skills: [fis-hid-aplicacoes]
@@ -1358,39 +1398,26 @@ questions:
     answer: true
     explanation: "Correto. Sifão: transfere líquido para nível mais baixo usando a pressão atmosférica."
 
-  - id: fis-hid-aplicacoes-g08
+  - id: fis-hid-aplicacoes-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-aplicacoes]
     statement: "Qual conceito corresponde à descrição: transfere líquido para nível mais baixo usando a pressão atmosférica?"
     options:
       - { id: a, text: "Barragens" }
-      - { id: b, text: "Aspirador e canudo" }
-      - { id: c, text: "Sifão" }
-      - { id: d, text: "Vasos comunicantes" }
-    answer: c
+      - { id: b, text: "Vasos comunicantes" }
+      - { id: c, text: "Aspirador e canudo" }
+      - { id: d, text: "Sifão" }
+    answer: d
     explanation: "A descrição corresponde a Sifão: transfere líquido para nível mais baixo usando a pressão atmosférica."
 
-  - id: fis-hid-aplicacoes-g09
+  - id: fis-hid-aplicacoes-g10
     type: true_false
     difficulty: hard
     skills: [fis-hid-aplicacoes]
     statement: "Sifão: funciona apenas se o tubo estiver mergulhado nos dois lados acima do líquido."
     answer: false
     explanation: "Incorreto. Sifão: transfere líquido para nível mais baixo usando a pressão atmosférica. A formulação \"funciona apenas se o tubo estiver mergulhado nos dois lados acima do líquido\" é um erro comum."
-
-  - id: fis-hid-aplicacoes-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-aplicacoes]
-    statement: "Em relação a Aspirador e canudo, qual afirmação está correta?"
-    options:
-      - { id: a, text: "em um mesmo líquido, a superfície se nivelha em recipientes ligados" }
-      - { id: b, text: "a diferença de pressão entre o ambiente e a região de baixa pressão empurra o fluido" }
-      - { id: c, text: "o canudo cria uma força de sucção que puxa o líquido sem pressão atmosférica" }
-      - { id: d, text: "a base é mais espessa porque a pressão cresce com a profundidade" }
-    answer: b
-    explanation: "Aspirador e canudo: a diferença de pressão entre o ambiente e a região de baixa pressão empurra o fluido."
 
   - id: fis-hid-hidrometro-g01
     type: true_false
@@ -1402,18 +1429,31 @@ questions:
 
   - id: fis-hid-hidrometro-g02
     type: multiple_choice
+    difficulty: medium
+    skills: [fis-hid-hidrometro]
+    statement: "Um densímetro flutua em dois líquidos, A (mais denso) e B (menos denso). Comparando a parte submersa:"
+    options:
+      - { id: a, text: "é maior em A, pois o líquido é mais denso" }
+      - { id: b, text: "é nula em A, pois ele flutua totalmente" }
+      - { id: c, text: "é menor em A, pois o empuxo necessário é atingido com menos volume deslocado" }
+      - { id: d, text: "é igual nos dois, pois o peso do densímetro não muda" }
+    answer: c
+    explanation: "No equilíbrio, ρ_líquido g V_sub = P. Como P é fixo, maior densidade do líquido exige menor volume submerso."
+
+  - id: fis-hid-hidrometro-g03
+    type: multiple_choice
     difficulty: easy
     skills: [fis-hid-hidrometro]
     statement: "Em relação a Densímetro, qual afirmação está correta?"
     options:
-      - { id: a, text: "afunda mais em líquidos mais densos, pois é mais pesado" }
+      - { id: a, text: "compara a densidade de um líquido com a da água" }
       - { id: b, text: "quanto maior a densidade do líquido, menor a parte submersa do instrumento" }
       - { id: c, text: "flutua com volume submerso inversamente proporcional à densidade do líquido" }
-      - { id: d, text: "compara a densidade de um líquido com a da água" }
+      - { id: d, text: "afunda mais em líquidos mais densos, pois é mais pesado" }
     answer: c
     explanation: "Densímetro: flutua com volume submerso inversamente proporcional à densidade do líquido."
 
-  - id: fis-hid-hidrometro-g03
+  - id: fis-hid-hidrometro-g04
     type: true_false
     difficulty: medium
     skills: [fis-hid-hidrometro]
@@ -1421,20 +1461,20 @@ questions:
     answer: true
     explanation: "Correto. Densímetro: flutua com volume submerso inversamente proporcional à densidade do líquido."
 
-  - id: fis-hid-hidrometro-g04
+  - id: fis-hid-hidrometro-g05
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-hidrometro]
     statement: "Qual conceito corresponde à descrição: flutua com volume submerso inversamente proporcional à densidade do líquido?"
     options:
       - { id: a, text: "Leitura do densímetro" }
-      - { id: b, text: "Densímetro" }
-      - { id: c, text: "Aplicação em baterias e leite" }
-      - { id: d, text: "Densidade relativa" }
-    answer: b
+      - { id: b, text: "Densidade relativa do líquido" }
+      - { id: c, text: "Densímetro" }
+      - { id: d, text: "Aplicação em baterias e leite" }
+    answer: c
     explanation: "A descrição corresponde a Densímetro: flutua com volume submerso inversamente proporcional à densidade do líquido."
 
-  - id: fis-hid-hidrometro-g05
+  - id: fis-hid-hidrometro-g06
     type: true_false
     difficulty: hard
     skills: [fis-hid-hidrometro]
@@ -1442,57 +1482,44 @@ questions:
     answer: false
     explanation: "Incorreto. Densímetro: flutua com volume submerso inversamente proporcional à densidade do líquido. A formulação \"afunda mais em líquidos mais densos, pois é mais pesado\" é um erro comum."
 
-  - id: fis-hid-hidrometro-g06
+  - id: fis-hid-hidrometro-g07
     type: multiple_choice
     difficulty: easy
     skills: [fis-hid-hidrometro]
-    statement: "Em relação a Densidade relativa, qual afirmação está correta?"
+    statement: "Em relação a Densidade relativa do líquido, qual afirmação está correta?"
     options:
-      - { id: a, text: "compara a densidade de um líquido com a da água" }
-      - { id: b, text: "quanto maior a densidade do líquido, menor a parte submersa do instrumento" }
-      - { id: c, text: "a densidade indica estado de carga da bateria e adulteração do leite" }
-      - { id: d, text: "é a massa total do líquido em gramas" }
-    answer: a
-    explanation: "Densidade relativa: compara a densidade de um líquido com a da água."
+      - { id: a, text: "a densidade indica estado de carga da bateria e adulteração do leite" }
+      - { id: b, text: "compara a densidade de um líquido com a da água" }
+      - { id: c, text: "é a massa total do líquido em gramas" }
+      - { id: d, text: "quanto maior a densidade do líquido, menor a parte submersa do instrumento" }
+    answer: b
+    explanation: "Densidade relativa do líquido: compara a densidade de um líquido com a da água."
 
-  - id: fis-hid-hidrometro-g07
+  - id: fis-hid-hidrometro-g08
     type: true_false
     difficulty: medium
     skills: [fis-hid-hidrometro]
-    statement: "Densidade relativa: compara a densidade de um líquido com a da água."
+    statement: "Densidade relativa do líquido: compara a densidade de um líquido com a da água."
     answer: true
-    explanation: "Correto. Densidade relativa: compara a densidade de um líquido com a da água."
+    explanation: "Correto. Densidade relativa do líquido: compara a densidade de um líquido com a da água."
 
-  - id: fis-hid-hidrometro-g08
+  - id: fis-hid-hidrometro-g09
     type: multiple_choice
     difficulty: medium
     skills: [fis-hid-hidrometro]
     statement: "Qual conceito corresponde à descrição: compara a densidade de um líquido com a da água?"
     options:
-      - { id: a, text: "Leitura do densímetro" }
-      - { id: b, text: "Densidade relativa" }
-      - { id: c, text: "Aplicação em baterias e leite" }
-      - { id: d, text: "Densímetro" }
-    answer: b
-    explanation: "A descrição corresponde a Densidade relativa: compara a densidade de um líquido com a da água."
+      - { id: a, text: "Aplicação em baterias e leite" }
+      - { id: b, text: "Leitura do densímetro" }
+      - { id: c, text: "Densímetro" }
+      - { id: d, text: "Densidade relativa do líquido" }
+    answer: d
+    explanation: "A descrição corresponde a Densidade relativa do líquido: compara a densidade de um líquido com a da água."
 
-  - id: fis-hid-hidrometro-g09
+  - id: fis-hid-hidrometro-g10
     type: true_false
     difficulty: hard
     skills: [fis-hid-hidrometro]
-    statement: "Densidade relativa: é a massa total do líquido em gramas."
+    statement: "Densidade relativa do líquido: é a massa total do líquido em gramas."
     answer: false
-    explanation: "Incorreto. Densidade relativa: compara a densidade de um líquido com a da água. A formulação \"é a massa total do líquido em gramas\" é um erro comum."
-
-  - id: fis-hid-hidrometro-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-hid-hidrometro]
-    statement: "Em relação a Leitura do densímetro, qual afirmação está correta?"
-    options:
-      - { id: a, text: "flutua com volume submerso inversamente proporcional à densidade do líquido" }
-      - { id: b, text: "quanto maior a densidade do líquido, menor a parte submersa do instrumento" }
-      - { id: c, text: "a densidade indica estado de carga da bateria e adulteração do leite" }
-      - { id: d, text: "quanto maior a densidade, maior a parte submersa" }
-    answer: b
-    explanation: "Leitura do densímetro: quanto maior a densidade do líquido, menor a parte submersa do instrumento."
+    explanation: "Incorreto. Densidade relativa do líquido: compara a densidade de um líquido com a da água. A formulação \"é a massa total do líquido em gramas\" é um erro comum."

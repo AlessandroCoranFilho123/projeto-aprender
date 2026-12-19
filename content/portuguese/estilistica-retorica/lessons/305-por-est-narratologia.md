@@ -15,6 +15,6 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 
 ### Exemplo
 
-**Pergunta:** Em relação a Focalização, qual afirmação está correta?
+**Pergunta:** Em "Dom Casmurro", o narrador Bentinho participa da história que conta. Ele é...
 
-**Resolução:** Focalização: perspectiva pela qual a narrativa apresenta os eventos.
+**Resolução:** O narrador que participa da história é homodiegético; heterodiegético é o que não participa.

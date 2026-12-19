@@ -15,6 +15,6 @@ Este tema aprofunda o comportamento ácido-base em solução e os métodos de me
 
 ### Exemplo
 
-**Pergunta:** Em relação a Acetato de sódio, qual afirmação está correta?
+**Pergunta:** Qual solução salina aquosa é ácida?
 
-**Resolução:** Acetato de sódio: solução básica porque o acetato hidrolisa formando OH-.
+**Resolução:** O NH4+ hidrolisa liberando H+; o acetato gera solução básica e NaCl e NaNO3 são neutros.

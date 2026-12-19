@@ -15,6 +15,6 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 
 ### Exemplo
 
-**Pergunta:** Em relação a Função referencial, qual afirmação está correta?
+**Pergunta:** Em "Alô, alô, está me ouvindo?", a repetição serve principalmente para testar o canal. A função predominante é...
 
-**Resolução:** Função referencial: orientação da mensagem para o contexto ou referente.
+**Resolução:** A função fática concentra-se no canal: "alô" verifica se a comunicação está funcionando, sem informar conteúdo.

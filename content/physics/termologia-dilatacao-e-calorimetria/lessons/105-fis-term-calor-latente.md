@@ -9,7 +9,7 @@ Temperatura mede a agitação térmica; dilatação e trocas de calor explicam d
 
 ### Conceitos essenciais
 
-- **Calor latente** — $Q = m L$, que muda a fase sem alterar a temperatura.
+- **Calor latente de mudança de fase** — $Q = m L$, que muda a fase sem alterar a temperatura.
 - **Calor latente de fusão** — quantidade de calor por grama para fundir a substância no ponto de fusão.
 - **Calor latente de vaporização** — quantidade de calor por grama para vaporizar no ponto de ebulição.
 - **Durante a mudança de fase** — a temperatura permanece constante enquanto a massa muda de fase.

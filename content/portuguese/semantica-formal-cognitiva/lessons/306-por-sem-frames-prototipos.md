@@ -15,6 +15,6 @@ Este tema contrasta a semântica formal, baseada em condições de verdade, com 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Frame semântico, qual afirmação está correta?
+**Pergunta:** A palavra "aposentar" evoca uma cena com trabalhador, emprego, tempo de serviço e benefício. Esse conjunto organizado de participantes é um...
 
-**Resolução:** Frame semântico: estrutura de conhecimento que organiza os participantes de uma cena.
+**Resolução:** O frame é a estrutura de conhecimento que organiza os participantes da cena evocada pela palavra.

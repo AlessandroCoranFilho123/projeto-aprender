@@ -9,13 +9,13 @@ Este tema conecta a estrutura eletrônica dos elementos à química de coordena�
 
 ### Conceitos essenciais
 
-- **Rede de Bravais** — conjunto de pontos que reproduz o cristal por translação.
-- **Célula unitária** — menor unidade que se repete por translação para formar o cristal.
+- **Rede de Bravais do cristal** — conjunto de pontos que reproduz o cristal por translação.
+- **Célula unitária do cristal** — menor unidade que se repete por translação para formar o cristal.
 - **Empacotamento cúbico de faces centradas** — empacotamento denso com 4 átomos por célula.
 - **Coordenação no ccp** — cada átomo tem número de coordenação 12.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Rede de Bravais, qual afirmação está correta?
+**Pergunta:** O ferro à temperatura ambiente cristaliza em ccc com aresta de célula unitária a = 288 pm. Considerando o contato ao longo da diagonal do corpo, qual é o raio atômico, em pm? (responda apenas com o número)
 
-**Resolução:** Rede de Bravais: conjunto de pontos que reproduz o cristal por translação.
+**Resolução:** Na ccc, 4r = a√3, logo r = a√3/4 = 288 × 1,732 / 4 = 124,708 pm. Resposta: 124,708.

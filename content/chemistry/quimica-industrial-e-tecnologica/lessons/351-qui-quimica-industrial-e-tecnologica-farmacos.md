@@ -16,6 +16,6 @@ Este tema percorre a cadeia industrial química, dos balanços e reatores aos pr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Intermediário avançado, qual afirmação está correta?
+**Pergunta:** Por que a talidomida é um exemplo clássico da importância da quiralidade em fármacos?
 
-**Resolução:** Intermediário avançado: molécula próxima do princípio ativo no esquema sintético.
+**Resolução:** Enantiômeros têm interações diferentes com alvos biológicos quirais; no caso da talidomida, um é sedativo e o outro causou malformações.

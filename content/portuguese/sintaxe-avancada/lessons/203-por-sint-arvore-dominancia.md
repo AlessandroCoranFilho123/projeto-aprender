@@ -15,6 +15,6 @@ Este tema articula a análise estrutural da oração a modelos gerativos e funci
 
 ### Exemplo
 
-**Pergunta:** Em relação a Nó sintático, qual afirmação está correta?
+**Pergunta:** Na árvore de "João ama Maria", o nó VP domina...
 
-**Resolução:** Nó sintático: ponto da árvore que representa uma categoria ou palavra.
+**Resolução:** Dominância é abrangência pelos ramos: o VP abrange o núcleo verbal e seu complemento, não o sujeito.

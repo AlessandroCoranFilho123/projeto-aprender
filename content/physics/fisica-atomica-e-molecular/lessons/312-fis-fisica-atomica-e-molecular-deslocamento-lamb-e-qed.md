@@ -19,6 +19,6 @@ Este tema aplica a mecânica quântica a átomos e moléculas, ligando estrutura
 
 ### Exemplo
 
-**Pergunta:** Em relação a Deslocamento de Lamb, qual afirmação está correta?
+**Pergunta:** O deslocamento de Lamb do hidrogênio vale cerca de 1058 MHz. Calcule esse valor em GHz. (responda apenas com o número)
 
-**Resolução:** Deslocamento de Lamb: diferença entre os níveis $2S_{1/2}$ e $2P_{1/2}$ devida à QED.
+**Resolução:** $1058$ MHz $= 1{,}058$ GHz. Resposta: 1,058.

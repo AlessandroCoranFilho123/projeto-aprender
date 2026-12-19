@@ -15,6 +15,6 @@ Este tema mostra como os elétrons explicam as ligações, as formas das molécu
 
 ### Exemplo
 
-**Pergunta:** Em relação a Mar de elétrons, qual afirmação está correta?
+**Pergunta:** Qual propriedade dos metais é explicada pelo mar de elétrons?
 
-**Resolução:** Mar de elétrons: elétrons deslocalizados que se movem entre cátions metálicos.
+**Resolução:** Os elétrons deslocalizados podem se mover sob a ação de um campo elétrico, conduzindo corrente; metais não se dissolvem como íons.

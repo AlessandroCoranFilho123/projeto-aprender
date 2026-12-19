@@ -16,6 +16,6 @@ Este tema aplica a cinética e o equilíbrio a situações concretas e a cálcul
 
 ### Exemplo
 
-**Pergunta:** Em relação a Aumento de pressão, qual afirmação está correta?
+**Pergunta:** Para N2 + 3 H2 ⇌ 2 NH3, aumentar a pressão (reduzir o volume)...
 
-**Resolução:** Aumento de pressão: desloca para o lado de menor número de mols gasosos.
+**Resolução:** Le Chatelier: a compressão favorece o lado com menos mols de gás (2 contra 4).

@@ -15,6 +15,6 @@ Este tema ensina a reconhecer, representar e balancear reações químicas corre
 
 ### Exemplo
 
-**Pergunta:** Em relação a Dupla troca com precipitado, qual afirmação está correta?
+**Pergunta:** Qual produto precipita ao misturar BaCl2 e Na2SO4?
 
-**Resolução:** Dupla troca com precipitado: AB + CD -> AD + CB, com um produto insolúvel, como BaSO4.
+**Resolução:** A dupla troca forma BaSO4 (insolúvel, precipitado) e NaCl (solúvel). O BaSO3 viria do sulfito.

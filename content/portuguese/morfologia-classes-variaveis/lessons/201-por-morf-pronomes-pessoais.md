@@ -15,6 +15,6 @@ Este tema estuda as classes de palavras que flexionam em gênero, número, pesso
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pronome reto, qual afirmação está correta?
+**Pergunta:** Em "Entreguei-lhe o recado", o "lhe" é:
 
-**Resolução:** Pronome reto: pronome pessoal que funciona como sujeito, como eu, tu, ele e nós.
+**Resolução:** O pronome oblíquo lhe exerce função de complemento (objeto indireto), ao contrário do pronome reto, que é sujeito.

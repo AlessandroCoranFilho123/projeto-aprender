@@ -15,6 +15,6 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 
 ### Exemplo
 
-**Pergunta:** Em relação a Silogismo retórico, qual afirmação está correta?
+**Pergunta:** Em um discurso, o orador parte de uma premissa aceita pela plateia ("ninguém quer mais violência") para chegar à sua conclusão. Essa premissa compartilhada é...
 
-**Resolução:** Silogismo retórico: raciocínio com premissas prováveis dirigido a uma audiência particular.
+**Resolução:** O lugar-comum é a premissa partilhada pela comunidade, que sustenta o argumento sem precisar de prova.

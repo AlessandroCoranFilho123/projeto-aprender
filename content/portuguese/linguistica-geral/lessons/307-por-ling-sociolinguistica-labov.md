@@ -9,12 +9,12 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 
 ### Conceitos essenciais
 
-- **Variável linguística** — ponto do sistema com formas alternativas de expressão, chamadas variantes.
-- **Variante** — cada uma das formas alternativas de uma mesma variável.
+- **Variável sociolinguística** — ponto do sistema com formas alternativas de expressão, chamadas variantes.
+- **Variante linguística** — cada uma das formas alternativas de uma mesma variável.
 - **Regra variável** — generalização probabilística sobre o uso das variantes segundo fatores linguísticos e sociais.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Variável linguística, qual afirmação está correta?
+**Pergunta:** Em um estudo sobre a pronúncia do -r final no português brasileiro ("cantá" ~ "cantar"), as duas formas são...
 
-**Resolução:** Variável linguística: ponto do sistema com formas alternativas de expressão, chamadas variantes.
+**Resolução:** A pronúncia do -r final é uma variável; "cantá" e "cantar" são suas variantes, cuja distribuição depende de fatores sociais e linguísticos.

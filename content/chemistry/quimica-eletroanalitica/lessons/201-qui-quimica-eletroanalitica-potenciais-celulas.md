@@ -20,6 +20,6 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Potencial de célula, qual afirmação está correta?
+**Pergunta:** Na pilha de Daniell, E°(Cu2+/Cu) = 0,34 V e E°(Zn2+/Zn) = -0,76 V. Qual é o potencial padrão da célula, em V? (responda apenas com o número)
 
-**Resolução:** Potencial de célula: E = E_cátodo - E_ânodo para a reação espontânea, que é positiva.
+**Resolução:** E°_célula = E_cátodo − E_ânodo = 0,34 − (-0,76) = 1,1 V (o cobre é o cátodo, o zinco o ânodo). Resposta: 1,1.

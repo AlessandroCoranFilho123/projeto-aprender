@@ -15,6 +15,6 @@ Este tema estuda o significado das palavras e dos enunciados e o modo como o con
 
 ### Exemplo
 
-**Pergunta:** Em relação a Significado literal, qual afirmação está correta?
+**Pergunta:** Em "Ele é um leão nas negociações", "leão" está em sentido:
 
-**Resolução:** Significado literal: sentido básico e denotativo de uma palavra ou expressão.
+**Resolução:** O contexto transfere traços do animal (força, ferocidade) ao comportamento humano, o que caracteriza o sentido figurado.

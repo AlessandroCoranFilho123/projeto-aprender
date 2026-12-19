@@ -19,6 +19,6 @@ Este tema conecta a estrutura do núcleo atômico às partículas elementares, c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Modelo da gota líquida, qual afirmação está correta?
+**Pergunta:** No modelo da gota líquida, o termo de superfície é proporcional a $A^{2/3}$. Se $A$ é multiplicado por 8, por qual fator o termo de superfície se multiplica? (responda apenas com o número)
 
-**Resolução:** Modelo da gota líquida: núcleo tratado como líquido incompressível com energia de volume, superfície, Coulomb e assimetria.
+**Resolução:** $8^{2/3} = (2^3)^{2/3} = 2^2 = 4$. Resposta: 4.

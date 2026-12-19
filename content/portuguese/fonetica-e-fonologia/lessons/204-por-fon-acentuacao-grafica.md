@@ -15,6 +15,6 @@ Este tema estuda os sons da fala e o modo como o português os organiza em fonem
 
 ### Exemplo
 
-**Pergunta:** Em relação a Acento gráfico, qual afirmação está correta?
+**Pergunta:** Por que "café" recebe acento gráfico?
 
-**Resolução:** Acento gráfico: sinal escrito que indica tonicidade ou timbre em certas palavras.
+**Resolução:** A regra acentua as oxítonas terminadas em a, e, o, em, ens; café termina em -e.

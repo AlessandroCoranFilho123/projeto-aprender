@@ -16,6 +16,6 @@ Este tema aplica princípios físico-químicos ao destino, ao transporte e ao tr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Troca iônica, qual afirmação está correta?
+**Pergunta:** Um solo tem CTC = 20 cmolc/kg e saturação por Al3+ de 40%. Qual é o teor de Al3+ trocável, em cmolc/kg? (responda apenas com o número)
 
-**Resolução:** Troca iônica: cátions adsorvidos em argilas e matéria orgânica trocam com a solução.
+**Resolução:** Al3+ = CTC × saturação/100 = 20 × 40/100 = 8 cmolc/kg. Resposta: 8.

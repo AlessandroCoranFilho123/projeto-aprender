@@ -16,6 +16,6 @@ Este tema conecta a síntese e a estrutura macromolecular às propriedades térm
 
 ### Exemplo
 
-**Pergunta:** Em relação a Polímero condutor, qual afirmação está correta?
+**Pergunta:** O que a dopagem oxidativa (p-doping) faz na polianilina?
 
-**Resolução:** Polímero condutor: cadeia conjugada que, dopada, conduz eletricidade.
+**Resolução:** A oxidação da cadeia conjugada gera estados de carga (polarons/bipolarons) que transportam carga ao longo da cadeia; a protonação modula esse equilíbrio.

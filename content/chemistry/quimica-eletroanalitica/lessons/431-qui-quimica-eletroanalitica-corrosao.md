@@ -16,6 +16,6 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Corrosão eletroquímica, qual afirmação está correta?
+**Pergunta:** Por que o zinco protege o ferro galvanizado mesmo quando o revestimento é riscado?
 
-**Resolução:** Corrosão eletroquímica: oxidação do metal com redução de espécie do meio, formando pilhas locais.
+**Resolução:** Com o zinco exposto, a pilha local faz o Zn (E° mais negativo) se oxidar no lugar do Fe, protegendo-o catodicamente; é a proteção sacrificial.

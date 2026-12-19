@@ -17,6 +17,6 @@ Este tema leva a química ao laboratório e à vida diária, com práticas, medi
 
 ### Exemplo
 
-**Pergunta:** Em relação a Hipótese, qual afirmação está correta?
+**Pergunta:** Em um experimento que testa o efeito da temperatura na velocidade de dissolução, a temperatura é...
 
-**Resolução:** Hipótese: explicação testável proposta antes do experimento.
+**Resolução:** É o fator manipulado pelo experimentador; a velocidade de dissolução medida é a variável dependente.

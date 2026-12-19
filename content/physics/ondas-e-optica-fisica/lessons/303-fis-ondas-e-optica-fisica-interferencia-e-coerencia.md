@@ -21,6 +21,6 @@ Este tema trata a luz como onda, cobrindo polarização, interferência, difraç
 
 ### Exemplo
 
-**Pergunta:** Em relação a Coerência temporal, qual afirmação está correta?
+**Pergunta:** Com tempo de coerência $\tau_c = 2$ ns e $c = 3 \times 10^8$ m/s, calcule o comprimento de coerência $L_c \approx c\,\tau_c$ em metros. (responda apenas com o número)
 
-**Resolução:** Coerência temporal: correlação de fase da onda consigo mesma em tempos diferentes.
+**Resolução:** $L_c = 3 \times 10^8 \cdot 2 \times 10^{-9} = 0{,}6$ m. Resposta: 0,6.

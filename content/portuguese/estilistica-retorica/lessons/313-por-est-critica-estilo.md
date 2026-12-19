@@ -15,6 +15,6 @@ Este tema articula a tradição retórica, a análise estilística e as abordage
 
 ### Exemplo
 
-**Pergunta:** Em relação a Crítica estilística, qual afirmação está correta?
+**Pergunta:** Um crítico afirma que o ritmo lento do romance acompanha a decadência do protagonista e cita passagens longas com gerúndios. Ele produz...
 
-**Resolução:** Crítica estilística: avaliação interpretativa que relaciona escolhas formais a efeitos de sentido.
+**Resolução:** Relacionar escolhas formais (ritmo, gerúndios) a efeitos de sentido, com passagens que sustentam, é crítica estilística.

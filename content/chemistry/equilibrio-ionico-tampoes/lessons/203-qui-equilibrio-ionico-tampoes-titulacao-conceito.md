@@ -16,6 +16,6 @@ Este tema aprofunda o comportamento ácido-base em solução e os métodos de me
 
 ### Exemplo
 
-**Pergunta:** Em relação a Titulação, qual afirmação está correta?
+**Pergunta:** Em uma titulação, o titulante é...
 
-**Resolução:** Titulação: determina a concentração de uma solução adicionando outra de concentração conhecida.
+**Resolução:** O titulante, de concentração conhecida, é adicionado ao titulado até o ponto final; o indicador apenas sinaliza a mudança de cor.

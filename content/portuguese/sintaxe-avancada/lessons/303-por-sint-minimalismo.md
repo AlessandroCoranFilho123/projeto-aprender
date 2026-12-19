@@ -15,6 +15,6 @@ Este tema articula a análise estrutural da oração a modelos gerativos e funci
 
 ### Exemplo
 
-**Pergunta:** Em relação a Economia, qual afirmação está correta?
+**Pergunta:** Na derivação de "Quem você viu?", o minimalismo analisa o movimento como...
 
-**Resolução:** Economia: princípio que prefere derivações com menos operações e formas mais curtas.
+**Resolução:** Mover é copiar e apagar: a cópia sobe e a original é apagada na interface fonética, mantendo-se para interpretação.

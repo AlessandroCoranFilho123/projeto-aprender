@@ -15,6 +15,6 @@ Este tema estuda autores e obras de Angola, Moçambique, Cabo Verde, Guiné-Biss
 
 ### Exemplo
 
-**Pergunta:** Em relação a Literatura são-tomense, qual afirmação está correta?
+**Pergunta:** Francisco José Tenreiro é autor de:
 
-**Resolução:** Literatura são-tomense: produção insular de São Tomé e Príncipe, com forte presença de poemas e crônicas.
+**Resolução:** Tenreiro é o grande nome inicial da poesia são-tomense; as demais obras são de Mia Couto, Pepetela e Carolina.

@@ -16,6 +16,6 @@ Este tema percorre a cadeia industrial química, dos balanços e reatores aos pr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Custo de utilidades, qual afirmação está correta?
+**Pergunta:** Uma planta produz 2000 kg/dia de produto e gera 50 kg/dia de resíduos. Qual é o fator E (massa de resíduos por massa de produto)? (responda apenas com o número)
 
-**Resolução:** Custo de utilidades: vapor, eletricidade e água pesam na operação.
+**Resolução:** Fator E = resíduos/produto = 50/2000 = 0,025. Resposta: 0,025.

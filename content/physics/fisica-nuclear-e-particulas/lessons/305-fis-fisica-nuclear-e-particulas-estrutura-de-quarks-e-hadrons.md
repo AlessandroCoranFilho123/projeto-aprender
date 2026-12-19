@@ -16,6 +16,6 @@ Este tema conecta a estrutura do núcleo atômico às partículas elementares, c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Quark, qual afirmação está correta?
+**Pergunta:** Um méson é composto por:
 
-**Resolução:** Quark: constituinte elementar com carga de cor que forma hádrons.
+**Resolução:** Mésons têm número bariônico 0 e são, tipicamente, estados $q\bar q$.

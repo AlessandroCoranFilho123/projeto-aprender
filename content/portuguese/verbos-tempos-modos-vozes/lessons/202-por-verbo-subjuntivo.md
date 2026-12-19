@@ -15,6 +15,6 @@ Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Subjuntivo, qual afirmação está correta?
+**Pergunta:** Em "Espero que você venha", o subjuntivo expressa:
 
-**Resolução:** Subjuntivo: modo que expressa hipótese, desejo, dúvida ou ação dependente de outra.
+**Resolução:** O subjuntivo marca o processo como desejado, hipotético ou dependente de outra oração.

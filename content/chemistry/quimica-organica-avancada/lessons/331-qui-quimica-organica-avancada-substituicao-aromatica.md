@@ -16,6 +16,6 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 
 ### Exemplo
 
-**Pergunta:** Em relação a Complexo sigma (arenium), qual afirmação está correta?
+**Pergunta:** O nitrobenzeno sofre segunda substituição eletrofílica principalmente em qual posição?
 
-**Resolução:** Complexo sigma (arenium): intermediário catiônico estabilizado por ressonância após o ataque do eletrófilo.
+**Resolução:** O NO2 é retirador por indução e ressonância; os intermediários arenium por ataque orto/para têm carga positiva adjacente ao nitro, sendo menos estáveis. Por isso orienta meta.

@@ -15,6 +15,6 @@ Este tema estuda autores e obras de Angola, Moçambique, Cabo Verde, Guiné-Biss
 
 ### Exemplo
 
-**Pergunta:** Em relação a Negritude, qual afirmação está correta?
+**Pergunta:** A negritude é um movimento que:
 
-**Resolução:** Negritude: movimento literário e político que valoriza a cultura negra e combate o colonialismo.
+**Resolução:** Surgido no século XX, afirma a identidade negra e critica a dominação colonial.

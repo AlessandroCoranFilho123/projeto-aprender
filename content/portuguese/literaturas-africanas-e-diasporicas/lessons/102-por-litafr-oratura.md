@@ -15,6 +15,6 @@ Este tema estuda autores e obras de Angola, Moçambique, Cabo Verde, Guiné-Biss
 
 ### Exemplo
 
-**Pergunta:** Em relação a Oralitura, qual afirmação está correta?
+**Pergunta:** A oralitura designa:
 
-**Resolução:** Oralitura: transmissão literária pela oralidade, valorizada como tradição cultural.
+**Resolução:** O termo une oralidade e literatura, reconhecendo o valor estético da tradição oral africana.

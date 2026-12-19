@@ -15,6 +15,6 @@ Este tema conecta a leitura comparada de literaturas às teorias e práticas da 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Sistema-mundo, qual afirmação está correta?
+**Pergunta:** Uma obra só ganha prestígio internacional ao ser traduzida para o inglês. Isso ilustra...
 
-**Resolução:** Sistema-mundo: rede desigual de produção, distribuição e reconhecimento literário.
+**Resolução:** A passagem por línguas centrais confere capital simbólico, revelando desigualdades do sistema-mundo literário.

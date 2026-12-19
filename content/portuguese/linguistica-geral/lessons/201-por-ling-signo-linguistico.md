@@ -10,11 +10,11 @@ Este tema percorre os fundamentos teóricos da linguística moderna até as abor
 ### Conceitos essenciais
 
 - **Signo linguístico** — unidade psíquica formada por significado e significante, unidos de modo arbitrário.
-- **Arbitrariedade** — ausência de vínculo natural entre significante e significado, que é convencional.
+- **Arbitrariedade do signo** — ausência de vínculo natural entre significante e significado, que é convencional.
 - **Linearidade do significante** — o significante se desenrola no tempo como uma cadeia, um elemento após o outro.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Signo linguístico, qual afirmação está correta?
+**Pergunta:** Em português, dizemos "casa" e em inglês "house" para o mesmo conceito. Qual princípio saussuriano esse fato ilustra?
 
-**Resolução:** Signo linguístico: unidade psíquica formada por significado e significante, unidos de modo arbitrário.
+**Resolução:** Se o mesmo conceito recebe significantes diferentes em línguas diferentes, não há vínculo natural entre som e ideia: o signo é arbitrário e convencional.

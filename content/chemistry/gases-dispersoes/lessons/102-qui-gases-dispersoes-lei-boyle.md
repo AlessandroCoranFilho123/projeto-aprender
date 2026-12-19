@@ -9,8 +9,8 @@ Este tema liga o comportamento dos gases ao das dispersões, do ar atmosférico 
 
 ### Conceitos essenciais
 
-- **Lei de Boyle** — a pressão e o volume de um gás são inversamente proporcionais a temperatura constante.
-- **Transformação isotérmica** — ocorre a temperatura constante, como a compressão lenta de um gás.
+- **Lei de Boyle-Mariotte** — a pressão e o volume de um gás são inversamente proporcionais a temperatura constante.
+- **Isoterma (temperatura constante)** — ocorre a temperatura constante, como a compressão lenta de um gás.
 - **Gráfico P × V** — curva hiperbólica que representa a lei de Boyle.
 
 ### Exemplo

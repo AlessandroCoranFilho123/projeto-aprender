@@ -10,7 +10,7 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 ### Conceitos essenciais
 
 - **Voltametria cíclica** — varredura triangular de potencial com registro da corrente.
-- **Processo reversível** — par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1.
+- **Processo eletroquímico reversível** — par anódico/catódico com separação de 59/n mV e razão de correntes próxima de 1.
 - **Equação de Randles-Sevcik** — a corrente de pico é proporcional a sqrt(v) e à concentração.
 - **Difusão versus adsorção** — a difusão dá ip proporcional a sqrt(v); a adsorção dá ip proporcional a v.
 

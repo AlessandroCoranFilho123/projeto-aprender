@@ -10,19 +10,42 @@ questions:
     explanation: "W = F d cos0° = 90·10 = 900 J."
 
   - id: fis-en-trabalho-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-en-trabalho]
+    statement: "Uma força de 38 N atua sobre um corpo que se desloca 12 m, formando 60° com o deslocamento. Qual é o trabalho realizado, em joules? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 228
+    explanation: "W = F d cos60° = 38·12·0,5 = 228 J."
+
+  - id: fis-en-trabalho-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-en-trabalho]
+    statement: "O trabalho da força normal sobre um bloco que desliza em piso horizontal é nulo porque:"
+    options:
+      - { id: a, text: "a normal se opõe ao movimento, gerando trabalho negativo" }
+      - { id: b, text: "a normal é perpendicular ao deslocamento, e cos90° = 0" }
+      - { id: c, text: "não há deslocamento do bloco" }
+      - { id: d, text: "a normal é menor que o peso" }
+    answer: b
+    explanation: "W = F d cosθ com θ = 90° entre a normal e o deslocamento horizontal, logo W = 0."
+
+  - id: fis-en-trabalho-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-trabalho]
     statement: "Em relação a Trabalho de uma força, qual afirmação está correta?"
     options:
-      - { id: a, text: "$W = F d \\cos\\theta$, com θ o ângulo entre força e deslocamento" }
-      - { id: b, text: "trabalho positivo quando a força tem componente no sentido do deslocamento" }
-      - { id: c, text: "trabalho negativo quando a força se opõe ao deslocamento" }
-      - { id: d, text: "$W = F d$ sempre, ignorando o ângulo entre força e deslocamento" }
-    answer: a
+      - { id: a, text: "trabalho negativo quando a força se opõe ao deslocamento" }
+      - { id: b, text: "$W = F d$ sempre, ignorando o ângulo entre força e deslocamento" }
+      - { id: c, text: "trabalho positivo quando a força tem componente no sentido do deslocamento" }
+      - { id: d, text: "$W = F d \\cos\\theta$, com θ o ângulo entre força e deslocamento" }
+    answer: d
     explanation: "Trabalho de uma força: $W = F d \\cos\\theta$, com θ o ângulo entre força e deslocamento."
 
-  - id: fis-en-trabalho-g03
+  - id: fis-en-trabalho-g05
     type: true_false
     difficulty: easy
     skills: [fis-en-trabalho]
@@ -30,20 +53,20 @@ questions:
     answer: true
     explanation: "Correto. Trabalho de uma força: $W = F d \\cos\\theta$, com θ o ângulo entre força e deslocamento."
 
-  - id: fis-en-trabalho-g04
+  - id: fis-en-trabalho-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-trabalho]
     statement: "Qual conceito corresponde à descrição: $W = F d \\cos\\theta$, com θ o ângulo entre força e deslocamento?"
     options:
-      - { id: a, text: "Trabalho nulo" }
-      - { id: b, text: "Trabalho motor" }
-      - { id: c, text: "Trabalho resistente" }
-      - { id: d, text: "Trabalho de uma força" }
-    answer: d
+      - { id: a, text: "Trabalho resistente" }
+      - { id: b, text: "Trabalho de uma força" }
+      - { id: c, text: "Trabalho motor" }
+      - { id: d, text: "Trabalho nulo" }
+    answer: b
     explanation: "A descrição corresponde a Trabalho de uma força: $W = F d \\cos\\theta$, com θ o ângulo entre força e deslocamento."
 
-  - id: fis-en-trabalho-g05
+  - id: fis-en-trabalho-g07
     type: true_false
     difficulty: medium
     skills: [fis-en-trabalho]
@@ -51,7 +74,7 @@ questions:
     answer: false
     explanation: "Incorreto. Trabalho de uma força: $W = F d \\cos\\theta$, com θ o ângulo entre força e deslocamento. A formulação \"$W = F d$ sempre, ignorando o ângulo entre força e deslocamento\" é um erro comum."
 
-  - id: fis-en-trabalho-g06
+  - id: fis-en-trabalho-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-trabalho]
@@ -59,12 +82,12 @@ questions:
     options:
       - { id: a, text: "trabalho negativo quando a força se opõe ao deslocamento" }
       - { id: b, text: "trabalho positivo quando a força tem componente no sentido do deslocamento" }
-      - { id: c, text: "trabalho positivo quando a força é perpendicular ao deslocamento" }
-      - { id: d, text: "ocorre quando força e deslocamento são perpendiculares, como a normal em piso horizontal" }
+      - { id: c, text: "ocorre quando força e deslocamento são perpendiculares, como a normal em piso horizontal" }
+      - { id: d, text: "trabalho positivo quando a força é perpendicular ao deslocamento" }
     answer: b
     explanation: "Trabalho motor: trabalho positivo quando a força tem componente no sentido do deslocamento."
 
-  - id: fis-en-trabalho-g07
+  - id: fis-en-trabalho-g09
     type: true_false
     difficulty: easy
     skills: [fis-en-trabalho]
@@ -72,39 +95,18 @@ questions:
     answer: true
     explanation: "Correto. Trabalho motor: trabalho positivo quando a força tem componente no sentido do deslocamento."
 
-  - id: fis-en-trabalho-g08
+  - id: fis-en-trabalho-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-trabalho]
     statement: "Qual conceito corresponde à descrição: trabalho positivo quando a força tem componente no sentido do deslocamento?"
     options:
-      - { id: a, text: "Trabalho resistente" }
-      - { id: b, text: "Trabalho motor" }
-      - { id: c, text: "Trabalho nulo" }
-      - { id: d, text: "Trabalho de uma força" }
-    answer: b
-    explanation: "A descrição corresponde a Trabalho motor: trabalho positivo quando a força tem componente no sentido do deslocamento."
-
-  - id: fis-en-trabalho-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-en-trabalho]
-    statement: "Trabalho motor: trabalho positivo quando a força é perpendicular ao deslocamento."
-    answer: false
-    explanation: "Incorreto. Trabalho motor: trabalho positivo quando a força tem componente no sentido do deslocamento. A formulação \"trabalho positivo quando a força é perpendicular ao deslocamento\" é um erro comum."
-
-  - id: fis-en-trabalho-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-en-trabalho]
-    statement: "Em relação a Trabalho resistente, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$W = F d \\cos\\theta$, com θ o ângulo entre força e deslocamento" }
-      - { id: b, text: "trabalho nulo quando a força é contrária ao movimento" }
-      - { id: c, text: "ocorre quando força e deslocamento são perpendiculares, como a normal em piso horizontal" }
-      - { id: d, text: "trabalho negativo quando a força se opõe ao deslocamento" }
+      - { id: a, text: "Trabalho nulo" }
+      - { id: b, text: "Trabalho de uma força" }
+      - { id: c, text: "Trabalho resistente" }
+      - { id: d, text: "Trabalho motor" }
     answer: d
-    explanation: "Trabalho resistente: trabalho negativo quando a força se opõe ao deslocamento."
+    explanation: "A descrição corresponde a Trabalho motor: trabalho positivo quando a força tem componente no sentido do deslocamento."
 
   - id: fis-en-energia-cinetica-g01
     type: numeric
@@ -117,6 +119,29 @@ questions:
     explanation: "E_c = m v²/2 = 7·2²/2 = 14 J."
 
   - id: fis-en-energia-cinetica-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-en-energia-cinetica]
+    statement: "Um corpo de 4 kg passa de 4 m/s para 8 m/s. Qual é o trabalho da força resultante, em joules? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 96
+    explanation: "W_R = ΔE_c = ½·4·8² - ½·4·4² = 128 - 32 = 96 J."
+
+  - id: fis-en-energia-cinetica-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-en-energia-cinetica]
+    statement: "Se a velocidade de um carro dobra, sua energia cinética:"
+    options:
+      - { id: a, text: "dobra, pois E_c é proporcional a v" }
+      - { id: b, text: "permanece igual, pois depende só da massa" }
+      - { id: c, text: "quadruplica, pois E_c é proporcional a v²" }
+      - { id: d, text: "cai pela metade, pois o movimento fica mais eficiente" }
+    answer: c
+    explanation: "E_c = ½mv²: ao dobrar v, o fator v² quadruplica, e a energia cinética também."
+
+  - id: fis-en-energia-cinetica-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-energia-cinetica]
@@ -124,12 +149,12 @@ questions:
     options:
       - { id: a, text: "o trabalho da resultante é igual à variação da energia cinética: $W_R = \\Delta E_c$" }
       - { id: b, text: "$E_c = \\frac{1}{2} m v^2$, medida em joules" }
-      - { id: c, text: "$E_c = m v$, esquecendo o quadrado e o fator meio" }
-      - { id: d, text: "ao dobrar a velocidade, a energia cinética quadruplica" }
+      - { id: c, text: "ao dobrar a velocidade, a energia cinética quadruplica" }
+      - { id: d, text: "$E_c = m v$, esquecendo o quadrado e o fator meio" }
     answer: b
     explanation: "Energia cinética: $E_c = \\frac{1}{2} m v^2$, medida em joules."
 
-  - id: fis-en-energia-cinetica-g03
+  - id: fis-en-energia-cinetica-g05
     type: true_false
     difficulty: easy
     skills: [fis-en-energia-cinetica]
@@ -137,20 +162,20 @@ questions:
     answer: true
     explanation: "Correto. Energia cinética: $E_c = \\frac{1}{2} m v^2$, medida em joules."
 
-  - id: fis-en-energia-cinetica-g04
+  - id: fis-en-energia-cinetica-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-energia-cinetica]
     statement: "Qual conceito corresponde à descrição: $E_c = \\frac{1}{2} m v^2$, medida em joules?"
     options:
-      - { id: a, text: "Dependência da velocidade" }
-      - { id: b, text: "Energia cinética" }
-      - { id: c, text: "Energia cinética nula" }
-      - { id: d, text: "Teorema trabalho-energia" }
-    answer: b
+      - { id: a, text: "Teorema trabalho-energia" }
+      - { id: b, text: "Energia cinética nula" }
+      - { id: c, text: "Energia cinética" }
+      - { id: d, text: "Dependência da velocidade" }
+    answer: c
     explanation: "A descrição corresponde a Energia cinética: $E_c = \\frac{1}{2} m v^2$, medida em joules."
 
-  - id: fis-en-energia-cinetica-g05
+  - id: fis-en-energia-cinetica-g07
     type: true_false
     difficulty: medium
     skills: [fis-en-energia-cinetica]
@@ -158,7 +183,7 @@ questions:
     answer: false
     explanation: "Incorreto. Energia cinética: $E_c = \\frac{1}{2} m v^2$, medida em joules. A formulação \"$E_c = m v$, esquecendo o quadrado e o fator meio\" é um erro comum."
 
-  - id: fis-en-energia-cinetica-g06
+  - id: fis-en-energia-cinetica-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-energia-cinetica]
@@ -166,12 +191,12 @@ questions:
     options:
       - { id: a, text: "o trabalho da resultante é igual à energia cinética final, mesmo que a inicial não seja nula" }
       - { id: b, text: "só ocorre quando a velocidade do corpo é nula" }
-      - { id: c, text: "o trabalho da resultante é igual à variação da energia cinética: $W_R = \\Delta E_c$" }
-      - { id: d, text: "ao dobrar a velocidade, a energia cinética quadruplica" }
-    answer: c
+      - { id: c, text: "ao dobrar a velocidade, a energia cinética quadruplica" }
+      - { id: d, text: "o trabalho da resultante é igual à variação da energia cinética: $W_R = \\Delta E_c$" }
+    answer: d
     explanation: "Teorema trabalho-energia: o trabalho da resultante é igual à variação da energia cinética: $W_R = \\Delta E_c$."
 
-  - id: fis-en-energia-cinetica-g07
+  - id: fis-en-energia-cinetica-g09
     type: true_false
     difficulty: easy
     skills: [fis-en-energia-cinetica]
@@ -179,39 +204,18 @@ questions:
     answer: true
     explanation: "Correto. Teorema trabalho-energia: o trabalho da resultante é igual à variação da energia cinética: $W_R = \\Delta E_c$."
 
-  - id: fis-en-energia-cinetica-g08
+  - id: fis-en-energia-cinetica-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-energia-cinetica]
     statement: "Qual conceito corresponde à descrição: o trabalho da resultante é igual à variação da energia cinética: $W_R = \\Delta E_c$?"
     options:
-      - { id: a, text: "Energia cinética" }
+      - { id: a, text: "Dependência da velocidade" }
       - { id: b, text: "Energia cinética nula" }
-      - { id: c, text: "Dependência da velocidade" }
-      - { id: d, text: "Teorema trabalho-energia" }
-    answer: d
-    explanation: "A descrição corresponde a Teorema trabalho-energia: o trabalho da resultante é igual à variação da energia cinética: $W_R = \\Delta E_c$."
-
-  - id: fis-en-energia-cinetica-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-en-energia-cinetica]
-    statement: "Teorema trabalho-energia: o trabalho da resultante é igual à energia cinética final, mesmo que a inicial não seja nula."
-    answer: false
-    explanation: "Incorreto. Teorema trabalho-energia: o trabalho da resultante é igual à variação da energia cinética: $W_R = \\Delta E_c$. A formulação \"o trabalho da resultante é igual à energia cinética final, mesmo que a inicial não seja nula\" é um erro comum."
-
-  - id: fis-en-energia-cinetica-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-en-energia-cinetica]
-    statement: "Em relação a Dependência da velocidade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "só ocorre quando a velocidade do corpo é nula" }
-      - { id: b, text: "$E_c = \\frac{1}{2} m v^2$, medida em joules" }
-      - { id: c, text: "ao dobrar a velocidade, a energia cinética quadruplica" }
-      - { id: d, text: "ao dobrar a velocidade, a energia cinética dobra" }
+      - { id: c, text: "Teorema trabalho-energia" }
+      - { id: d, text: "Energia cinética" }
     answer: c
-    explanation: "Dependência da velocidade: ao dobrar a velocidade, a energia cinética quadruplica."
+    explanation: "A descrição corresponde a Teorema trabalho-energia: o trabalho da resultante é igual à variação da energia cinética: $W_R = \\Delta E_c$."
 
   - id: fis-en-energia-potencial-g01
     type: numeric
@@ -224,6 +228,29 @@ questions:
     explanation: "E_p = m g h = 6·10·7 = 420 J."
 
   - id: fis-en-energia-potencial-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-en-energia-potencial]
+    statement: "Uma mola de constante 30 N/m é distendida em 1 m a partir da posição natural. Qual é a energia potencial elástica armazenada, em joules? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "E_pe = ½ k x² = ½·30·1² = 15 J."
+
+  - id: fis-en-energia-potencial-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-en-energia-potencial]
+    statement: "A energia potencial gravitacional de um corpo depende:"
+    options:
+      - { id: a, text: "apenas da altura, independente da massa" }
+      - { id: b, text: "da massa, da gravidade e da altura em relação a um nível de referência" }
+      - { id: c, text: "apenas da massa do corpo" }
+      - { id: d, text: "do tempo de queda até o solo" }
+    answer: b
+    explanation: "E_p = m g h: depende das três grandezas, e h é medida em relação ao nível de referência escolhido."
+
+  - id: fis-en-energia-potencial-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-energia-potencial]
@@ -236,7 +263,7 @@ questions:
     answer: a
     explanation: "Energia potencial gravitacional: $E_p = m g h$, tomando um nível de referência."
 
-  - id: fis-en-energia-potencial-g03
+  - id: fis-en-energia-potencial-g05
     type: true_false
     difficulty: easy
     skills: [fis-en-energia-potencial]
@@ -244,7 +271,7 @@ questions:
     answer: true
     explanation: "Correto. Energia potencial gravitacional: $E_p = m g h$, tomando um nível de referência."
 
-  - id: fis-en-energia-potencial-g04
+  - id: fis-en-energia-potencial-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-energia-potencial]
@@ -252,12 +279,12 @@ questions:
     options:
       - { id: a, text: "Energia potencial gravitacional" }
       - { id: b, text: "Energia potencial elástica" }
-      - { id: c, text: "Energia mecânica" }
-      - { id: d, text: "Nível de referência" }
+      - { id: c, text: "Nível de referência" }
+      - { id: d, text: "Energia mecânica" }
     answer: a
     explanation: "A descrição corresponde a Energia potencial gravitacional: $E_p = m g h$, tomando um nível de referência."
 
-  - id: fis-en-energia-potencial-g05
+  - id: fis-en-energia-potencial-g07
     type: true_false
     difficulty: medium
     skills: [fis-en-energia-potencial]
@@ -265,20 +292,20 @@ questions:
     answer: false
     explanation: "Incorreto. Energia potencial gravitacional: $E_p = m g h$, tomando um nível de referência. A formulação \"$E_p = m g$, independente da altura\" é um erro comum."
 
-  - id: fis-en-energia-potencial-g06
+  - id: fis-en-energia-potencial-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-energia-potencial]
     statement: "Em relação a Energia potencial elástica, qual afirmação está correta?"
     options:
-      - { id: a, text: "$E_{pe} = \\frac{1}{2} k x^2$" }
-      - { id: b, text: "$E_{pe} = k x$, esquecendo o quadrado e o fator meio" }
-      - { id: c, text: "ponto em que a energia potencial gravitacional é tomada como zero" }
-      - { id: d, text: "soma das energias cinética e potencial: $E_m = E_c + E_p$" }
-    answer: a
+      - { id: a, text: "ponto em que a energia potencial gravitacional é tomada como zero" }
+      - { id: b, text: "soma das energias cinética e potencial: $E_m = E_c + E_p$" }
+      - { id: c, text: "$E_{pe} = \\frac{1}{2} k x^2$" }
+      - { id: d, text: "$E_{pe} = k x$, esquecendo o quadrado e o fator meio" }
+    answer: c
     explanation: "Energia potencial elástica: $E_{pe} = \\frac{1}{2} k x^2$."
 
-  - id: fis-en-energia-potencial-g07
+  - id: fis-en-energia-potencial-g09
     type: true_false
     difficulty: easy
     skills: [fis-en-energia-potencial]
@@ -286,39 +313,18 @@ questions:
     answer: true
     explanation: "Correto. Energia potencial elástica: $E_{pe} = \\frac{1}{2} k x^2$."
 
-  - id: fis-en-energia-potencial-g08
+  - id: fis-en-energia-potencial-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-energia-potencial]
     statement: "Qual conceito corresponde à descrição: $E_{pe} = \\frac{1}{2} k x^2$?"
     options:
-      - { id: a, text: "Nível de referência" }
+      - { id: a, text: "Energia potencial elástica" }
       - { id: b, text: "Energia mecânica" }
-      - { id: c, text: "Energia potencial elástica" }
-      - { id: d, text: "Energia potencial gravitacional" }
-    answer: c
-    explanation: "A descrição corresponde a Energia potencial elástica: $E_{pe} = \\frac{1}{2} k x^2$."
-
-  - id: fis-en-energia-potencial-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-en-energia-potencial]
-    statement: "Energia potencial elástica: $E_{pe} = k x$, esquecendo o quadrado e o fator meio."
-    answer: false
-    explanation: "Incorreto. Energia potencial elástica: $E_{pe} = \\frac{1}{2} k x^2$. A formulação \"$E_{pe} = k x$, esquecendo o quadrado e o fator meio\" é um erro comum."
-
-  - id: fis-en-energia-potencial-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-en-energia-potencial]
-    statement: "Em relação a Nível de referência, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ponto em que a energia potencial gravitacional é tomada como zero" }
-      - { id: b, text: "$E_p = m g h$, tomando um nível de referência" }
-      - { id: c, text: "ponto fixo obrigatório no centro da Terra, no qual todo corpo tem energia zero" }
-      - { id: d, text: "soma das energias cinética e potencial: $E_m = E_c + E_p$" }
+      - { id: c, text: "Energia potencial gravitacional" }
+      - { id: d, text: "Nível de referência" }
     answer: a
-    explanation: "Nível de referência: ponto em que a energia potencial gravitacional é tomada como zero."
+    explanation: "A descrição corresponde a Energia potencial elástica: $E_{pe} = \\frac{1}{2} k x^2$."
 
   - id: fis-en-conservacao-g01
     type: numeric
@@ -331,19 +337,42 @@ questions:
     explanation: "m g h = ½ m v², logo v = √(2gh) = √(2·10·5) = 10 m/s (a massa se cancela)."
 
   - id: fis-en-conservacao-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-en-conservacao]
+    statement: "Uma bola é lançada verticalmente com 10 m/s. Desprezando a resistência do ar, qual é a altura máxima atingida, em metros? (use g = 10 m/s²) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 5
+    explanation: "½ m v² = m g h, logo h = v²/(2g) = 10²/20 = 5 m."
+
+  - id: fis-en-conservacao-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-en-conservacao]
+    statement: "Na queda livre de um corpo, a energia mecânica total:"
+    options:
+      - { id: a, text: "é apenas cinética desde o início" }
+      - { id: b, text: "aumenta, pois a velocidade cresce" }
+      - { id: c, text: "diminui, pois a energia potencial diminui" }
+      - { id: d, text: "permanece constante, com a potencial se convertendo em cinética" }
+    answer: d
+    explanation: "Sem forças dissipativas, E_m = E_c + E_p é constante; apenas há troca entre as formas cinética e potencial."
+
+  - id: fis-en-conservacao-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-conservacao]
     statement: "Em relação a Conservação da energia mecânica, qual afirmação está correta?"
     options:
       - { id: a, text: "sem forças dissipativas, $E_c + E_p$ permanece constante" }
-      - { id: b, text: "sistema em que apenas forças conservativas realizam trabalho" }
-      - { id: c, text: "na queda, a energia potencial se converte em cinética mantendo a soma constante" }
-      - { id: d, text: "a energia cinética permanece constante durante a queda livre" }
+      - { id: b, text: "a energia cinética permanece constante durante a queda livre" }
+      - { id: c, text: "sistema em que apenas forças conservativas realizam trabalho" }
+      - { id: d, text: "na queda, a energia potencial se converte em cinética mantendo a soma constante" }
     answer: a
     explanation: "Conservação da energia mecânica: sem forças dissipativas, $E_c + E_p$ permanece constante."
 
-  - id: fis-en-conservacao-g03
+  - id: fis-en-conservacao-g05
     type: true_false
     difficulty: easy
     skills: [fis-en-conservacao]
@@ -351,20 +380,20 @@ questions:
     answer: true
     explanation: "Correto. Conservação da energia mecânica: sem forças dissipativas, $E_c + E_p$ permanece constante."
 
-  - id: fis-en-conservacao-g04
+  - id: fis-en-conservacao-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-conservacao]
     statement: "Qual conceito corresponde à descrição: sem forças dissipativas, $E_c + E_p$ permanece constante?"
     options:
       - { id: a, text: "Conservação da energia mecânica" }
-      - { id: b, text: "Sistema conservativo" }
-      - { id: c, text: "Troca entre energia cinética e potencial" }
+      - { id: b, text: "Troca entre energia cinética e potencial" }
+      - { id: c, text: "Sistema conservativo" }
       - { id: d, text: "Energia mecânica dissipada" }
     answer: a
     explanation: "A descrição corresponde a Conservação da energia mecânica: sem forças dissipativas, $E_c + E_p$ permanece constante."
 
-  - id: fis-en-conservacao-g05
+  - id: fis-en-conservacao-g07
     type: true_false
     difficulty: medium
     skills: [fis-en-conservacao]
@@ -372,20 +401,20 @@ questions:
     answer: false
     explanation: "Incorreto. Conservação da energia mecânica: sem forças dissipativas, $E_c + E_p$ permanece constante. A formulação \"a energia cinética permanece constante durante a queda livre\" é um erro comum."
 
-  - id: fis-en-conservacao-g06
+  - id: fis-en-conservacao-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-conservacao]
     statement: "Em relação a Sistema conservativo, qual afirmação está correta?"
     options:
-      - { id: a, text: "sistema em que apenas forças conservativas realizam trabalho" }
-      - { id: b, text: "na queda, a energia potencial se converte em cinética mantendo a soma constante" }
-      - { id: c, text: "sistema em que a energia mecânica diminui sempre" }
-      - { id: d, text: "diferença entre energia mecânica inicial e final, convertida em calor e som" }
-    answer: a
+      - { id: a, text: "sistema em que a energia mecânica diminui sempre" }
+      - { id: b, text: "diferença entre energia mecânica inicial e final, convertida em calor e som" }
+      - { id: c, text: "sistema em que apenas forças conservativas realizam trabalho" }
+      - { id: d, text: "na queda, a energia potencial se converte em cinética mantendo a soma constante" }
+    answer: c
     explanation: "Sistema conservativo: sistema em que apenas forças conservativas realizam trabalho."
 
-  - id: fis-en-conservacao-g07
+  - id: fis-en-conservacao-g09
     type: true_false
     difficulty: easy
     skills: [fis-en-conservacao]
@@ -393,39 +422,18 @@ questions:
     answer: true
     explanation: "Correto. Sistema conservativo: sistema em que apenas forças conservativas realizam trabalho."
 
-  - id: fis-en-conservacao-g08
+  - id: fis-en-conservacao-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-conservacao]
     statement: "Qual conceito corresponde à descrição: sistema em que apenas forças conservativas realizam trabalho?"
     options:
-      - { id: a, text: "Conservação da energia mecânica" }
-      - { id: b, text: "Energia mecânica dissipada" }
-      - { id: c, text: "Sistema conservativo" }
-      - { id: d, text: "Troca entre energia cinética e potencial" }
-    answer: c
-    explanation: "A descrição corresponde a Sistema conservativo: sistema em que apenas forças conservativas realizam trabalho."
-
-  - id: fis-en-conservacao-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-en-conservacao]
-    statement: "Sistema conservativo: sistema em que a energia mecânica diminui sempre."
-    answer: false
-    explanation: "Incorreto. Sistema conservativo: sistema em que apenas forças conservativas realizam trabalho. A formulação \"sistema em que a energia mecânica diminui sempre\" é um erro comum."
-
-  - id: fis-en-conservacao-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-en-conservacao]
-    statement: "Em relação a Troca entre energia cinética e potencial, qual afirmação está correta?"
-    options:
-      - { id: a, text: "sem forças dissipativas, $E_c + E_p$ permanece constante" }
-      - { id: b, text: "diferença entre energia mecânica inicial e final, convertida em calor e som" }
-      - { id: c, text: "as duas energias aumentam juntas quando o corpo cai" }
-      - { id: d, text: "na queda, a energia potencial se converte em cinética mantendo a soma constante" }
+      - { id: a, text: "Energia mecânica dissipada" }
+      - { id: b, text: "Troca entre energia cinética e potencial" }
+      - { id: c, text: "Conservação da energia mecânica" }
+      - { id: d, text: "Sistema conservativo" }
     answer: d
-    explanation: "Troca entre energia cinética e potencial: na queda, a energia potencial se converte em cinética mantendo a soma constante."
+    explanation: "A descrição corresponde a Sistema conservativo: sistema em que apenas forças conservativas realizam trabalho."
 
   - id: fis-en-potencia-g01
     type: numeric
@@ -438,6 +446,29 @@ questions:
     explanation: "P = W/t = 390/2 = 195 W."
 
   - id: fis-en-potencia-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-en-potencia]
+    statement: "Uma força constante de 435 N atua na direção do movimento de um corpo que se desloca a 10 m/s. Qual é a potência instantânea, em watts? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4350
+    explanation: "P = F v = 435·10 = 4350 W."
+
+  - id: fis-en-potencia-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [fis-en-potencia]
+    statement: "O rendimento de uma máquina real, definido como potência útil dividida pela potência total, é:"
+    options:
+      - { id: a, text: "maior que 1 quando a máquina é eficiente" }
+      - { id: b, text: "igual ao produto da potência útil pela total" }
+      - { id: c, text: "sempre igual a 1, pela conservação da energia" }
+      - { id: d, text: "menor que 1, pois parte da energia se dissipa em calor" }
+    answer: d
+    explanation: "A energia total se conserva, mas parte se perde em calor, som e deformações: a potência útil é menor que a total, então η < 1."
+
+  - id: fis-en-potencia-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-potencia]
@@ -450,7 +481,7 @@ questions:
     answer: d
     explanation: "Potência: $P = W/t$, medida em watts."
 
-  - id: fis-en-potencia-g03
+  - id: fis-en-potencia-g05
     type: true_false
     difficulty: easy
     skills: [fis-en-potencia]
@@ -458,20 +489,20 @@ questions:
     answer: true
     explanation: "Correto. Potência: $P = W/t$, medida em watts."
 
-  - id: fis-en-potencia-g04
+  - id: fis-en-potencia-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-potencia]
     statement: "Qual conceito corresponde à descrição: $P = W/t$, medida em watts?"
     options:
-      - { id: a, text: "Potência instantânea" }
-      - { id: b, text: "Rendimento" }
-      - { id: c, text: "Quilowatt-hora" }
+      - { id: a, text: "Rendimento" }
+      - { id: b, text: "Quilowatt-hora" }
+      - { id: c, text: "Potência instantânea" }
       - { id: d, text: "Potência" }
     answer: d
     explanation: "A descrição corresponde a Potência: $P = W/t$, medida em watts."
 
-  - id: fis-en-potencia-g05
+  - id: fis-en-potencia-g07
     type: true_false
     difficulty: medium
     skills: [fis-en-potencia]
@@ -479,20 +510,20 @@ questions:
     answer: false
     explanation: "Incorreto. Potência: $P = W/t$, medida em watts. A formulação \"$P = W t$, multiplicando em vez de dividir pelo tempo\" é um erro comum."
 
-  - id: fis-en-potencia-g06
+  - id: fis-en-potencia-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-potencia]
     statement: "Em relação a Potência instantânea, qual afirmação está correta?"
     options:
-      - { id: a, text: "razão entre potência útil e potência total, geralmente menor que 1" }
-      - { id: b, text: "unidade de energia igual a potência em kW vezes tempo em horas" }
-      - { id: c, text: "$P = F/v$, dividindo a força pela velocidade" }
-      - { id: d, text: "$P = F v$ quando a força é paralela à velocidade" }
-    answer: d
+      - { id: a, text: "$P = F v$ quando a força é paralela à velocidade" }
+      - { id: b, text: "razão entre potência útil e potência total, geralmente menor que 1" }
+      - { id: c, text: "unidade de energia igual a potência em kW vezes tempo em horas" }
+      - { id: d, text: "$P = F/v$, dividindo a força pela velocidade" }
+    answer: a
     explanation: "Potência instantânea: $P = F v$ quando a força é paralela à velocidade."
 
-  - id: fis-en-potencia-g07
+  - id: fis-en-potencia-g09
     type: true_false
     difficulty: easy
     skills: [fis-en-potencia]
@@ -500,39 +531,18 @@ questions:
     answer: true
     explanation: "Correto. Potência instantânea: $P = F v$ quando a força é paralela à velocidade."
 
-  - id: fis-en-potencia-g08
+  - id: fis-en-potencia-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-potencia]
     statement: "Qual conceito corresponde à descrição: $P = F v$ quando a força é paralela à velocidade?"
     options:
-      - { id: a, text: "Potência instantânea" }
-      - { id: b, text: "Rendimento" }
-      - { id: c, text: "Quilowatt-hora" }
-      - { id: d, text: "Potência" }
-    answer: a
-    explanation: "A descrição corresponde a Potência instantânea: $P = F v$ quando a força é paralela à velocidade."
-
-  - id: fis-en-potencia-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-en-potencia]
-    statement: "Potência instantânea: $P = F/v$, dividindo a força pela velocidade."
-    answer: false
-    explanation: "Incorreto. Potência instantânea: $P = F v$ quando a força é paralela à velocidade. A formulação \"$P = F/v$, dividindo a força pela velocidade\" é um erro comum."
-
-  - id: fis-en-potencia-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-en-potencia]
-    statement: "Em relação a Rendimento, qual afirmação está correta?"
-    options:
-      - { id: a, text: "sempre igual a 1 em máquinas reais, pois a energia se conserva" }
-      - { id: b, text: "$P = W/t$, medida em watts" }
-      - { id: c, text: "unidade de energia igual a potência em kW vezes tempo em horas" }
-      - { id: d, text: "razão entre potência útil e potência total, geralmente menor que 1" }
+      - { id: a, text: "Potência" }
+      - { id: b, text: "Quilowatt-hora" }
+      - { id: c, text: "Rendimento" }
+      - { id: d, text: "Potência instantânea" }
     answer: d
-    explanation: "Rendimento: razão entre potência útil e potência total, geralmente menor que 1."
+    explanation: "A descrição corresponde a Potência instantânea: $P = F v$ quando a força é paralela à velocidade."
 
   - id: fis-en-impulso-g01
     type: numeric
@@ -545,19 +555,39 @@ questions:
     explanation: "Q = m v = 5·8 = 40 kg·m/s."
 
   - id: fis-en-impulso-g02
+    type: numeric
+    difficulty: easy
+    skills: [fis-en-impulso]
+    statement: "Uma força constante de 31 N atua sobre um corpo durante 2 s. Qual é o módulo do impulso, em N·s? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 62
+    explanation: "I = F·Δt = 31·2 = 62 N·s."
+
+  - id: fis-en-impulso-g03
+    type: numeric
+    difficulty: easy
+    skills: [fis-en-impulso]
+    statement: "Um corpo de 4 kg passa de 10 m/s para 17 m/s. Qual é o módulo do impulso da resultante, em N·s? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 28
+    explanation: "I = ΔQ = m(v_f - v_i) = 4·(17 - 10) = 28 N·s."
+
+  - id: fis-en-impulso-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-impulso]
     statement: "Em relação a Impulso, qual afirmação está correta?"
     options:
-      - { id: a, text: "$I = F \\Delta t$, medido em N·s" }
-      - { id: b, text: "$I = \\Delta Q$ para a resultante" }
-      - { id: c, text: "$I = F/\\Delta t$, dividindo por tempo" }
+      - { id: a, text: "$I = \\Delta Q$ para a resultante" }
+      - { id: b, text: "$I = F/\\Delta t$, dividindo por tempo" }
+      - { id: c, text: "$I = F \\Delta t$, medido em N·s" }
       - { id: d, text: "$Q = m v$, medido em kg·m/s" }
-    answer: a
+    answer: c
     explanation: "Impulso: $I = F \\Delta t$, medido em N·s."
 
-  - id: fis-en-impulso-g03
+  - id: fis-en-impulso-g05
     type: true_false
     difficulty: easy
     skills: [fis-en-impulso]
@@ -565,20 +595,20 @@ questions:
     answer: true
     explanation: "Correto. Impulso: $I = F \\Delta t$, medido em N·s."
 
-  - id: fis-en-impulso-g04
+  - id: fis-en-impulso-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-impulso]
     statement: "Qual conceito corresponde à descrição: $I = F \\Delta t$, medido em N·s?"
     options:
-      - { id: a, text: "Trabalho de uma força" }
+      - { id: a, text: "Impulso" }
       - { id: b, text: "Quantidade de movimento" }
-      - { id: c, text: "Impulso" }
-      - { id: d, text: "Teorema impulso-quantidade de movimento" }
-    answer: c
+      - { id: c, text: "Teorema impulso-quantidade de movimento" }
+      - { id: d, text: "Trabalho de uma força" }
+    answer: a
     explanation: "A descrição corresponde a Impulso: $I = F \\Delta t$, medido em N·s."
 
-  - id: fis-en-impulso-g05
+  - id: fis-en-impulso-g07
     type: true_false
     difficulty: medium
     skills: [fis-en-impulso]
@@ -586,20 +616,20 @@ questions:
     answer: false
     explanation: "Incorreto. Impulso: $I = F \\Delta t$, medido em N·s. A formulação \"$I = F/\\Delta t$, dividindo por tempo\" é um erro comum."
 
-  - id: fis-en-impulso-g06
+  - id: fis-en-impulso-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-impulso]
     statement: "Em relação a Quantidade de movimento, qual afirmação está correta?"
     options:
-      - { id: a, text: "$Q = m v$, medido em kg·m/s" }
+      - { id: a, text: "$I = \\Delta Q$ para a resultante" }
       - { id: b, text: "$Q = m v^2$, usando a energia cinética" }
-      - { id: c, text: "$I = \\Delta Q$ para a resultante" }
-      - { id: d, text: "$I = F \\Delta t$, medido em N·s" }
-    answer: a
+      - { id: c, text: "$I = F \\Delta t$, medido em N·s" }
+      - { id: d, text: "$Q = m v$, medido em kg·m/s" }
+    answer: d
     explanation: "Quantidade de movimento: $Q = m v$, medido em kg·m/s."
 
-  - id: fis-en-impulso-g07
+  - id: fis-en-impulso-g09
     type: true_false
     difficulty: easy
     skills: [fis-en-impulso]
@@ -607,39 +637,18 @@ questions:
     answer: true
     explanation: "Correto. Quantidade de movimento: $Q = m v$, medido em kg·m/s."
 
-  - id: fis-en-impulso-g08
+  - id: fis-en-impulso-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-impulso]
     statement: "Qual conceito corresponde à descrição: $Q = m v$, medido em kg·m/s?"
     options:
-      - { id: a, text: "Teorema impulso-quantidade de movimento" }
-      - { id: b, text: "Impulso" }
-      - { id: c, text: "Trabalho de uma força" }
-      - { id: d, text: "Quantidade de movimento" }
-    answer: d
-    explanation: "A descrição corresponde a Quantidade de movimento: $Q = m v$, medido em kg·m/s."
-
-  - id: fis-en-impulso-g09
-    type: true_false
-    difficulty: medium
-    skills: [fis-en-impulso]
-    statement: "Quantidade de movimento: $Q = m v^2$, usando a energia cinética."
-    answer: false
-    explanation: "Incorreto. Quantidade de movimento: $Q = m v$, medido em kg·m/s. A formulação \"$Q = m v^2$, usando a energia cinética\" é um erro comum."
-
-  - id: fis-en-impulso-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-en-impulso]
-    statement: "Em relação a Teorema impulso-quantidade de movimento, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$I = Q$ final, mesmo com quantidade inicial não nula" }
-      - { id: b, text: "$I = \\Delta Q$ para a resultante" }
-      - { id: c, text: "$I = F \\Delta t$, medido em N·s" }
-      - { id: d, text: "$Q = m v$, medido em kg·m/s" }
+      - { id: a, text: "Impulso" }
+      - { id: b, text: "Quantidade de movimento" }
+      - { id: c, text: "Teorema impulso-quantidade de movimento" }
+      - { id: d, text: "Trabalho de uma força" }
     answer: b
-    explanation: "Teorema impulso-quantidade de movimento: $I = \\Delta Q$ para a resultante."
+    explanation: "A descrição corresponde a Quantidade de movimento: $Q = m v$, medido em kg·m/s."
 
   - id: fis-en-dissipacao-g01
     type: multiple_choice
@@ -655,19 +664,42 @@ questions:
     explanation: "O atrito realiza trabalho negativo e dissipa energia mecânica em energia térmica; a energia total do universo se conserva, mas a mecânica diminui."
 
   - id: fis-en-dissipacao-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-en-dissipacao]
+    statement: "Um bloco desliza 3 m sob uma força de atrito constante de 5 N. Quanta energia mecânica é dissipada, em joules? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 15
+    explanation: "O trabalho do atrito vale W_at = -f·d = -15 J; a energia mecânica dissipada é |W_at| = 5·3 = 15 J."
+
+  - id: fis-en-dissipacao-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-en-dissipacao]
+    statement: "A energia mecânica dissipada pelo atrito:"
+    options:
+      - { id: a, text: "aumenta a energia potencial do sistema" }
+      - { id: b, text: "desaparece definitivamente" }
+      - { id: c, text: "transforma-se em energia térmica e sonora, conservando a energia total" }
+      - { id: d, text: "retorna ao sistema na forma de energia cinética" }
+    answer: c
+    explanation: "A dissipação não destrói energia: ela muda de forma (calor, som). A energia total do sistema isolado continua a mesma."
+
+  - id: fis-en-dissipacao-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-dissipacao]
     statement: "Em relação a Força dissipativa, qual afirmação está correta?"
     options:
-      - { id: a, text: "negativo, igual a menos o produto do atrito pelo deslocamento" }
-      - { id: b, text: "força que converte energia mecânica em calor, como atrito e resistência do ar" }
-      - { id: c, text: "força que aumenta a energia mecânica do sistema" }
-      - { id: d, text: "forma de energia gerada na dissipação, medida pela variação de temperatura" }
-    answer: b
+      - { id: a, text: "força que aumenta a energia mecânica do sistema" }
+      - { id: b, text: "negativo, igual a menos o produto do atrito pelo deslocamento" }
+      - { id: c, text: "forma de energia gerada na dissipação, medida pela variação de temperatura" }
+      - { id: d, text: "força que converte energia mecânica em calor, como atrito e resistência do ar" }
+    answer: d
     explanation: "Força dissipativa: força que converte energia mecânica em calor, como atrito e resistência do ar."
 
-  - id: fis-en-dissipacao-g03
+  - id: fis-en-dissipacao-g05
     type: true_false
     difficulty: medium
     skills: [fis-en-dissipacao]
@@ -675,20 +707,20 @@ questions:
     answer: true
     explanation: "Correto. Força dissipativa: força que converte energia mecânica em calor, como atrito e resistência do ar."
 
-  - id: fis-en-dissipacao-g04
+  - id: fis-en-dissipacao-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-dissipacao]
     statement: "Qual conceito corresponde à descrição: força que converte energia mecânica em calor, como atrito e resistência do ar?"
     options:
       - { id: a, text: "Trabalho do atrito" }
-      - { id: b, text: "Energia térmica" }
-      - { id: c, text: "Variação da energia mecânica" }
-      - { id: d, text: "Força dissipativa" }
-    answer: d
+      - { id: b, text: "Variação da energia mecânica" }
+      - { id: c, text: "Força dissipativa" }
+      - { id: d, text: "Energia térmica" }
+    answer: c
     explanation: "A descrição corresponde a Força dissipativa: força que converte energia mecânica em calor, como atrito e resistência do ar."
 
-  - id: fis-en-dissipacao-g05
+  - id: fis-en-dissipacao-g07
     type: true_false
     difficulty: hard
     skills: [fis-en-dissipacao]
@@ -696,20 +728,20 @@ questions:
     answer: false
     explanation: "Incorreto. Força dissipativa: força que converte energia mecânica em calor, como atrito e resistência do ar. A formulação \"força que aumenta a energia mecânica do sistema\" é um erro comum."
 
-  - id: fis-en-dissipacao-g06
+  - id: fis-en-dissipacao-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-dissipacao]
     statement: "Em relação a Trabalho do atrito, qual afirmação está correta?"
     options:
-      - { id: a, text: "positivo, porque o atrito acompanha o deslocamento" }
+      - { id: a, text: "forma de energia gerada na dissipação, medida pela variação de temperatura" }
       - { id: b, text: "igual ao trabalho das forças não conservativas" }
-      - { id: c, text: "negativo, igual a menos o produto do atrito pelo deslocamento" }
-      - { id: d, text: "forma de energia gerada na dissipação, medida pela variação de temperatura" }
-    answer: c
+      - { id: c, text: "positivo, porque o atrito acompanha o deslocamento" }
+      - { id: d, text: "negativo, igual a menos o produto do atrito pelo deslocamento" }
+    answer: d
     explanation: "Trabalho do atrito: negativo, igual a menos o produto do atrito pelo deslocamento."
 
-  - id: fis-en-dissipacao-g07
+  - id: fis-en-dissipacao-g09
     type: true_false
     difficulty: medium
     skills: [fis-en-dissipacao]
@@ -717,39 +749,18 @@ questions:
     answer: true
     explanation: "Correto. Trabalho do atrito: negativo, igual a menos o produto do atrito pelo deslocamento."
 
-  - id: fis-en-dissipacao-g08
+  - id: fis-en-dissipacao-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-dissipacao]
     statement: "Qual conceito corresponde à descrição: negativo, igual a menos o produto do atrito pelo deslocamento?"
     options:
-      - { id: a, text: "Energia térmica" }
+      - { id: a, text: "Força dissipativa" }
       - { id: b, text: "Variação da energia mecânica" }
-      - { id: c, text: "Força dissipativa" }
-      - { id: d, text: "Trabalho do atrito" }
-    answer: d
-    explanation: "A descrição corresponde a Trabalho do atrito: negativo, igual a menos o produto do atrito pelo deslocamento."
-
-  - id: fis-en-dissipacao-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-en-dissipacao]
-    statement: "Trabalho do atrito: positivo, porque o atrito acompanha o deslocamento."
-    answer: false
-    explanation: "Incorreto. Trabalho do atrito: negativo, igual a menos o produto do atrito pelo deslocamento. A formulação \"positivo, porque o atrito acompanha o deslocamento\" é um erro comum."
-
-  - id: fis-en-dissipacao-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-en-dissipacao]
-    statement: "Em relação a Energia térmica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "energia que se perde para sempre, contrariando a conservação da energia" }
-      - { id: b, text: "força que converte energia mecânica em calor, como atrito e resistência do ar" }
-      - { id: c, text: "forma de energia gerada na dissipação, medida pela variação de temperatura" }
-      - { id: d, text: "igual ao trabalho das forças não conservativas" }
+      - { id: c, text: "Trabalho do atrito" }
+      - { id: d, text: "Energia térmica" }
     answer: c
-    explanation: "Energia térmica: forma de energia gerada na dissipação, medida pela variação de temperatura."
+    explanation: "A descrição corresponde a Trabalho do atrito: negativo, igual a menos o produto do atrito pelo deslocamento."
 
   - id: fis-en-colisoes-conceitos-g01
     type: true_false
@@ -760,6 +771,29 @@ questions:
     explanation: "A conservação da quantidade de movimento vale em todas as colisões de um sistema isolado; a energia cinética é que só se conserva nas elásticas."
 
   - id: fis-en-colisoes-conceitos-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-en-colisoes-conceitos]
+    statement: "Um bloco de 2 kg a 50 m/s colide e gruda em outro de 3 kg inicialmente parado. Qual é a energia cinética dissipada na colisão, em joules? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1500
+    explanation: "Q se conserva: v = 2·50/5 = 20 m/s. Antes: ½·2·50² = 2500 J; depois: ½·5·20² = 1000 J; dissipada = 1500 J."
+
+  - id: fis-en-colisoes-conceitos-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-en-colisoes-conceitos]
+    statement: "Em uma colisão perfeitamente elástica entre dois corpos:"
+    options:
+      - { id: a, text: "a quantidade de movimento e a energia cinética total se conservam" }
+      - { id: b, text: "apenas a energia cinética se conserva" }
+      - { id: c, text: "os corpos sempre seguem juntos após o choque" }
+      - { id: d, text: "a quantidade de movimento se conserva, mas a energia cinética total diminui" }
+    answer: a
+    explanation: "Por definição, a colisão elástica conserva as duas grandezas; nas inelásticas só a quantidade de movimento se conserva."
+
+  - id: fis-en-colisoes-conceitos-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-colisoes-conceitos]
@@ -767,12 +801,12 @@ questions:
     options:
       - { id: a, text: "os corpos seguem juntos após a colisão com velocidade comum" }
       - { id: b, text: "conserva apenas a quantidade de movimento e perde toda a energia cinética" }
-      - { id: c, text: "conserva a quantidade de movimento e a energia cinética total" }
-      - { id: d, text: "conserva a quantidade de movimento, mas parte da energia cinética se perde" }
-    answer: c
+      - { id: c, text: "conserva a quantidade de movimento, mas parte da energia cinética se perde" }
+      - { id: d, text: "conserva a quantidade de movimento e a energia cinética total" }
+    answer: d
     explanation: "Colisão elástica: conserva a quantidade de movimento e a energia cinética total."
 
-  - id: fis-en-colisoes-conceitos-g03
+  - id: fis-en-colisoes-conceitos-g05
     type: true_false
     difficulty: medium
     skills: [fis-en-colisoes-conceitos]
@@ -780,20 +814,20 @@ questions:
     answer: true
     explanation: "Correto. Colisão elástica: conserva a quantidade de movimento e a energia cinética total."
 
-  - id: fis-en-colisoes-conceitos-g04
+  - id: fis-en-colisoes-conceitos-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-colisoes-conceitos]
     statement: "Qual conceito corresponde à descrição: conserva a quantidade de movimento e a energia cinética total?"
     options:
-      - { id: a, text: "Energia dissipada na colisão" }
-      - { id: b, text: "Colisão inelástica" }
-      - { id: c, text: "Colisão perfeitamente inelástica" }
-      - { id: d, text: "Colisão elástica" }
-    answer: d
+      - { id: a, text: "Colisão perfeitamente inelástica" }
+      - { id: b, text: "Colisão elástica" }
+      - { id: c, text: "Energia dissipada na colisão" }
+      - { id: d, text: "Colisão inelástica" }
+    answer: b
     explanation: "A descrição corresponde a Colisão elástica: conserva a quantidade de movimento e a energia cinética total."
 
-  - id: fis-en-colisoes-conceitos-g05
+  - id: fis-en-colisoes-conceitos-g07
     type: true_false
     difficulty: hard
     skills: [fis-en-colisoes-conceitos]
@@ -801,20 +835,20 @@ questions:
     answer: false
     explanation: "Incorreto. Colisão elástica: conserva a quantidade de movimento e a energia cinética total. A formulação \"conserva apenas a quantidade de movimento e perde toda a energia cinética\" é um erro comum."
 
-  - id: fis-en-colisoes-conceitos-g06
+  - id: fis-en-colisoes-conceitos-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-colisoes-conceitos]
     statement: "Em relação a Colisão inelástica, qual afirmação está correta?"
     options:
-      - { id: a, text: "os corpos seguem juntos após a colisão com velocidade comum" }
-      - { id: b, text: "conserva a quantidade de movimento, mas parte da energia cinética se perde" }
+      - { id: a, text: "conserva energia cinética, mas não a quantidade de movimento" }
+      - { id: b, text: "os corpos seguem juntos após a colisão com velocidade comum" }
       - { id: c, text: "diferença entre a energia cinética total antes e depois" }
-      - { id: d, text: "conserva energia cinética, mas não a quantidade de movimento" }
-    answer: b
+      - { id: d, text: "conserva a quantidade de movimento, mas parte da energia cinética se perde" }
+    answer: d
     explanation: "Colisão inelástica: conserva a quantidade de movimento, mas parte da energia cinética se perde."
 
-  - id: fis-en-colisoes-conceitos-g07
+  - id: fis-en-colisoes-conceitos-g09
     type: true_false
     difficulty: medium
     skills: [fis-en-colisoes-conceitos]
@@ -822,39 +856,18 @@ questions:
     answer: true
     explanation: "Correto. Colisão inelástica: conserva a quantidade de movimento, mas parte da energia cinética se perde."
 
-  - id: fis-en-colisoes-conceitos-g08
+  - id: fis-en-colisoes-conceitos-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-colisoes-conceitos]
     statement: "Qual conceito corresponde à descrição: conserva a quantidade de movimento, mas parte da energia cinética se perde?"
     options:
-      - { id: a, text: "Colisão elástica" }
-      - { id: b, text: "Colisão perfeitamente inelástica" }
-      - { id: c, text: "Energia dissipada na colisão" }
-      - { id: d, text: "Colisão inelástica" }
-    answer: d
-    explanation: "A descrição corresponde a Colisão inelástica: conserva a quantidade de movimento, mas parte da energia cinética se perde."
-
-  - id: fis-en-colisoes-conceitos-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-en-colisoes-conceitos]
-    statement: "Colisão inelástica: conserva energia cinética, mas não a quantidade de movimento."
-    answer: false
-    explanation: "Incorreto. Colisão inelástica: conserva a quantidade de movimento, mas parte da energia cinética se perde. A formulação \"conserva energia cinética, mas não a quantidade de movimento\" é um erro comum."
-
-  - id: fis-en-colisoes-conceitos-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-en-colisoes-conceitos]
-    statement: "Em relação a Colisão perfeitamente inelástica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "os corpos seguem juntos após a colisão com velocidade comum" }
-      - { id: b, text: "os corpos se separam com velocidades iguais e opostas" }
-      - { id: c, text: "diferença entre a energia cinética total antes e depois" }
-      - { id: d, text: "conserva a quantidade de movimento e a energia cinética total" }
+      - { id: a, text: "Colisão inelástica" }
+      - { id: b, text: "Colisão elástica" }
+      - { id: c, text: "Colisão perfeitamente inelástica" }
+      - { id: d, text: "Energia dissipada na colisão" }
     answer: a
-    explanation: "Colisão perfeitamente inelástica: os corpos seguem juntos após a colisão com velocidade comum."
+    explanation: "A descrição corresponde a Colisão inelástica: conserva a quantidade de movimento, mas parte da energia cinética se perde."
 
   - id: fis-en-conservacao-momento-g01
     type: numeric
@@ -867,19 +880,42 @@ questions:
     explanation: "Q antes = Q depois: 1·24 = (1 + 2)·v, logo v = 24/3 = 8 m/s."
 
   - id: fis-en-conservacao-momento-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-en-conservacao-momento]
+    statement: "Um corpo de 3 kg em repouso sobre gelo explode em dois fragmentos. O de 1 kg sai a 8 m/s. Qual é o módulo da velocidade do fragmento de 2 kg, em m/s? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Q total permanece nula: 1·8 = 2·v, logo v = 8/2 = 4 m/s."
+
+  - id: fis-en-conservacao-momento-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-en-conservacao-momento]
+    statement: "A conservação da quantidade de movimento em colisões se aplica:"
+    options:
+      - { id: a, text: "apenas em colisões elásticas" }
+      - { id: b, text: "quando a resultante das forças externas é nula, ou desprezível durante o choque" }
+      - { id: c, text: "apenas quando a energia cinética se conserva" }
+      - { id: d, text: "apenas em explosões, nunca em colisões" }
+    answer: b
+    explanation: "É a consequência da terceira lei para um sistema isolado: forças internas se anulam aos pares, e forças externas desprezíveis não alteram Q."
+
+  - id: fis-en-conservacao-momento-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-conservacao-momento]
     statement: "Em relação a Conservação da quantidade de movimento, qual afirmação está correta?"
     options:
-      - { id: a, text: "a arma recua com quantidade de movimento oposta à do projétil" }
-      - { id: b, text: "vale apenas em colisões elásticas; nas demais não se aplica" }
-      - { id: c, text: "sistema em que a resultante das forças externas é nula" }
+      - { id: a, text: "sistema em que a resultante das forças externas é nula" }
+      - { id: b, text: "a arma recua com quantidade de movimento oposta à do projétil" }
+      - { id: c, text: "vale apenas em colisões elásticas; nas demais não se aplica" }
       - { id: d, text: "sem força externa resultante, $Q_{antes} = Q_{depois}$" }
     answer: d
     explanation: "Conservação da quantidade de movimento: sem força externa resultante, $Q_{antes} = Q_{depois}$."
 
-  - id: fis-en-conservacao-momento-g03
+  - id: fis-en-conservacao-momento-g05
     type: true_false
     difficulty: medium
     skills: [fis-en-conservacao-momento]
@@ -887,20 +923,20 @@ questions:
     answer: true
     explanation: "Correto. Conservação da quantidade de movimento: sem força externa resultante, $Q_{antes} = Q_{depois}$."
 
-  - id: fis-en-conservacao-momento-g04
+  - id: fis-en-conservacao-momento-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-conservacao-momento]
     statement: "Qual conceito corresponde à descrição: sem força externa resultante, $Q_{antes} = Q_{depois}$?"
     options:
-      - { id: a, text: "Recuo de arma" }
-      - { id: b, text: "Explosão" }
-      - { id: c, text: "Sistema isolado" }
+      - { id: a, text: "Sistema isolado" }
+      - { id: b, text: "Recuo de arma" }
+      - { id: c, text: "Explosão" }
       - { id: d, text: "Conservação da quantidade de movimento" }
     answer: d
     explanation: "A descrição corresponde a Conservação da quantidade de movimento: sem força externa resultante, $Q_{antes} = Q_{depois}$."
 
-  - id: fis-en-conservacao-momento-g05
+  - id: fis-en-conservacao-momento-g07
     type: true_false
     difficulty: hard
     skills: [fis-en-conservacao-momento]
@@ -908,20 +944,20 @@ questions:
     answer: false
     explanation: "Incorreto. Conservação da quantidade de movimento: sem força externa resultante, $Q_{antes} = Q_{depois}$. A formulação \"vale apenas em colisões elásticas; nas demais não se aplica\" é um erro comum."
 
-  - id: fis-en-conservacao-momento-g06
+  - id: fis-en-conservacao-momento-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-conservacao-momento]
     statement: "Em relação a Sistema isolado, qual afirmação está correta?"
     options:
-      - { id: a, text: "sistema em que nenhuma força interna atua entre os corpos" }
+      - { id: a, text: "sistema em que a resultante das forças externas é nula" }
       - { id: b, text: "a arma recua com quantidade de movimento oposta à do projétil" }
       - { id: c, text: "fragmentos se separam conservando a quantidade de movimento total" }
-      - { id: d, text: "sistema em que a resultante das forças externas é nula" }
-    answer: d
+      - { id: d, text: "sistema em que nenhuma força interna atua entre os corpos" }
+    answer: a
     explanation: "Sistema isolado: sistema em que a resultante das forças externas é nula."
 
-  - id: fis-en-conservacao-momento-g07
+  - id: fis-en-conservacao-momento-g09
     type: true_false
     difficulty: medium
     skills: [fis-en-conservacao-momento]
@@ -929,39 +965,18 @@ questions:
     answer: true
     explanation: "Correto. Sistema isolado: sistema em que a resultante das forças externas é nula."
 
-  - id: fis-en-conservacao-momento-g08
+  - id: fis-en-conservacao-momento-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-conservacao-momento]
     statement: "Qual conceito corresponde à descrição: sistema em que a resultante das forças externas é nula?"
     options:
-      - { id: a, text: "Sistema isolado" }
-      - { id: b, text: "Recuo de arma" }
+      - { id: a, text: "Recuo de arma" }
+      - { id: b, text: "Conservação da quantidade de movimento" }
       - { id: c, text: "Explosão" }
-      - { id: d, text: "Conservação da quantidade de movimento" }
-    answer: a
-    explanation: "A descrição corresponde a Sistema isolado: sistema em que a resultante das forças externas é nula."
-
-  - id: fis-en-conservacao-momento-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-en-conservacao-momento]
-    statement: "Sistema isolado: sistema em que nenhuma força interna atua entre os corpos."
-    answer: false
-    explanation: "Incorreto. Sistema isolado: sistema em que a resultante das forças externas é nula. A formulação \"sistema em que nenhuma força interna atua entre os corpos\" é um erro comum."
-
-  - id: fis-en-conservacao-momento-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-en-conservacao-momento]
-    statement: "Em relação a Recuo de arma, qual afirmação está correta?"
-    options:
-      - { id: a, text: "fragmentos se separam conservando a quantidade de movimento total" }
-      - { id: b, text: "a arma fica parada porque a explosão age apenas no projétil" }
-      - { id: c, text: "sem força externa resultante, $Q_{antes} = Q_{depois}$" }
-      - { id: d, text: "a arma recua com quantidade de movimento oposta à do projétil" }
+      - { id: d, text: "Sistema isolado" }
     answer: d
-    explanation: "Recuo de arma: a arma recua com quantidade de movimento oposta à do projétil."
+    explanation: "A descrição corresponde a Sistema isolado: sistema em que a resultante das forças externas é nula."
 
   - id: fis-en-coeficiente-restituicao-g01
     type: true_false
@@ -972,19 +987,42 @@ questions:
     explanation: "e = 1 significa que a velocidade de afastamento iguala a de aproximação, sem perda de energia cinética."
 
   - id: fis-en-coeficiente-restituicao-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-en-coeficiente-restituicao]
+    statement: "Uma bola cai de 80 m de altura e, após quicar no chão, sobe até 20 m. Qual é o coeficiente de restituição da colisão com o solo? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,5
+    explanation: "Na queda e na subida, v = √(2gh), então e = v_afast/v_aprox = √(20/80) = 0,5."
+
+  - id: fis-en-coeficiente-restituicao-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-en-coeficiente-restituicao]
+    statement: "Uma colisão perfeitamente inelástica tem coeficiente de restituição:"
+    options:
+      - { id: a, text: "e = 1, com máxima separação" }
+      - { id: b, text: "e = 0, com os corpos seguindo juntos após o choque" }
+      - { id: c, text: "e negativo, pois a energia é dissipada" }
+      - { id: d, text: "0 < e < 1, com perda parcial de energia" }
+    answer: b
+    explanation: "Na colisão perfeitamente inelástica a velocidade de afastamento é nula: os corpos ficam juntos e e = 0."
+
+  - id: fis-en-coeficiente-restituicao-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-coeficiente-restituicao]
     statement: "Em relação a Coeficiente de restituição, qual afirmação está correta?"
     options:
       - { id: a, text: "$e = \\frac{v_{aprox}}{v_{afastamento}}$, invertendo os termos" }
-      - { id: b, text: "e = 0, com corpos seguindo juntos" }
-      - { id: c, text: "$e = \\frac{v_{afastamento}}{v_{aprox}}$, entre 0 e 1" }
+      - { id: b, text: "$e = \\frac{v_{afastamento}}{v_{aprox}}$, entre 0 e 1" }
+      - { id: c, text: "e = 0, com corpos seguindo juntos" }
       - { id: d, text: "e = 1, com conservação da energia cinética" }
-    answer: c
+    answer: b
     explanation: "Coeficiente de restituição: $e = \\frac{v_{afastamento}}{v_{aprox}}$, entre 0 e 1."
 
-  - id: fis-en-coeficiente-restituicao-g03
+  - id: fis-en-coeficiente-restituicao-g05
     type: true_false
     difficulty: medium
     skills: [fis-en-coeficiente-restituicao]
@@ -992,7 +1030,7 @@ questions:
     answer: true
     explanation: "Correto. Coeficiente de restituição: $e = \\frac{v_{afastamento}}{v_{aprox}}$, entre 0 e 1."
 
-  - id: fis-en-coeficiente-restituicao-g04
+  - id: fis-en-coeficiente-restituicao-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-coeficiente-restituicao]
@@ -1005,7 +1043,7 @@ questions:
     answer: b
     explanation: "A descrição corresponde a Coeficiente de restituição: $e = \\frac{v_{afastamento}}{v_{aprox}}$, entre 0 e 1."
 
-  - id: fis-en-coeficiente-restituicao-g05
+  - id: fis-en-coeficiente-restituicao-g07
     type: true_false
     difficulty: hard
     skills: [fis-en-coeficiente-restituicao]
@@ -1013,20 +1051,20 @@ questions:
     answer: false
     explanation: "Incorreto. Coeficiente de restituição: $e = \\frac{v_{afastamento}}{v_{aprox}}$, entre 0 e 1. A formulação \"$e = \\frac{v_{aprox}}{v_{afastamento}}$, invertendo os termos\" é um erro comum."
 
-  - id: fis-en-coeficiente-restituicao-g06
+  - id: fis-en-coeficiente-restituicao-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-coeficiente-restituicao]
     statement: "Em relação a Colisão perfeitamente elástica, qual afirmação está correta?"
     options:
-      - { id: a, text: "e = 0, pois não há perdas" }
+      - { id: a, text: "e = 0, com corpos seguindo juntos" }
       - { id: b, text: "e = 1, com conservação da energia cinética" }
       - { id: c, text: "0 < e < 1, com perda parcial de energia cinética" }
-      - { id: d, text: "e = 0, com corpos seguindo juntos" }
+      - { id: d, text: "e = 0, pois não há perdas" }
     answer: b
     explanation: "Colisão perfeitamente elástica: e = 1, com conservação da energia cinética."
 
-  - id: fis-en-coeficiente-restituicao-g07
+  - id: fis-en-coeficiente-restituicao-g09
     type: true_false
     difficulty: medium
     skills: [fis-en-coeficiente-restituicao]
@@ -1034,7 +1072,7 @@ questions:
     answer: true
     explanation: "Correto. Colisão perfeitamente elástica: e = 1, com conservação da energia cinética."
 
-  - id: fis-en-coeficiente-restituicao-g08
+  - id: fis-en-coeficiente-restituicao-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-coeficiente-restituicao]
@@ -1047,27 +1085,6 @@ questions:
     answer: b
     explanation: "A descrição corresponde a Colisão perfeitamente elástica: e = 1, com conservação da energia cinética."
 
-  - id: fis-en-coeficiente-restituicao-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-en-coeficiente-restituicao]
-    statement: "Colisão perfeitamente elástica: e = 0, pois não há perdas."
-    answer: false
-    explanation: "Incorreto. Colisão perfeitamente elástica: e = 1, com conservação da energia cinética. A formulação \"e = 0, pois não há perdas\" é um erro comum."
-
-  - id: fis-en-coeficiente-restituicao-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-en-coeficiente-restituicao]
-    statement: "Em relação a Colisão perfeitamente inelástica, qual afirmação está correta?"
-    options:
-      - { id: a, text: "0 < e < 1, com perda parcial de energia cinética" }
-      - { id: b, text: "e = 0, com corpos seguindo juntos" }
-      - { id: c, text: "$e = \\frac{v_{afastamento}}{v_{aprox}}$, entre 0 e 1" }
-      - { id: d, text: "e = 1, pois a quantidade de movimento se conserva" }
-    answer: b
-    explanation: "Colisão perfeitamente inelástica: e = 0, com corpos seguindo juntos."
-
   - id: fis-en-trabalho-variavel-g01
     type: numeric
     difficulty: medium
@@ -1079,19 +1096,42 @@ questions:
     explanation: "A área do triângulo no gráfico F · d é W = F·d/2 = 40·6/2 = 120 J."
 
   - id: fis-en-trabalho-variavel-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-en-trabalho-variavel]
+    statement: "Uma mola de constante 60 N/m é distendida em 1 m a partir do repouso. Qual é o trabalho realizado pela força elástica, em joules? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 30
+    explanation: "W = ½ k x² = ½·60·1² = 30 J."
+
+  - id: fis-en-trabalho-variavel-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-en-trabalho-variavel]
+    statement: "O trabalho de uma força variável, em um gráfico F × d, é igual:"
+    options:
+      - { id: a, text: "à inclinação da curva" }
+      - { id: b, text: "ao valor máximo de F multiplicado por d" }
+      - { id: c, text: "à área sob a curva entre as posições inicial e final" }
+      - { id: d, text: "à área apenas quando a força é constante" }
+    answer: c
+    explanation: "A soma infinitesimal de F·dx é a área; para força constante, a área coincide com F·d."
+
+  - id: fis-en-trabalho-variavel-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-trabalho-variavel]
     statement: "Em relação a Trabalho de força variável, qual afirmação está correta?"
     options:
-      - { id: a, text: "permite calcular trabalho mesmo quando a força muda durante o deslocamento" }
-      - { id: b, text: "$W = \\frac{1}{2} k x^2$ ao distender a mola a partir do repouso" }
+      - { id: a, text: "$W = \\frac{1}{2} k x^2$ ao distender a mola a partir do repouso" }
+      - { id: b, text: "permite calcular trabalho mesmo quando a força muda durante o deslocamento" }
       - { id: c, text: "igual à área sob o gráfico F · d" }
       - { id: d, text: "igual ao valor máximo da força multiplicado pelo deslocamento" }
     answer: c
     explanation: "Trabalho de força variável: igual à área sob o gráfico F · d."
 
-  - id: fis-en-trabalho-variavel-g03
+  - id: fis-en-trabalho-variavel-g05
     type: true_false
     difficulty: medium
     skills: [fis-en-trabalho-variavel]
@@ -1099,20 +1139,20 @@ questions:
     answer: true
     explanation: "Correto. Trabalho de força variável: igual à área sob o gráfico F · d."
 
-  - id: fis-en-trabalho-variavel-g04
+  - id: fis-en-trabalho-variavel-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-trabalho-variavel]
     statement: "Qual conceito corresponde à descrição: igual à área sob o gráfico F · d?"
     options:
-      - { id: a, text: "Gráfico F · d negativo" }
+      - { id: a, text: "Trabalho de força variável" }
       - { id: b, text: "Trabalho da mola" }
-      - { id: c, text: "Trabalho de força variável" }
-      - { id: d, text: "Área sob o gráfico F · d" }
-    answer: c
+      - { id: c, text: "Área sob o gráfico F · d" }
+      - { id: d, text: "Gráfico F · d negativo" }
+    answer: a
     explanation: "A descrição corresponde a Trabalho de força variável: igual à área sob o gráfico F · d."
 
-  - id: fis-en-trabalho-variavel-g05
+  - id: fis-en-trabalho-variavel-g07
     type: true_false
     difficulty: hard
     skills: [fis-en-trabalho-variavel]
@@ -1120,20 +1160,20 @@ questions:
     answer: false
     explanation: "Incorreto. Trabalho de força variável: igual à área sob o gráfico F · d. A formulação \"igual ao valor máximo da força multiplicado pelo deslocamento\" é um erro comum."
 
-  - id: fis-en-trabalho-variavel-g06
+  - id: fis-en-trabalho-variavel-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-trabalho-variavel]
     statement: "Em relação a Área sob o gráfico F · d, qual afirmação está correta?"
     options:
-      - { id: a, text: "permite calcular trabalho mesmo quando a força muda durante o deslocamento" }
-      - { id: b, text: "$W = \\frac{1}{2} k x^2$ ao distender a mola a partir do repouso" }
+      - { id: a, text: "$W = \\frac{1}{2} k x^2$ ao distender a mola a partir do repouso" }
+      - { id: b, text: "indica trabalho resistente quando a força se opõe ao deslocamento" }
       - { id: c, text: "representa a potência média exercida pela força" }
-      - { id: d, text: "indica trabalho resistente quando a força se opõe ao deslocamento" }
-    answer: a
+      - { id: d, text: "permite calcular trabalho mesmo quando a força muda durante o deslocamento" }
+    answer: d
     explanation: "Área sob o gráfico F · d: permite calcular trabalho mesmo quando a força muda durante o deslocamento."
 
-  - id: fis-en-trabalho-variavel-g07
+  - id: fis-en-trabalho-variavel-g09
     type: true_false
     difficulty: medium
     skills: [fis-en-trabalho-variavel]
@@ -1141,39 +1181,18 @@ questions:
     answer: true
     explanation: "Correto. Área sob o gráfico F · d: permite calcular trabalho mesmo quando a força muda durante o deslocamento."
 
-  - id: fis-en-trabalho-variavel-g08
+  - id: fis-en-trabalho-variavel-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-trabalho-variavel]
     statement: "Qual conceito corresponde à descrição: permite calcular trabalho mesmo quando a força muda durante o deslocamento?"
     options:
-      - { id: a, text: "Trabalho da mola" }
-      - { id: b, text: "Gráfico F · d negativo" }
-      - { id: c, text: "Trabalho de força variável" }
-      - { id: d, text: "Área sob o gráfico F · d" }
-    answer: d
-    explanation: "A descrição corresponde a Área sob o gráfico F · d: permite calcular trabalho mesmo quando a força muda durante o deslocamento."
-
-  - id: fis-en-trabalho-variavel-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-en-trabalho-variavel]
-    statement: "Área sob o gráfico F · d: representa a potência média exercida pela força."
-    answer: false
-    explanation: "Incorreto. Área sob o gráfico F · d: permite calcular trabalho mesmo quando a força muda durante o deslocamento. A formulação \"representa a potência média exercida pela força\" é um erro comum."
-
-  - id: fis-en-trabalho-variavel-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-en-trabalho-variavel]
-    statement: "Em relação a Trabalho da mola, qual afirmação está correta?"
-    options:
-      - { id: a, text: "igual à área sob o gráfico F · d" }
-      - { id: b, text: "$W = k x$, esquecendo o fator meio e o quadrado" }
-      - { id: c, text: "$W = \\frac{1}{2} k x^2$ ao distender a mola a partir do repouso" }
-      - { id: d, text: "indica trabalho resistente quando a força se opõe ao deslocamento" }
+      - { id: a, text: "Gráfico F · d negativo" }
+      - { id: b, text: "Trabalho de força variável" }
+      - { id: c, text: "Área sob o gráfico F · d" }
+      - { id: d, text: "Trabalho da mola" }
     answer: c
-    explanation: "Trabalho da mola: $W = \\frac{1}{2} k x^2$ ao distender a mola a partir do repouso."
+    explanation: "A descrição corresponde a Área sob o gráfico F · d: permite calcular trabalho mesmo quando a força muda durante o deslocamento."
 
   - id: fis-en-maquinas-simples-g01
     type: numeric
@@ -1186,19 +1205,42 @@ questions:
     explanation: "F·d1 = F_r·d2, logo F = 74·10/20 = 37 N."
 
   - id: fis-en-maquinas-simples-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-en-maquinas-simples]
+    statement: "Uma alavanca tem vantagem mecânica 3. Para erguer uma carga de 42 N, qual é a força aplicada necessária, em newtons? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 14
+    explanation: "VM = F_resistente/F_aplicada, logo F_a = 42/3 = 14 N."
+
+  - id: fis-en-maquinas-simples-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-en-maquinas-simples]
+    statement: "Em uma máquina simples ideal, a vantagem mecânica:"
+    options:
+      - { id: a, text: "reduz também o trabalho realizado" }
+      - { id: b, text: "aumenta a energia do sistema" }
+      - { id: c, text: "reduz a força aplicada, mas não reduz o trabalho total realizado" }
+      - { id: d, text: "só existe quando há atrito" }
+    answer: c
+    explanation: "A máquina troca força por deslocamento: F menor, porém percurso maior, com o mesmo trabalho (conservação do trabalho em máquinas ideais)."
+
+  - id: fis-en-maquinas-simples-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-maquinas-simples]
     statement: "Em relação a Alavanca, qual afirmação está correta?"
     options:
-      - { id: a, text: "razão entre força resistente e força aplicada: $VM = F_r/F_a$" }
+      - { id: a, text: "equilíbrio quando $F_1 d_1 = F_2 d_2$, com braços medidos até o apoio" }
       - { id: b, text: "permite vencer uma resistência com força menor ao longo de um percurso maior" }
-      - { id: c, text: "equilíbrio quando $F_1 d_1 = F_2 d_2$, com braços medidos até o apoio" }
-      - { id: d, text: "equilíbrio quando as forças são iguais, independentemente dos braços" }
-    answer: c
+      - { id: c, text: "equilíbrio quando as forças são iguais, independentemente dos braços" }
+      - { id: d, text: "razão entre força resistente e força aplicada: $VM = F_r/F_a$" }
+    answer: a
     explanation: "Alavanca: equilíbrio quando $F_1 d_1 = F_2 d_2$, com braços medidos até o apoio."
 
-  - id: fis-en-maquinas-simples-g03
+  - id: fis-en-maquinas-simples-g05
     type: true_false
     difficulty: medium
     skills: [fis-en-maquinas-simples]
@@ -1206,20 +1248,20 @@ questions:
     answer: true
     explanation: "Correto. Alavanca: equilíbrio quando $F_1 d_1 = F_2 d_2$, com braços medidos até o apoio."
 
-  - id: fis-en-maquinas-simples-g04
+  - id: fis-en-maquinas-simples-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-maquinas-simples]
     statement: "Qual conceito corresponde à descrição: equilíbrio quando $F_1 d_1 = F_2 d_2$, com braços medidos até o apoio?"
     options:
       - { id: a, text: "Alavanca" }
-      - { id: b, text: "Conservação do trabalho em máquinas ideais" }
+      - { id: b, text: "Plano inclinado como máquina" }
       - { id: c, text: "Vantagem mecânica" }
-      - { id: d, text: "Plano inclinado como máquina" }
+      - { id: d, text: "Conservação do trabalho em máquinas ideais" }
     answer: a
     explanation: "A descrição corresponde a Alavanca: equilíbrio quando $F_1 d_1 = F_2 d_2$, com braços medidos até o apoio."
 
-  - id: fis-en-maquinas-simples-g05
+  - id: fis-en-maquinas-simples-g07
     type: true_false
     difficulty: hard
     skills: [fis-en-maquinas-simples]
@@ -1227,20 +1269,20 @@ questions:
     answer: false
     explanation: "Incorreto. Alavanca: equilíbrio quando $F_1 d_1 = F_2 d_2$, com braços medidos até o apoio. A formulação \"equilíbrio quando as forças são iguais, independentemente dos braços\" é um erro comum."
 
-  - id: fis-en-maquinas-simples-g06
+  - id: fis-en-maquinas-simples-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-maquinas-simples]
     statement: "Em relação a Vantagem mecânica, qual afirmação está correta?"
     options:
-      - { id: a, text: "razão entre força resistente e força aplicada: $VM = F_r/F_a$" }
+      - { id: a, text: "ganho de energia obtido pela máquina, maior que 1 sempre" }
       - { id: b, text: "permite vencer uma resistência com força menor ao longo de um percurso maior" }
-      - { id: c, text: "ganho de energia obtido pela máquina, maior que 1 sempre" }
+      - { id: c, text: "razão entre força resistente e força aplicada: $VM = F_r/F_a$" }
       - { id: d, text: "o trabalho aplicado é igual ao trabalho útil, sem ganho de energia" }
-    answer: a
+    answer: c
     explanation: "Vantagem mecânica: razão entre força resistente e força aplicada: $VM = F_r/F_a$."
 
-  - id: fis-en-maquinas-simples-g07
+  - id: fis-en-maquinas-simples-g09
     type: true_false
     difficulty: medium
     skills: [fis-en-maquinas-simples]
@@ -1248,39 +1290,18 @@ questions:
     answer: true
     explanation: "Correto. Vantagem mecânica: razão entre força resistente e força aplicada: $VM = F_r/F_a$."
 
-  - id: fis-en-maquinas-simples-g08
+  - id: fis-en-maquinas-simples-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-maquinas-simples]
     statement: "Qual conceito corresponde à descrição: razão entre força resistente e força aplicada: $VM = F_r/F_a$?"
     options:
-      - { id: a, text: "Alavanca" }
-      - { id: b, text: "Plano inclinado como máquina" }
-      - { id: c, text: "Vantagem mecânica" }
-      - { id: d, text: "Conservação do trabalho em máquinas ideais" }
-    answer: c
-    explanation: "A descrição corresponde a Vantagem mecânica: razão entre força resistente e força aplicada: $VM = F_r/F_a$."
-
-  - id: fis-en-maquinas-simples-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-en-maquinas-simples]
-    statement: "Vantagem mecânica: ganho de energia obtido pela máquina, maior que 1 sempre."
-    answer: false
-    explanation: "Incorreto. Vantagem mecânica: razão entre força resistente e força aplicada: $VM = F_r/F_a$. A formulação \"ganho de energia obtido pela máquina, maior que 1 sempre\" é um erro comum."
-
-  - id: fis-en-maquinas-simples-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-en-maquinas-simples]
-    statement: "Em relação a Plano inclinado como máquina, qual afirmação está correta?"
-    options:
-      - { id: a, text: "permite vencer uma resistência com força menor ao longo de um percurso maior" }
-      - { id: b, text: "equilíbrio quando $F_1 d_1 = F_2 d_2$, com braços medidos até o apoio" }
-      - { id: c, text: "reduz o trabalho total necessário para elevar a carga" }
-      - { id: d, text: "o trabalho aplicado é igual ao trabalho útil, sem ganho de energia" }
+      - { id: a, text: "Vantagem mecânica" }
+      - { id: b, text: "Conservação do trabalho em máquinas ideais" }
+      - { id: c, text: "Alavanca" }
+      - { id: d, text: "Plano inclinado como máquina" }
     answer: a
-    explanation: "Plano inclinado como máquina: permite vencer uma resistência com força menor ao longo de um percurso maior."
+    explanation: "A descrição corresponde a Vantagem mecânica: razão entre força resistente e força aplicada: $VM = F_r/F_a$."
 
   - id: fis-en-centro-massa-g01
     type: numeric
@@ -1293,61 +1314,84 @@ questions:
     explanation: "x_cm = (m1·x1 + m2·x2)/(m1 + m2) = (2·3 + 1·16)/3 = 7,333 m."
 
   - id: fis-en-centro-massa-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-en-centro-massa]
+    statement: "Uma barra homogênea tem 78 m de comprimento. A que distância de uma das extremidades fica o seu centro de massa, em metros? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 39
+    explanation: "Em um corpo homogêneo e simétrico, o centro de massa coincide com o centro geométrico: 78/2 = 39 m."
+
+  - id: fis-en-centro-massa-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-en-centro-massa]
+    statement: "O centro de massa de um sistema isolado de partículas:"
+    options:
+      - { id: a, text: "coincide sempre com o centro geométrico do sistema" }
+      - { id: b, text: "move-se como se toda a massa estivesse nele, sob a ação das forças externas" }
+      - { id: c, text: "só se altera por forças internas, como colisões entre as partes" }
+      - { id: d, text: "fica sempre parado, independentemente do movimento" }
+    answer: b
+    explanation: "F_ext = M·a_cm: forças internas não deslocam o centro de massa, que se comporta como uma partícula de massa total M."
+
+  - id: fis-en-centro-massa-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-centro-massa]
-    statement: "Em relação a Centro de massa, qual afirmação está correta?"
+    statement: "Em relação a Centro de massa de um sistema, qual afirmação está correta?"
     options:
-      - { id: a, text: "ponto que se move como se toda a massa estivesse concentrada nele" }
-      - { id: b, text: "segue a resultante das forças externas: $F_{ext} = M a_{cm}$" }
-      - { id: c, text: "ponto que coincide sempre com o centro geométrico do corpo, mesmo com densidade variável" }
-      - { id: d, text: "$x_{cm} = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}$" }
-    answer: a
-    explanation: "Centro de massa: ponto que se move como se toda a massa estivesse concentrada nele."
+      - { id: a, text: "$x_{cm} = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}$" }
+      - { id: b, text: "ponto que coincide sempre com o centro geométrico do corpo, mesmo com densidade variável" }
+      - { id: c, text: "ponto que se move como se toda a massa estivesse concentrada nele" }
+      - { id: d, text: "segue a resultante das forças externas: $F_{ext} = M a_{cm}$" }
+    answer: c
+    explanation: "Centro de massa de um sistema: ponto que se move como se toda a massa estivesse concentrada nele."
 
-  - id: fis-en-centro-massa-g03
+  - id: fis-en-centro-massa-g05
     type: true_false
     difficulty: medium
     skills: [fis-en-centro-massa]
-    statement: "Centro de massa: ponto que se move como se toda a massa estivesse concentrada nele."
+    statement: "Centro de massa de um sistema: ponto que se move como se toda a massa estivesse concentrada nele."
     answer: true
-    explanation: "Correto. Centro de massa: ponto que se move como se toda a massa estivesse concentrada nele."
+    explanation: "Correto. Centro de massa de um sistema: ponto que se move como se toda a massa estivesse concentrada nele."
 
-  - id: fis-en-centro-massa-g04
+  - id: fis-en-centro-massa-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-centro-massa]
     statement: "Qual conceito corresponde à descrição: ponto que se move como se toda a massa estivesse concentrada nele?"
     options:
-      - { id: a, text: "Movimento do centro de massa" }
+      - { id: a, text: "Centro de massa de um sistema" }
       - { id: b, text: "Centro de massa de duas partículas" }
-      - { id: c, text: "Centro de massa" }
-      - { id: d, text: "Centro de massa e equilíbrio" }
-    answer: c
-    explanation: "A descrição corresponde a Centro de massa: ponto que se move como se toda a massa estivesse concentrada nele."
+      - { id: c, text: "Centro de massa e equilíbrio" }
+      - { id: d, text: "Movimento do centro de massa" }
+    answer: a
+    explanation: "A descrição corresponde a Centro de massa de um sistema: ponto que se move como se toda a massa estivesse concentrada nele."
 
-  - id: fis-en-centro-massa-g05
+  - id: fis-en-centro-massa-g07
     type: true_false
     difficulty: hard
     skills: [fis-en-centro-massa]
-    statement: "Centro de massa: ponto que coincide sempre com o centro geométrico do corpo, mesmo com densidade variável."
+    statement: "Centro de massa de um sistema: ponto que coincide sempre com o centro geométrico do corpo, mesmo com densidade variável."
     answer: false
-    explanation: "Incorreto. Centro de massa: ponto que se move como se toda a massa estivesse concentrada nele. A formulação \"ponto que coincide sempre com o centro geométrico do corpo, mesmo com densidade variável\" é um erro comum."
+    explanation: "Incorreto. Centro de massa de um sistema: ponto que se move como se toda a massa estivesse concentrada nele. A formulação \"ponto que coincide sempre com o centro geométrico do corpo, mesmo com densidade variável\" é um erro comum."
 
-  - id: fis-en-centro-massa-g06
+  - id: fis-en-centro-massa-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-centro-massa]
     statement: "Em relação a Centro de massa de duas partículas, qual afirmação está correta?"
     options:
-      - { id: a, text: "$x_{cm} = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}$" }
-      - { id: b, text: "média aritmética das posições, ignorando as massas" }
+      - { id: a, text: "segue a resultante das forças externas: $F_{ext} = M a_{cm}$" }
+      - { id: b, text: "$x_{cm} = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}$" }
       - { id: c, text: "um corpo se apoia de forma estável quando a vertical do centro de massa cai dentro da base" }
-      - { id: d, text: "segue a resultante das forças externas: $F_{ext} = M a_{cm}$" }
-    answer: a
+      - { id: d, text: "média aritmética das posições, ignorando as massas" }
+    answer: b
     explanation: "Centro de massa de duas partículas: $x_{cm} = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}$."
 
-  - id: fis-en-centro-massa-g07
+  - id: fis-en-centro-massa-g09
     type: true_false
     difficulty: medium
     skills: [fis-en-centro-massa]
@@ -1355,39 +1399,18 @@ questions:
     answer: true
     explanation: "Correto. Centro de massa de duas partículas: $x_{cm} = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}$."
 
-  - id: fis-en-centro-massa-g08
+  - id: fis-en-centro-massa-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-centro-massa]
     statement: "Qual conceito corresponde à descrição: $x_{cm} = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}$?"
     options:
       - { id: a, text: "Movimento do centro de massa" }
-      - { id: b, text: "Centro de massa de duas partículas" }
-      - { id: c, text: "Centro de massa e equilíbrio" }
-      - { id: d, text: "Centro de massa" }
-    answer: b
-    explanation: "A descrição corresponde a Centro de massa de duas partículas: $x_{cm} = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}$."
-
-  - id: fis-en-centro-massa-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-en-centro-massa]
-    statement: "Centro de massa de duas partículas: média aritmética das posições, ignorando as massas."
-    answer: false
-    explanation: "Incorreto. Centro de massa de duas partículas: $x_{cm} = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}$. A formulação \"média aritmética das posições, ignorando as massas\" é um erro comum."
-
-  - id: fis-en-centro-massa-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-en-centro-massa]
-    statement: "Em relação a Movimento do centro de massa, qual afirmação está correta?"
-    options:
-      - { id: a, text: "um corpo se apoia de forma estável quando a vertical do centro de massa cai dentro da base" }
-      - { id: b, text: "muda apenas por forças internas, como colisões entre partes do sistema" }
-      - { id: c, text: "segue a resultante das forças externas: $F_{ext} = M a_{cm}$" }
-      - { id: d, text: "ponto que se move como se toda a massa estivesse concentrada nele" }
+      - { id: b, text: "Centro de massa de um sistema" }
+      - { id: c, text: "Centro de massa de duas partículas" }
+      - { id: d, text: "Centro de massa e equilíbrio" }
     answer: c
-    explanation: "Movimento do centro de massa: segue a resultante das forças externas: $F_{ext} = M a_{cm}$."
+    explanation: "A descrição corresponde a Centro de massa de duas partículas: $x_{cm} = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}$."
 
   - id: fis-en-aplicacoes-colisoes-g01
     type: multiple_choice
@@ -1403,19 +1426,42 @@ questions:
     explanation: "I = F·Δt é praticamente fixado pela variação de momento; ao aumentar Δt, a força média F diminui."
 
   - id: fis-en-aplicacoes-colisoes-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-en-aplicacoes-colisoes]
+    statement: "Uma bala de 1 kg é disparada contra um bloco de 4 kg suspenso e fica alojada nele. Após a colisão, o conjunto sobe até 5 m de altura. Qual era a velocidade da bala, em m/s? (use g = 10 m/s²) (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 50
+    explanation: "Na subida: v = √(2gh) = √(2·10·5) = 10 m/s. Na colisão (perfeitamente inelástica): m·v_b = (M + m)·v, logo v_b = (4 + 1)·10/1 = 50 m/s."
+
+  - id: fis-en-aplicacoes-colisoes-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-en-aplicacoes-colisoes]
+    statement: "A deformação da lataria de um carro em uma batida contribui para a segurança porque:"
+    options:
+      - { id: a, text: "elimina a conservação da quantidade de movimento" }
+      - { id: b, text: "aumenta o tempo de interação e reduz a força média para o mesmo impulso" }
+      - { id: c, text: "aumenta a força média, protegendo o motorista" }
+      - { id: d, text: "devolve toda a energia cinética aos carros" }
+    answer: b
+    explanation: "Como no airbag, a deformação prolonga o choque: com o impulso I = F·Δt fixado, mais tempo significa menos força média."
+
+  - id: fis-en-aplicacoes-colisoes-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-aplicacoes-colisoes]
     statement: "Em relação a Pêndulo balístico, qual afirmação está correta?"
     options:
-      - { id: a, text: "usa conservação de energia na colisão, mesmo com a bala embutida no bloco" }
-      - { id: b, text: "usa conservação do momento na colisão e conservação de energia na subida" }
+      - { id: a, text: "a quantidade de movimento total se conserva se as forças externas forem desprezíveis" }
+      - { id: b, text: "usa conservação de energia na colisão, mesmo com a bala embutida no bloco" }
       - { id: c, text: "aumenta o tempo de colisão e reduz a força média para o mesmo impulso" }
-      - { id: d, text: "a quantidade de movimento total se conserva se as forças externas forem desprezíveis" }
-    answer: b
+      - { id: d, text: "usa conservação do momento na colisão e conservação de energia na subida" }
+    answer: d
     explanation: "Pêndulo balístico: usa conservação do momento na colisão e conservação de energia na subida."
 
-  - id: fis-en-aplicacoes-colisoes-g03
+  - id: fis-en-aplicacoes-colisoes-g05
     type: true_false
     difficulty: medium
     skills: [fis-en-aplicacoes-colisoes]
@@ -1423,20 +1469,20 @@ questions:
     answer: true
     explanation: "Correto. Pêndulo balístico: usa conservação do momento na colisão e conservação de energia na subida."
 
-  - id: fis-en-aplicacoes-colisoes-g04
+  - id: fis-en-aplicacoes-colisoes-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-aplicacoes-colisoes]
     statement: "Qual conceito corresponde à descrição: usa conservação do momento na colisão e conservação de energia na subida?"
     options:
-      - { id: a, text: "Airbag e deformação" }
-      - { id: b, text: "Colisão de veículos" }
+      - { id: a, text: "Colisão de veículos" }
+      - { id: b, text: "Pêndulo balístico" }
       - { id: c, text: "Cinto de segurança" }
-      - { id: d, text: "Pêndulo balístico" }
-    answer: d
+      - { id: d, text: "Airbag e deformação" }
+    answer: b
     explanation: "A descrição corresponde a Pêndulo balístico: usa conservação do momento na colisão e conservação de energia na subida."
 
-  - id: fis-en-aplicacoes-colisoes-g05
+  - id: fis-en-aplicacoes-colisoes-g07
     type: true_false
     difficulty: hard
     skills: [fis-en-aplicacoes-colisoes]
@@ -1444,20 +1490,20 @@ questions:
     answer: false
     explanation: "Incorreto. Pêndulo balístico: usa conservação do momento na colisão e conservação de energia na subida. A formulação \"usa conservação de energia na colisão, mesmo com a bala embutida no bloco\" é um erro comum."
 
-  - id: fis-en-aplicacoes-colisoes-g06
+  - id: fis-en-aplicacoes-colisoes-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-en-aplicacoes-colisoes]
     statement: "Em relação a Colisão de veículos, qual afirmação está correta?"
     options:
-      - { id: a, text: "a energia cinética se conserva integralmente em batidas de carros" }
-      - { id: b, text: "a quantidade de movimento total se conserva se as forças externas forem desprezíveis" }
-      - { id: c, text: "reduz a desaceleração do ocupante ao aumentar o tempo e a distância de parada" }
+      - { id: a, text: "a quantidade de movimento total se conserva se as forças externas forem desprezíveis" }
+      - { id: b, text: "reduz a desaceleração do ocupante ao aumentar o tempo e a distância de parada" }
+      - { id: c, text: "a energia cinética se conserva integralmente em batidas de carros" }
       - { id: d, text: "aumenta o tempo de colisão e reduz a força média para o mesmo impulso" }
-    answer: b
+    answer: a
     explanation: "Colisão de veículos: a quantidade de movimento total se conserva se as forças externas forem desprezíveis."
 
-  - id: fis-en-aplicacoes-colisoes-g07
+  - id: fis-en-aplicacoes-colisoes-g09
     type: true_false
     difficulty: medium
     skills: [fis-en-aplicacoes-colisoes]
@@ -1465,36 +1511,15 @@ questions:
     answer: true
     explanation: "Correto. Colisão de veículos: a quantidade de movimento total se conserva se as forças externas forem desprezíveis."
 
-  - id: fis-en-aplicacoes-colisoes-g08
+  - id: fis-en-aplicacoes-colisoes-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-en-aplicacoes-colisoes]
     statement: "Qual conceito corresponde à descrição: a quantidade de movimento total se conserva se as forças externas forem desprezíveis?"
     options:
-      - { id: a, text: "Colisão de veículos" }
-      - { id: b, text: "Cinto de segurança" }
-      - { id: c, text: "Pêndulo balístico" }
+      - { id: a, text: "Cinto de segurança" }
+      - { id: b, text: "Pêndulo balístico" }
+      - { id: c, text: "Colisão de veículos" }
       - { id: d, text: "Airbag e deformação" }
-    answer: a
-    explanation: "A descrição corresponde a Colisão de veículos: a quantidade de movimento total se conserva se as forças externas forem desprezíveis."
-
-  - id: fis-en-aplicacoes-colisoes-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-en-aplicacoes-colisoes]
-    statement: "Colisão de veículos: a energia cinética se conserva integralmente em batidas de carros."
-    answer: false
-    explanation: "Incorreto. Colisão de veículos: a quantidade de movimento total se conserva se as forças externas forem desprezíveis. A formulação \"a energia cinética se conserva integralmente em batidas de carros\" é um erro comum."
-
-  - id: fis-en-aplicacoes-colisoes-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-en-aplicacoes-colisoes]
-    statement: "Em relação a Airbag e deformação, qual afirmação está correta?"
-    options:
-      - { id: a, text: "usa conservação do momento na colisão e conservação de energia na subida" }
-      - { id: b, text: "aumenta a força porque distribui a pressão em área maior" }
-      - { id: c, text: "aumenta o tempo de colisão e reduz a força média para o mesmo impulso" }
-      - { id: d, text: "reduz a desaceleração do ocupante ao aumentar o tempo e a distância de parada" }
     answer: c
-    explanation: "Airbag e deformação: aumenta o tempo de colisão e reduz a força média para o mesmo impulso."
+    explanation: "A descrição corresponde a Colisão de veículos: a quantidade de movimento total se conserva se as forças externas forem desprezíveis."

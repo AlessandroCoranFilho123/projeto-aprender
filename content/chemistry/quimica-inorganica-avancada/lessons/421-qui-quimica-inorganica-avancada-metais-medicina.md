@@ -16,6 +16,6 @@ Este tema conecta a estrutura eletrônica dos elementos à química de coordena�
 
 ### Exemplo
 
-**Pergunta:** Em relação a Cisplatina, qual afirmação está correta?
+**Pergunta:** Por que a cisplatina é um fármaco antitumoral eficaz, enquanto a transplatina não é?
 
-**Resolução:** Cisplatina: complexo de platina(II) que se liga ao DNA e inibe a replicação.
+**Resolução:** Após a aquação, os dois cloretos cis são substituídos por água e então pelos nitrogênios das guaninas adjacentes, formando a ponte que distorce o DNA; a trans não consegue essa ligação bidentada adjacente.

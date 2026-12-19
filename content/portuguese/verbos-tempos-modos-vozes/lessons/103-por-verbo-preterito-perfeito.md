@@ -15,6 +15,6 @@ Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Pretérito perfeito, qual afirmação está correta?
+**Pergunta:** Em "Ontem cheguei cedo", o pretérito perfeito indica:
 
-**Resolução:** Pretérito perfeito: tempo que indica ação passada concluída, como em cheguei cedo.
+**Resolução:** O perfeito apresenta o processo como encerrado; "ontem" ancora temporalmente a ação.

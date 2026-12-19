@@ -9,7 +9,7 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 
 ### Conceitos essenciais
 
-- **Potencial químico** — derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape.
+- **Potencial químico de uma espécie** — derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape.
 - **Condição de equilíbrio material** — igualdade dos potenciais químicos de cada espécie entre as fases.
 - **Dependência da atividade** — o potencial químico cresce com o logaritmo da atividade da espécie.
 - **Efeito da pressão** — dμ = V dP a temperatura constante, com o volume parcial molar.
@@ -20,6 +20,6 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 
 ### Exemplo
 
-**Pergunta:** Em relação a Potencial químico, qual afirmação está correta?
+**Pergunta:** A atividade de uma espécie passa de a1 para a2, com a2/a1 = 10, a T = 298 K (R = 8,314 J/(mol·K)). Qual é a variação do potencial químico, em kJ/mol? (responda apenas com o número)
 
-**Resolução:** Potencial químico: derivada da energia de Gibbs em relação ao número de mols, mede a tendência de escape.
+**Resolução:** Δμ = RT ln(a2/a1) = 8,314 × 298 × ln(10) = 5,705 kJ/mol. Resposta: 5,705.

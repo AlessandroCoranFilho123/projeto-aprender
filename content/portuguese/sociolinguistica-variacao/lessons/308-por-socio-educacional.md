@@ -15,6 +15,6 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Preconceito linguístico, qual afirmação está correta?
+**Pergunta:** Dizer que "nós vai" é "feio" ou "errado", sem discutir variedades, exemplifica...
 
-**Resolução:** Preconceito linguístico: desqualificação de variedades por critérios sociais e não linguísticos.
+**Resolução:** Avaliar uma variedade como feia/errada confunde diferença social com defeito linguístico: é preconceito.

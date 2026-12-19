@@ -16,6 +16,6 @@ Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas
 
 ### Exemplo
 
-**Pergunta:** Em relação a Impedância, qual afirmação está correta?
+**Pergunta:** Uma impedância tem parte real 3 Ω e parte imaginária (reatância) 4 Ω. Qual é o módulo |Z|, em Ω? (responda apenas com o número)
 
-**Resolução:** Impedância: razão complexa entre potencial e corrente alternada.
+**Resolução:** |Z| = √(R² + X²) = √(3² + 4²) = √25 = 5 Ω. Resposta: 5.

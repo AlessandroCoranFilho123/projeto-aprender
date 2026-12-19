@@ -15,6 +15,6 @@ Este tema percorre as principais escolas de teoria e crítica literária e seus 
 
 ### Exemplo
 
-**Pergunta:** Em relação a História e discurso, qual afirmação está correta?
+**Pergunta:** Um romance começa no presente do capítulo 1 e, no capítulo 5, narra a infância do protagonista. Esse retorno ao passado é...
 
-**Resolução:** História e discurso: distinção entre os eventos contados e o modo de contá-los.
+**Resolução:** Analepse é o retrocesso temporal na narrativa; a prolepse salta para eventos posteriores.

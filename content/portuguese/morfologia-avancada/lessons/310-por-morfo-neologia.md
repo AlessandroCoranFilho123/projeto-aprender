@@ -9,12 +9,12 @@ Este tema examina a palavra como construção estruturada, articulando modelos c
 
 ### Conceitos essenciais
 
-- **Neologismo** — palavra ou sentido novo introduzido e em circulação em uma comunidade.
+- **Neologismo em circulação** — palavra ou sentido novo introduzido e em circulação em uma comunidade.
 - **Neologismo formal** — nova palavra criada por derivação, composição ou empréstimo.
 - **Neologismo semântico** — sentido novo atribuído a uma palavra já existente.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Neologismo, qual afirmação está correta?
+**Pergunta:** O verbo "deletar", tomado do inglês "delete", é um exemplo de...
 
-**Resolução:** Neologismo: palavra ou sentido novo introduzido e em circulação em uma comunidade.
+**Resolução:** Um empréstimo cria uma palavra nova (forma nova), o que caracteriza o neologismo formal; o semântico atribui sentido novo a palavra já existente.

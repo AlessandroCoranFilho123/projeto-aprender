@@ -15,6 +15,6 @@ Este tema estuda as classes de palavras que flexionam em gênero, número, pesso
 
 ### Exemplo
 
-**Pergunta:** Em relação a Substantivação, qual afirmação está correta?
+**Pergunta:** Em "Os olhos dela eram um azul profundo", a palavra "azul" passou a:
 
-**Resolução:** Substantivação: processo de tornar substantivo um elemento de outra classe, geralmente com artigo.
+**Resolução:** O artigo "um" substantiva o adjetivo azul, que passa a nomear uma cor.

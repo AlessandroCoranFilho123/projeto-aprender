@@ -15,6 +15,6 @@ Este tema examina a palavra como construção estruturada, articulando modelos c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Variação morfológica, qual afirmação está correta?
+**Pergunta:** A alternância entre "nós vamos" e "nós vai" em diferentes grupos sociais exemplifica...
 
-**Resolução:** Variação morfológica: alternância de formas de flexão ou derivação entre grupos e contextos.
+**Resolução:** Formas distintas de flexão convivem, distribuídas por grupos e contextos: variação morfológica.

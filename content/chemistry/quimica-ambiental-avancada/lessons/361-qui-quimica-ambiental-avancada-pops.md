@@ -16,6 +16,6 @@ Este tema aplica princípios físico-químicos ao destino, ao transporte e ao tr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Poluentes orgânicos persistentes, qual afirmação está correta?
+**Pergunta:** Um peixe tem 0,1 mg/kg de um POP e o fator de biomagnificação para o predador de topo é 20. Qual é a concentração esperada no predador, em mg/kg? (responda apenas com o número)
 
-**Resolução:** Poluentes orgânicos persistentes: compostos resistentes à degradação, bioacumuláveis e tóxicos.
+**Resolução:** C_predador = C_presa × BMF = 0,1 × 20 = 2 mg/kg. Resposta: 2.

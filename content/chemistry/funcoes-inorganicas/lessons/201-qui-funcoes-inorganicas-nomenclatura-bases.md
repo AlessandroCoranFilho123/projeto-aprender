@@ -16,6 +16,6 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Nomenclatura de bases, qual afirmação está correta?
+**Pergunta:** Qual é o nome do Fe(OH)3?
 
-**Resolução:** Nomenclatura de bases: hidróxido + nome do cátion: NaOH = hidróxido de sódio.
+**Resolução:** O ferro tem carga +3 nesse composto, indicada pelo algarismo romano: hidróxido de ferro III. Fe(OH)2 seria o ferro II.

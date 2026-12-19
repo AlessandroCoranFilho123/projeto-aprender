@@ -15,6 +15,6 @@ Este tema relaciona a variação e a mudança linguística à estrutura social e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Evento de fala, qual afirmação está correta?
+**Pergunta:** Um estudo descreve uma reunião com participantes, objetivos, normas e gênero do evento. A unidade analisada é o...
 
-**Resolução:** Evento de fala: atividade comunicativa delimitada com participantes, objetivos e normas próprias.
+**Resolução:** O evento de fala é a atividade comunicativa delimitada com participantes, metas e normas próprias.

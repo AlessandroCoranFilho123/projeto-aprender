@@ -16,6 +16,6 @@ Este tema conecta a estrutura do átomo à organização da tabela periódica e 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Afinidade eletrônica, qual afirmação está correta?
+**Pergunta:** Segundo a escala de Pauling, qual elemento tem a maior eletronegatividade?
 
-**Resolução:** Afinidade eletrônica: energia liberada quando um átomo gasoso neutro ganha um elétron.
+**Resolução:** O flúor vale 4,0 na escala de Pauling, o maior valor; a eletronegatividade cresce para a direita e para cima na tabela.

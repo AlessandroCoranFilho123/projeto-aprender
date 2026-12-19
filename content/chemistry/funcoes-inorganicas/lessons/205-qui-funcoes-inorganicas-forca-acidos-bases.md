@@ -16,6 +16,6 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Força de hidrácidos, qual afirmação está correta?
+**Pergunta:** Qual desses ácidos é o mais forte em água?
 
-**Resolução:** Força de hidrácidos: fortes: HCl, HBr e HI; moderado: HF.
+**Resolução:** Entre os hidrácidos, HI é forte (assim como HCl e HBr); HF é moderado e H2CO3 e HCN são fracos.

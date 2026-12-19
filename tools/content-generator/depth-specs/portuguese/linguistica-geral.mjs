@@ -18,8 +18,12 @@ export default {
       prerequisites: [],
       concepts: [
         ['Signo linguístico', 'unidade psíquica formada por significado e significante, unidos de modo arbitrário', 'a palavra isolada, tomada apenas como som, sem qualquer relação com o conceito'],
-        ['Arbitrariedade', 'ausência de vínculo natural entre significante e significado, que é convencional', 'variação livre do sentido de uma palavra a cada uso individual'],
+        ['Arbitrariedade do signo', 'ausência de vínculo natural entre significante e significado, que é convencional', 'variação livre do sentido de uma palavra a cada uso individual'],
         ['Linearidade do significante', 'o significante se desenrola no tempo como uma cadeia, um elemento após o outro', 'a possibilidade de sobrepor simultaneamente sons independentes no significante'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em português, dizemos "casa" e em inglês "house" para o mesmo conceito. Qual princípio saussuriano esse fato ilustra?', correct: 'A arbitrariedade do signo: o vínculo entre significante e significado é convencional', wrong: ['A linearidade do significante: os sons vêm sempre em cadeia', 'A imutabilidade do signo: o significado não pode receber outra forma em outra língua', 'A segunda articulação: os fonemas são unidades distintivas sem sentido'], explanation: 'Se o mesmo conceito recebe significantes diferentes em línguas diferentes, não há vínculo natural entre som e ideia: o signo é arbitrário e convencional.' },
+        { type: 'tf', statement: 'Em "mar", os sons m-a-r são ouvidos um após o outro, nunca simultaneamente, o que exemplifica a linearidade do significante.', answer: true, explanation: 'O significante é auditivo e se desenrola no tempo: seus elementos aparecem em sucessão linear, sem sobreposição.' },
       ],
     },
     {
@@ -33,6 +37,10 @@ export default {
         ['Parole', 'execução individual e concreta da linguagem, feita a partir do sistema', 'o sistema abstrato de regras que independe dos falantes'],
         ['Linguística da langue', 'estudo que toma o sistema como objeto e distingue o essencial do acessório', 'estudo que prioriza a fala individual e descarta o sistema por completo'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um poeta cria a palavra "entreluzes" em um verso. Em termos saussurianos, essa criação é um fenômeno de...', correct: 'parole: execução individual e criativa, realizada a partir dos recursos do sistema', wrong: ['langue: o sistema coletivo autoriza previamente cada palavra nova', 'diacronia: toda palavra nova revela uma lei de evolução fonética', 'significante puro: a palavra criada não tem significado'], explanation: 'A criação individual ocorre na parole, o uso concreto; a langue é o sistema social compartilhado que fornece os recursos (raiz, sufixos, padrões).' },
+        { type: 'tf', statement: 'A langue é o sistema social compartilhado pelos falantes, enquanto a parole é a execução individual concreta da linguagem.', answer: true, explanation: 'Saussure separa o sistema coletivo (langue) do uso individual (parole); a linguística da langue toma o sistema como objeto.' },
+      ],
     },
     {
       id: 'por-ling-sintagma-paradigma',
@@ -44,6 +52,10 @@ export default {
         ['Relação sintagmática', 'combinação linear entre elementos presentes na mesma cadeia, sujeita a regras de compatibilidade', 'substituição de um elemento por outro ausente da cadeia'],
         ['Relação paradigmática', 'associação de um elemento com outros que poderiam ocupar o mesmo lugar na cadeia', 'ordem fixa de elementos que coocorrem na mesma posição'],
         ['Prova de comutação', 'teste que substitui um elemento por outro para verificar se muda o sentido ou a forma', 'acréscimo de todos os elementos possíveis ao mesmo tempo'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Na frase "o gato dorme", a relação de combinação entre "o", "gato" e "dorme", que coocorrem na cadeia, é...', correct: 'sintagmática: elementos presentes se combinam linearmente sob regras de compatibilidade', wrong: ['paradigmática: escolha entre elementos ausentes que poderiam ocupar o lugar', 'diacrônica: comparação entre estágios históricos da língua', 'arbitrária: ausência de qualquer regularidade de combinação'], explanation: 'Relações sintagmáticas unem elementos que coocorrem na mesma cadeia; as paradigmáticas ligam um elemento aos ausentes que o substituiriam.' },
+        { type: 'tf', statement: 'Trocar "gato" por "cachorro" em "o gato dorme" e observar a mudança de sentido é um uso da prova de comutação.', answer: true, explanation: 'A comutação substitui um elemento e verifica se forma ou sentido mudam, identificando unidades e oposições do sistema.' },
       ],
     },
     {
@@ -57,6 +69,10 @@ export default {
         ['Desempenho', 'uso efetivo da língua em situações concretas, afetado por memória, atenção e pressão social', 'regra abstrata que independe de condições de produção'],
         ['Falante-ouvinte ideal', 'modelo abstrato de uma comunidade homogênea usado para estudar a competência', 'descrição estatística de todos os indivíduos reais com suas diferenças sociais'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Um falante julga imediatamente "O menino comprou os livros" como frase do português, mas hesita ao repeti-la sob ruído intenso. A distinção que explica isso é...', correct: 'competência (conhecimento internalizado) versus desempenho (uso afetado por condições externas)', wrong: ['sincronia versus diacronia: a hesitação seria uma mudança histórica', 'significante versus significado: a hesitação seria apenas fonética', 'langue versus parole, termos que Chomsky mantém com o mesmo sentido de Saussure'], explanation: 'O julgamento revela competência; a hesitação sob ruído é limitação de desempenho, afetado por memória e atenção.' },
+        { type: 'tf', statement: 'O falante-ouvinte ideal é um modelo abstrato usado para estudar a competência, e não a descrição estatística de indivíduos reais.', answer: true, explanation: 'Chomsky idealiza uma comunidade homogênea para isolar a competência; diferenças sociais e individuais ficam de fora desse modelo.' },
+      ],
     },
     {
       id: 'por-ling-gramatica-universal',
@@ -68,6 +84,10 @@ export default {
         ['Gramática universal', 'conjunto de princípios inatos que restringe as gramáticas possíveis das línguas naturais', 'lista completa e idêntica de todas as regras presentes em qualquer língua'],
         ['Inatismo linguístico', 'hipótese de que a capacidade da linguagem faz parte da dotação biológica da espécie', 'ideia de que a língua materna é aprendida apenas por imitação mecânica'],
         ['Pobreza do estímulo', 'argumento de que o input recebido é insuficiente para explicar a aquisição sem restrições inatas', 'conclusão de que as crianças aprendem tudo o que ouvem sem generalizar'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Uma criança diz "fazi" em vez de "fiz", generalizando um padrão regular que raramente ouviu assim. Esse dado é invocado como evidência de...', correct: 'generalização criativa, compatível com a hipótese inatista', wrong: ['imitação mecânica pura do input adulto', 'ausência completa de regras na fala infantil', 'falha de memória sem qualquer relação com gramática'], explanation: 'O erro revela que a criança aplica uma regra regular a formas irregulares: generaliza além do input, o que sustenta restrições inatas da gramática universal.' },
+        { type: 'tf', statement: 'A pobreza do estímulo sustenta que o input recebido pela criança é insuficiente para explicar a aquisição apenas por generalização a partir dos dados.', answer: true, explanation: 'O argumento aponta que a criança chega a generalizações que os dados ouvidos não determinam, exigindo restrições inatas à hipótese.' },
       ],
     },
     {
@@ -81,6 +101,10 @@ export default {
         ['Estrutura sintagmática', 'organização hierárquica em constituintes, e não apenas em sequência de palavras', 'mera lista plana de palavras em ordem de ocorrência'],
         ['Infinitude discreta', 'número finito de elementos e regras que permite gerar infinitas frases', 'necessidade de um número infinito de regras decoradas para produzir frases novas'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "O gato que o cão que o menino adotou mordeu fugiu", a estrutura é possível porque...', correct: 'orações relativas podem ser embutidas dentro de outras relativas, aplicando a regra ao próprio produto', wrong: ['a frase apenas repete palavras em uma lista linear', 'o português admite no máximo três orações por período', 'a ordem das palavras é livre e independe da hierarquia de constituintes'], explanation: 'A recursão permite que a regra de relativa se aplique a um constituinte que já contém uma relativa, gerando estruturas hierárquicas ilimitadas.' },
+        { type: 'tf', statement: 'Com um léxico finito e regras recursivas, uma língua pode gerar um número ilimitado de frases.', answer: true, explanation: 'A infinitude discreta combina inventário finito (palavras, regras) com aplicação recursiva, produzindo infinitas estruturas.' },
+      ],
     },
     {
       id: 'por-ling-funcionalismo',
@@ -92,6 +116,10 @@ export default {
         ['Funcionalismo linguístico', 'abordagem que explica estruturas linguísticas pelas funções comunicativas e cognitivas que cumprem', 'doutrina que nega qualquer influência do uso sobre a forma da língua'],
         ['Motivação funcional', 'explicação de um fenômeno pelas pressões do uso, como economia, clareza e expressividade', 'prova de que toda estrutura é arbitrária e sem causa identificável'],
         ['Gradência', 'concepção de que categorias e processos se distribuem em continuum, sem fronteiras rígidas', 'princípio de que toda categoria é discreta e sem casos intermediários'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em muitas línguas, o tópico tende a vir antes do comentário na ordem da frase. Para o funcionalismo, isso se explica porque...', correct: 'a ordem reflete pressões de uso, como apresentar primeiro o tópico e depois o comentário', wrong: ['a ordem é totalmente arbitrária, sem qualquer causa identificável', 'toda língua segue a ordem fixa sujeito-verbo-objeto', 'a primeira posição é reservada a termos sem função comunicativa'], explanation: 'A motivação funcional explica a ordem por pressões comunicativas e cognitivas (economia, clareza, topicalização), não por pura arbitrariedade.' },
+        { type: 'tf', statement: 'Para o funcionalismo, a gradência indica que categorias como "sujeito" podem admitir membros mais ou menos prototípicos.', answer: true, explanation: 'A gradência trata categorias como continuuns com casos centrais e periféricos, em vez de fronteiras discretas.' },
       ],
     },
     {
@@ -105,6 +133,10 @@ export default {
         ['Função fática', 'orientação para o canal, visando estabelecer ou manter o contato', 'orientação para o destinatário com intento persuasivo'],
         ['Função poética', 'ênfase na forma da mensagem, na combinação dos signos', 'uso exclusivo da linguagem em poemas, vedado à prosa'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "Alô, alô, está me ouvindo?", a repetição serve principalmente para testar o canal. A função predominante é...', correct: 'fática, orientada ao canal para estabelecer ou manter o contato', wrong: ['referencial, pois descreve um fato do mundo', 'metalinguística, pois explica o código da língua', 'emotiva, pois expressa o estado do falante'], explanation: 'A função fática concentra-se no canal: "alô" verifica se a comunicação está funcionando, sem informar conteúdo.' },
+        { type: 'tf', statement: 'A função poética pode ocorrer em slogans e manchetes, não apenas em poemas.', answer: true, explanation: 'A função poética é a ênfase na forma da mensagem, possível em qualquer gênero; "em poemas" é apenas o caso prototípico.' },
+      ],
     },
     {
       id: 'por-ling-dupla-articulacao',
@@ -117,6 +149,10 @@ export default {
         ['Segunda articulação', 'segmentação em unidades distintivas mínimas sem significado próprio, os fonemas', 'combinação de palavras em sintagmas maiores'],
         ['Economia da dupla articulação', 'com poucos fonemas forma-se um grande número de morfemas e palavras', 'necessidade de um fonema distinto para cada palavra existente'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Na palavra "gatos", o elemento -s que marca plural pertence a qual nível da dupla articulação?', correct: 'primeira articulação, pois é uma unidade mínima com significado', wrong: ['segunda articulação, pois é apenas um fonema sem significado', 'um acento prosódico, sem estatuto morfológico', 'uma sílaba sem função gramatical'], explanation: 'O -s é um morfema, unidade significativa mínima (primeira articulação); a segunda articulação segmenta em fonemas, como /s/, sem sentido próprio.' },
+        { type: 'tf', statement: 'A dupla articulação explica a economia das línguas: um pequeno conjunto de fonemas forma um grande número de morfemas e palavras.', answer: true, explanation: 'Combinando unidades distintivas (fonemas) em unidades significativas (morfemas), a língua obtém enorme produtividade com inventário mínimo.' },
+      ],
     },
     {
       id: 'por-ling-sociolinguistica-labov',
@@ -125,9 +161,13 @@ export default {
       order: 307,
       prerequisites: ['por-ling-dupla-articulacao'],
       concepts: [
-        ['Variável linguística', 'ponto do sistema com formas alternativas de expressão, chamadas variantes', 'traço invariável que nunca alterna entre falantes'],
-        ['Variante', 'cada uma das formas alternativas de uma mesma variável', 'norma prescritiva que condena as demais formas'],
+        ['Variável sociolinguística', 'ponto do sistema com formas alternativas de expressão, chamadas variantes', 'traço invariável que nunca alterna entre falantes'],
+        ['Variante linguística', 'cada uma das formas alternativas de uma mesma variável', 'norma prescritiva que condena as demais formas'],
         ['Regra variável', 'generalização probabilística sobre o uso das variantes segundo fatores linguísticos e sociais', 'lei absoluta que se aplica a cem por cento dos casos'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em um estudo sobre a pronúncia do -r final no português brasileiro ("cantá" ~ "cantar"), as duas formas são...', correct: 'variantes de uma mesma variável linguística', wrong: ['línguas diferentes em contato', 'erros aleatórios sem sistematicidade', 'formas de prestígio idêntico em todos os contextos'], explanation: 'A pronúncia do -r final é uma variável; "cantá" e "cantar" são suas variantes, cuja distribuição depende de fatores sociais e linguísticos.' },
+        { type: 'tf', statement: 'Uma regra variável prevê probabilidades de uso conforme fatores linguísticos e sociais, em vez de se aplicar a cem por cento dos casos.', answer: true, explanation: 'A regra variável é probabilística: descreve tendências de uso das variantes, não uma lei categórica.' },
       ],
     },
     {
@@ -141,6 +181,10 @@ export default {
         ['Coerência', 'continuidade de sentido construída entre os enunciados e o mundo do texto', 'mera presença de conectivos em todas as frases'],
         ['Gênero textual', 'forma relativamente estável de enunciado, ligada a situações sociais de uso', 'classificação fixa e imutável dos textos em poucas categorias'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Em "Ele chegou tarde. Por isso, perdeu a reunião.", o conectivo "por isso" contribui principalmente para a...', correct: 'coesão, encadeando formalmente os enunciados por uma relação de consequência', wrong: ['coerência global, que dispensaria qualquer marca formal', 'função fática, testando o canal da comunicação', 'dupla articulação, segmentando o texto em fonemas'], explanation: '"Por isso" é um mecanismo de coesão (conexão formal), que sinaliza a relação de causa e consequência entre os enunciados.' },
+        { type: 'tf', statement: 'Um texto pode ser coeso e ainda assim incoerente: a presença de conectivos não garante continuidade de sentido.', answer: true, explanation: 'Coesão é o encadeamento formal; coerência é a continuidade de sentido. Um texto pode ter conectivos e não fazer sentido globalmente.' },
+      ],
     },
     {
       id: 'por-ling-analise-conversacao',
@@ -152,6 +196,10 @@ export default {
         ['Par adjacente', 'par de turnos interdependentes, como pergunta e resposta', 'frase isolada que não exige nem projeta resposta'],
         ['Tomada de turno', 'mecanismo pelo qual os participantes alternam a fala na interação', 'monólogo sem qualquer regulação mútua'],
         ['Reparo', 'tratamento de problemas de fala, audição ou compreensão na conversa', 'reformulação estética obrigatória de toda frase'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Na conversa "A: Que horas são? B: Três.", os dois turnos formam...', correct: 'um par adjacente, em que a pergunta projeta a resposta', wrong: ['um monólogo sem regulação mútua', 'um reparo de erro fonético', 'uma sobreposição sem organização sequencial'], explanation: 'Pergunta e resposta são turnos interdependentes: o primeiro par de um par adjacente projeta o segundo.' },
+        { type: 'tf', statement: 'A tomada de turno é organizada localmente pelos participantes, que negociam quem fala a cada momento.', answer: true, explanation: 'A alternância de turnos é uma realização interacional: os participantes regulam a fala mutuamente, sem script fixo.' },
       ],
     },
     {
@@ -165,6 +213,10 @@ export default {
         ['Linguagem corporificada', 'concepção de que estruturas linguísticas derivam da experiência corpórea e sensório-motora', 'ideia de que o sentido independe do corpo e da experiência'],
         ['Gramática de construções', 'modelo em que pareamentos forma-sentido, de palavras a esquemas, compõem o conhecimento linguístico', 'léxico e sintaxe como módulos sem qualquer relação entre si'],
       ],
+      apps: [
+        { type: 'mc', statement: 'A metáfora "os preços subiram" apoia-se em qual noção da linguística cognitiva?', correct: 'esquemas corporificados, como "mais é para cima", derivados da experiência sensório-motora', wrong: ['regras formais sem qualquer base na experiência', 'arbitrariedade pura do signo, no sentido saussuriano estrito', 'fonologia linear aplicada ao léxico'], explanation: 'A linguística cognitiva explica a metáfora conceptual "mais é para cima" pela experiência corpórea de que quantidades maiores se associam a posições mais altas.' },
+        { type: 'tf', statement: 'Na gramática de construções, léxico e sintaxe são módulos totalmente independentes.', answer: false, explanation: 'Na gramática de construções, léxico e sintaxe formam um continuum de pareamentos forma-sentido, do item lexical ao esquema sintático, sem separação modular.' },
+      ],
     },
     {
       id: 'por-ling-tipologia',
@@ -177,6 +229,10 @@ export default {
         ['Ordem tipológica', 'ordenação de constituintes centrais, como verbo e objeto, usada para agrupar línguas', 'hierarquia de dificuldade de aprendizado entre línguas'],
         ['Universal implicacional', 'generalização condicional do tipo se A então B entre línguas', 'regra que vale apenas para uma língua específica'],
       ],
+      apps: [
+        { type: 'mc', statement: 'Se uma língua põe o verbo antes do objeto, ela tende a ter preposições. Esse tipo de generalização é...', correct: 'um universal implicacional, que condiciona um traço a outro', wrong: ['uma regra válida para uma única língua', 'uma classificação por prestígio social', 'uma mudança histórica isolada sem relação entre línguas'], explanation: 'Universais implicacionais têm a forma "se A então B": a presença de um traço implica a de outro, como V-O implicando preposições.' },
+        { type: 'tf', statement: 'A tipologia linguística compara línguas por traços estruturais, e não por origem geográfica ou prestígio.', answer: true, explanation: 'A tipologia agrupa línguas por propriedades estruturais (ordem de constituintes, morfologia etc.), independentemente de família ou prestígio.' },
+      ],
     },
     {
       id: 'por-ling-mudanca-gramaticalizacao',
@@ -188,6 +244,10 @@ export default {
         ['Mudança linguística', 'transformação histórica do sistema, sistemática e não meramente individual', 'corrupção da língua pela ignorância dos falantes'],
         ['Reanálise', 'mudança na atribuição de estrutura a uma expressão sem alteração imediata de forma', 'troca apenas de pronúncia de uma palavra'],
         ['Erosão fonética', 'perda de substância sonora que costuma acompanhar a gramaticalização', 'acréscimo de material sonoro em toda mudança gramatical'],
+      ],
+      apps: [
+        { type: 'mc', statement: 'Em português, o verbo "haver" de posse plena passou a integrar a perífrase "hei de partir". Esse processo é um exemplo de...', correct: 'gramaticalização, com perda de conteúdo lexical e ganho de função gramatical', wrong: ['empréstimo de outra língua, sem mudança interna', 'erosão apenas fonética, sem reanálise sintática', 'mudança isolada de pronúncia, sem alteração de função'], explanation: 'Na gramaticalização, um item lexical passa a cumprir função gramatical (auxiliar), com reanálise e erosão fonética associadas.' },
+        { type: 'tf', statement: 'A reanálise muda a atribuição de estrutura a uma expressão, mesmo antes de a forma superficial mudar.', answer: true, explanation: 'Reanálise é uma mudança de estruturação interna; a forma sonora pode permanecer igual no momento em que a nova análise se estabelece.' },
       ],
     },
   ],

@@ -15,6 +15,6 @@ Este tema estuda os sons da fala e o modo como o português os organiza em fonem
 
 ### Exemplo
 
-**Pergunta:** Em relação a Fonema, qual afirmação está correta?
+**Pergunta:** Nas palavras "pata" e "bata", a troca de [p] por [b] evidencia que:
 
-**Resolução:** Fonema: menor unidade sonora capaz de distinguir significados numa língua.
+**Resolução:** "Pata" e "bata" formam um par mínimo: a única diferença sonora é o [p] inicial versus o [b], o que comprova que /p/ e /b/ opõem significados. Alofones são variações do mesmo fonema, o que não é o caso aqui.

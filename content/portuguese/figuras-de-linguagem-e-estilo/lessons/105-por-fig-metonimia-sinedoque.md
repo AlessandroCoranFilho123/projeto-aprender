@@ -9,12 +9,12 @@ Este tema estuda os recursos expressivos que desviam do uso literal e produzem e
 
 ### Conceitos essenciais
 
-- **Metonímia** — substituição por proximidade de sentido, como autor pela obra.
+- **Metonímia por contiguidade** — substituição por proximidade de sentido, como autor pela obra.
 - **Sinédoque** — substituição por relação de inclusão, como a parte pelo todo.
 - **Relação parte-todo** — um termo mais específico ou mais amplo substitui o outro.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Metonímia, qual afirmação está correta?
+**Pergunta:** Em "Li Machado de Assis", a substituição do autor pela obra é:
 
-**Resolução:** Metonímia: substituição por proximidade de sentido, como autor pela obra.
+**Resolução:** A metonímia substitui por proximidade de sentido, como o autor pela obra.

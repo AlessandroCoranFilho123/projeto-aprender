@@ -15,6 +15,6 @@ Este tema conecta a leitura comparada de literaturas às teorias e práticas da 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tradução automática, qual afirmação está correta?
+**Pergunta:** Um sistema aprende a traduzir a partir de milhões de pares de frases, sem regras escritas à mão. Ele é...
 
-**Resolução:** Tradução automática: produção de tradução por sistemas computacionais.
+**Resolução:** A tradução neural aprende padrões estatísticos de grandes corpora por redes neurais, sem regras programadas manualmente.

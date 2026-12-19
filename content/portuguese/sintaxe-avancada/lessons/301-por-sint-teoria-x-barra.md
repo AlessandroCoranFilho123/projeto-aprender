@@ -15,6 +15,6 @@ Este tema articula a análise estrutural da oração a modelos gerativos e funci
 
 ### Exemplo
 
-**Pergunta:** Em relação a Princípio do núcleo, qual afirmação está correta?
+**Pergunta:** Em "quebrar o vidro", o DP "o vidro" é...
 
-**Resolução:** Princípio do núcleo: toda projeção sintagmática contém um núcleo lexical ou funcional.
+**Resolução:** O complemento é irmão do núcleo V; o especificador é irmão da projeção intermediária (V'). "O vidro" completa "quebrar": complemento.

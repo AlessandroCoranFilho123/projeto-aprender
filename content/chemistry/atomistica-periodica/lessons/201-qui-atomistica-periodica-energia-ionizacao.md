@@ -15,6 +15,6 @@ Este tema conecta a estrutura do átomo à organização da tabela periódica e 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Energia de ionização, qual afirmação está correta?
+**Pergunta:** A segunda energia de ionização do magnésio é maior que a primeira.
 
-**Resolução:** Energia de ionização: energia mínima para retirar um elétron de um átomo isolado no estado gasoso.
+**Resolução:** Mg+ já é um cátion; retirar um elétron de uma espécie positiva exige mais energia do que retirar do átomo neutro.

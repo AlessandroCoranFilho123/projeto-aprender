@@ -16,6 +16,6 @@ Este tema conecta a síntese e a estrutura macromolecular às propriedades térm
 
 ### Exemplo
 
-**Pergunta:** Em relação a Polimerização por adição, qual afirmação está correta?
+**Pergunta:** Uma amostra de 20 g de um polímero tem Mn = 50000 g/mol. Quantos milimols de cadeias poliméricas ela contém? (responda apenas com o número)
 
-**Resolução:** Polimerização por adição: crescimento por adição de monômeros a um centro ativo radicalar, aniônico ou catiônico.
+**Resolução:** n = m/Mn = 20/50000 = 0 mol = 0,4 mmol. Resposta: 0,4.

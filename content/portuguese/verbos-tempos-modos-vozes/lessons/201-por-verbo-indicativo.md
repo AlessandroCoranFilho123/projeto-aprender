@@ -15,6 +15,6 @@ Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Indicativo, qual afirmação está correta?
+**Pergunta:** Em "Tenho certeza de que ele vem amanhã", o "vem" está no indicativo porque:
 
-**Resolução:** Indicativo: modo que apresenta o processo como certo ou real do ponto de vista do falante.
+**Resolução:** O indicativo é o modo do fato tomado como real; a certeza enunciativa vem de "tenho certeza".

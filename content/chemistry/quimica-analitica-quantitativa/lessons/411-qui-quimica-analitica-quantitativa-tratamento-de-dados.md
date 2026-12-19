@@ -16,6 +16,6 @@ Este tema percorre a base universitária da análise quantitativa, do plano de a
 
 ### Exemplo
 
-**Pergunta:** Em relação a Teste t, qual afirmação está correta?
+**Pergunta:** Quatro réplicas de massa deram 10,1 g, 10,2 g, 10,3 g e 10,8 g. Pelo teste Q de Dixon, qual é o Q calculado para o valor suspeito 10,8 g? (responda apenas com o número)
 
-**Resolução:** Teste t: teste que compara médias usando a dispersão e o tamanho das amostras.
+**Resolução:** Q = |suspeito − vizinho| / (maior − menor) = (10,8 − 10,3) / (10,8 − 10,1) = 0,5 / 0,7 = 0,714. Resposta: 0,714.

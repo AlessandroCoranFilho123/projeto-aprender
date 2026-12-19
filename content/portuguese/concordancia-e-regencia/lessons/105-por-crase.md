@@ -15,6 +15,6 @@ Este tema estuda as relações de ajuste entre palavras e as exigências que ver
 
 ### Exemplo
 
-**Pergunta:** Em relação a Crase, qual afirmação está correta?
+**Pergunta:** Em "Vou à escola", a crase ocorre porque:
 
-**Resolução:** Crase: fusão da preposição a com o artigo a ou com o demonstrativo aquele.
+**Resolução:** Crase é a fusão de duas vogais idênticas: a preposição a + o artigo a.

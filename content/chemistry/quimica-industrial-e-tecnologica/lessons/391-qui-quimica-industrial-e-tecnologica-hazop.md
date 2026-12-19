@@ -16,6 +16,6 @@ Este tema percorre a cadeia industrial química, dos balanços e reatores aos pr
 
 ### Exemplo
 
-**Pergunta:** Em relação a HAZOP, qual afirmação está correta?
+**Pergunta:** Em um nó de estudo, a palavra-guia “nenhum” aplicada à variável vazão descreve qual desvio?
 
-**Resolução:** HAZOP: análise sistemática de desvios por palavras-guia nas variáveis de processo.
+**Resolução:** “Nenhum” indica ausência da variável; “mais” e “menos” indicam valores acima ou abaixo do projeto, e “inverso” indica sentido contrário.

@@ -16,6 +16,6 @@ Este tema aplica a energia das reações a cálculos e à previsão de espontane
 
 ### Exemplo
 
-**Pergunta:** Em relação a Entalpia (H), qual afirmação está correta?
+**Pergunta:** Em uma reação a pressão constante, a variação de entalpia ΔH corresponde a...
 
-**Resolução:** Entalpia (H): grandeza de energia do sistema a pressão constante, medida em kJ/mol.
+**Resolução:** A pressão constante, o calor trocado é igual a ΔH = H(produtos) - H(reagentes).

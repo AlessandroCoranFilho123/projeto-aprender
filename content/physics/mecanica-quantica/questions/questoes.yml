@@ -10,19 +10,42 @@ questions:
     explanation: "$\\int_0^L A^2 dx = A^2 L = 1$, logo $A = \\frac{1}{\\sqrt{9}} = \\frac{1}{3}$."
 
   - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-mecanica-quantica-postulados-e-funcao-de-onda]
+    statement: "Para a mesma função de onda constante em $[0, L]$, com $L = 9$ m, calcule a probabilidade de encontrar a partícula na metade do intervalo, $[0, L/2]$. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,5
+    explanation: "$P = \\int_0^{L/2} A^2 dx = \\frac{L/2}{L} = \\frac{1}{2}$, pois a densidade é uniforme."
+
+  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-quantica-postulados-e-funcao-de-onda]
+    statement: "A interpretação de Born associa $|\\psi(x)|^2$ a:"
+    options:
+      - { id: a, text: "densidade de probabilidade de encontrar a partícula" }
+      - { id: b, text: "trajetória clássica da partícula" }
+      - { id: c, text: "densidade de energia da partícula" }
+      - { id: d, text: "amplitude do campo elétrico" }
+    answer: a
+    explanation: "Pela interpretação de Born, $P(x) = |\\psi(x)|^2$ é a densidade de probabilidade."
+
+  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-mecanica-quantica-postulados-e-funcao-de-onda]
     statement: "Em relação a Função de onda, qual afirmação está correta?"
     options:
-      - { id: a, text: "trajetória determinística da partícula" }
-      - { id: b, text: "a probabilidade de encontrar a partícula em uma região é a integral de $|\\psi|^2$" }
+      - { id: a, text: "a probabilidade de encontrar a partícula em uma região é a integral de $|\\psi|^2$" }
+      - { id: b, text: "trajetória determinística da partícula" }
       - { id: c, text: "amplitude de probabilidade cujo módulo ao quadrado dá densidade de probabilidade" }
       - { id: d, text: "a integral de $|\\psi|^2$ em todo o espaço vale 1" }
     answer: c
     explanation: "Função de onda: amplitude de probabilidade cujo módulo ao quadrado dá densidade de probabilidade."
 
-  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g03
+  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-postulados-e-funcao-de-onda]
@@ -30,20 +53,20 @@ questions:
     answer: true
     explanation: "Correto. Função de onda: amplitude de probabilidade cujo módulo ao quadrado dá densidade de probabilidade."
 
-  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g04
+  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-postulados-e-funcao-de-onda]
     statement: "Qual conceito corresponde à descrição: amplitude de probabilidade cujo módulo ao quadrado dá densidade de probabilidade?"
     options:
-      - { id: a, text: "Normalização" }
+      - { id: a, text: "Função de onda" }
       - { id: b, text: "Interpretação de Born" }
-      - { id: c, text: "Função de onda" }
+      - { id: c, text: "Normalização" }
       - { id: d, text: "Colapso da medida" }
-    answer: c
+    answer: a
     explanation: "A descrição corresponde a Função de onda: amplitude de probabilidade cujo módulo ao quadrado dá densidade de probabilidade."
 
-  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g05
+  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-postulados-e-funcao-de-onda]
@@ -51,20 +74,20 @@ questions:
     answer: false
     explanation: "Incorreto. Função de onda: amplitude de probabilidade cujo módulo ao quadrado dá densidade de probabilidade. A formulação \"trajetória determinística da partícula\" é um erro comum."
 
-  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g06
+  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mecanica-quantica-postulados-e-funcao-de-onda]
     statement: "Em relação a Interpretação de Born, qual afirmação está correta?"
     options:
-      - { id: a, text: "a probabilidade de encontrar a partícula em uma região é a integral de $|\\psi|^2$" }
-      - { id: b, text: "a probabilidade é proporcional à parte real de $\\psi$" }
-      - { id: c, text: "a integral de $|\\psi|^2$ em todo o espaço vale 1" }
+      - { id: a, text: "a probabilidade é proporcional à parte real de $\\psi$" }
+      - { id: b, text: "a integral de $|\\psi|^2$ em todo o espaço vale 1" }
+      - { id: c, text: "a probabilidade de encontrar a partícula em uma região é a integral de $|\\psi|^2$" }
       - { id: d, text: "após a medida o estado se reduz ao autoestado associado ao resultado obtido" }
-    answer: a
+    answer: c
     explanation: "Interpretação de Born: a probabilidade de encontrar a partícula em uma região é a integral de $|\\psi|^2$."
 
-  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g07
+  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-postulados-e-funcao-de-onda]
@@ -72,54 +95,64 @@ questions:
     answer: true
     explanation: "Correto. Interpretação de Born: a probabilidade de encontrar a partícula em uma região é a integral de $|\\psi|^2$."
 
-  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g08
+  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-postulados-e-funcao-de-onda]
     statement: "Qual conceito corresponde à descrição: a probabilidade de encontrar a partícula em uma região é a integral de $|\\psi|^2$?"
     options:
-      - { id: a, text: "Função de onda" }
+      - { id: a, text: "Colapso da medida" }
       - { id: b, text: "Normalização" }
       - { id: c, text: "Interpretação de Born" }
-      - { id: d, text: "Colapso da medida" }
+      - { id: d, text: "Função de onda" }
     answer: c
     explanation: "A descrição corresponde a Interpretação de Born: a probabilidade de encontrar a partícula em uma região é a integral de $|\\psi|^2$."
 
-  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-quantica-postulados-e-funcao-de-onda]
-    statement: "Interpretação de Born: a probabilidade é proporcional à parte real de $\\psi$."
-    answer: false
-    explanation: "Incorreto. Interpretação de Born: a probabilidade de encontrar a partícula em uma região é a integral de $|\\psi|^2$. A formulação \"a probabilidade é proporcional à parte real de $\\psi$\" é um erro comum."
-
-  - id: fis-mecanica-quantica-postulados-e-funcao-de-onda-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mecanica-quantica-postulados-e-funcao-de-onda]
-    statement: "Em relação a Normalização, qual afirmação está correta?"
-    options:
-      - { id: a, text: "amplitude de probabilidade cujo módulo ao quadrado dá densidade de probabilidade" }
-      - { id: b, text: "após a medida o estado se reduz ao autoestado associado ao resultado obtido" }
-      - { id: c, text: "a integral de $|\\psi|^2$ em todo o espaço vale 1" }
-      - { id: d, text: "a função de onda precisa ter valor máximo igual a 1" }
-    answer: c
-    explanation: "Normalização: a integral de $|\\psi|^2$ em todo o espaço vale 1."
-
   - id: fis-mecanica-quantica-operadores-e-observaveis-g01
+    type: numeric
+    difficulty: medium
+    skills: [fis-mecanica-quantica-operadores-e-observaveis]
+    statement: "Em unidades de $\\hbar$, o estado tem $\\langle L_z \\rangle = 3$. Usando $[L_x, L_y] = i\\hbar L_z$, calcule $|\\langle [L_x, L_y] \\rangle|$ em unidades de $\\hbar^2$. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "$|\\langle [L_x, L_y] \\rangle| = \\hbar |\\langle L_z \\rangle| = 3\\hbar^2$, ou seja 3 em unidades de $\\hbar^2$."
+
+  - id: fis-mecanica-quantica-operadores-e-observaveis-g02
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-quantica-operadores-e-observaveis]
+    statement: "Dois observáveis que comutam podem:"
+    options:
+      - { id: a, text: "violar o princípio da incerteza sempre" }
+      - { id: b, text: "ter autovalores complexos" }
+      - { id: c, text: "nunca ser medidos" }
+      - { id: d, text: "ser medidos simultaneamente com precisão arbitrária" }
+    answer: d
+    explanation: "Com $[A,B] = 0$, existe base comum de autovetores e o limite de incerteza $\\frac{1}{2}|\\langle[A,B]\\rangle|$ se anula."
+
+  - id: fis-mecanica-quantica-operadores-e-observaveis-g03
+    type: true_false
+    difficulty: medium
+    skills: [fis-mecanica-quantica-operadores-e-observaveis]
+    statement: "Operadores hermitianos possuem autovalores reais."
+    answer: true
+    explanation: "Para $A = A^\\dagger$, se $A\\psi = \\lambda\\psi$, então $\\lambda = \\lambda^*$, logo $\\lambda$ é real."
+
+  - id: fis-mecanica-quantica-operadores-e-observaveis-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-mecanica-quantica-operadores-e-observaveis]
     statement: "Em relação a Operador hermitiano, qual afirmação está correta?"
     options:
       - { id: a, text: "operador cujos autovalores são sempre imaginários" }
-      - { id: b, text: "$[A, B] = AB - BA$ mede a compatibilidade de dois observáveis" }
-      - { id: c, text: "operador igual ao seu adjunto com autovalores reais" }
-      - { id: d, text: "valores medidos e estados com resultado definido para um observável" }
-    answer: c
+      - { id: b, text: "operador igual ao seu adjunto com autovalores reais" }
+      - { id: c, text: "valores medidos e estados com resultado definido para um observável" }
+      - { id: d, text: "$[A, B] = AB - BA$ mede a compatibilidade de dois observáveis" }
+    answer: b
     explanation: "Operador hermitiano: operador igual ao seu adjunto com autovalores reais."
 
-  - id: fis-mecanica-quantica-operadores-e-observaveis-g02
+  - id: fis-mecanica-quantica-operadores-e-observaveis-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-operadores-e-observaveis]
@@ -127,20 +160,20 @@ questions:
     answer: true
     explanation: "Correto. Operador hermitiano: operador igual ao seu adjunto com autovalores reais."
 
-  - id: fis-mecanica-quantica-operadores-e-observaveis-g03
+  - id: fis-mecanica-quantica-operadores-e-observaveis-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-operadores-e-observaveis]
     statement: "Qual conceito corresponde à descrição: operador igual ao seu adjunto com autovalores reais?"
     options:
-      - { id: a, text: "Operador hermitiano" }
-      - { id: b, text: "Comutador" }
-      - { id: c, text: "Autovalor e autovetor" }
-      - { id: d, text: "Princípio da incerteza" }
-    answer: a
+      - { id: a, text: "Comutador" }
+      - { id: b, text: "Princípio da incerteza" }
+      - { id: c, text: "Operador hermitiano" }
+      - { id: d, text: "Autovalor e autovetor" }
+    answer: c
     explanation: "A descrição corresponde a Operador hermitiano: operador igual ao seu adjunto com autovalores reais."
 
-  - id: fis-mecanica-quantica-operadores-e-observaveis-g04
+  - id: fis-mecanica-quantica-operadores-e-observaveis-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-operadores-e-observaveis]
@@ -148,20 +181,20 @@ questions:
     answer: false
     explanation: "Incorreto. Operador hermitiano: operador igual ao seu adjunto com autovalores reais. A formulação \"operador cujos autovalores são sempre imaginários\" é um erro comum."
 
-  - id: fis-mecanica-quantica-operadores-e-observaveis-g05
+  - id: fis-mecanica-quantica-operadores-e-observaveis-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mecanica-quantica-operadores-e-observaveis]
     statement: "Em relação a Autovalor e autovetor, qual afirmação está correta?"
     options:
-      - { id: a, text: "valores medidos e estados com resultado definido para um observável" }
-      - { id: b, text: "$[A, B] = AB - BA$ mede a compatibilidade de dois observáveis" }
-      - { id: c, text: "observáveis não comutantes não podem ter valores definidos simultaneamente" }
-      - { id: d, text: "funções que não pertencem ao espaço de Hilbert" }
-    answer: a
+      - { id: a, text: "$[A, B] = AB - BA$ mede a compatibilidade de dois observáveis" }
+      - { id: b, text: "observáveis não comutantes não podem ter valores definidos simultaneamente" }
+      - { id: c, text: "funções que não pertencem ao espaço de Hilbert" }
+      - { id: d, text: "valores medidos e estados com resultado definido para um observável" }
+    answer: d
     explanation: "Autovalor e autovetor: valores medidos e estados com resultado definido para um observável."
 
-  - id: fis-mecanica-quantica-operadores-e-observaveis-g06
+  - id: fis-mecanica-quantica-operadores-e-observaveis-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-operadores-e-observaveis]
@@ -169,72 +202,66 @@ questions:
     answer: true
     explanation: "Correto. Autovalor e autovetor: valores medidos e estados com resultado definido para um observável."
 
-  - id: fis-mecanica-quantica-operadores-e-observaveis-g07
+  - id: fis-mecanica-quantica-operadores-e-observaveis-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-operadores-e-observaveis]
     statement: "Qual conceito corresponde à descrição: valores medidos e estados com resultado definido para um observável?"
     options:
-      - { id: a, text: "Comutador" }
+      - { id: a, text: "Autovalor e autovetor" }
       - { id: b, text: "Operador hermitiano" }
       - { id: c, text: "Princípio da incerteza" }
-      - { id: d, text: "Autovalor e autovetor" }
-    answer: d
+      - { id: d, text: "Comutador" }
+    answer: a
     explanation: "A descrição corresponde a Autovalor e autovetor: valores medidos e estados com resultado definido para um observável."
-
-  - id: fis-mecanica-quantica-operadores-e-observaveis-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-quantica-operadores-e-observaveis]
-    statement: "Autovalor e autovetor: funções que não pertencem ao espaço de Hilbert."
-    answer: false
-    explanation: "Incorreto. Autovalor e autovetor: valores medidos e estados com resultado definido para um observável. A formulação \"funções que não pertencem ao espaço de Hilbert\" é um erro comum."
-
-  - id: fis-mecanica-quantica-operadores-e-observaveis-g09
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mecanica-quantica-operadores-e-observaveis]
-    statement: "Em relação a Comutador, qual afirmação está correta?"
-    options:
-      - { id: a, text: "operador igual ao seu adjunto com autovalores reais" }
-      - { id: b, text: "observáveis não comutantes não podem ter valores definidos simultaneamente" }
-      - { id: c, text: "produto $AB$ que é sempre igual a $BA$" }
-      - { id: d, text: "$[A, B] = AB - BA$ mede a compatibilidade de dois observáveis" }
-    answer: d
-    explanation: "Comutador: $[A, B] = AB - BA$ mede a compatibilidade de dois observáveis."
-
-  - id: fis-mecanica-quantica-operadores-e-observaveis-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-mecanica-quantica-operadores-e-observaveis]
-    statement: "Comutador: $[A, B] = AB - BA$ mede a compatibilidade de dois observáveis."
-    answer: true
-    explanation: "Correto. Comutador: $[A, B] = AB - BA$ mede a compatibilidade de dois observáveis."
 
   - id: fis-mecanica-quantica-equacao-de-schrodinger-g01
     type: numeric
     difficulty: medium
     skills: [fis-mecanica-quantica-equacao-de-schrodinger]
-    statement: "Um fóton tem comprimento de onda $\\lambda = 310$ nm. Com $hc = 1240$ eV nm, calcule sua energia em eV. (responda apenas com o número)"
+    statement: "Para a onda plana $\\psi = e^{ikx}$ em uma região com $V = 0$, a equação de Schrödinger dá $E = \\frac{\\hbar^2 k^2}{2m}$. Se $k$ dobra, por qual fator $E$ se multiplica? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 4
-    explanation: "$E = \\frac{hc}{\\lambda} = \\frac{1240}{310} = 4$ eV."
+    explanation: "$E \\propto k^2$: dobrando $k$, a energia quadruplica."
 
   - id: fis-mecanica-quantica-equacao-de-schrodinger-g02
+    type: numeric
+    difficulty: medium
+    skills: [fis-mecanica-quantica-equacao-de-schrodinger]
+    statement: "Um estado estacionário tem energia $E$. Se a energia quadruplicar, por qual fator a frequência angular $\\omega = E/\\hbar$ da oscilação da fase se multiplica? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "Como $\\omega = E/\\hbar$ é linear em $E$, quadruplicar $E$ quadruplica $\\omega$."
+
+  - id: fis-mecanica-quantica-equacao-de-schrodinger-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [fis-mecanica-quantica-equacao-de-schrodinger]
+    statement: "A equação de Schrödinger dependente do tempo para um estado $\\psi$ é:"
+    options:
+      - { id: a, text: "$\\hat{H} \\psi = 0$" }
+      - { id: b, text: "$\\hbar \\frac{\\partial \\psi}{\\partial t} = \\hat{H} \\psi$" }
+      - { id: c, text: "$i\\hbar \\frac{\\partial \\psi}{\\partial t} = \\hat{H} \\psi$" }
+      - { id: d, text: "$i\\hbar \\psi = \\hat{H} \\frac{\\partial \\psi}{\\partial t}$" }
+    answer: c
+    explanation: "O fator $i$ é essencial: $i\\hbar\\,\\partial_t\\psi = \\hat H \\psi$ preserva a norma e dá a fase $e^{-iEt/\\hbar}$."
+
+  - id: fis-mecanica-quantica-equacao-de-schrodinger-g04
     type: multiple_choice
     difficulty: easy
     skills: [fis-mecanica-quantica-equacao-de-schrodinger]
     statement: "Em relação a Equação de Schrödinger, qual afirmação está correta?"
     options:
-      - { id: a, text: "equação de Newton para a trajetória média" }
+      - { id: a, text: "$i\\hbar \\partial_t \\psi = \\hat{H} \\psi$" }
       - { id: b, text: "solução separável com dependência temporal $e^{-iEt/\\hbar}$" }
-      - { id: c, text: "equação de autovalores que descreve a evolução do estado quântico" }
-      - { id: d, text: "$i\\hbar \\partial_t \\psi = \\hat{H} \\psi$" }
-    answer: c
+      - { id: c, text: "equação de Newton para a trajetória média" }
+      - { id: d, text: "equação de autovalores que descreve a evolução do estado quântico" }
+    answer: d
     explanation: "Equação de Schrödinger: equação de autovalores que descreve a evolução do estado quântico."
 
-  - id: fis-mecanica-quantica-equacao-de-schrodinger-g03
+  - id: fis-mecanica-quantica-equacao-de-schrodinger-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-equacao-de-schrodinger]
@@ -242,20 +269,20 @@ questions:
     answer: true
     explanation: "Correto. Equação de Schrödinger: equação de autovalores que descreve a evolução do estado quântico."
 
-  - id: fis-mecanica-quantica-equacao-de-schrodinger-g04
+  - id: fis-mecanica-quantica-equacao-de-schrodinger-g06
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-equacao-de-schrodinger]
     statement: "Qual conceito corresponde à descrição: equação de autovalores que descreve a evolução do estado quântico?"
     options:
-      - { id: a, text: "Estado estacionário" }
-      - { id: b, text: "Função de onda" }
-      - { id: c, text: "Equação dependente do tempo" }
-      - { id: d, text: "Equação de Schrödinger" }
-    answer: d
+      - { id: a, text: "Equação dependente do tempo" }
+      - { id: b, text: "Equação de Schrödinger" }
+      - { id: c, text: "Estado estacionário" }
+      - { id: d, text: "Função de onda" }
+    answer: b
     explanation: "A descrição corresponde a Equação de Schrödinger: equação de autovalores que descreve a evolução do estado quântico."
 
-  - id: fis-mecanica-quantica-equacao-de-schrodinger-g05
+  - id: fis-mecanica-quantica-equacao-de-schrodinger-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-equacao-de-schrodinger]
@@ -263,20 +290,20 @@ questions:
     answer: false
     explanation: "Incorreto. Equação de Schrödinger: equação de autovalores que descreve a evolução do estado quântico. A formulação \"equação de Newton para a trajetória média\" é um erro comum."
 
-  - id: fis-mecanica-quantica-equacao-de-schrodinger-g06
+  - id: fis-mecanica-quantica-equacao-de-schrodinger-g08
     type: multiple_choice
     difficulty: easy
     skills: [fis-mecanica-quantica-equacao-de-schrodinger]
     statement: "Em relação a Equação dependente do tempo, qual afirmação está correta?"
     options:
-      - { id: a, text: "$\\hbar \\partial_t \\psi = \\hat{H} \\psi$ sem a unidade imaginária" }
-      - { id: b, text: "$i\\hbar \\partial_t \\psi = \\hat{H} \\psi$" }
-      - { id: c, text: "solução separável com dependência temporal $e^{-iEt/\\hbar}$" }
-      - { id: d, text: "equação de autovalores que descreve a evolução do estado quântico" }
-    answer: b
+      - { id: a, text: "equação de autovalores que descreve a evolução do estado quântico" }
+      - { id: b, text: "$\\hbar \\partial_t \\psi = \\hat{H} \\psi$ sem a unidade imaginária" }
+      - { id: c, text: "$i\\hbar \\partial_t \\psi = \\hat{H} \\psi$" }
+      - { id: d, text: "solução separável com dependência temporal $e^{-iEt/\\hbar}$" }
+    answer: c
     explanation: "Equação dependente do tempo: $i\\hbar \\partial_t \\psi = \\hat{H} \\psi$."
 
-  - id: fis-mecanica-quantica-equacao-de-schrodinger-g07
+  - id: fis-mecanica-quantica-equacao-de-schrodinger-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-equacao-de-schrodinger]
@@ -284,39 +311,18 @@ questions:
     answer: true
     explanation: "Correto. Equação dependente do tempo: $i\\hbar \\partial_t \\psi = \\hat{H} \\psi$."
 
-  - id: fis-mecanica-quantica-equacao-de-schrodinger-g08
+  - id: fis-mecanica-quantica-equacao-de-schrodinger-g10
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-equacao-de-schrodinger]
     statement: "Qual conceito corresponde à descrição: $i\\hbar \\partial_t \\psi = \\hat{H} \\psi$?"
     options:
-      - { id: a, text: "Função de onda" }
-      - { id: b, text: "Equação de Schrödinger" }
-      - { id: c, text: "Equação dependente do tempo" }
+      - { id: a, text: "Equação dependente do tempo" }
+      - { id: b, text: "Função de onda" }
+      - { id: c, text: "Equação de Schrödinger" }
       - { id: d, text: "Estado estacionário" }
-    answer: c
-    explanation: "A descrição corresponde a Equação dependente do tempo: $i\\hbar \\partial_t \\psi = \\hat{H} \\psi$."
-
-  - id: fis-mecanica-quantica-equacao-de-schrodinger-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-quantica-equacao-de-schrodinger]
-    statement: "Equação dependente do tempo: $\\hbar \\partial_t \\psi = \\hat{H} \\psi$ sem a unidade imaginária."
-    answer: false
-    explanation: "Incorreto. Equação dependente do tempo: $i\\hbar \\partial_t \\psi = \\hat{H} \\psi$. A formulação \"$\\hbar \\partial_t \\psi = \\hat{H} \\psi$ sem a unidade imaginária\" é um erro comum."
-
-  - id: fis-mecanica-quantica-equacao-de-schrodinger-g10
-    type: multiple_choice
-    difficulty: easy
-    skills: [fis-mecanica-quantica-equacao-de-schrodinger]
-    statement: "Em relação a Estado estacionário, qual afirmação está correta?"
-    options:
-      - { id: a, text: "solução separável com dependência temporal $e^{-iEt/\\hbar}$" }
-      - { id: b, text: "$i\\hbar \\partial_t \\psi = \\hat{H} \\psi$" }
-      - { id: c, text: "estado que não tem energia definida" }
-      - { id: d, text: "equação de autovalores que descreve a evolução do estado quântico" }
     answer: a
-    explanation: "Estado estacionário: solução separável com dependência temporal $e^{-iEt/\\hbar}$."
+    explanation: "A descrição corresponde a Equação dependente do tempo: $i\\hbar \\partial_t \\psi = \\hat{H} \\psi$."
 
   - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g01
     type: numeric
@@ -329,19 +335,42 @@ questions:
     explanation: "Como $E_n \\propto n^2$, $\\frac{E_n}{E_1} = 3^2 = 9$."
 
   - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-quantica-poco-potencial-e-particula-na-caixa]
+    statement: "Se o número quântico dobrasse ($n = 6$), por qual fator a energia $E_n$ se multiplicaria em relação ao caso $n = 3$? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "$E_n \\propto n^2$: $(2n)^2/n^2 = 4$."
+
+  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-quantica-poco-potencial-e-particula-na-caixa]
+    statement: "Para a partícula no poço infinito, o número de nós de $\\psi_n$ no interior do poço é:"
+    options:
+      - { id: a, text: "$2n$" }
+      - { id: b, text: "$n$" }
+      - { id: c, text: "$n - 1$" }
+      - { id: d, text: "$n + 1$" }
+    answer: c
+    explanation: "$\\psi_n \\propto \\sin(n\\pi x/L)$ tem $n-1$ zeros no interior de $[0, L]$, além dos zeros nas paredes."
+
+  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-poco-potencial-e-particula-na-caixa]
     statement: "Em relação a Partícula na caixa, qual afirmação está correta?"
     options:
-      - { id: a, text: "confinamento em poço infinito com níveis $E_n = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}$" }
+      - { id: a, text: "ponto onde a probabilidade de encontrar a partícula é nula" }
       - { id: b, text: "menor energia possível não nula devida ao confinamento" }
-      - { id: c, text: "energia contínua em qualquer valor dentro do poço" }
-      - { id: d, text: "ponto onde a probabilidade de encontrar a partícula é nula" }
-    answer: a
+      - { id: c, text: "confinamento em poço infinito com níveis $E_n = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}$" }
+      - { id: d, text: "energia contínua em qualquer valor dentro do poço" }
+    answer: c
     explanation: "Partícula na caixa: confinamento em poço infinito com níveis $E_n = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}$."
 
-  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g03
+  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-poco-potencial-e-particula-na-caixa]
@@ -349,20 +378,20 @@ questions:
     answer: true
     explanation: "Correto. Partícula na caixa: confinamento em poço infinito com níveis $E_n = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}$."
 
-  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g04
+  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-poco-potencial-e-particula-na-caixa]
     statement: "Qual conceito corresponde à descrição: confinamento em poço infinito com níveis $E_n = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}$?"
     options:
-      - { id: a, text: "Função de onda" }
+      - { id: a, text: "Partícula na caixa" }
       - { id: b, text: "Nó da função de onda" }
-      - { id: c, text: "Partícula na caixa" }
+      - { id: c, text: "Função de onda" }
       - { id: d, text: "Energia de ponto zero" }
-    answer: c
+    answer: a
     explanation: "A descrição corresponde a Partícula na caixa: confinamento em poço infinito com níveis $E_n = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}$."
 
-  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g05
+  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-poco-potencial-e-particula-na-caixa]
@@ -370,20 +399,20 @@ questions:
     answer: false
     explanation: "Incorreto. Partícula na caixa: confinamento em poço infinito com níveis $E_n = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}$. A formulação \"energia contínua em qualquer valor dentro do poço\" é um erro comum."
 
-  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g06
+  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-poco-potencial-e-particula-na-caixa]
     statement: "Em relação a Energia de ponto zero, qual afirmação está correta?"
     options:
-      - { id: a, text: "menor energia possível não nula devida ao confinamento" }
-      - { id: b, text: "ponto onde a probabilidade de encontrar a partícula é nula" }
-      - { id: c, text: "confinamento em poço infinito com níveis $E_n = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}$" }
-      - { id: d, text: "energia nula para o estado fundamental de um poço infinito" }
-    answer: a
+      - { id: a, text: "energia nula para o estado fundamental de um poço infinito" }
+      - { id: b, text: "confinamento em poço infinito com níveis $E_n = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}$" }
+      - { id: c, text: "menor energia possível não nula devida ao confinamento" }
+      - { id: d, text: "ponto onde a probabilidade de encontrar a partícula é nula" }
+    answer: c
     explanation: "Energia de ponto zero: menor energia possível não nula devida ao confinamento."
 
-  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g07
+  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-poco-potencial-e-particula-na-caixa]
@@ -391,39 +420,18 @@ questions:
     answer: true
     explanation: "Correto. Energia de ponto zero: menor energia possível não nula devida ao confinamento."
 
-  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g08
+  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-poco-potencial-e-particula-na-caixa]
     statement: "Qual conceito corresponde à descrição: menor energia possível não nula devida ao confinamento?"
     options:
       - { id: a, text: "Partícula na caixa" }
-      - { id: b, text: "Função de onda" }
-      - { id: c, text: "Energia de ponto zero" }
-      - { id: d, text: "Nó da função de onda" }
-    answer: c
-    explanation: "A descrição corresponde a Energia de ponto zero: menor energia possível não nula devida ao confinamento."
-
-  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-quantica-poco-potencial-e-particula-na-caixa]
-    statement: "Energia de ponto zero: energia nula para o estado fundamental de um poço infinito."
-    answer: false
-    explanation: "Incorreto. Energia de ponto zero: menor energia possível não nula devida ao confinamento. A formulação \"energia nula para o estado fundamental de um poço infinito\" é um erro comum."
-
-  - id: fis-mecanica-quantica-poco-potencial-e-particula-na-caixa-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-quantica-poco-potencial-e-particula-na-caixa]
-    statement: "Em relação a Nó da função de onda, qual afirmação está correta?"
-    options:
-      - { id: a, text: "ponto de máxima probabilidade" }
-      - { id: b, text: "confinamento em poço infinito com níveis $E_n = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}$" }
-      - { id: c, text: "menor energia possível não nula devida ao confinamento" }
-      - { id: d, text: "ponto onde a probabilidade de encontrar a partícula é nula" }
+      - { id: b, text: "Nó da função de onda" }
+      - { id: c, text: "Função de onda" }
+      - { id: d, text: "Energia de ponto zero" }
     answer: d
-    explanation: "Nó da função de onda: ponto onde a probabilidade de encontrar a partícula é nula."
+    explanation: "A descrição corresponde a Energia de ponto zero: menor energia possível não nula devida ao confinamento."
 
   - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g01
     type: numeric
@@ -436,19 +444,42 @@ questions:
     explanation: "$\\frac{E_n}{\\hbar\\omega} = n + \\frac{1}{2} = 0 + \\frac{1}{2} = 0,5$."
 
   - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-quantica-oscilador-harmonico-quantico]
+    statement: "Calcule o espaçamento entre níveis vizinhos, $E_{n+1} - E_n$, em unidades de $\\hbar\\omega$. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "$E_{n+1} - E_n = \\hbar\\omega\\left(n+1+\\frac{1}{2}\\right) - \\hbar\\omega\\left(n+\\frac{1}{2}\\right) = \\hbar\\omega$, ou seja 1 em unidades de $\\hbar\\omega$."
+
+  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-quantica-oscilador-harmonico-quantico]
+    statement: "O operador de criação $a^\\dagger$ atuando em um autoestado de energia:"
+    options:
+      - { id: a, text: "não altera o estado" }
+      - { id: b, text: "mede a posição da partícula" }
+      - { id: c, text: "diminui o número de quanta em 1" }
+      - { id: d, text: "aumenta o número de quanta em 1" }
+    answer: d
+    explanation: "$a^\\dagger|n\\rangle \\propto |n+1\\rangle$: sobe um degrau na escada de energia."
+
+  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-oscilador-harmonico-quantico]
     statement: "Em relação a Níveis do oscilador, qual afirmação está correta?"
     options:
-      - { id: a, text: "$E_n = n\\hbar\\omega$ sem energia de ponto zero" }
-      - { id: b, text: "$\\frac{1}{2}\\hbar\\omega$ no estado fundamental" }
-      - { id: c, text: "$E_n = \\hbar\\omega\\left(n + \\frac{1}{2}\\right)$" }
-      - { id: d, text: "sobem e descem o número de quanta de energia" }
-    answer: c
+      - { id: a, text: "$E_n = \\hbar\\omega\\left(n + \\frac{1}{2}\\right)$" }
+      - { id: b, text: "sobem e descem o número de quanta de energia" }
+      - { id: c, text: "$E_n = n\\hbar\\omega$ sem energia de ponto zero" }
+      - { id: d, text: "$\\frac{1}{2}\\hbar\\omega$ no estado fundamental" }
+    answer: a
     explanation: "Níveis do oscilador: $E_n = \\hbar\\omega\\left(n + \\frac{1}{2}\\right)$."
 
-  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g03
+  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-oscilador-harmonico-quantico]
@@ -456,20 +487,20 @@ questions:
     answer: true
     explanation: "Correto. Níveis do oscilador: $E_n = \\hbar\\omega\\left(n + \\frac{1}{2}\\right)$."
 
-  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g04
+  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-oscilador-harmonico-quantico]
     statement: "Qual conceito corresponde à descrição: $E_n = \\hbar\\omega\\left(n + \\frac{1}{2}\\right)$?"
     options:
-      - { id: a, text: "Níveis do oscilador" }
-      - { id: b, text: "Energia de ponto zero do oscilador" }
-      - { id: c, text: "Operadores de criação e destruição" }
-      - { id: d, text: "Função de onda" }
-    answer: a
+      - { id: a, text: "Função de onda" }
+      - { id: b, text: "Níveis do oscilador" }
+      - { id: c, text: "Energia de ponto zero do oscilador" }
+      - { id: d, text: "Operadores de criação e destruição" }
+    answer: b
     explanation: "A descrição corresponde a Níveis do oscilador: $E_n = \\hbar\\omega\\left(n + \\frac{1}{2}\\right)$."
 
-  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g05
+  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-oscilador-harmonico-quantico]
@@ -477,20 +508,20 @@ questions:
     answer: false
     explanation: "Incorreto. Níveis do oscilador: $E_n = \\hbar\\omega\\left(n + \\frac{1}{2}\\right)$. A formulação \"$E_n = n\\hbar\\omega$ sem energia de ponto zero\" é um erro comum."
 
-  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g06
+  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-oscilador-harmonico-quantico]
     statement: "Em relação a Operadores de criação e destruição, qual afirmação está correta?"
     options:
-      - { id: a, text: "$E_n = \\hbar\\omega\\left(n + \\frac{1}{2}\\right)$" }
-      - { id: b, text: "sobem e descem o número de quanta de energia" }
+      - { id: a, text: "sobem e descem o número de quanta de energia" }
+      - { id: b, text: "$E_n = \\hbar\\omega\\left(n + \\frac{1}{2}\\right)$" }
       - { id: c, text: "$\\frac{1}{2}\\hbar\\omega$ no estado fundamental" }
       - { id: d, text: "operadores que mudam a posição sem alterar a energia" }
-    answer: b
+    answer: a
     explanation: "Operadores de criação e destruição: sobem e descem o número de quanta de energia."
 
-  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g07
+  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-oscilador-harmonico-quantico]
@@ -498,54 +529,64 @@ questions:
     answer: true
     explanation: "Correto. Operadores de criação e destruição: sobem e descem o número de quanta de energia."
 
-  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g08
+  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-oscilador-harmonico-quantico]
     statement: "Qual conceito corresponde à descrição: sobem e descem o número de quanta de energia?"
     options:
-      - { id: a, text: "Operadores de criação e destruição" }
-      - { id: b, text: "Função de onda" }
+      - { id: a, text: "Função de onda" }
+      - { id: b, text: "Níveis do oscilador" }
       - { id: c, text: "Energia de ponto zero do oscilador" }
-      - { id: d, text: "Níveis do oscilador" }
-    answer: a
+      - { id: d, text: "Operadores de criação e destruição" }
+    answer: d
     explanation: "A descrição corresponde a Operadores de criação e destruição: sobem e descem o número de quanta de energia."
 
-  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g09
+  - id: fis-mecanica-quantica-efeito-tunel-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-quantica-efeito-tunel]
+    statement: "Para uma barreira com $\\kappa = 3$ m⁻¹ e largura $a = 3$ m, calcule o expoente $2\\kappa a$ que aparece em $T \\approx e^{-2\\kappa a}$. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 18
+    explanation: "$2\\kappa a = 2 \\cdot 3 \\cdot 3 = 18$."
+
+  - id: fis-mecanica-quantica-efeito-tunel-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-quantica-efeito-tunel]
+    statement: "O coeficiente de transmissão por efeito túnel:"
+    options:
+      - { id: a, text: "cresce com a largura da barreira" }
+      - { id: b, text: "não depende da altura da barreira" }
+      - { id: c, text: "é sempre igual a 1" }
+      - { id: d, text: "decresce exponencialmente com a largura da barreira" }
+    answer: d
+    explanation: "$T \\approx e^{-2\\kappa a}$: quanto mais larga (ou alta) a barreira, menor a transmissão."
+
+  - id: fis-mecanica-quantica-efeito-tunel-g03
     type: true_false
     difficulty: hard
-    skills: [fis-mecanica-quantica-oscilador-harmonico-quantico]
-    statement: "Operadores de criação e destruição: operadores que mudam a posição sem alterar a energia."
-    answer: false
-    explanation: "Incorreto. Operadores de criação e destruição: sobem e descem o número de quanta de energia. A formulação \"operadores que mudam a posição sem alterar a energia\" é um erro comum."
+    skills: [fis-mecanica-quantica-efeito-tunel]
+    statement: "Dentro da barreira, com $E < V_0$, a função de onda decai exponencialmente."
+    answer: true
+    explanation: "Nessa região $\\psi \\propto e^{-\\kappa x}$ com $\\kappa$ real positivo, pois a energia cinética clássica seria negativa."
 
-  - id: fis-mecanica-quantica-oscilador-harmonico-quantico-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-quantica-oscilador-harmonico-quantico]
-    statement: "Em relação a Energia de ponto zero do oscilador, qual afirmação está correta?"
-    options:
-      - { id: a, text: "sobem e descem o número de quanta de energia" }
-      - { id: b, text: "energia nula no estado fundamental" }
-      - { id: c, text: "$E_n = \\hbar\\omega\\left(n + \\frac{1}{2}\\right)$" }
-      - { id: d, text: "$\\frac{1}{2}\\hbar\\omega$ no estado fundamental" }
-    answer: d
-    explanation: "Energia de ponto zero do oscilador: $\\frac{1}{2}\\hbar\\omega$ no estado fundamental."
-
-  - id: fis-mecanica-quantica-efeito-tunel-g01
+  - id: fis-mecanica-quantica-efeito-tunel-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-efeito-tunel]
     statement: "Em relação a Efeito túnel, qual afirmação está correta?"
     options:
-      - { id: a, text: "a amplitude decai exponencialmente dentro da barreira" }
-      - { id: b, text: "transmissão por barreira mesmo com energia menor que a altura" }
+      - { id: a, text: "reflexão total garantida pela mecânica clássica em todos os casos" }
+      - { id: b, text: "a amplitude decai exponencialmente dentro da barreira" }
       - { id: c, text: "fração da probabilidade que atravessa a barreira" }
-      - { id: d, text: "reflexão total garantida pela mecânica clássica em todos os casos" }
-    answer: b
+      - { id: d, text: "transmissão por barreira mesmo com energia menor que a altura" }
+    answer: d
     explanation: "Efeito túnel: transmissão por barreira mesmo com energia menor que a altura."
 
-  - id: fis-mecanica-quantica-efeito-tunel-g02
+  - id: fis-mecanica-quantica-efeito-tunel-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-efeito-tunel]
@@ -553,20 +594,20 @@ questions:
     answer: true
     explanation: "Correto. Efeito túnel: transmissão por barreira mesmo com energia menor que a altura."
 
-  - id: fis-mecanica-quantica-efeito-tunel-g03
+  - id: fis-mecanica-quantica-efeito-tunel-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-efeito-tunel]
     statement: "Qual conceito corresponde à descrição: transmissão por barreira mesmo com energia menor que a altura?"
     options:
-      - { id: a, text: "Efeito túnel" }
-      - { id: b, text: "Função de onda" }
-      - { id: c, text: "Coeficiente de transmissão" }
+      - { id: a, text: "Função de onda" }
+      - { id: b, text: "Coeficiente de transmissão" }
+      - { id: c, text: "Efeito túnel" }
       - { id: d, text: "Decaimento exponencial" }
-    answer: a
+    answer: c
     explanation: "A descrição corresponde a Efeito túnel: transmissão por barreira mesmo com energia menor que a altura."
 
-  - id: fis-mecanica-quantica-efeito-tunel-g04
+  - id: fis-mecanica-quantica-efeito-tunel-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-efeito-tunel]
@@ -574,20 +615,20 @@ questions:
     answer: false
     explanation: "Incorreto. Efeito túnel: transmissão por barreira mesmo com energia menor que a altura. A formulação \"reflexão total garantida pela mecânica clássica em todos os casos\" é um erro comum."
 
-  - id: fis-mecanica-quantica-efeito-tunel-g05
+  - id: fis-mecanica-quantica-efeito-tunel-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-efeito-tunel]
     statement: "Em relação a Coeficiente de transmissão, qual afirmação está correta?"
     options:
-      - { id: a, text: "a amplitude decai exponencialmente dentro da barreira" }
-      - { id: b, text: "fração da probabilidade que atravessa a barreira" }
+      - { id: a, text: "fração da energia que é dissipada na barreira" }
+      - { id: b, text: "a amplitude decai exponencialmente dentro da barreira" }
       - { id: c, text: "transmissão por barreira mesmo com energia menor que a altura" }
-      - { id: d, text: "fração da energia que é dissipada na barreira" }
-    answer: b
+      - { id: d, text: "fração da probabilidade que atravessa a barreira" }
+    answer: d
     explanation: "Coeficiente de transmissão: fração da probabilidade que atravessa a barreira."
 
-  - id: fis-mecanica-quantica-efeito-tunel-g06
+  - id: fis-mecanica-quantica-efeito-tunel-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-efeito-tunel]
@@ -595,47 +636,18 @@ questions:
     answer: true
     explanation: "Correto. Coeficiente de transmissão: fração da probabilidade que atravessa a barreira."
 
-  - id: fis-mecanica-quantica-efeito-tunel-g07
+  - id: fis-mecanica-quantica-efeito-tunel-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-efeito-tunel]
     statement: "Qual conceito corresponde à descrição: fração da probabilidade que atravessa a barreira?"
     options:
-      - { id: a, text: "Efeito túnel" }
-      - { id: b, text: "Coeficiente de transmissão" }
-      - { id: c, text: "Decaimento exponencial" }
-      - { id: d, text: "Função de onda" }
-    answer: b
+      - { id: a, text: "Função de onda" }
+      - { id: b, text: "Decaimento exponencial" }
+      - { id: c, text: "Coeficiente de transmissão" }
+      - { id: d, text: "Efeito túnel" }
+    answer: c
     explanation: "A descrição corresponde a Coeficiente de transmissão: fração da probabilidade que atravessa a barreira."
-
-  - id: fis-mecanica-quantica-efeito-tunel-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-quantica-efeito-tunel]
-    statement: "Coeficiente de transmissão: fração da energia que é dissipada na barreira."
-    answer: false
-    explanation: "Incorreto. Coeficiente de transmissão: fração da probabilidade que atravessa a barreira. A formulação \"fração da energia que é dissipada na barreira\" é um erro comum."
-
-  - id: fis-mecanica-quantica-efeito-tunel-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-quantica-efeito-tunel]
-    statement: "Em relação a Decaimento exponencial, qual afirmação está correta?"
-    options:
-      - { id: a, text: "a amplitude cresce linearmente dentro da barreira" }
-      - { id: b, text: "transmissão por barreira mesmo com energia menor que a altura" }
-      - { id: c, text: "fração da probabilidade que atravessa a barreira" }
-      - { id: d, text: "a amplitude decai exponencialmente dentro da barreira" }
-    answer: d
-    explanation: "Decaimento exponencial: a amplitude decai exponencialmente dentro da barreira."
-
-  - id: fis-mecanica-quantica-efeito-tunel-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-mecanica-quantica-efeito-tunel]
-    statement: "Decaimento exponencial: a amplitude decai exponencialmente dentro da barreira."
-    answer: true
-    explanation: "Correto. Decaimento exponencial: a amplitude decai exponencialmente dentro da barreira."
 
   - id: fis-mecanica-quantica-momento-angular-quantico-g01
     type: numeric
@@ -648,19 +660,42 @@ questions:
     explanation: "$m_l$ vai de $-1$ a $+1$, total de $2 \\cdot 1 + 1 = 3$ valores."
 
   - id: fis-mecanica-quantica-momento-angular-quantico-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-quantica-momento-angular-quantico]
+    statement: "Para o mesmo $l = 1$, calcule o autovalor de $L^2$ em unidades de $\\hbar^2$, isto é, $l(l+1)$. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$\\frac{L^2}{\\hbar^2} = l(l+1) = 1 \\cdot 2 = 2$."
+
+  - id: fis-mecanica-quantica-momento-angular-quantico-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-quantica-momento-angular-quantico]
+    statement: "O número quântico magnético $m_l$:"
+    options:
+      - { id: a, text: "é sempre positivo" }
+      - { id: b, text: "independe de $l$" }
+      - { id: c, text: "é contínuo entre $-l$ e $l$" }
+      - { id: d, text: "varia de $-l$ a $l$ em passos inteiros" }
+    answer: d
+    explanation: "A quantização de $L_z = m_l\\hbar$ restringe $m_l$ a $2l+1$ valores inteiros entre $-l$ e $l$."
+
+  - id: fis-mecanica-quantica-momento-angular-quantico-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-momento-angular-quantico]
     statement: "Em relação a Momento angular total, qual afirmação está correta?"
     options:
-      - { id: a, text: "autovalores $\\hbar m$ independentes de $l$" }
-      - { id: b, text: "autovalores $\\hbar^2 l(l+1)$" }
-      - { id: c, text: "há $2l+1$ estados para um dado $l$" }
-      - { id: d, text: "$m_l$ varia de $-l$ a $l$ em passos inteiros" }
-    answer: b
+      - { id: a, text: "autovalores $\\hbar^2 l(l+1)$" }
+      - { id: b, text: "autovalores $\\hbar m$ independentes de $l$" }
+      - { id: c, text: "$m_l$ varia de $-l$ a $l$ em passos inteiros" }
+      - { id: d, text: "há $2l+1$ estados para um dado $l$" }
+    answer: a
     explanation: "Momento angular total: autovalores $\\hbar^2 l(l+1)$."
 
-  - id: fis-mecanica-quantica-momento-angular-quantico-g03
+  - id: fis-mecanica-quantica-momento-angular-quantico-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-momento-angular-quantico]
@@ -668,20 +703,20 @@ questions:
     answer: true
     explanation: "Correto. Momento angular total: autovalores $\\hbar^2 l(l+1)$."
 
-  - id: fis-mecanica-quantica-momento-angular-quantico-g04
+  - id: fis-mecanica-quantica-momento-angular-quantico-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-momento-angular-quantico]
     statement: "Qual conceito corresponde à descrição: autovalores $\\hbar^2 l(l+1)$?"
     options:
       - { id: a, text: "Momento angular total" }
-      - { id: b, text: "Número quântico magnético" }
-      - { id: c, text: "Regra de soma" }
-      - { id: d, text: "Função de onda" }
+      - { id: b, text: "Regra de soma" }
+      - { id: c, text: "Função de onda" }
+      - { id: d, text: "Número quântico magnético" }
     answer: a
     explanation: "A descrição corresponde a Momento angular total: autovalores $\\hbar^2 l(l+1)$."
 
-  - id: fis-mecanica-quantica-momento-angular-quantico-g05
+  - id: fis-mecanica-quantica-momento-angular-quantico-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-momento-angular-quantico]
@@ -689,20 +724,20 @@ questions:
     answer: false
     explanation: "Incorreto. Momento angular total: autovalores $\\hbar^2 l(l+1)$. A formulação \"autovalores $\\hbar m$ independentes de $l$\" é um erro comum."
 
-  - id: fis-mecanica-quantica-momento-angular-quantico-g06
+  - id: fis-mecanica-quantica-momento-angular-quantico-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-momento-angular-quantico]
     statement: "Em relação a Número quântico magnético, qual afirmação está correta?"
     options:
-      - { id: a, text: "$m_l$ varia de $-l$ a $l$ em passos inteiros" }
+      - { id: a, text: "pode assumir qualquer valor real entre $-l$ e $l$" }
       - { id: b, text: "há $2l+1$ estados para um dado $l$" }
       - { id: c, text: "autovalores $\\hbar^2 l(l+1)$" }
-      - { id: d, text: "pode assumir qualquer valor real entre $-l$ e $l$" }
-    answer: a
+      - { id: d, text: "$m_l$ varia de $-l$ a $l$ em passos inteiros" }
+    answer: d
     explanation: "Número quântico magnético: $m_l$ varia de $-l$ a $l$ em passos inteiros."
 
-  - id: fis-mecanica-quantica-momento-angular-quantico-g07
+  - id: fis-mecanica-quantica-momento-angular-quantico-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-momento-angular-quantico]
@@ -710,39 +745,18 @@ questions:
     answer: true
     explanation: "Correto. Número quântico magnético: $m_l$ varia de $-l$ a $l$ em passos inteiros."
 
-  - id: fis-mecanica-quantica-momento-angular-quantico-g08
+  - id: fis-mecanica-quantica-momento-angular-quantico-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-momento-angular-quantico]
     statement: "Qual conceito corresponde à descrição: $m_l$ varia de $-l$ a $l$ em passos inteiros?"
     options:
       - { id: a, text: "Momento angular total" }
-      - { id: b, text: "Regra de soma" }
-      - { id: c, text: "Função de onda" }
+      - { id: b, text: "Função de onda" }
+      - { id: c, text: "Regra de soma" }
       - { id: d, text: "Número quântico magnético" }
     answer: d
     explanation: "A descrição corresponde a Número quântico magnético: $m_l$ varia de $-l$ a $l$ em passos inteiros."
-
-  - id: fis-mecanica-quantica-momento-angular-quantico-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-quantica-momento-angular-quantico]
-    statement: "Número quântico magnético: pode assumir qualquer valor real entre $-l$ e $l$."
-    answer: false
-    explanation: "Incorreto. Número quântico magnético: $m_l$ varia de $-l$ a $l$ em passos inteiros. A formulação \"pode assumir qualquer valor real entre $-l$ e $l$\" é um erro comum."
-
-  - id: fis-mecanica-quantica-momento-angular-quantico-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-quantica-momento-angular-quantico]
-    statement: "Em relação a Regra de soma, qual afirmação está correta?"
-    options:
-      - { id: a, text: "há $l$ estados para um dado $l$" }
-      - { id: b, text: "$m_l$ varia de $-l$ a $l$ em passos inteiros" }
-      - { id: c, text: "autovalores $\\hbar^2 l(l+1)$" }
-      - { id: d, text: "há $2l+1$ estados para um dado $l$" }
-    answer: d
-    explanation: "Regra de soma: há $2l+1$ estados para um dado $l$."
 
   - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g01
     type: numeric
@@ -755,19 +769,42 @@ questions:
     explanation: "Há $2s + 1 = 2 \\cdot 1 + 1 = 3$ estados de $S_z$."
 
   - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-quantica-spin-e-particulas-de-spin-meio]
+    statement: "Para o mesmo spin $s = 1$, calcule o valor máximo de $S_z$ em unidades de $\\hbar$, isto é, $s$. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "$S_z$ vai de $-s\\hbar$ a $+s\\hbar$: o máximo em unidades de $\\hbar$ é 1."
+
+  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-quantica-spin-e-particulas-de-spin-meio]
+    statement: "Férmions são partículas de spin:"
+    options:
+      - { id: a, text: "sempre nulo" }
+      - { id: b, text: "semi-inteiro ($1/2, 3/2, \\dots$)" }
+      - { id: c, text: "inteiro ($0, 1, 2, \\dots$)" }
+      - { id: d, text: "qualquer valor, sem restrição" }
+    answer: b
+    explanation: "O teorema spin–estatística liga spin semi-inteiro à estatística de Fermi–Dirac."
+
+  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-spin-e-particulas-de-spin-meio]
     statement: "Em relação a Spin, qual afirmação está correta?"
     options:
-      - { id: a, text: "rotação física da partícula em torno do centro de massa" }
-      - { id: b, text: "geradores do spin 1/2 em forma matricial" }
-      - { id: c, text: "partículas de spin semi-inteiro são férmions e de spin inteiro são bósons" }
-      - { id: d, text: "momento angular intrínseco sem análogo clássico" }
-    answer: d
+      - { id: a, text: "geradores do spin 1/2 em forma matricial" }
+      - { id: b, text: "partículas de spin semi-inteiro são férmions e de spin inteiro são bósons" }
+      - { id: c, text: "momento angular intrínseco sem análogo clássico" }
+      - { id: d, text: "rotação física da partícula em torno do centro de massa" }
+    answer: c
     explanation: "Spin: momento angular intrínseco sem análogo clássico."
 
-  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g03
+  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-spin-e-particulas-de-spin-meio]
@@ -775,20 +812,20 @@ questions:
     answer: true
     explanation: "Correto. Spin: momento angular intrínseco sem análogo clássico."
 
-  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g04
+  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-spin-e-particulas-de-spin-meio]
     statement: "Qual conceito corresponde à descrição: momento angular intrínseco sem análogo clássico?"
     options:
       - { id: a, text: "Férmions e bósons" }
-      - { id: b, text: "Função de onda" }
+      - { id: b, text: "Matrizes de Pauli" }
       - { id: c, text: "Spin" }
-      - { id: d, text: "Matrizes de Pauli" }
+      - { id: d, text: "Função de onda" }
     answer: c
     explanation: "A descrição corresponde a Spin: momento angular intrínseco sem análogo clássico."
 
-  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g05
+  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-spin-e-particulas-de-spin-meio]
@@ -796,20 +833,20 @@ questions:
     answer: false
     explanation: "Incorreto. Spin: momento angular intrínseco sem análogo clássico. A formulação \"rotação física da partícula em torno do centro de massa\" é um erro comum."
 
-  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g06
+  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-spin-e-particulas-de-spin-meio]
     statement: "Em relação a Matrizes de Pauli, qual afirmação está correta?"
     options:
-      - { id: a, text: "partículas de spin semi-inteiro são férmions e de spin inteiro são bósons" }
+      - { id: a, text: "momento angular intrínseco sem análogo clássico" }
       - { id: b, text: "matrizes de rotação tridimensional de spin 1" }
-      - { id: c, text: "geradores do spin 1/2 em forma matricial" }
-      - { id: d, text: "momento angular intrínseco sem análogo clássico" }
-    answer: c
+      - { id: c, text: "partículas de spin semi-inteiro são férmions e de spin inteiro são bósons" }
+      - { id: d, text: "geradores do spin 1/2 em forma matricial" }
+    answer: d
     explanation: "Matrizes de Pauli: geradores do spin 1/2 em forma matricial."
 
-  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g07
+  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-spin-e-particulas-de-spin-meio]
@@ -817,39 +854,18 @@ questions:
     answer: true
     explanation: "Correto. Matrizes de Pauli: geradores do spin 1/2 em forma matricial."
 
-  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g08
+  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-spin-e-particulas-de-spin-meio]
     statement: "Qual conceito corresponde à descrição: geradores do spin 1/2 em forma matricial?"
     options:
-      - { id: a, text: "Função de onda" }
-      - { id: b, text: "Spin" }
-      - { id: c, text: "Férmions e bósons" }
-      - { id: d, text: "Matrizes de Pauli" }
-    answer: d
-    explanation: "A descrição corresponde a Matrizes de Pauli: geradores do spin 1/2 em forma matricial."
-
-  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g09
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-quantica-spin-e-particulas-de-spin-meio]
-    statement: "Matrizes de Pauli: matrizes de rotação tridimensional de spin 1."
-    answer: false
-    explanation: "Incorreto. Matrizes de Pauli: geradores do spin 1/2 em forma matricial. A formulação \"matrizes de rotação tridimensional de spin 1\" é um erro comum."
-
-  - id: fis-mecanica-quantica-spin-e-particulas-de-spin-meio-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-quantica-spin-e-particulas-de-spin-meio]
-    statement: "Em relação a Férmions e bósons, qual afirmação está correta?"
-    options:
-      - { id: a, text: "momento angular intrínseco sem análogo clássico" }
-      - { id: b, text: "partículas de spin semi-inteiro são férmions e de spin inteiro são bósons" }
-      - { id: c, text: "geradores do spin 1/2 em forma matricial" }
-      - { id: d, text: "todas as partículas de spin 1/2 são bósons" }
+      - { id: a, text: "Férmions e bósons" }
+      - { id: b, text: "Matrizes de Pauli" }
+      - { id: c, text: "Função de onda" }
+      - { id: d, text: "Spin" }
     answer: b
-    explanation: "Férmions e bósons: partículas de spin semi-inteiro são férmions e de spin inteiro são bósons."
+    explanation: "A descrição corresponde a Matrizes de Pauli: geradores do spin 1/2 em forma matricial."
 
   - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g01
     type: numeric
@@ -862,19 +878,42 @@ questions:
     explanation: "$\\Delta E = 13{,}6\\left(1 - \\frac{1}{4^2}\\right) = 13{,}6 \\cdot \\frac{15}{16}$ eV."
 
   - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g02
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-quantica-atomo-de-hidrogenio-quantico]
+    statement: "Para o mesmo nível $n = 4$, calcule a degenerescência sem spin, $n^2$. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 16
+    explanation: "Para cada $n$ há $\\sum_{l=0}^{n-1}(2l+1) = n^2$ estados, sem contar o spin."
+
+  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g03
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-quantica-atomo-de-hidrogenio-quantico]
+    statement: "A energia dos níveis do hidrogênio (sem spin) no modelo de Schrödinger:"
+    options:
+      - { id: a, text: "é positiva para estados ligados" }
+      - { id: b, text: "depende apenas de $n$" }
+      - { id: c, text: "cresce até valores positivos" }
+      - { id: d, text: "depende diretamente de $l$ e $m$" }
+    answer: b
+    explanation: "$E_n = -13{,}6/n^2$ eV: a degenerescência em $l$ é quebrada só por efeitos adicionais (spin-órbita, Lamb etc.)."
+
+  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-atomo-de-hidrogenio-quantico]
     statement: "Em relação a Níveis do hidrogênio, qual afirmação está correta?"
     options:
       - { id: a, text: "energia positiva para estados ligados" }
-      - { id: b, text: "$E_n = -\\frac{13,6}{n^2}$ eV" }
+      - { id: b, text: "$n$ define a energia e o tamanho típico do orbital" }
       - { id: c, text: "para cada $n$ há $n^2$ estados sem spin, somando $l$ e $m$" }
-      - { id: d, text: "$n$ define a energia e o tamanho típico do orbital" }
-    answer: b
+      - { id: d, text: "$E_n = -\\frac{13,6}{n^2}$ eV" }
+    answer: d
     explanation: "Níveis do hidrogênio: $E_n = -\\frac{13,6}{n^2}$ eV."
 
-  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g03
+  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-atomo-de-hidrogenio-quantico]
@@ -882,20 +921,20 @@ questions:
     answer: true
     explanation: "Correto. Níveis do hidrogênio: $E_n = -\\frac{13,6}{n^2}$ eV."
 
-  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g04
+  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-atomo-de-hidrogenio-quantico]
     statement: "Qual conceito corresponde à descrição: $E_n = -\\frac{13,6}{n^2}$ eV?"
     options:
-      - { id: a, text: "Número quântico principal" }
+      - { id: a, text: "Níveis do hidrogênio" }
       - { id: b, text: "Degenerescência" }
       - { id: c, text: "Função de onda" }
-      - { id: d, text: "Níveis do hidrogênio" }
-    answer: d
+      - { id: d, text: "Número quântico principal" }
+    answer: a
     explanation: "A descrição corresponde a Níveis do hidrogênio: $E_n = -\\frac{13,6}{n^2}$ eV."
 
-  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g05
+  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-atomo-de-hidrogenio-quantico]
@@ -903,20 +942,20 @@ questions:
     answer: false
     explanation: "Incorreto. Níveis do hidrogênio: $E_n = -\\frac{13,6}{n^2}$ eV. A formulação \"energia positiva para estados ligados\" é um erro comum."
 
-  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g06
+  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-atomo-de-hidrogenio-quantico]
     statement: "Em relação a Número quântico principal, qual afirmação está correta?"
     options:
       - { id: a, text: "$n$ define a energia e o tamanho típico do orbital" }
-      - { id: b, text: "para cada $n$ há $n^2$ estados sem spin, somando $l$ e $m$" }
+      - { id: b, text: "número quântico que mede apenas a orientação espacial" }
       - { id: c, text: "$E_n = -\\frac{13,6}{n^2}$ eV" }
-      - { id: d, text: "número quântico que mede apenas a orientação espacial" }
+      - { id: d, text: "para cada $n$ há $n^2$ estados sem spin, somando $l$ e $m$" }
     answer: a
     explanation: "Número quântico principal: $n$ define a energia e o tamanho típico do orbital."
 
-  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g07
+  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-atomo-de-hidrogenio-quantico]
@@ -924,54 +963,64 @@ questions:
     answer: true
     explanation: "Correto. Número quântico principal: $n$ define a energia e o tamanho típico do orbital."
 
-  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g08
+  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-atomo-de-hidrogenio-quantico]
     statement: "Qual conceito corresponde à descrição: $n$ define a energia e o tamanho típico do orbital?"
     options:
-      - { id: a, text: "Número quântico principal" }
+      - { id: a, text: "Degenerescência" }
       - { id: b, text: "Níveis do hidrogênio" }
-      - { id: c, text: "Função de onda" }
-      - { id: d, text: "Degenerescência" }
-    answer: a
+      - { id: c, text: "Número quântico principal" }
+      - { id: d, text: "Função de onda" }
+    answer: c
     explanation: "A descrição corresponde a Número quântico principal: $n$ define a energia e o tamanho típico do orbital."
 
-  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g09
+  - id: fis-mecanica-quantica-teoria-de-perturbacao-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-quantica-teoria-de-perturbacao]
+    statement: "Um sistema tem $E_n^{(0)} = -10$ eV e a perturbação tem valor esperado $\\langle n|H'|n\\rangle = 3$ eV. Calcule a energia corrigida em primeira ordem, $E_n \\approx E_n^{(0)} + \\langle H' \\rangle$, em eV. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -7
+    explanation: "$E_n \\approx -10 + 3 = -7$ eV."
+
+  - id: fis-mecanica-quantica-teoria-de-perturbacao-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-quantica-teoria-de-perturbacao]
+    statement: "A teoria de perturbação é confiável quando:"
+    options:
+      - { id: a, text: "aplicada somente a estados excitados" }
+      - { id: b, text: "não existe hamiltoniano não perturbado" }
+      - { id: c, text: "a correção é pequena comparada ao espaçamento entre os níveis" }
+      - { id: d, text: "a perturbação é maior que o hamiltoniano livre" }
+    answer: c
+    explanation: "A série converge quando $\\langle m|H'|n\\rangle/(E_n - E_m) \\ll 1$; caso contrário o tratamento não perturbativo é necessário."
+
+  - id: fis-mecanica-quantica-teoria-de-perturbacao-g03
     type: true_false
     difficulty: hard
-    skills: [fis-mecanica-quantica-atomo-de-hidrogenio-quantico]
-    statement: "Número quântico principal: número quântico que mede apenas a orientação espacial."
-    answer: false
-    explanation: "Incorreto. Número quântico principal: $n$ define a energia e o tamanho típico do orbital. A formulação \"número quântico que mede apenas a orientação espacial\" é um erro comum."
+    skills: [fis-mecanica-quantica-teoria-de-perturbacao]
+    statement: "A correção de primeira ordem da energia é o valor esperado da perturbação no estado não perturbado."
+    answer: true
+    explanation: "$E_n^{(1)} = \\langle n|H'|n\\rangle$ por definição."
 
-  - id: fis-mecanica-quantica-atomo-de-hidrogenio-quantico-g10
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-quantica-atomo-de-hidrogenio-quantico]
-    statement: "Em relação a Degenerescência, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$E_n = -\\frac{13,6}{n^2}$ eV" }
-      - { id: b, text: "cada nível $n$ tem apenas um estado independente de $l$" }
-      - { id: c, text: "para cada $n$ há $n^2$ estados sem spin, somando $l$ e $m$" }
-      - { id: d, text: "$n$ define a energia e o tamanho típico do orbital" }
-    answer: c
-    explanation: "Degenerescência: para cada $n$ há $n^2$ estados sem spin, somando $l$ e $m$."
-
-  - id: fis-mecanica-quantica-teoria-de-perturbacao-g01
+  - id: fis-mecanica-quantica-teoria-de-perturbacao-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-teoria-de-perturbacao]
     statement: "Em relação a Teoria de perturbação, qual afirmação está correta?"
     options:
-      - { id: a, text: "correções em série de potências do acoplamento perturbativo" }
-      - { id: b, text: "$E_n^{(1)} = \\langle n | H' | n \\rangle$" }
-      - { id: c, text: "termo que envolve a soma sobre estados intermediários dividida por diferenças de energia" }
-      - { id: d, text: "método exato que dispensa um hamiltoniano não perturbado" }
-    answer: a
+      - { id: a, text: "termo que envolve a soma sobre estados intermediários dividida por diferenças de energia" }
+      - { id: b, text: "correções em série de potências do acoplamento perturbativo" }
+      - { id: c, text: "método exato que dispensa um hamiltoniano não perturbado" }
+      - { id: d, text: "$E_n^{(1)} = \\langle n | H' | n \\rangle$" }
+    answer: b
     explanation: "Teoria de perturbação: correções em série de potências do acoplamento perturbativo."
 
-  - id: fis-mecanica-quantica-teoria-de-perturbacao-g02
+  - id: fis-mecanica-quantica-teoria-de-perturbacao-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-teoria-de-perturbacao]
@@ -979,7 +1028,7 @@ questions:
     answer: true
     explanation: "Correto. Teoria de perturbação: correções em série de potências do acoplamento perturbativo."
 
-  - id: fis-mecanica-quantica-teoria-de-perturbacao-g03
+  - id: fis-mecanica-quantica-teoria-de-perturbacao-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-teoria-de-perturbacao]
@@ -987,12 +1036,12 @@ questions:
     options:
       - { id: a, text: "Teoria de perturbação" }
       - { id: b, text: "Função de onda" }
-      - { id: c, text: "Correção de segunda ordem" }
-      - { id: d, text: "Primeira ordem em energia" }
+      - { id: c, text: "Primeira ordem em energia" }
+      - { id: d, text: "Correção de segunda ordem" }
     answer: a
     explanation: "A descrição corresponde a Teoria de perturbação: correções em série de potências do acoplamento perturbativo."
 
-  - id: fis-mecanica-quantica-teoria-de-perturbacao-g04
+  - id: fis-mecanica-quantica-teoria-de-perturbacao-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-teoria-de-perturbacao]
@@ -1000,20 +1049,20 @@ questions:
     answer: false
     explanation: "Incorreto. Teoria de perturbação: correções em série de potências do acoplamento perturbativo. A formulação \"método exato que dispensa um hamiltoniano não perturbado\" é um erro comum."
 
-  - id: fis-mecanica-quantica-teoria-de-perturbacao-g05
+  - id: fis-mecanica-quantica-teoria-de-perturbacao-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-teoria-de-perturbacao]
     statement: "Em relação a Primeira ordem em energia, qual afirmação está correta?"
     options:
-      - { id: a, text: "$E_n^{(1)} = \\langle n | H' | n \\rangle$" }
-      - { id: b, text: "$E_n^{(1)}$ igual ao autovalor do hamiltoniano total sem correção" }
-      - { id: c, text: "termo que envolve a soma sobre estados intermediários dividida por diferenças de energia" }
-      - { id: d, text: "correções em série de potências do acoplamento perturbativo" }
-    answer: a
+      - { id: a, text: "correções em série de potências do acoplamento perturbativo" }
+      - { id: b, text: "$E_n^{(1)} = \\langle n | H' | n \\rangle$" }
+      - { id: c, text: "$E_n^{(1)}$ igual ao autovalor do hamiltoniano total sem correção" }
+      - { id: d, text: "termo que envolve a soma sobre estados intermediários dividida por diferenças de energia" }
+    answer: b
     explanation: "Primeira ordem em energia: $E_n^{(1)} = \\langle n | H' | n \\rangle$."
 
-  - id: fis-mecanica-quantica-teoria-de-perturbacao-g06
+  - id: fis-mecanica-quantica-teoria-de-perturbacao-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-teoria-de-perturbacao]
@@ -1021,7 +1070,7 @@ questions:
     answer: true
     explanation: "Correto. Primeira ordem em energia: $E_n^{(1)} = \\langle n | H' | n \\rangle$."
 
-  - id: fis-mecanica-quantica-teoria-de-perturbacao-g07
+  - id: fis-mecanica-quantica-teoria-de-perturbacao-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-teoria-de-perturbacao]
@@ -1029,54 +1078,56 @@ questions:
     options:
       - { id: a, text: "Correção de segunda ordem" }
       - { id: b, text: "Função de onda" }
-      - { id: c, text: "Teoria de perturbação" }
-      - { id: d, text: "Primeira ordem em energia" }
-    answer: d
+      - { id: c, text: "Primeira ordem em energia" }
+      - { id: d, text: "Teoria de perturbação" }
+    answer: c
     explanation: "A descrição corresponde a Primeira ordem em energia: $E_n^{(1)} = \\langle n | H' | n \\rangle$."
 
-  - id: fis-mecanica-quantica-teoria-de-perturbacao-g08
+  - id: fis-mecanica-quantica-metodo-variacional-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-quantica-metodo-variacional]
+    statement: "Com a função de teste $E[\\alpha] = \\alpha + \\frac{1}{\\alpha}$ (em unidades de $\\hbar\\omega$), minimize em relação a $\\alpha$ e calcule o valor ótimo $\\alpha^*$. (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 1
+    explanation: "$dE/d\\alpha = 1 - 1/\\alpha^2 = 0$ implica $\\alpha^* = 1$, onde $E = 2\\,\\hbar\\omega$."
+
+  - id: fis-mecanica-quantica-metodo-variacional-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-quantica-metodo-variacional]
+    statement: "O método variacional fornece:"
+    options:
+      - { id: a, text: "um limite superior para a energia do estado fundamental" }
+      - { id: b, text: "a energia exata sempre" }
+      - { id: c, text: "a função de onda exata" }
+      - { id: d, text: "um limite inferior para a energia do fundamental" }
+    answer: a
+    explanation: "Pelo princípio variacional, $E[\\psi] \\ge E_0$ para qualquer $\\psi$ normalizável: minimizar aproxima por cima."
+
+  - id: fis-mecanica-quantica-metodo-variacional-g03
     type: true_false
     difficulty: hard
-    skills: [fis-mecanica-quantica-teoria-de-perturbacao]
-    statement: "Primeira ordem em energia: $E_n^{(1)}$ igual ao autovalor do hamiltoniano total sem correção."
-    answer: false
-    explanation: "Incorreto. Primeira ordem em energia: $E_n^{(1)} = \\langle n | H' | n \\rangle$. A formulação \"$E_n^{(1)}$ igual ao autovalor do hamiltoniano total sem correção\" é um erro comum."
-
-  - id: fis-mecanica-quantica-teoria-de-perturbacao-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-quantica-teoria-de-perturbacao]
-    statement: "Em relação a Correção de segunda ordem, qual afirmação está correta?"
-    options:
-      - { id: a, text: "$E_n^{(1)} = \\langle n | H' | n \\rangle$" }
-      - { id: b, text: "correção que só depende do estado fundamental e nunca diverge" }
-      - { id: c, text: "correções em série de potências do acoplamento perturbativo" }
-      - { id: d, text: "termo que envolve a soma sobre estados intermediários dividida por diferenças de energia" }
-    answer: d
-    explanation: "Correção de segunda ordem: termo que envolve a soma sobre estados intermediários dividida por diferenças de energia."
-
-  - id: fis-mecanica-quantica-teoria-de-perturbacao-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-mecanica-quantica-teoria-de-perturbacao]
-    statement: "Correção de segunda ordem: termo que envolve a soma sobre estados intermediários dividida por diferenças de energia."
+    skills: [fis-mecanica-quantica-metodo-variacional]
+    statement: "Minimizar o funcional de energia em relação a parâmetros variacionais aproxima o estado fundamental."
     answer: true
-    explanation: "Correto. Correção de segunda ordem: termo que envolve a soma sobre estados intermediários dividida por diferenças de energia."
+    explanation: "O menor valor do funcional dentro da família de testes se aproxima de $E_0$; o mínimo é o melhor limite superior da família."
 
-  - id: fis-mecanica-quantica-metodo-variacional-g01
+  - id: fis-mecanica-quantica-metodo-variacional-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-metodo-variacional]
     statement: "Em relação a Método variacional, qual afirmação está correta?"
     options:
-      - { id: a, text: "a energia média de qualquer função tentativa limita a energia do estado fundamental por cima" }
+      - { id: a, text: "parâmetro ajustável que minimiza o funcional de energia" }
       - { id: b, text: "a energia média pode ser menor que a energia exata do fundamental" }
-      - { id: c, text: "parâmetro ajustável que minimiza o funcional de energia" }
+      - { id: c, text: "a energia média de qualquer função tentativa limita a energia do estado fundamental por cima" }
       - { id: d, text: "$E[\\psi] = \\frac{\\langle \\psi | H | \\psi \\rangle}{\\langle \\psi | \\psi \\rangle}$" }
-    answer: a
+    answer: c
     explanation: "Método variacional: a energia média de qualquer função tentativa limita a energia do estado fundamental por cima."
 
-  - id: fis-mecanica-quantica-metodo-variacional-g02
+  - id: fis-mecanica-quantica-metodo-variacional-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-metodo-variacional]
@@ -1084,20 +1135,20 @@ questions:
     answer: true
     explanation: "Correto. Método variacional: a energia média de qualquer função tentativa limita a energia do estado fundamental por cima."
 
-  - id: fis-mecanica-quantica-metodo-variacional-g03
+  - id: fis-mecanica-quantica-metodo-variacional-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-metodo-variacional]
     statement: "Qual conceito corresponde à descrição: a energia média de qualquer função tentativa limita a energia do estado fundamental por cima?"
     options:
-      - { id: a, text: "Parâmetro variacional" }
-      - { id: b, text: "Funcional de energia" }
-      - { id: c, text: "Método variacional" }
+      - { id: a, text: "Método variacional" }
+      - { id: b, text: "Parâmetro variacional" }
+      - { id: c, text: "Funcional de energia" }
       - { id: d, text: "Função de onda" }
-    answer: c
+    answer: a
     explanation: "A descrição corresponde a Método variacional: a energia média de qualquer função tentativa limita a energia do estado fundamental por cima."
 
-  - id: fis-mecanica-quantica-metodo-variacional-g04
+  - id: fis-mecanica-quantica-metodo-variacional-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-metodo-variacional]
@@ -1105,20 +1156,20 @@ questions:
     answer: false
     explanation: "Incorreto. Método variacional: a energia média de qualquer função tentativa limita a energia do estado fundamental por cima. A formulação \"a energia média pode ser menor que a energia exata do fundamental\" é um erro comum."
 
-  - id: fis-mecanica-quantica-metodo-variacional-g05
+  - id: fis-mecanica-quantica-metodo-variacional-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-metodo-variacional]
     statement: "Em relação a Funcional de energia, qual afirmação está correta?"
     options:
-      - { id: a, text: "a energia média de qualquer função tentativa limita a energia do estado fundamental por cima" }
-      - { id: b, text: "$E[\\psi] = \\frac{\\langle \\psi | H | \\psi \\rangle}{\\langle \\psi | \\psi \\rangle}$" }
-      - { id: c, text: "norma da função de teste sem envolver o hamiltoniano" }
+      - { id: a, text: "$E[\\psi] = \\frac{\\langle \\psi | H | \\psi \\rangle}{\\langle \\psi | \\psi \\rangle}$" }
+      - { id: b, text: "norma da função de teste sem envolver o hamiltoniano" }
+      - { id: c, text: "a energia média de qualquer função tentativa limita a energia do estado fundamental por cima" }
       - { id: d, text: "parâmetro ajustável que minimiza o funcional de energia" }
-    answer: b
+    answer: a
     explanation: "Funcional de energia: $E[\\psi] = \\frac{\\langle \\psi | H | \\psi \\rangle}{\\langle \\psi | \\psi \\rangle}$."
 
-  - id: fis-mecanica-quantica-metodo-variacional-g06
+  - id: fis-mecanica-quantica-metodo-variacional-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-metodo-variacional]
@@ -1126,7 +1177,7 @@ questions:
     answer: true
     explanation: "Correto. Funcional de energia: $E[\\psi] = \\frac{\\langle \\psi | H | \\psi \\rangle}{\\langle \\psi | \\psi \\rangle}$."
 
-  - id: fis-mecanica-quantica-metodo-variacional-g07
+  - id: fis-mecanica-quantica-metodo-variacional-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-metodo-variacional]
@@ -1139,36 +1190,38 @@ questions:
     answer: a
     explanation: "A descrição corresponde a Funcional de energia: $E[\\psi] = \\frac{\\langle \\psi | H | \\psi \\rangle}{\\langle \\psi | \\psi \\rangle}$."
 
-  - id: fis-mecanica-quantica-metodo-variacional-g08
+  - id: fis-mecanica-quantica-aproximacao-wkb-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-quantica-aproximacao-wkb]
+    statement: "A aproximação WKB é válida quando o comprimento de onda varia lentamente. Se a energia cinética quadruplica, por qual fator o número de onda $k(x) = \\sqrt{2m(E-V)}/\\hbar$ se multiplica? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "$k \\propto \\sqrt{E - V}$: quadruplicando $E - V$, $k$ multiplica por $\\sqrt{4} = 2$."
+
+  - id: fis-mecanica-quantica-aproximacao-wkb-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-quantica-aproximacao-wkb]
+    statement: "A aproximação WKB é válida quando:"
+    options:
+      - { id: a, text: "há degenerescência exata" }
+      - { id: b, text: "a energia é sempre zero" }
+      - { id: c, text: "o comprimento de onda varia lentamente em relação ao próprio comprimento de onda" }
+      - { id: d, text: "o potencial é arbitrário, sem restrição" }
+    answer: c
+    explanation: "A condição $\\frac{d\\lambda}{dx} \\ll 1$ garante que o potencial varia pouco em uma escala de $\\lambda$."
+
+  - id: fis-mecanica-quantica-aproximacao-wkb-g03
     type: true_false
     difficulty: hard
-    skills: [fis-mecanica-quantica-metodo-variacional]
-    statement: "Funcional de energia: norma da função de teste sem envolver o hamiltoniano."
-    answer: false
-    explanation: "Incorreto. Funcional de energia: $E[\\psi] = \\frac{\\langle \\psi | H | \\psi \\rangle}{\\langle \\psi | \\psi \\rangle}$. A formulação \"norma da função de teste sem envolver o hamiltoniano\" é um erro comum."
-
-  - id: fis-mecanica-quantica-metodo-variacional-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-quantica-metodo-variacional]
-    statement: "Em relação a Parâmetro variacional, qual afirmação está correta?"
-    options:
-      - { id: a, text: "parâmetro que fixa a normalização da função de onda" }
-      - { id: b, text: "parâmetro ajustável que minimiza o funcional de energia" }
-      - { id: c, text: "$E[\\psi] = \\frac{\\langle \\psi | H | \\psi \\rangle}{\\langle \\psi | \\psi \\rangle}$" }
-      - { id: d, text: "a energia média de qualquer função tentativa limita a energia do estado fundamental por cima" }
-    answer: b
-    explanation: "Parâmetro variacional: parâmetro ajustável que minimiza o funcional de energia."
-
-  - id: fis-mecanica-quantica-metodo-variacional-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-mecanica-quantica-metodo-variacional]
-    statement: "Parâmetro variacional: parâmetro ajustável que minimiza o funcional de energia."
+    skills: [fis-mecanica-quantica-aproximacao-wkb]
+    statement: "Nos pontos de retorno clássicos, $k(x)$ se anula."
     answer: true
-    explanation: "Correto. Parâmetro variacional: parâmetro ajustável que minimiza o funcional de energia."
+    explanation: "Lá $E = V(x)$, e $k = \\sqrt{2m(E-V)}/\\hbar = 0$; a aproximação WKB falha justamente nesses pontos."
 
-  - id: fis-mecanica-quantica-aproximacao-wkb-g01
+  - id: fis-mecanica-quantica-aproximacao-wkb-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-aproximacao-wkb]
@@ -1181,7 +1234,7 @@ questions:
     answer: c
     explanation: "Aproximação WKB: aproximação semiclássica válida quando o comprimento de onda varia lentamente."
 
-  - id: fis-mecanica-quantica-aproximacao-wkb-g02
+  - id: fis-mecanica-quantica-aproximacao-wkb-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-aproximacao-wkb]
@@ -1189,20 +1242,20 @@ questions:
     answer: true
     explanation: "Correto. Aproximação WKB: aproximação semiclássica válida quando o comprimento de onda varia lentamente."
 
-  - id: fis-mecanica-quantica-aproximacao-wkb-g03
+  - id: fis-mecanica-quantica-aproximacao-wkb-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-aproximacao-wkb]
     statement: "Qual conceito corresponde à descrição: aproximação semiclássica válida quando o comprimento de onda varia lentamente?"
     options:
-      - { id: a, text: "Aproximação WKB" }
-      - { id: b, text: "Ponto de retorno clássico" }
-      - { id: c, text: "Função de onda" }
-      - { id: d, text: "Fase acumulada" }
-    answer: a
+      - { id: a, text: "Função de onda" }
+      - { id: b, text: "Fase acumulada" }
+      - { id: c, text: "Aproximação WKB" }
+      - { id: d, text: "Ponto de retorno clássico" }
+    answer: c
     explanation: "A descrição corresponde a Aproximação WKB: aproximação semiclássica válida quando o comprimento de onda varia lentamente."
 
-  - id: fis-mecanica-quantica-aproximacao-wkb-g04
+  - id: fis-mecanica-quantica-aproximacao-wkb-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-aproximacao-wkb]
@@ -1210,20 +1263,20 @@ questions:
     answer: false
     explanation: "Incorreto. Aproximação WKB: aproximação semiclássica válida quando o comprimento de onda varia lentamente. A formulação \"aproximação exata para potenciais arbitrários\" é um erro comum."
 
-  - id: fis-mecanica-quantica-aproximacao-wkb-g05
+  - id: fis-mecanica-quantica-aproximacao-wkb-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-aproximacao-wkb]
     statement: "Em relação a Fase acumulada, qual afirmação está correta?"
     options:
-      - { id: a, text: "número de nós da função de onda dividido por dois" }
-      - { id: b, text: "$\\int k(x)\\,dx$ ao longo da região classicamente permitida" }
-      - { id: c, text: "aproximação semiclássica válida quando o comprimento de onda varia lentamente" }
+      - { id: a, text: "$\\int k(x)\\,dx$ ao longo da região classicamente permitida" }
+      - { id: b, text: "aproximação semiclássica válida quando o comprimento de onda varia lentamente" }
+      - { id: c, text: "número de nós da função de onda dividido por dois" }
       - { id: d, text: "local em que $E = V(x)$ e $k(x)$ se anula" }
-    answer: b
+    answer: a
     explanation: "Fase acumulada: $\\int k(x)\\,dx$ ao longo da região classicamente permitida."
 
-  - id: fis-mecanica-quantica-aproximacao-wkb-g06
+  - id: fis-mecanica-quantica-aproximacao-wkb-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-aproximacao-wkb]
@@ -1231,62 +1284,64 @@ questions:
     answer: true
     explanation: "Correto. Fase acumulada: $\\int k(x)\\,dx$ ao longo da região classicamente permitida."
 
-  - id: fis-mecanica-quantica-aproximacao-wkb-g07
+  - id: fis-mecanica-quantica-aproximacao-wkb-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-aproximacao-wkb]
     statement: "Qual conceito corresponde à descrição: $\\int k(x)\\,dx$ ao longo da região classicamente permitida?"
     options:
-      - { id: a, text: "Fase acumulada" }
-      - { id: b, text: "Função de onda" }
-      - { id: c, text: "Aproximação WKB" }
-      - { id: d, text: "Ponto de retorno clássico" }
-    answer: a
+      - { id: a, text: "Ponto de retorno clássico" }
+      - { id: b, text: "Aproximação WKB" }
+      - { id: c, text: "Fase acumulada" }
+      - { id: d, text: "Função de onda" }
+    answer: c
     explanation: "A descrição corresponde a Fase acumulada: $\\int k(x)\\,dx$ ao longo da região classicamente permitida."
 
-  - id: fis-mecanica-quantica-aproximacao-wkb-g08
+  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-quantica-matrizes-de-densidade-e-mistura]
+    statement: "Para a mistura $\\rho = \\frac{1}{2}|0\\rangle\\langle 0| + \\frac{1}{2}|1\\rangle\\langle 1|$, calcule $\\mathrm{Tr}(\\rho^2)$. (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,5
+    explanation: "$\\rho$ é diagonal com entradas $1/2$ e $1/2$: $\\mathrm{Tr}(\\rho^2) = \\frac{1}{4} + \\frac{1}{4} = \\frac{1}{2}$."
+
+  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-quantica-matrizes-de-densidade-e-mistura]
+    statement: "Um estado puro satisfaz:"
+    options:
+      - { id: a, text: "$\\mathrm{Tr}(\\rho^2) < 1$" }
+      - { id: b, text: "$\\rho = 0$" }
+      - { id: c, text: "$\\mathrm{Tr}(\\rho^2) = 1$" }
+      - { id: d, text: "$\\mathrm{Tr}(\\rho) = 0$" }
+    answer: c
+    explanation: "Para estado puro $\\rho^2 = \\rho$ e $\\mathrm{Tr}(\\rho^2) = \\mathrm{Tr}(\\rho) = 1$; misturas têm $\\mathrm{Tr}(\\rho^2) < 1$."
+
+  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g03
     type: true_false
     difficulty: hard
-    skills: [fis-mecanica-quantica-aproximacao-wkb]
-    statement: "Fase acumulada: número de nós da função de onda dividido por dois."
-    answer: false
-    explanation: "Incorreto. Fase acumulada: $\\int k(x)\\,dx$ ao longo da região classicamente permitida. A formulação \"número de nós da função de onda dividido por dois\" é um erro comum."
-
-  - id: fis-mecanica-quantica-aproximacao-wkb-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-quantica-aproximacao-wkb]
-    statement: "Em relação a Ponto de retorno clássico, qual afirmação está correta?"
-    options:
-      - { id: a, text: "aproximação semiclássica válida quando o comprimento de onda varia lentamente" }
-      - { id: b, text: "ponto em que a velocidade da partícula é máxima" }
-      - { id: c, text: "local em que $E = V(x)$ e $k(x)$ se anula" }
-      - { id: d, text: "$\\int k(x)\\,dx$ ao longo da região classicamente permitida" }
-    answer: c
-    explanation: "Ponto de retorno clássico: local em que $E = V(x)$ e $k(x)$ se anula."
-
-  - id: fis-mecanica-quantica-aproximacao-wkb-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-mecanica-quantica-aproximacao-wkb]
-    statement: "Ponto de retorno clássico: local em que $E = V(x)$ e $k(x)$ se anula."
+    skills: [fis-mecanica-quantica-matrizes-de-densidade-e-mistura]
+    statement: "Uma mistura estatística não pode ser descrita por um único vetor de estado."
     answer: true
-    explanation: "Correto. Ponto de retorno clássico: local em que $E = V(x)$ e $k(x)$ se anula."
+    explanation: "Misturas são combinações incoerentes: exigem o operador densidade, com $\\mathrm{Tr}(\\rho^2) < 1$."
 
-  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g01
+  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-matrizes-de-densidade-e-mistura]
     statement: "Em relação a Matriz densidade, qual afirmação está correta?"
     options:
-      - { id: a, text: "vetor de estado que só descreve estados puros" }
-      - { id: b, text: "matriz com $\\rho^2 = \\rho$ e $\\mathrm{Tr}(\\rho^2) = 1$" }
-      - { id: c, text: "operador $\\rho$ que descreve estados puros e misturas" }
-      - { id: d, text: "combinação incoerente de estados com $\\mathrm{Tr}(\\rho^2) < 1$" }
-    answer: c
+      - { id: a, text: "combinação incoerente de estados com $\\mathrm{Tr}(\\rho^2) < 1$" }
+      - { id: b, text: "operador $\\rho$ que descreve estados puros e misturas" }
+      - { id: c, text: "vetor de estado que só descreve estados puros" }
+      - { id: d, text: "matriz com $\\rho^2 = \\rho$ e $\\mathrm{Tr}(\\rho^2) = 1$" }
+    answer: b
     explanation: "Matriz densidade: operador $\\rho$ que descreve estados puros e misturas."
 
-  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g02
+  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-matrizes-de-densidade-e-mistura]
@@ -1294,20 +1349,20 @@ questions:
     answer: true
     explanation: "Correto. Matriz densidade: operador $\\rho$ que descreve estados puros e misturas."
 
-  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g03
+  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-matrizes-de-densidade-e-mistura]
     statement: "Qual conceito corresponde à descrição: operador $\\rho$ que descreve estados puros e misturas?"
     options:
-      - { id: a, text: "Função de onda" }
+      - { id: a, text: "Mistura estatística" }
       - { id: b, text: "Estado puro" }
-      - { id: c, text: "Mistura estatística" }
-      - { id: d, text: "Matriz densidade" }
-    answer: d
+      - { id: c, text: "Matriz densidade" }
+      - { id: d, text: "Função de onda" }
+    answer: c
     explanation: "A descrição corresponde a Matriz densidade: operador $\\rho$ que descreve estados puros e misturas."
 
-  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g04
+  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-matrizes-de-densidade-e-mistura]
@@ -1315,20 +1370,20 @@ questions:
     answer: false
     explanation: "Incorreto. Matriz densidade: operador $\\rho$ que descreve estados puros e misturas. A formulação \"vetor de estado que só descreve estados puros\" é um erro comum."
 
-  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g05
+  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-matrizes-de-densidade-e-mistura]
     statement: "Em relação a Estado puro, qual afirmação está correta?"
     options:
       - { id: a, text: "combinação incoerente de estados com $\\mathrm{Tr}(\\rho^2) < 1$" }
-      - { id: b, text: "estado misturado em que $\\mathrm{Tr}(\\rho^2) < 1$" }
-      - { id: c, text: "matriz com $\\rho^2 = \\rho$ e $\\mathrm{Tr}(\\rho^2) = 1$" }
+      - { id: b, text: "matriz com $\\rho^2 = \\rho$ e $\\mathrm{Tr}(\\rho^2) = 1$" }
+      - { id: c, text: "estado misturado em que $\\mathrm{Tr}(\\rho^2) < 1$" }
       - { id: d, text: "operador $\\rho$ que descreve estados puros e misturas" }
-    answer: c
+    answer: b
     explanation: "Estado puro: matriz com $\\rho^2 = \\rho$ e $\\mathrm{Tr}(\\rho^2) = 1$."
 
-  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g06
+  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-matrizes-de-densidade-e-mistura]
@@ -1336,62 +1391,64 @@ questions:
     answer: true
     explanation: "Correto. Estado puro: matriz com $\\rho^2 = \\rho$ e $\\mathrm{Tr}(\\rho^2) = 1$."
 
-  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g07
+  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-matrizes-de-densidade-e-mistura]
     statement: "Qual conceito corresponde à descrição: matriz com $\\rho^2 = \\rho$ e $\\mathrm{Tr}(\\rho^2) = 1$?"
     options:
-      - { id: a, text: "Função de onda" }
-      - { id: b, text: "Mistura estatística" }
-      - { id: c, text: "Estado puro" }
+      - { id: a, text: "Estado puro" }
+      - { id: b, text: "Função de onda" }
+      - { id: c, text: "Mistura estatística" }
       - { id: d, text: "Matriz densidade" }
-    answer: c
+    answer: a
     explanation: "A descrição corresponde a Estado puro: matriz com $\\rho^2 = \\rho$ e $\\mathrm{Tr}(\\rho^2) = 1$."
 
-  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g08
+  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-quantica-simetrias-e-momentos-conservados]
+    statement: "Em um potencial central, quantas componentes do momento angular ($L_x$, $L_y$, $L_z$) comutam com a hamiltoniana? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 3
+    explanation: "Para $V = V(r)$, $[H, L_i] = 0$ para $i = x, y, z$: as três componentes se conservam individualmente."
+
+  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-quantica-simetrias-e-momentos-conservados]
+    statement: "As regras de seleção em transições atômicas decorrem de:"
+    options:
+      - { id: a, text: "polarização circular obrigatória" }
+      - { id: b, text: "conservação da carga apenas" }
+      - { id: c, text: "energias negativas" }
+      - { id: d, text: "elementos de matriz que se anulam por simetria" }
+    answer: d
+    explanation: "Se $\\langle f|\\hat{O}|i\\rangle = 0$ por simetria (ex.: paridade), a transição induzida por $\\hat O$ é proibida."
+
+  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g03
     type: true_false
     difficulty: hard
-    skills: [fis-mecanica-quantica-matrizes-de-densidade-e-mistura]
-    statement: "Estado puro: estado misturado em que $\\mathrm{Tr}(\\rho^2) < 1$."
-    answer: false
-    explanation: "Incorreto. Estado puro: matriz com $\\rho^2 = \\rho$ e $\\mathrm{Tr}(\\rho^2) = 1$. A formulação \"estado misturado em que $\\mathrm{Tr}(\\rho^2) < 1$\" é um erro comum."
-
-  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-quantica-matrizes-de-densidade-e-mistura]
-    statement: "Em relação a Mistura estatística, qual afirmação está correta?"
-    options:
-      - { id: a, text: "superposição coerente em que $\\mathrm{Tr}(\\rho^2) = 1$" }
-      - { id: b, text: "operador $\\rho$ que descreve estados puros e misturas" }
-      - { id: c, text: "matriz com $\\rho^2 = \\rho$ e $\\mathrm{Tr}(\\rho^2) = 1$" }
-      - { id: d, text: "combinação incoerente de estados com $\\mathrm{Tr}(\\rho^2) < 1$" }
-    answer: d
-    explanation: "Mistura estatística: combinação incoerente de estados com $\\mathrm{Tr}(\\rho^2) < 1$."
-
-  - id: fis-mecanica-quantica-matrizes-de-densidade-e-mistura-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-mecanica-quantica-matrizes-de-densidade-e-mistura]
-    statement: "Mistura estatística: combinação incoerente de estados com $\\mathrm{Tr}(\\rho^2) < 1$."
+    skills: [fis-mecanica-quantica-simetrias-e-momentos-conservados]
+    statement: "Se um operador comuta com a hamiltoniana, a quantidade física associada se conserva."
     answer: true
-    explanation: "Correto. Mistura estatística: combinação incoerente de estados com $\\mathrm{Tr}(\\rho^2) < 1$."
+    explanation: "$[H, U] = 0$ implica $\\frac{d}{dt}\\langle U \\rangle = 0$ (sem dependência explícita do tempo em $U$)."
 
-  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g01
+  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-simetrias-e-momentos-conservados]
     statement: "Em relação a Operador de simetria, qual afirmação está correta?"
     options:
-      - { id: a, text: "operador que não comuta com $H$ mas ainda conserva energia" }
-      - { id: b, text: "transições proibidas quando o elemento de matriz é nulo por simetria" }
-      - { id: c, text: "autovalor $\\pm 1$ sob inversão espacial que pode ser conservado" }
+      - { id: a, text: "autovalor $\\pm 1$ sob inversão espacial que pode ser conservado" }
+      - { id: b, text: "operador que não comuta com $H$ mas ainda conserva energia" }
+      - { id: c, text: "transições proibidas quando o elemento de matriz é nulo por simetria" }
       - { id: d, text: "comuta com a hamiltoniana e gera quantidade conservada" }
     answer: d
     explanation: "Operador de simetria: comuta com a hamiltoniana e gera quantidade conservada."
 
-  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g02
+  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-simetrias-e-momentos-conservados]
@@ -1399,20 +1456,20 @@ questions:
     answer: true
     explanation: "Correto. Operador de simetria: comuta com a hamiltoniana e gera quantidade conservada."
 
-  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g03
+  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-simetrias-e-momentos-conservados]
     statement: "Qual conceito corresponde à descrição: comuta com a hamiltoniana e gera quantidade conservada?"
     options:
-      - { id: a, text: "Paridade" }
-      - { id: b, text: "Função de onda" }
-      - { id: c, text: "Operador de simetria" }
-      - { id: d, text: "Regras de seleção" }
-    answer: c
+      - { id: a, text: "Função de onda" }
+      - { id: b, text: "Paridade" }
+      - { id: c, text: "Regras de seleção" }
+      - { id: d, text: "Operador de simetria" }
+    answer: d
     explanation: "A descrição corresponde a Operador de simetria: comuta com a hamiltoniana e gera quantidade conservada."
 
-  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g04
+  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-simetrias-e-momentos-conservados]
@@ -1420,20 +1477,20 @@ questions:
     answer: false
     explanation: "Incorreto. Operador de simetria: comuta com a hamiltoniana e gera quantidade conservada. A formulação \"operador que não comuta com $H$ mas ainda conserva energia\" é um erro comum."
 
-  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g05
+  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-simetrias-e-momentos-conservados]
     statement: "Em relação a Regras de seleção, qual afirmação está correta?"
     options:
-      - { id: a, text: "transições proibidas quando o elemento de matriz é nulo por simetria" }
-      - { id: b, text: "autovalor $\\pm 1$ sob inversão espacial que pode ser conservado" }
+      - { id: a, text: "autovalor $\\pm 1$ sob inversão espacial que pode ser conservado" }
+      - { id: b, text: "transições permitidas apenas quando a energia é negativa" }
       - { id: c, text: "comuta com a hamiltoniana e gera quantidade conservada" }
-      - { id: d, text: "transições permitidas apenas quando a energia é negativa" }
-    answer: a
+      - { id: d, text: "transições proibidas quando o elemento de matriz é nulo por simetria" }
+    answer: d
     explanation: "Regras de seleção: transições proibidas quando o elemento de matriz é nulo por simetria."
 
-  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g06
+  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-simetrias-e-momentos-conservados]
@@ -1441,62 +1498,64 @@ questions:
     answer: true
     explanation: "Correto. Regras de seleção: transições proibidas quando o elemento de matriz é nulo por simetria."
 
-  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g07
+  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-simetrias-e-momentos-conservados]
     statement: "Qual conceito corresponde à descrição: transições proibidas quando o elemento de matriz é nulo por simetria?"
     options:
-      - { id: a, text: "Função de onda" }
-      - { id: b, text: "Operador de simetria" }
-      - { id: c, text: "Paridade" }
+      - { id: a, text: "Paridade" }
+      - { id: b, text: "Função de onda" }
+      - { id: c, text: "Operador de simetria" }
       - { id: d, text: "Regras de seleção" }
     answer: d
     explanation: "A descrição corresponde a Regras de seleção: transições proibidas quando o elemento de matriz é nulo por simetria."
 
-  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g08
+  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g01
+    type: numeric
+    difficulty: hard
+    skills: [fis-mecanica-quantica-teoria-de-espalhamento-quantico]
+    statement: "Um alvo espalha isotropicamente com $\\frac{d\\sigma}{d\\Omega} = \\frac{8}{4\\pi}$ m²/sr. Calcule a seção de choque total em m². (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 8
+    explanation: "$\\sigma = 4\\pi \\frac{d\\sigma}{d\\Omega} = 4\\pi \\cdot \\frac{8}{4\\pi} = 8$ m²."
+
+  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [fis-mecanica-quantica-teoria-de-espalhamento-quantico]
+    statement: "A matriz $S$ é unitária porque:"
+    options:
+      - { id: a, text: "é antissimétrica" }
+      - { id: b, text: "é sempre real" }
+      - { id: c, text: "conserva a probabilidade total entre estados assintóticos" }
+      - { id: d, text: "não conserva a norma" }
+    answer: c
+    explanation: "$S^\\dagger S = 1$ expressa a conservação de probabilidade na evolução assintótica."
+
+  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g03
     type: true_false
     difficulty: hard
-    skills: [fis-mecanica-quantica-simetrias-e-momentos-conservados]
-    statement: "Regras de seleção: transições permitidas apenas quando a energia é negativa."
-    answer: false
-    explanation: "Incorreto. Regras de seleção: transições proibidas quando o elemento de matriz é nulo por simetria. A formulação \"transições permitidas apenas quando a energia é negativa\" é um erro comum."
-
-  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-quantica-simetrias-e-momentos-conservados]
-    statement: "Em relação a Paridade, qual afirmação está correta?"
-    options:
-      - { id: a, text: "grandeza que se conserva apenas em potenciais lineares" }
-      - { id: b, text: "autovalor $\\pm 1$ sob inversão espacial que pode ser conservado" }
-      - { id: c, text: "transições proibidas quando o elemento de matriz é nulo por simetria" }
-      - { id: d, text: "comuta com a hamiltoniana e gera quantidade conservada" }
-    answer: b
-    explanation: "Paridade: autovalor $\\pm 1$ sob inversão espacial que pode ser conservado."
-
-  - id: fis-mecanica-quantica-simetrias-e-momentos-conservados-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-mecanica-quantica-simetrias-e-momentos-conservados]
-    statement: "Paridade: autovalor $\\pm 1$ sob inversão espacial que pode ser conservado."
+    skills: [fis-mecanica-quantica-teoria-de-espalhamento-quantico]
+    statement: "Em ondas parciais num potencial esférico, cada $l$ contribui com uma defasagem $\\delta_l$ independente."
     answer: true
-    explanation: "Correto. Paridade: autovalor $\\pm 1$ sob inversão espacial que pode ser conservado."
+    explanation: "A simetria esférica separa a equação radial para cada $l$, cada setor com sua defasagem."
 
-  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g01
+  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g04
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-teoria-de-espalhamento-quantico]
     statement: "Em relação a Seção de choque, qual afirmação está correta?"
     options:
-      - { id: a, text: "matriz unitária que relaciona estados assintóticos de entrada e saída" }
+      - { id: a, text: "área geométrica do alvo independente da energia" }
       - { id: b, text: "área efetiva que representa a probabilidade de espalhamento" }
       - { id: c, text: "expansão do espalhamento em momento angular definido" }
-      - { id: d, text: "área geométrica do alvo independente da energia" }
+      - { id: d, text: "matriz unitária que relaciona estados assintóticos de entrada e saída" }
     answer: b
     explanation: "Seção de choque: área efetiva que representa a probabilidade de espalhamento."
 
-  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g02
+  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g05
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-teoria-de-espalhamento-quantico]
@@ -1504,20 +1563,20 @@ questions:
     answer: true
     explanation: "Correto. Seção de choque: área efetiva que representa a probabilidade de espalhamento."
 
-  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g03
+  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g06
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-teoria-de-espalhamento-quantico]
     statement: "Qual conceito corresponde à descrição: área efetiva que representa a probabilidade de espalhamento?"
     options:
-      - { id: a, text: "Função de onda" }
-      - { id: b, text: "Seção de choque" }
-      - { id: c, text: "Onda parcial" }
+      - { id: a, text: "Onda parcial" }
+      - { id: b, text: "Função de onda" }
+      - { id: c, text: "Seção de choque" }
       - { id: d, text: "Matriz S" }
-    answer: b
+    answer: c
     explanation: "A descrição corresponde a Seção de choque: área efetiva que representa a probabilidade de espalhamento."
 
-  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g04
+  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g07
     type: true_false
     difficulty: hard
     skills: [fis-mecanica-quantica-teoria-de-espalhamento-quantico]
@@ -1525,20 +1584,20 @@ questions:
     answer: false
     explanation: "Incorreto. Seção de choque: área efetiva que representa a probabilidade de espalhamento. A formulação \"área geométrica do alvo independente da energia\" é um erro comum."
 
-  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g05
+  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g08
     type: multiple_choice
     difficulty: medium
     skills: [fis-mecanica-quantica-teoria-de-espalhamento-quantico]
     statement: "Em relação a Matriz S, qual afirmação está correta?"
     options:
-      - { id: a, text: "matriz que não conserva a probabilidade total" }
-      - { id: b, text: "área efetiva que representa a probabilidade de espalhamento" }
-      - { id: c, text: "expansão do espalhamento em momento angular definido" }
-      - { id: d, text: "matriz unitária que relaciona estados assintóticos de entrada e saída" }
-    answer: d
+      - { id: a, text: "área efetiva que representa a probabilidade de espalhamento" }
+      - { id: b, text: "matriz que não conserva a probabilidade total" }
+      - { id: c, text: "matriz unitária que relaciona estados assintóticos de entrada e saída" }
+      - { id: d, text: "expansão do espalhamento em momento angular definido" }
+    answer: c
     explanation: "Matriz S: matriz unitária que relaciona estados assintóticos de entrada e saída."
 
-  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g06
+  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g09
     type: true_false
     difficulty: medium
     skills: [fis-mecanica-quantica-teoria-de-espalhamento-quantico]
@@ -1546,44 +1605,15 @@ questions:
     answer: true
     explanation: "Correto. Matriz S: matriz unitária que relaciona estados assintóticos de entrada e saída."
 
-  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g07
+  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g10
     type: multiple_choice
     difficulty: hard
     skills: [fis-mecanica-quantica-teoria-de-espalhamento-quantico]
     statement: "Qual conceito corresponde à descrição: matriz unitária que relaciona estados assintóticos de entrada e saída?"
     options:
-      - { id: a, text: "Função de onda" }
-      - { id: b, text: "Matriz S" }
-      - { id: c, text: "Seção de choque" }
-      - { id: d, text: "Onda parcial" }
-    answer: b
+      - { id: a, text: "Onda parcial" }
+      - { id: b, text: "Função de onda" }
+      - { id: c, text: "Matriz S" }
+      - { id: d, text: "Seção de choque" }
+    answer: c
     explanation: "A descrição corresponde a Matriz S: matriz unitária que relaciona estados assintóticos de entrada e saída."
-
-  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g08
-    type: true_false
-    difficulty: hard
-    skills: [fis-mecanica-quantica-teoria-de-espalhamento-quantico]
-    statement: "Matriz S: matriz que não conserva a probabilidade total."
-    answer: false
-    explanation: "Incorreto. Matriz S: matriz unitária que relaciona estados assintóticos de entrada e saída. A formulação \"matriz que não conserva a probabilidade total\" é um erro comum."
-
-  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g09
-    type: multiple_choice
-    difficulty: medium
-    skills: [fis-mecanica-quantica-teoria-de-espalhamento-quantico]
-    statement: "Em relação a Onda parcial, qual afirmação está correta?"
-    options:
-      - { id: a, text: "expansão do espalhamento em momento angular definido" }
-      - { id: b, text: "matriz unitária que relaciona estados assintóticos de entrada e saída" }
-      - { id: c, text: "área efetiva que representa a probabilidade de espalhamento" }
-      - { id: d, text: "parte da onda que não interage com o alvo" }
-    answer: a
-    explanation: "Onda parcial: expansão do espalhamento em momento angular definido."
-
-  - id: fis-mecanica-quantica-teoria-de-espalhamento-quantico-g10
-    type: true_false
-    difficulty: medium
-    skills: [fis-mecanica-quantica-teoria-de-espalhamento-quantico]
-    statement: "Onda parcial: expansão do espalhamento em momento angular definido."
-    answer: true
-    explanation: "Correto. Onda parcial: expansão do espalhamento em momento angular definido."

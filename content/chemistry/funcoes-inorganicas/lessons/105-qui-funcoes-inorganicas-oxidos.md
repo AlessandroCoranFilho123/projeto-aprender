@@ -16,6 +16,6 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Óxido, qual afirmação está correta?
+**Pergunta:** Qual destes óxidos é básico?
 
-**Resolução:** Óxido: composto binário de oxigênio com outro elemento.
+**Resolução:** CaO reage com ácido formando sal e água; CO2, SO2 e N2O5 são óxidos ácidos.

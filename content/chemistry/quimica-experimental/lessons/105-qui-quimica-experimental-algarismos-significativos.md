@@ -17,6 +17,6 @@ Este tema leva a química ao laboratório e à vida diária, com práticas, medi
 
 ### Exemplo
 
-**Pergunta:** Em relação a Algarismos significativos, qual afirmação está correta?
+**Pergunta:** Quantos algarismos significativos há na medida 0,0250 g?
 
-**Resolução:** Algarismos significativos: dígitos que expressam a precisão de uma medida, incluindo o último duvidoso.
+**Resolução:** Zeros à esquerda não contam; contam o 2, o 5 e o zero final após a vírgula: 3 algarismos significativos.

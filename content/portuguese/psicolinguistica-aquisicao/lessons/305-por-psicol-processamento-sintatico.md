@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Parsing humano, qual afirmação está correta?
+**Pergunta:** Ao ler "O menino viu o cachorro com o binóculo", o parser tende a anexar "com o binóculo" ao cachorro. Essa preferência ilustra...
 
-**Resolução:** Parsing humano: análise incremental da estrutura sintática durante a compreensão.
+**Resolução:** Anexar ao constituinte mais recente cria menos nós: é a estratégia de anexação mínima do parser incremental.

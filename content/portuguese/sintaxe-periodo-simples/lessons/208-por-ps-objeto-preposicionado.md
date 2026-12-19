@@ -15,6 +15,6 @@ Este tema estuda como se organizam os termos da oração, identificando funçõe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Objeto direto preposicionado, qual afirmação está correta?
+**Pergunta:** Em "Amar a Deus sobre todas as coisas", "a Deus" é:
 
-**Resolução:** Objeto direto preposicionado: objeto direto que recebe preposição, como em amar a Deus.
+**Resolução:** Amar é transitivo direto; a preposição diante do objeto ocorre por razões de ênfase ou clareza, sem tornar o termo objeto indireto.

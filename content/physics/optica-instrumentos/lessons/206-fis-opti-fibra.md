@@ -20,6 +20,6 @@ Reflexão e refração explicam espelhos, lentes e o olho; combinando lentes, co
 
 ### Exemplo
 
-**Pergunta:** A fibra óptica funciona por reflexão total interna.
+**Pergunta:** A luz passa de um meio de índice 2 para o ar (n₂ = 1). Qual é o seno do ângulo limite da reflexão total? (responda apenas com o número)
 
-**Resolução:** A luz fica confinada no núcleo porque incide acima do ângulo limite na interface com a casca de menor índice.
+**Resolução:** senθ_c = n₂/n₁ = 1/2 = 0,5. Resposta: 0,5.

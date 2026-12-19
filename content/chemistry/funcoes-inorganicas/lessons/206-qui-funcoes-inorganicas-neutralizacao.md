@@ -16,6 +16,6 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Neutralização total, qual afirmação está correta?
+**Pergunta:** Quantos mols de NaOH são necessários para neutralizar completamente 1 mol(s) de H2SO4? (responda apenas com o número)
 
-**Resolução:** Neutralização total: ácido e base em proporção estequiométrica formam sal neutro e água.
+**Resolução:** Cada H2SO4 tem dois H+ ionizáveis: 2 × 1 = 2 mol(s) de NaOH. Resposta: 2.

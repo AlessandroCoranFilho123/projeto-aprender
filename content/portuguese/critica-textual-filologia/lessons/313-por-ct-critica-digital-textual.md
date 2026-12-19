@@ -15,6 +15,6 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Colação automática, qual afirmação está correta?
+**Pergunta:** Um conjunto de textos de épocas diferentes, anotado para pesquisa, é um...
 
-**Resolução:** Colação automática: comparação computacional de versões que alinha variantes.
+**Resolução:** Corpus diacrônico reúne textos de épocas distintas, anotados para estudos históricos da língua.

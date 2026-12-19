@@ -16,6 +16,6 @@ Este tema mostra como os elétrons explicam as ligações, as formas das molécu
 
 ### Exemplo
 
-**Pergunta:** Em relação a Estrutura de Lewis, qual afirmação está correta?
+**Pergunta:** Quantos elétrons de valência há no total na molécula de H2O (H: 1 elétron; O: 6 elétrons)? (responda apenas com o número)
 
-**Resolução:** Estrutura de Lewis: representação com símbolos dos elementos, pares de elétrons e ligações.
+**Resolução:** Total = 2 × 1 (hidrogênios) + 6 (oxigênio) = 8 elétrons de valência. Resposta: 8.

@@ -19,6 +19,6 @@ Este tema consolida o eletromagnetismo clássico na forma vetorial e relativíst
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tensor de Maxwell, qual afirmação está correta?
+**Pergunta:** O tensor de Maxwell $F^{\mu\nu}$ é antissimétrico e tem índices $\mu, \nu \in \{0,1,2,3\}$. Quantas componentes independentes ele tem? (responda apenas com o número)
 
-**Resolução:** Tensor de Maxwell: tensor antissimétrico que reúne $\vec{E}$ e $\vec{B}$ de forma relativisticamente covariante.
+**Resolução:** Em uma matriz $4 \times 4$ antissimétrica, a diagonal é nula e sobram $\frac{4 \cdot 3}{2} = 6$ componentes independentes (3 de $\vec E$ e 3 de $\vec B$). Resposta: 6.

@@ -15,6 +15,6 @@ Este tema contrasta a semântica formal, baseada em condições de verdade, com 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Semântica experimental, qual afirmação está correta?
+**Pergunta:** Um experimento compara tempos de leitura de frases ambíguas e não ambíguas. O tempo de leitura é usado como...
 
-**Resolução:** Semântica experimental: teste de hipóteses semânticas com dados de julgamento e tempo de resposta.
+**Resolução:** O tempo de leitura é uma medida on-line: maior esforço de processamento se reflete em leitura mais lenta.

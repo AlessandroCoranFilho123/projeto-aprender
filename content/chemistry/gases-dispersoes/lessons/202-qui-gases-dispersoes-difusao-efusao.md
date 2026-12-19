@@ -9,7 +9,7 @@ Este tema liga o comportamento dos gases ao das dispersões, do ar atmosférico 
 
 ### Conceitos essenciais
 
-- **Difusão** — espalhamento espontâneo de um gás pelo movimento aleatório das partículas.
+- **Difusão gasosa** — espalhamento espontâneo de um gás pelo movimento aleatório das partículas.
 - **Efusão** — passagem de um gás por um orifício pequeno para região de menor pressão.
 - **Lei de Graham** — a velocidade de difusão é inversamente proporcional à raiz da massa molar.
 

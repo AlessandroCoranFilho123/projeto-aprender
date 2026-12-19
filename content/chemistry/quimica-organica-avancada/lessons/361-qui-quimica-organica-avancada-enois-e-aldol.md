@@ -16,6 +16,6 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 
 ### Exemplo
 
-**Pergunta:** Em relação a Enol, qual afirmação está correta?
+**Pergunta:** Na condensação aldólica do benzaldeído com acetona em meio básico, qual espécie é o nucleófilo?
 
-**Resolução:** Enol: tautômero com dupla ligação e hidroxila gerado pela migração de um hidrogênio alfa.
+**Resolução:** O benzaldeído não tem hidrogênio alfa; apenas a acetona pode ser desprotonada no carbono alfa, formando o enolato que ataca o carbonilo do benzaldeído.

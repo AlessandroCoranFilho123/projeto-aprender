@@ -16,6 +16,6 @@ Este tema conecta a estrutura eletrônica dos elementos à química de coordena�
 
 ### Exemplo
 
-**Pergunta:** Em relação a Metaloproteína, qual afirmação está correta?
+**Pergunta:** Qual é o papel do ferro no hemo da hemoglobina?
 
-**Resolução:** Metaloproteína: proteína com metal essencial como cofator.
+**Resolução:** No hemo, o Fe(II) é mantido por ambiente porfirínico e proteico e coordena O2 de forma reversível; a oxidação permanente impediria o transporte.

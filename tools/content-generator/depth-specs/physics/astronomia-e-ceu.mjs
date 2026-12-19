@@ -30,6 +30,17 @@ export default {
           answer: true,
           explanation: 'A vertical do lugar corta a esfera celeste em dois pontos: zênite, acima, e nadir, abaixo.',
         },
+        {
+          type: 'mc',
+          statement: 'Ao longo de uma noite, as estrelas parecem girar em torno do polo celeste porque:',
+          correct: 'a Terra gira em torno do próprio eixo',
+          wrong: [
+            'as estrelas orbitam a Terra em uma noite',
+            'a esfera celeste é sólida e se move fisicamente',
+            'o observador se move com a rotação do Sol'
+          ],
+          explanation: 'O movimento aparente é o inverso da rotação terrestre: a esfera celeste parece girar em torno do eixo do mundo, completando uma volta por dia sideral.',
+        },
       ],
     },
     {
@@ -50,6 +61,17 @@ export default {
           statement: 'O Sol nasce no leste por causa da rotação da Terra de oeste para leste.',
           answer: true,
           explanation: 'A Terra gira de oeste para leste, por isso os astros parecem se mover de leste para oeste no céu.',
+        },
+        {
+          type: 'mc',
+          statement: 'A sombra de um gnômon (haste vertical) é mais curta:',
+          correct: 'no meio-dia solar, quando o Sol cruza o meridiano local',
+          wrong: [
+            'ao nascer do Sol',
+            'no pôr do Sol',
+            'quando o Sol está no horizonte leste'
+          ],
+          explanation: 'A sombra é mínima quando o Sol atinge a maior altura do dia, o que ocorre na passagem pelo meridiano local (meio-dia solar).',
         },
       ],
     },
@@ -72,6 +94,17 @@ export default {
           answer: true,
           explanation: 'A inclinação muda o ângulo de incidência e a duração do dia ao longo do ano; a distância Terra-Sol não é o fator principal.',
         },
+        {
+          type: 'mc',
+          statement: 'Em junho, é inverno no hemisfério sul porque:',
+          correct: 'o polo sul está inclinado para longe do Sol, recebendo luz mais oblíqua',
+          wrong: [
+            'a Terra está mais longe do Sol nessa época',
+            'o hemisfério sul gira mais devagar',
+            'o Sol emite menos luz durante junho'
+          ],
+          explanation: 'A inclinação do eixo faz o hemisfério sul receber a luz solar mais obliquamente e por menos tempo em junho, enquanto o norte fica voltado ao Sol.',
+        },
       ],
     },
     {
@@ -92,6 +125,17 @@ export default {
           statement: 'Um eclipse solar só pode ocorrer na fase de Lua nova.',
           answer: true,
           explanation: 'O eclipse solar exige a Lua entre Sol e Terra, o que corresponde à Lua nova (e alinhada ao plano da órbita).',
+        },
+        {
+          type: 'mc',
+          statement: 'Um eclipse lunar só pode ocorrer:',
+          correct: 'na Lua cheia, quando a Terra fica entre o Sol e a Lua',
+          wrong: [
+            'na Lua nova, quando a Lua fica entre Sol e Terra',
+            'em qualquer fase, desde que a noite esteja clara',
+            'quando a Lua está no horizonte'
+          ],
+          explanation: 'No eclipse lunar, a sombra da Terra cobre a Lua, o que exige a Terra entre Sol e Lua: fase cheia, com alinhamento dos três corpos.',
         },
       ],
     },
@@ -114,6 +158,17 @@ export default {
           answer: true,
           explanation: '1 UA ≈ 150 milhões de km, usada principalmente para distâncias dentro do sistema solar.',
         },
+        {
+          type: 'mc',
+          statement: 'A ordem dos planetas rochosos, a partir do Sol, é:',
+          correct: 'Mercúrio, Vênus, Terra e Marte',
+          wrong: [
+            'Vênus, Mercúrio, Marte e Terra',
+            'Marte, Terra, Vênus e Mercúrio',
+            'Terra, Marte, Mercúrio e Vênus'
+          ],
+          explanation: 'Os quatro planetas rochosos são os mais internos: Mercúrio, Vênus, Terra e Marte; os gigantes gasosos vêm depois do cinturão de asteroides.',
+        },
       ],
     },
     {
@@ -135,6 +190,17 @@ export default {
           answer: true,
           explanation: 'A escala de magnitudes é invertida: quanto menor o número, maior o brilho aparente.',
         },
+        {
+          type: 'mc',
+          statement: 'Duas estrelas têm magnitudes aparentes 1 e 6. A estrela de magnitude 1 é mais brilhante que a outra por um fator de:',
+          correct: '100, pois 5 magnitudes correspondem a um fator 100 em brilho',
+          wrong: [
+            '5, pois a diferença de magnitudes é 5',
+            '6, pois a magnitude 6 é o valor da mais fraca',
+            '2, pois a escala é logarítmica na base 2'
+          ],
+          explanation: 'Por definição da escala, uma diferença de 5 magnitudes equivale a 100 vezes em brilho; Δm = 5 → razão 10^(5/2,5) = 100.',
+        },
       ],
     },
     {
@@ -153,12 +219,31 @@ export default {
       apps: ({ pick }) => {
         const a = pick([1, 4, 9, 16]);
         const T = Math.sqrt(a * a * a);
+        const T2 = pick([8, 27]);
+        const a2 = Math.round(Math.pow(T2, 2 / 3) * 1000) / 1000;
         return [
           {
             type: 'numeric',
             statement: `Um asteroide orbita o Sol com semieixo maior de ${a} UA. Qual é o período orbital, em anos? (use T² = a³, com T em anos e a em UA)`,
             value: T,
             explanation: `T = √(a³) = √(${a}³) = √${a * a * a} = ${T} anos.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Um corpo orbita o Sol com período de ${T2} anos. Qual é o semieixo maior da órbita, em UA? (use T² = a³)`,
+            value: a2,
+            explanation: `a = T^(2/3) = ${T2}^(2/3) = ${a2} UA.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A segunda lei de Kepler implica que um planeta:',
+            correct: 'se move mais rápido no periélio, quando está mais perto do Sol',
+            wrong: [
+              'tem velocidade constante ao longo de toda a órbita',
+              'se move mais rápido no afélio, quando está mais longe',
+              'mantém a mesma distância ao Sol em todo o percurso'
+            ],
+            explanation: 'O raio vetor varre áreas iguais em tempos iguais; perto do Sol, o arco é maior para a mesma área, exigindo maior velocidade.',
           },
         ];
       },
@@ -176,14 +261,34 @@ export default {
         ['Órbita geoestacionária', 'período de 24 h sobre o equador, com satélite parado em relação ao solo', 'órbita de 90 minutos usada por todos os satélites de comunicação'],
       ],
       formulas: ['$v = \\sqrt{\\frac{G M}{r}}$'],
-      apps: () => [
-        {
-          type: 'tf',
-          statement: 'A velocidade orbital de um satélite diminui quando aumenta o raio da órbita.',
-          answer: true,
-          explanation: 'v = √(GM/r): a velocidade é inversamente proporcional à raiz do raio orbital.',
-        },
-      ],
+      apps: ({ pick }) => {
+        const k = pick([4, 16]);
+        return [
+          {
+            type: 'tf',
+            statement: 'A velocidade orbital de um satélite diminui quando aumenta o raio da órbita.',
+            answer: true,
+            explanation: 'v = √(GM/r): a velocidade é inversamente proporcional à raiz do raio orbital.',
+          },
+          {
+            type: 'numeric',
+            statement: `Um satélite em órbita circular tem velocidade v. Se o raio da órbita for multiplicado por ${k}, qual passa a ser a razão v'/v entre as velocidades? (responda apenas com o número)`,
+            value: Math.sqrt(1 / k),
+            explanation: `v ∝ 1/√r, logo v'/v = √(r/r') = √(1/${k}) = ${Math.sqrt(1 / k)}.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A velocidade de escape de um corpo celeste depende:',
+            correct: 'da massa do corpo central e do raio de partida: v_esc = √(2GM/r)',
+            wrong: [
+              'da massa do foguete que escapa',
+              'apenas da massa do corpo central, não do raio',
+              'da velocidade orbital, que é sempre maior que a de escape'
+            ],
+            explanation: 'Igualando a energia cinética à energia potencial gravitacional, v_esc = √(2GM/r): depende de M e de r, não da massa do veículo.',
+          },
+        ];
+      },
     },
     {
       id: 'fis-ast-distancias',
@@ -198,15 +303,33 @@ export default {
         ['Olhar para o passado', 'ver um astro distante é ver como ele era quando a luz partiu', 'ver o astro como ele é agora, em tempo real'],
       ],
       formulas: ['$d = v \\Delta t$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, pick }) => {
         const t = randint(1, 10);
         const d = 300000 * t;
+        const tLy = 300000 * 3e7;
         return [
           {
             type: 'numeric',
             statement: `Um pulso de luz leva ${t} s para ir da Terra à Lua. Com v = 300000 km/s, qual é a distância, em quilômetros?`,
             value: d,
             explanation: `d = v·Δt = 300000·${t} = ${d} km.`,
+          },
+          {
+            type: 'numeric',
+            statement: 'Aproximando 1 ano por 3×10⁷ s e a velocidade da luz por 3×10⁵ km/s, qual é a distância de 1 ano-luz, em quilômetros?',
+            value: tLy,
+            explanation: `d = v·Δt = 3×10⁵·3×10⁷ = 9×10¹² km, ou ${tLy} km.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A luz de uma estrela a 100 anos-luz chega à Terra:',
+            correct: 'após 100 anos de viagem, mostrando a estrela como ela era há 100 anos',
+            wrong: [
+              'instantaneamente, pois a luz é rápida',
+              'em 8 minutos, como a luz do Sol',
+              'após 100 anos, mostrando a estrela como ela é agora'
+            ],
+            explanation: 'A luz viaja a ~9,5 trilhões de km por ano; a 100 anos-luz, o que vemos partiu há 100 anos, ou seja, é o passado da estrela.',
           },
         ];
       },
@@ -224,14 +347,35 @@ export default {
         ['Corpo negro', 'emissor e absorvedor ideal, cujo espectro depende só da temperatura', 'objeto que não emite radiação, por ser negro'],
       ],
       formulas: ['$\\lambda_{max} T = b$', '$P = \\sigma A T^4$'],
-      apps: () => [
-        {
-          type: 'tf',
-          statement: 'Quanto maior a temperatura de uma estrela, menor o comprimento de onda do pico de emissão.',
-          answer: true,
-          explanation: 'Pela lei de Wien, λ_max = b/T: temperatura e comprimento de onda máximo são inversamente proporcionais.',
-        },
-      ],
+      apps: ({ pick }) => {
+        const T = pick([3000, 6000, 10000]);
+        const lambda = 3e6 / T;
+        return [
+          {
+            type: 'tf',
+            statement: 'Quanto maior a temperatura de uma estrela, menor o comprimento de onda do pico de emissão.',
+            answer: true,
+            explanation: 'Pela lei de Wien, λ_max = b/T: temperatura e comprimento de onda máximo são inversamente proporcionais.',
+          },
+          {
+            type: 'numeric',
+            statement: `Uma estrela tem temperatura de superfície de ${T} K. Pela lei de Wien (λ_max·T = 3×10⁶ nm·K), qual é o comprimento de onda do pico de emissão, em nanômetros?`,
+            value: lambda,
+            explanation: `λ_max = 3×10⁶/${T} = ${lambda} nm.`,
+          },
+          {
+            type: 'mc',
+            statement: 'Uma estrela azul é mais quente que uma vermelha porque:',
+            correct: 'seu pico de emissão está em comprimento de onda menor, conforme a lei de Wien',
+            wrong: [
+              'o azul indica fogo mais fraco que o vermelho',
+              'estrelas azuis são maiores em diâmetro apenas',
+              'a cor depende da distância da estrela à Terra'
+            ],
+            explanation: 'Corpo negro mais quente emite o pico em λ menor: o azul (λ curto) corresponde a temperaturas mais altas que o vermelho.',
+          },
+        ];
+      },
     },
     {
       id: 'fis-ast-expansao-universo',
@@ -246,14 +390,35 @@ export default {
         ['Big Bang', 'modelo em que o universo era mais quente e denso no passado e se expandiu', 'explosão que ocorreu apenas em um ponto com matéria se movendo em espaço vazio fixo'],
       ],
       formulas: ['$v = H_0 d$'],
-      apps: () => [
-        {
-          type: 'tf',
-          statement: 'O desvio para o vermelho de galáxias distantes é evidência da expansão do universo.',
-          answer: true,
-          explanation: 'O alongamento dos comprimentos de onda indica afastamento crescente com a distância, conforme a lei de Hubble.',
-        },
-      ],
+      apps: ({ pick }) => {
+        const d = pick([100, 200]);
+        const v = 70 * d;
+        return [
+          {
+            type: 'tf',
+            statement: 'O desvio para o vermelho de galáxias distantes é evidência da expansão do universo.',
+            answer: true,
+            explanation: 'O alongamento dos comprimentos de onda indica afastamento crescente com a distância, conforme a lei de Hubble.',
+          },
+          {
+            type: 'numeric',
+            statement: `Uma galáxia está a ${d} Mpc da Terra. Com H₀ = 70 km/s/Mpc, qual é a velocidade de afastamento, em km/s?`,
+            value: v,
+            explanation: `v = H₀·d = 70·${d} = ${v} km/s.`,
+          },
+          {
+            type: 'mc',
+            statement: 'O desvio para o vermelho das galáxias distantes indica:',
+            correct: 'afastamento, com o espaço se expandindo entre elas',
+            wrong: [
+              'aproximação das galáxias em direção à Terra',
+              'que a luz perde energia apenas por poeira',
+              'que elas estão girando mais rápido que o esperado'
+            ],
+            explanation: 'Comprimentos de onda maiores (para o vermelho) significam fonte se afastando; a relação com a distância sustenta a expansão do espaço.',
+          },
+        ];
+      },
     },
     {
       id: 'fis-ast-observacao',
@@ -263,7 +428,7 @@ export default {
       prerequisites: ['fis-ast-expansao-universo'],
       concepts: [
         ['Refrator e refletor', 'refrator usa lentes; refletor usa espelho como objetiva', 'refletor usa lente e refrator usa espelho'],
-        ['Aumento do telescópio', '$A = \\frac{f_{ob}}{f_{oc}}$', '$A = \\frac{f_{oc}}{f_{ob}}$, invertendo a razão'],
+        ['Aumento angular da luneta', '$A = \\frac{f_{ob}}{f_{oc}}$, quanto a luneta amplia o ângulo aparente de objetos distantes', '$A = \\frac{f_{oc}}{f_{ob}}$, invertendo a razão'],
         ['Limite de resolução', 'depende do diâmetro da objetiva e do comprimento de onda', 'depende apenas do aumento da ocular'],
         ['Céu escuro', 'observações melhores longe de luz artificial, com pouca poluição luminosa', 'a poluição luminosa melhora a visibilidade das estrelas fracas'],
       ],
@@ -272,12 +437,32 @@ export default {
         const fob = pick([400, 600, 1000]);
         const foc = pick([10, 20, 25]);
         const A = fob / foc;
+        const A2 = pick([20, 40]);
+        const fob2 = pick([400, 600, 1000]);
+        const foc2 = fob2 / A2;
         return [
           {
             type: 'numeric',
             statement: `Um telescópio tem objetiva de ${fob} mm de focal e ocular de ${foc} mm. Qual é o aumento angular? (use A = f_ob/f_oc)`,
             value: A,
-            explanation: `A = ${fob}/${foc} = ${A}.`,
+            explanation: `Aumento do telescópio: A = f_objetiva/f_ocular = ${fob}/${foc} = ${A} vezes.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Um telescópio tem aumento angular de ${A2} vezes e objetiva de ${fob2} mm de focal. Qual é a distância focal da ocular, em milímetros?`,
+            value: foc2,
+            explanation: `A = f_ob/f_oc, logo f_oc = f_ob/A = ${fob2}/${A2} = ${foc2} mm.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A poluição luminosa prejudica a observação astronômica porque:',
+            correct: 'aumenta o brilho de fundo do céu, reduzindo o contraste de estrelas fracas',
+            wrong: [
+              'aumenta o tamanho aparente das estrelas',
+              'muda a cor das estrelas observadas',
+              'faz os telescópios perderem focal'
+            ],
+            explanation: 'O céu iluminado artificialmente eleva o ruído de fundo; estrelas fracas deixam de se destacar dele.',
           },
         ];
       },
@@ -301,6 +486,17 @@ export default {
           answer: true,
           explanation: 'Com Sol e Lua alinhados, as atrações se somam e produzem marés mais altas e baixas.',
         },
+        {
+          type: 'mc',
+          statement: 'As marés de quadratura têm menor amplitude porque:',
+          correct: 'as atrações do Sol e da Lua são perpendiculares e se compensam parcialmente',
+          wrong: [
+            'a Lua está mais longe da Terra nos quartos',
+            'o Sol não exerce atração sobre os oceanos',
+            'a rotação da Terra é mais lenta nesses dias'
+          ],
+          explanation: 'Nos quartos, Sol e Lua formam cerca de 90°, e as marés solar e lunar se atenuam mutuamente; na sizígia, elas se somam.',
+        },
       ],
     },
     {
@@ -321,6 +517,17 @@ export default {
           statement: 'Satélites de GPS precisam de correções relativísticas nos relógios.',
           answer: true,
           explanation: 'A velocidade orbital e o campo gravitacional mais fraco alteram a marcha dos relógios; sem correção, o erro de posição seria de quilômetros por dia.',
+        },
+        {
+          type: 'mc',
+          statement: 'O ano bissexto existe porque:',
+          correct: 'o ano solar tem cerca de 365,24 dias, e a fração precisa ser compensada',
+          wrong: [
+            'a Terra acelera após cada ano',
+            'o calendário lunar tem 13 meses',
+            'a duração do dia varia com as marés'
+          ],
+          explanation: 'A fração de ~0,24 dia por ano se acumula; a cada quatro anos acrescenta-se um dia para manter as estações alinhadas ao calendário.',
         },
       ],
     },

@@ -9,8 +9,8 @@ Este tema aprofunda a química orgânica mecanística, conectando estrutura e re
 
 ### Conceitos essenciais
 
-- **Grau de insaturação** — índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi.
-- **Deslocamento químico** — posição do sinal de RMN dependente do ambiente magnético local.
+- **Grau de insaturação pela fórmula molecular** — índice calculado por C - H/2 + N/2 + 1 que conta anéis e ligações pi.
+- **Deslocamento químico em RMN** — posição do sinal de RMN dependente do ambiente magnético local.
 - **Integração em RMN** — área do sinal proporcional ao número de núcleos equivalentes.
 - **Íon molecular** — pico que corresponde à massa da molécula intacta em espectrometria de massa.
 

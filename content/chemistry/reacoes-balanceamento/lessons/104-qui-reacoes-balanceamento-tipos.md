@@ -16,6 +16,6 @@ Este tema ensina a reconhecer, representar e balancear reações químicas corre
 
 ### Exemplo
 
-**Pergunta:** Em relação a Síntese (composição), qual afirmação está correta?
+**Pergunta:** A reação 2 H2O2 -> 2 H2O + O2 é classificada como...
 
-**Resolução:** Síntese (composição): duas ou mais substâncias formam uma única, como A + B -> AB.
+**Resolução:** Uma única substância se divide em duas: é decomposição (análise).

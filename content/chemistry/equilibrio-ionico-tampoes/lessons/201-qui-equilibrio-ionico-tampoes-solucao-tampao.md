@@ -16,6 +16,6 @@ Este tema aprofunda o comportamento ácido-base em solução e os métodos de me
 
 ### Exemplo
 
-**Pergunta:** Em relação a Solução tampão, qual afirmação está correta?
+**Pergunta:** Qual dos pares abaixo forma uma solução tampão?
 
-**Resolução:** Solução tampão: resiste a variações de pH ao adicionar ácidos ou bases.
+**Resolução:** É preciso um ácido fraco com sua base conjugada (ou base fraca com ácido conjugado). HCl e H2SO4 são ácidos fortes.

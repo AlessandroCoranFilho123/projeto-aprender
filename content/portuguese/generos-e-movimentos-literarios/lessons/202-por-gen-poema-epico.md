@@ -15,6 +15,6 @@ Este tema estuda a classificação dos textos literários em gêneros e os conce
 
 ### Exemplo
 
-**Pergunta:** Em relação a Poema épico, qual afirmação está correta?
+**Pergunta:** A invocação em um poema épico é:
 
-**Resolução:** Poema épico: poema narrativo longo com herói, batalhas e intervenção dos deuses.
+**Resolução:** A invocação abre a epopeia, pedindo inspiração divina para narrar os feitos.

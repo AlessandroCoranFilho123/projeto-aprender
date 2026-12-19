@@ -15,6 +15,6 @@ Este tema estuda os sons da fala e o modo como o português os organiza em fonem
 
 ### Exemplo
 
-**Pergunta:** Em relação a Acento tônico, qual afirmação está correta?
+**Pergunta:** Qual sequência classifica corretamente "café", "casa" e "lâmpada"?
 
-**Resolução:** Acento tônico: força maior na pronúncia de uma sílaba dentro da palavra.
+**Resolução:** Café tem a tônica na última sílaba (oxítona), casa na penúltima (paroxítona) e lâmpada na antepenúltima (proparoxítona).

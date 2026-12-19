@@ -15,6 +15,6 @@ Este tema examina a palavra como construção estruturada, articulando modelos c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Paradigma flexional, qual afirmação está correta?
+**Pergunta:** No verbo "ser", formas como "fui", "é" e "era" vêm de radicais diferentes. Isso é um caso de...
 
-**Resolução:** Paradigma flexional: conjunto organizado de formas de uma classe, como a conjugação de um verbo.
+**Resolução:** Supletismo é o fornecimento de formas do paradigma por radicais distintos, como no verbo "ser".

@@ -15,6 +15,6 @@ Este tema estuda o planejamento, a escrita e a revisão de textos, com atenção
 
 ### Exemplo
 
-**Pergunta:** Em relação a Competências do ENEM, qual afirmação está correta?
+**Pergunta:** A proposta de intervenção completa na redação do ENEM deve conter:
 
-**Resolução:** Competências do ENEM: critérios de avaliação da redação, como domínio da norma, repertório e proposta de intervenção.
+**Resolução:** A intervenção propõe uma solução articulada ao tema, com elementos que a tornem viável e concreta.

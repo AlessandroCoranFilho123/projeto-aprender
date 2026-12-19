@@ -16,6 +16,6 @@ Este tema reúne as principais técnicas espectroscópicas e de difração usada
 
 ### Exemplo
 
-**Pergunta:** Em relação a Absorção atômica, qual afirmação está correta?
+**Pergunta:** Por que a absorção atômica usa lâmpada de cátodo oco feita do próprio elemento analisado?
 
-**Resolução:** Absorção atômica: átomos gasosos no estado fundamental absorvem radiação de linha ressonante.
+**Resolução:** A linha de emissão do elemento no cátodo coincide com a linha de absorção atômica na chama, garantindo alta especificidade e sensibilidade.

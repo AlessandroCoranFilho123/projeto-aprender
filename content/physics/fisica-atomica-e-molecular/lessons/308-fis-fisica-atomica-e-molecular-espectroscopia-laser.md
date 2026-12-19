@@ -15,6 +15,6 @@ Este tema aplica a mecânica quântica a átomos e moléculas, ligando estrutura
 
 ### Exemplo
 
-**Pergunta:** Em relação a Espectroscopia a laser, qual afirmação está correta?
+**Pergunta:** A espectroscopia de absorção saturada elimina o alargamento Doppler usando:
 
-**Resolução:** Espectroscopia a laser: uso de lasers estreitos para resolver transições atômicas.
+**Resolução:** Átomos ressonantes com a bomba têm a velocidade seletada; a sonda contrapropagante mede a linha sem Doppler em primeira ordem.

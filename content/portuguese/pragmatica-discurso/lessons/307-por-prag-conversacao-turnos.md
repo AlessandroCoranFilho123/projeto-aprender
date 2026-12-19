@@ -15,6 +15,6 @@ Este tema estuda como o sentido é construído no uso, na interação e nas prá
 
 ### Exemplo
 
-**Pergunta:** Em relação a Sequência conversacional, qual afirmação está correta?
+**Pergunta:** Em uma conversa, dois participantes falam ao mesmo tempo. Na análise da conversação, a sobreposição...
 
-**Resolução:** Sequência conversacional: organização de turnos em padrões como abertura, reparo e fechamento.
+**Resolução:** A sobreposição de fala é tratada como fenômeno interacional: os participantes se orientam e se corrigem mutuamente.

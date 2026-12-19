@@ -16,6 +16,6 @@ Este tema consolida a linguagem da química orgânica, das cadeias às reações
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tetravalência do carbono, qual afirmação está correta?
+**Pergunta:** O carbono forma quatro ligações covalentes porque...
 
-**Resolução:** Tetravalência do carbono: forma quatro ligações covalentes.
+**Resolução:** Com quatro elétrons na camada de valência, o carbono compartilha quatro pares para completar o octeto: é a tetravalência.

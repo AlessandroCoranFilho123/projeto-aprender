@@ -35,6 +35,23 @@ export default {
             value: i,
             explanation: `i = ΔQ/Δt = ${Q}/${t} = ${i} A.`,
           },
+          {
+            type: 'numeric',
+            statement: `Uma corrente de ${i} A percorre um condutor por ${t} s. Qual é a carga que atravessa a seção, em coulombs?`,
+            value: Q,
+            explanation: `i = ΔQ/Δt, logo ΔQ = i·Δt = ${i}·${t} = ${Q} C.`,
+          },
+          {
+            type: 'mc',
+            statement: 'O sentido convencional da corrente elétrica é:',
+            correct: 'do polo positivo para o negativo no circuito externo, oposto ao movimento dos elétrons',
+            wrong: [
+              'o mesmo sentido do movimento dos elétrons',
+              'do polo negativo para o positivo, sempre',
+              'alternado, independentemente do tipo de corrente',
+            ],
+            explanation: 'Por convenção, a corrente segue o fluxo de cargas positivas; nos condutores metálicos os elétrons se movem em sentido oposto.',
+          },
         ];
       },
     },
@@ -62,6 +79,23 @@ export default {
             value: U,
             explanation: `U = R i = ${R}·${i} = ${U} V.`,
           },
+          {
+            type: 'numeric',
+            statement: `Um resistor de ${R} Ω está submetido a uma tensão de ${U} V. Qual é a corrente que o percorre, em ampères?`,
+            value: i,
+            explanation: `U = R i, logo i = U/R = ${U}/${R} = ${i} A.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A segunda lei de Ohm, R = ρL/A, indica que a resistência de um fio:',
+            correct: 'aumenta com o comprimento e diminui com a área da seção transversal',
+            wrong: [
+              'independe do material do fio',
+              'aumenta com a área e diminui com o comprimento',
+              'depende apenas da tensão aplicada',
+            ],
+            explanation: 'R é proporcional ao comprimento L e à resistividade ρ, e inversamente proporcional à área A.',
+          },
         ];
       },
     },
@@ -78,16 +112,35 @@ export default {
         ['Relação P = U²/R', 'útil quando a tensão é conhecida e constante', 'P = U²R, multiplicando pela resistência'],
       ],
       formulas: ['$P = U i$', '$P = R i^2$', '$P = \\frac{U^2}{R}$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, pick }) => {
         const P = randint(100, 1000);
         const t = randint(1, 10);
         const E = P * t;
+        const U = pick([12, 24, 110, 220]);
+        const i = randint(1, 10);
         return [
           {
             type: 'numeric',
             statement: `Um aparelho de ${P} W funciona por ${t} h. Qual é o consumo de energia, em Wh?`,
             value: E,
             explanation: `E = P·Δt = ${P}·${t} = ${E} Wh.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Um aparelho ligado a ${U} V é percorrido por ${i} A. Qual é a sua potência, em watts?`,
+            value: U * i,
+            explanation: `P = U i = ${U}·${i} = ${U * i} W.`,
+          },
+          {
+            type: 'mc',
+            statement: 'O efeito Joule em um resistor corresponde a:',
+            correct: 'conversão de energia elétrica em calor, com potência proporcional a R i²',
+            wrong: [
+              'resfriamento do resistor quando passa corrente',
+              'armazenamento de carga no resistor',
+              'aumento da resistência sem dissipação de energia',
+            ],
+            explanation: 'A passagem de corrente dissipa energia no resistor na forma de calor: P = R i².',
           },
         ];
       },
@@ -105,16 +158,35 @@ export default {
         ['Interrupção em série', 'abrir o circuito desliga todos os componentes', 'abrir um trecho mantém os demais funcionando'],
       ],
       formulas: ['$R_{eq} = R_1 + R_2 + \\ldots$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, pick }) => {
         const R1 = randint(2, 20);
         const R2 = randint(2, 20);
         const Req = R1 + R2;
+        const U = Req * randint(1, 5);
+        const ic = U / Req;
         return [
           {
             type: 'numeric',
             statement: `Dois resistores de ${R1} Ω e ${R2} Ω estão em série. Qual é a resistência equivalente, em ohms?`,
             value: Req,
             explanation: `Em série: R_eq = ${R1} + ${R2} = ${Req} Ω.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Dois resistores de ${R1} Ω e ${R2} Ω em série são ligados a uma fonte de ${U} V. Qual é a corrente do circuito, em ampères?`,
+            value: ic,
+            explanation: `R_eq = ${R1} + ${R2} = ${Req} Ω; i = U/R_eq = ${U}/${Req} = ${ic} A.`,
+          },
+          {
+            type: 'mc',
+            statement: 'Em uma associação em série, a tensão da fonte:',
+            correct: 'se divide entre os resistores, proporcionalmente às resistências',
+            wrong: [
+              'é igual em todos os resistores',
+              'é a mesma da fonte em cada resistor',
+              'se concentra no resistor de menor resistência',
+            ],
+            explanation: 'Todos são percorridos pela mesma corrente i, então U_k = R_k·i: a maior resistência recebe a maior parcela da tensão.',
           },
         ];
       },
@@ -132,15 +204,34 @@ export default {
         ['Interrupção em paralelo', 'abrir um ramo mantém os outros funcionando', 'abrir um ramo desliga toda a associação'],
       ],
       formulas: ['$\\frac{1}{R_{eq}} = \\frac{1}{R_1} + \\frac{1}{R_2}$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, pick }) => {
         const R = 2 * randint(2, 20);
         const Req = R / 2;
+        const [Ra, Rb] = pick([[6, 3], [12, 6], [20, 5]]);
+        const Req2 = (Ra * Rb) / (Ra + Rb);
         return [
           {
             type: 'numeric',
             statement: `Dois resistores iguais de ${R} Ω são ligados em paralelo. Qual é a resistência equivalente, em ohms?`,
             value: Req,
             explanation: `1/R_eq = 1/${R} + 1/${R} = 2/${R}, logo R_eq = ${R}/2 = ${Req} Ω.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Dois resistores de ${Ra} Ω e ${Rb} Ω são ligados em paralelo. Qual é a resistência equivalente, em ohms?`,
+            value: Req2,
+            explanation: `R_eq = R₁R₂/(R₁ + R₂) = ${Ra}·${Rb}/(${Ra} + ${Rb}) = ${Req2} Ω.`,
+          },
+          {
+            type: 'mc',
+            statement: 'Em uma associação em paralelo, a corrente total:',
+            correct: 'se divide entre os ramos, sendo maior no ramo de menor resistência',
+            wrong: [
+              'é igual em todos os ramos',
+              'é maior no ramo de maior resistência',
+              'se concentra no ramo de maior tensão',
+            ],
+            explanation: 'Todos os ramos têm a mesma tensão U, então i_k = U/R_k: menor resistência implica maior corrente.',
           },
         ];
       },
@@ -163,12 +254,30 @@ export default {
         const r = randint(1, 3);
         const i = randint(1, 2);
         const U = fem - r * i;
+        const pd = r * i * i;
         return [
           {
             type: 'numeric',
             statement: `Um gerador de f.e.m. ${fem} V e resistência interna ${r} Ω fornece corrente de ${i} A. Qual é a tensão nos terminais, em volts?`,
             value: U,
             explanation: `U = ε - r i = ${fem} - ${r}·${i} = ${U} V.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Um gerador tem resistência interna de ${r} Ω e é percorrido por uma corrente de ${i} A. Qual é a potência dissipada internamente, em watts?`,
+            value: pd,
+            explanation: `P_int = r i² = ${r}·${i}² = ${pd} W.`,
+          },
+          {
+            type: 'mc',
+            statement: 'O rendimento de um gerador elétrico é:',
+            correct: 'a razão U/ε entre a tensão nos terminais e a f.e.m.',
+            wrong: [
+              'a razão r/ε, usando a resistência interna',
+              'sempre 100%, pois a energia se conserva',
+              'a razão ε/U, que pode ser maior que 1',
+            ],
+            explanation: 'O rendimento mede quanto da f.e.m. chega aos terminais: η = U/ε = (ε - r i)/ε, sempre menor que 1 quando há corrente.',
           },
         ];
       },
@@ -190,12 +299,31 @@ export default {
         const R = 2 * randint(1, 10);
         const R3 = randint(2, 20);
         const Req = R / 2 + R3;
+        const U = Req * randint(1, 5);
+        const it = U / Req;
         return [
           {
             type: 'numeric',
             statement: `Dois resistores de ${R} Ω estão em paralelo e o conjunto é ligado em série com um resistor de ${R3} Ω. Qual é a resistência equivalente, em ohms?`,
             value: Req,
             explanation: `Paralelo: ${R}/2 = ${R / 2} Ω; em série com ${R3}: R_eq = ${R / 2} + ${R3} = ${Req} Ω.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Dois resistores de ${R} Ω em paralelo são ligados em série com ${R3} Ω, sob tensão total de ${U} V. Qual é a corrente total, em ampères?`,
+            value: it,
+            explanation: `R_eq = ${R / 2} + ${R3} = ${Req} Ω; i = U/R_eq = ${U}/${Req} = ${it} A.`,
+          },
+          {
+            type: 'mc',
+            statement: 'Para reduzir um circuito misto, a estratégia correta é:',
+            correct: 'identificar o trecho mais interno e calcular equivalentes de dentro para fora',
+            wrong: [
+              'somar todas as resistências ignorando a topologia',
+              'começar pela fonte e ignorar os nós internos',
+              'alterar as conexões ao mover componentes de lugar',
+            ],
+            explanation: 'Reduz-se por partes: cada trecho série ou paralelo vira um equivalente, até restar uma única resistência.',
           },
         ];
       },
@@ -219,12 +347,31 @@ export default {
         const i = fem / total;
         const R1 = randint(2, 10);
         const R2 = total - R1;
+        const i1 = randint(2, 10);
+        const i2 = randint(2, 10);
         return [
           {
             type: 'numeric',
             statement: `Uma bateria de ${fem} V alimenta dois resistores de ${R1} Ω e ${R2} Ω em série. Qual é a corrente do circuito, em ampères?`,
             value: i,
             explanation: `Malha única: i = ε/(R₁ + R₂) = ${fem}/${total} = ${i} A.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Em um nó de um circuito, entram correntes de ${i1} A e ${i2} A e sai uma única corrente. Qual é a corrente que sai, em ampères?`,
+            value: i1 + i2,
+            explanation: `Primeira lei de Kirchhoff: i_sai = ${i1} + ${i2} = ${i1 + i2} A.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A segunda lei de Kirchhoff, ΣU = 0 em uma malha fechada, é consequência da:',
+            correct: 'conservação da energia ao percorrer o circuito fechado',
+            wrong: [
+              'conservação da carga em um nó',
+              'lei de Ohm, válida apenas para resistores ôhmicos',
+              'segunda lei de Newton aplicada à carga elétrica',
+            ],
+            explanation: 'A soma das quedas e ganhos de tensão em um percurso fechado deve ser nula: é a conservação de energia por unidade de carga.',
           },
         ];
       },
@@ -253,6 +400,17 @@ export default {
           ],
           explanation: 'O amperímetro é atravessado pela corrente, então vai em série; resistência nula evita alterar o circuito.',
         },
+        {
+          type: 'mc',
+          statement: 'Um voltímetro ideal tem resistência infinita porque:',
+          correct: 'é ligado em paralelo e não deve desviar corrente do trecho medido',
+          wrong: [
+            'é ligado em série e precisa limitar a corrente',
+            'resistência infinita aumenta a corrente medida',
+            'assim ele mede a corrente que passa por ele',
+          ],
+          explanation: 'Em paralelo com o trecho, o voltímetro mede a diferença de potencial; resistência infinita garante que quase nenhuma corrente é desviada.',
+        },
       ],
     },
     {
@@ -268,14 +426,37 @@ export default {
         ['Diferença entre gerador e receptor', 'no gerador a corrente sai do polo positivo; no receptor ela entra pelo positivo', 'gerador e receptor têm a mesma equação e o mesmo sentido de corrente'],
       ],
       formulas: ['$U = E + r i$', '$\\eta = \\frac{E}{U}$'],
-      apps: () => [
-        {
-          type: 'tf',
-          statement: 'Em um receptor elétrico, a corrente entra pelo polo positivo.',
-          answer: true,
-          explanation: 'No receptor a corrente é forçada contra a f.c.e.m., entrando pelo polo positivo e saindo pelo negativo.',
-        },
-      ],
+      apps: ({ randint }) => {
+        const E = randint(5, 20);
+        const r = randint(1, 3);
+        const i = randint(1, 3);
+        const U = E + r * i;
+        return [
+          {
+            type: 'tf',
+            statement: 'Em um receptor elétrico, a corrente entra pelo polo positivo.',
+            answer: true,
+            explanation: 'No receptor a corrente é forçada contra a f.c.e.m., entrando pelo polo positivo e saindo pelo negativo.',
+          },
+          {
+            type: 'numeric',
+            statement: `Um receptor de f.c.e.m. ${E} V e resistência interna ${r} Ω é percorrido por ${i} A. Qual é a tensão nos seus terminais, em volts?`,
+            value: U,
+            explanation: `U = E + r i = ${E} + ${r}·${i} = ${U} V.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A diferença entre um gerador e um receptor elétrico é que:',
+            correct: 'no gerador a corrente sai pelo polo positivo; no receptor ela entra pelo positivo',
+            wrong: [
+              'os dois obedecem à mesma equação U = ε + r i',
+              'no receptor a corrente também sai pelo polo positivo',
+              'o gerador consome energia elétrica, e o receptor a produz',
+            ],
+            explanation: 'O gerador fornece energia à carga (U = ε - r i); o receptor a consome (U = E + r i), o que inverte o sentido da corrente em relação à sua f.c.e.m.',
+          },
+        ];
+      },
     },
     {
       id: 'fis-el-rc',
@@ -290,14 +471,36 @@ export default {
         ['Regime estacionário', 'após muito tempo, o capacitor se comporta como circuito aberto em corrente contínua', 'o capacitor se comporta como curto-circuito depois de muito tempo'],
       ],
       formulas: ['$Q = C U$', '$\\tau = R C$'],
-      apps: () => [
-        {
-          type: 'tf',
-          statement: 'Em corrente contínua, após longo tempo, um capacitor carregado não conduz corrente.',
-          answer: true,
-          explanation: 'Com o capacitor carregado, a corrente no ramo se anula; ele atua como circuito aberto em regime permanente.',
-        },
-      ],
+      apps: ({ pick }) => {
+        const Rk = pick([10, 20]);
+        const C = pick([100, 200]);
+        const tau = (Rk * C) / 1000;
+        return [
+          {
+            type: 'tf',
+            statement: 'Em corrente contínua, após longo tempo, um capacitor carregado não conduz corrente.',
+            answer: true,
+            explanation: 'Com o capacitor carregado, a corrente no ramo se anula; ele atua como circuito aberto em regime permanente.',
+          },
+          {
+            type: 'numeric',
+            statement: `Um resistor de ${Rk} kΩ e um capacitor de ${C} µF formam um circuito RC. Qual é a constante de tempo τ, em segundos?`,
+            value: tau,
+            explanation: `τ = R C = ${Rk}×10³ · ${C}×10⁻⁶ = ${String(tau).replace('.', ',')} s.`,
+          },
+          {
+            type: 'mc',
+            statement: 'Após muito tempo ligado em corrente contínua, um capacitor carregado se comporta como:',
+            correct: 'circuito aberto, pois a corrente no ramo se anula',
+            wrong: [
+              'curto-circuito, pois está carregado',
+              'resistor de resistência igual à capacitância',
+              'fonte de tensão que inverte a corrente',
+            ],
+            explanation: 'Carregado, o capacitor impede a passagem de corrente contínua: a tensão nele se estabiliza e i = 0.',
+          },
+        ];
+      },
     },
     {
       id: 'fis-el-curto-aterramento',
@@ -311,19 +514,41 @@ export default {
         ['Fusível e disjuntor', 'interrompem o circuito quando a corrente excede um limite', 'aumentam a corrente para o circuito funcionar'],
         ['Aterramento', 'liga a carcaça ao solo para que fugas escoem em segurança', 'liga o condutor fase ao neutro para aumentar a tensão'],
       ],
-      apps: () => [
-        {
-          type: 'mc',
-          statement: 'Um curto-circuito entre os terminais de uma bateria provoca:',
-          correct: 'corrente muito alta, pois a resistência externa é quase nula',
-          wrong: [
-            'corrente nula, pois não há consumo útil',
-            'corrente igual à anterior, pois a f.e.m. não muda',
-            'tensão maior que a f.e.m. no circuito externo',
-          ],
-          explanation: 'i = ε/(r + R_ext) e R_ext ≈ 0, então a corrente é limitada apenas pela resistência interna e fica muito alta.',
-        },
-      ],
+      apps: ({ randint }) => {
+        const r = randint(1, 3);
+        const icc = randint(3, 8);
+        const fem = r * icc;
+        return [
+          {
+            type: 'mc',
+            statement: 'Um curto-circuito entre os terminais de uma bateria provoca:',
+            correct: 'corrente muito alta, pois a resistência externa é quase nula',
+            wrong: [
+              'corrente nula, pois não há consumo útil',
+              'corrente igual à anterior, pois a f.e.m. não muda',
+              'tensão maior que a f.e.m. no circuito externo',
+            ],
+            explanation: 'i = ε/(r + R_ext) e R_ext ≈ 0, então a corrente é limitada apenas pela resistência interna e fica muito alta.',
+          },
+          {
+            type: 'numeric',
+            statement: `Uma bateria de f.e.m. ${fem} V e resistência interna ${r} Ω é curto-circuitada. Qual é a corrente de curto-circuito, em ampères?`,
+            value: icc,
+            explanation: `Com R_ext ≈ 0: i = ε/r = ${fem}/${r} = ${icc} A, limitada apenas pela resistência interna.`,
+          },
+          {
+            type: 'mc',
+            statement: 'Fusíveis e disjuntores são dispositivos de proteção que:',
+            correct: 'interrompem o circuito quando a corrente excede um limite',
+            wrong: [
+              'aumentam a corrente para o circuito funcionar',
+              'aumentam a tensão da instalação',
+              'impedem curto-circuitos por terem resistência infinita',
+            ],
+            explanation: 'Eles atuam como elos fracos propositais: ao exceder o limite de corrente, abrem o circuito e evitam superaquecimento e incêndio.',
+          },
+        ];
+      },
     },
     {
       id: 'fis-el-consumo-energia',
@@ -338,16 +563,34 @@ export default {
         ['Etiqueta de eficiência', 'indica o consumo relativo de aparelhos comparáveis', 'mede a potência máxima que o aparelho suporta'],
       ],
       formulas: ['$E = P \\Delta t$', '$1\\ kWh = 1000\\ Wh$'],
-      apps: ({ randint, pick }) => {
+      apps: ({ randint, pick, decimal }) => {
         const P = pick([1000, 2000, 4000]);
         const t = randint(1, 10);
         const E = (P / 1000) * t;
+        const custo = E * 0.5;
         return [
           {
             type: 'numeric',
             statement: `Um aparelho de ${P} W fica ligado por ${t} h. Qual é o consumo de energia, em kWh?`,
             value: E,
-            explanation: `E = P·Δt = ${P / 1000} kW · ${t} h = ${E} kWh.`,
+            explanation: `E = P·Δt = ${P / 1000} kW · ${t} h = ${decimal(E)} kWh.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Um aparelho de ${P} W fica ligado por ${t} h. Com tarifa de R$ 0,50 por kWh, qual é o custo da energia consumida, em reais?`,
+            value: custo,
+            explanation: `E = ${P / 1000} kW · ${t} h = ${decimal(E)} kWh; custo = ${decimal(E)}·0,50 = R$ ${decimal(custo)}.`,
+          },
+          {
+            type: 'mc',
+            statement: 'A unidade kWh da conta de luz mede:',
+            correct: 'energia consumida: potência em kW multiplicada pelo tempo em horas',
+            wrong: [
+              'a potência do aparelho em watts',
+              'a corrente elétrica média',
+              'a tensão da rede elétrica',
+            ],
+            explanation: 'kWh é energia: 1 kWh = 1000 W · 1 h = 3,6×10⁶ J.',
           },
         ];
       },
@@ -371,6 +614,17 @@ export default {
           answer: true,
           explanation: 'Em paralelo, cada aparelho recebe a mesma tensão da rede e funciona de forma independente.',
         },
+        {
+          type: 'mc',
+          statement: 'As tomadas de uma residência são ligadas em paralelo para:',
+          correct: 'permitir o uso independente dos aparelhos, todos com a mesma tensão da rede',
+          wrong: [
+            'garantir a mesma corrente em todos os aparelhos',
+            'aumentar a tensão total da instalação',
+            'reduzir o consumo total de energia',
+          ],
+          explanation: 'Em paralelo todos os aparelhos ficam sob a mesma tensão e cada um pode ser ligado ou desligado sem afetar os demais.',
+        },
       ],
     },
     {
@@ -386,15 +640,35 @@ export default {
         ['Tensão e carga nas associações', 'em paralelo a tensão é a mesma; em série a carga é a mesma', 'em série a tensão é a mesma em todos os capacitores'],
       ],
       formulas: ['$E = \\frac{1}{2} C U^2$'],
-      apps: ({ randint }) => {
+      apps: ({ randint, pick }) => {
         const C = 2 * randint(1, 20);
         const Ceq = C / 2;
+        const C2 = pick([2, 4, 10]);
+        const U = pick([10, 100]);
+        const En = 0.5 * C2 * U * U;
         return [
           {
             type: 'numeric',
             statement: `Dois capacitores iguais de ${C} µF são ligados em série. Qual é a capacitância equivalente, em µF?`,
             value: Ceq,
             explanation: `1/C_eq = 1/${C} + 1/${C} = 2/${C}, logo C_eq = ${C}/2 = ${Ceq} µF.`,
+          },
+          {
+            type: 'numeric',
+            statement: `Um capacitor de ${C2} µF é carregado a ${U} V. Qual é a energia armazenada, em microjoules?`,
+            value: En,
+            explanation: `E = ½ C U² = ½·${C2}·${U}² = ${En} µJ (com C em µF e U em V, o resultado sai em µJ).`,
+          },
+          {
+            type: 'mc',
+            statement: 'Na associação de capacitores em paralelo:',
+            correct: 'as capacitâncias se somam, pois todos compartilham a mesma tensão',
+            wrong: [
+              'os inversos se somam, como nos resistores em paralelo',
+              'a carga é sempre igual em todos os capacitores',
+              'a capacitância equivalente cai à metade',
+            ],
+            explanation: 'C_eq = C₁ + C₂ + ... em paralelo; em série é que 1/C_eq = 1/C₁ + 1/C₂ + ...',
           },
         ];
       },

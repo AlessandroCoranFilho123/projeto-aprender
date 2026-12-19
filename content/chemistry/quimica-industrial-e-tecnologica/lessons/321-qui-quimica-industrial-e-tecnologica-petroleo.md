@@ -16,6 +16,6 @@ Este tema percorre a cadeia industrial química, dos balanços e reatores aos pr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Destilação fracionada, qual afirmação está correta?
+**Pergunta:** Uma refinaria processa 1000 kg de petróleo e obtém 25% de gasolina. Qual é a massa de gasolina produzida, em kg? (responda apenas com o número)
 
-**Resolução:** Destilação fracionada: separa frações por faixa de ebulição e massa molar.
+**Resolução:** m = 1000 × 0,25 = 250 kg. Resposta: 250.

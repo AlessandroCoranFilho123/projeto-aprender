@@ -15,6 +15,6 @@ Este tema estuda as classes de palavras que flexionam em gênero, número, pesso
 
 ### Exemplo
 
-**Pergunta:** Em relação a Adjetivo, qual afirmação está correta?
+**Pergunta:** Em "luz do sol", a expressão "do sol" equivale a qual adjetivo?
 
-**Resolução:** Adjetivo: palavra que caracteriza o substantivo, indicando qualidade, estado ou origem.
+**Resolução:** "Do sol" é locução adjetiva, formada por preposição e substantivo, com o mesmo valor de "solar".

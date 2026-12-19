@@ -15,6 +15,6 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Edição digital, qual afirmação está correta?
+**Pergunta:** Publicar um texto codificado em XML com aparato navegável em ambiente eletrônico é fazer...
 
-**Resolução:** Edição digital: edição codificada e publicada em meio eletrônico com aparato navegável.
+**Resolução:** A edição digital codifica o texto (por exemplo em TEI) e oferece aparato navegável eletronicamente.

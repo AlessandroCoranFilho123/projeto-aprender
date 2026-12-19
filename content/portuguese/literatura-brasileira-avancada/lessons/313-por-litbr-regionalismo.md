@@ -15,6 +15,6 @@ Este tema examina obras e projetos estéticos da literatura brasileira com instr
 
 ### Exemplo
 
-**Pergunta:** Em relação a Regionalismo, qual afirmação está correta?
+**Pergunta:** Um romance ambientado no sertão expõe a seca como problema social, sem pitoresco. Ele pratica...
 
-**Resolução:** Regionalismo: representação de espaços periféricos com questões próprias.
+**Resolução:** O regionalismo crítico trata a região como questão social, não como espetáculo pitoresco.

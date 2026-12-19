@@ -9,12 +9,12 @@ Este tema estuda o significado das palavras e dos enunciados e o modo como o con
 
 ### Conceitos essenciais
 
-- **Registro** — nível de formalidade adequado à situação comunicativa.
-- **Dialeto** — variedade regional de uma língua.
+- **Registro e formalidade** — nível de formalidade adequado à situação comunicativa.
+- **Dialeto regional** — variedade regional de uma língua.
 - **Socioleto** — variedade associada a um grupo social.
 
 ### Exemplo
 
-**Pergunta:** Em relação a Registro, qual afirmação está correta?
+**Pergunta:** Em uma petição judicial, espera-se o registro:
 
-**Resolução:** Registro: nível de formalidade adequado à situação comunicativa.
+**Resolução:** Registro é o nível de formalidade adequado à situação; documentos oficiais exigem o formal.

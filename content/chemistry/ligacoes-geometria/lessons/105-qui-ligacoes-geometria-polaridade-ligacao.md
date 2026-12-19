@@ -16,6 +16,6 @@ Este tema mostra como os elétrons explicam as ligações, as formas das molécu
 
 ### Exemplo
 
-**Pergunta:** Em relação a Ligação apolar, qual afirmação está correta?
+**Pergunta:** Considerando H-F, H-C, C-C e H-H, qual é a ligação mais polar?
 
-**Resolução:** Ligação apolar: elétrons igualmente compartilhados entre átomos de mesma eletronegatividade.
+**Resolução:** A polaridade cresce com a diferença de eletronegatividade; F (4,0) e H (2,2) formam a maior diferença; C-C e H-H têm átomos iguais.

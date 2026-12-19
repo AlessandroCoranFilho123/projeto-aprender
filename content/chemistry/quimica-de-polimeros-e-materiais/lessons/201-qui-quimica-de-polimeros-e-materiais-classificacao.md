@@ -16,6 +16,6 @@ Este tema conecta a síntese e a estrutura macromolecular às propriedades térm
 
 ### Exemplo
 
-**Pergunta:** Em relação a Polímero, qual afirmação está correta?
+**Pergunta:** Qual destes materiais é um termofixo, que reticula e não pode ser refundido?
 
-**Resolução:** Polímero: macromolécula formada pela repetição de unidades monoméricas.
+**Resolução:** A epóxi cura formando rede covalente tridimensional irreversível. PE, PS e PET são termoplásticos: amolecem ao aquecer e podem ser reprocessados.

@@ -19,6 +19,6 @@ Este tema trata a luz como onda, cobrindo polarização, interferência, difraç
 
 ### Exemplo
 
-**Pergunta:** Em relação a Plano focal de lente, qual afirmação está correta?
+**Pergunta:** A transformada de Fourier de uma abertura quadrada de lado $a$ tem o primeiro zero em $u = 1/a$. Para $a = 2$ mm, calcule esse zero em mm⁻¹. (responda apenas com o número)
 
-**Resolução:** Plano focal de lente: a lente realiza a transformada de Fourier do campo da abertura no plano focal.
+**Resolução:** $u_0 = \frac{1}{a} = \frac{1}{2} = 0{,}5$ mm⁻¹. Resposta: 0,5.

@@ -16,6 +16,6 @@ Este tema consolida a linguagem da química orgânica, das cadeias às reações
 
 ### Exemplo
 
-**Pergunta:** Em relação a Eliminação, qual afirmação está correta?
+**Pergunta:** A desidratação do etanol com H2SO4 concentrado e calor produz principalmente...
 
-**Resolução:** Eliminação: grupos saem da molécula formando insaturação, típica de álcoois e haletos.
+**Resolução:** Sai água (H do carbono vizinho e OH do carbono da hidroxila), formando a dupla C=C.

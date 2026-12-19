@@ -15,6 +15,6 @@ Este tema trata da materialidade dos textos: como se transmitem, se editam e se 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Bibliografia material, qual afirmação está correta?
+**Pergunta:** Descrever a composição tipográfica de um livro com fórmulas de cadernos é tarefa da...
 
-**Resolução:** Bibliografia material: estudo dos processos físicos que produzem os livros impressos.
+**Resolução:** A bibliografia material estuda os processos físicos de fabricação do livro impresso, incluindo a estrutura de cadernos.

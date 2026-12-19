@@ -15,6 +15,6 @@ Este tema estuda as relações de ajuste entre palavras e as exigências que ver
 
 ### Exemplo
 
-**Pergunta:** Em relação a Concordância nominal, qual afirmação está correta?
+**Pergunta:** Em "Comprei livros e revistas usados", o adjetivo vai ao plural masculino porque:
 
-**Resolução:** Concordância nominal: ajuste de gênero e número entre o substantivo e os termos que o determinam.
+**Resolução:** Com substantivos de gêneros diferentes, o adjetivo posposto vai ao plural masculino: livros e revistas usados.

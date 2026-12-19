@@ -9,7 +9,7 @@ Este tema consolida o eletromagnetismo clássico na forma vetorial e relativíst
 
 ### Conceitos essenciais
 
-- **Lei de Faraday** — a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético.
+- **Lei de Faraday–Lenz** — a circulação do campo elétrico é o negativo da taxa de variação do fluxo magnético, com o sinal de Lenz.
 - **Lei de Gauss magnética** — não existem monopolos magnéticos, pois a divergência de $\vec{B}$ é nula.
 - **Corrente de deslocamento** — termo $\varepsilon_0 \frac{d\Phi_E}{dt}$ que completa a lei de Ampère–Maxwell.
 - **Estrutura das equações de Maxwell** — quatro equações que relacionam campos e fontes e permitem ondas eletromagnéticas.

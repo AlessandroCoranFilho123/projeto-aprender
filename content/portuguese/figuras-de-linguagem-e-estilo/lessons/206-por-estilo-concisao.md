@@ -15,6 +15,6 @@ Este tema estuda os recursos expressivos que desviam do uso literal e produzem e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Concisão, qual afirmação está correta?
+**Pergunta:** Qual reescrita é mais concisa para "Devido ao fato de que chovia, ele decidiu que não iria sair de casa"?
 
-**Resolução:** Concisão: expressão de uma ideia com o mínimo de palavras necessário.
+**Resolução:** A concisão expressa a mesma ideia com menos palavras e sem redundâncias, como "devido ao fato de que".

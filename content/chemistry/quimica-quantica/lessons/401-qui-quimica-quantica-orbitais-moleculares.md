@@ -16,6 +16,6 @@ Este tema parte das origens da teoria quântica e chega aos métodos computacion
 
 ### Exemplo
 
-**Pergunta:** Em relação a Teoria dos orbitais moleculares, qual afirmação está correta?
+**Pergunta:** Segundo o diagrama de orbitais moleculares, quantos elétrons desemparelhados tem a molécula de O2?
 
-**Resolução:** Teoria dos orbitais moleculares: os elétrons ocupam orbitais delocalizados por toda a molécula.
+**Resolução:** O2 (12 elétrons de valência) tem dois elétrons nos orbitais π* degenerados, desemparelhados por Hund em estados tripleto, o que explica o paramagnetismo.

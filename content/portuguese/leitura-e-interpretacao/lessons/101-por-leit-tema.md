@@ -15,6 +15,6 @@ Este tema estuda como localizar informações, inferir sentidos, reconhecer inte
 
 ### Exemplo
 
-**Pergunta:** Em relação a Tema, qual afirmação está correta?
+**Pergunta:** No texto "A poluição dos rios urbanos: causas e soluções", o tema é:
 
-**Resolução:** Tema: assunto geral sobre o qual o texto trata.
+**Resolução:** Tema é o assunto geral; opiniões e dados particulares são o desenvolvimento que o autor faz dele.

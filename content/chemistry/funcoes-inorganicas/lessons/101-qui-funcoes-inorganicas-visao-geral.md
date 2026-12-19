@@ -15,6 +15,6 @@ Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Função inorgânica, qual afirmação está correta?
+**Pergunta:** Qual destes compostos é uma base segundo Arrhenius?
 
-**Resolução:** Função inorgânica: grupo de compostos com comportamento químico semelhante, como ácidos, bases, sais e óxidos.
+**Resolução:** O NaOH libera OH- em água; HCl é ácido, CO2 é óxido ácido e NaCl é sal.

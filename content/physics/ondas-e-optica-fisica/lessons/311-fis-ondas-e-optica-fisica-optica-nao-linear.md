@@ -20,6 +20,6 @@ Este tema trata a luz como onda, cobrindo polarização, interferência, difraç
 
 ### Exemplo
 
-**Pergunta:** Em relação a Susceptibilidade não linear, qual afirmação está correta?
+**Pergunta:** Um laser fundamental opera a $216$ THz e gera o segundo harmônico em um cristal não linear. Calcule a frequência do segundo harmônico em THz. (responda apenas com o número)
 
-**Resolução:** Susceptibilidade não linear: resposta da polarização que depende de potências superiores do campo.
+**Resolução:** A geração de segundo harmônico dobra a frequência: $2 \cdot 216 = 432$ THz. Resposta: 432.

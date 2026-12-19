@@ -16,6 +16,6 @@ Este tema conecta a síntese e a estrutura macromolecular às propriedades térm
 
 ### Exemplo
 
-**Pergunta:** Em relação a Extrusão, qual afirmação está correta?
+**Pergunta:** Qual sequência é usada na produção de garrafas PET?
 
-**Resolução:** Extrusão: forçar o polímero fundido através de uma matriz.
+**Resolução:** A pré-forma é injetada e depois soprada (estiramento biaxial) contra o molde, orientando as cadeias e aumentando a resistência da garrafa.

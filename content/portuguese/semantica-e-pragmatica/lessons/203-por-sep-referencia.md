@@ -15,6 +15,6 @@ Este tema estuda o significado das palavras e dos enunciados e o modo como o con
 
 ### Exemplo
 
-**Pergunta:** Em relação a Referente, qual afirmação está correta?
+**Pergunta:** "O primeiro presidente do Brasil" e "Deodoro da Fonseca" têm:
 
-**Resolução:** Referente: objeto do mundo a que a expressão remete em um contexto.
+**Resolução:** Ambas identificam a mesma pessoa, mas por conteúdos conceituais distintos (descrever o cargo e nomear o indivíduo).

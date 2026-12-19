@@ -5,7 +5,7 @@ const S = (id, name, description, order, prerequisites, concepts, extra = {}) =>
 
 const P = 'qui-quimica-de-polimeros-e-materiais';
 
-export default {
+const spec = {
   discipline: 'chemistry',
   subject: 'quimica-de-polimeros-e-materiais',
   orderIndex: 32,
@@ -171,3 +171,305 @@ export default {
       ]),
   ],
 };
+
+// Aplicações autorais adicionais por skill (as declaradas acima são preservadas).
+const EXTRA_APPS = {
+  'qui-quimica-de-polimeros-e-materiais-classificacao': () => [
+    {
+      type: 'mc',
+      statement: 'Qual destes materiais é um termofixo, que reticula e não pode ser refundido?',
+      correct: 'resina epóxi curada',
+      wrong: [
+        'polietileno de alta densidade',
+        'poliestireno',
+        'poli(tereftalato de etileno)',
+      ],
+      explanation: 'A epóxi cura formando rede covalente tridimensional irreversível. PE, PS e PET são termoplásticos: amolecem ao aquecer e podem ser reprocessados.',
+    },
+    {
+      type: 'tf',
+      statement: 'Um elastômero termoplástico em bloco, como o SBS, não pode ser reprocessado porque suas cadeias são reticuladas covalentemente.',
+      answer: false,
+      explanation: 'O SBS é reticulado fisicamente: domínios rígidos de estireno atuam como pontos de ancoragem que se desfazem ao aquecer. Por isso ele é termoplástico e pode ser reprocessado, diferente de uma borracha vulcanizada.',
+    },
+  ],
+  'qui-quimica-de-polimeros-e-materiais-cadeia': ({ pick, decimal }) => {
+    const Mn = pick([50000, 100000]);
+    const m = pick([10, 20]);
+    const n = Math.round((m / Mn) * 1000 * 10000) / 10000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Uma amostra de ${m} g de um polímero tem Mn = ${Mn} g/mol. Quantos milimols de cadeias poliméricas ela contém?`,
+        value: n,
+        explanation: `n = m/Mn = ${m}/${Mn} = ${decimal(m / Mn)} mol = ${decimal(n)} mmol.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Qual destes monômeros polimeriza por adição radicalar?',
+        correct: 'estireno',
+        wrong: [
+          'ácido adípico',
+          'etilenoglicol',
+          'hexametilenodiamina',
+        ],
+        explanation: 'O estireno tem dupla ligação C=C e cresce por adição em cadeia. Ácido adípico, etilenoglicol e hexametilenodiamina são bifuncionais e polimerizam por etapas (policondensação).',
+      },
+    ];
+  },
+  'qui-quimica-de-polimeros-e-materiais-etapas': ({ pick, decimal }) => {
+    const alvo = pick([50, 100, 200]);
+    const p = Math.round((1 - 1 / alvo) * 10000) / 10000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Em uma policondensação A-A + B-B estequiométrica, qual grau de conversão p é necessário para atingir Xn = ${alvo}?`,
+        value: p,
+        explanation: `Xn = 1/(1 − p) → p = 1 − 1/Xn = 1 − 1/${alvo} = ${decimal(p)} (${decimal(p * 100)}%).`,
+      },
+      {
+        type: 'mc',
+        statement: 'O que acontece com a massa molar máxima de uma policondensação A-A + B-B se a estequiometria for desbalanceada?',
+        correct: 'ela fica limitada, pois o excesso de um grupo funcional encerra as cadeias',
+        wrong: [
+          'ela aumenta, pois há mais monômero disponível',
+          'ela não muda, pois só depende da conversão',
+          'ela dobra, pois cada excesso cria dois centros ativos',
+        ],
+        explanation: 'A equação de Carothers com desbalanceamento inclui o fator (1 + r)/(1 − r): quando a razão r entre grupos se afasta de 1, o Xn máximo cai. Por isso a pureza e a estequiometria são críticas.',
+      },
+    ];
+  },
+  'qui-quimica-de-polimeros-e-materiais-copolimeros': () => [
+    {
+      type: 'mc',
+      statement: 'Como se chama o copolímero com sequência do tipo ABABAB?',
+      correct: 'alternado',
+      wrong: [
+        'aleatório',
+        'em bloco',
+        'enxertado',
+      ],
+      explanation: 'Alternado = ...ABAB...; aleatório não tem padrão; em bloco tem segmentos longos de cada monômero; enxertado tem ramos de um monômero sobre a cadeia principal de outro.',
+    },
+    {
+      type: 'tf',
+      statement: 'A mistura física de dois homopolímeros é considerada um copolímero.',
+      answer: false,
+      explanation: 'Copolímero exige monômeros unidos covalentemente na mesma cadeia. A mistura física de dois polímeros é uma blenda, com domínios separados.',
+    },
+  ],
+  'qui-quimica-de-polimeros-e-materiais-cristalinidade': ({ pick, decimal }) => {
+    const rho = pick([0.92, 0.94, 0.95]);
+    const rhoC = 1.0;
+    const rhoA = 0.85;
+    const x = Math.round(((rho - rhoA) / (rhoC - rhoA)) * 100 * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Um polietileno tem densidade ${decimal(rho)} g/cm³, com densidade da fase cristalina 1,00 g/cm³ e da amorfa 0,85 g/cm³. Qual é a fração cristalina, em %?`,
+        value: x,
+        explanation: `ρ = x ρc + (1 − x) ρa → x = (ρ − ρa)/(ρc − ρa) = (${decimal(rho)} − 0,85)/(1,00 − 0,85) = ${decimal(x)} = ${decimal(x * 100)}%.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Por que polímeros nunca apresentam cristalinidade de 100%?',
+        correct: 'emaranhamento e imperfeições cinéticas impedem o ordenamento completo das cadeias',
+        wrong: [
+          'porque a fusão dos cristais é sempre reversível',
+          'porque as lamelas são maiores que a célula unitária',
+          'porque todos os polímeros são reticulados covalentemente',
+        ],
+        explanation: 'Cadeias longas e emaranhadas cristalizam parcialmente, deixando regiões amorfas entre lamelas. A cristalinidade é cineticamente controlada e nunca completa.',
+      },
+    ];
+  },
+  'qui-quimica-de-polimeros-e-materiais-transicoes': () => [
+    {
+      type: 'mc',
+      statement: 'No DSC de um PET semicristalino aquecido, qual conjunto de eventos pode ser observado?',
+      correct: 'Tg da fração amorfa, eventual cristalização fria e Tm dos cristais',
+      wrong: [
+        'apenas Tm, pois a fração amorfa não tem transições',
+        'apenas Tg, pois o PET é totalmente amorfo',
+        'apenas degradação oxidativa, sem transições térmicas',
+      ],
+      explanation: 'A fração amorfa relaxa na Tg; acima dela, cadeias podem cristalizar (cristalização fria, exotérmica) e depois os cristais fundem na Tm (endotérmica).',
+    },
+    {
+      type: 'tf',
+      statement: 'A Tg é uma transição cinética (relaxação), enquanto a Tm é uma transição termodinâmica de primeira ordem.',
+      answer: true,
+      explanation: 'A fusão tem calor latente e descontinuidade em V e S. A Tg reflete a mudança de mobilidade e depende da taxa de aquecimento, não sendo uma transição de equilíbrio.',
+    },
+  ],
+  'qui-quimica-de-polimeros-e-materiais-borracha': () => [
+    {
+      type: 'mc',
+      statement: 'Por que a borracha vulcanizada não escoa como um polímero linear fundido?',
+      correct: 'as ligações covalentes entre cadeias formam uma rede que impede o escoamento',
+      wrong: [
+        'porque a cristalinidade impede a mobilidade das cadeias',
+        'porque o enxofre aumenta a massa molar do monômero',
+        'porque as cadeias se tornam totalmente rígidas e estendidas',
+      ],
+      explanation: 'A vulcanização cria pontos de reticulação covalente: as cadeias deformam, mas não deslizam umas sobre as outras, preservando a memória de forma.',
+    },
+    {
+      type: 'tf',
+      statement: 'Em um elastômero ideal, a força de retorno aumenta com a temperatura.',
+      answer: true,
+      explanation: 'A elasticidade é entrópica: f = −T(∂S/∂L). Como estirar reduz a entropia conformacional, maior T aumenta a força de retorno, comportamento oposto ao de um sólido energético comum.',
+    },
+  ],
+  'qui-quimica-de-polimeros-e-materiais-mecanicas': ({ pick, decimal }) => {
+    const sigma = pick([10, 20]);
+    const eps = pick([0.01, 0.05]);
+    const E = Math.round((sigma / eps) * 1000) / 1000;
+    return [
+      {
+        type: 'numeric',
+        statement: `Em um ensaio de tração na região elástica, o material suporta tensão de ${sigma} MPa com deformação de ${decimal(eps)}. Qual é o módulo de Young, em MPa?`,
+        value: E,
+        explanation: `E = σ/ε = ${sigma}/${decimal(eps)} = ${decimal(E)} MPa.`,
+      },
+      {
+        type: 'mc',
+        statement: 'Um polímero com baixo módulo, alta deformação na ruptura e alta tenacidade é típico de qual classe?',
+        correct: 'elastômero',
+        wrong: [
+          'vidro acrílico rígido',
+          'fibra de carbono',
+          'termofixo altamente reticulado',
+        ],
+        explanation: 'Elastômeros são macios (baixo módulo), muito deformáveis e absorvem bastante energia antes de romper. Materiais como vidro acrílico e termofixos são rígidos e quebradiços; fibras de carbono são rígidas e resistentes.',
+      },
+    ];
+  },
+  'qui-quimica-de-polimeros-e-materiais-processamento': () => [
+    {
+      type: 'mc',
+      statement: 'Qual sequência é usada na produção de garrafas PET?',
+      correct: 'injeção de uma pré-forma e sopro subsequente dentro do molde',
+      wrong: [
+        'extrusão contínua de perfis e corte',
+        'compressão pura do pó a frio',
+        'calandragem de filmes e termoformação',
+      ],
+      explanation: 'A pré-forma é injetada e depois soprada (estiramento biaxial) contra o molde, orientando as cadeias e aumentando a resistência da garrafa.',
+    },
+    {
+      type: 'tf',
+      statement: 'A viscosidade do polímero fundido diminui quando a temperatura aumenta.',
+      answer: true,
+      explanation: 'Maior temperatura aumenta o volume livre e a mobilidade das cadeias, reduzindo a viscosidade de cisalhamento, o que facilita o processamento (mas também favorece degradação).',
+    },
+  ],
+  'qui-quimica-de-polimeros-e-materiais-nanocompositos': () => [
+    {
+      type: 'mc',
+      statement: 'Qual vantagem um nanocompósito de argila tem sobre um compósito convencional com fibra de vidro?',
+      correct: 'ganhos de módulo e barreira com teores de carga muito menores',
+      wrong: [
+        'dispensa a etapa de mistura com o polímero',
+        'elimina qualquer necessidade de compatibilização',
+        'aumenta a densidade do material final',
+      ],
+      explanation: 'A alta área superficial específica das nanopartículas permite reforçar e melhorar a barreira com pouca massa de carga, mantendo leveza e processabilidade.',
+    },
+    {
+      type: 'tf',
+      statement: 'A percolação marca a formação de uma rede contínua de carga, mudando abruptamente propriedades como a condutividade elétrica.',
+      answer: true,
+      explanation: 'Abaixo do limiar de percolação os portadores ficam isolados; acima dele surge um caminho contínuo, e a condutividade cresce por ordens de grandeza.',
+    },
+  ],
+  'qui-quimica-de-polimeros-e-materiais-condutores': () => [
+    {
+      type: 'mc',
+      statement: 'O que a dopagem oxidativa (p-doping) faz na polianilina?',
+      correct: 'remove elétrons da cadeia, criando polarons positivos que conduzem',
+      wrong: [
+        'adiciona prótons ao anel sem alterar o número de elétrons',
+        'reticula covalentemente as cadeias, torneando-as rígidas',
+        'quebra a conjugação, tornando o material isolante',
+      ],
+      explanation: 'A oxidação da cadeia conjugada gera estados de carga (polarons/bipolarons) que transportam carga ao longo da cadeia; a protonação modula esse equilíbrio.',
+    },
+    {
+      type: 'tf',
+      statement: 'A condutividade de polímeros conjugados depende da extensão da conjugação e do grau de dopagem.',
+      answer: true,
+      explanation: 'Defeitos, quebras de conjugação e baixa dopagem limitam a mobilidade dos portadores; cadeias estendidas e bem dopadas conduzem mais.',
+    },
+  ],
+  'qui-quimica-de-polimeros-e-materiais-biopolimeros': () => [
+    {
+      type: 'mc',
+      statement: 'Por que o PLA se degrada em meio fisiológico?',
+      correct: 'é um poliéster que sofre hidrólise da ligação éster, acelerada por água e condições ácidas ou enzimáticas',
+      wrong: [
+        'é uma poliamida que sofre hidrólise das ligações peptídicas',
+        'é reticulado covalentemente e só degrada por radiação UV',
+        'é totalmente apolar e insolúvel em água',
+      ],
+      explanation: 'O PLA (poliácido lático) tem ligações éster hidrolisáveis, o que permite sua degradação em ácido lático, absorvível pelo organismo.',
+    },
+    {
+      type: 'tf',
+      statement: 'Todo bioplástico é necessariamente biodegradável.',
+      answer: false,
+      explanation: 'Bioplástico indica origem renovável (ou biodegradabilidade), não as duas coisas: polietileno verde (de cana) é biobased, mas não biodegradável. E alguns fósseis são compostáveis.',
+    },
+  ],
+  'qui-quimica-de-polimeros-e-materiais-aditivos': () => [
+    {
+      type: 'mc',
+      statement: 'Qual é o efeito de um plastificante na temperatura de transição vítrea?',
+      correct: 'reduz a Tg, aumentando a mobilidade das cadeias',
+      wrong: [
+        'aumenta a Tg, tornando o polímero mais rígido',
+        'não altera a Tg, apenas a cor do material',
+        'elimina sempre a cristalinidade, sem afetar a Tg',
+      ],
+      explanation: 'Moléculas pequenas se acomodam entre cadeias e reduzem as interações entre elas, aumentando o volume livre e a mobilidade: a Tg cai.',
+    },
+    {
+      type: 'tf',
+      statement: 'Antioxidantes fenólicos atuam interceptando radicais que propagam a oxidação do polímero.',
+      answer: true,
+      explanation: 'Eles transferem um hidrogênio fenólico a radicais alcoxila/peroxila, formando radicais estabilizados por ressonância e interrompendo a cadeia de oxidação.',
+    },
+  ],
+  'qui-quimica-de-polimeros-e-materiais-caracterizacao': () => [
+    {
+      type: 'mc',
+      statement: 'Qual técnica determina a distribuição de massas molares de um polímero?',
+      correct: 'cromatografia de exclusão por tamanho (SEC/GPC) com detector apropriado',
+      wrong: [
+        'calorimetria exploratória diferencial (DSC)',
+        'análise termogravimétrica (TGA)',
+        'espectroscopia no infravermelho (IV)',
+      ],
+      explanation: 'A SEC separa as cadeias por volume hidrodinâmico, e o detector (índice de refração, viscosimétrico, multiângulo) permite obter Mn, Mw e o índice de polidispersão. DSC e TGA medem transições e perda de massa; IV mostra grupos funcionais.',
+    },
+    {
+      type: 'tf',
+      statement: 'O DSC permite observar Tg, Tm e entalpia de fusão, da qual se estima a cristalinidade.',
+      answer: true,
+      explanation: 'A área do pico endotérmico de fusão dá ΔHf; comparando com ΔHf do cristal 100% puro estima-se a fração cristalina. A Tg aparece como degrau na linha de base.',
+    },
+  ],
+};
+const skillById = new Map(spec.skills.map((skill) => [skill.id, skill]));
+for (const [id, extra] of Object.entries(EXTRA_APPS)) {
+  const skill = skillById.get(id);
+  if (!skill) throw new Error(`EXTRA_APPS: skill inexistente ${id}`);
+  const base = skill.apps;
+  skill.apps = (ctx) => [
+    ...(typeof base === 'function' ? base(ctx) : (base ?? [])),
+    ...extra(ctx),
+  ];
+}
+
+export default spec;

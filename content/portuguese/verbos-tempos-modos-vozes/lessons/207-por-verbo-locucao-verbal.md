@@ -15,6 +15,6 @@ Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as 
 
 ### Exemplo
 
-**Pergunta:** Em relação a Locução verbal, qual afirmação está correta?
+**Pergunta:** Em "Ele vai viajar amanhã", os verbos "vai" e "viajar" formam:
 
-**Resolução:** Locução verbal: sequência de auxiliar e verbo principal que expressa um único processo.
+**Resolução:** A locução verbal reúne auxiliar (vai) e principal (viajar) expressando um único processo.

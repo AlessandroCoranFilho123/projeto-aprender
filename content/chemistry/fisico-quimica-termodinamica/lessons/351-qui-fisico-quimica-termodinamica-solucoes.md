@@ -16,6 +16,6 @@ Este tema percorre a termodinâmica clássica aplicada à química, das leis fun
 
 ### Exemplo
 
-**Pergunta:** Em relação a Grandeza parcial molar, qual afirmação está correta?
+**Pergunta:** O solvente puro tem pressão de vapor de 100 mmHg. Em uma solução ideal com fração molar do solvente igual a 0,95, qual é a pressão parcial do solvente, em mmHg (lei de Raoult)? (responda apenas com o número)
 
-**Resolução:** Grandeza parcial molar: contribuição de um componente ao total em composição fixa.
+**Resolução:** p = x_solvente × p° = 0,95 × 100 = 95 mmHg. Resposta: 95.

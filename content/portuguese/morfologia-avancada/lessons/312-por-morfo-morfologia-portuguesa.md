@@ -15,6 +15,6 @@ Este tema examina a palavra como construção estruturada, articulando modelos c
 
 ### Exemplo
 
-**Pergunta:** Em relação a Vogal temática, qual afirmação está correta?
+**Pergunta:** Em "cantávamos", a vogal temática a e a desinência -mos evidenciam que...
 
-**Resolução:** Vogal temática: elemento que marca a classe flexional de nomes e verbos no português.
+**Resolução:** Na estrutura do verbo, tema = raiz + vogal temática (a, 1ª conjugação); a desinência -mos marca 1ª pessoa do plural.

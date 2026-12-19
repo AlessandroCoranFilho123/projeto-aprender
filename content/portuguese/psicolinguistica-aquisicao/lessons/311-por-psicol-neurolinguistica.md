@@ -15,6 +15,6 @@ Este tema investiga os processos cognitivos que permitem compreender, produzir e
 
 ### Exemplo
 
-**Pergunta:** Em relação a Dominância hemisférica, qual afirmação está correta?
+**Pergunta:** Um paciente com lesão frontal tem fala não fluente e dificuldade com estruturas gramaticais. A região classicamente implicada é...
 
-**Resolução:** Dominância hemisférica: assimetria funcional em que o hemisfério esquerdo costuma concentrar a linguagem na maioria das pessoas.
+**Resolução:** Lesões frontais na área de Broca associam-se a agramatismo e dificuldade de produção, com compreensão relativamente preservada.

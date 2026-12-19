@@ -16,6 +16,6 @@ Trabalho transfere energia entre sistemas; quantidade de movimento e energia ori
 
 ### Exemplo
 
-**Pergunta:** Por que o airbag reduz o risco de lesões em uma colisão?
+**Pergunta:** Uma bala de 1 kg é disparada contra um bloco de 4 kg suspenso e fica alojada nele. Após a colisão, o conjunto sobe até 5 m de altura. Qual era a velocidade da bala, em m/s? (use g = 10 m/s²) (responda apenas com o número)
 
-**Resolução:** I = F·Δt é praticamente fixado pela variação de momento; ao aumentar Δt, a força média F diminui.
+**Resolução:** Na subida: v = √(2gh) = √(2·10·5) = 10 m/s. Na colisão (perfeitamente inelástica): m·v_b = (M + m)·v, logo v_b = (4 + 1)·10/1 = 50 m/s. Resposta: 50.

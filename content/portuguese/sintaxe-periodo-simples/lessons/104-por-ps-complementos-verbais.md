@@ -15,6 +15,6 @@ Este tema estuda como se organizam os termos da oração, identificando funçõe
 
 ### Exemplo
 
-**Pergunta:** Em relação a Objeto direto, qual afirmação está correta?
+**Pergunta:** Em "Entreguei o livro ao professor", os termos destacados são:
 
-**Resolução:** Objeto direto: complemento verbal sem preposição obrigatória, como em comprei o livro.
+**Resolução:** O livro completa o verbo sem preposição obrigatória; ao professor é regido pela preposição a.

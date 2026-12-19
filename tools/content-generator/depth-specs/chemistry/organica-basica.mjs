@@ -23,6 +23,21 @@ export default {
         ['Carbono sp2', 'uma ligação dupla e duas simples, com geometria trigonal plana', 'quatro ligações simples, com geometria tetraédrica'],
         ['Carbono sp', 'uma ligação tripla e uma simples, com geometria linear', 'duas ligações duplas, com geometria angular'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'O carbono forma quatro ligações covalentes porque...',
+          correct: 'tem quatro elétrons de valência',
+          wrong: ['tem dois elétrons de valência', 'ganha quatro elétrons do hidrogênio', 'é um metal de transição'],
+          explanation: 'Com quatro elétrons na camada de valência, o carbono compartilha quatro pares para completar o octeto: é a tetravalência.',
+        },
+        {
+          type: 'tf',
+          statement: 'O carbono sp2 tem geometria trigonal plana.',
+          answer: true,
+          explanation: 'Três domínios em um plano, com ângulos de aproximadamente 120°, como no eteno.',
+        },
+      ],
     },
     {
       id: 'qui-organica-basica-cadeias',
@@ -36,6 +51,21 @@ export default {
         ['Cadeia saturada', 'apenas ligações simples entre carbonos', 'com ligações duplas ou triplas entre carbonos'],
         ['Cadeia insaturada', 'contém pelo menos uma ligação dupla ou tripla', 'apenas ligações simples entre carbonos'],
         ['Cadeia homogênea', 'não tem heteroátomo na cadeia', 'contém oxigênio ou nitrogênio entre carbonos'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'A cadeia do hexano é classificada como...',
+          correct: 'aberta, saturada e homogênea',
+          wrong: ['aberta, insaturada e heterogênea', 'fechada e aromática', 'fechada e saturada'],
+          explanation: 'O hexano é acíclico, só tem ligações simples entre carbonos e nenhum heteroátomo.',
+        },
+        {
+          type: 'tf',
+          statement: 'Uma cadeia que contém um átomo de oxigênio entre carbonos é heterogênea.',
+          answer: true,
+          explanation: 'A presença de heteroátomo (O, N, S) interrompendo a sequência de carbonos define a cadeia como heterogênea.',
+        },
       ],
     },
     {
@@ -57,6 +87,12 @@ export default {
           statement: `Um alcano de cadeia aberta tem ${n} átomos de carbono. Quantos átomos de hidrogênio ele possui?`,
           value: 2 * n + 2,
           explanation: `Alcanos seguem CnH2n+2: H = 2 × ${n} + 2 = ${2 * n + 2}.`,
+        }, {
+          type: 'mc',
+          statement: 'Qual desses compostos é um alceno?',
+          correct: 'C2H4',
+          wrong: ['C2H6', 'C2H2', 'C6H6'],
+          explanation: 'C2H4 é o eteno, com uma dupla ligação; C2H6 é alcano, C2H2 é alcino e C6H6 é aromático.',
         }];
       },
     },
@@ -71,6 +107,21 @@ export default {
         ['Infixo da insaturação', 'an para simples, en para dupla e in para tripla', 'an para tripla, in para simples e en para dupla'],
         ['Sufixo o', 'indica hidrocarboneto: metano, eteno, etino', 'indica oxigenado, como em metanol'],
         ['Numeração da cadeia', 'começa pela extremidade mais próxima da insaturação', 'começa sempre pela esquerda, sem avaliar a insaturação'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual é o nome do composto CH3-CH=CH-CH3?',
+          correct: 'but-2-eno',
+          wrong: ['butano', 'but-1-eno', 'butino'],
+          explanation: 'Quatro carbonos (but), dupla ligação (en) entre C2 e C3, o que exige numerar a partir da extremidade mais próxima.',
+        },
+        {
+          type: 'tf',
+          statement: 'O infixo in indica ligação tripla no nome de hidrocarbonetos.',
+          answer: true,
+          explanation: 'an = simples, en = dupla, in = tripla, como em etano, eteno e etino.',
+        },
       ],
     },
     {
@@ -87,6 +138,21 @@ export default {
         ['Ácido carboxílico', 'grupo carboxila COOH no fim da cadeia', 'grupo éster no meio da cadeia'],
         ['Éster', 'derivado de ácido carboxílico e álcool, como acetato de etila', 'grupo OH ligado a carbono aromático'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'O grupo funcional da propanona (acetona) é...',
+          correct: 'Cetona',
+          wrong: ['Aldeído', 'Álcool', 'Éster'],
+          explanation: 'A carbonila está entre dois carbonos, o que caracteriza cetona; aldeído teria a carbonila na extremidade.',
+        },
+        {
+          type: 'tf',
+          statement: 'No fenol, a hidroxila está ligada diretamente a um carbono do anel aromático.',
+          answer: true,
+          explanation: 'É o que distingue fenol de álcool, em que o OH fica em carbono saturado.',
+        },
+      ],
     },
     {
       id: 'qui-organica-basica-funcoes-nitrogenadas',
@@ -100,6 +166,21 @@ export default {
         ['Nitrilo', 'carbono ligado a nitrogênio por tripla ligação, como acetonitrila', 'nitrogênio com dupla ligação a oxigênio'],
         ['Nitrocomposto', 'grupo NO2 ligado a carbono, como nitrobenzeno', 'grupo NH2 ligado a carbono'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'A acetamida (CH3CONH2) pertence à função...',
+          correct: 'Amida',
+          wrong: ['Amina', 'Nitrilo', 'Nitrocomposto'],
+          explanation: 'A carbonila ligada ao nitrogênio caracteriza amida; amina teria o N sem carbonila adjacente.',
+        },
+        {
+          type: 'tf',
+          statement: 'Na amina, o nitrogênio está ligado a grupos orgânicos sem carbonila adjacente.',
+          answer: true,
+          explanation: 'É a diferença em relação à amida, em que o N está diretamente unido a um C=O.',
+        },
+      ],
     },
     {
       id: 'qui-organica-basica-funcoes-halogenadas-sulfuradas',
@@ -112,6 +193,21 @@ export default {
         ['Tiol', 'grupo SH ligado a carbono, como etanotiol', 'grupo OH ligado a carbono'],
         ['Tioéter (sulfeto)', 'enxofre entre dois carbonos', 'oxigênio entre dois carbonos'],
         ['Sulfona e sulfóxido', 'enxofre ligado a oxigênios com duplas, em estados de oxidação maiores', 'enxofre ligado apenas a hidrogênio'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'O composto CH3-S-CH3 é classificado como...',
+          correct: 'Tioéter (sulfeto)',
+          wrong: ['Tiol', 'Sulfona', 'Álcool'],
+          explanation: 'O enxofre entre dois carbonos define o tioéter; o tiol teria SH e a sulfona, enxofre com dois oxigênios.',
+        },
+        {
+          type: 'tf',
+          statement: 'O etanotiol contém o grupo funcional SH.',
+          answer: true,
+          explanation: 'Tióis têm o enxofre ligado a hidrogênio e carbono, como o etanotiol (CH3CH2SH).',
+        },
       ],
     },
     {
@@ -127,6 +223,21 @@ export default {
         ['Metameria', 'distribuição diferente do heteroátomo na cadeia, como éter etílico e éter metil propílico', 'mesma posição do heteroátomo com fórmula diferente'],
         ['Tautomeria', 'equilíbrio entre isômeros com migração de hidrogênio, como enol e cetona', 'isômeros que nunca se interconvertem'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Etanol e éter dimetílico (ambos C2H6O) são isômeros de...',
+          correct: 'Função',
+          wrong: ['Cadeia', 'Posição', 'Metameria'],
+          explanation: 'Mesma fórmula molecular, mas funções diferentes (álcool e éter): isomeria funcional.',
+        },
+        {
+          type: 'tf',
+          statement: 'Isômeros de posição têm a mesma cadeia e a mesma função, mudando apenas a posição de um grupo.',
+          answer: true,
+          explanation: 'Exemplo: 1-propanol e 2-propanol diferem só na posição da hidroxila.',
+        },
+      ],
     },
     {
       id: 'qui-organica-basica-isomeria-espacial',
@@ -141,6 +252,21 @@ export default {
         ['Isomeria óptica', 'molécula com carbono assimétrico desvia a luz polarizada', 'molécula simétrica que não desvia a luz polarizada'],
         ['Carbono assimétrico (quiral)', 'carbono com quatro grupos diferentes', 'carbono com pelo menos dois grupos iguais'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Qual requisito é necessário para haver isomeria cis-trans em um alceno?',
+          correct: 'Ligantes diferentes em cada carbono da dupla',
+          wrong: ['Dois hidrogênios em cada carbono da dupla', 'Uma ligação tripla', 'Um carbono quiral'],
+          explanation: 'Cada carbono da dupla precisa ter dois ligantes distintos; senão, as trocas de lado não geram isômeros diferentes.',
+        },
+        {
+          type: 'tf',
+          statement: 'Um carbono quiral tem quatro grupos diferentes ligados a ele.',
+          answer: true,
+          explanation: 'A ausência de plano de simetria gera isomeria óptica, com desvio da luz polarizada.',
+        },
+      ],
     },
     {
       id: 'qui-organica-basica-radicais',
@@ -153,6 +279,21 @@ export default {
         ['Metila', 'radical de um carbono, CH3-, derivado do metano', 'radical de dois carbonos, derivado do etano'],
         ['Etila', 'radical de dois carbonos, CH3CH2-, derivado do etano', 'radical de um carbono, derivado do metano'],
         ['Isopropila', 'radical ramificado (CH3)2CH-, derivado do propano', 'radical linear de três carbonos, sem ramificação'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'O radical derivado do metano é...',
+          correct: 'Metila (CH3-)',
+          wrong: ['Etila', 'Isopropila', 'Propila'],
+          explanation: 'Retirando um H do metano (CH4) sobra CH3-, a metila.',
+        },
+        {
+          type: 'tf',
+          statement: 'A isopropila é um radical ramificado derivado do propano.',
+          answer: true,
+          explanation: '(CH3)2CH- é ramificado, formado ao retirar um H do carbono central do propano.',
+        },
       ],
     },
     {
@@ -167,6 +308,21 @@ export default {
         ['Nitração do benzeno', 'substitui H por NO2 com ácido nítrico e sulfúrico, formando nitrobenzeno', 'adiciona NO2 sem remover hidrogênio'],
         ['Sulfonação do benzeno', 'substitui H por SO3H, formando ácido benzenossulfônico', 'remove o anel aromático e forma um sulfato linear'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'A reação CH4 + Cl2 (luz) -> CH3Cl + HCl é classificada como...',
+          correct: 'Substituição',
+          wrong: ['Adição', 'Eliminação', 'Esterificação'],
+          explanation: 'Um H é trocado por Cl sem alterar a saturação da molécula: substituição típica de alcanos.',
+        },
+        {
+          type: 'tf',
+          statement: 'Na nitração do benzeno, um hidrogênio do anel é substituído pelo grupo NO2.',
+          answer: true,
+          explanation: 'Com HNO3 e H2SO4, forma-se nitrobenzeno, mantendo o anel aromático.',
+        },
+      ],
     },
     {
       id: 'qui-organica-basica-reacoes-adicao',
@@ -179,6 +335,21 @@ export default {
         ['Hidrogenação', 'adição de H2 na dupla, formando alcano', 'remoção de hidrogênio formando alceno'],
         ['Halogenação de alceno', 'adição de Cl2 ou Br2 na dupla, como eteno + Br2 -> dibromoetano', 'substituição de H por halogênio no alcano'],
         ['Hidratação de alceno', 'adição de água formando álcool, catalisada por ácido', 'adição de água formando éster'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'A hidrogenação catalítica do eteno produz...',
+          correct: 'Etano',
+          wrong: ['Etino', 'Etanol', 'Cloroetano'],
+          explanation: 'H2 se adiciona à dupla C=C, saturando a molécula e formando o alcano de dois carbonos.',
+        },
+        {
+          type: 'tf',
+          statement: 'Na adição de Br2 ao eteno, a dupla se abre e forma-se o dibromoetano.',
+          answer: true,
+          explanation: 'O bromo se adiciona aos dois carbonos antes insaturados, descorando a água de bromo.',
+        },
       ],
     },
     {
@@ -193,6 +364,21 @@ export default {
         ['Desidro-halogenação', 'sai HX e forma alceno, com base concentrada, como KOH em etanol', 'entra HX e forma haleto saturado'],
         ['Regra de Zaitsev', 'o produto principal é o alceno mais substituído', 'o produto principal é o alceno menos substituído'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'A desidratação do etanol com H2SO4 concentrado e calor produz principalmente...',
+          correct: 'Eteno',
+          wrong: ['Etano', 'Etanal', 'Éter etílico'],
+          explanation: 'Sai água (H do carbono vizinho e OH do carbono da hidroxila), formando a dupla C=C.',
+        },
+        {
+          type: 'tf',
+          statement: 'Pela regra de Zaitsev, o alceno mais substituído é o produto principal da eliminação.',
+          answer: true,
+          explanation: 'O alceno mais substituído é mais estável, então predomina na mistura de produtos.',
+        },
+      ],
     },
     {
       id: 'qui-organica-basica-esteres-saponificacao',
@@ -206,6 +392,21 @@ export default {
         ['Sabão', 'sal de ácido graxo com cadeia apolar e cabeça iônica polar', 'sal inorgânico sem cadeia carbônica'],
         ['Hidrólise de éster', 'quebra do éster pela água, catalisada por ácido ou base', 'formação de éster a partir de água e alcano'],
       ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'Ácido acético e etanol, com catalisador ácido, formam...',
+          correct: 'Acetato de etila e água',
+          wrong: ['Acetato de metila e H2', 'Etano e CO2', 'Etanal e água'],
+          explanation: 'É a esterificação: ácido carboxílico + álcool ⇌ éster + água.',
+        },
+        {
+          type: 'tf',
+          statement: 'A saponificação é a hidrólise básica de um éster, produzindo sabão.',
+          answer: true,
+          explanation: 'Com base forte (NaOH), o éster forma o sal do ácido graxo (sabão) e o álcool.',
+        },
+      ],
     },
     {
       id: 'qui-organica-basica-aromaticos',
@@ -218,6 +419,21 @@ export default {
         ['Aromaticidade', 'anel planar, cíclico e com elétrons pi deslocalizados segundo Hückel', 'qualquer anel fechado com cheiro característico'],
         ['Regra de Hückel', '4n + 2 elétrons pi em anel planar', '4n elétrons pi em qualquer anel'],
         ['Substituição em aromáticos', 'aromáticos preferem substituição à adição, mantendo o anel', 'aromáticos preferem adição, quebrando o anel sempre'],
+      ],
+      apps: [
+        {
+          type: 'mc',
+          statement: 'A fórmula molecular do benzeno é...',
+          correct: 'C6H6',
+          wrong: ['C6H12', 'C6H6O', 'C2H6'],
+          explanation: 'Seis carbonos no anel com três duplas alternadas em ressonância resultam em C6H6; C6H12 seria o cicloexano saturado.',
+        },
+        {
+          type: 'tf',
+          statement: 'Segundo a regra de Hückel, um anel aromático tem 4n + 2 elétrons pi.',
+          answer: true,
+          explanation: 'No benzeno, 6 elétrons pi (n = 1), em anel planar e cíclico, conferem aromaticidade.',
+        },
       ],
     },
   ],

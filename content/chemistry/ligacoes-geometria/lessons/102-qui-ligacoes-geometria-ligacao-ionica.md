@@ -16,6 +16,6 @@ Este tema mostra como os elétrons explicam as ligações, as formas das molécu
 
 ### Exemplo
 
-**Pergunta:** Em relação a Formação da ligação iônica, qual afirmação está correta?
+**Pergunta:** Um cátion de um elemento com número atômico Z = 20 possui 19 elétrons. Qual é a carga do cátion, em módulo? (responda apenas com o número)
 
-**Resolução:** Formação da ligação iônica: ocorre entre metal e não metal, com transferência de elétrons e formação de íons.
+**Resolução:** carga = Z - elétrons = 20 - 19 = 1. Resposta: 1.

@@ -15,6 +15,6 @@ Este tema estuda o planejamento, a escrita e a revisão de textos, com atenção
 
 ### Exemplo
 
-**Pergunta:** Em relação a Citação direta, qual afirmação está correta?
+**Pergunta:** Em "Como afirma Freire (1996, p. 25), "ensinar não é transferir conhecimento"", usa-se:
 
-**Resolução:** Citação direta: transcrição literal da fala de outro autor, geralmente entre aspas.
+**Resolução:** A citação direta transcreve as palavras do autor entre aspas e indica a fonte.

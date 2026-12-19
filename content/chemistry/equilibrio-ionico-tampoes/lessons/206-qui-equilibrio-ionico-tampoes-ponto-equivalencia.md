@@ -15,6 +15,6 @@ Este tema aprofunda o comportamento ácido-base em solução e os métodos de me
 
 ### Exemplo
 
-**Pergunta:** Em relação a Escolha do indicador, qual afirmação está correta?
+**Pergunta:** Na titulação de ácido fraco com base forte, o pH no ponto de equivalência é...
 
-**Resolução:** Escolha do indicador: o indicador deve virar dentro do salto de pH da titulação.
+**Resolução:** O sal de ácido fraco e base forte hidrolisa gerando OH-, o que eleva o pH acima de 7.

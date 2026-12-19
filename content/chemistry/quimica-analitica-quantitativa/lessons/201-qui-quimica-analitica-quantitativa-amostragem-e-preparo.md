@@ -16,6 +16,6 @@ Este tema percorre a base universitária da análise quantitativa, do plano de a
 
 ### Exemplo
 
-**Pergunta:** Em relação a Amostragem representativa, qual afirmação está correta?
+**Pergunta:** Uma amostra bruta de 128 g passou por 3 etapas de quarteamento: em cada uma, o material foi homogeneizado e dividido em quatro partes iguais, descartando-se três delas. Qual é a massa final de ensaio, em g? (responda apenas com o número)
 
-**Resolução:** Amostragem representativa: conjunto de operações que retira do universo uma porção com composição média equivalente à do todo.
+**Resolução:** Cada etapa reduz a massa a 1/4: 128 / 4^3 = 128 / 64 = 2 g. Resposta: 2.

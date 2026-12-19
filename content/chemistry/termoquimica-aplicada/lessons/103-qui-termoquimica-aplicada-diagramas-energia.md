@@ -15,6 +15,6 @@ Este tema aplica a energia das reações a cálculos e à previsão de espontane
 
 ### Exemplo
 
-**Pergunta:** Em relação a Diagrama de energia, qual afirmação está correta?
+**Pergunta:** Em um diagrama de energia de uma reação exotérmica, os produtos aparecem...
 
-**Resolução:** Diagrama de energia: gráfico que mostra entalpias de reagentes, produtos e complexo ativado.
+**Resolução:** ΔH negativo significa nível final menor que o inicial; o pico representa o complexo ativado.

@@ -15,6 +15,6 @@ Este tema estuda advérbios, preposições, conjunções e interjeições, além
 
 ### Exemplo
 
-**Pergunta:** Em relação a Neologismo, qual afirmação está correta?
+**Pergunta:** A palavra "deletar", incorporada do inglês, é um exemplo de:
 
-**Resolução:** Neologismo: palavra ou sentido novo criado em determinado momento da língua.
+**Resolução:** Empréstimos adotam palavras estrangeiras; deletar veio do inglês delete e se integrou ao português.

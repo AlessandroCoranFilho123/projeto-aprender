@@ -15,6 +15,6 @@ Este tema conecta a fonologia clássica aos modelos formais contemporâneos e ao
 
 ### Exemplo
 
-**Pergunta:** Em relação a Vogais nasais, qual afirmação está correta?
+**Pergunta:** No português brasileiro, a vogal de "canto" é produzida nasalizada antes da consoante nasal em coda. Essa nasalidade é analisada como...
 
-**Resolução:** Vogais nasais: vogais produzidas com abaixamento do véu palatino em contexto nasal.
+**Resolução:** O véu palatino abaixa sob influência da consoante nasal, produzindo vogal nasalizada: um processo regular do português, sujeito a variação.
