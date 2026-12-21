@@ -61,7 +61,7 @@ export default function TrailIndex({ subjects }: TrailIndexProps) {
                   className="card"
                   key={discipline.discipline}
                 >
-                  <div className="row sp" style={{ alignItems: 'flex-start' }}>
+                  <div className="card-head">
                     <div>
                       <span className="chip n">Disciplina</span>
                       <h2 style={{ margin: '8px 0 4px' }}>

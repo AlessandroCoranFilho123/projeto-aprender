@@ -46,7 +46,7 @@ export default function DisciplineTrail({
                 className="card"
                 key={subject.id}
               >
-                <div className="row sp" style={{ alignItems: 'flex-start' }}>
+                <div className="card-head">
                   <div>
                     <span className="chip n">Tema {index + 1}</span>
                     <h2 style={{ margin: '8px 0 4px' }}>{subject.title}</h2>
