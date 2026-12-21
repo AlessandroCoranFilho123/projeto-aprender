@@ -75,7 +75,7 @@ O currículo completo está em `content/mathematics/`; a ordem e os pré-requisi
 
 ### 3.3 Expansão
 
-- Novas disciplinas (por exemplo História) seguindo a política de profundidade e o fluxo de specs em `tools/content-generator/depth-specs/`.
+- Novas disciplinas (por exemplo História) seguindo a política de profundidade e o fluxo de specs em `tools/content-generator/depth-specs/`. A lista completa de disciplinas-alvo (ENEM, vestibulares e concursos), com status do que já está coberto, está em [`CONTENT-OBJECTIVES.md`](CONTENT-OBJECTIVES.md).
 - Novos tipos de questão (associação, preenchimento de lacunas, resposta aberta).
 - Questões paramétricas com template.
 - Teste diagnóstico.
