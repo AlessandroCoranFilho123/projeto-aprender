@@ -1,0 +1,51 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: biology
+subject: diversidade-biologica
+order_index: 6
+title: "Diversidade biológica — vírus, microrganismos, plantas e animais"
+description: "Trilha de diversidade biológica: vírus, classificação, bactérias, fungos, protozoários, plantas e grandes grupos animais."
+
+resources:
+  - title: "Wikipédia — Biodiversidade"
+    url: "https://pt.wikipedia.org/wiki/Biodiversidade"
+    kind: article
+  - title: "Wikipédia — Taxonomia (biologia)"
+    url: "https://pt.wikipedia.org/wiki/Taxonomia_(biologia)"
+    kind: article
+
+skills:
+  - id: bio-diversidade-virus
+    name: "Vírus e ciclos reprodutivos"
+    description: "Caracterizar vírus e diferenciar ciclo lítico e lisogênico."
+    order_index: 101
+    prerequisites: []
+
+  - id: bio-diversidade-classificacao
+    name: "Taxonomia e sistemática"
+    description: "Aplicar nomenclatura binomial e conceitos de espécie e filogenia."
+    order_index: 111
+    prerequisites: [bio-diversidade-virus]
+
+  - id: bio-diversidade-microorganismos
+    name: "Bactérias, protozoários e fungos"
+    description: "Caracterizar microrganismos e doenças associadas."
+    order_index: 201
+    prerequisites: [bio-diversidade-classificacao]
+
+  - id: bio-diversidade-plantas
+    name: "Botânica: dos grupos avasculares às angiospermas"
+    description: "Diferenciar briófitas, pteridófitas, gimnospermas e angiospermas."
+    order_index: 211
+    prerequisites: [bio-diversidade-microorganismos]
+
+  - id: bio-diversidade-animais
+    name: "Invertebrados"
+    description: "Identificar os grandes grupos de invertebrados e suas características."
+    order_index: 301
+    prerequisites: [bio-diversidade-plantas]
+
+  - id: bio-diversidade-vertebrados
+    name: "Vertebrados"
+    description: "Comparar peixes, anfíbios, répteis, aves e mamíferos."
+    order_index: 311
+    prerequisites: [bio-diversidade-animais]

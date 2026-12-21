@@ -155,7 +155,7 @@ npm --prefix frontend run test:mutation
 
 ## 4. Fixtures e dados
 
-- **Conteúdo real:** os testes de integração e o E2E importam `content/` (136 subjects, 1.767 skills, 1.767 lições, 17.670 questões). Não há seed SQL separado.
+- **Conteúdo real:** os testes de integração e o E2E importam `content/` (149 subjects, 1.845 skills, 1.845 lições, 18.450 questões). Não há seed SQL separado.
 - **LaTeX estrito:** `src/lib/content-math.test.ts` valida todos os blocos `$…$`/`$$…$$` de `content/**/*.md` no KaTeX com `strict: 'error'`; LaTeX inválido quebra o `npm test` do frontend.
 - **Banco embutido:** o perfil `local` usa Zonky na porta `5434` e persiste em `backend/.pgdata/dev`; os testes usam instâncias efêmeras; o E2E usa um terceiro banco em `.pgdata/e2e` na porta `5435`.
 - **Frontend:** o `localStorage` é limpo entre testes; os testes de progresso usam chaves e formatos reais (`projeto-aprender:attempts:v2`).

@@ -1,0 +1,51 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: history
+subject: brasil-republica
+order_index: 7
+title: "Brasil República — da República Velha à Nova República"
+description: "Trilha da história republicana brasileira: República Velha, movimentos sociais e culturais, Era Vargas, ditadura militar, Nova República e desenvolvimentismo."
+
+resources:
+  - title: "Wikipédia — Primeira República Brasileira"
+    url: "https://pt.wikipedia.org/wiki/Primeira_Rep%C3%BAblica_Brasileira"
+    kind: article
+  - title: "Wikipédia — Era Vargas"
+    url: "https://pt.wikipedia.org/wiki/Era_Vargas"
+    kind: article
+
+skills:
+  - id: his-republica-velha
+    name: "Primeira República"
+    description: "Caracterizar a República Velha, a política dos governadores, o coronelismo e o café com leite."
+    order_index: 101
+    prerequisites: []
+
+  - id: his-republica-movimentos
+    name: "Movimentos sociais, tenentismo e cultura"
+    description: "Relacionar Revolta da Vacina, Revolta da Chibata, Tenentismo, Coluna Prestes e Semana de Arte Moderna."
+    order_index: 111
+    prerequisites: [his-republica-velha]
+
+  - id: his-republica-vargas
+    name: "Era Vargas"
+    description: "Explicar a Revolução de 1930, o Estado Novo, o trabalhismo e a CLT."
+    order_index: 201
+    prerequisites: [his-republica-movimentos]
+
+  - id: his-republica-ditadura
+    name: "Ditadura Militar"
+    description: "Explicar a ditadura militar, o AI-5, o milagre econômico e as Diretas Já."
+    order_index: 211
+    prerequisites: [his-republica-vargas]
+
+  - id: his-republica-nova
+    name: "Nova República"
+    description: "Caracterizar a Nova República, a Constituição de 1988, o Plano Real e o impeachment de Collor."
+    order_index: 301
+    prerequisites: [his-republica-ditadura]
+
+  - id: his-republica-desenvolvimentismo
+    name: "Desenvolvimentismo e governo JK"
+    description: "Explicar o desenvolvimentismo, o Plano de Metas, o governo JK e as reformas de base."
+    order_index: 311
+    prerequisites: [his-republica-nova]

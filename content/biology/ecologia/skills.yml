@@ -1,0 +1,51 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: biology
+subject: ecologia
+order_index: 4
+title: "Ecologia — ecossistemas, populações e ciclos biogeoquímicos"
+description: "Trilha completa de ecologia: conceitos básicos, cadeias alimentares, relações ecológicas, ciclos biogeoquímicos, impactos ambientais e sucessão."
+
+resources:
+  - title: "Wikipédia — Ecologia"
+    url: "https://pt.wikipedia.org/wiki/Ecologia"
+    kind: article
+  - title: "Wikipédia — Ecossistema"
+    url: "https://pt.wikipedia.org/wiki/Ecossistema"
+    kind: article
+
+skills:
+  - id: bio-ecologia-ecossistemas
+    name: "Ecossistema, habitat, nicho e bioma"
+    description: "Distinguir os conceitos fundamentais da ecologia."
+    order_index: 101
+    prerequisites: []
+
+  - id: bio-ecologia-cadeias
+    name: "Cadeias e teias alimentares"
+    description: "Analisar o fluxo de energia e matéria em cadeias e teias alimentares."
+    order_index: 111
+    prerequisites: [bio-ecologia-ecossistemas]
+
+  - id: bio-ecologia-populacoes
+    name: "Populações e relações ecológicas"
+    description: "Diferenciar relações ecológicas e analisar crescimento populacional."
+    order_index: 201
+    prerequisites: [bio-ecologia-cadeias]
+
+  - id: bio-ecologia-ciclos
+    name: "Ciclos biogeoquímicos"
+    description: "Explicar os ciclos da água, do carbono, do nitrogênio e do fósforo."
+    order_index: 211
+    prerequisites: [bio-ecologia-populacoes]
+
+  - id: bio-ecologia-desequilibrios
+    name: "Desequilíbrios ambientais"
+    description: "Relacionar eutrofização, biomagnificação, aquecimento global, desmatamento e pegada ecológica."
+    order_index: 301
+    prerequisites: [bio-ecologia-ciclos]
+
+  - id: bio-ecologia-sucessao
+    name: "Sucessão ecológica"
+    description: "Diferenciar sucessão primária e secundária e reconhecer a comunidade clímax."
+    order_index: 311
+    prerequisites: [bio-ecologia-desequilibrios]

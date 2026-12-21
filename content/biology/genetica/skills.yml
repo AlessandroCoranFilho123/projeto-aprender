@@ -1,0 +1,51 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: biology
+subject: genetica
+order_index: 2
+title: "Genética — hereditariedade, DNA e biotecnologia"
+description: "Trilha completa de genética: leis de Mendel, padrões de herança, código genético, mutações, biotecnologia e genética de populações."
+
+resources:
+  - title: "Wikipédia — Genética"
+    url: "https://pt.wikipedia.org/wiki/Gen%C3%A9tica"
+    kind: article
+  - title: "Wikipédia — Leis de Mendel"
+    url: "https://pt.wikipedia.org/wiki/Leis_de_Mendel"
+    kind: article
+
+skills:
+  - id: bio-genetica-conceitos
+    name: "Genes, alelos, genótipo e fenótipo"
+    description: "Reconhecer os conceitos básicos da hereditariedade."
+    order_index: 101
+    prerequisites: []
+
+  - id: bio-genetica-leis-mendel
+    name: "Leis de Mendel"
+    description: "Aplicar a primeira e a segunda leis de Mendel e o teste de cruzamento."
+    order_index: 111
+    prerequisites: [bio-genetica-conceitos]
+
+  - id: bio-genetica-padroes-heranca
+    name: "Padrões de herança e grupos sanguíneos"
+    description: "Reconhecer dominância incompleta, codominância e herança ligada ao sexo."
+    order_index: 201
+    prerequisites: [bio-genetica-leis-mendel]
+
+  - id: bio-genetica-molecular
+    name: "DNA, RNA e expressão gênica"
+    description: "Relacionar transcrição, tradução, código genético e mutação."
+    order_index: 211
+    prerequisites: [bio-genetica-padroes-heranca]
+
+  - id: bio-genetica-biotecnologia
+    name: "Biotecnologia e engenharia genética"
+    description: "Explicar PCR, transgenia, clonagem e terapia gênica."
+    order_index: 301
+    prerequisites: [bio-genetica-molecular]
+
+  - id: bio-genetica-populacoes
+    name: "Genética de populações"
+    description: "Calcular frequências alélicas e aplicar o equilíbrio de Hardy-Weinberg."
+    order_index: 311
+    prerequisites: [bio-genetica-biotecnologia]

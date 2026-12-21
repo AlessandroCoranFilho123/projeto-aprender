@@ -2,7 +2,7 @@
 
 Este diretório concentra a documentação de produto, arquitetura, operação e qualidade do projeto. O código, os testes e o conteúdo versionado são a fonte de verdade; os documentos descrevem o estado real do repositório, não um estado planejado.
 
-**Última revisão:** 21/12/2026 (inclusão de `CONTENT-OBJECTIVES.md`).
+**Última revisão:** 21/12/2026 (inclusão de `CONTENT-OBJECTIVES.md` e das disciplinas Biologia e História).
 
 ---
 

@@ -1,0 +1,636 @@
+questions:
+  - id: bio-genetica-conceitos-g01
+    type: multiple_choice
+    difficulty: easy
+    skills: [bio-genetica-conceitos]
+    statement: "Duas plantas com genótipos diferentes têm flores brancas cultivadas no mesmo ambiente. O que isso ilustra?"
+    options:
+      - { id: a, text: "plantas com genótipos diferentes nunca podem ter o mesmo fenótipo" }
+      - { id: b, text: "o fenótipo pode ser o mesmo mesmo com genótipos diferentes, pois o ambiente e a dominância influenciam a expressão" }
+      - { id: c, text: "genótipo e fenótipo são sinônimos e sempre coincidem" }
+      - { id: d, text: "o fenótipo independe do genótipo e do ambiente" }
+    answer: b
+    explanation: "O fenótipo resulta do genótipo em interação com o ambiente. Alelos diferentes podem produzir a mesma característica, por exemplo em heterozigotos com dominância completa."
+
+  - id: bio-genetica-conceitos-g02
+    type: true_false
+    difficulty: easy
+    skills: [bio-genetica-conceitos]
+    statement: "Os alelos de um mesmo gene ocupam a mesma posição em cromossomos homólogos."
+    answer: true
+    explanation: "Cromossomos homólogos carregam genes na mesma ordem; cada alelo ocupa um locus específico. Um indivíduo pode ser homozigoto ou heterozigoto para os alelos desse locus."
+
+  - id: bio-genetica-conceitos-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [bio-genetica-conceitos]
+    statement: "Em relação a Gene, qual afirmação está correta?"
+    options:
+      - { id: a, text: "conjunto de alelos que um indivíduo possui para uma ou mais características" }
+      - { id: b, text: "segmento de DNA que contém a informação para produzir uma proteína ou uma característica" }
+      - { id: c, text: "cada uma das formas alternativas de um mesmo gene" }
+      - { id: d, text: "estrutura celular responsável pela divisão do citoplasma" }
+    answer: b
+    explanation: "Gene: segmento de DNA que contém a informação para produzir uma proteína ou uma característica."
+
+  - id: bio-genetica-conceitos-g04
+    type: true_false
+    difficulty: easy
+    skills: [bio-genetica-conceitos]
+    statement: "Gene: segmento de DNA que contém a informação para produzir uma proteína ou uma característica."
+    answer: true
+    explanation: "Correto. Gene: segmento de DNA que contém a informação para produzir uma proteína ou uma característica."
+
+  - id: bio-genetica-conceitos-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [bio-genetica-conceitos]
+    statement: "Qual conceito corresponde à descrição: segmento de DNA que contém a informação para produzir uma proteína ou uma característica?"
+    options:
+      - { id: a, text: "Alelo" }
+      - { id: b, text: "Gene" }
+      - { id: c, text: "Fenótipo" }
+      - { id: d, text: "Genótipo" }
+    answer: b
+    explanation: "A descrição corresponde a Gene: segmento de DNA que contém a informação para produzir uma proteína ou uma característica."
+
+  - id: bio-genetica-conceitos-g06
+    type: true_false
+    difficulty: medium
+    skills: [bio-genetica-conceitos]
+    statement: "Gene: estrutura celular responsável pela divisão do citoplasma."
+    answer: false
+    explanation: "Incorreto. Gene: segmento de DNA que contém a informação para produzir uma proteína ou uma característica. A formulação \"estrutura celular responsável pela divisão do citoplasma\" é um erro comum."
+
+  - id: bio-genetica-conceitos-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [bio-genetica-conceitos]
+    statement: "Em relação a Alelo, qual afirmação está correta?"
+    options:
+      - { id: a, text: "característica observável resultante da interação entre genótipo e ambiente" }
+      - { id: b, text: "conjunto de alelos que um indivíduo possui para uma ou mais características" }
+      - { id: c, text: "cromossomo duplicado ligado ao fuso mitótico" }
+      - { id: d, text: "cada uma das formas alternativas de um mesmo gene" }
+    answer: d
+    explanation: "Alelo: cada uma das formas alternativas de um mesmo gene."
+
+  - id: bio-genetica-conceitos-g08
+    type: true_false
+    difficulty: easy
+    skills: [bio-genetica-conceitos]
+    statement: "Alelo: cada uma das formas alternativas de um mesmo gene."
+    answer: true
+    explanation: "Correto. Alelo: cada uma das formas alternativas de um mesmo gene."
+
+  - id: bio-genetica-conceitos-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [bio-genetica-conceitos]
+    statement: "Qual conceito corresponde à descrição: cada uma das formas alternativas de um mesmo gene?"
+    options:
+      - { id: a, text: "Gene" }
+      - { id: b, text: "Alelo" }
+      - { id: c, text: "Fenótipo" }
+      - { id: d, text: "Genótipo" }
+    answer: b
+    explanation: "A descrição corresponde a Alelo: cada uma das formas alternativas de um mesmo gene."
+
+  - id: bio-genetica-conceitos-g10
+    type: true_false
+    difficulty: medium
+    skills: [bio-genetica-conceitos]
+    statement: "Alelo: cromossomo duplicado ligado ao fuso mitótico."
+    answer: false
+    explanation: "Incorreto. Alelo: cada uma das formas alternativas de um mesmo gene. A formulação \"cromossomo duplicado ligado ao fuso mitótico\" é um erro comum."
+
+  - id: bio-genetica-leis-mendel-g01
+    type: numeric
+    difficulty: easy
+    skills: [bio-genetica-leis-mendel]
+    statement: "No cruzamento entre dois indivíduos heterozigotos Aa × Aa, qual é a porcentagem esperada de descendentes com fenótipo recessivo? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 25
+    explanation: "O quadro de Punnett de Aa × Aa gera AA, Aa, Aa e aa: 3/4 com fenótipo dominante e 1/4 (25%) com fenótipo recessivo."
+
+  - id: bio-genetica-leis-mendel-g02
+    type: multiple_choice
+    difficulty: easy
+    skills: [bio-genetica-leis-mendel]
+    statement: "Qual é a proporção fenotípica esperada do cruzamento Aa × Aa, com dominância completa?"
+    options:
+      - { id: a, text: "9 dominantes para 3 intermediários para 3 recessivos para 1" }
+      - { id: b, text: "3 dominantes para 1 recessivo" }
+      - { id: c, text: "1 dominante para 1 recessivo" }
+      - { id: d, text: "1 dominante para 2 intermediários para 1 recessivo" }
+    answer: b
+    explanation: "Aa × Aa produz 1 AA, 2 Aa e 1 aa. Com dominância completa, AA e Aa têm o mesmo fenótipo: 3:1."
+
+  - id: bio-genetica-leis-mendel-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [bio-genetica-leis-mendel]
+    statement: "Em relação a Primeira Lei de Mendel, qual afirmação está correta?"
+    options:
+      - { id: a, text: "indivíduo que possui alelos iguais para um determinado gene" }
+      - { id: b, text: "alelos de genes diferentes segregam-se independentemente na formação dos gametas" }
+      - { id: c, text: "os fatores que determinam uma característica se fundem permanentemente no descendente" }
+      - { id: d, text: "cada característica é determinada por um par de fatores que se separam na formação dos gametas" }
+    answer: d
+    explanation: "Primeira Lei de Mendel: cada característica é determinada por um par de fatores que se separam na formação dos gametas."
+
+  - id: bio-genetica-leis-mendel-g04
+    type: true_false
+    difficulty: easy
+    skills: [bio-genetica-leis-mendel]
+    statement: "Primeira Lei de Mendel: cada característica é determinada por um par de fatores que se separam na formação dos gametas."
+    answer: true
+    explanation: "Correto. Primeira Lei de Mendel: cada característica é determinada por um par de fatores que se separam na formação dos gametas."
+
+  - id: bio-genetica-leis-mendel-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [bio-genetica-leis-mendel]
+    statement: "Qual conceito corresponde à descrição: cada característica é determinada por um par de fatores que se separam na formação dos gametas?"
+    options:
+      - { id: a, text: "Homozigoto" }
+      - { id: b, text: "Heterozigoto" }
+      - { id: c, text: "Primeira Lei de Mendel" }
+      - { id: d, text: "Segunda Lei de Mendel" }
+    answer: c
+    explanation: "A descrição corresponde a Primeira Lei de Mendel: cada característica é determinada por um par de fatores que se separam na formação dos gametas."
+
+  - id: bio-genetica-leis-mendel-g06
+    type: true_false
+    difficulty: medium
+    skills: [bio-genetica-leis-mendel]
+    statement: "Primeira Lei de Mendel: os fatores que determinam uma característica se fundem permanentemente no descendente."
+    answer: false
+    explanation: "Incorreto. Primeira Lei de Mendel: cada característica é determinada por um par de fatores que se separam na formação dos gametas. A formulação \"os fatores que determinam uma característica se fundem permanentemente no descendente\" é um erro comum."
+
+  - id: bio-genetica-leis-mendel-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [bio-genetica-leis-mendel]
+    statement: "Em relação a Segunda Lei de Mendel, qual afirmação está correta?"
+    options:
+      - { id: a, text: "alelos de genes diferentes segregam-se independentemente na formação dos gametas" }
+      - { id: b, text: "todas as características são transmitidas sempre juntas como um único bloco" }
+      - { id: c, text: "indivíduo que possui alelos diferentes para um determinado gene" }
+      - { id: d, text: "indivíduo que possui alelos iguais para um determinado gene" }
+    answer: a
+    explanation: "Segunda Lei de Mendel: alelos de genes diferentes segregam-se independentemente na formação dos gametas."
+
+  - id: bio-genetica-leis-mendel-g08
+    type: true_false
+    difficulty: easy
+    skills: [bio-genetica-leis-mendel]
+    statement: "Segunda Lei de Mendel: alelos de genes diferentes segregam-se independentemente na formação dos gametas."
+    answer: true
+    explanation: "Correto. Segunda Lei de Mendel: alelos de genes diferentes segregam-se independentemente na formação dos gametas."
+
+  - id: bio-genetica-leis-mendel-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [bio-genetica-leis-mendel]
+    statement: "Qual conceito corresponde à descrição: alelos de genes diferentes segregam-se independentemente na formação dos gametas?"
+    options:
+      - { id: a, text: "Heterozigoto" }
+      - { id: b, text: "Homozigoto" }
+      - { id: c, text: "Primeira Lei de Mendel" }
+      - { id: d, text: "Segunda Lei de Mendel" }
+    answer: d
+    explanation: "A descrição corresponde a Segunda Lei de Mendel: alelos de genes diferentes segregam-se independentemente na formação dos gametas."
+
+  - id: bio-genetica-leis-mendel-g10
+    type: true_false
+    difficulty: medium
+    skills: [bio-genetica-leis-mendel]
+    statement: "Segunda Lei de Mendel: todas as características são transmitidas sempre juntas como um único bloco."
+    answer: false
+    explanation: "Incorreto. Segunda Lei de Mendel: alelos de genes diferentes segregam-se independentemente na formação dos gametas. A formulação \"todas as características são transmitidas sempre juntas como um único bloco\" é um erro comum."
+
+  - id: bio-genetica-padroes-heranca-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [bio-genetica-padroes-heranca]
+    statement: "Em um casal em que o pai é do grupo sanguíneo O e a mãe é AB, quais tipos sanguíneos podem ter os filhos?"
+    options:
+      - { id: a, text: "A, B, AB ou O" }
+      - { id: b, text: "apenas AB" }
+      - { id: c, text: "apenas O ou AB" }
+      - { id: d, text: "apenas A ou B" }
+    answer: d
+    explanation: "O genótipo do pai é ii e o da mãe é IAIB. Os gametas do pai levam i; os da mãe levam IA ou IB, formando genótipos IAi (A) ou IBi (B)."
+
+  - id: bio-genetica-padroes-heranca-g02
+    type: true_false
+    difficulty: medium
+    skills: [bio-genetica-padroes-heranca]
+    statement: "Um homem afetado por daltonismo transmite o gene a todas as suas filhas e a nenhum de seus filhos."
+    answer: true
+    explanation: "O pai fornece o cromossomo X às filhas e o Y aos filhos; o gene recessivo ligado ao X está no cromossomo passado às filhas, que se tornam portadoras se a mãe não o tiver."
+
+  - id: bio-genetica-padroes-heranca-g03
+    type: multiple_choice
+    difficulty: easy
+    skills: [bio-genetica-padroes-heranca]
+    statement: "Em relação a Dominância completa, qual afirmação está correta?"
+    options:
+      - { id: a, text: "o fenótipo do heterozigoto é sempre intermediário entre os homozigotos" }
+      - { id: b, text: "os dois alelos expressam-se simultaneamente e de forma distinta no heterozigoto" }
+      - { id: c, text: "o alelo dominante expressa o fenótipo mesmo em heterozigose" }
+      - { id: d, text: "o heterozigoto apresenta fenótipo intermediário entre os dois homozigotos" }
+    answer: c
+    explanation: "Dominância completa: o alelo dominante expressa o fenótipo mesmo em heterozigose."
+
+  - id: bio-genetica-padroes-heranca-g04
+    type: true_false
+    difficulty: medium
+    skills: [bio-genetica-padroes-heranca]
+    statement: "Dominância completa: o alelo dominante expressa o fenótipo mesmo em heterozigose."
+    answer: true
+    explanation: "Correto. Dominância completa: o alelo dominante expressa o fenótipo mesmo em heterozigose."
+
+  - id: bio-genetica-padroes-heranca-g05
+    type: multiple_choice
+    difficulty: medium
+    skills: [bio-genetica-padroes-heranca]
+    statement: "Qual conceito corresponde à descrição: o alelo dominante expressa o fenótipo mesmo em heterozigose?"
+    options:
+      - { id: a, text: "Herança ligada ao sexo" }
+      - { id: b, text: "Dominância incompleta" }
+      - { id: c, text: "Dominância completa" }
+      - { id: d, text: "Codominância" }
+    answer: c
+    explanation: "A descrição corresponde a Dominância completa: o alelo dominante expressa o fenótipo mesmo em heterozigose."
+
+  - id: bio-genetica-padroes-heranca-g06
+    type: true_false
+    difficulty: hard
+    skills: [bio-genetica-padroes-heranca]
+    statement: "Dominância completa: o fenótipo do heterozigoto é sempre intermediário entre os homozigotos."
+    answer: false
+    explanation: "Incorreto. Dominância completa: o alelo dominante expressa o fenótipo mesmo em heterozigose. A formulação \"o fenótipo do heterozigoto é sempre intermediário entre os homozigotos\" é um erro comum."
+
+  - id: bio-genetica-padroes-heranca-g07
+    type: multiple_choice
+    difficulty: easy
+    skills: [bio-genetica-padroes-heranca]
+    statement: "Em relação a Codominância, qual afirmação está correta?"
+    options:
+      - { id: a, text: "os dois alelos expressam-se simultaneamente e de forma distinta no heterozigoto" }
+      - { id: b, text: "genes localizados no cromossomo X têm transmissão diferente entre homens e mulheres" }
+      - { id: c, text: "o heterozigoto apresenta fenótipo intermediário entre os dois homozigotos" }
+      - { id: d, text: "apenas o alelo recessivo se expressa no heterozigoto" }
+    answer: a
+    explanation: "Codominância: os dois alelos expressam-se simultaneamente e de forma distinta no heterozigoto."
+
+  - id: bio-genetica-padroes-heranca-g08
+    type: true_false
+    difficulty: medium
+    skills: [bio-genetica-padroes-heranca]
+    statement: "Codominância: os dois alelos expressam-se simultaneamente e de forma distinta no heterozigoto."
+    answer: true
+    explanation: "Correto. Codominância: os dois alelos expressam-se simultaneamente e de forma distinta no heterozigoto."
+
+  - id: bio-genetica-padroes-heranca-g09
+    type: multiple_choice
+    difficulty: medium
+    skills: [bio-genetica-padroes-heranca]
+    statement: "Qual conceito corresponde à descrição: os dois alelos expressam-se simultaneamente e de forma distinta no heterozigoto?"
+    options:
+      - { id: a, text: "Codominância" }
+      - { id: b, text: "Dominância completa" }
+      - { id: c, text: "Dominância incompleta" }
+      - { id: d, text: "Herança ligada ao sexo" }
+    answer: a
+    explanation: "A descrição corresponde a Codominância: os dois alelos expressam-se simultaneamente e de forma distinta no heterozigoto."
+
+  - id: bio-genetica-padroes-heranca-g10
+    type: true_false
+    difficulty: hard
+    skills: [bio-genetica-padroes-heranca]
+    statement: "Codominância: apenas o alelo recessivo se expressa no heterozigoto."
+    answer: false
+    explanation: "Incorreto. Codominância: os dois alelos expressam-se simultaneamente e de forma distinta no heterozigoto. A formulação \"apenas o alelo recessivo se expressa no heterozigoto\" é um erro comum."
+
+  - id: bio-genetica-molecular-g01
+    type: multiple_choice
+    difficulty: medium
+    skills: [bio-genetica-molecular]
+    statement: "Qual é a sequência correta de etapas da expressão gênica em uma célula eucariótica?"
+    options:
+      - { id: a, text: "tradução do DNA em RNA no citoplasma, seguida de transcrição nos ribossomos" }
+      - { id: b, text: "transcrição do RNA em DNA no ribossomo, seguida de tradução no núcleo" }
+      - { id: c, text: "transcrição do DNA em RNA mensageiro no núcleo, seguida de tradução nos ribossomos" }
+      - { id: d, text: "duplicação do DNA nos ribossomos, seguida de transcrição na mitocôndria" }
+    answer: c
+    explanation: "O DNA é transcrito em RNA mensageiro no núcleo; após o processamento, o RNAm vai ao citoplasma e é traduzido em proteína pelos ribossomos, com os RNAt entregando aminoácidos em correspondência aos códons."
+
+  - id: bio-genetica-molecular-g02
+    type: true_false
+    difficulty: medium
+    skills: [bio-genetica-molecular]
+    statement: "O código genético é degenerado, ou seja, mais de um códon pode codificar o mesmo aminoácido."
+    answer: true
+    explanation: "Com exceção da metionina e do triptofano, a maioria dos aminoácidos tem mais de um códon; por isso se diz que o código é degenerado (redundante), mas não ambíguo, pois cada códon define um único aminoácido."
+
+  - id: bio-genetica-molecular-g03
+    type: numeric
+    difficulty: medium
+    skills: [bio-genetica-molecular]
+    statement: "Uma proteína tem 40 aminoácidos. Quantos nucleotídeos da região codificadora do RNA mensageiro especificam essa sequência, considerando apenas códons de aminoácidos? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 120
+    explanation: "Cada aminoácido é especificado por um códon de três bases; 40 × 3 = 120 nucleotídeos na região codificadora."
+
+  - id: bio-genetica-molecular-g04
+    type: multiple_choice
+    difficulty: easy
+    skills: [bio-genetica-molecular]
+    statement: "Em relação a DNA, qual afirmação está correta?"
+    options:
+      - { id: a, text: "molécula de fita simples que participa da transmissão e da tradução da informação genética" }
+      - { id: b, text: "polímero de aminoácidos que compõe as proteínas" }
+      - { id: c, text: "síntese de uma molécula de RNA a partir do molde de DNA" }
+      - { id: d, text: "polímero de nucleotídeos em dupla hélice que armazena a informação genética" }
+    answer: d
+    explanation: "DNA: polímero de nucleotídeos em dupla hélice que armazena a informação genética."
+
+  - id: bio-genetica-molecular-g05
+    type: true_false
+    difficulty: medium
+    skills: [bio-genetica-molecular]
+    statement: "DNA: polímero de nucleotídeos em dupla hélice que armazena a informação genética."
+    answer: true
+    explanation: "Correto. DNA: polímero de nucleotídeos em dupla hélice que armazena a informação genética."
+
+  - id: bio-genetica-molecular-g06
+    type: multiple_choice
+    difficulty: medium
+    skills: [bio-genetica-molecular]
+    statement: "Qual conceito corresponde à descrição: polímero de nucleotídeos em dupla hélice que armazena a informação genética?"
+    options:
+      - { id: a, text: "Transcrição genética" }
+      - { id: b, text: "RNA" }
+      - { id: c, text: "Tradução genética" }
+      - { id: d, text: "DNA" }
+    answer: d
+    explanation: "A descrição corresponde a DNA: polímero de nucleotídeos em dupla hélice que armazena a informação genética."
+
+  - id: bio-genetica-molecular-g07
+    type: true_false
+    difficulty: hard
+    skills: [bio-genetica-molecular]
+    statement: "DNA: polímero de aminoácidos que compõe as proteínas."
+    answer: false
+    explanation: "Incorreto. DNA: polímero de nucleotídeos em dupla hélice que armazena a informação genética. A formulação \"polímero de aminoácidos que compõe as proteínas\" é um erro comum."
+
+  - id: bio-genetica-molecular-g08
+    type: multiple_choice
+    difficulty: easy
+    skills: [bio-genetica-molecular]
+    statement: "Em relação a RNA, qual afirmação está correta?"
+    options:
+      - { id: a, text: "molécula em dupla hélice que substitui o DNA nos cromossomos" }
+      - { id: b, text: "molécula de fita simples que participa da transmissão e da tradução da informação genética" }
+      - { id: c, text: "síntese de uma molécula de RNA a partir do molde de DNA" }
+      - { id: d, text: "leitura dos códons do RNA mensageiro pelos ribossomos e RNA transportadores" }
+    answer: b
+    explanation: "RNA: molécula de fita simples que participa da transmissão e da tradução da informação genética."
+
+  - id: bio-genetica-molecular-g09
+    type: true_false
+    difficulty: medium
+    skills: [bio-genetica-molecular]
+    statement: "RNA: molécula de fita simples que participa da transmissão e da tradução da informação genética."
+    answer: true
+    explanation: "Correto. RNA: molécula de fita simples que participa da transmissão e da tradução da informação genética."
+
+  - id: bio-genetica-molecular-g10
+    type: multiple_choice
+    difficulty: medium
+    skills: [bio-genetica-molecular]
+    statement: "Qual conceito corresponde à descrição: molécula de fita simples que participa da transmissão e da tradução da informação genética?"
+    options:
+      - { id: a, text: "RNA" }
+      - { id: b, text: "DNA" }
+      - { id: c, text: "Transcrição genética" }
+      - { id: d, text: "Tradução genética" }
+    answer: a
+    explanation: "A descrição corresponde a RNA: molécula de fita simples que participa da transmissão e da tradução da informação genética."
+
+  - id: bio-genetica-biotecnologia-g01
+    type: multiple_choice
+    difficulty: hard
+    skills: [bio-genetica-biotecnologia]
+    statement: "O que as técnicas de PCR e eletroforese em gel permitem, respectivamente?"
+    options:
+      - { id: a, text: "amplificar um trecho de DNA e separar fragmentos por tamanho" }
+      - { id: b, text: "separar proteínas por carga e amplificar genes sem enzimas" }
+      - { id: c, text: "sequenciar RNA diretamente sem transcrição reversa e transformar bactérias" }
+      - { id: d, text: "corrigir mutações diretamente no embrião e clonar tecidos adultos" }
+    answer: a
+    explanation: "A PCR usa ciclos de desnaturação, pareamento de primers e extensão pela DNA polimerase para amplificar DNA. A eletroforese aplica um campo elétrico e separa os fragmentos conforme o tamanho, pois os menores migram mais rápido."
+
+  - id: bio-genetica-biotecnologia-g02
+    type: true_false
+    difficulty: hard
+    skills: [bio-genetica-biotecnologia]
+    statement: "Organismos transgênicos recebem genes de outra espécie, o que é diferente do melhoramento genético por cruzamento."
+    answer: true
+    explanation: "Na transgenia, um gene clonado de outra espécie é inserido no genoma do organismo receptor, técnica que não ocorre no cruzamento convencional entre indivíduos da mesma espécie."
+
+  - id: bio-genetica-biotecnologia-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [bio-genetica-biotecnologia]
+    statement: "Em relação a Reação em cadeia da polimerase, qual afirmação está correta?"
+    options:
+      - { id: a, text: "técnica que amplifica milhões de cópias de um trecho de DNA com primers, nucleotídeos e DNA polimerase" }
+      - { id: b, text: "técnica que separa fragmentos de DNA por tamanho em um campo elétrico" }
+      - { id: c, text: "produção de cópias geneticamente idênticas de um organismo ou de um gene" }
+      - { id: d, text: "introdução de um gene de outra espécie no genoma de um organismo" }
+    answer: a
+    explanation: "Reação em cadeia da polimerase: técnica que amplifica milhões de cópias de um trecho de DNA com primers, nucleotídeos e DNA polimerase."
+
+  - id: bio-genetica-biotecnologia-g04
+    type: true_false
+    difficulty: medium
+    skills: [bio-genetica-biotecnologia]
+    statement: "Reação em cadeia da polimerase: técnica que amplifica milhões de cópias de um trecho de DNA com primers, nucleotídeos e DNA polimerase."
+    answer: true
+    explanation: "Correto. Reação em cadeia da polimerase: técnica que amplifica milhões de cópias de um trecho de DNA com primers, nucleotídeos e DNA polimerase."
+
+  - id: bio-genetica-biotecnologia-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [bio-genetica-biotecnologia]
+    statement: "Qual conceito corresponde à descrição: técnica que amplifica milhões de cópias de um trecho de DNA com primers, nucleotídeos e DNA polimerase?"
+    options:
+      - { id: a, text: "Clonagem" }
+      - { id: b, text: "Transgenia" }
+      - { id: c, text: "Terapia gênica" }
+      - { id: d, text: "Reação em cadeia da polimerase" }
+    answer: d
+    explanation: "A descrição corresponde a Reação em cadeia da polimerase: técnica que amplifica milhões de cópias de um trecho de DNA com primers, nucleotídeos e DNA polimerase."
+
+  - id: bio-genetica-biotecnologia-g06
+    type: true_false
+    difficulty: hard
+    skills: [bio-genetica-biotecnologia]
+    statement: "Reação em cadeia da polimerase: técnica que separa fragmentos de DNA por tamanho em um campo elétrico."
+    answer: false
+    explanation: "Incorreto. Reação em cadeia da polimerase: técnica que amplifica milhões de cópias de um trecho de DNA com primers, nucleotídeos e DNA polimerase. A formulação \"técnica que separa fragmentos de DNA por tamanho em um campo elétrico\" é um erro comum."
+
+  - id: bio-genetica-biotecnologia-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [bio-genetica-biotecnologia]
+    statement: "Em relação a Transgenia, qual afirmação está correta?"
+    options:
+      - { id: a, text: "introdução de um gene de outra espécie no genoma de um organismo" }
+      - { id: b, text: "cruzamento entre duas variedades da mesma espécie para obter híbridos" }
+      - { id: c, text: "produção de cópias geneticamente idênticas de um organismo ou de um gene" }
+      - { id: d, text: "inserção ou correção de genes em células do paciente para tratar uma doença" }
+    answer: a
+    explanation: "Transgenia: introdução de um gene de outra espécie no genoma de um organismo."
+
+  - id: bio-genetica-biotecnologia-g08
+    type: true_false
+    difficulty: medium
+    skills: [bio-genetica-biotecnologia]
+    statement: "Transgenia: introdução de um gene de outra espécie no genoma de um organismo."
+    answer: true
+    explanation: "Correto. Transgenia: introdução de um gene de outra espécie no genoma de um organismo."
+
+  - id: bio-genetica-biotecnologia-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [bio-genetica-biotecnologia]
+    statement: "Qual conceito corresponde à descrição: introdução de um gene de outra espécie no genoma de um organismo?"
+    options:
+      - { id: a, text: "Terapia gênica" }
+      - { id: b, text: "Transgenia" }
+      - { id: c, text: "Reação em cadeia da polimerase" }
+      - { id: d, text: "Clonagem" }
+    answer: b
+    explanation: "A descrição corresponde a Transgenia: introdução de um gene de outra espécie no genoma de um organismo."
+
+  - id: bio-genetica-biotecnologia-g10
+    type: true_false
+    difficulty: hard
+    skills: [bio-genetica-biotecnologia]
+    statement: "Transgenia: cruzamento entre duas variedades da mesma espécie para obter híbridos."
+    answer: false
+    explanation: "Incorreto. Transgenia: introdução de um gene de outra espécie no genoma de um organismo. A formulação \"cruzamento entre duas variedades da mesma espécie para obter híbridos\" é um erro comum."
+
+  - id: bio-genetica-populacoes-g01
+    type: numeric
+    difficulty: hard
+    skills: [bio-genetica-populacoes]
+    statement: "Em uma população em equilíbrio de Hardy-Weinberg, a frequência do alelo recessivo q é 0,2. Qual é a frequência esperada de heterozigotos Aa? (responda apenas com o número)"
+    answer:
+      type: exact_value
+      value: 0,32
+    explanation: "Com p = 1 − q = 0,8, a frequência de heterozigotos é 2pq = 2 × 0,8 × 0,2 = 0,32, ou 32% da população."
+
+  - id: bio-genetica-populacoes-g02
+    type: multiple_choice
+    difficulty: hard
+    skills: [bio-genetica-populacoes]
+    statement: "Quais condições são necessárias para que uma população permaneça em equilíbrio de Hardy-Weinberg?"
+    options:
+      - { id: a, text: "população pequena, com seleção natural intensa e acasalamento preferencial" }
+      - { id: b, text: "presença de migração constante e de mutações que criam novos alelos" }
+      - { id: c, text: "população grande, acasalamento aleatório e ausência de seleção, mutação, migração e deriva" }
+      - { id: d, text: "acasalamento entre parentes e deriva genética forte" }
+    answer: c
+    explanation: "O teorema de Hardy-Weinberg vale para populações grandes, panmíticas, sem seleção, mutação, migração ou deriva. Se alguma dessas forças atua, as frequências mudam e a população evolui."
+
+  - id: bio-genetica-populacoes-g03
+    type: multiple_choice
+    difficulty: medium
+    skills: [bio-genetica-populacoes]
+    statement: "Em relação a Frequência alélica, qual afirmação está correta?"
+    options:
+      - { id: a, text: "proporção de um alelo em relação ao total de alelos do mesmo gene na população" }
+      - { id: b, text: "número total de indivíduos que apresentam o fenótipo dominante" }
+      - { id: c, text: "em populações grandes, sem seleção, migração, mutação ou deriva e com acasalamento aleatório, as frequências alélicas e genotípicas permanecem constantes" }
+      - { id: d, text: "proporção de indivíduos de cada genótipo em relação ao total da população" }
+    answer: a
+    explanation: "Frequência alélica: proporção de um alelo em relação ao total de alelos do mesmo gene na população."
+
+  - id: bio-genetica-populacoes-g04
+    type: true_false
+    difficulty: medium
+    skills: [bio-genetica-populacoes]
+    statement: "Frequência alélica: proporção de um alelo em relação ao total de alelos do mesmo gene na população."
+    answer: true
+    explanation: "Correto. Frequência alélica: proporção de um alelo em relação ao total de alelos do mesmo gene na população."
+
+  - id: bio-genetica-populacoes-g05
+    type: multiple_choice
+    difficulty: hard
+    skills: [bio-genetica-populacoes]
+    statement: "Qual conceito corresponde à descrição: proporção de um alelo em relação ao total de alelos do mesmo gene na população?"
+    options:
+      - { id: a, text: "Frequência genotípica" }
+      - { id: b, text: "Equilíbrio de Hardy-Weinberg" }
+      - { id: c, text: "Frequência alélica" }
+      - { id: d, text: "Gene" }
+    answer: c
+    explanation: "A descrição corresponde a Frequência alélica: proporção de um alelo em relação ao total de alelos do mesmo gene na população."
+
+  - id: bio-genetica-populacoes-g06
+    type: true_false
+    difficulty: hard
+    skills: [bio-genetica-populacoes]
+    statement: "Frequência alélica: número total de indivíduos que apresentam o fenótipo dominante."
+    answer: false
+    explanation: "Incorreto. Frequência alélica: proporção de um alelo em relação ao total de alelos do mesmo gene na população. A formulação \"número total de indivíduos que apresentam o fenótipo dominante\" é um erro comum."
+
+  - id: bio-genetica-populacoes-g07
+    type: multiple_choice
+    difficulty: medium
+    skills: [bio-genetica-populacoes]
+    statement: "Em relação a Frequência genotípica, qual afirmação está correta?"
+    options:
+      - { id: a, text: "proporção de indivíduos de cada genótipo em relação ao total da população" }
+      - { id: b, text: "proporção de um alelo em relação ao total de alelos do mesmo gene na população" }
+      - { id: c, text: "proporção de um alelo entre todos os gametas produzidos pela população" }
+      - { id: d, text: "em populações grandes, sem seleção, migração, mutação ou deriva e com acasalamento aleatório, as frequências alélicas e genotípicas permanecem constantes" }
+    answer: a
+    explanation: "Frequência genotípica: proporção de indivíduos de cada genótipo em relação ao total da população."
+
+  - id: bio-genetica-populacoes-g08
+    type: true_false
+    difficulty: medium
+    skills: [bio-genetica-populacoes]
+    statement: "Frequência genotípica: proporção de indivíduos de cada genótipo em relação ao total da população."
+    answer: true
+    explanation: "Correto. Frequência genotípica: proporção de indivíduos de cada genótipo em relação ao total da população."
+
+  - id: bio-genetica-populacoes-g09
+    type: multiple_choice
+    difficulty: hard
+    skills: [bio-genetica-populacoes]
+    statement: "Qual conceito corresponde à descrição: proporção de indivíduos de cada genótipo em relação ao total da população?"
+    options:
+      - { id: a, text: "Frequência alélica" }
+      - { id: b, text: "Gene" }
+      - { id: c, text: "Frequência genotípica" }
+      - { id: d, text: "Equilíbrio de Hardy-Weinberg" }
+    answer: c
+    explanation: "A descrição corresponde a Frequência genotípica: proporção de indivíduos de cada genótipo em relação ao total da população."
+
+  - id: bio-genetica-populacoes-g10
+    type: true_false
+    difficulty: hard
+    skills: [bio-genetica-populacoes]
+    statement: "Frequência genotípica: proporção de um alelo entre todos os gametas produzidos pela população."
+    answer: false
+    explanation: "Incorreto. Frequência genotípica: proporção de indivíduos de cada genótipo em relação ao total da população. A formulação \"proporção de um alelo entre todos os gametas produzidos pela população\" é um erro comum."
