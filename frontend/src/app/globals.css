@@ -203,6 +203,26 @@ main.main h2 {
   justify-content: space-between;
 }
 
+/* Cabeçalho de card com chip de progresso fixo no canto superior direito,
+   mesmo quando o título é longo e quebra em várias linhas. */
+.card-head {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.card-head > :first-child {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.card-head > .chip {
+  flex-shrink: 0;
+}
+
 .stack {
   display: flex;
   flex-direction: column;
