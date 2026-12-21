@@ -22,6 +22,8 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <!-- Alinha com o importador; o Boot gerencia o restante. -->
         <postgresql.version>42.7.15</postgresql.version>
+        <!-- Correção de segurança (GHSA-hjgg-fgrg-v37h) antes do próximo Boot. -->
+        <tomcat.version>11.0.29</tomcat.version>
     </properties>
 
     <dependencies>
