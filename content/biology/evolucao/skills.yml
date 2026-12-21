@@ -1,0 +1,51 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: biology
+subject: evolucao
+order_index: 3
+title: "Evolução — das ideias evolucionistas à genética de populações"
+description: "Trilha completa de evolução: Lamarck e Darwin, evidências, neodarwinismo, especiação, adaptação e padrões de seleção."
+
+resources:
+  - title: "Wikipédia — Evolução"
+    url: "https://pt.wikipedia.org/wiki/Evolu%C3%A7%C3%A3o"
+    kind: article
+  - title: "Wikipédia — Seleção natural"
+    url: "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural"
+    kind: article
+
+skills:
+  - id: bio-evolucao-ideias
+    name: "Das ideias fixistas a Darwin"
+    description: "Comparar fixismo, lamarckismo e darwinismo."
+    order_index: 101
+    prerequisites: []
+
+  - id: bio-evolucao-evidencias
+    name: "Evidências da evolução"
+    description: "Reconhecer fósseis, homologias, analogias e órgãos vestigiais como evidências evolutivas."
+    order_index: 111
+    prerequisites: [bio-evolucao-ideias]
+
+  - id: bio-evolucao-neodarwinismo
+    name: "Neodarwinismo e fontes de variação"
+    description: "Explicar a teoria sintética e os fatores que alteram frequências alélicas."
+    order_index: 201
+    prerequisites: [bio-evolucao-evidencias]
+
+  - id: bio-evolucao-especiacao
+    name: "Especiação e conceitos de espécie"
+    description: "Diferenciar tipos de isolamento e vias de especiação."
+    order_index: 211
+    prerequisites: [bio-evolucao-neodarwinismo]
+
+  - id: bio-evolucao-adaptacao
+    name: "Adaptação e padrões macroevolutivos"
+    description: "Reconhecer adaptação, convergência, irradiação e coevolução."
+    order_index: 301
+    prerequisites: [bio-evolucao-especiacao]
+
+  - id: bio-evolucao-padroes
+    name: "Padrões de seleção natural"
+    description: "Diferenciar seleção direcional, estabilizadora e disruptiva e o equilíbrio pontuado."
+    order_index: 311
+    prerequisites: [bio-evolucao-adaptacao]

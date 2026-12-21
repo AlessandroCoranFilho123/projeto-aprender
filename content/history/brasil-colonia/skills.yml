@@ -1,0 +1,51 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: history
+subject: brasil-colonia
+order_index: 5
+title: "Brasil Colônia — exploração, açúcar, ouro e revoltas"
+description: "Trilha do Brasil colonial: administração portuguesa, economia açucareira, sociedade colonial, mineração, invasões estrangeiras e revoltas nativistas e separatistas."
+
+resources:
+  - title: "Wikipédia — Brasil Colônia"
+    url: "https://pt.wikipedia.org/wiki/Brasil_Col%C3%B4nia"
+    kind: article
+  - title: "Wikipédia — Capitanias hereditárias"
+    url: "https://pt.wikipedia.org/wiki/Capitanias_heredit%C3%A1rias"
+    kind: article
+
+skills:
+  - id: his-colonia-formacao
+    name: "Formação e administração colonial"
+    description: "Caracterizar a exploração do pau-brasil, as capitanias hereditárias, o Governo-geral e as sesmarias."
+    order_index: 101
+    prerequisites: []
+
+  - id: his-colonia-acucar
+    name: "Economia açucareira e escravidão"
+    description: "Explicar a economia açucareira, o engenho, a escravidão africana e o tráfico negreiro."
+    order_index: 111
+    prerequisites: [his-colonia-formacao]
+
+  - id: his-colonia-sociedade
+    name: "Sociedade colonial"
+    description: "Caracterizar a sociedade patriarcal, os quilombos, o sincretismo religioso e os cristãos-novos."
+    order_index: 201
+    prerequisites: [his-colonia-acucar]
+
+  - id: his-colonia-ouro
+    name: "Mineração e ciclo do ouro"
+    description: "Explicar o ciclo do ouro, o bandeirantismo e a cobrança do quinto."
+    order_index: 211
+    prerequisites: [his-colonia-sociedade]
+
+  - id: his-colonia-invasoes
+    name: "União Ibérica, invasões e conflitos territoriais"
+    description: "Relacionar a União Ibérica, as invasões holandesas, a Insurreição Pernambucana e a Guerra dos Emboabas."
+    order_index: 301
+    prerequisites: [his-colonia-ouro]
+
+  - id: his-colonia-revoltas
+    name: "Revoltas nativistas e separatistas"
+    description: "Diferenciar as revoltas coloniais e seus objetivos."
+    order_index: 311
+    prerequisites: [his-colonia-invasoes]

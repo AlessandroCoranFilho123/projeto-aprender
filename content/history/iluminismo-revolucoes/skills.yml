@@ -1,0 +1,51 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: history
+subject: iluminismo-revolucoes
+order_index: 4
+title: "Iluminismo, revoluções atlânticas e unificações"
+description: "Trilha do século XVIII e XIX: Iluminismo, Revolução Francesa, Revolução Industrial, independências americanas, Restauração, Primavera dos Povos e unificações da Itália e da Alemanha."
+
+resources:
+  - title: "Wikipédia — Iluminismo"
+    url: "https://pt.wikipedia.org/wiki/Iluminismo"
+    kind: article
+  - title: "Wikipédia — Revolução Francesa"
+    url: "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Francesa"
+    kind: article
+
+skills:
+  - id: his-revolucoes-iluminismo
+    name: "Iluminismo e liberalismo político"
+    description: "Reconhecer as ideias iluministas e o despotismo esclarecido."
+    order_index: 101
+    prerequisites: []
+
+  - id: his-revolucoes-francesa
+    name: "Revolução Francesa"
+    description: "Explicar as fases da Revolução Francesa e seus documentos e marcos."
+    order_index: 111
+    prerequisites: [his-revolucoes-iluminismo]
+
+  - id: his-revolucoes-industrial
+    name: "Revolução Industrial"
+    description: "Caracterizar a Revolução Industrial, o liberalismo econômico e as condições do proletariado."
+    order_index: 201
+    prerequisites: [his-revolucoes-francesa]
+
+  - id: his-revolucoes-independencias
+    name: "Independências das Américas"
+    description: "Comparar a independência dos EUA, a independência da América Espanhola e a Revolução Haitiana."
+    order_index: 211
+    prerequisites: [his-revolucoes-industrial]
+
+  - id: his-revolucoes-restauracao
+    name: "Restauração e Primavera dos Povos"
+    description: "Explicar o Congresso de Viena, a Santa Aliança, a Primavera dos Povos e o nacionalismo."
+    order_index: 301
+    prerequisites: [his-revolucoes-independencias]
+
+  - id: his-revolucoes-unificacoes
+    name: "Unificações da Itália e da Alemanha"
+    description: "Explicar a unificação italiana e a alemã e o papel de Bismarck e do Risorgimento."
+    order_index: 311
+    prerequisites: [his-revolucoes-restauracao]

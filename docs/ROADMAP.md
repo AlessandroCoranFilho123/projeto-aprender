@@ -22,8 +22,8 @@ O **MVP de estudo e prática** está entregue e a **remediação das auditorias 
 
 O que o produto faz hoje:
 
-- quatro trilhas completas — **Matemática, Física, Química e Língua Portuguesa** — com 34 temas e 434–445 habilidades por disciplina (1.767 no total) e a mesma quantidade de lições, do básico ao avançado (escolar e universitário);
-- 17.670 questões, exatamente 10 por habilidade em todo o catálogo;
+- seis trilhas completas — **Matemática, Física, Química, Língua Portuguesa, Biologia e História** — com 149 temas e 1.845 habilidades (a mesma quantidade de lições), do básico ao avançado (escolar e universitário): 34 temas e 434–445 habilidades em cada uma das quatro disciplinas iniciais, 6 temas e 36 habilidades em Biologia e 7 temas e 42 habilidades em História;
+- 18.450 questões, exatamente 10 por habilidade em todo o catálogo;
 - lições em Markdown/LaTeX renderizadas com KaTeX;
 - prática com correção no servidor para múltipla escolha, verdadeiro/falso e resposta numérica;
 - progresso local por skill (domínio, em andamento, revisar, pré-requisito fraco);
@@ -75,7 +75,7 @@ O currículo completo está em `content/mathematics/`; a ordem e os pré-requisi
 
 ### 3.3 Expansão
 
-- Novas disciplinas (por exemplo História) seguindo a política de profundidade e o fluxo de specs em `tools/content-generator/depth-specs/`. A lista completa de disciplinas-alvo (ENEM, vestibulares e concursos), com status do que já está coberto, está em [`CONTENT-OBJECTIVES.md`](CONTENT-OBJECTIVES.md).
+- Novas disciplinas (por exemplo Geografia, Filosofia e Sociologia) seguindo a política de profundidade e o fluxo de specs em `tools/content-generator/depth-specs/`. A lista completa de disciplinas-alvo (ENEM, vestibulares e concursos), com status do que já está coberto, está em [`CONTENT-OBJECTIVES.md`](CONTENT-OBJECTIVES.md).
 - Novos tipos de questão (associação, preenchimento de lacunas, resposta aberta).
 - Questões paramétricas com template.
 - Teste diagnóstico.

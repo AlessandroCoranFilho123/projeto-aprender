@@ -1,0 +1,51 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: history
+subject: expansao-maritima-absolutismo
+order_index: 3
+title: "Expansão marítima, Renascimento e Absolutismo"
+description: "Trilha da Europa moderna: Renascimento, Reforma e Contrarreforma, Grandes Navegações, mercantilismo, absolutismo, revolução científica e Paz de Vestfália."
+
+resources:
+  - title: "Wikipédia — Renascimento"
+    url: "https://pt.wikipedia.org/wiki/Renascimento"
+    kind: article
+  - title: "Wikipédia — Grandes Navegações"
+    url: "https://pt.wikipedia.org/wiki/Grandes_Navega%C3%A7%C3%B5es"
+    kind: article
+
+skills:
+  - id: his-moderna-renascimento
+    name: "Renascimento e Humanismo"
+    description: "Caracterizar o Renascimento, o Humanismo, o antropocentrismo e o mecenato."
+    order_index: 101
+    prerequisites: []
+
+  - id: his-moderna-reforma
+    name: "Reforma e Contrarreforma"
+    description: "Diferenciar Luteranismo, Calvinismo e Contrarreforma."
+    order_index: 111
+    prerequisites: [his-moderna-renascimento]
+
+  - id: his-moderna-navegacoes
+    name: "Grandes Navegações e mercantilismo"
+    description: "Relacionar Grandes Navegações, Tratado de Tordesilhas, mercantilismo e pacto colonial."
+    order_index: 201
+    prerequisites: [his-moderna-reforma]
+
+  - id: his-moderna-absolutismo
+    name: "Absolutismo e Antigo Regime"
+    description: "Caracterizar o absolutismo, a sociedade estamental e o direito divino dos reis."
+    order_index: 211
+    prerequisites: [his-moderna-navegacoes]
+
+  - id: his-moderna-revolucao-cientifica
+    name: "Revolução Científica"
+    description: "Explicar o heliocentrismo e o método experimental."
+    order_index: 301
+    prerequisites: [his-moderna-absolutismo]
+
+  - id: his-moderna-paz-vestfalia
+    name: "Guerra dos Trinta Anos e Paz de Vestfália"
+    description: "Relacionar a Guerra dos Trinta Anos à Paz de Vestfália e à noção de soberania estatal."
+    order_index: 311
+    prerequisites: [his-moderna-revolucao-cientifica]

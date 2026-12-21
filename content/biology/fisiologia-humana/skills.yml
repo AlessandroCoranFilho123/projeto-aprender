@@ -1,0 +1,51 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: biology
+subject: fisiologia-humana
+order_index: 5
+title: "Fisiologia humana — sistemas e homeostase"
+description: "Trilha de fisiologia humana: digestão, circulação, respiração, excreção, sistema nervoso e sistema endócrino."
+
+resources:
+  - title: "Wikipédia — Fisiologia"
+    url: "https://pt.wikipedia.org/wiki/Fisiologia"
+    kind: article
+  - title: "Wikipédia — Homeostase"
+    url: "https://pt.wikipedia.org/wiki/Homeostase"
+    kind: article
+
+skills:
+  - id: bio-fisiologia-digestao
+    name: "Sistema digestório"
+    description: "Explicar digestão mecânica e química e a absorção de nutrientes."
+    order_index: 101
+    prerequisites: []
+
+  - id: bio-fisiologia-circulacao
+    name: "Sistema circulatório"
+    description: "Relacionar coração, vasos e circulação com pressão arterial e trocas capilares."
+    order_index: 111
+    prerequisites: [bio-fisiologia-digestao]
+
+  - id: bio-fisiologia-respiracao
+    name: "Sistema respiratório"
+    description: "Explicar ventilação pulmonar e hematose."
+    order_index: 201
+    prerequisites: [bio-fisiologia-circulacao]
+
+  - id: bio-fisiologia-excrecao
+    name: "Sistema excretor e homeostase"
+    description: "Explicar a formação da urina e o papel dos rins na homeostase."
+    order_index: 211
+    prerequisites: [bio-fisiologia-respiracao]
+
+  - id: bio-fisiologia-nervoso
+    name: "Sistema nervoso"
+    description: "Explicar neurônio, sinapse, potencial de ação e arco reflexo."
+    order_index: 301
+    prerequisites: [bio-fisiologia-excrecao]
+
+  - id: bio-fisiologia-endocrino
+    name: "Sistema endócrino"
+    description: "Relacionar glândulas, hormônios e controle da glicemia."
+    order_index: 311
+    prerequisites: [bio-fisiologia-nervoso]

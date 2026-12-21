@@ -1,0 +1,51 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: biology
+subject: citologia
+order_index: 1
+title: "Citologia — estrutura e função da célula"
+description: "Trilha completa de citologia: células procariontes e eucariontes, membrana, organelas, divisão celular, respiração e fotossíntese."
+
+resources:
+  - title: "Wikipédia — Citologia"
+    url: "https://pt.wikipedia.org/wiki/Citologia"
+    kind: article
+  - title: "Wikipédia — Célula"
+    url: "https://pt.wikipedia.org/wiki/C%C3%A9lula"
+    kind: article
+
+skills:
+  - id: bio-citologia-celulas
+    name: "Células procarióticas e eucarióticas"
+    description: "Diferenciar células procariontes e eucariontes e reconhecer a teoria celular."
+    order_index: 101
+    prerequisites: []
+
+  - id: bio-citologia-membrana
+    name: "Membrana plasmática e transporte"
+    description: "Explicar a organização da membrana e os tipos de transporte através dela."
+    order_index: 111
+    prerequisites: [bio-citologia-celulas]
+
+  - id: bio-citologia-organelas
+    name: "Organelas celulares e suas funções"
+    description: "Relacionar cada organela à sua função na célula."
+    order_index: 201
+    prerequisites: [bio-citologia-membrana]
+
+  - id: bio-citologia-divisao
+    name: "Mitose, meiose e ciclo celular"
+    description: "Diferenciar mitose e meiose e acompanhar as fases da divisão celular."
+    order_index: 211
+    prerequisites: [bio-citologia-organelas]
+
+  - id: bio-citologia-respiracao
+    name: "Respiração celular e fermentação"
+    description: "Comparar as vias de obtenção de energia na presença e na ausência de oxigênio."
+    order_index: 301
+    prerequisites: [bio-citologia-divisao]
+
+  - id: bio-citologia-fotossintese
+    name: "Fotossíntese e quimiossíntese"
+    description: "Explicar as etapas da fotossíntese e diferenciá-la da quimiossíntese."
+    order_index: 311
+    prerequisites: [bio-citologia-respiracao]

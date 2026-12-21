@@ -61,7 +61,7 @@ Regras editoriais:
 - A correção é sempre no servidor; o gabarito nunca é enviado antes da tentativa.
 - Respostas numéricas aceitam fração não simplificada (`2/4` = `1/2`), vírgula decimal brasileira e tolerância de `1e-9`.
 
-O formato está completo em todo o catálogo: **1.767 habilidades com 10 questões cada** (17.670 questões) nas quatro disciplinas. A lacuna deixou de ser de quantidade; o que resta é curadoria: revisão humana de gabaritos e explicações antes de publicar.
+O formato está completo em todo o catálogo: **1.845 habilidades com 10 questões cada** (18.450 questões) nas seis disciplinas. A lacuna deixou de ser de quantidade; o que resta é curadoria: revisão humana de gabaritos e explicações antes de publicar.
 
 ---
 

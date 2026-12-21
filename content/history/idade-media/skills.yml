@@ -1,0 +1,51 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: history
+subject: idade-media
+order_index: 2
+title: "Idade Média — feudalismo, Igreja, cidades e estados nacionais"
+description: "Trilha da Idade Média: sociedade feudal, Igreja e Cruzadas, renascimento comercial, crises do século XIV, formação dos estados nacionais e Império Bizantino."
+
+resources:
+  - title: "Wikipédia — Idade Média"
+    url: "https://pt.wikipedia.org/wiki/Idade_M%C3%A9dia"
+    kind: article
+  - title: "Wikipédia — Feudalismo"
+    url: "https://pt.wikipedia.org/wiki/Feudalismo"
+    kind: article
+
+skills:
+  - id: his-media-feudalismo
+    name: "Sociedade feudal"
+    description: "Caracterizar feudalismo, servidão, senhorio e relações de suserania e vassalagem."
+    order_index: 101
+    prerequisites: []
+
+  - id: his-media-igreja-cultura
+    name: "Igreja, cultura e Cruzadas"
+    description: "Reconhecer o papel da Igreja medieval, dos mosteiros, das peregrinações e das Cruzadas."
+    order_index: 111
+    prerequisites: [his-media-feudalismo]
+
+  - id: his-media-renascimento-comercial
+    name: "Renascimento comercial e urbano"
+    description: "Explicar o renascimento comercial, a burguesia e as corporações de ofício."
+    order_index: 201
+    prerequisites: [his-media-igreja-cultura]
+
+  - id: his-media-crise-seculo-xiv
+    name: "Crise do século XIV"
+    description: "Relacionar Peste Negra, Guerra dos Cem Anos e revoltas camponesas à crise do século XIV."
+    order_index: 211
+    prerequisites: [his-media-renascimento-comercial]
+
+  - id: his-media-estados-nacionais
+    name: "Formação dos Estados nacionais"
+    description: "Explicar centralização monárquica, burocracia estatal e exército permanente."
+    order_index: 301
+    prerequisites: [his-media-crise-seculo-xiv]
+
+  - id: his-media-bizantino
+    name: "Império Bizantino"
+    description: "Caracterizar o Império Bizantino, o Cisma do Oriente e a herança de Constantinopla."
+    order_index: 311
+    prerequisites: [his-media-estados-nacionais]

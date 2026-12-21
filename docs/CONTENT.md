@@ -207,7 +207,7 @@ O `primary_skill` define a skill dona da questão (contagens e navegação); as 
 
 ### 4.5 Meta de 10 questões por skill
 
-A meta editorial é ter **10 questões por skill** em todos os temas, e o catálogo atual cumpre a meta inteira: **1.767 skills e 17.670 questões**, 10 por habilidade. O validador continua emitindo um **aviso** (não bloqueia a validação) se alguma skill ficar fora da meta; hoje o aviso não dispara.
+A meta editorial é ter **10 questões por skill** em todos os temas, e o catálogo atual cumpre a meta inteira: **1.845 skills e 18.450 questões**, 10 por habilidade. O validador continua emitindo um **aviso** (não bloqueia a validação) se alguma skill ficar fora da meta; hoje o aviso não dispara.
 
 Para gerar as questões de um tema sem digitar gabaritos à mão, use `tools/content-generator/`:
 

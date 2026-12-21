@@ -4,7 +4,7 @@ Backlog de disciplinas a cobrir, registrado para não perder de vista. A ordem s
 
 Legenda de status:
 
-- ✅ **Coberto** — já existe disciplina em `content/` (contagem de temas em 21/12/2026).
+- ✅ **Coberto** — já existe disciplina em `content/` (contagem de temas em 21/12/2026: 149 temas e 1.845 habilidades no total).
 - ⬜ **Planejado** — disciplina nova a criar; entrada pelo processo do [ADR-0021](adr/0021-disciplinas-e-idiomas.md) (§5) e pela política de profundidade de [`CONTENT.md`](CONTENT.md) (§4.6).
 
 Itens ⬜ são planejamento, não estado implementado (regra 1 de [`README.md`](README.md)).
@@ -26,21 +26,21 @@ Itens ⬜ são planejamento, não estado implementado (regra 1 de [`README.md`](
 
 | Disciplina | Status | Observações |
 |---|---|---|
-| Matemática | ✅ `mathematics` (35 temas) | Básica a avançada, incluindo estatística, probabilidade e combinatória |
+| Matemática | ✅ `mathematics` (34 temas) | Básica a avançada, incluindo estatística, probabilidade e combinatória |
 
 ## 3. ENEM — Área 3: Ciências da Natureza
 
 | Disciplina | Status | Observações |
 |---|---|---|
 | Física | ✅ `physics` (34 temas) | Inclui astronomia (`astronomia-e-ceu`) |
-| Química | ✅ `chemistry` (33 temas) | Inclui bioquímica e radioatividade |
-| Biologia | ⬜ Planejado | Citologia, genética, evolução, ecologia, fisiologia, botânica, zoologia. Fronteira: bioquímica já está em `chemistry/bioquimica` |
+| Química | ✅ `chemistry` (34 temas) | Inclui bioquímica e radioatividade |
+| Biologia | ✅ `biology` (6 temas; 36 habilidades) | `citologia`, `genetica`, `evolucao`, `ecologia`, `fisiologia-humana`, `diversidade-biologica` (botânica e zoologia). Fronteira respeitada: bioquímica permanece em `chemistry/bioquimica` |
 
 ## 4. ENEM — Área 4: Ciências Humanas
 
 | Disciplina | Status | Observações |
 |---|---|---|
-| História | ⬜ Planejado | Exemplo citado no [ROADMAP](ROADMAP.md) §3.3; geral, do Brasil e contemporânea |
+| História | ✅ `history` (7 temas; 42 habilidades) | `pre-historia-antiguidade`, `idade-media`, `expansao-maritima-absolutismo`, `iluminismo-revolucoes`, `brasil-colonia`, `brasil-imperio`, `brasil-republica` — geral, do Brasil e contemporânea |
 | Geografia | ⬜ Planejado | Física, humana, econômica e geopolítica |
 | Filosofia | ⬜ Planejado | Ética, política, metafísica, epistemologia |
 | Sociologia | ⬜ Planejado | Teoria social, trabalho, cultura, movimento sociais |

@@ -1,6 +1,6 @@
 # projeto-aprender
 
-Plataforma pública de estudos orientada por **métodos de aprendizagem com base em evidências**, com trilhas completas de **Matemática, Física, Química e Língua Portuguesa** do básico ao avançado (escolar e universitário), e expansão planejada para novas matérias.
+Plataforma pública de estudos orientada por **métodos de aprendizagem com base em evidências**, com trilhas completas de **Matemática, Física, Química, Língua Portuguesa, Biologia e História** do básico ao avançado (escolar e universitário), e expansão planejada para novas matérias.
 
 **Repositório:** https://github.com/AlessandroCoranFilho123/projeto-aprender.git  
 **Licença:** MIT (código e conteúdo)
@@ -46,7 +46,9 @@ projeto-aprender/
 │   ├── mathematics/          # 34 temas, do básico ao avançado
 │   ├── physics/              # 34 temas
 │   ├── chemistry/            # 34 temas
-│   └── portuguese/           # 34 temas
+│   ├── portuguese/           # 34 temas
+│   ├── biology/              # 6 temas
+│   └── history/              # 7 temas
 │       └── fundamentos/      # exemplo de pacote: skills.yml, lessons/, questions/
 ├── database/
 │   └── seeds/                # dados de dev vêm do content-importer
@@ -142,7 +144,7 @@ Sem login na v1, o progresso fica no `localStorage` do navegador (`projeto-apren
 
 ### Cobertura de prática
 
-O currículo atual tem **136 temas, 1.767 habilidades e 1.767 lições** nas quatro disciplinas (34 temas em cada), com **17.670 questões** — exatamente **10 questões por habilidade** em todo o catálogo. A interface não precisa mais declarar “Prática em breve”: toda habilidade da trilha tem prática. A meta, a política de profundidade por disciplina e os geradores de conteúdo estão em [`docs/CONTENT.md`](docs/CONTENT.md).
+O currículo atual tem **149 temas, 1.845 habilidades e 1.845 lições** nas seis disciplinas (34 temas em Matemática, Física, Química e Língua Portuguesa; 6 em Biologia; 7 em História), com **18.450 questões** — exatamente **10 questões por habilidade** em todo o catálogo. A interface não precisa mais declarar “Prática em breve”: toda habilidade da trilha tem prática. A meta, a política de profundidade por disciplina e os geradores de conteúdo estão em [`docs/CONTENT.md`](docs/CONTENT.md).
 
 ## Segurança e repositório público
 

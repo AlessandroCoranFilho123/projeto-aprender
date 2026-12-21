@@ -6,7 +6,7 @@ Visão de alto nível da plataforma. Código e comentários técnicos em inglês
 
 ## 1. Visão geral
 
-O Projeto Aprender é uma plataforma pública de estudos orientada por métodos de aprendizagem com base em evidências. O catálogo entrega **quatro trilhas completas — Matemática, Física, Química e Língua Portuguesa — do básico ao avançado** (34 temas por disciplina, 136 no total), com arquitetura preparada para novas disciplinas.
+O Projeto Aprender é uma plataforma pública de estudos orientada por métodos de aprendizagem com base em evidências. O catálogo entrega **seis trilhas completas — Matemática, Física, Química, Língua Portuguesa, Biologia e História — do básico ao avançado** (149 temas no total), com arquitetura preparada para novas disciplinas.
 
 **Decisões estruturais da v1:**
 
@@ -197,7 +197,7 @@ Ver [`DATABASE.md`](DATABASE.md).
 | Sem autenticação | API pública, sem dados pessoais, progresso local | ADR-0003 |
 | Rate limit em memória | Uma instância; proxy deve limitar em escala | [`SECURITY.md`](SECURITY.md) |
 | Sem paginação | Catálogo limitado na importação; `/roadmap` agregado | ADR-0019 |
-| Prática incompleta | Não se aplica: todas as 1.767 skills têm 10 questões | [`CONTENT.md`](CONTENT.md) |
+| Prática incompleta | Não se aplica: todas as 1.845 skills têm 10 questões | [`CONTENT.md`](CONTENT.md) |
 | Conteúdo gerado | Questões derivadas de specs determinísticos; revisão editorial humana recomendada antes de curadoria fina | `tools/content-generator/`, [`CONTENT.md`](CONTENT.md) |
 | Revisão espaçada ausente | Depende de login e decisão de dados | ADR-0003/0004 |
 | Importação manual no Neon | Deploy exige passo operacional e smoke test | ADR-0016, [`DEPLOY.md`](DEPLOY.md) |

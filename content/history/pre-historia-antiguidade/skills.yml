@@ -1,0 +1,51 @@
+# gerado por tools/content-generator/depth-build.mjs — edite o spec em depth-specs/
+discipline: history
+subject: pre-historia-antiguidade
+order_index: 1
+title: "Pré-história e Antiguidade — do Paleolítico a Roma"
+description: "Trilha da Pré-história e das civilizações antigas: Mesopotâmia, Egito, Grécia e Roma, incluindo crises e transformações políticas."
+
+resources:
+  - title: "Wikipédia — Pré-história"
+    url: "https://pt.wikipedia.org/wiki/Pr%C3%A9-hist%C3%B3ria"
+    kind: article
+  - title: "Wikipédia — Roma Antiga"
+    url: "https://pt.wikipedia.org/wiki/Roma_Antiga"
+    kind: article
+
+skills:
+  - id: his-prehistoria-periodos
+    name: "Pré-história e revolução neolítica"
+    description: "Diferenciar Paleolítico e Neolítico e caracterizar o nomadismo."
+    order_index: 101
+    prerequisites: []
+
+  - id: his-prehistoria-mesopotamia-egito
+    name: "Mesopotâmia e Egito Antigo"
+    description: "Reconhecer características das civilizações hidráulicas do Oriente Próximo e do Egito."
+    order_index: 111
+    prerequisites: [his-prehistoria-periodos]
+
+  - id: his-prehistoria-grecia
+    name: "Grécia Antiga e o mundo helenístico"
+    description: "Caracterizar a pólis, a democracia ateniense e o helenismo."
+    order_index: 201
+    prerequisites: [his-prehistoria-mesopotamia-egito]
+
+  - id: his-prehistoria-roma
+    name: "Roma Antiga: República e Império"
+    description: "Diferenciar a República Romana do Império Romano e caracterizar a Pax Romana."
+    order_index: 211
+    prerequisites: [his-prehistoria-grecia]
+
+  - id: his-prehistoria-roma-crise
+    name: "Crise e queda do Império Romano do Ocidente"
+    description: "Explicar a crise do século III, o Édito de Milão e a queda de Roma no Ocidente."
+    order_index: 301
+    prerequisites: [his-prehistoria-roma]
+
+  - id: his-prehistoria-crise-republica
+    name: "Crise da República Romana"
+    description: "Relacionar as guerras púnicas, as reformas dos Gracos e a ascensão de Júlio César."
+    order_index: 311
+    prerequisites: [his-prehistoria-roma-crise]
