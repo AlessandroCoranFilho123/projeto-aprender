@@ -55,6 +55,31 @@ describe('MarkdownRenderer', () => {
     expect(screen.getByText('5').tagName).toBe('STRONG');
   });
 
+  it('renderiza tabelas de tubos com cabeçalho, alinhamento e linhas', () => {
+    render(
+      <MarkdownRenderer
+        markdown={[
+          '| × | Tabuada do 1 | Tabuada do 2 |',
+          '|---:|:---:|---|',
+          '| 1 | 1 × 1 = 1 | 1 × 2 = 2 |',
+          '| 2 | 2 × 1 = 2 | 2 × 2 = 4 |',
+        ].join('\n')}
+      />
+    );
+
+    expect(screen.getByRole('table')).toBeTruthy();
+    expect(
+      screen.getAllByRole('columnheader').map((cell) => cell.textContent)
+    ).toEqual(['×', 'Tabuada do 1', 'Tabuada do 2']);
+    expect(screen.getAllByRole('row')).toHaveLength(3);
+    expect(
+      screen.getByRole('columnheader', { name: '×' }).style.textAlign
+    ).toBe('right');
+    expect(
+      screen.getByRole('columnheader', { name: 'Tabuada do 1' }).style.textAlign
+    ).toBe('center');
+  });
+
   it('não interpreta HTML bruto nem quebra com LaTeX inválido', () => {
     const { container } = render(
       <MarkdownRenderer markdown={'<script>alert(1)</script>\n\n$\\frac{1}$'} />
