@@ -3,28 +3,53 @@ skill: mat09-representacao-na-reta-numerica
 title: "Representação na reta numérica"
 ---
 
-Inequações expressam desigualdades e produzem conjuntos-solução, não apenas um valor. Elas aparecem em restrições, intervalos e análise de sinais.
+A solução de uma inequação raramente é um único número: é um conjunto de valores. A **reta numérica** é a forma mais direta de visualizar esse conjunto. Cada ponto da reta corresponde a um número real, e a solução da inequação aparece como um segmento, um raio ou uma união de ambas. Essa visão geométrica é a ponte entre a álgebra da inequação e o significado dos intervalos.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+### Notação na reta numérica
 
-**Neste tópico:** representar intervalos e conjuntos de soluções de inequações.
+Usamos dois elementos visuais:
 
-### Conceitos essenciais
+- **Círculo aberto (o extremo não pertence):** usado para desigualdades estritas ($<$ ou $>$). O ponto fica fora da solução.
+- **Círculo fechado ou cheio (o extremo pertence):** usado para desigualdades não estritas ($\leq$ ou $\geq$). O ponto entra na solução.
 
-- A solução de uma inequação é um intervalo ou união de intervalos.
-- Multiplicar ou dividir por um número negativo inverte o sentido da desigualdade.
-- Inequações quadráticas podem ser resolvidas por análise de sinal.
-- A representação na reta numérica ajuda a visualizar o conjunto-solução.
-- Este tópico pertence ao tema **Inequações — desigualdades matemáticas** e está no nível **básico**.
+A seta indica a direção:
 
-### Fórmulas e propriedades
+- Seta para a **direita**: valores maiores que o extremo.
+- Seta para a **esquerda**: valores menores que o extremo.
+- **Segmento entre dois círculos:** valores entre dois extremos.
 
-- Se $a<b$, então $a+c<b+c$.
-- Se $a<b$ e $c<0$, então $ac>bc$.
-- Intervalos: $(a,b)$, $[a,b]$, $(-\infty,b]$, $[a,+\infty)$.
+Esses símbolos correspondem aos intervalos:
 
-**Exemplo.** Resolva $3x-4<8$.
+| Intervalo | Significado | Reta |
+|---|---|---|
+| $(a, b)$ | $a < x < b$, extremos de fora | segmento aberto entre $a$ e $b$ |
+| $[a, b]$ | $a \leq x \leq b$, extremos dentro | segmento fechado entre $a$ e $b$ |
+| $(-\infty, b)$ | $x < b$ | raio para a esquerda, aberto em $b$ |
+| $[a, +\infty)$ | $x \geq a$ | raio para a direita, fechado em $a$ |
 
-$$3x<12\Rightarrow x<4.$$
+### Exemplo passo a passo
 
-Solução: $(-\infty,4)$.
+Represente a solução de $x > 3$ na reta numérica.
+
+1. A desigualdade é estrita ($>$), então o círculo em 3 fica **aberto** (o 3 não pertence).
+2. Como queremos valores maiores que 3, a seta aponta para a **direita**.
+
+Resultado: círculo aberto em 3, seta para a direita. Intervalo: $(3, +\infty)$.
+
+Represente agora $-1 \leq x < 4$.
+
+1. O extremo $-1$ entra na solução ($\leq$): círculo **fechado** em $-1$.
+2. O extremo 4 fica de fora ($<$): círculo **aberto** em 4.
+3. A solução fica entre eles: um **segmento** de $-1$ (fechado) até 4 (aberto).
+
+Intervalo: $[-1, 4)$.
+
+### Erros comuns
+
+- Confundir círculo aberto com fechado: o aberto exclui o extremo, o fechado inclui.
+- Colocar a seta para o lado errado: $x < -2$ vai para a esquerda, não para a direita.
+- Acreditar que o intervalo aberto $(a, b)$ inclui $a$ ou $b$: os parênteses significam que ambos ficam de fora.
+
+### Conexão com o próximo skill
+
+Com a reta dominada, o próximo passo é resolver inequações de segundo grau, onde o conjunto-solução continua sendo um intervalo (ou união de intervalos), mas agora determinado pelas raízes de um polinômio de grau 2.

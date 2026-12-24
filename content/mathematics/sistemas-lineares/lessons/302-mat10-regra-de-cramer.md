@@ -3,25 +3,80 @@ skill: mat10-regra-de-cramer
 title: "Regra de Cramer"
 ---
 
-Sistemas lineares reúnem várias equações que devem ser satisfeitas ao mesmo tempo. A solução é o ponto ou conjunto que pertence a todas as restrições.
+A **regra de Cramer** resolve um sistema linear quadrado (mesmo número de equações e incógnitas) usando **determinantes**. Cada incógnita é dada pelo quociente de dois determinantes: o determinante da matriz dos coeficientes ($D$) e o determinante obtido trocando a coluna dessa incógnita pela coluna dos lados direitos ($D_x, D_y, \dots$).
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+Só se aplica quando $D \neq 0$ (solução única).
 
-**Neste tópico:** resolver sistemas lineares quadrados utilizando determinantes.
+### Notação
 
-### Conceitos essenciais
+Para
 
-- Sistemas podem ser possíveis e determinados, possíveis e indeterminados ou impossíveis.
-- Geometricamente, cada equação linear representa uma reta ou plano; a solução é a interseção.
-- Substituição e adição eliminam variáveis até obter uma equação simples.
-- Matrizes e determinantes organizam sistemas com muitas variáveis.
-- Este tópico pertence ao tema **Sistemas lineares — múltiplas equações e incógnitas** e está no nível **avançado**.
+$$
+\begin{cases}
+ax + by = e\\
+cx + dy = f
+\end{cases}
+$$
 
-### Fórmulas e propriedades
+defina
 
-- $x=D_x/D$ e $y=D_y/D$, quando $D\ne0$.
-- Sistema $2\times2$: $\begin{cases}ax+by=e\\cx+dy=f\end{cases}$.
-- Determinante: $D=ad-bc$; se $D\ne0$, há solução única.
-- Regra de Cramer: $x=D_x/D$ e $y=D_y/D$.
+$$
+D = \begin{vmatrix} a & b \\ c & d \end{vmatrix} = ad - bc
+$$
 
-**Exemplo.** Para $x+y=10$ e $x-y=2$, $D=-2$, $D_x=-12$, $D_y=-8$, logo $x=6$ e $y=4$.
+$$
+D_x = \begin{vmatrix} e & b \\ f & d \end{vmatrix} = ed - bf,
+\qquad
+D_y = \begin{vmatrix} a & e \\ c & f \end{vmatrix} = af - ec
+$$
+
+Então
+
+$$
+x = \frac{D_x}{D}, \qquad y = \frac{D_y}{D}
+$$
+
+quando $D \neq 0$.
+
+### Exemplo passo a passo
+
+Resolva por Cramer
+
+$$
+\begin{cases}
+x + y = 10\\
+x - y = 2
+\end{cases}
+$$
+
+Aqui $a = 1, b = 1, c = 1, d = -1, e = 10, f = 2$.
+
+$$
+D = 1\cdot(-1) - 1\cdot 1 = -1 - 1 = -2
+$$
+
+$$
+D_x = 10\cdot(-1) - 1\cdot 2 = -10 - 2 = -12
+$$
+
+$$
+D_y = 1\cdot 2 - 10\cdot 1 = 2 - 10 = -8
+$$
+
+Como $D = -2 \neq 0$, há solução única:
+
+$$
+x = \frac{D_x}{D} = \frac{-12}{-2} = 6,
+\qquad
+y = \frac{D_y}{D} = \frac{-8}{-2} = 4
+$$
+
+Solução: $(6, 4)$.
+
+### Erros comuns
+
+- Esquecer de verificar $D \neq 0$; se $D = 0$, a regra de Cramer não se aplica (divisão por zero).
+- Trocar a coluna errada ao montar $D_x$ ou $D_y$ (deve ser a coluna da variável em questão que recebe os lados direitos).
+- Confundir o sinal do determinante $2\times2$: $ad - bc$, não $bc - ad$.
+
+A seguir vem a representação **matricial** $Ax = b$.

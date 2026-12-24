@@ -3,26 +3,69 @@ skill: mat10-sistemas-lineares-matriciais
 title: "Sistemas lineares matriciais"
 ---
 
-Sistemas lineares reúnem várias equações que devem ser satisfeitas ao mesmo tempo. A solução é o ponto ou conjunto que pertence a todas as restrições.
+A **notação matricial** enxuta representa qualquer sistema linear como uma única equação matricial:
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+$$
+Ax = b
+$$
 
-**Neste tópico:** representar e resolver sistemas utilizando matrizes.
+onde $A$ é a matriz dos coeficientes, $x$ é o vetor-coluna das incógnitas e $b$ é o vetor-coluna dos lados direitos. Essa notação é especialmente poderosa para sistemas com muitas equações e incógnitas.
 
-### Conceitos essenciais
+### Notação
 
-- Sistemas podem ser possíveis e determinados, possíveis e indeterminados ou impossíveis.
-- Geometricamente, cada equação linear representa uma reta ou plano; a solução é a interseção.
-- Substituição e adição eliminam variáveis até obter uma equação simples.
-- Matrizes e determinantes organizam sistemas com muitas variáveis.
-- Este tópico pertence ao tema **Sistemas lineares — múltiplas equações e incógnitas** e está no nível **avançado**.
+Para
 
-### Fórmulas e propriedades
+$$
+\begin{cases}
+a_{11}x_1 + a_{12}x_2 = b_1\\
+a_{21}x_1 + a_{22}x_2 = b_2
+\end{cases}
+$$
 
-- Sistema $2\times2$: $\begin{cases}ax+by=e\\cx+dy=f\end{cases}$.
-- Determinante: $D=ad-bc$; se $D\ne0$, há solução única.
-- Regra de Cramer: $x=D_x/D$ e $y=D_y/D$.
+escreve-se
 
-**Exemplo.** Resolva $x+y=10$ e $x-y=2$.
+$$
+\underbrace{\begin{bmatrix} a_{11} & a_{12} \\ a_{21} & a_{22} \end{bmatrix}}_{A}
+\underbrace{\begin{bmatrix} x_1 \\ x_2 \end{bmatrix}}_{x}
+=
+\underbrace{\begin{bmatrix} b_1 \\ b_2 \end{bmatrix}}_{b}
+$$
 
-Somando: $2x=12\Rightarrow x=6$. Então $y=4$. Solução: $(6,4)$.
+Se $A$ é inversível ($\det A \neq 0$), multiplicando ambos os lados por $A^{-1}$ obtém-se a solução única $x = A^{-1}b$.
+
+### Exemplo passo a passo
+
+Resolva
+
+$$
+\begin{cases}
+2x_1 = 4\\
+x_2 = 3
+\end{cases}
+$$
+
+Em forma matricial:
+
+$$
+\begin{bmatrix} 2 & 0 \\ 0 & 1 \end{bmatrix}
+\begin{bmatrix} x_1 \\ x_2 \end{bmatrix}
+=
+\begin{bmatrix} 4 \\ 3 \end{bmatrix}
+$$
+
+Como a matriz é diagonal, cada equação é independente:
+
+- $2x_1 = 4 \Rightarrow x_1 = 2$
+- $1\cdot x_2 = 3 \Rightarrow x_2 = 3$
+
+Solução: $x = (2, 3)$.
+
+Se $A$ fosse singular ($\det A = 0$), não haveria inversa e o sistema poderia ser impossível ou indeterminado (infinitas soluções).
+
+### Erros comuns
+
+- Acreditar que toda matriz tem inversa; apenas matrizes quadradas com determinante não nulo são inversíveis.
+- Escrever $x = b/A$; divisão matricial não existe — usa-se $A^{-1}b$ quando a inversa existe.
+- Esquecer que o sistema homogêneo $Ax = 0$ sempre tem ao menos a solução trivial $x = 0$.
+
+A seguir tratam-se sistemas **sobredeterminados e subdeterminados**, onde o número de equações difere do número de incógnitas.

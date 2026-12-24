@@ -3,26 +3,85 @@ skill: mat10-metodo-da-substituicao
 title: "Método da substituição"
 ---
 
-Sistemas lineares reúnem várias equações que devem ser satisfeitas ao mesmo tempo. A solução é o ponto ou conjunto que pertence a todas as restrições.
+O **método da substituição** resolve um sistema isolando uma variável em uma equação e substituindo seu valor na outra equação. Assim, o sistema de duas equações vira uma única equação com uma só variável, que já sabemos resolver.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+É especialmente útil quando alguma variável já aparece com coeficiente 1 (ou isolada), como em $x = \dots$ ou $y = \dots$.
 
-**Neste tópico:** isolar uma variável e substituir seu valor em outra equação.
+### Notação
 
-### Conceitos essenciais
+Dado um sistema
 
-- Sistemas podem ser possíveis e determinados, possíveis e indeterminados ou impossíveis.
-- Geometricamente, cada equação linear representa uma reta ou plano; a solução é a interseção.
-- Substituição e adição eliminam variáveis até obter uma equação simples.
-- Matrizes e determinantes organizam sistemas com muitas variáveis.
-- Este tópico pertence ao tema **Sistemas lineares — múltiplas equações e incógnitas** e está no nível **básico**.
+$$
+\begin{cases}
+ax + by = e\\
+cx + dy = f
+\end{cases}
+$$
 
-### Fórmulas e propriedades
+o método consiste em:
 
-- Sistema $2\times2$: $\begin{cases}ax+by=e\\cx+dy=f\end{cases}$.
-- Determinante: $D=ad-bc$; se $D\ne0$, há solução única.
-- Regra de Cramer: $x=D_x/D$ e $y=D_y/D$.
+1. Isolar uma variável (por exemplo, $x$) em uma das equações.
+2. Substituir essa expressão na outra equação.
+3. Resolver a equação resultante (uma variável só).
+4. Substituir o valor achado de volta para obter a outra variável.
 
-**Exemplo.** Resolva $x+y=10$ e $x-y=2$.
+### Exemplo passo a passo
 
-Somando: $2x=12\Rightarrow x=6$. Então $y=4$. Solução: $(6,4)$.
+Resolva
+
+$$
+\begin{cases}
+x + y = 10\\
+2x - y = 4
+\end{cases}
+$$
+
+**Passo 1 — Isolar $x$ na primeira equação:**
+
+$$
+x = 10 - y
+$$
+
+**Passo 2 — Substituir na segunda equação:**
+
+$$
+2(10 - y) - y = 4
+$$
+
+**Passo 3 — Resolver para $y$:**
+
+$$
+20 - 2y - y = 4 \\
+20 - 3y = 4 \\
+-3y = -16 \\
+y = \frac{16}{3}
+$$
+
+Hmm, esse exemplo dá fração. Vamos usar um exemplo que dê inteiro para clareza no nível básico. Refaça com
+
+$$
+\begin{cases}
+x + y = 10\\
+2x - y = 5
+\end{cases}
+$$
+
+Isolar $x$ na primeira: $x = 10 - y$. Substituir na segunda:
+
+$$
+2(10 - y) - y = 5 \\
+20 - 2y - y = 5 \\
+20 - 3y = 5 \\
+-3y = -15 \\
+y = 5
+$$
+
+Substituir de volta: $x = 10 - 5 = 5$. Solução: $(5, 5)$. Conferindo: $5 + 5 = 10$ ✓ e $2\cdot5 - 5 = 5$ ✓.
+
+### Erros comuns
+
+- Isolar a variável errada e complicar a conta sem necessidade.
+- Esquecer de colocar parênteses ao substituir uma expressão (ex.: $2(10 - y)$, não $2 \cdot 10 - y$).
+- Substituir na mesma equação de onde isolou, em vez de na outra.
+
+A seguir vem o **método da adição**, que elimina uma variável somando ou subtraindo as equações.

@@ -17,3 +17,21 @@
 | menor | `mat10-escalonamento-de-sistemas-g04` (questions/questoes.yml, l. 778–786) | Enunciado ambíguo: "a subtração da 1ª pela 2ª equação" pode ser lida como 2ª − 1ª (que daria −2y = −4); a explicação resolve a ambiguidade como 1ª − 2ª (2y = 4, gabarito correto). | Escrever sem ambiguidade: "subtraindo a 2ª equação da 1ª". |
 | menor | `mat10-sistemas-sobredeterminados-e-subdeterminados-g04` (questions/questoes.yml, l. 1095–1103) | Enunciado confuso: "Um sistema com 3 equações e 2 incógnitas, consistente com equações independentes, tem quantas equações independentes no total?" — o gabarito 2 é o MÁXIMO possível de equações independentes (posto ≤ 2), não uma propriedade do sistema descrito; um estudante pode responder 3. | Reformular: "no máximo quantas equações independentes um sistema com 3 equações e 2 incógnitas pode ter?". |
 | menor | `mat10-metodo-da-comparacao` g04, g06, g10 (difficulty: hard) e g08 | Inflação de dificuldade: g04/g06/g10 são comparações de um passo (8−2x = x−1 etc.) marcadas como "hard" num skill intermediário; g08 (x+y=14, x−y=6) é resolvida por adição e não exercita comparação. | Rebaixar g04/g06/g10 para "medium"; em g08, exigir explicitamente isolar a mesma variável nas duas equações e igualá-las. |
+
+## Correções aplicadas
+
+### Questões (content/mathematics/sistemas-lineares/questions/questoes.yml)
+- `mat10-metodo-da-comparacao-g09`: substituídos os distratores de brincadeira ("do dia da semana", "da cor do papel", "do alfabeto") por alternativas realistas ("do número de equações e incógnitas", "da forma como as variáveis aparecem nas equações", "do gosto do professor"); gabarito `d` mantido.
+- `mat10-interpretacao-geometrica-de-sistemas-g07`: afirmação restringida a "Dois sistemas CONSISTENTES com o mesmo conjunto-solução…"; explicação ajustada; gabarito `true` mantido.
+- `mat10-classificacao-de-sistemas-lineares-g07` e `g08`: removidas questões de posto/Rouché-Frobenius (acima do nível 204); substituídas por classificação via razões de coeficientes (razões iguais ⇒ indeterminado; a₁/a₂ = b₁/b₂ ≠ c₁/c₂ ⇒ impossível). Ids, tipos e dificuldade média preservados; skill continua com 10 questões.
+- `mat10-escalonamento-de-sistemas-g04`: enunciado reescrito sem ambiguidade ("subtraindo a 2ª equação da 1ª"); gabarito 4 reconfirmado.
+- `mat10-sistemas-sobredeterminados-e-subdeterminados-g04`: enunciado reformulado para "no máximo quantas equações independentes um sistema com 3 equações e 2 incógnitas pode ter?"; gabarito 2 reconfirmado (posto ≤ 2).
+- `mat10-metodo-da-comparacao-g04`, `g06`, `g10`: dificuldade rebaixada de `hard` para `medium` (skill intermediário 201); gabaritos mantidos e reconfirmados por cálculo.
+- `mat10-metodo-da-comparacao-g08`: enunciado reescrito para exigir isolar a mesma variável nas duas equações e igualá-las (método da comparação, não adição); gabarito 10 reconfirmado.
+- `mat10-sistemas-de-duas-equacoes-g10`: explicação já conferida — nomeia corretamente a alternativa `d` ("Apenas a opção d reúne as duas equações satisfeitas pelo par"); sem alteração necessária.
+
+### Lições (content/mathematics/sistemas-lineares/lessons/)
+- As 11 lições (101, 102, 103, 201, 202, 203, 204, 301, 302, 303, 304) foram reescritas, substituindo o boilerplate idêntico por conteúdo próprio de cada skill: contexto → notação → exemplo passo a passo → erros comuns, com profundidade compatível ao nível (101–103 básico, 201–204 intermediário, 301–304 avançado). Front matter (`skill:`, `title:`) e nomes de arquivo preservados. LaTeX em KaTeX estrito. Nenhum título duplicado em H1. Não houve alteração de ids de skills, order_index, prerequisites, resources nem de arquivos de outros temas.
+
+### Pendente
+- Execução dos gates de qualidade após a correção (`analyze-questions.mjs`, `content-math.test`, importador, etc.), a ser feita pelo agente responsável pela verificação do lote.

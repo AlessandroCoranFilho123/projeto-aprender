@@ -3,26 +3,67 @@ skill: mat10-interpretacao-geometrica-de-sistemas
 title: "Interpretação geométrica de sistemas"
 ---
 
-Sistemas lineares reúnem várias equações que devem ser satisfeitas ao mesmo tempo. A solução é o ponto ou conjunto que pertence a todas as restrições.
+Cada equação linear em duas variáveis representa uma **reta** no plano cartesiano. Resolver o sistema é encontrar o ponto (ou pontos) que pertencem a todas as retas ao mesmo tempo — ou seja, a **interseção** delas.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+Essa visão geográfica ajuda a entender por que um sistema pode ter uma, nenhuma ou infinitas soluções.
 
-**Neste tópico:** compreender soluções como interseções entre retas e planos.
+### Notação
 
-### Conceitos essenciais
+No plano, uma reta se escreve como $y = mx + b$ (ou $ax + by = c$). Para um sistema
 
-- Sistemas podem ser possíveis e determinados, possíveis e indeterminados ou impossíveis.
-- Geometricamente, cada equação linear representa uma reta ou plano; a solução é a interseção.
-- Substituição e adição eliminam variáveis até obter uma equação simples.
-- Matrizes e determinantes organizam sistemas com muitas variáveis.
-- Este tópico pertence ao tema **Sistemas lineares — múltiplas equações e incógnitas** e está no nível **intermediário**.
+$$
+\begin{cases}
+y = m_1x + b_1\\
+y = m_2x + b_2
+\end{cases}
+$$
 
-### Fórmulas e propriedades
+a coordenada $x$ do ponto de encontro é obtida igualando as duas expressões de $y$:
 
-- Sistema $2\times2$: $\begin{cases}ax+by=e\\cx+dy=f\end{cases}$.
-- Determinante: $D=ad-bc$; se $D\ne0$, há solução única.
-- Regra de Cramer: $x=D_x/D$ e $y=D_y/D$.
+$$
+m_1x + b_1 = m_2x + b_2
+$$
 
-**Exemplo.** Resolva $x+y=10$ e $x-y=2$.
+### Exemplo passo a passo
 
-Somando: $2x=12\Rightarrow x=6$. Então $y=4$. Solução: $(6,4)$.
+Onde se encontram as retas
+
+$$
+y = 2x \qquad\text{e}\qquad y = 6 - x
+$$
+
+?
+
+Iguale as expressões de $y$:
+
+$$
+2x = 6 - x \\
+3x = 6 \\
+x = 2
+$$
+
+Substitua $x = 2$ em qualquer uma das equações:
+
+$$
+y = 2\cdot 2 = 4
+$$
+
+O ponto de encontro é $(2, 4)$. Conferindo na segunda reta: $y = 6 - 2 = 4$ ✓.
+
+### Os três casos geométricos
+
+| Configuração das retas | Solução do sistema | Classificação |
+|---|---|---|
+| Retas concorrentes (cruzam em um ponto) | Um ponto | Possível e determinado |
+| Retas paralelas distintas | Nenhum ponto | Impossível |
+| Retas coincidentes (a mesma reta) | Infinitos pontos | Possível e indeterminado |
+
+No espaço, a analogia usa planos: três planos podem se encontrar em um ponto (solução única), em uma reta (infinitas soluções) ou não se encontrar em ponto comum (nenhuma solução).
+
+### Erros comuns
+
+- Acreditar que duas retas sempre se cruzam; retas paralelas distintas não se encontram.
+- Confundir "paralelas" com "coincidentes": ambas não cruzam em um único ponto, mas as coincidentes têm infinitas soluções.
+- Esquecer que, no espaço, dois planos não paralelos se intersectam em uma reta, não em um ponto.
+
+A seguir vem a **classificação formal** dos sistemas (possível determinado, possível indeterminado, impossível).
