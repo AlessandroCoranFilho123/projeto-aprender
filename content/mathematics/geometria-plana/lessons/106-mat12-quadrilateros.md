@@ -3,26 +3,37 @@ skill: mat12-quadrilateros
 title: "Quadriláteros"
 ---
 
-A geometria plana estuda figuras em duas dimensões, suas medidas, posições e relações. Demonstrações e fórmulas permitem deduzir propriedades sem medir tudo diretamente.
+Um quadrilátero é um polígono de quatro lados, quatro vértices e quatro ângulos internos, cuja soma é sempre $360^\circ$ (dois triângulos de $180^\circ$ cada). Dependendo de seus lados e ângulos, o quadrilátero recebe nomes específicos: trapézio, paralelogramo, retângulo, losango e quadrado.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+No nível básico, o objetivo é reconhecer cada tipo de quadrilátero e suas propriedades principais, especialmente sobre diagonais e lados.
 
-**Neste tópico:** estudar quadrados, retângulos, losangos, paralelogramos e trapézios.
+### Notação e definições-chave
 
-### Conceitos essenciais
+- Quadrilátero de vértices $A$, $B$, $C$, $D$: $ABCD$.
+- **Trapézio**: exatamente um par de lados paralelos.
+- **Paralelogramo**: dois pares de lados paralelos; lados opostos congruentes (mesmo comprimento); ângulos consecutivos suplementares; diagonais se bissectam (se cortam ao mesmo ponto).
+- **Retângulo**: paralelogramo com quatro ângulos retos; diagonais congruentes.
+- **Losango**: quatro lados iguais; diagonais perpendiculares e se bissectam.
+- **Quadrado**: retângulo e losango ao mesmo tempo — quatro lados iguais e quatro ângulos retos.
 
-- Ponto, reta e plano são entes primitivos que organizam as construções geométricas.
-- Ângulos e paralelismo determinam relações entre retas e figuras.
-- Congruência preserva forma e tamanho; semelhança preserva forma e proporções.
-- Áreas e perímetros medem, respectivamente, superfície e contorno.
-- Este tópico pertence ao tema **Geometria plana — figuras e propriedades bidimensionais** e está no nível **básico**.
+### Exemplos resolvidos
 
-### Fórmulas e propriedades
+**Exemplo 1.** Um quadrilátero com quatro lados iguais e quatro ângulos retos chama-se?
 
-- Área do retângulo: $A=bh$; triângulo: $A=\frac{bh}{2}$.
-- Área do círculo: $A=\pi r^2$; comprimento: $C=2\pi r$.
-- Soma dos ângulos internos de um polígono: $(n-2)\cdot180^\circ$.
+Como tem lados iguais e ângulos retos, é um **quadrado**. (O retângulo exige só ângulos retos; o losango, só lados iguais.)
 
-**Exemplo.** Um retângulo tem base $8$ cm e altura $5$ cm. Calcule área e perímetro.
+**Exemplo 2.** Em um paralelogramo, um lado mede $7$ cm. Quanto mede o lado oposto?
 
-$$A=8\cdot5=40\text{ cm}^2;\quad P=2(8+5)=26\text{ cm}.$$
+Em todo paralelogramo, lados opostos são congruentes, então o lado oposto também mede:
+
+$$7\text{ cm}$$
+
+**Exemplo 3.** As diagonais de um retângulo são?
+
+Elas têm o mesmo comprimento e se cortam ao meio (congruentes e bissectadas). A perpendicularidade das diagonais só vale no quadrado (e no losango).
+
+### Erros comuns
+
+- Achar que todo retângulo é quadrado: falso — um retângulo de $4$ cm por $6$ cm tem ângulos retos, mas lados desiguais.
+- Confundir trapézio com paralelogramo: o trapézio tem **um** par de lados paralelos; o paralelogramo, **dois**.
+- Acreditar que diagonais perpendiculares ocorrem em todo paralelogramo: só em losango e quadrado.

@@ -3,26 +3,38 @@ skill: mat12-segmentos-de-reta
 title: "Segmentos de reta"
 ---
 
-A geometria plana estuda figuras em duas dimensões, suas medidas, posições e relações. Demonstrações e fórmulas permitem deduzir propriedades sem medir tudo diretamente.
+Um segmento de reta é a parte de uma reta limitada por dois extremos. Diferente da reta, o segmento tem comprimento definido e pode ser medido. A geometria plana usa segmentos para construir polígonos, medir distâncias e somar partes de uma mesma reta.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+No nível básico, o objetivo é identificar extremos, ponto médio e fazer operações diretas com segmentos colineares.
 
-**Neste tópico:** identificar comprimento, extremos, ponto médio e operações com segmentos.
+### Notação e definições-chave
 
-### Conceitos essenciais
+- Segmento com extremos $A$ e $B$: $\overline{AB}$ (ou simplesmente $AB$ quando se refere ao comprimento).
+- Comprimento: distância entre os extremos, medida em unidades de comprimento (cm, m, etc.).
+- **Ponto médio**: ponto $M$ do segmento $\overline{AB}$ tal que $AM = MB$; divide o segmento em duas partes congruentes (mesmo comprimento).
+- Pontos **colineares**: pontos que estão sobre a mesma reta.
 
-- Ponto, reta e plano são entes primitivos que organizam as construções geométricas.
-- Ângulos e paralelismo determinam relações entre retas e figuras.
-- Congruência preserva forma e tamanho; semelhança preserva forma e proporções.
-- Áreas e perímetros medem, respectivamente, superfície e contorno.
-- Este tópico pertence ao tema **Geometria plana — figuras e propriedades bidimensionais** e está no nível **básico**.
+Regra da soma de segmentos: se $B$ está entre $A$ e $C$ (os três colineares), então $AC = AB + BC$.
 
-### Fórmulas e propriedades
+### Exemplos resolvidos
 
-- Área do retângulo: $A=bh$; triângulo: $A=\frac{bh}{2}$.
-- Área do círculo: $A=\pi r^2$; comprimento: $C=2\pi r$.
-- Soma dos ângulos internos de um polígono: $(n-2)\cdot180^\circ$.
+**Exemplo 1.** O segmento $\overline{AB}$ mede $12$ cm e $M$ é o ponto médio de $\overline{AB}$. Quanto mede $AM$?
 
-**Exemplo.** Um retângulo tem base $8$ cm e altura $5$ cm. Calcule área e perímetro.
+O ponto médio divide o segmento em duas partes iguais:
 
-$$A=8\cdot5=40\text{ cm}^2;\quad P=2(8+5)=26\text{ cm}.$$
+$$AM = \frac{AB}{2} = \frac{12}{2} = 6\text{ cm}$$
+
+**Exemplo 2.** Os pontos $A$, $B$ e $C$ são colineares, com $B$ entre $A$ e $C$. Se $AB = 7$ cm e $BC = 4$ cm, quanto mede $AC$?
+
+Como $B$ está entre $A$ e $C$, soma-se as partes:
+
+$$AC = AB + BC = 7 + 4 = 11\text{ cm}$$
+
+**Exemplo 3.** No segmento $\overline{AB} = 20$ cm, o ponto $M$ está entre $A$ e $B$ com $AM = 8$ cm. Quanto mede $MB$?
+
+$$MB = AB - AM = 20 - 8 = 12\text{ cm}$$
+
+### Erros comuns
+
+- Somar segmentos sem verificar se os pontos são colineares e se um ponto está entre os outros dois. A regra $AC = AB + BC$ só vale com $B$ entre $A$ e $C$.
+- Confundir "ponto médio" com "qualquer ponto do segmento": o ponto médio divide em duas partes iguais, qualquer outro ponto não.

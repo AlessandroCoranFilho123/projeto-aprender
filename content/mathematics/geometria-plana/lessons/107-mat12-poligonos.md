@@ -3,26 +3,40 @@ skill: mat12-poligonos
 title: "Polígonos"
 ---
 
-A geometria plana estuda figuras em duas dimensões, suas medidas, posições e relações. Demonstrações e fórmulas permitem deduzir propriedades sem medir tudo diretamente.
+Um polígono é uma figura fechada formada por segmentos de reta (lados) que se encontram em vértices. Todo polígono tem tantos lados quanto vértices e ângulos internos. Os polígonos recebem nomes de acordo com o número de lados: pentágono (5), hexágono (6), heptágono (7), octógono (8), eneágono (9), decágono (10), dodecágono (12), etc.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+Uma diagonal é um segmento que une dois vértices não adjacentes. O número de diagonais cresce com o número de lados e segue uma fórmula simples.
 
-**Neste tópico:** compreender polígonos, lados, vértices, diagonais e ângulos internos.
+No nível básico, o objetivo é nomear polígonos, contar lados, vértices e diagonais, e aplicar a fórmula de diagonais.
 
-### Conceitos essenciais
+### Notação e definições-chave
 
-- Ponto, reta e plano são entes primitivos que organizam as construções geométricas.
-- Ângulos e paralelismo determinam relações entre retas e figuras.
-- Congruência preserva forma e tamanho; semelhança preserva forma e proporções.
-- Áreas e perímetros medem, respectivamente, superfície e contorno.
-- Este tópico pertence ao tema **Geometria plana — figuras e propriedades bidimensionais** e está no nível **básico**.
+- Polígono de $n$ lados: tem $n$ vértices e $n$ ângulos internos.
+- Diagonal: segmento ligando dois vértices que **não** são vizinhos (não é um lado).
+- Fórmula do número de diagonais de um polígono de $n$ lados:
 
-### Fórmulas e propriedades
+$$\frac{n(n-3)}{2}$$
 
-- Área do retângulo: $A=bh$; triângulo: $A=\frac{bh}{2}$.
-- Área do círculo: $A=\pi r^2$; comprimento: $C=2\pi r$.
-- Soma dos ângulos internos de um polígono: $(n-2)\cdot180^\circ$.
+De cada vértice saem $n-3$ diagonais (não conta o próprio vértice nem os dois vizinhos), e dividimos por $2$ porque cada diagonal é contada duas vezes (uma em cada extremidade).
 
-**Exemplo.** Um retângulo tem base $8$ cm e altura $5$ cm. Calcule área e perímetro.
+### Exemplos resolvidos
 
-$$A=8\cdot5=40\text{ cm}^2;\quad P=2(8+5)=26\text{ cm}.$$
+**Exemplo 1.** Quantas diagonais tem um hexágono ($n = 6$)?
+
+$$\frac{6(6-3)}{2} = \frac{6 \times 3}{2} = \frac{18}{2} = 9\text{ diagonais}$$
+
+**Exemplo 2.** Quantas diagonais partem de um único vértice de um octógono ($n = 8$)?
+
+$$8 - 3 = 5\text{ diagonais}$$
+
+**Exemplo 3.** Quantas diagonais tem um triângulo ($n = 3$)?
+
+$$\frac{3(3-3)}{2} = \frac{0}{2} = 0$$
+
+De fato, entre quaisquer dois vértices de um triângulo já existe um lado, então não há diagonal.
+
+### Erros comuns
+
+- Contar o próprio vértice ou os dois vizinhos como possíveis pontos de partida de uma diagonal: de cada vértice saem $n-3$, não $n-1$, diagonais.
+- Esquecer de dividir por $2$ na fórmula: cada diagonal seria contada duas vezes (uma de cada extremidade).
+- Achar que triângulo tem diagonais: não tem, pois todo par de vértices é um lado.

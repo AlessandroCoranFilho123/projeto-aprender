@@ -3,25 +3,36 @@ skill: mat12-area-de-figuras-planas
 title: "Área de figuras planas"
 ---
 
-A geometria plana estuda figuras em duas dimensões, suas medidas, posições e relações. Demonstrações e fórmulas permitem deduzir propriedades sem medir tudo diretamente.
+A área mede a superfície coberta por uma figura plana, expressa em unidades quadradas (cm², m²). Cada tipo de figura tem sua própria fórmula, mas todas se reduzem a um mesmo princípio: a área é quanto de "plano" a figura ocupa. As fórmulas abaixo valem para figuras que já conhecemos: quadrados, retângulos, triângulos, paralelogramos e trapézios.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+No nível intermediário, o objetivo é aplicar a fórmula correta a cada figura, sempre usando a altura perpendicular à base escolhida.
 
-**Neste tópico:** calcular áreas de quadrados, retângulos, triângulos, paralelogramos e trapézios.
+### Notação e definições-chave
 
-### Conceitos essenciais
+- Retângulo de base $b$ e altura $h$: $A = b \cdot h$.
+- Quadrado de lado $l$: $A = l^2$.
+- Triângulo de base $b$ e altura $h$: $A = \dfrac{b \cdot h}{2}$ (é exatamente metade de um retângulo de mesma base e altura).
+- Paralelogramo de base $b$ e altura $h$: $A = b \cdot h$ (a altura é sempre perpendicular à base).
+- Trapézio de bases $B$ (maior) e $b$ (menor) e altura $h$: $A = \dfrac{(B + b) \cdot h}{2}$.
 
-- Ponto, reta e plano são entes primitivos que organizam as construções geométricas.
-- Ângulos e paralelismo determinam relações entre retas e figuras.
-- Congruência preserva forma e tamanho; semelhança preserva forma e proporções.
-- Áreas e perímetros medem, respectivamente, superfície e contorno.
-- Este tópico pertence ao tema **Geometria plana — figuras e propriedades bidimensionais** e está no nível **intermediário**.
+A altura é o segmento perpendicular da base ao lado oposto (ou ao vértice oposto, no triângulo). Nunca use um lado oblíquo como altura.
 
-### Fórmulas e propriedades
+### Exemplos resolvidos
 
-- Retângulo: $bh$; triângulo: $bh/2$; trapézio: $\frac{(B+b)h}{2}$.
-- Área do retângulo: $A=bh$; triângulo: $A=\frac{bh}{2}$.
-- Área do círculo: $A=\pi r^2$; comprimento: $C=2\pi r$.
-- Soma dos ângulos internos de um polígono: $(n-2)\cdot180^\circ$.
+**Exemplo 1.** Qual é a área de um triângulo de base $10$ cm e altura $6$ cm?
 
-**Exemplo.** Triângulo com base $6$ e altura $4$: $A=12$.
+$$A = \frac{10 \times 6}{2} = \frac{60}{2} = 30\text{ cm}^2$$
+
+**Exemplo 2.** Qual é a área de um trapézio de bases $8$ cm e $12$ cm e altura $5$ cm?
+
+$$A = \frac{(8 + 12) \times 5}{2} = \frac{20 \times 5}{2} = \frac{100}{2} = 50\text{ cm}^2$$
+
+**Exemplo 3.** A área de um quadrado é $64$ cm². Quanto mede o lado?
+
+$$l^2 = 64 \implies l = \sqrt{64} = 8\text{ cm}$$
+
+### Erros comuns
+
+- Usar um lado oblíquo como altura no paralelogramo ou triângulo: a altura deve ser **perpendicular** à base.
+- Esquecer de dividir por $2$ na fórmula do triângulo (e do trapézio).
+- Confundir área (cm²) com perímetro (cm): são grandezas diferentes e não se comparam diretamente.

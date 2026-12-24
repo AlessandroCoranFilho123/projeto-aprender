@@ -3,26 +3,35 @@ skill: mat12-circunferencia-e-circulo
 title: "Circunferência e círculo"
 ---
 
-A geometria plana estuda figuras em duas dimensões, suas medidas, posições e relações. Demonstrações e fórmulas permitem deduzir propriedades sem medir tudo diretamente.
+Circunferência e círculo são relacionados, mas não são a mesma coisa. A circunferência é o contorno: o lugar geométrico dos pontos do plano que estão à mesma distância (o raio) de um ponto fixo (o centro). O círculo é a região fechada por essa circunferência (circunferência mais seu interior). Nesta lição tratamos dos elementos da circunferência e de seu comprimento.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+No nível intermediário, o objetivo é identificar raio, diâmetro, corda e arco, e calcular o comprimento da circunferência.
 
-**Neste tópico:** compreender raio, diâmetro, corda, arco e comprimento da circunferência.
+### Notação e definições-chave
 
-### Conceitos essenciais
+- Centro: ponto fixo do qual todos os pontos da circunferência estão à mesma distância.
+- Raio ($r$): segmento do centro a um ponto da circunferência.
+- Diâmetro ($d$): corda que passa pelo centro; $d = 2r$, e é a maior corda possível.
+- Corda: segmento que une quaisquer dois pontos da circunferência.
+- Arco: parte da circunferência entre dois pontos. Arco maior (mais que uma semicircunferência), arco menor (menos) e semicircunferência (exatamente a metade).
+- Comprimento da circunferência: $C = 2\pi r = \pi d$.
 
-- Ponto, reta e plano são entes primitivos que organizam as construções geométricas.
-- Ângulos e paralelismo determinam relações entre retas e figuras.
-- Congruência preserva forma e tamanho; semelhança preserva forma e proporções.
-- Áreas e perímetros medem, respectivamente, superfície e contorno.
-- Este tópico pertence ao tema **Geometria plana — figuras e propriedades bidimensionais** e está no nível **intermediário**.
+### Exemplos resolvidos
 
-### Fórmulas e propriedades
+**Exemplo 1.** Qual é o diâmetro de uma circunferência de raio $5$ cm?
 
-- Área do retângulo: $A=bh$; triângulo: $A=\frac{bh}{2}$.
-- Área do círculo: $A=\pi r^2$; comprimento: $C=2\pi r$.
-- Soma dos ângulos internos de um polígono: $(n-2)\cdot180^\circ$.
+$$d = 2 \times r = 2 \times 5 = 10\text{ cm}$$
 
-**Exemplo.** Um retângulo tem base $8$ cm e altura $5$ cm. Calcule área e perímetro.
+**Exemplo 2.** Qual é o comprimento de uma circunferência de raio $3$ cm? (resposta com $\pi$)
 
-$$A=8\cdot5=40\text{ cm}^2;\quad P=2(8+5)=26\text{ cm}.$$
+$$C = 2\pi r = 2\pi \times 3 = 6\pi\text{ cm}$$
+
+**Exemplo 3.** Uma corda que passa pelo centro de uma circunferência chama-se?
+
+É o **diâmetro**: a maior corda da circunferência, que une dois pontos da circunferência atravessando o centro.
+
+### Erros comuns
+
+- Confundir circunferência (a curva/contorno) com círculo (a região fechada).
+- Usar $r^2$ no comprimento da circunferência: o comprimento é $2\pi r$ (raio na primeira potência); $r^2$ aparece apenas na área do círculo.
+- Usar o diâmetro diretamente na fórmula $C = 2\pi r$ sem dividi-lo por $2$ para obter o raio.
