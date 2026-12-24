@@ -65,15 +65,15 @@ Este documento é a fonte de verdade do processo: status por tema, achados conso
 
 | Lote | Temas | Status |
 |---:|---|---|
-| 1 | `fundamentos`, `conjuntos-numericos`, `fracoes` | 🔄 |
+| 1 | `fundamentos`, `conjuntos-numericos`, `fracoes` | Concluído: 0 crítico, 33 maiores, 12 menores |
 | 2 | `numeros-decimais`, `razao-e-proporcao`, `porcentagem` | Concluído: 1 crítico, 5 maiores, 7 menores |
 | 3 | `algebra`, `equacoes`, `inequacoes` | Concluído: 1 crítico, 3 maiores, 11 menores |
-| 4 | `sistemas-lineares`, `funcoes`, `geometria-plana` | 🔄 |
+| 4 | `sistemas-lineares`, `funcoes`, `geometria-plana` | Concluído: 1 crítico, 8 maiores, 7 menores |
 | 5 | `geometria-espacial`, `geometria-analitica`, `trigonometria` | Concluído: 1 crítico, 9 maiores, 14 menores |
 | 6 | `sequencias`, `matematica-financeira`, `estatistica` | Concluído: 0 crítico, 5 maiores, 10 menores |
 | 7 | `probabilidade`, `analise-combinatoria`, `logica-matematica` | Concluído: 1 crítico, 3 maiores, 7 menores |
 | 8 | `teoria-dos-conjuntos`, `matrizes-e-determinantes`, `calculo-diferencial` | Concluído: 1 crítico, 4 maiores, 10 menores |
-| 9 | `calculo-integral`, `calculo-multivariavel`, `equacoes-diferenciais` | 🔄 |
+| 9 | `calculo-integral`, `calculo-multivariavel`, `equacoes-diferenciais` | Concluído: 2 críticos, 7 maiores, 12 menores |
 | 10 | `algebra-linear`, `matematica-discreta`, `teoria-dos-numeros` | Concluído: 2 críticos, 5 maiores, 13 menores |
 | 11 | `matematica-aplicada`, `analise-matematica`, `topologia` | Concluído: 1 crítico, 5 maiores, 13 menores |
 | 12 | `matematica-avancada` | Concluído: 0 crítico, 4 maiores, 9 menores |
@@ -148,18 +148,18 @@ Legenda de status: ver §2. Contagem de temas/habilidades em 24/12/2026 (149 tem
 
 | Tema | Título | Habilidades | Status | Achados | Atualizado |
 |---|---|---:|---|---|---|
-| `fundamentos` | Fundamentos — números e operações básicas | 16 | 🔄 Em revisão (lote 1) | — | — |
-| `conjuntos-numericos` | Conjuntos numéricos — classificação e propriedades dos números | 8 | 🔄 Em revisão (lote 1) | — | — |
-| `fracoes` | Frações — representação e operações fracionárias | 11 | 🔄 Em revisão (lote 1) | — | — |
+| `fundamentos` | Fundamentos — números e operações básicas | 16 | ⚠️ Achados (lote 1) | [nota](content-review/notas/math--fundamentos.md) | 24/12/2026 |
+| `conjuntos-numericos` | Conjuntos numéricos — classificação e propriedades dos números | 8 | ⚠️ Achados (lote 1) | [nota](content-review/notas/math--conjuntos-numericos.md) | 24/12/2026 |
+| `fracoes` | Frações — representação e operações fracionárias | 11 | ⚠️ Achados (lote 1) | [nota](content-review/notas/math--fracoes.md) | 24/12/2026 |
 | `numeros-decimais` | Números decimais — representação e operações | 8 | ⚠️ Achados (lote 2) | [nota](content-review/notas/math--numeros-decimais.md) | 24/12/2026 |
 | `razao-e-proporcao` | Razão e proporção — relações entre grandezas | 10 | ⚠️ Achados (lote 2) | [nota](content-review/notas/math--razao-e-proporcao.md) | 24/12/2026 |
 | `porcentagem` | Porcentagem — cálculos percentuais e aplicações | 10 | ⚠️ Achados (lote 2) | [nota](content-review/notas/math--porcentagem.md) | 24/12/2026 |
 | `algebra` | Álgebra — expressões e estruturas algébricas | 13 | ⚠️ Achados (lote 3) | [nota](content-review/notas/math--algebra.md) | 24/12/2026 |
 | `equacoes` | Equações — resolução de incógnitas | 13 | ⚠️ Achados (lote 3) | [nota](content-review/notas/math--equacoes.md) | 24/12/2026 |
 | `inequacoes` | Inequações — desigualdades matemáticas | 8 | ⚠️ Achados (lote 3) | [nota](content-review/notas/math--inequacoes.md) | 24/12/2026 |
-| `sistemas-lineares` | Sistemas lineares — múltiplas equações e incógnitas | 11 | 🔄 Em revisão (lote 4) | — | — |
-| `funcoes` | Funções — relações entre variáveis | 18 | 🔄 Em revisão (lote 4) | — | — |
-| `geometria-plana` | Geometria plana — figuras e propriedades bidimensionais | 21 | 🔄 Em revisão (lote 4) | — | — |
+| `sistemas-lineares` | Sistemas lineares — múltiplas equações e incógnitas | 11 | ⚠️ Achados (lote 4) | [nota](content-review/notas/math--sistemas-lineares.md) | 24/12/2026 |
+| `funcoes` | Funções — relações entre variáveis | 18 | ⚠️ Achados (lote 4) | [nota](content-review/notas/math--funcoes.md) | 24/12/2026 |
+| `geometria-plana` | Geometria plana — figuras e propriedades bidimensionais | 21 | ⚠️ Achados (lote 4) | [nota](content-review/notas/math--geometria-plana.md) | 24/12/2026 |
 | `geometria-espacial` | Geometria espacial — sólidos e figuras tridimensionais | 10 | ⚠️ Achados (lote 5) | [nota](content-review/notas/math--geometria-espacial.md) | 24/12/2026 |
 | `geometria-analitica` | Geometria analítica — geometria utilizando álgebra | 13 | ⚠️ Achados (lote 5) | [nota](content-review/notas/math--geometria-analitica.md) | 24/12/2026 |
 | `trigonometria` | Trigonometria — relações entre ângulos e medidas | 12 | ⚠️ Achados (lote 5) | [nota](content-review/notas/math--trigonometria.md) | 24/12/2026 |
@@ -172,9 +172,9 @@ Legenda de status: ver §2. Contagem de temas/habilidades em 24/12/2026 (149 tem
 | `teoria-dos-conjuntos` | Teoria dos conjuntos — agrupamentos e relações matemáticas | 13 | ⚠️ Achados (lote 8) | [nota](content-review/notas/math--teoria-dos-conjuntos.md) | 24/12/2026 |
 | `matrizes-e-determinantes` | Matrizes e determinantes — estruturas numéricas organizadas | 13 | ⚠️ Achados (lote 8) | [nota](content-review/notas/math--matrizes-e-determinantes.md) | 24/12/2026 |
 | `calculo-diferencial` | Cálculo diferencial — derivadas e taxas de variação | 15 | ⚠️ Achados (lote 8) | [nota](content-review/notas/math--calculo-diferencial.md) | 24/12/2026 |
-| `calculo-integral` | Cálculo integral — integrais e acumulação | 14 | 🔄 Em revisão (lote 9) | — | — |
-| `calculo-multivariavel` | Cálculo multivariável — funções de várias variáveis | 12 | 🔄 Em revisão (lote 9) | — | — |
-| `equacoes-diferenciais` | Equações diferenciais — modelagem de fenômenos dinâmicos | 13 | 🔄 Em revisão (lote 9) | — | — |
+| `calculo-integral` | Cálculo integral — integrais e acumulação | 14 | ⚠️ Achados (lote 9) | [nota](content-review/notas/math--calculo-integral.md) | 24/12/2026 |
+| `calculo-multivariavel` | Cálculo multivariável — funções de várias variáveis | 12 | ⚠️ Achados (lote 9) | [nota](content-review/notas/math--calculo-multivariavel.md) | 24/12/2026 |
+| `equacoes-diferenciais` | Equações diferenciais — modelagem de fenômenos dinâmicos | 13 | ⚠️ Achados (lote 9) | [nota](content-review/notas/math--equacoes-diferenciais.md) | 24/12/2026 |
 | `algebra-linear` | Álgebra linear — espaços vetoriais e transformações | 13 | ⚠️ Achados (lote 10) | [nota](content-review/notas/math--algebra-linear.md) | 24/12/2026 |
 | `matematica-discreta` | Matemática discreta — estruturas matemáticas finitas | 13 | ⚠️ Achados (lote 10) | [nota](content-review/notas/math--matematica-discreta.md) | 24/12/2026 |
 | `teoria-dos-numeros` | Teoria dos números — propriedades profundas dos inteiros | 12 | ⚠️ Achados (lote 10) | [nota](content-review/notas/math--teoria-dos-numeros.md) | 24/12/2026 |
@@ -263,6 +263,10 @@ Legenda de status: ver §2. Contagem de temas/habilidades em 24/12/2026 (149 tem
 
 ## 6. Registro de progresso
 
+- **24/12/2026** — lote 1 retornou: `fundamentos`, `conjuntos-numericos` e `fracoes` com achados (350 questões conferidas; nenhum crítico). Maiores: boilerplate nas 35 lições; `common_error` incorretos em MDC/MMC; skills avançados testados fora do tópico. Correção pendente.
+- **24/12/2026** — lote 4 retornou: `sistemas-lineares`, `funcoes` e `geometria-plana` com achados (500 questões recalculadas). Crítico: `mat10-sistemas-de-duas-equacoes-g10` — explicação contradiz o gabarito. Maiores: LaTeX corrompido em `mat11-funcoes-hiperbolicas-g07`; questões exigindo derivada (funções) e fórmulas não ensinadas (geometria plana). Correção pendente.
+- **24/12/2026** — lote 9 retornou: `calculo-integral`, `calculo-multivariavel` e `equacoes-diferenciais` com achados (390 questões recalculadas). Críticos: `mat25-tecnicas-de-integracao-g10` (afirmação falsa marcada Verdadeira, explicação se contradiz) e `mat27-equacoes-diferenciais-parciais-g10` (enunciado diz "EDO" onde deveria dizer "EDP"). Correção pendente.
+- **24/12/2026** — **fase 1 concluída: 12/12 lotes de matemática consolidados** (34 temas, 434 skills, 4.340 questões conferidas uma a uma pelos agentes). Total de achados: 11 críticos, 91 maiores, 125 menores. Iniciando fase de correção (críticos primeiro).
 - **24/12/2026** — lote 5 retornou: `geometria-espacial`, `geometria-analitica` e `trigonometria` com achados (350 questões recalculadas). Crítico: `mat15-relacoes-trigonometricas-g03` com explicação falsa ("simetria em torno do eixo x" para função par). Maiores: `unidades-g03` com duas alternativas corretas (400 gons); questões do skill 102 de geometria espacial exigem Euler (só ensinado no 204); boilerplate nas 33 lições. Correção pendente.
 - **24/12/2026** — lote 3 retornou: `algebra`, `equacoes` e `inequacoes` com achados (340 questões recalculadas). Crítico: `mat08-equacoes-biquadradas-g08` marca Verdadeira afirmação falsa no caso-limite $y=0$ (contraexemplo $x^4+x^2=0$). Maiores: boilerplate nas 34 lições; lições de inequações sem as regras do próprio tópico. Correção pendente.
 - **24/12/2026** — lote 6 retornou: `sequencias`, `matematica-financeira` e `estatistica` com achados (430 questões verificadas; nenhum crítico). Maiores: boilerplate nas 43 lições; enunciados de taxa/TIR sem unidade explícita e V/F de juros compostos falsa para n=1 em `matematica-financeira`. Correção pendente.
