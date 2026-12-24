@@ -3,28 +3,67 @@ skill: mat09-sistemas-de-inequacoes
 title: "Sistemas de inequações"
 ---
 
-Inequações expressam desigualdades e produzem conjuntos-solução, não apenas um valor. Elas aparecem em restrições, intervalos e análise de sinais.
+Um **sistema de inequações** é um conjunto de duas ou mais desigualdades que devem ser satisfeitas **ao mesmo tempo** pela mesma incógnita (ou incógnitas). A solução do sistema não é a união das soluções de cada uma, mas a **interseção**: os valores que funcionam para todas as inequações simultaneamente. Isso aparece, por exemplo, quando um produto precisa custar entre R$ 20 e R$ 50 (duas restrições ao mesmo tempo: preço $\geq 20$ e preço $\leq 50$).
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Notação e método de resolução
 
-**Neste tópico:** resolver conjuntos de desigualdades que precisam ser satisfeitas simultaneamente.
+Para um sistema de inequações em uma variável:
 
-### Conceitos essenciais
+1. Resolva cada inequação separadamente, obtendo um conjunto-solução (geralmente um intervalo).
+2. Faça a **interseção** dos conjuntos: fique apenas com o que é comum a todos.
+3. Se a interseção for vazia, o sistema não tem solução.
 
-- A solução de uma inequação é um intervalo ou união de intervalos.
-- Multiplicar ou dividir por um número negativo inverte o sentido da desigualdade.
-- Inequações quadráticas podem ser resolvidas por análise de sinal.
-- A representação na reta numérica ajuda a visualizar o conjunto-solução.
-- Este tópico pertence ao tema **Inequações — desigualdades matemáticas** e está no nível **intermediário**.
+A interseção de intervalos da reta real é sempre um intervalo (possivelmente vazio ou um único ponto).
 
-### Fórmulas e propriedades
+### Exemplo passo a passo
 
-- Se $a<b$, então $a+c<b+c$.
-- Se $a<b$ e $c<0$, então $ac>bc$.
-- Intervalos: $(a,b)$, $[a,b]$, $(-\infty,b]$, $[a,+\infty)$.
+Resolva o sistema:
 
-**Exemplo.** Resolva $3x-4<8$.
+$$
+\begin{cases}
+x > 1 \\
+x < 5
+\end{cases}
+$$
 
-$$3x<12\Rightarrow x<4.$$
+1. Primeira inequação: $x > 1$ → intervalo $(1, +\infty)$.
+2. Segunda inequação: $x < 5$ → intervalo $(-\infty, 5)$.
+3. Interseção: valores maiores que 1 **e** menores que 5:
 
-Solução: $(-\infty,4)$.
+$$
+1 < x < 5
+$$
+
+Intervalo: $(1, 5)$.
+
+Exemplo de sistema sem solução:
+
+$$
+\begin{cases}
+x < 2 \\
+x > 5
+\end{cases}
+$$
+
+Nenhum número é ao mesmo tempo menor que 2 e maior que 5. A interseção é vazia: $(-\infty, 2) \cap (5, +\infty) = \varnothing$.
+
+Exemplo com limites incluídos:
+
+$$
+\begin{cases}
+x \geq -2 \\
+x < 3
+\end{cases}
+$$
+
+Interseção: $[-2, 3)$ — fecha em $-2$, abre em 3.
+
+### Erros comuns
+
+- Fazer a **união** em vez da interseção: "ou" entre condições ampliaria a solução; "e" (sistema) restringe.
+- Acreditar que todo sistema tem solução: sistemas incompatíveis (como $x < 2$ e $x > 5$) têm conjunto vazio.
+- Esquecer se o extremo entra ou sai ($\leq$/$\geq$ vs $<$/$>$) ao formar o intervalo final.
+
+### Conexão com o próximo skill
+
+Com sistemas em uma variável dominados, o tema avança para inequações **fracionárias**, onde o denominador impõe restrições de domínio e a tabela de sinais se torna a ferramenta principal.

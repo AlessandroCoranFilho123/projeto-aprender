@@ -3,26 +3,62 @@ skill: mat10-metodo-da-adicao
 title: "Método da adição"
 ---
 
-Sistemas lineares reúnem várias equações que devem ser satisfeitas ao mesmo tempo. A solução é o ponto ou conjunto que pertence a todas as restrições.
+O **método da adição** (ou eliminação) resolve um sistema somando ou subtraindo as equações membro a membro para que uma das variáveis se cancele. Sobra então uma equação com uma só variável.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+É ideal quando as equações têm termos opostos (como $+y$ e $-y$) ou fáceis de tornar opostos multiplicando uma equação por uma constante.
 
-**Neste tópico:** combinar equações para eliminar uma das incógnitas.
+### Notação
 
-### Conceitos essenciais
+Dado
 
-- Sistemas podem ser possíveis e determinados, possíveis e indeterminados ou impossíveis.
-- Geometricamente, cada equação linear representa uma reta ou plano; a solução é a interseção.
-- Substituição e adição eliminam variáveis até obter uma equação simples.
-- Matrizes e determinantes organizam sistemas com muitas variáveis.
-- Este tópico pertence ao tema **Sistemas lineares — múltiplas equações e incógnitas** e está no nível **básico**.
+$$
+\begin{cases}
+ax + by = e\\
+cx + dy = f
+\end{cases}
+$$
 
-### Fórmulas e propriedades
+se somarmos as duas equações, obtemos
 
-- Sistema $2\times2$: $\begin{cases}ax+by=e\\cx+dy=f\end{cases}$.
-- Determinante: $D=ad-bc$; se $D\ne0$, há solução única.
-- Regra de Cramer: $x=D_x/D$ e $y=D_y/D$.
+$$
+(a+c)x + (b+d)y = e + f
+$$
 
-**Exemplo.** Resolva $x+y=10$ e $x-y=2$.
+Quando $b + d = 0$ (termos de $y$ opostos), a variável $y$ desaparece e ficamos com uma equação só em $x$.
 
-Somando: $2x=12\Rightarrow x=6$. Então $y=4$. Solução: $(6,4)$.
+### Exemplo passo a passo
+
+Resolva
+
+$$
+\begin{cases}
+x + y = 10\\
+x - y = 4
+\end{cases}
+$$
+
+Some as duas equações:
+
+$$
+(x + y) + (x - y) = 10 + 4 \\
+2x = 14 \\
+x = 7
+$$
+
+Substitua $x = 7$ na primeira equação:
+
+$$
+7 + y = 10 \quad\Longrightarrow\quad y = 3
+$$
+
+Solução: $(7, 3)$. Conferindo na segunda: $7 - 3 = 4$ ✓.
+
+Quando os termos não são opostos de cara, multiplicamos uma equação por uma constante não nula antes de somar — isso não muda as soluções do sistema.
+
+### Erros comuns
+
+- Somar apenas um lado da equação (esquecer de somar membro a membro).
+- Esquecer que multiplicar uma equação inteira por uma constante vale para todos os termos, inclusive o lado direito.
+- Acreditar que a adição só serve para somar; a subtração também elimina variáveis quando os termos têm o mesmo sinal.
+
+Em seguida vem o **método da comparação**, que isola a mesma variável nas duas equações e iguala as expressões.

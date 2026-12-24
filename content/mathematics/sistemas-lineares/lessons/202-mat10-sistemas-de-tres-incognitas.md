@@ -3,26 +3,57 @@ skill: mat10-sistemas-de-tres-incognitas
 title: "Sistemas de três incógnitas"
 ---
 
-Sistemas lineares reúnem várias equações que devem ser satisfeitas ao mesmo tempo. A solução é o ponto ou conjunto que pertence a todas as restrições.
+Um **sistema de três incógnitas** tem três variáveis (geralmente $x, y, z$) e, no caso mais comum, três equações. A solução é um triplo $(x, y, z)$ que satisfaz as três equações ao mesmo tempo.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+Geometricamente, cada equação linear em três variáveis representa um **plano** no espaço; a solução é o ponto onde os três planos se encontram (quando há solução única).
 
-**Neste tópico:** resolver sistemas com três variáveis e três equações.
+### Notação
 
-### Conceitos essenciais
+Um sistema $3\times3$ se escreve como
 
-- Sistemas podem ser possíveis e determinados, possíveis e indeterminados ou impossíveis.
-- Geometricamente, cada equação linear representa uma reta ou plano; a solução é a interseção.
-- Substituição e adição eliminam variáveis até obter uma equação simples.
-- Matrizes e determinantes organizam sistemas com muitas variáveis.
-- Este tópico pertence ao tema **Sistemas lineares — múltiplas equações e incógnitas** e está no nível **intermediário**.
+$$
+\begin{cases}
+a_1x + b_1y + c_1z = d_1\\
+a_2x + b_2y + c_2z = d_2\\
+a_3x + b_3y + c_3z = d_3
+\end{cases}
+$$
 
-### Fórmulas e propriedades
+A estratégia geral é eliminar uma variável por vez, reduzindo o sistema $3\times3$ a um sistema $2\times2$ (que já sabemos resolver), e depois a uma equação só.
 
-- Sistema $2\times2$: $\begin{cases}ax+by=e\\cx+dy=f\end{cases}$.
-- Determinante: $D=ad-bc$; se $D\ne0$, há solução única.
-- Regra de Cramer: $x=D_x/D$ e $y=D_y/D$.
+### Exemplo passo a passo
 
-**Exemplo.** Resolva $x+y=10$ e $x-y=2$.
+Resolva
 
-Somando: $2x=12\Rightarrow x=6$. Então $y=4$. Solução: $(6,4)$.
+$$
+\begin{cases}
+x + y = 5\\
+y + z = 7\\
+x + z = 6
+\end{cases}
+$$
+
+Some as três equações membro a membro:
+
+$$
+(x + y) + (y + z) + (x + z) = 5 + 7 + 6 \\
+2x + 2y + 2z = 18 \\
+2(x + y + z) = 18 \\
+x + y + z = 9
+$$
+
+Agora subtraia cada equação original dessa soma total:
+
+- $z = (x + y + z) - (x + y) = 9 - 5 = 4$
+- $x = (x + y + z) - (y + z) = 9 - 7 = 2$
+- $y = (x + y + z) - (x + z) = 9 - 6 = 3$
+
+Solução: $(2, 3, 4)$. Conferindo: $2 + 3 = 5$ ✓, $3 + 4 = 7$ ✓, $2 + 4 = 6$ ✓.
+
+### Erros comuns
+
+- Tentar resolver as três equações de uma vez, sem eliminar nenhuma variável primeiro.
+- Esquecer que, com três incógnitas, são necessárias (em geral) três equações independentes para determinar um ponto único.
+- Confundir a ordem do triplo $(x, y, z)$.
+
+Em seguida vem a **interpretação geométrica**, que conecta soluções a interseções de retas e planos.

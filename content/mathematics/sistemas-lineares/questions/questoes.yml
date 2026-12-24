@@ -341,7 +341,7 @@ questions:
 
   - id: mat10-metodo-da-comparacao-g04
     type: numeric
-    difficulty: hard
+    difficulty: medium
     skills: [mat10-metodo-da-comparacao]
     statement: "No sistema 2x + y = 8 e x − y = 1, igualando y = 8 − 2x com y = x − 1, quanto vale x? (responda apenas com o número)"
     answer:
@@ -364,7 +364,7 @@ questions:
 
   - id: mat10-metodo-da-comparacao-g06
     type: numeric
-    difficulty: hard
+    difficulty: medium
     skills: [mat10-metodo-da-comparacao]
     statement: "Igualando y = 10 − 2x (de 2x+y=10) com y = 6 − x (de x+y=6), quanto vale x? (responda apenas com o número)"
     answer:
@@ -384,11 +384,11 @@ questions:
     type: numeric
     difficulty: easy
     skills: [mat10-metodo-da-comparacao]
-    statement: "No sistema x + y = 14 e x − y = 6, quanto vale x? (responda apenas com o número)"
+    statement: "No sistema x + y = 14 e x − y = 6, isolando x nas duas equações (x = 14 − y e x = 6 + y) e comparando, quanto vale x? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 10
-    explanation: "Somando: 2x = 20 → x = 10 (e y = 4)."
+    explanation: "14 − y = 6 + y → 8 = 2y → y = 4; logo x = 14 − 4 = 10."
 
   - id: mat10-metodo-da-comparacao-g09
     type: multiple_choice
@@ -396,16 +396,16 @@ questions:
     skills: [mat10-metodo-da-comparacao]
     statement: "A escolha do método (substituição, adição ou comparação) depende de:"
     options:
-      - { id: a, text: "do dia da semana" }
-      - { id: b, text: "da cor do papel" }
-      - { id: c, text: "do alfabeto" }
+      - { id: a, text: "do número de equações e incógnitas" }
+      - { id: b, text: "da forma como as variáveis aparecem nas equações" }
+      - { id: c, text: "do gosto do professor" }
       - { id: d, text: "do formato dos coeficientes do sistema" }
     answer: d
     explanation: "Coeficiente 1 favorece substituição; termos opostos favorecem adição."
 
   - id: mat10-metodo-da-comparacao-g10
     type: numeric
-    difficulty: hard
+    difficulty: medium
     skills: [mat10-metodo-da-comparacao]
     statement: "Igualando y = 11 − 3x (de 3x+y=11) com y = x − 1 (de x−y=1), quanto vale x? (responda apenas com o número)"
     answer:
@@ -592,9 +592,9 @@ questions:
     type: true_false
     difficulty: medium
     skills: [mat10-interpretacao-geometrica-de-sistemas]
-    statement: "Dois sistemas com o mesmo conjunto-solução representam pares de retas com o mesmo ponto de encontro (ou a mesma reta)."
+    statement: "Dois sistemas CONSISTENTES com o mesmo conjunto-solução representam pares de retas com o mesmo ponto de encontro (ou a mesma reta)."
     answer: true
-    explanation: "Soluções iguais ⇒ geometria igual: mesmo cruzamento (ou coincidência)."
+    explanation: "Sistemas consistentes com as mesmas soluções têm a mesma geometria de encontro: cruzamento em um ponto ou reta coincidente."
 
   - id: mat10-interpretacao-geometrica-de-sistemas-g08
     type: numeric
@@ -699,24 +699,24 @@ questions:
 
   - id: mat10-classificacao-de-sistemas-lineares-g07
     type: multiple_choice
-    difficulty: hard
+    difficulty: medium
     skills: [mat10-classificacao-de-sistemas-lineares]
-    statement: "Pelo teorema de Rouché-Frobenius, o sistema é determinado quando:"
+    statement: "Para o sistema 2x + 3y = 6 e 4x + 6y = 12, as razões dos coeficientes são 2/4 = 3/6 = 6/12. Como se classifica?"
     options:
-      - { id: b, text: "posto da matriz dos coeficientes = posto da ampliada = número de incógnitas" }
-      - { id: a, text: "posto da ampliada > posto dos coeficientes" }
-      - { id: c, text: "o sistema é homogêneo" }
-      - { id: d, text: "posto < número de incógnitas" }
+      - { id: a, text: "possível e determinado" }
+      - { id: b, text: "possível e indeterminado" }
+      - { id: c, text: "impossível" }
+      - { id: d, text: "homogêneo" }
     answer: b
-    explanation: "Postos iguais e cheios: solução única, sem liberdade nem contradição."
+    explanation: "2/4 = 3/6 = 6/12 = 1/2: todas as razões são iguais, as equações são proporcionais (mesma reta), então há infinitas soluções — possível e indeterminado."
 
   - id: mat10-classificacao-de-sistemas-lineares-g08
     type: true_false
-    difficulty: hard
+    difficulty: medium
     skills: [mat10-classificacao-de-sistemas-lineares]
-    statement: "Se o posto da matriz dos coeficientes é menor que o posto da matriz ampliada, o sistema é incompatível."
+    statement: "Se a1/a2 = b1/b2 ≠ c1/c2 em um sistema 2×2, o sistema é impossível (sem solução)."
     answer: true
-    explanation: "Postos diferentes = contradição escondida: sem solução."
+    explanation: "Coeficientes proporcionais, mas termos independentes não: retas paralelas distintas, que nunca se cruzam."
 
   - id: mat10-classificacao-de-sistemas-lineares-g09
     type: numeric
@@ -779,11 +779,11 @@ questions:
     type: numeric
     difficulty: medium
     skills: [mat10-escalonamento-de-sistemas]
-    statement: "No sistema x + y = 5, x − y = 1, a subtração da 1ª pela 2ª equação dá 2y = quanto? (responda apenas com o número)"
+    statement: "No sistema x + y = 5, x − y = 1, subtraindo a 2ª equação da 1ª, quanto vale 2y? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 4
-    explanation: "Subtraindo a segunda da primeira: (x+y) − (x−y) = 5 − 1 → 2y = 4."
+    explanation: "(x+y) − (x−y) = 5 − 1 → 2y = 4."
 
   - id: mat10-escalonamento-de-sistemas-g05
     type: true_false
@@ -1096,11 +1096,11 @@ questions:
     type: numeric
     difficulty: hard
     skills: [mat10-sistemas-sobredeterminados-e-subdeterminados]
-    statement: "Um sistema com 3 equações e 2 incógnitas, consistente com equações independentes, tem quantas equações independentes no total? (responda apenas com o número)"
+    statement: "No máximo quantas equações independentes um sistema com 3 equações e 2 incógnitas pode ter? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 2
-    explanation: "Com 2 incógnitas, no máximo 2 informações independentes existem."
+    explanation: "O posto de uma matriz com 2 colunas (incógnitas) é no máximo 2, então no máximo 2 equações são independentes."
 
   - id: mat10-sistemas-sobredeterminados-e-subdeterminados-g05
     type: true_false

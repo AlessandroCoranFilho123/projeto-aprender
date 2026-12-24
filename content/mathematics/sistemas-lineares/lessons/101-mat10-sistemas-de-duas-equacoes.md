@@ -3,25 +3,52 @@ skill: mat10-sistemas-de-duas-equacoes
 title: "Sistemas de duas equações"
 ---
 
-Sistemas lineares reúnem várias equações que devem ser satisfeitas ao mesmo tempo. A solução é o ponto ou conjunto que pertence a todas as restrições.
+Um **sistema linear de duas equações** reúne duas equações que devem ser satisfeitas ao mesmo tempo pelos mesmos valores de $x$ e $y$. Por exemplo, se você compra 3 maçãs e 2 bananas por 7 reais e, noutro dia, 2 maçãs e 4 bananas por 10 reais, cada compra é uma equação e o preço de cada fruta é a solução do sistema — o par $(x, y)$ que faz as duas valerem juntas.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+Neste nível básico, o objetivo é entender o que significa "resolver um sistema", reconhecer os elementos envolvidos e resolver casos diretos com segurança.
 
-**Neste tópico:** resolver sistemas com duas incógnitas utilizando substituição e adição.
+### Notação
 
-### Conceitos essenciais
+Um sistema $2\times2$ se escreve como
 
-- Sistemas podem ser possíveis e determinados, possíveis e indeterminados ou impossíveis.
-- Geometricamente, cada equação linear representa uma reta ou plano; a solução é a interseção.
-- Substituição e adição eliminam variáveis até obter uma equação simples.
-- Matrizes e determinantes organizam sistemas com muitas variáveis.
-- Este tópico pertence ao tema **Sistemas lineares — múltiplas equações e incógnitas** e está no nível **básico**.
+$$
+\begin{cases}
+ax + by = e\\
+cx + dy = f
+\end{cases}
+$$
 
-### Fórmulas e propriedades
+onde $a, b, c, d$ são os coeficientes das variáveis e $e, f$ são os termos independentes (lados direitos). A solução é o par $(x, y)$ que satisfaz **ambas** as equações ao mesmo tempo.
 
-- Substituição ou adição eliminam uma incógnita.
-- Sistema $2\times2$: $\begin{cases}ax+by=e\\cx+dy=f\end{cases}$.
-- Determinante: $D=ad-bc$; se $D\ne0$, há solução única.
-- Regra de Cramer: $x=D_x/D$ e $y=D_y/D$.
+### Exemplo passo a passo
 
-**Exemplo.** $x+y=10$ e $x-y=2$ levam a $x=6$ e $y=4$.
+Resolva o sistema
+
+$$
+\begin{cases}
+x + y = 10\\
+x - y = 2
+\end{cases}
+$$
+
+Some as duas equações membro a membro para eliminar $y$:
+
+$$
+(x + y) + (x - y) = 10 + 2 \quad\Longrightarrow\quad 2x = 12 \quad\Longrightarrow\quad x = 6
+$$
+
+Substitua $x = 6$ na primeira equação:
+
+$$
+6 + y = 10 \quad\Longrightarrow\quad y = 4
+$$
+
+A solução é $(6, 4)$. Conferindo na segunda equação: $6 - 4 = 2$ ✓.
+
+### Erros comuns
+
+- Acreditar que bastar satisfazer **uma** das equações. A solução precisa satisfazer **as duas**.
+- Esquecer de substituir o valor encontrado de volta para obter a outra variável.
+- Confundir a ordem do par: a solução é $(x, y)$, não $(y, x)$.
+
+Este tópico prepara o próximo: o **método da substituição**, que isola uma variável antes de substituí-la.
