@@ -66,7 +66,7 @@ Este documento é a fonte de verdade do processo: status por tema, achados conso
 | Lote | Temas | Status |
 |---:|---|---|
 | 1 | `fundamentos`, `conjuntos-numericos`, `fracoes` | 🔄 |
-| 2 | `numeros-decimais`, `razao-e-proporcao`, `porcentagem` | 🔄 |
+| 2 | `numeros-decimais`, `razao-e-proporcao`, `porcentagem` | Concluído: 1 crítico, 5 maiores, 7 menores |
 | 3 | `algebra`, `equacoes`, `inequacoes` | 🔄 |
 | 4 | `sistemas-lineares`, `funcoes`, `geometria-plana` | 🔄 |
 | 5 | `geometria-espacial`, `geometria-analitica`, `trigonometria` | 🔄 |
@@ -76,7 +76,7 @@ Este documento é a fonte de verdade do processo: status por tema, achados conso
 | 9 | `calculo-integral`, `calculo-multivariavel`, `equacoes-diferenciais` | 🔄 |
 | 10 | `algebra-linear`, `matematica-discreta`, `teoria-dos-numeros` | 🔄 |
 | 11 | `matematica-aplicada`, `analise-matematica`, `topologia` | 🔄 |
-| 12 | `matematica-avancada` | 🔄 |
+| 12 | `matematica-avancada` | Concluído: 0 crítico, 4 maiores, 9 menores |
 
 ## 5. Inventário por disciplina
 
@@ -151,9 +151,9 @@ Legenda de status: ver §2. Contagem de temas/habilidades em 24/12/2026 (149 tem
 | `fundamentos` | Fundamentos — números e operações básicas | 16 | 🔄 Em revisão (lote 1) | — | — |
 | `conjuntos-numericos` | Conjuntos numéricos — classificação e propriedades dos números | 8 | 🔄 Em revisão (lote 1) | — | — |
 | `fracoes` | Frações — representação e operações fracionárias | 11 | 🔄 Em revisão (lote 1) | — | — |
-| `numeros-decimais` | Números decimais — representação e operações | 8 | 🔄 Em revisão (lote 2) | — | — |
-| `razao-e-proporcao` | Razão e proporção — relações entre grandezas | 10 | 🔄 Em revisão (lote 2) | — | — |
-| `porcentagem` | Porcentagem — cálculos percentuais e aplicações | 10 | 🔄 Em revisão (lote 2) | — | — |
+| `numeros-decimais` | Números decimais — representação e operações | 8 | ⚠️ Achados (lote 2) | [nota](content-review/notas/math--numeros-decimais.md) | 24/12/2026 |
+| `razao-e-proporcao` | Razão e proporção — relações entre grandezas | 10 | ⚠️ Achados (lote 2) | [nota](content-review/notas/math--razao-e-proporcao.md) | 24/12/2026 |
+| `porcentagem` | Porcentagem — cálculos percentuais e aplicações | 10 | ⚠️ Achados (lote 2) | [nota](content-review/notas/math--porcentagem.md) | 24/12/2026 |
 | `algebra` | Álgebra — expressões e estruturas algébricas | 13 | 🔄 Em revisão (lote 3) | — | — |
 | `equacoes` | Equações — resolução de incógnitas | 13 | 🔄 Em revisão (lote 3) | — | — |
 | `inequacoes` | Inequações — desigualdades matemáticas | 8 | 🔄 Em revisão (lote 3) | — | — |
@@ -181,7 +181,7 @@ Legenda de status: ver §2. Contagem de temas/habilidades em 24/12/2026 (149 tem
 | `matematica-aplicada` | Matemática aplicada — utilização da matemática em problemas reais | 13 | 🔄 Em revisão (lote 11) | — | — |
 | `analise-matematica` | Análise matemática — fundamentos rigorosos do cálculo | 13 | 🔄 Em revisão (lote 11) | — | — |
 | `topologia` | Topologia — propriedades dos espaços matemáticos | 10 | 🔄 Em revisão (lote 11) | — | — |
-| `matematica-avancada` | Matemática avançada e áreas especializadas | 14 | 🔄 Em revisão (lote 12) | — | — |
+| `matematica-avancada` | Matemática avançada e áreas especializadas | 14 | ⚠️ Achados (lote 12) | [nota](content-review/notas/math--matematica-avancada.md) | 24/12/2026 |
 
 ### physics (34 temas)
 
@@ -263,6 +263,8 @@ Legenda de status: ver §2. Contagem de temas/habilidades em 24/12/2026 (149 tem
 
 ## 6. Registro de progresso
 
+- **24/12/2026** — lote 12 retornou: `matematica-avancada` com achados (140 questões recalculadas e corretas; 14 lições boilerplate idênticas; 2 enunciados com falha de formulação: `geometria-diferencial-g05` truncado e `aneis-e-corpos-g08` dependente de convenção). Correção pendente.
+- **24/12/2026** — lote 2 retornou: `numeros-decimais`, `razao-e-proporcao` e `porcentagem` com achados (280 questões recalculadas). Crítico: `mat04-comparacao-g04` (gabarito "Depende do contexto" não responde ao enunciado "0,6 ___ 6"). Maiores: boilerplate nas 28 lições; fórmula de proporcionalidade inversa incorreta em `razao-e-proporcao`; enunciados V/F com dupla leitura e questões repetidas em `porcentagem`. Correção pendente.
 - **24/12/2026** — lote 7 retornou: `probabilidade`, `analise-combinatoria` e `logica-matematica` com achados (questões verificadas e corretas nos três temas, exceto o crítico abaixo; teoria boilerplate genérica nos 41 skills). Crítico: `mat21-leis-de-de-morgan-g10` com gabarito incorreto (dual de $p \lor \neg p$ é $p \land \neg p$, contradição; afirmação marcada Verdadeira). Correção pendente.
 - **24/12/2026** — criado este documento e o inventário completo (149 temas). Lote fase 1 de matemática disparado: 12 agentes revisando 34 temas. Push das correções anteriores (`53776d4`).
 - **24/12/2026** — lição `202-nat-grandes` reescrita como referência de nível (teoria completa + exemplos verificados).
