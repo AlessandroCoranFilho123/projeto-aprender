@@ -2,7 +2,7 @@
 
 Este diretório concentra a documentação de produto, arquitetura, operação e qualidade do projeto. O código, os testes e o conteúdo versionado são a fonte de verdade; os documentos descrevem o estado real do repositório, não um estado planejado.
 
-**Última revisão:** 21/12/2026 (inclusão de `CONTENT-OBJECTIVES.md` e das disciplinas Biologia e História).
+**Última revisão:** 24/12/2026 (inclusão de `CONTENT-REVIEW.md`, rastreio da revisão de qualidade do catálogo).
 
 ---
 
@@ -40,6 +40,7 @@ Este diretório concentra a documentação de produto, arquitetura, operação e
 | [`PEDAGOGY.md`](PEDAGOGY.md) | Métodos de aprendizagem e o que está implementado | Produto, conteúdo |
 | [`ROADMAP.md`](ROADMAP.md) | Fases entregues, próximos passos e fora de escopo | Produto |
 | [`CONTENT-OBJECTIVES.md`](CONTENT-OBJECTIVES.md) | Disciplinas-alvo (ENEM, vestibulares, concursos) e checagem de repetição de temas | Produto, conteúdo |
+| [`CONTENT-REVIEW.md`](CONTENT-REVIEW.md) | Processo e rastreio da revisão de qualidade de todo o catálogo (critérios, lotes, status, progresso) | Conteúdo, QA |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Fluxo de contribuição, commits e regras | Contribuidores |
 | [`adr/README.md`](adr/README.md) | Índice das decisões de arquitetura (ADR-0001 a ADR-0021) | Engenharia |
 | [`auditorias/README.md`](auditorias/README.md) | Mapa das 12 auditorias, fases e evidências de encerramento | Engenharia, produto |
