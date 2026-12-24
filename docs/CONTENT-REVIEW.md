@@ -69,7 +69,7 @@ Este documento é a fonte de verdade do processo: status por tema, achados conso
 | 2 | `numeros-decimais`, `razao-e-proporcao`, `porcentagem` | Concluído: 1 crítico, 5 maiores, 7 menores |
 | 3 | `algebra`, `equacoes`, `inequacoes` | Concluído: 1 crítico, 3 maiores, 11 menores |
 | 4 | `sistemas-lineares`, `funcoes`, `geometria-plana` | 🔄 |
-| 5 | `geometria-espacial`, `geometria-analitica`, `trigonometria` | 🔄 |
+| 5 | `geometria-espacial`, `geometria-analitica`, `trigonometria` | Concluído: 1 crítico, 9 maiores, 14 menores |
 | 6 | `sequencias`, `matematica-financeira`, `estatistica` | Concluído: 0 crítico, 5 maiores, 10 menores |
 | 7 | `probabilidade`, `analise-combinatoria`, `logica-matematica` | Concluído: 1 crítico, 3 maiores, 7 menores |
 | 8 | `teoria-dos-conjuntos`, `matrizes-e-determinantes`, `calculo-diferencial` | Concluído: 1 crítico, 4 maiores, 10 menores |
@@ -160,9 +160,9 @@ Legenda de status: ver §2. Contagem de temas/habilidades em 24/12/2026 (149 tem
 | `sistemas-lineares` | Sistemas lineares — múltiplas equações e incógnitas | 11 | 🔄 Em revisão (lote 4) | — | — |
 | `funcoes` | Funções — relações entre variáveis | 18 | 🔄 Em revisão (lote 4) | — | — |
 | `geometria-plana` | Geometria plana — figuras e propriedades bidimensionais | 21 | 🔄 Em revisão (lote 4) | — | — |
-| `geometria-espacial` | Geometria espacial — sólidos e figuras tridimensionais | 10 | 🔄 Em revisão (lote 5) | — | — |
-| `geometria-analitica` | Geometria analítica — geometria utilizando álgebra | 13 | 🔄 Em revisão (lote 5) | — | — |
-| `trigonometria` | Trigonometria — relações entre ângulos e medidas | 12 | 🔄 Em revisão (lote 5) | — | — |
+| `geometria-espacial` | Geometria espacial — sólidos e figuras tridimensionais | 10 | ⚠️ Achados (lote 5) | [nota](content-review/notas/math--geometria-espacial.md) | 24/12/2026 |
+| `geometria-analitica` | Geometria analítica — geometria utilizando álgebra | 13 | ⚠️ Achados (lote 5) | [nota](content-review/notas/math--geometria-analitica.md) | 24/12/2026 |
+| `trigonometria` | Trigonometria — relações entre ângulos e medidas | 12 | ⚠️ Achados (lote 5) | [nota](content-review/notas/math--trigonometria.md) | 24/12/2026 |
 | `sequencias` | Sequências — padrões e progressões numéricas | 9 | ⚠️ Achados (lote 6) | [nota](content-review/notas/math--sequencias.md) | 24/12/2026 |
 | `matematica-financeira` | Matemática financeira — dinheiro, juros e investimentos | 14 | ⚠️ Achados (lote 6) | [nota](content-review/notas/math--matematica-financeira.md) | 24/12/2026 |
 | `estatistica` | Estatística — análise e interpretação de dados | 20 | ⚠️ Achados (lote 6) | [nota](content-review/notas/math--estatistica.md) | 24/12/2026 |
@@ -263,6 +263,7 @@ Legenda de status: ver §2. Contagem de temas/habilidades em 24/12/2026 (149 tem
 
 ## 6. Registro de progresso
 
+- **24/12/2026** — lote 5 retornou: `geometria-espacial`, `geometria-analitica` e `trigonometria` com achados (350 questões recalculadas). Crítico: `mat15-relacoes-trigonometricas-g03` com explicação falsa ("simetria em torno do eixo x" para função par). Maiores: `unidades-g03` com duas alternativas corretas (400 gons); questões do skill 102 de geometria espacial exigem Euler (só ensinado no 204); boilerplate nas 33 lições. Correção pendente.
 - **24/12/2026** — lote 3 retornou: `algebra`, `equacoes` e `inequacoes` com achados (340 questões recalculadas). Crítico: `mat08-equacoes-biquadradas-g08` marca Verdadeira afirmação falsa no caso-limite $y=0$ (contraexemplo $x^4+x^2=0$). Maiores: boilerplate nas 34 lições; lições de inequações sem as regras do próprio tópico. Correção pendente.
 - **24/12/2026** — lote 6 retornou: `sequencias`, `matematica-financeira` e `estatistica` com achados (430 questões verificadas; nenhum crítico). Maiores: boilerplate nas 43 lições; enunciados de taxa/TIR sem unidade explícita e V/F de juros compostos falsa para n=1 em `matematica-financeira`. Correção pendente.
 - **24/12/2026** — lote 11 retornou: `matematica-aplicada`, `analise-matematica` e `topologia` com achados (360 questões conferidas). Crítico: `mat31-otimizacao-g10` com gabarito errado (área máxima é 200 m², não 100; a própria explicação se contradiz). Maiores: boilerplate nas 33 lições; `mat33-homeomorfismos-g10` ambígua. Correção pendente.
