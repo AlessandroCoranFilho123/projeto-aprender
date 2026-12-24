@@ -67,7 +67,7 @@ Este documento é a fonte de verdade do processo: status por tema, achados conso
 |---:|---|---|
 | 1 | `fundamentos`, `conjuntos-numericos`, `fracoes` | 🔄 |
 | 2 | `numeros-decimais`, `razao-e-proporcao`, `porcentagem` | Concluído: 1 crítico, 5 maiores, 7 menores |
-| 3 | `algebra`, `equacoes`, `inequacoes` | 🔄 |
+| 3 | `algebra`, `equacoes`, `inequacoes` | Concluído: 1 crítico, 3 maiores, 11 menores |
 | 4 | `sistemas-lineares`, `funcoes`, `geometria-plana` | 🔄 |
 | 5 | `geometria-espacial`, `geometria-analitica`, `trigonometria` | 🔄 |
 | 6 | `sequencias`, `matematica-financeira`, `estatistica` | Concluído: 0 crítico, 5 maiores, 10 menores |
@@ -154,9 +154,9 @@ Legenda de status: ver §2. Contagem de temas/habilidades em 24/12/2026 (149 tem
 | `numeros-decimais` | Números decimais — representação e operações | 8 | ⚠️ Achados (lote 2) | [nota](content-review/notas/math--numeros-decimais.md) | 24/12/2026 |
 | `razao-e-proporcao` | Razão e proporção — relações entre grandezas | 10 | ⚠️ Achados (lote 2) | [nota](content-review/notas/math--razao-e-proporcao.md) | 24/12/2026 |
 | `porcentagem` | Porcentagem — cálculos percentuais e aplicações | 10 | ⚠️ Achados (lote 2) | [nota](content-review/notas/math--porcentagem.md) | 24/12/2026 |
-| `algebra` | Álgebra — expressões e estruturas algébricas | 13 | 🔄 Em revisão (lote 3) | — | — |
-| `equacoes` | Equações — resolução de incógnitas | 13 | 🔄 Em revisão (lote 3) | — | — |
-| `inequacoes` | Inequações — desigualdades matemáticas | 8 | 🔄 Em revisão (lote 3) | — | — |
+| `algebra` | Álgebra — expressões e estruturas algébricas | 13 | ⚠️ Achados (lote 3) | [nota](content-review/notas/math--algebra.md) | 24/12/2026 |
+| `equacoes` | Equações — resolução de incógnitas | 13 | ⚠️ Achados (lote 3) | [nota](content-review/notas/math--equacoes.md) | 24/12/2026 |
+| `inequacoes` | Inequações — desigualdades matemáticas | 8 | ⚠️ Achados (lote 3) | [nota](content-review/notas/math--inequacoes.md) | 24/12/2026 |
 | `sistemas-lineares` | Sistemas lineares — múltiplas equações e incógnitas | 11 | 🔄 Em revisão (lote 4) | — | — |
 | `funcoes` | Funções — relações entre variáveis | 18 | 🔄 Em revisão (lote 4) | — | — |
 | `geometria-plana` | Geometria plana — figuras e propriedades bidimensionais | 21 | 🔄 Em revisão (lote 4) | — | — |
@@ -263,6 +263,7 @@ Legenda de status: ver §2. Contagem de temas/habilidades em 24/12/2026 (149 tem
 
 ## 6. Registro de progresso
 
+- **24/12/2026** — lote 3 retornou: `algebra`, `equacoes` e `inequacoes` com achados (340 questões recalculadas). Crítico: `mat08-equacoes-biquadradas-g08` marca Verdadeira afirmação falsa no caso-limite $y=0$ (contraexemplo $x^4+x^2=0$). Maiores: boilerplate nas 34 lições; lições de inequações sem as regras do próprio tópico. Correção pendente.
 - **24/12/2026** — lote 6 retornou: `sequencias`, `matematica-financeira` e `estatistica` com achados (430 questões verificadas; nenhum crítico). Maiores: boilerplate nas 43 lições; enunciados de taxa/TIR sem unidade explícita e V/F de juros compostos falsa para n=1 em `matematica-financeira`. Correção pendente.
 - **24/12/2026** — lote 11 retornou: `matematica-aplicada`, `analise-matematica` e `topologia` com achados (360 questões conferidas). Crítico: `mat31-otimizacao-g10` com gabarito errado (área máxima é 200 m², não 100; a própria explicação se contradiz). Maiores: boilerplate nas 33 lições; `mat33-homeomorfismos-g10` ambígua. Correção pendente.
 - **24/12/2026** — lote 8 retornou: `teoria-dos-conjuntos`, `matrizes-e-determinantes` e `calculo-diferencial` com achados (410 questões conferidas). Crítico: `mat23-matriz-transposta-g01` explica a transposta de forma incorreta (gabarito certo, regra ensinada trocada). Maiores: boilerplate nas 41 lições; skill avançado de relações sem reflexividade/simetria/transitividade. Correção pendente.
