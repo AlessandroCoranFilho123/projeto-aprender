@@ -70,12 +70,12 @@ Este documento é a fonte de verdade do processo: status por tema, achados conso
 | 3 | `algebra`, `equacoes`, `inequacoes` | 🔄 |
 | 4 | `sistemas-lineares`, `funcoes`, `geometria-plana` | 🔄 |
 | 5 | `geometria-espacial`, `geometria-analitica`, `trigonometria` | 🔄 |
-| 6 | `sequencias`, `matematica-financeira`, `estatistica` | 🔄 |
+| 6 | `sequencias`, `matematica-financeira`, `estatistica` | Concluído: 0 crítico, 5 maiores, 10 menores |
 | 7 | `probabilidade`, `analise-combinatoria`, `logica-matematica` | Concluído: 1 crítico, 3 maiores, 7 menores |
-| 8 | `teoria-dos-conjuntos`, `matrizes-e-determinantes`, `calculo-diferencial` | 🔄 |
+| 8 | `teoria-dos-conjuntos`, `matrizes-e-determinantes`, `calculo-diferencial` | Concluído: 1 crítico, 4 maiores, 10 menores |
 | 9 | `calculo-integral`, `calculo-multivariavel`, `equacoes-diferenciais` | 🔄 |
-| 10 | `algebra-linear`, `matematica-discreta`, `teoria-dos-numeros` | 🔄 |
-| 11 | `matematica-aplicada`, `analise-matematica`, `topologia` | 🔄 |
+| 10 | `algebra-linear`, `matematica-discreta`, `teoria-dos-numeros` | Concluído: 2 críticos, 5 maiores, 13 menores |
+| 11 | `matematica-aplicada`, `analise-matematica`, `topologia` | Concluído: 1 crítico, 5 maiores, 13 menores |
 | 12 | `matematica-avancada` | Concluído: 0 crítico, 4 maiores, 9 menores |
 
 ## 5. Inventário por disciplina
@@ -163,24 +163,24 @@ Legenda de status: ver §2. Contagem de temas/habilidades em 24/12/2026 (149 tem
 | `geometria-espacial` | Geometria espacial — sólidos e figuras tridimensionais | 10 | 🔄 Em revisão (lote 5) | — | — |
 | `geometria-analitica` | Geometria analítica — geometria utilizando álgebra | 13 | 🔄 Em revisão (lote 5) | — | — |
 | `trigonometria` | Trigonometria — relações entre ângulos e medidas | 12 | 🔄 Em revisão (lote 5) | — | — |
-| `sequencias` | Sequências — padrões e progressões numéricas | 9 | 🔄 Em revisão (lote 6) | — | — |
-| `matematica-financeira` | Matemática financeira — dinheiro, juros e investimentos | 14 | 🔄 Em revisão (lote 6) | — | — |
-| `estatistica` | Estatística — análise e interpretação de dados | 20 | 🔄 Em revisão (lote 6) | — | — |
+| `sequencias` | Sequências — padrões e progressões numéricas | 9 | ⚠️ Achados (lote 6) | [nota](content-review/notas/math--sequencias.md) | 24/12/2026 |
+| `matematica-financeira` | Matemática financeira — dinheiro, juros e investimentos | 14 | ⚠️ Achados (lote 6) | [nota](content-review/notas/math--matematica-financeira.md) | 24/12/2026 |
+| `estatistica` | Estatística — análise e interpretação de dados | 20 | ⚠️ Achados (lote 6) | [nota](content-review/notas/math--estatistica.md) | 24/12/2026 |
 | `probabilidade` | Probabilidade — análise de eventos aleatórios | 16 | ⚠️ Achados (lote 7) | [nota](content-review/notas/math--probabilidade.md) | 24/12/2026 |
 | `analise-combinatoria` | Análise combinatória — contagem e possibilidades | 12 | ⚠️ Achados (lote 7) | [nota](content-review/notas/math--analise-combinatoria.md) | 24/12/2026 |
 | `logica-matematica` | Lógica matemática — raciocínio e estruturas lógicas | 13 | ⚠️ Achados (lote 7) | [nota](content-review/notas/math--logica-matematica.md) | 24/12/2026 |
-| `teoria-dos-conjuntos` | Teoria dos conjuntos — agrupamentos e relações matemáticas | 13 | 🔄 Em revisão (lote 8) | — | — |
-| `matrizes-e-determinantes` | Matrizes e determinantes — estruturas numéricas organizadas | 13 | 🔄 Em revisão (lote 8) | — | — |
-| `calculo-diferencial` | Cálculo diferencial — derivadas e taxas de variação | 15 | 🔄 Em revisão (lote 8) | — | — |
+| `teoria-dos-conjuntos` | Teoria dos conjuntos — agrupamentos e relações matemáticas | 13 | ⚠️ Achados (lote 8) | [nota](content-review/notas/math--teoria-dos-conjuntos.md) | 24/12/2026 |
+| `matrizes-e-determinantes` | Matrizes e determinantes — estruturas numéricas organizadas | 13 | ⚠️ Achados (lote 8) | [nota](content-review/notas/math--matrizes-e-determinantes.md) | 24/12/2026 |
+| `calculo-diferencial` | Cálculo diferencial — derivadas e taxas de variação | 15 | ⚠️ Achados (lote 8) | [nota](content-review/notas/math--calculo-diferencial.md) | 24/12/2026 |
 | `calculo-integral` | Cálculo integral — integrais e acumulação | 14 | 🔄 Em revisão (lote 9) | — | — |
 | `calculo-multivariavel` | Cálculo multivariável — funções de várias variáveis | 12 | 🔄 Em revisão (lote 9) | — | — |
 | `equacoes-diferenciais` | Equações diferenciais — modelagem de fenômenos dinâmicos | 13 | 🔄 Em revisão (lote 9) | — | — |
-| `algebra-linear` | Álgebra linear — espaços vetoriais e transformações | 13 | 🔄 Em revisão (lote 10) | — | — |
-| `matematica-discreta` | Matemática discreta — estruturas matemáticas finitas | 13 | 🔄 Em revisão (lote 10) | — | — |
-| `teoria-dos-numeros` | Teoria dos números — propriedades profundas dos inteiros | 12 | 🔄 Em revisão (lote 10) | — | — |
-| `matematica-aplicada` | Matemática aplicada — utilização da matemática em problemas reais | 13 | 🔄 Em revisão (lote 11) | — | — |
-| `analise-matematica` | Análise matemática — fundamentos rigorosos do cálculo | 13 | 🔄 Em revisão (lote 11) | — | — |
-| `topologia` | Topologia — propriedades dos espaços matemáticos | 10 | 🔄 Em revisão (lote 11) | — | — |
+| `algebra-linear` | Álgebra linear — espaços vetoriais e transformações | 13 | ⚠️ Achados (lote 10) | [nota](content-review/notas/math--algebra-linear.md) | 24/12/2026 |
+| `matematica-discreta` | Matemática discreta — estruturas matemáticas finitas | 13 | ⚠️ Achados (lote 10) | [nota](content-review/notas/math--matematica-discreta.md) | 24/12/2026 |
+| `teoria-dos-numeros` | Teoria dos números — propriedades profundas dos inteiros | 12 | ⚠️ Achados (lote 10) | [nota](content-review/notas/math--teoria-dos-numeros.md) | 24/12/2026 |
+| `matematica-aplicada` | Matemática aplicada — utilização da matemática em problemas reais | 13 | ⚠️ Achados (lote 11) | [nota](content-review/notas/math--matematica-aplicada.md) | 24/12/2026 |
+| `analise-matematica` | Análise matemática — fundamentos rigorosos do cálculo | 13 | ⚠️ Achados (lote 11) | [nota](content-review/notas/math--analise-matematica.md) | 24/12/2026 |
+| `topologia` | Topologia — propriedades dos espaços matemáticos | 10 | ⚠️ Achados (lote 11) | [nota](content-review/notas/math--topologia.md) | 24/12/2026 |
 | `matematica-avancada` | Matemática avançada e áreas especializadas | 14 | ⚠️ Achados (lote 12) | [nota](content-review/notas/math--matematica-avancada.md) | 24/12/2026 |
 
 ### physics (34 temas)
@@ -263,6 +263,10 @@ Legenda de status: ver §2. Contagem de temas/habilidades em 24/12/2026 (149 tem
 
 ## 6. Registro de progresso
 
+- **24/12/2026** — lote 6 retornou: `sequencias`, `matematica-financeira` e `estatistica` com achados (430 questões verificadas; nenhum crítico). Maiores: boilerplate nas 43 lições; enunciados de taxa/TIR sem unidade explícita e V/F de juros compostos falsa para n=1 em `matematica-financeira`. Correção pendente.
+- **24/12/2026** — lote 11 retornou: `matematica-aplicada`, `analise-matematica` e `topologia` com achados (360 questões conferidas). Crítico: `mat31-otimizacao-g10` com gabarito errado (área máxima é 200 m², não 100; a própria explicação se contradiz). Maiores: boilerplate nas 33 lições; `mat33-homeomorfismos-g10` ambígua. Correção pendente.
+- **24/12/2026** — lote 8 retornou: `teoria-dos-conjuntos`, `matrizes-e-determinantes` e `calculo-diferencial` com achados (410 questões conferidas). Crítico: `mat23-matriz-transposta-g01` explica a transposta de forma incorreta (gabarito certo, regra ensinada trocada). Maiores: boilerplate nas 41 lições; skill avançado de relações sem reflexividade/simetria/transitividade. Correção pendente.
+- **24/12/2026** — lote 10 retornou: `algebra-linear`, `matematica-discreta` e `teoria-dos-numeros` com achados (390 questões recalculadas). Críticos: `fermat-g05` lista 341 e 645 como números de Carmichael (não são) e `distribuicao-g09` chama de primos os compostos (n+1)!+2 … (n+1)!+(n+1). Maiores: boilerplate nas 38 lições; distrator que também torna a afirmação verdadeira em `dependencia-g01` e `diagonalizacao-g01`. Correção pendente.
 - **24/12/2026** — lote 12 retornou: `matematica-avancada` com achados (140 questões recalculadas e corretas; 14 lições boilerplate idênticas; 2 enunciados com falha de formulação: `geometria-diferencial-g05` truncado e `aneis-e-corpos-g08` dependente de convenção). Correção pendente.
 - **24/12/2026** — lote 2 retornou: `numeros-decimais`, `razao-e-proporcao` e `porcentagem` com achados (280 questões recalculadas). Crítico: `mat04-comparacao-g04` (gabarito "Depende do contexto" não responde ao enunciado "0,6 ___ 6"). Maiores: boilerplate nas 28 lições; fórmula de proporcionalidade inversa incorreta em `razao-e-proporcao`; enunciados V/F com dupla leitura e questões repetidas em `porcentagem`. Correção pendente.
 - **24/12/2026** — lote 7 retornou: `probabilidade`, `analise-combinatoria` e `logica-matematica` com achados (questões verificadas e corretas nos três temas, exceto o crítico abaixo; teoria boilerplate genérica nos 41 skills). Crítico: `mat21-leis-de-de-morgan-g10` com gabarito incorreto (dual de $p \lor \neg p$ é $p \land \neg p$, contradição; afirmação marcada Verdadeira). Correção pendente.

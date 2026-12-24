@@ -1,0 +1,18 @@
+# Revisão — mathematics/topologia
+
+- Data: 24/12/2026
+- Revisor: agente lote 11
+- Status: precisa de correções
+- Resumo: As 100 questões são, em sua maioria, corretas e bem construídas (todas as respostas conferidas: axiomas de topologia, Heine-Borel, π₁, homologia, variedades), com uma questão ambígua em homeomorfismos. A teoria é o pior caso do lote: as 10 lições são o mesmo template genérico, e cinco delas (conexidade, homeomorfismos, topologia algébrica, homologia, variedades) não definem o conceito central do próprio skill em nenhum ponto.
+
+## Achados
+
+| Severidade | Localização (skill/questão + arquivo) | Problema | Sugestão |
+|---|---|---|---|
+| maior | skill mat33-homeomorfismos, questão g10 — `questions/questoes.yml` (linhas 631–637) | Enunciado ambíguo/indeterminado: "Um quadrado (contorno ou disco) é homeomorfo a um disco." O contorno do quadrado (≅ S¹) NÃO é homeomorfo ao disco (dimensões diferentes); só o quadrado sólido é. Com "(contorno ou disco)" no enunciado, não há resposta única correta. | Refrasear para "Um quadrado sólido (ou um disco) é homeomorfo a um disco" ou trocar o alvo para "homeomorfo à circunferência" no caso do contorno. |
+| maior | Todas as 10 lições — `lessons/101-*.md` … `304-*.md` | Template genérico idêntico: blocos "Conceitos essenciais"/"Fórmulas e propriedades" copiados entre lições (só a linha do nível muda); o exemplo "(0,1) é aberto e [0,1] é fechado e limitado" se repete em 7 lições (102, 201, 203, 204, 301, 303, 304). Pior: as lições de conexidade (203), homeomorfismos (204), topologia algébrica (301), homologia (303) e variedades (304) não definem nem mencionam em nenhum ponto o conceito central do skill. Sem contexto → notação → exemplo passo a passo → erros comuns. | Reescrever cada lição com a definição do conceito (separação por abertos disjuntos; bijeção contínua com inversa contínua; invariantes; grupos Hₙ; cartas e atlas) e exemplo resolvido específico. |
+| menor | Lições de topologia, bullet "Conceitos essenciais" (ex.: `lessons/101-mat33-espacos-topologicos.md` linha 14) | Declaração imprecisa e inconsistente com a lição mesma: "Uma topologia é uma coleção de abertos fechada para uniões e interseções finitas" — o axioma exige uniões ARBITRÁRIAS (a linha 22 da mesma lição diz corretamente). Aparece em todas as lições. | Corrigir o bullet para "uniões arbitrárias e interseções finitas" (ou remover o bullet redundante). |
+| menor | questão g05 de mat33-continuidade-topologica — `questions/questoes.yml` (linhas 256–267) | Definição de homeomorfismo cobrada sob o skill de continuidade, duplicando a questão g01 de mat33-homeomorfismos (mesmo conteúdo, mesma resposta). | Mover para mat33-homeomorfismos ou substituir por questão sobre continuidade (ex.: colagem de contínuas em fechados). |
+| menor | questão g06 de mat33-conjuntos-abertos-e-fechados — `questions/questoes.yml` (linhas 164–170) | Duplica a questão g05 de mat33-espacos-topologicos ("interseção finita de abertos é aberta", V/F verdadeira), quase idêntica. | Trocar por propriedade distinta (ex.: união arbitrária de fechados pode não ser fechada). |
+| menor | questão g06 de mat33-espacos-topologicos — `questions/questoes.yml` (linhas 57–68) | A alternativa "nenhuma das anteriores" (id c) é listada primeiro no YAML; renderizada na ordem do arquivo, aparece antes das demais, soando estranha. | Reordenar as alternativas para que "nenhuma das anteriores" fique por último. |
+| menor | questão g07 de mat33-compacidade — `questions/questoes.yml` (linha 398) | Explicação pouco clara: "as noções se confundem em métricos" pode ser lido como "são confundidas"; o pretendido é "coincidem". | Reescrever: "em espaços métricos as noções coincidem". |
