@@ -71,7 +71,7 @@ Este documento é a fonte de verdade do processo: status por tema, achados conso
 | 4 | `sistemas-lineares`, `funcoes`, `geometria-plana` | 🔄 |
 | 5 | `geometria-espacial`, `geometria-analitica`, `trigonometria` | 🔄 |
 | 6 | `sequencias`, `matematica-financeira`, `estatistica` | 🔄 |
-| 7 | `probabilidade`, `analise-combinatoria`, `logica-matematica` | 🔄 |
+| 7 | `probabilidade`, `analise-combinatoria`, `logica-matematica` | Concluído: 1 crítico, 3 maiores, 7 menores |
 | 8 | `teoria-dos-conjuntos`, `matrizes-e-determinantes`, `calculo-diferencial` | 🔄 |
 | 9 | `calculo-integral`, `calculo-multivariavel`, `equacoes-diferenciais` | 🔄 |
 | 10 | `algebra-linear`, `matematica-discreta`, `teoria-dos-numeros` | 🔄 |
@@ -166,9 +166,9 @@ Legenda de status: ver §2. Contagem de temas/habilidades em 24/12/2026 (149 tem
 | `sequencias` | Sequências — padrões e progressões numéricas | 9 | 🔄 Em revisão (lote 6) | — | — |
 | `matematica-financeira` | Matemática financeira — dinheiro, juros e investimentos | 14 | 🔄 Em revisão (lote 6) | — | — |
 | `estatistica` | Estatística — análise e interpretação de dados | 20 | 🔄 Em revisão (lote 6) | — | — |
-| `probabilidade` | Probabilidade — análise de eventos aleatórios | 16 | 🔄 Em revisão (lote 7) | — | — |
-| `analise-combinatoria` | Análise combinatória — contagem e possibilidades | 12 | 🔄 Em revisão (lote 7) | — | — |
-| `logica-matematica` | Lógica matemática — raciocínio e estruturas lógicas | 13 | 🔄 Em revisão (lote 7) | — | — |
+| `probabilidade` | Probabilidade — análise de eventos aleatórios | 16 | ⚠️ Achados (lote 7) | [nota](content-review/notas/math--probabilidade.md) | 24/12/2026 |
+| `analise-combinatoria` | Análise combinatória — contagem e possibilidades | 12 | ⚠️ Achados (lote 7) | [nota](content-review/notas/math--analise-combinatoria.md) | 24/12/2026 |
+| `logica-matematica` | Lógica matemática — raciocínio e estruturas lógicas | 13 | ⚠️ Achados (lote 7) | [nota](content-review/notas/math--logica-matematica.md) | 24/12/2026 |
 | `teoria-dos-conjuntos` | Teoria dos conjuntos — agrupamentos e relações matemáticas | 13 | 🔄 Em revisão (lote 8) | — | — |
 | `matrizes-e-determinantes` | Matrizes e determinantes — estruturas numéricas organizadas | 13 | 🔄 Em revisão (lote 8) | — | — |
 | `calculo-diferencial` | Cálculo diferencial — derivadas e taxas de variação | 15 | 🔄 Em revisão (lote 8) | — | — |
@@ -263,6 +263,7 @@ Legenda de status: ver §2. Contagem de temas/habilidades em 24/12/2026 (149 tem
 
 ## 6. Registro de progresso
 
+- **24/12/2026** — lote 7 retornou: `probabilidade`, `analise-combinatoria` e `logica-matematica` com achados (questões verificadas e corretas nos três temas, exceto o crítico abaixo; teoria boilerplate genérica nos 41 skills). Crítico: `mat21-leis-de-de-morgan-g10` com gabarito incorreto (dual de $p \lor \neg p$ é $p \land \neg p$, contradição; afirmação marcada Verdadeira). Correção pendente.
 - **24/12/2026** — criado este documento e o inventário completo (149 temas). Lote fase 1 de matemática disparado: 12 agentes revisando 34 temas. Push das correções anteriores (`53776d4`).
 - **24/12/2026** — lição `202-nat-grandes` reescrita como referência de nível (teoria completa + exemplos verificados).
 - **21–23/12/2026** — lições de referência reescritas: `106-nat-mul-single-digit` (tabela de tabuadas), `201-nat-expressoes` (agrupamentos e ordem das operações).
