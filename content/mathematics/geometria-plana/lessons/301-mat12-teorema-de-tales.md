@@ -3,25 +3,37 @@ skill: mat12-teorema-de-tales
 title: "Teorema de Tales"
 ---
 
-A geometria plana estuda figuras em duas dimensões, suas medidas, posições e relações. Demonstrações e fórmulas permitem deduzir propriedades sem medir tudo diretamente.
+O Teorema de Tales estabelece que, dado um feixe de retas paralelas cortado por duas transversais, os segmentos determinados nas transversais são proporcionais. É uma ferramenta poderosa para encontrar comprimentos desconhecidos sem medir diretamente, baseada na semelhança de triângulos formada pelas paralelas e transversais.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+No nível avançado, espera-se que você aplique a proporcionalidade com precisão, mantenha a consistência entre "parte/parte" e "parte/todo" nas duas transversais, e reconheça que o teorema exige explicitamente retas paralelas.
 
-**Neste tópico:** aplicar proporcionalidade em segmentos de retas paralelas e transversais.
+### Notação e definições-chave
 
-### Conceitos essenciais
+- Feixe de paralelas: duas ou mais retas $r \parallel s \parallel \cdots$ cortadas por duas transversais.
+- Se as transversais são cortadas em segmentos $a, b$ e $c, d$ (correspondentes), então:
 
-- Ponto, reta e plano são entes primitivos que organizam as construções geométricas.
-- Ângulos e paralelismo determinam relações entre retas e figuras.
-- Congruência preserva forma e tamanho; semelhança preserva forma e proporções.
-- Áreas e perímetros medem, respectivamente, superfície e contorno.
-- Este tópico pertence ao tema **Geometria plana — figuras e propriedades bidimensionais** e está no nível **avançado**.
+$$\frac{a}{b} = \frac{c}{d} \quad \text{ou equivalentemente} \quad \frac{a}{a+b} = \frac{c}{c+d}$$
 
-### Fórmulas e propriedades
+- A forma "parte/parte" ($a/b$) compara os dois segmentos de uma mesma transversal; a forma "parte/todo" ($a/(a+b)$) compara um segmento com o total da transversal. Use a mesma forma nas duas transversais.
 
-- Retas paralelas cortadas por transversais formam segmentos proporcionais.
-- Área do retângulo: $A=bh$; triângulo: $A=\frac{bh}{2}$.
-- Área do círculo: $A=\pi r^2$; comprimento: $C=2\pi r$.
-- Soma dos ângulos internos de um polígono: $(n-2)\cdot180^\circ$.
+### Exemplos resolvidos
 
-**Exemplo.** Se $AB/BC=2/3$ e $DE=4$, então $4/EF=2/3\Rightarrow EF=6$.
+**Exemplo 1.** Três retas paralelas cortam duas transversais. Na primeira, os segmentos medem $3$ e $6$; na segunda, $4$ e $x$. Quanto vale $x$?
+
+Usando parte/parte, de forma consistente nas duas transversais:
+
+$$\frac{3}{6} = \frac{4}{x} \implies 3x = 24 \implies x = 8$$
+
+**Exemplo 2.** Retas $r \parallel s$ cortadas por duas transversais: numa, os segmentos medem $3$ e $5$; na outra, $6$ e $x$. Então $x$ vale?
+
+$$\frac{3}{5} = \frac{6}{x} \implies 3x = 30 \implies x = 10$$
+
+**Exemplo 3.** Em um feixe de paralelas, uma transversal é cortada em segmentos $10$ e $15$ e a outra em $8$ e $x$. Quanto vale $x$?
+
+$$\frac{10}{15} = \frac{8}{x} \implies 10x = 120 \implies x = 12$$
+
+### Erros comuns
+
+- Aplicar Tales quando as retas **não** são paralelas: sem paralelismo não há proporcionalidade garantida.
+- Misturar formas inconsistentes: usar "parte/parte" numa transversal e "parte/todo" na outra sem ajustar a equação.
+- Escrever a proporcionalidade com segmentos não correspondentes (ligar o segmento errado da primeira transversal ao da segunda).

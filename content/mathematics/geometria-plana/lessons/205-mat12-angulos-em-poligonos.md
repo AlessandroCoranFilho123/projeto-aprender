@@ -3,26 +3,44 @@ skill: mat12-angulos-em-poligonos
 title: "Ângulos em polígonos"
 ---
 
-A geometria plana estuda figuras em duas dimensões, suas medidas, posições e relações. Demonstrações e fórmulas permitem deduzir propriedades sem medir tudo diretamente.
+Todo polígono convexo de $n$ lados pode ser dividido em $n - 2$ triângulos a partir de um vértice, traçando diagonais. Como cada triângulo tem ângulos internos que somam $180^\circ$, a soma dos ângulos internos do polígono segue uma fórmula direta. Já a soma dos ângulos externos de qualquer polígono convexo é sempre $360^\circ$, independentemente do número de lados — dá uma volta completa ao redor da figura.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+No nível intermediário, o objetivo é aplicar a fórmula da soma dos ângulos internos e calcular ângulos de polígonos regulares.
 
-**Neste tópico:** calcular somas de ângulos internos e externos.
+### Notação e definições-chave
 
-### Conceitos essenciais
+- Soma dos ângulos internos de um polígono convexo de $n$ lados:
 
-- Ponto, reta e plano são entes primitivos que organizam as construções geométricas.
-- Ângulos e paralelismo determinam relações entre retas e figuras.
-- Congruência preserva forma e tamanho; semelhança preserva forma e proporções.
-- Áreas e perímetros medem, respectivamente, superfície e contorno.
-- Este tópico pertence ao tema **Geometria plana — figuras e propriedades bidimensionais** e está no nível **intermediário**.
+$$S = (n - 2) \times 180^\circ$$
 
-### Fórmulas e propriedades
+- Polígono regular: todos os lados e ângulos iguais; cada ângulo interno mede:
 
-- Área do retângulo: $A=bh$; triângulo: $A=\frac{bh}{2}$.
-- Área do círculo: $A=\pi r^2$; comprimento: $C=2\pi r$.
-- Soma dos ângulos internos de um polígono: $(n-2)\cdot180^\circ$.
+$$\frac{(n - 2) \times 180^\circ}{n}$$
 
-**Exemplo.** Um retângulo tem base $8$ cm e altura $5$ cm. Calcule área e perímetro.
+- Ângulo externo de um polígono regular de $n$ lados: $\dfrac{360^\circ}{n}$.
+- Soma dos ângulos externos de qualquer polígono convexo: $360^\circ$.
+- Ângulo interno e seu ângulo externo vizinho são suplementares (somam $180^\circ$).
 
-$$A=8\cdot5=40\text{ cm}^2;\quad P=2(8+5)=26\text{ cm}.$$
+### Exemplos resolvidos
+
+**Exemplo 1.** Qual é a soma dos ângulos internos de um quadrilátero ($n = 4$)?
+
+$$S = (4 - 2) \times 180^\circ = 2 \times 180^\circ = 360^\circ$$
+
+**Exemplo 2.** Quanto mede cada ângulo interno de um hexágono regular ($n = 6$)?
+
+Soma: $(6 - 2) \times 180^\circ = 720^\circ$. Dividido igualmente entre 6 ângulos:
+
+$$720^\circ \div 6 = 120^\circ\text{ cada}$$
+
+**Exemplo 3.** Quanto mede cada ângulo interno de um octógono regular ($n = 8$)?
+
+$$S = (8 - 2) \times 180^\circ = 6 \times 180^\circ = 1080^\circ$$
+
+$$\text{Cada ângulo} = 1080^\circ \div 8 = 135^\circ$$
+
+### Erros comuns
+
+- Esquecer que $(n - 2) \times 180^\circ$ é a **soma** de todos os ângulos, não a medida de cada um (isso só vale, dividido por $n$, em polígono regular).
+- Confundir ângulo interno com ângulo externo: eles são suplementares, não iguais (salvo no caso especial de $90^\circ$).
+- Aplicar a fórmula a polígonos não convexos sem cuidado: a fórmula $(n-2)\times180^\circ$ vale para polígonos convexos (e simples).

@@ -3,25 +3,40 @@ skill: mat12-teorema-de-pitagoras
 title: "Teorema de Pitágoras"
 ---
 
-A geometria plana estuda figuras em duas dimensões, suas medidas, posições e relações. Demonstrações e fórmulas permitem deduzir propriedades sem medir tudo diretamente.
+Em um triângulo retângulo, o quadrado da hipotenusa (o lado oposto ao ângulo reto, e portanto o maior lado) é igual à soma dos quadrados dos dois catetos (os lados que formam o ângulo reto). Essa relação permite calcular um lado do triângulo retângulo quando se conhecem os outros dois, e está na base da trigonometria e das relações métricas.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+No nível avançado, o objetivo é aplicar o teorema com segurança, reconhecer ternos pitagóricos e evitar a confusão entre hipotenusa e catetos.
 
-**Neste tópico:** relacionar os lados de triângulos retângulos por meio de quadrados.
+### Notação e definições-chave
 
-### Conceitos essenciais
+- Triângulo retângulo com catetos $c_1, c_2$ e hipotenusa $h$:
 
-- Ponto, reta e plano são entes primitivos que organizam as construções geométricas.
-- Ângulos e paralelismo determinam relações entre retas e figuras.
-- Congruência preserva forma e tamanho; semelhança preserva forma e proporções.
-- Áreas e perímetros medem, respectivamente, superfície e contorno.
-- Este tópico pertence ao tema **Geometria plana — figuras e propriedades bidimensionais** e está no nível **avançado**.
+$$h^2 = c_1^2 + c_2^2$$
 
-### Fórmulas e propriedades
+- Hipotenusa: lado oposto ao ângulo reto, sempre o maior lado.
+- Catetos: os dois lados que formam o ângulo reto.
+- Terno pitagórico: três números inteiros que satisfazem o teorema, ex. $(3, 4, 5)$, $(5, 12, 13)$, $(7, 24, 25)$.
 
-- Em um triângulo retângulo, $a^2=b^2+c^2$.
-- Área do retângulo: $A=bh$; triângulo: $A=\frac{bh}{2}$.
-- Área do círculo: $A=\pi r^2$; comprimento: $C=2\pi r$.
-- Soma dos ângulos internos de um polígono: $(n-2)\cdot180^\circ$.
+### Exemplos resolvidos
 
-**Exemplo.** Catetos $3$ e $4$: hipotenusa $\sqrt{9+16}=5$.
+**Exemplo 1.** Os catetos de um triângulo retângulo medem $3$ e $4$. Quanto mede a hipotenusa?
+
+$$h^2 = 3^2 + 4^2 = 9 + 16 = 25 \implies h = \sqrt{25} = 5$$
+
+(Terno $3$-$4$-$5$.)
+
+**Exemplo 2.** A hipotenusa mede $13$ e um cateto mede $5$. Quanto mede o outro cateto?
+
+$$c^2 = 13^2 - 5^2 = 169 - 25 = 144 \implies c = \sqrt{144} = 12$$
+
+(Terno $5$-$12$-$13$.)
+
+**Exemplo 3.** O triângulo de lados $4$, $5$ e $6$ é retângulo?
+
+Verifica: $4^2 + 5^2 = 16 + 25 = 41$, mas $6^2 = 36$. Como $41 \neq 36$, Pitágoras não se verifica — **não é retângulo**.
+
+### Erros comuns
+
+- Somar os catetos diretamente em vez de somar seus quadrados: a regra é $h^2 = c_1^2 + c_2^2$, não $h = c_1 + c_2$.
+- Confundir hipotenusa com cateto: a hipotenusa é sempre o lado oposto ao ângulo reto (o maior).
+- Achar que Pitágoras vale em todo triângulo: vale **apenas** em triângulos retângulos.

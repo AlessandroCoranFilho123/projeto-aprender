@@ -3,26 +3,39 @@ skill: mat12-semelhanca-de-figuras
 title: "Semelhança de figuras"
 ---
 
-A geometria plana estuda figuras em duas dimensões, suas medidas, posições e relações. Demonstrações e fórmulas permitem deduzir propriedades sem medir tudo diretamente.
+Duas figuras são semelhantes quando têm a mesma **forma**, mas não necessariamente o mesmo tamanho. Isso acontece quando seus ângulos correspondentes são iguais e seus lados correspondentes são proporcionais, na mesma razão chamada de razão de semelhança ($k$). A semelhança é a ideia por trás de ampliamentos, reduções e projeções (sombras, por exemplo).
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+No nível intermediário, o objetivo é usar a razão de semelhança para calcular lados, perímetros e áreas de figuras semelhantes, e reconhecer o caso AA de semelhança de triângulos.
 
-**Neste tópico:** identificar figuras com mesma forma e dimensões proporcionais.
+### Notação e definições-chave
 
-### Conceitos essenciais
+- $A \sim B$: a figura $A$ é semelhante à figura $B$ (símbolo $\sim$).
+- Razão de semelhança $k$: razão entre lados correspondentes ($k = \dfrac{\text{lado do maior}}{\text{lado do menor}}$).
+- Em figuras semelhantes com razão $k$:
+  - lados correspondentes, perímetros e alturas escalam com $k$;
+  - áreas escalam com $k^2$.
+- Caso **AA** de semelhança de triângulos: se dois ângulos de um triângulo são iguais a dois ângulos de outro, os triângulos são semelhantes (o terceiro ângulo também coincide, pois a soma é $180^\circ$).
 
-- Ponto, reta e plano são entes primitivos que organizam as construções geométricas.
-- Ângulos e paralelismo determinam relações entre retas e figuras.
-- Congruência preserva forma e tamanho; semelhança preserva forma e proporções.
-- Áreas e perímetros medem, respectivamente, superfície e contorno.
-- Este tópico pertence ao tema **Geometria plana — figuras e propriedades bidimensionais** e está no nível **intermediário**.
+### Exemplos resolvidos
 
-### Fórmulas e propriedades
+**Exemplo 1.** Dois triângulos semelhantes têm razão $2:1$. Se o lado menor mede $4$ cm, quanto mede o lado correspondente do maior?
 
-- Área do retângulo: $A=bh$; triângulo: $A=\frac{bh}{2}$.
-- Área do círculo: $A=\pi r^2$; comprimento: $C=2\pi r$.
-- Soma dos ângulos internos de um polígono: $(n-2)\cdot180^\circ$.
+$$\text{lado maior} = 4 \times 2 = 8\text{ cm}$$
 
-**Exemplo.** Um retângulo tem base $8$ cm e altura $5$ cm. Calcule área e perímetro.
+**Exemplo 2.** Dois retângulos semelhantes têm razão $2:3$. Se o perímetro do menor é $20$ cm, quanto mede o perímetro do maior?
 
-$$A=8\cdot5=40\text{ cm}^2;\quad P=2(8+5)=26\text{ cm}.$$
+Perímetros seguem a mesma razão dos lados:
+
+$$20 \times \frac{3}{2} = 30\text{ cm}$$
+
+**Exemplo 3.** Ampliar uma figura na razão $3$ faz a área ser quantas vezes maior?
+
+Área escala com o quadrado da razão:
+
+$$3^2 = 9\text{ vezes maior}$$
+
+### Erros comuns
+
+- Achar que áreas escalam com a razão $k$ (escalam com $k^2$): ampliar razão $2$ quadruplica a área, não dobra.
+- Acreditar que lados são iguais em figuras semelhantes: são **proporcionais**, iguais apenas se $k = 1$ (congruência).
+- Esquecer que semelhança garante ângulos iguais, mas não lados iguais.

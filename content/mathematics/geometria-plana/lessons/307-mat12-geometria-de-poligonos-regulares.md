@@ -3,26 +3,51 @@ skill: mat12-geometria-de-poligonos-regulares
 title: "Geometria de polígonos regulares"
 ---
 
-A geometria plana estuda figuras em duas dimensões, suas medidas, posições e relações. Demonstrações e fórmulas permitem deduzir propriedades sem medir tudo diretamente.
+Um polígono regular tem todos os lados iguais e todos os ângulos internos iguais. Todo polígono regular tem um centro, a partir do qual se traçam o raio circunscrito (centro até um vértice) e o apótema (centro até o ponto médio de um lado, perpendicular a ele). Apótema, metade do lado e raio circunscrito formam um triângulo retângulo. A área de um polígono regular se calcula decompondo-o em triângulos de base cada lado e altura o apótema.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+No nível avançado, o objetivo é calcular apótemas, áreas com $A = \dfrac{P \cdot a}{2}$ e ângulos centrais e internos de polígonos regulares.
 
-**Neste tópico:** calcular apótemas, raios, áreas e propriedades de polígonos regulares.
+### Notação e definições-chave
 
-### Conceitos essenciais
+- Apótema ($a$): segmento do centro ao ponto médio de um lado, perpendicular a esse lado (é o raio do círculo inscrito).
+- Raio circunscrito ($R$): segmento do centro a um vértice.
+- $a$, $l/2$ e $R$ formam um triângulo retângulo ($a$ e $l/2$ são catetos, $R$ é a hipotenusa).
+- Área do polígono regular de perímetro $P$ e apótema $a$:
 
-- Ponto, reta e plano são entes primitivos que organizam as construções geométricas.
-- Ângulos e paralelismo determinam relações entre retas e figuras.
-- Congruência preserva forma e tamanho; semelhança preserva forma e proporções.
-- Áreas e perímetros medem, respectivamente, superfície e contorno.
-- Este tópico pertence ao tema **Geometria plana — figuras e propriedades bidimensionais** e está no nível **avançado**.
+$$A = \frac{P \cdot a}{2}$$
 
-### Fórmulas e propriedades
+- Ângulo central (do centro, entre dois raios a vértices consecutivos):
 
-- Área do retângulo: $A=bh$; triângulo: $A=\frac{bh}{2}$.
-- Área do círculo: $A=\pi r^2$; comprimento: $C=2\pi r$.
-- Soma dos ângulos internos de um polígono: $(n-2)\cdot180^\circ$.
+$$\frac{360^\circ}{n}$$
 
-**Exemplo.** Um retângulo tem base $8$ cm e altura $5$ cm. Calcule área e perímetro.
+- Cada ângulo interno de um polígono regular de $n$ lados:
 
-$$A=8\cdot5=40\text{ cm}^2;\quad P=2(8+5)=26\text{ cm}.$$
+$$\frac{(n - 2) \times 180^\circ}{n}$$
+
+### Exemplos resolvidos
+
+**Exemplo 1.** Qual é o apótema de um quadrado de lado $8$ cm?
+
+No quadrado, o apótema é metade do lado:
+
+$$a = 8 \div 2 = 4\text{ cm}$$
+
+**Exemplo 2.** Qual é a área de um quadrado de lado $8$ cm usando $A = P \cdot a / 2$?
+
+Perímetro: $P = 4 \times 8 = 32$ cm. Apótema: $a = 4$ cm.
+
+$$A = \frac{32 \times 4}{2} = \frac{128}{2} = 64\text{ cm}^2$$
+
+(igual a $8^2 = 64$ cm².)
+
+**Exemplo 3.** Qual é o apótema de um hexágono regular de lado $4$ cm?
+
+No hexágono regular, o triângulo formado pelo centro e dois vértices consecutivos é equilátero de lado $4$; o apótema é a altura desse triângulo:
+
+$$a = 4 \times \frac{\sqrt{3}}{2} = 2\sqrt{3}\text{ cm}$$
+
+### Erros comuns
+
+- Confundir apótema (centro até o lado) com raio circunscrito (centro até o vértice).
+- Esquecer de dividir por $2$ na fórmula da área: $A = \dfrac{P \cdot a}{2}$, não $P \cdot a$.
+- Achar que todo polígono regular tem o mesmo apótema para um dado lado: o apótema depende do número de lados.

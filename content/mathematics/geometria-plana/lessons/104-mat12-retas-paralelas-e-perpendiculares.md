@@ -3,26 +3,40 @@ skill: mat12-retas-paralelas-e-perpendiculares
 title: "Retas paralelas e perpendiculares"
 ---
 
-A geometria plana estuda figuras em duas dimensões, suas medidas, posições e relações. Demonstrações e fórmulas permitem deduzir propriedades sem medir tudo diretamente.
+Duas retas no mesmo plano podem ter duas relações básicas: nunca se encontrar (paralelas) ou se encontrar formando ângulos retos (perpendiculares). Essas relações são a base para entender figuras como retângulos, quadrados e paralelogramos, e para trabalhar com transversais.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+No nível básico, o objetivo é reconhecer paralelismo e perpendicularidade, usar a notação correta e entender o que uma transversal faz nos ângulos formados.
 
-**Neste tópico:** identificar relações de paralelismo e perpendicularidade.
+### Notação e definições-chave
 
-### Conceitos essenciais
+- $r \parallel s$: as retas $r$ e $s$ são paralelas (no mesmo plano, nunca se intersectam).
+- $r \perp s$: as retas $r$ e $s$ são perpendiculares (se intersectam formando quatro ângulos retos de $90^\circ$).
+- **Transversal**: uma reta que corta duas ou mais retas. Com retas paralelas, ela forma:
+  - ângulos **correspondentes**: iguais;
+  - ângulos **alternos internos**: iguais;
+  - ângulos **colaterais internos** (mesmo lado da transversal): suplementares (somam $180^\circ$).
+- A distância entre duas retas paralelas é constante (medida por um segmento perpendicular a ambas).
 
-- Ponto, reta e plano são entes primitivos que organizam as construções geométricas.
-- Ângulos e paralelismo determinam relações entre retas e figuras.
-- Congruência preserva forma e tamanho; semelhança preserva forma e proporções.
-- Áreas e perímetros medem, respectivamente, superfície e contorno.
-- Este tópico pertence ao tema **Geometria plana — figuras e propriedades bidimensionais** e está no nível **básico**.
+### Exemplos resolvidos
 
-### Fórmulas e propriedades
+**Exemplo 1.** Se $r \parallel s$ e a reta $t$ é perpendicular a $r$, então $t$ é perpendicular a $s$?
 
-- Área do retângulo: $A=bh$; triângulo: $A=\frac{bh}{2}$.
-- Área do círculo: $A=\pi r^2$; comprimento: $C=2\pi r$.
-- Soma dos ângulos internos de um polígono: $(n-2)\cdot180^\circ$.
+Sim. Como $r \parallel s$, a transversal $t$ corta ambas da mesma forma; se forma um ângulo reto com $r$, forma um ângulo reto com $s$. Logo, $t \perp s$.
 
-**Exemplo.** Um retângulo tem base $8$ cm e altura $5$ cm. Calcule área e perímetro.
+**Exemplo 2.** Duas retas paralelas são cortadas por uma transversal. Se um ângulo correspondente mede $65^\circ$, quanto mede o outro?
 
-$$A=8\cdot5=40\text{ cm}^2;\quad P=2(8+5)=26\text{ cm}.$$
+Ângulos correspondentes com retas paralelas são congruentes:
+
+$$65^\circ$$
+
+**Exemplo 3.** Um ângulo colateral interno mede $120^\circ$. Quanto mede o outro do mesmo par?
+
+Colaterais internos são suplementares:
+
+$$180^\circ - 120^\circ = 60^\circ$$
+
+### Erros comuns
+
+- Achar que a distância entre retas paralelas varia de ponto para ponto: ela é sempre a mesma (segmento perpendicular).
+- Confundir ângulos alternos internos (iguais) com colaterais internos (suplementares).
+- Aplicar as regras de ângulos de paralelas quando as retas **não** são paralelas: sem paralelismo, não há igualdade ou suplementaridade garantida.

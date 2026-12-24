@@ -3,25 +3,39 @@ skill: mat12-trigonometria-no-triangulo-retangulo
 title: "Trigonometria no triângulo retângulo"
 ---
 
-A geometria plana estuda figuras em duas dimensões, suas medidas, posições e relações. Demonstrações e fórmulas permitem deduzir propriedades sem medir tudo diretamente.
+Na trigonometria do triângulo retângulo, definimos seno, cosseno e tangente de um ângulo agudo $\alpha$ como razões entre os lados do triângulo: o cateto oposto a $\alpha$, o cateto adjacente a $\alpha$ e a hipotenusa (oposta ao ângulo reto). Essas razões dependem apenas do ângulo, não do tamanho do triângulo, o que permite resolver triângulos retângulos quando se conhece um lado e um ângulo agudo.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+No nível avançado, o objetivo é calcular seno, cosseno e tangente de ângulos notáveis ($30^\circ$, $45^\circ$, $60^\circ$) e aplicar as definições a triângulos retângulos concretos.
 
-**Neste tópico:** calcular seno, cosseno e tangente de ângulos.
+### Notação e definições-chave
 
-### Conceitos essenciais
+Para um ângulo agudo $\alpha$ de um triângulo retângulo:
 
-- Ponto, reta e plano são entes primitivos que organizam as construções geométricas.
-- Ângulos e paralelismo determinam relações entre retas e figuras.
-- Congruência preserva forma e tamanho; semelhança preserva forma e proporções.
-- Áreas e perímetros medem, respectivamente, superfície e contorno.
-- Este tópico pertence ao tema **Geometria plana — figuras e propriedades bidimensionais** e está no nível **avançado**.
+$$\sin\alpha = \frac{\text{cateto oposto}}{\text{hipotenusa}}, \qquad \cos\alpha = \frac{\text{cateto adjacente}}{\text{hipotenusa}}, \qquad \tan\alpha = \frac{\text{cateto oposto}}{\text{cateto adjacente}}$$
 
-### Fórmulas e propriedades
+- Valores notáveis: $\sin 30^\circ = \dfrac{1}{2}$, $\cos 60^\circ = \dfrac{1}{2}$, $\tan 45^\circ = 1$, $\sin 45^\circ = \cos 45^\circ = \dfrac{\sqrt{2}}{2}$, $\cos 30^\circ = \sin 60^\circ = \dfrac{\sqrt{3}}{2}$, $\tan 30^\circ = \dfrac{\sqrt{3}}{3}$.
+- Ângulos complementares trocam seno por cosseno: $\sin(90^\circ - \alpha) = \cos\alpha$ e $\cos(90^\circ - \alpha) = \sin\alpha$.
 
-- $\sin\theta=\frac{\text{oposto}}{\text{hipotenusa}}$, $\cos\theta=\frac{\text{adjacente}}{\text{hipotenusa}}$, $\tan\theta=\frac{\text{oposto}}{\text{adjacente}}$.
-- Área do retângulo: $A=bh$; triângulo: $A=\frac{bh}{2}$.
-- Área do círculo: $A=\pi r^2$; comprimento: $C=2\pi r$.
-- Soma dos ângulos internos de um polígono: $(n-2)\cdot180^\circ$.
+### Exemplos resolvidos
 
-**Exemplo.** Se o oposto a $30^\circ$ mede $5$, então $\sin30^\circ=5/h\Rightarrow h=10$.
+**Exemplo 1.** No triângulo retângulo de catetos $3$ e $4$ e hipotenusa $5$, qual é o seno do menor ângulo?
+
+O menor ângulo fica oposto ao menor cateto ($3$):
+
+$$\sin\alpha = \frac{3}{5}$$
+
+**Exemplo 2.** Se o cateto oposto a $30^\circ$ mede $5$, qual é a hipotenusa?
+
+$$\sin 30^\circ = \frac{\text{oposto}}{\text{hipotenusa}} \implies \frac{1}{2} = \frac{5}{h} \implies h = 10$$
+
+**Exemplo 3.** Se $\sin\alpha = 0{,}6$, quanto vale $\cos(90^\circ - \alpha)$?
+
+Ângulos complementares trocam seno por cosseno:
+
+$$\cos(90^\circ - \alpha) = \sin\alpha = 0{,}6$$
+
+### Erros comuns
+
+- Confundir seno com cosseno: sen usa o cateto **oposto**, cos usa o cateto **adjacente**.
+- Achar que $\sin\alpha = \cos\alpha$ para todo ângulo agudo: só vale em $45^\circ$ (onde ambos são $\dfrac{\sqrt{2}}{2}$).
+- Esquecer que as definições valem apenas para triângulos **retângulos** e ângulos **agudos**.
