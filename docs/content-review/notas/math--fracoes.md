@@ -27,3 +27,34 @@
 | menor | mat03-adicao-e-subtracao-g03 e -g07; mat03-multiplicacao-g09 — questions/questoes.yml | Dtratores com expressões indefinidas (2/0, 4/0, 0/0) como alternativas — ilustram o erro, mas oferecem objeto matemático inválido como opção. | Trocar por valores definidos que representem o mesmo erro (ex.: 2/8 no lugar de 2/0). |
 | menor | mat03-divisao-de-fracoes-g03 e -g07 — questions/questoes.yml | Questões quase idênticas (3/4÷3/4 e 3/8÷3/8, ambas =1, mesmo formato); leitura-g04 e -g07 também repetem a mesma ideia (comparar com denominador igual). | Variar: um caso com inteiro÷fração ou fração÷inteiro não trivial. |
 | menor | mat03-conceito-g06 e -g07; mat03-simplificacao-g09; mat03-adicao-g08; mat03-mistos-g08 — questions/questoes.yml | Rótulos de dificuldade inconsistentes: `medium` para "qual é o denominador de 7/9?" e `hard` para 14/21→a/3, 1/3+1/6 e 2½−½, todos de aplicação direta. | Ajustar rótulos (easy/medium) ou trocar por itens realmente mais difíceis. |
+## Correções aplicadas (24/12/2026)
+
+### Lições (achados maiores)
+- As **11 lições foram reescritas** (`101`…`303`) removendo o boilerplate e o exemplo único `2/3+1/4` reaproveitado fora do contexto. Cada lição agora é específica do skill:
+  - 101 conceito: fração como parte do todo e como divisão; leitura por extenso; reta numérica; denominador não nulo.
+  - 102 leitura e comparação: equivalência (multiplicar num/den pelo mesmo), comparação com MMC e produto cruzado.
+  - 103 próprias/impróprias/aparentes: três definições com exemplos classificados.
+  - 201 simplificação: divisão sucessiva e por MDC; forma irredutível.
+  - 202 adição/subtração: denominadores iguais; MMC para diferentes; números mistos.
+  - 203 multiplicação: numeradores×numeradores, denominadores×denominadores; simplificação cruzada.
+  - 204 divisão: regra do inverso multiplicativo; inteiro÷fração e fração÷inteiro.
+  - 205 números mistos: conversão nos dois sentidos; operações via fração imprópria.
+  - 301 frações complexas: divisão de cima por baixo; método do MMC interno; variáveis.
+  - 302 expressões fracionárias: ordem de operações; potências/raízes de frações.
+  - 303 frações algébricas: simplificação de fatores (não parcelas); MMC de polinômios; condições de existência.
+- Front matter (`skill:`, `title:`), nomes de arquivo e ids preservados; sem H1 duplicado.
+
+### Questões (achados maiores)
+- `mat03-leitura-e-comparacao-de-fracoes-g10`: trocada por questão de equivalência ($rac{2}{3}$ vs $rac{4}{6}$), ajustada ao skill 102.
+- `mat03-leitura-e-comparacao-de-fracoes-g04`: trocada por verdadeiro/falso de equivalência (deduplicada com g07).
+- `mat03-multiplicacao-de-fracoes-g06$: restrita a frações positivas menores que 1.
+- `mat03-multiplicacao-de-fracoes-g09$, `adicao-g03$, `adicao-g07$: distratores indefinidos (`2/0`, `4/0`, `0/0`) substituídos por alternativas definidas.
+- `mat03-divisao-de-fracoes-g07$: substituída por caso de inteiro ÷ fração ($rac{2}{3} div 4 = rac{1}{6}$).
+- `fracoes-complexas-g01…g10$: reescritas como verdadeiras frações complexas (divisão de frações por frações), dificuldade compatível com 301 (médio/hard).
+- `fracoes-algebricas-g01…g10$: reescritas com simplificação algébrica, condições de existência e resolução de equações fracionárias, dificuldade compatível com 303.
+- Dificuldades ajustadas: conceito-g06/g07 → easy; simplificação-g09, adição-g08, mistos-g08 → medium.
+
+### Verificação
+- `analyze-questions.mjs`: 0 erros, 110 questões.
+- Arreconduta: nenhum id, tipo de questão, order_index ou pré-requisito alterado; 10 questões por skill preservadas (110 no tema).
+- `depth-build.mjs --check` e `content-math.test.ts` (KaTeX estrito) executados na consolidação.

@@ -24,3 +24,29 @@
 | menor | nat-num-004 — questions/questoes.yml | Enunciado pergunta "7 ou 12?", mas as alternativas c ($5$) e d ($10$) são números nem citados no enunciado. | Substituir por distratores relacionados (ex.: $17$, $21$, ou reformular como "qual é menor entre..."). |
 | menor | nat-notacao-cientifica-g03 e -g09 — questions/questoes.yml | Distratores 0,45×10⁵ e 0,5×10⁻² são numericamente iguais ao valor pedido (só não são forma canônica); o `common_error` salva, mas há risco de ambiguidade para quem responde só pelo valor. | Manter, mas reforçar no enunciado "na forma canônica (mantissa entre 1 e 10)", ou trocar esses distratores por valores distintos. |
 | menor | nat-expressoes-g03 e -g04; nat-sub-single-digit-g06 — questions/questoes.yml | Dificuldade `hard` para contas de nível intermediário básico (2×3+4×2; 20−2×6+1; 13−5); na g06 de subtração a explicação é redundante ("13 − 5 = 8: 13 − 5 = 8"). | Rebaixar para `medium` quando o conteúdo for de aplicação direta de regra; enxugar a explicação redundante. |
+## Correções aplicadas (24/12/2026)
+
+### Lições (achados maiores)
+- As **7 lições boilerplate foram reescritas** (`203`, `204`, `205`, `301`, `302`, `303`, `304`):
+  - 203 múltiplos e divisores: definição, listagem em pares, critérios de divisibilidade (2, 3, 4, 5, 9, 10), fechamento.
+  - 204 primos e compostos: crivo de Eratóstenes, decomposição passo a passo, teste de primalidade até √n, 1 não é primo, 91 é composto.
+  - 205 MDC e MMC: por fatoração e decomposição simultânea, relação MDC×MMC = a×b, problema de evento repetido.
+  - 301 potenciação: propriedades da mesma base, expoente zero, (-a)^n vs -a^n.
+  - 302 radiciação: raiz principal, relação potência↔raiz, simplificação de radicais, quadrados/cubos perfeitos.
+  - 303 notação científica: forma canônica (mantissa em [1,10)), deslocamento de vírgula, expoente positivo/negativo.
+  - 304 estimativas: arredondamento (caso do 5), estimativa de soma/produto/divisão, margem de erro.
+- As lições 101–107, 201 e 202 (já específicas e corretas) não foram mexidas. Front matter, nomes de arquivo e ids preservados.
+
+### Questões (achados maiores e menores)
+- **Críticos de feedback**: `nat-mdc-mmc-g07` (distrator d agora "$72$", MMC real de 18 e 24) e `nat-mdc-mmc-g08` (distrator a agora "$3$", MDC real de 9 e 12) — os `common_error` antigos ensinavam fatos errados.
+- `nat-numeros-naturais-g03`: explicação "casas decimais" → "algarismos".
+- `nat-sub-single-digit-g06`: explicação redundante enxugada.
+- `nat-expressoes-g03/g04`: dificuldade hard → medium.
+- `nat-grandes-g04`: distratores agora são decomposições erradas (não números soltos).
+- `nat-notacao-cientifica-g03/g09`: enunciados reforçados com "forma canônica (mantissa entre 1 e 10)".
+- Skills avançados (301–304) tiveram dificuldades elevadas: potência-g02/g06/g08/g10, raiz-g05/g09, estimativas-g02/g04/g08/g10 → hard/medium.
+
+### Verificação
+- `analyze-questions.mjs`: 0 erros, 160 questões.
+- Nenhum id, tipo de questão, order_index ou pré-requisito alterado; 10 questões por skill preservadas (160 no tema).
+- `depth-build.mjs --check` e `content-math.test.ts` (KaTeX estrito) executados na consolidação.

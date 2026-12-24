@@ -3,25 +3,60 @@ skill: nat-mdc-mmc
 title: "MDC e MMC"
 ---
 
-A aritmética estuda os números e as operações fundamentais. Ela organiza o cálculo em regras estáveis: valor posicional, propriedades das operações e ordem de execução.
+O **MDC** (máximo divisor comum) e o **MMC** (mínimo múltiplo comum) de dois (ou mais) números são os extremos da relação "divide": o maior número que divide a ambos, e o menor número que é múltiplo de ambos.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### MDC por fatoração
 
-**Neste tópico:** calcular máximo divisor comum e mínimo múltiplo comum e aplicar esses conceitos em problemas matemáticos.
+Fatore cada número em primos e multiplique os fatores comuns com o menor expoente.
 
-### Conceitos essenciais
+**Exemplo 1.** MDC(18, 24):
+- $18 = 2 \times 3^2$
+- $24 = 2^3 \times 3$
+- Fatores comuns: $2^1$ e $3^1$ → MDC $= 2 \times 3 = 6$.
 
-- O sistema decimal é posicional: cada casa vale dez vezes a casa à direita.
-- As operações inversas permitem conferir resultados: a subtração desfaz a adição e a divisão desfaz a multiplicação.
-- Propriedades como comutatividade, associatividade e distributividade justificam atalhos de cálculo.
-- Estimar antes de calcular ajuda a detectar erros de valor posicional ou de transporte.
-- Este tópico pertence ao tema **Fundamentos — números e operações básicas** e está no nível **intermediário**.
+**Exemplo 2.** MDC(36, 60):
+- $36 = 2^2 \times 3^2$
+- $60 = 2^2 \times 3 \times 5$
+- Comuns: $2^2 \times 3 = 12$.
 
-### Fórmulas e propriedades
+### MDC por decomposição simultânea
 
-- $\operatorname{mmc}(a,b)=\frac{a\cdot b}{\operatorname{mdc}(a,b)}$.
-- $a+b=b+a$ e $(a+b)+c=a+(b+c)$.
-- $a(b+c)=ab+ac$.
-- Na divisão euclidiana, $a=bq+r$ com $0\le r<b$.
+Divida os dois números ao mesmo tempo por primos comuns, até não sobrar fator comum:
 
-**Exemplo.** $\operatorname{mdc}(48,18)=6$ e $\operatorname{mmc}(48,18)=144$.
+```
+18 | 2, 24 | 2   →  9 | -, 12 | -
+9  | 3, 12 | 3   →  3 | -, 4  | -
+3  | -, 4  | -   →  1 | -, 1  | -
+```
+
+MDC $= 2 \times 3 = 6$.
+
+### MMC por fatoração
+
+Multiplique todos os fatores primos com o **maior** expoente que aparecer.
+
+**Exemplo 3.** MMC(18, 24): $2^3 \times 3^2 = 8 \times 9 = 72$.
+
+**Exemplo 4.** MMC(36, 60): $2^2 \times 3^2 \times 5 = 4 \times 9 \times 5 = 180$.
+
+### Relação fundamental
+
+$$\text{MDC}(a,b) \times \text{MMC}(a,b) = a \times b$$
+
+Verificação com 18 e 24: $6 \times 72 = 432 = 18 \times 24$ ✓.
+
+### Aplicação: problema de evento repetido
+
+**Exemplo 5.** Duas luzes piscam a cada 6 e 8 minutos. Quando piscam juntas de novo?
+
+Precisamos do MMC(6, 8) = 24: em 24 minutos ambas piscam juntas.
+
+### Erros comuns
+
+- **Trocar MDC por MMC**: MDC divide ambos (é menor ou igual ao menor número); MMC é múltiplo de ambos (é maior ou igual ao maior).
+- **Esquecer o maior expoente no MMC**: usar o menor expoente dá o MDC, não o MMC.
+- **Achar que MDC(a,b) × MMC(a,b) = a + b**: é produto, não soma.
+
+### Conexões
+
+MDC/MMC são essenciais para somar frações de denominadores diferentes (denominador comum = MMC) e para simplificar frações (dividir por MDC).

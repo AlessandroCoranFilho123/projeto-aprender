@@ -3,25 +3,45 @@ skill: nat-radiciacao
 title: "Radiciação"
 ---
 
-A aritmética estuda os números e as operações fundamentais. Ela organiza o cálculo em regras estáveis: valor posicional, propriedades das operações e ordem de execução.
+A **radiciação** é a operação inversa da potenciação: $\sqrt[n]{a} = b$ significa que $b^n = a$. O símbolo $\sqrt{}$ é o **radical**, $n$ é o **índice** e $a$ é o **radicando**.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Raiz quadrada e cúbica
 
-**Neste tópico:** calcular raízes quadradas, cúbicas e de outros índices, compreender a relação entre potenciação e radiciação.
+- $\sqrt{16} = 4$ porque $4^2 = 16$.
+- $\sqrt[3]{27} = 3$ porque $3^3 = 27$.
+- $\sqrt{25} = 5$, $\sqrt{100} = 10$, $\sqrt[3]{8} = 2$.
 
-### Conceitos essenciais
+A raiz quadrada de um número positivo tem duas soluções ($\pm$), mas por convenção $\sqrt{a}$ denota a **raiz principal** (não negativa).
 
-- O sistema decimal é posicional: cada casa vale dez vezes a casa à direita.
-- As operações inversas permitem conferir resultados: a subtração desfaz a adição e a divisão desfaz a multiplicação.
-- Propriedades como comutatividade, associatividade e distributividade justificam atalhos de cálculo.
-- Estimar antes de calcular ajuda a detectar erros de valor posicional ou de transporte.
-- Este tópico pertence ao tema **Fundamentos — números e operações básicas** e está no nível **avançado**.
+### Relação potência↔raiz
 
-### Fórmulas e propriedades
+$$\sqrt[n]{a} = a^{1/n}, \qquad (\sqrt[n]{a})^n = a$$
 
-- $\sqrt[n]{a}=b\iff b^n=a$ com $b\ge0$; $\sqrt[n]{a^m}=a^{m/n}$.
-- $a+b=b+a$ e $(a+b)+c=a+(b+c)$.
-- $a(b+c)=ab+ac$.
-- Na divisão euclidiana, $a=bq+r$ com $0\le r<b$.
+**Exemplo 1.** $\sqrt{81} = 81^{1/2} = 9$.
 
-**Exemplo.** $\sqrt{144}=12$ e $\sqrt[3]{27}=3$.
+**Exemplo 2.** $\sqrt[3]{64} = 64^{1/3} = 4$.
+
+### Simplificação de radicais
+
+Extraia fatores perfeitos do radicando:
+
+**Exemplo 3.** $\sqrt{72} = \sqrt{36 \times 2} = \sqrt{36}\times\sqrt{2} = 6\sqrt{2}$.
+
+**Exemplo 4.** $\sqrt{50} = \sqrt{25 \times 2} = 5\sqrt{2}$.
+
+**Exemplo 5.** $\sqrt[3]{54} = \sqrt[3]{27 \times 2} = 3\sqrt[3]{2}$.
+
+### Quadrados e cubos perfeitos (útil decorar)
+
+Quadrados: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144.
+Cubos: 1, 8, 27, 64, 125, 216.
+
+### Erros comuns
+
+- **Achar que todo $\sqrt{n}$ é irracional**: $\sqrt{4}=2$, $\sqrt{9}=3$ são racionais. Só é irracional quando não é quadrado perfeito.
+- **Escrever $\sqrt{a+b} = \sqrt{a} + \sqrt{b}$**: falso. Ex.: $\sqrt{9+16} = \sqrt{25} = 5$, mas $\sqrt{9}+\sqrt{16} = 3+4 = 7$.
+- **Esquecer o índice**: $\sqrt[3]{8} = 2$, não $\sqrt{8}$.
+
+### Conexões
+
+Radiciação é usada em notação científica (raízes de potências de 10), equações do segundo grau e geométria (Teorema de Pitágoras).
