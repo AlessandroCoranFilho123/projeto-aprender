@@ -13,4 +13,16 @@
 | menor | `204-mat07-produtos-notaveis.md` e `205-mat07-fatoracao-algebrica.md` (lessons/) | Duplicação de conteúdo: em 204 o primeiro bullet de "Fórmulas e propriedades" repete os três bullets seguintes; em 205 o primeiro bullet ("Fator comum, agrupamento, diferença de quadrados e trinômio quadrado perfeito") sobrepõe o bullet "Fator comum: $ab+ac=a(b+c)$". Além disso, as lições básicas 101–104 apresentam produtos notáveis e fatoração (conteúdo dos skills 204–205) como se já fossem conhecidos. | Remover as duplicações e ajustar a lista de fórmulas de cada lição ao escopo do skill (básico sem produtos notáveis). |
 | menor | `mat07-identidades-algebricas-g09` (questions/questoes.yml) | Afirmação "Para todo n, vale $(a\cdot b)^n = a^n \cdot b^n$" sem domínio de n nem condições: para expoente negativo é necessário $a,b\ne0$ (com $a=0$ e $n<0$ a identidade falha). | Precisar o enunciado: "para todo expoente natural n" ou "para todo inteiro n, com $a,b\ne0$". |
 | menor | `mat07-polinomios-g04` (questions/questoes.yml) | Explicação confusa: "\"nômio\" = termo/parte do nome" não é uma etimologia correta nem ajuda quem está vendo o tema pela primeira vez. | Reescrever: "mono = 1 termo, bi = 2 termos, tri = 3 termos; o sufixo indica a quantidade de termos". |
-| menor | `mat07-polinomios-g10` (questions/questoes.yml) | Dificuldade "hard" para subtração direta de termos semelhantes: $(x^2+3x)-(x^2-x)=4x$ — conteúdo de skill intermediário resolvido em um passo. | Rebaixar para "medium" ou usar um caso que exija reagrupamento não trivial. |
+| menor | `mat07-polinomios-g10` (questions/questoes.yml) | Dificuldade "hard" para subtração direta de termos semelhantes: $(x^2+3x)-(x^2-x)=4x$ — conteúdo de skill intermediário resolvido em um passo. | Rebaixar para "medium" ou usar um caso que exija reagrupamento não trivial. |## Correções aplicadas (24/12/2026)
+
+### Lições (achado maior)
+- As **13 lições foram reescritas** do zero (`101`…`304`), removendo o boilerplate copiado (mesmo exemplo `3x+2x-4+5=5x+1` em 11 delas). Cada lição agora traz contexto → notação → exemplos passo a passo → erros comuns, com o conteúdo próprio do skill: frações algébricas (condições de existência), radicais, identidades/produtos notáveis e manipulação avançada; lições 101–104 sem antecipar produtos notáveis; duplicações removidas (bullet do quadrado da soma/diferença e fator comum em 204/205). Front matter, nomes de arquivo, ids de skills e pré-requisitos preservados.
+
+### Questões (achados menores)
+- `mat07-polinomios-g04`: explicação reescrita — prefixo grego indica a quantidade de termos.
+- `mat07-polinomios-g10`: dificuldade `hard` → `medium`.
+- `mat07-identidades-algebricas-g09`: enunciado precisado — "expoente natural n ≥ 1 e quaisquer números a e b"; explicação menciona a restrição para expoentes negativos.
+
+### Verificação
+- `analyze-questions.mjs`: 0 erros, 130 questões. `content-math.test.ts` (KaTeX estrito) e demais gates executados na consolidação.
+- Nenhum id, tipo de questão, order_index ou pré-requisito alterado; 10 questões por skill preservadas.

@@ -325,7 +325,7 @@ questions:
       - { id: d, text: "4", common_error: "contou um algarismo a menos" }
       - { id: a, text: "3", common_error: "não conferiu" }
     answer: c
-    explanation: "Um número de cinco casas decimais tem 5 algarismos."
+    explanation: "O número 86.547 tem cinco algarismos (8, 6, 5, 4 e 7)."
 
   - id: nat-numeros-naturais-g04
     type: true_false
@@ -534,7 +534,7 @@ questions:
       - { id: c, text: "$9$", common_error: "subtraiu errado" }
       - { id: b, text: "$7$", common_error: "esqueceu de pedir emprestado" }
     answer: a
-    explanation: "$13 - 5 = 8$: 13 − 5 = 8."
+    explanation: "$13 - 5 = 8$."
 
   - id: nat-sub-single-digit-g07
     type: true_false
@@ -785,7 +785,7 @@ questions:
 
   - id: nat-expressoes-g03
     type: numeric
-    difficulty: hard
+    difficulty: medium
     skills: [nat-expressoes]
     statement: "Quanto é $2 \\times 3 + 4 \\times 2$?"
     answer:
@@ -795,7 +795,7 @@ questions:
 
   - id: nat-expressoes-g04
     type: numeric
-    difficulty: hard
+    difficulty: medium
     skills: [nat-expressoes]
     statement: "Quanto é $20 - 2 \\times 6 + 1$?"
     answer:
@@ -873,9 +873,9 @@ questions:
     skills: [nat-grandes]
     statement: "Qual é a decomposição de $3.254$?"
     options:
-      - { id: b, text: "$3.525$", common_error: "trocou as centenas pelas dezenas" }
-      - { id: c, text: "$554$", common_error: "esqueceu os milhares" }
-      - { id: a, text: "$3.245$", common_error: "trocou as dezenas pelas unidades" }
+      - { id: b, text: "$3.000 + 500 + 20 + 4$", common_error: "trocou as centenas pelas dezenas" }
+      - { id: c, text: "$3.000 + 200 + 5 + 40$", common_error: "trocou as dezenas pelas unidades" }
+      - { id: a, text: "$3.000 + 250 + 4$", common_error: "esqueceu as dezenas" }
       - { id: d, text: "$3.000 + 200 + 50 + 4$" }
     answer: d
     explanation: "$3.254 = 3.000 + 200 + 50 + 4$."
@@ -1225,7 +1225,7 @@ questions:
     options:
       - { id: b, text: "$6$" }
       - { id: a, text: "$3$", common_error: "esqueceu o fator 2" }
-      - { id: d, text: "$12$", common_error: "calculou o MMC e não o MDC" }
+      - { id: d, text: "$72$", common_error: "calculou o MMC (72) em vez do MDC" }
       - { id: c, text: "$2$", common_error: "contou só os fatores comuns básicos" }
     answer: b
     explanation: "$18 = 2 \\times 3^2$ e $24 = 2^3 \\times 3$. MDC $= 2 \\times 3 = 6$."
@@ -1236,7 +1236,7 @@ questions:
     skills: [nat-mdc-mmc]
     statement: "Qual é o MMC de 9 e 12?"
     options:
-      - { id: a, text: "$24$", common_error: "confundiu com o MDC" }
+      - { id: a, text: "$3$", common_error: "calculou o MDC (3) em vez do MMC" }
       - { id: b, text: "$36$" }
       - { id: d, text: "$108$", common_error: "multiplicou sem simplificar" }
       - { id: c, text: "$18$", common_error: "não considerou o 4 de 12" }
@@ -1271,7 +1271,7 @@ questions:
 
   - id: nat-potenciacao-g02
     type: numeric
-    difficulty: easy
+    difficulty: medium
     skills: [nat-potenciacao]
     statement: "Quanto é $3^4$?"
     answer:
@@ -1291,7 +1291,7 @@ questions:
 
   - id: nat-potenciacao-g04
     type: numeric
-    difficulty: easy
+    difficulty: hard
     skills: [nat-potenciacao]
     statement: "Quanto é $2^0$?"
     answer:
@@ -1311,7 +1311,7 @@ questions:
 
   - id: nat-potenciacao-g06
     type: multiple_choice
-    difficulty: easy
+    difficulty: medium
     skills: [nat-potenciacao]
     statement: "Quanto é $3^3$?"
     options:
@@ -1337,7 +1337,7 @@ questions:
 
   - id: nat-potenciacao-g08
     type: multiple_choice
-    difficulty: easy
+    difficulty: hard
     skills: [nat-potenciacao]
     statement: "Qual é o valor de $2^0$?"
     options:
@@ -1358,7 +1358,7 @@ questions:
 
   - id: nat-potenciacao-g10
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [nat-potenciacao]
     statement: "Os valores de $2^3$ e de $3^2$ são iguais."
     answer: false
@@ -1406,7 +1406,7 @@ questions:
 
   - id: nat-radiciacao-g05
     type: numeric
-    difficulty: medium
+    difficulty: hard
     skills: [nat-radiciacao]
     statement: "Quanto é $\\sqrt[3]{64}$?"
     answer:
@@ -1450,7 +1450,7 @@ questions:
 
   - id: nat-radiciacao-g09
     type: true_false
-    difficulty: medium
+    difficulty: hard
     skills: [nat-radiciacao]
     statement: "$\\sqrt{2}$ é um número inteiro."
     answer: false
@@ -1490,7 +1490,7 @@ questions:
     type: multiple_choice
     difficulty: medium
     skills: [nat-notacao-cientifica]
-    statement: "Qual é a notação científica de $45.000$?"
+    statement: "Qual é a notação científica (forma canônica, mantissa entre 1 e 10) de $45.000$?"
     options:
       - { id: a, text: "$4{,}5 \\times 10^5$", common_error: "contou um zero a mais" }
       - { id: c, text: "$45 \\times 10^3$", common_error: "a mantissa ficou maior ou igual a 10" }
@@ -1552,7 +1552,7 @@ questions:
     type: multiple_choice
     difficulty: medium
     skills: [nat-notacao-cientifica]
-    statement: "Qual é a notação científica de $0{,}005$?"
+    statement: "Qual é a notação científica (forma canônica) de $0{,}005$?"
     options:
       - { id: b, text: "$5 \\times 10^{3}$", common_error: "errou o sinal do expoente" }
       - { id: a, text: "$0{,}5 \\times 10^{-2}$", common_error: "a mantissa ficou fora de [1,10)" }
@@ -1583,7 +1583,7 @@ questions:
 
   - id: nat-estimativas-g02
     type: numeric
-    difficulty: medium
+    difficulty: hard
     skills: [nat-estimativas]
     statement: "Estime $198 + 305$ aproximando cada parcela para a centena mais próxima."
     answer:
@@ -1603,7 +1603,7 @@ questions:
 
   - id: nat-estimativas-g04
     type: multiple_choice
-    difficulty: easy
+    difficulty: hard
     skills: [nat-estimativas]
     statement: "Qual é a melhor estimativa para $49 \\times 21$?"
     options:
@@ -1647,7 +1647,7 @@ questions:
 
   - id: nat-estimativas-g08
     type: multiple_choice
-    difficulty: medium
+    difficulty: hard
     skills: [nat-estimativas]
     statement: "Qual é a melhor estimativa para $293 \\div 5$?"
     options:

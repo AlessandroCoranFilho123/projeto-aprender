@@ -368,9 +368,9 @@ questions:
     type: true_false
     difficulty: medium
     skills: [mat08-equacoes-de-segundo-grau]
-    statement: "Toda equação de segundo grau completa tem duas raízes (contando multiplicidades, nos complexos)."
+    statement: "Toda equação de segundo grau (isto é, $ax^2 + bx + c = 0$ com $a \\neq 0$) tem duas raízes (contando multiplicidades, nos complexos)."
     answer: true
-    explanation: "O teorema fundamental da álgebra garante 2 raízes em C (reais ou complexas)."
+    explanation: "O teorema fundamental da álgebra garante 2 raízes em C (reais ou complexas), completas ou incompletas — o que importa é $a \\neq 0$."
 
   - id: mat08-equacoes-de-segundo-grau-g07
     type: numeric
@@ -843,13 +843,13 @@ questions:
 
   - id: mat08-equacoes-exponenciais-g02
     type: numeric
-    difficulty: easy
+    difficulty: hard
     skills: [mat08-equacoes-exponenciais]
-    statement: "Resolva 3^x = 81. (responda apenas com o número)"
+    statement: "Resolva 2^x + 2^x = 32. (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 4
-    explanation: "81 = 3⁴: mesma base, expoentes iguais ⇒ x = 4."
+    explanation: "2^x + 2^x = 2·2^x = 2^(x+1). Como 32 = 2⁵, vem x + 1 = 5 ⇒ x = 4 (conferindo: 2⁴ + 2⁴ = 16 + 16 = 32 ✓)."
 
   - id: mat08-equacoes-exponenciais-g03
     type: multiple_choice
@@ -894,13 +894,13 @@ questions:
 
   - id: mat08-equacoes-exponenciais-g07
     type: numeric
-    difficulty: medium
+    difficulty: hard
     skills: [mat08-equacoes-exponenciais]
-    statement: "Resolva 4^x = 64. (responda apenas com o número)"
+    statement: "Resolva 27^x = 3^(x+4). (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 3
-    explanation: "64 = 4³: mesma base ⇒ expoentes iguais ⇒ x = 3."
+      value: 2
+    explanation: "Bases diferentes, mesma família: 27 = 3³, logo 3^(3x) = 3^(x+4) ⇒ 3x = x + 4 ⇒ 2x = 4 ⇒ x = 2 (conferindo: 27² = 729 = 3⁶ ✓)."
 
   - id: mat08-equacoes-exponenciais-g08
     type: multiple_choice
@@ -917,7 +917,7 @@ questions:
 
   - id: mat08-equacoes-exponenciais-g09
     type: numeric
-    difficulty: hard
+    difficulty: medium
     skills: [mat08-equacoes-exponenciais]
     statement: "Resolva 2^(−x) = 1/8. (responda apenas com o número)"
     answer:
@@ -963,13 +963,13 @@ questions:
 
   - id: mat08-equacoes-logaritmicas-g04
     type: numeric
-    difficulty: easy
+    difficulty: hard
     skills: [mat08-equacoes-logaritmicas]
-    statement: "Resolva log₃ x = 4. (responda apenas com o número)"
+    statement: "Resolva log₂ x + log₂(x − 2) = 3. (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 81
-    explanation: "Por definição: x = 3⁴ = 81."
+      value: 4
+    explanation: "Domínio: x > 0 e x − 2 > 0, ou seja, x > 2. Soma de logaritmos = logaritmo do produto: log₂(x(x − 2)) = 3 ⇒ x² − 2x = 2³ = 8 ⇒ x² − 2x − 8 = 0 ⇒ x = 4 ou x = −2. Só x = 4 está no domínio (conferindo: log₂4 + log₂2 = 2 + 1 = 3 ✓)."
 
   - id: mat08-equacoes-logaritmicas-g05
     type: multiple_choice
@@ -996,13 +996,13 @@ questions:
 
   - id: mat08-equacoes-logaritmicas-g07
     type: numeric
-    difficulty: easy
+    difficulty: hard
     skills: [mat08-equacoes-logaritmicas]
-    statement: "Resolva log₅ x = 2. (responda apenas com o número)"
+    statement: "Resolva $\\log_{x} 27 = 3$ (a base é a incógnita). (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 25
-    explanation: "Por definição: x = 5² = 25."
+      value: 3
+    explanation: "Pela definição, $\\log_{x} 27 = 3$ significa $x^3 = 27$, logo x = 3. A base deve ser positiva e diferente de 1: x = 3 satisfaz as duas condições (conferindo: log₃27 = 3 ✓)."
 
   - id: mat08-equacoes-logaritmicas-g08
     type: true_false
@@ -1060,13 +1060,13 @@ questions:
 
   - id: mat08-equacoes-modulares-g03
     type: numeric
-    difficulty: easy
+    difficulty: medium
     skills: [mat08-equacoes-modulares]
-    statement: "Qual é a solução POSITIVA de |2x| = 8? (responda apenas com o número)"
+    statement: "Qual é a solução POSITIVA de |2x − 1| = 5? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 4
-    explanation: "|x| = 4 → x = ±4: a positiva é 4."
+      value: 3
+    explanation: "2x − 1 = 5 ou 2x − 1 = −5 → x = 3 ou x = −2: a positiva é 3 (conferindo: |2·3 − 1| = |5| = 5 ✓)."
 
   - id: mat08-equacoes-modulares-g04
     type: true_false
@@ -1260,13 +1260,13 @@ questions:
 
   - id: mat08-equacoes-polinomiais-de-grau-superior-g02
     type: numeric
-    difficulty: easy
+    difficulty: hard
     skills: [mat08-equacoes-polinomiais-de-grau-superior]
-    statement: "Qual é a raiz real de x³ = 27? (responda apenas com o número)"
+    statement: "Qual é a MAIOR raiz real de x³ − 3x² − 4x + 12 = 0? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 3
-    explanation: "3³ = 27: a única raiz real da equação."
+    explanation: "Agrupando: x²(x − 3) − 4(x − 3) = (x − 3)(x² − 4) = (x − 3)(x − 2)(x + 2) = 0 ⇒ raízes 3, 2 e −2. A maior é 3 (conferindo: 27 − 27 − 12 + 12 = 0 ✓)."
 
   - id: mat08-equacoes-polinomiais-de-grau-superior-g03
     type: multiple_choice

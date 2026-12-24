@@ -188,7 +188,7 @@ questions:
       - { id: c, text: "$1{,}05$" }
       - { id: d, text: "Não dá para comparar" }
     answer: b
-    explanation: "0,5 = 0,50 > 0,05: compare casa a casa — 5 décimos > 0 décimos."
+    explanation: "1,5 = 1,50 > 1,05: iguale as casas decimais e compare da esquerda — 5 décimos > 0 décimos."
 
   - id: mat04-comparacao-de-numeros-decimais-g08
     type: true_false
@@ -435,9 +435,9 @@ questions:
     type: true_false
     difficulty: hard
     skills: [mat04-multiplicacao-de-decimais]
-    statement: "Se um fator é menor que 1 (e positivo), o produto é menor que o outro fator."
+    statement: "Se um fator é menor que 1 (e positivo) e o outro fator também é positivo, o produto é menor que o outro fator."
     answer: true
-    explanation: "Multiplicar por um fator < 1 é tirar uma parte: 0,5 × 0,5 = 0,25 < 0,5."
+    explanation: "Com os dois fatores positivos, multiplicar por um fator menor que 1 é tirar uma parte do outro fator: 0,5 × 0,5 = 0,25 < 0,5."
 
   - id: mat04-divisao-de-decimais-g01
     type: numeric
@@ -877,23 +877,23 @@ questions:
 
   - id: mat04-operacoes-combinadas-com-decimais-g09
     type: numeric
-    difficulty: medium
+    difficulty: hard
     skills: [mat04-operacoes-combinadas-com-decimais]
-    statement: "Quanto é $0{,}8$ + \\frac{1}{5}? (responda apenas com o número)"
+    statement: "Quanto é $(1{,}5 + 0{,}5)^2 \\div \\sqrt{4}$? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 1
-    explanation: "0,8 + 0,2 = 1: $\\frac{1}{5} = 0{,}2$."
+      value: 2
+    explanation: "Parênteses: $1{,}5 + 0{,}5 = 2$; potência: $2^2 = 4$; raiz: $\\sqrt{4} = 2$; divisão: $4 \\div 2 = 2$."
 
   - id: mat04-operacoes-combinadas-com-decimais-g10
     type: multiple_choice
     difficulty: hard
     skills: [mat04-operacoes-combinadas-com-decimais]
-    statement: "Quanto é 2 - $0{,}4$ \\times $0{,}5$?"
+    statement: "Quanto é $(2 - 0{,}5)^2 + \\sqrt{0{,}09} \\div 0{,}3$?"
     options:
-      - { id: a, text: "$0{,}8$", common_error: "subtraiu antes de multiplicar: (2 − 0,4) × 0,5" }
-      - { id: d, text: "$0{,}2$", common_error: "achou que 0,4 × 0,5 = 2" }
-      - { id: c, text: "$1{,}8$" }
-      - { id: b, text: "$1{,}6$", common_error: "esqueceu a multiplicação (2 − 0,4)" }
+      - { id: a, text: "$4{,}75$", common_error: "elevou ao quadrado antes de subtrair: $2^2 - 0{,}5^2$" }
+      - { id: d, text: "$2{,}35$", common_error: "achou que $\\sqrt{0{,}09} = 0{,}03$ (errou a vírgula da raiz)" }
+      - { id: c, text: "$3{,}25$" }
+      - { id: b, text: "$2{,}5$", common_error: "esqueceu o quadrado: $(2 - 0{,}5) + 1$" }
     answer: c
-    explanation: "Multiplicação primeiro: 0,4 × 0,5 = 0,2; 2 − 0,2 = 1,8."
+    explanation: "Parênteses: $2 - 0{,}5 = 1{,}5$; potência: $1{,}5^2 = 2{,}25$; raiz: $\\sqrt{0{,}09} = 0{,}3$; divisão: $0{,}3 \\div 0{,}3 = 1$; adição: $2{,}25 + 1 = 3{,}25$."

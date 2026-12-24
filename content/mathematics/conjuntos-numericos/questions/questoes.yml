@@ -89,7 +89,7 @@ questions:
 
   - id: mat02-numeros-naturais-g10
     type: multiple_choice
-    difficulty: hard
+    difficulty: medium
     skills: [mat02-numeros-naturais]
     statement: "A equação $x + 5 = 2$ tem solução no conjunto dos naturais?"
     options:
@@ -149,7 +149,7 @@ questions:
     answer:
       type: exact_integer
       value: -5
-    explanation: "3 − 8 = −(8 − 3) = −5: o sinal vem do número de maior módulo (−8)."
+    explanation: "Reescrevendo $3 - 8$ como $3 + (-8)$, o sinal segue o de −8, que tem maior módulo: −(8 − 3) = −5."
 
   - id: mat02-numeros-inteiros-g06
     type: true_false
@@ -192,7 +192,7 @@ questions:
 
   - id: mat02-numeros-inteiros-g10
     type: true_false
-    difficulty: hard
+    difficulty: easy
     skills: [mat02-numeros-inteiros]
     statement: "$-9$ é maior que $-10$."
     answer: true
@@ -251,12 +251,17 @@ questions:
     explanation: "0,125 = 125/1000 = 1/8 (simplificando por 125): um oitavo."
 
   - id: mat02-numeros-racionais-g06
-    type: true_false
+    type: multiple_choice
     difficulty: medium
     skills: [mat02-numeros-racionais]
-    statement: "Toda dízima periódica é um número racional."
-    answer: true
-    explanation: "Toda dízima tem fração geratriz (período sobre noves/zeros), logo é racional."
+    statement: "Qual é a fração geratriz da dízima composta $0{,}1666\\ldots$?"
+    options:
+      - { id: a, text: "$\\frac{1}{6}$" }
+      - { id: b, text: "$\\frac{16}{99}$" }
+      - { id: c, text: "$\\frac{16}{90}$" }
+      - { id: d, text: "$\\frac{1}{5}$" }
+    answer: a
+    explanation: "x = 0,1666...; 10x = 1,666...; 100x = 16,666...; subtraindo: 90x = 15, então x = 15/90 = 1/6. Usar 16/99 (dízima simples) ou 16/90 (esquecer de subtrair a parte não periódica) ignora que o algarismo 1 não se repete."
 
   - id: mat02-numeros-racionais-g07
     type: multiple_choice
@@ -716,9 +721,9 @@ questions:
     type: true_false
     difficulty: hard
     skills: [mat02-forma-algebrica-e-polar-dos-complexos]
-    statement: "Dois números complexos iguais têm o mesmo módulo e o mesmo argumento."
+    statement: "Dois números complexos iguais têm o mesmo módulo e seus argumentos diferem, no máximo, por voltas completas (múltiplos de $360^\\circ$)."
     answer: true
-    explanation: "Igualdade de complexos = mesma posição no plano: mesmo r (módulo) e mesmo θ (argumento, a menos de voltas completas)."
+    explanation: "Igualdade de complexos = mesma posição no plano: mesmo r (módulo). O argumento só é determinado a menos de voltas completas: por exemplo, $1 = \\cos 0^\\circ + i\\sin 0^\\circ = \\cos 360^\\circ + i\\sin 360^\\circ$."
 
   - id: mat02-operacoes-com-numeros-complexos-g01
     type: multiple_choice

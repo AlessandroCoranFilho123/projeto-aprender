@@ -21,3 +21,18 @@
 | menor | mat02-numeros-racionais-g03 e -g06 — questions/questoes.yml | Questões quase duplicadas: ambas verdadeiro/falso afirmam que dízima periódica é racional (g03 com 0,333... e g06 genérica). | Manter uma; substituir a outra por fração geratriz de dízima composta (ex.: 0,1666...). |
 | menor | mat02-forma-algebrica-e-polar-dos-complexos-g10 — questions/questoes.yml | Afirmação "Dois números complexos iguais têm o mesmo módulo e o mesmo argumento" só é verdadeira com argumento definido a menos de 2π (a explicação admite isso, o enunciado não). | Precisar no enunciado ("a menos de voltas completas") ou reformular como "mesma posição no plano". |
 | menor | mat02-numeros-inteiros-g05 — questions/questoes.yml | Explicação diz "o sinal vem do número de maior módulo (−8)"; em "3 − 8" o número de maior módulo é 8 (subtraendo); a forma com −8 só aparece reescrevendo 3+(−8), o que não é mostrado. | Ajustar a redação: "reescrevendo 3 − 8 como 3 + (−8), o sinal segue o de −8, que tem maior módulo". |
+## Correções aplicadas (24/12/2026)
+
+### Lições (achados maiores)
+- As **8 lições foram reescritas** (`101`…`303`): números naturais (ℕ, sucessor/antecessor, fechamento), inteiros (ℤ, oposto, módulo, reta numérica), racionais (fração geratriz, dízimas finitas e periódicas), irracionais (√2, π, irracionalidade), reais (ℚ ∪ irracionais, densidade), complexos (i, Re/Im, plano de Argand-Gauss), forma polar (módulo, argumento, conversões) e operações com complexos (soma, produto, divisão por conjugado, potências de i). As fórmulas de complexos não aparecem mais nas lições de ℕ nem o exemplo √2/0,75 na lição de forma polar. Front matter, nomes de arquivo e ids preservados.
+
+### Questões (achados menores)
+- `mat02-numeros-naturais-g10`: dificuldade `hard` → `medium`.
+- `mat02-numeros-inteiros-g10`: dificuldade `hard` → `easy`.
+- `mat02-numeros-inteiros-g05`: explicação reescrita (reescrever `3−8 = 3+(−8)` antes de citar o sinal do maior módulo).
+- `mat02-numeros-racionais-g06`: questão duplicada substituída por "fração geratriz de `0,1666…`" (alternativa correta `1/6`).
+- `mat02-forma-algebrica-e-polar-dos-complexos-g10`: enunciado precisado ("argumentos diferem, no máximo, por voltas completas").
+
+### Verificação
+- `analyze-questions.mjs`: 0 erros, 80 questões; KaTeX validado por `content-math.test.ts`; `depth-build.mjs --check` OK.
+- Nenhum id, tipo de questão ou order_index alterado.
