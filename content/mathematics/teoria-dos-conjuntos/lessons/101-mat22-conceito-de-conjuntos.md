@@ -3,25 +3,48 @@ skill: mat22-conceito-de-conjuntos
 title: "Conceito de conjuntos"
 ---
 
-A teoria dos conjuntos fornece a linguagem básica para agrupar objetos e definir relações. Uniões, interseções, produtos e cardinalidade aparecem em quase toda a matemática.
+A teoria dos conjuntos nasceu para dar uma linguagem precisa a "coleções de objetos". Em vez de falar de forma vaga, define-se exatamente o que é um conjunto e quando um objeto pertence a ele. Essa precisão é a base de praticamente toda a matemática: funções, espaços numéricos e demonstrações são todos expressos em termos de conjuntos.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+### O que é um conjunto
 
-**Neste tópico:** compreender elementos, conjuntos e relações de pertencimento.
+Um **conjunto** é uma coleção bem definida de objetos, chamados de **elementos**. "Bem definido" significa que, para qualquer objeto, é possível decidir — sem ambiguidade — se ele pertence ou não ao conjunto.
 
-### Conceitos essenciais
+Conjuntos recebem letras maiúsculas ($A$, $B$, $C$...) e seus elementos, letras minúsculas ($a$, $b$, $x$...).
 
-- Um conjunto é determinado por seus elementos, sem ordem e sem repetição.
-- Relações de pertinência e inclusão são diferentes.
-- Operações entre conjuntos combinam ou filtram elementos.
-- Cardinalidade mede o tamanho do conjunto e distingue infinitos enumeráveis de não enumeráveis.
-- Este tópico pertence ao tema **Teoria dos conjuntos — agrupamentos e relações matemáticas** e está no nível **básico**.
+### Notação de pertencimento
 
-### Fórmulas e propriedades
+O símbolo $\in$ lê-se "pertence a":
 
-- $A\cup B=\{x\mid x\in A\text{ ou }x\in B\}$.
-- $A\cap B=\{x\mid x\in A\text{ e }x\in B\}$.
-- $A\times B=\{(a,b)\mid a\in A,\ b\in B\}$.
-- $|\mathcal{P}(A)|=2^{|A|}$.
+$$x \in A \quad\text{("x pertence a A")}$$
 
-**Exemplo.** Se $A=\{1,2,3\}$ e $B=\{3,4\}$, então $A\cup B=\{1,2,3,4\}$ e $A\cap B=\{3\}$.
+e o símbolo $\notin$ lê-se "não pertence a":
+
+$$x \notin A \quad\text{("x não pertence a A")}$$
+
+Um conjunto pode ser listado por extensão, colocando seus elementos entre chaves:
+
+$$A = \{2, 4, 6, 8\}$$
+
+### Exemplo passo a passo
+
+Seja $A = \{2, 4, 6, 8\}$.
+
+1. Verificar se $4 \in A$: o número $4$ aparece na listagem de $A$, então **$4 \in A$**.
+2. Verificar se $5 \in A$: o número $5$ não aparece na listagem, então **$5 \notin A$**.
+3. Verificar se $\{2, 4\} \in A$: $\{2, 4\}$ é um conjunto, não um número entre $2, 4, 6, 8$, então **$\{2, 4\} \notin A$** (este é um conjunto, não um elemento de $A$).
+
+### Regras fundamentais
+
+- **Ordem não importa:** $\{2, 4, 6\}$ e $\{6, 4, 2\}$ são o mesmo conjunto.
+- **Repetição não conta:** $\{2, 2, 4\} = \{2, 4\}$; cada elemento aparece uma única vez.
+- **Extensionalidade:** dois conjuntos são iguais se, e somente se, tiverem exatamente os mesmos elementos.
+
+### Erros comuns
+
+- **Confundir $\in$ com $\subseteq$:** $4 \in A$ diz que 4 é elemento de $A$; $A \subseteq B$ diz que $A$ é subconjunto de $B$ (veja a lição de subconjuntos). São ideias distintas.
+- **Acreditar que a ordem muda o conjunto:** $\{1, 2\}$ e $\{2, 1\}$ são iguais.
+- **Acreditar que repetição cria novos elementos:** $\{1, 1, 2\}$ tem dois elementos, não três.
+
+### Conexão com o próximo skill
+
+Pronto o conceito de conjunto e pertencimento, o próximo passo é representar conjuntos de formas diferentes (por extensão, por compreensão e diagramas de Venn), que é o conteúdo da lição **Representação de conjuntos**.

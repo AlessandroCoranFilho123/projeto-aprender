@@ -101,7 +101,7 @@ questions:
       - { id: a, text: "o conjunto dos vetores do plano" }
       - { id: b, text: "os filmes legais" }
     answer: a
-    explanation: "Só a primeira tem critério objetivo de pertencimento: todo vetor do plano é determinável."
+    explanation: "Só o conjunto dos vetores do plano tem critério objetivo de pertencimento: todo vetor do plano é determinável. Os dias felizes, os países bonitos e os filmes legais dependem de gosto subjetivo."
 
   - id: mat22-representacao-de-conjuntos-g01
     type: multiple_choice
@@ -281,13 +281,13 @@ questions:
 
   - id: mat22-subconjuntos-g08
     type: numeric
-    difficulty: hard
+    difficulty: medium
     skills: [mat22-subconjuntos]
-    statement: "Quantos subsets tem o conjunto vazio? (responda apenas com o número)"
+    statement: "Quantos subsets tem o conjunto {a, b, c}? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 1
-    explanation: "P(∅) = {∅}: o único subset do vazio é ele próprio."
+      value: 8
+    explanation: "2³ = 8: ∅, {a}, {b}, {c}, {a, b}, {a, c}, {b, c} e {a, b, c}."
 
   - id: mat22-subconjuntos-g09
     type: true_false
@@ -786,7 +786,7 @@ questions:
 
   - id: mat22-conjunto-das-partes-g06
     type: numeric
-    difficulty: hard
+    difficulty: easy
     skills: [mat22-conjunto-das-partes]
     statement: "Quantos elementos tem o conjunto das partes do conjunto vazio? (responda apenas com o número)"
     answer:
@@ -944,107 +944,107 @@ questions:
     type: multiple_choice
     difficulty: medium
     skills: [mat22-relacoes-matematicas]
-    statement: "Dois conjuntos são IGUAIS quando:"
+    statement: "Uma relacao binaria $R$ entre conjuntos $A$ e $B$ e, formalmente:"
     options:
-      - { id: c, text: "são disjuntos" }
-      - { id: d, text: "um está contido no outro" }
-      - { id: b, text: "têm exatamente os mesmos elementos" }
-      - { id: a, text: "têm o mesmo número de elementos" }
+      - { id: a, text: "um elemento de $A \\times B$" }
+      - { id: b, text: "um subconjunto de $A \\times B$" }
+      - { id: c, text: "uma funcao de $A$ em $B$" }
+      - { id: d, text: "o conjunto vazio" }
     answer: b
-    explanation: "Extensionalidade: mesma \"lista\" de elementos, mesmo conjunto."
+    explanation: "R e um subconjunto do produto cartesiano $A \\times B$: o conjunto de pares ordenados $(a, b)$ tais que $a$ esta relacionado a $b$ por $R$."
 
   - id: mat22-relacoes-matematicas-g02
     type: true_false
     difficulty: easy
     skills: [mat22-relacoes-matematicas]
-    statement: "{1, 2} = {2, 1} como conjuntos."
+    statement: "A relacao da igualdade (=) sobre os numeros reais e reflexiva, pois $a = a$ para todo real $a$."
     answer: true
-    explanation: "Ordem não importa na igualdade: os elementos são os mesmos."
+    explanation: "Reflexiva significa $a R a$ para todo $a$; como $a = a$ vale sempre, a igualdade e reflexiva."
 
   - id: mat22-relacoes-matematicas-g03
     type: multiple_choice
     difficulty: medium
     skills: [mat22-relacoes-matematicas]
-    statement: "A relação A ⊆ B entre conjuntos expressa:"
+    statement: "Uma relacao $R$ sobre um conjunto $A$ e simetrica quando:"
     options:
-      - { id: c, text: "inclusão (todo elemento de A está em B)" }
-      - { id: a, text: "igualdade" }
-      - { id: d, text: "disjunção" }
-      - { id: b, text: "pertença de um número a um conjunto" }
-    answer: c
-    explanation: "Inclusão compara conjuntos; pertença conecta elemento a conjunto."
+      - { id: a, text: "se $a R b$ entao $b R a$" }
+      - { id: b, text: "se $a R b$ e $b R c$ entao $a R c$" }
+      - { id: c, text: "$a R a$ para todo $a$" }
+      - { id: d, text: "nunca ha $a R b$ com $a$ diferente de $b$" }
+    answer: a
+    explanation: "Simetria inverte a ordem dos elementos: se $a$ esta relacionado a $b$, entao $b$ esta relacionado a $a$."
 
   - id: mat22-relacoes-matematicas-g04
     type: numeric
     difficulty: medium
     skills: [mat22-relacoes-matematicas]
-    statement: "Quantos elementos tem o conjunto das soluções de x² = 4 nos inteiros? (responda apenas com o número)"
+    statement: "Seja $A = \\{1, 2\\}$ e $R = \\{(1, 1), (2, 2), (1, 2), (2, 1)\\}$ sobre $A$. Quantos pares ordenados tem $R$? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 2
-    explanation: "Soluções −2 e 2: dois inteiros (o conjunto tem dois elementos)."
+      value: 4
+    explanation: "Sao exatamente os quatro pares listados: (1, 1), (2, 2), (1, 2) e (2, 1)."
 
   - id: mat22-relacoes-matematicas-g05
     type: true_false
     difficulty: easy
     skills: [mat22-relacoes-matematicas]
-    statement: "∅ ⊆ {1, 2} é verdadeiro."
-    answer: true
-    explanation: "O vazio é subset de tudo: não há elemento fora de {1, 2} em ∅."
+    statement: "A relacao 'ser menor que' (<) sobre os numeros reais e simetrica."
+    answer: false
+    explanation: "Falsa: $1 < 2$ vale, mas $2 < 1$ nao vale, logo nao e simetrica."
 
   - id: mat22-relacoes-matematicas-g06
     type: multiple_choice
     difficulty: easy
     skills: [mat22-relacoes-matematicas]
-    statement: "A relação entre um número e um conjunto (como 3 e {1, 2, 3}) expressa-se com:"
+    statement: "A notacao $a R b$ significa que:"
     options:
-      - { id: b, text: "o símbolo de pertença ∈" }
-      - { id: c, text: "o símbolo de inclusão ⊆" }
-      - { id: a, text: "o símbolo de igualdade =" }
-      - { id: d, text: "o símbolo de união ∪" }
+      - { id: a, text: "$a$ e $b$ sao o mesmo elemento" }
+      - { id: b, text: "o elemento $a$ esta em relacao com o elemento $b$ por $R$" }
+      - { id: c, text: "$a$ e subconjunto de $b$" }
+      - { id: d, text: "$a$ pertence a $b$" }
     answer: b
-    explanation: "Elemento PARA conjunto: ∈; conjunto PARA conjunto: ⊆."
+    explanation: "$a R b$ e a forma padrao de dizer que o par $(a, b)$ pertence a relacao $R$."
 
   - id: mat22-relacoes-matematicas-g07
     type: numeric
     difficulty: medium
     skills: [mat22-relacoes-matematicas]
-    statement: "Quantos elementos tem {x ∈ Z : x² = 9}? (responda apenas com o número)"
+    statement: "Seja $A = \\{a, b\\}$. Quantas relacoes binarias existem sobre $A$ (subconjuntos de $A \\times A$)? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 2
-    explanation: "−3 e 3: dois inteiros (raízes positivas e negativas)."
+      value: 16
+    explanation: "$A \\times A$ tem $2 \\times 2 = 4$ pares. Cada subconjunto desses 4 pares e uma relacao, entao sao $2^4 = 16$ relacoes."
 
   - id: mat22-relacoes-matematicas-g08
     type: true_false
     difficulty: easy
     skills: [mat22-relacoes-matematicas]
-    statement: "{a} ⊆ {a, b} é verdadeiro."
-    answer: true
-    explanation: "O singleton {a} tem seu único elemento dentro do maior: inclusão válida."
+    statement: "A relacao 'ser pai de' entre pessoas e transitiva."
+    answer: false
+    explanation: "Falsa: se A e pai de B e B e pai de C, entao A e avo de C, nao pai de C."
 
   - id: mat22-relacoes-matematicas-g09
     type: multiple_choice
     difficulty: medium
     skills: [mat22-relacoes-matematicas]
-    statement: "Dois conjuntos são disjuntos quando:"
+    statement: "Uma relacao que e reflexiva, simetrica e transitiva chama-se:"
     options:
-      - { id: d, text: "têm o mesmo tamanho" }
-      - { id: c, text: "um é subset do outro" }
-      - { id: a, text: "sua união é vazia" }
-      - { id: b, text: "sua interseção é vazia" }
+      - { id: a, text: "uma ordem parcial" }
+      - { id: b, text: "uma relacao de equivalencia" }
+      - { id: c, text: "uma funcao" }
+      - { id: d, text: "uma relacao vazia" }
     answer: b
-    explanation: "Disjuntos = sem elementos em comum: A ∩ B = ∅."
+    explanation: "Reflexiva + simetrica + transitiva e a definicao de relacao de equivalencia."
 
   - id: mat22-relacoes-matematicas-g10
     type: numeric
     difficulty: medium
     skills: [mat22-relacoes-matematicas]
-    statement: "Com A = {1, 2, 3} e B = {1, 2, 3}, quantos elementos tem A ∩ B? (responda apenas com o número)"
+    statement: "Quantos pares ordenados tem o produto $\\{a, b\\} \\times \\{a, b\\}$? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 3
-    explanation: "Conjuntos iguais: a interseção é o próprio conjunto, 3 elementos."
+      value: 4
+    explanation: "Sao (a, a), (a, b), (b, a) e (b, b): 2 x 2 = 4 pares ordenados."
 
   - id: mat22-relacoes-de-equivalencia-g01
     type: numeric

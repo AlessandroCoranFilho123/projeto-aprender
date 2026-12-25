@@ -3,27 +3,40 @@ skill: mat18-introducao-a-estatistica
 title: "Introdução à estatística"
 ---
 
-A estatística coleta, organiza, resume e interpreta dados. Ela permite descrever um conjunto e tirar conclusões sobre populações a partir de amostras.
+A estatística é a parte da matemática que **coleta, organiza, resume e interpreta dados**. Em vez de confiar em impressões, ela usa números para descrever um conjunto e tirar conclusões sobre uma população a partir de uma amostra. Você já encontra estatística em pesquisas de opinião, no boletim do tempo, em relatórios de vendas e em notícias sobre saúde.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+Neste nível básico, o objetivo é compreender os elementos fundamentais: população, amostra, variáveis e como os dados são coletados.
 
-**Neste tópico:** compreender população, amostra, variáveis e coleta de dados.
+### População e amostra
 
-### Conceitos essenciais
+A **população** é o conjunto completo de elementos que você quer estudar. A **amostra** é uma parte selecionada dessa população, usada para inferir sobre o todo quando não é possível (ou é muito caro) investigar todos os elementos.
 
-- População é o conjunto completo; amostra é uma parte selecionada.
-- Medidas de tendência central resumem um valor típico.
-- Medidas de dispersão indicam o quanto os dados variam.
-- Gráficos e tabelas facilitam a leitura, mas podem distorcer escalas.
-- Este tópico pertence ao tema **Estatística — análise e interpretação de dados** e está no nível **básico**.
+Exemplo: se você quer saber a altura média dos alunos de uma escola com 1.200 alunos, a população são os 1.200 alunos. Medir todos seria um censo; medir apenas 60 alunos escolhidos ao sorteio é uma amostragem.
 
-### Fórmulas e propriedades
+### Variáveis
 
-- Média: $\bar{x}=\frac{\sum x_i}{n}$.
-- Variância populacional: $\sigma^2=\frac{\sum(x_i-\bar{x})^2}{n}$.
-- Desvio padrão: $\sigma=\sqrt{\sigma^2}$.
-- Escore padronizado: $z=\frac{x-\mu}{\sigma}$.
+Uma **variável** é a característica que você mede ou observa em cada elemento. Elas se classificam em:
 
-**Exemplo.** Para os dados $4,7,9,10$, calcule a média.
+- **Quantitativa**: assume valores numéricos (ex.: altura em cm, idade, número de irmãos). Aceita operações como soma e média.
+- **Qualitativa**: descreve categorias ou atributos (ex.: cor dos olhos, tipo de sangue, cidade). Não há ordem numérica natural entre as categorias.
 
-$$\bar{x}=\frac{4+7+9+10}{4}=7{,}5.$$
+### Coleta de dados
+
+Os dados podem vir de um **censo** (todos os elementos da população) ou de uma **amostragem** (parte da população). A amostra precisa ser **representativa**: se ela não espelha a população, as conclusões não valem para o todo.
+
+**Exemplo.** Uma fábrica produz 5.000 peças e inspeciona 200. Neste estudo:
+- população = 5.000 peças;
+- amostra = 200 peças inspecionadas;
+- a amostra representa 200 ÷ 5.000 = 4% da população.
+
+Se as 200 peças forem escolhidas ao acaso em toda a produção, a amostra tende a ser representativa e a taxa de defeitos nela é uma boa estimativa para a população inteira.
+
+### Erros comuns
+
+- **Confundir população com amostra.** População é o todo; amostra é só a parte investigada.
+- **Achar que qualquer amostra serve.** Uma amostra não representativa (ex.: só perguntar amigos) gera viés de seleção e conclusões inválidas.
+- **Esquecer a referência.** "20% aprovam" só faz sentido se você sabe de quem (população de referência) e de quantas pessoas.
+
+### Conexões
+
+Com esses conceitos você já pode organizar dados em tabelas (próxima lição: **Tabelas estatísticas**) e depois criar gráficos para lê-los mais facilmente.

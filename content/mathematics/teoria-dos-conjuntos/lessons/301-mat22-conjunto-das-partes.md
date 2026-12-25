@@ -3,25 +3,49 @@ skill: mat22-conjunto-das-partes
 title: "Conjunto das partes"
 ---
 
-A teoria dos conjuntos fornece a linguagem básica para agrupar objetos e definir relações. Uniões, interseções, produtos e cardinalidade aparecem em quase toda a matemática.
+Após aprender o que é um conjunto e suas operações, perguntamos: **quantos subconjuntos um conjunto pode ter?** O conjunto das partes (ou conjunto potência) responde exatamente isso: é o conjunto formado por todos os subconjuntos de um dado conjunto.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### O que é o conjunto das partes
 
-**Neste tópico:** determinar o conjunto formado por todos os subconjuntos de um conjunto.
+O **conjunto das partes** de $A$, escrito $P(A)$ (ou $\mathcal{P}(A)$, ou $\wp(A)$), é o conjunto de todos os subconjuntos de $A$:
 
-### Conceitos essenciais
+$$P(A) = \{X \mid X \subseteq A\}$$
 
-- Um conjunto é determinado por seus elementos, sem ordem e sem repetição.
-- Relações de pertinência e inclusão são diferentes.
-- Operações entre conjuntos combinam ou filtram elementos.
-- Cardinalidade mede o tamanho do conjunto e distingue infinitos enumeráveis de não enumeráveis.
-- Este tópico pertence ao tema **Teoria dos conjuntos — agrupamentos e relações matemáticas** e está no nível **avançado**.
+Note um detalhe importante de tipo: os **elementos** de $P(A)$ são **subconjuntos** de $A$ (conjuntos), não os elementos de $A$ diretamente.
 
-### Fórmulas e propriedades
+### Tamanho do conjunto das partes
 
-- $A\cup B=\{x\mid x\in A\text{ ou }x\in B\}$.
-- $A\cap B=\{x\mid x\in A\text{ e }x\in B\}$.
-- $A\times B=\{(a,b)\mid a\in A,\ b\in B\}$.
-- $|\mathcal{P}(A)|=2^{|A|}$.
+Se $|A| = n$ (conjunto finito com $n$ elementos), então:
 
-**Exemplo.** Se $A=\{1,2,3\}$ e $B=\{3,4\}$, então $A\cup B=\{1,2,3,4\}$ e $A\cap B=\{3\}$.
+$$|P(A)| = 2^n$$
+
+Cada elemento de $A$ tem duas opções: entra ou não entra em um dado subconjunto. São $n$ escolhas independentes, dando $2 \times 2 \times \cdots \times 2 = 2^n$.
+
+Sempre estão em $P(A)$ os dois "extremos": o conjunto vazio $\emptyset$ e o próprio $A$.
+
+### Exemplo passo a passo
+
+Seja $A = \{1, 2\}$. Seus subconjuntos são:
+
+- $\emptyset$
+- $\{1\}$
+- $\{2\}$
+- $\{1, 2\}$
+
+Logo:
+
+$$P(A) = \{\emptyset, \{1\}, \{2\}, \{1, 2\}\}$$
+
+e $|P(A)| = 4 = 2^2$. Confere.
+
+**Verificação do tipo:** o elemento $1$ pertence a $A$, mas $1 \notin P(A)$ — o que pertence a $P(A)$ é $\{1\}$, que é um subconjunto.
+
+### Erros comuns
+
+- **Confundir elementos de $A$ com elementos de $P(A)$:** $1 \in A$, mas $1 \notin P(A)$; $\{1\} \in P(A)$. São níveis diferentes.
+- **Esquecer $\emptyset$ e $A$:** eles sempre fazem parte de $P(A)$.
+- **Acreditar que $|P(A)| = n$ ou $n!$:** a fórmula é $2^n$, não linear nem fatorial.
+
+### Conexão com o próximo skill
+
+O conjunto das partes nos leva a estruturas de pares ordenados: se podemos formar subconjuntos, também podemos formar pares $(a, b)$ de dois conjuntos. Esse é o **produto cartesiano**, conteúdo da próxima lição.

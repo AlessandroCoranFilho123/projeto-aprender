@@ -3,26 +3,54 @@ skill: mat18-desvio-padrao
 title: "Desvio padrão"
 ---
 
-A estatística coleta, organiza, resume e interpreta dados. Ela permite descrever um conjunto e tirar conclusões sobre populações a partir de amostras.
+O **desvio padrão** é a raiz quadrada da variância. Como a variância fica em unidades ao quadrado (ex.: cm²), o desvio padrão volta à unidade original dos dados (ex.: cm), tornando-o mais fácil de interpretar.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+Esta lição pressupõe a variância (lição anterior, nível 205).
 
-**Neste tópico:** quantificar a dispersão dos dados.
+### A fórmula
 
-### Conceitos essenciais
+$$
+\sigma = \sqrt{\sigma^2}
+$$
 
-- População é o conjunto completo; amostra é uma parte selecionada.
-- Medidas de tendência central resumem um valor típico.
-- Medidas de dispersão indicam o quanto os dados variam.
-- Gráficos e tabelas facilitam a leitura, mas podem distorcer escalas.
-- Este tópico pertence ao tema **Estatística — análise e interpretação de dados** e está no nível **intermediário**.
+Onde $\sigma^2$ é a variância populacional. Ou seja, primeiro calcula-se a variância e depois tira-se a raiz quadrada.
 
-### Fórmulas e propriedades
+### Exemplo passo a passo
 
-- $\sigma=\sqrt{\frac{\sum(x_i-\bar{x})^2}{n}}$.
-- Média: $\bar{x}=\frac{\sum x_i}{n}$.
-- Variância populacional: $\sigma^2=\frac{\sum(x_i-\bar{x})^2}{n}$.
-- Desvio padrão: $\sigma=\sqrt{\sigma^2}$.
-- Escore padronizado: $z=\frac{x-\mu}{\sigma}$.
+Se a variância de um conjunto é 4:
 
-**Exemplo.** Para $2,4,6$, a média é $4$ e o desvio padrão é $\sqrt{8/3}\approx1{,}63$.
+$$
+\sigma = \sqrt{4} = 2
+$$
+
+O desvio padrão é 2, na mesma unidade dos dados originais.
+
+Se a variância é 16:
+
+$$
+\sigma = \sqrt{16} = 4
+$$
+
+Desvio padrão = 4.
+
+Usando o exemplo da lição anterior: conjunto 3, 5, 7, 9 tem variância 5. Seu desvio padrão é:
+
+$$
+\sigma = \sqrt{5} \approx 2{,}236
+$$
+
+### Como interpretar
+
+- **Desvio padrão pequeno**: os dados estão concentrados perto da média (pequena dispersão).
+- **Desvio padrão grande**: os dados estão espalhados longe da média (grande dispersão).
+- **Desvio padrão igual a zero**: todos os valores do conjunto são iguais (não há dispersão).
+
+### Erros comuns
+
+- **Confundir variância com desvio padrão.** Variância é o quadrado do desvio; desvio padrão é a raiz da variância. Eles têm unidades diferentes.
+- **Achar que desvio padrão pode ser negativo.** É uma raiz quadrada de grandeza não negativa, então é sempre $\ge 0$.
+- **Esquecer que desvio padrão 0 significa todos os valores iguais.** Não é "sem dados" nem "média zero".
+
+### Conexões
+
+O desvio padrão fecha o bloco de medidas de dispersão básica (amplitude, variância, desvio padrão). Em seguida vem **Quartis e percentis** (lição 207), que medem posições relativas em vez de dispersão absoluta.

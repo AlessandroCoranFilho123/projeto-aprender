@@ -201,13 +201,13 @@ questions:
       - { id: b, text: "amplitude total" }
       - { id: c, text: "modo da classe" }
     answer: d
-    explanation: "Amplitude da classe = limite superior − inferior (ex.: 10⊢25 tem amplitude 15)."
+    explanation: "Amplitude da classe = limite superior − inferior (ex.: [10, 25] tem amplitude 15)."
 
   - id: mat18-tabelas-estatisticas-g10
     type: numeric
     difficulty: easy
     skills: [mat18-tabelas-estatisticas]
-    statement: "Qual é a amplitude da classe 10 ⊢ 25? (responda apenas com o número)"
+    statement: "Qual é a amplitude da classe [10, 25]? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 15
@@ -243,7 +243,7 @@ questions:
     type: true_false
     difficulty: medium
     skills: [mat18-graficos-estatisticos]
-    statement: "No histograma as barras são desenhadas unas com as outras (sem intervalo), pois os dados são contínuos."
+    statement: "No histograma as barras são desenhadas umas contiguas às outras (sem intervalo), pois os dados são contínuos."
     answer: true
     explanation: "No histograma o eixo x é contínuo (classes de intervalo): não há separação entre barras."
 
@@ -1149,106 +1149,106 @@ questions:
 
   - id: mat18-distribuicoes-de-probabilidade-g01
     type: multiple_choice
-    difficulty: easy
+    difficulty: hard
     skills: [mat18-distribuicoes-de-probabilidade]
-    statement: "Uma variável aleatória que assume valores contáveis (0, 1, 2, ...) é chamada:"
+    statement: "Uma característica da distribuição de Poisson é que:"
     options:
-      - { id: d, text: "normal" }
-      - { id: c, text: "composta" }
-      - { id: a, text: "contínua" }
-      - { id: b, text: "discreta" }
-    answer: b
-    explanation: "Discreta = valores isolados/contáveis (número de filhos); contínua = qualquer valor num intervalo."
+      - { id: d, text: "sua media e sua variancia sao iguais (ambas lambda)" }
+      - { id: b, text: "sempre e simetrica em torno de zero" }
+      - { id: c, text: "so modela eventos com probabilidade 0,5" }
+      - { id: a, text: "nao tem parametros" }
+    answer: d
+    explanation: "Para X ~ Poisson(lambda), a media e a variancia sao iguais (ambas lambda)."
 
   - id: mat18-distribuicoes-de-probabilidade-g02
-    type: multiple_choice
-    difficulty: easy
-    skills: [mat18-distribuicoes-de-probabilidade]
-    statement: "A altura de uma pessoa, medida com casas decimais, é variável:"
-    options:
-      - { id: d, text: "contínua" }
-      - { id: b, text: "finita" }
-      - { id: a, text: "discreta" }
-      - { id: c, text: "qualitativa" }
-    answer: d
-    explanation: "Altura assume qualquer valor em um intervalo (pode haver infinitos valores entre dois pontos)."
-
-  - id: mat18-distribuicoes-de-probabilidade-g03
-    type: true_false
-    difficulty: medium
-    skills: [mat18-distribuicoes-de-probabilidade]
-    statement: "Em uma distribuição de probabilidade, a soma de todas as probabilidades é 1 (ou 100%)."
-    answer: true
-    explanation: "Certeza total: o espaço amostral inteiro tem probabilidade 1 — as partes somam o todo."
-
-  - id: mat18-distribuicoes-de-probabilidade-g04
-    type: numeric
-    difficulty: easy
-    skills: [mat18-distribuicoes-de-probabilidade]
-    statement: "Ao lançar um dado comum, qual é a probabilidade de sair um número par, em porcento? (responda apenas com o número)"
-    answer:
-      type: exact_integer
-      value: 50
-    explanation: "3 resultados favoráveis (2, 4, 6) de 6 possíveis: 3/6 = 50%."
-
-  - id: mat18-distribuicoes-de-probabilidade-g05
-    type: numeric
-    difficulty: easy
-    skills: [mat18-distribuicoes-de-probabilidade]
-    statement: "Uma urna tem 3 bolas vermelhas e 7 azuis. Qual é a probabilidade de tirar uma vermelha, em porcento? (responda apenas com o número)"
-    answer:
-      type: exact_integer
-      value: 30
-    explanation: "3 favoráveis de 10: 3/10 = 30%."
-
-  - id: mat18-distribuicoes-de-probabilidade-g06
-    type: true_false
-    difficulty: easy
-    skills: [mat18-distribuicoes-de-probabilidade]
-    statement: "A probabilidade de um evento impossível é 0."
-    answer: true
-    explanation: "Escala de probabilidade: 0 = impossível, 1 = certo; tudo entre eles é possível."
-
-  - id: mat18-distribuicoes-de-probabilidade-g07
-    type: numeric
-    difficulty: easy
-    skills: [mat18-distribuicoes-de-probabilidade]
-    statement: "Na mesma urna (3 vermelhas, 7 azuis), qual é a probabilidade de tirar uma azul, em porcento? (responda apenas com o número)"
-    answer:
-      type: exact_integer
-      value: 70
-    explanation: "7/10 = 70% (e 30% + 70% = 100%: complementares somam 1)."
-
-  - id: mat18-distribuicoes-de-probabilidade-g08
     type: multiple_choice
     difficulty: hard
     skills: [mat18-distribuicoes-de-probabilidade]
     statement: "A distribuição binomial modela:"
     options:
-      - { id: c, text: "o número de sucessos em um número fixo de ensaios independentes" }
+      - { id: c, text: "o número de sucessos em um número fixo de ensaios independentes com mesma probabilidade p" }
       - { id: b, text: "a correlação entre variáveis" }
       - { id: d, text: "alturas de uma população" }
       - { id: a, text: "apenas eventos impossíveis" }
     answer: c
-    explanation: "Binomial: n ensaios, probabilidade p fixa, ensaios independentes (ex.: caras em moedas)."
+    explanation: "Binomial: n ensaios de Bernoulli independentes, mesma probabilidade p de sucesso; X ~ Bin(n, p), com E[X] = n.p e Var[X] = n.p.(1-p)."
+
+  - id: mat18-distribuicoes-de-probabilidade-g03
+    type: true_false
+    difficulty: medium
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "Em uma distribuição de probabilidade discreta válida, a soma de todas as probabilidades individuais é igual a 1."
+    answer: true
+    explanation: "O espaço amostral inteiro tem probabilidade 1; as partes (cada valor possível da VA) somam o todo."
+
+  - id: mat18-distribuicoes-de-probabilidade-g04
+    type: numeric
+    difficulty: hard
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "Considere a variável aleatória discreta X: P(X=2)=0,25, P(X=4)=0,50, P(X=6)=0,25. Qual é o valor esperado E[X]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 4
+    explanation: "E[X] = 2×0,25 + 4×0,50 + 6×0,25 = 0,5 + 2,0 + 1,5 = 4."
+
+  - id: mat18-distribuicoes-de-probabilidade-g05
+    type: numeric
+    difficulty: hard
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "Para a mesma variável X (P(X=2)=0,25, P(X=4)=0,50, P(X=6)=0,25), qual é a variância Var[X]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 2
+    explanation: "E[X²] = 4×0,25 + 16×0,50 + 36×0,25 = 1 + 8 + 9 = 18. Var[X] = E[X²] − E[X]² = 18 − 16 = 2."
+
+  - id: mat18-distribuicoes-de-probabilidade-g06
+    type: true_false
+    difficulty: hard
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "Em uma distribuição de Poisson, a variância é igual ao valor esperado (ambos iguais a λ)."
+    answer: true
+    explanation: "Para X ~ Poisson(λ), E[X] = λ e Var[X] = λ."
+
+  - id: mat18-distribuicoes-de-probabilidade-g07
+    type: numeric
+    difficulty: hard
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "O número de chamadas por hora em uma central segue Poisson com média λ = 7 chamadas por hora. Qual é o valor esperado E[X]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: 7
+    explanation: "Para X ~ Poisson(λ), E[X] = λ = 7."
+
+  - id: mat18-distribuicoes-de-probabilidade-g08
+    type: multiple_choice
+    difficulty: hard
+    skills: [mat18-distribuicoes-de-probabilidade]
+    statement: "Para X ~ Binomial(n, p), qual é o valor esperado E[X]?"
+    options:
+      - { id: d, text: "n · p" }
+      - { id: a, text: "n + p" }
+      - { id: b, text: "n / p" }
+      - { id: c, text: "n − p" }
+    answer: d
+    explanation: "E[X] = n·p para a distribuição binomial."
 
   - id: mat18-distribuicoes-de-probabilidade-g09
     type: true_false
-    difficulty: easy
+    difficulty: medium
     skills: [mat18-distribuicoes-de-probabilidade]
-    statement: "Cada probabilidade individual está entre 0 e 1 (inclusive)."
+    statement: "Cada probabilidade individual de uma distribuição está entre 0 e 1 (inclusive)."
     answer: true
     explanation: "Nenhuma probabilidade pode ser negativa ou maior que 1 (certeza)."
 
   - id: mat18-distribuicoes-de-probabilidade-g10
     type: numeric
-    difficulty: medium
+    difficulty: hard
     skills: [mat18-distribuicoes-de-probabilidade]
-    statement: "Lançando duas moedas honestas, qual é a probabilidade de sair cara nas duas, em porcento? (responda apenas com o número)"
+    statement: "Uma variável aleatória binomial tem n = 20 ensaios e probabilidade de sucesso p = 0,3 em cada um. Qual é o valor esperado E[X]? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 25
-    explanation: "Cada moeda: 1/2; juntas: 1/2 × 1/2 = 1/4 = 25% (4 resultados: CC, CK, KC, KK)."
+      value: 6
+    explanation: "E[X] = n·p = 20 × 0,3 = 6."
 
   - id: mat18-distribuicao-normal-g01
     type: multiple_choice
@@ -1464,11 +1464,11 @@ questions:
     type: numeric
     difficulty: medium
     skills: [mat18-assimetria-e-curtose]
-    statement: "Qual é a média do conjunto 1, 2, 3, 4 e 100? (responda apenas com o número)"
+    statement: "Para os dados 1, 2, 3, 4 e 100, em quanto a média excede a mediana? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 22
-    explanation: "Soma 110 ÷ 5 = 22 — muito acima da mediana (3): o extremo 100 puxou a média para a direita (assimetria positiva)."
+      value: 19
+    explanation: "Média = 110 ÷ 5 = 22; mediana (valor central do conjunto ordenado 1, 2, 3, 4, 100) = 3. Diferença = 22 − 3 = 19, indicando assimetria positiva (cauda longa à direita)."
 
   - id: mat18-correlacao-g01
     type: multiple_choice
