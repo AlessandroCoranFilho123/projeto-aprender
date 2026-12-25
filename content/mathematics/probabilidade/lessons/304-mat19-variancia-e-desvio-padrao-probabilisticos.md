@@ -3,27 +3,62 @@ skill: mat19-variancia-e-desvio-padrao-probabilisticos
 title: "Variância e desvio padrão probabilísticos"
 ---
 
-Probabilidade mede a chance de eventos em experimentos aleatórios. Ela formaliza incerteza com espaço amostral, eventos e distribuições.
+A esperança nos diz onde a distribuição se centra, mas não diz o quão espalhados estão os valores em torno desse centro. Duas variáveis podem ter a mesma esperança e dispersões muito diferentes. A **variância** mede exatamente isso.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** medir a dispersão de variáveis aleatórias.
+A variância de $X$ é a média dos quadrados dos desvios em torno da esperança:
 
-### Conceitos essenciais
+$$
+\operatorname{Var}(X) = E\big[(X - E[X])^2\big] = \sum_{i} (x_i - E[X])^2 \, P(x_i)
+$$
 
-- O espaço amostral reúne todos os resultados possíveis.
-- Um evento é um subconjunto do espaço amostral.
-- Eventos independentes não alteram a probabilidade um do outro.
-- A probabilidade condicional atualiza a chance de um evento com informação adicional.
-- Este tópico pertence ao tema **Probabilidade — análise de eventos aleatórios** e está no nível **avançado**.
+Uma forma equivalente (fórmula de compactação) é:
 
-### Fórmulas e propriedades
+$$
+\operatorname{Var}(X) = E[X^2] - (E[X])^2
+$$
 
-- $P(A)=\frac{|A|}{|\Omega|}$ em espaços equiprováveis.
-- $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.
-- $P(A|B)=\frac{P(A\cap B)}{P(B)}$.
-- Bayes: $P(A|B)=\frac{P(B|A)P(A)}{P(B)}$.
+O **desvio padrão** é a raiz quadrada da variância e tem a mesma unidade de $X$:
 
-**Exemplo.** Qual é a probabilidade de sair número par em um dado de seis faces?
+$$
+\sigma = \sqrt{\operatorname{Var}(X)}
+$$
 
-$$P=\frac{3}{6}=\frac12=50\%.$$
+### Exemplo resolvido passo a passo
+
+**Questão.** $X$ vale 0 ou 2 com probabilidades iguais ($E[X] = 1$). Qual é $\operatorname{Var}(X)$?
+
+**Passo 1 — desvios da esperança.** $E[X] = 1$. Para $x = 0$: desvio $0 - 1 = -1$. Para $x = 2$: desvio $2 - 1 = 1$.
+
+**Passo 2 — quadrados dos desvios.** $(-1)^2 = 1$ e $(1)^2 = 1$.
+
+**Passo 3 — média dos quadrados (probabilidades iguais, 1/2 cada).**
+
+$$
+\operatorname{Var}(X) = \frac{1 + 1}{2} = 1
+$$
+
+### Outro exemplo
+
+**Questão.** Se $\operatorname{Var}(X) = 9$, qual é o desvio padrão?
+
+$$
+\sigma = \sqrt{9} = 3
+$$
+
+### Propriedades úteis
+
+- Somar uma constante não altera a variância: $\operatorname{Var}(X + c) = \operatorname{Var}(X)$.
+- Multiplicar por uma constante $a$ eleva a variância ao quadrado do fator: $\operatorname{Var}(aX) = a^2 \operatorname{Var}(X)$ (ex.: $\operatorname{Var}(3X) = 9\operatorname{Var}(X)$).
+- A variância é sempre maior ou igual a zero.
+
+### Conexões
+
+Este skill depende de `mat19-esperanca-matematica` (usa $E[X]$ na definição). A variância é usada nas distribuições avançadas: binomial ($\operatorname{Var} = np(1-p)$), Poisson ($\operatorname{Var} = \lambda$) e exponencial ($\operatorname{Var} = 1/\lambda^2$).
+
+### Erros comuns
+
+- Acreditar que somar uma constante muda a variância (não muda: os desvios são os mesmos).
+- Esquecer que multiplicar por $a$ eleva a variância por $a^2$, não por $a$.
+- Confundir variância com desvio padrão: a variância está em unidades ao quadrado de $X$; o desvio padrão, na unidade de $X$.

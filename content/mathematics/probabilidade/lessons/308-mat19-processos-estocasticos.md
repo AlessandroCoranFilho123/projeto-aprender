@@ -3,27 +3,36 @@ skill: mat19-processos-estocasticos
 title: "Processos estocásticos"
 ---
 
-Probabilidade mede a chance de eventos em experimentos aleatórios. Ela formaliza incerteza com espaço amostral, eventos e distribuições.
+Um **processo estocástico** é uma família de variáveis aleatórias indexadas pelo tempo (ou por outro parâmetro). Ele descreve sistemas que evoluem de maneira probabilística ao longo do tempo, em vez de seguir um trajeto fixo e determinado. Exemplos: preços de ações, número de clientes em uma fila, movimento de partículas em suspensão.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** estudar sistemas que evoluem de maneira probabilística ao longo do tempo.
+Um processo estocástico se escreve como $\{X(t) : t \in T\}$, onde cada $t$ é um instante e $X(t)$ é a variável aleatória do estado do sistema naquele instante.
 
-### Conceitos essenciais
+Um caso importante é a **cadeia de Markov**, que satisfaz a **propriedade de Markov**:
 
-- O espaço amostral reúne todos os resultados possíveis.
-- Um evento é um subconjunto do espaço amostral.
-- Eventos independentes não alteram a probabilidade um do outro.
-- A probabilidade condicional atualiza a chance de um evento com informação adicional.
-- Este tópico pertence ao tema **Probabilidade — análise de eventos aleatórios** e está no nível **avançado**.
+$$
+P(X_{n+1} \mid X_n, X_{n-1}, \dots, X_0) = P(X_{n+1} \mid X_n)
+$$
 
-### Fórmulas e propriedades
+Dado o estado presente, o futuro é independente do passado. As chances de ir de um estado a outro formam a **matriz de transição** (linha = estado atual, coluna = próximo estado, cada linha soma 1).
 
-- $P(A)=\frac{|A|}{|\Omega|}$ em espaços equiprováveis.
-- $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.
-- $P(A|B)=\frac{P(A\cap B)}{P(B)}$.
-- Bayes: $P(A|B)=\frac{P(B|A)P(A)}{P(B)}$.
+### Exemplo resolvido passo a passo
 
-**Exemplo.** Qual é a probabilidade de sair número par em um dado de seis faces?
+**Questão.** Qual é a ideia central do passeio aleatório simples (random walk)?
 
-$$P=\frac{3}{6}=\frac12=50\%.$$
+**Passo 1 — definir o modelo.** Em cada passo, o ponto salta $+1$ ou $-1$ com probabilidade $1/2$ cada, independente dos passos anteriores.
+
+**Passo 2 — interpretar como processo estocástico.** A posição após $n$ passos, $X_n$, é uma variável aleatória que depende dos sorteios anteriores. Cada passo é independente e identicamente distribuído.
+
+**Passo 3 — concluir.** É um processo estocástico (e também uma cadeia de Markov): o próximo estado depende apenas do estado atual (posição) e do sorteio do próximo passo.
+
+### Conexões
+
+Este skill depende de `mat19-distribuicao-exponencial` (pré-requisito declarado). Reúne e aplica ideias de vários skills anteriores: variáveis aleatórias (`mat19-variaveis-aleatorias`), independência (`mat19-eventos-independentes`), o processo de Poisson (contagem de chegadas ao longo do tempo) e a exponencial (tempo entre chegadas). A teoria das filas (espera em bancos, caixas, chamadas) é uma aplicação clássica de processos estocásticos.
+
+### Erros comuns
+
+- Achar que um processo estocástico é "um único experimento aleatório": na verdade, é uma família de variáveis aleatórias que evolui no tempo.
+- Esquecer a propriedade de Markov: em uma cadeia de Markov, o futuro depende apenas do presente, não de todo o histórico.
+- Confundir processo estocástico com sequência determinística: os passos são sorteados, não seguem uma regra fixa.
