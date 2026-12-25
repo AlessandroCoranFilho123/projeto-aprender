@@ -124,11 +124,11 @@ questions:
     type: numeric
     difficulty: medium
     skills: [mat13-elementos-dos-solidos]
-    statement: "Num cubo, V = 8, A = 12 e F = 6. Quanto vale V + F − A? (responda apenas com o número)"
+    statement: "Quantas arestas tem uma pirâmide de base quadrada? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 2
-    explanation: "8 + 6 − 12 = 2: a fórmula de Euler em ação."
+      value: 8
+    explanation: "4 arestas da base quadrada + 4 arestas laterais que sobem até o ápice = 8."
 
   - id: mat13-elementos-dos-solidos-g03
     type: true_false
@@ -140,19 +140,19 @@ questions:
 
   - id: mat13-elementos-dos-solidos-g04
     type: numeric
-    difficulty: hard
+    difficulty: medium
     skills: [mat13-elementos-dos-solidos]
-    statement: "Um octaedro tem 8 faces e 12 arestas. Quantos vértices tem? (responda apenas com o número)"
+    statement: "Um prisma pentagonal tem 2 bases pentagonais e 5 faces laterais retangulares. Quantos vértices tem? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 6
-    explanation: "Euler: V = 2 + A − F = 2 + 12 − 8 = 6."
+      value: 10
+    explanation: "5 vértices de cada base pentagonal: 5 + 5 = 10."
 
   - id: mat13-elementos-dos-solidos-g05
     type: multiple_choice
     difficulty: medium
     skills: [mat13-elementos-dos-solidos]
-    statement: "A diagonal de um sólido liga:"
+    statement: "A diagonal espacial de um poliedro liga:"
     options:
       - { id: c, text: "dois vértices de uma mesma face" }
       - { id: a, text: "duas faces opostas" }
@@ -165,11 +165,11 @@ questions:
     type: numeric
     difficulty: medium
     skills: [mat13-elementos-dos-solidos]
-    statement: "Uma pirâmide quadrada tem F = 5 e V = 5. Quantas arestas ela tem? (responda apenas com o número)"
+    statement: "Uma pirâmide quadrada tem base quadrada e 4 faces laterais triangulares. Quantas arestas ela tem? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 8
-    explanation: "Euler: A = V + F − 2 = 5 + 5 − 2 = 8."
+    explanation: "4 arestas da base quadrada + 4 arestas laterais que sobem até o ápice = 8."
 
   - id: mat13-elementos-dos-solidos-g07
     type: true_false
@@ -191,7 +191,7 @@ questions:
 
   - id: mat13-elementos-dos-solidos-g09
     type: multiple_choice
-    difficulty: hard
+    difficulty: medium
     skills: [mat13-elementos-dos-solidos]
     statement: "Um ângulo diedro é o ângulo entre:"
     options:
@@ -204,13 +204,13 @@ questions:
 
   - id: mat13-elementos-dos-solidos-g10
     type: numeric
-    difficulty: hard
+    difficulty: easy
     skills: [mat13-elementos-dos-solidos]
-    statement: "Num octaedro, V = 6, F = 8 e A = 12. Quanto vale V + F − A? (responda apenas com o número)"
+    statement: "Quantos vértices tem um paralelepípedo reto (caixa)? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 2
-    explanation: "6 + 8 − 12 = 2: Euler de novo, em outro poliedro."
+      value: 8
+    explanation: "4 vértices da base inferior + 4 da base superior = 8."
 
   - id: mat13-volume-de-solidos-g01
     type: numeric
@@ -648,14 +648,17 @@ questions:
     explanation: "(0 + 2) ÷ 2 = 1 (e os demais meios: 2 e 3)."
 
   - id: mat13-geometria-espacial-analitica-g02
-    type: numeric
-    difficulty: easy
+    type: multiple_choice
+    difficulty: medium
     skills: [mat13-geometria-espacial-analitica]
-    statement: "Qual é a ordenada do ponto médio do segmento de (1, 1, 1) a (5, 3, 7)? (responda apenas com o número)"
-    answer:
-      type: exact_integer
-      value: 2
-    explanation: "Média das ordenadas: (1 + 3) ÷ 2 = 2."
+    statement: "Uma reta no espaço passa por P(1, 0, 2) com vetor diretor v = (2, 1, -1). Qual ponto está nessa reta?"
+    options:
+      - { id: d, text: "(2, 1, 1)" }
+      - { id: c, text: "(1, 1, 2)" }
+      - { id: b, text: "(3, 1, 0)" }
+      - { id: a, text: "(3, 1, 1)" }
+    answer: a
+    explanation: "P + 1·v = (1+2, 0+1, 2−1) = (3, 1, 1), ponto da reta para t = 1."
 
   - id: mat13-geometria-espacial-analitica-g03
     type: multiple_choice
@@ -690,13 +693,13 @@ questions:
 
   - id: mat13-geometria-espacial-analitica-g06
     type: numeric
-    difficulty: easy
+    difficulty: medium
     skills: [mat13-geometria-espacial-analitica]
-    statement: "Qual é a abscissa do ponto médio do segmento de (−2, 0, 4) a (2, 0, 4)? (responda apenas com o número)"
+    statement: "O plano 2x − y + 3z = 12 passa pelo ponto (1, 2, k). Qual é k? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 0
-    explanation: "(−2 + 2) ÷ 2 = 0: o ponto médio está sobre o eixo z."
+      value: 4
+    explanation: "2(1) − 2 + 3k = 12 → 3k = 12 → k = 4."
 
   - id: mat13-geometria-espacial-analitica-g07
     type: multiple_choice
@@ -1026,7 +1029,7 @@ questions:
     type: true_false
     difficulty: easy
     skills: [mat13-solidos-de-revolucao]
-    statement: "O eixo de revolução é a reta fixa em torno da qual o plano gira."
+    statement: "O eixo de revolução é a reta fixa em torno da qual a figura plana gira."
     answer: true
     explanation: "A \"espinha\" do giro: tudo distâncias dela varre o sólido."
 
