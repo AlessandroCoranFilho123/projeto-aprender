@@ -3,27 +3,35 @@ skill: mat21-logica-matematica-avancada
 title: "Lógica matemática avançada"
 ---
 
-A lógica matemática estuda proposições, conectivos e critérios de validade. Ela fornece a linguagem rigorosa usada em demonstrações e algoritmos.
+A lógica matemática avançada estuda os limites dos sistemas formais axiomáticos: o que pode e o que não pode ser provado, e se existe um algoritmo geral para decidir a verdade de uma fórmula.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+Neste tópico (nível avançado): estudar completude, consistência, decidibilidade e sistemas axiomáticos.
 
-**Neste tópico:** estudar completude, consistência, decidibilidade e sistemas axiomáticos.
+### Resultados centrais
 
-### Conceitos essenciais
+- **Teorema da completude de Gödel (1930):** em lógica de primeira ordem, toda consequência lógica válida é demonstrável (válido $\Leftrightarrow$ demonstrável).
+- **Teoremas da incompletude de Gödel:** todo sistema formal consistente capaz de aritmética (ex.: aritmética de Peano) possui afirmações verdadeiras não demonstráveis dentro dele.
+- **Segundo teorema da incompletude:** tal sistema não prova a sua própria consistência.
+- **Lógica proposicional é decidível; lógica de primeira ordem é indecidível** (Church-Turing): não existe algoritmo geral que decida toda fórmula.
+- **Teorema da compacidade:** um conjunto de fórmulas de primeira ordem é satisfazível se toda a sua subcoleção finita é satisfazível.
+- **Teorema de Löwenheim-Skolem:** toda teoria de primeira ordem com um modelo infinito tem modelos de todas as cardinalidades infinitas.
+- **ZFC** (Zermelo-Fraenkel com o axioma da escolha) é o sistema axiomático padrão da matemática.
 
-- Proposições são sentenças que podem ser verdadeiras ou falsas.
-- Conectivos combinam proposições e têm tabelas-verdade próprias.
-- Uma implicação $p\to q$ só é falsa quando $p$ é verdadeira e $q$ é falsa.
-- Quantificadores universal e existencial expressam generalidade.
-- Este tópico pertence ao tema **Lógica matemática — raciocínio e estruturas lógicas** e está no nível **avançado**.
+### Exemplo passo a passo: incompletude de Gödel
 
-### Fórmulas e propriedades
+Seja $S$ um sistema formal consistente capaz de aritmética. Gödel constrói uma afirmação $G$ que diz, essencialmente, "$G$ não é demonstrável em $S$".
 
-- $\neg(p\land q)\equiv\neg p\lor\neg q$.
-- $\neg(p\lor q)\equiv\neg p\land\neg q$.
-- $p\to q\equiv\neg p\lor q$.
-- $p\leftrightarrow q\equiv(p\to q)\land(q\to p)$.
+1. Se $G$ fosse demonstrável em $S$, então $S$ provaria algo falso (pois $G$ afirma que não é demonstrável) → $S$ seria inconsistente.
+2. Como $S$ é consistente, $G$ não é demonstrável.
+3. Mas $G$ é verdadeira (ela afirma corretamente que não é demonstrável).
+4. Logo há uma verdade não demonstrável em $S$: o sistema é incompleto.
 
-**Exemplo.** Mostre que $\neg(p\land q)\equiv\neg p\lor\neg q$.
+### Erros comuns
 
-Se $p\land q$ é falso, pelo menos uma das proposições é falsa; portanto, $\neg p$ ou $\neg q$ é verdadeira. A recíproca também vale.
+- Achar que incompletude significa "a matemática está quebrada". Significa que nenhum sistema axiomático finito com aritmética captura toda a verdade.
+- Confundir a completude da lógica de primeira ordem (Gödel, 1930) com a incompletude da aritmética (Gödel, 1931): são teoremas diferentes, sobre contextos diferentes.
+- Achar que indecidibilidade de primeira ordem significa que não dá para provar nada específico. Significa que não existe um algoritmo geral para todas as fórmulas, não que provas individuais são impossíveis.
+
+### Conexão
+
+Estes resultados fecham a trilha do tema: da proposição básica aos limites fundamentais do raciocínio matemático formal.

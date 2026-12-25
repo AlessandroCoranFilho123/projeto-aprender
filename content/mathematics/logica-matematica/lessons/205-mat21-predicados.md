@@ -3,27 +3,44 @@ skill: mat21-predicados
 title: "Predicados"
 ---
 
-A lógica matemática estuda proposições, conectivos e critérios de validade. Ela fornece a linguagem rigorosa usada em demonstrações e algoritmos.
+Um **predicado** é uma sentença aberta: contém uma variável livre e só se torna uma proposição (com valor lógico definido) quando atribuímos um valor a essa variável ou a quantificamos.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+Neste tópico (nível intermediário): analisar proposições cujo valor lógico depende de variáveis.
 
-**Neste tópico:** analisar proposições cujo valor lógico depende de variáveis.
+### Notação
 
-### Conceitos essenciais
+- $P(x)$: predicado com variável livre $x$.
+- O **domínio** é o conjunto de valores que $x$ pode assumir; deve ser declarado antes de avaliar.
+- A **extensão** de um predicado é o conjunto dos elementos do domínio que o satisfaz.
+- A **intensão** é a condição que define o predicado (o que ele diz).
 
-- Proposições são sentenças que podem ser verdadeiras ou falsas.
-- Conectivos combinam proposições e têm tabelas-verdade próprias.
-- Uma implicação $p\to q$ só é falsa quando $p$ é verdadeira e $q$ é falsa.
-- Quantificadores universal e existencial expressam generalidade.
-- Este tópico pertence ao tema **Lógica matemática — raciocínio e estruturas lógicas** e está no nível **intermediário**.
+### Exemplo passo a passo: extensão
 
-### Fórmulas e propriedades
+Predicado "$x^2 = 4$" no domínio $\{-2, 2\}$:
 
-- $\neg(p\land q)\equiv\neg p\lor\neg q$.
-- $\neg(p\lor q)\equiv\neg p\land\neg q$.
-- $p\to q\equiv\neg p\lor q$.
-- $p\leftrightarrow q\equiv(p\to q)\land(q\to p)$.
+1. Teste $x = -2$: $(-2)^2 = 4$ → satisfaz.
+2. Teste $x = 2$: $2^2 = 4$ → satisfaz.
 
-**Exemplo.** Mostre que $\neg(p\land q)\equiv\neg p\lor\neg q$.
+Extensão = $\{-2, 2\}$, com 2 elementos.
 
-Se $p\land q$ é falso, pelo menos uma das proposições é falsa; portanto, $\neg p$ ou $\neg q$ é verdadeira. A recíproca também vale.
+Predicado "$x < 0$" no domínio $\{-3, -2, -1, 0, 1\}$:
+
+- Satisfazem: $-3$, $-2$, $-1$ → extensão de 3 elementos.
+- $0$ e $1$ não satisfazem.
+
+### Intensão versus extensão
+
+- Intensão = a condição que define o predicado (ex.: "$x$ é par").
+- Extensão = o conjunto de quem cumpre (ex.: $\{\ldots, -2, 0, 2, \ldots\}$).
+
+A mesma intenção pode ter extensões diferentes em domínios diferentes.
+
+### Erros comuns
+
+- Achar que um predicado com variável livre tem valor lógico definido. Não tem: é uma sentença aberta; o valor só surge ao atribuir $x$ ou quantificar ($\forall$ ou $\exists$).
+- Confundir intenção (a condição) com extensão (a lista de elementos).
+- Esquecer de declarar o domínio antes de avaliar se o predicado é satisfeito.
+
+### Conexão
+
+Predicados e quantificadores se combinam na lógica de predicados (nível avançado), que trata de variáveis, relações e quantificadores aninhados.
