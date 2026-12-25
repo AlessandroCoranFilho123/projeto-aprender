@@ -16,3 +16,35 @@
 | menor | `mat30-hipotese-de-riemann-g10` (questions/questoes.yml) | Afirmação ambígua: "Todos os zeros não trivialmente testados numericamente até hoje…" lê-se como "zeros que não foram testados de modo trivial"; a intenção é "todos os zeros NÃO TRIVIAIS testados numericamente". | Reformular: "Todos os zeros não triviais de ζ testados numericamente até hoje estão na reta crítica." |
 | menor | `mat30-numeros-primos-g04` (questions/questoes.yml) | Espaço sobrando na alternativa b: "composto ( divisível por 3)". | Corrigir para "composto (divisível por 3)". |
 | menor | `mat30-teorema-de-fermat-g08` (questions/questoes.yml) | Explicação absoluta demais e em tensão com g05/g07: "Sem primalidade a fórmula quebra" — com módulos compostos a fórmula pode até valer (números de Carmichael); o exemplo 2⁸ ≡ 4 (mod 9) mostra apenas um caso em que falha. | Ajustar para "pode quebrar" mantendo o exemplo. |
+
+## Correções aplicadas
+
+### Questões (questions/questoes.yml)
+
+- **mat30-teorema-de-fermat-g05** (crítico): explicação reescrita. Agora cita os números de Carmichael corretos "561, 1105 e 1729" e esclarece que 341 é apenas pseud-primo na base 2 (não de Carmichael) e que 645 não é de Carmichael. Gabarito (true) mantido e conferido.
+- **mat30-distribuicao-dos-numeros-primos-g09** (crítico): explicação reescrita para "(n+1)! + 2, …, (n+1)! + (n+1) são n compostos consecutivos (cada termo (n+1)!+k é divisível por k, para 2 ≤ k ≤ n+1), logo os intervalos entre primos consecutivos podem ser arbitrariamente grandes". Gabarito (b) mantido.
+- **mat30-aritmetica-modular-g03** (menor): removido o "(= 256)" do enunciado, que entregava a resposta. Resposta numérica 6 confirmada com `node -e` (2⁸ mod 10 = 6).
+- **mat30-hipotese-de-riemann-g10** (menor): enunciado reformulado para "Todos os zeros não triviais de ζ testados numericamente até hoje estão na reta crítica." Gabarito (true) mantido.
+- **mat30-numeros-primos-g04** (menor): removido o espaço sobrando na alternativa b ("composto (divisível por 3)"). Resposta (a, 97 primo) confirmada com `node -e` (não divisível por 2, 3, 5, 7 até √97).
+- **mat30-teorema-de-fermat-g08** (menor): explicação ajustada para "A fórmula pode quebrar sem primalidade…" mantendo o exemplo 2⁸ ≡ 4 (mod 9). Confirmação numérica 256 mod 9 = 4 com `node -e`.
+
+### Lições (lessons/) — todas as 12 reescritas
+
+Todas as lições boilerplate foram reescritas com conteúdo próprio do skill, seguindo o padrão contexto → notação → exemplo passo a passo → erros comuns → conexão, com profundidade compatível com o nível (101–103 básico, 201–204 intermediário, 301–305 avançado), LaTeX KaTeX estrito, pt-BR, sem duplicar o título em H1, preservando front matter (`skill:`, `title:`) e nome de arquivo:
+
+1. `101-mat30-divisibilidade.md` (básico): a|b, divisão euclidiana, mdc/mmc, coprimos, exemplo mdc(60,48)=12 e mmc=240.
+2. `102-mat30-numeros-primos.md` (básico): definição de primo, 1 não é primo, 2 único primo par, teste até √n, exemplo 97 primo / 51 composto.
+3. `103-mat30-fatoracao-em-primos.md` (básico): teorema fundamental, fatoração única, τ(n) com expoentes, exemplo 360 = 2³·3²·5 com 24 divisores.
+4. `201-mat30-congruencias.md` (intermediário): a≡b (mod n) ⇔ n|(a-b), operações termo a termo, sistema completo de resíduos, cancelamento exige coprimos, exemplo 3⁴ mod 5.
+5. `202-mat30-equacoes-diofantinas.md` (intermediário): equação linear ax+by=c, critério mdc(a,b)|c, solução particular + homogênea, exemplo 3x+5y=11 com x=2 → y=1.
+6. `203-mat30-aritmetica-modular.md` (intermediário): operações módulo n, fechamento de {0,…,n-1}, ciclos de últimos dígitos, exemplo último dígito de 2⁸ = 6.
+7. `204-mat30-teorema-de-fermat.md` (intermediário): a^(p-1)≡1 (mod p) e a^p≡a (mod p), testes de primalidade, números de Carmichael, exemplo 2^10 mod 11 = 1.
+8. `301-mat30-teorema-chines-dos-restos.md` (avançado): sistemas com módulos coprimos, unicidade módulo do produto, isomorfismo Z/NZ ≅ ∏ Z/niZ, exemplo Sun Zi / x≡2 (mod 3), x≡3 (mod 5) → 8.
+9. `302-mat30-teorema-de-euler.md` (avançado): função totiente φ(n), a^φ(n)≡1 (mod n), φ multiplicativa, exemplo φ(12)=4 com coprimos {1,5,7,11} e 5^4≡1 (mod 12).
+10. `303-mat30-criptografia-matematica.md` (avançado): RSA, Diffie-Hellman, cifra de César, hashes, assinaturas digitais, Shor; correção do RSA pelo teorema de Euler com exemplo ilustrativo p=3, q=11.
+11. `304-mat30-distribuicao-dos-numeros-primos.md` (avançado): π(n), teorema dos números primos π(n)~n/ln n, p_n~n·ln n, vãos de primos via (n+1)!+2…(n+1)!+(n+1) (compostos consecutivos).
+12. `305-mat30-hipotese-de-riemann.md` (avançado): ζ(s)=Σ1/n^s, produto de Euler, zeros triviais/não triviais, reta crítica Re(s)=1/2, Problema do Milênio, não demonstrada.
+
+### Itens deixados pendentes
+
+- Nenhum. Todos os achados críticos (2), maiores (reescrita das 12 lições) e menores (4) da nota foram corrigidos. Os gates de qualidade (`analyze-questions`, `duplicates`, `content-math.test`, importador) devem ser reexecutados para confirmar.

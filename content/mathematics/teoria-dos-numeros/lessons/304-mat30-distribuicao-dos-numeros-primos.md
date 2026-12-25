@@ -3,29 +3,51 @@ skill: mat30-distribuicao-dos-numeros-primos
 title: "Distribuição dos números primos"
 ---
 
-A teoria dos números investiga propriedades dos inteiros: divisibilidade, primos, congruências e equações diofantinas. Seus resultados sustentam a criptografia moderna.
+Os primos são infinitos, mas ficam mais raros à medida que os números crescem. Esta lição estuda como medir essa raridade e quais padrões a distribuição dos primos segue.
 
 No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
 
 **Neste tópico:** estudar padrões e resultados sobre a ocorrência de números primos.
 
-### Conceitos essenciais
+### A função π(n)
 
-- O algoritmo da divisão garante quociente e resto únicos.
-- Todo inteiro maior que $1$ pode ser fatorado em primos de forma única.
-- Congruências preservam operações de soma e multiplicação.
-- MDC e MMC conectam divisibilidade e fatoração.
-- Este tópico pertence ao tema **Teoria dos números — propriedades profundas dos inteiros** e está no nível **avançado**.
+Seja $\pi(n)$ o número de primos menores ou iguais a $n$.
 
-### Fórmulas e propriedades
+Exemplos (conferidos diretamente):
 
-- $a=bq+r$, com $0\le r<b$.
-- $\operatorname{mdc}(a,b)\cdot\operatorname{mmc}(a,b)=ab$ para $a,b>0$.
-- Pequeno teorema de Fermat: $a^{p-1}\equiv1\pmod p$ se $p$ é primo e $p\nmid a$.
-- Euler: $a^{\varphi(n)}\equiv1\pmod n$ se $\gcd(a,n)=1$.
+- $\pi(10) = 4$: 2, 3, 5, 7.
+- $\pi(20) = 8$: 2, 3, 5, 7, 11, 13, 17, 19.
+- $\pi(30) = 10$: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.
+- $\pi(100) = 25$.
 
-**Exemplo.** Calcule $\operatorname{mdc}(48,18)$ pelo algoritmo de Euclides.
+### Teorema dos números primos
 
-$$48=2\cdot18+12;\quad18=1\cdot12+6;\quad12=2\cdot6+0.$$
+O teorema dos números primos afirma que
 
-Portanto, $\operatorname{mdc}(48,18)=6$.
+$$
+\pi(n) \sim \frac{n}{\ln n},
+$$
+
+isto é, $\pi(n)$ cresce aproximadamente como $n / \ln n$. A densidade de primos perto de $n$ é cerca de $1 / \ln n$, que diminui devagar à medida que $n$ cresce.
+
+Consequência: o $n$-ésimo primo $p_n$ cresce aproximadamente como $n \cdot \ln n$.
+
+### Vãos arbitrariamente grandes
+
+Mesmo que primos sejam infinitos, os intervalos entre primos consecutivos podem ser arbitrariamente grandes.
+
+Para qualquer $n$, considere
+
+$$
+(n+1)! + 2,\ (n+1)! + 3,\ \dots,\ (n+1)! + (n+1).
+$$
+
+Cada termo $(n+1)! + k$, com $2 \le k \le n+1$, é divisível por $k$ (pois $k$ divide $(n+1)!$ e $k$ divide $k$), logo é composto. São $n$ compostos consecutivos, o que garante um vão entre primos consecutivos de tamanho pelo menos $n$.
+
+Exemplo com $n = 3$: $4! + 2 = 26$, $4! + 3 = 27$, $4! + 4 = 28$ são três compostos consecutivos.
+
+### Erros comuns
+
+- Chamar $(n+1)! + 2, \dots, (n+1)! + (n+1)$ de "primos": são precisamente **compostos**, cada um divisível por seu correspondente $k$.
+- Achar que os primos param de existir depois de certo ponto: Euclides prova que são infinitos.
+- Confundir a densidade $1/\ln n$ com a contagem exata $\pi(n)$: o teorema dá uma aproximação assintótica, não o valor exato.
