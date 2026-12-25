@@ -3,28 +3,51 @@ skill: mat17-descontos-e-acrescimos
 title: "Descontos e acréscimos"
 ---
 
-A matemática financeira estuda capital, juros, tempo e equivalência de valores. O princípio central é que dinheiro em momentos diferentes não tem o mesmo valor.
+**Descontos e acréscimos** são mudanças de preço expressas em porcentagem. Um desconto reduz o preço; um acréscimo o aumenta. O ponto essencial é que a porcentagem incide sempre sobre o **preço original** (a base), e o percentual restante é o que o comprador realmente paga (ou recebe).
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+### Notação
 
-**Neste tópico:** calcular alterações de preços utilizando porcentagens.
+Seja $P$ o preço original e $p$ o percentual (em porcento):
 
-### Conceitos essenciais
+- Desconto de $p\%$: o comprador paga $(100 - p)\%$ do preço, ou seja, $P \times (1 - p/100)$.
+- Acréscimo de $p\%$: o comprador paga $(100 + p)\%$ do preço, ou seja, $P \times (1 + p/100)$.
 
-- Juros simples incidem sempre sobre o capital inicial.
-- Juros compostos incidem sobre o montante acumulado.
-- Taxas devem estar na mesma unidade de tempo do período.
-- Valor presente traz um valor futuro para a data atual; valor futuro leva um valor presente para uma data posterior.
-- Este tópico pertence ao tema **Matemática financeira — dinheiro, juros e investimentos** e está no nível **básico**.
+### Exemplos passo a passo
 
-### Fórmulas e propriedades
+**Exemplo 1.** Um produto de R\$ 150 recebe 20% de desconto. Qual o preço final?
 
-- Juros simples: $J=Cit$; $M=C(1+it)$.
-- Juros compostos: $M=C(1+i)^t$.
-- Taxa equivalente: $(1+i_a)=(1+i_b)^{n}$.
+O comprador paga $80\%$ de R\$ 150:
 
-**Exemplo.** Um capital de $R\$ 1000$ rende $2\%$ ao mês por $3$ meses.
+$$
+150 \times \frac{80}{100} = 150 \times 0{,}80 = 120
+$$
 
-Juros simples: $J=1000\cdot0{,}02\cdot3=60$, montante $R\$ 1060$.
+Preço final: **R\$ 120**.
 
-Juros compostos: $M=1000(1{,}02)^3\approx1061{,}21$.
+**Exemplo 2.** Um salário de R\$ 250 recebe acréscimo de 10%. Qual o novo valor?
+
+$$
+250 \times \frac{110}{100} = 250 \times 1{,}10 = 275
+$$
+
+Novo salário: **R\$ 275**.
+
+**Exemplo 3.** Um preço saiu de R\$ 300 para R\$ 360. Qual foi o percentual de acréscimo?
+
+O aumento foi de R\$ 60 sobre a base de R\$ 300:
+
+$$
+\frac{60}{300} = 0{,}20 = 20\%
+$$
+
+Acréscimo de **20%**.
+
+### Erros comuns
+
+- Acreditar que um aumento de 20% seguido de um desconto de 20% volta ao preço original. Não volta: de 100 para 120, depois $120 \times 80/100 = 96$.
+- Calcular o desconto sobre o preço já alterado em vez de sobre o preço original.
+- Esquecer que "pagar 75% do preço" é o mesmo que receber 25% de desconto.
+
+### Para aprofundar
+
+Descontos e acréscimos são a base para lucro e prejuízo (habilidade seguinte), onde o preço de venda e o custo desempenham papéis de preço original e base de comparação.

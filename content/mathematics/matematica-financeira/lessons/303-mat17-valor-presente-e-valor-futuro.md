@@ -3,28 +3,61 @@ skill: mat17-valor-presente-e-valor-futuro
 title: "Valor presente e valor futuro"
 ---
 
-A matemática financeira estuda capital, juros, tempo e equivalência de valores. O princípio central é que dinheiro em momentos diferentes não tem o mesmo valor.
+**Valor presente (VP)** traz um valor futuro para a data atual, descontando pela taxa. **Valor futuro (VF)** leva um valor presente para uma data posterior, capitalizando. A ideia central da matemática financeira é que dinheiro em momentos diferentes não tem o mesmo valor: com taxa positiva, R\$ 100 hoje vale mais que R\$ 100 no futuro, porque hoje ele pode ser investido e render.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** calcular equivalências financeiras entre valores em diferentes momentos.
+- $C$ ou $PV$: valor presente.
+- $M$ ou $FV$: valor futuro.
+- $i$: taxa por período.
+- $n$: número de períodos.
 
-### Conceitos essenciais
+Capitalizar (presente → futuro):
 
-- Juros simples incidem sempre sobre o capital inicial.
-- Juros compostos incidem sobre o montante acumulado.
-- Taxas devem estar na mesma unidade de tempo do período.
-- Valor presente traz um valor futuro para a data atual; valor futuro leva um valor presente para uma data posterior.
-- Este tópico pertence ao tema **Matemática financeira — dinheiro, juros e investimentos** e está no nível **avançado**.
+$$
+FV = PV \cdot (1+i)^n
+$$
 
-### Fórmulas e propriedades
+Descontar (futuro → presente):
 
-- Juros simples: $J=Cit$; $M=C(1+it)$.
-- Juros compostos: $M=C(1+i)^t$.
-- Taxa equivalente: $(1+i_a)=(1+i_b)^{n}$.
+$$
+PV = \frac{FV}{(1+i)^n}
+$$
 
-**Exemplo.** Um capital de $R\$ 1000$ rende $2\%$ ao mês por $3$ meses.
+Descontar é o processo inverso de capitalizar: divide-se por $(1+i)$ em vez de multiplicar.
 
-Juros simples: $J=1000\cdot0{,}02\cdot3=60$, montante $R\$ 1060$.
+### Exemplos passo a passo
 
-Juros compostos: $M=1000(1{,}02)^3\approx1061{,}21$.
+**Exemplo 1.** Qual o valor presente de R\$ 110 a receber em 1 ano, a 10%?
+
+$$
+PV = \frac{110}{1{,}10} = 100
+$$
+
+Valor presente de **R\$ 100**.
+
+**Exemplo 2.** Qual o valor futuro de R\$ 600 investidos a 10% ao ano por 2 anos?
+
+$$
+FV = 600 \times 1{,}10^2 = 600 \times 1{,}21 = 726
+$$
+
+Valor futuro de **R\$ 726**.
+
+**Exemplo 3.** Qual o valor presente de R\$ 200 a receber em 1 ano, a 25%?
+
+$$
+PV = \frac{200}{1{,}25} = 160
+$$
+
+Valor presente de **R\$ 160**.
+
+### Erros comuns
+
+- Somar valores de datas diferentes sem atualizá-los para uma data comum (só são comparáveis na mesma data).
+- Achar que descontar é "dividir pelo tempo"; descontar é dividir por $(1+i)^n$.
+- Confundir o sentido: capitalizar vai presente→futuro, descontar volta futuro→presente.
+
+### Para aprofundar
+
+O valor presente e futuro de um único fluxo é o bloco de construção de VPL (soma de vários fluxos atualizados menos o investimento inicial) e TIR (a taxa que torna esse somatório zero), nas habilidades avançadas seguintes.

@@ -3,28 +3,60 @@ skill: mat17-taxas-proporcionais-e-equivalentes
 title: "Taxas proporcionais e equivalentes"
 ---
 
-A matemática financeira estuda capital, juros, tempo e equivalência de valores. O princípio central é que dinheiro em momentos diferentes não tem o mesmo valor.
+Às vezes a taxa é dada para um período (ex.: ao ano) e precisamos dela para outro (ex.: ao mês ou ao semestre). Há duas formas de fazer essa conversão, e elas dão resultados diferentes: a **taxa proporcional** e a **taxa equivalente**.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Taxa proporcional
 
-**Neste tópico:** converter taxas financeiras entre diferentes períodos.
+A taxa proporcional divide a taxa pelo número de períodos, sem efeito composto:
 
-### Conceitos essenciais
+$$
+i_{\text{proporcional}} = \frac{i_{\text{total}}}{k}
+$$
 
-- Juros simples incidem sempre sobre o capital inicial.
-- Juros compostos incidem sobre o montante acumulado.
-- Taxas devem estar na mesma unidade de tempo do período.
-- Valor presente traz um valor futuro para a data atual; valor futuro leva um valor presente para uma data posterior.
-- Este tópico pertence ao tema **Matemática financeira — dinheiro, juros e investimentos** e está no nível **intermediário**.
+onde $k$ é o número de subperíodos. Exemplo: 10% ao ano para 1 semestre dá $10\% / 2 = 5\%$ ao semestre. Não leva juros sobre juros em conta.
 
-### Fórmulas e propriedades
+### Taxa equivalente
 
-- Juros simples: $J=Cit$; $M=C(1+it)$.
-- Juros compostos: $M=C(1+i)^t$.
-- Taxa equivalente: $(1+i_a)=(1+i_b)^{n}$.
+A taxa equivalente equaliza os montantes entre os regimes, considerando capitalização:
 
-**Exemplo.** Um capital de $R\$ 1000$ rende $2\%$ ao mês por $3$ meses.
+$$
+(1 + i_{\text{total}}) = (1 + i_{\text{equiv}})^k
+$$
 
-Juros simples: $J=1000\cdot0{,}02\cdot3=60$, montante $R\$ 1060$.
+Despejando:
 
-Juros compostos: $M=1000(1{,}02)^3\approx1061{,}21$.
+$$
+i_{\text{equiv}} = (1 + i_{\text{total}})^{1/k} - 1
+$$
+
+Exemplo: a taxa mensal equivalente a 12% ao ano (compostos) é $(1{,}12)^{1/12} - 1 \approx 0{,}95\%$ ao mês — menor que 1% simples, porque o efeito composto já está embutido no ano.
+
+### Exemplos passo a passo
+
+**Exemplo 1.** Taxa proporcional de 10% ao ano para 1 semestre:
+
+$$
+10\% / 2 = 5\%
+$$
+
+**Exemplo 2.** Taxa proporcional de 6% ao trimestre para 1 mês:
+
+$$
+6\% / 3 = 2\%
+$$
+
+**Exemplo 3.** Taxa proporcional de 3% ao mês para 1 ano:
+
+$$
+3\% \times 12 = 36\%
+$$
+
+### Erros comuns
+
+- Confundir proporcional com equivalente: a proporcional divide, a equivalente usa potência. Para taxas pequenas elas se aproximam, mas nunca são iguais exceto em casos triviais.
+- Achar que 12% ao ano equivalem a 1% ao mês (compostos); o correto é cerca de 0,95% ao mês.
+- Aplicar proporcional onde deveria haver capitalização (ou vice-versa), distorcendo o montante final.
+
+### Para aprofundar
+
+Essa conversão de taxas é a ponte para séries de pagamentos e VPL/VPF, onde fluxos em datas diferentes precisam estar em uma mesma unidade de tempo para serem comparados.

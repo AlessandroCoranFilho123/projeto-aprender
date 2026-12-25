@@ -3,28 +3,47 @@ skill: mat17-lucro-e-prejuizo
 title: "Lucro e prejuízo"
 ---
 
-A matemática financeira estuda capital, juros, tempo e equivalência de valores. O princípio central é que dinheiro em momentos diferentes não tem o mesmo valor.
+**Lucro e prejuízo** medem o resultado financeiro de uma compra e venda. A ideia central é simples: comparar o que se recebeu (receita/preço de venda) com o que se gastou (custo/preço de compra).
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+Se a receita for maior que o custo, há lucro. Se for menor, há prejuízo. Se for igual, o resultado é zero (empate).
 
-**Neste tópico:** determinar resultados financeiros a partir de receitas e custos.
+### Notação
 
-### Conceitos essenciais
+- **Custo (C):** quanto se pagou para adquirir ou produzir a mercadoria.
+- **Receita / Preço de venda (V):** quanto se recebeu pela venda.
+- **Lucro (L):** $L = V - C$ (quando positivo).
+- **Prejuízo:** $C - V$ (quando o custo supera a receita).
+- **Margem sobre o custo:** percentual do lucro em relação ao custo, $L/C \times 100\%$.
+- **Margem sobre a venda:** percentual do lucro em relação à receita, $L/V \times 100\%$.
 
-- Juros simples incidem sempre sobre o capital inicial.
-- Juros compostos incidem sobre o montante acumulado.
-- Taxas devem estar na mesma unidade de tempo do período.
-- Valor presente traz um valor futuro para a data atual; valor futuro leva um valor presente para uma data posterior.
-- Este tópico pertence ao tema **Matemática financeira — dinheiro, juros e investimentos** e está no nível **básico**.
+### Exemplos passo a passo
 
-### Fórmulas e propriedades
+**Exemplo 1.** Uma mercadoria foi comprada por R\$ 80 e vendida por R\$ 100. Qual o lucro?
 
-- Juros simples: $J=Cit$; $M=C(1+it)$.
-- Juros compostos: $M=C(1+i)^t$.
-- Taxa equivalente: $(1+i_a)=(1+i_b)^{n}$.
+$$
+L = 100 - 80 = 20
+$$
 
-**Exemplo.** Um capital de $R\$ 1000$ rende $2\%$ ao mês por $3$ meses.
+Lucro de **R\$ 20**.
 
-Juros simples: $J=1000\cdot0{,}02\cdot3=60$, montante $R\$ 1060$.
+**Exemplo 2.** Um produto custa R\$ 200 e é vendido com 25% de lucro sobre o custo. Qual o preço de venda?
 
-Juros compostos: $M=1000(1{,}02)^3\approx1061{,}21$.
+Lucro = $200 \times 25/100 = 50$. Preço de venda = $200 + 50 = 250$.
+
+Venda por **R\$ 250**.
+
+**Exemplo 3.** Custo de R\$ 120, venda por R\$ 150. Qual o percentual de lucro sobre o custo?
+
+Lucro = $150 - 120 = 30$. Percentual = $30/120 = 25\%$.
+
+Lucro de **25% sobre o custo**.
+
+### Erros comuns
+
+- Confundir margem sobre o custo com margem sobre a venda: 30% sobre a venda significa lucro = 30% da receita, não do custo.
+- Acreditar que "lucro de 50% sobre o custo" significa vender por 50% do custo; na verdade é vender por 150% do custo (100% do custo mais 50% de lucro).
+- Esquecer que prejuízo ocorre quando o custo supera a receita, não quando as vendas são "baixas" em termos absolutos.
+
+### Para aprofundar
+
+Lucro e prejuízo aplicam diretamente as ideias de desconto e acréscimo da habilidade anterior: o custo é a base e o preço de venda é o valor alterado. São o pressuposto para entender juros (o capital rende ou custa) nas habilidades intermediárias.

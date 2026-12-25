@@ -363,7 +363,7 @@ questions:
     type: numeric
     difficulty: hard
     skills: [mat17-juros-simples]
-    statement: "Um capital de 800 reais rendeu 96 reais de juros simples em 4 meses. Qual foi a taxa mensal? (responda apenas com o número)"
+    statement: "Um capital de 800 reais rendeu 96 reais de juros simples em 4 meses. Qual foi a taxa mensal, em porcento? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 3
@@ -462,9 +462,9 @@ questions:
     type: true_false
     difficulty: medium
     skills: [mat17-juros-compostos]
-    statement: "Com taxa positiva, juros compostos rendem mais que juros simples no mesmo prazo."
+    statement: "Com taxa positiva e prazo maior que um período de capitalização, juros compostos rendem pelo menos tanto quanto juros simples no mesmo prazo (mais, a partir do 2º período)."
     answer: true
-    explanation: "(1+i)ⁿ > 1 + i·n para n ≥ 2: o efeito da bola de neve cresce a cada período."
+    explanation: "Para n ≥ 2 e i > 0, (1+i)ⁿ > 1 + i·n, então o composto rende estritamente mais; para n = 1 os dois regimes coincidem (por isso o enunciado exige mais de um período)."
 
   - id: mat17-juros-compostos-g07
     type: numeric
@@ -524,7 +524,7 @@ questions:
     type: numeric
     difficulty: medium
     skills: [mat17-capital-taxa-tempo-e-montante]
-    statement: "Um capital de 1.000 reais rendeu 1.100 reais em 1 ano. Qual foi a taxa? (responda apenas com o número)"
+    statement: "Um capital de 1.000 reais rendeu 1.100 reais em 1 ano. Qual foi a taxa, em porcento? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 10
@@ -557,7 +557,7 @@ questions:
     type: numeric
     difficulty: easy
     skills: [mat17-capital-taxa-tempo-e-montante]
-    statement: "Um capital de 500 reais virou 550 reais em 1 ano. Qual foi a taxa do período? (responda apenas com o número)"
+    statement: "Um capital de 500 reais virou 550 reais em 1 ano. Qual foi a taxa do período, em porcento? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 10
@@ -609,17 +609,17 @@ questions:
     statement: "Em um empréstimo, o \"tempo\" da operação é:"
     options:
       - { id: a, text: "sempre 12 meses" }
-      - { id: d, text: "a data de nascimento do devedor" }
-      - { id: c, text: "o horário da assinatura" }
+      - { id: d, text: "o prazo de carência" }
+      - { id: c, text: "a data do primeiro vencimento" }
       - { id: b, text: "o período entre a contratação e a quitação" }
     answer: b
-    explanation: "Do início ao fim do contrato: é o \"n\" que multiplica os períodos de capitalização."
+    explanation: "Do início ao fim do contrato: é o \"n\" que multiplica os períodos de capitalização. Carência e primeiro vencimento são prazos parciais, não o tempo total da operação."
 
   - id: mat17-taxas-proporcionais-e-equivalentes-g01
     type: numeric
     difficulty: medium
     skills: [mat17-taxas-proporcionais-e-equivalentes]
-    statement: "Qual é a taxa PROPORCIONAL de 10% ao ano para 1 semestre? (responda apenas com o número)"
+    statement: "Qual é a taxa PROPORCIONAL de 10% ao ano para 1 semestre, em porcento? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 5
@@ -663,7 +663,7 @@ questions:
     type: numeric
     difficulty: easy
     skills: [mat17-taxas-proporcionais-e-equivalentes]
-    statement: "Qual é a taxa PROPORCIONAL de 6% ao trimestre para 1 mês? (responda apenas com o número)"
+    statement: "Qual é a taxa PROPORCIONAL de 6% ao trimestre para 1 mês, em porcento? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 2
@@ -694,7 +694,7 @@ questions:
     type: numeric
     difficulty: easy
     skills: [mat17-taxas-proporcionais-e-equivalentes]
-    statement: "Em taxa PROPORCIONAL, 3% ao mês equivalem a quanto ao ano? (responda apenas com o número)"
+    statement: "Em taxa PROPORCIONAL, 3% ao mês equivalem a quanto ao ano, em porcento? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 36
@@ -823,13 +823,13 @@ questions:
 
   - id: mat17-series-de-pagamentos-g01
     type: numeric
-    difficulty: easy
+    difficulty: medium
     skills: [mat17-series-de-pagamentos]
-    statement: "Depósitos de 100 reais no fim de cada mês durante 3 meses, sem juros. Qual o total depositado? (responda apenas com o número, em reais)"
+    statement: "Duas parcelas de 110 reais a receber em 1 ano e 121 reais a receber em 2 anos, a 10% ao ano. Qual o valor presente total? (responda apenas com o número, em reais)"
     answer:
       type: exact_integer
-      value: 300
-    explanation: "Sem juros, é só somar: 100 + 100 + 100 = 300 reais."
+      value: 200
+    explanation: "PV = 110/1,1 + 121/1,1² = 100 + 100 = 200 reais (cada parcela atualizada para a mesma data focal: hoje)."
 
   - id: mat17-series-de-pagamentos-g02
     type: multiple_choice
@@ -846,13 +846,13 @@ questions:
 
   - id: mat17-series-de-pagamentos-g03
     type: numeric
-    difficulty: easy
+    difficulty: medium
     skills: [mat17-series-de-pagamentos]
-    statement: "Uma série de 200 reais por ano durante 2 anos, sem juros. Qual o total? (responda apenas com o número, em reais)"
+    statement: "Depósitos de 100 reais no fim de cada período a 20% ao período por 2 períodos. Qual o montante da série? (responda apenas com o número, em reais)"
     answer:
       type: exact_integer
-      value: 400
-    explanation: "200 × 2 = 400 reais (sem capitalização)."
+      value: 220
+    explanation: "FV = 100 × 1,20 + 100 = 120 + 100 = 220 reais (o primeiro depósito rende um período; o último, nenhum)."
 
   - id: mat17-series-de-pagamentos-g04
     type: numeric
@@ -876,11 +876,11 @@ questions:
     type: numeric
     difficulty: medium
     skills: [mat17-series-de-pagamentos]
-    statement: "Qual o valor presente de 121 reais a receber em 2 anos, a taxa de 10%? (responda apenas com o número, em reais)"
+    statement: "Qual o valor presente de 266,20 reais a receber em 3 anos, a taxa de 10%? (responda apenas com o número, em reais)"
     answer:
       type: exact_integer
-      value: 100
-    explanation: "121 / 1,1² = 121/1,21 = 100 reais."
+      value: 200
+    explanation: "266,20 / 1,1³ = 266,20/1,331 = 200 reais."
 
   - id: mat17-series-de-pagamentos-g07
     type: multiple_choice
@@ -897,13 +897,13 @@ questions:
 
   - id: mat17-series-de-pagamentos-g08
     type: numeric
-    difficulty: easy
+    difficulty: medium
     skills: [mat17-series-de-pagamentos]
-    statement: "Três parcelas de 150 reais cada, sem juros. Qual o total? (responda apenas com o número, em reais)"
+    statement: "Duas parcelas de 110 reais a receber em 1 mês e 121 reais a receber em 2 meses, a 10% ao mês. Qual o valor presente? (responda apenas com o número, em reais)"
     answer:
       type: exact_integer
-      value: 450
-    explanation: "150 × 3 = 450 reais."
+      value: 200
+    explanation: "PV = 110/1,1 + 121/1,1² = 100 + 100 = 200 reais (trazidas para a mesma data focal)."
 
   - id: mat17-series-de-pagamentos-g09
     type: true_false
@@ -915,13 +915,13 @@ questions:
 
   - id: mat17-series-de-pagamentos-g10
     type: numeric
-    difficulty: easy
+    difficulty: medium
     skills: [mat17-series-de-pagamentos]
-    statement: "Depósitos de 50 reais por 4 meses, sem juros. Qual o total? (responda apenas com o número, em reais)"
+    statement: "Duas dívidas: 220 reais daqui a 1 mês e 242 reais daqui a 2 meses, a 10% ao mês. Qual o valor único equivalente hoje (data focal)? (responda apenas com o número, em reais)"
     answer:
       type: exact_integer
-      value: 200
-    explanation: "50 × 4 = 200 reais (sem capitalização, é só somar quatro vezes)."
+      value: 400
+    explanation: "Valor hoje = 220/1,1 + 242/1,1² = 200 + 200 = 400 reais (todos os fluxos atualizados para a mesma data)."
 
   - id: mat17-amortizacao-g01
     type: numeric
@@ -1074,11 +1074,11 @@ questions:
     type: numeric
     difficulty: medium
     skills: [mat17-valor-presente-e-valor-futuro]
-    statement: "Qual o valor presente de 121 reais dentro de 2 anos, a taxa de 10%? (responda apenas com o número, em reais)"
+    statement: "Qual o valor presente de 1.210 reais a receber em 2 anos, a taxa de 10%? (responda apenas com o número, em reais)"
     answer:
       type: exact_integer
-      value: 100
-    explanation: "121 / 1,21 = 100 reais."
+      value: 1000
+    explanation: "1.210 / 1,1² = 1.210/1,21 = 1.000 reais."
 
   - id: mat17-valor-presente-e-valor-futuro-g06
     type: true_false
@@ -1113,13 +1113,13 @@ questions:
 
   - id: mat17-valor-presente-e-valor-futuro-g09
     type: numeric
-    difficulty: easy
+    difficulty: medium
     skills: [mat17-valor-presente-e-valor-futuro]
-    statement: "Qual o valor futuro de 1.000 reais a 5% ao ano por 1 ano? (responda apenas com o número, em reais)"
+    statement: "Qual o valor futuro de 600 reais a 10% ao ano por 2 anos? (responda apenas com o número, em reais)"
     answer:
       type: exact_integer
-      value: 1050
-    explanation: "1.000 × 1,05 = 1.050 reais."
+      value: 726
+    explanation: "600 × 1,1² = 600 × 1,21 = 726 reais."
 
   - id: mat17-valor-presente-e-valor-futuro-g10
     type: true_false
@@ -1336,11 +1336,11 @@ questions:
     type: numeric
     difficulty: hard
     skills: [mat17-taxa-interna-de-retorno-tir]
-    statement: "Um investimento de 100 reais devolve 121 reais em 2 anos. Qual é a TIR? (responda apenas com o número)"
+    statement: "Um investimento de 100 reais devolve 133,10 reais em 3 anos. Qual é a TIR, em porcento? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 10
-    explanation: "121/100 = 1,21 = 1,1²: a taxa que iguala entrada e saída é 10% ao ano."
+    explanation: "133,10/100 = 1,331 = 1,1³: a taxa que iguala entrada e saída em 3 anos é 10% ao ano."
 
   - id: mat17-taxa-interna-de-retorno-tir-g02
     type: multiple_choice
@@ -1367,7 +1367,7 @@ questions:
     type: numeric
     difficulty: hard
     skills: [mat17-taxa-interna-de-retorno-tir]
-    statement: "Um investimento de 100 reais devolve 144 reais em 2 anos. Qual é a TIR? (responda apenas com o número)"
+    statement: "Um investimento de 100 reais devolve 144 reais em 2 anos. Qual é a TIR, em porcento? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 20
@@ -1398,11 +1398,11 @@ questions:
     type: numeric
     difficulty: hard
     skills: [mat17-taxa-interna-de-retorno-tir]
-    statement: "Um investimento de 200 reais devolve 242 reais em 2 anos. Qual é a TIR? (responda apenas com o número)"
+    statement: "Um investimento de 500 reais devolve 720 reais em 2 anos. Qual é a TIR, em porcento? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 10
-    explanation: "242/200 = 1,21 = 1,1²: TIR de 10% ao ano."
+      value: 20
+    explanation: "720/500 = 1,44 = 1,2²: TIR de 20% ao ano."
 
   - id: mat17-taxa-interna-de-retorno-tir-g08
     type: multiple_choice
@@ -1429,8 +1429,8 @@ questions:
     type: numeric
     difficulty: hard
     skills: [mat17-taxa-interna-de-retorno-tir]
-    statement: "Um investimento de 400 reais devolve 484 reais em 2 anos. Qual é a TIR? (responda apenas com o número)"
+    statement: "Um investimento de 500 reais devolve 605 reais em 1 ano. Qual é a TIR, em porcento? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 10
-    explanation: "484/400 = 1,21 = 1,1²: TIR de 10% ao ano."
+      value: 21
+    explanation: "605/500 = 1,21: TIR de 21% ao ano (prazo de 1 período, sem capitalização intermediária)."
