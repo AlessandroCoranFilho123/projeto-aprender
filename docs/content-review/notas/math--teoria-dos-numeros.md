@@ -20,6 +20,26 @@
 ## Correções aplicadas
 
 ### Questões (questions/questoes.yml)
+- `mat30-aritmetica-modular-g03`: removido o "(= 256)" do enunciado, que entregava a resposta; gabarito 6 mantido e conferido (2⁸ = 256, último dígito 6).
+- `mat30-hipotese-de-riemann-g10`: statement reformulado de "zeros não trivialmente testados numericamente" para "todos os zeros não triviais de ζ testados numericamente até hoje estão na reta crítica"; gabarito true mantido.
+- `mat30-numeros-primos-g04`: removido espaço sobrando na alternativa b ("composto (divisível por 3)").
+- `mat30-teorema-de-fermat-g08`: explicação ajustada de "a fórmula quebra" para "pode quebrar" quando o módulo não é primo, mantendo o exemplo 2⁸ ≡ 4 (mod 9); gabarito true mantido.
+- Conferidos e mantidos (já corretos): `mat30-teorema-de-fermat-g05` (561, 1105, 1729 são de Carmichael; 341 e 645 não são — 3³⁴⁰ mod 341 = 56 ≠ 1 e 7⁶⁴⁴ mod 645 = 436 ≠ 1) e `mat30-distribuicao-dos-numeros-primos-g09` ((n+1)!+2 … (n+1)!+(n+1) são compostos consecutivos, não primos).
+- Verificação aritmética recalculada com `node -e` para mdc/mmc, φ de Euler, resíduos modulares, π(n) e contraexemplos de Carmichael.
+
+### Lições (lessons/)
+- Reescritas as 12 lições boilerplate com conteúdo próprio de cada skill: 101 divisibilidade, 102 números primos, 103 fatoração em primos, 201 congruências, 202 equações diofantinas, 203 aritmética modular, 204 teorema de Fermat, 301 teorema chinês dos restos, 302 teorema de Euler, 303 criptografia matemática, 304 distribuição dos números primos, 305 hipótese de Riemann.
+- Cada lição segue contexto → notação → exemplo passo a passo → erros comuns, com profundidade compatível ao nível (101–103 básico, 201–204 intermediário, 301–305 avançado), front matter (`skill:`, `title:`) e nomes de arquivo preservados, sem H1 duplicando o título, LaTeX válido (KaTeX estrito), pt-BR.
+
+### Itens preservados (não alterados)
+- ids de skills, order_index, prerequisites, resources, ids de questões e nomes de arquivo; nenhum arquivo de outro tema tocado.
+
+### Gates após correção
+- analyze-questions: 0 erros; duplicates: 0 pares duplicados; depth-build --check: OK; check-depth: OK (política de profundidade cumprida); importador content-importer --validate-only: BUILD SUCCESS; frontend typecheck e test: 20941 testes OK (incluindo content-math KaTeX estrito).
+
+## Correções aplicadas
+
+### Questões (questions/questoes.yml)
 
 - **mat30-teorema-de-fermat-g05** (crítico): explicação reescrita. Agora cita os números de Carmichael corretos "561, 1105 e 1729" e esclarece que 341 é apenas pseud-primo na base 2 (não de Carmichael) e que 645 não é de Carmichael. Gabarito (true) mantido e conferido.
 - **mat30-distribuicao-dos-numeros-primos-g09** (crítico): explicação reescrita para "(n+1)! + 2, …, (n+1)! + (n+1) são n compostos consecutivos (cada termo (n+1)!+k é divisível por k, para 2 ≤ k ≤ n+1), logo os intervalos entre primos consecutivos podem ser arbitrariamente grandes". Gabarito (b) mantido.
