@@ -3,24 +3,45 @@ skill: mat29-inducao-matematica
 title: "Indução matemática"
 ---
 
-A matemática discreta estuda estruturas finitas ou contáveis: conjuntos, relações, grafos, recorrências e aritmética modular. Ela fundamenta algoritmos e computação.
+A **indução matemática** é um método de prova que estabelece que uma propriedade $P(n)$ vale para todos os inteiros $n$ a partir de um valor inicial. Funciona como uma fileira de dominós: se o primeiro cai (caso base) e a queda de qualquer um faz o próximo cair (passo indutivo), então todos caem.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Notação
 
-**Neste tópico:** demonstrar propriedades de estruturas discretas.
+- $P(n)$: proposição que depende do inteiro $n$.
+- **Caso base**: mostra que $P(n_0)$ é verdadeira para o valor inicial $n_0$ (geralmente $n_0 = 0$ ou $n_0 = 1$).
+- **Passo indutivo**: assume $P(k)$ verdadeira (hipótese indutiva) para um $k \ge n_0$ arbitrário, e deduz que $P(k+1)$ também é verdadeira.
+- Conclusão: $P(n)$ vale para todo $n \ge n_0$.
+- Indução forte: no passo indutivo, assume-se que $P$ vale para todos os valores de $n_0$ até $k$ (não apenas para $k$), para provar $P(k+1)$.
 
-### Conceitos essenciais
+### Exemplo passo a passo
 
-- Grafos modelam relações entre objetos por vértices e arestas.
-- Árvores são grafos conexos sem ciclos.
-- Relações de recorrência definem termos a partir dos anteriores.
-- Aritmética modular trabalha com restos de divisão.
-- Este tópico pertence ao tema **Matemática discreta — estruturas matemáticas finitas** e está no nível **intermediário**.
+Prove que a soma dos primeiros $n$ números pares é $n(n+1)$, ou seja,
+$$2 + 4 + \dots + 2n = n(n+1).$$
 
-### Fórmulas e propriedades
+**Caso base ($n = 1$):** a soma dos primeiros 1 números pares é 2. A fórmula dá $1 \times (1+1) = 2$. Confere.
 
-- Grafo: $\sum \deg(v)=2|E|$.
-- Euler para grafo plano conexo: $V-E+F=2$.
-- $a\equiv b\pmod n\iff n\mid(a-b)$.
+**Hipótese indutiva:** suponha que, para algum $k \ge 1$,
+$$2 + 4 + \dots + 2k = k(k+1).$$
 
-**Exemplo.** Em um grafo com $4$ vértices e $5$ arestas, a soma dos graus é $10$.
+**Passo indutivo:** prove para $k+1$:
+$$2 + 4 + \dots + 2k + 2(k+1).$$
+Pela hipótese, a parte até $2k$ é $k(k+1)$. Logo a soma é
+$$k(k+1) + 2(k+1) = (k+1)(k + 2) = (k+1)((k+1)+1).$$
+Que é exatamente a fórmula com $n$ substituído por $k+1$. Pronto: se vale para $k$, vale para $k+1$.
+
+Como o caso base vale e o passo indutivo é válido, a fórmula vale para todo $n \ge 1$.
+
+### Erros comuns
+
+- Esquecer o caso base: sem ele, não há ponto de partida e a prova colapsa.
+- Assumir o que quer provar no passo indutivo (usar $P(k+1)$ como verdadeiro): deve-se deduzir $P(k+1)$ a partir de $P(k)$.
+- Acreditar que indução serve só para somas: ela prova qualquer propriedade sobre inteiros (divisibilidade, desigualdades, propriedades de estruturas recursivas).
+- Usar indução fraca quando é necessária a forte (ex.: propriedades de Fibonacci, onde $a_n$ depende de $a_{n-1}$ e $a_{n-2}$).
+
+### Conexões
+
+Pré-requisito: Aritmética modular (mat29-aritmetica-modular), usada em provas de divisibilidade por indução. É requisito de Algoritmos combinatórios (mat29-algoritmos-combinatorios), que fundamenta a correção de algoritmos recursivos.
+
+---
+
+> **Nota de consistência:** esta lição foi reescrita com conteúdo próprio do skill (caso base, hipótese indutiva, passo indutivo, prova de $2+4+\dots+2n=n(n+1)$), substituindo o boilerplate genérico que aparecia em todas as 13 lições do tema.
