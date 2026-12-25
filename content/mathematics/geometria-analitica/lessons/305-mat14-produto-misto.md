@@ -3,27 +3,44 @@ skill: mat14-produto-misto
 title: "Produto misto"
 ---
 
-A geometria analítica traduz pontos, retas e curvas em coordenadas e equações. Assim, problemas geométricos podem ser resolvidos com álgebra.
+O produto misto (ou escalar triplo) combina três vetores e retorna um número que, em módulo, mede o volume do paralelepípedo gerado por eles. Ele une o produto vetorial e o produto escalar em uma única operação.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** calcular volumes e analisar relações entre três vetores.
+Para três vetores $\vec{a}, \vec{b}, \vec{c}$ no espaço:
 
-### Conceitos essenciais
+$$\vec{a} \cdot (\vec{b} \times \vec{c})$$
 
-- Cada ponto do plano é representado por um par ordenado $(x,y)$.
-- Distância, ponto médio e inclinação são calculados a partir das coordenadas.
-- Retas e circunferências podem ser descritas por equações.
-- Vetores representam deslocamentos e direções no plano e no espaço.
-- Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **avançado**.
+O resultado é igual ao determinante da matriz cujas linhas (ou colunas) são os componentes dos três vetores:
 
-### Fórmulas e propriedades
+$$
+\begin{vmatrix}
+a_1 & a_2 & a_3 \\
+b_1 & b_2 & b_3 \\
+c_1 & c_2 & c_3
+\end{vmatrix}
+$$
 
-- Distância: $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.
-- Ponto médio: $M=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right)$.
-- Reta: $y=ax+b$, com $a=\frac{y_2-y_1}{x_2-x_1}$.
-- Circunferência: $(x-a)^2+(y-b)^2=r^2$.
+Propriedades:
 
-**Exemplo.** Calcule a distância entre $A(1,2)$ e $B(4,6)$.
+- Permutações cíclicas preservam o valor: $\vec{a} \cdot (\vec{b} \times \vec{c}) = \vec{b} \cdot (\vec{c} \times \vec{a}) = \vec{c} \cdot (\vec{a} \times \vec{b})$.
+- Trocar dois vetores inverte o sinal (antissimetria, como no determinante).
+- Se o produto misto é zero, os três vetores são coplanares (volume nulo).
+- O volume do paralelepípedo é o valor absoluto: $V = |\vec{a} \cdot (\vec{b} \times \vec{c})|$.
 
-$$d=\sqrt{(4-1)^2+(6-2)^2}=\sqrt{9+16}=5.$$
+### Exemplo
+
+Calcule o produto misto de $\vec{a} = (1, 0, 0)$, $\vec{b} = (0, 1, 0)$ e $\vec{c} = (0, 0, 1)$.
+
+1. $\vec{b} \times \vec{c} = (0, 1, 0) \times (0, 0, 1) = (1, 0, 0) = \vec{i}$.
+2. $\vec{a} \cdot (\vec{b} \times \vec{c}) = (1, 0, 0) \cdot (1, 0, 0) = 1$.
+
+O volume do paralelepípedo gerado pelos vetores unitários é $1 \times 1 \times 1 = 1$ (caixa unitária).
+
+### Erros comuns
+
+- Achar que a ordem dos três vetores não importa: apenas permutações cíclicas preservam o valor; uma troca simples inverte o sinal.
+- Esquecer de tomar o valor absoluto ao calcular o volume (volume é sempre positivo).
+- Confundir produto misto com produto vetorial: o primeiro retorna escalar, o segundo retorna vetor.
+
+Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **avançado**. Pressupõe o produto vetorial e prepara o estudo de retas e planos no espaço.

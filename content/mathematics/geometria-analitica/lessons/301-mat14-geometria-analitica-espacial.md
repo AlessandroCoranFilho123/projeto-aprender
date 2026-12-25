@@ -3,27 +3,39 @@ skill: mat14-geometria-analitica-espacial
 title: "Geometria analítica espacial"
 ---
 
-A geometria analítica traduz pontos, retas e curvas em coordenadas e equações. Assim, problemas geométricos podem ser resolvidos com álgebra.
+A geometria analítica estende o plano cartesiano para o espaço tridimensional adicionando um terceiro eixo, o eixo z, perpendicular aos eixos x e y. Assim, pontos, retas e superfícies no espaço podem ser descritos com três coordenadas e equações algébricas.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** trabalhar com coordenadas tridimensionais e distâncias no espaço.
+Um ponto no espaço é representado por um **triplo ordenado** $(x, y, z)$, onde:
 
-### Conceitos essenciais
+- $x$: deslocamento ao longo do eixo x;
+- $y$: deslocamento ao longo do eixo y;
+- $z$: deslocamento ao longo do eixo z (altura).
 
-- Cada ponto do plano é representado por um par ordenado $(x,y)$.
-- Distância, ponto médio e inclinação são calculados a partir das coordenadas.
-- Retas e circunferências podem ser descritas por equações.
-- Vetores representam deslocamentos e direções no plano e no espaço.
-- Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **avançado**.
+A distância entre dois pontos $A(x_1, y_1, z_1)$ e $B(x_2, y_2, z_2)$ no espaço $R^3$ generaliza o teorema de Pitágoras:
 
-### Fórmulas e propriedades
+$$d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$$
 
-- Distância: $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.
-- Ponto médio: $M=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right)$.
-- Reta: $y=ax+b$, com $a=\frac{y_2-y_1}{x_2-x_1}$.
-- Circunferência: $(x-a)^2+(y-b)^2=r^2$.
+Os planos coordenados são definidos por uma coordenada nula: $z = 0$ é o plano xy, $y = 0$ é o plano xz e $x = 0$ é o plano yz.
 
-**Exemplo.** Calcule a distância entre $A(1,2)$ e $B(4,6)$.
+### Exemplo
 
-$$d=\sqrt{(4-1)^2+(6-2)^2}=\sqrt{9+16}=5.$$
+Calcule a distância entre a origem $O(0, 0, 0)$ e o ponto $P(1, 2, 2)$.
+
+1. Diferenças: $1 - 0 = 1$, $2 - 0 = 2$, $2 - 0 = 2$.
+2. Quadrados: $1^2 = 1$, $2^2 = 4$, $2^2 = 4$.
+3. Soma: $1 + 4 + 4 = 9$.
+4. Raiz quadrada: $d = \sqrt{9} = 3$.
+
+$$d = \sqrt{(1-0)^2 + (2-0)^2 + (2-0)^2} = \sqrt{1 + 4 + 4} = \sqrt{9} = 3$$
+
+A distância da origem a $P(1, 2, 2)$ é 3 unidades.
+
+### Erros comuns
+
+- Aplicar a fórmula de distância do plano (duas coordenadas) a pontos do espaço; falta o termo $(z_2 - z_1)^2$.
+- Esquecer que o ponto $(0, 0, z)$ está sobre o eixo z, não na origem (exceto se $z = 0$).
+- Confundir os planos coordenados: $z = 0$ é o plano xy (o "chão"), não o plano yz.
+
+Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **avançado**. Pressupõe as cônicas e prepara os vetores no plano e no espaço.

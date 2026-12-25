@@ -3,26 +3,34 @@ skill: mat14-distancia-entre-dois-pontos
 title: "Distância entre dois pontos"
 ---
 
-A geometria analítica traduz pontos, retas e curvas em coordenadas e equações. Assim, problemas geométricos podem ser resolvidos com álgebra.
+A distância entre dois pontos no plano cartesiano é o comprimento do segmento que os une. Em vez de medir com uma régua, usamos as coordenadas dos pontos e o teorema de Pitágoras: as diferenças entre as abscissas e entre as ordenadas formam os catetos de um triângulo retângulo, e a distância é a hipotenusa.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+### Notação
 
-**Neste tópico:** calcular distâncias utilizando coordenadas cartesianas.
+Para dois pontos $A(x_1, y_1)$ e $B(x_2, y_2)$, a distância $d$ é:
 
-### Conceitos essenciais
+$$d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$
 
-- Cada ponto do plano é representado por um par ordenado $(x,y)$.
-- Distância, ponto médio e inclinação são calculados a partir das coordenadas.
-- Retas e circunferências podem ser descritas por equações.
-- Vetores representam deslocamentos e direções no plano e no espaço.
-- Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **básico**.
+A ordem dos pontos não afeta o resultado, pois elevar ao quadrado elimina o sinal das diferenças.
 
-### Fórmulas e propriedades
+### Exemplo
 
-- $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.
-- Distância: $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.
-- Ponto médio: $M=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right)$.
-- Reta: $y=ax+b$, com $a=\frac{y_2-y_1}{x_2-x_1}$.
-- Circunferência: $(x-a)^2+(y-b)^2=r^2$.
+Calcule a distância entre $A(1, 2)$ e $B(4, 6)$.
 
-**Exemplo.** $A(1,2)$ e $B(4,6)$: $d=\sqrt{9+16}=5$.
+1. Diferença das abscissas: $x_2 - x_1 = 4 - 1 = 3$.
+2. Diferença das ordenadas: $y_2 - y_1 = 6 - 2 = 4$.
+3. Quadrados: $3^2 = 9$ e $4^2 = 16$.
+4. Soma: $9 + 16 = 25$.
+5. Raiz quadrada: $d = \sqrt{25} = 5$.
+
+$$d = \sqrt{(4-1)^2 + (6-2)^2} = \sqrt{9 + 16} = \sqrt{25} = 5$$
+
+A distância entre $A$ e $B$ é 5 unidades.
+
+### Erros comuns
+
+- Esquecer de elevar as diferenças ao quadrado antes de somar.
+- Somar as diferenças diretamente ($3 + 4 = 7$) em vez de usar a fórmula completa.
+- Tentar aplicar a fórmula do plano a pontos do espaço tridimensional (lá são três coordenadas).
+
+Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **básico**. Pressupõe o sistema de coordenadas cartesianas e prepara o cálculo do ponto médio e da equação da reta.

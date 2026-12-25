@@ -3,26 +3,36 @@ skill: mat14-equacao-da-circunferencia
 title: "Equação da circunferência"
 ---
 
-A geometria analítica traduz pontos, retas e curvas em coordenadas e equações. Assim, problemas geométricos podem ser resolvidos com álgebra.
+Uma circunferência é o conjunto dos pontos de um plano que estão a uma distância fixa (o raio) de um ponto fixo (o centro). Essa definição geométrica se traduz diretamente em uma equação algébrica usando a fórmula da distância entre dois pontos.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Notação
 
-**Neste tópico:** representar circunferências por equações cartesianas.
+A equação da circunferência com centro $C(a, b)$ e raio $r$ é:
 
-### Conceitos essenciais
+$$(x - a)^2 + (y - b)^2 = r^2$$
 
-- Cada ponto do plano é representado por um par ordenado $(x,y)$.
-- Distância, ponto médio e inclinação são calculados a partir das coordenadas.
-- Retas e circunferências podem ser descritas por equações.
-- Vetores representam deslocamentos e direções no plano e no espaço.
-- Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **intermediário**.
+Quando o centro está na origem $(0, 0)$, a equação se simplifica para:
 
-### Fórmulas e propriedades
+$$x^2 + y^2 = r^2$$
 
-- $(x-a)^2+(y-b)^2=r^2$.
-- Distância: $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.
-- Ponto médio: $M=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right)$.
-- Reta: $y=ax+b$, com $a=\frac{y_2-y_1}{x_2-x_1}$.
-- Circunferência: $(x-a)^2+(y-b)^2=r^2$.
+Os sinais dentro dos parênteses são opostos às coordenadas do centro: $(x - 2)^2$ indica centro em $x = 2$, enquanto $(x + 3)^2 = (x - (-3))^2$ indica centro em $x = -3$.
 
-**Exemplo.** Centro $(2,-1)$ e raio $3$: $(x-2)^2+(y+1)^2=9$.
+### Exemplo
+
+Escreva a equação da circunferência de centro $(2, 1)$ e raio $3$.
+
+Substitua $a = 2$, $b = 1$ e $r = 3$ na equação padrão:
+
+$$(x - 2)^2 + (y - 1)^2 = 3^2$$
+
+$$(x - 2)^2 + (y - 1)^2 = 9$$
+
+Qualquer ponto $(x, y)$ que satisfaça essa equação está a exatamente 3 unidades do ponto $(2, 1)$.
+
+### Erros comuns
+
+- Esquecer de elevar o raio ao quadrado: escrever $(x-2)^2 + (y-1)^2 = 3$ em vez de $= 9$.
+- Confundir os sinais do centro: pensar que $(x - 2)^2$ indica centro em $x = -2$.
+- Confundir circunferência (a curva) com disco (a região interna).
+
+Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **intermediário**. Pressupõe a inclinação de retas e prepara o estudo das cônicas (elipse, parábola e hipérbole).

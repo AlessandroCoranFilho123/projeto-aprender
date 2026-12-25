@@ -3,27 +3,34 @@ skill: mat14-produto-escalar
 title: "Produto escalar"
 ---
 
-A geometria analítica traduz pontos, retas e curvas em coordenadas e equações. Assim, problemas geométricos podem ser resolvidos com álgebra.
+O produto escalar (ou produto ponto) combina dois vetores e retorna um número (um escalar), não um vetor. Ele mede o quanto dois vetores estão "alinhados" e é a ferramenta para calcular ângulos entre vetores e testar ortogonalidade.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** calcular produtos escalares e determinar ângulos entre vetores.
+Para vetores $\vec{u} = (x_1, y_1)$ e $\vec{v} = (x_2, y_2)$ no plano (ou com três componentes no espaço):
 
-### Conceitos essenciais
+$$\vec{u} \cdot \vec{v} = x_1 x_2 + y_1 y_2 \quad (\text{e } z_1 z_2 \text{ no espaço})$$
 
-- Cada ponto do plano é representado por um par ordenado $(x,y)$.
-- Distância, ponto médio e inclinação são calculados a partir das coordenadas.
-- Retas e circunferências podem ser descritas por equações.
-- Vetores representam deslocamentos e direções no plano e no espaço.
-- Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **avançado**.
+O produto escalar também pode ser escrito em termos dos módulos e do ângulo $\theta$ entre os vetores:
 
-### Fórmulas e propriedades
+$$\vec{u} \cdot \vec{v} = |\vec{u}| \, |\vec{v}| \, \cos(\theta)$$
 
-- Distância: $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.
-- Ponto médio: $M=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right)$.
-- Reta: $y=ax+b$, com $a=\frac{y_2-y_1}{x_2-x_1}$.
-- Circunferência: $(x-a)^2+(y-b)^2=r^2$.
+Dois vetores são ortogonais (perpendiculares) se, e somente se, seu produto escalar é zero.
 
-**Exemplo.** Calcule a distância entre $A(1,2)$ e $B(4,6)$.
+### Exemplo
 
-$$d=\sqrt{(4-1)^2+(6-2)^2}=\sqrt{9+16}=5.$$
+Calcule o produto escalar de $\vec{u} = (2, 3)$ e $\vec{v} = (1, 4)$.
+
+$$\vec{u} \cdot \vec{v} = 2 \times 1 + 3 \times 4 = 2 + 12 = 14$$
+
+O resultado é o escalar 14.
+
+Para testar ortogonalidade: $\vec{a} = (1, 1)$ e $\vec{b} = (1, -1)$ têm produto escalar $1 \times 1 + 1 \times (-1) = 0$, logo são ortogonais.
+
+### Erros comuns
+
+- Achar que o resultado é um vetor: o produto escalar retorna sempre um escalar (número).
+- Esquecer que vetores ortogonais têm produto escalar nulo (consequência de $\cos 90^\circ = 0$).
+- Confundir produto escalar com produto vetorial: o primeiro retorna escalar, o segundo retorna vetor.
+
+Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **avançado**. Pressupõe vetores no plano e no espaço e prepara o produto vetorial e o produto misto.

@@ -3,27 +3,24 @@ skill: mat14-conicas
 title: "Cônicas"
 ---
 
-A geometria analítica traduz pontos, retas e curvas em coordenadas e equações. Assim, problemas geométricos podem ser resolvidos com álgebra.
+As cônicas são as curvas obtidas pelo corte de um cone circular reto por um plano. Dependendo da inclinação do corte, obtemos a elipse, a parábola ou a hipérbole (a circunferência é um caso particular de elipse). Na geometria analítica, cada uma tem uma equação característica.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Notação
 
-**Neste tópico:** estudar parábolas, elipses e hipérboles por meio de suas equações.
+- **Parábola** com vértice na origem e eixo de simetria vertical: $y = ax^2$ (abre para cima se $a > 0$, para baixo se $a < 0$).
+- **Elipse** centrada na origem: $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1$, com semi-eixos $a$ e $b$; se $a = b$, é uma circunferência.
+- **Hipérbole** centrada na origem: $\dfrac{x^2}{a^2} - \dfrac{y^2}{b^2} = 1$, com dois ramos e assíntotas $y = \pm \dfrac{b}{a}x$.
 
-### Conceitos essenciais
+### Exemplo
 
-- Cada ponto do plano é representado por um par ordenado $(x,y)$.
-- Distância, ponto médio e inclinação são calculados a partir das coordenadas.
-- Retas e circunferências podem ser descritas por equações.
-- Vetores representam deslocamentos e direções no plano e no espaço.
-- Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **intermediário**.
+Identifique a curva dada por $\dfrac{x^2}{25} + \dfrac{y^2}{9} = 1$.
 
-### Fórmulas e propriedades
+É uma soma de quadrados dividida por constantes, igual a 1: trata-se de uma elipse centrada na origem. Os semi-eixos são $\sqrt{25} = 5$ (eixo x) e $\sqrt{9} = 3$ (eixo y). Como $5 > 3$, o eixo maior está ao longo de x.
 
-- Distância: $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.
-- Ponto médio: $M=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right)$.
-- Reta: $y=ax+b$, com $a=\frac{y_2-y_1}{x_2-x_1}$.
-- Circunferência: $(x-a)^2+(y-b)^2=r^2$.
+### Erros comuns
 
-**Exemplo.** Calcule a distância entre $A(1,2)$ e $B(4,6)$.
+- Confundir elipse com hipérbole: a elipse tem sinal de mais entre os termos, a hipérbole tem sinal de menos.
+- Achar que todo coeficiente negativo na equação indica hipérbole; o que importa é a diferença entre quadrados igual a 1.
+- Esquecer que a parábola $y^2 = 4x$ abre ao longo do eixo x (para a direita), não para cima.
 
-$$d=\sqrt{(4-1)^2+(6-2)^2}=\sqrt{9+16}=5.$$
+Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **intermediário**. Pressupõe a equação da circunferência e prepara a geometria analítica espacial e os produtos de vetores.

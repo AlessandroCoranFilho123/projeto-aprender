@@ -3,27 +3,36 @@ skill: mat14-vetores-no-plano-e-no-espaco
 title: "Vetores no plano e no espaço"
 ---
 
-A geometria analítica traduz pontos, retas e curvas em coordenadas e equações. Assim, problemas geométricos podem ser resolvidos com álgebra.
+Um vetor representa uma grandeza que tem não apenas módulo (tamanho), mas também direção e sentido. Ao contrário de um ponto, que indica uma localização fixa, um vetor representa um deslocamento: pode ser transladado livremente sem mudar de identidade, desde que módulo, direção e sentido sejam preservados.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** representar grandezas com direção, sentido e módulo.
+Um vetor no plano ou no espaço é escrito por suas componentes:
 
-### Conceitos essenciais
+$$\vec{v} = (x, y) \quad \text{ou} \quad \vec{v} = (x, y, z)$$
 
-- Cada ponto do plano é representado por um par ordenado $(x,y)$.
-- Distância, ponto médio e inclinação são calculados a partir das coordenadas.
-- Retas e circunferências podem ser descritas por equações.
-- Vetores representam deslocamentos e direções no plano e no espaço.
-- Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **avançado**.
+O módulo (comprimento) do vetor é:
 
-### Fórmulas e propriedades
+$$|\vec{v}| = \sqrt{x^2 + y^2} \quad \text{ou} \quad |\vec{v}| = \sqrt{x^2 + y^2 + z^2}$$
 
-- Distância: $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.
-- Ponto médio: $M=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right)$.
-- Reta: $y=ax+b$, com $a=\frac{y_2-y_1}{x_2-x_1}$.
-- Circunferência: $(x-a)^2+(y-b)^2=r^2$.
+A soma de vetores é feita componente a componente:
 
-**Exemplo.** Calcule a distância entre $A(1,2)$ e $B(4,6)$.
+$$\vec{a} + \vec{b} = (a_x + b_x, a_y + b_y, a_z + b_z)$$
 
-$$d=\sqrt{(4-1)^2+(6-2)^2}=\sqrt{9+16}=5.$$
+Multiplicar um vetor por um escalar positivo $k$ dobra (ou escala) seu módulo sem mudar direção nem sentido; por um escalar negativo, inverte o sentido.
+
+### Exemplo
+
+Calcule o módulo do vetor $\vec{v} = (3, 4, 12)$.
+
+$$|\vec{v}| = \sqrt{3^2 + 4^2 + 12^2} = \sqrt{9 + 16 + 144} = \sqrt{169} = 13$$
+
+O módulo de $(3, 4, 12)$ é 13.
+
+### Erros comuns
+
+- Confundir vetor com ponto: $(3, 4)$ pode ser um ponto (localização) ou um vetor (deslocamento), mas são objetos diferentes.
+- Esquecer que o módulo é sempre não negativo (raiz quadrada de soma de quadrados).
+- Achar que vetores desenhados em posições diferentes são diferentes: vetores com as mesmas componentes são iguais, independentemente de onde estejam aplicados no desenho.
+
+Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **avançado**. Pressupõe a geometria analítica espacial e prepara o produto escalar, o produto vetorial e o produto misto.

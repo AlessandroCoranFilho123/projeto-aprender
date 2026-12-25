@@ -3,27 +3,30 @@ skill: mat14-ponto-medio
 title: "Ponto médio"
 ---
 
-A geometria analítica traduz pontos, retas e curvas em coordenadas e equações. Assim, problemas geométricos podem ser resolvidos com álgebra.
+O ponto médio de um segmento é o ponto que o divide em duas partes de mesmo comprimento. Ele fica exatamente no meio das extremidades e suas coordenadas são a média das coordenadas dos pontos finais.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+### Notação
 
-**Neste tópico:** determinar as coordenadas do ponto médio de um segmento.
+Para um segmento com extremidades $A(x_1, y_1)$ e $B(x_2, y_2)$, o ponto médio $M$ é:
 
-### Conceitos essenciais
+$$M = \left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right)$$
 
-- Cada ponto do plano é representado por um par ordenado $(x,y)$.
-- Distância, ponto médio e inclinação são calculados a partir das coordenadas.
-- Retas e circunferências podem ser descritas por equações.
-- Vetores representam deslocamentos e direções no plano e no espaço.
-- Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **básico**.
+A primeira coordenada de $M$ é a média das abscissas; a segunda, a média das ordenadas.
 
-### Fórmulas e propriedades
+### Exemplo
 
-- Distância: $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.
-- Ponto médio: $M=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right)$.
-- Reta: $y=ax+b$, com $a=\frac{y_2-y_1}{x_2-x_1}$.
-- Circunferência: $(x-a)^2+(y-b)^2=r^2$.
+Encontre o ponto médio do segmento de $A(0, 0)$ a $B(4, 6)$.
 
-**Exemplo.** Calcule a distância entre $A(1,2)$ e $B(4,6)$.
+1. Abscissa do ponto médio: $(0 + 4) \div 2 = 2$.
+2. Ordenada do ponto médio: $(0 + 6) \div 2 = 3$.
+3. O ponto médio é $M(2, 3)$.
 
-$$d=\sqrt{(4-1)^2+(6-2)^2}=\sqrt{9+16}=5.$$
+Verificação: a distância de $A(0,0)$ a $M(2,3)$ é $\sqrt{4+9} = \sqrt{13}$, e a de $M(2,3)$ a $B(4,6)$ também é $\sqrt{4+9} = \sqrt{13}$. As duas metades têm o mesmo comprimento.
+
+### Erros comuns
+
+- Somar as coordenadas sem dividir por 2 (resulta em um ponto fora do segmento).
+- Confundir abscissa com ordenada ao calcular a média.
+- Achar que o ponto médio depende da distância entre os pontos (ele depende apenas das coordenadas médias).
+
+Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **básico**. Pressupõe o cálculo de distância entre dois pontos e prepara a compreensão de equações de retas e circunferências.
