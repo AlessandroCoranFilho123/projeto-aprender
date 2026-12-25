@@ -3,25 +3,46 @@ skill: mat16-progressao-aritmetica-pa
 title: "Progressão aritmética (PA)"
 ---
 
-Sequências são listas ordenadas de termos governadas por uma regra. Progressões e recorrências permitem prever termos e somar grandes quantidades.
+Uma **progressão aritmética (PA)** é uma sequência em que a diferença entre termos consecutivos é constante, chamada **razão** $r$. A partir do primeiro termo $a_1$ e da razão $r$, podemos calcular qualquer termo da sequência e a soma de vários termos — sem precisar listar todos eles.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+Esta lição pressupõe que você já saiba identificar uma sequência aritmética e sua razão (skill anterior). Aqui vamos formalizar o **termo geral** e a **soma dos termos**.
 
-**Neste tópico:** calcular razão, termo geral, quantidade de termos e soma dos termos de uma PA.
+### Notação
 
-### Conceitos essenciais
+- $a_1$: primeiro termo.
+- $r$: razão constante entre termos consecutivos.
+- $a_n$: termo na posição $n$ (termo geral).
+- $n$: número de termos.
+- $S_n$: soma dos $n$ primeiros termos.
 
-- Uma sequência pode ser definida por fórmula do termo geral ou por recorrência.
-- Na PA, a diferença entre termos consecutivos é constante.
-- Na PG, a razão entre termos consecutivos é constante.
-- Limites e séries estudam o comportamento quando o número de termos cresce.
-- Este tópico pertence ao tema **Sequências — padrões e progressões numéricas** e está no nível **intermediário**.
+Fórmulas:
 
-### Fórmulas e propriedades
+$$
+a_n = a_1 + (n-1)r
+$$
 
-- $a_n=a_1+(n-1)r$; $S_n=\frac{(a_1+a_n)n}{2}$.
-- PA: $a_n=a_1+(n-1)r$; $S_n=\frac{(a_1+a_n)n}{2}$.
-- PG: $a_n=a_1q^{n-1}$; $S_n=a_1\frac{q^n-1}{q-1}$ ($q\ne1$).
-- Soma infinita da PG com $|q|<1$: $S=\frac{a_1}{1-q}$.
+$$
+S_n = \frac{n(a_1 + a_n)}{2} = \frac{n\bigl(2a_1 + (n-1)r\bigr)}{2}
+$$
 
-**Exemplo.** Na PA $2,5,8,\ldots$, $a_{10}=2+9\cdot3=29$.
+### Exemplo passo a passo
+
+Considere a PA $5, 8, 11, 14, \ldots$
+
+1. Identifique $a_1 = 5$ e a razão $r = 8 - 5 = 3$.
+2. Calcule o $10^\circ$ termo:
+   $$
+   a_{10} = 5 + (10-1)\times 3 = 5 + 27 = 32
+   $$
+3. Calcule a soma dos 10 primeiros termos. Primeiro o $10^\circ$ termo já é 32:
+   $$
+   S_{10} = \frac{10(5 + 32)}{2} = \frac{10 \times 37}{2} = 185
+   $$
+
+Portanto, $a_{10} = 32$ e a soma dos 10 primeiros termos é $185$.
+
+### Erros comuns
+
+- **Escrever $a_n = a_1 + nr$ em vez de $a_1 + (n-1)r$.** Para $n=1$ a primeira daria $a_1 + r$, que não é o primeiro termo. O expoente correto é $n-1$ porque o primeiro termo já soma zero razões.
+- **Confundir a fórmula da PA com a da PG.** A fórmula com $q^{n-1}$ (potência) é da progressão geométrica, não da PA.
+- **Esquecer de somar 1 ao calcular a posição.** Para saber "em que posição está o número 41", use $n = (41 - a_1)/r + 1$.

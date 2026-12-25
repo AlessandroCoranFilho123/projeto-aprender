@@ -3,26 +3,41 @@ skill: mat16-series-numericas
 title: "Séries numéricas"
 ---
 
-Sequências são listas ordenadas de termos governadas por uma regra. Progressões e recorrências permitem prever termos e somar grandes quantidades.
+Uma **série numérica** é a soma dos termos de uma sequência: $a_1 + a_2 + a_3 + \ldots$. A pergunta central é se essa soma, quando infinita, chega a um valor finito (converge) ou cresce sem limite (diverge).
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+Esta lição é avançada: pressupõe limites de sequências (skill anterior) e foca nas condições de convergência, especialmente da série geométrica, com exemplos clássicos como a série harmônica e a dízima $0,999\ldots$.
 
-**Neste tópico:** estudar somas infinitas de termos e suas condições de convergência.
+### Notação
 
-### Conceitos essenciais
+- Série: $\sum_{n=1}^{\infty} a_n = a_1 + a_2 + a_3 + \ldots$
+- Soma parcial $S_N = a_1 + \ldots + a_N$.
+- A série converge se as somas parciais $S_N$ se aproximam de um número finito quando $N \to \infty$.
+- Série geométrica infinita com $|q| < 1$: $S = \dfrac{a_1}{1-q}$.
 
-- Uma sequência pode ser definida por fórmula do termo geral ou por recorrência.
-- Na PA, a diferença entre termos consecutivos é constante.
-- Na PG, a razão entre termos consecutivos é constante.
-- Limites e séries estudam o comportamento quando o número de termos cresce.
-- Este tópico pertence ao tema **Sequências — padrões e progressões numéricas** e está no nível **avançado**.
+### Exemplo passo a passo
 
-### Fórmulas e propriedades
+Some a série geométrica infinita $1 + \frac12 + \frac14 + \frac18 + \ldots$
 
-- PA: $a_n=a_1+(n-1)r$; $S_n=\frac{(a_1+a_n)n}{2}$.
-- PG: $a_n=a_1q^{n-1}$; $S_n=a_1\frac{q^n-1}{q-1}$ ($q\ne1$).
-- Soma infinita da PG com $|q|<1$: $S=\frac{a_1}{1-q}$.
+1. Identifique $a_1 = 1$ e $q = \frac12$.
+2. Como $|q| = \frac12 < 1$, a série converge. Aplique a fórmula:
+   $$
+   S = \frac{a_1}{1 - q} = \frac{1}{1 - \frac12} = \frac{1}{\frac12} = 2
+   $$
 
-**Exemplo.** Na PA $2,5,8,\ldots$, calcule o $10^\circ$ termo.
+Portanto, $1 + \frac12 + \frac14 + \frac18 + \ldots = 2$.
 
-$$a_{10}=2+(10-1)\cdot3=29.$$
+Outro exemplo: $0,3 + 0,03 + 0,003 + \ldots = 0,333\ldots = \frac13$ (série com $a_1 = 0,3$ e $q = 0,1$):
+
+$$
+S = \frac{0,3}{1 - 0,1} = \frac{0,3}{0,9} = \frac13
+$$
+
+### Caso clássico de divergência
+
+A série harmônica $1 + \frac12 + \frac13 + \frac14 + \ldots$ diverge, embora seus termos tendam a 0. Agrupando termos em blocos, cada bloco soma pelo menos $\frac12$, então a soma cresce sem limite.
+
+### Erros comuns
+
+- **Achar que toda série geométrica tem soma finita.** A fórmula $S = a_1/(1-q)$ exige $|q| < 1$. Se $|q| \ge 1$, a série diverge.
+- **Confundir o termo da sequência com a soma da série.** O termo $1/n$ tende a 0, mas a série $1 + 1/2 + 1/3 + \ldots$ diverge.
+- **Achar que $1 - 1 + 1 - 1 + \ldots$ soma $1/2$.** Suas somas parciais oscilam entre 1 e 0, então a série não converge (série de Grandi).
