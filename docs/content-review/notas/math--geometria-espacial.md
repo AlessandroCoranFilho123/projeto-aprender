@@ -18,3 +18,44 @@
 | menor | `mat13-elementos-dos-solidos-g05` (questions/questoes.yml) | "A diagonal de um sólido liga:" é ambíguo entre diagonal de face (opção c) e diagonal espacial (opção d, o gabarito); o enunciado não especifica "espacial". | Mudar o enunciado para "A diagonal espacial de um poliedro liga:". |
 | menor | `mat13-solidos-de-revolucao-g07` (questions/questoes.yml) | "O eixo de revolução é a reta fixa em torno da qual o plano gira" — impreciso; quem gira é a figura plana, não "o plano". | Reescrever: "...em torno da qual a figura plana gira". |
 | menor | Questões de `mat13-geometria-espacial-analitica` (questions/questoes.yml) | O escopo declarado inclui "posições, distâncias, retas e planos no espaço", mas as 10 questões cobrem apenas ponto médio/baricentro de triângulos e fórmula de distância (tema já visto no nível intermediário); nenhuma trata de retas, planos ou posições relativas. | Incluir questões sobre retas/planos no espaço (vetor diretor, interseção) ou ajustar a description do skill. |
+
+## Correções aplicadas
+
+### Lições reescritas (todas as 10 — eram boilerplate idêntico)
+
+Todas as 10 lições do tema foram reescritas com conteúdo específico de cada skill, seguindo o padrão **contexto → notação → exemplo passo a passo → erros comuns**, sem duplicar o título em H1, preservando front matter (`skill:`, `title:`) e nome de arquivo, com LaTeX válido (KaTeX estrito) e profundidade compatível com o nível:
+
+- `101-mat13-solidos-geometricos.md` (básico): poliedros vs corpos redondos; tabela dos 7 sólidos com traço marcante e exemplo cotidiano.
+- `102-mat13-elementos-dos-solidos.md` (básico): faces/arestas/vértices/bases/altura definidos e contados diretamente (sem Euler, que só vem no 204).
+- `201-mat13-volume-de-solidos.md` (intermediário): fórmulas de volume por sólido; exemplos caixa 4×3×2 (=24 cm³), cilindro, esfera; linhas duplicadas removidas.
+- `202-mat13-area-superficial.md` (intermediário): fórmulas de área lateral e total; exemplo corrigido para **área** da caixa 4×3×2 = 52 cm² (não volume).
+- `203-mat13-planificacao-de-solidos.md` (intermediário): planificação de cada sólido; cilindro = retângulo 2πrh + 2 círculos; exemplo 3×4×5.
+- `204-mat13-relacao-de-euler.md` (intermediário): V − A + F = 2 com notação V=vértices, A=arestas, F=faces (evita colisão com volume/área); exemplos cubo/tetraedro/pirâmide; linhas duplicadas removidas.
+- `301-mat13-geometria-espacial-analitica.md` (avançado): distância, ponto médio, baricentro, reta (vetor diretor) e plano (vetor normal); exemplos passo a passo.
+- `302-mat13-intersecoes-de-solidos.md` (avançado): seções de cada sólido; cubo com no máximo 6 lados; exemplo seção 9 cm².
+- `303-mat13-geometria-dos-poliedros.md` (avançado): 5 platônicos e arquimedianos, restrição angular <360° no vértice; exemplo icosaedro 20 faces.
+- `304-mat13-solidos-de-revolucao.md` (avançado): giro de figuras planas em torno de eixo fixo; cilindro/cone/esfera/toro; exemplo retângulo 3×4.
+
+### Questões corrigidas (questions/questoes.yml)
+
+- `mat13-elementos-dos-solidos-g02`, `-g04`, `-g06`, `-g10`: substituídas por contagens diretas sem Euler (o skill 102 não tem pré-requisito 204). `g04` e `g10` rebaixadas de `hard` para `medium`/`easy`.
+- `mat13-elementos-dos-solidos-g05`: enunciado ajustado para "A diagonal espacial de um poliedro liga:".
+- `mat13-elementos-dos-solidos-g09`: dificuldade `hard` → `medium`.
+- `mat13-solidos-de-revolucao-g07`: "o plano gira" → "a figura plana gira".
+- `mat13-geometria-espacial-analitica-g02` e `-g06`: substituídas por questões de reta (vetor diretor) e plano (ponto pertencente), ampliando o escopo além de ponto médio/baricentro.
+- Todas as respostas tocadas foram recalculadas com `node -e` (ex.: pirâmide base quadrada = 8 arestas; prisma pentagonal = 10 vértices; plano 2x−y+3z=12 com (1,2,k) → k=4).
+
+Ids, tipos de questão, exatamente 10 questões por skill, order_index, prerequisites, resources e ids de questões foram preservados. Nenhum arquivo de outro tema foi alterado.
+
+### Gates após correção
+
+- `node tools/quality/analyze-questions.mjs`: 0 erros (geometria-espacial sem avisos próprios).
+- `node tools/quality/duplicates.mjs`: 0 pares duplicados.
+- `node tools/content-generator/depth-build.mjs --check`: OK.
+- `node tools/quality/check-depth.mjs`: OK.
+- `npm --prefix frontend test`: 17.066 testes OK (inclui content-math.test.ts, KaTeX estrito).
+- `mvn -f tools/content-importer/pom.xml exec:java "-Dexec.args=--validate-only"`: BUILD SUCCESS.
+
+### Item deixado pendente
+
+- O skill `mat13-geometria-espacial-analitica` (301) ainda tem a maior parte das questões focada em ponto médio/baricentro/distância; só 2 das 10 tratam de retas/planos (`g02`, `-g06`). A nota sugeria incluir retas/planos ou ajustar a description do skill. Optei por incluir as 2 questões de reta/plano mantendo ids e as 10 questões/skill; a cobertura do escopo (retas, planos, posições relativas) permanece parcial. Ajustar a description do skill ou adicionar mais questões de reta/plano fica como opção para uma próxima onda, sem quebrar o limite de 10 questões/skill nem os ids existentes.

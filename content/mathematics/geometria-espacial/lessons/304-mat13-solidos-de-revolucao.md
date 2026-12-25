@@ -3,26 +3,33 @@ skill: mat13-solidos-de-revolucao
 title: "Sólidos de revolução"
 ---
 
-A geometria espacial estuda sólidos em três dimensões: faces, arestas, vértices, áreas e volumes. Planificações e cortes ajudam a visualizar estruturas tridimensionais.
+Um **sólido de revolução** é gerado pela rotação de uma figura plana em torno de um **eixo de revolução** — uma reta fixa, geralmente no mesmo plano da figura, em torno da qual a figura gira. Quem gira é a figura plana (um retângulo, triângulo, semicírculo etc.), não "o plano". O eixo fica parado e serve de referência.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Os principais sólidos de revolução
 
-**Neste tópico:** estudar sólidos gerados pela rotação de figuras planas em torno de um eixo.
+| Figura que gira | Eixo de rotação | Sólido gerado |
+|---|---|---|
+| Retângulo | um de seus lados | Cilindro |
+| Triângulo retângulo | um de seus catetos | Cone |
+| Semicírculo | seu diâmetro | Esfera |
+| Trapézio retângulo | lado perpendicular às bases | Cone truncado |
+| Círculo | eixo no mesmo plano, sem tocá-lo | Toro (rosca) |
 
-### Conceitos essenciais
+**Exemplo. Cilindro a partir de um retângulo.** Um retângulo de $3\text{ cm} \times 4\text{ cm}$ gira em torno do lado de comprimento $4\text{ cm}$. Esse lado é o eixo (altura do cilindro) e o lado perpendicular ($3\text{ cm}$) varre o raio:
 
-- Poliedros têm faces planas; corpos redondos têm superfícies curvas.
-- Volume mede a capacidade espacial; área superficial mede o contorno externo.
-- A relação de Euler vale para poliedros convexos.
-- Planificar um sólido ajuda a calcular áreas e identificar faces.
-- Este tópico pertence ao tema **Geometria espacial — sólidos e figuras tridimensionais** e está no nível **avançado**.
+- raio do cilindro: $r = 3\text{ cm}$
+- altura do cilindro: $h = 4\text{ cm}$
 
-### Fórmulas e propriedades
+**Exemplo. Esfera a partir de um semicírculo.** Girar um semicírculo de raio $3\text{ cm}$ em torno de seu diâmetro gera uma esfera de raio $3\text{ cm}$ (o raio do semicírculo vira o raio da esfera).
 
-- Paralelepípedo: $V=abc$; cubo: $V=a^3$.
-- Cilindro: $V=\pi r^2h$; cone: $V=\frac13\pi r^2h$; esfera: $V=\frac43\pi r^3$.
-- Relação de Euler: $V-A+F=2$.
+**Exemplo. Toro.** Girar um círculo em torno de um eixo no mesmo plano, sem que o círculo toque o eixo, gera um toro (formato de rosca/donut). Se o círculo tocasse o eixo, não seria um toro próprio.
 
-**Exemplo.** Uma caixa retangular mede $4$ cm, $3$ cm e $2$ cm. Qual é o volume?
+### Conexão com os próximos tópicos
 
-$$V=4\cdot3\cdot2=24\text{ cm}^3.$$
+Os sólidos de revolução (cilindro, cone, esfera) já apareciam na identificação básica (101) e no volume/área (201, 202); aqui você entende como eles são gerados, o que ajuda nas **interseções** (302) — por exemplo, uma seção do cilindro pode ser círculo, retângulo ou elipse dependendo do plano de corte.
+
+### Erros comuns
+
+- Dizer que "o plano gira": quem gira é a **figura plana** em torno do eixo fixo.
+- Achar que um hemisfério se gera girando um semicírculo completo: girar o semicírculo completo em torno do diâmetro gera uma **esfera inteira**; o hemisfério vem de cortar a esfera ao meio.
+- Achar que todo corpo redondo é de revolução: a definição exige a rotação de uma figura plana em torno de um eixo fixo.

@@ -3,26 +3,43 @@ skill: mat13-elementos-dos-solidos
 title: "Elementos dos sólidos"
 ---
 
-A geometria espacial estuda sólidos em três dimensões: faces, arestas, vértices, áreas e volumes. Planificações e cortes ajudam a visualizar estruturas tridimensionais.
+Depois de reconhecer os sólidos (cubo, paralelepípedo, prisma, pirâmide, cone, cilindro e esfera), o próximo passo é nomear cada parte deles. Nesta lição você vai aprender a identificar **faces, arestas, vértices, bases e altura**, e a contá-las diretamente em cada sólido — sem usar fórmulas avançadas.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+### O que é cada elemento
 
-**Neste tópico:** identificar faces, arestas, vértices, bases e alturas.
+- **Face**: cada superfície plana que limita o sólido. Em um cubo, cada face é um quadrado.
+- **Aresta**: o segmento de reta onde duas faces se encontram. É a "dobra" do sólido.
+- **Vértice**: o ponto onde três ou mais arestas se encontram (a "quina" do sólido).
+- **Base**: a face (ou faces) de referência de um prisma ou pirâmide. Os prismas têm duas bases iguais e paralelas; as pirâmides têm uma só base.
+- **Altura**: a distância perpendicular entre as bases de um prisma ou cilindro, ou da base ao ápice de uma pirâmide ou cone.
 
-### Conceitos essenciais
+### Contando os elementos diretamente
 
-- Poliedros têm faces planas; corpos redondos têm superfícies curvas.
-- Volume mede a capacidade espacial; área superficial mede o contorno externo.
-- A relação de Euler vale para poliedros convexos.
-- Planificar um sólido ajuda a calcular áreas e identificar faces.
-- Este tópico pertence ao tema **Geometria espacial — sólidos e figuras tridimensionais** e está no nível **básico**.
+Você não precisa decorar fórmulas para contar: basta olhar o sólido e contar cada elemento um a um.
 
-### Fórmulas e propriedades
+**Exemplo 1. Cubo.** Um cubo (como um dado) tem:
+- 6 faces (todas quadradas);
+- 12 arestas (4 da base inferior, 4 da base superior, 4 verticais);
+- 8 vértices (4 embaixo, 4 em cima).
 
-- Paralelepípedo: $V=abc$; cubo: $V=a^3$.
-- Cilindro: $V=\pi r^2h$; cone: $V=\frac13\pi r^2h$; esfera: $V=\frac43\pi r^3$.
-- Relação de Euler: $V-A+F=2$.
+**Exemplo 2. Pirâmide de base quadrada.** Tem uma base quadrada e 4 faces laterais triangulares que se encontram no ápice:
+- 5 faces (1 base + 4 laterais);
+- 8 arestas (4 da base + 4 laterais que sobem até o ápice);
+- 5 vértices (4 da base + 1 ápice).
 
-**Exemplo.** Uma caixa retangular mede $4$ cm, $3$ cm e $2$ cm. Qual é o volume?
+**Exemplo 3. Prisma hexagonal.** Tem 2 bases hexagonais e 6 faces laterais retangulares:
+- 8 faces (2 bases + 6 laterais);
+- 18 arestas (6 de cada base + 6 verticais ligando as bases);
+- 12 vértices (6 de cada base).
 
-$$V=4\cdot3\cdot2=24\text{ cm}^3.$$
+Essas contagens são feitas olhando o sólido, não com a fórmula de Euler (que você verá na lição **Relação de Euler**, mais avançada).
+
+### Conexão com os próximos tópicos
+
+Conhecer faces, arestas e vértices é o que permite calcular **área superficial** (somar as áreas das faces, lição 202) e **volume** (lição 201). Depois, na lição **Relação de Euler** (204), você verá como esses três números se relacionam por $V - A + F = 2$ em poliedros convexos.
+
+### Erros comuns
+
+- Confundir **aresta** com **diagonal**: a aresta é a borda onde duas faces se encontram; a diagonal atravessa o interior de uma face ou do sólido.
+- Contar a base como se não fosse uma face: a base **é** uma face (ou duas, no prisma).
+- Achar que esfera tem faces, arestas ou vértices: a esfera é toda curva, então não tem nenhum deles no sentido poliédrico.
