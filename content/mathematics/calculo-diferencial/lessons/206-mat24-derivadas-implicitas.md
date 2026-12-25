@@ -3,27 +3,56 @@ skill: mat24-derivadas-implicitas
 title: "Derivadas implícitas"
 ---
 
-O cálculo diferencial estuda limites, continuidade e taxas de variação. A derivada mede como uma função muda e permite otimizar e modelar movimentos.
+Nem toda relação entre $x$ e $y$ pode ser escrita como $y = f(x)$. Por exemplo, a circunferência $x^2 + y^2 = 25$ mistura as duas variáveis. A **derivação implícita** permite calcular $\dfrac{dy}{dx}$ sem isolar $y$, tratando $y$ como uma função de $x$.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+**Neste tópico:** derivar relações entre variáveis sem isolar explicitamente uma delas. Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **intermediário**.
 
-**Neste tópico:** derivar relações entre variáveis sem isolar explicitamente uma delas.
+### Notação
 
-### Conceitos essenciais
+Ao derivar um termo com $y$ em relação a $x$, aparece o fator $y' = \dfrac{dy}{dx}$ (regra da cadeia):
 
-- O limite descreve o comportamento de uma função perto de um ponto.
-- Continuidade exige que o limite exista e coincida com o valor da função.
-- A derivada é o limite da taxa média de variação.
-- Pontos críticos e sinal da derivada revelam máximos, mínimos e concavidade.
-- Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **intermediário**.
+$$
+(y^2)' = 2y \cdot y'
+$$
 
-### Fórmulas e propriedades
+$$
+(y^3)' = 3y^2 \cdot y'
+$$
 
-- $f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}{h}$.
-- $(x^n)'=nx^{n-1}$; $(e^x)'=e^x$; $(\ln x)'=1/x$.
-- $(f(g(x)))'=f'(g(x))g'(x)$.
-- Regra do quociente: $\left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}$.
+### Exemplo passo a passo
 
-**Exemplo.** Derive $f(x)=x^2+3x$.
+Derive $x^2 + y^2 = 25$ em relação a $x$ e encontre $y'$ no ponto $(3, 4)$.
 
-$$f'(x)=2x+3.$$
+Derive termo a termo:
+
+- $(x^2)' = 2x$.
+- $(y^2)' = 2y \cdot y'$ (cadeia: $y$ é função de $x$).
+- $(25)' = 0$.
+
+$$
+2x + 2y \cdot y' = 0
+$$
+
+Isolando $y'$:
+
+$$
+2y \cdot y' = -2x \quad \Rightarrow \quad y' = -\frac{x}{y}
+$$
+
+No ponto $(3, 4)$:
+
+$$
+y' = -\frac{3}{4}
+$$
+
+A tangente à circunferência nesse ponto tem coeficiente angular $-\frac{3}{4}$.
+
+### Erros comuns
+
+- **Esquecer o fator $y'$ nos termos com $y$:** $(y^2)' \neq 2y$; é $2y \cdot y'$.
+- **Esquecer a cadeia em funções de $y$:** $(\ln y)' = \dfrac{1}{y} \cdot y'$.
+- **Confundir o sinal:** $2x + 2y\,y' = 0$ leva a $y' = -\dfrac{x}{y}$ (sinal negativo).
+
+### Conexão com o próximo tópico
+
+Com a derivada em mãos, passamos a **aplicações** (skill 301): velocidade, aceleração e taxas de variação em problemas reais.

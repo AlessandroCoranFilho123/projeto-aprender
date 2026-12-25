@@ -3,27 +3,42 @@ skill: mat24-teoremas-do-calculo-diferencial
 title: "Teoremas do cálculo diferencial"
 ---
 
-O cálculo diferencial estuda limites, continuidade e taxas de variação. A derivada mede como uma função muda e permite otimizar e modelar movimentos.
+Dois teoremas centrais conectam a derivada local ao comportamento global da função. O **teorema do valor médio** diz que, em algum ponto, a taxa instantânea iguala a taxa média do intervalo. O **teorema de Rolle** é o caso especial em que a função tem o mesmo valor nas extremidades.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+**Neste tópico:** estudar os teoremas de Rolle, do valor médio e outras propriedades. Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **avançado**.
 
-**Neste tópico:** estudar os teoremas de Rolle, do valor médio e outras propriedades.
+### Notação
 
-### Conceitos essenciais
+**Teorema do Valor Médio (TVM):** se $f$ é contínua em $[a,b]$ e derivável em $(a,b)$, existe $c \in (a,b)$ tal que
 
-- O limite descreve o comportamento de uma função perto de um ponto.
-- Continuidade exige que o limite exista e coincida com o valor da função.
-- A derivada é o limite da taxa média de variação.
-- Pontos críticos e sinal da derivada revelam máximos, mínimos e concavidade.
-- Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **avançado**.
+$$
+f'(c) = \frac{f(b) - f(a)}{b - a}
+$$
 
-### Fórmulas e propriedades
+**Teorema de Rolle:** se, além disso, $f(a) = f(b)$, então existe $c \in (a,b)$ com $f'(c) = 0$.
 
-- $f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}{h}$.
-- $(x^n)'=nx^{n-1}$; $(e^x)'=e^x$; $(\ln x)'=1/x$.
-- $(f(g(x)))'=f'(g(x))g'(x)$.
-- Regra do quociente: $\left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}$.
+### Exemplo passo a passo
 
-**Exemplo.** Derive $f(x)=x^2+3x$.
+Para $f(x) = x^2$ em $[0, 2]$, encontre $c$ do TVM.
 
-$$f'(x)=2x+3.$$
+Taxa média:
+
+$$
+\frac{f(2) - f(0)}{2 - 0} = \frac{4 - 0}{2} = 2
+$$
+
+$$
+f'(x) = 2x
+$$
+
+Igualando: $2c = 2 \Rightarrow c = 1$. Então em $c = 1$ a tangente é paralela à secante dos pontos $(0,0)$ e $(2,4)$.
+
+### Erros comuns
+
+- **Esquecer as hipóteses:** o TVM exige continuidade em $[a,b]$ e derivabilidade em $(a,b)$. Se falhar (exemplo: $f(x) = |x|$ em $[-1,1]$, não derivável em $0$), o teorema não se aplica.
+- **Confundir Rolle com TVM geral:** Rolle exige $f(a) = f(b)$; o TVM vale para quaisquer alturas.
+- **Achar que $c$ é único:** o teorema garante a **existência** de ao menos um $c$, pode haver mais.
+
+### Conexão com o próximo tópico
+
+Esses teoremas fecham o círculo das aplicações da derivada e introduzem a ideia de derivadas sucessivas, tema das **derivadas de ordem superior** (skill 306).

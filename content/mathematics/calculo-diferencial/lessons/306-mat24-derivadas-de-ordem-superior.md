@@ -3,27 +3,40 @@ skill: mat24-derivadas-de-ordem-superior
 title: "Derivadas de ordem superior"
 ---
 
-O cálculo diferencial estuda limites, continuidade e taxas de variação. A derivada mede como uma função muda e permite otimizar e modelar movimentos.
+A derivada de uma função é, ela mesma, uma função — que pode ser derivada novamente. Essas são as **derivadas sucessivas**: segunda ($f''$), terceira ($f'''$), quarta ($f''''$), e assim por diante. Elas medem a taxa de variação da taxa de variação.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+**Neste tópico:** calcular derivadas sucessivas e analisar suas aplicações. Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **avançado**.
 
-**Neste tópico:** calcular derivadas sucessivas e analisar suas aplicações.
+### Notação
 
-### Conceitos essenciais
+$$
+f''(x) = \frac{d}{dx} f'(x), \qquad f'''(x) = \frac{d}{dx} f''(x), \qquad f^{(4)}(x) = \frac{d}{dx} f'''(x)
+$$
 
-- O limite descreve o comportamento de uma função perto de um ponto.
-- Continuidade exige que o limite exista e coincida com o valor da função.
-- A derivada é o limite da taxa média de variação.
-- Pontos críticos e sinal da derivada revelam máximos, mínimos e concavidade.
-- Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **avançado**.
+Na física, se $s(t)$ é a posição, $s'(t)$ é a velocidade, $s''(t)$ é a aceleração e $s'''(t)$ é o "jerk" (taxa de variação da aceleração).
 
-### Fórmulas e propriedades
+### Exemplo passo a passo
 
-- $f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}{h}$.
-- $(x^n)'=nx^{n-1}$; $(e^x)'=e^x$; $(\ln x)'=1/x$.
-- $(f(g(x)))'=f'(g(x))g'(x)$.
-- Regra do quociente: $\left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}$.
+Para $f(x) = x^4$, calcule $f''(x)$ e $f''(1)$.
 
-**Exemplo.** Derive $f(x)=x^2+3x$.
+$$
+f'(x) = 4x^3
+$$
 
-$$f'(x)=2x+3.$$
+$$
+f''(x) = 12x^2
+$$
+
+$$
+f''(1) = 12 \times 1^2 = 12
+$$
+
+### Erros comuns
+
+- **Achar que derivar um polinômio nunca zera:** derivando o suficiente, todo polinômio vira zero (exemplo: $(x^3)''' = 6$, $(x^3)'''' = 0$).
+- **Confundir a notação:** $f^{(4)}$ significa quarta derivada, não $(f')^4$ (potência).
+- **Esquecer que a derivada de uma linear (grau 1) é constante:** a segunda derivada de uma linear é zero.
+
+### Conexão com o próximo tópico
+
+As derivadas de ordem superior aparecem na análise de concavidade e inflexão (skill 304) e são essenciais para aproximações polinomiais (séries de Taylor) em tópicos mais avançados.

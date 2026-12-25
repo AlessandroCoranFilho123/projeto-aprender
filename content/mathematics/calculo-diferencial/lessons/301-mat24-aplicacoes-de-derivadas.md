@@ -3,27 +3,36 @@ skill: mat24-aplicacoes-de-derivadas
 title: "Aplicações de derivadas"
 ---
 
-O cálculo diferencial estuda limites, continuidade e taxas de variação. A derivada mede como uma função muda e permite otimizar e modelar movimentos.
+A derivada deixa de ser um cálculo abstrato e passa a medir grandezas reais: velocidade, aceleração, custo marginal, taxa de crescimento. Se $s(t)$ é a posição em função do tempo, $s'(t)$ é a velocidade instantânea e $s''(t)$ é a aceleração.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+**Neste tópico:** calcular taxas de variação, velocidades e acelerações. Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **avançado**.
 
-**Neste tópico:** calcular taxas de variação, velocidades e acelerações.
+### Notação
 
-### Conceitos essenciais
+- Posição: $s(t)$.
+- Velocidade instantânea: $v(t) = s'(t)$.
+- Aceleração: $a(t) = v'(t) = s''(t)$.
 
-- O limite descreve o comportamento de uma função perto de um ponto.
-- Continuidade exige que o limite exista e coincida com o valor da função.
-- A derivada é o limite da taxa média de variação.
-- Pontos críticos e sinal da derivada revelam máximos, mínimos e concavidade.
-- Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **avançado**.
+### Exemplo passo a passo
 
-### Fórmulas e propriedades
+A altura de um projétil é $h(t) = 40t - 5t^2$ (em metros, com $t$ em segundos). Qual é a velocidade em $t = 2$?
 
-- $f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}{h}$.
-- $(x^n)'=nx^{n-1}$; $(e^x)'=e^x$; $(\ln x)'=1/x$.
-- $(f(g(x)))'=f'(g(x))g'(x)$.
-- Regra do quociente: $\left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}$.
+$$
+v(t) = h'(t) = 40 - 10t
+$$
 
-**Exemplo.** Derive $f(x)=x^2+3x$.
+$$
+v(2) = 40 - 10 \times 2 = 20
+$$
 
-$$f'(x)=2x+3.$$
+A velocidade em $t = 2$ é $20$ m/s (o projétil ainda está subindo).
+
+### Erros comuns
+
+- **Confundir velocidade média com instantânea:** a média vale num intervalo $\dfrac{\Delta s}{\Delta t}$; a instantânea é a derivada em um ponto.
+- **Achar que aceleração é derivada da posição:** a aceleração é a derivada da **velocidade** (segunda derivada da posição).
+- **Esquecer as unidades:** velocidade em m/s, aceleração em m/s².
+
+### Conexão com o próximo tópico
+
+Essas taxas de variação levam aos **máximos e mínimos** (skill 302): onde a velocidade é zero, o projétil atinge o ponto mais alto.

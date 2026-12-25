@@ -3,27 +3,66 @@ skill: mat24-limites
 title: "Limites"
 ---
 
-O cálculo diferencial estuda limites, continuidade e taxas de variação. A derivada mede como uma função muda e permite otimizar e modelar movimentos.
+O cálculo diferencial começa com uma pergunta simples: o que acontece com o valor de $f(x)$ quando $x$ se aproxima, cada vez mais, de um número $a$ — sem necessariamente chegar nele? Essa ideia de "aproximação" é o **limite**, e ela é a base de tudo: derivada, continuidade e taxas de variação.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+**Neste tópico:** compreender o comportamento de funções quando a variável se aproxima de determinado valor. Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **básico**.
 
-**Neste tópico:** compreender o comportamento de funções quando a variável se aproxima de determinado valor.
+### Notação
 
-### Conceitos essenciais
+Escreve-se
 
-- O limite descreve o comportamento de uma função perto de um ponto.
-- Continuidade exige que o limite exista e coincida com o valor da função.
-- A derivada é o limite da taxa média de variação.
-- Pontos críticos e sinal da derivada revelam máximos, mínimos e concavidade.
-- Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **básico**.
+$$
+\lim_{x \to a} f(x) = L
+$$
 
-### Fórmulas e propriedades
+e lê-se "o limite de $f(x)$ quando $x$ tende a $a$ é igual a $L$". Isso significa que, fazendo $x$ se aproximar de $a$ pelos dois lados, os valores de $f(x)$ se aproximam de $L$. O limite não depende apenas do valor de $f$ **em** $a$, mas do que acontece **perto** de $a$.
 
-- $f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}{h}$.
-- $(x^n)'=nx^{n-1}$; $(e^x)'=e^x$; $(\ln x)'=1/x$.
-- $(f(g(x)))'=f'(g(x))g'(x)$.
-- Regra do quociente: $\left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}$.
+### Exemplos passo a passo
 
-**Exemplo.** Derive $f(x)=x^2+3x$.
+**Exemplo 1.** Limite de uma função contínua por substituição direta.
 
-$$f'(x)=2x+3.$$
+$$
+\lim_{x \to 3} (2x + 1)
+$$
+
+Como $2x+1$ é um polinômio (contínua em todo lugar), basta substituir $x = 3$:
+
+$$
+2 \times 3 + 1 = 7
+$$
+
+$$
+\lim_{x \to 3} (2x + 1) = 7
+$$
+
+**Exemplo 2.** Indeterminação $0/0$ resolvida por fatoração.
+
+$$
+\lim_{x \to 1} \frac{x^2 - 1}{x - 1}
+$$
+
+Substituir direto dá $0/0$, que é indeterminada. Fatorando o numerador:
+
+$$
+\frac{x^2 - 1}{x - 1} = \frac{(x - 1)(x + 1)}{x - 1} = x + 1 \quad (x \neq 1)
+$$
+
+Agora o limite é direto:
+
+$$
+\lim_{x \to 1} (x + 1) = 2
+$$
+
+$$
+\lim_{x \to 1} \frac{x^2 - 1}{x - 1} = 2
+$$
+
+### Erros comuns
+
+- **Confundir limite com valor no ponto:** o limite olha a vizinhança de $a$, não apenas o valor $f(a)$. Uma função pode nem estar definida em $a$ e mesmo assim ter limite lá.
+- **Achar que $0/0$ é infinito:** $0/0$ é uma indeterminação, não um valor definido. Pode resultar em qualquer número (ou não existir), e exige fatoração, simplificação ou outro recurso.
+- **Substituir direto em indeterminações:** se substituir $x=a$ der $0/0$ ou $\infty/\infty$, não pare por aí: simplifique a expressão antes de calcular o limite.
+
+### Conexão com o próximo tópico
+
+Limites laterais (skill 102) refinam essa ideia, observando a aproximação apenas de um dos lados — essencial para entender quando o limite comum existe ou não.
