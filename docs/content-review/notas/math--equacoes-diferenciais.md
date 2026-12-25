@@ -14,3 +14,13 @@
 | menor | lessons/201-mat27-equacoes-de-primeira-ordem.md (bloco "Fórmulas e propriedades") | Bullet duplicado: a forma separável aparece duas vezes ("Separável: dy/h(y) = g(x)dx; linear: use fator integrante" e "Separável: dy/dx = g(x)h(y) ⇒ dy/h(y) = g(x)dx"). | Remover a duplicata. |
 | menor | lessons/302-mat27-transformada-de-laplace.md (bloco "Fórmulas e propriedades") | Bullet duplicado: L{y'} = sY(s) − y(0) aparece duas vezes na mesma lista. | Remover a duplicata. |
 | menor | mat27-transformada-de-laplace-g10 (questions/questoes.yml, ~linhas 828–836) | Enunciado levemente ambíguo: "Quanto vale a constante do denominador?" para 1/(s² − 1) — o gabarito −1 (termo constante do polinômio s² − 1) está correto e coerente com a explicação, mas "constante do denominador" poderia ser lida também como o 1 subtraído. A g07 do mesmo skill usa redação melhor ("a constante somada a s²"). | Padronizar: "quanto vale o termo constante somado a s² no denominador?". |
+
+## Correções aplicadas
+
+- **Crítico — mat27-equacoes-diferenciais-parciais-g10**: verificado que o enunciado já usa "EDP de segunda ordem em duas variáveis" (não "EDO"); a classificação elíptica/parabólica/hiperbólica via discriminante $B^2 - 4AC$ é correta para EDP, e o gabarito "true" mantém-se. Nenhuma alteração de gabarito necessária (fix já aplicado em fase anterior).
+- **Maior — todas as lições (lessons/101 a lessons/307, 13 arquivos)**: reescritas com conteúdo específico de cada skill (contexto → notação → exemplo passo a passo → erros comuns → ligação com os pré-requisitos declarados). Removido o boilerplate idêntico (bullets de "Conceitos essenciais"/"Fórmulas e propriedades" e o exemplo $y' = 2y$ repetidos em todas, incluindo segunda ordem, sistemas, EDP, calor, onda e Laplace). Front matter (`skill:`, `title:`) e nomes de arquivo preservados; sem H1 duplicando o título; LaTeX KaTeX estrito; pt-BR; profundidade compatível com o nível (101–102 básico, 201–204 intermediário, 301–307 avançado).
+- **Menor — lessons/201-mat27-equacoes-de-primeira-ordem.md**: bullet duplicado da forma separável removido (integrado na reescrita).
+- **Menor — lessons/302-mat27-transformada-de-laplace.md**: bullet duplicado de $\mathcal{L}\{y'\}$ removido (integrado na reescrita).
+- **Menor — mat27-transformada-de-laplace-g10**: enunciado reescrito de "quanto vale a constante do denominador?" para "quanto vale o termo constante somado a $s^2$ no denominador?"; gabarito $-1$ reconfirmado por cálculo ($1/(s^2 - 1) = 1/(s^2 + (-1))$).
+
+Não foram alterados: ids de skills, order_index, prerequisites, resources, ids de questões, enunciados/gabaritos de outras questões nem arquivos de outros temas.
