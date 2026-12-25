@@ -379,12 +379,12 @@ questions:
     skills: [mat26-derivadas-parciais]
     statement: "A derivada parcial f_y de f(x, y) = e^x·y é:"
     options:
-      - { id: a, text: "$e^x y$" }
+      - { id: a, text: "$e^y$" }
       - { id: d, text: "$e^x$" }
-      - { id: b, text: "x·e^x" }
+      - { id: b, text: "$xe^x$" }
       - { id: c, text: "$y e^x$" }
     answer: d
-    explanation: "e^x é constante na derivação em y: fica o fator y derivado (1)."
+    explanation: "Na derivação em relação a y, e^x é constante: a derivada de y é 1 e sobra o fator e^x."
 
   - id: mat26-derivadas-parciais-g08
     type: numeric
@@ -690,7 +690,7 @@ questions:
     skills: [mat26-plano-tangente]
     statement: "O plano tangente aproxima f com erro que se anula mais rápido que a distância ao ponto."
     answer: true
-    explanation: "Erro de segunda ordem: colar o plano na superfície \"gruda\" primeiro."
+    explanation: "Erro $o(\\|(h,k)\\|)$: anula-se mais rápido que a distância ao ponto; $O(r^2)$ exige hipóteses extras (ex.: $f$ de classe $C^2$)."
 
   - id: mat26-plano-tangente-g07
     type: numeric
@@ -963,7 +963,7 @@ questions:
 
   - id: mat26-matriz-hessiana-g02
     type: numeric
-    difficulty: hard
+    difficulty: easy
     skills: [mat26-matriz-hessiana]
     statement: "Para f(x, y) = x² + y², quanto vale o determinante da Hessiana? (responda apenas com o número)"
     answer:
@@ -1102,14 +1102,14 @@ questions:
     type: multiple_choice
     difficulty: hard
     skills: [mat26-campos-vetoriais]
-    statement: "Um campo é CONSERVATIVO quando:"
+    statement: "Um campo F é conservativo se e somente se:"
     options:
       - { id: c, text: "seu módulo é constante" }
       - { id: a, text: "é radial" }
       - { id: d, text: "é o gradiente de alguma função potencial" }
       - { id: b, text: "aponta sempre para a origem" }
     answer: d
-    explanation: "Trabalho fechado zero e potencial existente: a assinatura conservativa."
+    explanation: "Definição: existe uma função potencial φ tal que F = ∇φ (equivalente a trabalho fechado zero em domínio simplesmente conexo). Nem todo campo conservativo é radial, e apontar para a origem não é a condição."
 
   - id: mat26-campos-vetoriais-g06
     type: true_false

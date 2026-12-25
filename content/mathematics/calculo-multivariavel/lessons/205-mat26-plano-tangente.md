@@ -3,27 +3,45 @@ skill: mat26-plano-tangente
 title: "Plano tangente"
 ---
 
-O cálculo multivariável estende limites, derivadas e integrais para funções de várias variáveis. Derivadas parciais e gradientes descrevem mudanças em diferentes direções.
+Assim como no cálculo de uma variável a reta tangente aproxima localmente o gráfico, em duas variáveis o **plano tangente** é a melhor aproximação linear da superfície $z = f(x, y)$ perto de um ponto.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+Esta lição está no nível **intermediário** do tema Cálculo multivariável. Pressupõe o gradiente (`mat26-gradiente`) e prepara máximos e mínimos (`mat26-maximos-e-minimos-multivariaveis`).
 
-**Neste tópico:** determinar planos que aproximam superfícies em determinados pontos.
+### Equação
 
-### Conceitos essenciais
+Se $f$ é diferenciável em $(a, b)$, o plano tangente ao gráfico de $z = f(x, y)$ no ponto $(a, b, f(a, b))$ é
 
-- Uma função de duas variáveis associa um valor a cada ponto do plano.
-- Derivadas parciais medem a variação em relação a uma variável, mantendo as outras fixas.
-- O gradiente aponta para a direção de maior crescimento.
-- Máximos e mínimos podem ocorrer no interior ou na fronteira da região.
-- Este tópico pertence ao tema **Cálculo multivariável — funções de várias variáveis** e está no nível **intermediário**.
+$$
+z = f(a, b) + f_x(a, b)(x - a) + f_y(a, b)(y - b)
+$$
 
-### Fórmulas e propriedades
+Esse valor é chamado de **linearização** de $f$ em $(a, b)$ e se denota $L(x, y)$.
 
-- $f_x=\frac{\partial f}{\partial x}$, $f_y=\frac{\partial f}{\partial y}$.
-- $\nabla f=(f_x,f_y)$.
-- Lagrange: $\nabla f=\lambda\nabla g$ em extremos com restrição.
-- Hessiana: $H=\begin{pmatrix}f_{xx}&f_{xy}\\f_{yx}&f_{yy}\end{pmatrix}$.
+**Exemplo.** Encontre o plano tangente de $f(x, y) = x^2 + y^2$ em $(1, 2)$.
 
-**Exemplo.** Para $f(x,y)=x^2y+y^3$, calcule as derivadas parciais.
+1. Valor no ponto: $f(1, 2) = 1^2 + 2^2 = 5$.
+2. Parciais: $f_x = 2x$, $f_y = 2y$.
+3. Avalie no ponto: $f_x(1, 2) = 2$, $f_y(1, 2) = 4$.
+4. Substitua na fórmula:
 
-$$f_x=2xy,\qquad f_y=x^2+3y^2.$$
+$$
+z = 5 + 2(x - 1) + 4(y - 2)
+$$
+
+Simplificando:
+
+$$
+z = 5 + 2x - 2 + 4y - 8 = 2x + 4y - 5
+$$
+
+Portanto, o plano tangente é $z = 2x + 4y - 5$.
+
+### Erro da aproximação
+
+A diferença entre $f(x, y)$ e sua linearização $L(x, y)$ é um erro $o(\|(h, k)\|)$, onde $(h, k) = (x - a, y - b)$: anula-se mais rápido que a distância ao ponto. Somente com hipóteses extras (ex.: $f$ de classe $C^2$) garante-se $O(r^2)$.
+
+### Erros comuns
+
+- Esquecer de avaliar $f_x$ e $f_y$ no ponto $(a, b)$ (deixá-las como funções de $x, y$).
+- Usar a fórmula de uma variável ($z = f(a) + f'(a)(x-a)$) e omitir o termo de $y$.
+- Achar que o plano tangente existe em qualquer ponto: requer diferenciabilidade (parciais contínuas bastam).

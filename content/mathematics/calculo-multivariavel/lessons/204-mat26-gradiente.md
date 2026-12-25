@@ -3,26 +3,43 @@ skill: mat26-gradiente
 title: "Gradiente"
 ---
 
-O cálculo multivariável estende limites, derivadas e integrais para funções de várias variáveis. Derivadas parciais e gradientes descrevem mudanças em diferentes direções.
+O **gradiente** de uma função de duas variáveis empacota as duas derivadas parciais num único vetor. Ele aponta na direção de maior crescimento da função e seu módulo mede a taxa máxima de variação.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+Esta lição está no nível **intermediário** do tema Cálculo multivariável. Pressupõe derivadas direcionais (`mat26-derivadas-direcionais`) e prepara o plano tangente (`mat26-plano-tangente`).
 
-**Neste tópico:** determinar vetores que indicam a direção de maior crescimento de uma função.
+### Notação
 
-### Conceitos essenciais
+$$
+\nabla f = \left( \frac{\partial f}{\partial x}, \frac{\partial f}{\partial y} \right) = (f_x, f_y)
+$$
 
-- Uma função de duas variáveis associa um valor a cada ponto do plano.
-- Derivadas parciais medem a variação em relação a uma variável, mantendo as outras fixas.
-- O gradiente aponta para a direção de maior crescimento.
-- Máximos e mínimos podem ocorrer no interior ou na fronteira da região.
-- Este tópico pertence ao tema **Cálculo multivariável — funções de várias variáveis** e está no nível **intermediário**.
+O gradiente é um vetor campo: a cada ponto $(x, y)$ do domínio associa um vetor no plano.
 
-### Fórmulas e propriedades
+### Interpretação geométrica
 
-- $\nabla f=(f_x,f_y)$ aponta para o maior crescimento.
-- $f_x=\frac{\partial f}{\partial x}$, $f_y=\frac{\partial f}{\partial y}$.
-- $\nabla f=(f_x,f_y)$.
-- Lagrange: $\nabla f=\lambda\nabla g$ em extremos com restrição.
-- Hessiana: $H=\begin{pmatrix}f_{xx}&f_{xy}\\f_{yx}&f_{yy}\end{pmatrix}$.
+Para um pequeno deslocamento $u$ (unitário), a variação de $f$ é aproximadamente $\nabla f \cdot u$. Esse produto escalar é maximizado quando $u$ aponta na mesma direção de $\nabla f$, ou seja:
 
-**Exemplo.** Para $f(x,y)=x^2+y^2$, $\nabla f=(2x,2y)$; em $(1,2)$, é $(2,4)$.
+- $\nabla f$ aponta na **direção de maior crescimento** (subida mais íngreme).
+- $-\nabla f$ aponta na direção de maior decréscimo.
+- O gradiente é perpendicular à curva de nível que passa pelo ponto (subir significa atravessar as cotas).
+- Se $\nabla f = 0$, o ponto é **crítico**: candidato a máximo, mínimo ou sela.
+
+**Exemplo.** Para $f(x, y) = x^2 + y^2$, calcule o gradiente em $(1, 2)$.
+
+$$
+f_x = 2x, \qquad f_y = 2y \quad\Longrightarrow\quad \nabla f = (2x, 2y)
+$$
+
+Em $(1, 2)$:
+
+$$
+\nabla f(1, 2) = (2 \cdot 1, 2 \cdot 2) = (2, 4)
+$$
+
+O gradiente aponta na direção $(2, 4)$, e sua taxa máxima de variação ali é $\|\nabla f(1, 2)\| = \sqrt{2^2 + 4^2} = \sqrt{20} = 2\sqrt{5}$.
+
+### Erros comuns
+
+- Confundir gradiente (vetor) com derivada direcional (escalar).
+- Achar que o gradiente aponta para a origem: ele aponta na direção de maior crescimento, que depende da função.
+- Esquecer de avaliar as parciais no ponto antes de montar o vetor.

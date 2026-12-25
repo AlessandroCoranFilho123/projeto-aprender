@@ -3,27 +3,36 @@ skill: mat26-maximos-e-minimos-multivariaveis
 title: "Máximos e mínimos multivariáveis"
 ---
 
-O cálculo multivariável estende limites, derivadas e integrais para funções de várias variáveis. Derivadas parciais e gradientes descrevem mudanças em diferentes direções.
+Para encontrar extremos de uma função de duas variáveis, primeiro localiza os pontos críticos (onde o gradiente se anula) e depois os classifica com o teste da segunda derivada (determinante da Hessiana).
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+Esta lição está no nível **avançado** do tema Cálculo multivariável. Pressupõe o plano tangente (`mat26-plano-tangente`) e prepara multiplicadores de Lagrange (`mat26-multiplicadores-de-lagrange`).
 
-**Neste tópico:** determinar extremos de funções de várias variáveis.
+### Pontos críticos e teste da segunda derivada
 
-### Conceitos essenciais
+Um ponto $(a, b)$ é **crítico** se $\nabla f(a, b) = (0, 0)$ (ou se alguma parcial não existir ali). Para classificá-lo, calcula-se o determinante da Hessiana:
 
-- Uma função de duas variáveis associa um valor a cada ponto do plano.
-- Derivadas parciais medem a variação em relação a uma variável, mantendo as outras fixas.
-- O gradiente aponta para a direção de maior crescimento.
-- Máximos e mínimos podem ocorrer no interior ou na fronteira da região.
-- Este tópico pertence ao tema **Cálculo multivariável — funções de várias variáveis** e está no nível **avançado**.
+$$
+D = f_{xx}(a, b)\,f_{yy}(a, b) - \bigl(f_{xy}(a, b)\bigr)^2
+$$
 
-### Fórmulas e propriedades
+A regra de classificação é:
 
-- $f_x=\frac{\partial f}{\partial x}$, $f_y=\frac{\partial f}{\partial y}$.
-- $\nabla f=(f_x,f_y)$.
-- Lagrange: $\nabla f=\lambda\nabla g$ em extremos com restrição.
-- Hessiana: $H=\begin{pmatrix}f_{xx}&f_{xy}\\f_{yx}&f_{yy}\end{pmatrix}$.
+- $D > 0$ e $f_{xx} > 0$: mínimo local.
+- $D > 0$ e $f_{xx} < 0$: máximo local.
+- $D < 0$: ponto de sela.
+- $D = 0$: o teste é inconclusivo.
 
-**Exemplo.** Para $f(x,y)=x^2y+y^3$, calcule as derivadas parciais.
+**Exemplo.** Classifique os pontos críticos de $f(x, y) = x^2 - y^2$.
 
-$$f_x=2xy,\qquad f_y=x^2+3y^2.$$
+1. Parciais primeiras: $f_x = 2x$, $f_y = -2y$.
+2. Critico: $2x = 0$ e $-2y = 0 \Rightarrow (0, 0)$.
+3. Segundas: $f_{xx} = 2$, $f_{yy} = -2$, $f_{xy} = 0$.
+4. Determinante: $D = 2 \cdot (-2) - 0^2 = -4 < 0$.
+
+Como $D < 0$, a origem é um **ponto de sela**: ao longo do eixo $x$ a função sobe ($x^2$), ao longo do eixo $y$ desce ($-y^2$).
+
+### Erros comuns
+
+- Achar que todo ponto crítico é máximo ou mínimo: pode ser sela.
+- Esquecer de calcular $D$ e confiar apenas no sinal de $f_{xx}$.
+- Confundir extremo local com extremo global (um ponto pode ser máximo local sem ser o maior valor de toda a função).
