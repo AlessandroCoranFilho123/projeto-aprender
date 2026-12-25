@@ -3,27 +3,45 @@ skill: mat20-principio-da-inclusao-e-exclusao
 title: "Princípio da inclusão e exclusão"
 ---
 
-A análise combinatória conta possibilidades sem enumerar todos os casos. Ela usa princípios multiplicativos, permutações, arranjos e combinações.
+O **princípio da inclusão e exclusão** conta o tamanho de uma união de conjuntos evitando a dupla contagem de elementos que pertencem a mais de um conjunto. A ideia é somar os tamanhos individuais e, em seguida, subtrair as interseções que foram contadas a mais.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+Neste nível avançado, você deve aplicar a fórmula para dois e três conjuntos e usá-la para contar elementos que satisfazem "pelo menos uma" de várias propriedades.
 
-**Neste tópico:** calcular quantidades de elementos em uniões de conjuntos.
+### Notação
 
-### Conceitos essenciais
+Para dois conjuntos:
 
-- O princípio multiplicativo conta etapas sucessivas multiplicando possibilidades.
-- A ordem importa em arranjos e permutações; não importa em combinações.
-- Permutações com repetição descontam organizações iguais.
-- O triângulo de Pascal organiza coeficientes binomiais.
-- Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **avançado**.
+$$
+|A \cup B| = |A| + |B| - |A \cap B|
+$$
 
-### Fórmulas e propriedades
+A interseção $|A \cap B|$ foi somada duas vezes (uma em $|A|$ e outra em $|B|$), então se subtrai uma vez.
 
-- $n!=n(n-1)\cdots1$, com $0!=1$.
-- Permutação simples: $P_n=n!$.
-- Arranjo: $A_{n,p}=\frac{n!}{(n-p)!}$.
-- Combinação: $C_{n,p}=\frac{n!}{p!(n-p)!}$.
+Para três conjuntos:
 
-**Exemplo.** De quantas maneiras podemos escolher $2$ pessoas entre $5$?
+$$
+|A \cup B \cup C| = |A| + |B| + |C| - |A \cap B| - |A \cap C| - |B \cap C| + |A \cap B \cap C|
+$$
 
-$$C_{5,2}=\frac{5!}{2!3!}=10.$$
+### Exemplo passo a passo
+
+Numa turma, 30 estudam inglês, 25 estudam espanhol e 10 estudam ambos. Quantos alunos estudam pelo menos um dos dois idiomas?
+
+1. $|A| = 30$ (inglês), $|B| = 25$ (espanhol), $|A \cap B| = 10$ (ambos).
+2. Some os individuais: $30 + 25 = 55$.
+3. Os 10 bilíngues foram contados duas vezes, então subtraia a interseção: $55 - 10 = 45$.
+
+$$
+|A \cup B| = 30 + 25 - 10 = 45
+$$
+
+**45** alunos estudam pelo menos um dos dois idiomas.
+
+### Erros comuns
+
+- **Esquecer de subtrair a interseção.** $30 + 25 = 55$ conta os bilíngues duas vezes e superestima a união.
+- **Achar que a fórmula de três conjuntos só subtrai.** Para três conjuntos, depois de subtrair as interseções duplas, se soma a interseção tripla (que foi removida a mais).
+
+---
+
+Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **avançado**.

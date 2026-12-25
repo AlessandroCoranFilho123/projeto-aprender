@@ -3,27 +3,40 @@ skill: mat20-combinacoes-com-repeticao
 title: "Combinações com repetição"
 ---
 
-A análise combinatória conta possibilidades sem enumerar todos os casos. Ela usa princípios multiplicativos, permutações, arranjos e combinações.
+As **combinações com repetição** contam seleções de $p$ itens entre $n$ tipos, em que a ordem não importa e o mesmo tipo pode ser escolhido mais de uma vez. É o método das **estrelas e barras**: $p$ estrelas (os itens escolhidos) e $n-1$ barras (as divisórias entre os $n$ tipos).
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+Neste nível avançado, você deve reconhecer a situação de "escolha com reposição, sem ordem" e aplicar $C(n+p-1, p)$.
 
-**Neste tópico:** contar seleções em que elementos podem ser escolhidos mais de uma vez.
+### Notação
 
-### Conceitos essenciais
+O número de escolhas de $p$ itens entre $n$ tipos, com repetição permitida e sem ordem, é:
 
-- O princípio multiplicativo conta etapas sucessivas multiplicando possibilidades.
-- A ordem importa em arranjos e permutações; não importa em combinações.
-- Permutações com repetição descontam organizações iguais.
-- O triângulo de Pascal organiza coeficientes binomiais.
-- Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **avançado**.
+$$
+C(n+p-1, p) = \binom{n+p-1}{p}
+$$
 
-### Fórmulas e propriedades
+Interpretação das estrelas e barras: você organiza $p$ estrelas e $n-1$ barras em uma linha. Cada agrupamento de estrelas entre duas barras representa a quantidade escolhida de um tipo.
 
-- $n!=n(n-1)\cdots1$, com $0!=1$.
-- Permutação simples: $P_n=n!$.
-- Arranjo: $A_{n,p}=\frac{n!}{(n-p)!}$.
-- Combinação: $C_{n,p}=\frac{n!}{p!(n-p)!}$.
+### Exemplo passo a passo
 
-**Exemplo.** De quantas maneiras podemos escolher $2$ pessoas entre $5$?
+De quantas maneiras se escolhem 3 bolas de sorvete entre 10 sabores, podendo repetir o sabor?
 
-$$C_{5,2}=\frac{5!}{2!3!}=10.$$
+1. $n = 10$ tipos (sabores), $p = 3$ itens (bolas).
+2. Repetição é permitida: você pode pedir 3 bolas do mesmo sabor.
+3. Ordem não importa: uma tigela com sabores {chocolate, baunilha, morango} é a mesma independentemente da ordem.
+4. Aplique estrelas e barras:
+
+$$
+C(10+3-1, 3) = C(12, 3) = \frac{12!}{3! \, 9!} = \frac{12 \times 11 \times 10}{3 \times 2 \times 1} = 220
+$$
+
+Há **220** maneiras de escolher as 3 bolas.
+
+### Erros comuns
+
+- **Usar $C(n,p)$ sem repetição.** $C(10,3) = 120$ proibiria repetir um sabor, o que contradiz o enunciado.
+- **Usar $n^p$.** $10^3 = 1000$ contaria ordem e repetição (sequências), mas aqui ordem não importa.
+
+---
+
+Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **avançado**.

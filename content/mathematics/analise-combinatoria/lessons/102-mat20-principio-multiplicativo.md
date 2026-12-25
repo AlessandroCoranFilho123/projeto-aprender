@@ -3,27 +3,39 @@ skill: mat20-principio-multiplicativo
 title: "Princípio multiplicativo"
 ---
 
-A análise combinatória conta possibilidades sem enumerar todos os casos. Ela usa princípios multiplicativos, permutações, arranjos e combinações.
+O **princípio multiplicativo** (ou princípio do produto) é a regra de contagem para quando a escolha se divide em **etapas sucessivas e independentes**: você faz a primeira etapa, depois a segunda, e assim por diante. O total de possibilidades é o produto das opções de cada etapa.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+Neste nível básico, o foco é reconhecer a palavra-chave **"e depois"** (ou "um de cada") e multiplicar as contagens das etapas.
 
-**Neste tópico:** contar possibilidades envolvendo etapas sucessivas.
+### Notação
 
-### Conceitos essenciais
+Se a primeira etapa tem $m$ opções e, para cada uma delas, a segunda etapa tem $n$ opções, então o número total de maneiras de percorrer as duas etapas é:
 
-- O princípio multiplicativo conta etapas sucessivas multiplicando possibilidades.
-- A ordem importa em arranjos e permutações; não importa em combinações.
-- Permutações com repetição descontam organizações iguais.
-- O triângulo de Pascal organiza coeficientes binomiais.
-- Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **básico**.
+$$
+m \times n
+$$
 
-### Fórmulas e propriedades
+A regra se estende a mais etapas: multiplica as opções de cada uma.
 
-- $n!=n(n-1)\cdots1$, com $0!=1$.
-- Permutação simples: $P_n=n!$.
-- Arranjo: $A_{n,p}=\frac{n!}{(n-p)!}$.
-- Combinação: $C_{n,p}=\frac{n!}{p!(n-p)!}$.
+### Exemplo passo a passo
 
-**Exemplo.** De quantas maneiras podemos escolher $2$ pessoas entre $5$?
+Uma loja tem **3 tipos de chapéu** e **4 tipos de casaco**. De quantos trajes (um chapéu e um casaco) se dispõe?
 
-$$C_{5,2}=\frac{5!}{2!3!}=10.$$
+1. Etapa 1 — escolher o chapéu: 3 opções.
+2. Etapa 2 — escolher o casaco: 4 opções, independentemente do chapéu escolhido.
+3. Aplique o princípio multiplicativo: $3 \times 4 = 12$.
+
+$$
+3 \times 4 = 12
+$$
+
+Há **12** trajes possíveis.
+
+### Erros comuns
+
+- **Somar etapas sequenciais.** $3 + 4 = 7$ estaria errado: somar serve para casos alternativos ("ou"), não para etapas exigidas juntas ("e depois").
+- **Esquecer a independência.** O princípio multiplicativo pressupõe que a opção da segunda etapa não depende da escolha da primeira. Se depender (por exemplo, casaco só combina com certo chapéu), não se pode simplesmente multiplicar.
+
+---
+
+Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **básico**.

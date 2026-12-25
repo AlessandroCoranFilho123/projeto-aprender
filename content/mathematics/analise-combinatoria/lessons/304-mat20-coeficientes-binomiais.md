@@ -3,27 +3,45 @@ skill: mat20-coeficientes-binomiais
 title: "Coeficientes binomiais"
 ---
 
-A análise combinatória conta possibilidades sem enumerar todos os casos. Ela usa princípios multiplicativos, permutações, arranjos e combinações.
+O **coeficiente binomial** $C(n, k)$ (lido "$n$ escolhe $k$") conta de quantas maneiras se escolhe $k$ elementos entre $n$ distintos, sem ordem e sem repetição. Ele aparece como coeficiente no desenvolvimento de $(a+b)^n$ e organiza o **triângulo de Pascal**.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+Neste nível avançado, você deve usar a fórmula, a recorrência de Pascal e a simetria $C(n,k) = C(n, n-k)$.
 
-**Neste tópico:** estudar combinações e coeficientes do desenvolvimento de potências de binômios.
+### Notação
 
-### Conceitos essenciais
+$$
+C(n, k) = \binom{n}{k} = \frac{n!}{k! \, (n-k)!}
+$$
 
-- O princípio multiplicativo conta etapas sucessivas multiplicando possibilidades.
-- A ordem importa em arranjos e permutações; não importa em combinações.
-- Permutações com repetição descontam organizações iguais.
-- O triângulo de Pascal organiza coeficientes binomiais.
-- Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **avançado**.
+Propriedades fundamentais:
 
-### Fórmulas e propriedades
+- **Simetria:** $\binom{n}{k} = \binom{n}{n-k}$ (escolher quem entra é escolher quem fica de fora).
+- **Regra de Pascal:** $\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$ (cada coeficiente é a soma dos dois acima dele no triângulo).
+- **Soma de uma linha:** $\sum_{k=0}^{n} \binom{n}{k} = 2^n$.
 
-- $n!=n(n-1)\cdots1$, com $0!=1$.
-- Permutação simples: $P_n=n!$.
-- Arranjo: $A_{n,p}=\frac{n!}{(n-p)!}$.
-- Combinação: $C_{n,p}=\frac{n!}{p!(n-p)!}$.
+### Exemplo passo a passo
 
-**Exemplo.** De quantas maneiras podemos escolher $2$ pessoas entre $5$?
+Quanto vale $C(5, 2)$ e qual é a soma dos coeficientes da linha 4 do triângulo de Pascal?
 
-$$C_{5,2}=\frac{5!}{2!3!}=10.$$
+1. Calcule $C(5, 2)$:
+
+$$
+C(5, 2) = \frac{5!}{2! \, 3!} = \frac{5 \times 4}{2 \times 1} = 10
+$$
+
+2. A linha 4 do triângulo de Pascal é $1, 4, 6, 4, 1$. Sua soma:
+
+$$
+1 + 4 + 6 + 4 + 1 = 16 = 2^4
+$$
+
+Então $C(5, 2) = 10$ e a soma da linha 4 é **16**.
+
+### Erros comuns
+
+- **Confundir $\binom{n}{k}$ com $\binom{k}{n}$.** A simetria é $\binom{n}{k} = \binom{n}{n-k}$, não trocar $n$ e $k$ de lugar.
+- **Esquecer a interseção ao somar linhas.** Cada linha $n$ do triângulo soma $2^n$ porque cada um dos $n$ elementos tem duas opções ("dentro ou fora").
+
+---
+
+Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **avançado**.

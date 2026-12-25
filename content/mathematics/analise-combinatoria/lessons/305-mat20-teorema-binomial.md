@@ -3,27 +3,44 @@ skill: mat20-teorema-binomial
 title: "Teorema binomial"
 ---
 
-A análise combinatória conta possibilidades sem enumerar todos os casos. Ela usa princípios multiplicativos, permutações, arranjos e combinações.
+O **teorema binomial** desenvolve potências de um binômio $(a+b)^n$ como uma soma cujos coeficientes são os coeficientes binomiais. Cada termo tem a forma $\binom{n}{k} a^{n-k} b^k$ e há exatamente $n+1$ termos.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+Neste nível avançado, você deve enunciar o teorema, identificar o termo geral e calcular coeficientes de termos específicos.
 
-**Neste tópico:** desenvolver potências de somas utilizando coeficientes combinatórios.
+### Notação
 
-### Conceitos essenciais
+$$
+(a+b)^n = \sum_{k=0}^{n} \binom{n}{k} a^{\,n-k} b^k
+$$
 
-- O princípio multiplicativo conta etapas sucessivas multiplicando possibilidades.
-- A ordem importa em arranjos e permutações; não importa em combinações.
-- Permutações com repetição descontam organizações iguais.
-- O triângulo de Pascal organiza coeficientes binomiais.
-- Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **avançado**.
+O **termo geral** (o termo que contém $b^k$) é:
 
-### Fórmulas e propriedades
+$$
+\binom{n}{k} a^{\,n-k} b^k
+$$
 
-- $n!=n(n-1)\cdots1$, com $0!=1$.
-- Permutação simples: $P_n=n!$.
-- Arranjo: $A_{n,p}=\frac{n!}{(n-p)!}$.
-- Combinação: $C_{n,p}=\frac{n!}{p!(n-p)!}$.
+A expansão tem $n+1$ termos, correspondentes a $k = 0, 1, \dots, n$.
 
-**Exemplo.** De quantas maneiras podemos escolher $2$ pessoas entre $5$?
+### Exemplo passo a passo
 
-$$C_{5,2}=\frac{5!}{2!3!}=10.$$
+Qual é o coeficiente de $a^3 b^2$ na expansão de $(a+b)^5$?
+
+1. Aqui $n = 5$ e queremos o termo com $b^2$, então $k = 2$.
+2. O termo geral é $\binom{5}{k} a^{5-k} b^k$. Com $k = 2$:
+
+$$
+\binom{5}{2} a^{3} b^{2} = \frac{5!}{2! \, 3!} a^3 b^2 = 10 \, a^3 b^2
+$$
+
+O coeficiente de $a^3 b^2$ é **10**.
+
+Como verificação, a expansão completa de $(a+b)^5$ começa com coeficientes $1, 5, 10, 10, 5, 1$ — o termo do meio ($a^3 b^2$) tem coeficiente 10, coerente com o triângulo de Pascal.
+
+### Erros comuns
+
+- **Achar que $(a+b)^2 = a^2 + b^2$.** Faltaria o termo do meio $2ab$: $(a+b)^2 = a^2 + 2ab + b^2$.
+- **Trocar os expoentes de $a$ e $b$.** No termo $\binom{n}{k} a^{n-k} b^k$, o expoente de $b$ é $k$ e o de $a$ é $n-k$ (somam $n$).
+
+---
+
+Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **avançado**.

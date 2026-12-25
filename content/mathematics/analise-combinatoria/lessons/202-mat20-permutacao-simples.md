@@ -3,26 +3,41 @@ skill: mat20-permutacao-simples
 title: "Permutação simples"
 ---
 
-A análise combinatória conta possibilidades sem enumerar todos os casos. Ela usa princípios multiplicativos, permutações, arranjos e combinações.
+A **permutação simples** conta de quantas maneiras é possível ordenar **todos** os $n$ elementos de um conjunto, usando cada elemento exatamente uma vez e em que a ordem importa. É o caso mais direto do fatorial aplicado à contagem de ordens.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+Neste nível intermediário, você deve identificar quando todos os elementos são usados (permutação) e quando só uma parte é usada (arranjo), e calcular $P_n = n!$.
 
-**Neste tópico:** calcular maneiras de organizar elementos distintos.
+### Notação
 
-### Conceitos essenciais
+O número de permutações de $n$ elementos distintos é:
 
-- O princípio multiplicativo conta etapas sucessivas multiplicando possibilidades.
-- A ordem importa em arranjos e permutações; não importa em combinações.
-- Permutações com repetição descontam organizações iguais.
-- O triângulo de Pascal organiza coeficientes binomiais.
-- Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **intermediário**.
+$$
+P_n = n!
+$$
 
-### Fórmulas e propriedades
+ou seja, o fatorial de $n$. Cada posição da fila é preenchida em cadeia: $n$ opções para a primeira, $(n-1)$ para a segunda, e assim por diante até a última.
 
-- $P_n=n!$.
-- $n!=n(n-1)\cdots1$, com $0!=1$.
-- Permutação simples: $P_n=n!$.
-- Arranjo: $A_{n,p}=\frac{n!}{(n-p)!}$.
-- Combinação: $C_{n,p}=\frac{n!}{p!(n-p)!}$.
+### Exemplo passo a passo
 
-**Exemplo.** $4$ pessoas em fila: $4!=24$ ordens.
+De quantas maneiras 5 livros distintos podem ser ordenados numa prateleira?
+
+1. Primeira posição: 5 livros à escolha.
+2. Segunda posição: restam 4 livros.
+3. Terceira posição: restam 3 livros.
+4. Quarta posição: restam 2 livros.
+5. Quinta posição: resta 1 livro.
+
+$$
+P_5 = 5! = 5 \times 4 \times 3 \times 2 \times 1 = 120
+$$
+
+Há **120** ordens possíveis.
+
+### Erros comuns
+
+- **Confundir permutação com arranjo.** Na permutação simples, **todos** os $n$ elementos são usados. Se você escolhe apenas $p$ de $n$ elementos e os ordena, isso é um arranjo $A(n,p)$, não uma permutação.
+- **Achar que a ordem não importa.** Em permutação, trocar dois elementos de lugar gera uma ordem diferente e conta como uma nova permutação.
+
+---
+
+Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **intermediário**.
