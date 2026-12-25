@@ -3,28 +3,47 @@ skill: mat17-amortizacao
 title: "Amortização"
 ---
 
-A matemática financeira estuda capital, juros, tempo e equivalência de valores. O princípio central é que dinheiro em momentos diferentes não tem o mesmo valor.
+**Amortização** é a devolução gradual do principal (capital) de um financiamento, parcela a parcela. Cada prestação se divide em duas partes: **juros** (sobre o saldo devedor) e **amortização** (a parcela que reduz o saldo). Os dois sistemas mais usados são o SAC (amortização constante) e o Price (prestação constante).
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** estudar sistemas de financiamento, incluindo SAC e Price.
+- $S$: saldo devedor.
+- $A$: amortização da parcela (parte que reduz o principal).
+- $J$: juros da parcela = taxa $\times$ saldo devedor no início do período.
+- $P$: prestação total = $A + J$.
 
-### Conceitos essenciais
+### Sistema SAC (amortização constante)
 
-- Juros simples incidem sempre sobre o capital inicial.
-- Juros compostos incidem sobre o montante acumulado.
-- Taxas devem estar na mesma unidade de tempo do período.
-- Valor presente traz um valor futuro para a data atual; valor futuro leva um valor presente para uma data posterior.
-- Este tópico pertence ao tema **Matemática financeira — dinheiro, juros e investimentos** e está no nível **avançado**.
+No SAC, a amortização é fixa em todas as parcelas:
 
-### Fórmulas e propriedades
+$$
+A = \frac{\text{principal}}{\text{numero de parcelas}}
+$$
 
-- Juros simples: $J=Cit$; $M=C(1+it)$.
-- Juros compostos: $M=C(1+i)^t$.
-- Taxa equivalente: $(1+i_a)=(1+i_b)^{n}$.
+Os juros incidem sobre o saldo devedor, que diminui a cada parcela, então os juros decrescem e a **prestação total decresce** ao longo do tempo.
 
-**Exemplo.** Um capital de $R\$ 1000$ rende $2\%$ ao mês por $3$ meses.
+**Exemplo.** Financiamento de R\$ 12.000 em 12 parcelas SAC. Amortização de cada parcela:
 
-Juros simples: $J=1000\cdot0{,}02\cdot3=60$, montante $R\$ 1060$.
+$$
+A = 12.000 / 12 = 1.000
+$$
 
-Juros compostos: $M=1000(1{,}02)^3\approx1061{,}21$.
+Amortização de **R\$ 1.000 por parcela** (mais os juros do mês sobre o saldo remanescente).
+
+### Sistema Price (prestação constante)
+
+No Price, a prestação total é fixa do início ao fim. No começo o saldo é grande, então os juros são altos e a amortização é pequena; com o tempo o saldo cai, os juros declinam e a amortização sobe.
+
+$$
+P = C \times \frac{i \cdot (1+i)^n}{(1+i)^n - 1}
+$$
+
+### Erros comuns
+
+- Acreditar que no SAC a prestação total é constante (é a amortização que é constante; a prestação decresce).
+- Acreditar que no Price a amortização é constante (é a prestação total que é constante).
+- Confundir juros (sobre o saldo) com amortização (a parte que reduz o principal).
+
+### Para aprofundar
+
+Amortização é a aplicação concreta de séries de pagamentos: cada parcela é um fluxo que se desdobra em juros e principal, e o saldo devedor após cada parcela é um valor presente dos fluxos restantes.

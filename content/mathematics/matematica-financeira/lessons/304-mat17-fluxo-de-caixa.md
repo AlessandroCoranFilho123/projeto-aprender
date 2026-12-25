@@ -3,28 +3,46 @@ skill: mat17-fluxo-de-caixa
 title: "Fluxo de caixa"
 ---
 
-A matemática financeira estuda capital, juros, tempo e equivalência de valores. O princípio central é que dinheiro em momentos diferentes não tem o mesmo valor.
+O **fluxo de caixa** é o registro das entradas e saídas de dinheiro ao longo do tempo. Diferente do lucro contábil (baseado em competência), o fluxo de caixa olha o dinheiro que realmente entra e sai — o "termômetro" da liquidez. Um saldo positivo significa geração de caixa; um saldo negativo, queima de caixa.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** analisar entradas e saídas financeiras ao longo do tempo.
+- Entradas (+): receitas, depósitos, vendas.
+- Saídas (−): custos, pagamentos, investimentos.
+- Saldo acumulado: soma das entradas menos saídas até o período.
 
-### Conceitos essenciais
+### Exemplos passo a passo
 
-- Juros simples incidem sempre sobre o capital inicial.
-- Juros compostos incidem sobre o montante acumulado.
-- Taxas devem estar na mesma unidade de tempo do período.
-- Valor presente traz um valor futuro para a data atual; valor futuro leva um valor presente para uma data posterior.
-- Este tópico pertence ao tema **Matemática financeira — dinheiro, juros e investimentos** e está no nível **avançado**.
+**Exemplo 1.** Em um mês, entradas de R\$ 500 e saídas de R\$ 300. Qual o saldo líquido?
 
-### Fórmulas e propriedades
+$$
+500 - 300 = 200
+$$
 
-- Juros simples: $J=Cit$; $M=C(1+it)$.
-- Juros compostos: $M=C(1+i)^t$.
-- Taxa equivalente: $(1+i_a)=(1+i_b)^{n}$.
+Saldo líquido de **R\$ 200** (positivo).
 
-**Exemplo.** Um capital de $R\$ 1000$ rende $2\%$ ao mês por $3$ meses.
+**Exemplo 2.** Fluxo em 3 meses: +200, −50, +100 reais. Qual o saldo acumulado?
 
-Juros simples: $J=1000\cdot0{,}02\cdot3=60$, montante $R\$ 1060$.
+$$
+200 - 50 + 100 = 250
+$$
 
-Juros compostos: $M=1000(1{,}02)^3\approx1061{,}21$.
+Saldo acumulado de **R\$ 250**.
+
+**Exemplo 3.** Fluxo em 4 meses: +100, +100, −250, +50 reais. Qual o saldo final?
+
+$$
+100 + 100 - 250 + 50 = 0
+$$
+
+Saldo final de **R\$ 0** (caixa justo, ponto de equilíbrio no período).
+
+### Erros comuns
+
+- Confundir fluxo de caixa com lucro contábil: o caixa registra entrada/saída real, não competência.
+- Somar fluxos de meses diferentes sem trazê-los a uma data comum (equivalência financeira).
+- Acreditar que fluxo negativo sempre indica problema; pode ser investimento planejado que trará retorno futuro.
+
+### Para aprofundar
+
+O fluxo de caixa é a matéria-prima do VPL e da TIR: os fluxos futuros (entradas e saídas) são atualizados para o presente para decidir se um projeto cria ou destrói valor.

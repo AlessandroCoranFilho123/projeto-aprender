@@ -3,28 +3,61 @@ skill: mat17-capital-taxa-tempo-e-montante
 title: "Capital, taxa, tempo e montante"
 ---
 
-A matemática financeira estuda capital, juros, tempo e equivalência de valores. O princípio central é que dinheiro em momentos diferentes não tem o mesmo valor.
+Toda operação financeira tem quatro elementos essenciais: o **capital** (quanto está em jogo), a **taxa** (quanto rende ou custa por período), o **tempo** (por quanto tempo) e o **montante** (o resultado final). Entender cada um e como se relacionam é fundamental para resolver qualquer problema de matemática financeira.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Notação
 
-**Neste tópico:** compreender os elementos das operações financeiras.
+- $C$: capital inicial (valor aplicado ou emprestado no instante zero).
+- $i$: taxa por período (percentual aplicado ao capital em cada período).
+- $n$: tempo (número de períodos entre a contratação e a quitação).
+- $M$: montante (capital mais juros acumulados).
 
-### Conceitos essenciais
+No regime composto:
 
-- Juros simples incidem sempre sobre o capital inicial.
-- Juros compostos incidem sobre o montante acumulado.
-- Taxas devem estar na mesma unidade de tempo do período.
-- Valor presente traz um valor futuro para a data atual; valor futuro leva um valor presente para uma data posterior.
-- Este tópico pertence ao tema **Matemática financeira — dinheiro, juros e investimentos** e está no nível **intermediário**.
+$$
+M = C \cdot (1 + i)^n
+$$
 
-### Fórmulas e propriedades
+No regime simples:
 
-- Juros simples: $J=Cit$; $M=C(1+it)$.
-- Juros compostos: $M=C(1+i)^t$.
-- Taxa equivalente: $(1+i_a)=(1+i_b)^{n}$.
+$$
+M = C \cdot (1 + i \cdot n)
+$$
 
-**Exemplo.** Um capital de $R\$ 1000$ rende $2\%$ ao mês por $3$ meses.
+### Exemplos passo a passo
 
-Juros simples: $J=1000\cdot0{,}02\cdot3=60$, montante $R\$ 1060$.
+**Exemplo 1.** Um capital de R\$ 1.000 rendeu R\$ 1.100 em 1 ano. Qual foi a taxa?
 
-Juros compostos: $M=1000(1{,}02)^3\approx1061{,}21$.
+O rendimento foi de R\$ 100 sobre R\$ 1.000:
+
+$$
+\frac{100}{1.000} = 0{,}10 = 10\%
+$$
+
+Taxa de **10% ao ano**.
+
+**Exemplo 2.** Um capital de R\$ 500 virou R\$ 550 em 1 ano. Qual foi a taxa do período?
+
+$$
+\frac{550 - 500}{500} = \frac{50}{500} = 0{,}10 = 10\%
+$$
+
+Taxa de **10% ao ano**.
+
+**Exemplo 3.** Capital de R\$ 100 a 10% ao ano (compostos) chega a R\$ 121. Em quantos anos?
+
+$$
+100 \times (1{,}10)^n = 121 \Rightarrow (1{,}10)^n = 1{,}21 = (1{,}10)^2
+$$
+
+Portanto, $n = 2$: **2 anos**.
+
+### Erros comuns
+
+- Confundir taxa com montante: a taxa é o percentual por período, não o total devolvido.
+- Achar que o "tempo" é sempre 12 meses ou uma data fixa; ele é o período entre a contratação e a quitação.
+- Esquecer que montante = capital + juros (no simples, $M = C + Cit$).
+
+### Para aprofundar
+
+Com esses elementos definidos, a próxima habilidade (taxas proporcionais e equivalentes) mostra como trocar a unidade de tempo da taxa — por exemplo, de anual para mensal — sem alterar o valor da operação.

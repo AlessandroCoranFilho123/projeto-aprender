@@ -3,28 +3,64 @@ skill: mat17-series-de-pagamentos
 title: "Séries de pagamentos"
 ---
 
-A matemática financeira estuda capital, juros, tempo e equivalência de valores. O princípio central é que dinheiro em momentos diferentes não tem o mesmo valor.
+Uma **série de pagamentos** é um conjunto de parcelas pagas (ou recebidas) em intervalos regulares — aluguéis, prestações de financiamento, depósitos mensais. No nível avançado, o foco não é somar parcelas, mas trazer todos os fluxos para uma **mesma data** (data focal) usando equivalência financeira, de modo que valores em momentos distintos possam ser comparados e somados.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** calcular valores presentes e futuros de pagamentos periódicos.
+- PMT: valor de cada parcela.
+- $i$: taxa por período.
+- $n$: número de períodos.
+- **Pagamento no fim do período (ordinário):** a primeira parcela rende por $(n-1)$ períodos e a última por 0.
+- **Pagamento no início do período (adiantado):** a primeira rende por $n$ períodos e a última por 1.
 
-### Conceitos essenciais
+Valor futuro de uma série ordinária:
 
-- Juros simples incidem sempre sobre o capital inicial.
-- Juros compostos incidem sobre o montante acumulado.
-- Taxas devem estar na mesma unidade de tempo do período.
-- Valor presente traz um valor futuro para a data atual; valor futuro leva um valor presente para uma data posterior.
-- Este tópico pertence ao tema **Matemática financeira — dinheiro, juros e investimentos** e está no nível **avançado**.
+$$
+FV = PMT \times \frac{(1+i)^n - 1}{i}
+$$
 
-### Fórmulas e propriedades
+Valor presente de uma série ordinária:
 
-- Juros simples: $J=Cit$; $M=C(1+it)$.
-- Juros compostos: $M=C(1+i)^t$.
-- Taxa equivalente: $(1+i_a)=(1+i_b)^{n}$.
+$$
+PV = PMT \times \frac{1 - (1+i)^{-n}}{i}
+$$
 
-**Exemplo.** Um capital de $R\$ 1000$ rende $2\%$ ao mês por $3$ meses.
+### Exemplos passo a passo
 
-Juros simples: $J=1000\cdot0{,}02\cdot3=60$, montante $R\$ 1060$.
+**Exemplo 1.** Depósitos de R\$ 100 no fim de cada período a 10% ao período por 2 períodos. Qual o montante da série?
 
-Juros compostos: $M=1000(1{,}02)^3\approx1061{,}21$.
+O primeiro depósito rende um período, o segundo não rende:
+
+$$
+FV = 100 \times 1{,}10 + 100 = 110 + 100 = 210
+$$
+
+Montante de **R\$ 210**.
+
+Verificação pela fórmula: $100 \times \frac{1{,}10^2 - 1}{0{,}10} = 100 \times 2{,}1 = 210$.
+
+**Exemplo 2.** Qual o valor presente de R\$ 266,20 a receber em 3 anos, a 10%?
+
+$$
+PV = \frac{266{,}20}{1{,}10^3} = \frac{266{,}20}{1{,}331} = 200
+$$
+
+Valor presente de **R\$ 200**.
+
+**Exemplo 3.** Duas dívidas: R\$ 220 daqui a 1 mês e R\$ 242 daqui a 2 meses, a 10% ao mês. Qual o valor único equivalente hoje (data focal)?
+
+$$
+PV = \frac{220}{1{,}10} + \frac{242}{1{,}10^2} = 200 + 200 = 400
+$$
+
+Valor equivalente hoje: **R\$ 400**.
+
+### Erros comuns
+
+- Achar que o primeiro pagamento rende menos que o último: no pagamento ao fim do período, é o contrário (o primeiro rende por mais tempo).
+- Somar parcelas de datas diferentes sem atualizá-las para uma data comum.
+- Esquecer que, quanto maior a taxa de desconto, menor o valor presente de um recebimento futuro.
+
+### Para aprofundar
+
+Séries de pagamentos preparam o terreno para amortização (SAC e Price), onde cada parcela se divide em juros e amortização, e para VPL/TIR, onde fluxos de caixa completos são avaliados contra uma taxa de referência.

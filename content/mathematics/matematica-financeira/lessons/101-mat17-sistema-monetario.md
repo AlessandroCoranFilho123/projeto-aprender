@@ -3,28 +3,47 @@ skill: mat17-sistema-monetario
 title: "Sistema monetário"
 ---
 
-A matemática financeira estuda capital, juros, tempo e equivalência de valores. O princípio central é que dinheiro em momentos diferentes não tem o mesmo valor.
+O **sistema monetário** é o conjunto de regras que define a unidade de dinheiro de um país, suas subdivisões e como os valores se escrevem e se convertem. No Brasil, a unidade é o **real** (R\$) e a subdivisão é o **centavo**: 1 real equivale a 100 centavos. Compreender essa relação é o primeiro passo para qualquer cálculo com dinheiro, pois permite passar de uma unidade para outra sem errar a casa decimal.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+### Notação e unidades
 
-**Neste tópico:** compreender valores monetários, operações com dinheiro e conversões.
+- **Real (R\$):** unidade monetária do Brasil.
+- **Centavo:** centésima parte do real. Escreve-se com duas casas decimais após a vírgula: R\$ 1,00 = 1 real e 0 centavos; R\$ 12,50 = 12 reais e 50 centavos.
 
-### Conceitos essenciais
+A vírgula separa a parte inteira (reais) da parte decimal (centavos). O ponto, quando aparece, serve apenas de separador de milhar (por exemplo, R\$ 1.234,56).
 
-- Juros simples incidem sempre sobre o capital inicial.
-- Juros compostos incidem sobre o montante acumulado.
-- Taxas devem estar na mesma unidade de tempo do período.
-- Valor presente traz um valor futuro para a data atual; valor futuro leva um valor presente para uma data posterior.
-- Este tópico pertence ao tema **Matemática financeira — dinheiro, juros e investimentos** e está no nível **básico**.
+### Conversão entre reais e centavos
 
-### Fórmulas e propriedades
+Para converter reais em centavos, multiplica-se por 100. Para converter centavos em reais, divide-se por 100.
 
-- Juros simples: $J=Cit$; $M=C(1+it)$.
-- Juros compostos: $M=C(1+i)^t$.
-- Taxa equivalente: $(1+i_a)=(1+i_b)^{n}$.
+**Exemplo 1.** Converter 5 reais em centavos.
 
-**Exemplo.** Um capital de $R\$ 1000$ rende $2\%$ ao mês por $3$ meses.
+$$
+5 \times 100 = 500 \text{ centavos}
+$$
 
-Juros simples: $J=1000\cdot0{,}02\cdot3=60$, montante $R\$ 1060$.
+**Exemplo 2.** Converter 1 real e 35 centavos em centavos.
 
-Juros compostos: $M=1000(1{,}02)^3\approx1061{,}21$.
+$$
+100 + 35 = 135 \text{ centavos}
+$$
+
+**Exemplo 3.** Converter 1.208 centavos em reais.
+
+$$
+1.208 \div 100 = 12,08 \text{ reais}
+$$
+
+### Moeda de curso legal
+
+Uma moeda tem **curso legal** quando deve ser aceita como pagamento de dívidas e tributos em todo o território. O real é a moeda de curso legal no Brasil: nenhum credor pode recusá-la como forma de pagamento de uma obrigação.
+
+### Erros comuns
+
+- Escrever R\$ 1,5 como "1 real e 5 centavos" (o correto é 1 real e 50 centavos: são duas casas decimais).
+- Confundir centavo com real: 100 centavos = 1 real, não 10 centavos.
+- Acreditar que duas notas de 50 reais somam algo diferente de 100 reais (50 + 50 = 100).
+
+### Para aprofundar
+
+Na página do tema (Matemática financeira — dinheiro, juros e investimentos) há um vídeo e artigos de referência na seção de recursos. Domar o sistema monetário é o pressuposto para descontos, acréscimos, lucro e prejuízo, que vêm nas habilidades seguintes.

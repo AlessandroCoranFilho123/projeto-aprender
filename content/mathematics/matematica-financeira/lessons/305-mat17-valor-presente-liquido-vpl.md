@@ -3,28 +3,69 @@ skill: mat17-valor-presente-liquido-vpl
 title: "Valor presente líquido (VPL)"
 ---
 
-A matemática financeira estuda capital, juros, tempo e equivalência de valores. O princípio central é que dinheiro em momentos diferentes não tem o mesmo valor.
+O **valor presente líquido (VPL)** avalia um investimento considerando o valor temporal do dinheiro. Ele atualiza todos os fluxos futuros (entradas e saídas) para o presente pela taxa de desconto e subtrai o investimento inicial. O resultado diz se o projeto cria ou destrói valor acima da taxa mínima de atratividade.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** avaliar investimentos considerando o valor temporal do dinheiro.
+- $C_0$: investimento inicial (saída no instante zero, entra com sinal negativo).
+- $F_t$: fluxo líquido do período $t$.
+- $i$: taxa de desconto (taxa mínima de atratividade / custo de capital).
+- $n$: número de períodos.
 
-### Conceitos essenciais
+$$
+VPL = -C_0 + \sum_{t=1}^{n} \frac{F_t}{(1+i)^t}
+$$
 
-- Juros simples incidem sempre sobre o capital inicial.
-- Juros compostos incidem sobre o montante acumulado.
-- Taxas devem estar na mesma unidade de tempo do período.
-- Valor presente traz um valor futuro para a data atual; valor futuro leva um valor presente para uma data posterior.
-- Este tópico pertence ao tema **Matemática financeira — dinheiro, juros e investimentos** e está no nível **avançado**.
+### Interpretação
 
-### Fórmulas e propriedades
+- **VPL > 0:** o projeto rende acima da taxa exigida — cria riqueza, é viável.
+- **VPL = 0:** o retorno iguala exatamente a taxa de desconto — marginalmente aceitável (TIR = taxa).
+- **VPL < 0:** o projeto não atinge a taxa exigida — destrói valor, deve ser rejeitado.
 
-- Juros simples: $J=Cit$; $M=C(1+it)$.
-- Juros compostos: $M=C(1+i)^t$.
-- Taxa equivalente: $(1+i_a)=(1+i_b)^{n}$.
+### Exemplos passo a passo
 
-**Exemplo.** Um capital de $R\$ 1000$ rende $2\%$ ao mês por $3$ meses.
+**Exemplo 1.** Investimento de R\$ 1.000 que devolve R\$ 1.210 em 1 ano, a 10%. Qual o VPL?
 
-Juros simples: $J=1000\cdot0{,}02\cdot3=60$, montante $R\$ 1060$.
+$$
+\frac{1.210}{1{,}10} = 1.100
+$$
 
-Juros compostos: $M=1000(1{,}02)^3\approx1061{,}21$.
+$$
+VPL = 1.100 - 1.000 = 100
+$$
+
+VPL de **R\$ 100** (positivo → viável).
+
+**Exemplo 2.** Investimento de R\$ 500 que devolve R\$ 605 em 1 ano, a 10%.
+
+$$
+\frac{605}{1{,}10} = 550
+$$
+
+$$
+VPL = 550 - 500 = 50
+$$
+
+VPL de **R\$ 50** (positivo → viável).
+
+**Exemplo 3.** Investimento de R\$ 400 que devolve R\$ 484 em 2 anos, a 10%.
+
+$$
+\frac{484}{1{,}10^2} = \frac{484}{1{,}21} = 400
+$$
+
+$$
+VPL = 400 - 400 = 0
+$$
+
+VPL de **R\$ 0** (o projeto rende exatamente 10% ao ano).
+
+### Erros comuns
+
+- Somar os fluxos nominais sem atualizar (ignorar o valor do dinheiro no tempo).
+- Achar que VPL positivo garante lucro absoluto; ele mede riqueza acima do custo de oportunidade.
+- Comparar projetos de portes muito diferentes só pelo VPL sem considerar o tamanho do investimento.
+
+### Para aprofundar
+
+O VPL está intimamente ligado à TIR (habilidade seguinte): a TIR é exatamente a taxa que faz o VPL ser igual a zero.

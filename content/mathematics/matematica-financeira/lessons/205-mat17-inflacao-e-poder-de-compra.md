@@ -3,28 +3,55 @@ skill: mat17-inflacao-e-poder-de-compra
 title: "Inflação e poder de compra"
 ---
 
-A matemática financeira estuda capital, juros, tempo e equivalência de valores. O princípio central é que dinheiro em momentos diferentes não tem o mesmo valor.
+A **inflação** é a alta generalizada e persistente dos preços ao consumidor. Seu efeito direto é a perda de poder de compra: a mesma quantidade de dinheiro compra menos bens e serviços do que comprava antes. Em finanças, isso importa porque compara-se o rendimento nominal de um investimento com a inflação para saber se o dinheiro realmente ganhou valor.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Notação
 
-**Neste tópico:** compreender a variação do nível de preços e seus efeitos sobre o dinheiro.
+- Índice de preços inicial $P_0$ e final $P_1$.
+- Inflação do período: $\frac{P_1 - P_0}{P_0} \times 100\%$.
+- Poder de compra com inflação de $x\%$: o dinheiro vale $\frac{1}{1 + x/100}$ do que valia antes.
+- Juros reais (aproximação de Fisher): $\text{real} \approx \text{nominal} - \text{inflação}$.
 
-### Conceitos essenciais
+### Exemplos passo a passo
 
-- Juros simples incidem sempre sobre o capital inicial.
-- Juros compostos incidem sobre o montante acumulado.
-- Taxas devem estar na mesma unidade de tempo do período.
-- Valor presente traz um valor futuro para a data atual; valor futuro leva um valor presente para uma data posterior.
-- Este tópico pertence ao tema **Matemática financeira — dinheiro, juros e investimentos** e está no nível **intermediário**.
+**Exemplo 1.** Um produto custa R\$ 100 e sofre inflação de 20%. Qual o novo preço?
 
-### Fórmulas e propriedades
+$$
+100 \times 1{,}20 = 120
+$$
 
-- Juros simples: $J=Cit$; $M=C(1+it)$.
-- Juros compostos: $M=C(1+i)^t$.
-- Taxa equivalente: $(1+i_a)=(1+i_b)^{n}$.
+Novo preço: **R\$ 120**.
 
-**Exemplo.** Um capital de $R\$ 1000$ rende $2\%$ ao mês por $3$ meses.
+**Exemplo 2.** Com inflação de 25%, o mesmo dinheiro compra que porcento do que comprava antes?
 
-Juros simples: $J=1000\cdot0{,}02\cdot3=60$, montante $R\$ 1060$.
+$$
+\frac{1}{1{,}25} = 0{,}80 = 80\%
+$$
 
-Juros compostos: $M=1000(1{,}02)^3\approx1061{,}21$.
+Compra **80%** do anterior.
+
+**Exemplo 3.** Um índice de preços saiu de 100 para 115. Qual foi a inflação?
+
+$$
+\frac{115 - 100}{100} = 0{,}15 = 15\%
+$$
+
+Inflação de **15%**.
+
+**Exemplo 4.** Juros nominais de 10% ao ano com inflação de 4%. Qual o juro real aproximado?
+
+$$
+10\% - 4\% = 6\%
+$$
+
+Juro real aproximado de **6%** (o exato é $1{,}10/1{,}04 - 1 \approx 5{,}8\%$).
+
+### Erros comuns
+
+- Acreditar que dinheiro "debaixo do colchão" mantém seu valor; sem rendimento, perde poder de compra com a inflação.
+- Comparar taxas nominais sem descontar a inflação: um salário que cresce menos que a inflação tem poder de compra menor.
+- Confundir juros reais com juros nominais; o real já descontou a inflação.
+
+### Para aprofundar
+
+O poder de compra conecta-se diretamente ao valor temporal do dinheiro nas habilidades avançadas (VPL e TIR): descontar fluxos futuros por uma taxa já incorpora, indiretamente, a preocupação com o que esse dinheiro poderá comprar no futuro.
