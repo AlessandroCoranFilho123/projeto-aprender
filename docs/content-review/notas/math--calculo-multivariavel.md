@@ -16,3 +16,28 @@
 | menor | lessons/302-mat26-multiplicadores-de-lagrange.md (bullets e exemplo) | Bullet duplicado de ∇f = λ∇g (duas redações); exemplo "Maximizar f = x+y sujeito a x²+y²=1 leva a x = y = ±√2/2" não indica qual sinal maximiza (o máximo está em (+√2/2, +√2/2); o outro ponto é o mínimo) nem o valor máximo (√2). | Remover a duplicata e completar o exemplo: máximo em (√2/2, √2/2) com f = √2. |
 | menor | mat26-matriz-hessiana-g02 (questions/questoes.yml, ~linhas 964–972) | Dificuldade "hard" para um cálculo trivial (Hessiana de x²+y², D = 4); o mesmo vale para o conjunto de questões dos skills avançados 301–305, quase todo conceitual ou com contas de uma linha, apesar de o nível declarado ser "avançado". | Rebalancear tags e incluir pelo menos algumas questões computacionais de fato (classificar ponto crítico não trivial, otimização com Lagrange com restrição não linear). |
 | menor | mat26-plano-tangente-g06 (questions/questoes.yml, ~linhas 687–693) | Explicação afirma "erro de segunda ordem" para a aproximação linear; o erro garantido pela diferenciabilidade é o(r) (que se anula mais rápido que a distância), e O(r²) só com hipóteses extras (ex.: C²). O gabarito "true" está correto, a justificativa é imprecisa. | Ajustar a explicação: "erro desprezível comparado à distância ao ponto (o(r))". |
+
+## Correções aplicadas
+
+### Lições reescritas (12/12 — todo o tema)
+Todas as 12 lições eram boilerplate idêntico (bullets e fórmulas copiados, exemplo f(x,y)=x²y+y³ repetido em 9, sem contexto/notação/erros comuns/pré-requisitos). Reescrevi cada uma com conteúdo específico do skill, seguindo contexto → notação → exemplo passo a passo → erros comuns, profundidade compatível com o nível, LaTeX KaTeX estrito, pt-BR, sem H1 duplicado do título, preservando front matter (`skill:`, `title:`) e nome de arquivo:
+
+- Básico (101–199): `101-mat26-funcoes-de-duas-variaveis.md`, `102-mat26-dominio-e-imagem-multivariaveis.md`.
+- Intermediário (201–299): `201-mat26-limites-de-varias-variaveis.md`, `202-mat26-derivadas-parciais.md`, `203-mat26-derivadas-direcionais.md`, `204-mat26-gradiente.md`, `205-mat26-plano-tangente.md`.
+- Avançado (301+): `301-mat26-maximos-e-minimos-multivariaveis.md`, `302-mat26-multiplicadores-de-lagrange.md`, `303-mat26-matriz-hessiana.md`, `304-mat26-campos-vetoriais.md`, `305-mat26-calculo-vetorial.md`.
+
+### Questões corrigidas (4/120)
+- `mat26-derivadas-parciais-g07`: alternativas duplicadas ($e^x y$ ≡ $y e^x$) e mistura de LaTeX/texto. Troquei a alternativa duplicada por `$e^y$`, padronizei todas em LaTeX. Gabarito d (`$e^x$`) mantido e conferido (f_y de e^x·y = e^x).
+- `mat26-campos-vetoriais-g05`: enunciado ambíguo ("é radial" e "aponta sempre para a origem" também são condições suficientes). Reformulado para "se e somente se"; gabarito d (gradiente de potencial) mantido; explicação ajustada.
+- `mat26-matriz-hessiana-g02`: dificuldade `hard` para cálculo trivial (D=4). Rebaixada para `easy`. Valor 4 conferido (f_xx=2, f_yy=2, f_xy=0).
+- `mat26-plano-tangente-g06`: explicação "erro de segunda ordem" imprecisa. Ajustada para erro $o(\|(h,k)\|)$ (anula mais rápido que a distância); $O(r^2)$ só com hipóteses extras (ex.: $C^2$). Gabarito `true` mantido.
+
+### Pendente
+- A nota sugere incluir questões computacionais de fato (classificar ponto crítico não trivial, otimização com Lagrange com restrição não linear) nos skills avançados 301–305. Não acrescentei questões porque a regra exige exatamente 10 questões por skill e não há ids livres; somente rebalancei a dificuldade de g02. Esse item fica pendente por restrição de escopo (10 questões/skill fixo).
+
+### Verificações executadas (verdes)
+- `content-math.test.ts` (KaTeX estrito): 19.263 testes OK.
+- `analyze-questions.mjs`: 0 erros no tema (skills=12, questoes=120).
+- `duplicates.mjs`: 0 pares duplicados.
+- `depth-build.mjs --check` e `check-depth.mjs`: OK.
+- `content-importer --validate-only`: OK (1845 skills, 18450 questões).

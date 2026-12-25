@@ -3,27 +3,48 @@ skill: mat26-matriz-hessiana
 title: "Matriz Hessiana"
 ---
 
-O cálculo multivariável estende limites, derivadas e integrais para funções de várias variáveis. Derivadas parciais e gradientes descrevem mudanças em diferentes direções.
+A matriz Hessiana reúne as derivadas parciais de segunda ordem de uma função e é a ferramenta que classifica pontos críticos em duas ou mais variáveis.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+Esta lição está no nível **avançado** do tema Cálculo multivariável. Pressupõe multiplicadores de Lagrange (`mat26-multiplicadores-de-lagrange`) e prepara campos vetoriais (`mat26-campos-vetoriais`).
 
-**Neste tópico:** analisar derivadas de segunda ordem e classificar pontos críticos.
+### Definição
 
-### Conceitos essenciais
+Para $f(x, y)$ de classe $C^2$, a Hessiana é
 
-- Uma função de duas variáveis associa um valor a cada ponto do plano.
-- Derivadas parciais medem a variação em relação a uma variável, mantendo as outras fixas.
-- O gradiente aponta para a direção de maior crescimento.
-- Máximos e mínimos podem ocorrer no interior ou na fronteira da região.
-- Este tópico pertence ao tema **Cálculo multivariável — funções de várias variáveis** e está no nível **avançado**.
+$$
+H = \begin{pmatrix}
+f_{xx} & f_{xy} \\
+f_{yx} & f_{yy}
+\end{pmatrix}
+$$
 
-### Fórmulas e propriedades
+Sob continuidade das derivadas mistas (teorema de Schwarz), $f_{xy} = f_{yx}$, então a Hessiana é simétrica.
 
-- $f_x=\frac{\partial f}{\partial x}$, $f_y=\frac{\partial f}{\partial y}$.
-- $\nabla f=(f_x,f_y)$.
-- Lagrange: $\nabla f=\lambda\nabla g$ em extremos com restrição.
-- Hessiana: $H=\begin{pmatrix}f_{xx}&f_{xy}\\f_{yx}&f_{yy}\end{pmatrix}$.
+Seu determinante
 
-**Exemplo.** Para $f(x,y)=x^2y+y^3$, calcule as derivadas parciais.
+$$
+D = \det(H) = f_{xx}\,f_{yy} - f_{xy}^2
+$$
 
-$$f_x=2xy,\qquad f_y=x^2+3y^2.$$
+é usado no teste da segunda derivada (ver lição de máximos e mínimos).
+
+**Exemplo.** Para $f(x, y) = x^3 + y^3$, monte a Hessiana e calcule $f_{xx}$ em $(1, 1)$.
+
+1. Primeiras: $f_x = 3x^2$, $f_y = 3y^2$.
+2. Segundas: $f_{xx} = 6x$, $f_{yy} = 6y$, $f_{xy} = f_{yx} = 0$.
+3. Hessiana:
+
+$$
+H = \begin{pmatrix}
+6x & 0 \\
+0 & 6y
+\end{pmatrix}
+$$
+
+4. Em $(1, 1)$: $f_{xx} = 6 \cdot 1 = 6$, e $\det(H) = 6 \cdot 6 - 0 = 36 > 0$.
+
+### Erros comuns
+
+- Achar que $f_{xy}$ e $f_{yx}$ podem ser diferentes sem mais: são iguais quando as derivadas mistas são contínuas.
+- Confundir a Hessiana (matriz de segundas) com o gradiente (vetor de primeiras).
+- Esquecer que o determinante $D$ sozinho não classifica: precisa do sinal de $f_{xx}$ quando $D > 0$.

@@ -3,27 +3,44 @@ skill: mat26-campos-vetoriais
 title: "Campos vetoriais"
 ---
 
-O cálculo multivariável estende limites, derivadas e integrais para funções de várias variáveis. Derivadas parciais e gradientes descrevem mudanças em diferentes direções.
+Um campo vetorial associa a cada ponto de uma região do espaço um vetor. Exemplos típicos são o campo de velocidade do vento, o campo gravitacional e o campo elétrico: em cada ponto há uma grandeza com direção e sentido.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+Esta lição está no nível **avançado** do tema Cálculo multivariável. Pressupõe a matriz Hessiana (`mat26-matriz-hessiana`) e prepara o cálculo vetorial (`mat26-calculo-vetorial`).
 
-**Neste tópico:** estudar funções que associam vetores a pontos do espaço.
+### Definição e exemplos
 
-### Conceitos essenciais
+Um campo vetorial no plano tem a forma
 
-- Uma função de duas variáveis associa um valor a cada ponto do plano.
-- Derivadas parciais medem a variação em relação a uma variável, mantendo as outras fixas.
-- O gradiente aponta para a direção de maior crescimento.
-- Máximos e mínimos podem ocorrer no interior ou na fronteira da região.
-- Este tópico pertence ao tema **Cálculo multivariável — funções de várias variáveis** e está no nível **avançado**.
+$$
+F(x, y) = (P(x, y), Q(x, y))
+$$
 
-### Fórmulas e propriedades
+onde $P$ e $Q$ são funções escalares (componentes do vetor).
 
-- $f_x=\frac{\partial f}{\partial x}$, $f_y=\frac{\partial f}{\partial y}$.
-- $\nabla f=(f_x,f_y)$.
-- Lagrange: $\nabla f=\lambda\nabla g$ em extremos com restrição.
-- Hessiana: $H=\begin{pmatrix}f_{xx}&f_{xy}\\f_{yx}&f_{yy}\end{pmatrix}$.
+**Exemplo.** O campo $F(x, y) = (x, y)$ é radial: em cada ponto $(x, y)$, o vetor aponta para fora da origem, na direção do próprio ponto. Em $(2, 3)$, $F(2, 3) = (2, 3)$.
 
-**Exemplo.** Para $f(x,y)=x^2y+y^3$, calcule as derivadas parciais.
+### Campo conservativo
 
-$$f_x=2xy,\qquad f_y=x^2+3y^2.$$
+Um campo $F$ é **conservativo** se existe uma função escalar $\varphi$ (chamada **potencial**) tal que
+
+$$
+F = \nabla \varphi
+$$
+
+ou seja, $P = \varphi_x$ e $Q = \varphi_y$. Em um domínio simplesmente conexo, um campo $C^1$ é conservativo se e somente se seu rotacional escalar se anula:
+
+$$
+Q_x - P_y = 0
+$$
+
+Uma consequência importante é que a integral de linha de um campo conservativo depende apenas dos pontos inicial e final (não do caminho), e o trabalho ao longo de qualquer caminho fechado é zero.
+
+**Exemplo.** Para $F(x, y) = (y, x)$, verifique se é conservativo.
+
+Aqui $P = y$ e $Q = x$. Então $Q_x = 1$ e $P_y = 1$, logo $Q_x - P_y = 0$. O campo é conservativo. De fato, $F = \nabla(xy)$, pois $\nabla(xy) = (y, x)$.
+
+### Erros comuns
+
+- Achar que todo campo radial é conservativo: campos radiais da forma $F = g(r)\,\hat r$ são conservativos (têm potencial), mas "ser radial" não é a definição nem é necessário.
+- Confundir "apontar para a origem" com conservatividade: não é a condição definidora.
+- Esquecer que o teste $Q_x - P_y = 0$ exige domínio simplesmente conexo.
