@@ -3,28 +3,24 @@ skill: mat11-funcao-inversa
 title: "Função inversa"
 ---
 
-Funções descrevem como uma variável depende de outra. Elas conectam tabelas, fórmulas e gráficos e permitem modelar variações.
+A função inversa "desfaz" o que a função original fez. Se $f$ leva $x$ a $y$ ($f(x) = y$), a inversa $f^{-1}$ leva $y$ de volta a $x$ ($f^{-1}(y) = x$). Nem toda função tem inversa que seja também função: é preciso que seja **injetora** (valores diferentes de $x$ geram valores diferentes de $y$). Graficamente, $f^{-1}$ é o reflexo de $f$ em relação à reta $y = x$. Este tópico usa a composição aprendida antes ($f(f^{-1}(x)) = x$) e prepara as funções exponencial e logarítmica, que são inversas uma da outra.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Notação
 
-**Neste tópico:** determinar a função que desfaz a operação de outra, quando existe.
+Escreve-se $f^{-1}$ e se lê "f inversa". Não é $1/f$: o expoente $-1$ indica a operação inversa, não uma potência. Se $y = f(x)$, então $x = f^{-1}(y)$.
 
-### Conceitos essenciais
+### Como encontrar a inversa (exemplo passo a passo)
 
-- Uma função associa cada elemento do domínio a exatamente um elemento do contradomínio.
-- O gráfico é o conjunto de pares $(x,f(x))$ no plano cartesiano.
-- Funções podem ser compostas, invertidas e transformadas por deslocamentos e escalas.
-- Cada família de funções tem domínio, imagem e comportamento próprios.
-- Este tópico pertence ao tema **Funções — relações entre variáveis** e está no nível **intermediário**.
+Seja $f(x) = 2x + 4$. Ache $f^{-1}(x)$:
 
-### Fórmulas e propriedades
+1. Escreva $y = 2x + 4$.
+2. Resolva para $x$: $y - 4 = 2x$, logo $x = \dfrac{y - 4}{2}$.
+3. Substitua $y$ por $x$: $f^{-1}(x) = \dfrac{x - 4}{2}$.
 
-- Função afim: $f(x)=ax+b$, com taxa de variação $a$.
-- Função quadrática: $f(x)=ax^2+bx+c$, vértice em $x_v=-b/(2a)$.
-- Composição: $(f\circ g)(x)=f(g(x))$.
+Conferência: $f(3) = 2 \cdot 3 + 4 = 10$ e $f^{-1}(10) = (10 - 4)/2 = 3$. Voltou.
 
-**Exemplo.** Para $f(x)=2x+1$, calcule $f(3)$ e esboce o gráfico.
+### Erros comuns
 
-$$f(3)=2\cdot3+1=7.$$
-
-O gráfico é uma reta que passa por $(0,1)$ e sobe $2$ unidades para cada $1$ unidade em $x$.
+- Acreditar que toda função tem inversa: apenas injetoras têm (ex.: $f(x) = x^2$ não é injetora em $\mathbb{R}$, pois $f(2) = f(-2)$).
+- Confundir $f^{-1}$ com $1/f$: $f^{-1}$ inverte a operação, não é o recíproco.
+- Esquecer que $f(f^{-1}(x)) = x$ só vale nos domínios adequados.

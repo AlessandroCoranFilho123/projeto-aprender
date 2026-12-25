@@ -297,7 +297,7 @@ questions:
 
   - id: mat11-plano-cartesiano-g09
     type: numeric
-    difficulty: medium
+    difficulty: easy
     skills: [mat11-plano-cartesiano]
     statement: "Qual é a distância do ponto (3, 4) até a origem? (responda apenas com o número)"
     answer:
@@ -627,7 +627,7 @@ questions:
 
   - id: mat11-funcao-quadratica-g10
     type: multiple_choice
-    difficulty: hard
+    difficulty: medium
     skills: [mat11-funcao-quadratica]
     statement: "A reta de simetria da parábola f(x) = x² − 4x + 3 é:"
     options:
@@ -796,7 +796,7 @@ questions:
 
   - id: mat11-funcao-definida-por-partes-g06
     type: numeric
-    difficulty: hard
+    difficulty: easy
     skills: [mat11-funcao-definida-por-partes]
     statement: "Seja f(x) = 5 − x quando x ≤ 2 e f(x) = 3x quando x > 2. Quanto vale f(3)? (responda apenas com o número)"
     answer:
@@ -814,7 +814,7 @@ questions:
 
   - id: mat11-funcao-definida-por-partes-g08
     type: numeric
-    difficulty: hard
+    difficulty: medium
     skills: [mat11-funcao-definida-por-partes]
     statement: "Seja f(x) = x + 3 quando x < 1 e f(x) = x² quando x ≥ 1. Quanto vale f(0) + f(2)? (responda apenas com o número)"
     answer:
@@ -824,7 +824,7 @@ questions:
 
   - id: mat11-funcao-definida-por-partes-g09
     type: multiple_choice
-    difficulty: hard
+    difficulty: medium
     skills: [mat11-funcao-definida-por-partes]
     statement: "A função f(x) = x quando x ≥ 0 e f(x) = −x quando x < 0 é igual a:"
     options:
@@ -837,7 +837,7 @@ questions:
 
   - id: mat11-funcao-definida-por-partes-g10
     type: numeric
-    difficulty: hard
+    difficulty: medium
     skills: [mat11-funcao-definida-por-partes]
     statement: "Seja f(x) = 2x quando x ≥ 0 e f(x) = −x quando x < 0. Quanto vale f(3) + f(−3)? (responda apenas com o número)"
     answer:
@@ -1465,7 +1465,7 @@ questions:
 
   - id: mat11-funcoes-racionais-g10
     type: numeric
-    difficulty: hard
+    difficulty: medium
     skills: [mat11-funcoes-racionais]
     statement: "Se f(x) = (x² − 1)/(x − 1) para x ≠ 1, quanto vale f(3)? (responda apenas com o número)"
     answer:
@@ -1651,20 +1651,20 @@ questions:
     skills: [mat11-funcoes-hiperbolicas]
     statement: "Para todo real x, cosh x ≥ 1."
     answer: true
-    explanation: "Por AM ≥ GM (média aritmética ≥ geométrica), $e^x + e^{-x} geq 2sqrt{e^x cdot e^{-x}} = 2$ ⇒ cosh x ≥ 1."
+    explanation: "Por AM ≥ GM (média aritmética ≥ geométrica), $e^x + e^{-x} \\geq 2\\sqrt{e^x \\cdot e^{-x}} = 2$ ⇒ cosh x ≥ 1."
 
   - id: mat11-funcoes-hiperbolicas-g08
     type: multiple_choice
-    difficulty: hard
+    difficulty: medium
     skills: [mat11-funcoes-hiperbolicas]
-    statement: "A derivada de sinh x é:"
+    statement: "O domínio de sinh x é:"
     options:
-      - { id: d, text: "$-\\cosh x$" }
-      - { id: c, text: "$\\sinh x$" }
-      - { id: b, text: "$2\\cosh x$" }
-      - { id: a, text: "$\\cosh x$" }
-    answer: a
-    explanation: "Derivar $(e^x - e^{-x})/2$ dá $(e^x + e^{-x})/2$: cosh x (o termo $-e^{-x}$ vira positivo ao derivar)."
+      - { id: d, text: "todos os reais ($\\mathbb{R}$)" }
+      - { id: b, text: "x ≥ 0" }
+      - { id: c, text: "x > 0" }
+      - { id: a, text: "x ≠ 0" }
+    answer: d
+    explanation: "sinh x = (e^x − e^{−x})/2 está definida para todo real x, pois a exponencial existe em todo $\\mathbb{R}$."
 
   - id: mat11-funcoes-hiperbolicas-g09
     type: true_false
@@ -1676,16 +1676,16 @@ questions:
 
   - id: mat11-funcoes-hiperbolicas-g10
     type: multiple_choice
-    difficulty: hard
+    difficulty: medium
     skills: [mat11-funcoes-hiperbolicas]
-    statement: "A derivada de cosh x é:"
+    statement: "O valor mínimo de cosh x é:"
     options:
-      - { id: c, text: "$\\cosh x$" }
-      - { id: b, text: "$2\\sinh x$" }
-      - { id: a, text: "$-\\sinh x$" }
-      - { id: d, text: "$\\sinh x$" }
-    answer: d
-    explanation: "Derivar $(e^x + e^{-x})/2$ dá $(e^x - e^{-x})/2$: sinh x."
+      - { id: c, text: "1" }
+      - { id: a, text: "-1" }
+      - { id: b, text: "0" }
+      - { id: d, text: "2" }
+    answer: c
+    explanation: "cosh 0 = (e^0 + e^{−0})/2 = (1 + 1)/2 = 1, e cosh x ≥ 1 para todo x (identidade coberta em g03)."
 
   - id: mat11-transformacoes-de-funcoes-g01
     type: multiple_choice

@@ -3,28 +3,26 @@ skill: mat11-funcoes-racionais
 title: "Funções racionais"
 ---
 
-Funções descrevem como uma variável depende de outra. Elas conectam tabelas, fórmulas e gráficos e permitem modelar variações.
+Uma **função racional** é o quociente de dois polinômios, ou seja, uma fração cuja numerador e denominador são expressões em $x$. O caso mais simples é $f(x) = 1/x$, cujo gráfico é uma hipérbole com os eixos como assíntotas. Como se divide por um polinômio, vale cuidar com o domínio: os valores de $x$ que anulam o denominador devem ser excluídos. Este tópico amplia o estudo de funções iniciado com as polinomiais e prepara o estudo completo de funções (domínio, assíntotas, continuidade).
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** estudar funções representadas por quocientes de polinômios.
+$$f(x) = \frac{P(x)}{Q(x)}, \quad Q(x) \neq 0$$
 
-### Conceitos essenciais
+O **domínio** é $\mathbb{R}$ exceto as raízes de $Q(x)$ (onde o denominador se anula).
 
-- Uma função associa cada elemento do domínio a exatamente um elemento do contradomínio.
-- O gráfico é o conjunto de pares $(x,f(x))$ no plano cartesiano.
-- Funções podem ser compostas, invertidas e transformadas por deslocamentos e escalas.
-- Cada família de funções tem domínio, imagem e comportamento próprios.
-- Este tópico pertence ao tema **Funções — relações entre variáveis** e está no nível **avançado**.
+### Exemplo passo a passo
 
-### Fórmulas e propriedades
+Seja $f(x) = \frac{4}{x}$.
 
-- Função afim: $f(x)=ax+b$, com taxa de variação $a$.
-- Função quadrática: $f(x)=ax^2+bx+c$, vértice em $x_v=-b/(2a)$.
-- Composição: $(f\circ g)(x)=f(g(x))$.
+1. Domínio: $x \neq 0$, pois divisão por zero não existe. Domínio = $\mathbb{R} \setminus \{0\}$.
+2. Calcule $f(2)$: $f(2) = 4/2 = 2$.
+3. Quando $x$ cresce muito, $4/x$ se aproxima de $0$: o eixo $x$ ($y = 0$) é assíntota horizontal. Quando $x$ se aproxima de $0$, $f(x)$ explode: o eixo $y$ ($x = 0$) é assíntota vertical.
 
-**Exemplo.** Para $f(x)=2x+1$, calcule $f(3)$ e esboce o gráfico.
+Outro exemplo: o domínio de $g(x) = \frac{1}{x - 2}$ é todo real exceto $x = 2$ (anula o denominador).
 
-$$f(3)=2\cdot3+1=7.$$
+### Erros comuns
 
-O gráfico é uma reta que passa por $(0,1)$ e sobe $2$ unidades para cada $1$ unidade em $x$.
+- Esquecer de excluir do domínio os valores de $x$ que anulam o denominador.
+- Achar que o gráfico de $1/x$ é uma parábola: é uma hipérbole, com dois ramos em quadrantes opostos.
+- Confundir assíntota vertical (a função explode) com assíntota horizontal (a função se aproxima de um valor quando $x \to \pm\infty$).

@@ -3,28 +3,31 @@ skill: mat11-funcoes-hiperbolicas
 title: "Funções hiperbólicas"
 ---
 
-Funções descrevem como uma variável depende de outra. Elas conectam tabelas, fórmulas e gráficos e permitem modelar variações.
+As **funções hiperbólicas** são definidas a partir da exponencial $e^x$, separando-a em uma parte par e uma parte ímpar. Elas aparecem na descrição de cabos suspensos (catenária), na relatividade e em equações da física. Diferente das funções trigonométricas comuns, que giram em torno do círculo unitário, as hiperbólicas se relacionam com a hipérbole unitária. Este tópico pressupõe a exponencial (skill anterior) e não usa cálculo: só definições, identidades e avaliação direta.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** estudar seno hiperbólico, cosseno hiperbólico e outras funções relacionadas.
+$$\sinh x = \frac{e^x - e^{-x}}{2}, \qquad \cosh x = \frac{e^x + e^{-x}}{2}$$
 
-### Conceitos essenciais
+O $\sinh$ é a parte **ímpar** de $e^x$; o $\cosh$, a parte **par**. O domínio de ambos é $\mathbb{R}$.
 
-- Uma função associa cada elemento do domínio a exatamente um elemento do contradomínio.
-- O gráfico é o conjunto de pares $(x,f(x))$ no plano cartesiano.
-- Funções podem ser compostas, invertidas e transformadas por deslocamentos e escalas.
-- Cada família de funções tem domínio, imagem e comportamento próprios.
-- Este tópico pertence ao tema **Funções — relações entre variáveis** e está no nível **avançado**.
+### Propriedades principais
 
-### Fórmulas e propriedades
+- $\sinh(0) = (e^0 - e^0)/2 = 0$; o sinh é ímpar: $\sinh(-x) = -\sinh x$.
+- $\cosh(0) = (e^0 + e^0)/2 = 1$; o cosh é par: $\cosh(-x) = \cosh x$.
+- Identidade fundamental: $\cosh^2 x - \sinh^2 x = 1$.
+- $\cosh x \geq 1$ para todo $x$, com igualdade apenas em $x = 0$.
 
-- Função afim: $f(x)=ax+b$, com taxa de variação $a$.
-- Função quadrática: $f(x)=ax^2+bx+c$, vértice em $x_v=-b/(2a)$.
-- Composição: $(f\circ g)(x)=f(g(x))$.
+### Exemplo passo a passo
 
-**Exemplo.** Para $f(x)=2x+1$, calcule $f(3)$ e esboce o gráfico.
+Calcule $\sinh 0$, $\cosh 0$ e verifique a identidade em $x = 0$.
 
-$$f(3)=2\cdot3+1=7.$$
+1. $\sinh 0 = (1 - 1)/2 = 0$.
+2. $\cosh 0 = (1 + 1)/2 = 1$.
+3. Identidade em $x = 0$: $\cosh^2 0 - \sinh^2 0 = 1^2 - 0^2 = 1$. ✓
 
-O gráfico é uma reta que passa por $(0,1)$ e sobe $2$ unidades para cada $1$ unidade em $x$.
+### Erros comuns
+
+- Trocar o sinal entre sinh e cosh: lembre que sinh tem o **menos** ($e^x - e^{-x}$) e cosh tem o **mais** ($e^x + e^{-x}$).
+- Acreditar que $\cosh x$ pode ser menor que 1: pelo contrário, seu valor mínimo é 1.
+- Tentar derivar sinh e cosh: derivada não faz parte deste tema; use apenas as definições e identidades acima.
