@@ -34,7 +34,7 @@ Subtraímos $|A \cap B|$ porque os elementos comuns foram contados duas vezes (u
 Seja $A = \{1, 2, 3\}$ e $B = \{3, 4\}$.
 
 **União $A \cup B$:**
-Junte $\{1, 2, 3\}$ com $\{3, 4\}$ sem repetir: $\{1, 2, 3, 4}$.
+Junte $\{1, 2, 3\}$ com $\{3, 4\}$ sem repetir: $\{1, 2, 3, 4\\}.
 
 $$A \cup B = \{1, 2, 3, 4\}$$
 
