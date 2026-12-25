@@ -13,7 +13,7 @@ questions:
     type: numeric
     difficulty: medium
     skills: [mat29-conjuntos-finitos]
-    statement: "Quantos subsets (partes) o conjunto {1, 2, 3} possui? (responda apenas com o número)"
+    statement: "Quantos subconjuntos (partes) o conjunto {1, 2, 3} possui? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 8
@@ -155,11 +155,11 @@ questions:
     skills: [mat29-relacoes-e-funcoes-discretas]
     statement: "Uma função associa cada elemento do domínio a exatamente uma imagem."
     answer: true
-    explanation: "Definição mesma: uma imagem só — duas imagens quebraria a função."
+    explanation: "Mesma definição: cada elemento do domínio tem exatamente uma imagem no contradomínio; atribuir duas imagens quebraria a função."
 
   - id: mat29-relacoes-e-funcoes-discretas-g06
     type: numeric
-    difficulty: hard
+    difficulty: easy
     skills: [mat29-relacoes-e-funcoes-discretas]
     statement: "Quantas relações binárias existem num conjunto com 2 elementos? (responda apenas com o número)"
     answer:
@@ -519,7 +519,7 @@ questions:
       - { id: a, text: "um vértice isolado" }
       - { id: d, text: "a folha com maior grau" }
       - { id: c, text: "sempre a última folha" }
-      - { id: b, text: "o vértice distinguido que serve de origem a todas as hierarquias" }
+      - { id: b, text: "o vértice distinto que serve de origem a todas as hierarquias" }
     answer: b
     explanation: "Hierarquia nasce da raiz: descendência se define a partir dela."
 
@@ -780,7 +780,7 @@ questions:
 
   - id: mat29-inducao-matematica-g06
     type: numeric
-    difficulty: hard
+    difficulty: easy
     skills: [mat29-inducao-matematica]
     statement: "Qual é a soma 2⁰ + 2¹ + 2² + 2³ + 2⁴? (responda apenas com o número)"
     answer:

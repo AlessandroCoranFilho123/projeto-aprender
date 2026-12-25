@@ -3,24 +3,38 @@ skill: mat29-arvores
 title: "Árvores"
 ---
 
-A matemática discreta estuda estruturas finitas ou contáveis: conjuntos, relações, grafos, recorrências e aritmética modular. Ela fundamenta algoritmos e computação.
+Uma **árvore** é um grafo conexo e sem ciclos. É a estrutura mínima que conecta um conjunto de vértices: remover qualquer aresta desconecta, e adicionar qualquer aresta cria exatamente um ciclo. Árvores modelam hierarquias, sistemas de arquivos, árvores de decisão e árvores geradoras mínimas.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Notação
 
-**Neste tópico:** estudar grafos conectados sem ciclos e suas propriedades.
+- Árvore com $n$ vértices tem exatamente $n - 1$ arestas.
+- Em uma árvore, existe um único caminho entre quaisquer dois vértices.
+- Floresta: grafo acíclico, possivelmente desconexo (união disjunta de árvores).
+- Árvore com raiz (rooted tree): um vértice distinto chamado raiz, a partir do qual se define a descendência (pai, filho, folha, ancestral).
+- Árvore binária completa: cada nó interno tem exatamente 2 filhos; de profundidade $d$ (níveis $0$ a $d$) tem $2^{d+1} - 1$ nós.
 
-### Conceitos essenciais
+### Exemplo passo a passo
 
-- Grafos modelam relações entre objetos por vértices e arestas.
-- Árvores são grafos conexos sem ciclos.
-- Relações de recorrência definem termos a partir dos anteriores.
-- Aritmética modular trabalha com restos de divisão.
-- Este tópico pertence ao tema **Matemática discreta — estruturas matemáticas finitas** e está no nível **intermediário**.
+Considere uma árvore com 6 vértices $\{A,B,C,D,E,F\}$ e arestas $\{A-B, A-C, B-D, B-E, C-F\}$.
 
-### Fórmulas e propriedades
+1. Verifique conexão: partindo de A, alcança-se B, C; de B alcança D, E; de C alcança F. Todos os 6 vértices são alcançáveis → conexo.
+2. Conte arestas: são 5 arestas.
+3. Confira a regra $n - 1$: com $n = 6$, a árvore deve ter $6 - 1 = 5$ arestas. Bate.
+4. Verifique ausência de ciclos: não há caminho que retorne a um vértice já visitado sem reutilizar aresta.
 
-- Grafo: $\sum \deg(v)=2|E|$.
-- Euler para grafo plano conexo: $V-E+F=2$.
-- $a\equiv b\pmod n\iff n\mid(a-b)$.
+Logo é de fato uma árvore.
 
-**Exemplo.** Em um grafo com $4$ vértices e $5$ arestas, a soma dos graus é $10$.
+### Erros comuns
+
+- Achar que "árvore" em teoria dos grafos é sempre uma árvore com raiz: a raiz é um conceito extra; a árvore básica apenas exige conexo e acíclico.
+- Esquecer que árvore com $n$ vértices tem exatamente $n - 1$ arestas (nem mais, nem menos).
+- Acreditar que adicionar uma aresta a uma árvore pode criar mais de um ciclo: cria exatamente um, porque já havia um caminho único entre as pontas.
+- Confundir árvore geradora (qualquer subgrafo árvore que abrange todos os vértices) com árvore geradora mínima (a de menor peso total, em grafos ponderados).
+
+### Conexões
+
+Pré-requisito: Teoria dos grafos (mat29-teoria-dos-grafos), que introduz vértices, arestas e ciclos. É requisito de Recorrência (mat29-recorrencia), que analisa recursão sobre estruturas arborescentes.
+
+---
+
+> **Nota de consistência:** esta lição foi reescrita com conteúdo próprio do skill (árvore, floresta, raiz, $n-1$ arestas, caminho único), substituindo o boilerplate genérico que aparecia em todas as 13 lições do tema.
