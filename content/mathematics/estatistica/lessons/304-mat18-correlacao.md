@@ -3,27 +3,42 @@ skill: mat18-correlacao
 title: "Correlação"
 ---
 
-A estatística coleta, organiza, resume e interpreta dados. Ela permite descrever um conjunto e tirar conclusões sobre populações a partir de amostras.
+A **correlação** mede a intensidade e a direção da relação linear entre duas variáveis numéricas. O coeficiente de correlação linear de Pearson, denotado por $r$, varia de $-1$ a $+1$.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+Esta lição é avançada (304) e pressupõe assimetria/curtose (lição anterior, 303).
 
-**Neste tópico:** medir a intensidade e a direção da relação entre variáveis.
+### O coeficiente $r$
 
-### Conceitos essenciais
+$$
+r \in [-1, +1]
+$$
 
-- População é o conjunto completo; amostra é uma parte selecionada.
-- Medidas de tendência central resumem um valor típico.
-- Medidas de dispersão indicam o quanto os dados variam.
-- Gráficos e tabelas facilitam a leitura, mas podem distorcer escalas.
-- Este tópico pertence ao tema **Estatística — análise e interpretação de dados** e está no nível **avançado**.
+- $r = +1$: correlação linear positiva perfeita (pontos sobre uma reta crescente).
+- $r = -1$: correlação linear negativa perfeita (pontos sobre uma reta decrescente).
+- $r = 0$: ausência de correlação linear (pode haver relação não linear).
+- Quanto mais próximo de $1$ ou $-1$ o $|r|$, mais forte a correlação linear.
 
-### Fórmulas e propriedades
+### Interpretação do sinal e da magnitude
 
-- Média: $\bar{x}=\frac{\sum x_i}{n}$.
-- Variância populacional: $\sigma^2=\frac{\sum(x_i-\bar{x})^2}{n}$.
-- Desvio padrão: $\sigma=\sqrt{\sigma^2}$.
-- Escore padronizado: $z=\frac{x-\mu}{\sigma}$.
+- **Sinal positivo**: as variáveis se movem na mesma direção (uma sobe, a outra sobe).
+- **Sinal negativo**: se movem em direções opostas (uma sobe, a outra cai).
+- **Magnitude ($|r|$)**: intensidade da relação linear.
 
-**Exemplo.** Para os dados $4,7,9,10$, calcule a média.
+### Exemplo
 
-$$\bar{x}=\frac{4+7+9+10}{4}=7{,}5.$$
+Horas de estudo e notas da prova tendem a subir juntas: correlação positiva ($0 < r \le 1$).
+Preço de um produto e quantidade procurada tendem a se mover em direções opostas: correlação negativa ($-1 \le r < 0$).
+
+### Gráfico de dispersão
+
+O scatter plot plota cada par $(x, y)$ como um ponto. O desenho revela direção, forma e intensidade da relação, complementando o número $r$.
+
+### Erros comuns
+
+- **Correlação não implica causalidade.** Duas variáveis podem estar correlacionadas por causa de um terceiro fator (variável de confusão) ou por coincidência.
+- **$r = 0$ não significa "sem relação".** Significa apenas sem relação *linear*; pode haver relação quadrática, exponencial, etc.
+- **$r$ mede apenas relação linear.** Uma relação forte em curva pode ter $r$ próximo de zero.
+
+### Conexões
+
+A correlação mede a associação entre duas variáveis. A próxima lição (**Regressão linear**, 305) vai além: modela a relação com uma equação para fazer previsões.

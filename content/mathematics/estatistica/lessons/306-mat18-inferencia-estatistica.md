@@ -3,27 +3,52 @@ skill: mat18-inferencia-estatistica
 title: "Inferência estatística"
 ---
 
-A estatística coleta, organiza, resume e interpreta dados. Ela permite descrever um conjunto e tirar conclusões sobre populações a partir de amostras.
+A **inferência estatística** usa dados de uma amostra para estimar parâmetros e tirar conclusões sobre a população. Enquanto a estatística descritiva resume os dados coletados, a inferência vai além deles: da parte (amostra) para o todo (população).
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+Esta lição é avançada (306) e pressupõe regressão linear (lição anterior, 305).
 
-**Neste tópico:** realizar estimativas e conclusões sobre populações a partir de amostras.
+### Estimativa pontual vs. intervalar
 
-### Conceitos essenciais
+- **Estimativa pontual**: um único valor calculado a partir da amostra (ex.: média amostral como estimativa da média populacional).
+- **Estimativa intervalar**: uma faixa de valores plausíveis para o parâmetro (intervalo de confiança, lição 308).
 
-- População é o conjunto completo; amostra é uma parte selecionada.
-- Medidas de tendência central resumem um valor típico.
-- Medidas de dispersão indicam o quanto os dados variam.
-- Gráficos e tabelas facilitam a leitura, mas podem distorcer escalas.
-- Este tópico pertence ao tema **Estatística — análise e interpretação de dados** e está no nível **avançado**.
+### Erro amostral
 
-### Fórmulas e propriedades
+O erro amostral é a diferença entre o estimado da amostra e o valor verdadeiro da população. É esperado (não é falha): reflete a variação natural entre amostras diferentes. Amostras maiores tendem a produzir estimativas mais confiáveis (menor erro amostral).
 
-- Média: $\bar{x}=\frac{\sum x_i}{n}$.
-- Variância populacional: $\sigma^2=\frac{\sum(x_i-\bar{x})^2}{n}$.
-- Desvio padrão: $\sigma=\sqrt{\sigma^2}$.
-- Escore padronizado: $z=\frac{x-\mu}{\sigma}$.
+### Amostragem aleatória
 
-**Exemplo.** Para os dados $4,7,9,10$, calcule a média.
+O objetivo principal é evitar viés de seleção: dando a cada elemento da população uma chance conhecida de ser selecionado, a amostra tende a representar o todo. Amostras não probabilísticas não permitem generalizações estatísticas rigorosas, pois não se pode medir o erro amostral.
 
-$$\bar{x}=\frac{4+7+9+10}{4}=7{,}5.$$
+### Censo vs. amostragem
+
+- **Censo**: investiga todos os elementos da população. Preciso, mas caro e, às vezes, impossível.
+- **Amostragem**: investiga uma parte representativa. Mais rápido e barato, com erro amostral controlável.
+
+### Exemplo
+
+Uma pesquisa ouve 200 pessoas de uma população de 20.000. A amostra representa:
+
+$$
+200 / 20.000 = 0,01 = 1\%
+$$
+
+da população.
+
+Em outra amostra, 45 de 150 pessoas apoiam um candidato. A proporção amostral é:
+
+$$
+45 / 150 = 0,3 = 30\%
+$$
+
+Essa é a estimativa pontual para a proporção populacional.
+
+### Erros comuns
+
+- **Achar que amostra maior elimina o erro amostral.** Ele diminui, mas não some (exceto no censo).
+- **Confundir estatística descritiva com inferência.** Descritiva resume; inferência conclui sobre a população.
+- **Generalizar a partir de amostra não probabilística.** Sem sorteio, não há base científica para a conclusão.
+
+### Conexões
+
+A inferência estatística se desdobra em testes de hipóteses (lição 307) e intervalos de confiança (lição 308), que formalizam a conclusão sobre a população.

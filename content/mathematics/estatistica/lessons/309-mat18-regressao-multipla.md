@@ -3,27 +3,54 @@ skill: mat18-regressao-multipla
 title: "Regressão múltipla"
 ---
 
-A estatística coleta, organiza, resume e interpreta dados. Ela permite descrever um conjunto e tirar conclusões sobre populações a partir de amostras.
+A **regressão múltipla** estende a regressão linear para modelar uma variável dependente $y$ em função de **duas ou mais** variáveis explicativas (preditores). Cada coeficiente mede o efeito da sua variável mantendo as outras constantes (leitura ceteris paribus).
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+Esta lição é avançada (309) e pressupõe regressão linear (lição anterior, 305).
 
-**Neste tópico:** modelar relações entre uma variável dependente e múltiplas variáveis independentes.
+### A equação geral
 
-### Conceitos essenciais
+Com duas variáveis explicativas:
 
-- População é o conjunto completo; amostra é uma parte selecionada.
-- Medidas de tendência central resumem um valor típico.
-- Medidas de dispersão indicam o quanto os dados variam.
-- Gráficos e tabelas facilitam a leitura, mas podem distorcer escalas.
-- Este tópico pertence ao tema **Estatística — análise e interpretação de dados** e está no nível **avançado**.
+$$
+\hat{y} = b_0 + b_1 x_1 + b_2 x_2
+$$
 
-### Fórmulas e propriedades
+Onde $b_0$ é o intercepto, $b_1$ o efeito de $x_1$ e $b_2$ o efeito de $x_2$. Generaliza-se para $k$ preditores adicionando termos $b_j x_j$.
 
-- Média: $\bar{x}=\frac{\sum x_i}{n}$.
-- Variância populacional: $\sigma^2=\frac{\sum(x_i-\bar{x})^2}{n}$.
-- Desvio padrão: $\sigma=\sqrt{\sigma^2}$.
-- Escore padronizado: $z=\frac{x-\mu}{\sigma}$.
+### Interpretação dos coeficientes
 
-**Exemplo.** Para os dados $4,7,9,10$, calcule a média.
+Cada coeficiente $b_j$ mede a variação de $\hat{y}$ quando $x_j$ aumenta uma unidade, com as demais variáveis fixas. Exemplo: se $b_1 = 5$, aumentar $x_1$ em 1 (tudo o resto fixo) aumenta $\hat{y}$ em 5 unidades.
 
-$$\bar{x}=\frac{4+7+9+10}{4}=7{,}5.$$
+### R² ajustado
+
+O $R^2$ simples nunca diminui ao adicionar preditores, mesmo irrelevantes. O **$R^2$ ajustado** corrige pelo número de preditores: só cresce se a nova variável justificar o "custo" de entrar no modelo, penalizando variáveis desnecessárias.
+
+### Multicolinearidade
+
+Ocorre quando as variáveis explicativas são altamente correlacionadas entre si. Os preditores se "duplicam" e os coeficientes ficam instáveis e pouco interpretáveis.
+
+### Exemplo passo a passo
+
+Modelo: $\hat{y} = 2 + 3x_1 + 4x_2$.
+
+**Pergunta:** Qual é $\hat{y}$ quando $x_1 = 1$ e $x_2 = 2$?
+
+$$
+\hat{y} = 2 + 3 \times 1 + 4 \times 2 = 2 + 3 + 8 = 13
+$$
+
+Outro modelo: $\hat{y} = 10 - 2x_1 + x_2$. Para $x_1 = 3$ e $x_2 = 7$:
+
+$$
+\hat{y} = 10 - 2 \times 3 + 7 = 10 - 6 + 7 = 11
+$$
+
+### Erros comuns
+
+- **Ler o coeficiente sem manter as outras variáveis fixas.** O efeito de $x_1$ só é válido ceteris paribus.
+- **Achar que $R^2$ ajustado é sempre maior que $R^2$ simples.** Pelo contrário: o ajustado é menor ou igual, pois penaliza preditores desnecessários.
+- **Ignorar multicolinearidade.** Preditores correlacionados tornam os coeficientes instáveis.
+
+### Conexões
+
+A regressão múltipla fecha o tema estatística. Ela combina correlação, regressão linear e inferência em um modelo com vários preditores, usado em previsões e análises de impacto.
