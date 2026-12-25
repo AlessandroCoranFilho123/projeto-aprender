@@ -3,27 +3,54 @@ skill: mat19-distribuicao-de-poisson
 title: "Distribuição de Poisson"
 ---
 
-Probabilidade mede a chance de eventos em experimentos aleatórios. Ela formaliza incerteza com espaço amostral, eventos e distribuições.
+A **distribuição de Poisson** modela o número de eventos que ocorrem em um intervalo fixo de tempo ou espaço, dado que esses eventos acontecem com uma taxa média conhecida $\lambda$ e de forma independente. Exemplos típicos: chamadas por hora em um call center, acidentes por mês em uma rodovia, erros de digitação por página.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** modelar a ocorrência de eventos em intervalos determinados.
+Se $X \sim \text{Poisson}(\lambda)$, a probabilidade de exatamente $k$ eventos é:
 
-### Conceitos essenciais
+$$
+P(X = k) = e^{-\lambda} \, \frac{\lambda^k}{k!} \qquad (k = 0, 1, 2, \dots)
+$$
 
-- O espaço amostral reúne todos os resultados possíveis.
-- Um evento é um subconjunto do espaço amostral.
-- Eventos independentes não alteram a probabilidade um do outro.
-- A probabilidade condicional atualiza a chance de um evento com informação adicional.
-- Este tópico pertence ao tema **Probabilidade — análise de eventos aleatórios** e está no nível **avançado**.
+onde $e \approx 2{,}718$ é o número de Euler e $\lambda$ é a taxa média de eventos por intervalo.
 
-### Fórmulas e propriedades
+Propriedades marcantes:
 
-- $P(A)=\frac{|A|}{|\Omega|}$ em espaços equiprováveis.
-- $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.
-- $P(A|B)=\frac{P(A\cap B)}{P(B)}$.
-- Bayes: $P(A|B)=\frac{P(B|A)P(A)}{P(B)}$.
+$$
+E[X] = \lambda \qquad \text{e} \qquad \operatorname{Var}(X) = \lambda
+$$
 
-**Exemplo.** Qual é a probabilidade de sair número par em um dado de seis faces?
+(na distribuição de Poisson, média e variância são iguais).
 
-$$P=\frac{3}{6}=\frac12=50\%.$$
+### Exemplo resolvido passo a passo
+
+**Questão.** Um centro de contato recebe em média 2 chamadas por hora. Qual a probabilidade de receber exatamente 3 chamadas em uma hora?
+
+**Passo 1 — identificar parâmetros.** $\lambda = 2$ (média por hora), $k = 3$ (queremos exatamente 3).
+
+**Passo 2 — aplicar a fórmula de Poisson.**
+
+$$
+P(X = 3) = e^{-2} \, \frac{2^3}{3!} = e^{-2} \times \frac{8}{6} = e^{-2} \times \frac{4}{3}
+$$
+
+Com $e^{-2} \approx 0{,}1353$:
+
+$$
+P(X = 3) \approx 0{,}1353 \times 1{,}3333 \approx 0{,}1804 = 18{,}04\%
+$$
+
+### Escala de $\lambda$
+
+Se o intervalo muda, $\lambda$ escala proporcionalmente. Se são 2 chamadas/hora, em 3 horas a média é $\lambda = 2 \times 3 = 6$ chamadas.
+
+### Conexões
+
+Este skill depende de `mat19-distribuicao-binomial` (pré-requisito declarado). A Poisson surge como limite da binomial quando $n$ é grande, $p$ é pequeno e $np = \lambda$ se mantém fixo (a "lei dos números raros"). É também a base da `mat19-distribuicao-exponencial`, que modela o tempo entre eventos de um processo de Poisson.
+
+### Erros comuns
+
+- Usar Poisson para "tempo entre eventos": isso é exponencial; Poisson conta o número de eventos no intervalo.
+- Esquecer que $k$ pode ser qualquer inteiro não negativo ($0, 1, 2, \dots$): $P(X = k) > 0$ para todo $k \ge 0$.
+- Acreditar que $\lambda$ precisa ser inteiro: não, é uma taxa média (pode ser 2,3 eventos/hora, por exemplo).
