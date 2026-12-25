@@ -3,26 +3,61 @@ skill: mat23-multiplicacao-de-matrizes
 title: "Multiplicação de matrizes"
 ---
 
-Matrizes organizam números em linhas e colunas e representam transformações lineares. Operações matriciais e determinantes sintetizam sistemas e mudanças de base.
+O produto de duas matrizes não é elemento a elemento: cada elemento do resultado vem de um **produto interno** entre uma linha da primeira matriz e uma coluna da segunda. Essa é a operação que dá poder álgebrico às matrizes, mas exige um cuidado dimensional.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Condição para o produto estar definido
 
-**Neste tópico:** realizar produtos matriciais respeitando as condições dimensionais.
+O produto $A\cdot B$ está definido quando o **número de colunas de $A$ é igual ao número de linhas de $B$**. Se $A$ é $m\times n$ e $B$ é $n\times p$, então o resultado $A\cdot B$ é $m\times p$: as dimensões "internas" (as $n$'s) casam e sobram as dimensões externas.
 
-### Conceitos essenciais
+### Como calcular cada elemento
 
-- A ordem da matriz indica o número de linhas e colunas.
-- A multiplicação só é possível quando o número de colunas da primeira é igual ao de linhas da segunda.
-- Determinantes medem a variação de área ou volume de uma transformação.
-- Matrizes inversas desfazem transformações quando o determinante é diferente de zero.
-- Este tópico pertence ao tema **Matrizes e determinantes — estruturas numéricas organizadas** e está no nível **intermediário**.
+O elemento da linha $i$, coluna $j$ do produto é o produto interno da linha $i$ de $A$ com a coluna $j$ de $B$: multiplica-se elemento a elemento e soma os resultados.
 
-### Fórmulas e propriedades
+Exemplo: seja
 
-- $\det\begin{pmatrix}a&b\\c&d\end{pmatrix}=ad-bc$.
-- $A^{-1}=\frac{1}{\det A}\operatorname{adj}(A)$.
-- $A\mathbf{x}=\mathbf{b}$ representa um sistema linear.
+$$
+A=\begin{pmatrix}
+1 & 2\\
+3 & 4
+\end{pmatrix},
+\qquad
+B=\begin{pmatrix}
+1 & 0\\
+0 & 1
+\end{pmatrix}.
+$$
 
-**Exemplo.** Calcule o determinante de $A=\begin{pmatrix}2&3\\1&4\end{pmatrix}$.
+O elemento da linha 1, coluna 1 de $A\cdot B$ é:
 
-$$\det A=2\cdot4-3\cdot1=5.$$
+$$
+(1\times1) + (2\times0) = 1 + 0 = 1.
+$$
+
+O elemento da linha 2, coluna 2 é:
+
+$$
+(3\times0) + (4\times1) = 0 + 4 = 4.
+$$
+
+Assim,
+
+$$
+A\cdot B = \begin{pmatrix}
+1 & 0\\
+0 & 1
+\end{pmatrix}.
+$$
+
+Como $B$ é a identidade, o resultado é $A$ mesma — a identidade não altera o produto.
+
+### Propriedades
+
+- **Não é comutativa, em geral:** $AB \neq BA$. A ordem importa porque linhas de $A$ cruzam colunas de $B$.
+- **É associativa:** $(AB)C = A(BC)$, desde que as dimensões sejam compatíveis.
+- **Multiplicar pela identidade não altera:** $AI = IA = A$.
+
+### Erros comuns
+
+- Tentar multiplicar matrizes cujas dimensões internas não casam (por exemplo, 2×3 por 2×4): o produto não está definido.
+- Achar que $AB = BA$ sempre: a multiplicação matricial, em geral, não é comutativa.
+- Calcular elemento a elemento em vez de produto interno linha × coluna: essa é a regra da multiplicação por escalar, não do produto matricial.

@@ -3,26 +3,52 @@ skill: mat23-matriz-transposta
 title: "Matriz transposta"
 ---
 
-Matrizes organizam números em linhas e colunas e representam transformações lineares. Operações matriciais e determinantes sintetizam sistemas e mudanças de base.
+Transpor uma matriz significa trocar suas linhas por colunas: o que estava na horizontal passa para a vertical, espelhando a matriz em torno da diagonal principal. A transposta de $A$ se denota por $A^T$.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Definição
 
-**Neste tópico:** trocar linhas por colunas.
+Se $A$ tem elementos $a_{ij}$ (linha $i$, coluna $j$), então a transposta $A^T$ tem o elemento da linha $i$, coluna $j$ igual ao elemento da linha $j$, coluna $i$ de $A$:
 
-### Conceitos essenciais
+$$
+(A^T)_{ij} = a_{ji}.
+$$
 
-- A ordem da matriz indica o número de linhas e colunas.
-- A multiplicação só é possível quando o número de colunas da primeira é igual ao de linhas da segunda.
-- Determinantes medem a variação de área ou volume de uma transformação.
-- Matrizes inversas desfazem transformações quando o determinante é diferente de zero.
-- Este tópico pertence ao tema **Matrizes e determinantes — estruturas numéricas organizadas** e está no nível **intermediário**.
+### Exemplo passo a passo
 
-### Fórmulas e propriedades
+Seja
 
-- $\det\begin{pmatrix}a&b\\c&d\end{pmatrix}=ad-bc$.
-- $A^{-1}=\frac{1}{\det A}\operatorname{adj}(A)$.
-- $A\mathbf{x}=\mathbf{b}$ representa um sistema linear.
+$$
+A=\begin{pmatrix}
+1 & 2 & 3\\
+4 & 5 & 6
+\end{pmatrix}
+$$
 
-**Exemplo.** Calcule o determinante de $A=\begin{pmatrix}2&3\\1&4\end{pmatrix}$.
+(2 linhas, 3 colunas). Sua transposta $A^T$ terá 3 linhas e 2 colunas:
 
-$$\det A=2\cdot4-3\cdot1=5.$$
+- Linha 1 de $A^T$ = coluna 1 de $A$ = $(1, 4)$
+- Linha 2 de $A^T$ = coluna 2 de $A$ = $(2, 5)$
+- Linha 3 de $A^T$ = coluna 3 de $A$ = $(3, 6)$
+
+$$
+A^T=\begin{pmatrix}
+1 & 4\\
+2 & 5\\
+3 & 6
+\end{pmatrix}.
+$$
+
+Repare: o elemento da linha 2, coluna 1 da transposta é $2$, que é o elemento da linha 1, coluna 2 da original. A ordem das dimensões se inverte: $(2\times3)^T = 3\times2$.
+
+### Propriedades
+
+- **Dupla transposição devolve a original:** $(A^T)^T = A$.
+- **Transposta de uma soma:** $(A+B)^T = A^T + B^T$.
+- **Transposta de um produto inverte a ordem:** $(AB)^T = B^T A^T$ ("calçar os sapatos": primeiro o último sapato).
+- **Matriz simétrica:** é igual à sua transposta, $A = A^T$.
+
+### Erros comuns
+
+- Dizer que "a 2ª linha da transposta é a 1ª coluna original": a linha $i$ da transposta é a coluna $i$ da original. Para o exemplo acima, a 2ª linha da transposta é $(2,5)$, que é a 2ª coluna de $A$; $(1,2,3)$ é a 1ª **linha** de $A$.
+- Achar que as dimensões se mantêm: ao transpor, linhas e colunas se trocam, então uma 2×5 vira uma 5×2.
+- Confundir $(AB)^T = A^T B^T$: a ordem inverte, resultando em $B^T A^T$.

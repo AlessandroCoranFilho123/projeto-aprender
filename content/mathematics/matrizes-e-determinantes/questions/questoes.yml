@@ -816,17 +816,14 @@ questions:
     explanation: "0×0 − 1×1 = −1: a permutação das colunas inverte o sinal."
 
   - id: mat23-matriz-inversa-g01
-    type: multiple_choice
+    type: numeric
     difficulty: easy
     skills: [mat23-matriz-inversa]
-    statement: "A inversa de A é caracterizada por:"
-    options:
-      - { id: c, text: "A·A⁻¹ = 0" }
-      - { id: d, text: "A + A⁻¹ = 0" }
-      - { id: a, text: "A·A⁻¹ = A⁻¹·A = I" }
-      - { id: b, text: "A·A⁻¹ = A" }
-    answer: a
-    explanation: "O produto com a inversa devolve o neutro multiplicativo: a identidade."
+    statement: "Pela fórmula da inversa 2×2, qual é o elemento (1, 2) da inversa de [[2, 1], [1, 1]]? (responda apenas com o número)"
+    answer:
+      type: exact_integer
+      value: -1
+    explanation: "det = 2×1 − 1×1 = 1; inversa = [[1, −1], [−1, 2]]; o elemento (1, 2) é −1."
 
   - id: mat23-matriz-inversa-g02
     type: true_false
@@ -1063,7 +1060,7 @@ questions:
     skills: [mat23-autovalores-e-autovetores]
     statement: "O vetor nulo jamais é considerado autovetor."
     answer: true
-    explanation: "A0 = λ0 valeria para qualquer λ: o nulo é excluído para a noção ter sentido."
+    explanation: "A·0 = λ·0 valeria para qualquer λ: o nulo é excluído para a noção ter sentido."
 
   - id: mat23-autovalores-e-autovetores-g05
     type: numeric

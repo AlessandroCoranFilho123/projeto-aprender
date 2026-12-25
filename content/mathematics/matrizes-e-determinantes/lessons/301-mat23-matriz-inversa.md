@@ -3,25 +3,68 @@ skill: mat23-matriz-inversa
 title: "Matriz inversa"
 ---
 
-Matrizes organizam números em linhas e colunas e representam transformações lineares. Operações matriciais e determinantes sintetizam sistemas e mudanças de base.
+A **matriz inversa** desfaz o efeito de uma matriz: se $A$ transforma um espaço, $A^{-1}$ volta atrás. Não toda matriz tem inversa — a condição exata é que seu determinante seja diferente de zero.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Quando a inversa existe
 
-**Neste tópico:** determinar matrizes inversas utilizando métodos algébricos.
+Uma matriz quadrada $A$ é inversível (não singular) se, e somente se, $\det A \ne 0$. Quando isso ocorre, a inversa $A^{-1}$ é a matriz única tal que:
 
-### Conceitos essenciais
+$$
+A\cdot A^{-1} = A^{-1}\cdot A = I,
+$$
 
-- A ordem da matriz indica o número de linhas e colunas.
-- A multiplicação só é possível quando o número de colunas da primeira é igual ao de linhas da segunda.
-- Determinantes medem a variação de área ou volume de uma transformação.
-- Matrizes inversas desfazem transformações quando o determinante é diferente de zero.
-- Este tópico pertence ao tema **Matrizes e determinantes — estruturas numéricas organizadas** e está no nível **avançado**.
+onde $I$ é a identidade do mesmo tamanho.
 
-### Fórmulas e propriedades
+### Fórmula para matrizes 2×2
 
-- $A^{-1}=\frac{1}{\det A}\operatorname{adj}(A)$, se $\det A\ne0$.
-- $\det\begin{pmatrix}a&b\\c&d\end{pmatrix}=ad-bc$.
-- $A^{-1}=\frac{1}{\det A}\operatorname{adj}(A)$.
-- $A\mathbf{x}=\mathbf{b}$ representa um sistema linear.
+Para
 
-**Exemplo.** Para $A=\begin{pmatrix}1&2\\0&1\end{pmatrix}$, $A^{-1}=\begin{pmatrix}1&-2\\0&1\end{pmatrix}$.
+$$
+A=\begin{pmatrix}
+a & b\\
+c & d
+\end{pmatrix},
+\qquad \det A = ad-bc \ne 0,
+$$
+
+a inversa é:
+
+$$
+A^{-1} = \frac{1}{\det A}\begin{pmatrix}
+d & -b\\
+-c & a
+\end{pmatrix}.
+$$
+
+### Exemplo passo a passo
+
+Calcule a inversa de $A=\begin{pmatrix}1 & 1\\0 & 1\end{pmatrix}$.
+
+- $\det A = 1\times1 - 1\times0 = 1 \ne 0$, então a inversa existe.
+- Aplique a fórmula:
+
+$$
+A^{-1} = \frac{1}{1}\begin{pmatrix}
+1 & -1\\
+0 & 1
+\end{pmatrix}
+=
+\begin{pmatrix}
+1 & -1\\
+0 & 1
+\end{pmatrix}.
+$$
+
+Verificação: $A\cdot A^{-1} = \begin{pmatrix}1 & 1\\0 & 1\end{pmatrix}\begin{pmatrix}1 & -1\\0 & 1\end{pmatrix} = \begin{pmatrix}1 & 0\\0 & 1\end{pmatrix} = I$. O elemento (1,2) da inversa é $-1$ e o (2,1) é $0$.
+
+### Propriedades importantes
+
+- **Inversa de um produto inverte a ordem:** $(AB)^{-1} = B^{-1}A^{-1}$ ("calçar os sapatos": primeiro o último sapato).
+- **Determinante da inversa:** $\det(A^{-1}) = 1/\det A$.
+- **Matriz diagonal:** se $A = diag(a_1,\dots,a_n)$ com todos os $a_i\ne0$, então $A^{-1} = diag(1/a_1,\dots,1/a_n)$.
+
+### Erros comuns
+
+- Tentar inverter uma matriz com $\det A = 0$: a inversa não existe (matriz singular).
+- Esquecer a hipótese $\det A\ne0$ ao usar a fórmula $A^{-1} = adj(A)/\det A$: dividir por zero é impossível.
+- Achar que $A^{-1}$ significa "inverter cada elemento": a inversa não é obtida elemento a elemento (exceto no caso diagonal).

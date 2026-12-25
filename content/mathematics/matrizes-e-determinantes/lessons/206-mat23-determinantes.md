@@ -3,24 +3,55 @@ skill: mat23-determinantes
 title: "Determinantes"
 ---
 
-Matrizes organizam números em linhas e colunas e representam transformações lineares. Operações matriciais e determinantes sintetizam sistemas e mudanças de base.
+O **determinante** é um número associado a toda matriz quadrada que resume informações importantes sobre ela: se ela é inversível, como transforma áreas e volumes, e se suas linhas são linearmente independentes.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Determinante de uma matriz 2×2
 
-**Neste tópico:** calcular determinantes de matrizes quadradas.
+Para uma matriz
 
-### Conceitos essenciais
+$$
+A=\begin{pmatrix}
+a & b\\
+c & d
+\end{pmatrix},
+$$
 
-- A ordem da matriz indica o número de linhas e colunas.
-- A multiplicação só é possível quando o número de colunas da primeira é igual ao de linhas da segunda.
-- Determinantes medem a variação de área ou volume de uma transformação.
-- Matrizes inversas desfazem transformações quando o determinante é diferente de zero.
-- Este tópico pertence ao tema **Matrizes e determinantes — estruturas numéricas organizadas** e está no nível **intermediário**.
+o determinante se calcula por:
 
-### Fórmulas e propriedades
+$$
+\det A = ad - bc.
+$$
 
-- $\det\begin{pmatrix}a&b\\c&d\end{pmatrix}=ad-bc$.
-- $A^{-1}=\frac{1}{\det A}\operatorname{adj}(A)$.
-- $A\mathbf{x}=\mathbf{b}$ representa um sistema linear.
+### Exemplo passo a passo
 
-**Exemplo.** $\det\begin{pmatrix}2&3\\1&4\end{pmatrix}=8-3=5$.
+Calcule $\det\begin{pmatrix}2 & 3\\1 & 4\end{pmatrix}$:
+
+- $a=2$, $b=3$, $c=1$, $d=4$.
+- $ad = 2\times4 = 8$.
+- $bc = 3\times1 = 3$.
+- $\det A = 8 - 3 = 5$.
+
+$$
+\det\begin{pmatrix}
+2 & 3\\
+1 & 4
+\end{pmatrix}
+= 2\cdot4 - 3\cdot1 = 8 - 3 = 5.
+$$
+
+### Outras regras úteis (2×2)
+
+- Matriz diagonal: $\det\begin{pmatrix}a & 0\\0 & d\end{pmatrix} = a\times d$.
+- Matriz com uma linha ou coluna de zeros: determinante 0.
+- Trocar duas linhas inverte o sinal do determinante.
+
+### O que o determinante diz
+
+- **Matriz singular (não inversível):** $\det A = 0$. A matriz "achata" o espaço; não há inversa.
+- **Interpretação geométrica:** para uma 2×2, $|\det A|$ é a área do paralelogramo gerado pelas colunas — mede quanto a matriz expande ou encolhe áreas.
+
+### Erros comuns
+
+- Esquecer a ordem da subtração: $\det = ad - bc$, não $bc - ad$.
+- Achar que toda matriz tem determinante: só matrizes **quadradas** admitem determinante.
+- Confundir determinante zero com matriz nula: uma matriz pode ser diferente da nula e ainda ter determinante 0 (por exemplo, $\begin{pmatrix}1 & 1\\1 & 1\end{pmatrix}$ tem $\det = 0$).
