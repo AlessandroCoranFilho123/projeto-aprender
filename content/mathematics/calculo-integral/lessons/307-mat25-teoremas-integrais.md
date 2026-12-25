@@ -3,29 +3,55 @@ skill: mat25-teoremas-integrais
 title: "Teoremas integrais"
 ---
 
-O cálculo integral estuda acumulação e áreas. A integral recupera uma quantidade total a partir de uma taxa de variação.
+Os **teoremas de Green, Gauss e Stokes** generalizam o teorema fundamental do cálculo para dimensões superiores. Eles dizem que uma integral sobre a "casca" (contorno ou superfície) de uma região é igual a uma integral sobre o "conteúdo" (região ou sólido) dessa mesma região, envolvendo derivados (rotacional ou divergência) do campo.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Teorema de Green
 
-**Neste tópico:** estudar os teoremas de Green, Gauss e Stokes.
+Relaciona uma integral de linha fechada no plano com uma integral dupla sobre a região que ela limita:
 
-### Conceitos essenciais
+\[
+\oint_C (P\,dx + Q\,dy) = \iint_R \left(\frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}\right)\,dA.
+\]
 
-- A primitiva é uma função cuja derivada é a função original.
-- A integral indefinida representa uma família de primitivas.
-- A integral definida calcula acumulação em um intervalo.
-- O teorema fundamental conecta derivação e integração.
-- Este tópico pertence ao tema **Cálculo integral — integrais e acumulação** e está no nível **avançado**.
+O contorno \(C\) deve ser percorrido no sentido positivo (anti-horário, com a região à esquerda).
 
-### Fórmulas e propriedades
+### Teorema de Gauss (da divergência)
 
-- $\int x^n\,dx=\frac{x^{n+1}}{n+1}+C$ ($n\ne-1$).
-- $\int_a^b f(x)\,dx=F(b)-F(a)$.
-- Substituição: $\int f(g(x))g'(x)\,dx=\int f(u)\,du$.
-- Partes: $\int u\,dv=uv-\int v\,du$.
+Relaciona o fluxo através de uma superfície fechada com a integral tripla da divergência no sólido:
 
-**Exemplo.** Calcule $\int 2x\,dx$.
+\[
+\iint_S \mathbf F \cdot \mathbf n\,dS = \iiint_V \operatorname{div} \mathbf F\,dV,
+\]
 
-$$\int 2x\,dx=x^2+C.$$
+onde \(\operatorname{div} \mathbf F = \frac{\partial P}{\partial x} + \frac{\partial Q}{\partial y} + \frac{\partial R}{\partial z}\) e \(\mathbf n\) aponta para fora do sólido.
 
-Conferindo: $(x^2+C)'=2x$.
+### Teorema de Stokes
+
+Relaciona a integral de superfície do rotacional com a integral de linha na curva fronteira:
+
+\[
+\iint_S \operatorname{curl} \mathbf F \cdot \mathbf n\,dS = \oint_{\partial S} \mathbf F \cdot d\mathbf r.
+\]
+
+O rotacional mede a tendência local de rotação do campo.
+
+### Exemplo passo a passo — teorema de Green
+
+**Enunciado.** Use o teorema de Green para calcular \(\oint_C (y\,dx + x\,dy)\), onde \(C\) é o círculo unitário percorrido no sentido anti-horário.
+
+**Passo 1 — Identifique \(P\) e \(Q\).** \(P(x, y) = y\) e \(Q(x, y) = x\).
+
+**Passo 2 — Calcule o integrando da dupla.** \(\frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} = 1 - 1 = 0\).
+
+**Passo 3 — Conclua.** A integral dupla sobre o disco unitário de 0 é 0. Logo, o contorno integral é 0.
+
+### Erros comuns
+
+- **Esquecer a orientação do contorno.** No teorema de Green, o sentido positivo é anti-horário; percorrer no sentido horário muda o sinal do resultado.
+- **Esquecer que a superfície de Gauss deve ser fechada.** O teorema da divergência não se aplica a superfícies abertas (como um único disco).
+- **Confundir rotacional com divergência.** O rotacional (\(\operatorname{curl}\)) mede rotação local; a divergência (\(\operatorname{div}\)) mede fonte/sumidouro. Eles aparecem em teoremas diferentes.
+- **Esquecer a normal na integral de superfície de Stokes e Gauss.** Ambas usam \(\mathbf n\) para projetar o campo na direção ortogonal à superfície.
+
+### Conexão com os pré-requisitos
+
+Esta lição depende de `mat25-integrais-de-superficie`: fluxo, rotacional, divergência e orientação de superfícies são introduzidos lá. Os teoremas inteirais unificam tudo o que foi visto no tema, desde a antiderivada (TFC em 1D) até superfícies e sólidos em 3D.

@@ -3,29 +3,50 @@ skill: mat25-integrais-triplas
 title: "Integrais triplas"
 ---
 
-O cálculo integral estuda acumulação e áreas. A integral recupera uma quantidade total a partir de uma taxa de variação.
+Uma **integral tripla** estende a acumulação para funções de três variáveis sobre uma região do espaço. Se \(f(x, y, z)\) é definida sobre um sólido \(V\), a integral tripla \(\iiint_V f(x, y, z)\,dV\) soma os valores de \(f\) sobre todo o sólido, ponderados pelo elemento de volume \(dV\).
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Integrais iteradas em 3D
 
-**Neste tópico:** integrar funções de três variáveis em regiões do espaço.
+Sobre um paralelepípedo \(V = [a, b] \times [c, d] \times [e, f]\):
 
-### Conceitos essenciais
+\[
+\iiint_V f(x, y, z)\,dV = \int_a^b \int_c^d \int_e^f f(x, y, z)\,dz\,dy\,dx,
+\]
 
-- A primitiva é uma função cuja derivada é a função original.
-- A integral indefinida representa uma família de primitivas.
-- A integral definida calcula acumulação em um intervalo.
-- O teorema fundamental conecta derivação e integração.
-- Este tópico pertence ao tema **Cálculo integral — integrais e acumulação** e está no nível **avançado**.
+e a ordem das integrais pode ser trocada (Fubini em 3D) quando a função é bem-comportada.
 
-### Fórmulas e propriedades
+### Interpretações físicas
 
-- $\int x^n\,dx=\frac{x^{n+1}}{n+1}+C$ ($n\ne-1$).
-- $\int_a^b f(x)\,dx=F(b)-F(a)$.
-- Substituição: $\int f(g(x))g'(x)\,dx=\int f(u)\,du$.
-- Partes: $\int u\,dv=uv-\int v\,du$.
+- **Volume:** \(\iiint_V 1\,dV = \text{volume do sólido } V\).
+- **Massa:** com densidade \(\rho(x, y, z)\), \(m = \iiint_V \rho(x, y, z)\,dV\).
+- **Valor médio:** \(\bar{f} = \frac{\iiint_V f\,dV}{\iiint_V 1\,dV}\).
 
-**Exemplo.** Calcule $\int 2x\,dx$.
+### Coordenadas cilíndricas e esféricas
 
-$$\int 2x\,dx=x^2+C.$$
+Para sólidos com simetria de revolução, coordenadas cilíndricas \((r, \theta, z)\) com \(dV = r\,dr\,d\theta\,dz\) simplificam o cálculo. Para regiões esféricas, coordenadas esféricas \((\rho, \phi, \theta)\) com \(dV = \rho^2 \sin\phi\,d\rho\,d\phi\,d\theta\) são adequadas.
 
-Conferindo: $(x^2+C)'=2x$.
+### Exemplo passo a passo
+
+**Enunciado.** Calcule o volume do paralelepípedo \(2 \times 3 \times 4\) como integral tripla de 1.
+
+**Passo 1 — Defina o sólido.** \(V = [0, 2] \times [0, 3] \times [0, 4]\).
+
+**Passo 2 — Monte a integral.** \(\iiint_V 1\,dV = \int_0^2 \int_0^3 \int_0^4 1\,dz\,dy\,dx\).
+
+**Passo 3 — Integre sucessivamente.**
+
+\[
+\int_0^4 1\,dz = 4,\qquad \int_0^3 4\,dy = 12,\qquad \int_0^2 12\,dx = 24.
+\]
+
+O volume é 24, conferindo com \(2 \times 3 \times 4 = 24\).
+
+### Erros comuns
+
+- **Esquecer o fator jacobiano ao mudar de coordenadas.** Em cilíndricas, \(dV = r\,dr\,d\theta\,dz\), não \(dr\,d\theta\,dz\); em esféricas, há o fator \(\rho^2 \sin\phi\).
+- **Definir os limites incorretamente.** Cada variável integra dentro dos limites impostos pela região; em regiões não retangulares, os limites de uma variável podem depender das outras.
+- **Confundir o elemento de volume \(dV\) com o da área \(dA\).** Em 3D são três diferenciais, não dois.
+
+### Conexão com os pré-requisitos
+
+Esta lição depende de `mat25-integrais-duplas`: a ideia de integral iterada, Fubini e interpretação geométrica são as mesmas, agora com uma variável a mais. Ela prepara `mat25-integrais-de-linha`, onde a acumulação deixa de ser sobre regiões sólidas e passa a ser sobre curvas.

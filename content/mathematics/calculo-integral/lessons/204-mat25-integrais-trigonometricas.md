@@ -3,29 +3,56 @@ skill: mat25-integrais-trigonometricas
 title: "Integrais trigonométricas"
 ---
 
-O cálculo integral estuda acumulação e áreas. A integral recupera uma quantidade total a partir de uma taxa de variação.
+Integrais envolvendo funções trigonométricas aparecem constantemente em física e engenharia. Algumas têm primitivas diretas (decoradas); outras exigem identidades trigonométricas ou substituição para reduzir a potência.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Primitivas básicas
 
-**Neste tópico:** resolver integrais envolvendo funções trigonométricas.
+\[
+\int \sin x\,dx = -\cos x + C
+\]
 
-### Conceitos essenciais
+\[
+\int \cos x\,dx = \sin x + C
+\]
 
-- A primitiva é uma função cuja derivada é a função original.
-- A integral indefinida representa uma família de primitivas.
-- A integral definida calcula acumulação em um intervalo.
-- O teorema fundamental conecta derivação e integração.
-- Este tópico pertence ao tema **Cálculo integral — integrais e acumulação** e está no nível **intermediário**.
+\[
+\int \sec^2 x\,dx = \tan x + C
+\]
 
-### Fórmulas e propriedades
+\[
+\int \csc^2 x\,dx = -\cot x + C
+\]
 
-- $\int x^n\,dx=\frac{x^{n+1}}{n+1}+C$ ($n\ne-1$).
-- $\int_a^b f(x)\,dx=F(b)-F(a)$.
-- Substituição: $\int f(g(x))g'(x)\,dx=\int f(u)\,du$.
-- Partes: $\int u\,dv=uv-\int v\,du$.
+O sinal importa: a derivada de \(\cos x\) é \(-\sin x\), então a primitiva de \(\sin x\) é \(-\cos x\) (com o sinal menos).
 
-**Exemplo.** Calcule $\int 2x\,dx$.
+### Potências pares: redução de potência
 
-$$\int 2x\,dx=x^2+C.$$
+Para integrar \(\sin^2 x\) ou \(\cos^2 x\), use as identidades do arco metade:
 
-Conferindo: $(x^2+C)'=2x$.
+\[
+\sin^2 x = \frac{1 - \cos(2x)}{2}, \qquad \cos^2 x = \frac{1 + \cos(2x)}{2}
+\]
+
+Assim, \(\int \sin^2 x\,dx = \int \frac{1 - \cos(2x)}{2}\,dx\), que se resolve por substituição direta.
+
+### Exemplo passo a passo
+
+**Enunciado.** Calcule \(\int_0^{\pi} \sin^2 x\,dx\).
+
+**Passo 1 — Aplique a identidade de redução de potência.** \(\sin^2 x = \frac{1 - \cos(2x)}{2}\).
+
+**Passo 2 — Reescreva a integral.** \(\int_0^{\pi} \frac{1 - \cos(2x)}{2}\,dx = \frac{1}{2}\int_0^{\pi} 1\,dx - \frac{1}{2}\int_0^{\pi} \cos(2x)\,dx\).
+
+**Passo 3 — Integre cada termo.** \(\frac{1}{2}\cdot \pi - \frac{1}{2}\cdot\bigl[\frac{\sin(2x)}{2}\bigr]_0^{\pi}\).
+
+**Passo 4 — Avalie.** \(\sin(2\pi) = \sin(0) = 0\), então o segundo termo é zero. Resultado: \(\frac{\pi}{2}\).
+
+### Erros comuns
+
+- **Trocar o sinal na primitiva de \(\sin x\).** A primitiva de \(\sin x\) é \(-\cos x + C\), não \(\cos x + C\).
+- **Esquecer o fator da cadeia em \(\cos(2x)\).** A primitiva de \(\cos(2x)\) é \(\frac{\sin(2x)}{2}\), não \(\sin(2x)\).
+- **Aplicar a regra da potência diretamente a \(\sin^2 x\).** \(\int \sin^2 x\,dx \ne \frac{\sin^3 x}{3} + C\); a regra da potência vale para \(x^n\), não para \(\sin^n x\).
+
+### Conexão com os pré-requisitos
+
+Esta lição depende de `mat25-tecnicas-de-integracao`: redução de potência e substituição são técnicas já introduzidas lá, aplicadas agora a funções trigonométricas. Ela prepara `mat25-integrais-improprias`, onde integrais trigonométricas com limites infinitos ou descontinuidades são analisadas quanto à convergência.

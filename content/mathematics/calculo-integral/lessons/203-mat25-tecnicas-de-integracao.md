@@ -3,29 +3,65 @@ skill: mat25-tecnicas-de-integracao
 title: "Técnicas de integração"
 ---
 
-O cálculo integral estuda acumulação e áreas. A integral recupera uma quantidade total a partir de uma taxa de variação.
+Nem toda integral se resolve pela regra da potência direta. Quando o integrando é uma função composta, um produto ou uma fração racional, precisamos de técnicas específicas: **substituição**, **integração por partes** e **frações parciais**.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Substituição (reversa da regra da cadeia)
 
-**Neste tópico:** aplicar substituição, integração por partes e frações parciais.
+Se o integrando tem a forma \(f(g(x)) \cdot g'(x)\), faça \(u = g(x)\), então \(du = g'(x)\,dx\):
 
-### Conceitos essenciais
+\[
+\int f(g(x))\,g'(x)\,dx = \int f(u)\,du
+\]
 
-- A primitiva é uma função cuja derivada é a função original.
-- A integral indefinida representa uma família de primitivas.
-- A integral definida calcula acumulação em um intervalo.
-- O teorema fundamental conecta derivação e integração.
-- Este tópico pertence ao tema **Cálculo integral — integrais e acumulação** e está no nível **intermediário**.
+A ideia é escolher \(u\) como a parte "interna" da composição, de modo que \(du\) apareça (ou apareça a menos de um fator constante) no integrando original.
 
-### Fórmulas e propriedades
+### Integração por partes
 
-- $\int x^n\,dx=\frac{x^{n+1}}{n+1}+C$ ($n\ne-1$).
-- $\int_a^b f(x)\,dx=F(b)-F(a)$.
-- Substituição: $\int f(g(x))g'(x)\,dx=\int f(u)\,du$.
-- Partes: $\int u\,dv=uv-\int v\,du$.
+Baseada na derivada de um produto, \((uv)' = u'v + uv'\), rearranjada e integrada:
 
-**Exemplo.** Calcule $\int 2x\,dx$.
+\[
+\int u\,dv = uv - \int v\,du
+\]
 
-$$\int 2x\,dx=x^2+C.$$
+Escolha \(u\) como a parte que fica mais simples ao derivar (geralmente polinômios, logaritmos, arcosseno) e \(dv\) como a parte que é fácil de integrar (geralmente exponenciais, trigonométricas).
 
-Conferindo: $(x^2+C)'=2x$.
+### Frações parciais
+
+Para integrar funções racionais \(\frac{P(x)}{Q(x)}\), decomponha \(Q(x)\) em fatores e escreva a fração como soma de frações mais simples, cada uma integrável por logaritmo ou arctangente.
+
+### Exemplo passo a passo — substituição
+
+**Enunciado.** Calcule \(\int 2x\,\cos(x^2)\,dx\).
+
+**Passo 1 — Identifique \(u = x^2\), a parte interna de \(\cos(x^2)\).**
+
+**Passo 2 — Calcule o diferencial.** \(du = 2x\,dx\), que aparece exatamente no integrando.
+
+**Passo 3 — Substitua.** \(\int 2x\,\cos(x^2)\,dx = \int \cos(u)\,du\).
+
+**Passo 4 — Integre em \(u\).** \(\int \cos(u)\,du = \sin(u) + C\).
+
+**Passo 5 — Volte a \(x\).** \(\sin(x^2) + C\).
+
+**Confira:** \((\sin(x^2))' = \cos(x^2) \cdot 2x = 2x\cos(x^2)\). ✓
+
+### Exemplo passo a passo — por partes
+
+**Enunciado.** Calcule \(\int x\,e^x\,dx\).
+
+**Passo 1 — Escolha \(u = x\) e \(dv = e^x\,dx\).** Então \(du = dx\) e \(v = e^x\).
+
+**Passo 2 — Aplique a fórmula.** \(\int x\,e^x\,dx = x\,e^x - \int e^x\,dx\).
+
+**Passo 3 — Resolva a integral restante.** \(x\,e^x - e^x + C = e^x(x - 1) + C\).
+
+### Erros comuns
+
+- **Na substituição, esquecer de trocar também o diferencial.** Não basta escrever \(u = g(x)\); deve-se usar \(du = g'(x)\,dx\) para substituir \(dx\) (ou todo o trecho \(g'(x)\,dx\)).
+- **Escolher \(u\) e \(dv\) de forma errada nas partes.** Se escolher \(u = e^x\) e \(dv = x\,dx\), a integral resultante fica mais complicada, não mais simples.
+- **Esquecer o \(+ C\) no final** de integrais indefinidas após aplicar qualquer técnica.
+- **Aplicar frações parciais sem verificar o grau.** Se o grau do numerador for maior ou igual ao do denominador, faça divisão polinomial primeiro.
+
+### Conexão com os pré-requisitos
+
+Esta lição depende de `mat25-teorema-fundamental-do-calculo`: as técnicas servem para encontrar as antiderivadas que o TFC usa para calcular integrais definidas. Elas são requisito para `mat25-integrais-trigonometricas`, onde se combina substituição com identidades trigonométricas.
