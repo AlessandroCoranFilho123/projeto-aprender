@@ -3,27 +3,57 @@ skill: mat21-implicacao-logica
 title: "Implicação lógica"
 ---
 
-A lógica matemática estuda proposições, conectivos e critérios de validade. Ela fornece a linguagem rigorosa usada em demonstrações e algoritmos.
+A condicional $p \to q$ ("se $p$, então $q$") expressa uma relação de consequência: se a hipótese $p$ se cumpre, então a tese $q$ segue. É o núcleo de quase toda demonstração matemática.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+Neste tópico (nível intermediário): compreender relações de consequência entre proposições.
 
-**Neste tópico:** compreender relações de consequência entre proposições.
+### Notação e papéis
 
-### Conceitos essenciais
+- $p \to q$: "$p$ implica $q$" ou "se $p$, então $q$".
+- $p$: hipótese (antecedente).
+- $q$: tese (consequente).
 
-- Proposições são sentenças que podem ser verdadeiras ou falsas.
-- Conectivos combinam proposições e têm tabelas-verdade próprias.
-- Uma implicação $p\to q$ só é falsa quando $p$ é verdadeira e $q$ é falsa.
-- Quantificadores universal e existencial expressam generalidade.
-- Este tópico pertence ao tema **Lógica matemática — raciocínio e estruturas lógicas** e está no nível **intermediário**.
+### Tabela-verdade da condicional
 
-### Fórmulas e propriedades
+| $p$ | $q$ | $p \to q$ |
+|---|---|---|
+| V | V | V |
+| V | F | F |
+| F | V | V |
+| F | F | V |
 
-- $\neg(p\land q)\equiv\neg p\lor\neg q$.
-- $\neg(p\lor q)\equiv\neg p\land\neg q$.
-- $p\to q\equiv\neg p\lor q$.
-- $p\leftrightarrow q\equiv(p\to q)\land(q\to p)$.
+A única linha falsa é $p = \mathrm{V}$ e $q = \mathrm{F}$: a promessa se quebrou. Quando $p$ é falsa, a condicional é **vazia** e vale V (a promessa não é testada, então não é quebrada).
 
-**Exemplo.** Mostre que $\neg(p\land q)\equiv\neg p\lor\neg q$.
+### Exemplo passo a passo
 
-Se $p\land q$ é falso, pelo menos uma das proposições é falsa; portanto, $\neg p$ ou $\neg q$ é verdadeira. A recíproca também vale.
+Considere: "Se chove, então o trânsito fica lento" ($p \to q$).
+
+- Chove ($p = \mathrm{V}$) e o trânsito fica lento ($q = \mathrm{V}$): a promessa se cumpriu → V.
+- Chove ($p = \mathrm{V}$) e o trânsito NÃO fica lento ($q = \mathrm{F}$): a promessa se quebrou → F.
+- Não chove ($p = \mathrm{F}$): não testamos a promessa → V (implicação vazia), o trânsito esteja lento ou não.
+
+Portanto, a afirmação é **falsificada somente quando chove e o trânsito não fica lento**.
+
+### Recíproca, inversa e contrapositiva
+
+- **Condicional:** $p \to q$.
+- **Recíproca:** $q \to p$ — não é equivalente à original.
+- **Inversa:** $\neg p \to \neg q$ — não é equivalente à original.
+- **Contrapositiva:** $\neg q \to \neg p$ — **é equivalente** a $p \to q$.
+
+### Condição suficiente e necessária
+
+Em $p \to q$:
+
+- $p$ é **condição suficiente** de $q$: verificar $p$ garante $q$ ($p$ já basta).
+- $q$ é **condição necessária** de $p$: sem $q$, não ocorre $p$ (pelo contrapositivo $\neg q \to \neg p$).
+
+### Erros comuns
+
+- Achar que a recíproca vale porque a condicional vale ("é mamífero, logo é gato" — inválido).
+- **Afirmação do consequente:** de "$q$" e "$p \to q$" concluir "$p$" é uma falácia; o trânsito lento não prova que choveu.
+- Acham que $p \to q$ é falsa quando $p$ é falsa (na verdade, vale V por implicação vazia).
+
+### Conexão
+
+A implicação é o pano de fundo das leis de De Morgan e dos métodos de demonstração (direta, contraposição, contradição) que vêm a seguir.
