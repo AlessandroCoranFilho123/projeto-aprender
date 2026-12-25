@@ -3,26 +3,34 @@ skill: mat23-representacao-matricial
 title: "Representação matricial"
 ---
 
-Matrizes organizam números em linhas e colunas e representam transformações lineares. Operações matriciais e determinantes sintetizam sistemas e mudanças de base.
+Uma planilha de notas, uma imagem digital ou o mapa de um grafo têm algo em comum: seus dados se organizam naturalmente em linhas e colunas. Uma **matriz** é justamente essa grade de valores, e representar informações em matrizes é o primeiro passo para aplicar álgebra linear sobre elas — somar blocos inteiros, transformar imagens, resolver sistemas e muito mais.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+### Linhas como registros, colunas como atributos
 
-**Neste tópico:** organizar informações em estruturas matriciais.
+Imagine uma turma com 3 estudantes e 2 disciplinas. Cada linha representa um estudante e cada coluna, uma disciplina:
 
-### Conceitos essenciais
+$$
+\begin{pmatrix}
+8 & 7\\
+6 & 9\\
+5 & 8
+\end{pmatrix}
+$$
 
-- A ordem da matriz indica o número de linhas e colunas.
-- A multiplicação só é possível quando o número de colunas da primeira é igual ao de linhas da segunda.
-- Determinantes medem a variação de área ou volume de uma transformação.
-- Matrizes inversas desfazem transformações quando o determinante é diferente de zero.
-- Este tópico pertence ao tema **Matrizes e determinantes — estruturas numéricas organizadas** e está no nível **básico**.
+Lendo a primeira linha, você tira o histórico completo do primeiro estudante (8 na disciplina 1, 7 na disciplina 2). O tamanho desta matriz é 3×2: 3 estudantes (linhas) por 2 disciplinas (colunas), totalizando $3\times2=6$ elementos.
 
-### Fórmulas e propriedades
+### Outros exemplos de representação
 
-- $\det\begin{pmatrix}a&b\\c&d\end{pmatrix}=ad-bc$.
-- $A^{-1}=\frac{1}{\det A}\operatorname{adj}(A)$.
-- $A\mathbf{x}=\mathbf{b}$ representa um sistema linear.
+**Imagem em tons de cinza:** cada elemento da matriz é o brilho de um pixel (0 = preto, 255 = branco). Uma imagem 100×100 vira uma matriz com $100\times100=10.000$ elementos.
 
-**Exemplo.** Calcule o determinante de $A=\begin{pmatrix}2&3\\1&4\end{pmatrix}$.
+**Matriz de adjacência de um grafo:** para um grafo com 4 vértices, a matriz 4×4 registra se existe aresta entre cada par de vértices (1 se há aresta, 0 se não há), totalizando $4\times4=16$ posições.
 
-$$\det A=2\cdot4-3\cdot1=5.$$
+### Por que organizar em matrizes?
+
+Uma vez que os dados estão em forma matricial, você pode aplicar operações sistemáticas sobre blocos inteiros: somar matrizes, multiplicar por escalares, calcular produtos matriciais e transformar dados com eficiência.
+
+### Erros comuns
+
+- Achar que linhas e colunas são intercambiáveis na representação: inverter-as muda o significado dos dados (estudantes × disciplinas ≠ disciplinas × estudantes).
+- Esquecer que o tamanho da matriz depende do que cada linha e cada coluna representam.
+- Achar que apenas números podem ser representados: a matriz armazena valores, mas as linhas e colunas podem representar pessoas, pixels, vértices ou qualquer entidade.
