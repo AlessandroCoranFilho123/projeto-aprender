@@ -3,26 +3,54 @@ skill: mat25-teorema-fundamental-do-calculo
 title: "Teorema fundamental do cálculo"
 ---
 
-O cálculo integral estuda acumulação e áreas. A integral recupera uma quantidade total a partir de uma taxa de variação.
+O **teorema fundamental do cálculo (TFC)** é a ponte entre o cálculo diferencial e o integral: mostra que derivação e integração são operações inversas, de modo que saber derivar basta para calcular áreas.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### As duas partes do TFC
 
-**Neste tópico:** compreender a relação entre derivação e integração.
+**Primeira parte.** Se \(f\) é contínua em \([a, b]\) e definimos
 
-### Conceitos essenciais
+\[
+F(x) = \int_a^x f(t)\,dt,
+\]
 
-- A primitiva é uma função cuja derivada é a função original.
-- A integral indefinida representa uma família de primitivas.
-- A integral definida calcula acumulação em um intervalo.
-- O teorema fundamental conecta derivação e integração.
-- Este tópico pertence ao tema **Cálculo integral — integrais e acumulação** e está no nível **intermediário**.
+então \(F'(x) = f(x)\). Em palavras: derivar a integral com limite superior variável devolve o integrando avaliado naquele limite.
 
-### Fórmulas e propriedades
+**Segunda parte.** Se \(F\) é qualquer antiderivada de \(f\) em \([a, b]\), então
 
-- Se $F'=f$, então $\int_a^b f(x)\,dx=F(b)-F(a)$.
-- $\int x^n\,dx=\frac{x^{n+1}}{n+1}+C$ ($n\ne-1$).
-- $\int_a^b f(x)\,dx=F(b)-F(a)$.
-- Substituição: $\int f(g(x))g'(x)\,dx=\int f(u)\,du$.
-- Partes: $\int u\,dv=uv-\int v\,du$.
+\[
+\int_a^b f(x)\,dx = F(b) - F(a).
+\]
 
-**Exemplo.** A área sob $f(x)=x$ de $0$ a $2$ é $\int_0^2 x\,dx=2$.
+Assim, calcular uma integral definida se reduz a encontrar uma antiderivada e avaliá-la nos limites.
+
+### Exemplo passo a passo — primeira parte
+
+**Enunciado.** Se \(F(x) = \int_0^x t^2\,dt\), qual é \(F'(x)\)?
+
+**Passo 1 — Aplique o TFC diretamente.** O integrando é \(f(t) = t^2\) e o limite superior é \(x\).
+
+**Passo 2 — Avalie o integrando no limite superior.** Substitua \(t\) por \(x\): \(f(x) = x^2\).
+
+Portanto, \(F'(x) = x^2\).
+
+**Confira:** \(F(x) = \int_0^x t^2\,dt = \frac{x^3}{3}\), e \((\frac{x^3}{3})' = x^2\). ✓
+
+### Exemplo passo a passo — segunda parte
+
+**Enunciado.** Calcule \(\int_1^4 3x^2\,dx\) usando o TFC.
+
+**Passo 1 — Encontre uma antiderivada.** A antiderivada de \(3x^2\) é \(F(x) = x^3\).
+
+**Passo 2 — Avalie nos limites.** \(F(4) = 64\), \(F(1) = 1\).
+
+**Passo 3 — Subtraia.** \(\int_1^4 3x^2\,dx = 64 - 1 = 63\).
+
+### Erros comuns
+
+- **Esquecer que a primeira parte exige continuidade.** Se \(f\) não for contínua, a conclusão \(F'(x) = f(x)\) pode falhar.
+- **Confundir o limite superior com a variável do integrando.** Em \(\int_a^x f(t)\,dt\), \(t\) é uma variável muda e \(x\) é o limite; derivar em relação a \(x\) não mexe em \(t\).
+- **Esquecer de subtrair \(F(a)\) na segunda parte.** O resultado é \(F(b) - F(a)\), não apenas \(F(b)\).
+
+### Conexão com os pré-requisitos
+
+Esta lição depende de `mat25-integrais-definidas`: a segunda parte do TFC é justamente a regra de Barrow usada para calcular integrais definidas. Ela prepara `mat25-tecnicas-de-integracao`, que ensina estratégias para encontrar as antiderivadas que o TFC exige.

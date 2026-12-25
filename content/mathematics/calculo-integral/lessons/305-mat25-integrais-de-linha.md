@@ -3,29 +3,53 @@ skill: mat25-integrais-de-linha
 title: "Integrais de linha"
 ---
 
-O cálculo integral estuda acumulação e áreas. A integral recupera uma quantidade total a partir de uma taxa de variação.
+Uma **integral de linha** estende a integral definida para caminhos curvos no plano ou no espaço. Em vez de somar sobre um intervalo \([a, b]\) do eixo \(x\), soma-se ao longo de uma curva \(C\). Existem dois tipos principais: integrais de campos escalares (em relação ao comprimento de arco \(ds\)) e integrais de campos vetoriais (em relação ao deslocamento vetorial \(d\mathbf r\)).
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Integral de linha de campo escalar
 
-**Neste tópico:** integrar campos escalares ou vetoriais ao longo de curvas.
+Para um campo escalar \(f(x, y)\) e uma curva \(C\) parametrizada por \(\mathbf r(t) = (x(t), y(t))\), \(a \le t \le b\):
 
-### Conceitos essenciais
+\[
+\int_C f\,ds = \int_a^b f(x(t), y(t))\,\|\mathbf r'(t)\|\,dt,
+\]
 
-- A primitiva é uma função cuja derivada é a função original.
-- A integral indefinida representa uma família de primitivas.
-- A integral definida calcula acumulação em um intervalo.
-- O teorema fundamental conecta derivação e integração.
-- Este tópico pertence ao tema **Cálculo integral — integrais e acumulação** e está no nível **avançado**.
+onde \(ds = \|\mathbf r'(t)\|\,dt\) é o elemento de comprimento de arco.
 
-### Fórmulas e propriedades
+### Integral de linha de campo vetorial (trabalho)
 
-- $\int x^n\,dx=\frac{x^{n+1}}{n+1}+C$ ($n\ne-1$).
-- $\int_a^b f(x)\,dx=F(b)-F(a)$.
-- Substituição: $\int f(g(x))g'(x)\,dx=\int f(u)\,du$.
-- Partes: $\int u\,dv=uv-\int v\,du$.
+Para um campo vetorial \(\mathbf F(x, y) = (P, Q)\):
 
-**Exemplo.** Calcule $\int 2x\,dx$.
+\[
+\int_C \mathbf F \cdot d\mathbf r = \int_a^b \mathbf F(\mathbf r(t)) \cdot \mathbf r'(t)\,dt.
+\]
 
-$$\int 2x\,dx=x^2+C.$$
+Fisicamente, isso mede o trabalho realizado pelo campo ao longo da trajetória \(C\).
 
-Conferindo: $(x^2+C)'=2x$.
+### Campos conservativos
+
+Se \(\mathbf F = \nabla f\) (gradiente de uma função escalar \(f\), chamada potencial), a integral de linha depende apenas dos pontos inicial e final de \(C\), não do caminho. Em um caminho fechado, a integral é zero.
+
+### Exemplo passo a passo — trabalho de campo vetorial
+
+**Enunciado.** Se \(\mathbf F(x, y) = (y, x)\) e \(C\) é parametrizada por \(\mathbf r(t) = (t, t^2)\), \(0 \le t \le 1\), calcule \(\int_C \mathbf F \cdot d\mathbf r\).
+
+**Passo 1 — Calcule \(\mathbf r'(t)\).** \(\mathbf r'(t) = (1, 2t)\).
+
+**Passo 2 — Avalie \(\mathbf F\) na curva.** \(\mathbf F(\mathbf r(t)) = (t^2, t)\).
+
+**Passo 3 — Calcule o produto escalar.** \(\mathbf F(\mathbf r(t)) \cdot \mathbf r'(t) = (t^2)(1) + (t)(2t) = t^2 + 2t^2 = 3t^2\).
+
+**Passo 4 — Integre.** \(\int_0^1 3t^2\,dt = [t^3]_0^1 = 1\).
+
+O trabalho é 1.
+
+### Erros comuns
+
+- **Esquecer o \(\|\mathbf r'(t)\|\) em integrais de campo escalar.** O elemento é \(ds = \|\mathbf r'(t)\|\,dt\), não apenas \(dt\).
+- **Esquecer o produto escalar em integrais de campo vetorial.** \(\int_C \mathbf F \cdot d\mathbf r\) requer \(\mathbf F(\mathbf r(t)) \cdot \mathbf r'(t)\), não apenas um ou outro.
+- **Confundir o sentido da curva.** Reverter a parametrização inverte o sinal da integral de campo vetorial (o trabalho muda de sinal).
+- **Achar que toda integral de linha depende do caminho.** Apenas campos conservativos têm integral independente do caminho.
+
+### Conexão com os pré-requisitos
+
+Esta lição depende de `mat25-integrais-triplas`: a parametrização de curvas e o produto escalar são generalizações de ideias de acumulação já vistas. Ela prepara `mat25-integrais-de-superficie`, onde a integração deixa de ser ao longo de curvas e passa a ser sobre superfícies.
