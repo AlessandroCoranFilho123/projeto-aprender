@@ -508,14 +508,17 @@ questions:
     explanation: "1 + 3 + 9 = 13 (soma finita: some os termos; a fórmula de PG infinita vem a seguir no tema)."
 
   - id: mat16-recorrencia-g01
-    type: numeric
-    difficulty: easy
+    type: multiple_choice
+    difficulty: hard
     skills: [mat16-recorrencia]
-    statement: "Se f(1) = 2 e f(n) = f(n−1) + 3, quanto vale f(4)? (responda apenas com o número)"
-    answer:
-      type: exact_integer
-      value: 11
-    explanation: "2, 5, 8, 11: três somas de 3 a partir de f(1) → f(4) = 11."
+    statement: "A recorrência f(1) = 1 e f(n) = 2·f(n−1) + 1 tem forma fechada:"
+    options:
+      - { id: d, text: "$n \\cdot 2$" }
+      - { id: c, text: "$2^n + 1$" }
+      - { id: b, text: "$2^n$" }
+      - { id: a, text: "$2^n - 1$" }
+    answer: a
+    explanation: "f(1)=1=2^1-1, f(2)=3=2^2-1, f(3)=7=2^3-1: f(n)=2^n-1."
 
   - id: mat16-recorrencia-g02
     type: numeric
@@ -559,14 +562,17 @@ questions:
     explanation: "1+1=2, 1+2=3, 2+3=5, 3+5=8...: é a relação de recorrência de Fibonacci."
 
   - id: mat16-recorrencia-g06
-    type: numeric
-    difficulty: medium
+    type: multiple_choice
+    difficulty: hard
     skills: [mat16-recorrencia]
-    statement: "Se f(1) = 5 e f(n) = f(n−1) − 2, quanto vale f(4)? (responda apenas com o número)"
-    answer:
-      type: exact_integer
-      value: -1
-    explanation: "5, 3, 1, −1: três subtrações de 2 → f(4) = −1."
+    statement: "A equação característica da recorrência de Fibonacci f(n) = f(n−1) + f(n−2) é:"
+    options:
+      - { id: d, text: "$x = 2x$" }
+      - { id: c, text: "$x^2 = x - 1$" }
+      - { id: b, text: "$x = x + 1$" }
+      - { id: a, text: "$x^2 = x + 1$" }
+    answer: a
+    explanation: "Assumindo f(n)=x^n: x^n = x^{n-1} + x^{n-2} → x^2 = x + 1."
 
   - id: mat16-recorrencia-g07
     type: numeric
@@ -601,13 +607,13 @@ questions:
 
   - id: mat16-recorrencia-g10
     type: numeric
-    difficulty: medium
+    difficulty: hard
     skills: [mat16-recorrencia]
-    statement: "Se f(1) = 8 e f(n) = f(n−1) ÷ 2, quanto vale f(4)? (responda apenas com o número)"
+    statement: "Se f(1) = 1 e f(n) = f(n−1) ÷ 2, qual é o limite quando n tende ao infinito? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 1
-    explanation: "8, 4, 2, 1: três metades → f(4) = 1."
+      value: 0
+    explanation: "Os termos são 1, 1/2, 1/4, ... e se aproximam arbitrariamente de 0, então o limite é 0."
 
   - id: mat16-sequencias-especiais-g01
     type: numeric
@@ -818,11 +824,11 @@ questions:
     type: numeric
     difficulty: medium
     skills: [mat16-series-numericas]
-    statement: "Qual é a soma da série geométrica infinita 1 + 1/2 + 1/4 + 1/8 + ...? (responda apenas com o número)"
+    statement: "Qual é a soma da série geométrica infinita 8 + 4 + 2 + 1 + ...? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 2
-    explanation: "Série geométrica infinita: S = a1/(1−q) = 1/(1 − 1/2) = 2 (converge porque |q| < 1)."
+      value: 16
+    explanation: "Série geométrica infinita com a1 = 8 e q = 1/2: S = 8/(1 − 1/2) = 8/(1/2) = 16 (converge porque |q| < 1)."
 
   - id: mat16-series-numericas-g02
     type: multiple_choice

@@ -3,25 +3,37 @@ skill: mat16-limites-de-sequencias
 title: "Limites de sequências"
 ---
 
-Sequências são listas ordenadas de termos governadas por uma regra. Progressões e recorrências permitem prever termos e somar grandes quantidades.
+O **limite de uma sequência** descreve o que acontece com os termos quando a posição $n$ cresce indefinidamente. Alguns termos se aproximam de um número fixo (convergem); outros crescem sem limite, oscilam ou não se estabilizam (divergem).
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+Esta lição é avançada: pressupõe que você conheça sequências especiais (skill anterior) e agora analisa o comportamento no infinito, com a definição formal e exemplos clássicos.
 
-**Neste tópico:** analisar o comportamento de sequências quando o número de termos cresce indefinidamente.
+### Notação
 
-### Conceitos essenciais
+- $\lim\limits_{n\to\infty} a_n = L$: os termos $a_n$ se aproximam de $L$ quando $n$ cresce.
+- Definição ($\varepsilon$-$N$): a sequência converge para $L$ se, para todo $\varepsilon > 0$, existe $N$ tal que todo termo com $n > N$ satisfaz $|a_n - L| < \varepsilon$.
+- Se não existe tal $L$ finito, dizemos que a sequência **diverge**.
 
-- Uma sequência pode ser definida por fórmula do termo geral ou por recorrência.
-- Na PA, a diferença entre termos consecutivos é constante.
-- Na PG, a razão entre termos consecutivos é constante.
-- Limites e séries estudam o comportamento quando o número de termos cresce.
-- Este tópico pertence ao tema **Sequências — padrões e progressões numéricas** e está no nível **avançado**.
+### Exemplo passo a passo
 
-### Fórmulas e propriedades
+**Exemplo 1.** $\lim\limits_{n\to\infty} \frac{1}{n} = 0$
 
-- Uma sequência converge para $L$ se, para todo $\varepsilon>0$, existe $N$ tal que $n>N\Rightarrow|a_n-L|<\varepsilon$.
-- PA: $a_n=a_1+(n-1)r$; $S_n=\frac{(a_1+a_n)n}{2}$.
-- PG: $a_n=a_1q^{n-1}$; $S_n=a_1\frac{q^n-1}{q-1}$ ($q\ne1$).
-- Soma infinita da PG com $|q|<1$: $S=\frac{a_1}{1-q}$.
+À medida que $n$ cresce, $1/n$ fica menor: $1/10 = 0,1$; $1/1000 = 0,001$; $1/1000000 = 0,000001$. Os termos se aproximam arbitrariamente de 0, então o limite é $0$.
 
-**Exemplo.** $a_n=1/n$ converge para $0$.
+**Exemplo 2.** $\lim\limits_{n\to\infty} \frac{n+1}{n} = 1$
+
+$$
+\frac{n+1}{n} = 1 + \frac{1}{n}
+$$
+
+Como $1/n \to 0$, temos $1 + 1/n \to 1$. Por exemplo, $101/100 = 1,01$ e $1001/1000 = 1,001$.
+
+### Exemplos de divergência
+
+- $2, 4, 6, 8, \ldots$ cresce sem limite: diverge.
+- $-1, 1, -1, 1, \ldots$ (ou seja $(-1)^n$) oscila entre dois valores e não se aproxima de nenhum: diverge por oscilação.
+
+### Erros comuns
+
+- **Achar que "termo tende a 0" implica que a soma converge.** Isso vale para limites de sequência, mas não para séries: a harmônica $1, 1/2, 1/3, \ldots$ tem termo tendendo a 0, mas sua série diverge (próxima lição).
+- **Confundir convergir com ter limite finito.** Toda sequência convergente tem um limite único e finito, mas nem toda sequência com termo se aproximando de algo converge (pode oscilar).
+- **Escrever "o limite é infinito" como se fosse um número.** Dizer que diverge para o infinito significa que não há limite finito, não que o limite "é" $\infty$.
