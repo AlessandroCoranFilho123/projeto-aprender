@@ -3,27 +3,38 @@ skill: mat14-produto-vetorial
 title: "Produto vetorial"
 ---
 
-A geometria analítica traduz pontos, retas e curvas em coordenadas e equações. Assim, problemas geométricos podem ser resolvidos com álgebra.
+O produto vetorial combina dois vetores do espaço tridimensional e retorna um terceiro vetor, perpendicular aos dois vetores originais. Seu módulo mede a área do paralelogramo gerado pelos dois vetores e seu sentido é dado pela regra da mão direita.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação
 
-**Neste tópico:** determinar vetores perpendiculares e áreas de paralelogramos.
+Para $\vec{u} = (u_1, u_2, u_3)$ e $\vec{v} = (v_1, v_2, v_3)$:
 
-### Conceitos essenciais
+$$\vec{u} \times \vec{v} = (u_2 v_3 - u_3 v_2,\; u_3 v_1 - u_1 v_3,\; u_1 v_2 - u_2 v_1)$$
 
-- Cada ponto do plano é representado por um par ordenado $(x,y)$.
-- Distância, ponto médio e inclinação são calculados a partir das coordenadas.
-- Retas e circunferências podem ser descritas por equações.
-- Vetores representam deslocamentos e direções no plano e no espaço.
-- Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **avançado**.
+O módulo do produto vetorial é:
 
-### Fórmulas e propriedades
+$$|\vec{u} \times \vec{v}| = |\vec{u}| \, |\vec{v}| \, \sin(\theta)$$
 
-- Distância: $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.
-- Ponto médio: $M=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right)$.
-- Reta: $y=ax+b$, com $a=\frac{y_2-y_1}{x_2-x_1}$.
-- Circunferência: $(x-a)^2+(y-b)^2=r^2$.
+Onde $\theta$ é o ângulo entre os vetores. Se os vetores são ortogonais, $\sin(\theta) = 1$ e o módulo é o produto dos módulos.
 
-**Exemplo.** Calcule a distância entre $A(1,2)$ e $B(4,6)$.
+Propriedades-chave:
 
-$$d=\sqrt{(4-1)^2+(6-2)^2}=\sqrt{9+16}=5.$$
+- **Anticomutatividade**: $\vec{u} \times \vec{v} = -(\vec{v} \times \vec{u})$.
+- Vetores paralelos têm produto vetorial nulo ($\sin 0^\circ = 0$).
+- Para os vetores unitários: $\vec{i} \times \vec{j} = \vec{k}$, $\vec{j} \times \vec{k} = \vec{i}$, $\vec{k} \times \vec{i} = \vec{j}$.
+
+### Exemplo
+
+Calcule $\vec{i} \times \vec{j}$.
+
+Pela regra do ciclo direito, $\vec{i} \times \vec{j} = \vec{k}$. Verificando pela fórmula:
+
+$$(1, 0, 0) \times (0, 1, 0) = (0 \times 0 - 0 \times 1,\; 0 \times 0 - 1 \times 0,\; 1 \times 1 - 0 \times 0) = (0, 0, 1) = \vec{k}$$
+
+### Erros comuns
+
+- Achar que o produto vetorial é comutativo: trocar a ordem inverte o sentido ($\vec{u} \times \vec{v} \neq \vec{v} \times \vec{u}$).
+- Confundir produto vetorial com produto escalar: o primeiro retorna um vetor, o segundo um número.
+- Esquecer que o produto vetorial só está definido no espaço tridimensional (não no plano).
+
+Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **avançado**. Pressupõe o produto escalar e prepara o produto misto e o estudo de retas e planos no espaço.

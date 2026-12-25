@@ -3,26 +3,37 @@ skill: mat14-equacao-da-reta
 title: "Equação da reta"
 ---
 
-A geometria analítica traduz pontos, retas e curvas em coordenadas e equações. Assim, problemas geométricos podem ser resolvidos com álgebra.
+Uma reta no plano cartesiano pode ser descrita por uma equação algébrica que relaciona as coordenadas $x$ e $y$ de todos os seus pontos. A forma mais usada é a forma reduzida, que revela de imediato a inclinação da reta e onde ela cruza o eixo y.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Notação
 
-**Neste tópico:** representar retas por equações e compreender coeficientes angulares e lineares.
+A forma reduzida da equação da reta é:
 
-### Conceitos essenciais
+$$y = mx + b$$
 
-- Cada ponto do plano é representado por um par ordenado $(x,y)$.
-- Distância, ponto médio e inclinação são calculados a partir das coordenadas.
-- Retas e circunferências podem ser descritas por equações.
-- Vetores representam deslocamentos e direções no plano e no espaço.
-- Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **intermediário**.
+Onde:
 
-### Fórmulas e propriedades
+- $m$ é o **coeficiente angular** (inclinação): mede quanto $y$ varia quando $x$ aumenta em 1 unidade.
+- $b$ é o **intercepto linear**: o valor de $y$ quando $x = 0$, ou seja, onde a reta cruza o eixo y.
 
-- $y=ax+b$, com $a=\frac{y_2-y_1}{x_2-x_1}$.
-- Distância: $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.
-- Ponto médio: $M=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right)$.
-- Reta: $y=ax+b$, com $a=\frac{y_2-y_1}{x_2-x_1}$.
-- Circunferência: $(x-a)^2+(y-b)^2=r^2$.
+Se a reta passa por dois pontos $(x_1, y_1)$ e $(x_2, y_2)$, o coeficiente angular é:
 
-**Exemplo.** Por $(0,1)$ e $(2,5)$: $a=2$ e $b=1$, logo $y=2x+1$.
+$$m = \frac{y_2 - y_1}{x_2 - x_1}$$
+
+### Exemplo
+
+Encontre a equação da reta que passa por $(0, 3)$ com coeficiente angular $2$.
+
+Como a reta passa por $(0, 3)$, o intercepto é $b = 3$. O coeficiente angular é dado: $m = 2$. Substituindo na forma reduzida:
+
+$$y = 2x + 3$$
+
+Verificação: em $x = 0$, temos $y = 3$, que confere com o ponto dado.
+
+### Erros comuns
+
+- Confundir o coeficiente angular $m$ com o intercepto $b$: $m$ é a inclinação, $b$ é o ponto de corte com o eixo y.
+- Esquecer que uma reta vertical ($x = \text{constante}$) não pode ser escrita na forma $y = mx + b$ porque seu coeficiente angular não é definido.
+- Calcular $m$ com as diferenças na ordem errada: $(y_1 - y_2) / (x_1 - x_2)$ dá o mesmo resultado, mas misturar $(y_2 - y_1) / (x_1 - x_2)$ inverte o sinal.
+
+Este tópico pertence ao tema **Geometria analítica — geometria utilizando álgebra** e está no nível **intermediário**. Pressupõe o ponto médio e prepara o estudo da inclinação de retas e da equação da circunferência.
