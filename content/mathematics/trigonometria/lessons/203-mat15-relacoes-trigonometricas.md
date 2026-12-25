@@ -3,27 +3,64 @@ skill: mat15-relacoes-trigonometricas
 title: "Relações trigonométricas"
 ---
 
-A trigonometria relaciona ângulos, lados e funções periódicas. Ela conecta triângulos retângulos, o círculo unitário e fenômenos que se repetem.
+As funções trigonométricas são periódicas e apresentam simetrias que permitem relacionar valores de ângulos diferentes. Essas relações são úteis para simplificar expressões e resolver equações.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+**Neste tópico:** período, paridade, amplitude e ângulos suplementares e relacionados.
 
-**Neste tópico:** aplicar fórmulas de adição, subtração, duplicação e metade de ângulos.
+### Período
 
-### Conceitos essenciais
+O seno e o cosseno repetem seus valores a cada volta completa:
 
-- Seno, cosseno e tangente podem ser definidos em triângulos retângulos e no círculo unitário.
-- Ângulos notáveis têm valores exatos que aparecem com frequência.
-- Identidades trigonométricas permitem simplificar expressões.
-- Leis dos senos e dos cossenos resolvem triângulos não retângulos.
-- Este tópico pertence ao tema **Trigonometria — relações entre ângulos e medidas** e está no nível **intermediário**.
+$$
+\sin(x+2\pi)=\sin x,\qquad \cos(x+2\pi)=\cos x
+$$
 
-### Fórmulas e propriedades
+Portanto, o período de $\sin x$ e $\cos x$ é $2\pi$. A tangente repetem a cada meia volta:
 
-- $\sin^2\theta+\cos^2\theta=1$.
-- $\sin\theta=\frac{\text{oposto}}{\text{hipotenusa}}$, $\cos\theta=\frac{\text{adjacente}}{\text{hipotenusa}}$, $\tan\theta=\frac{\sin\theta}{\cos\theta}$.
-- Lei dos senos: $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$.
-- Lei dos cossenos: $c^2=a^2+b^2-2ab\cos C$.
+$$
+\tan(x+\pi)=\tan x
+$$
 
-**Exemplo.** Em um triângulo retângulo, o cateto oposto a $30^\circ$ mede $5$ cm. Qual é a hipotenusa?
+Logo, o período de $\tan x$ é $\pi$. Para $y=\sin(2x)$, a frequência dobra e o período se reduz pela metade: $\frac{2\pi}{2}=\pi$.
 
-$$\sin30^\circ=\frac{5}{h}\Rightarrow \frac12=\frac{5}{h}\Rightarrow h=10\text{ cm}.$$
+### Paridade
+
+O cosseno é **função par** (simétrica em relação ao eixo $y$):
+
+$$
+\cos(-x)=\cos x
+$$
+
+O seno é **função ímpar** (simétrica em relação à origem):
+
+$$
+\sin(-x)=-\sin x
+$$
+
+### Amplitude
+
+Para $y=a\sin x$ (ou $y=a\cos x$), a amplitude é $|a|$: a função oscila entre $-|a|$ e $|a|$. Exemplo: $y=3\sin x$ oscila entre $-3$ e $3$, então a amplitude é $3$.
+
+### Ângulos relacionados (redução)
+
+Ângulos suplementares (somam $180^\circ=\pi$):
+
+$$
+\sin(\pi-x)=\sin x,\qquad \cos(\pi-x)=-\cos x
+$$
+
+Ângulos com diferença de $\pi$:
+
+$$
+\sin(\pi+x)=-\sin x,\qquad \cos(\pi+x)=-\cos x
+$$
+
+**Exemplo.** Calcule $\cos(\pi-x)$ sabendo que $\cos x=0,6$.
+
+No segundo quadrante, $\cos(\pi-x)=-\cos x=-0,6$.
+
+### Erros comuns
+
+- Escrever $\cos(\pi-x)=\cos x$: no segundo quadrante o cosseno muda de sinal.
+- Esquecer que o período de $\tan x$ é $\pi$ (não $2\pi$).
+- Confundir amplitude com o valor máximo sozinho: amplitude é $|a|$, a distância do eixo médio ao extremo.

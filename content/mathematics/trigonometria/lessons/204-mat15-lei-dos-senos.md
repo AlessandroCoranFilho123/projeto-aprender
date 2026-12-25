@@ -3,26 +3,37 @@ skill: mat15-lei-dos-senos
 title: "Lei dos senos"
 ---
 
-A trigonometria relaciona ângulos, lados e funções periódicas. Ela conecta triângulos retângulos, o círculo unitário e fenômenos que se repetem.
+A **lei dos senos** relaciona os lados de um triângulo qualquer com os senos dos ângulos opostos a eles. Em um triângulo $ABC$, com lados $a$, $b$, $c$ opostos aos ângulos $A$, $B$, $C$:
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+$$
+\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}
+$$
 
-**Neste tópico:** resolver triângulos utilizando a relação entre lados e senos dos ângulos opostos.
+**Neste tópico:** resolver triângulos usando a lei dos senos, nos casos ALA e no caso ambíguo LALa.
 
-### Conceitos essenciais
+### Quando usar
 
-- Seno, cosseno e tangente podem ser definidos em triângulos retângulos e no círculo unitário.
-- Ângulos notáveis têm valores exatos que aparecem com frequência.
-- Identidades trigonométricas permitem simplificar expressões.
-- Leis dos senos e dos cossenos resolvem triângulos não retângulos.
-- Este tópico pertence ao tema **Trigonometria — relações entre ângulos e medidas** e está no nível **intermediário**.
+A lei dos senos é útil quando se conhece:
 
-### Fórmulas e propriedades
+- **ALA**: dois ângulos e um lado (o terceiro ângulo vem da soma $180^\circ$, e os lados vêm pela proporção);
+- **LALa**: dois lados e um ângulo não incluído — aqui pode surgir o **caso ambíguo**, com até dois triângulos possíveis.
 
-- $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$.
-- $\sin^2\theta+\cos^2\theta=1$.
-- $\sin\theta=\frac{\text{oposto}}{\text{hipotenusa}}$, $\cos\theta=\frac{\text{adjacente}}{\text{hipotenusa}}$, $\tan\theta=\frac{\sin\theta}{\cos\theta}$.
-- Lei dos senos: $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$.
-- Lei dos cossenos: $c^2=a^2+b^2-2ab\cos C$.
+Não se aplica com apenas dois ângulos (sem lado): isso não determina o tamanho do triângulo, apenas sua forma.
 
-**Exemplo.** Se $a=8$, $A=30^\circ$ e $B=45^\circ$, então $b=8\sqrt2$.
+A razão comum da lei dos senos é o diâmetro da circunferência circunscrita:
+
+$$
+\frac{a}{\sin A}=2R
+$$
+
+**Exemplo.** Num triângulo, $\frac{a}{\sin A}=10$ e $\sin B=\frac12$. Quanto mede o lado $b$?
+
+$$
+b=10\cdot\sin B=10\cdot\frac12=5
+$$
+
+### Erros comuns
+
+- Aplicar a lei dos senos com apenas dois ângulos (caso AA): sem pelo menos um lado, não há triângulo determinado.
+- Esquecer o caso ambíguo em LALa: o mesmo dado pode gerar dois triângulos diferentes.
+- Confundir o lado com seu ângulo oposto ao montar a proporção.

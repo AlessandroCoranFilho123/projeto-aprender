@@ -25,12 +25,12 @@ questions:
     skills: [mat15-angulos-e-unidades-de-medida]
     statement: "Um ângulo de uma volta completa mede:"
     options:
-      - { id: d, text: "400 gons" }
+      - { id: d, text: "200 gons" }
       - { id: a, text: "180° ou π radianos" }
       - { id: c, text: "90° ou π/2 radianos" }
       - { id: b, text: "360° ou 2π radianos" }
     answer: b
-    explanation: "A volta \"cheia\" é o referencial: graus sexagesimais ou radianos."
+    explanation: "A volta completa é 360° (ou 2π radianos). 200 gons é meia volta no sistema centesimal, não uma volta inteira."
 
   - id: mat15-angulos-e-unidades-de-medida-g04
     type: true_false
@@ -98,11 +98,11 @@ questions:
     type: numeric
     difficulty: easy
     skills: [mat15-angulos-e-unidades-de-medida]
-    statement: "Quantos graus correspondem a π/6 radianos? (responda apenas com o número)"
+    statement: "Quantos minutos de arco há em 1,5 graus? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 30
-    explanation: "Um terço de 90°: 30°."
+      value: 90
+    explanation: "1 grau = 60 minutos, então 1,5° = 1,5 × 60 = 90'."
 
   - id: mat15-razoes-trigonometricas-g01
     type: multiple_choice
@@ -254,50 +254,50 @@ questions:
     type: multiple_choice
     difficulty: easy
     skills: [mat15-angulos-notaveis]
-    statement: "O seno de 90 graus vale:"
+    statement: "O seno de 60 graus vale:"
     options:
       - { id: b, text: "1/2" }
       - { id: d, text: "1" }
       - { id: a, text: "√3/2" }
       - { id: c, text: "0" }
-    answer: d
-    explanation: "O ponto (0, 1) do ciclo unitário: altura máxima."
+    answer: a
+    explanation: "No triângulo 30-60-90, o cateto oposto a 60° mede √3/2 da hipotenusa: sen 60° = √3/2."
 
   - id: mat15-angulos-notaveis-g05
     type: multiple_choice
     difficulty: easy
     skills: [mat15-angulos-notaveis]
-    statement: "O cosseno de 0 grau vale:"
+    statement: "O cosseno de 45 graus vale:"
     options:
       - { id: a, text: "−1" }
       - { id: d, text: "1" }
       - { id: b, text: "1/2" }
-      - { id: c, text: "0" }
-    answer: d
-    explanation: "O ponto (1, 0): abscissa máxima."
+      - { id: c, text: "√2/2" }
+    answer: c
+    explanation: "No triângulo isósceles retângulo, cos 45° = cateto adjacente/hipotenusa = 1/√2 = √2/2."
 
   - id: mat15-angulos-notaveis-g06
     type: numeric
     difficulty: easy
     skills: [mat15-angulos-notaveis]
-    statement: "Quanto vale o cosseno de 90 graus? (responda apenas com o número)"
+    statement: "Quanto vale sen 30° + cos 60°? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 0
-    explanation: "O ponto (0, 1): abscissa zero."
+      value: 1
+    explanation: "sen 30° = 1/2 e cos 60° = 1/2, logo a soma é 1."
 
   - id: mat15-angulos-notaveis-g07
     type: multiple_choice
     difficulty: easy
     skills: [mat15-angulos-notaveis]
-    statement: "O seno de 0 grau vale:"
+    statement: "O cosseno de 30 graus vale:"
     options:
       - { id: a, text: "1/2" }
       - { id: d, text: "1" }
       - { id: c, text: "−1" }
-      - { id: b, text: "0" }
+      - { id: b, text: "√3/2" }
     answer: b
-    explanation: "O ponto (1, 0): ordenada zero."
+    explanation: "No triângulo 30-60-90, o cateto adjacente a 30° mede √3/2 da hipotenusa: cos 30° = √3/2."
 
   - id: mat15-angulos-notaveis-g08
     type: multiple_choice
@@ -581,7 +581,7 @@ questions:
     skills: [mat15-relacoes-trigonometricas]
     statement: "O cosseno é função par: cos(−x) = cos x."
     answer: true
-    explanation: "No ciclo unitário, o ângulo −x é o reflexo de x em torno do eixo horizontal: a abscissa (cosseno) permanece a mesma e a ordenada (seno) troca de sinal. No gráfico, isso significa simetria em torno do eixo y."
+    explanation: "cos(−x) = cos x: no ciclo unitário, os pontos correspondentes a x e −x têm a mesma abscissa (coordenada x), que é justamente o cosseno. No gráfico de y = cos x, isso se vê como simetria em relação ao eixo y."
 
   - id: mat15-relacoes-trigonometricas-g04
     type: multiple_choice
@@ -676,9 +676,9 @@ questions:
     type: true_false
     difficulty: medium
     skills: [mat15-lei-dos-senos]
-    statement: "A lei dos senos resolve triângulos nos casos AA e AAL (ângulo-lado-ângulo)."
+    statement: "A lei dos senos resolve triângulos nos casos ALA (ângulo-lado-ângulo) e no caso ambíguo LALa."
     answer: true
-    explanation: "Dois ângulos fecham o terceiro: a proporção entrega os lados."
+    explanation: "É preciso ao menos um lado conhecido: com dois ângulos e um lado (ALA) a proporção entrega os outros lados; em LALa pode haver o caso ambíguo com até duas soluções."
 
   - id: mat15-lei-dos-senos-g03
     type: multiple_choice
@@ -888,11 +888,11 @@ questions:
     type: numeric
     difficulty: medium
     skills: [mat15-equacoes-trigonometricas]
-    statement: "Qual é a MENOR solução positiva de cos x = 1/2? (responda apenas com o número)"
+    statement: "Qual é a MENOR solução positiva de cos x = 1/2, em graus? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 60
-    explanation: "Cosseno positivo nos quadrantes I e IV: a menor é 60°."
+    explanation: "Cosseno positivo nos quadrantes I e IV: a menor solução positiva é 60°."
 
   - id: mat15-equacoes-trigonometricas-g03
     type: multiple_choice
@@ -950,11 +950,11 @@ questions:
     type: numeric
     difficulty: medium
     skills: [mat15-equacoes-trigonometricas]
-    statement: "Qual é a MENOR solução positiva de tan x = √3? (responda apenas com o número)"
+    statement: "Qual é a MENOR solução positiva de tan x = √3, em graus? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 60
-    explanation: "Tan 60° = √3: o ângulo notável da tangente."
+    explanation: "Tan 60° = √3: a menor solução positiva é 60°."
 
   - id: mat15-equacoes-trigonometricas-g09
     type: multiple_choice
@@ -997,11 +997,11 @@ questions:
     statement: "No intervalo [0°, 360°], cos x > 0 ocorre em:"
     options:
       - { id: d, text: "todo o intervalo" }
-      - { id: a, text: "(0°, 90°) ∪ (270°, 360°)" }
+      - { id: a, text: "[0°, 90°) ∪ (270°, 360°]" }
       - { id: b, text: "(0°, 180°)" }
       - { id: c, text: "(90°, 270°)" }
     answer: a
-    explanation: "Cosseno positivo à direita do eixo y: dois arcos."
+    explanation: "Cosseno positivo à direita do eixo y: nos extremos, cos 0° = 1 e cos 360° = 1, então 0° e 360° entram no conjunto-solução."
 
   - id: mat15-inequacoes-trigonometricas-g03
     type: true_false
@@ -1135,13 +1135,13 @@ questions:
 
   - id: mat15-funcoes-trigonometricas-inversas-g05
     type: numeric
-    difficulty: easy
+    difficulty: hard
     skills: [mat15-funcoes-trigonometricas-inversas]
-    statement: "Quanto vale arctan(0) em graus? (responda apenas com o número)"
+    statement: "Quanto vale arcsen(sen 120°) em graus? (responda apenas com o número)"
     answer:
       type: exact_integer
-      value: 0
-    explanation: "A tangente de 0° é 0: o inverso devolve 0."
+      value: 60
+    explanation: "sen 120° = sen 60° = √3/2. O arcsen reduz ao ramo principal [−90°, 90°], então arcsen(√3/2) = 60°, não 120°."
 
   - id: mat15-funcoes-trigonometricas-inversas-g06
     type: true_false

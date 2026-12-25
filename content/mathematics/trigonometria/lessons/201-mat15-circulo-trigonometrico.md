@@ -3,26 +3,56 @@ skill: mat15-circulo-trigonometrico
 title: "Círculo trigonométrico"
 ---
 
-A trigonometria relaciona ângulos, lados e funções periódicas. Ela conecta triângulos retângulos, o círculo unitário e fenômenos que se repetem.
-
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+O **círculo trigonométrico** (ou circunferência unitária) estende as razões trigonométricas a ângulos de qualquer medida, não apenas agudos. Nele, um ângulo $\theta$ parte do eixo $x$ positivo e gira no sentido anti-horário, intersectando a circunferência de raio 1 em um ponto $P$.
 
 **Neste tópico:** representar ângulos e suas razões trigonométricas na circunferência unitária.
 
-### Conceitos essenciais
+### Definição no ciclo unitário
 
-- Seno, cosseno e tangente podem ser definidos em triângulos retângulos e no círculo unitário.
-- Ângulos notáveis têm valores exatos que aparecem com frequência.
-- Identidades trigonométricas permitem simplificar expressões.
-- Leis dos senos e dos cossenos resolvem triângulos não retângulos.
-- Este tópico pertence ao tema **Trigonometria — relações entre ângulos e medidas** e está no nível **intermediário**.
+Se o ponto $P$ da circunferência unitária corresponde ao ângulo $\theta$, suas coordenadas são:
 
-### Fórmulas e propriedades
+$$
+P(\cos\theta,\;\sin\theta)
+$$
 
-- No círculo unitário, $P(\cos\theta,\sin\theta)$.
-- $\sin^2\theta+\cos^2\theta=1$.
-- $\sin\theta=\frac{\text{oposto}}{\text{hipotenusa}}$, $\cos\theta=\frac{\text{adjacente}}{\text{hipotenusa}}$, $\tan\theta=\frac{\sin\theta}{\cos\theta}$.
-- Lei dos senos: $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$.
-- Lei dos cossenos: $c^2=a^2+b^2-2ab\cos C$.
+Ou seja:
 
-**Exemplo.** $\theta=\pi/2$ corresponde a $(0,1)$, logo $\cos(\pi/2)=0$ e $\sin(\pi/2)=1$.
+- o **cosseno** é a **abscissa** (coordenada $x$) de $P$;
+- o **seno** é a **ordenada** (coordenada $y$) de $P$.
+
+Como o raio é 1, vale identidade fundamental:
+
+$$
+\sin^2\theta+\cos^2\theta=1
+$$
+
+### Quadrantes e sinais
+
+O sinal de sen e cos depende do quadrante de $\theta$:
+
+| Quadrante | Intervalo | sen | cos | tan |
+|---|---|---|---|---|
+| I | $0^\circ$ a $90^\circ$ | + | + | + |
+| II | $90^\circ$ a $180^\circ$ | + | − | − |
+| III | $180^\circ$ a $270^\circ$ | − | − | + |
+| IV | $270^\circ$ a $360^\circ$ | − | + | − |
+
+**Exemplo.** Onde fica o ângulo $210^\circ$ e qual é o sinal do seu cosseno?
+
+$210^\circ = 180^\circ + 30^\circ$, então está no **quadrante III** (inferior esquerdo). No quadrante III, a abscissa é negativa, logo $\cos 210^\circ < 0$. De fato, $\cos 210^\circ = -\cos 30^\circ = -\frac{\sqrt3}{2}$.
+
+### Ângulos co-terminais
+
+Dois ângulos são co-terminais se diferem por múltiplos de $360^\circ$ (uma volta completa), pois caem no mesmo ponto do ciclo:
+
+$$
+\theta \text{ e } \theta + 360^\circ k \quad (k \in \mathbb{Z})
+$$
+
+têm as mesmas razões trigonométricas.
+
+### Erros comuns
+
+- Trocar seno e cosseno no ciclo: sen é a coordenada $y$ (vertical), cos é a coordenada $x$ (horizontal).
+- Esquecer o sinal no quadrante: em II, sen é positivo mas cos é negativo.
+- Achar que $360^\circ$ e $0^\circ$ são ângulos diferentes: são co-terminais e dão o mesmo ponto $(1,0)$.

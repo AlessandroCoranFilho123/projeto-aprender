@@ -3,27 +3,43 @@ skill: mat15-inequacoes-trigonometricas
 title: "Inequações trigonométricas"
 ---
 
-A trigonometria relaciona ângulos, lados e funções periódicas. Ela conecta triângulos retângulos, o círculo unitário e fenômenos que se repetem.
+Resolver uma inequação trigonométrica significa encontrar os intervalos de ângulos que a satisfazem. O caminho é identificar onde a função é positiva, negativa, maior que um dado etc., usando o círculo unitário e a periodicidade.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+**Neste tópico:** determinar intervalos que satisfazem desigualdades trigonométricas, em $[0^\circ,360^\circ]$.
 
-**Neste tópico:** determinar intervalos que satisfazem desigualdades trigonométricas.
+### Cosseno e seno positivos
 
-### Conceitos essenciais
+No intervalo $[0^\circ,360^\circ]$:
 
-- Seno, cosseno e tangente podem ser definidos em triângulos retângulos e no círculo unitário.
-- Ângulos notáveis têm valores exatos que aparecem com frequência.
-- Identidades trigonométricas permitem simplificar expressões.
-- Leis dos senos e dos cossenos resolvem triângulos não retângulos.
-- Este tópico pertence ao tema **Trigonometria — relações entre ângulos e medidas** e está no nível **avançado**.
+- $\cos x>0$ à direita do eixo $y$: nos quadrantes I e IV.
+- $\sin x>0$ acima do eixo $x$: nos quadrantes I e II.
 
-### Fórmulas e propriedades
+**Exemplo.** Resolver $\cos x>0$ em $[0^\circ,360^\circ]$.
 
-- $\sin^2\theta+\cos^2\theta=1$.
-- $\sin\theta=\frac{\text{oposto}}{\text{hipotenusa}}$, $\cos\theta=\frac{\text{adjacente}}{\text{hipotenusa}}$, $\tan\theta=\frac{\sin\theta}{\cos\theta}$.
-- Lei dos senos: $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$.
-- Lei dos cossenos: $c^2=a^2+b^2-2ab\cos C$.
+O cosseno é positivo nos quadrantes I ($0^\circ$ a $90^\circ$) e IV ($270^\circ$ a $360^\circ$). Nos extremos, $\cos 0^\circ=1$ e $\cos 360^\circ=1$, que satisfazem a inequação. Logo:
 
-**Exemplo.** Em um triângulo retângulo, o cateto oposto a $30^\circ$ mede $5$ cm. Qual é a hipotenusa?
+$$
+[0^\circ,90^\circ)\cup(270^\circ,360^\circ]
+$$
 
-$$\sin30^\circ=\frac{5}{h}\Rightarrow \frac12=\frac{5}{h}\Rightarrow h=10\text{ cm}.$$
+### Seno maior ou igual a um valor
+
+**Exemplo.** Resolver $\sin x\ge\frac12$ em $[0^\circ,360^\circ]$.
+
+$\sin x=\frac12$ em $x=30^\circ$ e $x=150^\circ$. Entre esses valores (quadrantes I e II, "coroa" superior), o seno está acima de $\frac12$:
+
+$$
+[30^\circ,150^\circ]
+$$
+
+### Tangente indefinida e módulo
+
+- $\tan x$ não está definida em $x=90^\circ+180^\circ k$ (cos $x=0$).
+- $|\sin x|\le1$ e $|\cos x|\le1$ para todo $x$ real.
+- Em $[-90^\circ,90^\circ]$, $\cos x\ge0$ (metade direita do ciclo).
+
+### Erros comuns
+
+- Esquecer os pontos extremos onde a função vale exatamente o limite (ex.: $\cos 0^\circ=1$ satisfaz $\cos x>0$).
+- Escrever intervalos abertos onde devem ser fechados (ou vice-versa) nos extremos.
+- Esquecer que a tangente não existe em $90^\circ, 270^\circ,\dots$
