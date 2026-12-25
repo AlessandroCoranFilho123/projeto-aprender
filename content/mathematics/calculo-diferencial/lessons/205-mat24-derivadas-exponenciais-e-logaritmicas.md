@@ -3,27 +3,44 @@ skill: mat24-derivadas-exponenciais-e-logaritmicas
 title: "Derivadas exponenciais e logarítmicas"
 ---
 
-O cálculo diferencial estuda limites, continuidade e taxas de variação. A derivada mede como uma função muda e permite otimizar e modelar movimentos.
+As funções exponencial $e^x$ e logaritmo natural $\ln x$ são centrais no cálculo. A exponencial é especial: é igual à sua própria derivada, o que a torna a base natural do crescimento e da taxa de variação.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+**Neste tópico:** calcular derivadas de funções exponenciais e logarítmicas. Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **intermediário**.
 
-**Neste tópico:** calcular derivadas de funções exponenciais e logarítmicas.
+### Notação
 
-### Conceitos essenciais
+$$
+(e^x)' = e^x
+$$
 
-- O limite descreve o comportamento de uma função perto de um ponto.
-- Continuidade exige que o limite exista e coincida com o valor da função.
-- A derivada é o limite da taxa média de variação.
-- Pontos críticos e sinal da derivada revelam máximos, mínimos e concavidade.
-- Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **intermediário**.
+$$
+(\ln x)' = \frac{1}{x}
+$$
 
-### Fórmulas e propriedades
+Para base geral $a > 0$:
 
-- $f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}{h}$.
-- $(x^n)'=nx^{n-1}$; $(e^x)'=e^x$; $(\ln x)'=1/x$.
-- $(f(g(x)))'=f'(g(x))g'(x)$.
-- Regra do quociente: $\left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}$.
+$$
+(a^x)' = a^x \ln a
+$$
 
-**Exemplo.** Derive $f(x)=x^2+3x$.
+### Exemplo passo a passo
 
-$$f'(x)=2x+3.$$
+Derive $f(x) = \ln(3x)$.
+
+Usando propriedades de logaritmo, $\ln(3x) = \ln 3 + \ln x$. Como $\ln 3$ é constante, sua derivada é zero:
+
+$$
+f'(x) = 0 + \frac{1}{x} = \frac{1}{x}
+$$
+
+Pela regra da cadeia diretamente: $(\ln(3x))' = \dfrac{1}{3x} \cdot 3 = \dfrac{1}{x}$, mesmo resultado.
+
+### Erros comuns
+
+- **Achar que $(e^x)' = x e^{x-1}$:** isso vale para potência $x^n$, não para exponencial $a^x$. $(e^x)' = e^x$.
+- **Achar que $(\ln(3x))' = \frac{3}{x}$:** o $3$ de dentro se cancela com o $3$ do denominador da cadeia, dando $\frac{1}{x}$.
+- **Esquecer o fator $\ln a$ na base geral:** $(2^x)' = 2^x \ln 2$, não apenas $2^x$.
+
+### Conexão com o próximo tópico
+
+Essas funções aparecem em relações onde $y$ não está isolado (skill 206, derivadas implícitas), e suas derivadas entram em aplicações de crescimento e decaimento.

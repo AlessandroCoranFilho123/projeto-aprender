@@ -3,27 +3,46 @@ skill: mat24-derivadas-trigonometricas
 title: "Derivadas trigonométricas"
 ---
 
-O cálculo diferencial estuda limites, continuidade e taxas de variação. A derivada mede como uma função muda e permite otimizar e modelar movimentos.
+As funções seno, cosseno e tangente aparecem em todo lugar (ondas, oscilações, movimento circular). Suas derivadas formam um par clássico que vale a pena decorar, e a regra da cadeia as estende para ângulos compostos.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+**Neste tópico:** calcular derivadas de funções trigonométricas. Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **intermediário**.
 
-**Neste tópico:** calcular derivadas de funções trigonométricas.
+### Notação
 
-### Conceitos essenciais
+$$
+(\sin x)' = \cos x
+$$
 
-- O limite descreve o comportamento de uma função perto de um ponto.
-- Continuidade exige que o limite exista e coincida com o valor da função.
-- A derivada é o limite da taxa média de variação.
-- Pontos críticos e sinal da derivada revelam máximos, mínimos e concavidade.
-- Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **intermediário**.
+$$
+(\cos x)' = -\sin x
+$$
 
-### Fórmulas e propriedades
+$$
+(\tan x)' = \sec^2 x = \frac{1}{\cos^2 x}
+$$
 
-- $f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}{h}$.
-- $(x^n)'=nx^{n-1}$; $(e^x)'=e^x$; $(\ln x)'=1/x$.
-- $(f(g(x)))'=f'(g(x))g'(x)$.
-- Regra do quociente: $\left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}$.
+Repare no **sinal negativo** do cosseno: ele reflete que o cosseno decresce após $x=0$.
 
-**Exemplo.** Derive $f(x)=x^2+3x$.
+### Exemplo passo a passo
 
-$$f'(x)=2x+3.$$
+Derive $f(x) = \sin(3x)$.
+
+Aqui há composição: função externa $\sin(u)$ e interna $u = 3x$. Pela regra da cadeia:
+
+$$
+f'(x) = \cos(3x) \cdot (3x)' = \cos(3x) \cdot 3 = 3\cos(3x)
+$$
+
+$$
+f'(x) = 3\cos(3x)
+$$
+
+### Erros comuns
+
+- **Esquecer o sinal negativo na derivada do cosseno:** $(\cos x)' = -\sin x$, não $\sin x$.
+- **Esquecer a cadeia em ângulos compostos:** $(\sin(3x))' \neq \cos(3x)$; o fator $3$ de dentro deve multiplicar.
+- **Confundir derivada da tangente:** $(\tan x)' = \sec^2 x$, não $\tan x$ nem $\sec x$.
+
+### Conexão com o próximo tópico
+
+Depois das trigonométricas vêm as funções **exponenciais e logarítmicas** (skill 205), cuja derivada também segue padrões simples ($e^x$ e $\ln x$).

@@ -3,27 +3,40 @@ skill: mat24-problemas-de-otimizacao
 title: "Problemas de otimização"
 ---
 
-O cálculo diferencial estuda limites, continuidade e taxas de variação. A derivada mede como uma função muda e permite otimizar e modelar movimentos.
+Otimização é encontrar o valor de uma variável que maximiza ou minimiza uma grandeza de interesse, sujeita a uma restrição. O cálculo fornece o método: modelar a função objetivo, derivar, igualar a zero e verificar se é máximo ou mínimo.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+**Neste tópico:** encontrar valores que maximizam ou minimizam determinadas funções. Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **avançado**.
 
-**Neste tópico:** encontrar valores que maximizam ou minimizam determinadas funções.
+### Notação
 
-### Conceitos essenciais
+- Função objetivo: a grandeza a maximizar/minimizar (ex.: área, lucro, custo).
+- Restrição: equação que relaciona as variáveis (ex.: perímetro fixo).
+- Ponto ótimo: onde a derivada da função objetivo se anula (e confirma-se máximo/mínimo).
 
-- O limite descreve o comportamento de uma função perto de um ponto.
-- Continuidade exige que o limite exista e coincida com o valor da função.
-- A derivada é o limite da taxa média de variação.
-- Pontos críticos e sinal da derivada revelam máximos, mínimos e concavidade.
-- Este tópico pertence ao tema **Cálculo diferencial — derivadas e taxas de variação** e está no nível **avançado**.
+### Exemplo passo a passo
 
-### Fórmulas e propriedades
+De todos os retângulos de perímetro 20, qual o lado do quadrado de máxima área?
 
-- $f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}{h}$.
-- $(x^n)'=nx^{n-1}$; $(e^x)'=e^x$; $(\ln x)'=1/x$.
-- $(f(g(x)))'=f'(g(x))g'(x)$.
-- Regra do quociente: $\left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}$.
+Seja $x$ o lado do retângulo. O perímetro é $4x = 20$ se for quadrado, então o lado é $x = 5$. Para confirmar com cálculo:
 
-**Exemplo.** Derive $f(x)=x^2+3x$.
+Seja o retângulo de lados $x$ e $y$, com $2x + 2y = 20$, logo $y = 10 - x$. A área é
 
-$$f'(x)=2x+3.$$
+$$
+A(x) = x(10 - x) = 10x - x^2
+$$
+
+$$
+A'(x) = 10 - 2x
+$$
+
+Igualando a zero: $10 - 2x = 0 \Rightarrow x = 5$. E $A''(x) = -2 < 0$, então é máximo. A área máxima é $A(5) = 25$.
+
+### Erros comuns
+
+- **Esquecer a restrição:** sem usar a restrição, não se reduz a função objetivo a uma única variável.
+- **Não verificar se é máximo ou mínimo:** $A' = 0$ pode ser mínimo, máximo ou nenhum.
+- **Esquecer de responder o que foi perguntado:** às vezes pede-se o lado, às vezes a área máxima.
+
+### Conexão com o próximo tópico
+
+A otimização usa a concavidade (skill 304) para classificar os pontos críticos como máximo ou mínimo.
