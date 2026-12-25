@@ -131,12 +131,12 @@ questions:
     type: multiple_choice
     difficulty: medium
     skills: [mat28-espacos-vetoriais]
-    statement: "O conjunto dos naturais N com as operações usuais NÃO é espaço vetorial porque:"
+    statement: "O conjunto dos naturais ℕ = {0, 1, 2, …} com as operações usuais NÃO é espaço vetorial porque:"
     options:
       - { id: d, text: "a adição não é associativa" }
       - { id: c, text: "não tem elemento neutro" }
       - { id: b, text: "não tem vetor nulo" }
-      - { id: a, text: "não tem inversos aditivos (não há −n em N)" }
+      - { id: a, text: "não tem inversos aditivos (não há −n em ℕ para n > 0)" }
     answer: a
     explanation: "Falta o axioma do inverso: em N, 3 + x = 0 não tem solução."
 
@@ -326,7 +326,7 @@ questions:
       - { id: a, text: "têm o mesmo módulo" }
       - { id: d, text: "alguma combinação linear não trivial deles resulta no vetor nulo" }
       - { id: b, text: "são paralelos ao eixo x" }
-      - { id: c, text: "todos são nulos" }
+      - { id: c, text: "todos têm norma 1" }
     answer: d
     explanation: "Dependência = redundância: um vetor \"sobra\" e pode ser escrito pelos outros."
 
@@ -510,7 +510,7 @@ questions:
 
   - id: mat28-base-e-dimensao-g09
     type: numeric
-    difficulty: hard
+    difficulty: easy
     skills: [mat28-base-e-dimensao]
     statement: "Qual é a dimensão do espaço das matrizes 2×2? (responda apenas com o número)"
     answer:
@@ -854,7 +854,7 @@ questions:
       - { id: c, text: "é triangular" }
       - { id: d, text: "existe base de autovetores (n autovetores independentes)" }
       - { id: a, text: "tem determinante não nulo" }
-      - { id: b, text: "é simétrica" }
+      - { id: b, text: "tem entradas todas distintas" }
     answer: d
     explanation: "Autovetores suficientes = mudança de base que transforma A em diagonal."
 
@@ -1246,7 +1246,7 @@ questions:
       - { id: b, text: "definida positiva" }
       - { id: a, text: "definida negativa" }
     answer: c
-    explanation: "Alguns direções sobem, outras descem: o \"sela\" da forma quadrática."
+    explanation: "Algumas direções sobem, outras descem: o \"sela\" da forma quadrática."
 
   - id: mat28-formas-quadraticas-g09
     type: true_false
@@ -1275,7 +1275,7 @@ questions:
       - { id: d, text: "$A = PDP^{-1}$ com P diagonal" }
       - { id: a, text: "$U \\Sigma V^T$ (ortogonal × diagonal × ortogonal)" }
       - { id: b, text: "uma única matriz diagonal" }
-      - { id: c, text: "$A = L + U$ ( triangular + superior )" }
+      - { id: c, text: "$A = \\Sigma \\, U \\, V^T$ com U e V triangulares" }
     answer: a
     explanation: "A decomposição em valores singulares gira e escala: rotações (U e V) com escala nos eixos (Σ)."
 
