@@ -3,29 +3,52 @@ skill: mat30-fatoracao-em-primos
 title: "Fatoração em primos"
 ---
 
-A teoria dos números investiga propriedades dos inteiros: divisibilidade, primos, congruências e equações diofantinas. Seus resultados sustentam a criptografia moderna.
+Todo inteiro maior que 1 pode ser quebrado de forma única em um produto de números primos. Essa é a **fatoração em primos**, a "identidade" de cada número, e depende da noção de primo aprendida antes.
 
 No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
 
 **Neste tópico:** decompor inteiros em produtos de fatores primos.
 
-### Conceitos essenciais
+### Fatoração em primos
 
-- O algoritmo da divisão garante quociente e resto únicos.
-- Todo inteiro maior que $1$ pode ser fatorado em primos de forma única.
-- Congruências preservam operações de soma e multiplicação.
-- MDC e MMC conectam divisibilidade e fatoração.
-- Este tópico pertence ao tema **Teoria dos números — propriedades profundas dos inteiros** e está no nível **básico**.
+Escrever um número como produto de potências de primos:
 
-### Fórmulas e propriedades
+$$
+n = p_1^{e_1} \cdot p_2^{e_2} \cdots p_k^{e_k},
+$$
 
-- $a=bq+r$, com $0\le r<b$.
-- $\operatorname{mdc}(a,b)\cdot\operatorname{mmc}(a,b)=ab$ para $a,b>0$.
-- Pequeno teorema de Fermat: $a^{p-1}\equiv1\pmod p$ se $p$ é primo e $p\nmid a$.
-- Euler: $a^{\varphi(n)}\equiv1\pmod n$ se $\gcd(a,n)=1$.
+onde cada $p_i$ é primo e $e_i \ge 1$ é a multiplicidade.
 
-**Exemplo.** Calcule $\operatorname{mdc}(48,18)$ pelo algoritmo de Euclides.
+Pelo **teorema fundamental da aritmética**, essa fatoração é única, a menos da ordem dos fatores.
 
-$$48=2\cdot18+12;\quad18=1\cdot12+6;\quad12=2\cdot6+0.$$
+Exemplo: fatorar 84.
 
-Portanto, $\operatorname{mdc}(48,18)=6$.
+1. 84 é par: $84 = 2 \cdot 42$.
+2. 42 é par: $42 = 2 \cdot 21$, então $84 = 2^2 \cdot 21$.
+3. 21 = 3 · 7, ambos primos.
+
+Logo,
+
+$$
+84 = 2^2 \cdot 3 \cdot 7.
+$$
+
+### Contar divisores pela fatoração
+
+Se $n = p_1^{e_1} \cdots p_k^{e_k}$, o número de divisores positivos de $n$ é
+
+$$
+(e_1 + 1)(e_2 + 1)\cdots(e_k + 1).
+$$
+
+Exemplo: quantos divisores tem $360 = 2^3 \cdot 3^2 \cdot 5$?
+
+$$
+(3+1)(2+1)(1+1) = 4 \cdot 3 \cdot 2 = 24.
+$$
+
+### Erros comuns
+
+- Escrever fatores que não são primos: $84 = 2 \times 3 \times 14$ não é fatoração em primos porque 14 é composto.
+- Esquecer a multiplicidade: em $120 = 2^3 \cdot 3 \cdot 5$, o primo 2 aparece três vezes.
+- Confundir "número de fatores primos" (com repetição) com "número de divisores": $360 = 2^3 \cdot 3^2 \cdot 5$ tem $3+2+1=6$ fatores primos contando multiplicidades, mas 24 divisores.

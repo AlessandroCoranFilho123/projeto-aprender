@@ -3,29 +3,52 @@ skill: mat30-hipotese-de-riemann
 title: "Hipótese de Riemann"
 ---
 
-A teoria dos números investiga propriedades dos inteiros: divisibilidade, primos, congruências e equações diofantinas. Seus resultados sustentam a criptografia moderna.
+A hipótese de Riemann é uma das conjecturas mais famosas da matemática e conecta os zeros de uma função complexa à distribuição dos números primos.
 
 No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
 
 **Neste tópico:** investigar uma das principais conjecturas da matemática, relacionada aos zeros da função zeta de Riemann.
 
-### Conceitos essenciais
+### A função zeta de Riemann
 
-- O algoritmo da divisão garante quociente e resto únicos.
-- Todo inteiro maior que $1$ pode ser fatorado em primos de forma única.
-- Congruências preservam operações de soma e multiplicação.
-- MDC e MMC conectam divisibilidade e fatoração.
-- Este tópico pertence ao tema **Teoria dos números — propriedades profundas dos inteiros** e está no nível **avançado**.
+Para parte real de $s$ maior que 1, a função zeta é definida pela série
 
-### Fórmulas e propriedades
+$$
+\zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s} = 1 + \frac{1}{2^s} + \frac{1}{3^s} + \cdots.
+$$
 
-- $a=bq+r$, com $0\le r<b$.
-- $\operatorname{mdc}(a,b)\cdot\operatorname{mmc}(a,b)=ab$ para $a,b>0$.
-- Pequeno teorema de Fermat: $a^{p-1}\equiv1\pmod p$ se $p$ é primo e $p\nmid a$.
-- Euler: $a^{\varphi(n)}\equiv1\pmod n$ se $\gcd(a,n)=1$.
+Riemann estendeu $\zeta$ por continuação analítica para todo o plano complexo (exceto $s = 1$, onde tem um polo).
 
-**Exemplo.** Calcule $\operatorname{mdc}(48,18)$ pelo algoritmo de Euclides.
+### Produto de Euler
 
-$$48=2\cdot18+12;\quad18=1\cdot12+6;\quad12=2\cdot6+0.$$
+$\zeta$ conecta primos e análise complexa através do produto de Euler:
 
-Portanto, $\operatorname{mdc}(48,18)=6$.
+$$
+\zeta(s) = \prod_{p \text{ primo}} \frac{1}{1 - p^{-s}},
+$$
+
+válido para $\operatorname{Re}(s) > 1$. Cada primo contribui com um fator, de modo que a função "escuta" os primos.
+
+### Zeros e a reta crítica
+
+$\zeta$ tem zeros triviais em $s = -2, -4, -6, \dots$ e zeros não triviais na faixa crítica $0 < \operatorname{Re}(s) < 1$.
+
+A **hipótese de Riemann** afirma que todo zero não trivial de $\zeta$ está na **reta crítica** de parte real $1/2$:
+
+$$
+\operatorname{Re}(s) = \frac{1}{2}.
+$$
+
+### Conexão com os primos
+
+A localização exata dos zeros não triviais controla o termo de erro na aproximação do teorema dos números primos. Uma demonstração da hipótese refinaria a precisão da contagem $\pi(n)$.
+
+### Status
+
+A hipótese permanece não demonstrada até hoje. É um dos sete Problemas do Milênio do Clay Institute (prêmio de 1 milhão de dólares). Bilhões de zeros não triviais foram verificados numericamente e todos estão na reta crítica, mas isso não é uma prova.
+
+### Erros comuns
+
+- Achar que a hipótese já foi provada: não foi, embora haja vasta evidência numérica.
+- Confundir zeros triviais (números pares negativos) com não triviais (na reta crítica).
+- Achar que verificar bilhões de zeros é prova: evidência numérica forte, mas não demonstração para todos os zeros infinitos.

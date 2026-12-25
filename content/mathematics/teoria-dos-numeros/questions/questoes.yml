@@ -139,7 +139,7 @@ questions:
       - { id: c, text: "par" }
       - { id: d, text: "composto (divisível por 7)" }
       - { id: a, text: "primo" }
-      - { id: b, text: "composto ( divisível por 3)" }
+      - { id: b, text: "composto (divisível por 3)" }
     answer: a
     explanation: "Teste até √97 ≈ 9,8: não é divisível por 2, 3, 5 ou 7."
 
@@ -533,7 +533,7 @@ questions:
     type: numeric
     difficulty: medium
     skills: [mat30-aritmetica-modular]
-    statement: "Qual é o último dígito de 2⁸ (= 256)? (responda apenas com o número)"
+    statement: "Qual é o último dígito de 2⁸? (responda apenas com o número)"
     answer:
       type: exact_integer
       value: 6
@@ -659,7 +659,7 @@ questions:
     skills: [mat30-teorema-de-fermat]
     statement: "O teste de Fermat pode dar falso positivo para compostos (números de Carmichael)."
     answer: true
-    explanation: "Os números de Carmichael, como 561 = 3 × 11 × 17, 1105 e 1729, \"passam\" no teste para todas as bases coprimas com o módulo: enganos clássicos."
+    explanation: "Os números de Carmichael, como 561 = 3 × 11 × 17, 1105 e 1729, são compostos que \"passam\" no teste de Fermat para todas as bases coprimas com o módulo: enganos clássicos. (341 é apenas pseud-primo na base 2, não de Carmichael; 645 também não é de Carmichael.)"
 
   - id: mat30-teorema-de-fermat-g06
     type: numeric
@@ -690,7 +690,7 @@ questions:
     skills: [mat30-teorema-de-fermat]
     statement: "O pequeno teorema de Fermat exige que o módulo seja primo."
     answer: true
-    explanation: "Sem primalidade a fórmula quebra: 2⁸ = 256 dá resto 4 módulo 9."
+    explanation: "Pode quebrar quando o módulo não é primo: 2⁸ = 256 dá resto 4 módulo 9 (2⁸ ≢ 1 (mod 9))."
 
   - id: mat30-teorema-de-fermat-g09
     type: numeric
@@ -1120,7 +1120,7 @@ questions:
       - { id: a, text: "são sempre menores que 10" }
       - { id: b, text: "podem ser arbitrariamente grandes" }
     answer: b
-    explanation: "Exemplo clássico: (n+1)! + 2, …, (n+1)! + (n+1) são n+1 compostos consecutivos (cada termo é divisível por k), logo os intervalos entre primos podem ser arbitrariamente grandes."
+    explanation: "Exemplo clássico: (n+1)! + 2, …, (n+1)! + (n+1) são n compostos consecutivos (cada termo (n+1)!+k é divisível por k, para 2 ≤ k ≤ n+1), logo os intervalos entre primos consecutivos podem ser arbitrariamente grandes."
 
   - id: mat30-distribuicao-dos-numeros-primos-g10
     type: numeric
@@ -1233,6 +1233,6 @@ questions:
     type: true_false
     difficulty: hard
     skills: [mat30-hipotese-de-riemann]
-    statement: "Todos os zeros não trivialmente testados numericamente até hoje estão na reta crítica."
+    statement: "Todos os zeros não triviais de ζ testados numericamente até hoje estão na reta crítica."
     answer: true
     explanation: "Bilhões de verificações numéricas já rodaram: nenhum contraexemplo à vista."
