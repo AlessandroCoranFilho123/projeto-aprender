@@ -3,27 +3,58 @@ skill: mat15-equacoes-trigonometricas
 title: "Equações trigonométricas"
 ---
 
-A trigonometria relaciona ângulos, lados e funções periódicas. Ela conecta triângulos retângulos, o círculo unitário e fenômenos que se repetem.
+Resolver uma equação trigonométrica significa encontrar todos os ângulos que a satisfazem. Como seno, cosseno e tangente são periódicos, uma equação costuma ter infinitas soluções — a menos que se restrinja a um intervalo.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+**Neste tópico:** resolver equações trigonométricas elementares, com e sem intervalo, em graus.
 
-**Neste tópico:** resolver equações envolvendo funções trigonométricas.
+### Seno e cosseno igual a um valor
 
-### Conceitos essenciais
+Para $\cos x = c$ com $-1\le c\le 1$, as soluções em $[0^\circ,360^\circ]$ são dois ângulos simétricos em torno do eixo $x$ (exceto nos casos extremos $c=1$ e $c=-1$). A solução geral é:
 
-- Seno, cosseno e tangente podem ser definidos em triângulos retângulos e no círculo unitário.
-- Ângulos notáveis têm valores exatos que aparecem com frequência.
-- Identidades trigonométricas permitem simplificar expressões.
-- Leis dos senos e dos cossenos resolvem triângulos não retângulos.
-- Este tópico pertence ao tema **Trigonometria — relações entre ângulos e medidas** e está no nível **avançado**.
+$$
+x=\pm\arccos c+360^\circ k
+$$
 
-### Fórmulas e propriedades
+Para $\sin x = c$, a solução geral usa o arco seno e seu suplementar:
 
-- $\sin^2\theta+\cos^2\theta=1$.
-- $\sin\theta=\frac{\text{oposto}}{\text{hipotenusa}}$, $\cos\theta=\frac{\text{adjacente}}{\text{hipotenusa}}$, $\tan\theta=\frac{\sin\theta}{\cos\theta}$.
-- Lei dos senos: $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$.
-- Lei dos cossenos: $c^2=a^2+b^2-2ab\cos C$.
+$$
+x=\arcsin c+360^\circ k\quad\text{ou}\quad x=180^\circ-\arcsin c+360^\circ k
+$$
 
-**Exemplo.** Em um triângulo retângulo, o cateto oposto a $30^\circ$ mede $5$ cm. Qual é a hipotenusa?
+**Exemplo.** Resolver $\cos x=\frac12$ em $[0^\circ,360^\circ]$.
 
-$$\sin30^\circ=\frac{5}{h}\Rightarrow \frac12=\frac{5}{h}\Rightarrow h=10\text{ cm}.$$
+O ângulo de referência é $\arccos\frac12=60^\circ$. O cosseno é positivo nos quadrantes I e IV:
+
+$$
+x=60^\circ\quad\text{ou}\quad x=360^\circ-60^\circ=300^\circ
+$$
+
+A menor solução positiva é $60^\circ$.
+
+### Soluções gerais úteis
+
+$$
+\cos x=\cos a \iff x=\pm a+360^\circ k
+$$
+
+$$
+\sin x=1 \iff x=90^\circ+360^\circ k
+$$
+
+$$
+\cos x=-1 \iff x=180^\circ+360^\circ k
+$$
+
+### Quando não há solução
+
+Como $-1\le\sin x\le1$ e $-1\le\cos x\le1$, equações como $\sin x=2$ ou $\cos x=-2$ não têm solução real.
+
+**Exemplo.** Quantas soluções tem $\sin x=\frac12$ em $[0^\circ,360^\circ]$?
+
+Seno positivo nos quadrantes I e II: $x=30^\circ$ e $x=180^\circ-30^\circ=150^\circ$. São duas soluções.
+
+### Erros comuns
+
+- Esquecer o intervalo e responder apenas um ângulo quando há infinitas soluções.
+- Pedir "a menor solução positiva" sem especificar graus ou radianos (o valor numérico muda).
+- Tentar resolver $\sin x=2$ como se tivesse solução real.

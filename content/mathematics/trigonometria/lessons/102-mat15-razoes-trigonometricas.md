@@ -3,26 +3,44 @@ skill: mat15-razoes-trigonometricas
 title: "Razões trigonométricas"
 ---
 
-A trigonometria relaciona ângulos, lados e funções periódicas. Ela conecta triângulos retângulos, o círculo unitário e fenômenos que se repetem.
+Em um **triângulo retângulo**, as razões trigonométricas relacionam um ângulo agudo com os lados do triângulo. Seja $\theta$ um ângulo agudo: o lado oposto a $\theta$ chama-se **oposto**, o lado que forma o ângulo reto com a hipotenusa chama-se **adjacente**, e o lado frente ao ângulo reto é a **hipotenusa**.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+**Neste tópico:** compreender seno, cosseno e tangente em triângulos retângulos (e suas recíprocas secante, cossecante e cotangente).
 
-**Neste tópico:** compreender seno, cosseno e tangente em triângulos retângulos.
+### Definições (SOH CAH TOA)
 
-### Conceitos essenciais
+$$
+\sin\theta=\frac{\text{oposto}}{\text{hipotenusa}},\qquad
+\cos\theta=\frac{\text{adjacente}}{\text{hipotenusa}},\qquad
+\tan\theta=\frac{\text{oposto}}{\text{adjacente}}
+$$
 
-- Seno, cosseno e tangente podem ser definidos em triângulos retângulos e no círculo unitário.
-- Ângulos notáveis têm valores exatos que aparecem com frequência.
-- Identidades trigonométricas permitem simplificar expressões.
-- Leis dos senos e dos cossenos resolvem triângulos não retângulos.
-- Este tópico pertence ao tema **Trigonometria — relações entre ângulos e medidas** e está no nível **básico**.
+A tangente também se escreve como quociente:
 
-### Fórmulas e propriedades
+$$
+\tan\theta=\frac{\sin\theta}{\cos\theta}
+$$
 
-- $\sin^2\theta+\cos^2\theta=1$ e $\tan\theta=\sin\theta/\cos\theta$.
-- $\sin^2\theta+\cos^2\theta=1$.
-- $\sin\theta=\frac{\text{oposto}}{\text{hipotenusa}}$, $\cos\theta=\frac{\text{adjacente}}{\text{hipotenusa}}$, $\tan\theta=\frac{\sin\theta}{\cos\theta}$.
-- Lei dos senos: $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$.
-- Lei dos cossenos: $c^2=a^2+b^2-2ab\cos C$.
+Logo, $\tan\theta$ não está definida quando $\cos\theta = 0$, como em $\theta = 90^\circ$ (divisão por zero).
 
-**Exemplo.** Se $\sin\theta=3/5$ e $\theta$ está no primeiro quadrante, $\cos\theta=4/5$.
+### Razões recíprocas
+
+$$
+\sec\theta=\frac1{\cos\theta},\qquad
+\csc\theta=\frac1{\sin\theta},\qquad
+\cot\theta=\frac1{\tan\theta}=\frac{\text{adjacente}}{\text{oposto}}
+$$
+
+**Exemplo.** Num triângulo de lados 3, 4 e 5, qual é o seno do ângulo oposto ao lado 3?
+
+O lado oposto mede 3 e a hipotenusa mede 5:
+
+$$
+\sin\theta=\frac{3}{5}=0,6
+$$
+
+### Erros comuns
+
+- Confundir oposto e adjacente: eles dependem do ângulo escolhido; o adjacente é o lado que, junto com a hipotenusa, forma o ângulo.
+- Escrever $\tan\theta = \frac{\text{adjacente}}{\text{oposto}}$: essa é a cotangente, não a tangente.
+- Aplicar razões de triângulo retângulo a ângulos que não são agudos: para ângulos quaisquer usa-se o círculo unitário.

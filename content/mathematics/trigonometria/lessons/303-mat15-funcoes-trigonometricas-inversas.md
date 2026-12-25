@@ -3,27 +3,47 @@ skill: mat15-funcoes-trigonometricas-inversas
 title: "Funções trigonométricas inversas"
 ---
 
-A trigonometria relaciona ângulos, lados e funções periódicas. Ela conecta triângulos retângulos, o círculo unitário e fenômenos que se repetem.
+Como seno, cosseno e tangente não são injetoras em todo o seu domínio, define-se suas inversas restringindo cada uma a um **ramo principal**. O arco-seno, arco-cosseno e arco-tangente "desfazem" a função original apenas dentro desses intervalos.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+**Neste tópico:** arco-seno, arco-cosseno e arco-tangente, com domínios, imagens e composições.
 
-**Neste tópico:** estudar arco-seno, arco-cosseno e arco-tangente.
+### Ramo principal de cada inversa
 
-### Conceitos essenciais
+| Função | Domínio | Imagem (ramo principal) |
+|---|---|---|
+| $\arcsin x$ | $[-1,1]$ | $[-\frac{\pi}{2},\frac{\pi}{2}]$ = $[-90^\circ,90^\circ]$ |
+| $\arccos x$ | $[-1,1]$ | $[0,\pi]$ = $[0^\circ,180^\circ]$ |
+| $\arctan x$ | $\mathbb{R}$ | $(-\frac{\pi}{2},\frac{\pi}{2})$ = $(-90^\circ,90^\circ)$ |
 
-- Seno, cosseno e tangente podem ser definidos em triângulos retângulos e no círculo unitário.
-- Ângulos notáveis têm valores exatos que aparecem com frequência.
-- Identidades trigonométricas permitem simplificar expressões.
-- Leis dos senos e dos cossenos resolvem triângulos não retângulos.
-- Este tópico pertence ao tema **Trigonometria — relações entre ângulos e medidas** e está no nível **avançado**.
+### Composições
 
-### Fórmulas e propriedades
+Dentro do ramo principal, a composição se desfaz:
 
-- $\sin^2\theta+\cos^2\theta=1$.
-- $\sin\theta=\frac{\text{oposto}}{\text{hipotenusa}}$, $\cos\theta=\frac{\text{adjacente}}{\text{hipotenusa}}$, $\tan\theta=\frac{\sin\theta}{\cos\theta}$.
-- Lei dos senos: $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$.
-- Lei dos cossenos: $c^2=a^2+b^2-2ab\cos C$.
+$$
+\arcsin(\sin\theta)=\theta\quad\text{se }\theta\in[-90^\circ,90^\circ]
+$$
 
-**Exemplo.** Em um triângulo retângulo, o cateto oposto a $30^\circ$ mede $5$ cm. Qual é a hipotenusa?
+Fora desse intervalo, é preciso reduzir ao ramo principal.
 
-$$\sin30^\circ=\frac{5}{h}\Rightarrow \frac12=\frac{5}{h}\Rightarrow h=10\text{ cm}.$$
+**Exemplo.** Quanto vale $\arcsin(\sin120^\circ)$?
+
+$\sin120^\circ=\sin60^\circ=\frac{\sqrt3}{2}$. O arco-seno devolve o valor no ramo principal $[{-90}^\circ,90^\circ]$ cujo seno é $\frac{\sqrt3}{2}$, ou seja:
+
+$$
+\arcsin(\sin120^\circ)=\arcsin\frac{\sqrt3}{2}=60^\circ
+$$
+
+Não é $120^\circ$, porque $120^\circ$ não está no ramo principal do arco-seno.
+
+Outros exemplos diretos:
+
+- $\arcsin(1)=90^\circ$
+- $\arccos(-1)=180^\circ$
+- $\arctan(0)=0^\circ$
+- $\arcsin(0)=0^\circ$
+
+### Erros comuns
+
+- Acreditar que $\arcsin(\sin\theta)=\theta$ para qualquer $\theta$: só vale dentro do ramo principal.
+- Confundir imagem e domínio do arco-cosseno (domínio é $[-1,1]$, imagem é $[0^\circ,180^\circ]$).
+- Aplicar inversa a um valor fora de $[-1,1]$ no caso de arco-seno e arco-cosseno.

@@ -3,26 +3,39 @@ skill: mat15-lei-dos-cossenos
 title: "Lei dos cossenos"
 ---
 
-A trigonometria relaciona ângulos, lados e funções periódicas. Ela conecta triângulos retângulos, o círculo unitário e fenômenos que se repetem.
+A **lei dos cossenos** generaliza o teorema de Pitágoras para triângulos de qualquer tipo. Relaciona os três lados com o cosseno do ângulo incluído entre dois deles.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+**Neste tópico:** resolver triângulos não retângulos usando a lei dos cossenos, nos casos LAL e LLL.
 
-**Neste tópico:** resolver triângulos não retângulos utilizando relações entre lados e ângulos.
+### Fórmula
 
-### Conceitos essenciais
+Para o lado $a$, oposto ao ângulo $A$:
 
-- Seno, cosseno e tangente podem ser definidos em triângulos retângulos e no círculo unitário.
-- Ângulos notáveis têm valores exatos que aparecem com frequência.
-- Identidades trigonométricas permitem simplificar expressões.
-- Leis dos senos e dos cossenos resolvem triângulos não retângulos.
-- Este tópico pertence ao tema **Trigonometria — relações entre ângulos e medidas** e está no nível **intermediário**.
+$$
+a^2=b^2+c^2-2bc\cos A
+$$
 
-### Fórmulas e propriedades
+Análogamente para $b$ e $c$, permutando os vértices.
 
-- $c^2=a^2+b^2-2ab\cos C$.
-- $\sin^2\theta+\cos^2\theta=1$.
-- $\sin\theta=\frac{\text{oposto}}{\text{hipotenusa}}$, $\cos\theta=\frac{\text{adjacente}}{\text{hipotenusa}}$, $\tan\theta=\frac{\sin\theta}{\cos\theta}$.
-- Lei dos senos: $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$.
-- Lei dos cossenos: $c^2=a^2+b^2-2ab\cos C$.
+### Quando usar
 
-**Exemplo.** $a=5$, $b=7$, $C=60^\circ$: $c^2=25+49-35=39$.
+- **LAL**: dois lados e o ângulo entre eles — determina o triângulo de forma única (sem ambiguidade);
+- **LLL**: os três lados — também determina o triângulo de forma única.
+
+Se $A=90^\circ$, então $\cos A=0$ e a fórmula se reduz a $a^2=b^2+c^2$ (Pitágoras).
+
+**Exemplo.** Com $b=c=2$ e $A=60^\circ$, qual é $a^2$?
+
+$$
+a^2=2^2+2^2-2(2)(2)\cos60^\circ
+=4+4-8\cdot\frac12
+=8-4=4
+$$
+
+Logo $a=2$: o triângulo é equilátero de lado 2.
+
+### Erros comuns
+
+- Esquecer o termo $-2bc\cos A$ e aplicar Pitágoras diretamente a um triângulo não retângulo.
+- Usar o ângulo não incluído na fórmula da lei dos cossenos (ela exige o ângulo entre os dois lados conhecidos).
+- Confundir o sinal do termo do cosseno: é sempre menos ($-2bc\cos A$).

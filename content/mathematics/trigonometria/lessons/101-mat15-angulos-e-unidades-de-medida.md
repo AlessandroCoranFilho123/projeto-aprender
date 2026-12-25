@@ -3,27 +3,50 @@ skill: mat15-angulos-e-unidades-de-medida
 title: "Ângulos e unidades de medida"
 ---
 
-A trigonometria relaciona ângulos, lados e funções periódicas. Ela conecta triângulos retângulos, o círculo unitário e fenômenos que se repetem.
+Uma **medida de ângulo** nos diz quanto um raio gira em torno de um vértice. Na trigonometria, ângulos aparecem em triângulos retângulos, no círculo unitário e em funções periódicas. Para trabalhar com eles, precisamos de unidades comuns e de saber converter entre elas.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+**Neste tópico:** compreender graus, minutos, segundos e radianos, e converter entre graus e radianos.
 
-**Neste tópico:** compreender graus, minutos, segundos e radianos.
+### Graus sexagesimais
 
-### Conceitos essenciais
+Uma volta completa mede $360^\circ$. Assim:
 
-- Seno, cosseno e tangente podem ser definidos em triângulos retângulos e no círculo unitário.
-- Ângulos notáveis têm valores exatos que aparecem com frequência.
-- Identidades trigonométricas permitem simplificar expressões.
-- Leis dos senos e dos cossenos resolvem triângulos não retângulos.
-- Este tópico pertence ao tema **Trigonometria — relações entre ângulos e medidas** e está no nível **básico**.
+- meia volta: $180^\circ$
+- ângulo reto: $90^\circ$
 
-### Fórmulas e propriedades
+O grau se divide em **minutos** ($1^\circ = 60'$) e em **segundos** ($1' = 60''$), formando o sistema **graus-minutos-segundos (DMS)**.
 
-- $\sin^2\theta+\cos^2\theta=1$.
-- $\sin\theta=\frac{\text{oposto}}{\text{hipotenusa}}$, $\cos\theta=\frac{\text{adjacente}}{\text{hipotenusa}}$, $\tan\theta=\frac{\sin\theta}{\cos\theta}$.
-- Lei dos senos: $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}$.
-- Lei dos cossenos: $c^2=a^2+b^2-2ab\cos C$.
+### Radianos
 
-**Exemplo.** Em um triângulo retângulo, o cateto oposto a $30^\circ$ mede $5$ cm. Qual é a hipotenusa?
+O **radiano** é a unidade natural do círculo: um radiano é o ângulo central cujo arco mede exatamente um raio. Como o comprimento da circunferência é $2\pi r$, uma volta completa mede $2\pi$ radianos. Logo:
 
-$$\sin30^\circ=\frac{5}{h}\Rightarrow \frac12=\frac{5}{h}\Rightarrow h=10\text{ cm}.$$
+$$
+\pi \text{ rad} = 180^\circ
+$$
+
+### Conversão entre graus e radianos
+
+De $\pi \text{ rad} = 180^\circ$, obtemos os fatores de conversão:
+
+- de radianos para graus: multiplicar por $\dfrac{180^\circ}{\pi}$
+- de graus para radianos: multiplicar por $\dfrac{\pi}{180^\circ}$
+
+**Exemplo.** Converter $\dfrac{\pi}{4}$ radianos em graus.
+
+$$
+\dfrac{\pi}{4}\times \dfrac{180^\circ}{\pi} = \dfrac{180^\circ}{4} = 45^\circ
+$$
+
+Logo, $\dfrac{\pi}{4}$ rad $= 45^\circ$.
+
+**Exemplo.** Converter $30^\circ30'$ em graus decimais.
+
+$$
+30^\circ30' = 30^\circ + \dfrac{30}{60}^\circ = 30^\circ + 0,5^\circ = 30,5^\circ
+$$
+
+### Erros comuns
+
+- Confundir $\pi$ radianos com uma volta inteira: $\pi$ rad é meia volta ($180^\circ$); a volta completa é $2\pi$ rad ($360^\circ$).
+- Esquecer que $1^\circ = 60'$: ao converter DMS, dividir os minutos por 60, não por 100.
+- Usar graus onde o contexto pede radianos (ou vice-versa) ao avaliar funções trigonométricas.

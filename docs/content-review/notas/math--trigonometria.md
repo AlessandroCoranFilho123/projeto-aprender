@@ -20,3 +20,44 @@
 | menor | `mat15-angulos-notaveis-g04`, `-g05`, `-g06`, `-g07` (questions/questoes.yml) | Quatro questões testam valores de 0° e 90°, fora do escopo declarado do skill ("Identificar razões trigonométricas de 30°, 45° e 60°"); são conteúdo do círculo unitário (skill 201). | Substituir por questões com 30/45/60 (ex.: tan 30°, cos 45°) ou movê-las para mat15-circulo-trigonometrico. |
 | menor | Questões de `mat15-angulos-e-unidades-de-medida` (questions/questoes.yml) | A description do skill promete "graus, minutos, segundos e radianos", mas nenhuma questão envolve minutos e segundos (conversão DMS). | Incluir uma questão DMS (ex.: 30°30' em graus decimais) ou ajustar a description. |
 | menor | Skill `mat15-funcoes-trigonometricas-inversas` (questions/questoes.yml) | Skill avançado (order 303) sem nenhuma questão "hard" (4 easy, 6 medium), abaixo do esperado para o topo da trilha. | Incluir itens mais duros (ex.: arcsen(sen 120°), exigindo redução ao ramo principal — resultado 60°). |
+
+## Correções aplicadas
+
+### Questões (questions/questoes.yml) — ids, tipos e 10 por skill preservados
+- **Crítico** `mat15-relacoes-trigonometricas-g03`: explicação da paridade do cosseno reescrita ("cos(−x)=cos x: no ciclo unitário os pontos de x e −x têm a mesma abscissa; no gráfico, simetria em relação ao eixo y"). Gabarito (true) mantido.
+- **Maior** `mat15-angulos-e-unidades-de-medida-g03`: opção d "400 gons" trocada por "200 gons", eliminando a segunda alternativa correta (volta completa).
+- **Maior** `mat15-lei-dos-senos-g02`: enunciado reescrito ("casos ALA e caso ambíguo LALa"); removido o "AA isolado" que não determina triângulo.
+- **Menor** `mat15-equacoes-trigonometricas-g02` e `-g08`: acrescentado "em graus" aos enunciados (cos x = 1/2 e tan x = √3).
+- **Menor** `mat15-inequacoes-trigonometricas-g02`: opção correta passada para "[0°, 90°) ∪ (270°, 360°]" (inclui 0° e 360°, onde cos = 1 > 0).
+- **Menor** `mat15-angulos-notaveis-g04`, `-g05`, `-g06`, `-g07`: substituídas questões de 0°/90° (fora do escopo do skill) por 30°/45°/60° (sen 60°, cos 45°, sen 30° + cos 60°, cos 30°).
+- **Menor** `mat15-angulos-e-unidades-de-medida-g10: substituída por questão DMS (1,5° = 90 minutos de arco).
+- **Menor** `mat15-funcoes-trigonometricas-inversas-g05`: substituída por item hard "arcsen(sen 120°)" (resultado 60°, redução ao ramo principal).
+
+### skills.yml (apenas descriptions; ids, order_index, prerequisites, resources intocados)
+- `mat15-identidades-trigonometricas-fundamentais` (202): description agora cobre identidade fundamental, derivadas, arcos duplos e adição de ângulos.
+- `mat15-relacoes-trigonometricas` (203): description agora cobre redução, paridade, período, amplitude e ângulos suplementares (coerente com suas 10 questões).
+
+### Lições (lessons/) — todas as 12 reescritas, boilerplate removido
+- 101: graus/minutos/segundos/radianos, conversão graus↔radianos, DMS (nível básico).
+- 102: razões no triângulo retângulo (SOH CAH TOA), recíprocas, tan indefinida em 90° (básico).
+- 103: valores exatos de 30°/45°/60° via triângulos especiais e complementaridade (básico).
+- 201: ciclo unitário P(cos θ, sen θ), quadrantes, ângulos co-terminais (intermediário).
+- 202: identidade fundamental, 1+tan²=sec², 1+cot²=csc², arcos duplos, adição do cosseno (intermediário).
+- 203: período, paridade, amplitude, ângulos relacionados/suplementares (intermediário).
+- 204: lei dos senos, ALA e LALa ambíguo, razão = 2R (intermediário).
+- 205: lei dos cossenos, LAL/LLL, redução a Pitágoras (intermediário).
+- 301: equações trigonométricas, soluções gerais e em intervalo (avançado).
+- 302: inequações, intervalos de seno/cosseno/tangente, cos x > 0 corrigido (avançado).
+- 303: inversas, ramos principais, arcsen(sen 120°)=60° (avançado).
+- 304: séries de Fourier, harmônicos, coeficientes por integrais, paridade, fenômeno de Gibbs (avançado).
+
+Todas as lições seguem contexto → notação → exemplo passo a passo → erros comuns, LaTeX KaTeX estrito, pt-BR, front matter e nomes de arquivo preservados, sem H1 duplicando o título.
+
+### Verificação (gates)
+- `npm --prefix frontend run test` (content-math KaTeX estrito): 17.353 testes OK.
+- `node tools/quality/analyze-questions.mjs`: 0 erros editoriais; trigonometria 12 skills / 120 questões (10/skill).
+- `node tools/quality/duplicates.mjs --subject trigonometria`: 0 pares duplicados.
+- `mvn -f tools/content-importer/pom.xml exec:java "-Dexec.args=--validate-only"`: validação de conteúdo OK.
+- `node tools/quality/check-depth.mjs`: política de profundidade cumprida.
+
+Nenhum item deixado pendente: todos os achados (1 crítico, 4 maiores, 6 menores) da nota foram corrigidos.
