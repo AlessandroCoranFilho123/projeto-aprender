@@ -3,27 +3,39 @@ skill: mat20-permutacao-com-repeticao
 title: "Permutação com repetição"
 ---
 
-A análise combinatória conta possibilidades sem enumerar todos os casos. Ela usa princípios multiplicativos, permutações, arranjos e combinações.
+A **permutação com repetição** conta anagramas: de quantas maneiras se pode ordenar $n$ objetos quando alguns deles são iguais entre si? Cópias idênticas trocadas de lugar não produzem uma ordem nova, então se divide o total $n!$ pelo fatorial do tamanho de cada grupo de repetidos.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+Neste nível intermediário, você deve aplicar a fórmula $n!/(n_1!\,n_2!\cdots)$ a palavras com letras repetidas.
 
-**Neste tópico:** calcular organizações com elementos repetidos.
+### Notação
 
-### Conceitos essenciais
+Se há $n$ objetos no total, com grupos de tamanhos $n_1, n_2, \dots, n_k$ de objetos idênticos (e $n_1 + n_2 + \cdots + n_k = n$), o número de ordenações distintas é:
 
-- O princípio multiplicativo conta etapas sucessivas multiplicando possibilidades.
-- A ordem importa em arranjos e permutações; não importa em combinações.
-- Permutações com repetição descontam organizações iguais.
-- O triângulo de Pascal organiza coeficientes binomiais.
-- Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **intermediário**.
+$$
+\frac{n!}{n_1! \, n_2! \, \cdots \, n_k!}
+$$
 
-### Fórmulas e propriedades
+Quando não há repetições (cada $n_i = 1$), a fórmula se reduz à permutação simples $n!$.
 
-- $n!=n(n-1)\cdots1$, com $0!=1$.
-- Permutação simples: $P_n=n!$.
-- Arranjo: $A_{n,p}=\frac{n!}{(n-p)!}$.
-- Combinação: $C_{n,p}=\frac{n!}{p!(n-p)!}$.
+### Exemplo passo a passo
 
-**Exemplo.** De quantas maneiras podemos escolher $2$ pessoas entre $5$?
+Quantos anagramas distintos tem a palavra **BANANA** (6 letras, com A repetido 3 vezes e N repetido 2 vezes)?
 
-$$C_{5,2}=\frac{5!}{2!3!}=10.$$
+1. Total de letras: $n = 6$.
+2. Repetições: A aparece 3 vezes ($n_1 = 3$), N aparece 2 vezes ($n_2 = 2$), B aparece 1 vez.
+3. Aplique a fórmula:
+
+$$
+\frac{6!}{3! \, 2!} = \frac{720}{6 \times 2} = \frac{720}{12} = 60
+$$
+
+Há **60** anagramas distintos de BANANA.
+
+### Erros comuns
+
+- **Esquecer de dividir pelas repetições.** Calcular apenas $6! = 720$ conta ordens que diferem apenas pela troca de letras idênticas como se fossem diferentes, superestimando o resultado.
+- **Dividir apenas pelo maior grupo.** É preciso dividir pelo fatorial de **cada** grupo de repetidos ($3!$ e $2!$ no exemplo), não só por um deles.
+
+---
+
+Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **intermediário**.

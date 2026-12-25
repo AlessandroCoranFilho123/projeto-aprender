@@ -3,26 +3,60 @@ skill: mat20-fatorial
 title: "Fatorial"
 ---
 
-A análise combinatória conta possibilidades sem enumerar todos os casos. Ela usa princípios multiplicativos, permutações, arranjos e combinações.
+O **fatorial** de um número natural $n$, escrito $n!$, é o produto de todos os números naturais de $1$ até $n$. Ele aparece naturalmente ao contar ordens: o fatorial de $n$ é exatamente o número de maneiras de ordenar $n$ elementos distintos em uma fila.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+Neste nível intermediário, você deve calcular fatoriais, usar a recorrência $n! = n \times (n-1)!$ e reconhecer a convenção $0! = 1$.
 
-**Neste tópico:** compreender e calcular produtos de números naturais consecutivos.
+### Notação
 
-### Conceitos essenciais
+$$
+n! = n \times (n-1) \times (n-2) \times \cdots \times 2 \times 1
+$$
 
-- O princípio multiplicativo conta etapas sucessivas multiplicando possibilidades.
-- A ordem importa em arranjos e permutações; não importa em combinações.
-- Permutações com repetição descontam organizações iguais.
-- O triângulo de Pascal organiza coeficientes binomiais.
-- Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **intermediário**.
+com a convenção fundamental:
 
-### Fórmulas e propriedades
+$$
+0! = 1
+$$
 
-- $n!=n(n-1)\cdots1$ e $0!=1$.
-- $n!=n(n-1)\cdots1$, com $0!=1$.
-- Permutação simples: $P_n=n!$.
-- Arranjo: $A_{n,p}=\frac{n!}{(n-p)!}$.
-- Combinação: $C_{n,p}=\frac{n!}{p!(n-p)!}$.
+A recorrência que desfaz o fatorial um fator por vez é:
 
-**Exemplo.** $5!=5\cdot4\cdot3\cdot2\cdot1=120$.
+$$
+n! = n \times (n-1)! \qquad (n \ge 1)
+$$
+
+### Exemplo passo a passo
+
+Quanto vale $5!$?
+
+1. Escreva o produto: $5! = 5 \times 4 \times 3 \times 2 \times 1$.
+2. Calcule aos pares: $5 \times 4 = 20$, depois $20 \times 3 = 60$.
+3. Continue: $60 \times 2 = 120$, e $120 \times 1 = 120$.
+
+$$
+5! = 5 \times 4 \times 3 \times 2 \times 1 = 120
+$$
+
+O valor de $5!$ é **120**.
+
+### Por que $0! = 1$?
+
+Pode parecer estranho, mas $0! = 1$ é uma convenção que mantém as fórmulas da contagem coerentes. Interpretando como "quantas maneiras de ordenar zero elementos", há exatamente **uma** maneira: a fila vazia. Sem essa convenção, fórmulas como arranjos e combinações quebrariam em casos-limite.
+
+### Crescimento do fatorial
+
+O fatorial cresce muito rapidamente — mais rápido que qualquer exponencial $a^n$ para $n$ suficientemente grande. Isso acontece porque $n!$ acumula fatores que vão crescendo ($1, 2, 3, \dots, n$), enquanto $a^n$ sempre multiplica pelo mesmo $a$. Por exemplo, já em $n = 6$:
+
+$$
+6! = 720 \quad \text{e} \quad 2^6 = 64
+$$
+
+### Erros comuns
+
+- **Achar que $0! = 0$.** Não: $0! = 1$ por convenção.
+- **Confundir $n!$ com $n^2$ ou $2^n$.** O fatorial não é potência: $4! = 24$, não $16$ nem $8$.
+- **Esquecer a recorrência.** $n! = n \times (n-1)!$ é útil para simplificar razões como $\frac{6!}{4!} = 6 \times 5 = 30$.
+
+---
+
+Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **intermediário**.

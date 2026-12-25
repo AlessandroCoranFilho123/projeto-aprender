@@ -3,26 +3,41 @@ skill: mat20-arranjo-simples
 title: "Arranjo simples"
 ---
 
-A análise combinatória conta possibilidades sem enumerar todos os casos. Ela usa princípios multiplicativos, permutações, arranjos e combinações.
+O **arranjo simples** conta seleções **ordenadas** de $p$ elementos escolhidos entre $n$ elementos distintos, sem repetição (cada elemento usado no máximo uma vez). A ordem importa: escolher A depois de B é diferente de escolher B depois de A.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+Neste nível intermediário, você deve usar a fórmula $A(n,p) = \frac{n!}{(n-p)!}$ e distinguir arranjo (ordem importa) de combinação (ordem não importa).
 
-**Neste tópico:** contar seleções ordenadas de elementos sem repetição.
+### Notação
 
-### Conceitos essenciais
+O número de arranjos de $n$ elementos tomados $p$ a $p$ é:
 
-- O princípio multiplicativo conta etapas sucessivas multiplicando possibilidades.
-- A ordem importa em arranjos e permutações; não importa em combinações.
-- Permutações com repetição descontam organizações iguais.
-- O triângulo de Pascal organiza coeficientes binomiais.
-- Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **intermediário**.
+$$
+A(n,p) = \frac{n!}{(n-p)!}
+$$
 
-### Fórmulas e propriedades
+Você preenche $p$ posições em cadeia: $n$ opções para a primeira, $(n-1)$ para a segunda, ..., até $(n-p+1)$ para a última. São exatamente $p$ fatores.
 
-- $A_{n,p}=\frac{n!}{(n-p)!}$.
-- $n!=n(n-1)\cdots1$, com $0!=1$.
-- Permutação simples: $P_n=n!$.
-- Arranjo: $A_{n,p}=\frac{n!}{(n-p)!}$.
-- Combinação: $C_{n,p}=\frac{n!}{p!(n-p)!}$.
+### Exemplo passo a passo
 
-**Exemplo.** $A_{5,2}=5\cdot4=20$.
+De quantas maneiras 8 atletas podem disputar ouro, prata e bronze?
+
+1. Primeira posição (ouro): 8 atletas à escolha.
+2. Segunda posição (prata): restam 7.
+3. Terceira posição (bronze): restam 6.
+
+São 3 posições, então:
+
+$$
+A(8,3) = \frac{8!}{(8-3)!} = \frac{8!}{5!} = 8 \times 7 \times 6 = 336
+$$
+
+Há **336** pódios ordenados possíveis.
+
+### Erros comuns
+
+- **Dividir por $p!$.** Dividir por $p!$ elimina a ordem e transforma o arranjo em combinação. Como o pódio tem ordem (ouro ≠ prata ≠ bronze), não se divide por $3!$.
+- **Confundir com permutação.** $A(n,n) = n!$ é a permutação simples (usa todos os elementos). Quando $p < n$, é arranjo.
+
+---
+
+Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **intermediário**.

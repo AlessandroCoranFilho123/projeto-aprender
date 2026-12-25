@@ -3,27 +3,40 @@ skill: mat20-principio-aditivo
 title: "Princípio aditivo"
 ---
 
-A análise combinatória conta possibilidades sem enumerar todos os casos. Ela usa princípios multiplicativos, permutações, arranjos e combinações.
+O **princípio aditivo** (ou princípio da soma) é a regra de contagem para quando você tem alternativas **mutuamente exclusivas**: escolher uma delas impede escolher as outras. Em vez de enumerar todas as possibilidades uma a uma, você soma as contagens de cada caso separado.
 
-No nível básico, a prioridade é compreender o significado, reconhecer os elementos envolvidos e resolver casos diretos com segurança.
+Neste nível básico, o foco é reconhecer a palavra-chave **"ou"** entre casos que não se sobrepõem e aplicar a soma com segurança.
 
-**Neste tópico:** contar possibilidades quando diferentes alternativas são mutuamente exclusivas.
+### Notação
 
-### Conceitos essenciais
+Se há $m$ maneiras de realizar a alternativa A e $n$ maneiras de realizar a alternativa B, e A e B não podem acontecer ao mesmo tempo, então o número total de maneiras de escolher **uma delas** é:
 
-- O princípio multiplicativo conta etapas sucessivas multiplicando possibilidades.
-- A ordem importa em arranjos e permutações; não importa em combinações.
-- Permutações com repetição descontam organizações iguais.
-- O triângulo de Pascal organiza coeficientes binomiais.
-- Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **básico**.
+$$
+m + n
+$$
 
-### Fórmulas e propriedades
+A regra se estende a mais de dois casos: some as contagens de todos os casos mutuamente exclusivos.
 
-- $n!=n(n-1)\cdots1$, com $0!=1$.
-- Permutação simples: $P_n=n!$.
-- Arranjo: $A_{n,p}=\frac{n!}{(n-p)!}$.
-- Combinação: $C_{n,p}=\frac{n!}{p!(n-p)!}$.
+### Exemplo passo a passo
 
-**Exemplo.** De quantas maneiras podemos escolher $2$ pessoas entre $5$?
+Uma jornada pode ser feita por **3 rotas de carro** ou **2 rotas de ônibus**. De quantas maneiras se pode fazer a jornada?
 
-$$C_{5,2}=\frac{5!}{2!3!}=10.$$
+1. Caso carro: 3 rotas possíveis.
+2. Caso ônibus: 2 rotas possíveis.
+3. Os casos são exclusivos (você escolhe carro **ou** ônibus, não os dois ao mesmo tempo).
+4. Aplique o princípio aditivo: $3 + 2 = 5$.
+
+$$
+3 + 2 = 5
+$$
+
+Há **5** maneiras de fazer a jornada.
+
+### Erros comuns
+
+- **Somar casos que não são exclusivos.** Se um aluno faz matemática **ou** física, mas alguns fazem ambas, somar $4 + 5$ conta os que fazem as duas disciplinas duas vezes. Nesses casos entra o princípio da inclusão e exclusão (skill avançado), não o simples princípio aditivo.
+- **Usar o princípio aditivo para etapas sequenciais.** Se a escolha tem etapas ("escolha X **e depois** escolha Y"), as opções se multiplicam, não somam — esse é o princípio multiplicativo (skill `mat20-principio-multiplicativo`).
+
+---
+
+Este tópico pertence ao tema **Análise combinatória — contagem e possibilidades** e está no nível **básico**.
