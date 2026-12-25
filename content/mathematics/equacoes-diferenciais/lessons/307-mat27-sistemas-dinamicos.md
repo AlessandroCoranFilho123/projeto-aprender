@@ -3,26 +3,44 @@ skill: mat27-sistemas-dinamicos
 title: "Sistemas dinâmicos"
 ---
 
-Equações diferenciais relacionam uma função desconhecida às suas derivadas. Elas modelam crescimento, decaimento, oscilações e sistemas dinâmicos.
+Um sistema dinâmico estuda como o estado de um sistema evolui com o tempo, dado por uma equação do tipo $x' = f(x)$. O foco não é encontrar uma fórmula fechada para $x(t)$, mas sim entender o comportamento qualitativo: pontos de equilíbrio, sua estabilidade, ciclos limite e bifurcações.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Contexto
 
-**Neste tópico:** analisar estabilidade, trajetórias e comportamento de sistemas ao longo do tempo.
+Em vez de resolver a equação, pergunta-se: para onde as trajetórias tendem? Elas se estabilizam em um equilíbrio, oscilam em um ciclo limite ou divergem? Exemplos incluem a equação logística de crescimento populacional ($x' = rx(1 - x/K)$), sistemas mecânicos e modelos de reações químicas. O plano de fase representa cada estado como um ponto e as setas mostram a evolução temporal.
 
-### Conceitos essenciais
+### Notação
 
-- A ordem da equação é a ordem da derivada mais alta.
-- Uma solução geral contém constantes que são determinadas por condições iniciais.
-- Equações separáveis podem ser resolvidas isolando variáveis e integrando.
-- Transformadas convertem equações diferenciais em equações algébricas.
-- Este tópico pertence ao tema **Equações diferenciais — modelagem de fenômenos dinâmicos** e está no nível **avançado**.
+- $x' = f(x)$: sistema autônomo (o lado direito não depende explicitamente do tempo).
+- Ponto de equilíbrio (ponto fixo): $f(x^*) = 0$; o estado não muda.
+- Estabilidade: trajetórias que começam próximas a $x^*$ convergem para ele (estável) ou se afastam (instável).
+- Equação logística: $x' = rx(1 - x/K)$; equilíbrios em $x = 0$ e $x = K$ (capacidade de suporte).
+- Ciclo limite: órbita fechada isolada no plano de fase.
+- Bifurcação: mudança qualitativa na dinâmica causada por variação de um parâmetro.
+- Linearização: perto de um equilíbrio, $f$ é aproximada pela matriz jacobiana $J = Df$.
 
-### Fórmulas e propriedades
+### Exemplo resolvido passo a passo
 
-- Separável: $\frac{dy}{dx}=g(x)h(y)\Rightarrow\frac{dy}{h(y)}=g(x)\,dx$.
-- Linear de 1ª ordem: $y'+P(x)y=Q(x)$; fator integrante $\mu=e^{\int P(x)dx}$.
-- Laplace: $\mathcal{L}\{y'\}=sY(s)-y(0)$.
+Encontre os pontos de equilíbrio de $x' = x(x - 3)$ e diga quantos são e qual o maior.
 
-**Exemplo.** Resolva $y'=2y$.
+1. Os pontos de equilíbrio satisfazem $f(x) = 0$:
+   $$
+   x(x - 3) = 0.
+   $$
+2. Resolva o produto igual a zero:
+   $$
+   x = 0 \quad\text{ou}\quad x - 3 = 0 \quad\Longrightarrow\quad x = 3.
+   $$
+3. Portanto, há exatamente **dois** pontos de equilíbrio: $0$ e $3$.
+4. O maior deles é $3$.
 
-$$\frac{dy}{y}=2\,dx\Rightarrow\ln|y|=2x+C\Rightarrow y=Ce^{2x}.$$
+### Erros comuns
+
+- **Achar que o equilíbrio é sempre $x = 0$.** Depende de $f$; aqui há equilíbrios em 0 e 3.
+- **Confundir estável com assintoticamente estável.** Estável significa que trajetórias próximas permanecem próximas; assintoticamente estável significa que convergem para o equilíbrio.
+- **Achar que bifurcação é um salto para o infinito.** Bifurcação é uma mudança qualitativa (ex.: de nó para sela) ao variar um parâmetro.
+- **Esquecer que o jacobiano governa a estabilidade local.** Perto do equilíbrio, o comportamento é dado pela linearização.
+
+### Ligação com os pré-requisitos
+
+Requisita a equação de Laplace (306): funções suaves, equilíbrio e comportamento em domínios, que reaparecem aqui como pontos de equilíbrio e estabilidade. Fecha o tema de equações diferenciais, passando da solução analítica de equações individuais à análise qualitativa do comportamento de sistemas ao longo do tempo.
