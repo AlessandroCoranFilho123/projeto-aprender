@@ -3,28 +3,27 @@ skill: mat11-funcao-definida-por-partes
 title: "Função definida por partes"
 ---
 
-Funções descrevem como uma variável depende de outra. Elas conectam tabelas, fórmulas e gráficos e permitem modelar variações.
+Nem toda função usa uma única expressão para todo valor de $x$. Uma **função definida por partes** escolhe a regra de acordo com o intervalo ou condição em que $x$ se encontra. Isso é útil para modelar situações que mudam de comportamento, como tarifas que variam conforme o consumo. A função modular $|x|$ (skill anterior) é, de fato, um caso particular de função por partes. Este tópico prepara a composição de funções, onde a saída de uma pode cair em diferentes "partes" da outra.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Notação
 
-**Neste tópico:** compreender funções cuja expressão depende do intervalo ou condição da variável.
+Escreve-se com chaves, indicando cada regra e seu intervalo:
 
-### Conceitos essenciais
+$$f(x) = \begin{cases} x + 1 & \text{se } x < 0 \\ x^2 & \text{se } x \geq 0 \end{cases}$$
 
-- Uma função associa cada elemento do domínio a exatamente um elemento do contradomínio.
-- O gráfico é o conjunto de pares $(x,f(x))$ no plano cartesiano.
-- Funções podem ser compostas, invertidas e transformadas por deslocamentos e escalas.
-- Cada família de funções tem domínio, imagem e comportamento próprios.
-- Este tópico pertence ao tema **Funções — relações entre variáveis** e está no nível **intermediário**.
+O **domínio** é a união dos intervalos de todas as partes. Para avaliar $f(a)$, primeiro descubra em qual intervalo $a$ cai e só então use a regra correspondente.
 
-### Fórmulas e propriedades
+### Exemplo passo a passo
 
-- Função afim: $f(x)=ax+b$, com taxa de variação $a$.
-- Função quadrática: $f(x)=ax^2+bx+c$, vértice em $x_v=-b/(2a)$.
-- Composição: $(f\circ g)(x)=f(g(x))$.
+Seja $f(x) = x + 1$ quando $x < 0$ e $f(x) = x^2$ quando $x \geq 0$. Calcule $f(-2)$ e $f(2)$.
 
-**Exemplo.** Para $f(x)=2x+1$, calcule $f(3)$ e esboce o gráfico.
+1. Para $f(-2)$: como $-2 < 0$, usa a primeira regra: $f(-2) = -2 + 1 = -1$.
+2. Para $f(2)$: como $2 \geq 0$, usa a segunda regra: $f(2) = 2^2 = 4$.
 
-$$f(3)=2\cdot3+1=7.$$
+Repare no limite $x = 0$: como a segunda regra vale para $x \geq 0$, temos $f(0) = 0^2 = 0$ (não $0 + 1$).
 
-O gráfico é uma reta que passa por $(0,1)$ e sobe $2$ unidades para cada $1$ unidade em $x$.
+### Erros comuns
+
+- Usar a regra errada no ponto de divisão dos intervalos: preste atenção se o limite é "<" ou "$\le$" (ou ">" ou "$\ge$").
+- Achar que toda função por partes é o valor absoluto: $|x|$ é um exemplo, mas existem muitas outras.
+- Esquecer que o domínio é a **união** dos intervalos, não a interseção.

@@ -3,28 +3,35 @@ skill: mat11-estudo-completo-de-funcoes
 title: "Estudo completo de funções"
 ---
 
-Funções descrevem como uma variável depende de outra. Elas conectam tabelas, fórmulas e gráficos e permitem modelar variações.
+O estudo completo une em um só lugar tudo o que se aprendeu sobre funções: domínio, imagem, crescimento, decrescimento, simetria, extremos e comportamento assintótico. Em vez de tratar cada peça isoladamente, aqui se faz uma leitura integrada do gráfico de uma função. Este é o último skill do tema Funções e pressupõe todos os anteriores (conceito, representação, plano cartesiano, funções específicas e transformações).
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Domínio e imagem
 
-**Neste tópico:** analisar domínio, imagem, crescimento, decrescimento, continuidade, simetria, extremos e comportamento assintótico.
+- **Domínio**: todos os valores de $x$ para os quais $f(x)$ está definida. Ex.: em $f(x) = \frac{1}{x-2}$, $x \neq 2$.
+- **Imagem**: todos os valores de $y$ que a função de fato assume. Ex.: em $f(x) = x^2$, $y \geq 0$.
 
-### Conceitos essenciais
+### Crescimento, decrescimento e simetria
 
-- Uma função associa cada elemento do domínio a exatamente um elemento do contradomínio.
-- O gráfico é o conjunto de pares $(x,f(x))$ no plano cartesiano.
-- Funções podem ser compostas, invertidas e transformadas por deslocamentos e escalas.
-- Cada família de funções tem domínio, imagem e comportamento próprios.
-- Este tópico pertence ao tema **Funções — relações entre variáveis** e está no nível **avançado**.
+- $f$ é **crescente** se $x_1 < x_2$ implica $f(x_1) < f(x_2)$.
+- $f$ é **par** se $f(-x) = f(x)$ (simétrica em relação ao eixo y; ex.: $x^2$, $\cos x$).
+- $f$ é **ímpar** se $f(-x) = -f(x)$ (simétrica em relação à origem; ex.: $x^3$, $\sin x$).
 
-### Fórmulas e propriedades
+### Extremos e assíntotas
 
-- Função afim: $f(x)=ax+b$, com taxa de variação $a$.
-- Função quadrática: $f(x)=ax^2+bx+c$, vértice em $x_v=-b/(2a)$.
-- Composição: $(f\circ g)(x)=f(g(x))$.
+- Um **mínimo** é o menor valor atingido; um **máximo**, o maior. Ex.: $|x|$ tem mínimo $0$ em $x = 0$.
+- Uma **assíntota horizontal** descreve o que $f$ se aproxima quando $x \to \pm\infty$. Ex.: $1/x$ se aproxima de $0$.
 
-**Exemplo.** Para $f(x)=2x+1$, calcule $f(3)$ e esboce o gráfico.
+### Exemplo passo a passo
 
-$$f(3)=2\cdot3+1=7.$$
+Estude $f(x) = x^2$.
 
-O gráfico é uma reta que passa por $(0,1)$ e sobe $2$ unidades para cada $1$ unidade em $x$.
+1. Domínio: $\mathbb{R}$ (todo real pode ser elevado ao quadrado).
+2. Imagem: $[0, +\infty)$, pois $x^2 \geq 0$.
+3. Crescimento: decresce em $(-\infty, 0]$ e cresce em $[0, +\infty)$; mínimo $0$ em $x = 0$.
+4. Simetria: par, pois $(-x)^2 = x^2$.
+
+### Erros comuns
+
+- Confundir domínio com imagem: domínio são as entradas ($x$), imagem são as saídas ($y$).
+- Achar que função par significa $f(x) = 0$: par é $f(-x) = f(x)$, simetria vertical.
+- Achar que a assíntota horizontal é um "valor mínimo": ela descreve o comportamento quando $x$ tende ao infinito, não um extremo da função.

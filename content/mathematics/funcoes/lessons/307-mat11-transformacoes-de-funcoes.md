@@ -3,28 +3,29 @@ skill: mat11-transformacoes-de-funcoes
 title: "Transformações de funções"
 ---
 
-Funções descrevem como uma variável depende de outra. Elas conectam tabelas, fórmulas e gráficos e permitem modelar variações.
+Transformar uma função significa mover, espelhar ou esticar seu gráfico sem mudar a família a que ela pertence. Partindo de uma função base $f(x)$, cria-se $g(x)$ alterando a entrada ($x$) ou a saída ($f(x)$). Essas regras valem para qualquer função: afim, quadrática, modular, exponencial, etc. Este tópico consolida o estudo de gráficos iniciado nas skills anteriores e é usada no estudo completo de funções para localizar vértices e assíntotas.
 
-No nível avançado, espera-se que você conecte o tópico a definições mais gerais, analise casos-limite e explique o raciocínio com precisão.
+### Notação e regras
 
-**Neste tópico:** analisar deslocamentos, reflexões, alongamentos e compressões de gráficos.
+| Transformação | Efeito no gráfico |
+|---|---|
+| $f(x) + k$, $k > 0$ | desloca $k$ unidades para **cima** |
+| $f(x) + k$, $k < 0$ | desloca $|k|$ unidades para **baixo** |
+| $f(x + h)$, $h > 0$ | desloca $h$ unidades para a **esquerda** |
+| $f(x + h)$, $h < 0$ | desloca $|h|$ unidades para a **direita** |
+| $-f(x)$ | reflete em relação ao **eixo x** |
+| $f(-x)$ | reflete em relação ao **eixo y** |
 
-### Conceitos essenciais
+### Exemplo passo a passo
 
-- Uma função associa cada elemento do domínio a exatamente um elemento do contradomínio.
-- O gráfico é o conjunto de pares $(x,f(x))$ no plano cartesiano.
-- Funções podem ser compostas, invertidas e transformadas por deslocamentos e escalas.
-- Cada família de funções tem domínio, imagem e comportamento próprios.
-- Este tópico pertence ao tema **Funções — relações entre variáveis** e está no nível **avançado**.
+Seja $f(x) = x^2$ e $g(x) = (x - 3)^2 + 2$. O vértice de $f$ é $(0, 0)$. Ache o vértice de $g$.
 
-### Fórmulas e propriedades
+1. A forma $(x - h)^2 + k$ tem vértice $(h, k)$.
+2. Aqui $h = 3$ (deslocamento 3 para a direita) e $k = 2$ (deslocamento 2 para cima).
+3. Vértice de $g$: $(3, 2)$. Soma das coordenadas: $3 + 2 = 5$.
 
-- Função afim: $f(x)=ax+b$, com taxa de variação $a$.
-- Função quadrática: $f(x)=ax^2+bx+c$, vértice em $x_v=-b/(2a)$.
-- Composição: $(f\circ g)(x)=f(g(x))$.
+### Erros comuns
 
-**Exemplo.** Para $f(x)=2x+1$, calcule $f(3)$ e esboce o gráfico.
-
-$$f(3)=2\cdot3+1=7.$$
-
-O gráfico é uma reta que passa por $(0,1)$ e sobe $2$ unidades para cada $1$ unidade em $x$.
+- Achar que $f(x + h)$ com $h > 0$ desloca para a direita: é o **contrário**, vai para a esquerda (antiintuitivo, pois age na entrada).
+- Confundir $-f(x)$ (reflexão no eixo x, inverte $y$) com $f(-x)$ (reflexão no eixo y, inverte $x$).
+- Esquecer que transformações dentro dos parênteses atuam em $x$ (efeito "invertido") e fora atuam em $y$ (efeito direto).

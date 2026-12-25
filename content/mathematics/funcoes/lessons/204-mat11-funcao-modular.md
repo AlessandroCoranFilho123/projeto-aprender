@@ -3,28 +3,37 @@ skill: mat11-funcao-modular
 title: "Função modular"
 ---
 
-Funções descrevem como uma variável depende de outra. Elas conectam tabelas, fórmulas e gráficos e permitem modelar variações.
+O valor absoluto de um número é sua distância até a origem, sem importar o sinal. A **função modular** coloca essa ideia em uma função: $f(x) = |x|$ devolve sempre um resultado não negativo, transformando negativos em positivos e deixando os positivos inalterados. Seu gráfico tem formato de "V" e é um exemplo clássico de função definida por partes (estudada no skill anterior). Este tópico prepara as transformações de gráficos, como o deslocamento do vértice.
 
-No nível intermediário, você deve combinar esse conceito com os anteriores, escolher o método adequado e justificar cada passagem.
+### Notação
 
-**Neste tópico:** estudar funções que envolvem valor absoluto e seus gráficos.
+O módulo de $x$ se escreve $|x|$ e vale:
 
-### Conceitos essenciais
+$$|x| = \begin{cases} x & \text{se } x \geq 0 \\ -x & \text{se } x < 0 \end{cases}$$
 
-- Uma função associa cada elemento do domínio a exatamente um elemento do contradomínio.
-- O gráfico é o conjunto de pares $(x,f(x))$ no plano cartesiano.
-- Funções podem ser compostas, invertidas e transformadas por deslocamentos e escalas.
-- Cada família de funções tem domínio, imagem e comportamento próprios.
-- Este tópico pertence ao tema **Funções — relações entre variáveis** e está no nível **intermediário**.
+Assim, $|-3| = 3$ e $|5| = 5$. Uma propriedade chave é $|-a| = |a|$: opostos estão à mesma distância da origem.
 
-### Fórmulas e propriedades
+### Gráfico da função modular
 
-- Função afim: $f(x)=ax+b$, com taxa de variação $a$.
-- Função quadrática: $f(x)=ax^2+bx+c$, vértice em $x_v=-b/(2a)$.
-- Composição: $(f\circ g)(x)=f(g(x))$.
+O gráfico de $f(x) = |x|$ é um "V" com vértice na origem $(0, 0)$:
 
-**Exemplo.** Para $f(x)=2x+1$, calcule $f(3)$ e esboce o gráfico.
+- Para $x \geq 0$: $f(x) = x$ (reta subindo para a direita).
+- Para $x < 0$: $f(x) = -x$ (reta descendo da esquerda).
 
-$$f(3)=2\cdot3+1=7.$$
+O valor mínimo é $|0| = 0$, e a imagem é $[0, +\infty)$.
 
-O gráfico é uma reta que passa por $(0,1)$ e sobe $2$ unidades para cada $1$ unidade em $x$.
+### Exemplo passo a passo
+
+Seja $f(x) = |x - 2|$. Calcule $f(0)$, $f(2)$ e $f(5)$, e localize o vértice.
+
+1. $f(0) = |0 - 2| = |-2| = 2$.
+2. $f(2) = |2 - 2| = |0| = 0$ — aqui o vértice toca o eixo x.
+3. $f(5) = |5 - 2| = |3| = 3$.
+
+O "V" encosta no eixo x onde $x - 2 = 0$, ou seja, em $x = 2$: o vértice é $(2, 0)$, o gráfico de $|x|$ deslocado 2 unidades para a direita.
+
+### Erros comuns
+
+- Acreditar que o valor absoluto pode ser negativo: $|x| \geq 0$ sempre.
+- Esquecer que $|x - 2| = 0$ ocorre em $x = 2$ (e não em $x = -2$): resolva o que está **dentro** do módulo igual a zero.
+- Confundir $|x - 2|$ com $|x| - 2$: são expressões diferentes (uma desloca o vértice, a outra desloca todo o gráfico para baixo).
