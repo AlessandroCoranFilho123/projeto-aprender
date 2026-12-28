@@ -201,6 +201,8 @@ export interface components {
             subjectSlug: string;
             subjectTitle: string;
             discipline: string;
+            /** @description Recursos externos de estudo desta habilidade (vídeo ou leitura) */
+            resources?: components["schemas"]["SubjectResourceDTO"][] | null;
         };
         /** @description Sessão de prática amostrada no servidor */
         PracticeSessionDTO: {

@@ -47,6 +47,10 @@ public class SkillDTO {
     @Schema(requiredMode = Schema.RequiredMode.REQUIRED)
     private String discipline;
 
+    @Schema(nullable = true,
+            description = "Recursos externos de estudo desta habilidade (vídeo ou leitura)")
+    private List<SubjectResourceDTO> resources;
+
     public SkillDTO() {}
 
     public SkillDTO(UUID id, String code, String name, String description,
@@ -61,6 +65,16 @@ public class SkillDTO {
                     long questionCount, Map<String, Long> difficultyCounts,
                     UUID subjectId, String subjectSlug, String subjectTitle,
                     String discipline) {
+        this(id, code, name, description, orderIndex, prerequisiteCodes,
+                questionCount, difficultyCounts, subjectId, subjectSlug,
+                subjectTitle, discipline, List.of());
+    }
+
+    public SkillDTO(UUID id, String code, String name, String description,
+                    Integer orderIndex, List<String> prerequisiteCodes,
+                    long questionCount, Map<String, Long> difficultyCounts,
+                    UUID subjectId, String subjectSlug, String subjectTitle,
+                    String discipline, List<SubjectResourceDTO> resources) {
         this.id = id;
         this.code = code;
         this.name = name;
@@ -73,6 +87,7 @@ public class SkillDTO {
         this.subjectSlug = subjectSlug;
         this.subjectTitle = subjectTitle;
         this.discipline = discipline;
+        this.resources = resources;
     }
 
     public UUID getId() { return id; }
@@ -112,4 +127,7 @@ public class SkillDTO {
 
     public String getDiscipline() { return discipline; }
     public void setDiscipline(String discipline) { this.discipline = discipline; }
+
+    public List<SubjectResourceDTO> getResources() { return resources; }
+    public void setResources(List<SubjectResourceDTO> resources) { this.resources = resources; }
 }

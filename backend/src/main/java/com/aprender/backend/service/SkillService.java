@@ -3,6 +3,7 @@ package com.aprender.backend.service;
 import com.aprender.backend.domain.ContentNode;
 import com.aprender.backend.domain.Skill;
 import com.aprender.backend.dto.SkillDTO;
+import com.aprender.backend.dto.SubjectResourceDTO;
 import com.aprender.backend.repository.ContentNodeRepository;
 import com.aprender.backend.repository.SkillRepository;
 import com.aprender.backend.web.ApiException;
@@ -46,6 +47,17 @@ public class SkillService {
         return toDtos(skills, subject, skillIds);
     }
 
+    private List<SkillDTO> toDtos(List<Skill> skills, ContentNode subject, List<UUID> skillIds) {
+        Map<UUID, Long> questionCounts = skillDtoAssembler.loadQuestionCounts(skillIds);
+        Map<UUID, Map<String, Long>> difficultyCounts = skillDtoAssembler.loadDifficultyCounts(skillIds);
+        Map<UUID, List<String>> prerequisiteCodes = skillDtoAssembler.loadPrerequisiteCodes(skillIds);
+        Map<UUID, List<SubjectResourceDTO>> resources = skillDtoAssembler.loadResources(skillIds);
+        return skills.stream()
+                .map(skill -> skillDtoAssembler.toDto(
+                        skill, subject, questionCounts, difficultyCounts, prerequisiteCodes, resources))
+                .collect(Collectors.toList());
+    }
+
     /**
      * Contexto direto de uma skill (ADR-0019): o frontend não precisa varrer
      * subjects para saber a qual tema a skill pertence.
@@ -56,20 +68,12 @@ public class SkillService {
         ContentNode subject = contentNodeRepository.findById(skill.getContentNodeId())
                 .orElseThrow(ApiException::skillNotFound);
         List<UUID> skillIds = List.of(skillId);
+        Map<UUID, List<SubjectResourceDTO>> resources = skillDtoAssembler.loadResources(skillIds);
         return skillDtoAssembler.toDto(
                 skill, subject,
                 skillDtoAssembler.loadQuestionCounts(skillIds),
                 skillDtoAssembler.loadDifficultyCounts(skillIds),
-                skillDtoAssembler.loadPrerequisiteCodes(skillIds));
-    }
-
-    private List<SkillDTO> toDtos(List<Skill> skills, ContentNode subject, List<UUID> skillIds) {
-        Map<UUID, Long> questionCounts = skillDtoAssembler.loadQuestionCounts(skillIds);
-        Map<UUID, Map<String, Long>> difficultyCounts = skillDtoAssembler.loadDifficultyCounts(skillIds);
-        Map<UUID, List<String>> prerequisiteCodes = skillDtoAssembler.loadPrerequisiteCodes(skillIds);
-        return skills.stream()
-                .map(skill -> skillDtoAssembler.toDto(
-                        skill, subject, questionCounts, difficultyCounts, prerequisiteCodes))
-                .collect(Collectors.toList());
+                skillDtoAssembler.loadPrerequisiteCodes(skillIds),
+                resources);
     }
 }

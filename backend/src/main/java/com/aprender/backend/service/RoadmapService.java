@@ -61,6 +61,7 @@ public class RoadmapService {
         Map<UUID, Long> questionCounts = skillDtoAssembler.loadQuestionCounts(skillIds);
         Map<UUID, Map<String, Long>> difficultyCounts = skillDtoAssembler.loadDifficultyCounts(skillIds);
         Map<UUID, List<String>> prerequisiteCodes = skillDtoAssembler.loadPrerequisiteCodes(skillIds);
+        Map<UUID, List<SubjectResourceDTO>> skillResources = skillDtoAssembler.loadResources(skillIds);
 
         Map<UUID, List<Skill>> skillsBySubject = skills.stream()
                 .collect(Collectors.groupingBy(
@@ -85,7 +86,7 @@ public class RoadmapService {
             List<Skill> subjectSkills = skillsBySubject.getOrDefault(subject.getId(), List.of());
             List<SkillDTO> skillDtos = subjectSkills.stream()
                     .map(skill -> skillDtoAssembler.toDto(
-                            skill, subjectContext, questionCounts, difficultyCounts, prerequisiteCodes))
+                            skill, subjectContext, questionCounts, difficultyCounts, prerequisiteCodes, skillResources))
                     .collect(Collectors.toList());
             long questionCount = subjectSkills.stream()
                     .mapToLong(skill -> questionCounts.getOrDefault(skill.getId(), 0L))
