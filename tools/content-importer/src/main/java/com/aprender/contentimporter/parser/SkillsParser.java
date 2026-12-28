@@ -64,6 +64,23 @@ public final class SkillsParser {
                 skill.setPrerequisites(YamlValues.asStringList(
                         prerequisites, path, "prerequisites de " + skill.getId()));
             }
+            Object skillResourcesRaw = skillRaw.get("resources");
+            if (skillResourcesRaw != null) {
+                if (!(skillResourcesRaw instanceof List<?> skillResourceList)) {
+                    throw new IllegalArgumentException(
+                            "Campo 'resources' da skill deve ser uma lista em " + path);
+                }
+                List<ResourceDef> skillResources = new ArrayList<>();
+                for (Object resourceItem : skillResourceList) {
+                    Map<String, Object> resourceRaw = YamlValues.asMap(resourceItem, path, "resource");
+                    ResourceDef resource = new ResourceDef();
+                    resource.setTitle(YamlValues.asString(resourceRaw.get("title")));
+                    resource.setUrl(YamlValues.asString(resourceRaw.get("url")));
+                    resource.setKind(YamlValues.asString(resourceRaw.get("kind")));
+                    skillResources.add(resource);
+                }
+                skill.setResources(skillResources);
+            }
             skills.add(skill);
         }
         pack.setSkills(skills);
