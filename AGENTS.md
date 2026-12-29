@@ -3,7 +3,9 @@
 ## Política de commit e push (permanente)
 
 - **Commite tudo, sempre, sem pedir autorização.** Ao concluir qualquer tarefa ou alteração, crie o commit de todo o trabalho no repositório, mesmo que o commit não tenha sido pedido explicitamente.
+- **Commits sempre na conta do usuário.** Antes de commitar, confira `git config user.name`/`user.email`: os commits devem sair como `Alessandro Coran Filho <alessandrocoran90@gmail.com>` (conta GitHub `AlessandroCoranFilho123`), para ficarem atribuídos a ela. Se a identidade estiver errada, corrija a config local antes de commitar.
 - **Push exige autorização explícita.** Nunca execute `git push` sem confirmação do usuário. Force-push e reescrita de histórico também exigem instrução explícita.
+- **Todo push é seguido de monitoramento do CI.** Após `git push`, acompanhe os workflow runs do GitHub Actions (`gh run list` / `gh run view <id> --log-failed`) até todos concluírem. Se algum job falhar, diagnostique a causa raiz, corrija, rode as validações relevantes localmente, commit, push de novo e monitore de novo — até o CI passar (ou até reportar ao usuário com evidência do que bloqueia).
 
 ## Contexto do repositório
 
