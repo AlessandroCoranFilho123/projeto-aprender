@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import BrandMark from './BrandMark';
+import ThemeToggle from './ThemeToggle';
 
 type NavItem = {
   href: string;
@@ -65,6 +66,8 @@ export default function Sidebar() {
           );
         })}
       </nav>
+
+      <ThemeToggle />
     </aside>
   );
 }

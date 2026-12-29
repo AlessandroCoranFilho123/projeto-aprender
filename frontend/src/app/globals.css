@@ -20,6 +20,54 @@
   --abg: #fff1cc;
   --head: var(--font-head), 'Segoe UI', system-ui, sans-serif;
   --body: var(--font-body), 'Segoe UI', system-ui, sans-serif;
+
+  /* Superfícies e detalhes semânticos: os componentes referenciam apenas
+     estas variáveis, então o tema escuro troca a paleta sem tocar neles. */
+  --surface: #ffffff;
+  --surface-alt: #f7f9fc;
+  --border-soft: #edf0f6;
+  --track: #e9eef7;
+  --neutral-fill: #eef2f8;
+  --blue-ink: #2b50e6;
+  --green-ink: #116b49;
+  --coral-ink: #b23a16;
+  --sidebar: #14213d;
+  --skel-a: #e9ecf3;
+  --skel-b: #f5f7fb;
+  color-scheme: light;
+}
+
+/* Tema escuro: sobrescreve somente as variáveis. A sidebar continua escura
+   nos dois temas; os "inks" garantem contraste do texto sobre fundos
+   coloridos escuros. */
+[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #0f1420;
+  --grid: #1b2334;
+  --ink: #e7ebf3;
+  --ink2: #9aa6bd;
+  --line: #2b3550;
+  --blue: #4263eb;
+  --blue-dark: #3653d6;
+  --bbg: #1d2a4d;
+  --green: #2fbf83;
+  --gbg: #12352a;
+  --coral: #ff7a52;
+  --cbg: #3a1e13;
+  --muted: #9aa6bd;
+  --amber: #e8b04b;
+  --abg: #3a2e12;
+  --surface: #161d2d;
+  --surface-alt: #1d2537;
+  --border-soft: #262f44;
+  --track: #262f44;
+  --neutral-fill: #232c40;
+  --blue-ink: #91a7ff;
+  --green-ink: #5fd3a3;
+  --coral-ink: #ff9d7a;
+  --sidebar: #0b101c;
+  --skel-a: #1d2537;
+  --skel-b: #262f44;
 }
 
 html {
@@ -55,7 +103,7 @@ a {
 }
 
 :focus-visible {
-  outline: 3px solid var(--blue);
+  outline: 3px solid var(--blue-ink);
   outline-offset: 2px;
 }
 
@@ -75,7 +123,7 @@ a {
   gap: 28px;
   height: 100vh;
   padding: 24px 14px;
-  background: var(--ink);
+  background: var(--sidebar);
   color: #fff;
 }
 
@@ -132,7 +180,7 @@ a {
 
 .nav a[aria-current='page'] {
   background: #fff;
-  color: var(--ink);
+  color: var(--sidebar);
   font-weight: 600;
 }
 
@@ -140,6 +188,34 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+}
+
+/* Alternador de tema no rodape da sidebar (fixo na base no desktop). */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-top: auto;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #c9d3e6;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.theme-toggle svg {
+  width: 20px;
+  height: 20px;
 }
 
 main.main {
@@ -243,7 +319,7 @@ main.main h2 {
   padding: 16px;
   border: 1px solid var(--line);
   border-radius: 10px;
-  background: #fff;
+  background: var(--surface);
 }
 
 a.card,
@@ -302,7 +378,7 @@ button.card:hover {
   border-radius: 6px;
   padding: 1px 9px;
   background: var(--bbg);
-  color: var(--blue);
+  color: var(--blue-ink);
   font-size: 13px;
   font-weight: 600;
   line-height: 1.5;
@@ -311,7 +387,7 @@ button.card:hover {
 
 .chip.g {
   background: var(--gbg);
-  color: #116b49;
+  color: var(--green-ink);
 }
 
 .chip.a {
@@ -321,11 +397,11 @@ button.card:hover {
 
 .chip.c {
   background: var(--cbg);
-  color: #b23a16;
+  color: var(--coral-ink);
 }
 
 .chip.n {
-  background: #eef2f8;
+  background: var(--neutral-fill);
   color: var(--ink2);
 }
 
@@ -362,9 +438,9 @@ button.card:hover {
 }
 
 .btn.o {
-  border: 2px solid var(--blue);
+  border: 2px solid var(--blue-ink);
   background: none;
-  color: var(--blue);
+  color: var(--blue-ink);
 }
 
 .btn.o:hover {
@@ -395,7 +471,7 @@ button.card:hover {
   padding: 0;
   border: 0;
   background: none;
-  color: var(--blue);
+  color: var(--blue-ink);
   font-weight: 600;
   text-decoration: none;
 }
@@ -430,7 +506,7 @@ input[type='number'] {
   padding: 8px 10px;
   border: 1.5px solid var(--line);
   border-radius: 8px;
-  background: #fff;
+  background: var(--surface);
 }
 
 select:focus,
@@ -470,7 +546,7 @@ input[type='number']:focus {
   margin: 4px 0;
   overflow: hidden;
   border-radius: 99px;
-  background: #e9eef7;
+  background: var(--track);
 }
 
 .track i {
@@ -568,7 +644,7 @@ input[type='number']:focus {
   padding: 12px 14px;
   border: 1px solid var(--line);
   border-radius: 10px;
-  background: #fff;
+  background: var(--surface);
 }
 
 .res-link {
@@ -618,7 +694,7 @@ input[type='number']:focus {
   padding: 8px 12px;
   border: 1px solid var(--line);
   border-radius: 8px;
-  background: #fafafa;
+  background: var(--surface-alt);
   font-size: 0.95rem;
 }
 
@@ -640,7 +716,7 @@ input[type='number']:focus {
 .res-check.seen {
   border-color: var(--green);
   background: var(--gbg);
-  color: #116b49;
+  color: var(--green-ink);
 }
 
 .sim-section {
@@ -710,7 +786,7 @@ details.sim[open] > summary {
   padding: 16px;
   border: 1px solid var(--line);
   border-radius: 10px;
-  background: #fff;
+  background: var(--surface);
 }
 
 .dot {
@@ -736,7 +812,7 @@ details.sim[open] > summary {
 
 .topic {
   padding: 9px 0;
-  border-bottom: 1px solid #edf0f6;
+  border-bottom: 1px solid var(--border-soft);
 }
 
 .topic:last-child {
@@ -751,7 +827,7 @@ details.sim[open] > summary {
   padding: 26px 26px 26px 38px;
   border: 1px solid var(--line);
   border-radius: 6px;
-  background: #fff;
+  background: var(--surface);
 }
 
 .sheet::before {
@@ -800,7 +876,7 @@ details.sim[open] > summary {
   padding: 14px;
   border: 2px solid var(--line);
   border-radius: 10px;
-  background: #fff;
+  background: var(--surface);
   font-size: 15px;
   text-align: left;
   transition:
@@ -913,7 +989,7 @@ details.sim[open] > summary {
 
 .tbl td {
   padding: 10px 6px;
-  border-bottom: 1px solid #edf0f6;
+  border-bottom: 1px solid var(--border-soft);
 }
 
 .tbl tr.on td {
@@ -978,7 +1054,7 @@ details.sim[open] > summary {
 .md code {
   padding: 1px 5px;
   border-radius: 4px;
-  background: #eef2f8;
+  background: var(--neutral-fill);
   font-family: 'Source Code Pro', ui-monospace, monospace;
   font-size: 0.9em;
 }
@@ -1015,18 +1091,18 @@ details.sim[open] > summary {
 .md .md-table th,
 .md .md-table td {
   padding: 10px 18px;
-  border-right: 1px solid #edf0f6;
+  border-right: 1px solid var(--border-soft);
   text-align: center;
   white-space: nowrap;
 }
 
 .md .md-table th {
-  background: #f7f9fc;
+  background: var(--surface-alt);
   border-bottom: 1px solid var(--line);
 }
 
 .md .md-table td {
-  border-bottom: 1px solid #edf0f6;
+  border-bottom: 1px solid var(--border-soft);
 }
 
 .md .md-table th:last-child,
@@ -1039,7 +1115,7 @@ details.sim[open] > summary {
 }
 
 .md .md-table tbody tr:nth-child(even) td {
-  background: #fafbfe;
+  background: var(--surface-alt);
 }
 
 .md p:last-child,
@@ -1068,7 +1144,12 @@ details.sim[open] > summary {
   height: 16px;
   margin-top: 10px;
   border-radius: 6px;
-  background: linear-gradient(90deg, #e9ecf3 25%, #f5f7fb 37%, #e9ecf3 63%);
+  background: linear-gradient(
+    90deg,
+    var(--skel-a) 25%,
+    var(--skel-b) 37%,
+    var(--skel-a) 63%
+  );
   background-size: 400% 100%;
   animation: skeleton-shimmer 1.3s ease infinite;
 }
@@ -1159,6 +1240,11 @@ details.sim[open] > summary {
   .nav a {
     padding: 8px 10px;
     white-space: nowrap;
+  }
+
+  .theme-toggle {
+    margin-top: 0;
+    margin-left: auto;
   }
 
   main.main {

@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import React from 'react';
+import Script from 'next/script';
 import { Bricolage_Grotesque, Instrument_Sans } from 'next/font/google';
 import Sidebar from '@/components/layout/Sidebar';
+import { THEME_INIT_SCRIPT } from '@/lib/theme';
 import './globals.css';
 
 const headingFont = Bricolage_Grotesque({
@@ -38,6 +40,13 @@ export default function RootLayout({
       className={`${headingFont.variable} ${bodyFont.variable}`}
     >
       <body>
+        {/* Aplica o tema salvo (ou o do sistema) antes da primeira pintura,
+            evitando flash do tema errado durante a hidratacao. */}
+        <Script
+          id="theme-init"
+          strategy="beforeInteractive"
+          dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }}
+        />
         <div className="app">
           <Sidebar />
           <main className="main">{children}</main>

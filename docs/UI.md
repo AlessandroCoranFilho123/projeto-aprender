@@ -31,6 +31,13 @@ Stack: Next.js 16 (App Router), React 19, TypeScript, Tailwind e KaTeX. Páginas
 - Cada tema lista vídeos do YouTube e/ou leituras externas vindos do catálogo (`resources` em `skills.yml`). Nada é embutido: os links abrem em outra aba com `rel="noopener noreferrer"` e podem ser marcados como vistos no navegador.
 - `/simulados` é um catálogo de provas oficiais anteriores em subcards recolhíveis por ano. O ENEM tem links diretos para prova e gabarito dos dois dias; a Fuvest — vestibular em duas fases: 1ª fase objetiva (prova, com tipos/versões quando a edição tiver mais de uma, e gabarito único) e 2ª fase em dois dias de prova específica — também usa links diretos para os PDFs oficiais, com os nomes de arquivo explícitos por edição (o padrão de URL muda a cada ano); Unicamp e UFSC usam as páginas oficiais de acervo. Não há correção automática nem envio de respostas dessas provas.
 
+## Tema claro e escuro
+
+- A sidebar traz um alternador de tema (lua/sol). A escolha fica em `localStorage` (`aprender-theme`); sem escolha salva, o tema inicial segue `prefers-color-scheme` do sistema.
+- O tema é aplicado pelo atributo `data-theme` no `<html>`: um script inline no layout (`THEME_INIT_SCRIPT`, estratégia `beforeInteractive`) aplica o tema antes da primeira pintura, evitando flash do tema errado; o `ThemeToggle` observa o atributo e o evento `storage` (sincroniza entre abas).
+- A paleta escura vive em variáveis CSS (`[data-theme='dark']` em `globals.css`): nenhum componente conhece as duas paletas. A sidebar permanece escura nos dois temas.
+- Contraste no fundo escuro usa variáveis dedicadas de texto (`--blue-ink`, `--green-ink`, `--coral-ink`) e `color-scheme: dark` para controles nativos e barras de rolagem.
+
 ## Progresso sem conta
 
 Não há login na v1 (ADR-0003). O progresso fica **somente no navegador**, em `localStorage`:
@@ -40,6 +47,7 @@ Não há login na v1 (ADR-0003). O progresso fica **somente no navegador**, em `
 | `projeto-aprender:attempts:v2` | Até 1000 tentativas (`skillId`, `skillName`, `questionId`, `correct`, data, `questionVersionId`, `versionNumber`) |
 | `projeto-aprender:sessions:v1` | Até 50 sessões concluídas |
 | `projeto-aprender:resources:v1` | URLs de vídeos e leituras externas marcadas como vistas |
+| `aprender-theme` | Preferência de tema (`light`/`dark`) do alternador da sidebar |
 
 O formato v1 (`projeto-aprender:attempts:v1`) é migrado automaticamente na primeira leitura; tentativas antigas ficam com versão marcada como não registrada. A migração é idempotente e não perde dados válidos.
 
@@ -76,6 +84,7 @@ O backend expõe `APP_CORS_ORIGINS` (padrão `http://localhost:3000,http://127.0
 
 - Navegação principal com `aria-current`.
 - Foco visível em todos os controles.
+- Alternador de tema com rótulo descritivo (`Ativar tema claro/escuro`).
 - Questões usam botões com `aria-pressed`; o resultado usa `role="status"`.
 - Tabelas do histórico com `<caption>` e `scope="col"`.
 - Gráfico semanal com alternativa textual (`ul.sr-only`) e `aria-describedby`.
