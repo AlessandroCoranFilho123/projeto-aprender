@@ -75,8 +75,12 @@ async function answerAllQuestions(page: Page) {
 }
 
 // Seleciona uma <option> cujo texto casa com `matcher`, sem depender do texto exato.
+// Usa o papel combobox + nome acessível exato: getByLabel casaria por substring
+// com o alternador de tema ("Ativar tema escuro" contém "tema") e, com
+// `exact`, não casaria porque o <label> embrulha o <select> (o texto do label
+// inclui as opções). O nome acessível do combobox é só o rótulo ("Disciplina").
 async function selectByText(page: Page, label: string, matcher: RegExp) {
-  const select = page.getByLabel(label);
+  const select = page.getByRole('combobox', { name: label, exact: true });
   const value = await select
     .locator('option', { hasText: matcher })
     .first()

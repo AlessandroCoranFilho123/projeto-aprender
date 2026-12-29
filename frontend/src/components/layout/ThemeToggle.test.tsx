@@ -69,7 +69,9 @@ describe('ThemeToggle', () => {
   it('sincroniza mesmo sem newValue no evento', async () => {
     render(<ThemeToggle />);
     localStorage.setItem(THEME_STORAGE_KEY, 'dark');
-    window.dispatchEvent(new StorageEvent('storage', { key: THEME_STORAGE_KEY }));
+    window.dispatchEvent(
+      new StorageEvent('storage', { key: THEME_STORAGE_KEY })
+    );
     await waitFor(() =>
       expect(document.documentElement.dataset.theme).toBe('dark')
     );
