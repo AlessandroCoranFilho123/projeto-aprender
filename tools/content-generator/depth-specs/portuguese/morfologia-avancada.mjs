@@ -5,9 +5,6 @@ export default {
   title: 'Morfologia avançada — estrutura da palavra e modelos teóricos',
   description: 'Trilha universitária de morfologia: morfemas e alomorfes, flexão e derivação, estrutura lexical, morfologia distribuída, composição, produtividade e interfaces com fonologia e sintaxe.',
   context: 'Este tema examina a palavra como construção estruturada, articulando modelos clássicos e contemporâneos.',
-  resources: [
-    { title: 'Wikipédia — Morfema', url: 'https://pt.wikipedia.org/wiki/Morfema', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-morfo-morfema-alomorfe',

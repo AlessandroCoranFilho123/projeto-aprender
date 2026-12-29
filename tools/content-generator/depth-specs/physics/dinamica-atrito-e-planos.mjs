@@ -5,11 +5,6 @@ export default {
   title: 'Dinâmica, atrito e planos inclinados',
   description: 'Trilha completa de dinâmica, atrito e planos inclinados, do básico ao intermediário.',
   context: 'As leis de Newton explicam por que os corpos aceleram; atrito e planos inclinados mostram como as forças se combinam em situações reais.',
-  resources: [
-    { title: 'Wikipédia — Atrito', url: 'https://pt.wikipedia.org/wiki/Atrito', kind: 'article' },
-    { title: 'Wikipédia — Plano inclinado', url: 'https://pt.wikipedia.org/wiki/Plano_inclinado', kind: 'article' },
-    { title: 'Wikipédia — Leis de Newton', url: 'https://pt.wikipedia.org/wiki/Leis_de_Newton', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-din-forcas-natureza',

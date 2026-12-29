@@ -6,10 +6,6 @@ export default {
   title: 'Gases, dispersões e coloides',
   description: 'Leis dos gases (Boyle, Charles, Gay-Lussac e gás ideal), misturas gasosas, difusão, gases reais e a classificação de soluções, coloides e suspensões com suas propriedades.',
   context: 'Este tema liga o comportamento dos gases ao das dispersões, do ar atmosférico ao leite e ao refrigerante.',
-  resources: [
-    { title: 'Wikipédia — Gás', url: 'https://pt.wikipedia.org/wiki/G%C3%A1s', kind: 'article' },
-    { title: 'Wikipédia — Coloide', url: 'https://pt.wikipedia.org/wiki/Coloide', kind: 'article' },
-  ],
   skills: [
     {
       id: 'qui-gases-dispersoes-conceito-gas',

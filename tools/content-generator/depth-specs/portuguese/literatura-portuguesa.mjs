@@ -5,11 +5,6 @@ const spec = {
   title: 'Literatura portuguesa',
   description: 'Trilha completa de autores e obras da literatura portuguesa, do básico ao intermediário.',
   context: 'Este tema percorre a literatura portuguesa de Gil Vicente a Saramago, com foco em autores, obras e movimentos que marcaram a língua.',
-  resources: [
-    { title: 'Wikipédia — Literatura portuguesa', url: 'https://pt.wikipedia.org/wiki/Literatura_portuguesa', kind: 'article' },
-    { title: 'Wikipédia — Fernando Pessoa', url: 'https://pt.wikipedia.org/wiki/Fernando_Pessoa', kind: 'article' },
-    { title: 'Wikipédia — José Saramago', url: 'https://pt.wikipedia.org/wiki/Jos%C3%A9_Saramago', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-litpt-gil-vicente',

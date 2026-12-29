@@ -12,9 +12,6 @@ const spec = {
   title: 'Química ambiental avançada',
   description: 'Trilha completa de química ambiental: atmosfera, águas, fotoquímica, ozônio, material particulado, solos, POPs, metais, destino de poluentes, tratamento, remediação e química verde.',
   context: 'Este tema aplica princípios físico-químicos ao destino, ao transporte e ao tratamento de contaminantes nos compartimentos ambientais.',
-  resources: [
-    { title: 'Wikipédia — Química ambiental', url: 'https://pt.wikipedia.org/wiki/Qu%C3%ADmica_ambiental', kind: 'article' },
-  ],
   skills: [
     S(`${P}-atmosfera`, 'Química da atmosfera',
       'Descrever estrutura, tempo de residência e oxidantes atmosféricos.',

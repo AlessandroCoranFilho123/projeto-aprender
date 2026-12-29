@@ -5,10 +5,6 @@ const spec = {
   title: 'Semântica e pragmática',
   description: 'Trilha completa de semântica e pragmática do português, do básico ao intermediário.',
   context: 'Este tema estuda o significado das palavras e dos enunciados e o modo como o contexto e o uso determinam a interpretação.',
-  resources: [
-    { title: 'Wikipédia — Semântica', url: 'https://pt.wikipedia.org/wiki/Sem%C3%A2ntica', kind: 'article' },
-    { title: 'Wikipédia — Pragmática', url: 'https://pt.wikipedia.org/wiki/Pragm%C3%A1tica', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-sep-significado',

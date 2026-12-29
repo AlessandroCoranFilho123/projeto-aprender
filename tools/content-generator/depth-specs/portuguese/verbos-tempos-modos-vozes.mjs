@@ -5,10 +5,6 @@ const spec = {
   title: 'Verbos — tempos, modos e vozes',
   description: 'Trilha completa do estudo do verbo em português, do básico ao intermediário.',
   context: 'Este tema aprofunda a flexão verbal, os tempos e modos, as formas nominais, as vozes e as locuções verbais.',
-  resources: [
-    { title: 'Wikipédia — Verbo', url: 'https://pt.wikipedia.org/wiki/Verbo', kind: 'article' },
-    { title: 'Wikipédia — Conjugação', url: 'https://pt.wikipedia.org/wiki/Conjuga%C3%A7%C3%A3o', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-verbo-estrutura',

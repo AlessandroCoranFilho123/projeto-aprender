@@ -5,10 +5,6 @@ export default {
   title: 'Sociolinguística e variação — língua, sociedade e mudança',
   description: 'Trilha universitária de sociolinguística: variáveis e estilos, metodologia laboviana, mudança linguística, contato, identidade, dialetologia, preconceito linguístico e revitalização.',
   context: 'Este tema relaciona a variação e a mudança linguística à estrutura social e às políticas de língua.',
-  resources: [
-    { title: 'Wikipédia — Sociolinguística', url: 'https://pt.wikipedia.org/wiki/Sociolingu%C3%ADstica', kind: 'article' },
-    { title: 'Wikipédia — Diglossia', url: 'https://pt.wikipedia.org/wiki/Diglossia', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-socio-variavel-linguistica',

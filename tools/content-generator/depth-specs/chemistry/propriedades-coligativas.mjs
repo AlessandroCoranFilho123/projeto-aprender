@@ -6,10 +6,6 @@ export default {
   title: 'Propriedades coligativas',
   description: 'Tonoscopia, ebulioscopia, crioscopia e osmoscopia: por que o soluto altera pressão de vapor, ebulição, congelamento e osmose, com a lei de Raoult, o fator de van’t Hoff e cálculos.',
   context: 'Este tema explica por que soluções fervem mais alto, congelam mais baixo e exercem pressão osmótica.',
-  resources: [
-    { title: 'Wikipédia — Propriedades coligativas', url: 'https://pt.wikipedia.org/wiki/Propriedades_coligativas', kind: 'article' },
-    { title: 'Wikipédia — Osmose', url: 'https://pt.wikipedia.org/wiki/Osmose', kind: 'article' },
-  ],
   skills: [
     {
       id: 'qui-propriedades-coligativas-conceito',

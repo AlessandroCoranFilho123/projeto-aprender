@@ -2,12 +2,9 @@ package com.aprender.backend.service;
 
 import com.aprender.backend.domain.ContentNode;
 import com.aprender.backend.domain.Skill;
-import com.aprender.backend.domain.SkillResource;
 import com.aprender.backend.dto.SkillDTO;
-import com.aprender.backend.dto.SubjectResourceDTO;
 import com.aprender.backend.repository.QuestionRepository;
 import com.aprender.backend.repository.SkillPrerequisiteRepository;
-import com.aprender.backend.repository.SkillResourceRepository;
 import com.aprender.backend.repository.SkillRepository;
 import org.springframework.stereotype.Component;
 
@@ -28,16 +25,13 @@ public class SkillDtoAssembler {
 
     private final SkillRepository skillRepository;
     private final SkillPrerequisiteRepository skillPrerequisiteRepository;
-    private final SkillResourceRepository skillResourceRepository;
     private final QuestionRepository questionRepository;
 
     public SkillDtoAssembler(SkillRepository skillRepository,
                              SkillPrerequisiteRepository skillPrerequisiteRepository,
-                             SkillResourceRepository skillResourceRepository,
                              QuestionRepository questionRepository) {
         this.skillRepository = skillRepository;
         this.skillPrerequisiteRepository = skillPrerequisiteRepository;
-        this.skillResourceRepository = skillResourceRepository;
         this.questionRepository = questionRepository;
     }
 
@@ -99,26 +93,10 @@ public class SkillDtoAssembler {
         return result;
     }
 
-    public Map<UUID, List<SubjectResourceDTO>> loadResources(Collection<UUID> skillIds) {
-        if (skillIds.isEmpty()) {
-            return Map.of();
-        }
-        Map<UUID, List<SubjectResourceDTO>> result = new HashMap<>();
-        for (UUID skillId : skillIds) {
-            List<SkillResource> resources = skillResourceRepository
-                    .findBySkillIdOrderByOrderIndexAsc(skillId);
-            result.put(skillId, resources.stream()
-                    .map(r -> new SubjectResourceDTO(r.getTitle(), r.getUrl(), r.getKind()))
-                    .toList());
-        }
-        return result;
-    }
-
     public SkillDTO toDto(Skill skill, ContentNode subject,
                           Map<UUID, Long> questionCounts,
                           Map<UUID, Map<String, Long>> difficultyCounts,
-                          Map<UUID, List<String>> prerequisiteCodes,
-                          Map<UUID, List<SubjectResourceDTO>> resources) {
+                          Map<UUID, List<String>> prerequisiteCodes) {
         return new SkillDTO(
                 skill.getId(),
                 skill.getCode(),
@@ -131,7 +109,6 @@ public class SkillDtoAssembler {
                 subject.getId(),
                 subject.getSlug(),
                 subject.getTitle(),
-                subject.getDiscipline(),
-                resources.getOrDefault(skill.getId(), List.of()));
+                subject.getDiscipline());
     }
 }

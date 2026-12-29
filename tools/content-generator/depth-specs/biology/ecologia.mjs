@@ -12,10 +12,6 @@ const spec = {
   title: 'Ecologia — ecossistemas, populações e ciclos biogeoquímicos',
   description: 'Trilha completa de ecologia: conceitos básicos, cadeias alimentares, relações ecológicas, ciclos biogeoquímicos, impactos ambientais e sucessão.',
   context: 'Este tema estuda as relações entre os seres vivos e o ambiente, do nível de organismo ao de biosfera.',
-  resources: [
-    { title: 'Wikipédia — Ecologia', url: 'https://pt.wikipedia.org/wiki/Ecologia', kind: 'article' },
-    { title: 'Wikipédia — Ecossistema', url: 'https://pt.wikipedia.org/wiki/Ecossistema', kind: 'article' },
-  ],
   skills: [
     S(`${P}-ecossistemas`, 'Ecossistema, habitat, nicho e bioma', 'Distinguir os conceitos fundamentais da ecologia.', 101, [], [
       ['Ecossistema', 'conjunto formado pela comunidade de seres vivos e pelo ambiente físico com que interagem', 'conjunto de indivíduos da mesma espécie que ocupam uma determinada área'],

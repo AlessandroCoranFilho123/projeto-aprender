@@ -23,9 +23,6 @@ export default {
   title: 'Mecânica analítica — ...',
   description: 'Trilha completa de ..., do básico ao avançado.',
   context: 'Frase curta de contextualização usada no início das lições.', // opcional
-  resources: [
-    { title: 'Wikipédia — Mecânica analítica', url: 'https://pt.wikipedia.org/wiki/Mec%C3%A2nica_anal%C3%ADtica', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-mecanica-analitica-coordenadas-generalizadas', // único GLOBAL, kebab-case, prefixo fis-/qui-/por-
@@ -82,9 +79,6 @@ conceituais. Não é preciso escrever 10 questões à mão.
   301+ avançado. O nível da skill e a dificuldade das questões derivam dele.
 - `prerequisites`: apenas ids existentes. Para evitar erro, use `[]` na
   primeira skill do tema e o id da skill anterior nas demais.
-- `resources`: ao menos um recurso externo; use links reais (Wikipédia em
-  português, Brasil Escola, Toda Matéria etc.), com `kind: 'article'`, e URLs
-  únicas dentro do tema. Não invente ids de vídeos do YouTube.
 - `apps` numéricas devem **calcular** o gabarito (nunca digitar o valor à mão
   quando puder derivar dos operandos) e a explicação deve mostrar a conta.
   Para decimais use `decimal(valor)` (vírgula); para inteiros use `value`

@@ -12,10 +12,6 @@ const spec = {
   title: 'Iluminismo, revoluções atlânticas e unificações',
   description: 'Trilha do século XVIII e XIX: Iluminismo, Revolução Francesa, Revolução Industrial, independências americanas, Restauração, Primavera dos Povos e unificações da Itália e da Alemanha.',
   context: 'Este tema estuda as ideias e os processos revolucionários que abalaram o Antigo Regime e redefiniram a política e a economia no mundo atlântico.',
-  resources: [
-    { title: 'Wikipédia — Iluminismo', url: 'https://pt.wikipedia.org/wiki/Iluminismo', kind: 'article' },
-    { title: 'Wikipédia — Revolução Francesa', url: 'https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Francesa', kind: 'article' },
-  ],
   skills: [
     S(`${P}-iluminismo`, 'Iluminismo e liberalismo político', 'Reconhecer as ideias iluministas e o despotismo esclarecido.', 101, [], [
       ['Iluminismo', 'movimento intelectual do século XVIII que valorizava a razão, a ciência e a crítica ao Antigo Regime', 'movimento religioso que reafirmou a autoridade do papa e os dogmas do Concílio de Trento'],

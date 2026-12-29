@@ -12,10 +12,6 @@ const spec = {
   title: 'Brasil República — da República Velha à Nova República',
   description: 'Trilha da história republicana brasileira: República Velha, movimentos sociais e culturais, Era Vargas, ditadura militar, Nova República e desenvolvimentismo.',
   context: 'Este tema estuda a trajetória política, econômica e social do Brasil republicano, com ênfase nas rupturas e permanências institucionais.',
-  resources: [
-    { title: 'Wikipédia — Primeira República Brasileira', url: 'https://pt.wikipedia.org/wiki/Primeira_Rep%C3%BAblica_Brasileira', kind: 'article' },
-    { title: 'Wikipédia — Era Vargas', url: 'https://pt.wikipedia.org/wiki/Era_Vargas', kind: 'article' },
-  ],
   skills: [
     S(`${P}-velha`, 'Primeira República', 'Caracterizar a República Velha, a política dos governadores, o coronelismo e o café com leite.', 101, [], [
       ['Primeira República', 'período de 1889 a 1930 em que o Brasil foi uma república oligárquica, dominada por fazendeiros e políticos locais', 'período de 1930 a 1945 marcado pelo Estado Novo e pelo trabalhismo de Getúlio Vargas'],

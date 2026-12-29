@@ -5,11 +5,6 @@ export default {
   title: 'Astronomia e fenômenos do céu',
   description: 'Trilha completa de astronomia e fenômenos do céu, do básico ao intermediário.',
   context: 'Da esfera celeste às galáxias distantes, a astronomia aplica gravitação, óptica e termodinâmica para explicar o céu observável.',
-  resources: [
-    { title: 'Wikipédia — Astronomia', url: 'https://pt.wikipedia.org/wiki/Astronomia', kind: 'article' },
-    { title: 'Wikipédia — Esfera celeste', url: 'https://pt.wikipedia.org/wiki/Esfera_celeste', kind: 'article' },
-    { title: 'Wikipédia — Sistema Solar', url: 'https://pt.wikipedia.org/wiki/Sistema_Solar', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-ast-esfera-celeste',

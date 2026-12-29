@@ -5,11 +5,6 @@ export default {
   title: 'Eletrodinâmica e circuitos',
   description: 'Trilha completa de eletrodinâmica e circuitos, do básico ao intermediário.',
   context: 'Corrente, tensão e resistência descrevem circuitos; leis de Ohm e Kirchhoff permitem analisar desde lâmpadas até instalações residenciais.',
-  resources: [
-    { title: 'Wikipédia — Corrente elétrica', url: 'https://pt.wikipedia.org/wiki/Corrente_el%C3%A9trica', kind: 'article' },
-    { title: 'Wikipédia — Circuito elétrico', url: 'https://pt.wikipedia.org/wiki/Circuito_el%C3%A9trico', kind: 'article' },
-    { title: 'Wikipédia — Leis de Kirchhoff', url: 'https://pt.wikipedia.org/wiki/Leis_de_Kirchhoff', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-el-corrente',

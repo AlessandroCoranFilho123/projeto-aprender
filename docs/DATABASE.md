@@ -4,7 +4,7 @@
 
 **Princípio da v1:** o banco armazena **apenas o conteúdo do projeto**. Não existem tabelas de usuário, tentativa, revisão ou domínio por usuário. O progresso do aluno fica no `localStorage`.
 
-Migrações: `backend/src/main/resources/db/migration/V1__initial_schema.sql`, `V2__phase4_invariants.sql` e `V3__subject_resources.sql`. A V1 é histórica e não deve ser editada; mudanças novas entram em `V4__...sql`.
+Migrações: `backend/src/main/resources/db/migration/V1__initial_schema.sql`, `V2__phase4_invariants.sql`, `V3__subject_resources.sql`, `V4__skill_code_length.sql`, `V5__skill_resources.sql` e `V6__remove_external_resources.sql`. As migrações aplicadas são históricas e não devem ser editadas; mudanças novas entram em `V7__...sql`.
 
 ---
 
@@ -13,7 +13,6 @@ Migrações: `backend/src/main/resources/db/migration/V1__initial_schema.sql`, `
 ```mermaid
 erDiagram
     content_node ||--o{ skill : "possui"
-    content_node ||--o{ subject_resource : "indica"
     skill ||--o{ skill_prerequisite : "depende de"
     skill ||--o{ lesson : "possui (0..1)"
     skill ||--o{ question : "skill primária"
@@ -38,15 +37,6 @@ erDiagram
         VARCHAR code UK
         VARCHAR name
         TEXT description
-        INT order_index
-    }
-
-    subject_resource {
-        UUID id PK
-        UUID content_node_id FK
-        VARCHAR title
-        VARCHAR url
-        VARCHAR kind "video ou article"
         INT order_index
     }
 
@@ -117,7 +107,6 @@ erDiagram
 | Tabela | Propósito | Regras principais |
 |---|---|---|
 | `content_node` | Nó de conteúdo; hoje representa o subject (tema) | Subject único por `(discipline, slug)` via índice parcial; `order_index >= 0` |
-| `subject_resource` | Vídeo ou leitura externa do tema | `kind` em `video`/`article`; URL única por subject; `order_index >= 0` |
 | `skill` | Habilidade vinculada a um subject | `code` único global; `order_index >= 0`; níveis derivam de 101/201/301 |
 | `skill_prerequisite` | Arestas do DAG de pré-requisitos | PK composta; o importador valida ausência de ciclos |
 | `lesson` | Teoria em Markdown/LaTeX | `UNIQUE(skill_id)`: no máximo uma lição por skill (ADR-0014); `order_index >= 0` |
@@ -167,8 +156,6 @@ O backend usa o checksum da última publicação bem-sucedida para o ETag de con
 | `uq_question_version_current` (parcial) | `question_version(question_id) WHERE is_current` | Uma versão corrente por questão |
 | `uq_content_node_subject_slug` (parcial) | `content_node(discipline, slug) WHERE type='subject'` | Subject único |
 | `uq_lesson_skill` | `lesson(skill_id)` | Uma lição por skill |
-| `uq_subject_resource_url` | `subject_resource(content_node_id, url)` | URL única por tema |
-| `idx_subject_resource_content_node` | `subject_resource(content_node_id, order_index)` | Listagem de recursos por tema |
 | `uq_question_slug` | `question(slug)` | Slug global de questão |
 | `idx_skill_content_node_order` | `skill(content_node_id, order_index)` | Listagem de skills por tema |
 | `idx_content_node_discipline_type_order` | `content_node(discipline, type, order_index)` | Trilha por disciplina |
@@ -201,12 +188,24 @@ Quando um reparo automático não é determinável, a migração **aborta com am
 
 ### V3 — recursos externos por tema
 
-Cria `subject_resource` para os vídeos e leituras externas do tema, com FK para `content_node`, `kind` restrito a `video`/`article`, URL única por subject e índice de leitura por `(content_node_id, order_index)`. O importador é a única fonte de escrita; a API apenas lê.
+Cria `subject_resource` para os vídeos e leituras externas do tema, com FK para `content_node`, `kind` restrito a `video`/`article`, URL única por subject e índice de leitura por `(content_node_id, order_index)`. O importador é a única fonte de escrita; a API apenas lê. **Removida na V6.**
+
+### V4 — comprimento do código da skill
+
+Amplia `skill.code` para `VARCHAR(200)`, alinhando com `content_node.slug` e `question.slug`: os IDs descritivos das trilhas passavam dos 50 caracteres do esquema inicial.
+
+### V5 — recursos externos por habilidade
+
+Cria `skill_resource` (vídeos/leituras por skill, mesmo padrão da V3). **Removida na V6.**
+
+### V6 — remove recursos externos
+
+A plataforma é um catálogo de questões: a curadoria de materiais de estudo foi descontinuada. A V6 derruba `skill_resource` e `subject_resource` (`DROP TABLE IF EXISTS`). Em bancos novos as tabelas chegam a ser criadas por V3/V5 e removidas na sequência; em bancos existentes, somem definitivamente. O conteúdo (`skills.yml`) também deixou de declarar `resources`.
 
 ### Política para novas migrações
 
-- Nunca editar V1/V2/V3 aplicadas.
-- Criar `V4__descricao.sql` (ou superior) com SQL idempotente quando possível.
+- Nunca editar migrações aplicadas.
+- Criar `V7__descricao.sql` (ou superior) com SQL idempotente quando possível.
 - Validar dados antes de adicionar constraint; se houver reparo, torná-lo determinístico e registrar no comentário.
 - Testar migração do zero e de banco existente (`SchemaV2MigrationTest` é o modelo).
 - Alinhar entidades JPA e o schema espelho dos testes do importador.

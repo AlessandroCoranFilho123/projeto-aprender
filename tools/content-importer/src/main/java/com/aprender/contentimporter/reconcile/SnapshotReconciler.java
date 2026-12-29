@@ -4,7 +4,6 @@ import com.aprender.contentimporter.model.CatalogSnapshot;
 import com.aprender.contentimporter.model.LessonDef;
 import com.aprender.contentimporter.model.OptionDef;
 import com.aprender.contentimporter.model.QuestionDef;
-import com.aprender.contentimporter.model.ResourceDef;
 import com.aprender.contentimporter.model.SkillDef;
 import com.aprender.contentimporter.model.SubjectSnapshot;
 import com.aprender.contentimporter.publish.CanonicalJson;
@@ -64,9 +63,7 @@ public class SnapshotReconciler {
                 existingSkillIds, existingQuestionIds);
 
         Map<String, UUID> subjectIds = upsertSubjects(subjectsByKey, existingSubjectIds);
-        replaceSubjectResources(subjectsByKey, subjectIds);
         Map<String, UUID> skillIds = upsertSkills(snapshot, skillsByCode, subjectIds, existingSkillIds);
-        replaceSkillResources(snapshot, skillIds);
         replacePrerequisites(snapshot, skillIds);
         upsertLessons(snapshot, skillIds);
 
@@ -228,7 +225,6 @@ public class SnapshotReconciler {
     }
 
     private int deleteSkill(UUID skillId) throws SQLException {
-        execute("DELETE FROM skill_resource WHERE skill_id = ?", skillId);
         execute("DELETE FROM question_skill WHERE skill_id = ?", skillId);
         execute("DELETE FROM skill_prerequisite WHERE skill_id = ? OR prerequisite_skill_id = ?",
                 skillId, skillId);
@@ -238,7 +234,6 @@ public class SnapshotReconciler {
     }
 
     private void deleteSubject(UUID contentNodeId) throws SQLException {
-        execute("DELETE FROM subject_resource WHERE content_node_id = ?", contentNodeId);
         execute("DELETE FROM content_node WHERE id = ?", contentNodeId);
     }
 
@@ -303,118 +298,6 @@ public class SnapshotReconciler {
             result.put(entry.getKey(), id);
         }
         return result;
-    }
-
-    /**
-     * Espelha os recursos externos do tema. O URL é a chave estável dentro do
-     * subject; mudar título ou tipo atualiza a mesma linha e remover o recurso
-     * do YAML apaga a linha correspondente.
-     */
-    private void replaceSubjectResources(Map<String, SubjectSnapshot> subjectsByKey,
-                                         Map<String, UUID> subjectIds) throws SQLException {
-        for (Map.Entry<String, SubjectSnapshot> entry : subjectsByKey.entrySet()) {
-            UUID contentNodeId = subjectIds.get(entry.getKey());
-            List<ResourceDef> desired = entry.getValue().getPack().getResources();
-            Map<String, UUID> existing = new HashMap<>();
-            try (PreparedStatement ps = conn.prepareStatement(
-                    "SELECT id, url FROM subject_resource WHERE content_node_id = ?")) {
-                ps.setObject(1, contentNodeId);
-                try (ResultSet rs = ps.executeQuery()) {
-                    while (rs.next()) {
-                        existing.put(rs.getString("url"), (UUID) rs.getObject("id"));
-                    }
-                }
-            }
-
-            Set<String> desiredUrls = new HashSet<>();
-            int orderIndex = 0;
-            for (ResourceDef resource : desired) {
-                String url = resource.getUrl();
-                if (url == null || !desiredUrls.add(url)) {
-                    continue;
-                }
-                UUID resourceId = existing.get(url);
-                if (resourceId == null) {
-                    execute("INSERT INTO subject_resource "
-                                    + "(id, content_node_id, title, url, kind, order_index) "
-                                    + "VALUES (?, ?, ?, ?, ?, ?)",
-                            Ids.subjectResource(contentNodeId, url), contentNodeId,
-                            resource.getTitle(), url, resource.getKind(), orderIndex);
-                } else {
-                    execute("UPDATE subject_resource SET title = ?, kind = ?, order_index = ? "
-                                    + "WHERE id = ?",
-                            resource.getTitle(), resource.getKind(), orderIndex, resourceId);
-                }
-                orderIndex++;
-            }
-
-            for (Map.Entry<String, UUID> current : existing.entrySet()) {
-                if (!desiredUrls.contains(current.getKey())) {
-                    execute("DELETE FROM subject_resource WHERE id = ?", current.getValue());
-                }
-            }
-        }
-    }
-
-    /** Espelha os recursos externos de cada habilidade. O URL é a chave estável dentro da skill. */
-    private void replaceSkillResources(CatalogSnapshot snapshot, Map<String, UUID> skillIds)
-            throws SQLException {
-        for (CatalogSnapshot.SkillRef ref : snapshot.allSkills()) {
-            UUID skillId = skillIds.get(ref.skill().getId());
-            List<ResourceDef> desired = ref.skill().getResources();
-            if (desired == null || desired.isEmpty()) {
-                // Nenhum recurso declarado: remove os existentes, se houver
-                try (PreparedStatement ps = conn.prepareStatement(
-                        "SELECT id, url FROM skill_resource WHERE skill_id = ?")) {
-                    ps.setObject(1, skillId);
-                    try (ResultSet rs = ps.executeQuery()) {
-                        while (rs.next()) {
-                            execute("DELETE FROM skill_resource WHERE id = ?",
-                                    rs.getObject("id"));
-                        }
-                    }
-                }
-                continue;
-            }
-            Map<String, UUID> existing = new HashMap<>();
-            try (PreparedStatement ps = conn.prepareStatement(
-                    "SELECT id, url FROM skill_resource WHERE skill_id = ?")) {
-                ps.setObject(1, skillId);
-                try (ResultSet rs = ps.executeQuery()) {
-                    while (rs.next()) {
-                        existing.put(rs.getString("url"), (UUID) rs.getObject("id"));
-                    }
-                }
-            }
-
-            Set<String> desiredUrls = new HashSet<>();
-            int orderIndex = 0;
-            for (ResourceDef resource : desired) {
-                String url = resource.getUrl();
-                if (url == null || !desiredUrls.add(url)) {
-                    continue;
-                }
-                UUID resourceId = existing.get(url);
-                if (resourceId == null) {
-                    execute("INSERT INTO skill_resource "
-                                    + "(id, skill_id, title, url, kind, order_index) "
-                                    + "VALUES (?, ?, ?, ?, ?, ?)",
-                            Ids.skillResource(skillId, url), skillId,
-                            resource.getTitle(), url, resource.getKind(), orderIndex);
-                } else {
-                    execute("UPDATE skill_resource SET title = ?, kind = ?, order_index = ? "
-                                    + "WHERE id = ?",
-                            resource.getTitle(), resource.getKind(), orderIndex, resourceId);
-                }
-                orderIndex++;
-            }
-
-            for (Map.Entry<String, UUID> current : existing.entrySet()) {
-                if (!desiredUrls.contains(current.getKey())) {
-                    execute("DELETE FROM skill_resource WHERE id = ?", current.getValue());
-                }
-            }
-        }
     }
 
     private Map<String, UUID> upsertSkills(CatalogSnapshot snapshot, Map<String, SkillDef> skillsByCode,
@@ -834,9 +717,7 @@ public class SnapshotReconciler {
     private Map<String, Long> loadCounts() throws SQLException {
         Map<String, Long> counts = new LinkedHashMap<>();
         counts.put("subjects", count("content_node WHERE type = 'subject'"));
-        counts.put("subjectResources", count("subject_resource"));
         counts.put("skills", count("skill"));
-        counts.put("skillResources", count("skill_resource"));
         counts.put("prerequisites", count("skill_prerequisite"));
         counts.put("lessons", count("lesson"));
         counts.put("questions", count("question"));

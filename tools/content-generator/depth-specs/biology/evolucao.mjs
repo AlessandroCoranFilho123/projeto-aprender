@@ -12,10 +12,6 @@ const spec = {
   title: 'Evolução — das ideias evolucionistas à genética de populações',
   description: 'Trilha completa de evolução: Lamarck e Darwin, evidências, neodarwinismo, especiação, adaptação e padrões de seleção.',
   context: 'Este tema estuda como as populações mudam ao longo das gerações e quais mecanismos explicam a diversidade da vida.',
-  resources: [
-    { title: 'Wikipédia — Evolução', url: 'https://pt.wikipedia.org/wiki/Evolu%C3%A7%C3%A3o', kind: 'article' },
-    { title: 'Wikipédia — Seleção natural', url: 'https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural', kind: 'article' },
-  ],
   skills: [
     S(`${P}-ideias`, 'Das ideias fixistas a Darwin', 'Comparar fixismo, lamarckismo e darwinismo.', 101, [], [
       ['Fixismo', 'ideia de que as espécies foram criadas prontas e permanecem imutáveis ao longo do tempo', 'ideia de que as espécies se transformam lentamente ao longo das gerações'],

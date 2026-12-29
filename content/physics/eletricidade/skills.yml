@@ -4,17 +4,6 @@ order_index: 7
 title: "Eletricidade — cargas, corrente, resistência e circuitos"
 description: "Trilha de Eletricidade: cargas elétricas, lei de Coulomb, corrente, tensão e resistência, lei de Ohm, associação de resistores, potência e energia, efeito Joule, instalações residenciais e aplicações da eletrostática."
 
-resources:
-  - title: "Toda Matéria — Corrente Elétrica"
-    url: "https://www.todamateria.com.br/corrente-eletrica/"
-    kind: article
-  - title: "Toda Matéria — Eletrostática"
-    url: "https://www.todamateria.com.br/eletrostatica/"
-    kind: article
-  - title: "Khan Academy — Física"
-    url: "https://pt.khanacademy.org/science/physics"
-    kind: article
-
 skills:
   - id: fis-cargas-eletricas
     name: "Cargas elétricas"
@@ -22,96 +11,56 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: fis-cargas-eletricas — Física"
-        url: "https://www.youtube.com/results?search_query=fis-cargas-eletricas%20F%C3%ADsica"
-        kind: video
   - id: fis-lei-coulomb
     name: "Lei de Coulomb"
     description: "Calcular a força elétrica entre cargas pontuais pela lei de Coulomb."
     order_index: 102
     prerequisites: [fis-cargas-eletricas]
 
-    resources:
-      - title: "Vídeo: fis-lei-coulomb — Física"
-        url: "https://www.youtube.com/results?search_query=fis-lei-coulomb%20F%C3%ADsica"
-        kind: video
   - id: fis-corrente-eletrica
     name: "Corrente elétrica"
     description: "Definir corrente elétrica, unidade, sentido e diferença entre corrente contínua e alternada."
     order_index: 103
     prerequisites: [fis-cargas-eletricas]
 
-    resources:
-      - title: "Vídeo: fis-corrente-eletrica — Física"
-        url: "https://www.youtube.com/results?search_query=fis-corrente-eletrica%20F%C3%ADsica"
-        kind: video
   - id: fis-tensao-e-resistencia
     name: "Tensão e resistência elétrica"
     description: "Relacionar tensão, resistência e resistividade dos materiais."
     order_index: 201
     prerequisites: [fis-corrente-eletrica]
 
-    resources:
-      - title: "Vídeo: fis-tensao-e-resistencia — Física"
-        url: "https://www.youtube.com/results?search_query=fis-tensao-e-resistencia%20F%C3%ADsica"
-        kind: video
   - id: fis-lei-ohm
     name: "Lei de Ohm"
     description: "Aplicar a lei de Ohm e interpretar gráficos de componentes ôhmicos."
     order_index: 202
     prerequisites: [fis-tensao-e-resistencia]
 
-    resources:
-      - title: "Vídeo: fis-lei-ohm — Física"
-        url: "https://www.youtube.com/results?search_query=fis-lei-ohm%20F%C3%ADsica"
-        kind: video
   - id: fis-associacao-resistores
     name: "Associação de resistores"
     description: "Calcular resistência equivalente em associações em série e em paralelo."
     order_index: 203
     prerequisites: [fis-lei-ohm]
 
-    resources:
-      - title: "Vídeo: fis-associacao-resistores — Física"
-        url: "https://www.youtube.com/results?search_query=fis-associacao-resistores%20F%C3%ADsica"
-        kind: video
   - id: fis-potencia-e-energia-eletricas
     name: "Potência e energia elétricas"
     description: "Calcular potência elétrica e consumo de energia em quilowatt-hora."
     order_index: 204
     prerequisites: [fis-lei-ohm]
 
-    resources:
-      - title: "Vídeo: fis-potencia-e-energia-eletricas — Física"
-        url: "https://www.youtube.com/results?search_query=fis-potencia-e-energia-eletricas%20F%C3%ADsica"
-        kind: video
   - id: fis-efeito-joule
     name: "Efeito Joule e segurança elétrica"
     description: "Explicar o efeito Joule e os dispositivos de proteção elétrica."
     order_index: 301
     prerequisites: [fis-potencia-e-energia-eletricas]
 
-    resources:
-      - title: "Vídeo: fis-efeito-joule — Física"
-        url: "https://www.youtube.com/results?search_query=fis-efeito-joule%20F%C3%ADsica"
-        kind: video
   - id: fis-circuitos-residenciais
     name: "Instalações elétricas residenciais"
     description: "Reconhecer fase, neutro, terra e a organização dos circuitos residenciais."
     order_index: 302
     prerequisites: [fis-associacao-resistores]
 
-    resources:
-      - title: "Vídeo: fis-circuitos-residenciais — Física"
-        url: "https://www.youtube.com/results?search_query=fis-circuitos-residenciais%20F%C3%ADsica"
-        kind: video
   - id: fis-aplicacoes-eletrostatica
     name: "Aplicações da eletrostática"
     description: "Reconhecer aplicações da eletrostática, como raios, cópias e pintura eletrostática."
     order_index: 303
     prerequisites: [fis-lei-coulomb]
-    resources:
-      - title: "Vídeo: fis-aplicacoes-eletrostatica — Física"
-        url: "https://www.youtube.com/results?search_query=fis-aplicacoes-eletrostatica%20F%C3%ADsica"
-        kind: video

@@ -5,17 +5,6 @@ order_index: 18
 title: "Magnetismo e indução aplicados"
 description: "Trilha completa de magnetismo e indução eletromagnética aplicados, do básico ao intermediário."
 
-resources:
-  - title: "Wikipédia — Magnetismo"
-    url: "https://pt.wikipedia.org/wiki/Magnetismo"
-    kind: article
-  - title: "Wikipédia — Indução eletromagnética"
-    url: "https://pt.wikipedia.org/wiki/Indu%C3%A7%C3%A3o_eletromagn%C3%A9tica"
-    kind: article
-  - title: "Wikipédia — Lei de Faraday"
-    url: "https://pt.wikipedia.org/wiki/Lei_de_Faraday"
-    kind: article
-
 skills:
   - id: fis-mag-ima-campo
     name: "Ímãs e campo magnético"
@@ -23,147 +12,86 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: fis-mag-ima-campo — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-ima-campo%20F%C3%ADsica"
-        kind: video
   - id: fis-mag-campo-condutor
     name: "Campo de condutores e bobinas"
     description: "Determinar o campo gerado por fio reto, espira e solenoide."
     order_index: 102
     prerequisites: [fis-mag-ima-campo]
 
-    resources:
-      - title: "Vídeo: fis-mag-campo-condutor — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-campo-condutor%20F%C3%ADsica"
-        kind: video
   - id: fis-mag-forca-carga
     name: "Força magnética sobre cargas"
     description: "Calcular e orientar a força sobre cargas em movimento."
     order_index: 103
     prerequisites: [fis-mag-campo-condutor]
 
-    resources:
-      - title: "Vídeo: fis-mag-forca-carga — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-forca-carga%20F%C3%ADsica"
-        kind: video
   - id: fis-mag-forca-condutor
     name: "Força sobre condutores"
     description: "Calcular a força em fios percorridos por corrente dentro de campo magnético."
     order_index: 104
     prerequisites: [fis-mag-forca-carga]
 
-    resources:
-      - title: "Vídeo: fis-mag-forca-condutor — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-forca-condutor%20F%C3%ADsica"
-        kind: video
   - id: fis-mag-fluxo
     name: "Fluxo magnético"
     description: "Calcular fluxo magnético e identificar situações de fluxo máximo e nulo."
     order_index: 105
     prerequisites: [fis-mag-forca-condutor]
 
-    resources:
-      - title: "Vídeo: fis-mag-fluxo — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-fluxo%20F%C3%ADsica"
-        kind: video
   - id: fis-mag-inducao-conceitos
     name: "Indução eletromagnética"
     description: "Reconhecer quando surge corrente induzida e de que depende."
     order_index: 106
     prerequisites: [fis-mag-fluxo]
 
-    resources:
-      - title: "Vídeo: fis-mag-inducao-conceitos — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-inducao-conceitos%20F%C3%ADsica"
-        kind: video
   - id: fis-mag-lei-faraday
     name: "Lei de Faraday"
     description: "Calcular f.e.m. induzida pela variação de fluxo."
     order_index: 201
     prerequisites: [fis-mag-inducao-conceitos]
 
-    resources:
-      - title: "Vídeo: fis-mag-lei-faraday — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-lei-faraday%20F%C3%ADsica"
-        kind: video
   - id: fis-mag-lei-lenz
     name: "Lei de Lenz"
     description: "Determinar o sentido da corrente induzida e aplicar o freio magnético."
     order_index: 202
     prerequisites: [fis-mag-lei-faraday]
 
-    resources:
-      - title: "Vídeo: fis-mag-lei-lenz — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-lei-lenz%20F%C3%ADsica"
-        kind: video
   - id: fis-mag-transformadores
     name: "Transformadores"
     description: "Aplicar a relação de espiras e distinguir elevador de abaixador."
     order_index: 203
     prerequisites: [fis-mag-lei-lenz]
 
-    resources:
-      - title: "Vídeo: fis-mag-transformadores — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-transformadores%20F%C3%ADsica"
-        kind: video
   - id: fis-mag-geradores-motores
     name: "Geradores e motores elétricos"
     description: "Distinguir os dois sentidos de conversão de energia."
     order_index: 204
     prerequisites: [fis-mag-transformadores]
 
-    resources:
-      - title: "Vídeo: fis-mag-geradores-motores — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-geradores-motores%20F%C3%ADsica"
-        kind: video
   - id: fis-mag-particulas
     name: "Movimento de cargas em campo magnético"
     description: "Calcular o raio da trajetória circular e interpretar aceleradores."
     order_index: 205
     prerequisites: [fis-mag-geradores-motores]
 
-    resources:
-      - title: "Vídeo: fis-mag-particulas — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-particulas%20F%C3%ADsica"
-        kind: video
   - id: fis-mag-espectrometro
     name: "Espectrômetro de massa"
     description: "Explicar a separação de íons por carga/massa."
     order_index: 206
     prerequisites: [fis-mag-particulas]
 
-    resources:
-      - title: "Vídeo: fis-mag-espectrometro — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-espectrometro%20F%C3%ADsica"
-        kind: video
   - id: fis-mag-aplicacoes-cotidianas
     name: "Aplicações cotidianas do magnetismo"
     description: "Reconhecer magnetismo em alto-falantes, cartões, maglev e bússola."
     order_index: 207
     prerequisites: [fis-mag-espectrometro]
 
-    resources:
-      - title: "Vídeo: fis-mag-aplicacoes-cotidianas — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-aplicacoes-cotidianas%20F%C3%ADsica"
-        kind: video
   - id: fis-mag-motor-dc
     name: "Motor de corrente contínua"
     description: "Entender comutador, torque e a força em espiras."
     order_index: 208
     prerequisites: [fis-mag-aplicacoes-cotidianas]
 
-    resources:
-      - title: "Vídeo: fis-mag-motor-dc — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-motor-dc%20F%C3%ADsica"
-        kind: video
   - id: fis-mag-eletroima
     name: "Eletroímãs e aplicações industriais"
     description: "Explicar o funcionamento e o controle de eletroímãs."
     order_index: 209
     prerequisites: [fis-mag-motor-dc]
-
-    resources:
-      - title: "Vídeo: fis-mag-eletroima — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mag-eletroima%20F%C3%ADsica"
-        kind: video

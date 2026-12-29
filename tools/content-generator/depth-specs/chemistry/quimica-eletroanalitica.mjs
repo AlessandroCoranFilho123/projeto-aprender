@@ -12,9 +12,6 @@ const spec = {
   title: 'Química eletroanalítica — sensores, voltametria e impedância',
   description: 'Trilha completa de eletroanalítica: células, Nernst, potenciometria, voltametrias, sensores, coulometria, impedância, eletrodos modificados e corrosão.',
   context: 'Este tema percorre os métodos eletroanalíticos, das relações termodinâmicas básicas às técnicas voltamétricas e à caracterização de interfaces eletroquímicas.',
-  resources: [
-    { title: 'Wikipédia — Eletroquímica', url: 'https://pt.wikipedia.org/wiki/Eletroqu%C3%ADmica', kind: 'article' },
-  ],
   skills: [
     S(`${P}-potenciais-celulas`, 'Potenciais de eletrodo e células',
       'Montar células galvânicas e calcular potenciais.',

@@ -12,9 +12,6 @@ const spec = {
   title: 'Físico-química I — termodinâmica química e equilíbrio',
   description: 'Trilha completa de termodinâmica química: gases, primeira e segunda leis, energia de Gibbs, potenciais químicos, equilíbrio de fases e termodinâmica estatística.',
   context: 'Este tema percorre a termodinâmica clássica aplicada à química, das leis fundamentais aos equilíbrios de fase e às transições, com extensões à estatística e a polímeros.',
-  resources: [
-    { title: 'Wikipédia — Termodinâmica química', url: 'https://pt.wikipedia.org/wiki/Termodin%C3%A2mica_qu%C3%ADmica', kind: 'article' },
-  ],
   skills: [
     S(`${P}-gases`, 'Gases e equações de estado',
       'Aplicar o modelo ideal e correções de gás real.',

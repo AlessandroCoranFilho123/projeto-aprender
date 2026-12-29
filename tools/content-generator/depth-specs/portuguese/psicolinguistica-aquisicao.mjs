@@ -5,10 +5,6 @@ export default {
   title: 'Psicolinguística e aquisição da linguagem',
   description: 'Trilha universitária de psicolinguística: compreensão e produção, aquisição da L1, inatismo, bilinguismo, leitura, processamento sintático, léxico mental, afasias e métodos experimentais.',
   context: 'Este tema investiga os processos cognitivos que permitem compreender, produzir e adquirir linguagem.',
-  resources: [
-    { title: 'Wikipédia — Psicolinguística', url: 'https://pt.wikipedia.org/wiki/Psicolingu%C3%ADstica', kind: 'article' },
-    { title: 'Wikipédia — Afasia', url: 'https://pt.wikipedia.org/wiki/Afasia', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-psicol-compreensao-linguagem',

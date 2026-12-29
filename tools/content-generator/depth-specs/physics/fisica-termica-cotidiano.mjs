@@ -5,11 +5,6 @@ export default {
   title: 'Física térmica no cotidiano',
   description: 'Trilha completa de física térmica no cotidiano, do básico ao intermediário.',
   context: 'Mudanças de estado, umidade, geladeira e motores mostram a termodinâmica em situações reais, com rendimento e entropia.',
-  resources: [
-    { title: 'Wikipédia — Termodinâmica', url: 'https://pt.wikipedia.org/wiki/Termodin%C3%A2mica', kind: 'article' },
-    { title: 'Wikipédia — Máquina térmica', url: 'https://pt.wikipedia.org/wiki/M%C3%A1quina_t%C3%A9rmica', kind: 'article' },
-    { title: 'Wikipédia — Efeito estufa', url: 'https://pt.wikipedia.org/wiki/Efeito_estufa', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-tcot-mudancas-estado',

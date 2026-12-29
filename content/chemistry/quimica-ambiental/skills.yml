@@ -4,23 +4,6 @@ order_index: 11
 title: "Química Ambiental — poluição, resíduos e química verde"
 description: "Trilha de Química Ambiental: poluição atmosférica, água e tratamento, solo, resíduos sólidos, agrotóxicos, química verde e poluentes e saúde."
 
-resources:
-  - title: "Toda Matéria — Poluição do Ar"
-    url: "https://www.todamateria.com.br/poluicao-do-ar/"
-    kind: article
-  - title: "Toda Matéria — Poluição da Água"
-    url: "https://www.todamateria.com.br/poluicao-da-agua/"
-    kind: article
-  - title: "Toda Matéria — Meio Ambiente"
-    url: "https://www.todamateria.com.br/meio-ambiente/"
-    kind: article
-  - title: "Toda Matéria — Química"
-    url: "https://www.todamateria.com.br/quimica/"
-    kind: article
-  - title: "Khan Academy — Química"
-    url: "https://pt.khanacademy.org/science/chemistry"
-    kind: article
-
 skills:
   - id: qui-poluicao-atmosferica
     name: "Poluição atmosférica"
@@ -28,66 +11,38 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: qui-poluicao-atmosferica — Química"
-        url: "https://www.youtube.com/results?search_query=qui-poluicao-atmosferica%20Qu%C3%ADmica"
-        kind: video
   - id: qui-poluicao-da-agua
     name: "Poluição da água e tratamento"
     description: "Identificar as fontes de poluição da água e as etapas de tratamento."
     order_index: 102
     prerequisites: [qui-poluicao-atmosferica]
 
-    resources:
-      - title: "Vídeo: qui-poluicao-da-agua — Química"
-        url: "https://www.youtube.com/results?search_query=qui-poluicao-da-agua%20Qu%C3%ADmica"
-        kind: video
   - id: qui-contaminacao-do-solo
     name: "Contaminação do solo"
     description: "Reconhecer as causas e consequências da contaminação do solo."
     order_index: 201
     prerequisites: [qui-poluicao-da-agua]
 
-    resources:
-      - title: "Vídeo: qui-contaminacao-do-solo — Química"
-        url: "https://www.youtube.com/results?search_query=qui-contaminacao-do-solo%20Qu%C3%ADmica"
-        kind: video
   - id: qui-residuos-solidos
     name: "Resíduos sólidos"
     description: "Entender os três Rs e o destino dos resíduos sólidos."
     order_index: 202
     prerequisites: [qui-contaminacao-do-solo]
 
-    resources:
-      - title: "Vídeo: qui-residuos-solidos — Química"
-        url: "https://www.youtube.com/results?search_query=qui-residuos-solidos%20Qu%C3%ADmica"
-        kind: video
   - id: qui-agrotoxicos
     name: "Agrotóxicos"
     description: "Avaliar os impactos dos agrotóxicos e as alternativas sustentáveis."
     order_index: 203
     prerequisites: [qui-residuos-solidos]
 
-    resources:
-      - title: "Vídeo: qui-agrotoxicos — Química"
-        url: "https://www.youtube.com/results?search_query=qui-agrotoxicos%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-verde
     name: "Química verde e energias limpas"
     description: "Reconhecer os princípios da química verde e as energias limpas."
     order_index: 301
     prerequisites: [qui-agrotoxicos]
 
-    resources:
-      - title: "Vídeo: qui-quimica-verde — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-verde%20Qu%C3%ADmica"
-        kind: video
   - id: qui-poluentes-e-saude
     name: "Poluentes e saúde"
     description: "Relacionar a exposição a poluentes com a saúde humana."
     order_index: 302
     prerequisites: [qui-quimica-verde]
-    resources:
-      - title: "Vídeo: qui-poluentes-e-saude — Química"
-        url: "https://www.youtube.com/results?search_query=qui-poluentes-e-saude%20Qu%C3%ADmica"
-        kind: video

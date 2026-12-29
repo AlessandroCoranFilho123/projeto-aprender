@@ -5,10 +5,6 @@ const spec = {
   title: 'Morfologia — classes variáveis',
   description: 'Trilha completa das classes de palavras variáveis do português, do básico ao intermediário.',
   context: 'Este tema estuda as classes de palavras que flexionam em gênero, número, pessoa, tempo ou grau, com foco em seus empregos reais.',
-  resources: [
-    { title: 'Wikipédia — Morfologia (linguística)', url: 'https://pt.wikipedia.org/wiki/Morfologia_(lingu%C3%ADstica)', kind: 'article' },
-    { title: 'Wikipédia — Substantivo', url: 'https://pt.wikipedia.org/wiki/Substantivo', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-morf-morfema',

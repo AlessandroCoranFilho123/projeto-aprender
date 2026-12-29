@@ -5,9 +5,6 @@ export default {
   title: 'Dinâmica de corpos rígidos e referenciais não inerciais',
   description: 'Trilha universitária sobre rotação de corpos rígidos, tensor de inércia, ângulos de Euler, equações de Euler, precessão giroscópica, referenciais não inerciais, forças fictícias, Coriolis, pêndulo de Foucault e estabilidade de atitude.',
   context: 'Este tema estuda a rotação de corpos extensos e a descrição do movimento em referenciais acelerados, conectando a cinemática vetorial da rotação à formulação lagrangiana e a aplicações de navegação e satélites.',
-  resources: [
-    { title: 'Wikipédia — Corpo rígido', url: 'https://pt.wikipedia.org/wiki/Corpo_r%C3%ADgido', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-corpos-rigidos-e-referenciais-cinematica-da-rotacao',

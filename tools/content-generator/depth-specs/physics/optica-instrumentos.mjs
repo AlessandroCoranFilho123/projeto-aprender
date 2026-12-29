@@ -5,11 +5,6 @@ export default {
   title: 'Óptica geométrica e instrumentos',
   description: 'Trilha completa de óptica geométrica e instrumentos, do básico ao intermediário.',
   context: 'Reflexão e refração explicam espelhos, lentes e o olho; combinando lentes, constroem-se lupas, microscópios e telescópios.',
-  resources: [
-    { title: 'Wikipédia — Óptica geométrica', url: 'https://pt.wikipedia.org/wiki/%C3%93ptica_geom%C3%A9trica', kind: 'article' },
-    { title: 'Wikipédia — Lente', url: 'https://pt.wikipedia.org/wiki/Lente', kind: 'article' },
-    { title: 'Wikipédia — Espelho', url: 'https://pt.wikipedia.org/wiki/Espelho', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-opti-reflexao-espelhos-planos',

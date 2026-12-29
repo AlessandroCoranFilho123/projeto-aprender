@@ -12,10 +12,6 @@ const spec = {
   title: 'Fisiologia humana — sistemas e homeostase',
   description: 'Trilha de fisiologia humana: digestão, circulação, respiração, excreção, sistema nervoso e sistema endócrino.',
   context: 'Este tema estuda como os sistemas do corpo humano trabalham integrados para manter a homeostase.',
-  resources: [
-    { title: 'Wikipédia — Fisiologia', url: 'https://pt.wikipedia.org/wiki/Fisiologia', kind: 'article' },
-    { title: 'Wikipédia — Homeostase', url: 'https://pt.wikipedia.org/wiki/Homeostase', kind: 'article' },
-  ],
   skills: [
     S(`${P}-digestao`, 'Sistema digestório', 'Explicar digestão mecânica e química e a absorção de nutrientes.', 101, [], [
       ['Sistema digestório', 'conjunto de órgãos que transformam o alimento em moléculas absorvíveis e eliminam resíduos', 'conjunto de órgãos que trocam gases entre o sangue e o ar atmosférico'],

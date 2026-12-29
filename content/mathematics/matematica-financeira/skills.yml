@@ -4,14 +4,6 @@ order_index: 17
 title: "Matemática financeira — dinheiro, juros e investimentos"
 description: "Trilha completa de Matemática financeira, do básico ao avançado, com teoria, exemplos e conexões."
 
-resources:
-  - title: "Toda Matéria — Matemática financeira"
-    url: "https://www.todamateria.com.br/matematica-financeira/"
-    kind: article
-  - title: "Vídeo: matemática financeira, porcentagem e juros (Sandro Curió)"
-    url: "https://www.youtube.com/watch?v=7lst6IGbmEc"
-    kind: video
-
 skills:
   - id: mat17-sistema-monetario
     name: "Sistema monetário"
@@ -19,137 +11,80 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: mat17-sistema-monetario — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat17-sistema-monetario%20Matem%C3%A1tica"
-        kind: video
   - id: mat17-descontos-e-acrescimos
     name: "Descontos e acréscimos"
     description: "Calcular alterações de preços utilizando porcentagens."
     order_index: 102
     prerequisites: [mat17-sistema-monetario]
 
-    resources:
-      - title: "Vídeo: mat17-descontos-e-acrescimos — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat17-descontos-e-acrescimos%20Matem%C3%A1tica"
-        kind: video
   - id: mat17-lucro-e-prejuizo
     name: "Lucro e prejuízo"
     description: "Determinar resultados financeiros a partir de receitas e custos."
     order_index: 103
     prerequisites: [mat17-descontos-e-acrescimos]
 
-    resources:
-      - title: "Vídeo: mat17-lucro-e-prejuizo — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat17-lucro-e-prejuizo%20Matem%C3%A1tica"
-        kind: video
   - id: mat17-juros-simples
     name: "Juros simples"
     description: "Calcular juros proporcionais ao capital inicial e ao tempo."
     order_index: 201
     prerequisites: [mat17-lucro-e-prejuizo]
 
-    resources:
-      - title: "Vídeo: mat17-juros-simples — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat17-juros-simples%20Matem%C3%A1tica"
-        kind: video
   - id: mat17-juros-compostos
     name: "Juros compostos"
     description: "Calcular juros sobre o montante acumulado, utilizando capitalização."
     order_index: 202
     prerequisites: [mat17-juros-simples]
 
-    resources:
-      - title: "Vídeo: mat17-juros-compostos — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat17-juros-compostos%20Matem%C3%A1tica"
-        kind: video
   - id: mat17-capital-taxa-tempo-e-montante
     name: "Capital, taxa, tempo e montante"
     description: "Compreender os elementos das operações financeiras."
     order_index: 203
     prerequisites: [mat17-juros-compostos]
 
-    resources:
-      - title: "Vídeo: mat17-capital-taxa-tempo-e-montante — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat17-capital-taxa-tempo-e-montante%20Matem%C3%A1tica"
-        kind: video
   - id: mat17-taxas-proporcionais-e-equivalentes
     name: "Taxas proporcionais e equivalentes"
     description: "Converter taxas financeiras entre diferentes períodos."
     order_index: 204
     prerequisites: [mat17-capital-taxa-tempo-e-montante]
 
-    resources:
-      - title: "Vídeo: mat17-taxas-proporcionais-e-equivalentes — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat17-taxas-proporcionais-e-equivalentes%20Matem%C3%A1tica"
-        kind: video
   - id: mat17-inflacao-e-poder-de-compra
     name: "Inflação e poder de compra"
     description: "Compreender a variação do nível de preços e seus efeitos sobre o dinheiro."
     order_index: 205
     prerequisites: [mat17-taxas-proporcionais-e-equivalentes]
 
-    resources:
-      - title: "Vídeo: mat17-inflacao-e-poder-de-compra — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat17-inflacao-e-poder-de-compra%20Matem%C3%A1tica"
-        kind: video
   - id: mat17-series-de-pagamentos
     name: "Séries de pagamentos"
     description: "Calcular valores presentes e futuros de pagamentos periódicos."
     order_index: 301
     prerequisites: [mat17-inflacao-e-poder-de-compra]
 
-    resources:
-      - title: "Vídeo: mat17-series-de-pagamentos — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat17-series-de-pagamentos%20Matem%C3%A1tica"
-        kind: video
   - id: mat17-amortizacao
     name: "Amortização"
     description: "Estudar sistemas de financiamento, incluindo SAC e Price."
     order_index: 302
     prerequisites: [mat17-series-de-pagamentos]
 
-    resources:
-      - title: "Vídeo: mat17-amortizacao — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat17-amortizacao%20Matem%C3%A1tica"
-        kind: video
   - id: mat17-valor-presente-e-valor-futuro
     name: "Valor presente e valor futuro"
     description: "Calcular equivalências financeiras entre valores em diferentes momentos."
     order_index: 303
     prerequisites: [mat17-amortizacao]
 
-    resources:
-      - title: "Vídeo: mat17-valor-presente-e-valor-futuro — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat17-valor-presente-e-valor-futuro%20Matem%C3%A1tica"
-        kind: video
   - id: mat17-fluxo-de-caixa
     name: "Fluxo de caixa"
     description: "Analisar entradas e saídas financeiras ao longo do tempo."
     order_index: 304
     prerequisites: [mat17-valor-presente-e-valor-futuro]
 
-    resources:
-      - title: "Vídeo: mat17-fluxo-de-caixa — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat17-fluxo-de-caixa%20Matem%C3%A1tica"
-        kind: video
   - id: mat17-valor-presente-liquido-vpl
     name: "Valor presente líquido (VPL)"
     description: "Avaliar investimentos considerando o valor temporal do dinheiro."
     order_index: 305
     prerequisites: [mat17-fluxo-de-caixa]
 
-    resources:
-      - title: "Vídeo: mat17-valor-presente-liquido-vpl — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat17-valor-presente-liquido-vpl%20Matem%C3%A1tica"
-        kind: video
   - id: mat17-taxa-interna-de-retorno-tir
     name: "Taxa interna de retorno (TIR)"
     description: "Determinar a taxa de rentabilidade de um investimento."
     order_index: 306
     prerequisites: [mat17-valor-presente-liquido-vpl]
-
-    resources:
-      - title: "Vídeo: mat17-taxa-interna-de-retorno-tir — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat17-taxa-interna-de-retorno-tir%20Matem%C3%A1tica"
-        kind: video

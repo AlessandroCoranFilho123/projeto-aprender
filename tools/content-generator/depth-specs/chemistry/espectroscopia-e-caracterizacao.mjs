@@ -12,9 +12,6 @@ const spec = {
   title: 'Espectroscopia e caracterização de moléculas e materiais',
   description: 'Trilha completa de caracterização: interação radiação-matéria, UV-Vis, IV, Raman, fluorescência, RMN 1D e 2D, massas, DRX, XPS e métodos atômicos.',
   context: 'Este tema reúne as principais técnicas espectroscópicas e de difração usadas para identificar, quantificar e caracterizar substâncias.',
-  resources: [
-    { title: 'Wikipédia — Espectroscopia', url: 'https://pt.wikipedia.org/wiki/Espectroscopia', kind: 'article' },
-  ],
   skills: [
     S(`${P}-interacao-radiacao`, 'Interação radiação-matéria',
       'Relacionar absorção, emissão e energia do fóton.',

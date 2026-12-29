@@ -5,9 +5,6 @@ export default {
   title: 'Ondas e óptica física',
   description: 'Trilha universitária de ondas e óptica física: superposição, equação de onda, polarização, meios anisotrópicos, coerência, difração de Fraunhofer e Fresnel, redes, lasers, feixes gaussianos, interferômetros, dispersão, óptica não linear, espalhamento e óptica de Fourier.',
   context: 'Este tema trata a luz como onda, cobrindo polarização, interferência, difração, coerência e óptica moderna aplicada.',
-  resources: [
-    { title: 'Wikipédia — Óptica', url: 'https://pt.wikipedia.org/wiki/%C3%93ptica', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-ondas-e-optica-fisica-superposicao-e-interferencia',

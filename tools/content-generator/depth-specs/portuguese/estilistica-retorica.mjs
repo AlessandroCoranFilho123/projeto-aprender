@@ -5,10 +5,6 @@ export default {
   title: 'Estilística e retórica — expressão, figura e efeito de sentido',
   description: 'Trilha universitária de estilística e retórica: figuras e tropos, retórica clássica, dialogismo, narratologia, versificação, estilometria e semiótica do estilo.',
   context: 'Este tema articula a tradição retórica, a análise estilística e as abordagens enunciativas do texto literário.',
-  resources: [
-    { title: 'Wikipédia — Retórica', url: 'https://pt.wikipedia.org/wiki/Ret%C3%B3rica', kind: 'article' },
-    { title: 'Wikipédia — Narratologia', url: 'https://pt.wikipedia.org/wiki/Narratologia', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-est-estilo-linguistico',

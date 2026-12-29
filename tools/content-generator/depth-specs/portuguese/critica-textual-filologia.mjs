@@ -5,10 +5,6 @@ export default {
   title: 'Crítica textual, filologia e história do livro',
   description: 'Trilha universitária de crítica textual: testemunhos, recensio e emendatio, stemática, paleografia, codicologia, diplomática, história do livro, crítica genética, edição digital e bibliografia material.',
   context: 'Este tema trata da materialidade dos textos: como se transmitem, se editam e se estudam historicamente.',
-  resources: [
-    { title: 'Wikipédia — Crítica textual', url: 'https://pt.wikipedia.org/wiki/Cr%C3%ADtica_textual', kind: 'article' },
-    { title: 'Wikipédia — Filologia', url: 'https://pt.wikipedia.org/wiki/Filologia', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-ct-filologia',

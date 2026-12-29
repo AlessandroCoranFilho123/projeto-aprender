@@ -13,7 +13,6 @@ import {
   summarizeAttemptsBySkill,
 } from '@/lib/progress';
 import { useProgress } from '@/lib/useProgress';
-import SubjectResources from './SubjectResources';
 
 type PrerequisiteSkill = {
   id: string;
@@ -79,8 +78,6 @@ export default function TrailDetail({
         ← Voltar para {disciplineLabel(subject.discipline)}
       </Link>
       <h1>{subject.title}</h1>
-
-      <SubjectResources resources={subject.resources ?? []} />
 
       {levels.map((level) => (
         <section className="lvl" key={level.name}>
@@ -209,36 +206,6 @@ export default function TrailDetail({
                       {skill.questionCount === 1 ? 'questão' : 'questões'}
                     </span>
                   </div>
-
-                  {skill.resources && skill.resources.length > 0 ? (
-                    <div className="skill-resources" style={{ marginTop: 10 }}>
-                      <div className="row sp" style={{ alignItems: 'baseline', marginBottom: 6 }}>
-                        <span className="chip n">Vídeo</span>
-                      </div>
-                      <ul className="res-list">
-                        {skill.resources.map((resource) => (
-                          <li className="res" key={resource.url}>
-                            <a
-                              href={resource.url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="res-link"
-                            >
-                              <span
-                                className="yt-icon"
-                                aria-hidden="true"
-                                title="Abrir no YouTube"
-                              >
-                                ▶
-                              </span>
-                              {resource.title}
-                              <span aria-hidden="true"> ↗</span>
-                            </a>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  ) : null}
                 </article>
               );
             })}

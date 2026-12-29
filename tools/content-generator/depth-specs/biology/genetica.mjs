@@ -12,10 +12,6 @@ const spec = {
   title: 'Genética — hereditariedade, DNA e biotecnologia',
   description: 'Trilha completa de genética: leis de Mendel, padrões de herança, código genético, mutações, biotecnologia e genética de populações.',
   context: 'Este tema estuda como as características são transmitidas e como o DNA expressa e varia a informação genética.',
-  resources: [
-    { title: 'Wikipédia — Genética', url: 'https://pt.wikipedia.org/wiki/Gen%C3%A9tica', kind: 'article' },
-    { title: 'Wikipédia — Leis de Mendel', url: 'https://pt.wikipedia.org/wiki/Leis_de_Mendel', kind: 'article' },
-  ],
   skills: [
     S(`${P}-conceitos`, 'Genes, alelos, genótipo e fenótipo',
       'Reconhecer os conceitos básicos da hereditariedade.',

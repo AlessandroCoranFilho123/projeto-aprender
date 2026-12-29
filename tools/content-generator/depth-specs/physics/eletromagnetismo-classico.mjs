@@ -5,9 +5,6 @@ export default {
   title: 'Eletromagnetismo clássico',
   description: 'Trilha universitária de eletromagnetismo: campos e potenciais, Gauss e Ampère, equações de Maxwell, ondas eletromagnéticas, gauges, multipolos, dielétricos, meios magnéticos, Poynting, momento do campo, tensor de Maxwell, indutância, condutores, radiação de dipolo e força de Lorentz.',
   context: 'Este tema consolida o eletromagnetismo clássico na forma vetorial e relativística, destacando as equações de Maxwell, a energia do campo e a radiação.',
-  resources: [
-    { title: 'Wikipédia — Eletromagnetismo', url: 'https://pt.wikipedia.org/wiki/Eletromagnetismo', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-eletromagnetismo-classico-campos-e-potenciais',

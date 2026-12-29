@@ -19,16 +19,8 @@ public final class Ids {
         return from(discipline + "::" + slug);
     }
 
-    public static UUID subjectResource(UUID contentNodeId, String url) {
-        return from("subject_resource::" + contentNodeId + "::" + url);
-    }
-
     public static UUID skill(String code) {
         return from(code);
-    }
-
-    public static UUID skillResource(UUID skillId, String url) {
-        return from("skill_resource::" + skillId + "::" + url);
     }
 
     public static UUID lesson(UUID skillId) {

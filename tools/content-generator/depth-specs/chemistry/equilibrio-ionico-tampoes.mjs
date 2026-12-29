@@ -6,10 +6,6 @@ export default {
   title: 'Equilíbrio iônico, tampões e titulações',
   description: 'Ionização e dissociação, Ka, Kb e Kw, pH de ácidos e bases fracos, hidrólise de sais, indicadores, soluções tampão, titulações ácido-base, curvas de titulação e produto de solubilidade.',
   context: 'Este tema aprofunda o comportamento ácido-base em solução e os métodos de medir concentrações.',
-  resources: [
-    { title: 'Wikipédia — Equilíbrio químico', url: 'https://pt.wikipedia.org/wiki/Equil%C3%ADbrio_qu%C3%ADmico', kind: 'article' },
-    { title: 'Wikipédia — Titulação', url: 'https://pt.wikipedia.org/wiki/Titula%C3%A7%C3%A3o', kind: 'article' },
-  ],
   skills: [
     {
       id: 'qui-equilibrio-ionico-tampoes-ionizacao',

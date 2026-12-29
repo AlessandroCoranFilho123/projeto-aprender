@@ -12,9 +12,6 @@ const spec = {
   title: 'Química quântica — fundamentos, orbitais e métodos computacionais',
   description: 'Trilha completa de química quântica: hipóteses da mecânica quântica, equação de Schrödinger, modelos solucionáveis, átomo de hidrogênio, métodos Hartree-Fock, pós-HF, DFT e espectroscopia.',
   context: 'Este tema parte das origens da teoria quântica e chega aos métodos computacionais que hoje descrevem estrutura e espectroscopia de moléculas.',
-  resources: [
-    { title: 'Wikipédia — Mecânica quântica', url: 'https://pt.wikipedia.org/wiki/Mec%C3%A2nica_qu%C3%A2ntica', kind: 'article' },
-  ],
   skills: [
     S(`${P}-origens`, 'Origens da teoria quântica',
       'Situar quantização, corpo negro, fotoelétrico e modelo de Bohr.',

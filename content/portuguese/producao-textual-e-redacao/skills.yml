@@ -5,14 +5,6 @@ order_index: 16
 title: "Produção textual e redação"
 description: "Trilha completa de produção textual, gêneros escolares e redação do ENEM, do básico ao intermediário."
 
-resources:
-  - title: "Wikipédia — Redação"
-    url: "https://pt.wikipedia.org/wiki/Reda%C3%A7%C3%A3o"
-    kind: article
-  - title: "Wikipédia — Exame Nacional do Ensino Médio"
-    url: "https://pt.wikipedia.org/wiki/Exame_Nacional_do_Ensino_M%C3%A9dio"
-    kind: article
-
 skills:
   - id: por-red-plano-texto
     name: "Estrutura do texto"
@@ -20,137 +12,80 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: por-red-plano-texto — Língua Portuguesa"
-        url: "https://www.youtube.com/results?search_query=por-red-plano-texto%20L%C3%ADngua%20Portuguesa"
-        kind: video
   - id: por-red-paragrafo
     name: "Parágrafo"
     description: "Construir parágrafos com tópico frasal e progressão."
     order_index: 102
     prerequisites: [por-red-plano-texto]
 
-    resources:
-      - title: "Vídeo: por-red-paragrafo — Língua Portuguesa"
-        url: "https://www.youtube.com/results?search_query=por-red-paragrafo%20L%C3%ADngua%20Portuguesa"
-        kind: video
   - id: por-red-tese
     name: "Tese e argumento"
     description: "Distinguir tese, argumento e conclusão em textos argumentativos."
     order_index: 103
     prerequisites: [por-red-paragrafo]
 
-    resources:
-      - title: "Vídeo: por-red-tese — Língua Portuguesa"
-        url: "https://www.youtube.com/results?search_query=por-red-tese%20L%C3%ADngua%20Portuguesa"
-        kind: video
   - id: por-red-resumo
     name: "Resumo"
     description: "Redigir resumos informativos fiéis ao texto-fonte."
     order_index: 104
     prerequisites: [por-red-tese]
 
-    resources:
-      - title: "Vídeo: por-red-resumo — Língua Portuguesa"
-        url: "https://www.youtube.com/results?search_query=por-red-resumo%20L%C3%ADngua%20Portuguesa"
-        kind: video
   - id: por-red-carta
     name: "Carta"
     description: "Diferenciar carta pessoal, carta formal e seus elementos."
     order_index: 105
     prerequisites: [por-red-resumo]
 
-    resources:
-      - title: "Vídeo: por-red-carta — Língua Portuguesa"
-        url: "https://www.youtube.com/results?search_query=por-red-carta%20L%C3%ADngua%20Portuguesa"
-        kind: video
   - id: por-red-resenha
     name: "Resenha"
     description: "Escrever resenhas que descrevem e avaliam uma obra."
     order_index: 201
     prerequisites: [por-red-carta]
 
-    resources:
-      - title: "Vídeo: por-red-resenha — Língua Portuguesa"
-        url: "https://www.youtube.com/results?search_query=por-red-resenha%20L%C3%ADngua%20Portuguesa"
-        kind: video
   - id: por-red-dissertativo-argumentativo
     name: "Dissertação argumentativa"
     description: "Estruturar uma dissertação argumentativa com tese e defesa."
     order_index: 202
     prerequisites: [por-red-resenha]
 
-    resources:
-      - title: "Vídeo: por-red-dissertativo-argumentativo — Língua Portuguesa"
-        url: "https://www.youtube.com/results?search_query=por-red-dissertativo-argumentativo%20L%C3%ADngua%20Portuguesa"
-        kind: video
   - id: por-red-enem-estrutura
     name: "Redação do ENEM"
     description: "Aplicar as competências e a proposta de intervenção da redação do ENEM."
     order_index: 203
     prerequisites: [por-red-dissertativo-argumentativo]
 
-    resources:
-      - title: "Vídeo: por-red-enem-estrutura — Língua Portuguesa"
-        url: "https://www.youtube.com/results?search_query=por-red-enem-estrutura%20L%C3%ADngua%20Portuguesa"
-        kind: video
   - id: por-red-argumentacao
     name: "Tipos de argumentação"
     description: "Escolher estratégias de argumentação conforme o objetivo."
     order_index: 204
     prerequisites: [por-red-enem-estrutura]
 
-    resources:
-      - title: "Vídeo: por-red-argumentacao — Língua Portuguesa"
-        url: "https://www.youtube.com/results?search_query=por-red-argumentacao%20L%C3%ADngua%20Portuguesa"
-        kind: video
   - id: por-red-repertorio
     name: "Repertório sociocultural"
     description: "Selecionar e usar repertório legitimado de forma produtiva."
     order_index: 205
     prerequisites: [por-red-argumentacao]
 
-    resources:
-      - title: "Vídeo: por-red-repertorio — Língua Portuguesa"
-        url: "https://www.youtube.com/results?search_query=por-red-repertorio%20L%C3%ADngua%20Portuguesa"
-        kind: video
   - id: por-red-conectivos
     name: "Coesão e conectivos"
     description: "Ligar parágrafos e ideias com conectivos adequados."
     order_index: 206
     prerequisites: [por-red-repertorio]
 
-    resources:
-      - title: "Vídeo: por-red-conectivos — Língua Portuguesa"
-        url: "https://www.youtube.com/results?search_query=por-red-conectivos%20L%C3%ADngua%20Portuguesa"
-        kind: video
   - id: por-red-relatorio
     name: "Relatório"
     description: "Escrever relatórios objetivos sobre atividades realizadas."
     order_index: 207
     prerequisites: [por-red-conectivos]
 
-    resources:
-      - title: "Vídeo: por-red-relatorio — Língua Portuguesa"
-        url: "https://www.youtube.com/results?search_query=por-red-relatorio%20L%C3%ADngua%20Portuguesa"
-        kind: video
   - id: por-red-revisao
     name: "Revisão textual"
     description: "Revisar e editar textos em busca de clareza e adequação."
     order_index: 208
     prerequisites: [por-red-relatorio]
 
-    resources:
-      - title: "Vídeo: por-red-revisao — Língua Portuguesa"
-        url: "https://www.youtube.com/results?search_query=por-red-revisao%20L%C3%ADngua%20Portuguesa"
-        kind: video
   - id: por-red-citacao
     name: "Citação e referência"
     description: "Integrar citações diretas e indiretas com referência adequada."
     order_index: 209
     prerequisites: [por-red-revisao]
-
-    resources:
-      - title: "Vídeo: por-red-citacao — Língua Portuguesa"
-        url: "https://www.youtube.com/results?search_query=por-red-citacao%20L%C3%ADngua%20Portuguesa"
-        kind: video

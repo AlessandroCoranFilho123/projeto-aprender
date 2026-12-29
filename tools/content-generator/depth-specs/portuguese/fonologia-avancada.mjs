@@ -5,10 +5,6 @@ export default {
   title: 'Fonologia avançada — fonemas, traços, sílaba e modelos teóricos',
   description: 'Trilha universitária de fonologia: do fonema e dos traços distintivos à fonologia gerativa, autossegmental, teoria da otimalidade, prosódia e fonologia experimental.',
   context: 'Este tema conecta a fonologia clássica aos modelos formais contemporâneos e aos dados experimentais.',
-  resources: [
-    { title: 'Wikipédia — Fonologia', url: 'https://pt.wikipedia.org/wiki/Fonologia', kind: 'article' },
-    { title: 'Wikipédia — Fonema', url: 'https://pt.wikipedia.org/wiki/Fonema', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-fono-fonema-alofone',

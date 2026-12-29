@@ -4,20 +4,6 @@ order_index: 4
 title: "Termoquímica — energia nas reações químicas"
 description: "Trilha de Termoquímica: conceitos de entalpia, energia das ligações, entalpias de formação e de combustão, lei de Hess, calorimetria e aplicações energéticas."
 
-resources:
-  - title: "Toda Matéria — Termoquímica"
-    url: "https://www.todamateria.com.br/termoquimica/"
-    kind: article
-  - title: "Toda Matéria — Lei de Hess"
-    url: "https://www.todamateria.com.br/lei-de-hess/"
-    kind: article
-  - title: "Toda Matéria — Calorimetria"
-    url: "https://www.todamateria.com.br/calorimetria/"
-    kind: article
-  - title: "Khan Academy — Química"
-    url: "https://pt.khanacademy.org/science/chemistry"
-    kind: article
-
 skills:
   - id: qui-termoquimica-conceitos
     name: "Termoquímica: conceitos"
@@ -25,66 +11,38 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: qui-termoquimica-conceitos — Química"
-        url: "https://www.youtube.com/results?search_query=qui-termoquimica-conceitos%20Qu%C3%ADmica"
-        kind: video
   - id: qui-energia-das-ligacoes
     name: "Energia das ligações químicas"
     description: "Relacionar quebra e formação de ligações com a entalpia da reação."
     order_index: 102
     prerequisites: [qui-termoquimica-conceitos]
 
-    resources:
-      - title: "Vídeo: qui-energia-das-ligacoes — Química"
-        url: "https://www.youtube.com/results?search_query=qui-energia-das-ligacoes%20Qu%C3%ADmica"
-        kind: video
   - id: qui-entalpia-de-formacao
     name: "Entalpia padrão de formação"
     description: "Interpretar tabelas de entalpia de formação e o estado padrão dos elementos."
     order_index: 103
     prerequisites: [qui-energia-das-ligacoes]
 
-    resources:
-      - title: "Vídeo: qui-entalpia-de-formacao — Química"
-        url: "https://www.youtube.com/results?search_query=qui-entalpia-de-formacao%20Qu%C3%ADmica"
-        kind: video
   - id: qui-entalpia-de-combustao
     name: "Entalpia padrão de combustão"
     description: "Calcular o calor liberado pela combustão de combustíveis e alimentos."
     order_index: 201
     prerequisites: [qui-entalpia-de-formacao]
 
-    resources:
-      - title: "Vídeo: qui-entalpia-de-combustao — Química"
-        url: "https://www.youtube.com/results?search_query=qui-entalpia-de-combustao%20Qu%C3%ADmica"
-        kind: video
   - id: qui-lei-de-hess
     name: "Lei de Hess"
     description: "Combinar reações conhecidas para calcular entalpias inmedíveis diretamente."
     order_index: 202
     prerequisites: [qui-entalpia-de-combustao]
 
-    resources:
-      - title: "Vídeo: qui-lei-de-hess — Química"
-        url: "https://www.youtube.com/results?search_query=qui-lei-de-hess%20Qu%C3%ADmica"
-        kind: video
   - id: qui-calorimetria
     name: "Calorimetria química"
     description: "Medir calor de reação pela variação de temperatura da água."
     order_index: 203
     prerequisites: [qui-termoquimica-conceitos]
 
-    resources:
-      - title: "Vídeo: qui-calorimetria — Química"
-        url: "https://www.youtube.com/results?search_query=qui-calorimetria%20Qu%C3%ADmica"
-        kind: video
   - id: qui-aplicacoes-energeticas
     name: "Aplicações energéticas da termoquímica"
     description: "Reconhecer aplicações de processos endotérmicos e exotérmicos no cotidiano."
     order_index: 301
     prerequisites: [qui-lei-de-hess, qui-calorimetria]
-    resources:
-      - title: "Vídeo: qui-aplicacoes-energeticas — Química"
-        url: "https://www.youtube.com/results?search_query=qui-aplicacoes-energeticas%20Qu%C3%ADmica"
-        kind: video

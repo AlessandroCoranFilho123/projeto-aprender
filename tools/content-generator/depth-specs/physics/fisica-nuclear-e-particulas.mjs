@@ -5,10 +5,6 @@ export default {
   title: 'Física nuclear e de partículas',
   description: 'Trilha universitária de física nuclear e de partículas: propriedades do núcleo, radioatividade, modelos nucleares, reações, fissão e fusão, seções de choque, quarks e hádrons, Modelo Padrão, interações fundamentais, simetrias, detectores, aceleradores, neutrinos, Higgs e física além do Modelo Padrão.',
   context: 'Este tema conecta a estrutura do núcleo atômico às partículas elementares, cobrindo decaimentos, reações, aceleradores e o Modelo Padrão.',
-  resources: [
-    { title: 'Wikipédia — Física nuclear', url: 'https://pt.wikipedia.org/wiki/F%C3%ADsica_nuclear', kind: 'article' },
-    { title: 'Wikipédia — Física de partículas', url: 'https://pt.wikipedia.org/wiki/F%C3%ADsica_de_part%C3%ADculas', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-fisica-nuclear-e-particulas-propriedades-do-nucleo',

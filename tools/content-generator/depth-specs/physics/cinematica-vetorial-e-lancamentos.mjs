@@ -5,11 +5,6 @@ export default {
   title: 'Cinemática vetorial e lançamentos',
   description: 'Trilha completa de cinemática vetorial e lançamentos, do básico ao intermediário.',
   context: 'Cinemática vetorial descreve o movimento com vetores; lançamentos combinam movimentos independentes na horizontal e na vertical.',
-  resources: [
-    { title: 'Wikipédia — Cinemática', url: 'https://pt.wikipedia.org/wiki/Cinem%C3%A1tica', kind: 'article' },
-    { title: 'Wikipédia — Movimento de projétil', url: 'https://pt.wikipedia.org/wiki/Movimento_de_proj%C3%A9til', kind: 'article' },
-    { title: 'Wikipédia — Velocidade relativa', url: 'https://pt.wikipedia.org/wiki/Velocidade_relativa', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-cin-vetorial-posicao',

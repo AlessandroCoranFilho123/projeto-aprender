@@ -5,17 +5,6 @@ order_index: 16
 title: "Gases e transformações"
 description: "Trilha completa de gases e transformações, do básico ao intermediário."
 
-resources:
-  - title: "Wikipédia — Gás ideal"
-    url: "https://pt.wikipedia.org/wiki/G%C3%A1s_ideal"
-    kind: article
-  - title: "Wikipédia — Transformação termodinâmica"
-    url: "https://pt.wikipedia.org/wiki/Transforma%C3%A7%C3%A3o_termodin%C3%A2mica"
-    kind: article
-  - title: "Wikipédia — Lei dos gases ideais"
-    url: "https://pt.wikipedia.org/wiki/Lei_dos_gases_ideais"
-    kind: article
-
 skills:
   - id: fis-gas-conceitos
     name: "Modelo de gás ideal"
@@ -23,137 +12,80 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: fis-gas-conceitos — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gas-conceitos%20F%C3%ADsica"
-        kind: video
   - id: fis-gas-boyle
     name: "Lei de Boyle"
     description: "Aplicar a transformação isotérmica de um gás ideal."
     order_index: 102
     prerequisites: [fis-gas-conceitos]
 
-    resources:
-      - title: "Vídeo: fis-gas-boyle — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gas-boyle%20F%C3%ADsica"
-        kind: video
   - id: fis-gas-charles
     name: "Lei de Charles"
     description: "Aplicar a transformação isobárica e ler o gráfico V × T."
     order_index: 103
     prerequisites: [fis-gas-boyle]
 
-    resources:
-      - title: "Vídeo: fis-gas-charles — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gas-charles%20F%C3%ADsica"
-        kind: video
   - id: fis-gas-gay-lussac
     name: "Lei de Gay-Lussac"
     description: "Aplicar a transformação isocórica e relacionar pressão e temperatura."
     order_index: 104
     prerequisites: [fis-gas-charles]
 
-    resources:
-      - title: "Vídeo: fis-gas-gay-lussac — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gas-gay-lussac%20F%C3%ADsica"
-        kind: video
   - id: fis-gas-equacao-geral
     name: "Equação geral dos gases"
     description: "Combinar as leis dos gases em transformações com massa fixa."
     order_index: 105
     prerequisites: [fis-gas-gay-lussac]
 
-    resources:
-      - title: "Vídeo: fis-gas-equacao-geral — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gas-equacao-geral%20F%C3%ADsica"
-        kind: video
   - id: fis-gas-clapeyron
     name: "Equação de Clapeyron"
     description: "Usar pV = nRT e relacionar mols, massa molar e densidade."
     order_index: 106
     prerequisites: [fis-gas-equacao-geral]
 
-    resources:
-      - title: "Vídeo: fis-gas-clapeyron — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gas-clapeyron%20F%C3%ADsica"
-        kind: video
   - id: fis-gas-transformacoes
     name: "Transformações e trabalho do gás"
     description: "Calcular o trabalho em transformações isobáricas, isocóricas e isotérmicas."
     order_index: 201
     prerequisites: [fis-gas-clapeyron]
 
-    resources:
-      - title: "Vídeo: fis-gas-transformacoes — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gas-transformacoes%20F%C3%ADsica"
-        kind: video
   - id: fis-gas-primeira-lei
     name: "Primeira lei da termodinâmica para gases"
     description: "Aplicar ΔU = Q - W e a convenção de sinais."
     order_index: 202
     prerequisites: [fis-gas-transformacoes]
 
-    resources:
-      - title: "Vídeo: fis-gas-primeira-lei — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gas-primeira-lei%20F%C3%ADsica"
-        kind: video
   - id: fis-gas-molar
     name: "Massa molar e número de Avogadro"
     description: "Relacionar mol, massa molar, número de Avogadro e volume molar."
     order_index: 203
     prerequisites: [fis-gas-primeira-lei]
 
-    resources:
-      - title: "Vídeo: fis-gas-molar — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gas-molar%20F%C3%ADsica"
-        kind: video
   - id: fis-gas-teoria-cinetica
     name: "Teoria cinética dos gases"
     description: "Interpretar pressão e temperatura no modelo microscópico."
     order_index: 204
     prerequisites: [fis-gas-molar]
 
-    resources:
-      - title: "Vídeo: fis-gas-teoria-cinetica — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gas-teoria-cinetica%20F%C3%ADsica"
-        kind: video
   - id: fis-gas-energia-interna
     name: "Energia interna e graus de liberdade"
     description: "Relacionar energia interna, calor específico molar e graus de liberdade."
     order_index: 205
     prerequisites: [fis-gas-teoria-cinetica]
 
-    resources:
-      - title: "Vídeo: fis-gas-energia-interna — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gas-energia-interna%20F%C3%ADsica"
-        kind: video
   - id: fis-gas-adiabatica
     name: "Transformação adiabática"
     description: "Analisar processos sem troca de calor e a lei de Poisson."
     order_index: 206
     prerequisites: [fis-gas-energia-interna]
 
-    resources:
-      - title: "Vídeo: fis-gas-adiabatica — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gas-adiabatica%20F%C3%ADsica"
-        kind: video
   - id: fis-gas-ciclos
     name: "Ciclos termodinâmicos"
     description: "Calcular trabalho e rendimento em ciclos no gráfico p × V."
     order_index: 207
     prerequisites: [fis-gas-adiabatica]
 
-    resources:
-      - title: "Vídeo: fis-gas-ciclos — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gas-ciclos%20F%C3%ADsica"
-        kind: video
   - id: fis-gas-aplicacoes
     name: "Aplicações: motores, pneus e respiração"
     description: "Explicar situações cotidianas com as leis dos gases."
     order_index: 208
     prerequisites: [fis-gas-ciclos]
-
-    resources:
-      - title: "Vídeo: fis-gas-aplicacoes — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gas-aplicacoes%20F%C3%ADsica"
-        kind: video

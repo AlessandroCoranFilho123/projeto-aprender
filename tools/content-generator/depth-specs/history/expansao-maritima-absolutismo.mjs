@@ -12,10 +12,6 @@ const spec = {
   title: 'Expansão marítima, Renascimento e Absolutismo',
   description: 'Trilha da Europa moderna: Renascimento, Reforma e Contrarreforma, Grandes Navegações, mercantilismo, absolutismo, revolução científica e Paz de Vestfália.',
   context: 'Este tema estuda as transformações culturais, religiosas, econômicas e políticas que marcaram a passagem da Idade Média para a Idade Moderna.',
-  resources: [
-    { title: 'Wikipédia — Renascimento', url: 'https://pt.wikipedia.org/wiki/Renascimento', kind: 'article' },
-    { title: 'Wikipédia — Grandes Navegações', url: 'https://pt.wikipedia.org/wiki/Grandes_Navega%C3%A7%C3%B5es', kind: 'article' },
-  ],
   skills: [
     S(`${P}-renascimento`, 'Renascimento e Humanismo', 'Caracterizar o Renascimento, o Humanismo, o antropocentrismo e o mecenato.', 101, [], [
       ['Renascimento', 'movimento cultural e artístico iniciado na Itália no século XIV que retomou valores da Antiguidade clássica', 'movimento religioso que proibiu a leitura de autores gregos e romanos na Europa'],

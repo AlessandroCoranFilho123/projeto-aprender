@@ -5,11 +5,6 @@ const spec = {
   title: 'Gêneros e movimentos literários',
   description: 'Trilha completa dos gêneros literários e das noções de movimento e escola literária, do básico ao intermediário.',
   context: 'Este tema estuda a classificação dos textos literários em gêneros e os conceitos que organizam movimentos, escolas e gerações na história da literatura.',
-  resources: [
-    { title: 'Wikipédia — Gênero literário', url: 'https://pt.wikipedia.org/wiki/G%C3%AAnero_liter%C3%A1rio', kind: 'article' },
-    { title: 'Wikipédia — Poesia', url: 'https://pt.wikipedia.org/wiki/Poesia', kind: 'article' },
-    { title: 'Wikipédia — Romance', url: 'https://pt.wikipedia.org/wiki/Romance', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-gen-epico',

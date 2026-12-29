@@ -5,11 +5,6 @@ export default {
   title: 'Gases e transformações',
   description: 'Trilha completa de gases e transformações, do básico ao intermediário.',
   context: 'As leis dos gases conectam pressão, volume e temperatura; a termodinâmica mostra como calor e trabalho mudam a energia interna.',
-  resources: [
-    { title: 'Wikipédia — Gás ideal', url: 'https://pt.wikipedia.org/wiki/G%C3%A1s_ideal', kind: 'article' },
-    { title: 'Wikipédia — Transformação termodinâmica', url: 'https://pt.wikipedia.org/wiki/Transforma%C3%A7%C3%A3o_termodin%C3%A2mica', kind: 'article' },
-    { title: 'Wikipédia — Lei dos gases ideais', url: 'https://pt.wikipedia.org/wiki/Lei_dos_gases_ideais', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-gas-conceitos',

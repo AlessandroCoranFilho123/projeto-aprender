@@ -5,14 +5,6 @@ order_index: 5
 title: "Fisiologia humana — sistemas e homeostase"
 description: "Trilha de fisiologia humana: digestão, circulação, respiração, excreção, sistema nervoso e sistema endócrino."
 
-resources:
-  - title: "Wikipédia — Fisiologia"
-    url: "https://pt.wikipedia.org/wiki/Fisiologia"
-    kind: article
-  - title: "Wikipédia — Homeostase"
-    url: "https://pt.wikipedia.org/wiki/Homeostase"
-    kind: article
-
 skills:
   - id: bio-fisiologia-digestao
     name: "Sistema digestório"
@@ -20,57 +12,32 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: bio-fisiologia-digestao — Biologia"
-        url: "https://www.youtube.com/results?search_query=bio-fisiologia-digestao%20Biologia"
-        kind: video
   - id: bio-fisiologia-circulacao
     name: "Sistema circulatório"
     description: "Relacionar coração, vasos e circulação com pressão arterial e trocas capilares."
     order_index: 111
     prerequisites: [bio-fisiologia-digestao]
 
-    resources:
-      - title: "Vídeo: bio-fisiologia-circulacao — Biologia"
-        url: "https://www.youtube.com/results?search_query=bio-fisiologia-circulacao%20Biologia"
-        kind: video
   - id: bio-fisiologia-respiracao
     name: "Sistema respiratório"
     description: "Explicar ventilação pulmonar e hematose."
     order_index: 201
     prerequisites: [bio-fisiologia-circulacao]
 
-    resources:
-      - title: "Vídeo: bio-fisiologia-respiracao — Biologia"
-        url: "https://www.youtube.com/results?search_query=bio-fisiologia-respiracao%20Biologia"
-        kind: video
   - id: bio-fisiologia-excrecao
     name: "Sistema excretor e homeostase"
     description: "Explicar a formação da urina e o papel dos rins na homeostase."
     order_index: 211
     prerequisites: [bio-fisiologia-respiracao]
 
-    resources:
-      - title: "Vídeo: bio-fisiologia-excrecao — Biologia"
-        url: "https://www.youtube.com/results?search_query=bio-fisiologia-excrecao%20Biologia"
-        kind: video
   - id: bio-fisiologia-nervoso
     name: "Sistema nervoso"
     description: "Explicar neurônio, sinapse, potencial de ação e arco reflexo."
     order_index: 301
     prerequisites: [bio-fisiologia-excrecao]
 
-    resources:
-      - title: "Vídeo: bio-fisiologia-nervoso — Biologia"
-        url: "https://www.youtube.com/results?search_query=bio-fisiologia-nervoso%20Biologia"
-        kind: video
   - id: bio-fisiologia-endocrino
     name: "Sistema endócrino"
     description: "Relacionar glândulas, hormônios e controle da glicemia."
     order_index: 311
     prerequisites: [bio-fisiologia-nervoso]
-
-    resources:
-      - title: "Vídeo: bio-fisiologia-endocrino — Biologia"
-        url: "https://www.youtube.com/results?search_query=bio-fisiologia-endocrino%20Biologia"
-        kind: video

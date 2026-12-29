@@ -4,14 +4,6 @@ order_index: 33
 title: "Topologia — propriedades dos espaços matemáticos"
 description: "Trilha completa de Topologia, do básico ao avançado, com teoria, exemplos e conexões."
 
-resources:
-  - title: "Wikipédia — Topologia"
-    url: "https://pt.wikipedia.org/wiki/Topologia"
-    kind: article
-  - title: "Vídeo: o que é topologia (Professor Possani)"
-    url: "https://www.youtube.com/watch?v=Z5H7gIVP9qY"
-    kind: video
-
 skills:
   - id: mat33-espacos-topologicos
     name: "Espaços topológicos"
@@ -19,97 +11,56 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: mat33-espacos-topologicos — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat33-espacos-topologicos%20Matem%C3%A1tica"
-        kind: video
   - id: mat33-conjuntos-abertos-e-fechados
     name: "Conjuntos abertos e fechados"
     description: "Estudar propriedades topológicas de subconjuntos."
     order_index: 102
     prerequisites: [mat33-espacos-topologicos]
 
-    resources:
-      - title: "Vídeo: mat33-conjuntos-abertos-e-fechados — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat33-conjuntos-abertos-e-fechados%20Matem%C3%A1tica"
-        kind: video
   - id: mat33-continuidade-topologica
     name: "Continuidade topológica"
     description: "Definir continuidade por meio de imagens inversas de conjuntos abertos."
     order_index: 201
     prerequisites: [mat33-conjuntos-abertos-e-fechados]
 
-    resources:
-      - title: "Vídeo: mat33-continuidade-topologica — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat33-continuidade-topologica%20Matem%C3%A1tica"
-        kind: video
   - id: mat33-compacidade
     name: "Compacidade"
     description: "Estudar propriedades de cobertura por conjuntos abertos e subcoberturas finitas."
     order_index: 202
     prerequisites: [mat33-continuidade-topologica]
 
-    resources:
-      - title: "Vídeo: mat33-compacidade — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat33-compacidade%20Matem%C3%A1tica"
-        kind: video
   - id: mat33-conexidade
     name: "Conexidade"
     description: "Investigar se espaços podem ser separados em partes abertas disjuntas."
     order_index: 203
     prerequisites: [mat33-compacidade]
 
-    resources:
-      - title: "Vídeo: mat33-conexidade — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat33-conexidade%20Matem%C3%A1tica"
-        kind: video
   - id: mat33-homeomorfismos
     name: "Homeomorfismos"
     description: "Compreender quando dois espaços possuem a mesma estrutura topológica."
     order_index: 204
     prerequisites: [mat33-conexidade]
 
-    resources:
-      - title: "Vídeo: mat33-homeomorfismos — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat33-homeomorfismos%20Matem%C3%A1tica"
-        kind: video
   - id: mat33-topologia-algebrica
     name: "Topologia algébrica"
     description: "Estudar invariantes algébricos associados a espaços topológicos."
     order_index: 301
     prerequisites: [mat33-homeomorfismos]
 
-    resources:
-      - title: "Vídeo: mat33-topologia-algebrica — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat33-topologia-algebrica%20Matem%C3%A1tica"
-        kind: video
   - id: mat33-grupo-fundamental
     name: "Grupo fundamental"
     description: "Investigar classes de equivalência de caminhos fechados."
     order_index: 302
     prerequisites: [mat33-topologia-algebrica]
 
-    resources:
-      - title: "Vídeo: mat33-grupo-fundamental — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat33-grupo-fundamental%20Matem%C3%A1tica"
-        kind: video
   - id: mat33-homologia
     name: "Homologia"
     description: "Analisar estruturas topológicas por meio de grupos algébricos."
     order_index: 303
     prerequisites: [mat33-grupo-fundamental]
 
-    resources:
-      - title: "Vídeo: mat33-homologia — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat33-homologia%20Matem%C3%A1tica"
-        kind: video
   - id: mat33-variedades-topologicas
     name: "Variedades topológicas"
     description: "Estudar espaços que localmente se comportam como espaços euclidianos."
     order_index: 304
     prerequisites: [mat33-homologia]
-
-    resources:
-      - title: "Vídeo: mat33-variedades-topologicas — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat33-variedades-topologicas%20Matem%C3%A1tica"
-        kind: video

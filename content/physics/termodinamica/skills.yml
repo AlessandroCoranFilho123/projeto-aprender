@@ -4,17 +4,6 @@ order_index: 9
 title: "Termodinâmica — gases, trabalho, energia e entropia"
 description: "Trilha de Termodinâmica: sistemas e variáveis de estado, leis dos gases, equação dos gases ideais, trabalho e transformações, primeira lei, máquinas térmicas, segunda lei e entropia, motores de combustão interna."
 
-resources:
-  - title: "Toda Matéria — Termologia"
-    url: "https://www.todamateria.com.br/termologia/"
-    kind: article
-  - title: "Toda Matéria — Física"
-    url: "https://www.todamateria.com.br/fisica/"
-    kind: article
-  - title: "Khan Academy — Física"
-    url: "https://pt.khanacademy.org/science/physics"
-    kind: article
-
 skills:
   - id: fis-sistemas-e-variaveis
     name: "Sistemas termodinâmicos e variáveis de estado"
@@ -22,76 +11,44 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: fis-sistemas-e-variaveis — Física"
-        url: "https://www.youtube.com/results?search_query=fis-sistemas-e-variaveis%20F%C3%ADsica"
-        kind: video
   - id: fis-leis-dos-gases
     name: "Leis dos gases"
     description: "Relacionar pressão, volume e temperatura nos processos isocórico, isotérmico e isobárico."
     order_index: 102
     prerequisites: [fis-sistemas-e-variaveis]
 
-    resources:
-      - title: "Vídeo: fis-leis-dos-gases — Física"
-        url: "https://www.youtube.com/results?search_query=fis-leis-dos-gases%20F%C3%ADsica"
-        kind: video
   - id: fis-gases-ideais
     name: "Equação dos gases ideais"
     description: "Aplicar PV = nRT e a lei dos gases combinados em problemas."
     order_index: 103
     prerequisites: [fis-leis-dos-gases]
 
-    resources:
-      - title: "Vídeo: fis-gases-ideais — Física"
-        url: "https://www.youtube.com/results?search_query=fis-gases-ideais%20F%C3%ADsica"
-        kind: video
   - id: fis-trabalho-gases
     name: "Trabalho em gases"
     description: "Calcular o trabalho de expansão e compressão de gases e ler o diagrama P × V."
     order_index: 201
     prerequisites: [fis-gases-ideais]
 
-    resources:
-      - title: "Vídeo: fis-trabalho-gases — Física"
-        url: "https://www.youtube.com/results?search_query=fis-trabalho-gases%20F%C3%ADsica"
-        kind: video
   - id: fis-primeira-lei
     name: "Primeira lei da termodinâmica"
     description: "Aplicar a conservação de energia nos processos termodinâmicos."
     order_index: 202
     prerequisites: [fis-trabalho-gases]
 
-    resources:
-      - title: "Vídeo: fis-primeira-lei — Física"
-        url: "https://www.youtube.com/results?search_query=fis-primeira-lei%20F%C3%ADsica"
-        kind: video
   - id: fis-maquinas-termicas
     name: "Máquinas térmicas e eficiência"
     description: "Calcular o rendimento de máquinas térmicas e o limite de Carnot."
     order_index: 203
     prerequisites: [fis-primeira-lei]
 
-    resources:
-      - title: "Vídeo: fis-maquinas-termicas — Física"
-        url: "https://www.youtube.com/results?search_query=fis-maquinas-termicas%20F%C3%ADsica"
-        kind: video
   - id: fis-segunda-lei-e-entropia
     name: "Segunda lei e entropia"
     description: "Explicar a direção espontânea dos processos e o aumento da entropia."
     order_index: 204
     prerequisites: [fis-maquinas-termicas]
 
-    resources:
-      - title: "Vídeo: fis-segunda-lei-e-entropia — Física"
-        url: "https://www.youtube.com/results?search_query=fis-segunda-lei-e-entropia%20F%C3%ADsica"
-        kind: video
   - id: fis-motores-de-combustao
     name: "Motores de combustão interna"
     description: "Descrever o ciclo de quatro tempos do motor a gasolina e o motor a diesel."
     order_index: 301
     prerequisites: [fis-maquinas-termicas]
-    resources:
-      - title: "Vídeo: fis-motores-de-combustao — Física"
-        url: "https://www.youtube.com/results?search_query=fis-motores-de-combustao%20F%C3%ADsica"
-        kind: video

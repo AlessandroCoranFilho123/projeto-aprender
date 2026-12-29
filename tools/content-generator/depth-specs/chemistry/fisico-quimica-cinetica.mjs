@@ -12,9 +12,6 @@ const spec = {
   title: 'Físico-química II — cinética química, catálise e dinâmica',
   description: 'Trilha completa de cinética avançada: leis de velocidade, mecanismos, teorias de colisão e do estado de transição, catálise e dinâmica molecular.',
   context: 'Este tema conecta dados experimentais de velocidade a mecanismos moleculares, passando por catálise homogênea, heterogênea e enzimática até a dinâmica de reações.',
-  resources: [
-    { title: 'Wikipédia — Cinética química', url: 'https://pt.wikipedia.org/wiki/Cin%C3%A9tica_qu%C3%ADmica', kind: 'article' },
-  ],
   skills: [
     S(`${P}-lei-de-velocidade`, 'Lei de velocidade e ordens',
       'Distinguir lei experimental, ordem, molecularidade e constante de velocidade.',

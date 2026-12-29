@@ -12,9 +12,6 @@ const spec = {
   title: 'Química orgânica avançada — mecanismos, síntese e retrossíntese',
   description: 'Trilha completa de química orgânica universitária: estrutura, mecanismos, reações por classe funcional, síntese, retrossíntese e determinação estrutural.',
   context: 'Este tema aprofunda a química orgânica mecanística, conectando estrutura e reatividade à síntese planejada e à identificação de moléculas.',
-  resources: [
-    { title: 'Wikipédia — Química orgânica', url: 'https://pt.wikipedia.org/wiki/Qu%C3%ADmica_org%C3%A2nica', kind: 'article' },
-  ],
   skills: [
     S(`${P}-estrutura-e-ligacao`, 'Estrutura e ligação em compostos orgânicos',
       'Relacionar hibridização, ressonância e polaridade à estrutura das moléculas.',

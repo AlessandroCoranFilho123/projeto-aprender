@@ -26,7 +26,7 @@ const subject: SubjectOverview = {
   discipline: 'mathematics',
   orderIndex: 1,
   questionCount: 10,
-  resources: [],
+
   skills: [skill],
 };
 

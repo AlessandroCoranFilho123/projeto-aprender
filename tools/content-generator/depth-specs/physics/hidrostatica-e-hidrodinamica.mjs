@@ -5,11 +5,6 @@ export default {
   title: 'Hidrostática e hidrodinâmica',
   description: 'Trilha completa de hidrostática e hidrodinâmica, do básico ao intermediário.',
   context: 'Fluidos em repouso exercem pressão e empuxo; em movimento, vazão e energia explicam desde canudos até o tubo de Venturi.',
-  resources: [
-    { title: 'Wikipédia — Hidrostática', url: 'https://pt.wikipedia.org/wiki/Hidrost%C3%A1tica', kind: 'article' },
-    { title: 'Wikipédia — Princípio de Arquimedes', url: 'https://pt.wikipedia.org/wiki/Princ%C3%ADpio_de_Arquimedes', kind: 'article' },
-    { title: 'Wikipédia — Princípio de Bernoulli', url: 'https://pt.wikipedia.org/wiki/Princ%C3%ADpio_de_Bernoulli', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-hid-densidade-pressao',

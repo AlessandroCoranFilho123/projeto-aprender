@@ -6,10 +6,6 @@ export default {
   title: 'Atomística e propriedades periódicas',
   description: 'Do modelo atômico à tabela periódica: partículas subatômicas, distribuição eletrônica, números quânticos e tendências periódicas como raio, ionização, afinidade eletrônica e eletronegatividade.',
   context: 'Este tema conecta a estrutura do átomo à organização da tabela periódica e às tendências de propriedades.',
-  resources: [
-    { title: 'Wikipédia — Átomo', url: 'https://pt.wikipedia.org/wiki/%C3%81tomo', kind: 'article' },
-    { title: 'Wikipédia — Tabela periódica', url: 'https://pt.wikipedia.org/wiki/Tabela_peri%C3%B3dica', kind: 'article' },
-  ],
   skills: [
     {
       id: 'qui-atomistica-periodica-modelos-atomicos',

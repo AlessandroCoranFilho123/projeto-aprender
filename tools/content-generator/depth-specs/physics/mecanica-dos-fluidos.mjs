@@ -5,9 +5,6 @@ export default {
   title: 'Mecânica dos fluidos',
   description: 'Trilha universitária de mecânica dos fluidos: propriedades, cinemática euleriana, continuidade, Euler, Bernoulli, Navier–Stokes, regimes laminar e turbulento, Reynolds, escoamento potencial, vorticidade, camada limite, perda de carga, capilaridade, escoamento compressível e medidores.',
   context: 'Este tema trata fluidos como meios contínuos, passando da estática e da cinemática à dinâmica de Euler e Navier–Stokes e às aplicações em dutos, aerodinâmica e instrumentação.',
-  resources: [
-    { title: 'Wikipédia — Mecânica dos fluidos', url: 'https://pt.wikipedia.org/wiki/Mec%C3%A2nica_dos_fluidos', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-mecanica-dos-fluidos-propriedades-dos-fluidos',

@@ -12,9 +12,6 @@ const spec = {
   title: 'Química inorgânica avançada — coordenação, sólidos e bioinorgânica',
   description: 'Trilha completa de química inorgânica universitária: periodicidade, ligação, simetria, complexos, campo cristalino, sólidos e bioinorgânica.',
   context: 'Este tema conecta a estrutura eletrônica dos elementos à química de coordenação, aos sólidos cristalinos e às aplicações biológicas e medicinais dos metais.',
-  resources: [
-    { title: 'Wikipédia — Química inorgânica', url: 'https://pt.wikipedia.org/wiki/Qu%C3%ADmica_inorg%C3%A2nica', kind: 'article' },
-  ],
   skills: [
     S(`${P}-periodicidade`, 'Estrutura atômica e periodicidade',
       'Explicar tendências periódicas a partir da carga nuclear efetiva e da blindagem.',

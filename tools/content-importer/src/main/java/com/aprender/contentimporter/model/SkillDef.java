@@ -9,7 +9,6 @@ public class SkillDef {
     private String description;
     private int orderIndex;
     private List<String> prerequisites;
-    private List<ResourceDef> resources;
 
     public String getId() { return id; }
     public void setId(String id) { this.id = id; }
@@ -25,7 +24,4 @@ public class SkillDef {
 
     public List<String> getPrerequisites() { return prerequisites; }
     public void setPrerequisites(List<String> prerequisites) { this.prerequisites = prerequisites; }
-
-    public List<ResourceDef> getResources() { return resources; }
-    public void setResources(List<ResourceDef> resources) { this.resources = resources; }
 }

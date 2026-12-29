@@ -6,10 +6,6 @@ export default {
   title: 'Cinética e equilíbrio aplicados',
   description: 'Velocidade de reação, fatores cinéticos, teoria das colisões, equilíbrio dinâmico, Kc, Le Chatelier, lei de velocidade, Arrhenius, catálise, Kp, quociente de reação, Haber-Bosch e cálculos de equilíbrio com tabela ICE.',
   context: 'Este tema aplica a cinética e o equilíbrio a situações concretas e a cálculos numéricos.',
-  resources: [
-    { title: 'Wikipédia — Cinética química', url: 'https://pt.wikipedia.org/wiki/Cin%C3%A9tica_qu%C3%ADmica', kind: 'article' },
-    { title: 'Wikipédia — Equilíbrio químico', url: 'https://pt.wikipedia.org/wiki/Equil%C3%ADbrio_qu%C3%ADmico', kind: 'article' },
-  ],
   skills: [
     {
       id: 'qui-cinetica-equilibrio-aplicados-velocidade-media',

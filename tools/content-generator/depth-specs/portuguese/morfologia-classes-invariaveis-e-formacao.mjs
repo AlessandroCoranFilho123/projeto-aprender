@@ -5,10 +5,6 @@ const spec = {
   title: 'Morfologia — classes invariáveis e formação de palavras',
   description: 'Trilha completa das classes invariáveis e dos processos de formação de palavras, do básico ao intermediário.',
   context: 'Este tema estuda advérbios, preposições, conjunções e interjeições, além dos processos que criam palavras novas no português.',
-  resources: [
-    { title: 'Wikipédia — Advérbio', url: 'https://pt.wikipedia.org/wiki/Adv%C3%A9rbio', kind: 'article' },
-    { title: 'Wikipédia — Preposição', url: 'https://pt.wikipedia.org/wiki/Preposi%C3%A7%C3%A3o', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-morf-adv',

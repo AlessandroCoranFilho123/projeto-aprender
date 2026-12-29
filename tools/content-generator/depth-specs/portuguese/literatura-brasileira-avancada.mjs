@@ -5,10 +5,6 @@ export default {
   title: 'Literatura brasileira avançada — períodos, autores e análise',
   description: 'Trilha universitária de literatura brasileira: periodização e cânone, indianismo, Machado, naturalismo, modernismo, romance de 1930, poesia experimental, literatura contemporânea, autorias negra, feminina e indígena, crítica e dramaturgia.',
   context: 'Este tema examina obras e projetos estéticos da literatura brasileira com instrumentos da crítica literária.',
-  resources: [
-    { title: 'Wikipédia — Literatura brasileira', url: 'https://pt.wikipedia.org/wiki/Literatura_brasileira', kind: 'article' },
-    { title: 'Wikipédia — Modernismo no Brasil', url: 'https://pt.wikipedia.org/wiki/Modernismo_no_Brasil', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-litbr-periodizacao',

@@ -6,10 +6,6 @@ export default {
   title: 'Termoquímica aplicada e espontaneidade',
   description: 'Entalpia, reações exotérmicas e endotérmicas, diagramas de energia, equações termoquímicas, calorimetria, lei de Hess, entalpias de formação e combustão, energia de ligação, entropia, energia de Gibbs e espontaneidade.',
   context: 'Este tema aplica a energia das reações a cálculos e à previsão de espontaneidade.',
-  resources: [
-    { title: 'Wikipédia — Termoquímica', url: 'https://pt.wikipedia.org/wiki/Termoqu%C3%ADmica', kind: 'article' },
-    { title: 'Wikipédia — Energia livre de Gibbs', url: 'https://pt.wikipedia.org/wiki/Energia_livre_de_Gibbs', kind: 'article' },
-  ],
   skills: [
     {
       id: 'qui-termoquimica-aplicada-entalpia',

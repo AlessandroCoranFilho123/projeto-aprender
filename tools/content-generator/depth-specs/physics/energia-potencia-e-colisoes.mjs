@@ -5,11 +5,6 @@ export default {
   title: 'Energia, potência e colisões',
   description: 'Trilha completa de energia, potência e colisões, do básico ao intermediário.',
   context: 'Trabalho transfere energia entre sistemas; quantidade de movimento e energia orientam desde máquinas simples até a análise de colisões.',
-  resources: [
-    { title: 'Wikipédia - Energia mecânica', url: 'https://pt.wikipedia.org/wiki/Energia_mec%C3%A2nica', kind: 'article' },
-    { title: 'Wikipédia - Colisão', url: 'https://pt.wikipedia.org/wiki/Colis%C3%A3o', kind: 'article' },
-    { title: 'Wikipédia - Momento linear', url: 'https://pt.wikipedia.org/wiki/Momento_linear', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-en-trabalho',

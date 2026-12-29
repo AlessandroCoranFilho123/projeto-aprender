@@ -5,10 +5,6 @@ export default {
   title: 'Teoria da literatura e crítica contemporânea',
   description: 'Trilha universitária de teoria literária: mimese e gêneros, formalismo russo, estruturalismo, materialismo cultural, psicanálise, pós-estruturalismo, feminismo, pós-colonialismo e estética da recepção.',
   context: 'Este tema percorre as principais escolas de teoria e crítica literária e seus conceitos operatórios.',
-  resources: [
-    { title: 'Wikipédia — Teoria da literatura', url: 'https://pt.wikipedia.org/wiki/Teoria_da_literatura', kind: 'article' },
-    { title: 'Wikipédia — Crítica literária', url: 'https://pt.wikipedia.org/wiki/Cr%C3%ADtica_liter%C3%A1ria', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-tlit-mimese',

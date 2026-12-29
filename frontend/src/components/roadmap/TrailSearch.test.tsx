@@ -35,7 +35,7 @@ const subjects: SubjectOverview[] = [
     discipline: 'mathematics',
     orderIndex: 2,
     questionCount: 20,
-    resources: [],
+
     skills: [
       makeSkill(
         'probabilidade',
@@ -62,7 +62,7 @@ const subjects: SubjectOverview[] = [
     discipline: 'portuguese',
     orderIndex: 1,
     questionCount: 10,
-    resources: [],
+
     skills: [
       makeSkill(
         'semantica',

@@ -12,9 +12,6 @@ const spec = {
   title: 'Química de polímeros e materiais',
   description: 'Trilha completa de ciência de polímeros: estrutura e massas molares, polimerizações, copolímeros, cristalinidade, transições, mecânica, processamento, nanocompósitos e caracterização.',
   context: 'Este tema conecta a síntese e a estrutura macromolecular às propriedades térmicas, mecânicas e funcionais dos materiais poliméricos.',
-  resources: [
-    { title: 'Wikipédia — Polímero', url: 'https://pt.wikipedia.org/wiki/Pol%C3%ADmero', kind: 'article' },
-  ],
   skills: [
     S(`${P}-classificacao`, 'Classificação e estrutura de polímeros',
       'Reconhecer monômeros, homopolímeros e termoplásticos.',

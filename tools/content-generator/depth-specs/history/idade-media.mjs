@@ -12,10 +12,6 @@ const spec = {
   title: 'Idade Média — feudalismo, Igreja, cidades e estados nacionais',
   description: 'Trilha da Idade Média: sociedade feudal, Igreja e Cruzadas, renascimento comercial, crises do século XIV, formação dos estados nacionais e Império Bizantino.',
   context: 'Este tema estuda as transformações da Europa medieval, da fragmentação feudal à centralização monárquica e ao surgimento dos estados nacionais.',
-  resources: [
-    { title: 'Wikipédia — Idade Média', url: 'https://pt.wikipedia.org/wiki/Idade_M%C3%A9dia', kind: 'article' },
-    { title: 'Wikipédia — Feudalismo', url: 'https://pt.wikipedia.org/wiki/Feudalismo', kind: 'article' },
-  ],
   skills: [
     S(`${P}-feudalismo`, 'Sociedade feudal', 'Caracterizar feudalismo, servidão, senhorio e relações de suserania e vassalagem.', 101, [], [
       ['Feudalismo', 'sistema político, econômico e social da Europa medieval baseado na posse da terra, no trabalho servil e em relações pessoais de fidelidade', 'sistema econômico baseado no comércio marítimo e na produção industrial em larga escala'],

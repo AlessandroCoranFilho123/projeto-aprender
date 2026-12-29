@@ -5,14 +5,6 @@ order_index: 22
 title: "Química experimental e cotidiana"
 description: "Segurança no laboratório, vidrarias, medidas e algarismos significativos, método científico, preparo de soluções, técnicas de separação, titulação prática, teste de chama, identificação de gases, pH, cromatografia, resíduos, química do dia a dia e relatórios."
 
-resources:
-  - title: "Wikipédia — Química analítica"
-    url: "https://pt.wikipedia.org/wiki/Qu%C3%ADmica_anal%C3%ADtica"
-    kind: article
-  - title: "Wikipédia — Método científico"
-    url: "https://pt.wikipedia.org/wiki/M%C3%A9todo_cient%C3%ADfico"
-    kind: article
-
 skills:
   - id: qui-quimica-experimental-seguranca
     name: "Segurança no laboratório"
@@ -20,147 +12,86 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-seguranca — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-seguranca%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-experimental-vidrarias
     name: "Vidrarias e equipamentos"
     description: "Distinguir vidrarias de medição precisa e aproximada e seus usos."
     order_index: 102
     prerequisites: [qui-quimica-experimental-seguranca]
 
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-vidrarias — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-vidrarias%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-experimental-medidas-unidades
     name: "Medidas e unidades"
     description: "Usar unidades do SI e converter massa, volume e temperatura."
     order_index: 103
     prerequisites: [qui-quimica-experimental-vidrarias]
 
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-medidas-unidades — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-medidas-unidades%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-experimental-metodo-cientifico
     name: "Método científico"
     description: "Identificar hipótese, variáveis, grupo de controle e conclusão."
     order_index: 104
     prerequisites: [qui-quimica-experimental-medidas-unidades]
 
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-metodo-cientifico — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-metodo-cientifico%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-experimental-algarismos-significativos
     name: "Algarismos significativos"
     description: "Contar algarismos significativos e aplicar regras de arredondamento."
     order_index: 105
     prerequisites: [qui-quimica-experimental-metodo-cientifico]
 
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-algarismos-significativos — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-algarismos-significativos%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-experimental-preparo-solucoes
     name: "Preparo de soluções"
     description: "Calcular massa de soluto, usar balão volumétrico e diluir soluções."
     order_index: 106
     prerequisites: [qui-quimica-experimental-algarismos-significativos]
 
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-preparo-solucoes — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-preparo-solucoes%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-experimental-tecnicas-separacao
     name: "Técnicas de separação"
     description: "Escolher filtração, decantação, destilação, extração ou cromatografia."
     order_index: 201
     prerequisites: [qui-quimica-experimental-preparo-solucoes]
 
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-tecnicas-separacao — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-tecnicas-separacao%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-experimental-titulacao-pratica
     name: "Titulação na prática"
     description: "Montar a titulação, ler a bureta e calcular com o volume gasto."
     order_index: 202
     prerequisites: [qui-quimica-experimental-tecnicas-separacao]
 
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-titulacao-pratica — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-titulacao-pratica%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-experimental-teste-chama
     name: "Teste de chama"
     description: "Relacionar cátions metálicos às cores observadas no teste de chama."
     order_index: 203
     prerequisites: [qui-quimica-experimental-titulacao-pratica]
 
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-teste-chama — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-teste-chama%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-experimental-identificacao-gases
     name: "Identificação de gases"
     description: "Usar testes como água de cal, chama e brasa para identificar CO2, H2, O2 e NH3."
     order_index: 204
     prerequisites: [qui-quimica-experimental-teste-chama]
 
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-identificacao-gases — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-identificacao-gases%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-experimental-medida-ph
     name: "Medida de pH na prática"
     description: "Comparar tornassol, indicador universal, pHmetro e fenolftaleína."
     order_index: 205
     prerequisites: [qui-quimica-experimental-identificacao-gases]
 
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-medida-ph — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-medida-ph%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-experimental-cromatografia
     name: "Cromatografia"
     description: "Interpretar fases, fator de retenção e separação por afinidade."
     order_index: 206
     prerequisites: [qui-quimica-experimental-medida-ph]
 
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-cromatografia — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-cromatografia%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-experimental-residuos
     name: "Resíduos de laboratório"
     description: "Segregar, tratar e descartar resíduos químicos com segurança."
     order_index: 207
     prerequisites: [qui-quimica-experimental-cromatografia]
 
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-residuos — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-residuos%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-experimental-cotidiano
     name: "Química no cotidiano"
     description: "Explicar fermentação, vinagre com bicarbonato, limpeza e panela de pressão."
     order_index: 208
     prerequisites: [qui-quimica-experimental-residuos]
 
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-cotidiano — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-cotidiano%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-experimental-relatorio
     name: "Relatório de experimento"
     description: "Estruturar objetivo, métodos, resultados e conclusão de um relatório."
     order_index: 209
     prerequisites: [qui-quimica-experimental-cotidiano]
-
-    resources:
-      - title: "Vídeo: qui-quimica-experimental-relatorio — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-experimental-relatorio%20Qu%C3%ADmica"
-        kind: video

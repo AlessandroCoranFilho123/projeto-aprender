@@ -5,10 +5,6 @@ const spec = {
   title: 'Sintaxe do período simples',
   description: 'Trilha completa dos termos da oração e da estrutura do período simples, do básico ao intermediário.',
   context: 'Este tema estuda como se organizam os termos da oração, identificando funções sintáticas e a relação entre sujeito, predicado e complementos.',
-  resources: [
-    { title: 'Wikipédia — Sintaxe', url: 'https://pt.wikipedia.org/wiki/Sintaxe', kind: 'article' },
-    { title: 'Wikipédia — Gramática', url: 'https://pt.wikipedia.org/wiki/Gram%C3%A1tica', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-ps-frase-oracao-periodo',

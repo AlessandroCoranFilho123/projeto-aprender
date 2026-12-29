@@ -5,10 +5,6 @@ const spec = {
   title: 'Produção textual e redação',
   description: 'Trilha completa de produção textual, gêneros escolares e redação do ENEM, do básico ao intermediário.',
   context: 'Este tema estuda o planejamento, a escrita e a revisão de textos, com atenção especial à dissertação argumentativa e a outros gêneros cobrados na escola e no ENEM.',
-  resources: [
-    { title: 'Wikipédia — Redação', url: 'https://pt.wikipedia.org/wiki/Reda%C3%A7%C3%A3o', kind: 'article' },
-    { title: 'Wikipédia — Exame Nacional do Ensino Médio', url: 'https://pt.wikipedia.org/wiki/Exame_Nacional_do_Ensino_M%C3%A9dio', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-red-plano-texto',

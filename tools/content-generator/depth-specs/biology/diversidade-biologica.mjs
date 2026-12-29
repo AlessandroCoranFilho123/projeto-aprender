@@ -12,10 +12,6 @@ const spec = {
   title: 'Diversidade biológica — vírus, microrganismos, plantas e animais',
   description: 'Trilha de diversidade biológica: vírus, classificação, bactérias, fungos, protozoários, plantas e grandes grupos animais.',
   context: 'Este tema organiza a diversidade da vida, relacionando classificação, evolução e características dos grandes grupos.',
-  resources: [
-    { title: 'Wikipédia — Biodiversidade', url: 'https://pt.wikipedia.org/wiki/Biodiversidade', kind: 'article' },
-    { title: 'Wikipédia — Taxonomia (biologia)', url: 'https://pt.wikipedia.org/wiki/Taxonomia_(biologia)', kind: 'article' },
-  ],
   skills: [
     S(`${P}-virus`, 'Vírus e ciclos reprodutivos', 'Caracterizar vírus e diferenciar ciclo lítico e lisogênico.', 101, [], [
       ['Vírus', 'partícula acelular formada por material genético envolto em capsídeo proteico, parasita obrigatório de células', 'célula procariótica com DNA circular e ribossomos capazes de se reproduzir sozinha'],

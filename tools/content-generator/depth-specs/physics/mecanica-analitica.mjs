@@ -5,9 +5,6 @@ export default {
   title: 'Mecânica analítica — Lagrange, Hamilton e Noether',
   description: 'Trilha universitária de mecânica analítica: vínculos e coordenadas generalizadas, princípio dos trabalhos virtuais, equações de Lagrange e Hamilton, colchetes de Poisson, transformações canônicas, Hamilton–Jacobi, teorema de Noether, pequenas oscilações, modos normais e teoria clássica de campos.',
   context: 'Este tema aprofunda a formulação analítica da mecânica clássica: em vez de forças vetoriais, trabalhamos com princípios variacionais, coordenadas generalizadas e a geometria do espaço de fase.',
-  resources: [
-    { title: 'Wikipédia — Mecânica clássica', url: 'https://pt.wikipedia.org/wiki/Mec%C3%A2nica_cl%C3%A1ssica', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-mecanica-analitica-coordenadas-generalizadas',

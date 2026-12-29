@@ -101,7 +101,7 @@ Cobertura mede se o código foi executado; **mutação mede se os testes falham 
 npm --prefix frontend run test:mutation
 ```
 
-- **Escopo**: módulos de lógica pura com teste dedicado — `src/lib/progress.ts`, `src/lib/simulations.ts`, `src/lib/resourceSeen.ts` e `src/services/api-error.ts`. UI e E2E ficam cobertos por Vitest/Testing Library/Playwright; a mutação foca onde regra de negócio e integridade de dados moram.
+- **Escopo**: módulos de lógica pura com teste dedicado — `src/lib/progress.ts`, `src/lib/simulations.ts` e `src/services/api-error.ts`. UI e E2E ficam cobertos por Vitest/Testing Library/Playwright; a mutação foca onde regra de negócio e integridade de dados moram.
 - **Análise por teste** (`coverageAnalysis: perTest`): cada mutante roda apenas os testes relacionados, mantendo o gate viável no CI.
 - **Gate**: `frontend/stryker.config.json` define `thresholds.break`. Abaixo do limite o Stryker sai com código de falha e o job `mutation` do CI quebra.
 - **Mutantes sobreviventes legítimos**: ramos defensivos inalcançáveis em jsdom (`canUseStorage`, fallback de `crypto.randomUUID`, `catch` de storage cheio) e mutantes equivalentes (a mudança não altera o comportamento observável). Fortalecer os testes é sempre preferível a enfraquecer asserts ou elevar o limiar só para passar.

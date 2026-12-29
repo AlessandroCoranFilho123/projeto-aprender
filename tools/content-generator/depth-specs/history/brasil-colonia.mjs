@@ -12,10 +12,6 @@ const spec = {
   title: 'Brasil Colônia — exploração, açúcar, ouro e revoltas',
   description: 'Trilha do Brasil colonial: administração portuguesa, economia açucareira, sociedade colonial, mineração, invasões estrangeiras e revoltas nativistas e separatistas.',
   context: 'Este tema estuda a formação da América portuguesa, sua organização econômica e social e as tensões que antecederam a independência.',
-  resources: [
-    { title: 'Wikipédia — Brasil Colônia', url: 'https://pt.wikipedia.org/wiki/Brasil_Col%C3%B4nia', kind: 'article' },
-    { title: 'Wikipédia — Capitanias hereditárias', url: 'https://pt.wikipedia.org/wiki/Capitanias_heredit%C3%A1rias', kind: 'article' },
-  ],
   skills: [
     S(`${P}-formacao`, 'Formação e administração colonial', 'Caracterizar a exploração do pau-brasil, as capitanias hereditárias, o Governo-geral e as sesmarias.', 101, [], [
       ['Pau-brasil', 'árvore nativa explorada pelos portugueses no litoral para extração de madeira e de tinta vermelha, primeira atividade econômica da colônia', 'mineral precioso encontrado nas Minas Gerais e explorado no século XVIII'],

@@ -6,10 +6,6 @@ export default {
   title: 'Química experimental e cotidiana',
   description: 'Segurança no laboratório, vidrarias, medidas e algarismos significativos, método científico, preparo de soluções, técnicas de separação, titulação prática, teste de chama, identificação de gases, pH, cromatografia, resíduos, química do dia a dia e relatórios.',
   context: 'Este tema leva a química ao laboratório e à vida diária, com práticas, medidas e interpretação de dados.',
-  resources: [
-    { title: 'Wikipédia — Química analítica', url: 'https://pt.wikipedia.org/wiki/Qu%C3%ADmica_anal%C3%ADtica', kind: 'article' },
-    { title: 'Wikipédia — Método científico', url: 'https://pt.wikipedia.org/wiki/M%C3%A9todo_cient%C3%ADfico', kind: 'article' },
-  ],
   skills: [
     {
       id: 'qui-quimica-experimental-seguranca',

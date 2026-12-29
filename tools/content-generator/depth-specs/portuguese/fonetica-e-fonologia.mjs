@@ -5,10 +5,6 @@ const spec = {
   title: 'Fonética e fonologia',
   description: 'Trilha completa de fonética e fonologia do português, do básico ao intermediário.',
   context: 'Este tema estuda os sons da fala e o modo como o português os organiza em fonemas, sílabas e padrões de acento.',
-  resources: [
-    { title: 'Wikipédia — Fonologia', url: 'https://pt.wikipedia.org/wiki/Fonologia', kind: 'article' },
-    { title: 'Wikipédia — Fonética', url: 'https://pt.wikipedia.org/wiki/Fon%C3%A9tica', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-fon-fonetica-fonologia',

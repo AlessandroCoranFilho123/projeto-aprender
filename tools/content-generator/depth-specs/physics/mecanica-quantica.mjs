@@ -5,9 +5,6 @@ export default {
   title: 'Mecânica quântica',
   description: 'Trilha universitária de mecânica quântica: postulados, função de onda, operadores, equação de Schrödinger, poço e partícula na caixa, oscilador harmônico, tunelamento, momento angular, spin, átomo de hidrogênio, perturbação, método variacional, WKB, matriz densidade, simetrias e espalhamento.',
   context: 'Este tema constrói a mecânica quântica de forma axiomática e resolve os sistemas exatamente solúveis, antes de apresentar métodos aproximados e tópicos de estrutura.',
-  resources: [
-    { title: 'Wikipédia — Mecânica quântica', url: 'https://pt.wikipedia.org/wiki/Mec%C3%A2nica_qu%C3%A2ntica', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-mecanica-quantica-postulados-e-funcao-de-onda',

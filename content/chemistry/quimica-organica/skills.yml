@@ -4,20 +4,6 @@ order_index: 9
 title: "Química Orgânica — o carbono e suas funções"
 description: "Trilha de Química Orgânica: conceito e carbono, hidrocarbonetos, nomenclatura, funções oxigenadas, funções nitrogenadas, isomeria, reações orgânicas, polímeros e petróleo."
 
-resources:
-  - title: "Toda Matéria — Hidrocarbonetos"
-    url: "https://www.todamateria.com.br/hidrocarbonetos/"
-    kind: article
-  - title: "Toda Matéria — Funções Orgânicas"
-    url: "https://www.todamateria.com.br/funcoes-organicas/"
-    kind: article
-  - title: "Toda Matéria — Química"
-    url: "https://www.todamateria.com.br/quimica/"
-    kind: article
-  - title: "Khan Academy — Química"
-    url: "https://pt.khanacademy.org/science/chemistry"
-    kind: article
-
 skills:
   - id: qui-conceito-organica
     name: "Conceito de química orgânica"
@@ -25,86 +11,50 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: qui-conceito-organica — Química"
-        url: "https://www.youtube.com/results?search_query=qui-conceito-organica%20Qu%C3%ADmica"
-        kind: video
   - id: qui-hidrocarbonetos
     name: "Hidrocarbonetos"
     description: "Classificar alcanos, alcenos, alcinos e aromáticos."
     order_index: 102
     prerequisites: [qui-conceito-organica]
 
-    resources:
-      - title: "Vídeo: qui-hidrocarbonetos — Química"
-        url: "https://www.youtube.com/results?search_query=qui-hidrocarbonetos%20Qu%C3%ADmica"
-        kind: video
   - id: qui-nomenclatura-organica
     name: "Nomenclatura orgânica"
     description: "Nomear compostos orgânicos pela sistemática IUPAC."
     order_index: 103
     prerequisites: [qui-hidrocarbonetos]
 
-    resources:
-      - title: "Vídeo: qui-nomenclatura-organica — Química"
-        url: "https://www.youtube.com/results?search_query=qui-nomenclatura-organica%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-oxigenadas
     name: "Funções oxigenadas"
     description: "Reconhecer álcoois, aldeídos, cetonas, ácidos carboxílicos, éteres e ésteres."
     order_index: 201
     prerequisites: [qui-nomenclatura-organica]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-oxigenadas — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-oxigenadas%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-nitrogenadas
     name: "Funções nitrogenadas"
     description: "Reconhecer aminas, amidas e nitrilas."
     order_index: 202
     prerequisites: [qui-funcoes-oxigenadas]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-nitrogenadas — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-nitrogenadas%20Qu%C3%ADmica"
-        kind: video
   - id: qui-isomeria
     name: "Isomeria"
     description: "Identificar isomeria plana e espacial em compostos orgânicos."
     order_index: 203
     prerequisites: [qui-funcoes-nitrogenadas]
 
-    resources:
-      - title: "Vídeo: qui-isomeria — Química"
-        url: "https://www.youtube.com/results?search_query=qui-isomeria%20Qu%C3%ADmica"
-        kind: video
   - id: qui-reacoes-organicas
     name: "Reações orgânicas"
     description: "Reconhecer substituição, adição, eliminação e as transformações entre funções."
     order_index: 301
     prerequisites: [qui-isomeria]
 
-    resources:
-      - title: "Vídeo: qui-reacoes-organicas — Química"
-        url: "https://www.youtube.com/results?search_query=qui-reacoes-organicas%20Qu%C3%ADmica"
-        kind: video
   - id: qui-polimeros
     name: "Polímeros"
     description: "Entender polimerização, polímeros naturais e sintéticos e seus usos."
     order_index: 302
     prerequisites: [qui-reacoes-organicas]
 
-    resources:
-      - title: "Vídeo: qui-polimeros — Química"
-        url: "https://www.youtube.com/results?search_query=qui-polimeros%20Qu%C3%ADmica"
-        kind: video
   - id: qui-petroleo-e-derivados
     name: "Petróleo e derivados"
     description: "Reconhecer a origem, o refino e os derivados do petróleo."
     order_index: 303
     prerequisites: [qui-polimeros]
-    resources:
-      - title: "Vídeo: qui-petroleo-e-derivados — Química"
-        url: "https://www.youtube.com/results?search_query=qui-petroleo-e-derivados%20Qu%C3%ADmica"
-        kind: video

@@ -5,10 +5,6 @@ export default {
   title: 'Literaturas comparadas e tradução',
   description: 'Trilha universitária de estudos comparados: literatura comparada, estudos da tradução, tradução literária, intertextualidade, sistema-mundo, adaptação, lusofonia e tradução audiovisual e descolonial.',
   context: 'Este tema conecta a leitura comparada de literaturas às teorias e práticas da tradução cultural.',
-  resources: [
-    { title: 'Wikipédia — Literatura comparada', url: 'https://pt.wikipedia.org/wiki/Literatura_comparada', kind: 'article' },
-    { title: 'Wikipédia — Tradução', url: 'https://pt.wikipedia.org/wiki/Tradu%C3%A7%C3%A3o', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-comp-literatura-comparada',

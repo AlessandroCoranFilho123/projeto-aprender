@@ -6,10 +6,6 @@ export default {
   title: 'Química orgânica básica',
   description: 'O carbono e suas cadeias, hidrocarbonetos e nomenclatura, funções oxigenadas, nitrogenadas, halogenadas e sulfuradas, isomeria plana e espacial, radicais, reações de substituição, adição e eliminação, ésteres e aromáticos.',
   context: 'Este tema consolida a linguagem da química orgânica, das cadeias às reações típicas.',
-  resources: [
-    { title: 'Wikipédia — Química orgânica', url: 'https://pt.wikipedia.org/wiki/Qu%C3%ADmica_org%C3%A2nica', kind: 'article' },
-    { title: 'Wikipédia — Hidrocarboneto', url: 'https://pt.wikipedia.org/wiki/Hidrocarboneto', kind: 'article' },
-  ],
   skills: [
     {
       id: 'qui-organica-basica-carbono',

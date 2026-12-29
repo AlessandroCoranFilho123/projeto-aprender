@@ -5,17 +5,6 @@ order_index: 13
 title: "Energia, potência e colisões"
 description: "Trilha completa de energia, potência e colisões, do básico ao intermediário."
 
-resources:
-  - title: "Wikipédia - Energia mecânica"
-    url: "https://pt.wikipedia.org/wiki/Energia_mec%C3%A2nica"
-    kind: article
-  - title: "Wikipédia - Colisão"
-    url: "https://pt.wikipedia.org/wiki/Colis%C3%A3o"
-    kind: article
-  - title: "Wikipédia - Momento linear"
-    url: "https://pt.wikipedia.org/wiki/Momento_linear"
-    kind: article
-
 skills:
   - id: fis-en-trabalho
     name: "Trabalho de uma força"
@@ -23,137 +12,80 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: fis-en-trabalho — Física"
-        url: "https://www.youtube.com/results?search_query=fis-en-trabalho%20F%C3%ADsica"
-        kind: video
   - id: fis-en-energia-cinetica
     name: "Energia cinética e teorema trabalho-energia"
     description: "Calcular energia cinética e aplicar o teorema trabalho-energia."
     order_index: 102
     prerequisites: [fis-en-trabalho]
 
-    resources:
-      - title: "Vídeo: fis-en-energia-cinetica — Física"
-        url: "https://www.youtube.com/results?search_query=fis-en-energia-cinetica%20F%C3%ADsica"
-        kind: video
   - id: fis-en-energia-potencial
     name: "Energias potenciais"
     description: "Calcular energia potencial gravitacional e elástica e compor a energia mecânica."
     order_index: 103
     prerequisites: [fis-en-energia-cinetica]
 
-    resources:
-      - title: "Vídeo: fis-en-energia-potencial — Física"
-        url: "https://www.youtube.com/results?search_query=fis-en-energia-potencial%20F%C3%ADsica"
-        kind: video
   - id: fis-en-conservacao
     name: "Conservação da energia mecânica"
     description: "Aplicar a conservação da energia em sistemas sem dissipação."
     order_index: 104
     prerequisites: [fis-en-energia-potencial]
 
-    resources:
-      - title: "Vídeo: fis-en-conservacao — Física"
-        url: "https://www.youtube.com/results?search_query=fis-en-conservacao%20F%C3%ADsica"
-        kind: video
   - id: fis-en-potencia
     name: "Potência e rendimento"
     description: "Calcular potência média e instantânea, rendimento e consumo em kWh."
     order_index: 105
     prerequisites: [fis-en-conservacao]
 
-    resources:
-      - title: "Vídeo: fis-en-potencia — Física"
-        url: "https://www.youtube.com/results?search_query=fis-en-potencia%20F%C3%ADsica"
-        kind: video
   - id: fis-en-impulso
     name: "Impulso e quantidade de movimento"
     description: "Calcular impulso, quantidade de movimento e aplicar o teorema impulso-momento."
     order_index: 106
     prerequisites: [fis-en-potencia]
 
-    resources:
-      - title: "Vídeo: fis-en-impulso — Física"
-        url: "https://www.youtube.com/results?search_query=fis-en-impulso%20F%C3%ADsica"
-        kind: video
   - id: fis-en-dissipacao
     name: "Forças dissipativas e energia térmica"
     description: "Analisar a perda de energia mecânica por atrito e resistência do ar."
     order_index: 201
     prerequisites: [fis-en-impulso]
 
-    resources:
-      - title: "Vídeo: fis-en-dissipacao — Física"
-        url: "https://www.youtube.com/results?search_query=fis-en-dissipacao%20F%C3%ADsica"
-        kind: video
   - id: fis-en-colisoes-conceitos
     name: "Tipos de colisões"
     description: "Classificar colisões em elásticas, inelásticas e perfeitamente inelásticas."
     order_index: 202
     prerequisites: [fis-en-dissipacao]
 
-    resources:
-      - title: "Vídeo: fis-en-colisoes-conceitos — Física"
-        url: "https://www.youtube.com/results?search_query=fis-en-colisoes-conceitos%20F%C3%ADsica"
-        kind: video
   - id: fis-en-conservacao-momento
     name: "Conservação da quantidade de movimento"
     description: "Aplicar conservação do momento em colisões, recuos e explosões."
     order_index: 203
     prerequisites: [fis-en-colisoes-conceitos]
 
-    resources:
-      - title: "Vídeo: fis-en-conservacao-momento — Física"
-        url: "https://www.youtube.com/results?search_query=fis-en-conservacao-momento%20F%C3%ADsica"
-        kind: video
   - id: fis-en-coeficiente-restituicao
     name: "Coeficiente de restituição"
     description: "Relacionar o coeficiente de restituição ao tipo de colisão."
     order_index: 204
     prerequisites: [fis-en-conservacao-momento]
 
-    resources:
-      - title: "Vídeo: fis-en-coeficiente-restituicao — Física"
-        url: "https://www.youtube.com/results?search_query=fis-en-coeficiente-restituicao%20F%C3%ADsica"
-        kind: video
   - id: fis-en-trabalho-variavel
     name: "Trabalho de força variável"
     description: "Calcular trabalho pela área do gráfico F · d, incluindo a força elástica."
     order_index: 205
     prerequisites: [fis-en-coeficiente-restituicao]
 
-    resources:
-      - title: "Vídeo: fis-en-trabalho-variavel — Física"
-        url: "https://www.youtube.com/results?search_query=fis-en-trabalho-variavel%20F%C3%ADsica"
-        kind: video
   - id: fis-en-maquinas-simples
     name: "Máquinas simples"
     description: "Analisar alavancas e planos inclinados e o conceito de vantagem mecânica."
     order_index: 206
     prerequisites: [fis-en-trabalho-variavel]
 
-    resources:
-      - title: "Vídeo: fis-en-maquinas-simples — Física"
-        url: "https://www.youtube.com/results?search_query=fis-en-maquinas-simples%20F%C3%ADsica"
-        kind: video
   - id: fis-en-centro-massa
     name: "Centro de massa"
     description: "Calcular o centro de massa e relacioná-lo ao movimento do sistema."
     order_index: 207
     prerequisites: [fis-en-maquinas-simples]
 
-    resources:
-      - title: "Vídeo: fis-en-centro-massa — Física"
-        url: "https://www.youtube.com/results?search_query=fis-en-centro-massa%20F%C3%ADsica"
-        kind: video
   - id: fis-en-aplicacoes-colisoes
     name: "Aplicações: pêndulo balístico e segurança"
     description: "Aplicar momento e energia a pêndulos balísticos, airbags e cintos."
     order_index: 208
     prerequisites: [fis-en-centro-massa]
-
-    resources:
-      - title: "Vídeo: fis-en-aplicacoes-colisoes — Física"
-        url: "https://www.youtube.com/results?search_query=fis-en-aplicacoes-colisoes%20F%C3%ADsica"
-        kind: video

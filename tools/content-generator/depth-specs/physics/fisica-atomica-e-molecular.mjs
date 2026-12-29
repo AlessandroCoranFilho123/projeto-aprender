@@ -5,9 +5,6 @@ export default {
   title: 'Física atômica e molecular',
   description: 'Trilha universitária de física atômica e molecular: espectros, momento angular, spin–órbita, estrutura fina e hiperfina, exclusão e configurações, Zeeman, Stark, transições e regras de seleção, largura de linha, espectroscopia laser, ligação química, orbitais moleculares, espectroscopia molecular, Lamb e resfriamento de átomos.',
   context: 'Este tema aplica a mecânica quântica a átomos e moléculas, ligando estrutura de níveis, espectroscopia e técnicas modernas de controle atômico.',
-  resources: [
-    { title: 'Wikipédia — Física atômica', url: 'https://pt.wikipedia.org/wiki/F%C3%ADsica_at%C3%B4mica', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-fisica-atomica-e-molecular-espectros-e-niveis',

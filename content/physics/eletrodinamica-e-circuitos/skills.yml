@@ -5,17 +5,6 @@ order_index: 17
 title: "Eletrodinâmica e circuitos"
 description: "Trilha completa de eletrodinâmica e circuitos, do básico ao intermediário."
 
-resources:
-  - title: "Wikipédia — Corrente elétrica"
-    url: "https://pt.wikipedia.org/wiki/Corrente_el%C3%A9trica"
-    kind: article
-  - title: "Wikipédia — Circuito elétrico"
-    url: "https://pt.wikipedia.org/wiki/Circuito_el%C3%A9trico"
-    kind: article
-  - title: "Wikipédia — Leis de Kirchhoff"
-    url: "https://pt.wikipedia.org/wiki/Leis_de_Kirchhoff"
-    kind: article
-
 skills:
   - id: fis-el-corrente
     name: "Corrente elétrica"
@@ -23,147 +12,86 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: fis-el-corrente — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-corrente%20F%C3%ADsica"
-        kind: video
   - id: fis-el-resistencia-ohm
     name: "Resistência e Lei de Ohm"
     description: "Aplicar as duas leis de Ohm e distinguir resistores ôhmicos."
     order_index: 102
     prerequisites: [fis-el-corrente]
 
-    resources:
-      - title: "Vídeo: fis-el-resistencia-ohm — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-resistencia-ohm%20F%C3%ADsica"
-        kind: video
   - id: fis-el-potencia
     name: "Potência elétrica e efeito Joule"
     description: "Calcular potência, energia e calor dissipado em resistores."
     order_index: 103
     prerequisites: [fis-el-resistencia-ohm]
 
-    resources:
-      - title: "Vídeo: fis-el-potencia — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-potencia%20F%C3%ADsica"
-        kind: video
   - id: fis-el-circuitos-serie
     name: "Circuitos em série"
     description: "Analisar corrente, tensão e resistência equivalente em série."
     order_index: 104
     prerequisites: [fis-el-potencia]
 
-    resources:
-      - title: "Vídeo: fis-el-circuitos-serie — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-circuitos-serie%20F%C3%ADsica"
-        kind: video
   - id: fis-el-circuitos-paralelo
     name: "Circuitos em paralelo"
     description: "Analisar corrente, tensão e resistência equivalente em paralelo."
     order_index: 105
     prerequisites: [fis-el-circuitos-serie]
 
-    resources:
-      - title: "Vídeo: fis-el-circuitos-paralelo — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-circuitos-paralelo%20F%C3%ADsica"
-        kind: video
   - id: fis-el-geradores
     name: "Geradores e força eletromotriz"
     description: "Usar a equação do gerador e calcular seu rendimento."
     order_index: 106
     prerequisites: [fis-el-circuitos-paralelo]
 
-    resources:
-      - title: "Vídeo: fis-el-geradores — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-geradores%20F%C3%ADsica"
-        kind: video
   - id: fis-el-associacao-mista
     name: "Associação mista de resistores"
     description: "Reduzir circuitos mistos por partes até a resistência equivalente."
     order_index: 201
     prerequisites: [fis-el-geradores]
 
-    resources:
-      - title: "Vídeo: fis-el-associacao-mista — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-associacao-mista%20F%C3%ADsica"
-        kind: video
   - id: fis-el-kirchhoff
     name: "Leis de Kirchhoff"
     description: "Aplicar conservação de carga nos nós e de energia nas malhas."
     order_index: 202
     prerequisites: [fis-el-associacao-mista]
 
-    resources:
-      - title: "Vídeo: fis-el-kirchhoff — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-kirchhoff%20F%C3%ADsica"
-        kind: video
   - id: fis-el-instrumentos
     name: "Amperímetro e voltímetro"
     description: "Escolher e posicionar instrumentos de medição corretamente."
     order_index: 203
     prerequisites: [fis-el-kirchhoff]
 
-    resources:
-      - title: "Vídeo: fis-el-instrumentos — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-instrumentos%20F%C3%ADsica"
-        kind: video
   - id: fis-el-receptores
     name: "Receptores e rendimento"
     description: "Analisar receptores com força contraeletromotriz e rendimento."
     order_index: 204
     prerequisites: [fis-el-instrumentos]
 
-    resources:
-      - title: "Vídeo: fis-el-receptores — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-receptores%20F%C3%ADsica"
-        kind: video
   - id: fis-el-rc
     name: "Circuitos RC simples"
     description: "Entender carga e descarga de capacitor com resistor."
     order_index: 205
     prerequisites: [fis-el-receptores]
 
-    resources:
-      - title: "Vídeo: fis-el-rc — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-rc%20F%C3%ADsica"
-        kind: video
   - id: fis-el-curto-aterramento
     name: "Curto-circuito e aterramento"
     description: "Explicar curto, fusíveis, disjuntores e a função do terra."
     order_index: 206
     prerequisites: [fis-el-rc]
 
-    resources:
-      - title: "Vídeo: fis-el-curto-aterramento — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-curto-aterramento%20F%C3%ADsica"
-        kind: video
   - id: fis-el-consumo-energia
     name: "Consumo de energia elétrica"
     description: "Calcular kWh, custo e interpretar selos de eficiência."
     order_index: 207
     prerequisites: [fis-el-curto-aterramento]
 
-    resources:
-      - title: "Vídeo: fis-el-consumo-energia — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-consumo-energia%20F%C3%ADsica"
-        kind: video
   - id: fis-el-instalacoes
     name: "Instalações residenciais"
     description: "Compreender fase, neutro, tomadas em paralelo e proteção."
     order_index: 208
     prerequisites: [fis-el-consumo-energia]
 
-    resources:
-      - title: "Vídeo: fis-el-instalacoes — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-instalacoes%20F%C3%ADsica"
-        kind: video
   - id: fis-el-capacitores
     name: "Capacitores em circuitos"
     description: "Associar capacitores e calcular energia armazenada."
     order_index: 209
     prerequisites: [fis-el-instalacoes]
-
-    resources:
-      - title: "Vídeo: fis-el-capacitores — Física"
-        url: "https://www.youtube.com/results?search_query=fis-el-capacitores%20F%C3%ADsica"
-        kind: video

@@ -28,7 +28,7 @@ describe('DisciplineTrail', () => {
       discipline: 'mathematics',
       orderIndex: 2,
       questionCount: 10,
-      resources: [],
+
       skills: [],
     };
 

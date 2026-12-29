@@ -12,9 +12,6 @@ const spec = {
   title: 'Química industrial e tecnológica',
   description: 'Trilha completa de processos químicos industriais: balanços, reatores, Haber-Bosch, contato, petróleo, petroquímica, polímeros, fármacos, catálise, separação, segurança, risco, controle, economia e alimentos.',
   context: 'Este tema percorre a cadeia industrial química, dos balanços e reatores aos processos consolidados, à segurança e às métricas de sustentabilidade.',
-  resources: [
-    { title: 'Wikipédia — Engenharia química', url: 'https://pt.wikipedia.org/wiki/Engenharia_qu%C3%ADmica', kind: 'article' },
-  ],
   skills: [
     S(`${P}-balancos`, 'Balanços de massa e energia',
       'Calcular conversão, seletividade e rendimento de processos.',

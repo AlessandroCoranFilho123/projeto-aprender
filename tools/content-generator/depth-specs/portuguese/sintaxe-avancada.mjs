@@ -5,10 +5,6 @@ export default {
   title: 'Sintaxe avançada — constituição, movimento e modelos formais',
   description: 'Trilha universitária de sintaxe: constituintes e árvores, teoria X-barra, movimento, minimalismo, caso e concordância, vinculação, estrutura argumental e interfaces.',
   context: 'Este tema articula a análise estrutural da oração a modelos gerativos e funcionais contemporâneos.',
-  resources: [
-    { title: 'Wikipédia — Sintaxe', url: 'https://pt.wikipedia.org/wiki/Sintaxe', kind: 'article' },
-    { title: 'Wikipédia — Gramática gerativa', url: 'https://pt.wikipedia.org/wiki/Gram%C3%A1tica_gerativa', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-sint-constituintes',

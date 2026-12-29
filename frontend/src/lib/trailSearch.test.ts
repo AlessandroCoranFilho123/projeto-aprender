@@ -40,7 +40,6 @@ function subject(
   const base = {
     slug: overrides.id,
     questionCount: skillDefs.length * 10,
-    resources: [],
   };
   const merged: SubjectOverview = {
     ...base,

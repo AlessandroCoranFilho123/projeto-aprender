@@ -5,9 +5,6 @@ export default {
   title: 'Termodinâmica avançada',
   description: 'Trilha universitária de termodinâmica: primeira e segunda leis, entropia, relações de Maxwell, gases reais, transições de fase, ponto crítico, ciclos e rendimento, terceira lei, potencial químico, máquinas térmicas, sistemas abertos, exergia, expansão térmica, capacidades caloríficas e termodinâmica magnética.',
   context: 'Este tema aprofunda a termodinâmica clássica com potenciais, relações formais entre derivadas e aplicações a máquinas, fases e sistemas abertos.',
-  resources: [
-    { title: 'Wikipédia — Termodinâmica', url: 'https://pt.wikipedia.org/wiki/Termodin%C3%A2mica', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-termodinamica-avancada-trabalho-e-calor',

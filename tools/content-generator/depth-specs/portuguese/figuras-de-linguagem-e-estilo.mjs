@@ -5,10 +5,6 @@ const spec = {
   title: 'Figuras de linguagem e estilo',
   description: 'Trilha completa de figuras de linguagem, figuras de sintaxe e recursos de estilo, do básico ao intermediário.',
   context: 'Este tema estuda os recursos expressivos que desviam do uso literal e produzem efeitos de sentido no texto.',
-  resources: [
-    { title: 'Wikipédia — Figura de linguagem', url: 'https://pt.wikipedia.org/wiki/Figura_de_linguagem', kind: 'article' },
-    { title: 'Wikipédia — Metáfora', url: 'https://pt.wikipedia.org/wiki/Met%C3%A1fora', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-fig-metafora-comparacao',

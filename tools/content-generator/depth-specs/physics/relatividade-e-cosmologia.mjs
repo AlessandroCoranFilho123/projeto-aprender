@@ -5,10 +5,6 @@ export default {
   title: 'Relatividade especial, geral e cosmologia',
   description: 'Trilha universitária de relatividade: postulados de Einstein, cinemática relativística, intervalo e causalidade, quadrivetores, dinâmica, eletromagnetismo covariante, princípio da equivalência, métrica e curvatura, equação de Einstein, Schwarzschild, ondas gravitacionais, FRW, expansão e matéria/energia escura.',
   context: 'Este tema cobre a relatividade especial de forma covariante e introduz a relatividade geral como geometria do espaço-tempo, terminando em cosmologia relativística.',
-  resources: [
-    { title: 'Wikipédia — Relatividade restrita', url: 'https://pt.wikipedia.org/wiki/Relatividade_restrita', kind: 'article' },
-    { title: 'Wikipédia — Relatividade geral', url: 'https://pt.wikipedia.org/wiki/Relatividade_geral', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-relatividade-e-cosmologia-postulados-e-transformacoes',

@@ -5,11 +5,6 @@ order_index: 29
 title: "Química eletroanalítica — sensores, voltametria e impedância"
 description: "Trilha completa de eletroanalítica: células, Nernst, potenciometria, voltametrias, sensores, coulometria, impedância, eletrodos modificados e corrosão."
 
-resources:
-  - title: "Wikipédia — Eletroquímica"
-    url: "https://pt.wikipedia.org/wiki/Eletroqu%C3%ADmica"
-    kind: article
-
 skills:
   - id: qui-quimica-eletroanalitica-potenciais-celulas
     name: "Potenciais de eletrodo e células"
@@ -17,157 +12,92 @@ skills:
     order_index: 201
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-potenciais-celulas — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-potenciais-celulas%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-nernst
     name: "Equação de Nernst"
     description: "Calcular potenciais fora das condições padrão."
     order_index: 211
     prerequisites: [qui-quimica-eletroanalitica-potenciais-celulas]
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-nernst — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-nernst%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-condutometria
     name: "Condutometria"
     description: "Relacionar condutância, condutividade molar e titulações condutométricas."
     order_index: 301
     prerequisites: [qui-quimica-eletroanalitica-nernst]
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-condutometria — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-condutometria%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-potenciometria
     name: "Potenciometria e eletrodos"
     description: "Compor células potenciométricas com indicador e referência."
     order_index: 311
     prerequisites: [qui-quimica-eletroanalitica-condutometria]
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-potenciometria — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-potenciometria%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-eletrodos-membrana
     name: "Eletrodos de membrana"
     description: "Interpretar eletrodos de vidro e íon-seletivos."
     order_index: 321
     prerequisites: [qui-quimica-eletroanalitica-potenciometria]
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-eletrodos-membrana — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-eletrodos-membrana%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-titulacoes-potenciometricas
     name: "Titulações potenciométricas"
     description: "Localizar equivalências por curvas e derivadas."
     order_index: 331
     prerequisites: [qui-quimica-eletroanalitica-eletrodos-membrana]
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-titulacoes-potenciometricas — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-titulacoes-potenciometricas%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-voltametria
     name: "Fundamentos de voltametria"
     description: "Identificar componentes da célula e tipos de corrente."
     order_index: 341
     prerequisites: [qui-quimica-eletroanalitica-titulacoes-potenciometricas]
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-voltametria — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-voltametria%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-voltametria-ciclica
     name: "Voltametria cíclica"
     description: "Interpretar picos, reversibilidade e dependência com a velocidade."
     order_index: 351
     prerequisites: [qui-quimica-eletroanalitica-voltametria]
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-voltametria-ciclica — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-voltametria-ciclica%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-voltametria-pulso
     name: "Voltametria de pulso"
     description: "Comparar técnicas pulsadas e sua sensibilidade."
     order_index: 361
     prerequisites: [qui-quimica-eletroanalitica-voltametria-ciclica]
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-voltametria-pulso — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-voltametria-pulso%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-amperometria-sensores
     name: "Amperometria e sensores"
     description: "Medir corrente em potencial fixo com transporte controlado."
     order_index: 371
     prerequisites: [qui-quimica-eletroanalitica-voltametria-pulso]
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-amperometria-sensores — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-amperometria-sensores%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-coulometria
     name: "Coulometria e leis de Faraday"
     description: "Relacionar carga, corrente e quantidade de matéria."
     order_index: 381
     prerequisites: [qui-quimica-eletroanalitica-amperometria-sensores]
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-coulometria — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-coulometria%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-eletrolise-transporte
     name: "Eletrólise e transporte de massa"
     description: "Distinguir migração, difusão e convecção na eletrólise."
     order_index: 391
     prerequisites: [qui-quimica-eletroanalitica-coulometria]
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-eletrolise-transporte — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-eletrolise-transporte%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-impedancia
     name: "Espectroscopia de impedância eletroquímica"
     description: "Interpretar diagramas de Nyquist e elementos de circuito."
     order_index: 401
     prerequisites: [qui-quimica-eletroanalitica-eletrolise-transporte]
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-impedancia — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-impedancia%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-eletrodos-modificados
     name: "Eletrodos modificados"
     description: "Reconhecer estratégias de modificação de superfícies."
     order_index: 411
     prerequisites: [qui-quimica-eletroanalitica-impedancia]
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-eletrodos-modificados — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-eletrodos-modificados%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-biossensores
     name: "Biossensores"
     description: "Combinar reconhecimento biológico e transdução."
     order_index: 421
     prerequisites: [qui-quimica-eletroanalitica-eletrodos-modificados]
 
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-biossensores — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-biossensores%20Qu%C3%ADmica"
-        kind: video
   - id: qui-quimica-eletroanalitica-corrosao
     name: "Corrosão eletroquímica"
     description: "Explicar potenciais mistos, passivação e proteção."
     order_index: 431
     prerequisites: [qui-quimica-eletroanalitica-biossensores]
-
-    resources:
-      - title: "Vídeo: qui-quimica-eletroanalitica-corrosao — Química"
-        url: "https://www.youtube.com/results?search_query=qui-quimica-eletroanalitica-corrosao%20Qu%C3%ADmica"
-        kind: video

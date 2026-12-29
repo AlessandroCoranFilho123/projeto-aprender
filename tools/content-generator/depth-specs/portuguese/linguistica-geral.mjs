@@ -5,10 +5,6 @@ export default {
   title: 'Linguística geral — do estruturalismo ao funcionalismo',
   description: 'Trilha universitária de linguística geral: signo e sistema em Saussure, competência e gramática universal, funcionalismo, sociolinguística e interfaces contemporâneas.',
   context: 'Este tema percorre os fundamentos teóricos da linguística moderna até as abordagens funcionais, cognitivas e sociais.',
-  resources: [
-    { title: 'Wikipédia — Linguística', url: 'https://pt.wikipedia.org/wiki/Lingu%C3%ADstica', kind: 'article' },
-    { title: 'Wikipédia — Ferdinand de Saussure', url: 'https://pt.wikipedia.org/wiki/Ferdinand_de_Saussure', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-ling-signo-linguistico',

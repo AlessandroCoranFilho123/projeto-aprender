@@ -4,14 +4,6 @@ order_index: 7
 title: "Álgebra — expressões e estruturas algébricas"
 description: "Trilha completa de Álgebra, do básico ao avançado, com teoria, exemplos e conexões."
 
-resources:
-  - title: "Toda Matéria — Álgebra"
-    url: "https://www.todamateria.com.br/algebra/"
-    kind: article
-  - title: "Vídeo: expressões algébricas (Sandro Curió)"
-    url: "https://www.youtube.com/watch?v=8NNA-8rimNs"
-    kind: video
-
 skills:
   - id: mat07-introducao-a-algebra
     name: "Introdução à álgebra"
@@ -19,127 +11,74 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: mat07-introducao-a-algebra — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat07-introducao-a-algebra%20Matem%C3%A1tica"
-        kind: video
   - id: mat07-expressoes-algebricas
     name: "Expressões algébricas"
     description: "Construir e interpretar expressões envolvendo números, variáveis e operações."
     order_index: 102
     prerequisites: [mat07-introducao-a-algebra]
 
-    resources:
-      - title: "Vídeo: mat07-expressoes-algebricas — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat07-expressoes-algebricas%20Matem%C3%A1tica"
-        kind: video
   - id: mat07-termos-algebricos
     name: "Termos algébricos"
     description: "Identificar coeficientes, variáveis, expoentes e termos semelhantes."
     order_index: 103
     prerequisites: [mat07-expressoes-algebricas]
 
-    resources:
-      - title: "Vídeo: mat07-termos-algebricos — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat07-termos-algebricos%20Matem%C3%A1tica"
-        kind: video
   - id: mat07-reducao-de-termos-semelhantes
     name: "Redução de termos semelhantes"
     description: "Simplificar expressões agrupando termos que possuem a mesma parte literal."
     order_index: 104
     prerequisites: [mat07-termos-algebricos]
 
-    resources:
-      - title: "Vídeo: mat07-reducao-de-termos-semelhantes — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat07-reducao-de-termos-semelhantes%20Matem%C3%A1tica"
-        kind: video
   - id: mat07-monomios
     name: "Monômios"
     description: "Compreender expressões com um único termo e realizar operações entre monômios."
     order_index: 201
     prerequisites: [mat07-reducao-de-termos-semelhantes]
 
-    resources:
-      - title: "Vídeo: mat07-monomios — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat07-monomios%20Matem%C3%A1tica"
-        kind: video
   - id: mat07-polinomios
     name: "Polinômios"
     description: "Compreender expressões com múltiplos termos e realizar operações com polinômios."
     order_index: 202
     prerequisites: [mat07-monomios]
 
-    resources:
-      - title: "Vídeo: mat07-polinomios — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat07-polinomios%20Matem%C3%A1tica"
-        kind: video
   - id: mat07-operacoes-algebricas
     name: "Operações algébricas"
     description: "Realizar adição, subtração, multiplicação e divisão de expressões algébricas."
     order_index: 203
     prerequisites: [mat07-polinomios]
 
-    resources:
-      - title: "Vídeo: mat07-operacoes-algebricas — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat07-operacoes-algebricas%20Matem%C3%A1tica"
-        kind: video
   - id: mat07-produtos-notaveis
     name: "Produtos notáveis"
     description: "Desenvolver expressões como quadrado da soma, quadrado da diferença e produto da soma pela diferença."
     order_index: 204
     prerequisites: [mat07-operacoes-algebricas]
 
-    resources:
-      - title: "Vídeo: mat07-produtos-notaveis — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat07-produtos-notaveis%20Matem%C3%A1tica"
-        kind: video
   - id: mat07-fatoracao-algebrica
     name: "Fatoração algébrica"
     description: "Decompor expressões utilizando fator comum, agrupamento, diferença de quadrados e trinômios quadrados perfeitos."
     order_index: 205
     prerequisites: [mat07-produtos-notaveis]
 
-    resources:
-      - title: "Vídeo: mat07-fatoracao-algebrica — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat07-fatoracao-algebrica%20Matem%C3%A1tica"
-        kind: video
   - id: mat07-fracoes-algebricas
     name: "Frações algébricas"
     description: "Simplificar e operar expressões fracionárias que possuem variáveis."
     order_index: 301
     prerequisites: [mat07-fatoracao-algebrica]
 
-    resources:
-      - title: "Vídeo: mat07-fracoes-algebricas — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat07-fracoes-algebricas%20Matem%C3%A1tica"
-        kind: video
   - id: mat07-radicais-algebricos
     name: "Radicais algébricos"
     description: "Operar expressões envolvendo raízes e variáveis."
     order_index: 302
     prerequisites: [mat07-fracoes-algebricas]
 
-    resources:
-      - title: "Vídeo: mat07-radicais-algebricos — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat07-radicais-algebricos%20Matem%C3%A1tica"
-        kind: video
   - id: mat07-identidades-algebricas
     name: "Identidades algébricas"
     description: "Compreender relações algébricas que permanecem válidas para diferentes valores das variáveis."
     order_index: 303
     prerequisites: [mat07-radicais-algebricos]
 
-    resources:
-      - title: "Vídeo: mat07-identidades-algebricas — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat07-identidades-algebricas%20Matem%C3%A1tica"
-        kind: video
   - id: mat07-manipulacao-algebrica-avancada
     name: "Manipulação algébrica avançada"
     description: "Transformar e simplificar expressões complexas utilizando propriedades algébricas."
     order_index: 304
     prerequisites: [mat07-identidades-algebricas]
-
-    resources:
-      - title: "Vídeo: mat07-manipulacao-algebrica-avancada — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat07-manipulacao-algebrica-avancada%20Matem%C3%A1tica"
-        kind: video

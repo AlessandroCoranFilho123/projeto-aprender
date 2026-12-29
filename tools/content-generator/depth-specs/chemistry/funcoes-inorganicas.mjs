@@ -6,10 +6,6 @@ export default {
   title: 'Funções inorgânicas e nomenclatura',
   description: 'Ácidos, bases, sais e óxidos: conceitos de Arrhenius, propriedades, nomenclatura, força de ácidos e bases, neutralização e oxiácidos, com exemplos do cotidiano.',
   context: 'Este tema organiza os compostos inorgânicos em funções e ensina a nomeá-los e a prever seu comportamento.',
-  resources: [
-    { title: 'Wikipédia — Ácido', url: 'https://pt.wikipedia.org/wiki/%C3%81cido', kind: 'article' },
-    { title: 'Wikipédia — Base (química)', url: 'https://pt.wikipedia.org/wiki/Base_(qu%C3%ADmica)', kind: 'article' },
-  ],
   skills: [
     {
       id: 'qui-funcoes-inorganicas-visao-geral',

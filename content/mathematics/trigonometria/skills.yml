@@ -4,14 +4,6 @@ order_index: 15
 title: "Trigonometria — relações entre ângulos e medidas"
 description: "Trilha completa de Trigonometria, do básico ao avançado, com teoria, exemplos e conexões."
 
-resources:
-  - title: "Toda Matéria — Trigonometria"
-    url: "https://www.todamateria.com.br/trigonometria/"
-    kind: article
-  - title: "Vídeo: trigonometria no triângulo retângulo (Sandro Curió)"
-    url: "https://www.youtube.com/watch?v=C7NrVLmEYcs"
-    kind: video
-
 skills:
   - id: mat15-angulos-e-unidades-de-medida
     name: "Ângulos e unidades de medida"
@@ -19,117 +11,68 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: mat15-angulos-e-unidades-de-medida — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat15-angulos-e-unidades-de-medida%20Matem%C3%A1tica"
-        kind: video
   - id: mat15-razoes-trigonometricas
     name: "Razões trigonométricas"
     description: "Compreender seno, cosseno e tangente em triângulos retângulos."
     order_index: 102
     prerequisites: [mat15-angulos-e-unidades-de-medida]
 
-    resources:
-      - title: "Vídeo: mat15-razoes-trigonometricas — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat15-razoes-trigonometricas%20Matem%C3%A1tica"
-        kind: video
   - id: mat15-angulos-notaveis
     name: "Ângulos notáveis"
     description: "Identificar razões trigonométricas de 30°, 45° e 60°."
     order_index: 103
     prerequisites: [mat15-razoes-trigonometricas]
 
-    resources:
-      - title: "Vídeo: mat15-angulos-notaveis — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat15-angulos-notaveis%20Matem%C3%A1tica"
-        kind: video
   - id: mat15-circulo-trigonometrico
     name: "Círculo trigonométrico"
     description: "Representar ângulos e suas razões trigonométricas na circunferência unitária."
     order_index: 201
     prerequisites: [mat15-angulos-notaveis]
 
-    resources:
-      - title: "Vídeo: mat15-circulo-trigonometrico — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat15-circulo-trigonometrico%20Matem%C3%A1tica"
-        kind: video
   - id: mat15-identidades-trigonometricas-fundamentais
     name: "Identidades trigonométricas fundamentais"
     description: "Utilizar identidades fundamentais (sen²x + cos²x = 1 e derivadas), arcos duplos e fórmulas de adição de ângulos."
     order_index: 202
     prerequisites: [mat15-circulo-trigonometrico]
 
-    resources:
-      - title: "Vídeo: mat15-identidades-trigonometricas-fundamentais — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat15-identidades-trigonometricas-fundamentais%20Matem%C3%A1tica"
-        kind: video
   - id: mat15-relacoes-trigonometricas
     name: "Relações trigonométricas"
     description: "Relações de redução, paridade, período e amplitude das funções trigonométricas; ângulos suplementares e relacionados."
     order_index: 203
     prerequisites: [mat15-identidades-trigonometricas-fundamentais]
 
-    resources:
-      - title: "Vídeo: mat15-relacoes-trigonometricas — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat15-relacoes-trigonometricas%20Matem%C3%A1tica"
-        kind: video
   - id: mat15-lei-dos-senos
     name: "Lei dos senos"
     description: "Resolver triângulos utilizando a relação entre lados e senos dos ângulos opostos."
     order_index: 204
     prerequisites: [mat15-relacoes-trigonometricas]
 
-    resources:
-      - title: "Vídeo: mat15-lei-dos-senos — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat15-lei-dos-senos%20Matem%C3%A1tica"
-        kind: video
   - id: mat15-lei-dos-cossenos
     name: "Lei dos cossenos"
     description: "Resolver triângulos não retângulos utilizando relações entre lados e ângulos."
     order_index: 205
     prerequisites: [mat15-lei-dos-senos]
 
-    resources:
-      - title: "Vídeo: mat15-lei-dos-cossenos — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat15-lei-dos-cossenos%20Matem%C3%A1tica"
-        kind: video
   - id: mat15-equacoes-trigonometricas
     name: "Equações trigonométricas"
     description: "Resolver equações envolvendo funções trigonométricas."
     order_index: 301
     prerequisites: [mat15-lei-dos-cossenos]
 
-    resources:
-      - title: "Vídeo: mat15-equacoes-trigonometricas — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat15-equacoes-trigonometricas%20Matem%C3%A1tica"
-        kind: video
   - id: mat15-inequacoes-trigonometricas
     name: "Inequações trigonométricas"
     description: "Determinar intervalos que satisfazem desigualdades trigonométricas."
     order_index: 302
     prerequisites: [mat15-equacoes-trigonometricas]
 
-    resources:
-      - title: "Vídeo: mat15-inequacoes-trigonometricas — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat15-inequacoes-trigonometricas%20Matem%C3%A1tica"
-        kind: video
   - id: mat15-funcoes-trigonometricas-inversas
     name: "Funções trigonométricas inversas"
     description: "Estudar arco-seno, arco-cosseno e arco-tangente."
     order_index: 303
     prerequisites: [mat15-inequacoes-trigonometricas]
 
-    resources:
-      - title: "Vídeo: mat15-funcoes-trigonometricas-inversas — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat15-funcoes-trigonometricas-inversas%20Matem%C3%A1tica"
-        kind: video
   - id: mat15-series-de-fourier
     name: "Séries de Fourier"
     description: "Representar funções periódicas por combinações de funções senoidais."
     order_index: 304
     prerequisites: [mat15-funcoes-trigonometricas-inversas]
-
-    resources:
-      - title: "Vídeo: mat15-series-de-fourier — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat15-series-de-fourier%20Matem%C3%A1tica"
-        kind: video

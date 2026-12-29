@@ -2,13 +2,10 @@ package com.aprender.backend.service;
 
 import com.aprender.backend.domain.ContentNode;
 import com.aprender.backend.domain.Skill;
-import com.aprender.backend.domain.SubjectResource;
 import com.aprender.backend.dto.RoadmapSubjectDTO;
 import com.aprender.backend.dto.SkillDTO;
-import com.aprender.backend.dto.SubjectResourceDTO;
 import com.aprender.backend.repository.ContentNodeRepository;
 import com.aprender.backend.repository.SkillRepository;
-import com.aprender.backend.repository.SubjectResourceRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -31,16 +28,13 @@ public class RoadmapService {
 
     private final ContentNodeRepository contentNodeRepository;
     private final SkillRepository skillRepository;
-    private final SubjectResourceRepository subjectResourceRepository;
     private final SkillDtoAssembler skillDtoAssembler;
 
     public RoadmapService(ContentNodeRepository contentNodeRepository,
                           SkillRepository skillRepository,
-                          SubjectResourceRepository subjectResourceRepository,
                           SkillDtoAssembler skillDtoAssembler) {
         this.contentNodeRepository = contentNodeRepository;
         this.skillRepository = skillRepository;
-        this.subjectResourceRepository = subjectResourceRepository;
         this.skillDtoAssembler = skillDtoAssembler;
     }
 
@@ -61,7 +55,6 @@ public class RoadmapService {
         Map<UUID, Long> questionCounts = skillDtoAssembler.loadQuestionCounts(skillIds);
         Map<UUID, Map<String, Long>> difficultyCounts = skillDtoAssembler.loadDifficultyCounts(skillIds);
         Map<UUID, List<String>> prerequisiteCodes = skillDtoAssembler.loadPrerequisiteCodes(skillIds);
-        Map<UUID, List<SubjectResourceDTO>> skillResources = skillDtoAssembler.loadResources(skillIds);
 
         Map<UUID, List<Skill>> skillsBySubject = skills.stream()
                 .collect(Collectors.groupingBy(
@@ -69,24 +62,13 @@ public class RoadmapService {
                         LinkedHashMap::new,
                         Collectors.toList()));
 
-        List<SubjectResource> resources = subjectResourceRepository
-                .findByContentNodeIdInOrderByContentNodeIdAscOrderIndexAsc(subjectIds);
-        Map<UUID, List<SubjectResourceDTO>> resourcesBySubject = resources.stream()
-                .collect(Collectors.groupingBy(
-                        SubjectResource::getContentNodeId,
-                        LinkedHashMap::new,
-                        Collectors.mapping(
-                                resource -> new SubjectResourceDTO(
-                                        resource.getTitle(), resource.getUrl(), resource.getKind()),
-                                Collectors.toList())));
-
         List<RoadmapSubjectDTO> roadmap = new ArrayList<>(subjects.size());
         for (ContentNode subject : subjects) {
             ContentNode subjectContext = subject;
             List<Skill> subjectSkills = skillsBySubject.getOrDefault(subject.getId(), List.of());
             List<SkillDTO> skillDtos = subjectSkills.stream()
                     .map(skill -> skillDtoAssembler.toDto(
-                            skill, subjectContext, questionCounts, difficultyCounts, prerequisiteCodes, skillResources))
+                            skill, subjectContext, questionCounts, difficultyCounts, prerequisiteCodes))
                     .collect(Collectors.toList());
             long questionCount = subjectSkills.stream()
                     .mapToLong(skill -> questionCounts.getOrDefault(skill.getId(), 0L))
@@ -98,8 +80,7 @@ public class RoadmapService {
                     subject.getDiscipline(),
                     subject.getOrderIndex(),
                     questionCount,
-                    skillDtos,
-                    resourcesBySubject.getOrDefault(subject.getId(), List.of())));
+                    skillDtos));
         }
         return roadmap;
     }

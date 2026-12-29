@@ -5,9 +5,6 @@ export default {
   title: 'Matéria condensada e tópicos modernos',
   description: 'Trilha universitária de matéria condensada: estrutura cristalina, gás de elétrons, bandas, semicondutores e junções p-n, supercondutividade, magnetismo, fônons, BCS, grafeno, nanociência, qubits, algoritmos quânticos, materiais correlacionados, efeito Hall quântico e isolantes topológicos.',
   context: 'Este tema final fecha a trilha aplicando a mecânica quântica a sólidos, da estrutura cristalina às fases topológicas e à informação quântica.',
-  resources: [
-    { title: 'Wikipédia — Física da matéria condensada', url: 'https://pt.wikipedia.org/wiki/F%C3%ADsica_da_mat%C3%A9ria_condensada', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-materia-condensada-e-topicos-modernos-estrutura-cristalina',

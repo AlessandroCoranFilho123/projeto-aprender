@@ -12,10 +12,6 @@ const spec = {
   title: 'Pré-história e Antiguidade — do Paleolítico a Roma',
   description: 'Trilha da Pré-história e das civilizações antigas: Mesopotâmia, Egito, Grécia e Roma, incluindo crises e transformações políticas.',
   context: 'Este tema estuda o processo de sedentarização e a formação das primeiras civilizações, com ênfase nas instituições políticas e sociais da Antiguidade.',
-  resources: [
-    { title: 'Wikipédia — Pré-história', url: 'https://pt.wikipedia.org/wiki/Pr%C3%A9-hist%C3%B3ria', kind: 'article' },
-    { title: 'Wikipédia — Roma Antiga', url: 'https://pt.wikipedia.org/wiki/Roma_Antiga', kind: 'article' },
-  ],
   skills: [
     S(`${P}-periodos`, 'Pré-história e revolução neolítica', 'Diferenciar Paleolítico e Neolítico e caracterizar o nomadismo.', 101, [], [
       ['Pré-história', 'período anterior ao surgimento da escrita, estudado por vestígios materiais como instrumentos e pinturas rupestres', 'período histórico documentado por textos escritos produzidos por escribas'],

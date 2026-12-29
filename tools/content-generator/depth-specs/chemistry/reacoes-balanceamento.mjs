@@ -6,10 +6,6 @@ export default {
   title: 'Reações químicas e balanceamento',
   description: 'Evidências de reações, escrita de equações, conservação da massa, tipos de reação, balanceamento por tentativa e por oxirredução, leis ponderais, equações iônicas e previsão de produtos.',
   context: 'Este tema ensina a reconhecer, representar e balancear reações químicas corretamente.',
-  resources: [
-    { title: 'Wikipédia — Reação química', url: 'https://pt.wikipedia.org/wiki/Rea%C3%A7%C3%A3o_qu%C3%ADmica', kind: 'article' },
-    { title: 'Wikipédia — Estequiometria', url: 'https://pt.wikipedia.org/wiki/Estequiometria', kind: 'article' },
-  ],
   skills: [
     {
       id: 'qui-reacoes-balanceamento-evidencias',

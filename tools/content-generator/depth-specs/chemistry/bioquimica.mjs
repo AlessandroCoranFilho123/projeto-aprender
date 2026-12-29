@@ -12,9 +12,6 @@ const spec = {
   title: 'Bioquímica — biomoléculas, enzimas e metabolismo',
   description: 'Trilha completa de bioquímica: aminoácidos, proteínas, enzimas, carboidratos, lipídios, ácidos nucleicos, vias metabólicas, regulação e sinalização.',
   context: 'Este tema conecta a química das biomoléculas às vias metabólicas e aos mecanismos de regulação e sinalização celular.',
-  resources: [
-    { title: 'Wikipédia — Bioquímica', url: 'https://pt.wikipedia.org/wiki/Bioqu%C3%ADmica', kind: 'article' },
-  ],
   skills: [
     S(`${P}-aminoacidos`, 'Aminoácidos e peptídeos',
       'Classificar aminoácidos e reconhecer a ligação peptídica.',

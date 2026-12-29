@@ -4,14 +4,6 @@ order_index: 31
 title: "Matemática aplicada — utilização da matemática em problemas reais"
 description: "Trilha completa de Matemática aplicada, do básico ao avançado, com teoria, exemplos e conexões."
 
-resources:
-  - title: "Wikipédia — Matemática aplicada"
-    url: "https://pt.wikipedia.org/wiki/Matem%C3%A1tica_aplicada"
-    kind: article
-  - title: "Vídeo: matemática básica do zero (Umberto Mannarino)"
-    url: "https://www.youtube.com/watch?v=ddZHkCUcYRM"
-    kind: video
-
 skills:
   - id: mat31-unidades-de-medida
     name: "Unidades de medida"
@@ -19,127 +11,74 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: mat31-unidades-de-medida — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat31-unidades-de-medida%20Matem%C3%A1tica"
-        kind: video
   - id: mat31-grandezas-fisicas
     name: "Grandezas físicas"
     description: "Relacionar medidas matemáticas a grandezas utilizadas na física."
     order_index: 102
     prerequisites: [mat31-unidades-de-medida]
 
-    resources:
-      - title: "Vídeo: mat31-grandezas-fisicas — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat31-grandezas-fisicas%20Matem%C3%A1tica"
-        kind: video
   - id: mat31-escalas-e-proporcoes
     name: "Escalas e proporções"
     description: "Aplicar relações matemáticas em mapas, plantas e modelos."
     order_index: 103
     prerequisites: [mat31-grandezas-fisicas]
 
-    resources:
-      - title: "Vídeo: mat31-escalas-e-proporcoes — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat31-escalas-e-proporcoes%20Matem%C3%A1tica"
-        kind: video
   - id: mat31-modelagem-matematica
     name: "Modelagem matemática"
     description: "Representar situações reais por meio de expressões, funções e equações."
     order_index: 201
     prerequisites: [mat31-escalas-e-proporcoes]
 
-    resources:
-      - title: "Vídeo: mat31-modelagem-matematica — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat31-modelagem-matematica%20Matem%C3%A1tica"
-        kind: video
   - id: mat31-otimizacao
     name: "Otimização"
     description: "Encontrar soluções que maximizem ou minimizem determinada grandeza."
     order_index: 202
     prerequisites: [mat31-modelagem-matematica]
 
-    resources:
-      - title: "Vídeo: mat31-otimizacao — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat31-otimizacao%20Matem%C3%A1tica"
-        kind: video
   - id: mat31-interpolacao
     name: "Interpolação"
     description: "Estimar valores entre pontos conhecidos."
     order_index: 203
     prerequisites: [mat31-otimizacao]
 
-    resources:
-      - title: "Vídeo: mat31-interpolacao — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat31-interpolacao%20Matem%C3%A1tica"
-        kind: video
   - id: mat31-metodos-numericos
     name: "Métodos numéricos"
     description: "Encontrar soluções aproximadas para problemas matemáticos."
     order_index: 204
     prerequisites: [mat31-interpolacao]
 
-    resources:
-      - title: "Vídeo: mat31-metodos-numericos — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat31-metodos-numericos%20Matem%C3%A1tica"
-        kind: video
   - id: mat31-simulacao-matematica
     name: "Simulação matemática"
     description: "Construir modelos computacionais de fenômenos reais."
     order_index: 301
     prerequisites: [mat31-metodos-numericos]
 
-    resources:
-      - title: "Vídeo: mat31-simulacao-matematica — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat31-simulacao-matematica%20Matem%C3%A1tica"
-        kind: video
   - id: mat31-otimizacao-linear
     name: "Otimização linear"
     description: "Maximizar ou minimizar funções lineares sujeitas a restrições."
     order_index: 302
     prerequisites: [mat31-simulacao-matematica]
 
-    resources:
-      - title: "Vídeo: mat31-otimizacao-linear — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat31-otimizacao-linear%20Matem%C3%A1tica"
-        kind: video
   - id: mat31-otimizacao-nao-linear
     name: "Otimização não linear"
     description: "Resolver problemas de otimização com funções e restrições não lineares."
     order_index: 303
     prerequisites: [mat31-otimizacao-linear]
 
-    resources:
-      - title: "Vídeo: mat31-otimizacao-nao-linear — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat31-otimizacao-nao-linear%20Matem%C3%A1tica"
-        kind: video
   - id: mat31-pesquisa-operacional
     name: "Pesquisa operacional"
     description: "Aplicar métodos matemáticos à tomada de decisões e alocação de recursos."
     order_index: 304
     prerequisites: [mat31-otimizacao-nao-linear]
 
-    resources:
-      - title: "Vídeo: mat31-pesquisa-operacional — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat31-pesquisa-operacional%20Matem%C3%A1tica"
-        kind: video
   - id: mat31-analise-numerica
     name: "Análise numérica"
     description: "Estudar precisão, estabilidade e convergência de métodos computacionais."
     order_index: 305
     prerequisites: [mat31-pesquisa-operacional]
 
-    resources:
-      - title: "Vídeo: mat31-analise-numerica — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat31-analise-numerica%20Matem%C3%A1tica"
-        kind: video
   - id: mat31-matematica-computacional
     name: "Matemática computacional"
     description: "Utilizar algoritmos e computadores para resolver problemas matemáticos complexos."
     order_index: 306
     prerequisites: [mat31-analise-numerica]
-
-    resources:
-      - title: "Vídeo: mat31-matematica-computacional — Matemática"
-        url: "https://www.youtube.com/results?search_query=mat31-matematica-computacional%20Matem%C3%A1tica"
-        kind: video

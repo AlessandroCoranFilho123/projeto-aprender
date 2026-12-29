@@ -5,10 +5,6 @@ const spec = {
   title: 'Leitura e interpretação de textos',
   description: 'Trilha completa de leitura e interpretação de textos, do básico ao intermediário.',
   context: 'Este tema estuda como localizar informações, inferir sentidos, reconhecer intenções e resolver questões de interpretação com apoio no texto.',
-  resources: [
-    { title: 'Wikipédia — Leitura', url: 'https://pt.wikipedia.org/wiki/Leitura', kind: 'article' },
-    { title: 'Wikipédia — Texto', url: 'https://pt.wikipedia.org/wiki/Texto', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-leit-tema',

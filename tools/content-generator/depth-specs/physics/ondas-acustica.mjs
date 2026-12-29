@@ -5,11 +5,6 @@ export default {
   title: 'Ondas, som e acústica',
   description: 'Trilha completa de acústica, do básico ao intermediário.',
   context: 'O som é uma onda mecânica longitudinal; frequência, intensidade e forma de onda explicam altura, volume e timbre.',
-  resources: [
-    { title: 'Wikipédia — Som', url: 'https://pt.wikipedia.org/wiki/Som', kind: 'article' },
-    { title: 'Wikipédia — Acústica', url: 'https://pt.wikipedia.org/wiki/Ac%C3%BAstica', kind: 'article' },
-    { title: 'Wikipédia — Efeito Doppler', url: 'https://pt.wikipedia.org/wiki/Efeito_Doppler', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-acu-som-producao',

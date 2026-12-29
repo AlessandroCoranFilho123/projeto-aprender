@@ -5,10 +5,6 @@ const spec = {
   title: 'Concordância e regência',
   description: 'Trilha completa de concordância nominal e verbal e de regência nominal e verbal, do básico ao intermediário.',
   context: 'Este tema estuda as relações de ajuste entre palavras e as exigências que verbos, nomes e preposições impõem aos termos que os acompanham.',
-  resources: [
-    { title: 'Wikipédia — Concordância (gramática)', url: 'https://pt.wikipedia.org/wiki/Concord%C3%A2ncia_(gram%C3%A1tica)', kind: 'article' },
-    { title: 'Wikipédia — Crase', url: 'https://pt.wikipedia.org/wiki/Crase', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-conc-nominal',

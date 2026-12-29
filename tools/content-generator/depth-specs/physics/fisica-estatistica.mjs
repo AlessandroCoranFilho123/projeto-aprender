@@ -5,9 +5,6 @@ export default {
   title: 'Física estatística',
   description: 'Trilha universitária de física estatística: probabilidade, ensembles, espaço de fase e ergodicidade, microcanônico, canônico, função de partição, grande canônico, estatísticas quânticas, gases ideais quânticos, teoria cinética, difusão, cadeias de Markov, entropia e informação, Ising e flutuação–dissipação.',
   context: 'Este tema conecta a mecânica estatística de equilíbrio à termodinâmica, passando por ensembles, funções de partição e distribuições quânticas até transições de fase.',
-  resources: [
-    { title: 'Wikipédia — Física estatística', url: 'https://pt.wikipedia.org/wiki/F%C3%ADsica_estat%C3%ADstica', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-fisica-estatistica-probabilidade-e-distribuicoes',

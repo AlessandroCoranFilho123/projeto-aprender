@@ -5,11 +5,6 @@ export default {
   title: 'Termologia, dilatação e calorimetria',
   description: 'Trilha completa de termologia, dilatação e calorimetria, do básico ao intermediário.',
   context: 'Temperatura mede a agitação térmica; dilatação e trocas de calor explicam desde trilhos até o equilíbrio térmico em um copo de água misturada.',
-  resources: [
-    { title: 'Wikipédia — Dilatação térmica', url: 'https://pt.wikipedia.org/wiki/Dilata%C3%A7%C3%A3o_t%C3%A9rmica', kind: 'article' },
-    { title: 'Wikipédia — Calorimetria', url: 'https://pt.wikipedia.org/wiki/Calorimetria', kind: 'article' },
-    { title: 'Wikipédia — Calor específico', url: 'https://pt.wikipedia.org/wiki/Calor_espec%C3%ADfico', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-term-temperatura-escalas',

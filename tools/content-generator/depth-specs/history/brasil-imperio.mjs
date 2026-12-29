@@ -12,10 +12,6 @@ const spec = {
   title: 'Brasil Império — independência, regências, Segundo Reinado e crise',
   description: 'Trilha do Brasil Imperial: independência, Primeiro Reinado, período regencial, Segundo Reinado, abolicionismo e crise que levou à República.',
   context: 'Este tema estuda a construção do Estado nacional brasileiro, as tensões políticas e sociais do século XIX e o fim da monarquia.',
-  resources: [
-    { title: 'Wikipédia — Império do Brasil', url: 'https://pt.wikipedia.org/wiki/Imp%C3%A9rio_do_Brasil', kind: 'article' },
-    { title: 'Wikipédia — Independência do Brasil', url: 'https://pt.wikipedia.org/wiki/Independ%C3%AAncia_do_Brasil', kind: 'article' },
-  ],
   skills: [
     S(`${P}-independencia`, 'Independência do Brasil', 'Explicar o processo de independência e seus desdobramentos iniciais.', 101, [], [
       ['Independência do Brasil', 'processo de ruptura política entre a colônia e Portugal, proclamada em 1822 por D. Pedro, que resultou na criação do Império do Brasil', 'acordo diplomático que tornou o Brasil uma república federalista em 1889'],

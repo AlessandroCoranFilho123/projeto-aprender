@@ -1,7 +1,7 @@
 // Kit de geração determinística para temas de trilha completa.
 //
 // Cada spec em depth-specs/<disciplina>/<tema>.mjs descreve:
-//   - metadados do tema (título, descrição, recursos externos);
+//   - metadados do tema (título, descrição);
 //   - skills com 3+ pares [conceito, definição correta, erro comum];
 //   - fórmulas opcionais e aplicações (mc/tf/numeric) opcionais.
 //
@@ -422,20 +422,6 @@ export function validateSpec(spec) {
   if (!Number.isInteger(spec.orderIndex) || spec.orderIndex < 0) {
     throw new Error(`${spec.subject}: orderIndex inválido`);
   }
-  if (!Array.isArray(spec.resources) || spec.resources.length === 0) {
-    throw new Error(`${spec.subject}: informe ao menos um recurso externo`);
-  }
-  const urls = new Set();
-  for (const [i, r] of spec.resources.entries()) {
-    requireText(r.title, `${spec.subject}: resources[${i}].title`);
-    const url = requireText(r.url, `${spec.subject}: resources[${i}].url`);
-    if (!/^https?:\/\//i.test(url)) throw new Error(`${spec.subject}: URL inválida ${url}`);
-    if (urls.has(url)) throw new Error(`${spec.subject}: URL duplicada ${url}`);
-    urls.add(url);
-    if (!['article', 'video'].includes(r.kind)) {
-      throw new Error(`${spec.subject}: kind inválido em resources[${i}] (${r.kind})`);
-    }
-  }
   if (!Array.isArray(spec.skills) || spec.skills.length === 0) {
     throw new Error(`${spec.subject}: skills vazio`);
   }
@@ -456,13 +442,6 @@ export function makeSkillsYml(spec) {
   out.push(`order_index: ${spec.orderIndex}`);
   out.push(`title: "${yamlString(spec.title)}"`);
   out.push(`description: "${yamlString(spec.description)}"`);
-  out.push('');
-  out.push('resources:');
-  for (const r of spec.resources) {
-    out.push(`  - title: "${yamlString(r.title)}"`);
-    out.push(`    url: "${yamlString(r.url)}"`);
-    out.push(`    kind: ${r.kind}`);
-  }
   out.push('');
   out.push('skills:');
   for (const skill of spec.skills) {

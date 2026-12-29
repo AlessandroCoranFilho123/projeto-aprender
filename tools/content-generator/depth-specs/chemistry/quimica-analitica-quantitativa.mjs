@@ -12,9 +12,6 @@ const spec = {
   title: 'Química analítica quantitativa — métodos clássicos e estatística',
   description: 'Trilha completa de análise quantitativa: amostragem, estatística de medidas, calibração, volumetrias, complexometria e gravimetria em nível universitário.',
   context: 'Este tema percorre a base universitária da análise quantitativa, do plano de amostragem ao tratamento estatístico dos dados e aos métodos clássicos de titulação e pesagem.',
-  resources: [
-    { title: 'Wikipédia — Química analítica', url: 'https://pt.wikipedia.org/wiki/Qu%C3%ADmica_anal%C3%ADtica', kind: 'article' },
-  ],
   skills: [
     S(`${P}-amostragem-e-preparo`, 'Amostragem e preparo da amostra',
       'Planejar a coleta e a redução da amostra bruta até a alíquota de ensaio.',

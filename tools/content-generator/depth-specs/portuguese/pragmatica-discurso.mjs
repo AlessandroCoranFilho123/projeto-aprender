@@ -5,10 +5,6 @@ export default {
   title: 'Pragmática e análise do discurso — uso, contexto e interação',
   description: 'Trilha universitária de pragmática: atos de fala, implicaturas, relevância, pressuposição, dêixis, polidez, análise do discurso, conversação e pragmática digital e experimental.',
   context: 'Este tema estuda como o sentido é construído no uso, na interação e nas práticas discursivas.',
-  resources: [
-    { title: 'Wikipédia — Pragmática', url: 'https://pt.wikipedia.org/wiki/Pragm%C3%A1tica', kind: 'article' },
-    { title: 'Wikipédia — Análise do discurso', url: 'https://pt.wikipedia.org/wiki/An%C3%A1lise_do_discurso', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-prag-ato-fala',

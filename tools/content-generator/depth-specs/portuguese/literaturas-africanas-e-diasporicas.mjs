@@ -5,10 +5,6 @@ const spec = {
   title: 'Literaturas africanas e diaspóricas em língua portuguesa',
   description: 'Trilha completa das literaturas africanas de língua portuguesa e das diásporas, do básico ao intermediário.',
   context: 'Este tema estuda autores e obras de Angola, Moçambique, Cabo Verde, Guiné-Bissau e São Tomé e Príncipe, além das diásporas negras de língua portuguesa.',
-  resources: [
-    { title: 'Wikipédia — Literatura africana', url: 'https://pt.wikipedia.org/wiki/Literatura_africana', kind: 'article' },
-    { title: 'Wikipédia — Mia Couto', url: 'https://pt.wikipedia.org/wiki/Mia_Couto', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-litafr-paises',

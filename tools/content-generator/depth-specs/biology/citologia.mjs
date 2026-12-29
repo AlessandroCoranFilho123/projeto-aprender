@@ -12,10 +12,6 @@ const spec = {
   title: 'Citologia — estrutura e função da célula',
   description: 'Trilha completa de citologia: células procariontes e eucariontes, membrana, organelas, divisão celular, respiração e fotossíntese.',
   context: 'Este tema estuda a célula como unidade da vida, relacionando estrutura, transporte, divisão e metabolismo.',
-  resources: [
-    { title: 'Wikipédia — Citologia', url: 'https://pt.wikipedia.org/wiki/Citologia', kind: 'article' },
-    { title: 'Wikipédia — Célula', url: 'https://pt.wikipedia.org/wiki/C%C3%A9lula', kind: 'article' },
-  ],
   skills: [
     S(`${P}-celulas`, 'Células procarióticas e eucarióticas',
       'Diferenciar células procariontes e eucariontes e reconhecer a teoria celular.',

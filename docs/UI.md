@@ -11,7 +11,7 @@ Stack: Next.js 16 (App Router), React 19, TypeScript, Tailwind e KaTeX. Páginas
 | `/` | Painel: desempenho dos últimos 7 dias, acerto, disciplina mais estudada, pontos fracos e gráfico de questões por dia |
 | `/subjects` | Trilha: um card por disciplina |
 | `/disciplinas/[discipline]` | Temas da disciplina, em ordem do básico ao avançado |
-| `/subjects/[subjectId]` | Tema detalhado: recursos externos (vídeos e leituras), habilidades em níveis (Básico, Intermediário, Avançado), status e pré-requisitos fracos |
+| `/subjects/[subjectId]` | Tema detalhado: habilidades em níveis (Básico, Intermediário, Avançado), status e pré-requisitos fracos |
 | `/praticar` | Sessão de prática: escolhe disciplina, tema, habilidade, dificuldade e número de questões; inclui busca por habilidade |
 | `/simulados` | Catálogo de provas oficiais de ENEM, Fuvest, Unicamp e UFSC, organizado por ano |
 | `/skills/[skillId]/lesson` | Lição em Markdown + LaTeX (KaTeX) |
@@ -26,9 +26,8 @@ Stack: Next.js 16 (App Router), React 19, TypeScript, Tailwind e KaTeX. Páginas
 - O selo “novo” saiu dos cards da trilha; a bolinha verde fica centralizada verticalmente no card.
 - As lições mostram somente teoria e exemplos resolvidos — sem “Objetivo”, “Pré-requisitos”, “Exercícios”, “Autoexplicação” e sem o título “Teoria”.
 
-## Recursos externos e simulados
+## Simulados
 
-- Cada tema lista vídeos do YouTube e/ou leituras externas vindos do catálogo (`resources` em `skills.yml`). Nada é embutido: os links abrem em outra aba com `rel="noopener noreferrer"` e podem ser marcados como vistos no navegador.
 - `/simulados` é um catálogo de provas oficiais anteriores em subcards recolhíveis por ano. O ENEM tem links diretos para prova e gabarito dos dois dias; a Fuvest — vestibular em duas fases: 1ª fase objetiva (prova, com tipos/versões quando a edição tiver mais de uma, e gabarito único) e 2ª fase em dois dias de prova específica — também usa links diretos para os PDFs oficiais, com os nomes de arquivo explícitos por edição (o padrão de URL muda a cada ano); Unicamp e UFSC usam as páginas oficiais de acervo. Não há correção automática nem envio de respostas dessas provas.
 
 ## Tema claro e escuro
@@ -46,7 +45,6 @@ Não há login na v1 (ADR-0003). O progresso fica **somente no navegador**, em `
 |---|---|
 | `projeto-aprender:attempts:v2` | Até 1000 tentativas (`skillId`, `skillName`, `questionId`, `correct`, data, `questionVersionId`, `versionNumber`) |
 | `projeto-aprender:sessions:v1` | Até 50 sessões concluídas |
-| `projeto-aprender:resources:v1` | URLs de vídeos e leituras externas marcadas como vistas |
 | `aprender-theme` | Preferência de tema (`light`/`dark`) do alternador da sidebar |
 
 O formato v1 (`projeto-aprender:attempts:v1`) é migrado automaticamente na primeira leitura; tentativas antigas ficam com versão marcada como não registrada. A migração é idempotente e não perde dados válidos.

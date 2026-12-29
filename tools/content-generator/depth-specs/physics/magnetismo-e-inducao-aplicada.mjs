@@ -5,11 +5,6 @@ export default {
   title: 'Magnetismo e indução aplicados',
   description: 'Trilha completa de magnetismo e indução eletromagnética aplicados, do básico ao intermediário.',
   context: 'Campos magnéticos vêm de ímãs e correntes; a indução transforma movimento em eletricidade e alimenta geradores, motores e transformadores.',
-  resources: [
-    { title: 'Wikipédia — Magnetismo', url: 'https://pt.wikipedia.org/wiki/Magnetismo', kind: 'article' },
-    { title: 'Wikipédia — Indução eletromagnética', url: 'https://pt.wikipedia.org/wiki/Indu%C3%A7%C3%A3o_eletromagn%C3%A9tica', kind: 'article' },
-    { title: 'Wikipédia — Lei de Faraday', url: 'https://pt.wikipedia.org/wiki/Lei_de_Faraday', kind: 'article' },
-  ],
   skills: [
     {
       id: 'fis-mag-ima-campo',

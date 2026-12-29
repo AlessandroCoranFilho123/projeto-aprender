@@ -5,11 +5,6 @@ order_index: 23
 title: "Mecânica analítica — Lagrange, Hamilton e Noether"
 description: "Trilha universitária de mecânica analítica: vínculos e coordenadas generalizadas, princípio dos trabalhos virtuais, equações de Lagrange e Hamilton, colchetes de Poisson, transformações canônicas, Hamilton–Jacobi, teorema de Noether, pequenas oscilações, modos normais e teoria clássica de campos."
 
-resources:
-  - title: "Wikipédia — Mecânica clássica"
-    url: "https://pt.wikipedia.org/wiki/Mec%C3%A2nica_cl%C3%A1ssica"
-    kind: article
-
 skills:
   - id: fis-mecanica-analitica-coordenadas-generalizadas
     name: "Coordenadas generalizadas e vínculos"
@@ -17,147 +12,86 @@ skills:
     order_index: 201
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-coordenadas-generalizadas — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-coordenadas-generalizadas%20F%C3%ADsica"
-        kind: video
   - id: fis-mecanica-analitica-principio-trabalho-virtual
     name: "Princípio dos trabalhos virtuais"
     description: "Aplicar o princípio dos trabalhos virtuais para obter condições de equilíbrio e forças generalizadas."
     order_index: 202
     prerequisites: [fis-mecanica-analitica-coordenadas-generalizadas]
 
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-principio-trabalho-virtual — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-principio-trabalho-virtual%20F%C3%ADsica"
-        kind: video
   - id: fis-mecanica-analitica-equacoes-lagrange
     name: "Equações de Euler–Lagrange"
     description: "Deduzir e resolver equações de Euler–Lagrange a partir da ação e da lagrangiana."
     order_index: 301
     prerequisites: [fis-mecanica-analitica-principio-trabalho-virtual]
 
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-equacoes-lagrange — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-equacoes-lagrange%20F%C3%ADsica"
-        kind: video
   - id: fis-mecanica-analitica-momento-generalizado
     name: "Momento conjugado e conservação"
     description: "Calcular momentos conjugados e reconhecer quando eles se conservam."
     order_index: 302
     prerequisites: [fis-mecanica-analitica-equacoes-lagrange]
 
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-momento-generalizado — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-momento-generalizado%20F%C3%ADsica"
-        kind: video
   - id: fis-mecanica-analitica-funcao-dissipacao-rayleigh
     name: "Função de dissipação de Rayleigh"
     description: "Incorporar forças dissipativas viscosas à formulação lagrangiana."
     order_index: 303
     prerequisites: [fis-mecanica-analitica-momento-generalizado]
 
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-funcao-dissipacao-rayleigh — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-funcao-dissipacao-rayleigh%20F%C3%ADsica"
-        kind: video
   - id: fis-mecanica-analitica-hamiltoniano
     name: "Hamiltoniana e transformada de Legendre"
     description: "Construir a hamiltoniana a partir da lagrangiana e interpretá-la como energia."
     order_index: 304
     prerequisites: [fis-mecanica-analitica-funcao-dissipacao-rayleigh]
 
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-hamiltoniano — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-hamiltoniano%20F%C3%ADsica"
-        kind: video
   - id: fis-mecanica-analitica-equacoes-hamilton
     name: "Equações de Hamilton"
     description: "Obter as equações de movimento de primeira ordem no espaço de fase."
     order_index: 305
     prerequisites: [fis-mecanica-analitica-hamiltoniano]
 
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-equacoes-hamilton — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-equacoes-hamilton%20F%C3%ADsica"
-        kind: video
   - id: fis-mecanica-analitica-parenteses-poisson
     name: "Parênteses de Poisson"
     description: "Calcular parênteses de Poisson e usá-los para identificar constantes de movimento."
     order_index: 306
     prerequisites: [fis-mecanica-analitica-equacoes-hamilton]
 
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-parenteses-poisson — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-parenteses-poisson%20F%C3%ADsica"
-        kind: video
   - id: fis-mecanica-analitica-transformacoes-canonicas
     name: "Transformações canônicas"
     description: "Reconhecer e construir transformações que preservam a forma hamiltoniana."
     order_index: 307
     prerequisites: [fis-mecanica-analitica-parenteses-poisson]
 
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-transformacoes-canonicas — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-transformacoes-canonicas%20F%C3%ADsica"
-        kind: video
   - id: fis-mecanica-analitica-equacao-hamilton-jacobi
     name: "Equação de Hamilton–Jacobi"
     description: "Formular a dinâmica hamiltoniana como uma equação diferencial parcial."
     order_index: 308
     prerequisites: [fis-mecanica-analitica-transformacoes-canonicas]
 
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-equacao-hamilton-jacobi — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-equacao-hamilton-jacobi%20F%C3%ADsica"
-        kind: video
   - id: fis-mecanica-analitica-simetrias-teorema-noether
     name: "Simetrias e teorema de Noether"
     description: "Ligar simetrias contínuas da ação às quantidades conservadas correspondentes."
     order_index: 309
     prerequisites: [fis-mecanica-analitica-equacao-hamilton-jacobi]
 
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-simetrias-teorema-noether — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-simetrias-teorema-noether%20F%C3%ADsica"
-        kind: video
   - id: fis-mecanica-analitica-pequenas-oscilacoes
     name: "Pequenas oscilações"
     description: "Linearizar a dinâmica em torno de equilíbrios estáveis com a aproximação harmônica."
     order_index: 310
     prerequisites: [fis-mecanica-analitica-simetrias-teorema-noether]
 
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-pequenas-oscilacoes — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-pequenas-oscilacoes%20F%C3%ADsica"
-        kind: video
   - id: fis-mecanica-analitica-modos-normais
     name: "Modos normais"
     description: "Diagonalizar sistemas acoplados e interpretar frequências e coordenadas normais."
     order_index: 311
     prerequisites: [fis-mecanica-analitica-pequenas-oscilacoes]
 
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-modos-normais — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-modos-normais%20F%C3%ADsica"
-        kind: video
   - id: fis-mecanica-analitica-espaco-de-fases
     name: "Fluxo no espaço de fase"
     description: "Interpretar trajetórias hamiltonianas, superfícies de energia e invariantes de Liouville."
     order_index: 312
     prerequisites: [fis-mecanica-analitica-modos-normais]
 
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-espaco-de-fases — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-espaco-de-fases%20F%C3%ADsica"
-        kind: video
   - id: fis-mecanica-analitica-teoria-classica-de-campos
     name: "Teoria clássica de campos"
     description: "Generalizar o formalismo lagrangiano para campos contínuos e o tensor momento–energia."
     order_index: 313
     prerequisites: [fis-mecanica-analitica-espaco-de-fases]
-
-    resources:
-      - title: "Vídeo: fis-mecanica-analitica-teoria-classica-de-campos — Física"
-        url: "https://www.youtube.com/results?search_query=fis-mecanica-analitica-teoria-classica-de-campos%20F%C3%ADsica"
-        kind: video

@@ -6,10 +6,6 @@ export default {
   title: 'Ligações químicas e geometria molecular',
   description: 'Tipos de ligação, estruturas de Lewis, polaridade, forças intermoleculares, teoria VSEPR, hibridização, ressonância e a relação entre ligação e propriedades dos materiais.',
   context: 'Este tema mostra como os elétrons explicam as ligações, as formas das moléculas e as propriedades das substâncias.',
-  resources: [
-    { title: 'Wikipédia — Ligação química', url: 'https://pt.wikipedia.org/wiki/Liga%C3%A7%C3%A3o_qu%C3%ADmica', kind: 'article' },
-    { title: 'Wikipédia — Geometria molecular', url: 'https://pt.wikipedia.org/wiki/Geometria_molecular', kind: 'article' },
-  ],
   skills: [
     {
       id: 'qui-ligacoes-geometria-tipos-ligacao',

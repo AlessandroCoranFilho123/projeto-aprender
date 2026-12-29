@@ -5,14 +5,6 @@ order_index: 14
 title: "Funções inorgânicas e nomenclatura"
 description: "Ácidos, bases, sais e óxidos: conceitos de Arrhenius, propriedades, nomenclatura, força de ácidos e bases, neutralização e oxiácidos, com exemplos do cotidiano."
 
-resources:
-  - title: "Wikipédia — Ácido"
-    url: "https://pt.wikipedia.org/wiki/%C3%81cido"
-    kind: article
-  - title: "Wikipédia — Base (química)"
-    url: "https://pt.wikipedia.org/wiki/Base_(qu%C3%ADmica)"
-    kind: article
-
 skills:
   - id: qui-funcoes-inorganicas-visao-geral
     name: "Funções inorgânicas: visão geral"
@@ -20,147 +12,86 @@ skills:
     order_index: 101
     prerequisites: []
 
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-visao-geral — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-visao-geral%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-inorganicas-acidos
     name: "Ácidos: conceito e propriedades"
     description: "Definir ácidos de Arrhenius, suas propriedades e a diferença entre hidrácidos e oxiácidos."
     order_index: 102
     prerequisites: [qui-funcoes-inorganicas-visao-geral]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-acidos — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-acidos%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-inorganicas-bases
     name: "Bases: conceito e propriedades"
     description: "Definir bases de Arrhenius, suas propriedades, indicadores e exemplos comuns."
     order_index: 103
     prerequisites: [qui-funcoes-inorganicas-acidos]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-bases — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-bases%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-inorganicas-sais
     name: "Sais: conceito e propriedades"
     description: "Reconhecer sais, sua origem por neutralização e sua condutividade em solução."
     order_index: 104
     prerequisites: [qui-funcoes-inorganicas-bases]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-sais — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-sais%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-inorganicas-oxidos
     name: "Óxidos: conceito e propriedades"
     description: "Definir óxidos e distinguir óxidos básicos, ácidos e peróxidos."
     order_index: 105
     prerequisites: [qui-funcoes-inorganicas-sais]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-oxidos — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-oxidos%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-inorganicas-nomenclatura-acidos
     name: "Nomenclatura de ácidos"
     description: "Aplicar as terminações ídrico, ico e oso na nomeação de hidrácidos e oxiácidos."
     order_index: 106
     prerequisites: [qui-funcoes-inorganicas-oxidos]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-nomenclatura-acidos — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-nomenclatura-acidos%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-inorganicas-nomenclatura-bases
     name: "Nomenclatura de bases"
     description: "Nomear bases com hidróxido e cátion, inclusive cargas variáveis e o hidróxido de amônio."
     order_index: 201
     prerequisites: [qui-funcoes-inorganicas-nomenclatura-acidos]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-nomenclatura-bases — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-nomenclatura-bases%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-inorganicas-nomenclatura-sais
     name: "Nomenclatura de sais"
     description: "Nomear sais pelo ânion seguido do cátion e relacionar sufixos aos ácidos de origem."
     order_index: 202
     prerequisites: [qui-funcoes-inorganicas-nomenclatura-bases]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-nomenclatura-sais — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-nomenclatura-sais%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-inorganicas-nomenclatura-oxidos
     name: "Nomenclatura de óxidos"
     description: "Nomear óxidos com algarismos romanos e prefixos, incluindo CO2 e CO."
     order_index: 203
     prerequisites: [qui-funcoes-inorganicas-nomenclatura-sais]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-nomenclatura-oxidos — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-nomenclatura-oxidos%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-inorganicas-classificacao-oxidos
     name: "Classificação de óxidos"
     description: "Diferenciar óxidos ácidos, básicos, anfóteros e neutros pelos produtos das reações."
     order_index: 204
     prerequisites: [qui-funcoes-inorganicas-nomenclatura-oxidos]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-classificacao-oxidos — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-classificacao-oxidos%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-inorganicas-forca-acidos-bases
     name: "Força de ácidos e bases"
     description: "Classificar ácidos e bases em fortes, moderados e fracos pelas regras práticas."
     order_index: 205
     prerequisites: [qui-funcoes-inorganicas-classificacao-oxidos]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-forca-acidos-bases — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-forca-acidos-bases%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-inorganicas-neutralizacao
     name: "Neutralização e formação de sais"
     description: "Prever os produtos da neutralização total e parcial e de reações de sais com ácidos."
     order_index: 206
     prerequisites: [qui-funcoes-inorganicas-forca-acidos-bases]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-neutralizacao — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-neutralizacao%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-inorganicas-acidos-polioproticos
     name: "Ácidos polipróticos"
     description: "Distinguir ácidos com diferentes números de hidrogênios ionizáveis e sua ionização em etapas."
     order_index: 207
     prerequisites: [qui-funcoes-inorganicas-neutralizacao]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-acidos-polioproticos — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-acidos-polioproticos%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-inorganicas-oxidos-cotidiano
     name: "Óxidos no cotidiano e no ambiente"
     description: "Relacionar CO2, SO2, NOx e CO a efeito estufa, chuva ácida, ozônio e intoxicação."
     order_index: 208
     prerequisites: [qui-funcoes-inorganicas-acidos-polioproticos]
 
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-oxidos-cotidiano — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-oxidos-cotidiano%20Qu%C3%ADmica"
-        kind: video
   - id: qui-funcoes-inorganicas-sais-cotidiano
     name: "Sais no cotidiano"
     description: "Reconhecer usos de NaCl, CaCO3, NaHCO3 e fertilizantes."
     order_index: 209
     prerequisites: [qui-funcoes-inorganicas-oxidos-cotidiano]
-
-    resources:
-      - title: "Vídeo: qui-funcoes-inorganicas-sais-cotidiano — Química"
-        url: "https://www.youtube.com/results?search_query=qui-funcoes-inorganicas-sais-cotidiano%20Qu%C3%ADmica"
-        kind: video

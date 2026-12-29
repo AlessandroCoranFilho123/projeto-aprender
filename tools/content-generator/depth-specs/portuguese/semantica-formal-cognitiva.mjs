@@ -5,10 +5,6 @@ export default {
   title: 'Semântica formal e cognitiva — sentido, referência e significado',
   description: 'Trilha universitária de semântica: sentido e referência, lógica de predicados, composicionalidade, intensão e mundos possíveis, semântica cognitiva, frames, metáfora e aspecto.',
   context: 'Este tema contrasta a semântica formal, baseada em condições de verdade, com a semântica cognitiva, baseada em conceptualização.',
-  resources: [
-    { title: 'Wikipédia — Semântica', url: 'https://pt.wikipedia.org/wiki/Sem%C3%A2ntica', kind: 'article' },
-    { title: 'Wikipédia — Linguística cognitiva', url: 'https://pt.wikipedia.org/wiki/Lingu%C3%ADstica_cognitiva', kind: 'article' },
-  ],
   skills: [
     {
       id: 'por-sem-sentido-referencia',
