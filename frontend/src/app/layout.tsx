@@ -49,7 +49,9 @@ export default function RootLayout({
         />
         <div className="app">
           <Sidebar />
-          <main className="main">{children}</main>
+          <main className="main">
+            <div className="main-inner">{children}</div>
+          </main>
         </div>
       </body>
     </html>

@@ -228,6 +228,16 @@ main.main {
   background-size: 28px 28px;
 }
 
+/* Teto de largura do conteúdo: em monitores muito largos (ultrawide/4K) os
+   cards, tabelas e formulários deixam de esticar sem limite — o espaço
+   sobra vira margem e o conteúdo continua legível. Abaixo do teto o layout
+   permanece fluído como antes. */
+.main-inner {
+  width: 100%;
+  max-width: 1720px;
+  margin-inline: auto;
+}
+
 main.main h1 {
   margin: 0 0 6px;
   font-family: var(--head);
@@ -1159,5 +1169,61 @@ details.sim[open] > summary {
 
   .opts {
     grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Telas muito largas (ultrawide/4K) ---------- */
+
+/* A partir de ~1600px o conteúdo ganha mais ar: títulos e respiros de
+   card/escala sobem um degrau e as colunas de leitura (formulário de
+   prática, folha de questão, lição) centralizam quando sobra espaço. */
+@media (min-width: 1600px) {
+  main.main {
+    padding: 40px clamp(52px, 5vw, 88px) 64px;
+  }
+
+  main.main h1 {
+    font-size: clamp(36px, 2.6vw, 44px);
+  }
+
+  main.main h2 {
+    font-size: 20px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .card.pad-lg {
+    padding: 28px 32px;
+  }
+
+  .card.narrow,
+  .sheet {
+    margin-inline: auto;
+  }
+}
+
+/* Em 4K o teto de largura acompanha a tela e o corpo do texto sobe mais um
+   degrau, mantendo a proporção com o espaço disponível. */
+@media (min-width: 2200px) {
+  .main-inner {
+    max-width: 1960px;
+  }
+
+  main.main h1 {
+    font-size: 48px;
+  }
+
+  .md {
+    font-size: 17px;
+  }
+
+  .tbl {
+    font-size: 16px;
+  }
+
+  .btn {
+    font-size: 16px;
   }
 }
