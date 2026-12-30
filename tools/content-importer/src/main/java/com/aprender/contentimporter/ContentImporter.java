@@ -17,6 +17,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.sql.Connection;
 import java.sql.DriverManager;
+import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
 import java.time.Duration;
@@ -105,19 +106,39 @@ public class ContentImporter {
             conn.setAutoCommit(false);
             try {
                 applyImportLock(conn);
+                // Curto-circuito: conteudo inalterado desde a ultima publicacao
+                // bem-sucedida (mesmo checksum canonico) com catalogo preenchido
+                // nao precisa de reconciliacao — percorrer as ~18 mil questoes
+                // existentes linha a linha custaria milhares de round-trips (~30ms
+                // cada ate o Neon) sem nenhuma gravacao. Registra a publicacao
+                // no-op (mesmo checksum, commit atual) e encerra.
+                if (!planOnly && isUnchangedSinceLastPublication(conn, checksum)) {
+                    Instant noOpFinishedAt = Instant.now();
+                    Map<String, Long> noOpCounts = snapshotCounts(snapshot);
+                    UUID noOpId = new CatalogPublicationRepository(conn, mapper)
+                            .succeeded(gitCommit(), checksum, noOpCounts, startedAt, noOpFinishedAt);
+                    conn.commit();
+                    System.out.println("Conteudo inalterado desde a ultima publicacao "
+                            + "(checksum=" + checksum + "); nenhuma gravacao necessaria. "
+                            + "Publicacao no-op: " + noOpId);
+                    return new ImportResult(noOpId, checksum,
+                            new SnapshotReconciler.Reconciliation(
+                                    noOpCounts, 0, 0, 0, 0, 0),
+                            true);
+                }
                 SnapshotReconciler.Reconciliation reconciliation =
                         new SnapshotReconciler(conn, mapper, guard).reconcile(snapshot);
                 if (planOnly) {
                     conn.rollback();
                     printPlan(startedAt, reconciliation);
-                    return new ImportResult(null, checksum, reconciliation);
+                    return new ImportResult(null, checksum, reconciliation, false);
                 }
                 Instant finishedAt = Instant.now();
                 UUID publicationId = new CatalogPublicationRepository(conn, mapper)
                         .succeeded(gitCommit(), checksum, reconciliation.counts(), startedAt, finishedAt);
                 conn.commit();
                 printSummary(publicationId, checksum, startedAt, finishedAt, reconciliation);
-                return new ImportResult(publicationId, checksum, reconciliation);
+                return new ImportResult(publicationId, checksum, reconciliation, false);
             } catch (DeleteGuardException guardFailure) {
                 // O freio atuou antes de qualquer escrita: nada a registrar.
                 conn.rollback();
@@ -174,6 +195,30 @@ public class ContentImporter {
                 + snapshot.allLessons().size() + " licao(oes), "
                 + snapshot.allQuestions().size() + " questao(oes) em " + contentRoot);
         System.out.println("checksum=" + ContentChecksum.of(snapshot, mapper));
+    }
+
+    /**
+     * True quando a ultima publicacao bem-sucedida tem o mesmo checksum do
+     * conteudo atual e o catalogo nao esta vazio (a contagem protege contra
+     * banco esvaziado/resetado com publicacoes residuais).
+     */
+    private static boolean isUnchangedSinceLastPublication(Connection conn, String checksum)
+            throws SQLException {
+        String latest;
+        try (Statement statement = conn.createStatement();
+             ResultSet rs = statement.executeQuery(
+                     "select content_checksum from catalog_publication "
+                             + "where status = 'succeeded' "
+                             + "order by finished_at desc, started_at desc limit 1")) {
+            latest = rs.next() ? rs.getString(1).trim() : null;
+        }
+        if (latest == null || !latest.equals(checksum)) {
+            return false;
+        }
+        try (Statement statement = conn.createStatement();
+             ResultSet rs = statement.executeQuery("select 1 from content_node limit 1")) {
+            return rs.next();
+        }
     }
 
     private void applyImportLock(Connection conn) throws SQLException {
@@ -321,7 +366,13 @@ public class ContentImporter {
         return contentRoot;
     }
 
+    /**
+     * @param noOp true quando o conteudo estava inalterado desde a ultima
+     *             publicacao bem-sucedida e nenhuma gravacao foi necessaria
+     *             (apenas a publicacao no-op foi registrada)
+     */
     public record ImportResult(UUID publicationId, String checksum,
-                               SnapshotReconciler.Reconciliation reconciliation) {
+                               SnapshotReconciler.Reconciliation reconciliation,
+                               boolean noOp) {
     }
 }

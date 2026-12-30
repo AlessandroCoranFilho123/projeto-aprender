@@ -145,7 +145,7 @@ erDiagram
 | `started_at` / `finished_at` | Timestamps com timezone |
 | `error_message` | Diagnóstico em caso de falha |
 
-O backend usa o checksum da última publicação bem-sucedida para o ETag de conteúdo (ADR-0019). Uma importação que falha **não** altera o ETag.
+O backend usa o checksum da última publicação bem-sucedida para o ETag de conteúdo (ADR-0019). Uma importação que falha **não** altera o ETag. Importações com conteúdo inalterado (mesmo checksum da última publicação bem-sucedida, catálogo não vazio) registram uma publicação **no-op** com o mesmo checksum — o ETag também não muda.
 
 ---
 

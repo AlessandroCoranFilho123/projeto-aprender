@@ -282,10 +282,11 @@ O importador:
 
 1. lê e valida o catálogo inteiro;
 2. abre uma transação e adquire um advisory lock (`projeto-aprender:content-import`);
-3. reconcilia subjects, skills, pré-requisitos, lições, questões, versões e opções;
-4. remove registros que não existem mais na fonte;
-5. registra a publicação em `catalog_publication` com checksum, commit Git, contagens e horário;
-6. só então faz commit.
+3. **curto-circuito**: se o checksum coincidir com a última publicação bem-sucedida e o catálogo não estiver vazio, registra uma publicação no-op (mesmo checksum, commit atual) e encerra — reconciliar de novo custaria milhares de round-trips sem nenhuma gravação;
+4. reconcilia subjects, skills, pré-requisitos, lições, questões, versões e opções;
+5. remove registros que não existem mais na fonte;
+6. registra a publicação em `catalog_publication` com checksum, commit Git, contagens e horário;
+7. só então faz commit.
 
 Por segurança, antes de remover qualquer coisa o importador confere um **freio de remoção**: uma categoria (subjects, skills, questões ou lições) com pelo menos 10 linhas existentes e mais de 20% delas para remover aborta a importação sem gravar nada; um snapshot completamente vazio contra um banco preenchido também é recusado. Nada é removido em caso de recusa. Opções:
 

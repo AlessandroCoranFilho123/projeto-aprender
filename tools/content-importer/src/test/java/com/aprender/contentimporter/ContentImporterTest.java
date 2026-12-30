@@ -73,7 +73,10 @@ class ContentImporterTest {
         assertEquals(3, countRows("question_version"));
         assertEquals(1, countRows("catalog_publication"));
         assertEquals(first.checksum(), checksumOfLatestPublication());
+        assertFalse(first.noOp(), "primeira importacao e sempre completa");
 
+        // Conteudo identico: o curto-circuito por checksum registra publicacao
+        // no-op em vez de reconciliar tudo de novo (round-trips ate o Neon).
         ContentImporter.ImportResult second = importer.run();
 
         assertImportedContent();
@@ -82,6 +85,7 @@ class ContentImporterTest {
         assertEquals(2, countRows("catalog_publication"));
         assertEquals(first.checksum(), second.checksum());
         assertEquals(second.checksum(), checksumOfLatestPublication());
+        assertTrue(second.noOp(), "reimportacao identica deve ser no-op");
 
         Path subjectDir = tempDir.resolve("content")
                 .resolve("mathematics")
@@ -90,6 +94,7 @@ class ContentImporterTest {
         writeQuestions(subjectDir, "Quanto é 4 + 3?", "a");
 
         ContentImporter.ImportResult third = importer.run();
+        assertFalse(third.noOp(), "conteudo alterado exige reconciliacao completa");
 
         try (Connection conn = DriverManager.getConnection(jdbcUrl, "postgres", "")) {
             assertEquals(1, count(conn, "content_node"));
